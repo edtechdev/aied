@@ -1,7 +1,7 @@
 ---
 title: Edukacja wczesnoszkolna (Primary Education)
 translation_of: concepts/primary-education
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
@@ -17,7 +17,7 @@ ai_assist:
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, ai-elementary-language-education-review-2026, age-tiered-ai-literacy-guidebooks-2026]
 created: "2026-12-01T23:36:27-05:00"
-updated: "2026-12-10T21:30:00-05:00"
+updated: "2026-12-12T19:14:44-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -39,7 +39,7 @@ Dzieci mają ograniczone umiejętności pisania na klawiaturze, rozwijającą si
 
 ## Co może udźwignąć baza dowodowa
 
-- **Literatura jest szeroka, ale płytka.** Przegląd 31 badań nad AI w nauczaniu [[language-learning|języków]] w szkole podstawowej z lat 2013–2025 wykazał, że prace koncentrują się na mówieniu, umiejętności czytania i pisania oraz słownictwie, podczas gdy gramatyka, rozumienie ze słuchu i język migowy są ledwo zbadane. Większość miała charakter [[qualitative-research|jakościowy]] lub [[mixed-methods-research|mieszany]], z średnimi próbami i bez wskazania przedziału klasowego.
+- **Literatura jest szeroka, ale płytka.** [[ai-elementary-language-education-review-2026|Hamasha, Boulhrir i Tiernan]] przejrzeli 31 badań nad AI w nauczaniu [[language-learning|języków]] w szkole podstawowej z lat 2013–2025 i wykazali, że prace koncentrują się na mówieniu, umiejętności czytania i pisania oraz słownictwie, podczas gdy gramatyka, rozumienie ze słuchu i język migowy są ledwo zbadane. Większość miała charakter [[qualitative-research|jakościowy]] lub [[mixed-methods-research|mieszany]], z średnimi próbami i bez wskazania przedziału klasowego.
 
 - **Najmocniejszy eksperyment wczesnoszkolny w zakresie języka jest skromny.** [[meta-analysis-systematic-review|Przegląd zakresu]] 119 raportów o narzędziach zapośredniczonych przez AI w nauczaniu angielskiego w szkole podstawowej obejmował jedno klastrowe [[rct|badanie randomizowane]] z 217 uczącymi się angielskiego [[multilingual-learning|dwujęzycznymi]] w drugiej klasie. Wykazało ono wielkość efektu .38 dla nauczanych słów oraz nieistotne efekty dla standaryzowanego słownictwa i [[reading-education|rozumienia czytanego tekstu]] ([[li-zhou-ai-tools-primary-english-scoping-review-2026|Li i Zhou, 2026]]).
 
@@ -98,6 +98,8 @@ Możliwy jest projekt, który sięga kilku nitek naraz. Dzieci w wieku od ośmiu
 Nauczanie idzie za logiką konstrukcjonistyczną, ale z agentami zamiast papieru. Agenci pojawili się w 15 z 25 badań, urządzenia nastawione na oprogramowanie w 8, a aktywności bez komputera w 3; Teachable Machine, Jibo, Cozmo i Alexa pozwalały dzieciom wytrenować model bez pisania kodu. Z 16 badań, które wymieniały ramy teoretyczne, 8 używało konstrukcjonizmu lub konstruktywizmu, a 6 modelu ARCS. Recenzenci podważają powszechną kolejność, w której uczy się kodowania opartego na regułach przed uczeniem opartym na danych, skoro uczenie maszynowe wymaga od dziecka kurowania przykładów, a nie pisania reguł.
 
 To, co liczy się jako dowód, jest cieńsze niż to, czego się naucza. Ankiety pojawiły się w 19 z 25 badań, często jako jednorazowe pozycje o gotowości lub zamiarze, a tylko 15 z 25 raportowało jakikolwiek wynik uczenia się. Wywiady (11) i [[rubrics|rubryki]] artefaktów (8) były miejscem, w którym ujawniało się rozumienie pojęciowe. To jest podstawa pod zwalidowaną skalą [[self-assessment|samooceny]] wspomnianą wyżej: solidne narzędzie do pomiaru postrzeganej kompetencji, w literaturze, która rzadko testuje kompetencję wykazaną.
+
+Odbiór i uczenie się domagają się też różnych pytań. Na Tajwanie [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang i Wu]] stwierdzili, że uczniowie w wieku 9–12 lat ocenili wczesnoszkolny przewodnik po SI przychylniej niż starsi uczniowie inną edycję po około 30 minutach korzystania. Wiek, edycja i wsparcie nauczyciela zmieniały się razem. Szkoła może użyć tych ocen, by wybrać aktywności do pilotażu, ale nie może odczytać z nich, czego dzieci się nauczyły.
 
 Systematyczna mapa badań nad naukami ścisłymi w szkole podstawowej dochodzi do tego samego problemu z innego korpusu. Wśród 103 indeksowanych w Scopusie publikacji z lat 2023 do początku 2026 [[barokah-ai-elementary-science-review-2026|Barokah, Hermita i Putra (2026)]] stwierdzili, że wyniki rozszerzają się na terytorium afektywne i regulacyjne, podczas gdy wyniki epistemiczne pozostają cienkie. Niewiele badań pytało, czy dzieci potrafią oddzielić obserwację od wniosku lub ocenić granice twierdzenia wygenerowanego przez AI. Ich ostrzeżenie dotyczące oceniania jest specyficzne dla tego przedziału: zadania praktyczne w starszych klasach szkoły podstawowej dają częściowe wyjaśnienia, rysunki i gesty, a oceniający, który uznaje rozwojowo produktywną odpowiedź za błędną, usuwa wartość formującą. Autorzy obu literatur koncentrują się w Chinach, Stanach Zjednoczonych i Hongkongu, a przegląd wczesnoszkolny dodaje lukę płciową — chłopcy deklarują większą pewność siebie i gotowość (Dai i in., 2020, za Yim i Su).
 

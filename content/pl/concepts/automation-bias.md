@@ -9,7 +9,7 @@ confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 contributors: [editor]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
 connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026, automation-bias-human-ai-review-2025]
 created: "2026-12-01T18:09:33-05:00"
-updated: "2026-12-01T18:09:33-05:00"
+updated: "2026-12-12T19:13:56-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -102,6 +102,8 @@ Znaczna część literatury wymienia stronniczość automatyzacji w modelu zagro
 Inny błąd tkwi w wyniku, a nie w użytkowniku. W Esmeraldas w Ekwadorze 90 osób z edukacji i społeczności lokalnych opisało narzędzia do obrazów zmieniające odcień skóry, fakturę włosów i rysy twarzy uczestników pochodzenia afroekwadorskiego, przy czym jedna z nich nazwała to „formą rasizmu, nawet jeśli cyfrową” — szkoda reprezentacyjna, której nie rejestruje żadna metryka dokładności ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales i García Iturralde, 2026]]).
 
 Eksperyment w edukacji stomatologicznej manipulował wyłącznie etykietą źródła przy identycznych rekomendacjach i stwierdził zbliżone wskaźniki ustępowania i korygowania przy przypisaniu SI i wykładowcy, z oszacowaniami zbyt nieprecyzyjnymi, by ustalić równoważność [[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic i in. (2026)]].
+
+[[automation-bias-human-ai-review-2025|Romeo i Conti (2025)]] argumentują, że konstrukt był traktowany jako jeden błąd, gdy jest ich dwa. Błędy komisji polegają na przyjęciu błędnej rady; błędy pominięcia na braku działania, gdy system milczy. W przeglądzie 35 badań ekspertyza obniżała błędy komisji, pozostawiając błędy pominięcia bez zmian — w jednym badaniu z 27 radiologami akceptacja fałszywych alarmów spadła z 79,7% do 19,8% — a użytkownicy wykrywali przeoczenia SI trudniej niż fałszywe alarmy, dlatego wyjaśnienie potrafi naprawić pierwsze i nie sięga drugiego.
 
 ## Gdzie dowody są ubogie, mieszane lub odwrócone
 

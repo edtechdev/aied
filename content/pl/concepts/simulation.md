@@ -6,7 +6,7 @@ pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -17,7 +17,7 @@ connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, rein
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027]
 contributors: [editor]
 created: "2026-12-02T01:26:41-05:00"
-updated: "2026-12-10T21:25:02-05:00"
+updated: "2026-12-12T19:12:26-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -95,6 +95,8 @@ Większość prac nad symulowaną rozmową pyta, jak wiernie agent odgrywa swoj�
 Ramy te podróżują jako test, a nie katalog. Trzy pytania rozstrzygają każdą funkcję: co przeszłoby na agenta, czy nauczyciel mógłby poprawić porażkę i kogo można by zapytać, by stanął za słowami agenta. Funkcja bez odpowiedzi na trzecie pytanie nie jest kandydatem. Zastosowany do przygotowania, test daje sześć werdyktów — diagnoza i logistyka są delegowalne, deklarowane cele częściowo delegowalne, a umowa fikcji, [[pedagogical-safety|bezpieczeństwo psychologiczne]] i warunki oceny — odmówione. W omówieniu artykuł przedstawia trzy postawy, jakie agent może przyjąć: eksperta, postać i maieutyczną, i raportuje tryb awarii maieutycznej: agent zbudowany tak, by nauczać przez nigdy nieodpowiadanie, pozostawiał uczniów sfrustrowanych. To ramy projektowe, nie badanie wyników. Autorzy stwierdzają, że nie zebrano danych do badań, a opisane wdrożenie to pilotaż odczytany przez własne obserwacje nauczyciela.
 
 Czy symulowani pacjenci osiągają wyniki afektywne, dla których są zbudowani, to osobne pytanie. [[ismail-affective-domain-ai-healthcare-review-2026|Przegląd domeny afektywnej w edukacji zdrowotnej wspieranej przez SI]] uznaje literaturę za skąpą, a wyniki w większości za [[self-report-measures|samoopisową]] pewność siebie, z niewieloma badaniami mierzącymi obserwowaną komunikację.
+
+Przegląd narracyjny edukacji farmaceutycznej opartej na symulacji sytuuje generatywną SI jako warstwę wzmacniającą istniejącą symulację, a nie jako nową modalność [[john-currie-pharmacy-simulation-ai-2027|John i Currie]]. Narzędzia predykcyjne, generatywne i agentowe niosą w tej warstwie różne ryzyka. Dowody przeglądu są najcieńsze tam, gdzie jego architektura jest najbardziej rozbudowana: transfer z symulacji do wyników osiąganych w miejscu pracy jest przesłanką projektu, a nie wykazanym wynikiem.
 
 ## Typowe nieporozumienia
 

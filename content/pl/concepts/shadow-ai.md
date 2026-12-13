@@ -16,10 +16,10 @@ ai_assist:
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 created: "2026-12-02T01:26:41-05:00"
-updated: "2026-12-10T22:04:27-05:00"
+updated: "2026-12-12T19:16:08-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -96,6 +96,14 @@ Pracownicy IT i polityk mogą zamienić zatwierdzanie w decyzję o routingu. Bra
 
 Przewodniczący katedr mogą budować wsparcie koleżeńskie, które pozwoliło niektórym nauczycielom wypracować granice, a innych pozostawiło bez nich. Luka, która zaczyna się jako kadrowa, staje się różnicą w tym, o co prosi się uczniów.
 
+## Powiązane zasoby
+Trzy źródła dotyczą shadow AI bezpośrednio i nie mogą zostać tu włączone: dwa badania o zamkniętym dostępie i jeden artykuł branżowy. Są podlinkowane, a nie włączone, więc żadne twierdzenie na tej stronie nie opiera się na ich ustaleniach.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett i Yang, *Computers in Human Behavior*, artykuł 109243, listopad 2026. Dowody ankietowe od niedawnych użytkowników SI w miejscu pracy, przy czym nawyk miał największą wagę względnej ważności, a osobiste opłacanie narzędzi wiązało się z podwyższonym poziomem shadow AI.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, luty 2026. Argument praktyka, że nieautoryzowane użycie zgłasza niezaspokojoną potrzebę: wykładowcy piszący plany lekcji, badacze uruchamiający procesory graficzne w chmurze na kartach departamentu i pracownicy wklejający wrażliwe dane do narzędzi konsumenckich, ponieważ zatwierdzona ścieżka była wolniejsza.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan i współpracownicy, Springer, 2026. PLS-SEM na 214 pracownikach sektora publicznego, traktujący shadow AI jako mechanizm łączący warunki zarządzania z odpowiedzialnym użyciem.
+
 ## Częste nieporozumienia
 
 **„Shadow AI to po prostu shadow IT pod nową nazwą”.** Niemieckie badanie wyznacza różnicę: ryzyka shadow IT wiążą się z infrastrukturą, a ryzyka shadow AI wiążą się z treścią, osądem i zapisem tego, co zostało wytworzone.
@@ -107,11 +115,3 @@ Przewodniczący katedr mogą budować wsparcie koleżeńskie, które pozwoliło 
 **Uczniowie dochodzą do tego inaczej.** Studenci w wywiadach w Liverpoolu wymieniali Grammarly jako narzędzie do gramatyki i szlifu językowego, a nie jako [[generative-ai|narzędzie SI]], a raport zauważa, że wielu studentów może w ogóle nie wiedzieć, że takie oprogramowanie zawiera SI, więc użycie, które uruchamia obowiązek [[ai-use-disclosure|ujawnienia]], może nastąpić, zanim ktokolwiek rozpozna je jako użycie SI. Siedem wywiadów i 331 komentarzy tekstowych nie pozwala oszacować skali problemu; lokują mechanizm, którym jest luka definicyjna, a nie ukrywanie. Narzędzie nigdy nie zostało zatwierdzone i nikt nie zdecydował się go ukryć ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands i in., 2026]]).
 
 **„Szkolenie ze świadomości rozwiązuje sprawę”.** 94% używało narzędzi, a 54% znało politykę, i ta 40-punktowa luka nie zamknęła się, gdy ludziom powiedziano. Zamyka ją użyteczna alternatywa z krótką ścieżką zatwierdzenia.
-
-## Powiązane zasoby
-Trzy źródła dotyczą shadow AI bezpośrednio i nie mogą zostać tu włączone: dwa badania o zamkniętym dostępie i jeden artykuł branżowy. Są podlinkowane, a nie włączone, więc żadne twierdzenie na tej stronie nie opiera się na ich ustaleniach.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett i Yang, *Computers in Human Behavior*, artykuł 109243, listopad 2026. Dowody ankietowe od niedawnych użytkowników SI w miejscu pracy, przy czym nawyk miał największą wagę względnej ważności, a osobiste opłacanie narzędzi wiązało się z podwyższonym poziomem shadow AI.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, luty 2026. Argument praktyka, że nieautoryzowane użycie zgłasza niezaspokojoną potrzebę: wykładowcy piszący plany lekcji, badacze uruchamiający procesory graficzne w chmurze na kartach departamentu i pracownicy wklejający wrażliwe dane do narzędzi konsumenckich, ponieważ zatwierdzona ścieżka była wolniejsza.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan i współpracownicy, Springer, 2026. PLS-SEM na 214 pracownikach sektora publicznego, traktujący shadow AI jako mechanizm łączący warunki zarządzania z odpowiedzialnym użyciem.

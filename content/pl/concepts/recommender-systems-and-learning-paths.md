@@ -10,7 +10,7 @@ audience: [instructors, learners, researchers, instructional designers, software
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ connected_concepts: [knowledge-graph, explainable-ai, curriculum-design, learnin
 connected_articles: [hybrid-cf-kg-recommendation-multimodal-teaching-2026, fair-explainable-edu-recommendations, xai-teachers-trust-edtech-recommendations-2026, proprl-prerequisite-relation-learning, pattern-kc-programming-recommendation, learning-paths-patterns-learning-design-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, knowledge-gap-detection-ai-tas, learnity-graphs-lifelong-learning-framework-2026, human-ai-collaboration-prerequisite-functions, dual-ai-learning-pathways-sdt-2026, ikram-ai-personalized-learning-review-2026, personapath-personalized-learning-paths-2026, exrec-exercise-recommendation-knowledge-tracing-2025, najem-behavioral-clustering-adaptive-learning-recommendation-2026]
 contributors: [editor]
 created: "2026-12-02T00:23:42-05:00"
-updated: "2026-12-02T00:23:42-05:00"
+updated: "2026-12-12T20:25:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -64,6 +64,8 @@ Gdy zależności są zamodelowane, ścieżka staje się problemem optymalizacyjn
 PersonaPath posuwa pytanie o sekwencjonowanie dalej, kwestionując *jednostkę* decyzji. [[personapath-personalized-learning-paths-2026|Liu i in. (2026)]] przeciwstawiają rekomendację zorientowaną na ćwiczenie — wywnioskuj kolejny element z logów interakcji — planowaniu zorientowanemu na wiedzę, w którym planista czyta jawną personę ucznia, stan opanowania i zadeklarowaną jednostkę docelową, po czym wybiera kolejny podręcznik, jednostkę i pojęcie z hierarchii programu nauczania (347 podręczników, 1,751 jednostek, 4,092 pojęć w 77 przedmiotach, z 411 krawędziami warunków wstępnych zweryfikowanymi do precyzji 99.5% przy Cohen's κ = 0.93). Przypadkiem rozstrzygającym jest ten, którego logi nie widzą: dwaj uczniowie z identycznymi zapisami poprawności, ale różnymi celami, potrzebują różnych tras, i tylko cel to ujawnia. Ich ewaluacja w pętli zamkniętej dziesięciu LLM-ów (1B–30B+) rozdziela wymiary, które metryka zagregowana miesza — DeepSeek-V3.1 osiąga 90.9% w poprawności warunków wstępnych/[[hallucination-risk|halucynacji]], ale tylko 44.3% w adaptacyjności, co daje 29.5% końcowego wskaźnika zaliczeń w edukacji podstawowej i 14.6% w [[higher-ed|szkolnictwie wyższym]], a żaden model nigdzie nie przekracza 44.7% w adaptacyjności. Dwie ablacje wyostrzają diagnozę: usunięcie pola opanowania z persony kosztuje do 26.1 punktu adaptacyjności, ledwie ruszając poprawność, a jednorazowe generowanie ścieżki podnosi poprawność o nawet 30.8 punktu, obniżając adaptacyjność o 28.8 — sekwencjonowanie zgodne z programem nauczania jest celem znacznie łatwiejszym niż sekwencjonowanie warunkowane uczniem, co jest przestrogą przed raportowaniem jakości ścieżki bez ograniczenia dopasowania do ucznia ([[personapath-personalized-learning-paths-2026|Liu i in., 2026]]).
 
 Struktura warunków wstępnych działa też jako soczewka diagnostyczna na program nauczania, a nie na ucznia. [[knowledge-gap-detection-ai-tas|Medhat i współpracownicy (2026)]] klasyfikują pytania studentów do asystenta dydaktycznego AI wobec grafu warunków wstępnych wyodrębnionego przez GPT-4, osiągając dokładność 80.0% w 43 etykietach na 1,340 zdarzeniach pytań od 164 studentów studiów magisterskich, i stwierdzili, że liczba pytań na poziomie tematu korelowała z [[self-report-measures|samoocenianą]] trudnością studentów (ρ Spearmana = 0.491, p = 0.008). Log interakcji staje się mapą tego, gdzie uporządkowanie programu nauczania zawodzi uczniów, bez dodatkowego obciążenia ocenianiem.
+
+Cold start to ten sam graf odczytany, zanim istnieje jakakolwiek interakcja. Diagnostyka plasująca dla nowego ucznia musi wskazać granicę umiejętności, których warunki wstępne są zweryfikowane, a Goh (2026) wybiera każde pytanie po jego oczekiwanym wpływie na cały ten zbiór, a nie na niepewność jednej umiejętności ([[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]]). W trzech symulowanych grafach kursów o 25, 72 i 34 umiejętnościach ten dobór obniżył średnią liczbę pytań o 24.1% do 35.3% wobec niezależnego pytania umiejętność po umiejętności, przy czym precyzja uwolnienia i czułość granicy przesunęły się o mniej niż 0.1 punktu procentowego. Uczniowie byli symulowani, więc oszczędność jest oszacowaniem punktu pracy, a nie zmierzonym obciążeniem.
 
 ## Wyjaśnianie i audyt rekomendacji
 

@@ -12,11 +12,11 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 translation_of: concepts/student-modeling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 contributors: [editor]
 created: "2026-12-02T01:55:20-05:00"
-updated: "2026-12-10T21:25:54-05:00"
+updated: "2026-12-12T19:12:43-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -48,6 +48,8 @@ Te pojęcia odpowiadają na pytanie „co ten uczący się wie, czuje i czego po
 Badanie [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries i Koprinska (2025)]] pokazuje, że wierna reprezentacja nie wymaga najbardziej złożonej rodziny modeli: lekki, z natury interpretowalny model studenta oparty na drzewie decyzyjnym — zbudowany z cech interakcji z treścią kursu, a nie z bogatej telemetrii — przewiduje postęp na poziomie modułu na dużą skalę w internetowych kursach [[cs-education|programowania]] (85–91% trafności) i rozdziela profile [[student-engagement|zaangażowania]]: niezaangażowanych zagrożonych, niezaangażowanych, ale odnoszących sukcesy, oraz zaangażowanych najlepszych, wspierając wczesne ostrzeganie w [[learning-analytics|analityce uczenia się]] na dużą skalę.
 
 Predykcyjny model ucznia może opierać się na strukturze zapisów, a nie na danych śledzących: TRACE koduje każdy semestr jako nieuporządkowany koszyk kursów i przewiduje zestaw kursów oraz oceny łącznie, obniżając błąd przewidywania ocen do 0.1339 MAE — o 46.4% poniżej modelu opartego wyłącznie na ocenach — na 5326 studentach w ciągu dziesięciu lat ([[trace-course-grade-prediction-2026|Savala (2026)]]).
+
+Sam zestaw cech jest decyzją modelarską, a nie krokiem wstępnego przetwarzania. Na logach interakcji z kursami Open University (28 785 studentów, 22 kursy) ograniczenie zasobów kursu do 20 spośród średnio 286.91 na końcowym etapie pomogło tylko wtedy, gdy wybrało je przeszukiwanie genetyczne. Pięcioselektorowy zespół głosujący wypadł co najmniej 2% poniżej punktu odniesienia opartego na wszystkich zasobach na wczesnym i końcowym etapie, podczas gdy selektor genetyczny pobił ten punkt odniesienia o 5% do 10%. Ścieżka genetyczna osiągnęła też około 70% czteroklasowej dokładności późno w kursie wobec około 50% wcześnie ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu i Remolar (2026)]]). Dwie metody selekcji uruchomione na tych samych logach dały różne obrazy tego, które typy zasobów mają znaczenie, więc cechy modelu ucznia niosą założenia selektora, a nie tylko strukturę kursu.
 
 Modele studenta można też budować wyłącznie ze śladów behawioralnych i nadal wspierać adaptację. [[an-goel-self-directed-modeling-2026|An, Hammock i Goel (2025)]] wyprowadzili trzy profile zaangażowania — Obserwację, Konstrukcję i Eksplorację — z kliknięć 315 uczących się online, którzy zbudowali 822 modele ekologiczne w VERA, bez żadnych danych demograficznych ani kontekstowych, i pokazali, że te profile przewidują jakość modelu (Eksploracja daje modele najbardziej złożone i różnorodne, podczas gdy w Obserwacji dominują modele skopiowane, a nie oryginalne). Takie charakterystyki na poziomie zaangażowania to gruboziarniste modele studenta, które warstwa [[adaptive-learning|nauczania adaptacyjnego]] może wykorzystać do ukierunkowania informacji zwrotnej.
 

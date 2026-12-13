@@ -1,7 +1,7 @@
 ---
 title: Polityka edukacyjna dotycząca SI (Educational AI Policy)
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [educational-development]
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:35:16-05:00"
-updated: "2026-12-10T21:28:09-05:00"
+updated: "2026-12-12T19:11:08-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*

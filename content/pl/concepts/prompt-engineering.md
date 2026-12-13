@@ -9,7 +9,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/prompt-engineering
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ connected_concepts: [pedagogical-patterns, vibe-coding, guardrails, scaffolding,
 connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-llms-prompt-engineering-equity-2026, lei-fan-genai-prompting-strategies-2026, wang-teacher-student-centered-agents-physics-2026, gpt-item-generation-l2-listening-2026, llm-interaction-depth-task-quality-recall-2026, ye-arpg-real-time-coaching-llm-prompting-2026, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, prompt-privilege-equitable-ai-access-2026, principal-trait-analysis-human-ai-skills-2026, llms-text-linguistics-teaching-2026, idea-framework-metacognitive-genai-2026, lin-llm-interactive-lesson-generation, aaai2026-prompting-literacy-k12, ase-26-agentic-software-engineering-curriculum, choi-anchor-aes-prompting-2025, guided-llm-scaffolding-independent-learning, learning-to-prompt-adaptive-tutoring, misiejuk-cognitive-offloading-prompting-2026, tracing-genai-literacy-interaction-patterns, unesco-ai-guidelines-chemical-education-2026, isaza-chatgpt-engineering-prompting-2026, student-ai-conversations-cognitive-engagement-2026, yasar-llms-iterative-pedagogical-design-2026, luo-tahir-chatgpt-steam-lesson-planning-2026, miles-prompt-literacy-human-centered-genai-framework-2026, teacher-ai-literacy-prompt-feedback-quality-2026, llm-feedback-focus-adaptivity-student-writing-2026, middle-school-genai-steam-interactions-2026, ecd-prompts-automated-essay-scoring-2026, fang-human-ai-collaboration-patterns-instructional-design-2026, han-prompt-literacy-ai-dependence-design-2026, gold-genai-curriculum-design-preservice-2026, kumar-picprompt-game-prompt-engineering-k12-2026, rakhmetov-prompt-literacy-cs-teachers-2026, aribe-vibe-coding-computing-education-2026]
 contributors: [editor]
 created: "2026-12-01T23:59:58-05:00"
-updated: "2026-12-10T21:58:03-05:00"
+updated: "2026-12-12T20:20:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -93,6 +93,8 @@ Inżynieria promptów ma kluczowe znaczenie dla skutecznego korzystania z [[gene
 - Cztery zwalidowane wzorce podniosły kompilowalność generowanych dystraktorów Parsonsa z 0.5787 do 0.6417, czyli względny zysk 10.91%, a rozbieżność wzrosła dla dystraktorów opartych na logice (30.4% do 34.2%), ale nie dla tych opartych na metodzie (22.1% do 21.3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 Promptowanie wygląda inaczej, gdy zadaniem jest debugowanie. Wśród przyszłych nauczycieli informatyki pracujących z ChatGPT nad zadaniami programistycznymi [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov i współpracownicy]] zaobserwowali praktyki promptowania od wklejania komunikatu błędu po specyfikowanie przypadku, który zawodzi, oczekiwanego zachowania i tego, co już wypróbowano, a studenci, którzy opisywali strategię debugowania, raportowali także silniejsze wzorce wyników. Ich wyobrażenia o tym, czym jest dobre promptowanie, były bardziej rozwinięte niż ich praktyka — i to jest luka, w którą powinien celować kurs metodyczny: użyteczny prompt to hipoteza o błędzie, a nie prośba o odpowiedź.
+
+Vibe coding — opisywanie oprogramowania językiem naturalnym i przyjmowanie wygenerowanego kodu przy ograniczonym przeglądzie — przenosi pracę programisty z pisania kodu na wyrażanie intencji i ocenianie wyniku ([[aribe-vibe-coding-computing-education-2026|Aribe]]). Przegląd narracyjny tej praktyki argumentuje, że umiejętność, na której oszczędza, jest tą, której nowicjuszom brakuje najbardziej: wiedza, co wyspecyfikować i jak to zweryfikować. Jego propozycje oceniania są najsłabiej udokumentowaną częścią argumentu.
 
 ## Powiązania z szerszymi koncepcjami
 

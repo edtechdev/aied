@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [problem-based-learning, higher-ed, simulation, adaptive-learning, personalized-learning, game-based-learning, experiential-learning, situated-learning, distributed-cognition, teacher-role, assessment, feedback, ai-education, discipline-specific-aied, nursing-education, virtual-and-augmented-reality]
 connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-digital-pathology-residents-2026, giancotti-data-provenance-health-ai-curricula-2026, virtual-standardized-patients-osce-evaluation-2026, genai-medical-education-transformation-review-2026, ai-standardized-patient-scaffolding-medical-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, sun-llm-nursing-education-professional-identity-2026, ai-teammate-task-distribution-medical-training-2026, genai-simulate-patient-history-pbl-2026, fowlin-operationalizing-learning-principles-ai, residencyrl-clinical-rl-training-2026, medgame-llm-medical-education-gamification, hdr-brachytherapy-agentic-ai-simulation-2026, alrazeeni-transforming-nursing-education-ai-2026, jiang-ai-powered-simulation-nursing-education-2026, wang-safety-gap-productive-struggle-2026, gen-mentor-dental-radiography-2026, genai-scenario-based-healthcare-education-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, sophie-clinical-communication-ai-assessment-2026, sriram-ethical-ai-medical-education-bibliometric-2026, llm-grading-assistants-public-health-2026, xiang-ai-nursing-education-kas-framework-2026, agency-gap-ai-writing, federated-learning-at-risk-student-prediction-2026, rony-nursing-educators-ai-tpack-2025, bursic-ai-residency-education-curriculum-2026, alshahrani-health-sciences-ai-use-2026, ago-prompt-literacy-allied-health-2026, ai-multifactorial-virology-lab-teaching-2026, ma-ai-medical-education-lmic-2026, koirala-llm-creativity-knowledge-scoping-2026, almutairi-medical-students-ai-use-kuwait-2026]
 translation_of: concepts/medical-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T22:48:40-05:00"
-updated: "2026-12-10T21:42:21-05:00"
+updated: "2026-12-12T19:13:16-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -95,6 +95,8 @@ HPE to dziedzina o wysokiej stawce, oparta na kompetencjach, w której korzyści
 
 Dowody z Afryki Subsaharyjskiej czynią tę lukę konkretną w warunkach ograniczeń materialnych. Badając 417 [[undergraduate-education|studentów licencjackich]] z sześciu kierunków zawodów zdrowotnych na jednym ghańskim uniwersytecie publicznym, [[ago-prompt-literacy-allied-health-2026|Ago i in. (2026)]] stwierdzili, że 76.3% (n = 318) nie otrzymało wcześniej nauczania o odpowiedzialnym korzystaniu z SI, a studenci wskazywali płatne subskrypcje i łączność internetową wśród ograniczeń ich użycia. Prosili o program nauczania, a nie o zakaz: kompetencja w zakresie SI i budowanie zdolności zebrały 185 kodów, ponad trzy czwarte sugerowanych strategii wsparcia.
 
+Badanie ankietowe w jednej instytucji, obejmujące 475 kuwejckich studentów medycyny, wykazało niemal powszechne akademickie użycie SI (418 studentów, 88%), skoncentrowane na przygotowaniu do egzaminów, a nie na rozumowaniu klinicznym ([[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]). Większość użytkowników sięgała po nie co tydzień lub codziennie, a jedna trzecia zgłosiła, że nie zna zasad swojej instytucji. Samooceniana korzyść w próbie dogodnościowej nie pozwala oddzielić pomocy w nauce od uczenia się.
+
 ## Konsekwencje dla edukatorów w zawodach zdrowotnych
 
 - **Wykorzystuj SI do urzeczywistniania zasad uczenia się, a nie do zastępowania edukatora.** [[fowlin-operationalizing-learning-principles-ai|Fowlin i in.]] przekonują, że SI powinna urzeczywistniać uczenie się przez doświadczenie, sytuowane i rozproszone poznawczo, podczas gdy nauczyciel pozostaje centralny dla zaangażowania i wyników.
@@ -103,15 +105,15 @@ Dowody z Afryki Subsaharyjskiej czynią tę lukę konkretną w warunkach ogranic
 - **Adaptuj grywalizowaną i interdyscyplinarną SI rozważnie.** [[medgame-llm-medical-education-gamification|Grywalizowane uczenie się z LLM]] i [[alrazeeni-transforming-nursing-education-ai-2026|transformacja kształcenia pielęgniarskiego]] budzą nadzieje, ale wymagają oceny pod kątem bezpieczeństwa i wyników umiejętności; w przypadku pielęgniarstwa dowody dotyczące bezpieczeństwa i umiejętności — w tym RCT, w którym symulacja wspomagana przez SI wypadła gorzej od standaryzowanych pacjentów — są gromadzone na stronie [[nursing-education|edukacja pielęgniarska]].
 - **Porządkuj program według dowodów, a nie według dostępnych narzędzi.** Ta sama mapa KAS pokazuje, gdzie dowody są gęste, a gdzie rzadkie: wiedza etyczna (14 badań), odpowiedzialność (14), umiejętności stosowania (16) i umiejętności ewaluacji (18) mają konsensus, podczas gdy wiedza techniczna, wiedza o zastosowaniach i umiejętności operacyjne mają po 9, a współpraca 7. Tam, gdzie infrastruktura jest zawodna, docieraj do warstwy technicznej przez przypadki ekranowe i demonstracje modeli w otwartym dostępie, zamiast czekać na symulację o wysokiej wierności.
 
+## Nauczanie oparte na grafie wiedzy na kursach laboratoryjnych
+
+Quasi-eksperyment z 2026 roku na chińskim kursie [[virtual-labs|laboratoryjnym]] z wirusologii przebudował moduł wokół grafu wiedzy kursu, asystenta wyszukiwania opartego na grafie, trasowania adaptacyjnego z opublikowanymi progami i symulacji wirtualnej, a następnie porównał 30 studentów z 30 w niezmienionym kursie. Klasa eksperymentalna uzyskała o 11.4 punktu więcej w końcowym egzaminie teoretycznym (d = 1.39) i o 13.3 punktu więcej na liście kontrolnej czynności laboratoryjnych (d = 1.61).([[ai-multifactorial-virology-lab-teaching-2026|Liu i in., 2026]])
+
+Z liczbami wiążą się dwie ostrożności: przydział odbywał się według całych klas, więc klasteryzacja nie została zamodelowana i przedziały są prawdopodobnie zbyt wąskie, a cztery komponenty wprowadzono razem, więc efekt należy do pakietu, a nie do grafu wiedzy czy asystenta.
+
 ## Typowe błędne przekonania
 
 - **„Korzyści z symulacji są ustalone w edukacji medycznej, więc symulacja SI też będzie.”** Przegląd systematyczny metod mieszanych obejmujący **19 badań (N = 1,253)** wskazuje, że symulacje napędzane SI dają efekty w tej literaturze — to skromna podstawa, a 1,253 uczestników w 19 badaniach to wąska fundacja dla technologii wdrażanej na szeroką skalę.
 - **„Pytanie brzmi, co LLM potrafią w treningu klinicznym.”** Krytyczny przegląd integracyjny **489 badań z 47 krajów** przenosi pytanie **z tego, co LLM potrafią, na** to, z czym należy je obdarzyć zaufaniem. Pytanie o zdolności jest w dużej mierze rozstrzygnięte; pytanie o zarządzanie — nie.
 - **„Standaryzowani pacjenci są zbyt kosztowni, by skalować.”** **Randomizowane kontrolowane badanie z 95 przeanalizowanymi studentami medycyny** wykorzystało **wieloagentowych standaryzowanych pacjentów SI** w treningu wywiadu klinicznego. Ograniczenie, które adresuje, to dostępność wyszkolonych aktorów-ludzi, co jest problemem kadrowym, a nie problemem wierności.
 - **„Przyjęcie opublikowanych ram kompetencji w zakresie SI rozstrzyga kwestię programu.”** [[xiang-ai-nursing-education-kas-framework-2026|Xiang i in. (2026)]] przefiltrowali 1,750 rekordów do 23 badań — 15 przeglądów, 4 [[qualitative-research|jakościowe]] i 4 [[quantitative-research|ilościowe]], z 15 krajów i z lat 2022–2026 — i zmapowali je na model Wiedzy, Postaw i Umiejętności. Domeny zastosowań koncentrowały się w edukacji medycznej (n = 11, 47.8%), edukacji ogólnej (n = 9, 39.1%) i innej edukacji (n = 3, 13.0%), a porównywane nazwane ramy pielęgniarskie — N.U.R.S.E.S., AI-ABCs i CARE — albo nie mają jasnych ścieżek wdrożenia pedagogicznego, albo obejmują izolowane umiejętności bez metod oceniania. Zbudowana przez nich mapa 12 podwymiarów jest propozycją czekającą na walidację, co czyni z niej punkt odniesienia do nauczania, a nie ustalony program.
-
-## Nauczanie oparte na grafie wiedzy na kursach laboratoryjnych
-
-Quasi-eksperyment z 2026 roku na chińskim kursie [[virtual-labs|laboratoryjnym]] z wirusologii przebudował moduł wokół grafu wiedzy kursu, asystenta wyszukiwania opartego na grafie, trasowania adaptacyjnego z opublikowanymi progami i symulacji wirtualnej, a następnie porównał 30 studentów z 30 w niezmienionym kursie. Klasa eksperymentalna uzyskała o 11.4 punktu więcej w końcowym egzaminie teoretycznym (d = 1.39) i o 13.3 punktu więcej na liście kontrolnej czynności laboratoryjnych (d = 1.61).([[ai-multifactorial-virology-lab-teaching-2026|Liu i in., 2026]])
-
-Z liczbami wiążą się dwie ostrożności: przydział odbywał się według całych klas, więc klasteryzacja nie została zamodelowana i przedziały są prawdopodobnie zbyt wąskie, a cztery komponenty wprowadzono razem, więc efekt należy do pakietu, a nie do grafu wiedzy czy asystenta.

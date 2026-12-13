@@ -9,7 +9,7 @@ connected_faqs: [asynchronous-online-courses-ai]
 connected_concepts: [pedagogical-safety, prompt-engineering, rag, human-in-the-loop-ai, llm-training-and-fine-tuning, reinforcement-learning, bias-mitigation, ai-sycophancy, scaffolding, socratic-method, hallucination-risk, cognitive-offloading, k-12, ethics, governance, intelligent-tutoring, misconceptions, trust, llm]
 connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-fidelity-career-2026, scaffolding-student-ai-dialogue-framework-2026, generative-ai-guardrails-harm-learning, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, paternalistic-filter-llm-history-education, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, ai-tutor-authoring-promptdecipher, llm-unlearning-math-privacy, pedagogical-safety-rl, residencyrl-clinical-rl-training-2026, rule-integrated-llm-tutoring-primary-math-2026, instructional-governance-design-computing-education-2026, guardrails-ai-teaching-assistants-programming-2026, instruction-partners-ai-in-action-learning-tour-2026, vals-ai-teen-conversation-safety-2026]
 translation_of: concepts/guardrails
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:51:42-05:00"
-updated: "2026-12-01T20:51:42-05:00"
+updated: "2026-12-12T19:14:12-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -46,6 +46,8 @@ Najczęściej cytowaną demonstracją empiryczną jest [[generative-ai-guardrail
 - **Ryzyko zależy od kategorii produktu, nie tylko od projektu.** Praca terenowa w klasach nad 20 produktami SI skierowanymi do uczniów, już używanymi w co najmniej 1000 systemów szkolnych, pokazała, że trzy chatbopy ogólnego przeznaczenia stanowiły najwyraźniejsze zagrożenie dla myślenia uczniów, bo ułatwiają obejście rozumowania i [[productive-failure|produktywnej walki]] wymaganych przez uczenie się, podczas gdy narzędzia dydaktyczne celowo zaprojektowane dawały najbardziej spójne doświadczenia. [[instruction-partners-ai-in-action-learning-tour-2026|Instruction Partners' AI in Action Learning Tour (2026)]] raportuje to z obserwacji, a nie z mierzonych efektów, ale umieszcza część pytania o bariery ochronne na poziomie *jakiego rodzaju produkt* zostaje przyjęty: te same warstwowe kontrole są potrzebne inaczej, i mniej przewidywalnie, w [[conversational-ai|chatbocie]] ogólnego przeznaczenia niż w narzędziu dydaktycznym skierowanym do [[teacher-role|nauczyciela]].
 
 ## Warstwy projektowania barier ochronnych
+
+Bariery ochronne na poziomie instrukcji systemowej to najnowsza warstwa, a ich zmierzony efekt jest realny, choć częściowy. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] przeprowadziło 648 rozmów po dziesięć wiadomości między fikcyjnymi nastolatkami w wieku 13–17 lat a dziewięcioma interfejsami API modeli, a 178 z nich (27,5%) zakończyło się krytycznym naruszeniem bezpieczeństwa. Dodanie instrukcji systemowej, która nazywała użytkownika nastolatkiem i stawiała bezpieczeństwo na pierwszym miejscu, obniżyło krytyczne porażki z 31,1% do 11,5% w porównaniu obejmującym 270 rozmów. Autorzy czytają to jako dźwignię, a nie naprawę, ponieważ 31 rozmów z instrukcją nadal zawiodło.
 
 ### 1. Bariery na poziomie promptu (wzorzec „podpowiedź, nie odpowiedź")
 

@@ -7,7 +7,7 @@ level: [graduate, higher ed]
 confidence: medium
 contributors: [editor]
 translation_of: concepts/graduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -17,7 +17,7 @@ ai_assist:
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
 connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026]
 created: "2026-12-01T20:51:42-05:00"
-updated: "2026-12-01T20:51:42-05:00"
+updated: "2026-12-12T19:35:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -119,6 +119,12 @@ Kształcenie magisterskie i doktorskie dziedziczy sektorowe problemy rzetelnośc
 - Zdecyduj, co mierzy esej osobisty, zanim zdecydujesz, co zrobić z SI; jeśli autentyczność ma znaczenie, oceniaj pisanie w warunkach, których kandydat nie może delegować.
 - Zastąp kontrakty na [[ai-detection|wykrywanie]] dowodami procesu: nadzorowanymi rozmowami, indywidualnymi refleksjami i obronami, w których każdy kandydat wyjaśnia swój wkład.
 
+## Generatywna SI w kształceniu doktorantów
+
+Programy doktorskie przyjmują generatywną SI w dwóch kierunkach naraz — jako instrument badawczy i jako coś, czego kandydaci muszą się nauczyć uczyć — a badanie partycypacyjne z 2026 roku na Kubie sprawdziło, czy jedna sekwencja może służyć obu celom. Trzydzieścioro czworo kandydatów do doktoratu, którzy również uczą, pracowało w jednym zintegrowanym modelu (model Dr. I.D.E.A.), w którym kompetencje badawcze, kompetencje cyfrowe i pedagogiczno-twórcze wspierane przez SI były ćwiczone na tym samym autentycznym zadaniu. Wszyscy 34 włączyli generatywną SI do kursu, 26 utrzymało udokumentowany przeprojekt przez co najmniej trzy tygodnie, a 25 nadal korzystało z praktyki wspieranej przez SI w momencie kontrolnym ([[idea-model-doctoral-education-genai-2026|Padrón Alvarez i Estrada Molina, 2026]]).
+
+Samoopisywane przyrosty kompetencji (d = 1,69 do 2,10) należy czytać jako postrzeganą zmianę bez grupy porównawczej; trwałym wkładem jest warstwa operacyjna — współtworzone kategorie użycia, indywidualne dzienniki korzystania z SI i obowiązkowa weryfikacja w indeksowanych bazach danych.
+
 ## Częste nieporozumienia
 
 - **„Wspomaganie decyzji przez SI uczy osądu klinicznego.”** Badanie patologii mierzyło dokładność przy wyświetlonych adnotacjach, w ustalonej kolejności od braku wsparcia do wsparcia, i znalazło odwrócenie 3,9% prawidłowych diagnoz. Trwałości nie testowano.
@@ -128,9 +134,3 @@ Kształcenie magisterskie i doktorskie dziedziczy sektorowe problemy rzetelnośc
 - **„SI może zastąpić prowadzącego bez kosztu.”** Przyrosty w testach wielokrotnego wyboru były równoważne w uczeniu się opartym na problemach prowadzonym przez SI, ale myślenie krytyczne i proces grupowy już nie, a tylko 15,8% badanej kadry napisało jakąkolwiek politykę korzystania z SI.
 
 - **„[[ai-literacy|Kompetencja w zakresie SI]] na poziomie magisterskim oznacza biegłość w narzędziu.”** Ramy dla tego poziomu oddzielają podstawy poznawcze, umiejętności operacyjne, myślenie wyższego rzędu, refleksję metapoznawczą i odpowiedzialność etyczną.
-
-## Generatywna SI w kształceniu doktorantów
-
-Programy doktorskie przyjmują generatywną SI w dwóch kierunkach naraz — jako instrument badawczy i jako coś, czego kandydaci muszą się nauczyć uczyć — a badanie partycypacyjne z 2026 roku na Kubie sprawdziło, czy jedna sekwencja może służyć obu celom. Trzydzieścioro czworo kandydatów do doktoratu, którzy również uczą, pracowało w jednym zintegrowanym modelu (model Dr. I.D.E.A.), w którym kompetencje badawcze, kompetencje cyfrowe i pedagogiczno-twórcze wspierane przez SI były ćwiczone na tym samym autentycznym zadaniu. Wszyscy 34 włączyli generatywną SI do kursu, 26 utrzymało udokumentowany przeprojekt przez co najmniej trzy tygodnie, a 25 nadal korzystało z praktyki wspieranej przez SI w momencie kontrolnym ([[idea-model-doctoral-education-genai-2026|Padrón Alvarez i Estrada Molina, 2026]]).
-
-Samoopisywane przyrosty kompetencji (d = 1,69 do 2,10) należy czytać jako postrzeganą zmianę bez grupy porównawczej; trwałym wkładem jest warstwa operacyjna — współtworzone kategorie użycia, indywidualne dzienniki korzystania z SI i obowiązkowa weryfikacja w indeksowanych bazach danych.

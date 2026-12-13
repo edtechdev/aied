@@ -7,7 +7,7 @@ confidence: high
 connected_concepts: [llm, generative-ai, multimodal, reinforcement-learning, educational-nlp, knowledge-graph, simulation, educational-robotics, agentic-ai, prompt-engineering, vibe-coding, rag, llm-training-and-fine-tuning, ai-ed-evaluation, benchmark, pedagogy, learning-theories, ai-literacy, adaptive-learning, personalized-learning]
 connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-education-scoping-review, genai-meta-analysis-programming-learning, cstutorbench-slm-tutors, educational-llm-alignment, eduguard-safe-rag-llm-tutor, hazra-safetutors-pedagogical-safety-2026, elbench-education-llm-benchmark-2026, teachy-mini-generative-social-robot-higher-ed-2026, benzion-ai-physics-simulations-virtual-lab, jaksic-engaging-high-school-teachers-ai-2025]
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:08:46-05:00'
-updated: "2026-12-10T22:31:30-05:00"
+updated: "2026-12-12T19:13:47-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -43,9 +43,10 @@ updated: "2026-12-10T22:31:30-05:00"
 - **Duże modele językowe (LLM-y).** Komputacyjny kręgosłup większości nowoczesnej [[ai-education|AIED]] — [[llm|LLM-y]] generują tekst podobny do ludzkiego do tutoringu, oceniania i generowania treści i są najczęściej przywoływaną technologią w dziedzinie. [[llm-training-and-fine-tuning|Trenowanie i dostrajanie]] adaptuje ogólne LLM-y do użytku edukacyjnego.
 - **Generatywna SI.** Szersza kategoria systemów produkujących tekst, kod, obrazy i inne treści — [[generative-ai|generatywna SI]] (napędzana głównie przez LLM-y) jest technologią stojącą za obecną falą badań [[ai-education|AIED]]. Zobacz też [[multimodal|modele multimodalne]] (tekst, obraz, dźwięk) i [[simulation|symulację]].
 - **Roboty i systemy [[embodied-learning|ucieleśnione]].** [[educational-robotics|Roboty w edukacji]] dodają wymiar ucieleśniony i często [[community-of-inquiry|społeczną obecność]] — programowalne zestawy do [[computational-thinking|myślenia obliczeniowego]] oraz roboty humanoidalne i społeczne do tutoringu, [[storytelling-in-education|opowiadania historii]] i odgrywania ról. Robotyka to odrębny wątek techniczny, który pokrywa się z [[agentic-ai|SI agentową]] i projektowaniem [[human-in-the-loop-ai|z człowiekiem w pętli]].
+- **Symulowane środowiska i laboratoria zdalne.** [[simulation|Symulacje]] i [[virtual-and-augmented-reality|środowiska immersyjne]] dostarczają praktyki, która w przeciwnym razie byłaby kosztowna, niebezpieczna lub niedostępna; [[virtual-labs|laboratoria wirtualne i zdalne]] to przypadek laboratoryjny, w którym oprogramowanie musi odtworzyć zarówno aparaturę, jak i rozumowanie, którego ta aparatura ma nauczyć.
 - **Systemy oparte na wiedzy.** [[knowledge-graph|Grafy wiedzy]] i [[educational-nlp|edukacyjne NLP]] reprezentują i przetwarzają wiedzę dziedzinową, coraz częściej łączone z LLM-ami na potrzeby ugruntowanego, wyjaśnialnego tutoringu.
 
-Taksonomia oparta na funkcjach dociera dalej w rozwój zawodowy nauczycieli niż lista architektur modeli. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf i Massey (2025)]] zorganizowali jednodniowe warsztaty dla dziewięciu nauczycieli szkół średnich wokół sześciu rodzin zastosowań SI — klasyfikacja, rozpoznawanie, pamięć, podejmowanie decyzji, optymalizacja i przewidywanie — z których każda była połączona z zastosowaniem, którego nauczyciele już używali, od filtrowania spamu po ocenę kredytową. Nauczyciele przyszli podzieleni co do tego, czy SI jest zagrożeniem, przy czym 40% tak twierdziło, a 40% było niezdecydowanych, i każdy uczestnik zgłosił, że nauczył się czegoś nowego. Jednostką organizującą jest to, co system robi, co nauczyciel potrafi rozpoznać w narzędziu klasowym, nie wiedząc, jak je wytrenowano.
+Taksonomia oparta na funkcjach dociera dalej w [[educational-development|rozwój zawodowy]] nauczycieli niż lista architektur modeli. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf i Massey (2025)]] zorganizowali jednodniowe warsztaty dla dziewięciu nauczycieli szkół średnich wokół sześciu rodzin zastosowań SI — klasyfikacja, rozpoznawanie, pamięć, podejmowanie decyzji, optymalizacja i przewidywanie — z których każda była połączona z zastosowaniem, którego nauczyciele już używali, od filtrowania spamu po ocenę kredytową. Nauczyciele przyszli podzieleni co do tego, czy SI jest zagrożeniem, przy czym 40% tak twierdziło, a 40% było niezdecydowanych, i każdy uczestnik zgłosił, że nauczył się czegoś nowego. Jednostką organizującą jest to, co system robi, co nauczyciel potrafi rozpoznać w narzędziu klasowym, nie wiedząc, jak je wytrenowano.
 
 ## Techniki i metody
 

@@ -8,10 +8,10 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-01T19:02:18-05:00"
-updated: "2026-12-10T21:58:03-05:00"
+updated: "2026-12-12T19:15:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -61,6 +61,8 @@ Drugie badanie jest większe i bardziej diagnostyczne. Prerejestrowany eksperyme
 
 Ta para to najsilniejsze dostępne dowody i warto wskazać ich granice. Oba są krótkoterminowe i specyficzne dla zadania, oba dotyczą ćwiczenia, a nie pracy zawodowej, i żadne nie śledzi nikogo dłużej niż przez sesję testową.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali i wsp. (2025)]] odwzorowują tę utratę na ramy kompetencji właściwe samemu zawodowi. Przeglądając literaturę medyczną wobec kompetencji PACES Królewskich Kolegiów, znaleźli 12 z 17 zgłoszonych obaw trafiających w nazwane umiejętności kliniczne — badanie przedmiotowe, diagnostykę różnicową, osąd kliniczny, komunikację — a pozostałe poza jakąkolwiek kategorią kompetencji, w pracy operacyjnej i swoistej dla SI. Ich mechanizmem jest utrata okazji, a nie lenistwo: stażyści tracą mieszankę przypadków, która kiedyś budowała umiejętność, więc deficyt leży w systemie kształcenia, a nie w jednostce.
+
 ## Drabina: które kroki można przekazać
 
 [[prior-knowledge|Wiedza uprzednia]] decyduje, czy zadanie jest wyższego rzędu, czy rutynowe dla osoby, która je wykonuje. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] buduje na tej obserwacji *drabinę odciążania*: w miarę narastania doświadczenia więcej kroków staje się rutynowych i można je delegować, uwalniając czas na pracę, którą edukacja ceni. Drabina zatrzymuje się na rdzeniu, który osoba musi dalej wykonywać, by osiągnąć [[evaluative-judgment|osąd wartościujący]] wyniku narzędzia.
@@ -83,6 +85,8 @@ Ich czwarte badanie komplikuje to uspokojenie. Zapytani wprost, uczestnicy mówi
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim i wsp. (2026)]] nazywają problem w [[medical-education|edukacji medycznej]] błędną klasyfikacją, a nie niewłaściwym użyciem, i dzielą porażkę na utratę umiejętności, jej brak i błędne nabycie. Ich ramy SCAN pytają, jaki tryb interakcji dane zadanie może znieść, co przenosi decyzję na poziom osoby i zadania, a nie kohorty.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila i wsp. (2023)]] śledzą tę pętlę wewnątrz jednej firmy księgowej. Oprogramowanie po cichu obsługiwało różnice amortyzacyjne, księgowi stracili zdolność ich liczenia, a utratę napędzała niezawodność, a nie awaria: system miał rację, więc nikt nie sprawdzał, a sprawdzanie zanikało. Ich opis środków zaradczych jest tym, który liczy się dla projektowania, bo uważne prowadzenie płaci z opóźnieniem, podczas gdy poleganie płaci teraz, więc gdziekolwiek nic nie przeciwdziała, szybka pętla bierze ciężar.
+
 ## Luka pomiarowa
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nazywa to, czego prawie nikt nie zmierzył: co dzieje się po odsunięciu asystenta na dni lub tygodnie. Praca proponuje krzywą wymywania z parametrami do oszacowania, cztery jakościowe wyniki (sprężyste odbicie, częściowy plateau, utajone rusztowanie, nadmierne odzyskanie) i sześć falsyfikowalnych przewidywań. Nie raportuje własnych danych. [[favero-critical-ai-tutors-empower-enslave-2025|Praca stanowiskowa Favera (2025)]] ustaliła słownik, który testują późniejsze badania, ostrzegając przed pokoleniem poznawczo zanikłych uczących się, nie oferując dowodów na jego istnienie.
@@ -95,6 +99,8 @@ Kierunek wyznacza nie narzędzie, lecz tryb interakcji. W ankiecie 533 studentó
 
 Dwa mechanizmy są testowalne, a nie życzeniowe. Uczynienie konsekwencji widoczną przed każdym wyborem ograniczyło odciążanie i podniosło późniejszy samodzielny sukces, co zamienia samą decyzję w lekcję. Wymaganie konkretnej prośby jest drugim: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] interweniuje tylko wtedy, gdy pytanie jest zbyt niejasne, i definiuje ukierunkowane [[help-seeking|poszukiwanie pomocy]] przez komponent wiedzy, którego student potrzebuje, i typ rusztowania, którego chce.
 
+Kto zyskuje, to osobne pytanie od tego, ile. W ośmiu pytaniach o wpływ SI na ludzi brytyjski Instytut Bezpieczeństwa SI oczekuje dwóch skutków dystrybucyjnych obecnych wzorców użycia: pogłębiającej się nierówności między studentami, którzy zamieniają narzędzie w przyspieszenie, a tymi, którzy mu się poddają, oraz przesunięcia w tym, jakie kompetencje sygnalizuje dyplom ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield i wsp., 2026]]). Skutek wycofania traktuje jako ustalony, a trwałą utratę umiejętności jako nieudowodnioną. Żadnego z oczekiwanych skutków nie zmierzono na poziomie kohorty.
+
 Jedno ostrzeżenie jest tu na miejscu. [[hahn-ai-worked-examples-physics-undergraduate-2026|Inteligentny rozwiązany przykład dostarczany przez chatbota]] na kursie [[undergraduate-education|elektrodynamiki na studiach licencjackich]] nie dał przewagi w uczeniu się nad przykładem statycznym; wzrosła tylko użyteczność. „Wspomagane przez SI” nie jest samo w sobie składnikiem aktywnym.
 
 ## Dobre korzystanie z SI to umiejętność, której trzeba nauczać
@@ -102,6 +108,8 @@ Jedno ostrzeżenie jest tu na miejscu. [[hahn-ai-worked-examples-physics-undergr
 Orkiestracja systemu człowiek–SI jest zdolnością samą w sobie, którą ramy Wspólnoty Poznawczej nazywają Mistrzostwem Rozproszonym. Nie jest darmowa i nie jest ogólna. Kompetencja weryfikacji przewidywała metapoznawczą samoregulację w tym samym badaniu 533 studentów (.167), ale nie myślenie krytyczne ani rozwiązywanie problemów bezpośrednio.
 
 Uczciwe stanowisko głosi, że [[ai-literacy|kompetencje w zakresie SI]] obniżają ryzyko, nie usuwając go. Części, które się liczą, są wąskie i możliwe do nauczenia: wiedza, co delegować, jak sprawdzić wynik i kiedy przestać pytać. [[trust-calibration|Kalibracja zaufania]] i [[evaluative-judgment|osąd wartościujący]] nazywają tę samą zdolność z innych stron, a wynik badania nad metapoznawczą informacją zwrotną pokazuje, że krótka podpowiedź w momencie wyboru może ją przesunąć.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] czyni cel nauczania wyraźnym dla chirurgii. Warstwa podatna na erozję to poznawczy nadzór — zauważenie, że nakładka, podpowiedź lub alert są błędne — a nie kontrola manualna, więc przejęcie kontroli jest zapisane jako stopniowana kompetencja z obserwowalnymi zachowaniami, oceniana w obu kierunkach: przyjmowanie dobrej rady i odrzucanie złej. Praca jest stanowiskiem bez stażystów i miar wyników, więc program nauczania jest propozycją, a nie przetestowaną interwencją.
 
 ## Projektowanie przeciw utracie umiejętności
 

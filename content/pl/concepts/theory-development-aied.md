@@ -8,9 +8,9 @@ research_method: [literature review]
 page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
-updated: "2026-12-10T22:05:44-05:00"
+updated: "2026-12-12T19:14:51-05:00"
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -75,7 +75,7 @@ Wynik modelu awansuje do statusu wiedzy zbiorowej bez gwarancji wspólnoty, któ
 
 ## Rozwijanie istniejącej teorii
 
-Inne prace rozszerzają istniejącą teorię na kontekst SI, zamiast zakładać nowe paradygmaty: prace nad [[critical-thinking-paradox-genai-learning-2026|paradoksem krytycznego myślenia]] integrują [[cognitive-offloading|teorię obciążenia poznawczego]] z instrukcją redukcji obciążenia w trójpoziomową ramę; [[dollinger-equitable-assessment-ai-2026|sprawiedliwe ocenianie]] re-teoretyzuje [[assessment|ocenianie]] wobec zakłócenia przez GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim i Anderson (2026)]] przeformułowują samą ramę [[community-of-inquiry|Wspólnoty Dociekania]]: zamiast ujmować GenAI jako narzędzie, partnera dialogowego lub spekulatywną „czwartą obecność", repozycjonują ją jako *warunek epistemiczny*, który rekonfiguruje sposób urzeczywistniania, dowodzenia i zarządzania obecnością poznawczą, społeczną i [[teacher-role|dydaktyczną]] — przekształcając obecności CoI w socjotechniczne osiągnięcia układów ludzko-GenAI-owych i proponując heurystykę opartą na konfiguracji, w której zaangażowanie GenAI i jakość dociekania są warunkowo powiązane przez ludzką odpowiedzialność. Znaczna część tego to praca nad ramami pojęciowymi ([[drummond-genai-business-schools-framework-2026|ramy dla szkół biznesu]], [[valid-student-simulation-llm-2026|trafna symulacja]]), która operacjonalizuje teorię dla praktyki.
+Inne prace rozszerzają istniejącą teorię na kontekst SI, zamiast zakładać nowe paradygmaty: prace nad [[critical-thinking-paradox-genai-learning-2026|paradoksem krytycznego myślenia]] integrują [[cognitive-load-theory|teorię obciążenia poznawczego]] z instrukcją redukcji obciążenia w trójpoziomową ramę; [[dollinger-equitable-assessment-ai-2026|sprawiedliwe ocenianie]] re-teoretyzuje [[assessment|ocenianie]] wobec zakłócenia przez GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim i Anderson (2026)]] przeformułowują samą ramę [[community-of-inquiry|Wspólnoty Dociekania]]: zamiast ujmować GenAI jako narzędzie, partnera dialogowego lub spekulatywną „czwartą obecność", repozycjonują ją jako *warunek epistemiczny*, który rekonfiguruje sposób urzeczywistniania, dowodzenia i zarządzania obecnością poznawczą, społeczną i [[teacher-role|dydaktyczną]] — przekształcając obecności CoI w socjotechniczne osiągnięcia układów ludzko-GenAI-owych i proponując heurystykę opartą na konfiguracji, w której zaangażowanie GenAI i jakość dociekania są warunkowo powiązane przez ludzką odpowiedzialność. Znaczna część tego to praca nad ramami pojęciowymi ([[drummond-genai-business-schools-framework-2026|ramy dla szkół biznesu]], [[valid-student-simulation-llm-2026|trafna symulacja]]), która operacjonalizuje teorię dla praktyki.
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin i Chang (2026)]] rozszerzają [[self-regulated-learning|uczenie się samoregulowane]] i regulację człowiek–SI, nazywając to, czym zarządza uczący się — standardy, [[evaluative-judgment|osądy ewaluacyjne]] i upoważnienie do kontroli — a nie tylko to, co robi SI.
 

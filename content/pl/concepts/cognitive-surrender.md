@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-09T12:30:00-05:00"
-updated: "2026-12-10T21:58:03-05:00"
+source_updated: "2026-12-11T14:10:00-05:00"
+updated: "2026-12-12T19:45:00-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -57,10 +57,12 @@ Trzy rzeczy wyróżniają kapitulację. Dotyczy *osądu*, a nie wysiłku: studen
 | Konstrukt | Pytanie rdzeniowe | Typowy mechanizm szkody | Gdzie jest mierzony |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|Odciążanie poznawcze]] | Ile pracy umysłowej jest delegowane i czy jest to skalibrowane? | Przemieszczona praktyka: uczeń pomija [[desirable-difficulties|korzystny opór]], który buduje umiejętność | Czas reakcji i trafność w warunkach z narzędziem i bez narzędzia; panele czasów reakcji |
-| [[ai-misuse-learning-harm|Nadmierne poleganie]] | Czy delegacja jest chroniczna i nieskalibrowana, a nie strategiczna? | Erozja umiejętności, utrata motywacji i poczucia własnej skuteczności, dług kompetencyjny | Skale samooceny, dane z logów, wyniki w zadaniach transferowych bez wsparcia |
+| [[cognitive-offloading|Nadmierne poleganie]] | Czy delegacja jest chroniczna i nieskalibrowana, a nie strategiczna? | Erozja umiejętności, utrata motywacji i poczucia własnej skuteczności, dług kompetencyjny | Skale samooceny, dane z logów, wyniki w zadaniach transferowych bez wsparcia |
 | Kapitulacja poznawcza | Czy własny [[evaluative-judgment|osąd oceniający]] ucznia jest zaangażowany, zanim odpowiedź zostanie przyjęta? | Niesprawdzone przyjęcie błędnego wyniku, zawyżona pewność, utrata autorstwa | Badania, w których rada SI jest poprawna lub błędna; zachowania polegające na odrzucaniu i weryfikacji |
 
-Te trzy leżą na jednej drabinie, a nie zastępują się nawzajem. Odciążanie bywa produktywne; staje się nadmiernym poleganiem, gdy przestaje być strategiczne; kapitulacja to wersja, w której brakuje etapu oceny. Rozróżnienia są rysowane nie tylko w teorii, ale i w praktyce: [[young-people-learning-generative-ai-rapid-review-2026|sydnejski szybki przegląd]] 271 prac empirycznych o [[generative-ai|generatywnej SI]] w edukacji PreK-12 porządkuje zachowania uczniów dokładnie w te trzy kategorie - kapitulację, odciążanie i [[agency|sprawczość]] - i rozkłada je na wymiary poznawcze, [[metacognition|metapoznawcze]] i afektywne. [[du-yuan-epistemic-dependence-2026|Du i Yuan (2026)]] wyznaczają tę samą granicę z drugiej strony: pomoc instrumentalna daje wynik, pomoc niosąca osąd dostarcza *standard, według którego wynik jest oceniany*, i tylko ten drugi rodzaj wiarygodnie wypiera pracę, która rozwija ekspertyzę. Ich sześć kryteriów - podważalność, odwracalność, transfer, identyfikowalność, odpowiedzialność rozproszona i pluralizm epistemiczny - to diagnoza kapitulacji, a nie miara użycia.
+Sama drabina jest zdefiniowana na [[cognitive-offloading|odciążaniu poznawczym]]: odciążanie bywa produktywne, staje się nadmiernym poleganiem, gdy przestaje być strategiczne, a kapitulacja to wersja, w której brakuje etapu oceny. Powyższe wiersze zapisują, co zmienia się na każdym stopniu.
+
+Rozróżnienia są rysowane nie tylko w teorii, ale i w praktyce: [[young-people-learning-generative-ai-rapid-review-2026|sydnejski szybki przegląd]] 271 prac empirycznych o [[generative-ai|generatywnej SI]] w edukacji PreK-12 porządkuje zachowania uczniów dokładnie w te trzy kategorie — kapitulację, odciążanie i [[agency|sprawczość]] — i rozkłada je na wymiary poznawcze, [[metacognition|metapoznawcze]] i afektywne. [[du-yuan-epistemic-dependence-2026|Du i Yuan (2026)]] wyznaczają tę samą granicę z drugiej strony: pomoc instrumentalna daje wynik, pomoc niosąca osąd dostarcza *standard, według którego wynik jest oceniany*, i tylko ten drugi rodzaj wiarygodnie wypiera pracę, która rozwija ekspertyzę. Ich sześć kryteriów — podważalność, odwracalność, transfer, identyfikowalność, odpowiedzialność rozproszona i pluralizm epistemiczny — to diagnoza kapitulacji, a nie miara użycia.
 
 ## Ujęcie Trzech Systemów
 

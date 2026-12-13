@@ -7,9 +7,9 @@ technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
 discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-12T19:12:06-05:00"
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,8 @@ Centralnym celem CT w erze SI jest przesunięcie uczniów i nauczycieli poza *bi
 Nowe dowody metaanalityczne wyostrzają ten obraz. [[astor-computational-thinking-meta-review-2026|Meta-przegląd 128 przeglądów systematycznych CT]] pokazuje, że dziedzina zbiega się ku jednolitej definicji CT jako rozumowania na modelach abstrakcyjnych, które wykorzystują kroki obliczeniowe i algorytmy do rozwiązywania problemów — dokładnie ten rodzaj myślenia przez budowanie modeli (a nie konsumowanie odpowiedzi), którego wymaga uczenie zorientowane na produkcję. [[tsingidou-ct-robotics-kindergarten-2026|Badania nad CT i robotyką w przedszkolu]] pokazują, że nawet najmłodsi uczniowie stają się producentami przez oparte na zabawie budowanie z robotami, wykorzystując uczenie oparte na problemach, [[storytelling-in-education|opowiadanie historii]] i rusztowanie — rozwojowy pierwszy krok ku postrzeganiu technologii jako czegoś, co się konstruuje, a nie tylko obsługuje. A [[solving-vs-evaluating-genai-solutions|badania nad oceną i krytyką]] dowodzą, że CT można ćwiczyć przez osądzanie i debugowanie wadliwych rozwiązań SI — postawa producenta wobec wyniku SI, która opiera się pułapce biernej konsumpcji.
 
 Praktyczny wniosek jest taki, że nauczanie CT należy projektować tak, aby uczniowie *tworzyli rzeczy z SI* — autorowali modele, budowali agentów, konstruowali artefakty i krytykowali wyniki SI — zamiast otrzymywać gotowe rozwiązania. Pogłębia to zarówno CT, jak i buduje [[ai-literacy|kompetencje w zakresie SI]] jako partycypacyjne i twórcze, a nie tylko pojęciowe. Nauczyciele potrzebują z kolei wsparcia w przejściu od używania narzędzi SI do projektowania aktywności uczenia się wzmocnionych SI (zob. [[teacher-role|nauczanie]] i [[professional-training|doskonalenie zawodowe]]).
+
+Rozróżnienie CT 1.0 / CT 2.0 jest kontrolą projektową dla takich kursów. Ramy Tedrego i współpracowników z 2021 r. zachowują regułowy rdzeń — abstrakcję, dekompozycję, algorytmy — i dodają praktyki oparte na danych: czyszczenie i etykietowanie danych, a następnie trenowanie modelu w określonym celu. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya i in. (2026)]] zbudowali pięciotygodniowy moduł kształcenia nauczycieli obejmujący obie połowy w dziesięciu aktywnościach — Scratch i Zoombinis, robot Finch, AI for Oceans od Code.org, Teachable Machine, omówienia etyczne — i podniósł on wyraźnie pewność 39 przyszłych nauczycieli nauczania początkowego w zakresie nauczania o SI, pozostawiając na tym samym poziomie ich przekonanie, że nauczanie zmienia wyniki uczniów. Okazuje się, że wytworzenie modelu i nauczenie kogoś innego wytwarzania modelu to odrębne kompetencje, a moduł może dostarczyć pierwszą, nie dotykając drugiej.
 
 Ponowne wykorzystanie cudzych modeli należy do postawy producenta: wdrożenie opublikowanego modelu SI — wybór, instalacja, uruchomienie i walidacja — może być nauczane jako przyswajalna, ustrukturyzowana umiejętność z awaryjną ścieżką dla każdej przewidywanej awarii, a trzech studentów licencjackich [[chemistry-education|chemii]] bez tła programistycznego odtworzyło i rozszerzyło model przewidywania substratu enzymu w ciągu czterech miesięcy ([[praise-non-programmer-ai-model-implementation-2026|Achterweust i wsp. (2026)]]).
 

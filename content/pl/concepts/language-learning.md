@@ -9,7 +9,7 @@ discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/language-learning
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ connected_concepts: [eportfolio, writing-education, reading-education, ai-litera
 connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai-interaction-consecutive-interpreting-2026, wu-psychological-adaptation-ai-japanese-learning-2026, llm-agents-5e-esl-grammar-2026, gpt-item-generation-l2-listening-2026, bert-discourse-english-teaching-2026, ai-vs-human-assessment-efl-tpck-2026, governing-unseen-ai-literacy-language-teachers-2026, ai-guided-learning-audiovideo-2026, ai-interlocutor-l2-spoken-dialogue, robot-assisted-language-learning-meta-analysis-2026, self-referential-l2-writing-llm-assessment, ai-scoring-language-bias-physics, genai-linguistic-diversity-academic-writing, dyslexlens-dyslexic-learners-ai, tact-pedagogically-adaptive-esl-tutoring, ai-tools-arab-english-classrooms, structural-silence-underrepresented-language-ai-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, lukesova-clue-before-correction-2026, chatgpt-english-language-learning-malaysia, liu-emerging-tech-tefl-review-2026, wang-goal-setting-ai-engagement-2026, li-language-educators-genai-review-2026, asr-english-speaking-feedback-metacognition-2026, genai-writing-program-primary-l2-motivation-engagement, llmersion-local-first-language-learning-2026, ai-ethics-tensions-online-pedagogy-2026, ai-speaking-practice-communicative-readiness-2026, genai-social-annotation-epistemic-network-analysis-2026, acoustic-lexical-native-language-identification-learners-2026, xian-process-visualization-feedback-news-translation-2026, wordofa-genai-grammar-instruction-efl-2026, zhang-genai-l2-learning-meta-analysis-2026, wiboolyasarin-ai-chatbots-l2-literacy-2026, monteros-contreras-hybrid-feedback-efl-ecuador-2026, ai-chatbots-efl-conversational-skills-saudi-2026, saputra-jaliliy-ai-agents-language-learning-review-2026]
 contributors: [editor]
 created: "2026-12-01T21:47:15-05:00"
-updated: "2026-12-10T21:23:50-05:00"
+updated: "2026-12-12T20:10:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -74,6 +74,8 @@ Jakość projektu, a nie częstotliwość użycia, odpowiadała za efekt motywac
 **Nauczanie gramatyki z GenAI działa przez rewizję, a nie komentarz.** W dziesięciotygodniowym quasi-eksperymencie z 88 etiopskimi studentami EFL cykle szkic–prompt–refleksja–rewizja podniosły gramatykę (η² = 0.499) i ogólną jakość pisania, a oceny treści wzrosły, mimo że prompt zabraniał informacji zwrotnej o treści ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa i Abo, 2026]]).
 
 Uczący się korzystający z tego samego chatbota nie regulują nauki gramatyki w ten sam sposób. W dziesięciotygodniowym module z DeepSeek z 55 chińskimi studentami EFL trzy profile poznawczo-motywacyjne wytworzyły różne sieci strategii: grupa o wysokim obciążeniu sprzyjającym uczeniu się przebiegała zamknięty cykl jawny–monitorowanie–niejawny–informacja zwrotna, grupa o wysokim obciążeniu poznawczym krążyła między praktyką niejawną a informacją zwrotną korygującą, a niewielka grupa o niskim obciążeniu pozostawała skupiona na planowaniu ([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang i Hao, 2026]]). Autorzy proponują krótkie sprawdzenia postrzeganej trudności i zaspokojenia potrzeb, by zdecydować, którzy uczący się potrzebują bardziej ustrukturyzowanej rutyny promptowania.
+
+Przegląd zakresu 263 badań indeksowanych w SSCI nad agentami SI do uczenia się języków pokazuje ostry wzrost liczby publikacji po 2023 roku i przesunięcie od systemów dialogowych i inteligentnych korepetytorów ku generatywnym agentom zorientowanym na informację zwrotną ([[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra i Jaliliy]]). Badania projektowe i rozwojowe przewyższają eksperymentalne w stosunku 172 do 99, a angielski dominuje wśród badanych języków z 219 rekordami. Dziedzina dokumentuje swoje narzędzia dokładniej niż uczenie się.
 
 ## Implikacje dla nauczycieli języków
 

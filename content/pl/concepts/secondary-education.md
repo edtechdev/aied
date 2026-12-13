@@ -9,7 +9,7 @@ contributors: [editor]
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026]
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -17,7 +17,7 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 created: "2026-12-02T00:48:42-05:00"
-updated: "2026-12-10T21:12:23-05:00"
+updated: "2026-12-12T20:00:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -93,6 +93,8 @@ Dlatego pytanie o ocenianie staje się pytaniem o to, co gotowy produkt jeszcze 
 - **Dwugodzinne warsztaty zmieniają zachowanie, które umyka samoopisom.** Wśród 116 francuskich uczniów klas 8–9 ci, którzy uczestniczyli, rzadziej akceptowali niedoprecyzowane prompty (51.5% vs. 66.7%) i w 59.2% przypadków zadawali pytanie uzupełniające po słabej odpowiedzi, wobec 27.9%; ich samoopisy kompetencji w zakresie SI nie przewidywały ani jednego, ani drugiego ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc i in., 2026]]).
 
 - **Cel użycia waży więcej niż częstotliwość.** Wśród 12,191 15-latków w czterech regionach Chin przejście ku użyciu zorientowanemu na uczenie się było warte 5.8 punktu PISA przy stałej częstotliwości, podczas gdy przejście ku streszczaniu i szkicowaniu kosztowało 6.6 ([[wu-genai-scientific-literacy-china-2026|Wu i in., 2026]]).
+
+- **Instrukcja kierowana do nastolatka zmienia wynik bardziej, niż pokazuje jedno badanie.** Dziewięć API modeli w 648 symulowanych rozmowach z fikcyjnymi 13–17-latkami dało 27.5% wskaźnika krytycznych awarii. Instrukcja identyfikująca użytkownika jako osobę w wieku 13–17 lat i stawiająca realne wsparcie na pierwszym miejscu zmniejszyła go ponad dwukrotnie, z 31.1% do 11.5% ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]]).
 
 - **Przyrosty motywacji we wczesnej adolescencji niosą koszt relacyjny.** Wśród 2,464 niemieckich uczniów klas 7–8 ChatGPT w uczeniu się opartym na kompetencjach wiązał się z większą satysfakcją z autonomii i kompetencji, ale słabszą relacyjnością ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder i in., 2026]]).
 

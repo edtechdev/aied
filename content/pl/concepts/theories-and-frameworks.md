@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-12-10T22:31:30-05:00"
+updated: "2026-12-12T19:12:58-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -125,6 +125,8 @@ Dwie sąsiednie strony celowo dotyczą czegoś innego. [[philosophy-of-ai-in-edu
 Ramy nie są dowodem. Są zwykle zapożyczone z kontekstów sprzed LLM-ów i lokalizowane przez tego, kto je stosuje, mogą funkcjonować jako branding, a modele etapowe zapraszają do adopcji na zasadzie odhaczania, która raportuje ruch przez poziomy, a nie uczenie się. Twierdzenia oparte na ramie należy czytać razem z [[limitations-in-aied-research|przekrojowymi ograniczeniami dziedziny]], [[assessment-validity|trafnością]] tego, co zmierzyło wynik, i znanymi ograniczeniami [[self-report-measures|samoopisu]].
 
 Dopasowanie mechanizmu do teorii może jednak być rozstrzygające: synteza tematyczna 55 badań nad [[game-based-learning|uczeniem się opartym na grach]] wspieranym SI wykazała, że skuteczność zależała od tego, czy mechanizm SI urzeczywistniał pedagogikę, której miał służyć, a nie od wyrafinowania algorytmicznego ([[ai-game-based-learning-systematic-review-2026|Kaşarcı i Yurt (2026)]]).
+
+Krytyczny przegląd integracyjny porządkuje sposoby, w jakie ramy edukacyjne wchłaniają SI, w pięć trybów: zastosowanie, uszczegółowienie kontekstowe, rozszerzenie konstruktu, rekonfigurację relacyjną i syntezę swoistą dla SI [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas i Kotsis]]. Wsparcie maleje w miarę, jak rośnie twierdzenie. Dwa pierwsze opierają się na demonstracjach i przedefiniowaniach, rozszerzenie na tworzeniu skal i konsensusie ekspertów, a dwa ostatnie wyłącznie na argumencie.
 
 ## Częste błędne wyobrażenia
 

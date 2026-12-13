@@ -4,7 +4,7 @@ type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
 translation_of: concepts/latent-profile-analysis
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -15,7 +15,7 @@ connected_concepts: [quantitative-research, mixed-methods-research, research-met
 connected_articles: [ai-attitude-latent-profiles-career-development-2026, wu-psychological-adaptation-ai-japanese-learning-2026, liang-ai-learning-motivation-sdt-2026, trust-in-ai-psychological-profiles-ml-2026, teachers-ai-belief-profiles-talis-2024-2026]
 contributors: [editor]
 created: "2026-12-01T21:47:15-05:00"
-updated: "2026-12-10T22:17:39-05:00"
+updated: "2026-12-12T19:11:28-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -63,11 +63,13 @@ Profile służą następnie jako zmienna niezależna: dyscyplina kształtowała 
 - **Entropia.** Podsumowanie pewności klasyfikacji, bliższe 1 oznacza czystsze przypisanie. Chen i współpracownicy raportują 0.985 dla czterech profili; Acquah i współpracownicy raportują 0.816 dla pięciu profili wobec 0.929 dla czterech i sami sugerują konsolidację dla stabilniejszego grupowania.
 - **[[explainable-ai|Interpretowalność]] i liczebność profili.** Badanie profilowania zaufania do SI zachowało trzy skupienia, choć indeks Calinski–Harabasz preferował dwa, ponieważ trzy były interpretowalne, i odnotowuje, że współczynnik sylwetki 0.288 wskazuje na słabe lub graniczne rozdzielenie. Chen i współpracownicy ostrzegają, że ich najmniejszy profil (14,06 procent ze 128 przypadków) może być niestabilny, a najmniejszy profil w badaniu ghańskim obejmuje tylko 23 studentów, co jego autorzy proponują scalić.
 - **Stabilność przy ponownym próbkowaniu.** Stabilność bootstrap jest uczciwą kontrolą tego, czy profile powtórzyłyby się w nowej próbie: średni skorygowany indeks Randa wynosił 0.385 dla ukraińskiego rozwiązania sześcioklasowego, ale 0.989 w 100 losowych inicjalizacjach w badaniu zaufania do SI — ten sam nominalny projekt, bardzo różna waga dowodowa.
-- **Testy ilorazu wiarygodności bootstrap (BLRT)** oraz test Lo–Mendella–Rubina to standardowi towarzysze BIC i entropii w szerszej literaturze modelowania mieszanego, ale badane opracowania profili ich nie raportują. Tam, gdzie strona podaje tylko BIC i entropię, traktuj liczbę klas jako wstępną.
+- **Testy ilorazu wiarygodności bootstrap (BLRT)** oraz test Lo–Mendella–Rubina to standardowi towarzysze BIC i entropii w szerszej literaturze modelowania mieszanego, ale badane tu opracowania profili rzadko je raportują. Tam, gdzie strona podaje tylko BIC i entropię, traktuj liczbę klas jako wstępną.
 - Entropia mierzy, jak czysto rozwiązanie porządkuje przypadki, a nie ile wyjaśnia. Analiza profili ukrytych zaangażowania 412 studentów uniwersytetu z [[generative-ai|generatywną SI]] klasyfikowała czyściej na poziomie aspektów niż na poziomie cechy — entropia .983 wobec .891 — i zwróciła te same trzy profile z różnymi udziałami, a jednak autorzy nie raportują wyraźnej przyrostowej trafności predykcyjnej dla żadnego wyniku zaangażowania. Wartość drobniejszego rozwiązania lokują w różnicowaniu i opisie profili, a nie w predykcji. Wyostrzenie przypisania i poprawa predykcji to odrębne osiągnięcia i tylko drugie uzasadnia preferowanie bogatszego modelu, gdy wynik jest celem analizy ([[xia-personality-profiles-ai-engagement-2026|Xia i wsp., 2026]]).
 
 - **Kontrola ilorazu wiarygodności, którą pomija większość badań profili.** [[ai-attitude-latent-profiles-career-development-2026|Song i wsp. (2026)]] zachowali cztery profile (entropia 0.824) z 379 studentów biznesu i podali decyzję Lo–Mendella–Rubina: istotna przy czterech (p = 0.035) i nieistotna przy pięciu (p = 0.376).
 - **Zatrzymanie liczby klas bronione rozwiązaniem konkurencyjnym i testem ilorazu wiarygodności.** [[suria-martinez-academic-self-efficacy-motor-disabilities-2026|Suriá-Martínez i wsp. (2026)]] raportują, że rozwiązanie czteroprofilowe pasowało nieco lepiej do danych 102 studentów, ale nie poprawiało dopasowania istotnie i pozostawiało najmniejszą klasę na poziomie 12,7 procent, więc zachowują trzy profile (entropia .89), a nie lepiej dopasowany numerycznie model. Raportowanie przegranego rozwiązania i tego, co je zdyskwalifikowało, czyni zachowaną liczbę klas osądem, który czytelnicy mogą sprawdzić, a celowa, 12-pozycyjna miara użycia SI w tym badaniu — zwalidowana na odrębnej próbie 85 osób, którą autorzy nazywają wstępną — wyznacza drugą granicę jego dowodów.
+
+- **Ograniczony model można obronić, dopasowując go ponownie w wersji swobodniejszej.** López-Costa i współpracownicy raportowali wartości p testu BLRT przypięte do tej samej dolnej granicy dla sąsiednich rozwiązań, więc test nie potrafił rozdzielić pięciu profili od sześciu ([[lopez-costa-teacher-ai-data-literacy-profiles-2026|López-Costa, Donate-Beby i Amo-Filvà, 2026]]). Ich rozwiązanie pięcioprofilowe pochodzi z porównania specyfikacji bez kowariancji (entropia 0.914) z wersją swobodniejszą, która pasowała lepiej (BIC −1409.15 wobec −1305.93), ale pozostawiała ośmioro nauczycieli w najmniejszej klasie. Przypisania modalne zgadzały się w 83,06% (skorygowany indeks Randa 0.554), dlatego dwa peryferyjne profile pozostały wstępne, zamiast ustalić się jako stabilne typy.
 
 Raportuj porównania, a nie tylko zwycięzcę: strona, która mówi „zachowaliśmy pięć profili” bez rozwiązania konkurencyjnego, wartości entropii i liczebności najmniejszego profilu, nie daje czytelnikom sposobu oceny tego wyboru.
 

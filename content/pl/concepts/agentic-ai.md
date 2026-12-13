@@ -12,8 +12,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-08T03:20:00-05:00"
-updated: "2026-12-10T21:18:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
+updated: "2026-12-12T19:13:37-05:00"
 translation_note: "*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*"
 contributors: [editor]
 ai_assist:
@@ -83,6 +83,8 @@ Tam, gdzie [[agentic-ai-education-scoping-review|przegląd zakresowy 474 badań]
 **Drabina odpowiedzialności jest użyteczniejsza niż lista zdolności.** Praca z zakresu design science wyznacza pięć poziomów sprawczości SI w kształceniu na odległość na poziomie wyższym — od narzędzia, z którym student się konsultuje, po system działający przez kilka kroków — i ogranicza każde z dziewięciu zadań dydaktycznych przez stawkę, weryfikowalność pracy oraz to, czy błąd można cofnąć ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Jakhshiboev, 2026]]). Ocena, nadzór nad egzaminami, rekrutacja i awansowanie pozostają przy ludziach na każdym poziomie, delegowanie jest warunkowe i wymaga punktu kontrolnego bez wsparcia, a żadne zadanie nie znajduje się na najwyższym poziomie. Schemat odpowiada na pytanie, gdzie agent może działać, a nie, co agent potrafi.
 
 **To samo zachowanie agentowe nie jest postrzegane tak samo w różnych rolach i kulturach.** Rama koncepcyjna argumentuje, że interaktywność, ograniczoną autonomię i adaptacyjność nauczyciele oraz uczący się odczytują odmiennie: nauczyciele ważą inicjatywę wobec autorytetu zawodowego i centralności relacyjnej, a uczący się wobec autonomii i zależności ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj i Gupta, 2026]]). Proponuje, że dystans władzy i normy autorytetu epistemicznego pogłębiają tę lukę, i formułuje osiem twierdzeń bez ich testowania. Dla wdrożeń: zachowanie, które uczącemu się czyta się jako partnerstwo, nauczycielowi może czytać się jako wyparcie, a poparcie polityki nie rozstrzyga żadnej z tych percepcji.
+
+Przegląd PRISMA 22 badań stwierdza, że agenci SI w immersyjnych środowiskach uczenia się pełnią cztery role — rusztowania, orkiestracji, oceniania i towarzyszenia — zwykle więcej niż jedną naraz [[ding-song-ai-agents-immersive-learning-review-2026|Ding i Song]]. Raportowane wyzwania skupiają się wokół zgodności między rolą agenta a zadaniem uczenia się oraz wokół opóźnień, obciążenia fizycznego i integracji z platformą. Przegląd mapuje przestrzeń projektową, a nie szacuje efekty.
 
 ## Projektowanie i ocena systemów agentowych
 

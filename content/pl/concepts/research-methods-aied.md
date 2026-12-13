@@ -1,7 +1,7 @@
 ---
 title: Metody badawcze w AIED
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ connected_concepts: [longitudinal-research, interpreting-and-applying-aied-resea
 connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026]
 contributors: [editor]
 created: "2026-12-02T00:23:42-05:00"
-updated: "2026-12-02T00:23:42-05:00"
+updated: "2026-12-12T19:14:36-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -137,7 +137,7 @@ Poza głównymi rodzinami badacze stosują też schematy **[[longitudinal-resear
 Metoda Delphi to ustrukturyzowana technika ustalania **konsensusu ekspertów** w kwestii, której odpowiedź nie jest jeszcze znana empirycznie — najczęściej stosowana do opracowywania ram, list kompetencji i definicji, co do których praktycy i badacze mogą się zgodzić. W badaniu Delphi panel ekspertów odpowiada na kolejne rundy kwestionariuszy; po każdej rundzie anonimowe podsumowanie odpowiedzi grupy jest przekazywane z powrotem, a eksperci rewidują swoje odpowiedzi, aż grupa zbiegnie się w zgodzie (typowo definiowanej przez z góry ustalony próg, np. 75%). To sposób budowania trafności konstruktu i konsensusu zawodowego przez iteracyjne, anonimowe konsultacje, a nie pojedynczą ankietę lub głosowanie.
 
 - **Mocne strony:** daje konsensus zróżnicowanego panelu ekspertów bez presji grupowej twarzą w twarz (anonimowość ogranicza efekty dominacji); dobrze nadaje się do definiowania konstruktów, kompetencji i ram, gdy nie istnieje zwalidowana miara; rundy iteracyjne pozwalają ekspertom dopracować odpowiedzi i zbiec się; wykonalne tam, gdzie pełne eksperymenty lub duże próby są niepraktyczne.
-- **Ograniczenia:** konsensus odzwierciedla osąd ekspertów, a nie dowód empiryczny — ustala zgodę, a nie efekt; wyniki zależą od [[writing-education|składu]] panelu i (subiektywnego) progu konsensusu; może być wolna w wielu rundach; osąd jednego panelu może się nie uogólniać.
+- **Ograniczenia:** konsensus odzwierciedla osąd ekspertów, a nie dowód empiryczny — ustala zgodę, a nie efekt; wyniki zależą od składu panelu i (subiektywnego) progu konsensusu; może być wolna w wielu rundach; osąd jednego panelu może się nie uogólniać.
 - **Egzemplarze:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|badanie ram SAIL]] (trzy rundy, 17 ekspertów, dopracowanie poziomów kompetencji alfabetyzacji w SI), [[hcap-human-centric-ai-pedagogy-framework-2026|badanie ram HCAP]] (trzy rundy, 30 nauczycieli, zdefiniowanie 25 kompetencji nauczyciela SI), [[ai-literacy-heptagon-2026|Heptagon alfabetyzacji w SI]] (który wykorzystał wkład i konsensus ekspertów obok przeglądu kierowanego PRISMA) oraz.
 
 Delphi jest często łączona z innymi metodami — na przykład konsensus ekspertów może służyć walidacji ram (jak w SAIL i HCAP), które następnie są testowane lub wdrażane przez badania oparte na projektowaniu lub badania ankietowe. Współistnieje z podejściami jakościowymi i opartymi na osądzie eksperckim oraz przyczynia się do [[educational-measurement|trafności]] instrumentów opartych na ramach.

@@ -9,7 +9,7 @@ level: [higher ed, k 12]
 confidence: high
 discipline: [cs education, writing education]
 translation_of: concepts/vibe-coding
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, compu
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
 contributors: [editor]
 created: "2026-12-02T02:54:11-05:00"
-updated: "2026-12-02T02:54:11-05:00"
+updated: "2026-12-12T19:11:08-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -74,6 +74,8 @@ Obietnica vibe codingu w zakresie tworzenia przez użytkowników końcowych doty
 ## Uczenie się, sprawczość i ryzyko nadmiernego polegania
 
 Vibe coding otwiera na nowo podstawowe pytania o to, czego się uczymy, gdy AI automatyzuje implementację. Ponieważ użytkownik nie czyta kodu, musi ufać zachowaniu modelu — co czyni vibe coding przypadkiem wysokiego ryzyka w napięciu między [[agency|sprawczością]] a [[cognitive-offloading|nadmiernym poleganiem]], które przenika programowanie wspomagane przez AI. Programy nauczania odpowiadają, przesuwając się od nauczania implementacji ku nauczaniu, jak kierować, weryfikować i audytować artefakty generowane przez AI (zob. [[reshaping-cs-education-genai|przebudowa studiów informatycznych]] i [[agentic-ai|agentowa inżynieria oprogramowania]]). Vibe coding zmienia też pozycję epistemiczną uczącego się: sukces zależy mniej od pisania kodu niż od precyzyjnego wyrażania intencji i oceniania zachowania wobec celów — kompetencji bliższych [[computational-thinking|myśleniu obliczeniowemu]] i uporządkowanemu pisaniu niż tradycyjnemu opanowaniu składni.
+
+Co powinno liczyć się jako praca studenta, gdy celem uczenia się jest [[physics-education|fizyka]]? W przeddruku koncepcyjnym [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] proponuje, by uczniowie szkół ponadpodstawowych określali relacje w modelu, zlecili generowanie kodu i sprawdzili wynik wobec wiedzy dziedzinowej. Wykładowca mógłby ocenić przewidywanie, wybrany przez ucznia test oraz jego wyjaśnienie rozbieżności. Nie sprawdzono jednak, czy rozwija to zrozumienie dające się przenieść na nowe sytuacje.
 
 Druga granica ujawnia się w samym budowaniu: usunięcie bariery kodowania może nie naruszyć ciężaru diagnozy. W dwóch studiach przypadków z inżynierii wykładowca zbudował działające webowe [[simulation|symulacje]] systemu zarządzania cieplnego baterii i trzech protokołów ARQ, promptując Gemini w języku naturalnym w ciągu kilku godzin ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]]). Błąd duplikatu pakietu przetrwał jednak powtarzane prompty, w tym jeden, który podawał wymagane zachowanie. Został naprawiony dopiero wtedy, gdy wykładowca przeszedł od zachowania protokołu do niewystarczającego interwału limitu czasu — parametru, którego interfejs nigdy nie ujawniał. Nie zmierzono wpływu żadnej z symulacji na uczenie się, więc relacja ustala wykonalność, a nie skuteczność.
 

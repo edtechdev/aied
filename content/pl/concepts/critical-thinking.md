@@ -9,9 +9,9 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-updated: "2026-12-10T21:12:23-05:00"
+updated: "2026-12-12T19:16:08-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -109,12 +109,6 @@ Myślenie krytyczne przecina się z [[scaffolding|rusztowaniem]] (projektowanie 
 
 - **To struktura partnerstwa, a nie ekspozycja, niesie związek.** [[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun i Toker (2026)]] modelowali 891 studentów z USA i Turcji teorią transakcyjnych systemów pamięci i stwierdzili, że ani samoocena zdolności myślenia, ani pewność w partnerstwie z SI nie przewidywały bezpośrednio realizacji myślenia krytycznego. Oba zasilały znajomość GenAI, która z kolei przewidywała tylko dwa zachowania: specjalizację i koordynację pracy (b = 0,636) oraz refleksyjne przekształcanie wyniku (b = 0,367). Te zachowania przewidywały myślenie krytyczne (b = 0,230 i b = 0,175), a żadna ścieżka bezpośrednia nie pozostała (CFI = 0,974, RMSEA = 0,048). To mechanizmowa wersja powracającego zera w dziedzinie: godziny użycia i samoocena kompetencji nie są proxy myślenia krytycznego, a to, co badanie mierzy, pytając o ekspozycję, jest wejściem do łańcucha, a nie jego wynikiem.
 
-## Częste błędne wyobrażenia
-
-- **„Lepszy prompt daje lepsze myślenie krytyczne."** **Kontrola struktury dialogu, a nie lepszy prompt**, odróżnia tutora rozpoznawania błędów logicznych od chatbota do debat: pracę wykonało **wykrywanie intencji oparte na modelu Toulmina** w każdej turze. Mechanizmem jest struktura interakcji, a nie sformułowanie.
-- **„Użycie GenAI podnosi myślenie krytyczne bezpośrednio."** Związek użycia GenAI z **samodzielnie raportowanym** myśleniem krytycznym przebiegał **niemal w całości przez [[feedback-literacy|kompetencje w zakresie informacji zwrotnej]]** związane z GenAI — u **421 chińskich studentów** kompetencje te mediowały **71%** związku. To kompetencja jest ścieżką.
-- **„Efekt metaanalityczny jest jednolity."** W **29 eksperymentach** GenAI umiarkowanie podniosła myślenie wyższego rzędu (**g = 0,609**), z myśleniem krytycznym na poziomie **ES = 0,691**. Umiarkowane efekty zbiorcze z heterogenicznych interwencji wspierają kategorię, a nie konkretny projekt.
-
 ## Dwie ścieżki, jeden efekt netto
 
 To, czy użycie SI pomaga, czy szkodzi myśleniu krytycznemu, zależy od tego, który mechanizm jest mierzony. Metaanalityczny model równań strukturalnych z 2026 r., łączący 31 badań i 16 357 uczących się, wykazał **dwie pośrednie ścieżki o niemal równej wielkości, biegnące w przeciwnych kierunkach**: użycie SI podniosło zależność, co obniżyło myślenie krytyczne (β = −0,212), i podniosło [[motivation|motywację do uczenia się]], co je podniosło (β = +0,217). Ścieżki niemal się dokładnie zrównoważyły — łączny pośredni β = 0,004 — zostawiając mały dodatni efekt bezpośredni (β = 0,149) i 40% wyjaśnionej wariancji.([[motivational-gain-trumping-cognitive-offloading-2026|Wang i wsp., 2026]])
@@ -124,3 +118,9 @@ Korelacja zerowego rzędu w tej literaturze nie jest istotna (r = 0,156, 95% CI 
 **Trzecia ścieżka biegnie przez zaangażowanie i tylko dla niektórych form kompetencji.** Powyższe ujęcie dwóch ścieżek zakłada, że korzystanie z SI działa na myślenie krytyczne przez zależność i motywację. Ma (2026) dodaje drogę przez [[student-engagement|zaangażowanie]] i pokazuje, że jest ona wybiórcza. W ankiecie 72 studentów wzornictwa po ośmiotygodniowym kursie złożony wynik [[ai-literacy|kompetencji w zakresie SI]] docierał do myślenia krytycznego częściowo przez zaangażowanie, ze ścieżką pośrednią 0.113 wobec ścieżki bezpośredniej 0.285. Na poziomie wymiarów tylko *świadomość* biegła w całości przez zaangażowanie; *ocena* zachowywała ścieżkę bezpośrednią bez istotnej ścieżki pośredniej, a *użytkowanie* nie poruszyło żadnego z wyników. Dane są samoopisowe, z jednego małego kursu, co wyklucza traktowanie tej ścieżki jako ustalonej, ale wzorzec pokazuje, że droga zależy od tego, jaką formę kompetencji uczy kurs ([[ma-ai-literacy-critical-thinking-design-education-2026|Ma, 2026]]).
 
 Myślenie krytyczne może też działać wcześniej — na drodze do zależności, a nie na jej skutkach. W ankiecie 1 178 chińskich studentów uniwersyteckich samodzielnie raportowane myślenie krytyczne w kontekście SI osłabiało związek między stresem akademickim a motywacją do odciążania pracy poznawczej ([[li-academic-stress-ai-dependence-2026|Li i Xu, 2026]]). Warunkowy pośredni związek z zależnością od SI spadł z 0.138 przy niskich wynikach myślenia krytycznego do 0.046 przy wysokich. Miara uchwyciła deklarowane skłonności do kwestionowania informacji od SI i refleksji nad rozumowaniem, a nie obserwowaną weryfikację, a projekt przekrojowy pozostawia sekwencję nieprzetestowaną.
+
+## Częste błędne wyobrażenia
+
+- **„Lepszy prompt daje lepsze myślenie krytyczne."** **Kontrola struktury dialogu, a nie lepszy prompt**, odróżnia tutora rozpoznawania błędów logicznych od chatbota do debat: pracę wykonało **wykrywanie intencji oparte na modelu Toulmina** w każdej turze. Mechanizmem jest struktura interakcji, a nie sformułowanie.
+- **„Użycie GenAI podnosi myślenie krytyczne bezpośrednio."** Związek użycia GenAI z **samodzielnie raportowanym** myśleniem krytycznym przebiegał **niemal w całości przez [[feedback-literacy|kompetencje w zakresie informacji zwrotnej]]** związane z GenAI — u **421 chińskich studentów** kompetencje te mediowały **71%** związku. To kompetencja jest ścieżką.
+- **„Efekt metaanalityczny jest jednolity."** W **29 eksperymentach** GenAI umiarkowanie podniosła myślenie wyższego rzędu (**g = 0,609**), z myśleniem krytycznym na poziomie **ES = 0,691**. Umiarkowane efekty zbiorcze z heterogenicznych interwencji wspierają kategorię, a nie konkretny projekt.

@@ -1,7 +1,7 @@
 ---
 title: Multimodalna sztuczna inteligencja (Multimodal AI)
 translation_of: concepts/multimodal
-source_updated: "2026-12-09T09:07:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [ai-education, ai-literacy]
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:12:11-05:00"
-updated: "2026-12-10T22:18:49-05:00"
+updated: "2026-12-12T19:12:01-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -51,7 +51,7 @@ Multimodalna SI umożliwia uczącym się tworzenie treści i pracę z treściami
 - **Ocenianie multimodalne** odchodzi od esejów ku artefaktom łączącym tekst, obraz, dźwięk i wideo, przy czym edukatorzy używają SI, by [[scaffolding|wspierać]] tworzenie i informację zwrotną, a nie zastępować własną produkcję uczącego się.([[multimodal-learning-genai|Varga-Atkins et al., 2026]])
 - **Wybór modalności jest decyzją edukacyjną, nie pojemnikiem.** [[elkington-human-centred-assessment-value-2026|Elkington (2026)]] przekonuje, że wybór między formą pisemną, ustną, cyfrową i multimodalną rozstrzyga o tym, co staje się możliwe dla uczących się i widoczne dla oceniających, i traktuje kontrolowany wybór spośród modalności jako produktywne ograniczenie, a nie administracyjny detal.
 - **Multimodalne komponowanie przez uczących się jako rusztowanie myślenia krytycznego wiąże się z kompromisem.** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu et al. (2027)]] pokazują, że przekształcanie przez uczniów starszych klas podstawowych pisemnych narracji w generowane przez SI obrazy i krótkie filmy wspierało trwałe przyrosty w interpretacji, analizie, ocenie i wyjaśnianiu — ale nie we wnioskowaniu. Ponieważ wizualia czyniły znaczenie opowieści jawnym, uczniowie zgłaszali mniejszą potrzebę wnioskowania o znaczeniu dorozumianym z samego tekstu; to współpraca rówieśnicza, a nie narzędzie multimodalne, przywracała okazje do wnioskowania. Wartość multimodalnej SI jako partnera w tworzeniu znaczenia jest więc swoista dla wymiaru i zależy od [[learning-design|projektu dydaktycznego]], który świadomie przywraca pracę inferencyjną i [[self-regulated-learning|samoregulacyjną]], którą eksternalizacja może zablokować.
-- **Multimodalne [[writing-education|komponowanie]] przez uczących się jako krytyczna kompetencja w zakresie SI.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] analizują 90-sekundowe do 3-minutowych filmowych spotów społecznych autorstwa 22 uczniów jedenastej klasy, poświęconych wybranym przez nich kwestiom [[ethics|etyki]] SI — nadzorowi przez szkolne laptopy i elektroniczne „przepustki”, [[privacy|świadomej zgodzie]] oraz karzącemu oskarżeniu algorytmicznemu — jako [[ai-literacy|krytyczną kompetencję w zakresie SI]] realizowaną przez komponowanie łączące ruchomy obraz, dźwięk, tekst i własne ciała uczniów. We wszystkich siedmiu filmach szkoda była przedstawiana jako wyłaniająca się z ludzko-maszynowego splątania, a nie z samego narzędzia (w trzech z siedmiu antropomorfizowanego „prześladowcę SI” grał ludzki aktor), a 15 z 18 odpowiedzi kończących jednostkę stwierdzało, że komponowanie zmieniło ich rozumienie etyki SI. Autorzy przekonują, że produkty multimodalne zarówno *demonstrują*, jak i *komunikują* krytyczną kompetencję — produktywne artefakty, refleksje i dyskurs obywatelski mogą służyć jako dowód w [[assessment|ocenianiu]], który skalowania kompetencji oparte wyłącznie na tekście strukturalnie pomijają.
+- **Multimodalne [[composition|komponowanie]] przez uczących się jako krytyczna kompetencja w zakresie SI.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] analizują 90-sekundowe do 3-minutowych filmowych spotów społecznych autorstwa 22 uczniów jedenastej klasy, poświęconych wybranym przez nich kwestiom [[ethics|etyki]] SI — nadzorowi przez szkolne laptopy i elektroniczne „przepustki”, [[privacy|świadomej zgodzie]] oraz karzącemu oskarżeniu algorytmicznemu — jako [[critical-ai-literacy|krytyczną kompetencję w zakresie SI]] realizowaną przez komponowanie łączące ruchomy obraz, dźwięk, tekst i własne ciała uczniów. We wszystkich siedmiu filmach szkoda była przedstawiana jako wyłaniająca się z ludzko-maszynowego splątania, a nie z samego narzędzia (w trzech z siedmiu antropomorfizowanego „prześladowcę SI” grał ludzki aktor), a 15 z 18 odpowiedzi kończących jednostkę stwierdzało, że komponowanie zmieniło ich rozumienie etyki SI. Autorzy przekonują, że produkty multimodalne zarówno *demonstrują*, jak i *komunikują* krytyczną kompetencję — produktywne artefakty, refleksje i dyskurs obywatelski mogą służyć jako dowód w [[assessment|ocenianiu]], który skalowania kompetencji oparte wyłącznie na tekście strukturalnie pomijają.
 
 ### 2. Korepetycje multimodalne i granica możliwości
 

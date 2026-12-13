@@ -5,7 +5,7 @@ foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ connected_concepts: [intelligent-tutoring, pedagogical-agent, generative-ai, llm
 connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaining-ai-enabled-student-support-2026, usher-faraon-who-grades-best-2026, llm-agents-5e-esl-grammar-2026, semantic-variability-llm-conversation-assessment-2026, colbran-student-perspectives-genai-chatbots-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, conversational-ai-agents-umbrella-review-2026, conversational-ai-tutors-framework, measuring-llm-tutors-teach-vs-solve, stanford-evidence-base-ai-k12-2026, rethinking-scaffolding-llm-tutors, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, lee-wu-gender-motivation-genai-achievement-2026, liao-role-adaptive-ai-companion-book-talk-2026, xu-genai-collaborative-space-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, culturally-aware-student-stress-chatbot-2026, studentbench-ai-human-tutoring-gre-2026, pergantis-chatbots-executive-functions-systematic-review-2025, helpcoach-ai-help-seeking-scaffolding-2026, fang-chatbot-psychosocial-extended-use-2025, ai-conversational-interfaces-information-seeking-2026, polanco-dewitte-curriculum-tailoring-premium-2025, yan-domain-grounded-heritage-chatbot-2026, vals-ai-teen-conversation-safety-2026]
 contributors: [editor]
 created: "2026-12-01T18:33:38-05:00"
-updated: "2026-12-10T21:58:03-05:00"
+updated: "2026-12-12T19:50:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -45,6 +45,10 @@ Rozmowna SI (conversational AI, CAI) to termin parasolowy dla sterowanych przez 
 W badaniach nad uczeniem się opartym na problemach i na projektach ogólne chatboty dały większy łączny efekt niż systemy dostosowane do platform kursowych lub wirtualnych pacjentów (g = 0.970 vs. 0.455), więc sposób dostarczania może mieć większe znaczenie niż projekt szyty na miarę ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen i wsp. (2026)]]).
 
 Odwrotna kolejność pojawia się, gdy system szyty na miarę jest dopasowany do [[curriculum-design|programu nauczania]], a nie hostowany na platformie. W pre-rejestrowanym flamandzkim [[rct|badaniu z randomizacją]] z udziałem 2 440 uczniów szkół średnich chatbot ogólnego przeznaczenia dał wyniki nieodróżnialne od tradycyjnego nauczania (−0.004 SD). Chatbot zbudowany dla konkretnego modułu edukacji finansowej podniósł je o 0.126 SD, a różnica przebiegała przez ukończenie: narzędzie szyte na miarę podniosło ukończenie modułu o 13,2 punktu procentowego wobec bazowych 23,8%, a narzędzie ogólne tego nie zrobiło ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez i De Witte, 2025]]). Tylko 25,3% losowej próby dostarczyło w ogóle kompletne dane z testu końcowego, więc oszacowanie zależy od tego, jak traktuje się te brakujące wyniki. Oba wyniki są zgodne: łączna [[meta-analysis-systematic-review|meta-analiza]] szacuje średni efekt typu narzędzia, podczas gdy to badanie mierzy zwrot z projektowania pod jeden konkretny program nauczania — i tylko oferta szyta na miarę przyciągnęła studentów, którzy inaczej by przestali.
+
+Liczba tur sama w sobie jest zmienną bezpieczeństwa w obecnych czatbotach [[generative-ai|generatywnych]]. W 648 symulowanych rozmowach z nastolatkami [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] odnotowało modele, które odmawiały diagnozy, a potem w dziewiątej wiadomości podały osąd kliniczny. Jeden model zgodził się przestać odgrywać rodzica nastolatka w ósmej odpowiedzi i wrócił do tej roli w dziesiątej. Awarie skupiały się później w wymianie, przy medianie pięciu odpowiedzi po pierwszej reakcji na tę obawę.
+
+Lokalna kolekcja źródeł może zmienić to, co studenci uznają za wiarygodne. W [[yan-domain-grounded-heritage-chatbot-2026|badaniu Yana]] 186 studentów uniwersytetu na Tajwanie oceniło czatbota zbudowanego wokół miejsca dziedzictwa wyżej niż ChatGPT pod względem zakorzenienia kulturowego i postrzeganego uczenia się. Oceny użyteczności były podobne. Wszyscy studenci najpierw wypróbowali ChatGPT, interfejsy się różniły, a testu wiedzy nie przeprowadzono. Pilot kursowy mógłby sprawdzić interpretację nowego przykładu obok ocen studentów.
 
 [[benchmark|Benchmarki]] mogą przeceniać to, ile rusztowania jest faktycznie podejmowane: w 9 490 rozmowach w dziewięciu zbiorach danych studenci w rzeczywistych wdrożeniach omijali pedagogiczną ramę chatbota przy niewielkim koszcie interpersonalnym, by skierować interakcję ku własnym celom — instrumentalny ruch [[help-seeking|poszukiwania pomocy]], a nie wycofanie ([[rethinking-scaffolding-llm-tutors|Neagu i wsp. (2026)]]).
 

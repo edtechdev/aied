@@ -10,9 +10,9 @@ connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 audience: [learners]
 confidence: high
-updated: "2026-12-10T21:12:23-05:00"
+updated: "2026-12-12T20:35:00-05:00"
 translation_of: "concepts/agency"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -146,6 +146,8 @@ Blisko spokrewnionym ujęciem jest **relacyjna sprawczość epistemiczna** ([[du
 ## Ostatnie dowody
 
 Jakościowe badanie z 2026 r. wśród 30 chińskich nauczycieli języka angielskiego jako obcego dodaje ujęcie na poziomie epizodu: sprawczość była zachowana, gdy nauczyciele utrzymywali władzę oceniającą i decyzyjną, delegując pracę generatywną, i erodowała, gdy przyjmowali wynik, którego uzasadnienia nie potrafili podać. Częstotliwość użycia nie przewidywała wzorca; codzienni użytkownicy opisywali obie ścieżki. Badanie rozróżnia decyzje wspomagane przez SI (nauczyciel potrafi wyjaśnić wybór) od decyzji prowadzonych przez SI (uzasadnienie podąża za wynikiem modelu), co wyostrza ujęcie sprawczości jako władzy, a nie niezależności. Zob. [[zu-teacher-autonomy-human-ai-efl-2026]].
+
+Kodowanie partnerskie relacji 19 studentów szkolnictwa wyższego o pracy z generatywną SI wykazało dominację interakcji prowadzonej przez uczącego się: 397 z 602 wypowiedzi opisywało studenta ustalającego zadanie i konsultującego model, wobec 148, w których prowadził model, i 57 epizodów współpracy ([[porat-learner-genai-partnership-2027|Porat i wsp.]]). To, który wzorzec się pojawiał, zależało od wymagań zadania bardziej niż od studenta, więc przywództwo nad pracą przesuwało się wraz z zadaniem, a nie z osobą.
 
 ## Częste błędne wyobrażenia
 

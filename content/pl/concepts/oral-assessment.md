@@ -12,7 +12,7 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T18:05:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed, speaking-and-presentation]
 connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
@@ -23,7 +23,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:12:11-05:00"
-updated: "2026-12-01T23:12:11-05:00"
+updated: "2026-12-12T19:11:30-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -42,6 +42,8 @@ updated: "2026-12-01T23:12:11-05:00"
 Ocena ustna jest jednym z najstarszych formatów oceniania i przez większość ubiegłego wieku jednym z najmniej modnych: trudna do skalowania, trudna do standaryzacji, trudna do obrony w procesie odwoławczym. [[generative-ai|Generatywna AI]] odwróciła jej losy. Gdy pisemne zgłoszenie może być wygenerowane na żądanie przez model, wartość oceniająca artefaktu się załamuje, a uwaga przenosi się na ocenę osoby. Uczący się, który musi odpowiedzieć na nieznane pytanie na głos, w czasie rzeczywistym, jest przynajmniej dowodnie obecny i myśli.
 
 To odwrócenie jest dziś widoczne w badaniach, ale nierównomiernie. Część prac traktuje egzamin ustny jako odpowiedź polityki na [[academic-integrity|integralność akademicką]], część projektuje zautomatyzowany system do dostarczania lub oceniania wystąpień ustnych na skalę, a część pyta, co sama mowa może, a czego nie może pokazać o zrozumieniu. Strony połączone poniżej nie zgadzają się co do tego, ile oceny ustne faktycznie dowodzą. Czytane razem wspierają twierdzenie węższe i bardziej obronne niż to, które zwykle się im przypisuje.
+
+Tematem tej strony jest format oceniania. Uczenie ludzi dobrego mówienia — próby, coaching, projektowanie prezentacji, debata — to inne zagadnienie z własnymi dowodami, opisane na stronie [[speaking-and-presentation|mówienie i prezentacja]]. Miejscem, w którym oba się spotykają, jest viva: ocena ustna jest także wystąpieniem, a lęk, z którym student do niej przystępuje, to ten sam lęk, który mierzą badania nad próbami.
 
 ## Co poświadcza występ na żywo
 
@@ -100,6 +102,18 @@ Uzasadnienie integralności oceny ustnej jest też ograniczone w czasie: [[corbi
 - **Sufit skali jest ograniczeniem projektu.** W warsztacie z 73 edukatorami [[cs-education|informatyki]] ocena ustna i interaktywna została zgłoszona jako najsilniejszy dostępny dowód indywidualnego zrozumienia i najmniej skalowalny środek. Opisane przez uczestników łagodzenia to dystrybucja i próbkowanie: wspólne pule asystentów dydaktycznych, [[peer-assessment|ocena rówieśnicza]] ważąca mniej niż [[summative-assessment|egzamin końcowy]] i odpytywanie rotacyjnego podzbioru studentów ([[computing-assessment-genai-workshop-report-2026|Akbar i in., 2026]]).
 - **Rozmowa oceniana maszynowo staje się pobłażliwa tam, gdzie egzaminator rusztuje.** [[challen-conversational-assessment-chat-exams-2026|Challen i Zilles (2026)]] rozdzielili egzaminatora niewidzącego [[rubrics|kryteriów]] od ukrytego ewaluatora; ślepa ponowna ocena 40 prób zgodziła się w 35% i przyznała najwyższą ocenę dwukrotnie tam, gdzie wdrożony ewaluator dał ją 20 razy.
 - Czas należy do projektu, a nie tylko do formatu. W jednozgrupowym, piętnastotygodniowym badaniu roku przygotowawczego 54 studentów na poziomie CEFR A2 do B1 debatowało co tydzień i było ocenianych według czteropunktowych [[rubrics|kryteriów]] argumentacji mówionej w tygodniu 1, tygodniu 4 i na końcu. Dwaj oceniający przy kappa Cohena 0,82 oceniali cztery domeny osobno, po 162 obserwacje każda, a domeny się rozjechały: klarowność tezy wzrosła z 2,10 do 2,78, użycie dowodów nigdy nie wyszło z przedziału 2,14 do 2,20, a organizacja logiczna spadła z 2,32 do 2,05. Ocena ustna przeprowadzona raz próbkuje te domeny, które akurat w tym momencie semestru się zmieniają ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed i in., 2026]]).
+
+## Implikacje dla praktyki
+
+- **Prowadzący.** Zdecyduj, co viva poświadcza, zanim wybierzesz format. Zadanie, które prosi studentów o wybór odpowiedzi, mierzy rozpoznawanie, a nie reaktywną rozmowę, a format powinien wynikać z konstruktu, nie odwrotnie.
+- **Koordynatorzy kursów.** Wyceń obsadę, zanim obiecasz format. Dwadzieścia osiem godzin kontaktowych na semestr dla piętnastu studentów to arytmetyka, która sprawia, że vivy pozostają rzadkie; zastosowania AI, które pomagają, to te obniżające ten koszt — generowanie pytań z własnego zgłoszenia każdego studenta do przejrzenia przez wykładowcę — a nie te, które oceniają.
+- **Egzaminatorzy.** Przy próbkowaniu przestrzegaj czterech warunków wiarygodności: więcej niż jeden pytający, nagrywane i audytowalne sesje, ścieżka odwoławcza oraz certyfikator, który nie konsultował. Próbkowanie losowego wyboru z własnej pracy studenta jest obronne; pokrycie całości jest nieosiągalne finansowo.
+- **Dyrektorzy programów.** Traktuj oceny ustne jako problem moderacji. Zgodność prowadzącego i modelu na poziomie ICC 0,73 w połowie semestru i 0,60 na koniec to nie skala, którą można porównywać między sekcjami bez kontroli.
+- **Trenerzy kadry dydaktycznej.** Przećwicz format, zamiast go uspokajać. Lęk, który wywołuje obrona, jest społeczny i ewaluacyjny, więc przewidywalne warunki i próby robią więcej niż ogólne przypomnienie, że egzamin ma niską wagę.
+
+## Gdzie dowody są cienkie
+
+Prawie każdy projekt tutaj to pilotaż jednego kursu na samodzielnie wybranej próbie, a formaty różnią się nie tylko technologią, lecz także stawką, co myli format z konsekwencją. Żadne badanie nie śledzi studentów po zakończeniu kursu, by sprawdzić, czy ocena ustna zmieniła to, co potrafili później, i żadne nie testuje dwóch formatów wobec tego samego konstruktu na tej samej kohorcie. Stronniczość jest katalogowana, a nie mierzona: wyzwania związane z płcią, pochodzeniem etnicznym, tłem językowym i niepełnosprawnością są nazwane z praktyki, a żadne badanie w tym zestawie nie podaje wielkości efektu dla żadnego z nich. Liczby dotyczące rzetelności, które istnieją, pochodzą z jednego pilotażu asynchronicznego i jednego badania zawodowego, i żadne nie podaje badania uogólnialności przez zadania, oceniających i okazje — a takiego projektu wymagałaby ocena używana do certyfikacji.
 
 ## Typowe nieporozumienia
 

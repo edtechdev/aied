@@ -11,9 +11,9 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-12-10T21:22:25-05:00"
+updated: "2026-12-12T19:11:07-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## Wprowadzenie
 
 Projektowanie programu nauczania dotyczy *czego* w edukacji na poziomie programu i uzupełnia [[learning-design|projektowanie uczenia się]], które dotyczy *jak* na poziomie kursu. Artykuły w tej bazie wiedzy badają, jak SI przekształca programy nauczania w różnych dyscyplinach — od inżynierii oprogramowania po architekturę i edukację ekologiczną — oraz jak edukatorzy projektują programy, które osadzają kompetencje w zakresie SI bez poświęcania dyscyplinarnych fundamentów.
+
+Architektura wspomaganego przez SI projektowania kursu rejestruje, które decyzje pochodziły od wykładowcy, które od modelu i na jakich dowodach opierała się każda z nich [[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]. Jej założeniem jest, że tym, co eroduje, gdy model dotyka kolejno efektów uczenia się, materiałów i oceniania, jest proweniencja, a nie jakość wyniku. Artykuł opisuje ten projekt i wyraźnie nie sprawdza, czy poprawia on kurs.
 
 ## Kluczowe motywy badawcze
 
