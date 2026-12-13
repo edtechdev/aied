@@ -1,7 +1,7 @@
 ---
 title: Creativity
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-07T09:50:00-05:00"
+updated: "2026-12-13T10:20:00-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -11,7 +11,7 @@ confidence: high
 discipline: [cs education, math education, writing education]
 reviewed_by: [editor]
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026, wei-genai-collaborative-problem-solving-story-creation-2025]
 ---
 
 > **Creativity** — the capacity to generate novel and valuable ideas, solutions, or artifacts. In the AI era, creativity is a central educational stake: [[generative-ai|generative AI]] can both amplify creative work (as a divergent-thinking partner) and undermine it (by homogenizing output and replacing the generative process).
@@ -68,6 +68,9 @@ A national survey complicates that pattern: across 5,764 Chinese university stud
 
 
 Reported creative behavior can rise without anyone judging the products. In [[ochoa-guevara-didactic-orchestration-creative-thinking-2026|a six-week study of 551 students]] in which AI tools were embedded in a staged planning sequence, self-reported creative thinking moved from 3.45 to 3.69 on a five-point scale across all three dimensions, largest in generating ideas, and interviews and lesson observations were collected alongside. There was no comparison group and no independent rating of what students made, so the design can show that students believed they were more creative without showing that their work was.
+
+**A judged product can gain novelty while its sustainability stays flat.** In a 20-week digital storytelling course, 60 education students worked in five-person teams, half with a chain of generative tools and half with conventional design software, and three expert raters scored the AI arm's finished projects higher on all four rubric dimensions ([[wei-genai-collaborative-problem-solving-story-creation-2025|Wei et al. (2025)]]). The largest gap was user experience and the smallest sustainability, which fits a workflow that makes visual iteration cheap without changing whether a story holds up across formats. The contrast with the homogenization result above is instructive, since these raters compared two arms inside one course, so the finding concerns a workflow's advantage rather than diversity across a field. The printed effect sizes in that table are internally inconsistent and should not be quoted.
+
 ## Creativity across domains
 
 Creativity is not a single monolithic faculty — it is realized differently in writing, visual art, [[math-education|mathematics]], and computing, and generative AI interacts with each domain's creative process in distinct ways. Understanding those differences matters for designing AI-assisted learning that protects rather than bypasses each domain's core creative act.

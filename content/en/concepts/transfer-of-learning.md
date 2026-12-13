@@ -1,7 +1,7 @@
 ---
 title: Transfer of Learning
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T10:20:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -10,7 +10,7 @@ level: [k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
-connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026]
+connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026]
 ---
 
 > **Transfer of Learning** — the extent to which knowledge or skills acquired in one context (e.g., practice with an AI tool) persist and apply in a different context (e.g., independent performance without the tool). In [[ai-education|AI in education]], transfer is the central open question: whether performance gains students show *with* AI tools translate into durable learning they can demonstrate *without* them.
@@ -93,6 +93,8 @@ This aligns with [[intelligent-tutoring|AI Tutoring]] research showing that tuto
 The time-scale question now has a formalization. [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] names the post-withdrawal interval cognitive washout and gives it four candidate outcomes: elastic rebound, partial plateau, latent scaffold and over-recovery. Reversibility, the paper argues, is what determines severity, and it proposes a preregistrable three-arm, twenty-two-week protocol to measure it. The studies above tested transfer hours after assistance ended, so the weeks afterward are the part of the first open question that remains genuinely unmeasured.
 
 Nor is the gap confined to the studies above. A review of 41 ESL/EFL studies of GenAI-assisted academic writing found one, Tekir, that used delayed post-testing to check whether reflective gains persisted, and none that demonstrates gains surviving withdrawal of the tool. No other included study returns to the same writers once the model is gone, so in this domain the post-withdrawal interval is not thinly measured but unmeasured ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo and Ithindi, 2026]]).
+
+**Withdrawing the tool changes the conditions rather than the task, so a same-task retest measures independence and not transfer.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] proposes scoring AI-mediated learning by residual competence: independent performance after the AI is removed, referenced to a baseline and reported at one of four levels. Only the outer two, near and far transfer, are transfer in the strict sense, while the first two test withdrawal and delay. The same accounting turns dependence into something measurable, since two learners can show the same assisted-to-independent drop while one gained far more on the unassisted measure. It is a theoretical paper with no data, and its contribution is the bookkeeping rather than evidence that any program produces residual competence.
 
 Transfer across languages is the thinnest form in the record. In a fifteen-week [[english-education|EAP]] study in Saudi Arabia, the claim that argument strategies carried into Arabic rested on 18 self-reported segments out of 330 coded reflections, and no argumentation task was run in the first language to check it; the same logs that supplied the evidence also supplied the instruction to reflect. Self-reported transfer is a statement about what learners believe they did, and it cannot separate generalization from a student learning what a reflection should contain ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
 

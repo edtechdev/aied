@@ -1,7 +1,7 @@
 ---
 title: Collaborative Learning
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-06T09:42:00-05:00"
+updated: "2026-12-13T10:20:00-05:00"
 connected_resources: [nowcomment]
 type: concept
 foundations: [ai-education]
@@ -13,6 +13,10 @@ level: [k 12, higher ed]
 confidence: high
 reviewed_by: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-02"
@@ -31,7 +35,7 @@ ai_assist:
     agent: hermes-agent
 
 connected_concepts: [pedagogical-patterns, pedagogical-partnerships, group-work, problem-based-learning, online-teaching-and-learning, active-learning, icap-framework, scaffolding, teacher-role, human-in-the-loop-ai, equity-in-ai-education, ai-literacy, k-12, higher-ed, inclusive-learning, neurodiversity, distributed-cognition, self-regulated-learning, project-based-learning, human-ai-collaboration, trust-calibration, pedagogical-agent, student-modeling, student-engagement, pedagogy]
-connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborative-mathematics-2026, genai-support-threaten-learning-k20-expert-consensus-2026, chen-pbl-pjbl-genai-meta-analysis-2026, jin-emergent-learner-agency-implicit-hai-2026, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-counter-learner-groupthink-2025, polished-artifacts-fragile-engagement-2026, epistemic-emotions-collaborative-problem-solving, hingle-collaborative-ai-literacy-2025, neurodivergent-computing-students, teacher-student-agency-orchestration, niari-ai-pedagogical-mediator-collaborative-learning, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, academic-league-of-ai-2026, icap-cognitive-engagement-llm-agents, llm-facilitation-timing-online-discussions, ba-ai-agents-cscl-review-2026, wei-perkins-genai-student-collaboration-scoping-2026, astra-multi-agent-tutoring-benchmark-2026, xu-genai-collaborative-space-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, chen-zou-genai-group-assessment-agency-2026, ethics-training-agents-group-ethics-discussion-2026, chen-bertopic-ai-online-learning-research-topics-2026, wang-genai-metacognitive-prompting-preconceptions-2026, bjet-many-hands-make-light-work-2026, alam-process-oriented-collaborative-essays-2026, xu-llm-role-configurations-preservice-teachers-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, liu-psychological-needs-knowledge-practices-vocational-2026, zhang-collaborative-knowledge-construction-genai-2026, niu-multi-agent-questioning-patterns-2026]
+connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborative-mathematics-2026, genai-support-threaten-learning-k20-expert-consensus-2026, chen-pbl-pjbl-genai-meta-analysis-2026, jin-emergent-learner-agency-implicit-hai-2026, adaptive-ai-scaffold-collaborative-problem-solving-2026, genai-counter-learner-groupthink-2025, polished-artifacts-fragile-engagement-2026, epistemic-emotions-collaborative-problem-solving, hingle-collaborative-ai-literacy-2025, neurodivergent-computing-students, teacher-student-agency-orchestration, niari-ai-pedagogical-mediator-collaborative-learning, hao-human-ai-collaborative-problem-solving-cognition, golrang-propact-pair-programming-2026, spritz-ai-disciplinary-mediation-student-teams-2026, academic-league-of-ai-2026, icap-cognitive-engagement-llm-agents, llm-facilitation-timing-online-discussions, ba-ai-agents-cscl-review-2026, wei-perkins-genai-student-collaboration-scoping-2026, astra-multi-agent-tutoring-benchmark-2026, xu-genai-collaborative-space-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, chen-zou-genai-group-assessment-agency-2026, ethics-training-agents-group-ethics-discussion-2026, chen-bertopic-ai-online-learning-research-topics-2026, wang-genai-metacognitive-prompting-preconceptions-2026, bjet-many-hands-make-light-work-2026, alam-process-oriented-collaborative-essays-2026, xu-llm-role-configurations-preservice-teachers-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, liu-psychological-needs-knowledge-practices-vocational-2026, zhang-collaborative-knowledge-construction-genai-2026, niu-multi-agent-questioning-patterns-2026, zhang-uptake-ai-trigger-feedback-collaborative-learning-2026]
 ---
 
 > **Collaborative Learning** — instructional approaches where students work together to solve problems, complete tasks, or construct knowledge, supported or mediated by AI tools. In [[ai-education|AI in education]], collaborative learning [[research-methods-aied|research]] spans AI as a collaboration partner, AI as a mediator of human collaboration, and the design of collaborative AI tutoring systems.
@@ -109,6 +113,8 @@ Collaborative learning occupies the top of the [[icap-framework|ICAP framework]]
 - **The redistribution favours evaluation and challenge.** In a counterbalanced crossover with 71 students, GenAI facilitation raised the probability of evidence use, evaluation, challenge and repair while lowering questioning, explanation, proposal and decision ([[zhang-collaborative-knowledge-construction-genai-2026|Zhang et al., 2026]]).
 - **Regulation initiation outruns strategic adaptation.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] used a simulated metacognitive agent to prompt 14 preservice-teacher groups during a 60-minute inquiry on energy; across 58 prompts, groups initiated regulation after 55% but adapted strategically in only 16%, and prompts about lacking a shared perspective were least accepted, drawing open defensiveness.
 - **Interactive is not automatically deeper.** In an eight-week quasi-experiment with 87 undergraduates, pairs working with a GenAI multi-agent system produced the best design projects (M = 89.64 against 86.45 for solo work on the same system). Critical-thinking awareness gains ran the other way: largest solo (M = 0.41), near flat for peer collaboration (M = 0.06) and slightly negative for the paired AI condition (M = -0.04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai and Zhai (2026)]]). The configuration changed which kind of thinking was activated rather than how much of it.
+
+- **Accepting a proactive prompt is not the same as taking it up.** [[zhang-uptake-ai-trigger-feedback-collaborative-learning-2026|Zhang, Yin and Zhao (2026)]] name the missing interaction *group uptake*: members interpreting an AI trigger, negotiating its relevance and credibility, then reaching a collective position on how to respond. Two groups can accept the same recommendation, one after checking it against their own data and one on immediate agreement, and only the first has regulated anything. The framework separates reasoned rejection, which is regulation, from unexamined acceptance, which is not, so a study that records only the resulting behavior cannot tell them apart.
 
 ## Practical guidance
 
