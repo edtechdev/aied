@@ -1,7 +1,7 @@
 ---
 title: शैक्षिक AI नीति
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-10T19:18:07-05:00"
+updated: "2026-12-12T20:15:02-05:00"
 type: concept
 foundations: [educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -15,7 +15,7 @@ institutions: [governance, regulation]
 assessment: [academic-integrity]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:

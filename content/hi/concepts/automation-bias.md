@@ -1,7 +1,7 @@
 ---
 title: "स्वचालन पूर्वाग्रह"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-12T20:15:02-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -113,6 +113,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 एक अलग पूर्वाग्रह उपयोगकर्ता में नहीं, आउटपुट में बैठता है। इक्वाडोर के एस्मेराल्डास में, 90 शैक्षिक और सामुदायिक कर्ताओं ने बताया कि छवि-उपकरण अफ़्रो-इक्वाडोरियन प्रतिभागियों की त्वचा का रंग, बालों की बनावट और चेहरे के लक्षण बदल रहे थे, और एक ने इसे "नस्लवाद का एक रूप, भले ही वह डिजिटल हो" कहा — यह वह प्रतिनिधित्व-हानि है जिसे कोई सटीकता-मीट्रिक दर्ज नहीं करता ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]])।
 
 एक दंत-शिक्षा प्रयोग ने एक ही अनुशंसाओं पर केवल स्रोत लेबल बदला और पाया कि AI और संकाय आरोपणों के तहत झुकने और सुधार की दरें करीब-करीब एक जैसी थीं, पर अनुमान इतने कम सटीक थे कि तुल्यता साबित नहीं हो सकती ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]])।
+
+[[automation-bias-human-ai-review-2025|Romeo और Conti (2025)]] तर्क देते हैं कि इस संरचना को एक त्रुटि माना गया है जबकि वह दो हैं। कमीशन त्रुटियाँ गलत सलाह स्वीकार करती हैं; अपवर्जन त्रुटियाँ तब कार्य करने में विफल होती हैं जब प्रणाली चुप रहती है। 35 अध्ययनों में, विशेषज्ञता ने कमीशन त्रुटियाँ घटाईं जबकि अपवर्जन त्रुटियाँ स्थिर रहीं — 27 रेडियोलॉजिस्टों के एक अध्ययन में, झूठी-चेतावनी स्वीकृति 79.7% से 19.8% तक गिरी — और उपयोगकर्ताओं ने AI की चूकों को झूठी चेतावनियों से कम आसानी से पकड़ा, इसीलिए एक व्याख्या पहली को सुधार सकती है और दूसरी तक पहुँच ही नहीं सकती।
 
 ## जहाँ साक्ष्य पतला, मिश्रित या उलटा है
 

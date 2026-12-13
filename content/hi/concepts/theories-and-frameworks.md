@@ -1,7 +1,7 @@
 ---
 title: सिद्धांत और ढाँचे
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-12-10T20:50:00-05:00"
+updated: "2026-12-12T20:15:02-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -125,6 +125,8 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 ढाँचे प्रमाण नहीं हैं। ये आमतौर पर pre-LLM संदर्भों से उधार लिए जाते हैं और जो भी लागू करता है उसके द्वारा स्थानीयकृत किए जाते हैं, ये ब्रांडिंग के रूप में काम कर सकते हैं, और चरण मॉडल चेकबॉक्स अपनाने को आमंत्रित करते हैं जो सीखने के बजाय स्तरों में आगे बढ़ने की सूचना करते हैं। किसी ढाँचे पर टिके दावों को [[limitations-in-aied-research|क्षेत्र की व्यापक सीमाओं]], जिसने भी परिणाम मापा उसकी [[assessment-validity|वैधता]], और [[self-report-measures|स्व-सूचना]] की ज्ञात सीमाओं के साथ पढ़ा जाना चाहिए।
 
 तंत्र-से-सिद्धांत संरेखण फिर भी निर्णायक हो सकता है: 55 AI-समर्थित [[game-based-learning|खेल-आधारित सीखने]] के अध्ययनों के एक विषयगत संश्लेषण में पाया गया कि प्रभावशीलता इस बात पर टिकी थी कि AI तंत्र ने जिस पढ़ाई को सेवा देना था उसे क्रियान्वित किया या नहीं, कि एल्गोरिदमिक परिष्कार पर नहीं ([[ai-game-based-learning-systematic-review-2026|Kaşarcı और Yurt (2026)]]।)
+
+एक आलोचनात्मक समन्वित समीक्षा छाँटती है कि शैक्षणिक ढाँचे AI को किन पाँच तरीकों से आत्मसात करते हैं: अनुप्रयोग, संदर्भगत विशिष्टीकरण, संरचना-विस्तार, संबंधात्मक पुनर्विन्यास, और AI-विशिष्ट संश्लेषण [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas और Kotsis]]। दावा जितना बड़ा होता है, समर्थन उतना ही पतला होता जाता है। पहले दो प्रदर्शनों और पुनर्परिभाषाओं पर टिके हैं, विस्तार मापक-विकास और विशेषज्ञ सहमति पर, और अंतिम दो केवल तर्क पर।
 
 ## सामान्य भ्रांतियाँ
 

@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-10T20:24:49-05:00"
+updated: "2026-12-12T20:16:11-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,9 @@ ai_assist:
 
 दूसरा अध्ययन बड़ा और अधिक निदानात्मक है। भिन्न-अंकगणित का अभ्यास करने वाले 704 प्रतिभागियों के पूर्व-पंजीकृत प्रयोग ने पाया कि ऑफलोड किए गए अधिगम-मदों में दस प्रतिशत-बिंदु की वृद्धि बाद में किसी परीक्षण मद का सही उत्तर देने की 32% कम संभावना से जुड़ी थी। ऑफलोडिंग चिपकने वाली भी थी: एक मद ऑफलोड करने के बाद प्रतिभागियों ने 69.7% मामलों में अगली भी ऑफलोड की। [[metacognitive-feedback-anti-deskilling-offloading-2026|Maier एट अल. (2026)]] ने परिणाम को प्रत्येक चुनाव से पहले [[metacognition|मेटा-संज्ञानात्मक]] प्रतिपुष्टि के रूप में दृश्यमान बनाकर ऑफलोड करने की संभावना 0.47 तक घटाई और बाद में बिना सहायता सफलता की संभावना 1.51 तक बढ़ाई। प्रयास-आधारित पुरस्कार ने दोनों में से कुछ नहीं बदला।
 
-वह युग्म उपलब्ध सबसे मजबूत साक्ष्य है, और इसकी सीमाएँ बताना उचित है। दोनों अल्पकालिक और कार्य-विशिष्ट हैं, दोनों पेशेवर काम के बजाय अभ्यास से संबंधित हैं, और कोई भी किसी को एक परीक्षण सत्र से आगे नहीं देखता।
+वह युग्म उपलब्ध सबसे मजबूत साक्ष्य है, और इसकी सीमाएँ बताना उचित है। दोनों अल्पकालिक और कार्य-विशिष्ट हैं, दोनों पेशेवर काम के बजाय अभ्यास से संबंधित हैं, और कोई भी किसी को एक परीक्षण सत्र से आगे नहीं ले जाता।
+
+[[ai-induced-deskilling-medicine-review-2025|Natali एट अल. (2025)]] हानि को किसी पेशे के अपने योग्यता-ढाँचे पर मैप करते हैं। रॉयल कॉलेजों की PACES योग्यताओं के विरुद्ध चिकित्सा साहित्य की समीक्षा करते हुए उन्होंने पाया कि बताई गई 17 चिंताओं में से 12 नामित नैदानिक कौशलों पर पड़ीं — शारीरिक परीक्षण, विभेदक निदान, नैदानिक निर्णय, संवाद — और शेष किसी भी योग्यता श्रेणी से बाहर, परिचालन और AI-विशिष्ट कार्य में रहीं। उनका तंत्र आलस्य नहीं, अवसर-हानि है: प्रशिक्षुओं को वह केस-मिश्रण मिलना बंद हो जाता है जो पहले यह कौशल बनाता था, इसलिए कमी प्रशिक्षण प्रणाली में बैठती है, व्यक्ति में नहीं।
 
 ## सीढ़ी: व्यक्ति कौन-से चरण सौंप सकता है
 
@@ -83,6 +85,8 @@ ai_assist:
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim एट अल. (2026)]] [[medical-education|चिकित्सा शिक्षा]] में समस्या का नाम दुरुपयोग के बजाय गलत वर्गीकरण रखते हैं, और विफलता को डी-स्किलिंग, नेवर-स्किलिंग और मिस-स्किलिंग में बाँटते हैं। उनका SCAN ढाँचा पूछता है कि कोई दिया गया कार्य किस अंतःक्रिया मोड को सह सकता है, जो निर्णय को समूह के बजाय व्यक्ति और कार्य के स्तर पर रखता है।
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila एट अल. (2023)]] एक लेखा फर्म के भीतर इस लूप का पता लगाते हैं। सॉफ़्टवेयर मूल्यह्रास-अंतरों को चुपचाप संभालता रहा, लेखाकार उन्हें गणना करने की क्षमता खोते गए, और हानि को विफलता नहीं, विश्वसनीयता ने चलाया: प्रणाली सही थी, इसलिए किसी ने जाँचा नहीं, और जाँच क्षीण हो गई। उनका उपाय-विवरण डिज़ाइन के लिए सबसे महत्वपूर्ण है, क्योंकि सचेत संचालन देर से फल देता है जबकि निर्भरता अभी फल देती है, इसलिए जहाँ कोई प्रतिकूल भार न हो वहाँ तेज़ लूप बोझ उठा लेता है।
+
 ## माप की खाई
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] उस चीज़ का नाम देते हैं जिसे लगभग किसी ने नहीं मापा: सहायक के दिनों या हफ्तों तक हटाए जाने के बाद क्या होता है। पेपर एक वॉशआउट वक्र प्रस्तावित करता है जिसके पैरामीटर अनुमानित किए जा सकते हैं, चार गुणात्मक परिणाम (लचीली पुनरुत्थान, आंशिक पठार, अव्यक्त स्कैफोल्ड, अति-पुनर्प्राप्ति) और छह खंडनीय पूर्वानुमान। यह अपना कोई डेटा नहीं देता। [[favero-critical-ai-tutors-empower-enslave-2025|Favero का (2025) स्थिति-पत्र]] वह शब्दावली तय करता है जिसे बाद के अध्ययन परखते हैं, और संज्ञानात्मक रूप से क्षीण शिक्षार्थियों की एक पीढ़ी की चेतावनी देता है, बिना उसका कोई साक्ष्य देने के।
@@ -95,6 +99,8 @@ ai_assist:
 
 दो तंत्र आकांक्षी नहीं, परखने योग्य हैं। प्रत्येक चुनाव से पहले परिणाम को दृश्यमान बनाने ने ऑफलोडिंग काटी और बाद की बिना-सहायता सफलता बढ़ाई, जो निर्णय को ही पाठ बना देता है। विशिष्ट माँग अनिवार्य करना दूसरा है: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] केवल तब हस्तक्षेप करता है जब प्रश्न बहुत अस्पष्ट हो, और लक्षित [[help-seeking|सहायता माँगने]] को उस ज्ञान-घटक से परिभाषित करता है जिसकी छात्र को आवश्यकता है और उस स्कैफोल्ड प्रकार से जो वह चाहता है।
 
+लाभ किसे मिलता है, यह कितना मिलता है से अलग प्रश्न है। लोगों पर AI के प्रभाव के आठ प्रश्नों में, ब्रिटेन का AI सुरक्षा संस्थान मौजूदा उपयोग-पैटर्न से दो वितरणात्मक परिणाम अपेक्षित करता है: उन विद्यार्थियों के बीच असमानता बढ़ना जो उपकरण को त्वरण में बदलते हैं और जो उसके आगे समर्पण कर देते हैं, और यह बदलाव कि कोई प्रमाणपत्र किन सक्षमताओं का संकेत देता है ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield एट अल., 2026]])। यह वापसी-प्रभाव को स्थापित मानता है और स्थायी कौशल-हानि को अपरिचित। अपेक्षित दोनों परिणामों में से कोई भी समूह के स्तर पर मापा नहीं गया है।
+
 यहाँ एक चेतावनी आती है। [[hahn-ai-worked-examples-physics-undergraduate-2026|चैटबॉट-वितरित बुद्धिमान हल किया गया उदाहरण]] ने एक [[undergraduate-education|स्नातक]] इलेक्ट्रोडायनामिक्स पाठ्यक्रम में स्थिर उदाहरण पर कोई अधिगम-लाभ नहीं दिया; केवल उपयोगिता बढ़ी। "AI-समर्थित" अपने आप में सक्रिय घटक नहीं है।
 
 ## AI का अच्छा उपयोग एक कौशल है जिसे सिखाना पड़ता है
@@ -102,6 +108,8 @@ ai_assist:
 मानव–AI प्रणाली का संचालन अपने आप में एक क्षमता है, जिसे कॉग्निटिव कॉमन्स ढाँचा वितरित महारत कहता है। यह मुफ़्त नहीं है, और यह सामान्य नहीं है। सत्यापन-साक्षरता ने उसी 533-छात्र अध्ययन में मेटा-संज्ञानात्मक स्व-नियमन का पूर्वानुमान किया (.167), परंतु महत्वपूर्ण चिंतन या समस्या-समाधान का सीधे नहीं।
 
 ईमानदार स्थिति यह है कि [[ai-literacy|AI साक्षरता]] जोखिम घटाती है, हटाती नहीं। जो हिस्से मायने रखते हैं वे संकीर्ण और सिखाने योग्य हैं: यह जानना कि क्या सौंपना है, परिणाम कैसे जाँचना है, और कब पूछना बंद करना है। [[trust-calibration|विश्वास अंशांकन]] और [[evaluative-judgment|मूल्यांकनात्मक निर्णय]] उसी क्षमता को अन्य दिशाओं से नाम देते हैं, और मेटा-संज्ञानात्मक-प्रतिपुष्टि परिणाम दिखाता है कि चुनाव के क्षण पर एक छोटा संकेत उसे हिला सकता है।
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] शल्य चिकित्सा के लिए शिक्षण-लक्ष्य स्पष्ट करते हैं। क्षयशील परत संज्ञानात्मक पर्यवेक्षण है — यह भाँपना कि कोई ओवरले, प्रॉम्प्ट या चेतावनी गलत है — हस्तचालन नहीं, इसलिए ओवरराइड को अवलोकनीय व्यवहारों वाली श्रेणीबद्ध योग्यता के रूप में लिखा जाता है, जिसे दोनों दिशाओं में अंकित किया जाता है: अच्छी सलाह स्वीकार करना और बुरी को अस्वीकार करना। पेपर एक दृष्टिकोण-लेख है जिसमें न प्रशिक्षु हैं न परिणाम-माप, इसलिए पाठ्यक्रम एक प्रस्ताव है, परखा गया हस्तक्षेप नहीं।
 
 ## कौशल-क्षय के विरुद्ध डिज़ाइन करना
 

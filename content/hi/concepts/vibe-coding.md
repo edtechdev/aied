@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T13:19:19-05:00"
+updated: "2026-12-12T20:15:02-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ ai_assist:
 ## सीखना, सशक्तिकरण और अति-निर्भरता का जोखिम
 
 वाइब कोडिंग उन मूल प्रश्नों को फिर से खोलती है कि जब AI क्रियान्वयन को स्वचालित करता है तो क्या सीखा जाता है। चूँकि उपयोगकर्ता कोड नहीं पढ़ता, उसे मॉडल के व्यवहार पर भरोसा करना पड़ता है — जिससे वाइब कोडिंग [[agency|शिक्षार्थी सक्रियता]] और [[cognitive-offloading|अति-निर्भरता]] के बीच उस तनाव का एक उच्च-जोखिम वाला मामला बनती है, जो AI-सहायता प्राप्त प्रोग्रामिंग में व्याप्त है। पाठ्यक्रम प्रतिक्रिया दे रहे हैं, क्रियान्वयन सिखाने से हटकर AI-द्वारा बनाए गए कलाकृतियों को निर्देशित, सत्यापित और ऑडिट करना सिखाने की ओर बढ़कर (देखें [[reshaping-cs-education-genai|स्नातक CS का पुनर्गठन]] और [[agentic-ai|एजेंटिक सॉफ़्टवेयर इंजीनियरिंग]])। वाइब कोडिंग शिक्षार्थी की संज्ञानात्मक स्थिति भी बदलती है: सफलता कोड लिखने की अपेक्षा इरादे को सटीक रूप से व्यक्त करने और व्यवहार का लक्ष्यों के विरुद्ध आकलन करने पर कम निर्भर होती है, जो कौशल पारंपरिक वाक्यरचना महारत से अधिक [[computational-thinking|संगणकीय सोच]] और संरचित लेखन के निकट हैं।
+
+जब सीखने का लक्ष्य [[physics-education|भौतिकी]] हो तो छात्र के काम के रूप में किसे गिना जाना चाहिए? एक संकल्पनात्मक प्रीप्रिंट में, [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] प्रस्तावित करते हैं कि उच्च-माध्यमिक छात्र किसी मॉडल में संबंधों को निर्दिष्ट करें, कोड निर्माण प्रत्यायोजित करें, और परिणाम को डोमेन ज्ञान के विरुद्ध परखें। एक प्रशिक्षक किसी पूर्वानुमान, छात्र द्वारा चुनी गई जाँच, और विसंगति के उनके स्पष्टीकरण का मूल्यांकन कर सकता है। यह स्थानांतरणीय समझ विकसित करता है या नहीं, यह अपरीक्षित है।
 
 एक दूसरी सीमा निर्माण में ही दिखती है: कोडिंग अड़चन हटाना निदान का बोझ अपरिवर्तित छोड़ सकता है। दो इंजीनियरिंग केस अध्ययनों में एक शिक्षक ने बैटरी थर्मल प्रबंधन प्रणाली और तीन ARQ प्रोटोकॉल के कार्यशील वेब [[simulation|सिमुलेशन]] कुछ घंटों में साधारण भाषा में Gemini को प्रॉम्प्ट करके बनाए ([[caee-vibe-coding-simulation-development-engineering-education-2026|तारासाक एट अल. (2026)]])। एक डुप्लिकेट-पैकेट त्रुटि फिर दोहराई गई, जिसमें एक प्रॉम्प्ट ने आवश्यक व्यवहार भी बताया था। इसे केवल तब ठीक किया गया जब शिक्षक ने प्रोटोकॉल व्यवहार से तर्क करके एक अपर्याप्त टाइमआउट अवधि पहचानी, एक पैरामीटर जिसे इंटरफ़ेस ने कभी उजागर नहीं किया। किसी भी सिमुलेशन का सीखने पर प्रभाव नापा नहीं गया, इसलिए यह विवरण प्रभावशीलता के बजाय व्यवहार्यता स्थापित करता है।
 

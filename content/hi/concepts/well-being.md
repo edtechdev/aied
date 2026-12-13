@@ -1,7 +1,7 @@
 ---
 title: "कल्याण"
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-10T19:25:48-05:00"
+updated: "2026-12-12T20:15:02-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 translation_of: concepts/well-being
-source_updated: "2026-12-05T09:55:00-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-10-14"
     agent: hermes-agent
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -47,6 +47,8 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 ## शोध में कल्याण कैसे दिखाई देता है
 
 - **[[ai-literacy|AI साक्षरता]] और सामाजिक-भावनात्मक सीखना:** [[sec-ai-literacy-narrative-review-2026|AI साक्षरता में SEC को एकीकृत करने वाला शोध]] तर्क देता है कि शिक्षकों और छात्रों की भावनात्मक बुद्धिमत्ता और कल्याण को बढ़ावा देना AI-[[sociocultural-learning|मध्यस्थ]] सीखने के वातावरण में नेविगेट करने के लिए आवश्यक है, जो [[social-emotional-learning|सामाजिक-भावनात्मक अधिगम]] और AI की प्रभावशीलता आयामों से जुड़ता है।
+
+- **अधिकांश उपयोगकर्ता कोई प्रभाव रिपोर्ट नहीं करते, और हानि एक अल्पसंख्यक में केंद्रित है।** लोगों पर AI के प्रभाव के आठ प्रश्नों की एक समीक्षा मानसिक स्वास्थ्य को व्यापक हानि का कोई साक्ष्य नहीं पाती, जबकि अति-उपयोग, साथी ऐप्स पर भावनात्मक निर्भरता और कमज़ोर उपयोगकर्ताओं में AI-संबद्ध साइकोसिस के मामले दर्ज करती है ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield एट अल., 2026]])। इसकी रूपरेखा यह है कि AI को सभी उपयोगकर्ताओं के लिए सुरक्षित बनाया जाना चाहिए, औसत उपयोगकर्ता के लिए नहीं।
 
 - **AI चिंता और छात्र अनुभव:** AI के साथ छात्रों की सहभागिता पर अध्ययन (जैसे, [[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|SDT-आधारित शोध]]) पाते हैं कि AI का उपयोग चिंता, विश्वास और आत्मविश्वास से जुड़ा हुआ है, जहाँ छात्रों का कल्याण शैक्षणिक ईमानदारी, [[creativity|रचनात्मकता]] और [[cognitive-offloading|अति-निर्भरता]] को लेकर चिंताओं से प्रभावित होता है।
 - **परीक्षा की चिंता हटती नहीं, पुनर्वितरित होती है।** [[mulvenon-test-anxiety-ai-accountability-2026|Mulvenon (2026)]] तर्क देते हैं कि जैसे [[assessment|मूल्यांकन]] आवधिक उच्च-दांव परीक्षण से निरंतर, डेटा-चालित मूल्यांकन की ओर बढ़ता है, एल्गोरिदमिक जवाबदेही एक नई दबाव प्रणाली जोड़ती है जिसके तंत्र, तात्कालिकता, दृश्यता और डेटा की स्थिरता, तीव्र परीक्षा तनाव को व्यापक, चलती हुई प्रदर्शन-सतर्कता में बदल देते हैं जिसकी रिपोर्ट शायद ही होती है।
@@ -73,7 +75,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 **प्रशासनिक कर्मचारियों के लिए व्यावसायिक कल्याण।** [[zeng-ai-adoption-wellbeing-higher-ed-management-2026|Zeng और Kasim (2026)]] ने ग्वांगझोउ विश्वविद्यालय के 320 प्रबंधन कर्मचारियों का सर्वेक्षण किया और नौकरी-माँग–संसाधन दृष्टि से AI अपनाने का मॉडल बनाया: अपनाने का व्यावसायिक कल्याण से कोई प्रत्यक्ष संबंध नहीं था, लेकिन उसने तकनीकी-तनाव बढ़ाया, जिसने कल्याण घटाया, जबकि अनुभूत संगठनात्मक सहयोग ने उस तनाव-पथ को कम किया। अपनाने की तीव्रता बेहतर व्यावसायिक परिणामों का विकल्प नहीं हो सकती, इसलिए विश्वविद्यालयों को तैनाती के साथ-साथ तकनीकी-तनाव और सहयोग पर भी नज़र रखनी चाहिए।
 
-- **संबंधगत घनत्वन, AI-समर्थित शिक्षक विकास के लिए मूल्यांकन मानदंड के रूप में:** [[ai-emotional-intelligence-teacher-development-2026|अपोन्ते एट अल. (2026)]] तर्क देते हैं कि AI शिक्षकों के सामाजिक-भावनात्मक विकास का समर्थन तभी करता है जब वह मानव साथ के प्रतीकात्मक विकल्प के बजाय संबंधगत अधोरचन के रूप में कार्य करे। वे **संबंधगत घनत्वन** को AI-समर्थित व्यावसायिक-विकास पहलों को आँकने का मानदंड प्रस्तावित करते हैं — क्या वे विश्वास, मेंटरिंग, सहकर्मी सहयोग, सहयोग, [[pedagogical-safety|मनोवैज्ञानिक सुरक्षा]] और कम अलगाव को मज़बूत करती हैं — और ध्यान दें कि इन संबंधों का कक्षा जलवायु, [[pedagogy|शैक्षणिक]] अनुक्रियाशीलता और सामाजिक-भावनात्मक सहयोग के माध्यम से छात्रों पर डाउनस्ट्रीम प्रभाव पड़ता है। संश्लेषण यह भी चेतावनी देता है कि भावनात्मक डेटा [[governance|AI शासन]] और शैक्षिक AI का राजनीतिक अर्थशास्त्र अलग-अलग नैतिक जोखिम रखते हैं, [[ai-literacy|महत्वपूर्ण AI साक्षरता]] को एक सामाजिक-भावनात्मक सक्षमता के रूप में ढालते हुए।
+- **संबंधगत घनत्वन, AI-समर्थित शिक्षक विकास के लिए मूल्यांकन मानदंड के रूप में:** [[ai-emotional-intelligence-teacher-development-2026|अपोन्ते एट अल. (2026)]] तर्क देते हैं कि AI शिक्षकों के सामाजिक-भावनात्मक विकास का समर्थन तभी करता है जब वह मानव साथ के प्रतीकात्मक विकल्प के बजाय संबंधगत अधोरचन के रूप में कार्य करे। वे **संबंधगत घनत्वन** को AI-समर्थित व्यावसायिक-विकास पहलों को आँकने का मानदंड प्रस्तावित करते हैं — क्या वे विश्वास, मेंटरिंग, सहकर्मी सहयोग, सहयोग, [[pedagogical-safety|मनोवैज्ञानिक सुरक्षा]] और कम अलगाव को मज़बूत करती हैं — और ध्यान दें कि इन संबंधों का कक्षा जलवायु, [[pedagogy|शैक्षणिक]] अनुक्रियाशीलता और सामाजिक-भावनात्मक सहयोग के माध्यम से छात्रों पर डाउनस्ट्रीम प्रभाव पड़ता है। संश्लेषण यह भी चेतावनी देता है कि भावनात्मक डेटा [[governance|AI शासन]] और शैक्षिक AI का राजनीतिक अर्थशास्त्र अलग-अलग नैतिक जोखिम रखते हैं, [[critical-ai-literacy|महत्वपूर्ण AI साक्षरता]] को एक सामाजिक-भावनात्मक सक्षमता के रूप में ढालते हुए।
 
 - **नैतिकता और जिम्मेदार AI:** कल्याण [[ai-education|शिक्षा में AI]] में एक मुख्य नैतिक विचार है, जो [[ethics|नैतिकता]] और उस आदेश से जुड़ता है कि AI को इस प्रकार डिज़ाइन किया जाए कि वह सीखने वालों के मानसिक स्वास्थ्य और अपनापन का समर्थन करे, नुकसान न करे।
 
