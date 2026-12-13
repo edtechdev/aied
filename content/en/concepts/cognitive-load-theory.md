@@ -1,7 +1,7 @@
 ---
 title: Cognitive Load Theory
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-12T04:12:46-05:00"
+updated: "2026-12-13T11:40:00-05:00"
 source_updated: "2026-12-11T11:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -11,9 +11,13 @@ audience: [instructors, instructional designers, researchers]
 level: [higher ed, secondary]
 confidence: high
 connected_concepts: [cognitive-offloading, cognitive-surrender, worked-examples, scaffolding, desirable-difficulties, prior-knowledge, metacognition, self-regulated-learning, distributed-cognition, learning-design]
-connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025]
+connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-12-11"
@@ -96,6 +100,7 @@ The design rule that follows is narrow and testable. Remove extraneous load — 
 
 **Time.** [[critical-thinking-paradox-genai-learning-2026|Lin and Al-Hada (2026)]] name *cognitive debt*: a possible cumulative reduction in unaided performance that outlasts the assisted episode. Single-session load measures cannot see it, and the construct is the main reason to treat a comfortable session as weak evidence of learning.
 
+**A randomized trial finds the load reduction when help is optional and anchored to the assigned text.** [[cognitive-load-genai-reading-rct-2027|Veng and Rutherford (2026)]] gave 92 English language learners optional access to a chatbot while reading statistics texts, against an active control that answered the same pop-up load surveys and a business-as-usual group. Comprehension rose above both, and only the extraneous-load pathway carried a significant indirect effect: extraneous load fell, germane load rose, and intrinsic load did not move. The design is the difference: access was optional and anchored to the assigned text, so help arrived where the reading stalled rather than replacing the reading itself.
 ## Implications for Practice
 
 - **Write the load budget before choosing the tool.** Name which processing the task is meant to build, then decide what the tool may do. If the task is to construct an argument, a tool that produces one has removed the task.

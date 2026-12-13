@@ -1,7 +1,7 @@
 ---
 title: Productive Failure
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-13T08:06:00-05:00"
+updated: "2026-12-13T11:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -10,7 +10,7 @@ assessment: [feedback, learning-gains]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026, error-based-instruction-challenge-ai-stem-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -72,6 +72,7 @@ A major theme in the [[research-methods-aied|research]] is the tension between A
 
 This makes productive failure a central lens for [[ai-ed-evaluation|evaluating AI in education]]: the question is not whether AI helps, but whether it helps in a way that **preserves the struggle through which durable learning is built**.
 
+**The error to study can be the model's, not the student's.** [[error-based-instruction-challenge-ai-stem-2026|Agastine and Badhri Narayanaa (2026)]] gave 480 students in 12 preassigned physics classrooms four sessions comparing AI explanations: one group worked with accurate explanations, the other with explanations containing planted errors to find and correct. The error-critique condition gained more on AI literacy and conceptual understanding after baseline adjustment, and on a delayed AI-free transfer test taken by 459 students it kept a classroom-level advantage of about four and a half points. Teaching students to audit the machine's reasoning is a variant of productive failure that does not require them to fail first.
 ## Implications for instructors and instructional design
 
 - **Gate tool use behind the first attempt.** Griffin and James propose applying the attempt-before-instruction order inside a single [[assessment|assessment task]]: the student drafts from unaided knowledge, then selects a tool, then judges which recommendations to implement, then confirms ownership. Making the draft a dated gate turns the ordering into something an instructor can inspect rather than a disposition to hope for. The authors also place exemplars and model answers on the same list as chatbots, arguing that releasing either before students attempt the task removes the drafting struggle ([[griffin-silver-platter-productive-struggle-2025|Griffin and James, 2025]]).
