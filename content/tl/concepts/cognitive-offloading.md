@@ -323,7 +323,7 @@ Ang pag-alis ng kognitibong karga (at ang mapaminsalang anyo nito, ang labis na 
 
 ## Mga Karaniwang Maling Akala
 
-**"Ang dami ng prompt ang sumusukat sa pag-alis."** **97 mag-aaral** ang pinangkat ayon sa dami ng prompt, at **hindi kapansin-pansing nagkaiba ang mga kumpol ng dami sa lokal-kumpara-sa-pandaigdigan o aktibong-papel na prompt**. Ang pagbilang ng prompt ay pagbilang ng aktibidad, hindi ng distribusyon ng kognitibong gawain.
+**"Ang dami ng prompt ang sumusukat sa pag-alis."** Ang pagpapangkat ng mga mag-aaral ayon sa dami ng kanilang prompt ay walang nahihiwalay: hindi nagkaiba ang mga pangkat ng dami sa lokal-kumpara-sa-pandaigdigan o aktibong-papel na prompt. Ang pagbilang ng prompt ay pagbilang ng aktibidad, hindi ng distribusyon ng kognitibong gawain.
 
 **"Pangunahing ginagamit ng mga mag-aaral ang AI upang umunawa."** **Nanguna ang Analyze sa distribusyon sa 27.28% (831 mensahe) nauna sa Understand sa 23.76%** — ang unang pinong ebidensya na ang naturalistikong [interaksyon ng mag-aaral-AI] ay nakahilig sa analitiko kaysa sa nakatuon sa pag-unawa.
 
