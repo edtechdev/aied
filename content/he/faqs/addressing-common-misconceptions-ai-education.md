@@ -12,10 +12,10 @@ assessment: [ai-detection, assessment-validity, feedback-literacy, academic-inte
 ethics: [equity-in-ai-education, pedagogical-safety, trust-calibration]
 weight: 95
 institutions: [governance]
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-12T21:00:00-05:00"
 type: faq
 translation_of: faqs/addressing-common-misconceptions-ai-education
-source_updated: "2026-11-18T16:55:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
