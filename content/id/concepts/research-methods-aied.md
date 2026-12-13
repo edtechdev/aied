@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
-updated: "2026-12-10T19:33:53-05:00"
+updated: "2026-12-12T20:01:06-05:00"
 translation_of: "concepts/research-methods-aied"
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -136,7 +136,7 @@ Di luar keluarga utama, basis pengetahuan menggunakan desain **[[longitudinal-re
 Metode Delphi adalah teknik terstruktur untuk menetapkan **konsensus ahli** atas suatu pertanyaan yang jawabannya belum diketahui secara empiris — paling sering digunakan dalam basis pengetahuan untuk mengembangkan kerangka, daftar kompetensi, dan definisi yang dapat disepakati praktisi dan peneliti. Dalam studi Delphi, panel ahli merespons rangkaian kuesioner yang berurutan; setelah setiap putaran, ringkasan anonim atas respons kelompok diumpanbalikkan, dan para ahli merevisi jawaban mereka hingga kelompok mencapai kesepakatan (biasanya didefinisikan oleh ambang yang ditetapkan sebelumnya, misalnya 75%). Ini adalah cara membangun validitas konstruk dan konsensus profesional melalui konsultasi anonim dan iteratif alih-alih satu survei atau pemungutan suara.
 
 - **Kekuatan:** menghasilkan konsensus dari panel ahli yang beragam tanpa tekanan kelompok secara langsung (anonimitas mengurangi efek dominasi); cocok untuk mendefinisikan konstruk, kompetensi, dan kerangka ketika tidak ada ukuran tervalidasi; putaran iteratif memungkinkan ahli menyempurnakan dan mencapai konvergensi; layak ketika eksperimen penuh atau sampel besar tidak praktis.
-- **Keterbatasan:** konsensus mencerminkan pertimbangan ahli, bukan bukti empiris — ia menetapkan kesepakatan, bukan efek; hasil bergantung pada [[writing-education|komposisi]] panel dan ambang konsensus (subjektif); dapat lambat melintasi banyak putaran; pertimbangan satu panel mungkin tidak dapat digeneralisasi.
+- **Keterbatasan:** konsensus mencerminkan pertimbangan ahli, bukan bukti empiris — ia menetapkan kesepakatan, bukan efek; hasil bergantung pada komposisi panel dan ambang konsensus (subjektif); dapat lambat melintasi banyak putaran; pertimbangan satu panel mungkin tidak dapat digeneralisasi.
 - **Contoh unggulan:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|studi kerangka SAIL]] (tiga putaran, 17 ahli, menyempurnakan tingkat kompetensi literasi AI), [[hcap-human-centric-ai-pedagogy-framework-2026|studi kerangka HCAP]] (tiga putaran, 30 guru, mendefinisikan 25 kompetensi guru AI), [[ai-literacy-heptagon-2026|Heptagon Literasi AI]] (yang menggunakan masukan/konsensus ahli bersama tinjauan terpandu PRISMA), dan.
 
 Delphi sering dikombinasikan dengan metode lain — misalnya, konsensus ahli dapat digunakan untuk memvalidasi suatu kerangka (seperti pada SAIL dan HCAP) yang kemudian diuji atau diterapkan melalui penelitian berbasis desain atau studi survei. Ia berdampingan dengan pendekatan kualitatif dan pertimbangan ahli serta berkontribusi pada [[educational-measurement|validitas]] instrumen berbasis kerangka.

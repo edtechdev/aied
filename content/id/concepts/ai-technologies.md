@@ -5,9 +5,9 @@ type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
-updated: "2026-11-28T20:50:00-05:00"
+updated: "2026-12-12T19:58:47-05:00"
 translation_of: "concepts/ai-technologies"
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -43,9 +43,10 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **Model bahasa besar (LLM).** Tulang punggung komputasional sebagian besar [[ai-education|AIED]] modern — [[llm|LLM]] menghasilkan teks menyerupai manusia untuk tutoring, penilaian, dan pembuatan konten, dan merupakan teknologi yang paling banyak dirujuk dalam basis pengetahuan. [[llm-training-and-fine-tuning|Pelatihan dan penyetelan halus]] mengadaptasi LLM umum untuk penggunaan pendidikan.
 - **AI generatif.** Kategori sistem yang lebih luas yang menghasilkan teks, kode, gambar, dan konten lain — [[generative-ai|AI generatif]] (terutama digerakkan oleh LLM) adalah teknologi di balik gelombang penelitian [[ai-education|AIED]] saat ini. Lihat juga [[multimodal|model multimodal]] (teks, gambar, audio) dan [[simulation|simulasi]].
 - **Robot dan sistem [[embodied-learning|terwujud]].** [[educational-robotics|Robot dalam pendidikan]] menambahkan kehadiran terwujud dan sering kali [[community-of-inquiry|sosial]] — kit yang dapat diprogram untuk [[computational-thinking|berpikir komputasional]] serta robot humanoid/sosial untuk tutoring, [[storytelling-in-education|bercerita]], dan bermain peran. Robotika adalah alur teknis tersendiri yang bersinggungan dengan [[agentic-ai|AI agentic]] dan desain [[human-in-the-loop-ai|human-in-the-loop]].
+- **Lingkungan tersimulasi dan laboratorium jarak jauh.** [[simulation|Simulasi]] dan [[virtual-and-augmented-reality|lingkungan imersif]] menyediakan latihan yang jika tidak demikian mahal, tidak aman, atau tidak tersedia; [[virtual-labs|laboratorium virtual dan jarak jauh]] adalah kasus laboratoriumnya, tempat perangkat lunak harus mereproduksi peralatan sekaligus penalaran yang dimaksudkan untuk diajarkan peralatan itu.
 - **Sistem berbasis pengetahuan.** [[knowledge-graph|Grafik pengetahuan]] dan [[educational-nlp|NLP pendidikan]] merepresentasikan serta memproses pengetahuan domain, yang semakin sering dikombinasikan dengan LLM untuk tutoring yang berdasar dan dapat dijelaskan.
 
-Taksonomi berbasis fungsi melangkah lebih jauh ke pengembangan profesional guru daripada daftar arsitektur model. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf dan Massey (2025)]] menyelenggarakan lokakarya sehari untuk sembilan guru sekolah menengah di sekitar enam famili aplikasi AI (klasifikasi, pengenalan, memori, pengambilan keputusan, optimisasi, dan prediksi), masing-masing dipasangkan dengan aplikasi yang sudah dipakai guru, dari penyaringan spam hingga penilaian kredit. Guru datang terbelah soal apakah AI merupakan ancaman, dengan 40% mengatakan demikian dan 40% belum memutuskan, dan setiap partisipan melaporkan mempelajari sesuatu yang baru. Unit pengorganisasinya adalah apa yang dilakukan sistem, yang dapat dikenali guru pada alat kelas tanpa mengetahui cara pelatihannya.
+Taksonomi berbasis fungsi melangkah lebih jauh ke [[educational-development|pengembangan profesional]] guru daripada daftar arsitektur model. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf dan Massey (2025)]] menyelenggarakan lokakarya sehari untuk sembilan guru sekolah menengah di sekitar enam famili aplikasi AI (klasifikasi, pengenalan, memori, pengambilan keputusan, optimisasi, dan prediksi), masing-masing dipasangkan dengan aplikasi yang sudah dipakai guru, dari penyaringan spam hingga penilaian kredit. Guru datang terbelah soal apakah AI merupakan ancaman, dengan 40% mengatakan demikian dan 40% belum memutuskan, dan setiap partisipan melaporkan mempelajari sesuatu yang baru. Unit pengorganisasinya adalah apa yang dilakukan sistem, yang dapat dikenali guru pada alat kelas tanpa mengetahui cara pelatihannya.
 
 ## Teknik dan metode
 

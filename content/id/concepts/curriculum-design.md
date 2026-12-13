@@ -11,9 +11,9 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-12-10T19:20:39-05:00"
+updated: "2026-12-12T19:59:53-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## Pendahuluan
 
 Desain kurikulum membahas *apa* dari pendidikan pada tingkat program, melengkapi [[learning-design|desain pembelajaran]] yang membahas *bagaimana* pada tingkat mata kuliah. Artikel-artikel dalam basis pengetahuan ini mengeksplorasi bagaimana AI membentuk ulang kurikulum lintas disiplin — dari rekayasa perangkat lunak hingga arsitektur hingga pendidikan hijau — dan bagaimana pendidik merancang kurikulum yang menanamkan literasi AI tanpa mengorbankan dasar-dasar disipliner.
+
+Sebuah arsitektur untuk pengembangan mata kuliah berbantuan AI mencatat keputusan mana yang berasal dari instruktur, mana yang dari model, dan bukti apa yang menopang masing-masing [[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]. Premisnya adalah bahwa provenans, bukan kualitas keluaran, yang tergerus ketika sebuah model menyentuh capaian pembelajaran, materi, dan penilaian secara berurutan. Makalah itu melaporkan rancangannya dan secara eksplisit tidak menguji apakah arsitektur itu memperbaiki sebuah mata kuliah.
 
 ## Tema penelitian utama
 

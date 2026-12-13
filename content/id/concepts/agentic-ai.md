@@ -12,8 +12,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: "concepts/agentic-ai"
-source_updated: "2026-12-08T03:20:00-05:00"
-updated: "2026-12-10T18:12:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
+updated: "2026-12-12T19:58:26-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
@@ -88,6 +88,8 @@ Jika [[agentic-ai-education-scoping-review|tinjauan cakupan 474 studi]] dan [[ko
 **Tangga tanggung jawab lebih berguna daripada daftar kemampuan.** Sebuah makalah desain-sains menetapkan lima tingkat agensi AI dalam pendidikan tinggi jarak jauh, dari alat yang dikonsultasikan siswa hingga sistem yang bertindak dalam beberapa langkah, dan membatasi masing-masing dari sembilan tugas pengajaran berdasarkan taruhannya, keterverifikasian pekerjaan, dan apakah kesalahan dapat dibatalkan ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). Penilaian, pengawasan ujian, penerimaan, dan kemajuan tetap di tangan manusia pada setiap tingkat, delegasi bersyarat pada pos pemeriksaan tanpa bantuan, dan tidak ada tugas yang berada di tingkat teratas. Skema itu menjawab di mana agen boleh bertindak, bukan apa yang dapat dilakukan agen.
 
 **Perilaku agensik yang sama tidak dipersepsikan dengan cara yang sama lintas peran atau budaya.** Sebuah kerangka konseptual berargumen bahwa interaktivitas, otonomi terbatas, dan kemampuan beradaptasi dibaca berbeda oleh guru dan pembelajar: guru menimbang inisiatif terhadap otoritas profesional dan sentralitas relasional, sementara pembelajar menimbangnya terhadap otonomi dan ketergantungan ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj dan Gupta, 2026]]). Kerangka itu mengusulkan bahwa jarak kuasa dan norma otoritas epistemik memperlebar celah tersebut, dan menghasilkan delapan proposisi tanpa mengujinya. Untuk penerapan, perilaku yang terbaca sebagai kemitraan bagi pembelajar dapat terbaca sebagai penggusuran bagi guru, dan dukungan kebijakan tidak menyelesaikan salah satu persepsi itu.
+
+Sebuah tinjauan PRISMA atas 22 studi menemukan agen AI dalam lingkungan pembelajaran imersif menempati empat peran — perancah, orkestrasi, penilaian, dan pendampingan — biasanya lebih dari satu sekaligus ([[ding-song-ai-agents-immersive-learning-review-2026|Ding dan Song]]). Tantangan yang dilaporkan mengelompok di sekitar keselarasan antara peran agen dan tugas belajar, serta di sekitar latensi, beban fisik, dan integrasi platform. Tinjauan itu memetakan ruang desain alih-alih mengestimasi efek.
 
 ## Desain dan evaluasi sistem agensik
 

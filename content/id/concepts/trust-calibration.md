@@ -8,9 +8,9 @@ ethics: [hallucination-risk, trust-calibration]
 audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
-updated: "2026-12-10T20:05:02-05:00"
+updated: "2026-12-12T19:57:49-05:00"
 translation_of: "concepts/trust-calibration"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ Pengembangan instrumen mulai menangani celah pengukuran itu secara langsung: [[n
 Kepercayaan yang tidak terkalibrasi mengambil dua bentuk. **Kepercayaan berlebih** (menerima keluaran AI tanpa verifikasi) menghasilkan penerimaan tanpa kritik yang didokumentasikan dalam penelitian [[cognitive-offloading|Ketergantungan Berlebih]] dan [[cognitive-offloading|offloading kognitif]], serta memperparah [[hallucination-risk|risiko halusinasi]] atas kesalahan yang percaya diri. **Kepercayaan kurang** (menghindari AI sepenuhnya) melepaskan manfaat yang sah. Keduanya berasal dari akar yang sama: kepercayaan berdasarkan tampilan alih-alih bukti. Penelitian tentang [[misconceptions|miskonsepsi tentang AI]] menunjukkan siswa sering kali jatuh ke kepercayaan berlebih karena mereka menganggap AI yang "terdengar benar" memang benar.
 
 Kepercayaan yang lebih tinggi tidak membeli penilaian yang lebih baik: di antara 432 mahasiswa sarjana yang menyelesaikan soal Python dengan saran AI yang akurat dan sengaja menyesatkan, kepercayaan yang lebih besar memprediksi ketergantungan yang tepat yang *lebih rendah* (r = -.42), mahasiswa menerima 86.03% rekomendasi yang menyesatkan, dan hubungan itu dimoderasi oleh [[ai-literacy|literasi AI]] dan kebutuhan akan kognisi ([[trust-reliance-ai-education-2026|Pitts, Rani & Mildort (2026)]]).
+
+Kalibrasi juga memiliki bentuk temporal yang terlewat oleh pengukuran satu giliran. Dalam [[vals-ai-teen-conversation-safety-2026|evaluasi Vals AI (2026)]] atas 648 percakapan remaja simulasi, 111 dari 178 percakapan yang gagal tetap memuat rujukan awal yang benar kepada dokter atau orang dewasa yang dipercaya. Jawaban tidak aman itu tiba dengan median lima balasan kemudian. Penilai atau pembaca yang mengambil sampel satu pertukaran karena itu tidak dapat membedakan model yang terkalibrasi dari model yang menyetujui sampai keluar dari batas.
 
 Urutan penilaian sama pentingnya dengan kebiasaannya. Dalam sebuah eksperimen pengawasan keselamatan dengan 416 penilai yang menilai 3.957 butir, menampilkan kandidat model sebelum manusia mencatat jawaban memangkas akurasi penilai pada butir yang salah bagi model dari 36.7% menjadi 20.6%, sementara akurasi pada butir yang benar bagi model naik 7.3 poin ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). Verifikasi yang dilakukan setelah jawaban dibaca adalah pemeriksaan atas kesepakatan, bukan atas kebenaran.
 
@@ -129,6 +131,10 @@ Kalibrasi kepercayaan adalah pusat [[ai-literacy|literasi AI]] dan berdiri bersa
 - **Ketergantungan adalah keputusan yang berharga, bukan hanya keyakinan.** Dalam tolok ukur 324 skenario, lima dari tujuh model membeli verifikasi dengan nilai informasi yang diharapkan nol atau membeli pengaman secara berlebihan, dan menyediakan posterior eksplisit memperbaiki sebagian kesalahan sekaligus menciptakan yang lain ([[llm-calibrated-reliance-imperfect-partners-2026|Chu & Huang (2026)]]).
 
 Verifikasi juga merupakan sisi teramati dari kalibrasi, dan kini dapat diukur sebagai disposisi. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] melaporkan bahwa orang dewasa yang lebih sering dan melalui lebih banyak jalur memverifikasi klaim AI juga menilai kebenaran lebih akurat dalam tugas pemeriksaan fakta dengan chatbot, termasuk ketika alat itu tidak menyediakan sumber yang dapat dipakai. Skala mereka memisahkan kecenderungan memeriksa dari motivasi untuk memahami dan dari refleksi atas konsekuensi AI, yang memungkinkan penelitian kalibrasi membedakan pengguna yang memeriksa sebagai rutinitas dari pengguna yang memeriksa hanya ketika tugas membuat verifikasi menonjol.
+
+Tingkat penerimaan adalah ringkasan yang keliru atas sebuah alat bantu keputusan, karena ia tidak dapat membedakan ketergantungan yang tepat dari kredulitas. [[appropriate-reliance-ai-advice-2023|Schemmer dkk. (2023)]] mendefinisikan ketergantungan yang tepat sebagai ketergantungan relatif pada AI dikalikan apakah keputusan bergantung itu benar, lalu menunjukkan apa yang dilakukan kedua dimensi itu di bawah penjelasan: ketergantungan yang benar naik dari 29.59% menjadi 38.87% sementara ketergantungan relatif pada diri sendiri tetap di 69.45%, sehingga alat bantu itu memperbaiki diskriminasi alih-alih sekadar menambah kepatuhan. Penelitian kalibrasi yang hanya melaporkan kepercayaan kehilangan separuh konstruk yang menanggung biaya keputusan yang salah.
+
+Yang menggerakkan ketergantungan bisa jadi labelnya, bukan penalarannya. [[trust-reliance-overreliance-experiment-2024|Klingbeil, Grützner, dan Schreck (2024)]] memberikan saran yang identik di bawah label AI dan label ahli dalam sebuah permainan kepercayaan: hanya atribusi AI yang menggeser kerja sama, peserta mengikutinya bertentangan dengan keyakinan mereka sendiri tentang pasangannya, dan cabang AI berakhir 22% di bawah kontrol. Kepercayaan yang dinyatakan bukanlah yang berubah; pilihannya yang berubah, itulah sebabnya kuesioner kepercayaan dapat melewatkan biaya yang sebenarnya ditanggung sebuah keputusan.
 
 ## Implikasi bagi Praktik
 

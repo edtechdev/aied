@@ -10,9 +10,9 @@ discipline: [information technology]
 confidence: high
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
-updated: "2026-12-10T20:05:02-05:00"
+updated: "2026-12-12T19:55:27-05:00"
 translation_of: "concepts/shadow-ai"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,15 @@ Staf TI dan kebijakan dapat mengubah persetujuan menjadi keputusan perutean. Gat
 
 Ketua departemen dapat membangun dukungan kolegial yang memungkinkan sebagian guru mengembangkan batas dan meninggalkan yang lain tanpa batas. Kesenjangan yang bermula sebagai kepegawaian menjadi perbedaan dalam apa yang diminta siswa lakukan.
 
+## Sumber Terkait
+
+Tiga sumber menangani AI bayangan secara langsung dan tidak dapat diolah di sini: dua studi berakses tertutup dan satu artikel media industri. Ketiganya dijadikan tautan, bukan diolah, sehingga tidak ada klaim di sini yang bertumpu pada temuannya.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett and Yang, *Computers in Human Behavior*, article 109243, November 2026. Bukti survei dari pengguna AI dunia kerja terbaru, dengan kebiasaan membawa bobot kepentingan relatif terbesar dan pembayaran pribadi atas alat berasosiasi dengan AI bayangan yang lebih tinggi.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, February 2026. Argumen praktisi bahwa penggunaan tak sah melaporkan kebutuhan yang tak terpenuhi: dosen menyusun rencana pelajaran, peneliti menghidupkan GPU cloud dengan kartu departemen, dan staf menempel data sensitif ke alat konsumen karena jalur yang disahkan lebih lambat.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan and colleagues, Springer, 2026. PLS-SEM pada 214 pegawai sektor publik, memperlakukan AI bayangan sebagai mekanisme yang menghubungkan kondisi tata kelola dengan penggunaan yang bertanggung jawab.
+
 ## Miskonsepsi Umum
 
 **"AI bayangan hanyalah shadow IT dengan nama baru."** Studi Jerman menarik perbedaannya: risiko shadow IT menempel pada infrastruktur, sedangkan risiko AI bayangan menempel pada konten, pertimbangan, dan catatan apa yang dihasilkan.
@@ -107,12 +116,3 @@ Ketua departemen dapat membangun dukungan kolegial yang memungkinkan sebagian gu
 **Siswa tiba di sana dengan cara berbeda.** Grammarly disebut oleh siswa dalam wawancara Liverpool sebagai alat tata bahasa dan pemolesan alih-alih sebagai [[generative-ai|alat AI]], dan laporan itu mencatat bahwa banyak siswa mungkin tidak tahu perangkat lunak semacam itu mengandung AI sama sekali, sehingga penggunaan yang memicu kewajiban [[ai-use-disclosure|pengungkapan]] dapat terjadi tanpa siapa pun mengenalinya sebagai penggunaan AI. Tujuh wawancara dan 331 komentar teks bebas tidak dapat mengukur besar masalahnya; keduanya menemukan mekanismenya, yaitu celah definisi alih-alih penyembunyian. Alat itu tidak pernah disahkan, dan tidak ada yang memutuskan untuk menyembunyikannya ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands dkk., 2026]]).
 
 **"Pelatihan kesadaran menyelesaikannya."** 94% memakai alatnya dan 54% mengetahui kebijakannya, dan kesenjangan 40 poin itu tidak tertutup ketika orang diberi tahu. Yang menutupnya adalah alternatif yang dapat dipakai dengan jalur persetujuan pendek.
-
-## Sumber Terkait
-
-Tiga sumber menangani AI bayangan secara langsung dan tidak dapat diolah di sini: dua studi berakses tertutup dan satu artikel media industri. Ketiganya dijadikan tautan, bukan diolah, sehingga tidak ada klaim di sini yang bertumpu pada temuannya.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett and Yang, *Computers in Human Behavior*, article 109243, November 2026. Bukti survei dari pengguna AI dunia kerja terbaru, dengan kebiasaan membawa bobot kepentingan relatif terbesar dan pembayaran pribadi atas alat berasosiasi dengan AI bayangan yang lebih tinggi.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, February 2026. Argumen praktisi bahwa penggunaan tak sah melaporkan kebutuhan yang tak terpenuhi: dosen menyusun rencana pelajaran, peneliti menghidupkan GPU cloud dengan kartu departemen, dan staf menempel data sensitif ke alat konsumen karena jalur yang disahkan lebih lambat.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan and colleagues, Springer, 2026. PLS-SEM pada 214 pegawai sektor publik, memperlakukan AI bayangan sebagai mekanisme yang menghubungkan kondisi tata kelola dengan penggunaan yang bertanggung jawab.

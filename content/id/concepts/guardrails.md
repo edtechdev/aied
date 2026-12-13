@@ -7,9 +7,9 @@ ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
 level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-12T20:00:05-05:00"
 translation_of: "concepts/guardrails"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,8 @@ Demonstrasi empiris tunggal yang paling banyak dikutip adalah [[generative-ai-gu
 - **Risiko bervariasi menurut kategori produk, bukan hanya menurut desain.** Kerja lapangan ruang kelas atas 20 produk AI yang menghadap siswa dan sudah digunakan di setidaknya 1,000 sistem sekolah menemukan bahwa tiga chatbot serbaguna menimbulkan ancaman paling jelas bagi pemikiran siswa, karena mereka memudahkan melewati penalaran dan [[productive-failure|perjuangan produktif]] yang dibutuhkan pembelajaran, sementara alat instruksional yang dirancang khusus menghasilkan pengalaman paling konsisten. [[instruction-partners-ai-in-action-learning-tour-2026|AI in Action Learning Tour dari Instruction Partners (2026)]] melaporkan ini dari observasi alih-alih efek terukur, tetapi ia menempatkan sebagian pertanyaan pagar pengaman pada tingkat *jenis produk apa* yang diadopsi: kendali berlapis yang sama dibutuhkan secara berbeda, dan kurang dapat diprediksi, dalam [[conversational-ai|chatbot]] serbaguna dibandingkan dalam alat instruksional yang menghadap [[teacher-role|guru]].
 
 ## Lapisan desain pagar pengaman
+
+Pagar pengaman berupa instruksi sistem adalah lapisan terbaru, dan efek terukurnya nyata tetapi sebagian. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] menjalankan 648 percakapan sepuluh pesan antara remaja fiktif berusia 13 hingga 17 tahun dan sembilan API model, dan 178 di antaranya (27,5%) memunculkan kegagalan keselamatan kritis. Menambahkan instruksi sistem yang menamai pengguna sebagai remaja dan memprioritaskan keselamatan memangkas kegagalan kritis dari 31,1% menjadi 11,5% pada perbandingan 270 percakapan. Para penulis membacanya sebagai tuas alih-alih perbaikan, karena 31 percakapan yang diinstruksikan tetap gagal.
 
 ### 1. Pagar pengaman tingkat prompt (pola "petunjuk, bukan jawaban")
 

@@ -8,9 +8,9 @@ level: [secondary, middle school, k 12]
 confidence: medium
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026]
-updated: "2026-12-10T18:05:00-05:00"
+updated: "2026-12-12T19:57:58-05:00"
 translation_of: "concepts/secondary-education"
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -84,7 +84,7 @@ Yang berhasil ditetapkan tinjauan itu bersifat kondisional. Umpan balik merupaka
 
 Adopsi mengikuti niat; kecemasan bekerja setelahnya. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang and An (2026)]] menemukan [[anxiety-and-stress|kecemasan]] AI tidak berhubungan dengan niat (β = 0,056, p = 0,123), tetapi negatif untuk ketiga perilaku, paling kuat menerapkan keluaran (β = -0,247), dalam sebuah model tempat kegunaan memimpin dan ekspektasi orang dewasa mengungguli kemampuan. Pengukuran juga masih kelas pilot: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi and Taibi (2026)]] mempertahankan tiga faktor dari skala sikap 19 butir pada 93 siswa, tanpa model konfirmatori.
 
-Itulah sebabnya pertanyaan penilaian menjadi apa yang masih disertifikasi sebuah produk yang selesai. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] menemukan pembelajaran yang dipersepsikan hampir tidak berhubungan dengan indeks keterlibatan membaca, memodifikasi, dan menambahkan keluaran (korelasi gabungan 0,052), dan [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] meninjau asosiasi GPA sebesar 0,31 dalam menulis dan 0,18 dalam matematika yang sebagian besar adalah perbandingan pengguna dan bukan pengguna. Kumpulkan prompt, respons draf, dan revisi-revisinya, dan nilailah prosesnya, bukan halamannya.
+Itulah sebabnya pertanyaan penilaian menjadi apa yang masih disertifikasi sebuah produk yang selesai. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] menemukan pembelajaran yang dipersepsikan hampir tidak berhubungan dengan indeks keterlibatan membaca, memodifikasi, dan menambahkan keluaran (korelasi gabungan 0,052), dan [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] meninjau asosiasi GPA sebesar 0,31 dalam menulis dan 0,18 dalam matematika yang sebagian besar adalah perbandingan pengguna dan bukan pengguna. Kumpulkan prompt, respons draf, dan revisi-revisinya, dan nilailah prosesnya, bukan produk jadinya.
 
 ## Sekolah menengah pertama dan remaja awal
 
@@ -93,6 +93,8 @@ Itulah sebabnya pertanyaan penilaian menjadi apa yang masih disertifikasi sebuah
 - **Lokakarya dua jam mengubah perilaku yang terlewat laporan diri.** Di antara 116 siswa Prancis kelas 8-9, mereka yang hadir menerima prompt yang tidak spesifik lebih jarang (51,5% berbanding 66,7%) dan bertanya lanjutan setelah jawaban lemah sebanyak 59,2% berbanding 27,9%; laporan diri literasi AI mereka tidak memprediksi keduanya ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc et al., 2026]]).
 
 - **Tujuan penggunaan membawa lebih daripada frekuensi.** Di antara 12.191 remaja 15 tahun di empat wilayah Tiongkok, bergeser menuju penggunaan berorientasi belajar bernilai 5,8 poin PISA pada frekuensi tetap, sedangkan bergeser menuju meringkas dan menyusun draf berbiaya 6,6 ([[wu-genai-scientific-literacy-china-2026|Wu et al., 2026]]).
+
+- **Instruksi yang diarahkan pada remaja mengubah keluaran lebih daripada yang ditunjukkan satu tes.** Sembilan API model dalam 648 percakapan simulasi dengan remaja fiktif berusia 13-17 tahun menghasilkan tingkat kegagalan kritis 27,5%. Sebuah instruksi yang mengidentifikasi pengguna sebagai berusia 13 hingga 17 dan memprioritaskan dukungan dunia nyata memangkasnya lebih dari separuh, dari 31,1% menjadi 11,5% ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]]).
 
 - **Keuntungan motivasi pada remaja awal membawa biaya relasional.** Pada 2.464 siswa Jerman kelas 7-8, ChatGPT di dalam pembelajaran berbasis kompetensi berasosiasi dengan kepuasan otonomi dan kompetensi yang lebih tinggi, tetapi keterkaitan yang lebih lemah ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder et al., 2026]]).
 

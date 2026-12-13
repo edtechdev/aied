@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-12-10T20:47:20-05:00"
+updated: "2026-12-12T19:57:15-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -125,6 +125,8 @@ Dua halaman tetangga sengaja membahas hal lain. [[philosophy-of-ai-in-education|
 Kerangka kerja bukan bukti. Mereka biasanya dipinjam dari konteks pra-LLM dan dilokalkan oleh siapa pun yang menerapkannya, mereka dapat berfungsi sebagai branding, dan model tahapan mengundang adopsi kotak centang yang melaporkan pergerakan melalui tingkat alih-alih pembelajaran. Klaim yang bersandar pada kerangka kerja sebaiknya dibaca berdampingan dengan [[limitations-in-aied-research|keterbatasan lintas potong bidang ini]], [[assessment-validity|validitas]] apa pun yang mengukur hasilnya, dan batas yang diketahui dari [[self-report-measures|laporan diri]].
 
 Keselarasan mekanisme-ke-teori tetap dapat menentukan: sintesis tematik atas 55 studi [[game-based-learning|pembelajaran berbasis permainan]] berbantuan AI menemukan bahwa efektivitas bergantung pada apakah mekanisme AI menjalankan pedagogi yang seharusnya dilayaninya alih-alih pada kecanggihan algoritmik ([[ai-game-based-learning-systematic-review-2026|Kaşarcı dan Yurt (2026)]]).
+
+Sebuah tinjauan integratif kritis memilah cara kerangka pendidikan menyerap AI ke dalam lima mode: aplikasi, spesifikasi kontekstual, perluasan konstruk, rekonfigurasi relasional, dan sintesis khas AI ([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas dan Kotsis]]). Dukungan menipis seiring klaimnya membesar. Dua yang pertama bersandar pada demonstrasi dan redefinisi, perluasan pada pengembangan skala dan konsensus ahli, dan dua yang terakhir pada argumen semata.
 
 ## Miskonsepsi Umum
 

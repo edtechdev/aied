@@ -5,9 +5,9 @@ type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
-updated: "2026-12-10T18:47:00-05:00"
+updated: "2026-12-12T19:56:48-05:00"
 translation_of: "concepts/student-modeling"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -51,7 +51,9 @@ Konsep-konsep ini menjawab "apa yang diketahui, rasakan, dan butuhkan siswa ini?
 
 Studi [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries & Koprinska (2025)]] menunjukkan bahwa representasi yang setia tidak memerlukan keluarga model paling kompleks: model siswa berbentuk pohon keputusan yang ringan dan secara intrinsik dapat ditafsirkan — dibangun dari fitur interaksi-konten mata kuliah alih-alih telemetri kaya — memprediksi kemajuan tingkat modul dalam mata kuliah [[cs-education|pemrograman]] daring berskala besar (akurasi 85–91%) dan memisahkan profil [[student-engagement|keterlibatan]] siswa berisiko yang tidak terlibat, yang tidak terlibat tetapi berhasil, dan yang berkinerja tinggi yang terlibat, sehingga mendukung peringatan dini [[learning-analytics|analitik pembelajaran]] dalam skala besar.
 
-Model pembelajar prediktif dapat bersandar pada struktur pendaftaran alih-alih data jejak: TRACE mengodekan setiap semester sebagai keranjang mata kuliah tak berurutan dan memprediksi kumpulan mata kuliah serta nilainya secara bersamaan, memangkas galat prediksi nilai menjadi 0.1339 MAE — 46.4% di bawah model yang hanya menggunakan nilai — di seluruh 5,326 siswa dan sepuluh tahun ([[trace-course-grade-prediction-2026|Savala (2026)]]).
+Model pembelajar prediktif dapat bersandar pada struktur pendaftaran alih-alih data jejak: TRACE mengodekan setiap semester sebagai keranjang mata kuliah tak berurutan dan memprediksi kumpulan mata kuliah serta nilainya secara bersamaan, memangkas galat prediksi nilai menjadi 0.1339 MAE — 46.4% di bawah model yang hanya menggunakan nilai — di seluruh 5.326 siswa dan sepuluh tahun ([[trace-course-grade-prediction-2026|Savala (2026)]]).
+
+Himpunan fitur itu sendiri adalah keputusan pemodelan, bukan langkah prapemrosesan. Pada log interaksi mata kuliah di Open University (28.785 siswa, 22 mata kuliah), memangkas sumber daya suatu mata kuliah menjadi 20 dari rata-rata 286,91 pada tahap akhir hanya membantu ketika pencarian genetika yang memilihnya. Ansambel pemungutan suara lima pemilih jatuh setidaknya 2% di bawah garis dasar semua-sumber-daya pada tahap awal dan akhir, sementara pemilih genetika mengalahkan garis dasar itu sebesar 5% hingga 10%. Jalur genetika juga mencapai akurasi empat arah sekitar 70% di akhir mata kuliah berbanding sekitar 50% di awal ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu dan Remolar (2026)]]). Dua metode seleksi yang dijalankan pada log yang sama menghasilkan pandangan berbeda tentang jenis sumber daya mana yang penting, sehingga fitur suatu model pembelajar membawa asumsi pemilih sekaligus struktur mata kuliahnya.
 
 Model siswa juga dapat dibangun murni dari jejak perilaku dan tetap mendukung adaptasi. [[an-goel-self-directed-modeling-2026|An, Hammock & Goel (2025)]] menurunkan tiga profil keterlibatan — Observation, Construction, dan Exploration — dari aliran klik 315 pembelajar daring yang membangun 822 model ekologis di VERA, tanpa data demografis atau kontekstual apa pun, dan menunjukkan bahwa profil-profil ini memprediksi kualitas model (Exploration menghasilkan model paling kompleks dan beragam, sementara Observation didominasi model salinan alih-alih model orisinal). Karakterisasi tingkat keterlibatan semacam ini adalah model siswa berbutir kasar yang dapat dikonsumsi lapisan [[adaptive-learning|pengajaran adaptif]] untuk menargetkan umpan balik.
 

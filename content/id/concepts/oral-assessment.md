@@ -12,9 +12,9 @@ ethics: [trust]
 audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
-updated: "2026-12-10T19:40:00-05:00"
+updated: "2026-12-12T19:59:57-05:00"
 translation_of: "concepts/oral-assessment"
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T18:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -46,6 +46,8 @@ connected_articles: [ai-second-language-listening-speaking-assessment-2025, corb
 Penilaian lisan adalah salah satu format penilaian tertua dan, selama sebagian besar abad terakhir, salah satu yang paling tidak populer: sulit diskalakan, sulit distandardisasi, sulit dipertahankan dalam proses banding. [[generative-ai|AI generatif]] telah membalik nasibnya. Ketika penyerahan tertulis dapat dihasilkan sesuai permintaan oleh sebuah model, nilai penilaian dari artefak itu runtuh, dan perhatian berpindah ke penilaian atas orangnya. Pembelajar yang harus menjawab pertanyaan yang tidak dikenal dengan lantang, secara waktu nyata, setidaknya terbukti hadir dan berpikir.
 
 Pembalikan itu kini terlihat di seluruh korpus penelitian, tetapi tidak merata. Sebagian karya memperlakukan ujian lisan sebagai jawaban kebijakan atas [[academic-integrity|integritas akademik]], sebagian merancang sistem otomatis untuk menyampaikan atau menilai kinerja lisan dalam skala besar, dan sebagian lagi menanyakan apa yang dapat dan tidak dapat ditunjukkan oleh tuturan itu sendiri tentang pemahaman. Halaman-halaman yang tertaut di bawah ini berbeda pendapat tentang seberapa banyak yang sebenarnya dibuktikan penilaian lisan. Dibaca bersama, semuanya mendukung klaim yang lebih sempit dan lebih dapat dipertahankan daripada klaim yang biasanya diajukan untuknya.
+
+Format penilaian adalah subjek di sini. Mengajarkan orang berbicara dengan baik — latihan, pembinaan, desain presentasi, debat — adalah pertanyaan lain dengan buktinya sendiri, dan ia berada di [[speaking-and-presentation|berbicara dan presentasi]]. Tempat keduanya bertemu adalah viva: penilaian lisan juga sebuah pertunjukan, dan kecemasan yang dibawa seorang siswa ke dalamnya adalah kecemasan yang sama yang diukur oleh studi latihan.
 
 ## Apa yang dapat disertifikasi oleh kinerja langsung
 
@@ -87,7 +89,7 @@ Penilaian lisan diargumentasikan atas dasar inklusi, karena jawaban lisan lebih 
 
 Washbourn berargumen bahwa uraian ketidakbiasaan itu salah mengenali jenis kecemasan yang dipermasalahkan. Kecemasan ujian menyangkut pengambilan kembali di bawah tekanan waktu dan merespons latihan serta kondisi yang dapat diprediksi; [[anxiety-and-stress|kecemasan]] pertahanan langsung bersifat sosial dan evaluatif — diamati, ditanya pada saat itu, tidak dapat melatih kata-kata persisnya. Karena ia mengikuti konsekuensi yang dipersepsikan alih-alih porsi nilai, viva yang membawa porsi sederhana dari sebuah modul tetap dapat terasa seperti audisi, dan keakraban tidak menyentuh itu. Bagi siswa dengan gangguan kecemasan, autisme, atau kebutuhan belajar tambahan lainnya, ia berargumen bahwa format itu menambah hambatan yang tidak dapat dihapus latihan, dan bahwa sebagian merespons dengan meminta alternatif, melepaskan pengembangan keterampilan yang dapat dipindahkan yang seharusnya dihasilkan desain ulang itu ([[washbourn-avoiding-ai-authentic-assessment-anxiety-2026|Washbourn, 2026]]).
 
-Ketika kecemasan benar-benar turun, alasannya penting. Dalam viva yang dimediasi AI, [[self-report-measures|ketenangan yang dilaporkan sendiri]] secara signifikan lebih tinggi daripada versi tatap muka (rata-rata 6.50 berbanding 5.86, t(34) = −1.97, p = .028), dan [[usability-research|kegunaannya]] dinilai baik dinilai baik. Tetapi kondisi tatap muka memperoleh skor yang secara signifikan lebih tinggi dalam membantu siswa memahami karya mereka sendiri (p = .004). Menghilangkan pengamatan langsung guru membuat siswa lebih tenang dan, menurut laporan mereka sendiri, kurang memberi pencerahan bagi diri mereka.
+Ketika kecemasan benar-benar turun, alasannya penting. Dalam viva yang dimediasi AI, [[self-report-measures|ketenangan yang dilaporkan sendiri]] secara signifikan lebih tinggi daripada versi tatap muka (rata-rata 6.50 berbanding 5.86, t(34) = −1.97, p = .028), dan [[usability-research|kegunaannya]] dinilai baik. Tetapi kondisi tatap muka memperoleh skor yang secara signifikan lebih tinggi dalam membantu siswa memahami karya mereka sendiri (p = .004). Menghilangkan pengamatan langsung guru membuat siswa lebih tenang dan, menurut laporan mereka sendiri, kurang memberi pencerahan bagi diri mereka.
 
 Apa yang dianggap sebagai bukti lisan juga lebih sempit daripada tampaknya. [[multimodal-embodied-cognition-oral-explanations-2026|Sebuah studi tentang bukti terwujud dalam penjelasan lisan]] berargumen bahwa menilai tuturan saja menyalahartikan kelancaran verbal sebagai pengetahuan konseptual dan merugikan pembelajar dengan kesulitan terkait bahasa, karena gestur membawa pemahaman yang hilang dari transkrip. Demonstrasinya kecil: dua mahasiswa teknik yang menjelaskan konsep statistik, dengan gestur berkepastian tinggi mengelompok pada gagasan tertentu, bentuk persegi dan kotak pada sekitar lima puluh empat hingga enam puluh satu persen, dan koordinasi gestur–tuturan yang lebih ketat menyertai penjelasan yang lebih koheren.
 
@@ -104,6 +106,18 @@ Dasar integritas penilaian lisan juga terbatas waktu: [[corbin-ai-glasses-wearab
 - **Batas atas skala adalah kendala desain.** Dalam lokakarya dengan 73 pendidik [[cs-education|komputasi]], penilaian lisan dan interaktif dilaporkan sebagai bukti terkuat yang tersedia tentang pemahaman individual dan remedi yang paling sulit diskalakan. Mitigasi yang dijelaskan para partisipan adalah distribusi dan pengambilan sampel: kumpulan asisten pengajar bersama, [[peer-assessment|penilaian sejawat]] dengan bobot di bawah [[summative-assessment|ujian akhir]],, dan memanggil sebagian siswa secara bergilir ([[computing-assessment-genai-workshop-report-2026|Akbar dkk., 2026]]).
 - **Percakapan yang diskor mesin melunak di tempat pewawancara menyediakan perancah.** [[challen-conversational-assessment-chat-exams-2026|Challen dan Zilles (2026)]] memisahkan pewawancara buta [[rubrics|rubrik]] dari evaluator tersembunyi; penilaian ulang buta atas 40 upaya sepakat pada 35% dan memberikan nilai tertinggi dua kali, sedangkan evaluator yang diterapkan memberikannya 20 kali.
 - Waktu adalah bagian dari desain, bukan hanya formatnya. Dalam studi satu kelompok selama lima belas minggu pada program tahun dasar, 54 siswa pada CEFR A2 hingga B1 berdebat setiap minggu dan dinilai dengan [[rubrics|rubrik]] argumen lisan empat poin pada minggu 1, minggu 4, dan akhir. Dua penilai pada kappa Cohen 0,82 menilai empat domain secara terpisah, 162 observasi masing-masing, dan domainnya menyimpang: kejelasan klaim naik dari 2,10 menjadi 2,78, penggunaan bukti tidak pernah meninggalkan rentang 2,14 hingga 2,20, dan organisasi logis turun dari 2,32 menjadi 2,05. Ujian lisan yang diberikan sekali menyampel domain mana pun yang kebetulan bergerak pada titik itu dalam semester ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+## Implikasi bagi Praktik
+
+- **Instruktur.** Putuskan apa yang disertifikasi penilaian lisan sebelum memilih format. Tugas yang meminta siswa memilih respons mengukur pengenalan, bukan tuturan reaktif, dan format semestinya mengikuti konstruknya alih-alih sebaliknya.
+- **Koordinator mata kuliah.** Hitung kebutuhan tenaga pengajarnya sebelum menjanjikan format itu. Dua puluh delapan jam kontak per semester untuk lima belas siswa adalah aritmetika yang membuat viva tetap jarang, dan penggunaan AI yang membantu adalah yang memangkas biaya itu — menghasilkan pertanyaan dari kiriman masing-masing siswa untuk ditelaah dosen — bukan yang menilai.
+- **Penguji.** Ikuti empat syarat kredibilitas ketika mengambil sampel: lebih dari satu penanya, sesi terekam dan dapat diaudit, jalur banding, dan sertifikator yang tidak ikut menelaah. Mengambil sampel dari karya siswa itu sendiri dapat dipertahankan; mencakup semuanya tidak terjangkau.
+- **Direktur program.** Perlakukan skor lisan sebagai masalah moderasi. Kesepakatan instruktur-dengan-model sebesar ICC 0.73 pada ujian tengah semester dan 0.60 pada ujian akhir bukan skala yang dapat dibandingkan antarkelas tanpa pemeriksaan.
+- **Pengembang fakultas.** Latih formatnya alih-alih menenangkan tentangnya. Kecemasan yang dihasilkan sebuah pertahanan bersifat sosial dan evaluatif, sehingga kondisi yang dapat diprediksi dan percobaan latihan berbuat lebih banyak daripada pengingat umum bahwa ujiannya berisiko rendah.
+
+## Di mana buktinya tipis
+
+Hampir setiap desain di sini adalah uji coba satu mata kuliah dengan sampel yang dipilih sendiri, dan formatnya berbeda dalam taruhan maupun dalam teknologi, yang mengacaukan format dengan konsekuensi. Tidak ada studi yang mengikuti siswa melewati mata kuliah itu untuk melihat apakah penilaian lisannya mengubah apa yang dapat mereka lakukan kemudian, dan tidak ada yang menguji dua format terhadap konstruk yang sama dengan kohort yang sama. Bias dikatalogkan alih-alih diukur: tantangan menurut gender, etnisitas, latar bahasa, dan disabilitas disebutkan dari praktik, dan tidak ada studi dalam set ini yang melaporkan ukuran efek untuk salah satunya. Angka reliabilitas yang ada berasal dari satu uji coba asinkron dan satu uji coba kejuruan, dan keduanya tidak melaporkan studi generalisabilitas lintas tugas, penilai, dan kesempatan, padahal itulah desain yang dibutuhkan sebuah skor untuk sertifikasi.
 
 ## Miskonsepsi Umum
 

@@ -8,9 +8,9 @@ level: [graduate, higher ed]
 confidence: medium
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
 connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026]
-updated: "2026-11-24T14:04:29-05:00"
+updated: "2026-12-12T19:55:55-05:00"
 translation_of: "concepts/graduate-education"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -119,18 +119,18 @@ Pendidikan pascasarjana mewarisi masalah sektor luas tentang integritas, [[asses
 - Putuskan apa yang diukur esai pribadi sebelum memutuskan apa yang dilakukan tentang AI; jika keaslian penting, nilai menulis dalam kondisi yang tidak dapat didelegasikan pelamar.
 - Ganti kontrak [[ai-detection|deteksi]] dengan bukti proses: percakapan tersupervisi, refleksi per orang, dan sidang yang meminta setiap kandidat menjelaskan kontribusinya.
 
-## Miskonsepsi Umum
-
-- **"Dukungan keputusan AI mengajarkan pertimbangan klinis."** Studi patologi mengukur akurasi dengan anotasi ditampilkan, dalam urutan tetap tanpa-bantuan-kemudian-berbantuan, dan menemukan 3,9% diagnosis yang benar dibalik. Retensi tidak diuji.
-
-- **"Deteksi menyelesaikan kepengarangan."** Tidak ada yang menyaring esai penerimaan, yet pelamar diberi penalti melalui kesan pembaca, dan ambang detektor dikalibrasi untuk tingkat positif palsu di bawah 1% sebelum ChatGPT ada.
-
-- **"AI dapat mengganti fasilitator tanpa biaya."** Keuntungan pilihan ganda setara dalam pembelajaran berbasis masalah yang dipandu AI, tetapi pemikiran kritis dan proses kelompok tidak, dan hanya 15,8% dosen yang disurvei telah menulis kebijakan penggunaan AI apa pun.
-
-- **"[[ai-literacy|Literasi AI]] pascasarjana berarti kemahiran alat."** Kerangka pascasarjana memisahkan fondasi kognitif, keterampilan operasional, pemikiran tingkat tinggi, refleksi metakognitif, dan tanggung jawab etis.
-
 ## GenAI dalam pengembangan doktoral
 
 Program doktoral mengadopsi GenAI dalam dua arah sekaligus, sebagai instrumen riset dan sebagai sesuatu yang harus dipelajari kandidat untuk diajarkan, dan sebuah studi penelitian tindakan partisipatori 2026 di Kuba menguji apakah satu rangkaian dapat melayani keduanya. Tiga puluh empat kandidat doktoral yang juga mengajar menempuh satu model terpadu (model Dr. I.D.E.A.) tempat riset, kompetensi digital ber-bantuan AI, dan pedagogis-kreatif dilatihkan pada tugas autentik yang sama. Semua 34 mengintegrasikan GenAI ke dalam sebuah mata kuliah, 26 mempertahankan redesain terdokumentasi selama setidaknya tiga minggu, dan 25 masih menggunakan praktik ber-bantuan AI pada tindak lanjut.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez and Estrada Molina, 2026]])
 
 Keuntungan kompetensi yang dilaporkan sendiri (d = 1,69 hingga 2,10) harus dibaca sebagai perubahan yang dipersepsikan tanpa kelompok perbandingan; kontribusi yang tahan lama adalah lapisan operasionalnya, kategori penggunaan yang dibangun bersama, buku catatan penggunaan AI individual, dan verifikasi wajib dalam basis data terindeks.
+
+## Miskonsepsi Umum
+
+- **"Dukungan keputusan AI mengajarkan pertimbangan klinis."** Studi patologi mengukur akurasi dengan anotasi ditampilkan, dalam urutan tetap tanpa-bantuan-kemudian-berbantuan, dan menemukan 3,9% diagnosis yang benar dibalik. Retensi tidak diuji.
+
+- **"Deteksi menyelesaikan kepengarangan."** Tidak ada yang menyaring esai penerimaan, namun pelamar diberi penalti melalui kesan pembaca, dan ambang detektor dikalibrasi untuk tingkat positif palsu di bawah 1% sebelum ChatGPT ada.
+
+- **"AI dapat mengganti fasilitator tanpa biaya."** Keuntungan pilihan ganda setara dalam pembelajaran berbasis masalah yang dipandu AI, tetapi pemikiran kritis dan proses kelompok tidak, dan hanya 15,8% dosen yang disurvei telah menulis kebijakan penggunaan AI apa pun.
+
+- **"[[ai-literacy|Literasi AI]] pascasarjana berarti kemahiran alat."** Kerangka pascasarjana memisahkan fondasi kognitif, keterampilan operasional, pemikiran tingkat tinggi, refleksi metakognitif, dan tanggung jawab etis.

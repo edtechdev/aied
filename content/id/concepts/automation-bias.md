@@ -1,7 +1,7 @@
 ---
 title: "Bias Otomasi"
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:19:19-05:00"
+updated: "2026-12-12T19:59:16-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: "concepts/automation-bias"
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,8 @@ Sebagian besar korpus mendaftar bias otomasi dalam model ancaman tanpa mengujiny
 Bias yang berbeda berada pada keluaran, bukan pada pengguna. Di Esmeraldas, Ekuador, 90 pelaku pendidikan dan komunitas menggambarkan alat citra mengubah warna kulit, tekstur rambut, dan ciri wajah peserta Afro-Ekuador, seorang di antaranya menyebutnya "suatu bentuk rasisme, meskipun itu digital" — kerugian representasional yang tidak dicatat metrik akurasi mana pun ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 Sebuah eksperimen pendidikan kedokteran gigi hanya memanipulasi label sumber pada rekomendasi yang identik dan menemukan tingkat kepatuhan serta koreksi yang berdekatan pada atribusi AI dan fakultas, dengan estimasi yang terlalu tidak presisi untuk menetapkan kesetaraan ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic dkk. (2026)]]).
+
+[[automation-bias-human-ai-review-2025|Romeo dan Conti (2025)]] berargumen bahwa konstruk ini diperlakukan sebagai satu galat padahal ia dua. Galat komisi menerima saran yang salah; galat omisi gagal bertindak ketika sistem tetap diam. Di seluruh 35 studi, keahlian memangkas galat komisi sementara membiarkan galat omisi tetap datar — dalam satu studi atas 27 radiolog, penerimaan alarm palsu turun dari 79,7% menjadi 19,8% — dan pengguna lebih sulit mendeteksi kelalaian AI daripada alarm palsu, itulah sebabnya sebuah penjelasan dapat memperbaiki yang pertama dan tidak dapat menjangkau yang kedua.
 
 ## Ketika buktinya tipis, campur aduk, atau terbalik
 

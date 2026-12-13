@@ -10,9 +10,9 @@ connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 audience: [learners]
 confidence: high
-updated: "2026-12-10T19:56:00-05:00"
+updated: "2026-12-12T19:55:33-05:00"
 translation_of: "concepts/agency"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -152,6 +152,8 @@ Pembingkaian yang erat terkait adalah **agensi epistemik relasional** ([[du-yuan
 ## Bukti terkini
 
 Sebuah studi kualitatif 2026 atas 30 guru EFL Tiongkok menambahkan uraian tingkat episode: agensi dipertahankan ketika guru memegang otoritas evaluatif dan keputusan sambil mendelegasikan kerja generatif, dan terkikis ketika mereka menerima keluaran yang alasannya tidak dapat mereka justifikasi. Frekuensi penggunaan tidak memprediksi pola itu; pengguna harian menggambarkan kedua jalur. Studi itu memisahkan keputusan berbantuan AI (guru dapat menjelaskan pilihannya) dari keputusan yang dipimpin AI (alasannya mengikuti keluaran model), yang mempertajam uraian agensi sebagai otoritas alih-alih kemandirian. Lihat [[zu-teacher-autonomy-human-ai-efl-2026]].
+
+Pengodean kemitraan atas tuturan 19 mahasiswa pendidikan tinggi tentang kerja dengan AI generatif menemukan interaksi yang dipimpin pembelajar mendominasi: 397 dari 602 pernyataan menggambarkan siswa menetapkan tugas dan mengonsultasikan model, berbanding 148 ketika model yang memimpin dan 57 episode kolaboratif [[porat-learner-genai-partnership-2027|Porat et al.]]. Pola mana yang muncul lebih mengikuti tuntutan tugas daripada siswanya, sehingga kepemimpinan atas pekerjaan berpindah bersama tugas alih-alih bersama orangnya.
 
 ## Miskonsepsi umum
 

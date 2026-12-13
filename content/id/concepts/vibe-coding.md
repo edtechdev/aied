@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-12T20:01:58-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ Janji pengembangan pengguna akhir vibe coding adalah soal siapa yang dapat memba
 ## Pembelajaran, Agensi, dan Risiko Ketergantungan Berlebih
 
 Vibe coding membuka kembali pertanyaan inti tentang apa yang dipelajari ketika AI mengotomasi implementasi. Karena pengguna tidak membaca kode, ia harus memercayai perilaku model, yang menjadikan vibe coding kasus berisiko tinggi dari ketegangan antara [[agency|agensi]] dan [[cognitive-offloading|ketergantungan berlebih]] yang mengalir melalui pemrograman berbantuan AI. Kurikulum merespons dengan bergeser dari mengajarkan implementasi menuju mengajarkan cara mengarahkan, memverifikasi, dan mengaudit artefak buatan AI (lihat [[reshaping-cs-education-genai|membentuk ulang sarjana ilmu komputer]] dan [[agentic-ai|rekayasa perangkat lunak agensik]]). Vibe coding juga mengubah posisi epistemik pembelajar: keberhasilan bergantung lebih sedikit pada menulis kode daripada pada mengungkap niat secara tepat dan mengevaluasi perilaku terhadap tujuan, kompetensi yang lebih dekat ke [[computational-thinking|berpikir komputasional]] dan penulisan terstruktur daripada penguasaan sintaksis tradisional.
+
+Apa yang seharusnya dihitung sebagai pekerjaan siswa ketika tujuan belajarnya adalah [[physics-education|fisika]]? Dalam pracetak konseptual, [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] mengusulkan agar siswa sekolah menengah atas menetapkan hubungan dalam suatu model, mendelegasikan pembuatan kode, dan menguji hasilnya terhadap pengetahuan domain. Seorang instruktur dapat menilai sebuah prediksi, uji yang dipilih siswa, dan penjelasan mereka atas suatu ketidaksesuaian. Apakah ini menumbuhkan pemahaman yang dapat ditransfer masih belum diuji.
 
 Batas kedua muncul dalam proses membangunnya sendiri: menghilangkan hambatan pengodean dapat membiarkan beban diagnosis tak tersentuh. Dua studi kasus teknik meminta seorang instruktur membangun [[simulation|simulasi]] web berfungsi untuk sistem manajemen termal baterai dan tiga protokol ARQ dengan meng-prompt Gemini dalam bahasa biasa dalam beberapa jam ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]]). Kesalahan paket duplikat lalu bertahan melalui prompt berulang, termasuk satu yang menyatakan perilaku yang dibutuhkan. Ia baru diperbaiki ketika instruktur menalar dari perilaku protokol menuju interval timeout yang tidak memadai, parameter yang tidak pernah diekspos antarmuka. Efek kedua simulasi terhadap pembelajaran tidak diukur, sehingga laporan itu menetapkan kelayakan, bukan efektivitas.
 

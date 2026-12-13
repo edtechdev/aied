@@ -4,9 +4,9 @@ created: "2026-09-20T12:39:59-04:00"
 type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
-updated: "2026-12-10T20:21:31-05:00"
+updated: "2026-12-12T20:01:02-05:00"
 translation_of: "concepts/latent-profile-analysis"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Tidak ada satu statistik pun yang memilih solusinya; korpus memperlakukan retens
 
 - **Pemeriksaan rasio kemungkinan yang justru dilewatkan korpus ini.** [[ai-attitude-latent-profiles-career-development-2026|Song dkk. (2026)]] mempertahankan empat profil (entropi 0.824) dari 379 mahasiswa bisnis dan melaporkan keputusan Lo–Mendell–Rubin: signifikan pada empat (p = 0.035) dan tidak signifikan pada lima (p = 0.376).
 - **Retensi yang dipertahankan dengan solusi pesaing dan uji rasio kemungkinan.** [[suria-martinez-academic-self-efficacy-motor-disabilities-2026|Suriá-Martínez dkk. (2026)]] melaporkan bahwa solusi empat profil lebih cocok untuk 102 siswa tetapi tidak meningkat secara signifikan dan meninggalkan kelas terkecil pada 12.7 persen, sehingga mereka mempertahankan tiga profil (entropi .89) alih-alih model yang lebih baik secara numerik. Melaporkan solusi yang kalah dan apa yang mendiskualifikasinya adalah yang membuat jumlah kelas yang dipertahankan menjadi pertimbangan yang dapat diperiksa pembaca, dan ukuran penggunaan AI 12 butir yang dirancang khusus untuk studi itu — divalidasi pada sampel terpisah berisi 85 yang disebut para penulis sebagai pendahuluan — menandai batas lain dari buktinya.
+
+- **Model terkendala dapat dipertahankan dengan memasangnya kembali lebih bebas.** López-Costa dan rekan-rekan melaporkan nilai p BLRT yang terpaku pada batas bawah yang sama untuk solusi-solusi berdampingan, sehingga uji itu tidak dapat memisahkan lima profil dari enam ([[lopez-costa-teacher-ai-data-literacy-profiles-2026|López-Costa, Donate-Beby & Amo-Filvà, 2026]]). Solusi lima profil mereka berasal dari membandingkan spesifikasi kovarians-nol (entropi 0.914) dengan spesifikasi yang lebih bebas yang lebih cocok (BIC −1409.15 berbanding −1305.93) tetapi menyisakan delapan guru di kelas terkecilnya. Penugasan modal sepakat 83.06% (indeks Rand terkoreksi 0.554), sehingga dua profil periferal tetap sementara alih-alih mengendap sebagai tipe yang stabil.
 
 Laporkan perbandingannya, bukan hanya pemenangnya: halaman yang menyatakan "kami mempertahankan lima profil" tanpa solusi pesaing, nilai entropi, dan ukuran profil terkecil tidak memberi pembaca cara untuk menilai pilihannya.
 

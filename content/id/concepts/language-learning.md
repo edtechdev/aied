@@ -9,9 +9,9 @@ ethics: [equity-in-ai-education]
 discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
-updated: "2026-12-10T18:55:00-05:00"
+updated: "2026-12-12T19:58:24-05:00"
 translation_of: "concepts/language-learning"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ Kualitas desain, bukan frekuensi penggunaan, yang membawa efek motivasional pada
 **Pengajaran tata bahasa dengan GenAI bekerja melalui revisi, bukan komentar.** Dalam kuasi-eksperimen sepuluh minggu dengan 88 mahasiswa EFL Ethiopia, siklus draf–prompt–refleksi–revisi meningkatkan tata bahasa (η² = 0.499) dan tulisan secara keseluruhan, dan skor konten naik meskipun prompt itu melarang umpan balik konten ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa & Abo, 2026]]).
 
 Pembelajar yang memakai chatbot yang sama tidak meregulasi pembelajaran tata bahasa dengan cara yang sama. Dalam modul DeepSeek 10 minggu dengan 55 mahasiswa EFL Tiongkok, tiga profil kognitif-motivasional menghasilkan jaringan strategi yang berbeda: kelompok germane tinggi menjalankan siklus eksplisit–pemantauan–implisit–umpan balik yang tertutup, kelompok beban tinggi berputar antara latihan implisit dan umpan balik korektif, dan kelompok beban rendah yang kecil tetap berpusat pada perencanaan ([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang dan Hao, 2026]]). Para penulis mengusulkan pemeriksaan singkat atas kesulitan yang dipersepsikan dan kepuasan kebutuhan untuk memutuskan pembelajar mana yang memerlukan rutinitas prompt yang lebih terstruktur.
+
+Sebuah tinjauan cakupan atas 263 studi terindeks SSCI tentang agen AI untuk pembelajaran bahasa menemukan keluaran meningkat tajam setelah 2023 dan bergeser dari sistem dialog serta tutor cerdas menuju agen generatif yang berorientasi umpan balik [[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra dan Jaliliy]]. Studi desain dan pengembangan lebih banyak daripada studi eksperimental, 172 berbanding 99, dan bahasa Inggris mendominasi bahasa yang diteliti dengan 219 catatan. Bidang ini mendokumentasikan alatnya lebih menyeluruh daripada pembelajarannya.
 
 ## Implikasi bagi pengajar bahasa
 

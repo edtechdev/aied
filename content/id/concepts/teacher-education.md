@@ -8,9 +8,9 @@ audience: [instructors]
 discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
-updated: "2026-12-10T19:47:42-05:00"
+updated: "2026-12-12T19:56:22-05:00"
 translation_of: "concepts/teacher-education"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -102,7 +102,11 @@ Temuan kunci di seluruh riset pendidikan guru adalah jeda antara apa yang *diuta
 
 Di luar konten dan keyakinan, persiapan guru makin banyak memakai **kelas simulasi** untuk praktik langsung yang dapat diskalakan. [[educasim-cs1-instructional-practice|EducaSim]] memakai agen siswa generatif (dengan persona, memori berlandas mata kuliah, dan orakel tutur [[llm|model bahasa besar]]-sebagai-juri) untuk menyimulasikan sesi kelompok kecil bagi calon guru dalam mata kuliah CS1 yang melayani ~20,000 siswa. Diterapkan sebagai alat persiapan opsional di 254 sesi (rata-rata ~16 menit), ia menyediakan praktik role-play berbiaya rendah (\$0.05–\$0.10/sesi) dengan umpan balik pasca-sesi terstruktur (statistik waktu bicara, perilaku instruksional yang diidentifikasi LLM) dan prompt refleksi diri. Ini melengkapi paradigma [[simulating-students|mensimulasikan siswa]]: pembelajar simulasi melayani bukan hanya evaluasi tetapi juga persiapan guru yang eksperiensial dan berfrekuensi tinggi, terutama untuk mata kuliah daring masif yang tidak dapat menjangkau coaching langsung pada skala itu. Contoh spesifik mata pelajaran adalah **Student GPT** ([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang & Zhang 2025]]), chatbot ChatGPT kustom yang memerankan siswa sekolah menengah dengan miskonsepsi penalaran rasio yang umum; calon guru matematika menengah berlatih mendiagnosis dan meremediasi miskonsepsi itu dalam interaksi personal berisiko rendah di dalam mata kuliah metodologi, menunjukkan bagaimana role-play [[generative-ai|GenAI]] yang ringan dapat mendukung pengajaran berbasis praktik.
 
-37 calon guru matematika dan sains sekolah menengah berlatih dengan [[simulating-students|agen siswa virtual]] yang dapat bergeser dari peran siswa ke peran co-analis, dalam dua sesi sekitar dua jam di dunia multipemain. Pada tes pengetahuan dan keterampilan berbasis skenario 10 butir mereka memperoleh keuntungan moderat, t(35) = 2.40, d = 0.40; pada [[self-efficacy|efikasi diri]] mengajar mereka memperoleh keuntungan pada d = 0.74. Tidak ada kondisi pembanding. Angka yang lebih besar milik kepercayaan diri, sehingga program yang membacanya sebagai persiapan akan menghitung hasil yang lebih mudah ([[ke-role-fluid-ai-partnership-skills-2026|Ke dkk., 2026]]).
+Dalam sebuah studi tentang kemitraan dengan peran yang lentur, 37 calon guru matematika dan sains sekolah menengah berlatih dengan [[simulating-students|agen siswa virtual]] yang dapat bergeser dari peran siswa ke peran co-analis, dalam dua sesi sekitar dua jam di dunia multipemain. Pada tes pengetahuan dan keterampilan berbasis skenario 10 butir mereka memperoleh keuntungan moderat, t(35) = 2.40, d = 0.40; pada [[self-efficacy|efikasi diri]] mengajar mereka memperoleh keuntungan pada d = 0.74. Tidak ada kondisi pembanding. Angka yang lebih besar milik kepercayaan diri, sehingga program yang membacanya sebagai persiapan akan menghitung hasil yang lebih mudah ([[ke-role-fluid-ai-partnership-skills-2026|Ke dkk., 2026]]).
+
+Studi kedua menemukan alasannya pada desain persiapan alih-alih pada ukurannya. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya dkk. (2026)]] memetakan modul berpikir komputasional lima minggu berisi aktivitas AI terhadap SQD2: 39 calon guru sekolah dasar memperoleh eksplorasi berulang atas alat AI, diskusi reflektif, dan desain kolaboratif, tetapi tidak ada aktivitas di mana mereka mengajarkan AI kepada anak-anak atau melihat respons pembelajar. Efikasi diri mengajar AI personal naik dari 22.08 menjadi 31.56 pada skala sembilan butir, sementara kedua subskala harapan hasil bergerak kurang dari satu poin dan keduanya tidak signifikan. Pembacaan mereka: kepercayaan diri tumbuh di mana pun modul menyediakan pengalaman, sedangkan harapan hasil — keyakinan bahwa pengajaran mengubah apa yang dipelajari siswa — membutuhkan bagian siklus yang justru ditinggalkan modul itu.
+
+Metodologi Q dengan 42 guru dalam jabatan menghasilkan tiga sudut pandang tentang siapa yang harus memutuskan kapan AI generatif masuk ke desain instruksional [[ozmen-teacher-pedagogical-decisions-genai-2026|Özmen]]. Dua sudut pandang mempertahankan otoritas manusia sambil menerima delegasi atas tugas yang terbatas; satu memperlakukan AI sebagai penggerak pertama dalam eksekusi tanpa menyerahkan keputusan akhir. Ketiganya menolak gagasan bahwa evaluasi adalah pekerjaan murah, yang secara implisit diasumsikan banyak kebijakan penilaian.
 
 ## Implikasi bagi pendidik guru
 

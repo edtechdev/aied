@@ -8,9 +8,9 @@ level: [primary education, k 12]
 confidence: medium
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, ai-elementary-language-education-review-2026, age-tiered-ai-literacy-guidebooks-2026]
-updated: "2026-12-10T19:05:00-05:00"
+updated: "2026-12-12T20:04:58-05:00"
 translation_of: "concepts/primary-education"
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -43,7 +43,7 @@ Anak memiliki keterampilan papan ketik terbatas, [[metacognition|metakognisi]] y
 
 ## Apa yang dapat didukung basis bukti
 
-- **Literatur luas tetapi dangkal.** Tinjauan 31 studi AI dalam [[language-learning|pendidikan bahasa]] dasar dari 2013 hingga 2025 menemukan pekerjaan terkonsentrasi pada bicara, literasi, dan kosakata, dengan tata bahasa, pemahaman mendengar, dan bahasa isyarat nyaris tidak diteliti. Sebagian besar [[qualitative-research|kualitatif]] atau [[mixed-methods-research|metode campuran]], dengan sampel sedang dan tanpa pita kelas.
+- [[ai-elementary-language-education-review-2026|Hamasha, Boulhrir, dan Tiernan]] menelaah 31 studi [[language-learning|pendidikan bahasa]] dasar. Bicara, literasi, dan kosakata menerima perhatian paling banyak. Sedikit studi membahas tata bahasa, pemahaman menyimak, atau bahasa isyarat, dan sebagian besar menggunakan [[qualitative-research|kualitatif]] atau [[mixed-methods-research|metode campuran]] tanpa menyebut kelasnya. Sekolah yang memilih aktivitas menyimak untuk siswa kelas satu sebaiknya mencari bukti tentang keterampilan dan kelompok usia itu.
 
 - **Uji bahasa dasar terkuat bersifat sederhana.** Sebuah [[meta-analysis-systematic-review|tinjauan lingkup]] atas 119 laporan tentang alat bermediasi AI dalam bahasa Inggris dasar mencakup satu [[rct|uji acak]] klaster dengan 217 [[multilingual-learning|pembelajar bahasa Inggris]] kelas dua. Ia menemukan ukuran efek 0,38 pada kata yang diajarkan dan efek tidak signifikan pada kosakata terstandar dan [[reading-education|pemahaman bacaan]] ([[li-zhou-ai-tools-primary-english-scoping-review-2026|Li and Zhou, 2026]]).
 
@@ -102,6 +102,8 @@ Desain yang menjangkau beberapa untaian sekaligus adalah mungkin. Anak berusia d
 Pengajaran mengikuti logika konstruksionis, tetapi dengan agen alih-alih kertas. Agen muncul pada 15 dari 25 studi, perangkat berfokus perangkat lunak pada 8, dan aktivitas tanpa perangkat pada 3; Teachable Machine, Jibo, Cozmo, dan Alexa memungkinkan anak melatih model tanpa menulis kode. Dari 16 studi yang menyebut kerangka, 8 menggunakan konstruksionisme atau konstruktivisme dan 6 menggunakan model ARCS. Para peninjau mempertanyakan urutan umum yang mengajarkan pengodean berbasis aturan sebelum pembelajaran berbasis data, karena pembelajaran mesin meminta anak memilih contoh alih-alih menulis aturan.
 
 Apa yang dihitung sebagai bukti lebih tipis daripada apa yang diajarkan. Survei muncul pada 19 dari 25 studi, sering sebagai butir sekali tulis tentang kesiapan atau niat, dan hanya 15 dari 25 yang melaporkan hasil belajar apa pun. Wawancara (11) dan [[rubrics|rubrik]] artefak (8) adalah tempat pemahaman konseptual muncul. Inilah basis di bawah skala [[self-assessment|penilaian diri]] tervalidasi di atas: instrumen baik untuk kompetensi yang dipersepsikan, dalam literatur yang jarang menguji kompetensi yang didemonstrasikan.
+
+Penerimaan dan pembelajaran juga menuntut pertanyaan yang berbeda. Di Taiwan, [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang, dan Wu]] menemukan bahwa siswa berusia 9–12 tahun menilai buku panduan AI tingkat dasar lebih positif daripada penilaian siswa yang lebih tua atas edisi berbeda setelah sekitar 30 menit penggunaan. Usia, edisi, dan bimbingan guru bervariasi bersamaan. Sekolah dapat memakai penilaian itu untuk memilih aktivitas yang akan diujicobakan, lalu memeriksa apa yang dapat dilakukan anak-anak secara mandiri.
 
 Peta sistematis penelitian sains dasar sampai pada masalah yang sama dari korpus berbeda. Di antara 103 publikasi terindeks Scopus dari 2023 hingga awal 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita and Putra (2026)]] menemukan hasil melebar ke wilayah afektif dan regulatif sementara hasil epistemik tetap tipis. Sedikit studi bertanya apakah anak dapat memisahkan observasi dari inferensi atau menilai batas klaim yang dihasilkan AI. Peringatan penilaian mereka khas pita ini: tugas kinerja dasar atas menghasilkan penjelasan sebagian, gambar, dan gestur, dan penilai yang menandai jawaban yang produktif secara perkembangan sebagai salah menghapus nilai formatifnya. Kontributor pada kedua literatur berkonsentrasi di Tiongkok, Amerika Serikat, dan Hong Kong, dan tinjauan dasar menambahkan kesenjangan gender, dengan anak laki-laki melaporkan keyakinan dan kesiapan lebih banyak (Dai et al., 2020, sebagaimana dilaporkan dalam Yim and Su).
 

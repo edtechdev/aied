@@ -10,9 +10,9 @@ connected_faqs: [ai-help-hurt-collaborative-learning, group-work-ai]
 audience: [instructors, learners]
 level: [higher ed]
 confidence: high
-updated: "2026-12-10T20:21:31-05:00"
+updated: "2026-12-12T19:59:34-05:00"
 translation_of: "concepts/group-work"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,7 @@ Kerja kelompok menempati posisi yang khas dalam [[higher-ed|pendidikan tinggi]] 
 
 ## Mengapa kerja kelompok sulit secara desain
 
-- **Penumpang gratis dan kemalasan sosial.** Sebagian anggota mengurangi kontribusinya dan beban kerja dialihkan kepada rekan yang lebih terlibat. Cakupan tugas, ukuran kelompok, dan [[writing-education|komposisi]] menaikkan kemungkinannya; mekanisme akuntabilitas dan efikasi kelompok menurunkannya.
+- **Penumpang gratis dan kemalasan sosial.** Sebagian anggota mengurangi kontribusinya dan beban kerja dialihkan kepada rekan yang lebih terlibat. Cakupan tugas, ukuran kelompok, dan komposisi menaikkan kemungkinannya; mekanisme akuntabilitas dan efikasi kelompok menurunkannya.
 - **Akuntabilitas bersifat relasional sekaligus struktural.** Di Hong Kong — tempat salah satu studi penilaian kelompok dalam basis pengetahuan ini dilakukan — mahasiswa [[undergraduate-education|sarjana]] sering memilih untuk *tidak* melaporkan penumpang gratis demi menjaga hubungan interpersonal, dan menyelesaikan pekerjaan itu sendiri alih-alih menghadapi masalahnya. Kapasitas [[agency|agensi pembelajar]] siswa karena itu dapat berbentuk mengejar nilai sambil menghindari konflik.
 - **Kolaborasi harus dirancang, bukan diasumsikan.** Ketika sebuah tugas dapat dipartisi menjadi subtugas yang independen, siswa mengambil jalur itu dan kelompok menjadi sekadar format pengumpulan alih-alih usaha intelektual bersama. [[chen-zou-genai-group-assessment-agency-2026|Chen dan Zou (2026)]] menemukan tiga dari lima belas kelompok mereka melakukan tepat hal ini — membagi pekerjaan, bekerja di "platform individual," dan tidak pernah menyatukan kapabilitas GenAI individual mereka bahkan ketika koherensi merupakan kriteria penilaian yang eksplisit.
 - **Proses versus produk.** Kerja kelompok paling kuat ketika prosesnya dinilai bersama luarannya, yang menuntut [[peer-assessment|penilaian sejawat]] atau perantara lain yang terlihat alih-alih satu artefak akhir.

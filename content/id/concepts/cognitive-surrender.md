@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-09T12:30:00-05:00"
-updated: "2026-12-10T20:21:31-05:00"
+source_updated: "2026-12-11T14:10:00-05:00"
+updated: "2026-12-12T19:56:47-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
@@ -61,10 +61,12 @@ Tidak satu pun dari ketiganya merupakan kegagalan yang sama seperti [[deskilling
 | Konstruk | Pertanyaan inti | Mekanisme kerugian yang lazim | Di mana ia diukur |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|offloading kognitif]] | Berapa banyak kerja mental yang didelegasikan, dan apakah delegasi itu terkalibrasi? | Praktik yang tergeser: pembelajar melewati [[desirable-difficulties|gesekan yang bermanfaat]] yang membangun keterampilan | Waktu reaksi dan akurasi pada kondisi alat tersedia versus alat tidak tersedia; panel waktu respons |
-| [[ai-misuse-learning-harm|Ketergantungan berlebih]] | Apakah delegasi bersifat kronis dan tidak terkalibrasi alih-alih strategis? | Erosi keterampilan, hilangnya motivasi dan efikasi diri, utang literasi | Skala laporan diri, data log, kinerja pada tugas transfer tanpa bantuan |
+| [[cognitive-offloading|ketergantungan berlebih]] | Apakah delegasi bersifat kronis dan tidak terkalibrasi alih-alih strategis? | Erosi keterampilan, hilangnya motivasi dan efikasi diri, utang literasi | Skala laporan diri, data log, kinerja pada tugas transfer tanpa bantuan |
 | Penyerahan kognitif | Apakah [[evaluative-judgment|penilaian evaluatif]] pembelajar sendiri terlibat sebelum jawaban diterima? | Penerimaan keluaran yang salah tanpa pemeriksaan, kepercayaan diri yang menggelembung, hilangnya kepengarangan | Uji coba ketika saran AI benar versus keliru; perilaku penolakan dan verifikasi |
 
-Ketiganya berada pada satu tangga alih-alih saling menggantikan. Offloading sering produktif; ia berubah menjadi ketergantungan berlebih ketika berhenti bersifat strategis; penyerahan adalah versi ketika langkah evaluatif hilang. Pembedaan ini ditarik dalam praktik maupun teori: [[young-people-learning-generative-ai-rapid-review-2026|tinjauan cepat Sydney]] atas 271 makalah empiris tentang [[generative-ai|AI generatif]] di PreK-12 mengorganisasi perilaku siswa tepat ke dalam tiga kategori ini, yaitu penyerahan, offloading, dan [[agency|agensi]], dan menyebarkannya ke dimensi kognitif, [[metacognition|metakognitif]], dan afektif. [[du-yuan-epistemic-dependence-2026|Du dan Yuan (2026)]] menarik batas yang sama dari sisi lain: bantuan instrumental menghasilkan keluaran, bantuan yang mengandung penilaian memasok *standar untuk menilai keluaran*, dan hanya jenis kedua yang secara andal menggeser pekerjaan yang mengembangkan keahlian. Enam kriteria mereka, yaitu keterbantahan, keterpulihan, transfer, ketertelusuran, tanggung jawab terdistribusi, dan pluralitas epistemik, merupakan diagnostik penyerahan dan bukan ukuran penggunaan.
+Tangga itu sendiri didefinisikan pada [[cognitive-offloading|offloading kognitif]]: offloading sering produktif, ia berubah menjadi ketergantungan berlebih ketika berhenti bersifat strategis, dan penyerahan adalah versi ketika langkah evaluatif hilang. Baris-baris di atas mencatat apa yang berubah pada setiap langkah.
+
+Pembedaan ini ditarik dalam praktik maupun teori: [[young-people-learning-generative-ai-rapid-review-2026|tinjauan cepat Sydney]] atas 271 makalah empiris tentang [[generative-ai|AI generatif]] di PreK-12 mengorganisasi perilaku siswa tepat ke dalam tiga kategori ini, yaitu penyerahan, offloading, dan [[agency|agensi]], dan menyebarkannya ke dimensi kognitif, [[metacognition|metakognitif]], dan afektif. [[du-yuan-epistemic-dependence-2026|Du dan Yuan (2026)]] menarik batas yang sama dari sisi lain: bantuan instrumental menghasilkan keluaran, bantuan yang mengandung penilaian memasok *standar untuk menilai keluaran*, dan hanya jenis kedua yang secara andal menggeser pekerjaan yang mengembangkan keahlian. Enam kriteria mereka, yaitu keterbantahan, keterpulihan, transfer, ketertelusuran, tanggung jawab terdistribusi, dan pluralitas epistemik, merupakan diagnostik penyerahan dan bukan ukuran penggunaan.
 
 ## Kerangka Tiga Sistem
 

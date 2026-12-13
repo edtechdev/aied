@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-10T20:21:31-05:00"
+updated: "2026-12-12T20:01:50-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ Studi kedua lebih besar dan lebih diagnostik. Eksperimen terpreregistrasi dengan
 
 Pasangan itu adalah bukti terkuat yang tersedia, dan batas-batasnya perlu dinyatakan. Keduanya berjangka pendek dan spesifik tugas, keduanya menyangkut latihan alih-alih kerja profesional, dan tidak satu pun mengikuti siapa pun melewati satu sesi tes.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali dkk. (2025)]] memetakan kehilangan itu ke kerangka kompetensi profesi itu sendiri. Dengan menelaah literatur kedokteran terhadap kompetensi PACES Royal Colleges, mereka menemukan 12 dari 17 kekhawatiran yang dilaporkan jatuh pada keterampilan klinis yang bernama — pemeriksaan fisik, diagnosis diferensial, pertimbangan klinis, komunikasi — dan sisanya berada di luar kategori kompetensi mana pun, dalam kerja operasional dan kerja yang khas AI. Mekanisme mereka adalah hilangnya kesempatan, bukan kemalasan: peserta pelatihan kehilangan campuran kasus yang dahulu membangun keterampilan itu, sehingga defisitnya berada pada sistem pelatihan, bukan pada individunya.
+
 ## Tangga: langkah mana yang boleh diserahkan seseorang
 
 [[prior-knowledge|Pengetahuan awal]] menentukan apakah suatu tugas bersifat tingkat lebih tinggi atau rutin bagi orang yang mengerjakannya. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] membangun *offloading ladder* atas pengamatan itu: seiring pengalaman menumpuk, lebih banyak langkah menjadi rutin dan dapat didelegasikan, membebaskan waktu untuk pekerjaan yang dihargai pendidikan. Tangga itu berhenti pada inti yang harus terus dikerjakan seseorang untuk mencapai [[evaluative-judgment|pertimbangan evaluatif]] atas keluaran alat.
@@ -83,6 +85,8 @@ Studi keempat mereka memperumit rasa aman itu. Ketika ditanya secara langsung, p
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] menamai ulang masalah itu dalam [[medical-education|pendidikan kedokteran]] sebagai misklasifikasi alih-alih penyalahgunaan, dan memecah kegagalannya menjadi de-skilling, never-skilling dan mis-skilling. Kerangka SCAN mereka menanyakan mode interaksi mana yang dapat ditanggung suatu tugas, yang menempatkan keputusan pada tingkat orang dan tugas alih-alih pada tingkat kohort.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila dkk. (2023)]] melacak lingkar itu di dalam satu firma akuntansi. Perangkat lunaknya menangani selisih depresiasi secara senyap, para akuntan kehilangan kemampuan menghitungnya, dan yang mendorong kehilangan itu adalah keandalan alih-alih kegagalan: sistemnya benar, sehingga tidak ada yang memeriksa, dan kebiasaan memeriksa menyusut. Uraian mereka tentang remedinya adalah yang penting bagi desain, karena konduksi yang penuh kesadaran membayar setelah jeda sementara ketergantungan membayar sekarang, sehingga di mana pun tidak ada yang mengimbanginya, lingkar cepat yang menanggung bebannya.
+
 ## Kesenjangan pengukuran
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] menamai apa yang hampir tidak diukur siapa pun: apa yang terjadi setelah asisten ditarik selama berhari-hari atau berminggu-minggu. Makalah itu mengusulkan kurva washout dengan parameter yang dapat diestimasi, empat hasil kualitatif (pantulan elastis, dataran parsial, perancah laten, pemulihan berlebih) dan enam prediksi yang dapat difalsifikasi. Makalah itu tidak melaporkan data sendiri. [[favero-critical-ai-tutors-empower-enslave-2025|Makalah posisi Favero (2025)]] menetapkan kosakata yang diuji oleh studi-studi sesudahnya, memperingatkan tentang generasi pembelajar yang atrofi secara kognitif tanpa menawarkan bukti tentang adanya generasi itu.
@@ -95,6 +99,8 @@ Alatnya tidak menentukan arah; mode interaksinya yang menentukan. Dalam survei a
 
 Dua mekanisme dapat diuji alih-alih bersifat aspirasional. Membuat konsekuensinya terlihat sebelum setiap pilihan memangkas offloading dan menaikkan keberhasilan tanpa bantuan di kemudian hari, yang mengubah keputusan itu sendiri menjadi pelajaran. Menuntut permintaan yang spesifik adalah yang lain: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] hanya campur tangan ketika sebuah pertanyaan terlalu kabur, dan mendefinisikan [[help-seeking|mencari bantuan]] yang tertarget berdasarkan komponen pengetahuan yang dibutuhkan seorang siswa dan jenis perancah yang diinginkannya.
 
+Siapa yang memperoleh manfaat adalah pertanyaan yang terpisah dari seberapa besar. Di delapan pertanyaan tentang dampak AI pada manusia, UK AI Security Institute memperkirakan dua konsekuensi distribusional dari pola penggunaan saat ini: melebarnya ketidaksetaraan antara siswa yang mengubah alat itu menjadi akselerasi dan mereka yang menyerah padanya, serta pergeseran kompetensi apa yang disinyalkan sebuah kredensial ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield dkk., 2026]]). Lembaga itu memperlakukan efek penarikan sebagai mapan dan kehilangan keterampilan permanen sebagai belum terbukti. Tidak satu pun dari kedua konsekuensi yang diperkirakan itu telah diukur pada tingkat kohort.
+
 Satu peringatan layak diletakkan di sini. [[hahn-ai-worked-examples-physics-undergraduate-2026|Sebuah contoh yang dikerjakan cerdas yang disampaikan chatbot]] dalam mata kuliah elektrodinamika [[undergraduate-education|sarjana]] tidak menghasilkan keunggulan belajar atas contoh statis; hanya kegunaannya yang naik. "Didukung AI" bukan dengan sendirinya bahan aktifnya.
 
 ## Menggunakan AI dengan baik adalah keterampilan yang harus diajarkan
@@ -102,6 +108,8 @@ Satu peringatan layak diletakkan di sini. [[hahn-ai-worked-examples-physics-unde
 Mengorkestrasi sistem manusia–AI adalah kapabilitas tersendiri, yang disebut kerangka Cognitive Commons sebagai Distributed Mastery. Itu tidak gratis, dan tidak bersifat umum. Literasi verifikasi memprediksi regulasi diri metakognitif dalam studi 533 siswa yang sama (.167) tetapi tidak memprediksi berpikir kritis atau pemecahan masalah secara langsung.
 
 Posisi yang jujur adalah bahwa [[ai-literacy|literasi AI]] menurunkan risiko tanpa menghapusnya. Bagian yang penting bersifat sempit dan dapat diajarkan: mengetahui apa yang harus didelegasikan, bagaimana memeriksa hasilnya, dan kapan berhenti bertanya. [[trust-calibration|Kalibrasi kepercayaan]] dan [[evaluative-judgment|pertimbangan evaluatif]] menamai kapabilitas yang sama dari arah lain, dan hasil umpan balik metakognitif menunjukkan bahwa prompt singkat pada saat pemilihan dapat menggerakkannya.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] menyatakan sasaran pengajarannya secara eksplisit untuk bedah. Lapisan yang dapat tererosi adalah pengawasan kognitif — menyadari bahwa sebuah overlay, prompt, atau peringatan itu salah — alih-alih kendali manual, sehingga override ditulis sebagai kompetensi bertingkat dengan perilaku yang dapat diamati, diskor dalam dua arah: menerima saran yang baik dan menolak yang buruk. Makalah itu adalah pandangan teoretis tanpa peserta pelatihan atau ukuran luaran, sehingga kurikulumnya adalah usulan, bukan intervensi yang teruji.
 
 ## Merancang untuk melawan deskilling
 

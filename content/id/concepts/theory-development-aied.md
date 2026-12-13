@@ -8,9 +8,9 @@ research_method: [literature review]
 page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
-updated: "2026-12-10T20:21:31-05:00"
+updated: "2026-12-12T20:05:18-05:00"
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -75,7 +75,7 @@ Luaran model itu naik ke status pengetahuan kolektif tanpa jaminan komunitas yan
 
 ## Memajukan teori mapan
 
-Karya lain memperluas teori yang ada ke konteks AI alih-alih mendirikan paradigma baru: karya [[critical-thinking-paradox-genai-learning-2026|paradoks berpikir kritis]] mengintegrasikan [[cognitive-offloading|teori beban kognitif]] dengan instruksi pengurangan beban ke dalam kerangka tiga tingkat; [[dollinger-equitable-assessment-ai-2026|penilaian yang adil]] mengemukakan ulang teori [[assessment|penilaian]] di bawah gangguan GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] merekonseptualisasi kerangka [[community-of-inquiry|Community of Inquiry]] itu sendiri: alih-alih membingkai GenAI sebagai alat, mitra dialog, atau "kehadiran keempat" yang spekulatif, mereka memosisikannya sebagai *kondisi epistemik* yang mengonfigurasi ulang bagaimana kehadiran kognitif, sosial, dan [[teacher-role|pengajaran]] dijalankan, dibuktikan, dan diatur — merumuskan ulang kehadiran CoI sebagai pencapaian sosioteksnis dari rakitan manusia–GenAI dan mengusulkan heuristik berbasis konfigurasi di mana keterlibatan GenAI dan kualitas inkuiri berhubungan secara bersyarat melalui akuntabilitas manusia. Sebagian besar dari ini adalah kerja kerangka konseptual ([[drummond-genai-business-schools-framework-2026|kerangka sekolah bisnis]], [[valid-student-simulation-llm-2026|simulasi valid]]) yang mengoperasionalkan teori untuk praktik.
+Karya lain memperluas teori yang ada ke konteks AI alih-alih mendirikan paradigma baru: karya [[critical-thinking-paradox-genai-learning-2026|paradoks berpikir kritis]] mengintegrasikan [[cognitive-load-theory|teori beban kognitif]] dengan instruksi pengurangan beban ke dalam kerangka tiga tingkat; [[dollinger-equitable-assessment-ai-2026|penilaian yang adil]] mengemukakan ulang teori [[assessment|penilaian]] di bawah gangguan GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] merekonseptualisasi kerangka [[community-of-inquiry|Community of Inquiry]] itu sendiri: alih-alih membingkai GenAI sebagai alat, mitra dialog, atau "kehadiran keempat" yang spekulatif, mereka memosisikannya sebagai *kondisi epistemik* yang mengonfigurasi ulang bagaimana kehadiran kognitif, sosial, dan [[teacher-role|pengajaran]] dijalankan, dibuktikan, dan diatur. Mereka merumuskan ulang kehadiran CoI sebagai pencapaian sosioteksnis dari rakitan manusia–GenAI dan mengusulkan heuristik berbasis konfigurasi di mana keterlibatan GenAI dan kualitas inkuiri berhubungan secara bersyarat melalui akuntabilitas manusia. Sebagian besar dari ini adalah kerja kerangka konseptual ([[drummond-genai-business-schools-framework-2026|kerangka sekolah bisnis]], [[valid-student-simulation-llm-2026|simulasi valid]]) yang mengoperasionalkan teori untuk praktik.
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin dan Chang (2026)]] memperluas [[self-regulated-learning|regulasi diri dalam belajar]] dan regulasi manusia–AI dengan menamai apa yang diatur siswa — standar, [[evaluative-judgment|pertimbangan evaluatif]], dan otorisasi kendali — alih-alih hanya apa yang dilakukan AI.
 

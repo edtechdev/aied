@@ -9,9 +9,9 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-updated: "2026-12-10T19:02:00-05:00"
+updated: "2026-12-12T19:56:37-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -125,12 +125,6 @@ Berpikir kritis bersinggungan dengan [[scaffolding|perancah]] (merancang dukunga
 
 - **Struktur kemitraan, bukan paparan, yang membawa asosiasi.** [[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun dan Toker (2026)]] memodelkan 891 mahasiswa AS dan Turki dengan teori sistem memori transaktif dan menemukan bahwa baik kemampuan berpikir yang dinilai sendiri maupun kepercayaan pada kemitraan AI tidak memprediksi pengejawantahan berpikir kritis secara langsung. Keduanya mengalir ke keakraban GenAI, yang kemudian hanya memprediksi dua perilaku: spesialisasi dan koordinasi kerja (b = 0.636) dan transformasi reflektif atas keluaran (b = 0.367). Perilaku tersebut memprediksi berpikir kritis (b = 0.230 dan b = 0.175) tanpa jalur langsung yang tersisa (CFI = 0.974, RMSEA = 0.048). Ini adalah versi tingkat mekanisme dari temuan nol yang berulang di bidang ini: jam penggunaan dan kompetensi yang dinilai sendiri bukan proksi berpikir kritis, dan apa yang diukur sebuah studi ketika bertanya tentang paparan adalah input bagi rantai itu, bukan hasilnya.
 
-## Miskonsepsi Umum
-
-- **"Prompt yang lebih baik menghasilkan berpikir kritis yang lebih baik."** **Kendali dialog terstruktur, bukan prompt yang lebih baik**, yang membedakan tutor kesalahan penalaran dari chatbot debat: mengarahkan setiap giliran melalui **deteksi niat berbasis Toulmin** yang melakukan pekerjaannya. Mekanismenya adalah struktur interaksi, bukan pilihan kata.
-- **"Penggunaan GenAI menaikkan berpikir kritis secara langsung."** Diuji terhadap mediator, jalur langsungnya tidak bertahan: kapasitas yang dibawa siswa ke [[feedback-literacy|literasi umpan balik]] adalah jalurnya, dan alat itu berada di hulu jalur tersebut.
-- **"Efek meta-analitik itu seragam."** Di **29 eksperimen**, GenAI menaikkan berpikir tingkat tinggi secara moderat (**g = 0.609**) dengan berpikir kritis pada **ES = 0.691**. Efek gabungan yang moderat atas intervensi yang heterogen mendukung kategori, bukan desain tertentu.
-
 ## Dua jalur, satu efek bersih
 
 Apakah penggunaan AI membantu atau merugikan berpikir kritis bergantung pada mekanisme mana yang diukur. Model persamaan struktural meta-analitik 2026 yang menggabungkan 31 studi dan 16.357 pembelajar menemukan **dua jalur tidak langsung dengan ukuran hampir sama yang berjalan ke arah berlawanan**: penggunaan AI menaikkan ketergantungan, yang menurunkan berpikir kritis (β = −0,212), dan menaikkan [[motivation|motivasi belajar]], yang menaikkan berpikir kritis (β = +0,217). Kedua jalur itu nyaris saling meniadakan - total β tidak langsung = 0,004 - menyisakan efek langsung positif kecil (β = 0,149) dan 40% varians terjelaskan.([[motivational-gain-trumping-cognitive-offloading-2026|Wang et al., 2026]])
@@ -140,3 +134,9 @@ Korelasi zero-order dalam literatur itu tidak signifikan (r = 0,156, 95% CI [−
 **Jalur ketiga berjalan melalui keterlibatan, dan hanya untuk sebagian bentuk literasi.** Uraian dua jalur di atas mengandaikan penggunaan AI bekerja pada berpikir kritis melalui ketergantungan dan motivasi. Ma (2026) menambahkan rute melalui [[student-engagement|keterlibatan]] dan menunjukkan bahwa rute itu selektif. Dalam survei atas 72 mahasiswa desain setelah mata kuliah delapan minggu, skor komposit [[ai-literacy|literasi AI]] mencapai berpikir kritis sebagian melalui keterlibatan, dengan jalur tidak langsung 0,113 berbanding jalur langsung 0,285. Pada tingkat dimensi hanya *kesadaran* yang berjalan seluruhnya melalui keterlibatan; *evaluasi* memegang jalur langsung tanpa jalur tidak langsung yang signifikan, dan *penggunaan* tidak menggerakkan salah satu hasil. Data itu laporan diri dari satu mata kuliah kecil, yang menyingkirkan kemungkinan memperlakukan jalur itu sebagai mapan, tetapi polanya memang menunjukkan bahwa rute bergantung pada bentuk literasi yang diajarkan mata kuliah ([[ma-ai-literacy-critical-thinking-design-education-2026|Ma, 2026]]).
 
 Berpikir kritis juga dapat bekerja lebih awal, pada rute menuju ketergantungan alih-alih pada konsekuensinya. Dalam survei atas 1.178 mahasiswa universitas Tiongkok, berpikir kritis yang dilaporkan sendiri dalam konteks AI melemahkan asosiasi antara stres akademik dan motivasi untuk mengalihdayakan kerja kognitif ([[li-academic-stress-ai-dependence-2026|Li dan Xu, 2026]]). Asosiasi tidak langsung bersyarat dengan ketergantungan AI turun dari 0,138 pada skor berpikir kritis rendah menjadi 0,046 pada skor tinggi. Ukuran itu menangkap kecenderungan yang dilaporkan untuk mempertanyakan informasi AI dan merefleksikan penalaran, bukan verifikasi yang teramati, dan desain lintangnya membiarkan urutannya tidak teruji.
+
+## Miskonsepsi Umum
+
+- **"Prompt yang lebih baik menghasilkan berpikir kritis yang lebih baik."** **Kendali dialog terstruktur, bukan prompt yang lebih baik**, yang membedakan tutor kesalahan penalaran dari chatbot debat: mengarahkan setiap giliran melalui **deteksi niat berbasis Toulmin** yang melakukan pekerjaannya. Mekanismenya adalah struktur interaksi, bukan pilihan kata.
+- **"Penggunaan GenAI menaikkan berpikir kritis secara langsung."** Diuji terhadap mediator, jalur langsungnya tidak bertahan: kapasitas yang dibawa siswa ke [[feedback-literacy|literasi umpan balik]] adalah jalurnya, dan alat itu berada di hulu jalur tersebut.
+- **"Efek meta-analitik itu seragam."** Di **29 eksperimen**, GenAI menaikkan berpikir tingkat tinggi secara moderat (**g = 0.609**) dengan berpikir kritis pada **ES = 0.691**. Efek gabungan yang moderat atas intervensi yang heterogen mendukung kategori, bukan desain tertentu.

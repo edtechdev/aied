@@ -10,9 +10,9 @@ confidence: medium
 audience: [instructors, learners, researchers, instructional designers, software developers]
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
-updated: "2026-12-10T19:54:52-05:00"
+updated: "2026-12-12T19:59:12-05:00"
 translation_of: "concepts/recommender-systems-and-learning-paths"
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ Setelah ketergantungan dimodelkan, jalur menjadi masalah optimasi. [[bayesian-co
 PersonaPath mendorong pertanyaan pengurutan lebih jauh dengan mempersoalkan *unit* keputusan. [[personapath-personalized-learning-paths-2026|Liu dkk. (2026)]] mempertentangkan rekomendasi Berpusat Latihan — menyimpulkan item berikutnya dari log interaksi — dengan perencanaan Berpusat Pengetahuan, di mana perencana membaca persona pembelajar yang eksplisit, keadaan penguasaan, dan unit target yang dinyatakan, lalu memilih buku teks, unit, dan konsep berikutnya dari hierarki kurikulum (347 buku teks, 1,751 unit, 4,092 konsep di 77 mata pelajaran, dengan 411 sisi prasyarat terverifikasi pada presisi 99.5% dengan Cohen's κ = 0.93). Kasus pembedaannya adalah yang tidak dapat dilihat log: dua pembelajar dengan catatan kebenaran identik tetapi target berbeda membutuhkan rute berbeda, dan hanya tujuan yang membuatnya terlihat. Evaluasi lingkar tertutup mereka atas sepuluh LLM (1B–30B+) memisahkan dimensi-dimensi yang dikaburkan metrik agregat — DeepSeek-V3.1 mencapai 90.9% pada validitas prasyarat/[[hallucination-risk|halusinasi]] tetapi hanya 44.3% pada adaptivitas, untuk tingkat lulus akhir 29.5% di Pendidikan Dasar dan 14.6% di [[higher-ed|Pendidikan Tinggi]], dan tidak ada model yang melampaui 44.7% pada adaptivitas di mana pun. Dua ablasi mempertajam diagnosisnya: menghapus medan penguasaan dari persona menelan hingga 26.1 poin adaptivitas sementara validitas hampir tidak bergerak, dan pembangkitan jalur sekali jadi menaikkan validitas hingga 30.8 poin sekaligus memangkas adaptivitas sebesar 28.8 — pengurutan yang sesuai kurikulum jauh lebih mudah dicapai daripada pengurutan yang dikondisikan pembelajar, yang merupakan peringatan agar tidak melaporkan kualitas jalur tanpa kendala keselarasan pembelajar ([[personapath-personalized-learning-paths-2026|Liu, 2026]]).
 
 Struktur prasyarat juga berfungsi sebagai lensa diagnostik atas kurikulum alih-alih atas pembelajar. [[knowledge-gap-detection-ai-tas|Medhat dan rekan-rekan (2026)]] mengklasifikasikan pertanyaan siswa kepada asisten pengajar AI terhadap graf prasyarat yang diekstraksi GPT-4, mencapai akurasi 80.0% pada 43 label dari 1,340 peristiwa pertanyaan dari 164 mahasiswa pascasarjana, dan menemukan volume pertanyaan pada tingkat topik berkorelasi dengan kesulitan yang [[self-report-measures|dilaporkan sendiri]] oleh siswa (Spearman ρ = 0.491, p = 0.008). Log interaksi menjadi peta di mana pengurutan kurikulum gagal melayani pembelajar, tanpa beban penilaian tambahan.
+
+Cold start adalah graf yang sama yang dibaca sebelum ada interaksi apa pun. Diagnostik penempatan bagi pembelajar baru harus mengidentifikasi perbatasan keterampilan yang prasyaratnya telah terverifikasi, dan Goh (2026) memilih setiap pertanyaan berdasarkan efek yang diharapkan pada seluruh himpunan itu alih-alih pada ketidakpastian satu keterampilan ([[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]]). Di tiga graf mata kuliah simulasi berisi 25, 72, dan 34 keterampilan, pemilihan itu memangkas rata-rata pertanyaan sebesar 24.1% hingga 35.3% dibandingkan penanyaan keterampilan per keterampilan yang independen, dengan presisi pelepasan dan recall perbatasan bergerak kurang dari 0.1 poin persentase. Pembelajarnya disimulasikan, sehingga penghematannya merupakan estimasi titik operasi alih-alih beban yang terukur.
 
 ## Menjelaskan dan Mengaudit Rekomendasi
 
