@@ -238,7 +238,15 @@ FAQ slug to that page's `connected_faqs` frontmatter (renders a **Connected FAQs
   `[slug].astro` reads its keys so old URLs keep resolving). Concept redirects are
   the opposite — generated from the registry's `redirects:` block.
 - **Skills shipped with the repo** live in `skills/research/<name>/` and `tooling/SKILL.md`,
-  and are public-safe mirrors of what the agent runs. The installed copy is authoritative
+  and are public-safe mirrors of what the agent runs. `skills/INDEX.md` is the generated map of
+  them, grouped by stage of work; regenerate it with `python3 tooling/scripts/gen-skills-index.py`
+  after adding, renaming or retiring a skill, and treat a stale index as a documentation defect.
+  **One job, one skill:** before adding a skill, search the index for the trigger you are about to
+  write. If an existing skill covers that job, extend it — and if two skills cover one job, merge
+  them into the stronger name, delete the other, repoint every `Siblings:` reference to it, and say
+  in the commit which skill absorbed which. The library is small enough that a near-duplicate trigger
+  is a real cost: the agent loads the wrong one and follows the older procedure.
+  The installed copy is authoritative
   for behavior; the repo copy is the redacted mirror, so edit behavior on the installed side
   and sync it. The agent's installed copies can be deleted by an agent-side curator without
   any build noticing, and the symptom is a skill that the index lists and `skill_view` cannot

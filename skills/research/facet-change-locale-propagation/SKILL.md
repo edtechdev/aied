@@ -1,0 +1,69 @@
+---
+name: facet-change-locale-propagation
+description: "Use when an English facet list changes and twins must match."
+category: research
+---
+
+# Facet changes propagate to every translated twin
+
+Every `connected_*` frontmatter list is compared **byte for byte** by
+`tooling/scripts/check-translation-parity.py`, for every locale that has a twin. So one added slug on
+`content/en/concepts/<host>.md` turns the English edit into a whole-family failure: 42 twins for a
+long-established concept, all failing, none of them wrong.
+
+The failure mode is what makes this worth a skill: the gate names the twins, never the English line
+that caused it. A session that sees "24 failing" reads it as translation debt and defers it, when the
+fix is a one-line copy in 24 files.
+
+## Procedure
+
+1. **Read the twins' count before editing English.**
+
+   ```bash
+   ls content/*/concepts/<host>.md | wc -l     # en + one twin per locale
+   ```
+
+   If the number is large, decide up front whether the English edit is worth a 42-file commit or
+   whether the flux belongs elsewhere (a body sentence, a `references/` note) until the next
+   translation batch.
+
+2. **Edit English, then copy the identical line into each twin.** Append the new value at the same
+   position in each array; the whole line must match, so keep the English line intact and insert into
+   the twin the same token in the same place.
+
+   ```python
+   # per twin: insert the English line verbatim where the twin lacks it
+   t = t.replace(old_connected_line, new_connected_line)
+   assert "<new-slug>" in t
+   ```
+
+   If a twin has no such key at all (common on older pages), insert the key after the last existing
+   `connected_*` line rather than at the top: key order is part of the comparison in some gates, and
+   matching the English order is the safe default.
+
+3. **Verify per page, not per corpus.**
+
+   ```bash
+   python3 tooling/scripts/check-translation-parity.py --page <host> --locales <all but en>
+   ```
+
+   Read the last line: `0 failing` is the target. Warnings that pre-date the edit (`source_updated`
+   older than English `updated`) are not yours, and you must not stamp them — the prose still
+   differs, and a stamp converts real debt into a lie the next audit believes.
+
+4. **Commit the facet copy with the English edit.** Splitting them leaves one commit where 42 twins
+   fail, which blocks a clean gate run and invites a well-meaning later session to "fix" the wrong
+   thing.
+
+## Why a green gate can still hide it
+
+`run-gates.py` scopes translation parity to pages changed against HEAD. Once the English edit and the
+stale twins are both committed, nothing is changed, the gate passes, and the debt is invisible until
+the next English edit to that page surfaces it again. Check parity for the page after committing, not
+only before.
+
+## Relationship to the repair skills
+
+`parity-mechanical-repair` owns the repair half — facet drift, dropped links, delimiter gluing. This
+skill is the same defect seen from the English side, before a wave is briefed: it exists so a facet
+addition is propagated at the moment it is made rather than discovered as "failing twins" later.

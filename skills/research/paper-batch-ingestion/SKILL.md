@@ -41,11 +41,29 @@ authors, journal and DOI. Do not start work from the filename.
    entry and the llms files all agree. A machine check is cheap: for every article, compare `title:` against
    the text of the first `[..](https://…)` in `## Citation`; anything beyond case differences is a rewrite.
 
-2. **Dedupe by DOI against page frontmatter**, not by grepping the corpus:
+2. **Dedupe with the repo's own checker**, not an ad-hoc grep:
 
    ```bash
-   grep -rl --include='*.md' -F '<doi>' content/en --include='*.md' | xargs grep -l 'source_url:.*<doi>'
+   python3 tooling/scripts/check-ingested.py --slugs-file dois.txt
    ```
+
+   It exits 1 if any DOI is already ingested and names the owning page, reading the article's
+   `doi:` frontmatter first and falling back to the paper's own DOI in the head of
+   `raw/papers/<slug>.md`. A batch of publisher PDFs re-sent to you is the common case: the titles
+   match exactly under slugs that look nothing like the filenames, so a filename-level glance says
+   "new" for a corpus that already holds all of it.
+
+   **Never dedupe on DOI against page frontmatter alone.** Older pages in this corpus carry only
+   `sources: raw/papers/<slug>.md` and no `source_url:` or `doi:`, so a DOI query returns zero hits
+   for every input however many are ingested. Confirm the field exists before trusting a zero:
+
+   ```bash
+   grep -l '^doi:' content/en/articles/*.md | wc -l
+   ```
+
+   If it returns 0, dedupe on (a) the DOI printed inside `raw/papers/<slug>.md` and (b) a
+   normalized-title match against `title:` (lowercase, punctuation stripped, stopwords removed,
+   `difflib` ratio or token Jaccard at 0.9 or above). Report the match; do not draft a second page.
 
    `grep -rl -F '<doi>' content/ raw/` returns every page whose **reference list cites** that DOI, so a
    batch of six hits can mean the paper is new and simply well cited. One run reported six hits for two

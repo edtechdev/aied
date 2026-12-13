@@ -1,6 +1,6 @@
 ---
 name: wiki-page-deepening
-description: "Use when asked to genuinely deepen, enrich, enhance, or update a wiki concept, article, or FAQ page. Playbook for real content value: mine raw sources for specifics, weave into the narrative (never append-only), add practical tips/examples/implications, cross-link bidirectionally, run the HARD GATE, and ship verified."
+description: "Use when a page must genuinely deepen, not just grow."
 category: research
 ---
 

@@ -2,50 +2,79 @@
 name: wiki-consolidate-duplicate-pages
 description: "Merge two duplicate wiki article pages into one."
 category: research
+version: 2.0.0
+metadata:
+  <AGENT_KEY>:
+    tags: [wiki, articles, dedupe, redirects]
+    related_skills: [wiki-article-deletion, slug-retirement-link-migration, wiki-inline-links, incoming-batch-dedupe]
 ---
 
-# Wiki Page Consolidation (duplicate-article merge)
+# Merge two pages for one source
 
-Use when two wiki pages in `<WIKI>` cover the **same source article** and must become ONE page. Recurring the maintainer rule (verbatim): **"Every research paper or article should only have one corresponding article summary page. There should be no duplicate pages for any article."** This skill is the consolidation layer; it is distinct from plain deletion (where back-links are STRIPPED) — here back-links are REPOINTED to the surviving canonical slug.
+Use when two `content/en/articles/` pages cover the **same work** and must become one. Standing rule:
+every paper or article gets exactly one summary page. This is the consolidation layer, distinct from
+plain deletion (`wiki-article-deletion`), where back-links are **stripped**; here they are
+**repointed** to the survivor and the retired slug keeps working through a redirect.
 
-## When to use
-- Two `content/en/articles/<a>.md` and `content/en/articles/<b>.md` pages reference the **same** source: identical `sources: ['raw/papers/<x>.md']` frontmatter, same DOI, or same source_url. This is the duplicate signal.
-- One page is a topic/synthesis spin-off of another (e.g. an "X effectiveness review" page whose content is really the underlying Zerkouk/other review) that should not exist as a separate article.
-- the maintainer says "consolidate the two" or flags a duplicate article page.
+## Decide first
 
-## Workflow
+1. **Match on identifiers, not topic.** Same `sources:` file, same DOI, same `source_url`, or an exact
+   title match. Shared authors and a shared topic are not a duplicate: an essay and a trial from one
+   lab are two works. When you ingest a distinct paper into a crowded area, say so in the report
+   ("different paper: DOI X vs existing DOI Y") or the pair will read as duplicate ingestion. Grep the
+   title and DOI once more to confirm there is no third page.
+2. **Survivor = the real article title**, the richer body, the most inbound links, and the page that
+   can carry the better citation. If one page cites the published venue and the other a preprint, keep
+   the published citation — after confirming the venue exists (proceedings page or a resolving DOI).
+   Never preserve a venue that neither the PDF nor the landing page states.
+3. **The retired slug gets a redirect, not a 404.** GitHub Pages cannot serve a 301, so the route is
+   a 200 page carrying `<meta http-equiv="refresh" content="0;url=/aied/articles/<survivor>/">`.
 
-1. **Confirm they are the same article** before touching anything: same `sources:` file, same DOI/source_url. If the two slugs share a raw source, they are duplicates. Also grep the other page's title/DOI in the wiki to confirm no third duplicate exists.
+## Merge
 
-2. **Choose the canonical page** = the one carrying the **real article title** (and generally the richer / more-referenced one). The other page gets deleted.
+- **Compare the two `sources:` extractions before merging numbers.** The survivor's raw is often the
+  short abstract-only copy while the deleted page points at the complete full text. Switch the
+  survivor's `sources:` to the complete file first, then re-run the grounding gate (it reads that file).
+- Fold in what the loser has and the survivor lacks: selection details, sample-flow counts, effect
+  sizes, venue, extra audience or facet values, useful `— descriptor`s on Connected entries.
+- Merge facets rather than keeping the survivor's narrower set; `personalized-learning`,
+  `learning-analytics`, `learning-gains` and an `instructors` audience are typical losers' extras.
+- Bump `updated` to a fresh quoted full timestamp with the real UTC offset.
+- Delete the duplicate page and add `'<retired>': '<survivor>'` to `src/data/articleRedirects.ts`.
+- Repoint every back-link across every locale and collection (a global slug replace is semantically
+  correct because both pages were one work), skip `.git`, `dist`, `raw`, `node_modules` and `log.md`.
+- Then clean up what the repoint created: duplicate `- [[survivor]]` list lines in pages that linked
+  to both, and self-links on the survivor in its own Connected lists and narrative.
 
-3. **Merge unique content** from the page being deleted into the canonical page BEFORE deleting. Look for what the loser has that the winner lacks (a synthesis-with-wiki-evidence table, numbered "Implications for the Field" points, concrete quantitative data, extra `— descriptor`s). Insert these into the canonical body; add `— descriptor`s to any Connected Concepts that lack them; bump `updated` to a full ISO `-04:00` timestamp.
+## Gate records
 
-4. **Delete** the non-canonical `content/en/articles/<slug>.md`.
+- **The survivor is now a changed article, so the screen record is a live gate input.**
+  `check-concept-screen.py --changed` demands an entry for it: `integrated: []` with a `reason:`, and
+  every facet or inline-link candidate listed under `no_change`. If you do integrate, the reason needs
+  the literal `was missing`; a dismissed `discipline:` or `level:` page needs `('keyword' N)`.
+- `verify-number-grounding.py --changed` prints `[no raw source found - cannot verify]` for the deleted
+  slug. That is benign and exits 0 — do not resurrect a page to silence it.
+- A repo-wide gate may already be red for defects the merge did not cause (unescaped `$` in old
+  translations is the common one). Fix the small pre-existing blockers in the same commit and say they
+  were pre-existing; do not report a failed suite as the merge's result.
 
-5. **Repoint ALL back-links** from the deleted slug → the canonical slug. Because both pages described the same article, a global `str.replace(deleted_slug, canonical_slug)` across every `.md` file is semantically correct. Iterate `os.walk`, excluding `.git`, `dist`, `raw`, `node_modules`, and `log.md`.
+## Verify
 
-6. **Fix duplicate entries** the repoint creates: any page that already had the canonical slug AND the deleted slug now holds two identical `- [[canonical]]` lines. Dedupe exact-duplicate lines in every changed file (count with `Counter` on `line.strip()`; keep the first).
+- No dangling references to the retired slug outside `log.md`; no duplicate `- [[survivor]]` lines;
+  no self-links on the survivor.
+- 0 broken wikilinks across touched pages; link and numeral multisets not decreased against `HEAD`.
+- Run the inline-link pass on the survivor (`wiki-inline-links`) and the list-formatting check.
 
-7. **Fix self-links** the repoint creates: the canonical page itself may now contain `[[canonical-slug]]` — from what was originally a link to the deleted page — in its Connected lists or narrative. Remove the Connected-list self-entry; reword narrative self-mentions to a related concept (e.g. `[[meta-analysis-systematic-review|systematic-review literature]]`) rather than the page's own slug.
+## Ship
 
-8. **Nothing to fix in a page index or journal.** (`index.md` and `journal.md` were retired on 2026-09-27: the site's journal page renders from the content collections, so there is nothing to regenerate or recount.) The merge only changes which files exist.
-
-9. **Verify** (before build):
-   - No dangling references to the deleted slug anywhere (exclude `log.md`).
-   - No duplicate `- [[canonical]]` lines in any file.
-   - No self-links on the canonical page.
-   - 0 broken links across all touched pages (every `[[target]]` resolves to `content/en/concepts/` ∪ `content/en/articles/` filenames ∪ `conceptRedirects.ts`).
-   - index/journal counts match.
-
-10. **Build, commit, push, verify live**: regen llms files + `npm run build` (green) → commit (mention "consolidate duplicate pages") → push → wait ~55s → `gh run list` BOTH workflows green → curl the deleted URL for **404** and the canonical URL for **200**. A green build does NOT mean the deletion is live — verify the 404.
+Gate suite green → site build → commit naming the consolidation → push with authorization → CI green
+→ verify live: retired URL answers **200** with the refresh meta tag, survivor answers 200.
+Do **not** regenerate llms, EPUB or PDF here; those are release-backed deliverables rebuilt only on
+explicit request.
 
 ## Pitfalls
-- **Self-links appear only AFTER the repoint**, not before. The canonical page is the one that self-references — always re-scan it post-repoint.
-- **Duplicate list-lines appear only AFTER the repoint.** Pages that linked to both pages now double up. Dedupe after repointing, not before.
-- **Count decrement is −1, not −2.** index/journal held 2 entries for 2 pages; deleting 1 page removes 1 entry. Verify the header count equals the actual number of `- [[...]]` / `- ◐ [[...]]` lines after editing.
-- **`log.md` is history** — it may keep a plain-text mention of the deleted slug; that's fine, leave it.
-- **Raw source shared** — both pages point to the same `raw/papers/<x>.md`; do NOT delete the raw (the canonical page still needs it).
 
-## Support / relationship
-This skill is the consolidation companion to the user-owned `wiki-article-deletion` (plain delete + strip back-links) and `wiki-inline-links` (linking pass). Run the inline-linking HARD GATE (see `wiki-inline-links`) on the canonical page after merging, plus `check_list_formatting.py`, before build.
+- Self-links and duplicated list lines appear only *after* the repoint — rescan the survivor afterwards.
+- A raw file shared by both pages is the survivor's source; never delete it.
+- The merge makes translated twins stale. Report that as queued translation work rather than leaving it
+  silently behind.

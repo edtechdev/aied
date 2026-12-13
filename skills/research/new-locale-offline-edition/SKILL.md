@@ -40,8 +40,17 @@ lower peak memory, retryable on its own, and the search index is not read by the
 
 ```bash
 SKIP_INDEX=1 NODE_OPTIONS=--max-old-space-size=4608 \
-  bash <build-part.sh> dist en <loc>        # writes dist/ with en + <loc>
+  bash tooling/scripts/build-locales.sh <loc>     # writes dist/ with en + <loc>
 ```
+
+Astro refuses to run on a Node older than its declared floor, and the message reads like a build
+failure (`Node.js v22.22.2 is not supported by Astro!`). Check `node -v` against the `engines` field
+in `node_modules/astro/package.json` and prepend a newer tarball's `bin` to `PATH` before building
+rather than editing the project.
+
+Run `build-epub.py` under `<PYTHON>`, not a project or agent venv: the PDF half needs
+`pikepdf` for `/Lang`, and without it the script only warns — the PDF builds fine and silently
+loses its language tag.
 
 The part script moves every other `content/<locale>` into a hold directory, runs `npx astro build`,
 and restores on exit; its trailing `mv dist dist` fails harmlessly when the out-dir is `dist` itself.
@@ -111,5 +120,13 @@ site page links its edition. Publication needs an explicit ask — a build reque
   run. Substitute: nav entries unique apart from the title itself (cover, title page, first chapter),
   every XHTML member parses, `dc:language` and `dc:title` localized, and no English chrome strings
   (`Table of Contents`) left in any member.
+- **A hyphenated locale code breaks the release filename parser.** `offline_release.parse_filename`
+  matched locale codes as two or three letters, so `aied.zh-hant.epub` raised
+  `unrecognized offline asset filename` — and because the publisher validates the whole catalog, the
+  run died rather than selecting a subset. Widen the five patterns to
+  `([a-z]{2,3}(?:-[a-z]{2,4})?)` before publishing such a locale.
+- **Regenerate the manifest in the same commit as the catalog.** `check-offline-manifest.py` compares
+  the two, so publishing in one commit and regenerating `src/data/offlineArtifacts.ts` in the next
+  leaves a red CI run in between; commit them together.
 - **Do not commit the binaries.** They live under `.artifacts/offline/<id>/`; the commit carries the
   catalog plus the regenerated `src/data/offlineArtifacts.ts`, and the assets go to the release tag.

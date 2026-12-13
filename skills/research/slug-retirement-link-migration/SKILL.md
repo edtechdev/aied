@@ -17,7 +17,7 @@ becomes the defect. Retire a slug with a redirect and a bounded set of edits.
    plus newsletters and FAQ pages. The English pages are the only ones you can edit by judgment.
 2. **Check what the retreat actually buys.** If the surplus page is a cron-written duplicate with an
    author-shaped slug and the richer draft has a different slug, compare bodies and inbound links before
-   picking a survivor; the per-pair table in `content-repo-duplicate-merge` still governs the choice.
+   picking a survivor; `wiki-consolidate-duplicate-pages` governs the choice and the merge.
 3. **Know what a "locale twin" can be.** Article pages are English-only in this corpus; translations
    exist for concept pages, FAQs, newsletters and static pages. A stale article is not refreshed by
    translating the article — it is refreshed by translating the concept page whose English text gained
@@ -59,5 +59,5 @@ becomes the defect. Retire a slug with a redirect and a bounded set of edits.
 
 ## Related
 
-Duplicate choice and merge mechanics: `content-repo-duplicate-merge`. Proving a batch is new before
+Duplicate choice and merge mechanics: `wiki-consolidate-duplicate-pages`. Proving a batch is new before
 any of this starts: `incoming-batch-dedupe`. Locale sweeps that are unavoidable: `corpus-translation-sweep`.

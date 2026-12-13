@@ -39,6 +39,25 @@ place on, and what the record has to say to prove it.
 - **A page that would only gain an example, an analogy or a name is a `no_change`.** A naming
   parallel across fields, an extra taxonomy in a field that counts its taxonomies, one more
   corroborating case beside better evidence already on the page: all fail.
+- **Measure saturation before weaving, not after.** Count named-study citations per 1,000 characters
+  (grep a `[[slug|Author (year)]]` pattern, divide by `len(body)/1000`). At or above roughly 1.0 the
+  page is already a study catalogue: another paragraph is marginal by construction, because what the
+  page lacks is synthesis rather than evidence. On such a page amend an existing paragraph or replace
+  a weaker citation with the stronger one, and say so in the record — do not append a new block.
+  Across eleven weaves measured in one session, pages that took a new paragraph at 0.45 to 0.99
+  citations per 1k gained the most; those at 1.07 to 1.44 (trust-calibration, learning-design,
+  secondary-education, cognitive-offloading) gained the least from one more study.
+- **The weave's first sentence must state the new claim, never the agreement.** "A national review
+  reaches the same conclusion from the other direction" is filler: it tells the reader the page was
+  already right and delays what the source adds. Write the missing claim first ("Who gains is a
+  separate question from how much"), then the evidence. This defect survives every gate, because the
+  paragraph is novel in wording and redundant in purpose.
+- **When one source earns several pages, check the weaves against each other.** A multi-strand paper
+  can prompt a paragraph on every candidate that could carry it, and two will say the same thing: one
+  disciplinary-acceptance finding landed on the model page, the differential-effects page and the
+  design page at once. One page per distinct claim; the second and third get the finding only if
+  their own argument needs it, and the record says what each page was missing rather than what the
+  source contains.
 - **Over-correction is the usual cause of padding.** A screen that has just been told it ignored a
   whole category (disciplines, levels, a pedagogy it never touches) starts wiring in everything
   nearby. The correction is to apply the same evidentiary standard to that category, not to lower it

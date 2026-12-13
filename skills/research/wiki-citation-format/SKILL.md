@@ -1,6 +1,6 @@
 ---
 name: wiki-citation-format
-description: "Use when writing, fixing, or auditing the bottom-of-page citation on any wiki article. The single rule: APA format with the article title hyperlinked to the source URL. Covers author formatting, title italics+link, venue, and the arXiv-strip rules."
+description: "Use when writing or auditing a page's Citation block."
 category: research
 ---
 

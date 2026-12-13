@@ -1,6 +1,6 @@
 ---
 name: wiki-page-kind-curation
-description: "Use when labelling or relabelling wiki pages by page_kind."
+description: "Use when labeling or relabeling wiki pages by page_kind."
 version: 1.0.0
 author: hermes-agent
 license: MIT
@@ -45,7 +45,7 @@ something to copy. Filing either as `framework` hides the example behind a word 
 Verify on the built page, not in the source: the metadata table renders the title-cased label, and
 `grep -o 'page-kind:[^"]*' dist/articles/<slug>/index.html` shows the Pagefind filter value.
 
-## Finding pages that need relabelling
+## Finding pages that need relabeling
 
 The corpus is large and most pages are correctly labeled; scan for evidence rather than reading
 abstracts one by one. Run from the repo root:
