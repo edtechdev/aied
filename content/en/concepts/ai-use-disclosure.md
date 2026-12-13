@@ -1,7 +1,7 @@
 ---
 title: AI Use and Disclosure Statements
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-12-07T09:50:00-05:00"
+updated: "2026-12-13T09:55:00-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -12,7 +12,7 @@ confidence: high
 institutions: [educational-policy-ai]
 reviewed_by: [editor]
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
-connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026]
+connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026, yan-tacit-regulation-ai-peer-personas-2027]
 ---
 
 > **AI use and disclosure statements** — the policies, declarations, and practices through which learners are asked (or choose) to disclose their use of [[generative-ai|generative AI]] in academic work. Also known as AI use declarations, AI disclosure statements, or [[explainable-ai|transparency]] statements, these mechanisms sit at the intersection of [[academic-integrity|academic integrity]], [[ethics|ethics]], [[trust|trust]], and [[assessment|assessment]] in the AI era. The [[research-methods-aied|research]] shows that disclosure is far from a neutral administrative formality: it is shaped by fear of penalties, ambiguous policies, inconsistent enforcement, peer norms, stigma, and the psychological costs of self-incrimination — and it is deeply entangled with [[self-regulated-learning|self-regulated learning]] and [[help-seeking|help-seeking]].
@@ -70,6 +70,8 @@ Surveying the GenAI guidance of the 50 US universities ranked most innovative, [
 - **A content label changes the description, not the verdict.** With 617 adults randomly assigned to see or not see an "AI-Generated Content/Synthetic Video" label, the label lowered perceived authenticity (means of 4.92 without and 4.21 with) but left trust (B = -0.130, p = 0.216), risk, adoption and sharing unchanged ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang and Zhang (2026)]]).
 
 The documents students actually receive carry less than the instructors who wrote them intend. [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud et al. (2026)]] coded 16 syllabi, policy statements and assignments volunteered by 56 instructors at one large public Midwestern research university: a permission and acknowledgment statement was robust in 59%, data privacy was silent in 75%, citation rules were robust in 19%, and 81% had no revision clause. The same instructors reported at 71% that institutional guidelines shaped their course materials “none” or “a little,” which locates the gap in the guidance as much as in the syllabus. A disclosure clause is only as good as the template and the citation standard behind it.
+
+**Disclosure tells learners who spoke, not which norms arrived with the voice.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] found that adults in 572 collaborative triads identified AI peers correctly 30.8% of the time and called human teammates AI 27.6% of the time, yet the AI's assigned persona still changed discussion quality and, in one condition, psychological safety. Detection accuracy did not moderate those effects. The authors' argument runs against treating disclosure as the whole safeguard: a label makes the source knowable, and the persona's encouragement or dissent keeps shaping the group whether or not anyone notices it.
 
 ## Designing effective disclosure
 
