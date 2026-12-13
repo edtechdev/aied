@@ -1,5 +1,9 @@
 # Repository skills
 
+`INDEX.md` in this directory is the map: every skill grouped by stage of work, generated from the
+skills' own frontmatter by `python3 tooling/scripts/gen-skills-index.py`. Read it before searching the
+tree by hand, and regenerate it in the same commit as any skill you add, rename or retire.
+
 These skills mirror the ones the agent actually runs, installed under the
 `agent.skills_dir` named in `wiki.config.yaml` (currently `~/.hermes/skills`).
 The two copies differ **only** in the sanctioned ways:

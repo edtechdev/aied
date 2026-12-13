@@ -63,5 +63,5 @@ is wrong.
 
 ## Related
 
-Per-source triage and the three probes: `source-duplicate-triage`. Batch procedure and gates:
+Per-source triage and the three probes: `incoming-batch-dedupe`. Batch procedure and gates:
 `paper-batch-ingestion`. Screen-record string forms: `gate-record-formatting`.

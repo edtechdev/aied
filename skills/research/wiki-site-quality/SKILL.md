@@ -1,6 +1,6 @@
 ---
 name: wiki-site-quality
-description: "Fix static-site bugs: dup H1, broken links, typed facet metadata, table rendering, journal date quoting."
+description: "Use when a static-site bug breaks rendering or links."
 category: research
 ---
 

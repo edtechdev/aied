@@ -28,9 +28,14 @@ to reconstruct a historical decision.
 | Task | Load | Canonical command |
 |---|---|---|
 | PDF or chat-delivered source | `paper-batch-ingestion`, `chat-delivered-source-intake`, `pdf-source-identification`, `incoming-batch-dedupe` | identify with `pdfinfo` + `pdftotext`; archive before drafting |
+
+A PDF that merely duplicates a page already ingested from the publisher is a provenance task:
+archive it under `pdf-sources/<slug>.pdf` and `.pdf.txt`, compare word counts with `raw/papers/`,
+and report it as already present rather than rewriting a passing page.
 | One article page | `wiki-article-page-skeleton`, `wiki-citation-format` | `audit-article-sections.py --changed` |
 | Many articles / subagents | `wiki-ingest-orchestration`, `batch-draft-briefs`, `delegated-batch-drafting`, `wiki-batch-ingestion-qa` | give the child one file and the exact contract |
 | Inline links | `wiki-inline-links`, `screened-link-sweep`, `wiki-link-display-text` | scanner, then first-mention check, then manual review |
+| FAQ page | `kb-faq-page-editorial`, `multi-audience-faq-page` | `check-faq-index.py`, `check-self-reference.py` |
 | Concept screen / weave | `concept-weave-screening`, `wiki-concept-narrative`, `concept-weave-application`, `concept-screen-record-authoring` | `check-concept-screen.py --changed` |
 | Article QA by date | `wiki-recent-article-audit` | `python3 skills/research/wiki-recent-article-audit/scripts/audit_recent_articles.py --since YYYY-MM-DD` |
 | Gate failure | `wiki-gate-suite-triage`, `gate-rule-adjudication`, `wiki-page-prose-gates` | read the gate's own regex/message before editing |
@@ -50,16 +55,39 @@ invisible to the public kit.
 2. Frontmatter: quoted `created`/`updated` full timestamps from `date -Iseconds`,
    `type: article`, `sources`, `confidence`, `evidence_context` (`educational` for
    classroom studies), and typed facets. `published` is the paper's date, quoted;
-   omit it when unknown. No `tags` field.
+   omit it when unknown. No `tags` field. A page created on or after 2026-09-22
+   also needs `contributors: [editor]` and an `ai_assist` list naming model, role,
+   date and agent; `check-ai-disclosure.py` fails gate 20 without both.
+   **Two enum spellings that read as correct and are not:** `mixed-methods-research`
+   exists only in `methods`, so a mixed-method study records its design in
+   `research_method` (a retrospective record review is `secondary analysis`); and
+   `audience` values carry spaces (`instructional designers`), never hyphens. Both fail
+   as `value ... is not in the ... enum`. A child's draft may also carry `authors`,
+   `venue` or `source_url`: strip them at install, they are not house fields.
 3. Body order: synthesis blockquote → `## Key Findings` (5–7 contiguous **numbered**
    items) → 3–4 prose H2s → `## What this means for practice` (3–5 audience-labeled
    bullets) → `## Limitations` (2–6 evidence-bound bullets) → `## Citation` last.
    No H1, no headings with wikilinks, no `## Connected …` section, nothing after
    Citation.
-4. **Body links are mandatory.** At least three `[[…]]` links must sit outside the
+4. **The summary layer states findings in words — synthesis and Key Findings both.**
+   Coefficients, p-values, model-fit statistics and mean ranks belong in the analytic prose,
+   never in the blockquote and never as the lead of a numbered finding. The maintainer's standing
+   complaint about drafted pages is that they read as a results table ("too much number dumping"),
+   so each finding opens with the claim and carries at most the one or two figures that set its
+   scale — revised roughly four times as often, 27 of 34 never revised, no explicit evaluation in
+   the low-quality group. Cutting notation is not cutting evidence: design detail, mechanism and
+   caveats stay. `check-summary-plain-language.py` reads the synthesis **and** numbered
+   `## Key Findings` items — it fails an item carrying a p-value, a coefficient or a degrees-of-
+   freedom term — so state the result in words there and keep the statistic for the analytic prose.
+   `audit-article-sections.py` still reports the density (`Key Findings reads as statistics (N/M
+   items carry coefficients)`); anything above half is a page to rewrite.
+5. **A declared facet is a first-mention promise.** Link each concept slug in the
+   typed facet fields at its first mention in the synthesis; if the page only needs
+   the concept later, link it in the synthesis or drop it from the facet.
+6. **Body links are mandatory.** At least three `[[…]]` links must sit outside the
    synthesis blockquote. A page whose links are all in the synthesis is a
    zero-body-link page and fails the maintainer's reading.
-5. Keep the body within the config budget and count it with
+7. Keep the body within the config budget and count it with
    `audit-article-sections.py`; the gate reports over-budget pages rather than
    failing them, so read the report.
 
@@ -70,6 +98,23 @@ invisible to the public kit.
   a byproduct becomes designed, a study quantifies a gap the page only asserts, or
   it replaces the page's sorting axis. If the sentence would not be missed, do not
   write it.
+- **A duplicated label is a routing defect, not a missing page.** Before agreeing to a new page, find where
+  the term is already routed: `src/data/conceptRedirects.ts`, comparison tables inside sibling pages, and the
+  sentences that define it. Repair by choosing the page that already argues the construct, pointing the
+  redirect and table rows at it, and stating the taxonomy once; the other page keeps a pointer sentence. A new
+  page beside the page it duplicates gives the reader no way to choose, and the axis must be an activity or
+  object (defining a literacy versus building it), never the evidence ("X" versus "X Research").
+- **Genre and subtopic clusters: count before splitting.** When the proposal is sibling pages by genre (lab
+  writing, technical writing, composition, creative writing), count article titles per genre first. The
+  result is lopsided — one genre can hold seventy titles while another holds zero — and a page for an empty
+  genre is a promise the corpus cannot keep. Ingest sources for that genre first, then create the page; the
+  other genres stay sections of the parent.
+- **An umbrella needs its own subject; otherwise make a sidebar group.** A parent page whose body would
+  restate its two children is the duplicate-page mistake one level up. A group label names the cluster and
+  leaves each page its own argument.
+- **Concept prose states the subject, never the page.** `check-self-reference.py` rejects "This page is
+  about…" and "…in this corpus". A heading followed immediately by such a sentence is read as one offending
+  string, so fix the sentence; retitling the heading does not clear it.
 - Record every decision in `concept-screen.yaml`. Integrated entries need a
   `was missing …` reason; dismissals need page-specific counts such as
   `teacher-education ('group formation' 0)`.
@@ -78,11 +123,76 @@ invisible to the public kit.
   **every** locale twin. Then run
   `check-translation-parity.py --page <concept>` and require `0 failing`.
   A weave that skips the twins is an incomplete weave.
+- **A scripted insertion glues itself to its neighbours unless you write the newline.**
+  `t[:i] + "\n\n" + para + t[i:]` where `i` points at `"\n" + "## Heading"` leaves the
+  heading on the paragraph's last line; the same applies to the paragraph above, which
+  then merges into one 150-word+ block and trips `check-concept-prose.py`'s added-paragraph
+  limit even though each paragraph was within it. After any scripted weave, run
+  `re.sub(r"([^\n])\n(#{2,3} )", r"\1\n\n\2", text)` and collapse runs of blank lines, then
+  re-read the seam rather than trusting the gate's green.
+- **Insert after the anchor, never before it.** A paragraph written to continue
+  "that relational cost" placed above the sentence it refers to reads as a non sequitur
+  the prose gate cannot see. Find the anchor paragraph's end, insert there, and check that
+  the first words still refer to what precedes them.
+
+## Resource pages (hard)
+
+- A resource is `content/en/resources/<slug>.md` with no `sources`, no `research_method`, no
+  `page_kind` and no Citation; open the site's own about, pricing, terms and README before writing.
+  `access` is what the reader gives up (`free`, `free with account`, `freemium`), and `license` is
+  set only when the site states one — a permissive-looking marketing page that reserves IP is not a
+  license. Vendor claims stay attributed; adoption figures are dated to the month read.
+- **A resource is hosted on one concept page.** Record the decision in `resource-wiring.yaml` with a
+  reason naming the pages deliberately excluded, add the slug to that page's `connected_resources`,
+  and run `check-resource-wiring.py <slug>` — it checks both halves and fails on either alone.
+- **The `connected_resources` addition breaks parity on every twin of the host.** Copy the identical
+  line into all of them before committing; `check-translation-parity.py --page <host> --locales …`
+  should read `0 failing` with only pre-existing staleness warnings.
+- **A comparison against this wiki is the self-reference trap.** `check-self-reference.py` flags
+  "this knowledge base" and "the corpus" on resource pages too, so a section headed "how it compares"
+  must name the site (`edtechdev.github.io/aied`) and speak about it in the third person, and must not
+  say "the corpus". Word counts of the two libraries are fine; first-person framing is not.
+- **Verify a corpus-scale claim by sampling, not by reading the homepage.** When a page states that a
+  site includes paywalled items, older years or no source links, pull the sitemap and sample a dozen
+  pages programmatically, then report the count (`0 of 12 sampled pages carried a clickable DOI`). That
+  is also how a site's own promise ("a link to every original paper") gets tested rather than repeated.
+
+## FAQ pages (hard)
+
+- **Two genera, two shapes.** A top-N FAQ is a numbered list, one bold claim per item and a `See related:`
+  line each. An overview FAQ has one `##` per audience, each a case of stop/start bullets carrying the
+  measured consequence. Load the matching skill before drafting; never blend the two.
+- **Open on the evidence, not on the page.** No paragraph explaining why the page exists, how it was
+  assembled, or what it will cover, and no separate "organizing finding" H2 with several paragraphs under
+  it. The first audience heading arrives inside roughly 100 words, after one paragraph that states the spine
+  and carries the two numbers that prove it.
+- **No self-reference in prose.** `check-self-reference.py` matches the register, not one string: "this
+  page", "this knowledge base", "in this corpus", "carry out of this page", "this section". Write about the
+  subject ("the literature", "each role") or point at an in-page anchor. Clearing it by rewording the
+  heading does not work.
+- **A requested slug change is a compound edit.** `src/data/faqIndex.ts`, `faq/<slug>` keys in
+  `src/stores/stars.ts`, and every reciprocal `connected_faqs` entry name the slug, so `git mv` alone leaves
+  the page unlisted while the build stays green. Update all three, bump the linked pages' `updated`, and
+  prefer the plain noun (`/faqs/lessons/`) for an umbrella answer; an unpublished slug needs no redirect.
+- **`created:` is the commit time, not the drafting time.** `check-created-dates.py` compares against the
+  commit that added the file. It passes while the page is untracked and fails after the commit, so a page
+  drafted before the commit that adds it must carry that commit's timestamp.
+- **Run `humanizer` on any prose page before the gates.** No em or en dashes in body text, no "not X but
+  Y" openers, varied sentence length. No gate checks this, so it never shows up as a failure.
 
 ## Translation work
 
+- **Labels live in a different map from page text.** Sidebar groups and section headings come from
+  `src/i18n/locales.json` → `taxonomyHeadings`, which exists only on the 42 non-English locales; `en` has no
+  such key, so a loop over every key raises `KeyError: 'taxonomyHeadings'`. Insert one line per locale
+  textually — re-serializing the file with `json.dump` reformats every locale and buries the real diff.
 - The English facet is the source of truth; translated `connected_articles` must be
   byte-identical.
+- `scripts/facet_copy.py` performs that copy idempotently: `python3
+  <skill_dir>/scripts/facet_copy.py <host> 'connected_resources: [<slug>]'` prints
+  `added / skipped / failed` and refuses to invent a line the English page lacks.
+  Use `--dry-run` first when the twin count is large; re-running is safe because twins
+  that already carry the key are skipped rather than doubled.
 - Body translation may lag and produces parity warnings; facet drift produces
   failures. Do not confuse the two.
 - Use `locale-delta-porting` for one edit to all twins,
@@ -102,9 +212,15 @@ python3 tooling/scripts/check-concept-screen.py --changed
 python3 tooling/scripts/check-concept-prose.py --changed
 python3 tooling/scripts/check-citation-attribution.py --changed
 python3 tooling/scripts/check-created-dates.py --changed
+python3 tooling/scripts/check-ai-disclosure.py
 python3 tooling/scripts/check-us-english.py <article> <woven concepts>
 python3 tooling/scripts/run-gates.py --changed
 ```
+
+`audit-article-sections.py` reads both `- ` and numbered list items. If it reports
+`Key Findings reads as statistics (1/1 items carry coefficients)` on a contiguous
+numbered block, suspect its list parser rather than the prose; fix `bullets()` to
+accept `^\d+\.\s+` and rerun, do not convert the findings to bullets.
 
 `run-gates.py --changed` is the commit gate. A green full build is not a substitute
 for the changed-page gates, and `--changed` skips untracked pages until `git add`.

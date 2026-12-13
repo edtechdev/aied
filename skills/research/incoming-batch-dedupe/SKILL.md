@@ -1,76 +1,100 @@
 ---
 name: incoming-batch-dedupe
-description: "Use when a paper batch may overlap existing pages."
+description: "Use when a source or batch may already be ingested."
 category: research
+version: 2.0.0
+metadata:
+  <AGENT_KEY>:
+    tags: [ingest, dedupe, doi, corpus]
+    related_skills: [pdf-source-identification, paper-batch-ingestion, wiki-consolidate-duplicate-pages, unattended-ingest-collisions]
 ---
 
-# Proving a batch's papers are new before drafting
+# Proving a source is new before drafting
 
-A batch of recent journal papers usually overlaps what the unattended ingest already published, and the
-overlap is invisible to the obvious probe. Settle identity for every PDF before any prose exists: a duplicate
-found late costs a finished page, a woven concept page and its screen record.
+Every ingest starts here, whether it is one PDF or a batch of twenty. Getting this wrong costs a full
+article page, its archives, a concept screen entry and the cleanup — and the duplicate reads as good
+work in the report, which is why it is worth three probes before any prose exists.
 
-## When to Use
+## Probes, in this order
 
-- A batch of PDFs arrives for ingestion, especially from the same journals an automated ingest follows.
-- A dedupe pass says "new" for a paper whose title looks familiar.
-- A drafted page turns out to share a DOI with an older slug.
+1. **The repo's own checker.** `python3 tooling/scripts/check-ingested.py --slugs-file dois.txt` exits 1
+   if any DOI is already ingested and names the owning page. It reads the article's `doi:` frontmatter
+   first and falls back to the DOI in the head of `raw/papers/<slug>.md`.
+2. **Bare DOI across the page, confirmed by title.** A page prints its DOI in at least three forms —
+   inside the `## Citation` link, as a `doi:` field, and bare inside a quoted citation — and pages from
+   the unattended ingest often leave `source_url:` empty. Grep the bare string, then keep only hits
+   whose own `title:` matches the incoming paper. The title half is load-bearing: a review that cites
+   the paper is a hit and is not a duplicate.
+3. **A distinctive title fragment and a phrase from the finding.** A noun phrase from the title, then a
+   number, named effect or result sentence grepped over `content/en/`. A hit inside a concept-page
+   bullet is the strongest signal there is: the paper was ingested *and* woven, so report the existing
+   slug and write nothing.
 
-## Probe: bare DOI across the page, confirmed by title
+Step 3 is what catches the cases 1 and 2 lose. Two fallbacks also worth a glance: the expected
+`<author>-<claim>-<year>` slug path, and the first 40 lowercased characters of the page-1 title.
 
-A page prints its own DOI in at least three forms — `https://doi.org/…` inside `## Citation`, `doi: …` as a
-footnote, and bare inside a quoted citation — and pages written by the unattended ingest leave `source_url:`
-empty. Any probe written around one field or one printed form under-reports duplicates.
+## Why the DOI probe misses
 
-```bash
-for f in $(grep -l -F '<doi>' content/en/articles/*.md); do
-  printf '%s  %s\n' "$f" "$(grep -m1 '^title:' "$f")"
-done
-```
+- **Preprints ingested after publication.** The page carries the journal DOI while the input PDF is
+  the preprint with a different or absent identifier.
+- **Journals that print no DOI.** Some put the identifier only in the filename, so the page correctly
+  cites without one and the DOI grep returns nothing.
+- **Identifier variants.** `openpraxis.18.4.1322` and `10.55982/openpraxis.18.4.1322` are the same
+  paper, as are `10.20944/preprints202611.0452` and `preprints202611.0452.v1`.
+- **No frontmatter field at all.** Older pages carry only `sources: raw/papers/<slug>.md`, so a DOI
+  query returns zero hits however many are ingested. Confirm the field exists before trusting a zero.
 
-Accept a hit only when that page's own `title:` matches the incoming paper. The title half is load-bearing:
-a review that cites the paper is a hit and is not a duplicate, and `grep -rl '<doi>' content/ raw/` cannot
-tell the two apart.
+## Confirm before calling it a duplicate
 
-Two fallbacks catch what a DOI still misses: `test -f content/en/articles/<slug>.md` (an automated ingest
-converges on the same `<author>-<claim>-<year>` shape), and the first 40 lowercased characters of the page-1
-title. Run the whole batch through this before dispatching drafts, and report the split as numbers — how many
-arrived, how many were already present with the slug holding each, how many are new.
+A title hit is not proof. Open the candidate page and compare printed title, journal, volume and one
+distinctive finding. Two papers on one subject can share a 40-character prefix; two versions of one
+paper can differ in the title. If the DOIs differ — preprint versus journal version, conference
+abstract versus full article — treat the pair as two sources and say so in the report rather than
+merging them.
+
+Report the split as numbers: how many arrived, how many were already present with the slug holding
+each, and how many are new.
 
 ## When a draft duplicates an existing page
 
-Keep one page per DOI. Which one survives depends on what already points at it:
+Keep one page per DOI.
 
 | Situation | Resolution |
 | --- | --- |
 | Existing page is thin, nothing links to it | Delete the draft and its archives; enrich the existing page. |
-| Existing slug is linked from concept pages, newsletters and locale twins | Keep the slug, install the draft's body into it, delete the draft file. |
+| Existing slug is linked from concept pages, newsletters, locale twins | Keep the slug, install the draft's body into it, delete the draft file. |
 
 For the second case:
 
 1. Write the draft's text to the existing slug's path, then delete the draft file.
-2. Restore the existing page's `created:` and keep the drafted `updated:`. If that timestamp postdates the
-   commit that first added the page, move `created:` a few minutes before that commit — the date gate compares
-   the stamp against the adding commit, not against the file's mtime.
-3. Repoint `sources:` to the existing slug's `raw/papers/` file, then delete the draft's `pdf-sources/` and
-   `raw/papers/` copies. Two raws for one DOI is how a later dedupe pass sees a phantom second paper.
-4. Drop the draft's screen entry before adding the surviving slug's: an entry against a deleted slug keeps the
-   gate comparing against a page that no longer exists.
-5. Record the translation debt — the twins of that slug still describe the old body — rather than leaving the
-   divergence to be discovered during a release.
+2. Restore the existing page's `created:` and keep the drafted `updated:`. If that stamp postdates the
+   commit that added the page, move `created:` a few minutes before that commit — the date gate compares
+   against the adding commit, not the mtime.
+3. Repoint `sources:` to the existing slug's `raw/papers/` file, then delete the draft's `pdf-sources/`
+   and `raw/papers/` copies. Two raws for one DOI is how a later dedupe pass sees a phantom paper.
+4. Drop the draft's screen entry before adding the surviving slug's: an entry against a deleted slug
+   keeps the gate comparing against a page that no longer exists.
+5. Record the translation debt — the twins of that slug still describe the old body.
 
-## Pitfalls
+## After a confirmed duplicate
 
-- **The title probe alone is not enough either.** Two papers on the same subject can share a 40-character
-  prefix; two versions of one paper can differ in the title. DOI first, title as the confirmation.
-- **A same-titled page in the corpus is not automatically the same publication.** Preprint and journal
-  version, conference abstract and full article: compare DOIs, and if they differ, treat the pair as two
-  sources and say so.
-- **Deleting a page late leaves weaves pointing nowhere.** After any deletion, re-run the changed-set gates
-  and the build; `audit-article-sections.py --changed` only counts pages that exist.
+- Remove the duplicate article and its archives together: `pdf-sources/<slug>.pdf`,
+  `pdf-sources/<slug>.pdf.txt`, `raw/papers/<slug>.md`. A leftover archive makes a later grounding run
+  read the source of a page that no longer exists.
+- When the existing page is thinner than the draft, enrich it; never keep two pages for one paper.
+- Name the input as a duplicate in the summary, with the slug it already lives on. The maintainer
+  counted that PDF and needs it accounted for, not silently dropped.
+
+## Author list: byline only
+
+Take authors from the byline block. A journal's editor-in-chief and editorial board appear in the same
+PDF, often a few pages later, and get absorbed into `## Citation` as extra authors; the citation then
+looks plausible and is wrong about authorship for the life of the page. Check the byline against the
+running header or the first page's author line before writing it.
 
 ## Related
 
-Identification from the PDF itself: `pdf-source-identification`. Collisions with the unattended writer and
-its cleanup rules: `unattended-ingest-collisions`. Merge mechanics and redirects: `content-repo-duplicate-merge`.
-Recording the screen decisions afterwards: `concept-screen-record-authoring`.
+Identification from the PDF itself: `pdf-source-identification`. Collisions with the unattended writer
+and its cleanup rules: `unattended-ingest-collisions`. Merge mechanics and redirects:
+`wiki-consolidate-duplicate-pages`. Recording screen decisions afterwards:
+`concept-screen-record-authoring`.

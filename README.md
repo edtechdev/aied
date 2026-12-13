@@ -203,7 +203,16 @@ python3 tooling/scripts/audit-metadata.py --strict
 python3 tooling/scripts/check-us-english.py --include-docs
 python3 tooling/scripts/audit-newsletter-locales.py     # translated issues vs the English one
 python3 tooling/scripts/sync-skills.py --check   # drift between skills/ and the agent's installed copies
+python3 tooling/scripts/gen-skills-index.py      # regenerate skills/INDEX.md from the skills themselves
 ```
+
+`skills/INDEX.md` groups the shipped skills by stage of work — intake, article pages, concept
+screens and weaves, gates, translations, editions, newsletter, site build, delegation, shipping — so a
+contributor can find the skill for a job and see which neighbours cover the same ground. Skills in the
+clustered areas (translation and parity, gate repair, concept screening) open with a `Siblings:` line
+naming the ones they are easily confused with and what each is for. One job gets one skill: when a new
+lesson lands on a skill that already exists, edit it rather than adding a second skill with a
+near-identical trigger.
 
 The scheduled jobs run thin shims under `<AGENT>/scripts/`, and tracked templates for them live in `tooling/cron/`: `aied-scan-prefetch.py` (the daily scan's candidate fetch) and `aied-weekly-topic-sweep.py` (the weekly OpenAlex topic sweep). To install one, copy it into the agent's scripts directory and either export `AIED_WIKI` or replace the `<WIKI>` placeholder with your clone path.
 

@@ -55,6 +55,12 @@ Frontmatter, then the `> **Synthesis:**` blockquote, then these headings with th
 4. `## Limitations`
 5. `## Citation` **last**.
 
+- **Carry the paper's DOI in frontmatter.** `doi: "10.1016/j.caeai.2026.100647"`, bare, no
+  `https://doi.org/` prefix, placed after `source_url:` / `venue:` / `published:` when those exist.
+  It must match the DOI in the `## Citation` link exactly. Dedupe and re-ingest checks read this
+  field, so a page without it is invisible to them; omit the field only when the source prints no
+  DOI (arXiv preprint, agency report) rather than when you did not look.
+
 - **A topical heading is not a substitute for a fixed one.** `audit-article-sections.py` matches the
   string, so `## What the sequence adds, and what it does not` in place of `## What this means for
   practice` fails as `missing section: What this means for practice` while the section exists and

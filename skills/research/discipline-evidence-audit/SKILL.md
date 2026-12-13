@@ -11,7 +11,7 @@ split, or whether "there is nothing on X" is true. The corpus is an AI-in-educat
 discipline, so these questions arrive constantly and the wrong answer is expensive: it either deletes a
 real literature from the map or creates a page that restates what a cluster page already says.
 
-Complements `source-duplicate-triage` and `paper-batch-ingestion` (ingest mechanics) and
+Complements `incoming-batch-dedupe` and `paper-batch-ingestion` (ingest mechanics) and
 `corpus-claim-verification` (general coverage claims). This skill is the discipline-specific scan.
 
 ## The scan
