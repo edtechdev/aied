@@ -16,7 +16,7 @@ internal anchors so navigation works inside the reader.
 """
 import argparse
 import os
-import sys, re, glob, subprocess, datetime, json, sys
+import sys, re, glob, subprocess, datetime, json, sys, unicodedata
 
 WIKI = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -296,7 +296,9 @@ CONNECTED_ARTICLES_LABEL = _connected_heading('connectedArticles')
 CONCEPTS_DIR = str(content_paths.collection('concepts', LOCALE))
 FAQS_DIR = str(content_paths.collection('faqs', LOCALE))
 RESOURCES_DIR = str(content_paths.collection('resources', LOCALE))
+resource_slugs = {r[:-3] for r in os.listdir(RESOURCES_DIR) if r.endswith('.md')}
 INDEX_TS = os.path.join(WIKI, 'src', 'data', 'conceptIndex.ts')
+
 OUT = os.path.join(PUBLIC_DIR, f'aied{SUFFIX}.epub')
 
 # --- load slug sets + redirects ---
@@ -426,6 +428,12 @@ def _site_link(href, label):
     holds, and links the rest out to the live site. The FAQ and use-with-AI
     chapters keep their anchors in every edition, so links to them survive the
     translated heading."""
+    # An absolute link to this same site is the same link: normalize it, so a
+    # page that writes https://edtechdev.github.io/aied/faqs/x/ instead of the
+    # site-relative path still lands inside the book.
+    site_href = re.sub(r'^https?://(?:www\.)?edtechdev\.github\.io(?=/aied/)', '', href)
+    if site_href != href:
+        return _site_link(site_href, label)
     for prefix in ('/aied/concepts/', f'/aied/{LOCALE}/concepts/'):
         if href.startswith(prefix):
             slug = href[len(prefix):].rstrip('/').split('/')[0]
@@ -434,11 +442,110 @@ def _site_link(href, label):
             return f'[{label}]({ORIGIN}{href})'
     if href.rstrip('/') in ('/aied/faq', f'/aied/{LOCALE}/faq'):
         return f'[{label}](#frequently-asked-questions)'
+    if href.rstrip('/') in ('/aied/faqs', f'/aied/{LOCALE}/faqs'):
+        return f'[{label}](#frequently-asked-questions)'
+    # FAQ pages are chapters of the book: each FAQ chapter's H1 carries its slug
+    # as the id. The home page's "Start here" block and its "questions that are
+    # already answered" list link these by URL, so without this rule the reader
+    # is sent to the website for a page sitting a few chapters away. A fragment
+    # (#if-you-are-a-student) is a heading id inside that same chapter and is
+    # kept as written -- pandoc derives it from the translated heading the same
+    # way the site does.
+    for prefix in ('/aied/faqs/', f'/aied/{LOCALE}/faqs/'):
+        if href.startswith(prefix):
+            rest = href[len(prefix):]
+            slug, _, frag = rest.partition('#')
+            slug = slug.strip('/')
+            if slug and slug in faq_slugs:
+                # A fragment names a heading id derived from that heading's own
+                # text, so in a translated edition the English fragment
+                # (#if-you-are-a-student) matches nothing. Land on the chapter
+                # rather than on a dead anchor.
+                anchor = frag if (IS_DEFAULT and frag) else slug
+                return f'[{label}](#{anchor})'
+            return f'[{label}]({ORIGIN}{href})'
     if href.rstrip('/') in ('/aied/ai', f'/aied/{LOCALE}/ai'):
         return f'[{label}](#use-this-knowledge-base-with-your-own-ai-assistant)'
     if href.startswith('http'):
         return f'[{label}]({href})'
     return f'[{label}]({ORIGIN}{href})'
+
+
+def rewrite_root_relative_links(txt):
+    """Turn root-relative markdown links into book anchors or absolute URLs.
+
+    Content pages write some links as `/resources/x/` or `/aied/resources/x/`.
+    Those are markdown links, so no HTML handler sees them and pandoc copies the
+    path into the book verbatim: inside an EPUB `/aied/resources/x/` has no
+    target at all (the reader shows a dead link), and the PDF's link goes
+    nowhere. Resources, concepts and FAQs are chapters here, so an in-book
+    target becomes its anchor; anything else becomes the live site's absolute
+    URL, which is what the rest of the book does with article pages."""
+    def repl(m):
+        label, href = m.group(1), m.group(2)
+        if href.startswith('//'):
+            return m.group(0)
+        path, _, frag = href.partition('#')
+        seg = [s for s in path.split('/') if s]
+        if seg and seg[0] == 'aied':
+            seg = seg[1:]
+        if not seg:
+            return m.group(0)
+        coll = seg[0]
+        slug = seg[1] if len(seg) > 1 else ''
+        book = {'concepts': concept_slugs, 'faqs': faq_slugs, 'resources': resource_slugs}.get(coll)
+        if slug and book is not None and (slug in book or (coll == 'concepts' and IS_DEFAULT)):
+            anchor = frag if (frag and IS_DEFAULT) else slug
+            return f'[{label}](#{anchor})'
+        return f'[{label}]({ORIGIN}{BASE}/{"/".join(seg)}/)'
+    return re.sub(r'\[([^\]]*)\]\((/[^)\s]+)\)', repl, txt)
+
+
+def _fold_anchor(text):
+    """A heading's text folded the way pandoc builds an id: accents dropped,
+    lowercased, spaces to hyphens, punctuation removed."""
+    t = unicodedata.normalize('NFKD', text)
+    t = ''.join(c for c in t if not unicodedata.combining(c)).lower()
+    t = re.sub(r'[^\w\s.-]', '', t)
+    return re.sub(r'\s+', '-', t.strip())
+
+
+def anchor_self_fragments(txt):
+    """Keep a page's own `[label](#heading)` links working in the book.
+
+    The site slugs a heading with its full text, so a German page links
+    #für-studierende; pandoc folds the heading to ASCII and emits
+    fr-studierende, so the link is dead in the EPUB and the PDF. Give each
+    targeted heading an explicit ASCII id and point the link at it -- explicit
+    ids are language-independent, and the reader still lands on the section."""
+    frags = {m.group(1) for m in re.finditer(r'\]\(#([^)\s]+)\)', txt)}
+    if not frags:
+        return txt
+    folded_frags = {_fold_anchor(f): f for f in frags}
+    seen = {}
+    out, fenced = [], False
+    heading_re = re.compile(r'^(#{1,6})\s+(.*?)\s*$')
+    for line in txt.split('\n'):
+        if re.match(r'^\s*(```|~~~)', line):
+            fenced = not fenced
+            out.append(line)
+            continue
+        m = None if fenced else heading_re.match(line)
+        if m:
+            text = re.sub(r'\s*\{#[^}]*\}\s*$', '', m.group(2))
+            folded = _fold_anchor(re.sub(r'[*_`]', '', text))
+            if folded and folded in folded_frags:
+                seen[folded] = seen.get(folded, 0) + 1
+                slug = folded if seen[folded] == 1 else f'{folded}-{seen[folded] - 1}'
+                line = f'{m.group(1)} {text} {{#{slug}}}'
+        out.append(line)
+    txt = '\n'.join(out)
+
+    def repl(m):
+        frag = m.group(1)
+        folded = _fold_anchor(frag)
+        return f'](#{folded})' if folded in seen else m.group(0)
+    return re.sub(r'\]\(#([^)\s]+)\)', repl, txt)
 
 
 def process_md(path, slug, hlevel):
@@ -516,6 +623,10 @@ def process_md(path, slug, hlevel):
             continue
         break  # first real content line is not an H1
     body = shift_headings('\n'.join(lines), hlevel - 1)
+    # Markdown links that carry a site path rather than an anchor, and a page's
+    # own fragment links, both need the book's id rules applied to them.
+    body = rewrite_root_relative_links(body)
+    body = anchor_self_fragments(body)
     return title, body
 
 # --- parse conceptIndex.ts for umbrella groups (order preserved) ---
