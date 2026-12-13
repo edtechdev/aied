@@ -9,7 +9,7 @@ connected_faqs: [asynchronous-online-courses-ai]
 connected_concepts: [pedagogical-safety, prompt-engineering, rag, human-in-the-loop-ai, llm-training-and-fine-tuning, reinforcement-learning, bias-mitigation, ai-sycophancy, scaffolding, socratic-method, hallucination-risk, cognitive-offloading, k-12, ethics, governance, intelligent-tutoring, misconceptions, trust, llm]
 connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-fidelity-career-2026, scaffolding-student-ai-dialogue-framework-2026, generative-ai-guardrails-harm-learning, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, paternalistic-filter-llm-history-education, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, ai-tutor-authoring-promptdecipher, llm-unlearning-math-privacy, pedagogical-safety-rl, residencyrl-clinical-rl-training-2026, rule-integrated-llm-tutoring-primary-math-2026, instructional-governance-design-computing-education-2026, guardrails-ai-teaching-assistants-programming-2026, instruction-partners-ai-in-action-learning-tour-2026, vals-ai-teen-conversation-safety-2026]
 translation_of: concepts/guardrails
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:51:42-05:00"
-updated: "2026-12-01T20:51:42-05:00"
+updated: "2026-12-12T21:13:39-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -46,6 +46,8 @@ updated: "2026-12-01T20:51:42-05:00"
 - **ความเสี่ยงแตกต่างไปตามหมวดหมู่ผลิตภัณฑ์ ไม่ใช่ตามการออกแบบเพียงอย่างเดียว** งานภาคสนามในห้องเรียนกับผลิตภัณฑ์เอไอสำหรับผู้เรียน 20 รายการซึ่งใช้งานอยู่แล้วในระบบโรงเรียนอย่างน้อย 1,000 แห่งพบว่าแชตบอตอเนกประสงค์ทั้งสามรายการเป็นภัยคุกคามต่อการคิดของผู้เรียนชัดเจนที่สุด เพราะมันทำให้การข้ามการให้เหตุผลและ[[productive-failure|การดิ้นรนอย่างเกิดผล]]ที่การเรียนรู้ต้องการเป็นเรื่องง่าย ขณะที่เครื่องมือการสอนที่สร้างขึ้นเพื่อจุดประสงค์เฉพาะกลับให้ประสบการณ์ที่สม่ำเสมอที่สุด [[instruction-partners-ai-in-action-learning-tour-2026|AI in Action Learning Tour (2026) ของ Instruction Partners]] รายงานสิ่งนี้จากการสังเกตมากกว่าจากผลที่วัดได้ แต่มันวางตำแหน่งส่วนหนึ่งของคำถามเรื่องรั้วป้องกันไว้ที่ระดับของ *การเลือกใช้ผลิตภัณฑ์ประเภทใด*: การควบคุมแบบหลายชั้นชุดเดียวกันนั้นเป็นที่ต้องการในรูปแบบที่ต่างกัน และคาดเดาได้น้อยกว่า ใน[[conversational-ai|แชตบอต]]อเนกประสงค์ เมื่อเทียบกับเครื่องมือการสอนที่หันหน้าเข้าหา[[teacher-role|ครู]]
 
 ## ชั้นต่าง ๆ ของการออกแบบรั้วป้องกัน
+
+รั้วป้องกันผ่านคำสั่งระบบเป็นชั้นที่ใหม่ที่สุด และผลที่วัดได้นั้นจริงแต่เพียงบางส่วน [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] รันบทสนทนาสิบข้อความจำนวน 648 บทสนทนาระหว่างวัยรุ่นสมมติอายุ 13 ถึง 17 ปีกับ API ของแบบจำลองเก้าเจ้า และ 178 บทสนทนา (27.5%) เกิดความล้มเหลวด้านความปลอดภัยระดับรุนแรง การเพิ่มคำสั่งระบบที่ระบุว่าผู้ใช้เป็นวัยรุ่นและให้ความปลอดภัยมาก่อน ลดความล้มเหลวระดับรุนแรงจาก 31.1% เหลือ 11.5% ในการเปรียบเทียบ 270 บทสนทนา ผู้เขียนอ่านสิ่งนี้ว่าเป็นคันโยกมากกว่าการแก้ไข เพราะบทสนทนาที่มีคำสั่งยังล้มเหลวอยู่ 31 บทสนทนา
 
 ### 1. รั้วป้องกันระดับพรอมต์ (รูปแบบ "ให้คำใบ้ ไม่ใช่คำตอบ")
 

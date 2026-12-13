@@ -1,7 +1,7 @@
 ---
 title: "การคิดเชิงคำนวณ (Computational Thinking)"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-12T21:11:07-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [cs-education, stem-education, ai-literacy, k-12, prompt-engineering, adaptive-learning, llm, generative-ai, higher-ed, educational-robotics, game-based-learning, project-based-learning, physics-education, scaffolding, critical-thinking, teacher-education, simulation, socratic-method, misconceptions, agentic-ai]
 connected_articles: [ai-pbl-computational-thinking-2026, computational-thinking-ai-agent-creation, reshaping-cs-education-genai, prompt-problems-nl-programming-mistakes, llm-computational-thinking-physics-2026, hashmi-socratic-physics-chatbot-2025, visual-query-tracer-declarative-logic-learning, llm-intervention-design-cs-review, academic-league-of-ai-2026, ai-play-framework-early-childhood-2026, edusim-llm-robotic-simulation-education-2026, computational-thinking-educational-robotics-secondary-2026, microbit-robotics-machine-learning-teacher-training-2026, chat-debugging-human-ai-collaboration-circuits, student-misconceptions-conditionals-loops-taxonomy, genai-oop-programming-assessments-2026, game-based-gamified-robotics-education-review-2026, solving-vs-evaluating-genai-solutions, zhang-ct-ai-training-test-2026, computational-thinking-aica-2026, ai-writes-code-student-writes-model-2026, code-to-learn-genai-artifact-construction-2026, astor-computational-thinking-meta-review-2026, tsingidou-ct-robotics-kindergarten-2026, praise-non-programmer-ai-model-implementation-2026, koraneekij-codecraft-computational-thinking-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, huang-ai-literacy-vocational-problem-solving-2026, gutierrez-genai-pedagogical-agent-esd-scoping-review-2026, kaya-preservice-elementary-ai-teaching-efficacy-2026]
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:
@@ -56,7 +56,7 @@ ai_assist:
 
 โปรไฟล์ของทักษะย่อยทำให้คะแนน CT เดียวที่การออกแบบก่อน-หลังรายงานนั้นซับซ้อนขึ้น [[koraneekij-codecraft-computational-thinking-2026|Koraneekij และ Khlaisang (2026)]]นำนักศึกษาไทยระดับปริญญาตรี 28 คนที่ไม่ได้เรียนสาขาคอมพิวเตอร์ผ่านแปดสัปดาห์ของบทเรียนละสามชั่วโมง จับคู่วงจร[[design-thinking|การคิดเชิงออกแบบ]]ห้าขั้นกับการสร้างแอปแบบโค้ดต่ำ ให้คะแนนงานโครงงานด้วย[[rubrics|เกณฑ์การประเมิน]]สามระดับ คะแนนเฉลี่ยการคิดเชิงคำนวณเพิ่มจาก 1.13 ในบทเรียนแรกเป็น 1.80 แล้ว 2.49 โดยการคิดเชิงอัลกอริทึมเป็นเส้นที่แข็งแรงที่สุดที่ 2.08 และมีเส้นทางการเปลี่ยนแปลง 1.46 เป็น 1.93 เป็น 2.86 การคิดเชิงตรรกะมีค่าเฉลี่ย 1.54 และแทบไม่ขยับระหว่างสองบทเรียนแรก 1.04 เป็น 1.29 ก่อนจะถึง 2.29 ในบทเรียนที่สาม — เป็นเครื่องเตือนใจว่าความก้าวหน้าในองค์ประกอบหนึ่งไม่ได้หมายความว่าองค์ประกอบอื่นจะตามไปด้วย
 
-## การคิดเชิงระบบในฐานะแนวปฏิบัติของ CT
+## การคิดเชิงระบบในฐานะแนวปฏิบัติของการคิดเชิงคำนวณ
 
 การคิดเชิงระบบเป็นหนึ่งในสี่โดเมนของอนุกรมวิธานการคิดเชิงคำนวณสำหรับคณิตศาสตร์และวิทยาศาสตร์ที่ Weintrop และคณะพัฒนาขึ้น ควบคู่กับแนวปฏิบัติด้านข้อมูล แนวปฏิบัติด้านการแก้ปัญหาเชิงคำนวณ และแนวปฏิบัติด้านการสร้างแบบจำลองและการจำลอง คำนิยามของมันแม่นยำ: **ความสามารถในการกำหนดขอบเขตของระบบและสังเคราะห์ปฏิสัมพันธ์ระดับจุลภาคให้เป็นพฤติกรรมระดับมหภาค** นั่นคือความสามารถทางปัญญาระดับผู้เรียน — วิธีคิดเกี่ยวกับระบบ — และแตกต่างจากจุดยืนระดับสภาพแวดล้อมที่มองสภาพแวดล้อมการเรียนรู้เป็นระบบ ([[learning-environments-as-systems|สภาพแวดล้อมการเรียนรู้ในฐานะระบบ]])
 
@@ -73,6 +73,8 @@ ai_assist:
 หลักฐานอภิมานใหม่ทำให้ภาพนี้คมชัดขึ้น [[astor-computational-thinking-meta-review-2026|การทบทวนอภิมานของการทบทวนอย่างเป็นระบบด้าน CT 128 ฉบับ]]พบว่าสาขากำลังบรรจบกันที่นิยามเอกภาพของ CT ในฐานะการให้เหตุผลด้วยแบบจำลองเชิงนามธรรมที่ใช้ขั้นตอนเชิงคำนวณและอัลกอริทึมในการแก้ปัญหา — ซึ่งเป็นวิธีคิดแบบสร้างแบบจำลอง (มิใช่บริโภคคำตอบ) ที่การเรียนรู้มุ่งการผลิตเรียกร้องพอดี [[tsingidou-ct-robotics-kindergarten-2026|งานวิจัยหุ่นยนต์ CT ในระดับอนุบาล]]แสดงว่าแม้ผู้เรียนปฐมวัยก็กลายเป็นผู้ผลิตผ่านการสร้างด้วยการเล่นร่วมกับหุ่นยนต์ โดยใช้การเรียนรู้โดยใช้ปัญหาเป็นฐาน [[storytelling-in-education|การเล่าเรื่อง]] และการเสริมต่อ — ก้าวแรกเชิงพัฒนาการสู่การมองเทคโนโลยีเป็นสิ่งที่ตนประกอบขึ้น มิใช่เพียงใช้งาน และ[[solving-vs-evaluating-genai-solutions|งานวิจัยการประเมินและวิพากษ์]]แสดงให้เห็นว่า CT ฝึกได้ผ่านการตัดสินและดีบักวิธีแก้ปัญหาของเอไอที่บกพร่อง — จุดยืนแบบผู้ผลิตต่อผลลัพธ์ของเอไอที่ต้านทานกับดักของการบริโภคอย่างเฉื่อยชา
 
 ผลสรุปในทางปฏิบัติคือการสอน CT ควรออกแบบให้ผู้เรียน*สร้างสิ่งต่าง ๆ ด้วยเอไอ* — ประพันธ์แบบจำลอง สร้างเอเจนต์ ประกอบชิ้นงาน และวิพากษ์ผลลัพธ์ของเอไอ — มิใช่รับวิธีแก้ปัญหาที่สำเร็จรูป สิ่งนี้ทำให้ CT ลึกซึ้งขึ้นและสร้าง[[ai-literacy|การรู้เท่าทันเอไอ]]ในฐานะการมีส่วนร่วมและความคิดสร้างสรรค์ มิใช่เพียงเชิงแนวคิด ส่วนครูก็ต้องการการสนับสนุนเช่นกันให้เปลี่ยนจากการใช้เครื่องมือเอไอไปสู่การออกแบบกิจกรรมการเรียนรู้ที่เสริมด้วยเอไอ (ดู [[teacher-role|บทบาทของครู]] และ [[professional-training|การฝึกอบรมวิชาชีพ]])
+
+ความต่างระหว่าง CT 1.0 กับ CT 2.0 เป็นจุดตรวจการออกแบบสำหรับรายวิชาเช่นนี้ กรอบของ Tedre และคณะ ปี 2021 ยังคงแกนที่อิงกฎ — การทำให้เป็นนามธรรม การแยกส่วน อัลกอริทึม — และเพิ่มแนวปฏิบัติที่ขับเคลื่อนด้วยข้อมูล: การทำความสะอาดและติดป้ายกำกับข้อมูล แล้วฝึกแบบจำลองเพื่อจุดประสงค์หนึ่ง [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya และคณะ (2026)]] สร้างโมดูลการเตรียมครูห้าสัปดาห์ที่ครอบคลุมทั้งสองครึ่งผ่านกิจกรรมสิบอย่าง — Scratch และ Zoombinis หุ่นยนต์ Finch AI for Oceans ของ Code.org Teachable Machine และการอภิปรายสรุปเรื่องจริยธรรม — และโมดูลนี้ยกความมั่นใจของครูประถมศึกษาก่อนประจำการ 39 คนในการสอนเอไอขึ้นอย่างชัดเจน ขณะที่ความเชื่อว่าการสอนเปลี่ยนผลลัพธ์ของผู้เรียนคงเดิม การผลิตแบบจำลองกับการสอนคนอื่นให้ผลิตแบบจำลองจึงเป็นสมรรถนะที่แยกจากกัน และโมดูลหนึ่งให้อย่างแรกได้โดยไม่แตะอย่างที่สอง
 
 การนำแบบจำลองของผู้อื่นกลับมาใช้เป็นส่วนหนึ่งของจุดยืนแบบผู้ผลิต: การนำแบบจำลองเอไอที่ตีพิมพ์แล้วไปปฏิบัติ — การเลือก ติดตั้ง รัน และตรวจสอบยืนยัน — สอนได้ในฐานะทักษะที่มีโครงสร้างและเรียนรู้ได้ โดยมีเส้นทางสำรองสำหรับความล้มเหลวที่คาดหมายแต่ละกรณี และนักศึกษาวิทยาศาสตรบัณฑิตสาขา[[chemistry-education|เคมี]]สามคนที่ไม่มีพื้นฐานการเขียนโปรแกรมสามารถทำซ้ำและขยายแบบจำลองการทำนายเอนไซม์-สารตั้งต้นได้ภายในสี่เดือน ([[praise-non-programmer-ai-model-implementation-2026|Achterweust และคณะ (2026)]])
 

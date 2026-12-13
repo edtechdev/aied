@@ -11,7 +11,7 @@ discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
 translation_of: concepts/vibe-coding
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:54:08-05:00"
-updated: "2026-12-02T02:54:08-05:00"
+updated: "2026-12-12T21:15:02-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -73,6 +73,8 @@ updated: "2026-12-02T02:54:08-05:00"
 ## การเรียนรู้ ความเป็นผู้กระทำ และความเสี่ยงของการพึ่งพามากเกินไป
 
 ไวบ์โคดเปิดคำถามหลักอีกครั้งว่าเกิดการเรียนรู้อะไรเมื่อเอไอทำงานแทนในส่วนการนำไปปฏิบัติ เนื่องจากผู้ใช้ไม่อ่านโค้ด พวกเขาต้องไว้ใจพฤติกรรมของแบบจำลอง — ซึ่งทำให้ไวบ์โคดเป็นกรณีเดิมพันสูงของความตึงเครียดระหว่าง[[agency|ความเป็นผู้กระทำ]]กับ[[cognitive-offloading|การพึ่งพามากเกินไป]]ที่พาดผ่านการเขียนโปรแกรมที่ช่วยด้วยเอไอ หลักสูตรกำลังตอบสนองโดยเลื่อนจากการสอนการนำไปปฏิบัติไปสู่การสอนวิธีกำกับ ตรวจสอบ และตรวจประเมินสิ่งประดิษฐ์ที่สร้างโดยเอไอ (ดู[[reshaping-cs-education-genai|การปรับโฉม CS ระดับปริญญาตรี]]และ[[agentic-ai|วิศวกรรมซอฟต์แวร์แบบตัวแทน]]) ไวบ์โคดยังเปลี่ยนตำแหน่งทางญาณวิทยาของผู้เรียน: ความสำเร็จขึ้นกับการแสดงเจตนาอย่างแม่นยำและการประเมินพฤติกรรมเทียบกับเป้าหมายมากกว่าการเขียนโค้ด ซึ่งเป็นสมรรถนะที่ใกล้กับ[[computational-thinking|การคิดเชิงคำนวณ]]และการเขียนเชิงโครงสร้างมากกว่าความชำนาญไวยากรณ์แบบดั้งเดิม
+
+อะไรควรนับเป็นผลงานของนักเรียนเมื่อเป้าหมายการเรียนรู้คือ[[physics-education|ฟิสิกส์]]? ในบทความก่อนตีพิมพ์เชิงแนวคิด [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] เสนอว่านักเรียนระดับมัธยมปลายตอนปลายระบุความสัมพันธ์ในแบบจำลอง มอบการสร้างโค้ดให้เอไอ และทดสอบผลลัพธ์เทียบกับความรู้ในสาขา ผู้สอนสามารถประเมินการทำนาย การทดสอบที่นักเรียนเลือก และคำอธิบายของผู้เรียนต่อความคลาดเคลื่อนได้ ว่าจะพัฒนาความเข้าใจที่ถ่ายโอนได้หรือไม่นั้นยังไม่ถูกทดสอบ
 
 ขีดจำกัดประการที่สองปรากฏในการสร้างเอง: การขจัดอุปสรรคด้านการเขียนโค้ดอาจทิ้งภาระการวินิจฉัยไว้ไม่แตะต้อง กรณีศึกษาทางวิศวกรรมสองกรณีให้ผู้สอนสร้างเว็บ[[simulation|การจำลอง]]ที่ทำงานได้ของระบบจัดการความร้อนของแบตเตอรี่และโปรโตคอล ARQ สามแบบโดยพรอมป์ Gemini เป็นภาษาธรรมชาติภายในไม่กี่ชั่วโมง ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak และคณะ (2026)]]) ข้อผิดพลาดแพ็กเก็ตซ้ำยังคงอยู่รอดจากการพรอมป์ซ้ำ รวมถึงพรอมป์หนึ่งที่ระบุพฤติกรรมที่ต้องการ มันถูกแก้ได้ก็ต่อเมื่อผู้สอนให้เหตุผลจากพฤติกรรมโปรโตคอลไปสู่ช่วงหมดเวลาที่ไม่เพียงพอ ซึ่งเป็นพารามิเตอร์ที่อินเทอร์เฟซไม่เคยเปิดเผย ไม่มีการวัดผลของการจำลองทั้งสองต่อการเรียนรู้ บันทึกจึงพิสูจน์ความเป็นไปได้มากกว่าประสิทธิผล
 

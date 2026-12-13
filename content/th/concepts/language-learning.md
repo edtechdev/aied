@@ -9,7 +9,7 @@ discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/language-learning
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ connected_concepts: [eportfolio, writing-education, reading-education, ai-litera
 connected_articles: [chatbots-oral-proficiency-efl-systematic-review, student-ai-interaction-consecutive-interpreting-2026, wu-psychological-adaptation-ai-japanese-learning-2026, llm-agents-5e-esl-grammar-2026, gpt-item-generation-l2-listening-2026, bert-discourse-english-teaching-2026, ai-vs-human-assessment-efl-tpck-2026, governing-unseen-ai-literacy-language-teachers-2026, ai-guided-learning-audiovideo-2026, ai-interlocutor-l2-spoken-dialogue, robot-assisted-language-learning-meta-analysis-2026, self-referential-l2-writing-llm-assessment, ai-scoring-language-bias-physics, genai-linguistic-diversity-academic-writing, dyslexlens-dyslexic-learners-ai, tact-pedagogically-adaptive-esl-tutoring, ai-tools-arab-english-classrooms, structural-silence-underrepresented-language-ai-2026, instructor-designed-ai-tutors-foreign-language-sdt-2026, lukesova-clue-before-correction-2026, chatgpt-english-language-learning-malaysia, liu-emerging-tech-tefl-review-2026, wang-goal-setting-ai-engagement-2026, li-language-educators-genai-review-2026, asr-english-speaking-feedback-metacognition-2026, genai-writing-program-primary-l2-motivation-engagement, llmersion-local-first-language-learning-2026, ai-ethics-tensions-online-pedagogy-2026, ai-speaking-practice-communicative-readiness-2026, genai-social-annotation-epistemic-network-analysis-2026, acoustic-lexical-native-language-identification-learners-2026, xian-process-visualization-feedback-news-translation-2026, wordofa-genai-grammar-instruction-efl-2026, zhang-genai-l2-learning-meta-analysis-2026, wiboolyasarin-ai-chatbots-l2-literacy-2026, monteros-contreras-hybrid-feedback-efl-ecuador-2026, ai-chatbots-efl-conversational-skills-saudi-2026, saputra-jaliliy-ai-agents-language-learning-review-2026]
 contributors: [editor]
 created: "2026-12-01T21:47:15-05:00"
-updated: "2026-12-10T22:52:00-05:00"
+updated: "2026-12-12T21:10:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -74,6 +74,8 @@ updated: "2026-12-10T22:52:00-05:00"
 **การสอนไวยากรณ์ด้วย GenAI ทำงานผ่านการแก้ไข ไม่ใช่ผ่านคำวิจารณ์** ในการทดลองกึ่งทดลองสิบสัปดาห์กับนักศึกษา EFL เอธิโอเปีย 88 คน วงจรร่าง–พรอมต์–ไตร่ตรอง–แก้ไข ยกระดับไวยากรณ์ (η² = 0.499) และการเขียนโดยรวม และคะแนนเนื้อหาสูงขึ้นแม้ว่าพรอมต์จะห้ามผลป้อนกลับด้านเนื้อหา ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa & Abo, 2026]])
 
 ผู้เรียนที่ใช้แชตบอตเดียวกันไม่ได้กำกับการเรียนไวยากรณ์ด้วยวิธีเดียวกัน ในโมดูล DeepSeek 10 สัปดาห์กับนักศึกษา EFL ชาวจีนระดับปริญญาตรี 55 คน โปรไฟล์เชิงปริชาน-แรงจูงใจสามแบบสร้างเครือข่ายกลยุทธ์ที่ต่างกัน: กลุ่มภาระเชื่อมโยงสูง (germane) วนเป็นวัฏจักรชัดเจน–ติดตาม–โดยนัย–ผลป้อนกลับที่ปิดวง กลุ่มภาระสูงวนระหว่างการฝึกโดยนัยกับผลป้อนกลับแก้ไข และกลุ่มภาระต่ำเล็ก ๆ ยังคงมีศูนย์กลางอยู่ที่การวางแผน ([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang & Hao, 2026]]) ผู้เขียนเสนอการเช็กอินสั้น ๆ เรื่องความยากที่รับรู้และความพึงพอใจของความต้องการ เพื่อตัดสินว่าผู้เรียนคนใดต้องการกิจวัตรการพรอมป์ตที่เป็นระบบมากขึ้น
+
+การทบทวนแบบกำหนดขอบเขตของการศึกษา 263 ฉบับที่อยู่ในฐานข้อมูล SSCI เกี่ยวกับตัวแทนเอไอเพื่อการเรียนรู้ภาษา พบว่าผลงานเพิ่มขึ้นอย่างรวดเร็วหลังปี 2023 และเปลี่ยนจากระบบสนทนาและติวเตอร์อัจฉริยะไปสู่ตัวแทนเชิงสร้างสรรค์ที่มุ่งให้ผลป้อนกลับ [[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra และ Jaliliy]] การศึกษาเชิงการออกแบบและพัฒนามีจำนวนมากกว่าการศึกษาเชิงทดลอง คือ 172 ต่อ 99 และภาษาอังกฤษครองสัดส่วนภาษาที่ศึกษามากที่สุดที่ 219 รายการ สาขานี้บันทึกเครื่องมือของตนได้ละเอียดกว่าการเรียนรู้ของตน
 
 ## นัยสำหรับผู้สอนภาษา
 

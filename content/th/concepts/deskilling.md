@@ -8,7 +8,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,10 +16,10 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 created: "2026-12-01T19:02:16-05:00"
-updated: "2026-12-10T23:05:13-05:00"
+updated: "2026-12-12T21:18:43-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -60,6 +60,8 @@ updated: "2026-12-10T23:05:13-05:00"
 
 คู่นี้คือหลักฐานที่แข็งแรงที่สุดเท่าที่มี และควรระบุข้อจำกัดของมัน ทั้งสองเป็นการศึกษาในระยะสั้นและเฉพาะงาน ทั้งสองเกี่ยวกับการฝึกฝนมิใช่งานวิชาชีพ และไม่มีชิ้นใดติดตามใครเลยเซสชันการทดสอบ
 
+[[ai-induced-deskilling-medicine-review-2025|Natali และคณะ (2025)]] จับการสูญเสียเข้ากับกรอบสมรรถนะของวิชาชีพเอง การทบทวนวรรณกรรมทางการแพทย์เทียบกับสมรรถนะ PACES ของ Royal Colleges พบว่าข้อกังวลที่รายงาน 12 จาก 17 ข้อตกอยู่บนทักษะคลินิกที่มีชื่อเรียก — การตรวจร่างกาย การวินิจฉัยแยกโรค การตัดสินทางคลินิก การสื่อสาร — และที่เหลือตกอยู่นอกหมวดสมรรถนะใด ๆ ในงานเชิงปฏิบัติการและงานเฉพาะเอไอ กลไกของพวกเขาคือการสูญเสียโอกาส มิใช่ความเกียจคร้าน: ผู้ฝึกหัดสูญเสียชุดผู้ป่วยที่เคยสร้างทักษะนั้นขึ้นมา ความพร่องจึงอยู่ที่ระบบการฝึก ไม่ใช่ที่ตัวบุคคล
+
 ## บันได: ขั้นตอนใดที่บุคคลอาจมอบให้ไปได้
 
 [[prior-knowledge|ความรู้เดิม]]เป็นตัวกำหนดว่างานหนึ่งเป็นงานขั้นสูงหรือเป็นกิจวัตรสำหรับผู้ทำ [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] สร้าง *บันไดการถ่ายภาระ* จากข้อสังเกตนั้น: เมื่อประสบการณ์สะสม ขั้นตอนมากขึ้นกลายเป็นกิจวัตรและมอบหมายได้ ปลดปล่อยเวลาให้กับงานที่การศึกษาตีค่า บันไดหยุดที่แกนกลางซึ่งบุคคลต้องทำต่อไปเพื่อให้ถึง[[evaluative-judgment|วิจารณญาณเชิงประเมิน]]ต่อผลลัพธ์ของเครื่องมือ
@@ -82,6 +84,8 @@ updated: "2026-12-10T23:05:13-05:00"
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] เปลี่ยนชื่อปัญหาใน[[medical-education|การศึกษาทางการแพทย์]]ว่าเป็นการจัดประเภทผิด (misclassification) มิใช่การใช้ผิด และแยกความล้มเหลวออกเป็นการสูญเสียทักษะ (de-skilling) การไม่เคยมีทักษะ (never-skilling) และการมีทักษะผิด (mis-skilling) กรอบ SCAN ของพวกเขาถามว่างานหนึ่งทนรับโหมดปฏิสัมพันธ์ใดได้ ซึ่งวางการตัดสินใจไว้ที่ระดับบุคคลและงาน มิใช่ระดับกลุ่มรุ่น
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila และคณะ (2023)]] สืบวงจรนี้ภายในสำนักงานบัญชีแห่งหนึ่ง ซอฟต์แวร์จัดการส่วนต่างค่าเสื่อมราคาโดยไม่ส่งเสียง นักบัญชีสูญเสียความสามารถในการคำนวณมัน และความน่าเชื่อถือ ไม่ใช่ความล้มเหลว เป็นตัวขับการสูญเสีย: ระบบถูก ไม่มีใครตรวจ และการตรวจก็ฝ่อไป ข้อเสนอเรื่องทางแก้ของพวกเขาคือส่วนที่สำคัญต่อการออกแบบ เพราะการนำพาอย่างมีสติให้ผลหลังจากความล่าช้า ขณะที่การพึ่งพาให้ผลทันที ที่ใดไม่มีอะไรถ่วงดุล วงจรเร็วก็รับภาระไป
+
 ## ช่องว่างในการวัด
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] ตั้งชื่อสิ่งที่แทบไม่มีใครวัด: สิ่งที่เกิดขึ้นหลังจากถอดผู้ช่วยออกไปหลายวันหรือหลายสัปดาห์ บทความนี้เสนอเส้นโค้งการชะล้าง (washout curve) พร้อมพารามิเตอร์ที่ประมาณค่าได้ ผลลัพธ์เชิงคุณภาพสี่แบบ (การดีดกลับแบบยืดหยุ่น, ที่ราบบางส่วน, นั่งร้านแฝง, การฟื้นเกิน) และการคาดการณ์ที่หักล้างได้หกข้อ มันไม่ได้รายงานข้อมูลของตนเอง [[favero-critical-ai-tutors-empower-enslave-2025|บทความแสดงจุดยืนของ Favero (2025)]] วางคำศัพท์ที่การศึกษาภายหลังนำไปทดสอบ เตือนถึงคนรุ่นหนึ่งที่มีผู้เรียนซึ่งสมองฝ่อทางปริชานโดยไม่เสนอหลักฐานว่าเกิดขึ้นจริง
@@ -94,6 +98,8 @@ updated: "2026-12-10T23:05:13-05:00"
 
 มีกลไกสองอย่างที่ทดสอบได้ มิใช่เพียงความมุ่งหวัง การทำให้ผลที่ตามมองเห็นได้ก่อนแต่ละการเลือกตัดการถ่ายภาระและเพิ่มความสำเร็จแบบไม่มีตัวช่วยในภายหลัง ซึ่งเปลี่ยนการตัดสินใจเองให้เป็นบทเรียน การกำหนดให้ต้องถามอย่างเฉพาะเจาะจงเป็นอีกกลไกหนึ่ง: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] เข้าแทรกเฉพาะเมื่อคำถามคลุมเครือเกินไป และนิยาม[[help-seeking|การขอความช่วยเหลือ]]แบบตรงเป้าว่าด้วยองค์ประกอบความรู้ที่นักเรียนต้องการและประเภทนั่งร้านที่พวกเขาต้องการ
 
+ใครได้ประโยชน์เป็นคำถามคนละข้อกับได้มากน้อยเพียงใด จากคำถามแปดข้อเกี่ยวกับผลกระทบของเอไอต่อผู้คน สถาบันความมั่นคงด้านเอไอของสหราชอาณาจักรคาดการณ์ผลเชิงการกระจายสองประการจากรูปแบบการใช้ในปัจจุบัน: ความเหลื่อมล้ำที่กว้างขึ้นระหว่างผู้เรียนที่แปลงเครื่องมือเป็นความเร่งกับผู้ที่ยอมจำนนต่อมัน และการเปลี่ยนว่าคุณวุฒิส่งสัญญาณถึงสมรรถนะใด ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield และคณะ, 2026]]) สถาบันถือว่าผลจากการถอนเครื่องมือเป็นสิ่งที่ยืนยันแล้ว และการสูญเสียทักษะอย่างถาวรยังพิสูจน์ไม่ได้ ผลที่คาดการณ์ทั้งสองประการยังไม่ถูกวัดในระดับรุ่นผู้เรียน
+
 ข้อควรระวังข้อหนึ่งอยู่ตรงนี้ [[hahn-ai-worked-examples-physics-undergraduate-2026|ตัวอย่างที่เฉลยแล้วแบบอัจฉริยะที่ส่งผ่านแชตบอต]]ในรายวิชาไฟฟ้าพลศาสตร์[[undergraduate-education|ระดับปริญญาตรี]]ไม่ได้สร้างข้อได้เปรียบทางการเรียนรู้เหนือตัวอย่างแบบคงที่ มีเพียงความง่ายในการใช้ที่เพิ่มขึ้น "AI สนับสนุน" ไม่ใช่ส่วนผสมที่ออกฤทธิ์ด้วยตัวมันเอง
 
 ## การใช้ AI ให้ดีเป็นทักษะที่ต้องสอน
@@ -101,6 +107,8 @@ updated: "2026-12-10T23:05:13-05:00"
 การประสานระบบมนุษย์–AI เป็นความสามารถในตัวของมันเอง ซึ่งกรอบ Cognitive Commons เรียกว่า Distributed Mastery มันไม่ได้มาฟรี และไม่ใช่ความสามารถทั่วไป การรู้เท่าทันการตรวจสอบทำนายการกำกับตนเองเชิงอภิปัญญาในการศึกษา 533 คนเดียวกันนั้น (.167) แต่ไม่ทำนายการคิดเชิงวิพากษ์หรือการแก้ปัญหาโดยตรง
 
 จุดยืนที่ซื่อตรงคือ [[ai-literacy|การรู้เท่าทันเอไอ]]ลดความเสี่ยงโดยไม่ขจัดมัน ส่วนที่สำคัญนั้นแคบและสอนได้: การรู้ว่าอะไรควรมอบหมาย วิธีตรวจผลลัพธ์ และเมื่อใดควรหยุดถาม [[trust-calibration|การปรับเทียบความไว้วางใจ]]และ[[evaluative-judgment|วิจารณญาณเชิงประเมิน]]ตั้งชื่อความสามารถเดียวกันจากทิศทางอื่น และผลเรื่องข้อเสนอแนะเชิงอภิปัญญาแสดงว่าข้อความสั้น ๆ ในขณะเลือกสามารถขับเคลื่อนมันได้
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] ระบุเป้าหมายการสอนอย่างชัดเจนสำหรับศัลยกรรม ชั้นที่กร่อนได้คือการกำกับดูแลเชิงปัญญา — การรู้ว่าซ้อนทับ พรอมต์ หรือการแจ้งเตือนหนึ่งผิด — ไม่ใช่การควบคุมด้วยมือ ดังนั้นการเพิกถอนคำสั่งจึงถูกเขียนเป็นสมรรถนะแบบขั้นบันไดที่มีพฤติกรรมสังเกตได้ ให้คะแนนทั้งสองทิศทาง: การยอมรับคำแนะนำที่ดีและการปฏิเสธคำแนะนำที่แย่ บทความนี้เป็นบทความแสดงทัศนะที่ไม่มีผู้ฝึกหัดหรือมาตรวัดผลลัพธ์ หลักสูตรนี้จึงเป็นข้อเสนอ ไม่ใช่การแทรกแซงที่ผ่านการทดสอบ
 
 ## การออกแบบเพื่อต้านการสูญเสียทักษะ
 

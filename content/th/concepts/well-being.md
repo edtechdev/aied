@@ -1,7 +1,7 @@
 ---
 title: ความเป็นอยู่ที่ดี (Well-Being)
 translation_of: concepts/well-being
-source_updated: "2026-12-05T09:55:00-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:54:08-05:00"
-updated: "2026-12-10T21:52:00-05:00"
+updated: "2026-12-12T21:12:13-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -43,6 +43,8 @@ updated: "2026-12-10T21:52:00-05:00"
 ## ความเป็นอยู่ที่ดีปรากฏอย่างไรในงานวิจัย
 
 - **[[ai-literacy|การรู้เท่าทันเอไอ]]กับการเรียนรู้ทางสังคม-อารมณ์:** [[sec-ai-literacy-narrative-review-2026|งานวิจัยที่บูรณาการ SEC เข้ากับการรู้เท่าทันเอไอ]]โต้แย้งว่าการส่งเสริมความฉลาดทางอารมณ์และความเป็นอยู่ที่ดีของนักการศึกษาและผู้เรียนเป็นสิ่งจำเป็นสำหรับการเคลื่อนผ่านสภาพแวดล้อมการเรียนรู้ที่[[sociocultural-learning|มีเอไอเป็นสื่อกลาง]] ซึ่งเชื่อมโยงกับ[[social-emotional-learning|การเรียนรู้ทางสังคม-อารมณ์]]และมิติทางอารมณ์ของเอไอ
+
+- **ผู้ใช้ส่วนใหญ่รายงานว่าไม่มีผลกระทบ และอันตรายกระจุกตัวอยู่ในคนส่วนน้อย** การทบทวนคำถามแปดข้อเกี่ยวกับผลกระทบของเอไอต่อผู้คนไม่พบหลักฐานของความเสียหายเป็นวงกว้างต่อสุขภาพจิต ขณะที่บันทึกการใช้เกินขนาด การพึ่งพาทางอารมณ์ต่อแอปเพื่อนคู่ใจ และกรณีโรคจิตที่เกี่ยวข้องกับเอไอในผู้ใช้ที่เปราะบาง ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield และคณะ, 2026]]) กรอบของมันคือเอไอควรถูกทำให้ปลอดภัยสำหรับผู้ใช้ทุกคน ไม่ใช่สำหรับผู้ใช้โดยเฉลี่ย
 
 - **ความวิตกกังวลจากเอไอกับประสบการณ์ของผู้เรียน:** งานศึกษาว่าด้วยความผูกพันของผู้เรียนกับเอไอ (เช่น [[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|งานวิจัยที่อิงทฤษฎี SDT]]) พบว่าการใช้เอไอพัวพันกับความวิตกกังวล ความไว้วางใจ และความมั่นใจ โดยความเป็นอยู่ที่ดีของผู้เรียนได้รับผลกระทบจากข้อกังวลเกี่ยวกับความซื่อสัตย์ทางวิชาการ [[creativity|ความคิดสร้างสรรค์]] และ[[cognitive-offloading|การพึ่งพามากเกินไป]]
 - **ความวิตกกังวลในการสอบถูกกระจายใหม่ ไม่ได้ถูกขจัดออก** [[mulvenon-test-anxiety-ai-accountability-2026|Mulvenon (2026)]] โต้แย้งว่าเมื่อ[[assessment|การประเมิน]]เปลี่ยนจากการทดสอบแบบมีเดิมพันสูงเป็นครั้งคราวไปสู่การประเมินต่อเนื่องที่ขับเคลื่อนด้วยข้อมูล ความรับผิดชอบเชิงอัลกอริทึมได้เพิ่มระบบแรงกดดันชุดใหม่ ซึ่งกลไกของมัน — ความทันที ความมองเห็นได้ และความคงอยู่ของข้อมูล — เปลี่ยนความเครียดจากการสอบแบบเฉียบพลันให้กลายเป็นความเฝ้าระวังผลการปฏิบัติแบบกระจายและต่อเนื่องที่แทบไม่ถูกกล่าวถึง
@@ -69,7 +71,7 @@ updated: "2026-12-10T21:52:00-05:00"
 
 **ความเป็นอยู่ที่ดีในเชิงอาชีพของบุคลากรฝ่ายบริหาร** [[zeng-ai-adoption-wellbeing-higher-ed-management-2026|Zeng and Kasim (2026)]] สำรวจบุคลากรฝ่ายบริหารมหาวิทยาลัยในกว่างโจว 320 คน และจำลองการนำเอไอมาใช้ผ่านเลนส์ข้อเรียกร้อง–ทรัพยากรของงาน (Job Demands–Resources): การนำมาใช้ไม่แสดงความเชื่อมโยงโดยตรงกับความเป็นอยู่ที่ดีในเชิงอาชีพ แต่เพิ่มความเครียดจากเทคโนโลยี ซึ่งลดความเป็นอยู่ที่ดี ขณะที่การสนับสนุนจากองค์กรที่รับรู้ได้ช่วยบรรเทาเส้นทางความเครียดนั้น ความเข้มข้นของการนำมาใช้ไม่สามารถแทนผลลัพธ์เชิงอาชีพที่ดีกว่าได้ มหาวิทยาลัยจึงควรติดตามความเครียดจากเทคโนโลยีและการสนับสนุนควบคู่ไปกับการใช้งาน
 
-- **การทำให้ความสัมพันธ์หนาแน่นขึ้นในฐานะเกณฑ์ประเมินสำหรับการพัฒนาครูที่เอไอสนับสนุน:** [[ai-emotional-intelligence-teacher-development-2026|Aponte et al. (2026)]] โต้แย้งว่าเอไอสนับสนุนการพัฒนาทางสังคม-อารมณ์ของครูได้ก็ต่อเมื่อมันทำหน้าที่เป็นโครงสร้างพื้นฐานเชิงสัมพันธ์ ไม่ใช่ตัวแทนเชิงสัญลักษณ์ของการเข้าไปอยู่เคียงข้างของมนุษย์ พวกเขาเสนอ**การทำให้ความสัมพันธ์หนาแน่นขึ้น**เป็นเกณฑ์ในการตัดสินโครงการพัฒนาวิชาชีพที่เอไอสนับสนุน — ว่าโครงการเหล่านั้นเสริมความไว้วางใจ การเป็นพี่เลี้ยง การสนับสนุนจากเพื่อนร่วมงาน การร่วมมือ [[pedagogical-safety|ความปลอดภัยทางจิตใจ]] และลดความโดดเดี่ยวหรือไม่ — และชี้ว่าความสัมพันธ์เหล่านี้ส่งผลต่อเนื่องถึงผู้เรียนผ่านบรรยากาศในชั้นเรียน การตอบสนองทาง[[pedagogy|การสอน]] และการสนับสนุนทางสังคม-อารมณ์ บทสังเคราะห์ยังเตือนว่า[[governance|ธรรมาภิบาล]]ของข้อมูลทางอารมณ์และเศรษฐกิจการเมืองของเอไอทางการศึกษามีความเสี่ยงเชิงจริยธรรมที่ต่างกัน โดยวางกรอบ[[ai-literacy|การรู้เท่าทันเอไอเชิงวิพากษ์]]เป็นสมรรถนะทางสังคม-อารมณ์
+- **การทำให้ความสัมพันธ์หนาแน่นขึ้นในฐานะเกณฑ์ประเมินสำหรับการพัฒนาครูที่เอไอสนับสนุน:** [[ai-emotional-intelligence-teacher-development-2026|Aponte et al. (2026)]] โต้แย้งว่าเอไอสนับสนุนการพัฒนาทางสังคม-อารมณ์ของครูได้ก็ต่อเมื่อมันทำหน้าที่เป็นโครงสร้างพื้นฐานเชิงสัมพันธ์ ไม่ใช่ตัวแทนเชิงสัญลักษณ์ของการเข้าไปอยู่เคียงข้างของมนุษย์ พวกเขาเสนอ**การทำให้ความสัมพันธ์หนาแน่นขึ้น**เป็นเกณฑ์ในการตัดสินโครงการพัฒนาวิชาชีพที่เอไอสนับสนุน — ว่าโครงการเหล่านั้นเสริมความไว้วางใจ การเป็นพี่เลี้ยง การสนับสนุนจากเพื่อนร่วมงาน การร่วมมือ [[pedagogical-safety|ความปลอดภัยทางจิตใจ]] และลดความโดดเดี่ยวหรือไม่ — และชี้ว่าความสัมพันธ์เหล่านี้ส่งผลต่อเนื่องถึงผู้เรียนผ่านบรรยากาศในชั้นเรียน การตอบสนองทาง[[pedagogy|การสอน]] และการสนับสนุนทางสังคม-อารมณ์ บทสังเคราะห์ยังเตือนว่า[[governance|ธรรมาภิบาล]]ของข้อมูลทางอารมณ์และเศรษฐกิจการเมืองของเอไอทางการศึกษามีความเสี่ยงเชิงจริยธรรมที่ต่างกัน โดยวางกรอบ[[critical-ai-literacy|การรู้เท่าทันเอไอเชิงวิพากษ์]]เป็นสมรรถนะทางสังคม-อารมณ์
 
 - **จริยธรรมและเอไอที่รับผิดชอบ:** ความเป็นอยู่ที่ดีเป็นข้อพิจารณาเชิงจริยธรรมหลักใน[[ai-education|การศึกษาเรื่องเอไอ]] เชื่อมโยงกับ[[ethics|จริยธรรม]]และหน้าที่จำเป็นในการออกแบบเอไอที่สนับสนุนแทนที่จะทำร้ายสุขภาพจิตและความรู้สึกเป็นส่วนหนึ่งของผู้เรียน
 

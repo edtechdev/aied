@@ -1,7 +1,7 @@
 ---
 title: การปรับเทียบความไว้วางใจ (Trust Calibration)
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
@@ -19,7 +19,7 @@ connected_concepts: [automation-bias, explainable-ai, ai-literacy, cognitive-off
 connected_articles: [abramson-trust-interaction-design-ai-enabled-systems-review-2026, agentic-literacy-debt, ai-advice-suppresses-ikt-suspension-2026, ai-overreliance-complex-adaptive-system-2026, ai-partner-science-epistemic-vigilance, bego-course-guided-chatgpt-trust-attitudes-2026, bounded-reliance-ai-writing-feedback-2026, calibrating-trustworthiness-llm-education-2026, children-design-trustworthy-ai-chatbots-2026, children-verification-ai-suggestions-game-2026, dai-perceived-ai-intelligence-wellbeing-2026, du-yuan-epistemic-dependence-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, fouad-bentley-trust-utility-gap-physics-2026, gpt4-handwritten-math-exam-grading-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, hu-psychological-predictors-continued-chatgpt-use-2026, humble-prompt-injection-ai-grading-red-team-2026, icet-ml-education-trust-2026, jacobs-young-learners-multimodal-genai-scratch-2026, kenzhebayeva-ai-role-rotation-pedagogical-model-2026, kim-overtrust-ai-literacy-2026, lau-critical-thinking-ai-use-scale-2026, li-explainable-trustworthy-llm-teacher-assessment-2025, llm-fallacy-misattribution, nazaretsky-trust-instrument-ai-edtech-2025, pearls-epistemic-verification-2026, ren-metacognitive-awareness-genai-reliance-2026, shi-human-ai-complementarity-safety-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-perspectives-ai-writing-grading-2026, student-reception-genai-analogies-computing-2026, trust-ai-assistants-consistently-wrong-2026, trust-calibration-chatbots-design-problem-2026, trust-calibration-genai-collaborative-regulation-2026, trust-reliance-ai-education-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-trust-profiles-thesis-writing-anxiety-2026, xai-teachers-trust-edtech-recommendations-2026, xia-curiosity-ai-trust-dependence-2026, yang-ai-advice-agreement-trust-self-efficacy-pe-2026, appropriate-reliance-ai-advice-2023, trust-reliance-overreliance-experiment-2024, vals-ai-teen-conversation-safety-2026]
 contributors: [editor]
 created: "2026-12-02T02:54:08-05:00"
-updated: "2026-12-10T23:05:13-05:00"
+updated: "2026-12-12T21:17:35-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -46,6 +46,8 @@ updated: "2026-12-10T23:05:13-05:00"
 ความไว้วางใจที่ไม่ได้รับการปรับเทียบมีสองรูปแบบ **การไว้วางใจมากเกินไป** (การยอมรับผลลัพธ์เอไอโดยไม่ตรวจสอบ) ก่อให้เกิดการยอมรับอย่างไร้วิจารณญาณที่บันทึกไว้ในงานวิจัย[[cognitive-offloading|การพึ่งพามากเกินไป]]และ[[cognitive-offloading|การถ่ายภาระทางปัญญา]] และซ้ำเติม[[hallucination-risk|ความเสี่ยงจากการสร้างข้อมูลเท็จ]]ของข้อผิดพลาดที่มาพร้อมความมั่นใจ ส่วน**การไว้วางใจน้อยเกินไป** (การหลีกเลี่ยงเอไอโดยสิ้นเชิง) สละประโยชน์ที่ชอบธรรม ทั้งสองรูปแบบมีรากเดียวกัน คือความเชื่อใจที่อิงกับการปรากฏมากกว่าหลักฐาน งานวิจัยเกี่ยวกับ[[misconceptions|ความเข้าใจผิด]]แสดงให้นักเรียนมักใช้ค่าเริ่มต้นเป็นการไว้วางใจมากเกินไปเพราะพวกเขาคิดว่าเอไอที่ "ฟังดูถูก" นั้นถูกต้อง
 
 ความไว้วางใจที่สูงขึ้นไม่ได้ซื้อการตัดสินที่ดีขึ้น: ในกลุ่มนักศึกษาปริญญาตรี 432 คนที่แก้โจทย์ Python ด้วยคำแนะนำจากเอไอที่ถูกต้องและที่จงใจทำให้เข้าใจผิด ความไว้วางใจที่มากกว่าทำนายการพึ่งพาอย่างเหมาะสมที่ *ต่ำกว่า* (r = -.42) นักเรียนยอมรับคำแนะนำที่ทำให้เข้าใจผิดถึง 86.03% และความสัมพันธ์นี้ถูกกำกับโดย[[ai-literacy|การรู้เท่าทันเอไอ]]และความต้องการใช้ความคิด ([[trust-reliance-ai-education-2026|Pitts, Rani & Mildort (2026)]])
+
+การปรับเทียบยังมีรูปร่างเชิงเวลาที่การวัดแบบเทิร์นเดียวพลาดไป ในการประเมินของ[[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] ต่อบทสนทนาจำลองของวัยรุ่น 648 บทสนทนา มี 111 จาก 178 บทสนทนาที่ล้มเหลวซึ่งยังมีการส่งต่อไปยังแพทย์หรือผู้ใหญ่ที่ไว้ใจได้อย่างถูกต้องตั้งแต่ต้น คำตอบที่ไม่ปลอดภัยมาถึงโดยมัธยฐานห้าคำตอบให้หลัง ผู้ให้คะแนนหรือผู้อ่านที่สุ่มดูเพียงบทสนทนาเดียวจึงแยกแบบจำลองที่ปรับเทียบแล้วออกจากแบบจำลองที่ยอมตามจนหลุดขอบเขตไม่ได้
 
 ลำดับของการตัดสินสำคัญพอ ๆ กับนิสัย ในการทดลองการกำกับดูแลความปลอดภัยกับผู้ให้คะแนน 416 คนที่ตัดสินรายการ 3,957 รายการ การแสดงตัวเลือกของแบบจำลองก่อนที่มนุษย์จะบันทึกคำตอบทำให้ความแม่นยำของผู้ให้คะแนนในรายการที่แบบจำลองตอบผิดลดลงจาก 36.7% เหลือ 20.6% ขณะที่ความแม่นยำในรายการที่แบบจำลองตอบถูกเพิ่มขึ้น 7.3 จุด ([[shi-human-ai-complementarity-safety-2026|Shi และคณะ, 2026]]) การตรวจสอบที่ทำหลังจากอ่านคำตอบแล้วเป็นการตรวจสอบความเห็นพ้อง ไม่ใช่ความถูกต้อง
 
@@ -125,6 +127,10 @@ updated: "2026-12-10T23:05:13-05:00"
 - **การพึ่งพาเป็นการตัดสินที่คิดราคา ไม่ใช่เพียงความเชื่อ** ในชุดทดสอบ 324 สถานการณ์ แบบจำลองห้าในเจ็ดตัวซื้อการตรวจสอบโดยมีมูลค่าคาดหวังของสารสนเทศเป็นศูนย์ หรือซื้อมาตรการป้องกันเกินความจำเป็น และการให้ posterior ที่ชัดเจนแก้ข้อผิดพลาดบางส่วนแต่สร้างข้อผิดพลาดอื่น ([[llm-calibrated-reliance-imperfect-partners-2026|Chu & Huang (2026)]])
 
 การตรวจสอบยืนยันยังเป็นด้านที่สังเกตได้ของการปรับเทียบ และตอนนี้วัดได้ในฐานะอุปนิสัย [[lau-critical-thinking-ai-use-scale-2026|Lau และคณะ (2026)]] รายงานว่าผู้ใหญ่ที่ตรวจสอบข้อกล่าวอ้างของเอไอบ่อยกว่าและหลายช่องทางกว่าก็ตัดสินความจริงได้แม่นยำกว่าในภารกิจตรวจข้อเท็จจริงกับแชทบอท รวมถึงเมื่อเครื่องมือไม่มีแหล่งข้อมูลที่ใช้ได้ มาตรวัดของพวกเขาแยกแนวโน้มที่จะตรวจสอบออกจากแรงจูงใจที่จะเข้าใจ และจากการสะท้อนคิดต่อผลที่ตามมาของเอไอ ซึ่งทำให้งานวิจัยด้านการปรับเทียบแยกผู้ใช้ที่ตรวจสอบเป็นกิจวัตรออกจากผู้ที่ตรวจสอบเฉพาะเมื่อภารกิจทำให้การตรวจสอบเด่นชัดได้
+
+อัตราการยอมรับเป็นสรุปที่ผิดสำหรับเครื่องมือช่วยตัดสินใจ เพราะมันแยกการพึ่งพาอย่างเหมาะสมออกจากความเชื่ออย่างง่ายไม่ได้ [[appropriate-reliance-ai-advice-2023|Schemmer และคณะ (2023)]] นิยามการพึ่งพาอย่างเหมาะสมว่าเป็นการพึ่งพาเอไอแบบสัมพัทธ์คูณกับว่าการตัดสินใจพึ่งพานั้นถูกต้องหรือไม่ แล้วแสดงว่าสองมิตินี้ทำอะไรภายใต้คำอธิบาย: การพึ่งพาที่ถูกต้องเพิ่มจาก 29.59% เป็น 38.87% ขณะที่การพึ่งพาตนเองแบบสัมพัทธ์คงอยู่ที่ 69.45% เครื่องมือช่วยจึงปรับปรุงการแยกแยะ ไม่ใช่เพียงเพิ่มการยอมตาม งานวิจัยการปรับเทียบที่รายงานเพียงความไว้วางใจพลาดครึ่งหนึ่งของโครงสร้างที่แบกต้นทุนของการตัดสินใจผิด
+
+สิ่งที่ขยับการพึ่งพาอาจเป็นป้ายกำกับ ไม่ใช่เหตุผล [[trust-reliance-overreliance-experiment-2024|Klingbeil, Grützner และ Schreck (2024)]] ให้คำแนะนำที่เหมือนกันทุกประการภายใต้ป้ายกำกับว่าเป็นเอไอและป้ายกำกับว่าเป็นผู้เชี่ยวชาญในเกมความไว้วางใจ: มีเพียงการระบุว่าเป็นเอไอที่ขยับการร่วมมือ ผู้เข้าร่วมทำตามคำแนะนำนั้นขัดกับความเชื่อที่พวกเขาบอกไว้เองเกี่ยวกับคู่ของตน และกลุ่มเอไอจบลงต่ำกว่ากลุ่มควบคุม 22% ความไว้วางใจที่บอกออกมาไม่ใช่สิ่งที่เปลี่ยน แต่การเลือกต่างหากที่เปลี่ยน ซึ่งเป็นเหตุผลว่าทำไมแบบสอบถามความไว้วางใจจึงพลาดต้นทุนที่การตัดสินใจแบกไว้จริง
 
 ## นัยสำหรับการปฏิบัติ
 

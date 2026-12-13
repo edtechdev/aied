@@ -4,7 +4,7 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: "เอไอแบบเอเจนต์ (Agentic AI)"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-12-10T21:35:25-05:00"
+updated: "2026-12-12T21:12:32-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -17,7 +17,7 @@ confidence: high
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
 connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
 translation_of: "concepts/agentic-ai"
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ Muhammad และ Maliki ([[muhammad-maliki-agentic-learning-human-ai-collabora
 **บันไดความรับผิดชอบมีประโยชน์กว่ารายการความสามารถ** บทความวิทยาศาสตร์การออกแบบกำหนดระดับความเป็นตัวแทนของเอไอห้าระดับในการศึกษาระยะไกลระดับอุดมศึกษา ตั้งแต่เครื่องมือที่นักศึกษาปรึกษาไปจนถึงระบบที่ลงมือหลายขั้น และจำกัดแต่ละภาระงานการสอนเก้าอย่างด้วยเดิมพัน ความตรวจสอบได้ของงาน และว่าข้อผิดพลาดย้อนกลับได้หรือไม่ ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]) การให้คะแนน การคุมสอบ การรับเข้า และการเลื่อนชั้นยังอยู่กับคนในทุกระดับ การมอบหมายขึ้นกับจุดตรวจที่ไม่ใช้ความช่วยเหลือ และไม่มีภาระงานใดอยู่ที่ระดับบนสุด แบบแผนนี้อธิบายว่าเอเจนต์ลงมือได้ที่ใด ไม่ใช่ว่าเอเจนต์ทำอะไรได้
 
 **พฤติกรรมแบบเอเจนต์เดียวกันไม่ได้ถูกรับรู้เหมือนกันข้ามบทบาทหรือวัฒนธรรม** กรอบเชิงแนวคิดโต้แย้งว่าการโต้ตอบ ความเป็นอิสระแบบมีขอบเขต และความสามารถปรับตัวถูกอ่านต่างกันโดยครูและผู้เรียน: ครูชั่งน้ำหนักความคิดริเริ่มกับอำนาจเชิงวิชาชีพและความเป็นศูนย์กลางเชิงความสัมพันธ์ ขณะที่ผู้เรียนชั่งกับความเป็นอิสระและการพึ่งพา ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj และ Gupta, 2026]]) มันเสนอว่าระยะห่างเชิงอำนาจและบรรทัดฐานอำนาจเชิงญาณวิทยาทำให้ช่องว่างนั้นกว้างขึ้น และสร้างข้อเสนอแปดข้อโดยไม่ทดสอบ สำหรับการนำไปใช้ พฤติกรรมที่ผู้เรียนอ่านว่าเป็นความร่วมมืออาจถูกครูอ่านว่าเป็นการแทนที่ และการรับรองเชิงนโยบายไม่ได้ยุติการรับรู้ใด ๆ
+
+การทบทวนแบบ PRISMA ของ 22 งานศึกษาพบว่าเอเจนต์เอไอในสภาพแวดล้อมการเรียนรู้แบบดื่มด่ำครองบทบาทสี่แบบ — นั่งร้าน การประสานงาน การประเมิน และการเป็นเพื่อน — มักมากกว่าหนึ่งบทบาทพร้อมกัน [[ding-song-ai-agents-immersive-learning-review-2026|Ding และ Song]] ความท้าทายที่รายงานกระจุกอยู่ที่การจัดแนวระหว่างบทบาทของเอเจนต์กับภารกิจการเรียนรู้ และที่เวลาแฝง ภาระทางกาย และการบูรณาการกับแพลตฟอร์ม การทบทวนนี้เป็นการทำแผนที่พื้นที่การออกแบบ มากกว่าการประมาณขนาดผล
 
 ## การออกแบบและการประเมินระบบเอเจนต์
 

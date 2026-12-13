@@ -8,7 +8,7 @@ level: [higher ed]
 page_kind: [evaluation]
 confidence: high
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -21,7 +21,7 @@ connected_concepts: [longitudinal-research, interpreting-and-applying-aied-resea
 connected_articles: [ai-methodologies-science-education-research-2026, access-not-enough-ai-tutoring-2026, genai-can-harm-teaching-rct-2026, genai-over-reliance-learning-2026, acceptance-ai-english-tools-2026, hazra-safetutors-pedagogical-safety-2026, zerkouk-comprehensive-review-its-2025, ai-assisted-collaborative-learning-model-dbr, teachbench-llm-teaching-evaluation, ground-truth-reliability-aied, llm-student-simulation-teacher-insights, raise-framework-ai-education-reporting-2026, ai-lms-middle-school-longitudinal, ai-in-the-wild-college, same-ai-different-pathways, tep-aied-model-reporting-2026, t2i-competence-paradox-2026, rismanchian-ai-education-four-decades-aixed-2026, weidlich-chatgpt-effect-search-cause-2025, bartos-ai-learning-meta-meta-analysis-2026, oneill-presumed-effective-meta-analysis-2026, synthetic-educational-data-structural-fidelity-2026, porcaro-ai-grading-benchmark-2026, nouri-ai-research-methodology-students-2026]
 contributors: [editor]
 created: "2026-12-02T00:23:40-05:00"
-updated: "2026-12-02T00:23:40-05:00"
+updated: "2026-12-12T21:14:24-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -137,7 +137,7 @@ DBR แลกการควบคุมเชิงสาเหตุของ[
 วิธีเดลฟายเป็นเทคนิคเชิงโครงสร้างสำหรับสร้าง**ฉันทามติผู้เชี่ยวชาญ**ต่อคำถามที่ยังไม่ทราบคำตอบเชิงประจักษ์ — มักใช้เพื่อพัฒนากรอบ แบบรายการสมรรถนะ และนิยามที่ผู้ปฏิบัติและนักวิจัยเห็นพ้องกันได้ ในการศึกษาแบบเดลฟาย คณะผู้เชี่ยวชาญตอบแบบสอบถามหลายรอบต่อเนื่อง หลังแต่ละรอบ จะมีการป้อนกลับสรุปคำตอบของกลุ่มแบบไม่ระบุตัวตน และผู้เชี่ยวชาญปรับคำตอบจนกลุ่มบรรจบที่ความเห็นพ้อง (โดยทั่วไปนิยามด้วยเกณฑ์ที่กำหนดไว้ล่วงหน้า เช่น 75%) มันเป็นวิธีสร้างความตรงเชิงโครงสร้างและฉันทามติวิชาชีพผ่านการปรึกษาหารือแบบวนซ้ำและไม่ระบุตัวตน แทนแบบสำรวจหรือการลงมติครั้งเดียว
 
 - **จุดแข็ง:** สร้างฉันทามติจากคณะผู้เชี่ยวชาญที่หลากหลายโดยไม่มีความกดดันของกลุ่มแบบพบหน้า (การไม่ระบุตัวตนลดผลของการครอบงำ); เหมาะกับการนิยามโครงสร้าง สมรรถนะ และกรอบเมื่อยังไม่มีมาตรวัดที่ผ่านการตรวจสอบ; รอบที่วนซ้ำช่วยให้ผู้เชี่ยวชาญปรับและบรรจบ; ทำได้จริงเมื่อการทดลองเต็มรูปแบบหรือตัวอย่างขนาดใหญ่ไม่สามารถทำได้จริง
-- **ข้อจำกัด:** ฉันทามติสะท้อนการตัดสินของผู้เชี่ยวชาญ ไม่ใช่หลักฐานเชิงประจักษ์ — มันสร้างความเห็นพ้อง ไม่ใช่ผล; ผลลัพธ์ขึ้นกับ[[writing-education|องค์ประกอบ]]ของคณะและเกณฑ์ฉันทามติ (ซึ่งเป็นอัตวิสัย); อาจใช้เวลานานหลายรอบ; การตัดสินของคณะเดียวอาจสรุปอ้างอิงไม่ได้
+- **ข้อจำกัด:** ฉันทามติสะท้อนการตัดสินของผู้เชี่ยวชาญ ไม่ใช่หลักฐานเชิงประจักษ์ — มันสร้างความเห็นพ้อง ไม่ใช่ผล; ผลลัพธ์ขึ้นกับองค์ประกอบของคณะและเกณฑ์ฉันทามติ (ซึ่งเป็นอัตวิสัย); อาจใช้เวลานานหลายรอบ; การตัดสินของคณะเดียวอาจสรุปอ้างอิงไม่ได้
 - **ตัวอย่างที่โดดเด่น:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|งานศึกษากรอบ SAIL]] (สามรอบ ผู้เชี่ยวชาญ 17 คน ปรับระดับสมรรถนะการรู้เท่าทันเอไอ), [[hcap-human-centric-ai-pedagogy-framework-2026|งานศึกษากรอบ HCAP]] (สามรอบ ครู 30 คน นิยามสมรรถนะครูเอไอ 25 ข้อ), [[ai-literacy-heptagon-2026|เจ็ดเหลี่ยมการรู้เท่าทันเอไอ]] (ซึ่งใช้ข้อมูลจากผู้เชี่ยวชาญ/ฉันทามติควบคู่กับการทบทวนที่นำโดย PRISMA) และ.
 
 เดลฟายมักถูกรวมกับวิธีอื่น — ตัวอย่างเช่น ฉันทามติผู้เชี่ยวชาญสามารถใช้ตรวจสอบความใช้ได้ของกรอบ (ดังใน SAIL และ HCAP) ซึ่งต่อมาถูกทดสอบหรือนำไปใช้ผ่านการวิจัยเชิงออกแบบหรือการศึกษาแบบสำรวจ มันอยู่เคียงข้างแนวทางเชิงคุณภาพและการตัดสินของผู้เชี่ยวชาญ และมีส่วนต่อ[[educational-measurement|ความตรง]]ของเครื่องมือที่อิงกรอบ

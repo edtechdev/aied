@@ -1,7 +1,7 @@
 ---
 title: "การพัฒนาทฤษฎีในเอไอเพื่อการศึกษา (Theory Development in AI in Education)"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-12-10T23:27:42-05:00"
+updated: "2026-12-12T21:14:43-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -12,7 +12,7 @@ methods: [research-methods-aied]
 connected_concepts: [learning-theories, philosophy-of-ai-in-education, limitations-in-aied-research, research-methods-aied, generative-ai, constructivist, metacognition, cognitive-offloading, learning-gains, ai-education, ai-ed-evaluation, community-of-inquiry, cognitive-surrender, critiques-of-ai-in-education]
 connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, yan-agentivism-learning-theory-ai-2026, deceptive-overgeneralization-adaptive-learning-2026, reclaiming-epistemic-agency-co-agency-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, du-yuan-epistemic-dependence-2026, absent-cognitive-baseline-2026, cognitive-commons-ai-expertise-regeneration, genai-performance-vs-learning, constructing-epistemic-ai-literacy-student-ai-co-programming, credential-cognitive-stewardship-ai-assessment, ai-cognitive-partner-co-regulation-learning, epistemic-proactivity-math, strydom-human-gai-paradigms-2026, critical-thinking-paradox-genai-learning-2026, dollinger-equitable-assessment-ai-2026, shaw-nave-cognitive-surrender-2026, reconceptualizing-community-inquiry-generative-ai, farazouli-navigating-uncertainty-teachers-genai-2026, rismanchian-ai-education-four-decades-aixed-2026, daoism-ai-education-philosophy-2026, edubehaviors-auditable-coding-educational-dialogues-2026, metacognitive-ownership-human-ai-regulation-2026, synthetic-position-self-authorship-2026, capability-decision-model-teacher-readiness-2026, ai-connectedness-adolescent-mental-health-2026, page-cognitive-partnership-cycle-human-ai-2026, friction-paradox-generative-ai-education-abroad-2026, webb-pck-genai-2026]
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:
@@ -71,7 +71,7 @@ ai_assist:
 
 ## การต่อยอดทฤษฎีที่มีอยู่
 
-งานอื่นขยายทฤษฎีที่มีอยู่เข้าไปในบริบท AI มากกว่าการก่อตั้งกระบวนทัศน์ใหม่ งานด้าน[[critical-thinking-paradox-genai-learning-2026|ปฏิทรรศน์การคิดเชิงวิพากษ์]]บูรณาการ[[cognitive-offloading|ทฤษฎีภาระทางปัญญา]]เข้ากับการสอนเพื่อลดภาระ เป็นกรอบสามระดับ ส่วน[[dollinger-equitable-assessment-ai-2026|การประเมินที่เสมอภาค]]สร้างทฤษฎี[[assessment|การประเมิน]]ใหม่ภายใต้การถูกรบกวนจาก GenAI [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] สร้างกรอบ[[community-of-inquiry|ชุมชนแห่งการสอบถาม]]ขึ้นใหม่ทั้งกรอบ แทนที่จะวางกรอบ GenAI เป็นเครื่องมือ คู่สนทนา หรือ "การปรากฏตัวที่สี่" เชิงคาดการณ์ พวกเขาวางตำแหน่งมันใหม่เป็น*เงื่อนไขเชิงญาณวิทยา*ที่จัดเรียงใหม่ว่าการปรากฏตัวเชิงการรู้คิด เชิงสังคม และเชิง[[teacher-role|การสอน]]ถูกแสดง ถูกเป็นหลักฐาน และถูกกำกับอย่างไร โดยวางการปรากฏตัวของ CoI ใหม่ว่าเป็นความสำเร็จเชิงสังคมเทคนิคของการหลอมรวมระหว่างมนุษย์กับ GenAI และเสนอฮิวริสติกบนฐานการจัดวางที่การมีส่วนร่วมของ GenAI และคุณภาพของการสอบถามสัมพันธ์กันอย่างมีเงื่อนไขผ่านความรับผิดชอบของมนุษย์ งานจำนวนมากในกลุ่มนี้เป็นงานกรอบแนวคิด ([[drummond-genai-business-schools-framework-2026|กรอบสำหรับโรงเรียนธุรกิจ]] [[valid-student-simulation-llm-2026|การจำลองที่สมเหตุสมผล]]) ที่ทำให้ทฤษฎีเป็นรูปธรรมเพื่อการปฏิบัติ
+งานอื่นขยายทฤษฎีที่มีอยู่เข้าไปในบริบท AI มากกว่าการก่อตั้งกระบวนทัศน์ใหม่ งานด้าน[[critical-thinking-paradox-genai-learning-2026|ปฏิทรรศน์การคิดเชิงวิพากษ์]]บูรณาการ[[cognitive-load-theory|ทฤษฎีภาระทางปัญญา]]เข้ากับการสอนเพื่อลดภาระ เป็นกรอบสามระดับ ส่วน[[dollinger-equitable-assessment-ai-2026|การประเมินที่เสมอภาค]]สร้างทฤษฎี[[assessment|การประเมิน]]ใหม่ภายใต้การถูกรบกวนจาก GenAI [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] สร้างกรอบ[[community-of-inquiry|ชุมชนแห่งการสอบถาม]]ขึ้นใหม่ทั้งกรอบ แทนที่จะวางกรอบ GenAI เป็นเครื่องมือ คู่สนทนา หรือ "การปรากฏตัวที่สี่" เชิงคาดการณ์ พวกเขาวางตำแหน่งมันใหม่เป็น*เงื่อนไขเชิงญาณวิทยา*ที่จัดเรียงใหม่ว่าการปรากฏตัวเชิงการรู้คิด เชิงสังคม และเชิง[[teacher-role|การสอน]]ถูกแสดง ถูกเป็นหลักฐาน และถูกกำกับอย่างไร โดยวางการปรากฏตัวของ CoI ใหม่ว่าเป็นความสำเร็จเชิงสังคมเทคนิคของการหลอมรวมระหว่างมนุษย์กับ GenAI และเสนอฮิวริสติกบนฐานการจัดวางที่การมีส่วนร่วมของ GenAI และคุณภาพของการสอบถามสัมพันธ์กันอย่างมีเงื่อนไขผ่านความรับผิดชอบของมนุษย์ งานจำนวนมากในกลุ่มนี้เป็นงานกรอบแนวคิด ([[drummond-genai-business-schools-framework-2026|กรอบสำหรับโรงเรียนธุรกิจ]] [[valid-student-simulation-llm-2026|การจำลองที่สมเหตุสมผล]]) ที่ทำให้ทฤษฎีเป็นรูปธรรมเพื่อการปฏิบัติ
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin and Chang (2026)]] ขยาย[[self-regulated-learning|การเรียนรู้แบบกำกับตนเอง]]และการกำกับระหว่างมนุษย์กับ AI โดยระบุสิ่งที่ผู้เรียนกำกับ ได้แก่ มาตรฐาน [[evaluative-judgment|การตัดสินเชิงประเมิน]] และการมอบอำนาจควบคุม มิใช่เพียงสิ่งที่ AI ทำ
 

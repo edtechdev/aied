@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [governance, institutional-ai-infrastructure, privacy, legal-issues-and-risks, academic-integrity, ai-literacy, administrator, equity-in-ai-education, human-ai-collaboration]
 connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rameskumar-shadow-ai-legitimized-higher-education-2027, kelso-unsanctioned-technology-use-educational-institutes-2025, dangol-relief-or-displacement-teachers-generative-ai-2026, zimmer-ai-intrapreneurship-faculty-innovation-2026]
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:26:37-05:00"
-updated: "2026-12-10T23:26:51-05:00"
+updated: "2026-12-12T21:13:02-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -95,6 +95,14 @@ updated: "2026-12-10T23:26:51-05:00"
 
 หัวหน้าภาควิชาสามารถสร้างการสนับสนุนจากเพื่อนร่วมงานที่ทำให้ครูบางคนพัฒนาแนวปฏิบัติขึ้นมาได้และปล่อยให้คนอื่นไม่มี ช่องว่างที่เริ่มจากกำลังคนกลายเป็นความแตกต่างในสิ่งที่ผู้เรียนถูกขอให้ทำ
 
+## แหล่งข้อมูลที่เชื่อมโยง
+แหล่งข้อมูลสามแหล่งกล่าวถึง AI นอกระบบโดยตรงและไม่สามารถนำเข้ามาในคลังได้: การศึกษาแบบปิดการเข้าถึงสองชิ้นและบทความวิชาชีพหนึ่งชิ้น พวกมันถูกเชื่อมโยงแทนการนำเข้า ข้อกล่าวอ้างใดในที่นี้จึงไม่ได้อาศัยข้อค้นพบของมัน
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett และ Yang, *Computers in Human Behavior*, บทความ 109243, พฤศจิกายน 2026 หลักฐานจากการสำรวจผู้ใช้ AI ในที่ทำงานเมื่อไม่นานมานี้ โดยนิสัยมีน้ำหนักความสำคัญสัมพัทธ์มากที่สุด และการจ่ายเงินเองสำหรับเครื่องมือสัมพันธ์กับ AI นอกระบบที่สูงขึ้น
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, กุมภาพันธ์ 2026 ข้อโต้แย้งจากผู้ปฏิบัติว่าการใช้ที่ไม่ได้รับอนุมัติรายงานความต้องการที่ยังไม่ได้รับการตอบ: คณาจารย์ร่างแผนการสอน นักวิจัยเปิด GPU บนคลาวด์ด้วยบัตรของภาควิชา และเจ้าหน้าที่วางข้อมูลอ่อนไหวลงในเครื่องมือสำหรับผู้บริโภคเพราะเส้นทางที่ได้รับอนุมัติช้ากว่า
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan และเพื่อนร่วมงาน, Springer, 2026 PLS-SEM กับพนักงานภาครัฐ 214 คน โดยถือว่า AI นอกระบบเป็นกลไกที่เชื่อมเงื่อนไขการกำกับกับการใช้อย่างมีความรับผิดชอบ
+
 ## ความเข้าใจผิดที่พบบ่อย
 
 **"AI นอกระบบก็แค่ shadow IT ที่เปลี่ยนชื่อ"** การศึกษาในเยอรมนีวางความต่างไว้: ความเสี่ยงของ shadow IT ผูกกับโครงสร้างพื้นฐาน ขณะที่ความเสี่ยงของ AI นอกระบบผูกกับเนื้อหา การตัดสินใจ และบันทึกของสิ่งที่ถูกผลิตออกมา
@@ -106,12 +114,3 @@ updated: "2026-12-10T23:26:51-05:00"
 **นักเรียนเข้าถึงมันต่างออกไป** Grammarly ถูกนักเรียนในการสัมภาษณ์ที่ลิเวอร์พูลระบุว่าเป็นเครื่องมือไวยากรณ์และการขัดเกลาภาษา ไม่ใช่[[generative-ai|เครื่องมือ AI]] และรายงานระบุว่านักเรียนหลายคนอาจไม่รู้ว่าซอฟต์แวร์เช่นนี้ผนวก AI ไว้ด้วยเลย การใช้ที่ก่อให้เกิดหน้าที่[[ai-use-disclosure|การเปิดเผยการใช้ AI]]จึงเกิดขึ้นได้โดยไม่มีใครตระหนักว่ามันคือการใช้ AI การสัมภาษณ์เจ็ดครั้งและความเห็นแบบข้อความอิสระ 331 รายการไม่สามารถวัดขนาดของปัญหาได้ พวกมันระบุตำแหน่งของกลไก ซึ่งเป็นช่องว่างเชิงนิยาม ไม่ใช่การปิดบัง เครื่องมือนั้นไม่เคยได้รับอนุมัติ และไม่มีใครตัดสินใจซ่อนมัน ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands และคณะ, 2026]])
 
 **"การอบรมสร้างความตระหนักจะแก้ได้"** 94% ใช้เครื่องมือและ 54% รู้จักนโยบาย และช่องว่าง 40 จุดนั้นไม่ได้ปิดลงเมื่อบอกผู้คน สิ่งที่ปิดมันคือทางเลือกที่ใช้ได้จริงพร้อมเส้นทางสู่อนุมัติที่สั้น
-
-## แหล่งข้อมูลที่เชื่อมโยง
-แหล่งข้อมูลสามแหล่งกล่าวถึง AI นอกระบบโดยตรงและไม่สามารถนำเข้ามาในคลังได้: การศึกษาแบบปิดการเข้าถึงสองชิ้นและบทความวิชาชีพหนึ่งชิ้น พวกมันถูกเชื่อมโยงแทนการนำเข้า ข้อกล่าวอ้างใดในที่นี้จึงไม่ได้อาศัยข้อค้นพบของมัน
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett และ Yang, *Computers in Human Behavior*, บทความ 109243, พฤศจิกายน 2026 หลักฐานจากการสำรวจผู้ใช้ AI ในที่ทำงานเมื่อไม่นานมานี้ โดยนิสัยมีน้ำหนักความสำคัญสัมพัทธ์มากที่สุด และการจ่ายเงินเองสำหรับเครื่องมือสัมพันธ์กับ AI นอกระบบที่สูงขึ้น
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, กุมภาพันธ์ 2026 ข้อโต้แย้งจากผู้ปฏิบัติว่าการใช้ที่ไม่ได้รับอนุมัติรายงานความต้องการที่ยังไม่ได้รับการตอบ: คณาจารย์ร่างแผนการสอน นักวิจัยเปิด GPU บนคลาวด์ด้วยบัตรของภาควิชา และเจ้าหน้าที่วางข้อมูลอ่อนไหวลงในเครื่องมือสำหรับผู้บริโภคเพราะเส้นทางที่ได้รับอนุมัติช้ากว่า
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan และเพื่อนร่วมงาน, Springer, 2026 PLS-SEM กับพนักงานภาครัฐ 214 คน โดยถือว่า AI นอกระบบเป็นกลไกที่เชื่อมเงื่อนไขการกำกับกับการใช้อย่างมีความรับผิดชอบ
-

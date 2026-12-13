@@ -16,10 +16,10 @@ ai_assist:
 connected_concepts: [trust-calibration, bias-mitigation, cognitive-offloading, human-in-the-loop-ai, explainable-ai, learning-analytics, recommender-systems-and-learning-paths, automated-assessment, scaffolding, self-efficacy, ai-detection, remote-proctoring, ai-literacy]
 connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-diagnostic-skills-ai-formative-assessment-2026, human-in-the-loop-ai-scoring-national-assessment-2026, in-the-loop-educational-ai-learning-sciences-2026, factria-responsible-institutional-analytics-2026, ludia-udl-ai-thought-partner-2026, extended-minds-coupling-flexibility-2026, ground-truth-reliability-aied, polished-artifacts-fragile-engagement-2026, page-cognitive-partnership-cycle-human-ai-2026, eight-mode-ai-engagement-typology-2026, assessing-student-drive-framework-2025, sun-llm-nursing-education-professional-identity-2026, geoscience-field-learning-genai-2026, ahmadfard-interactive-oer-review-2026, alshahrani-health-sciences-ai-use-2026, ai-literacy-legal-translation-2026, morales-cevallos-ai-forensic-science-education-2026, rana-genai-design-thinking-2025, kim-overtrust-ai-literacy-2026, haiml-human-centered-ai-metacognitive-model-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, academic-erasure-complexity-ai-writing-2026, llm-fallacy-misattribution, surdilovic-diagnostic-deference-ai-faculty-2026, liu-teachers-detect-ai-factual-errors-2026, automation-bias-human-ai-review-2025]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 created: "2026-12-01T18:09:33-05:00"
-updated: "2026-12-01T18:09:33-05:00"
+updated: "2026-12-12T21:13:13-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -101,6 +101,8 @@ updated: "2026-12-01T18:09:33-05:00"
 อคติอีกแบบหนึ่งอยู่ที่ผลลัพธ์ ไม่ใช่ที่ผู้ใช้ ในเมือง Esmeraldas ประเทศเอกวาดอร์ ผู้ปฏิบัติงานด้านการศึกษาและชุมชน 90 คนบรรยายว่าเครื่องมือสร้างภาพเปลี่ยนแปลงสีผิว เนื้อผม และลักษณะใบหน้าของผู้ร่วมงานเชื้อสายแอฟริกัน-เอกวาดอร์ โดยคนหนึ่งเรียกสิ่งนี้ว่า "รูปแบบหนึ่งของการเหยียดเชื้อชาติ แม้จะเป็นในโลกดิจิทัล" — อันตรายเชิงการนำเสนอที่ไม่มีตัวชี้วัดความแม่นยำใดบันทึกไว้ ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]])
 
 การทดลองในทันตศึกษาเพียงแค่เปลี่ยนป้ายแหล่งที่มาบนข้อเสนอแนะที่เหมือนกันทุกประการ และพบอัตราการยอมตามและการแก้ไขที่ใกล้เคียงกันทั้งเมื่อระบุว่าเป็นของ AI และของอาจารย์ โดยค่าประมาณนั้นแม่นยำไม่พอที่จะยืนยันความเท่าเทียมกันได้ [[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic และคณะ (2026)]]
+
+[[automation-bias-human-ai-review-2025|Romeo และ Conti (2025)]] โต้แย้งว่ามโนทัศน์นี้ถูกมองว่าเป็นความผิดพลาดเดียว ทั้งที่เป็นสองแบบ ความผิดพลาดแบบลงมือคือการยอมรับคำแนะนำที่ผิด ขณะที่ความผิดพลาดแบบละเว้นคือการไม่ลงมือเมื่อระบบเงียบ จากการศึกษา 35 ชิ้น ความเชี่ยวชาญลดความผิดพลาดแบบลงมือแต่ทำให้ความผิดพลาดแบบละเว้นคงที่ — ในการศึกษาหนึ่งกับรังสีแพทย์ 27 คน การยอมรับสัญญาณเตือนผิดลดลงจาก 79.7% เหลือ 19.8% — และผู้ใช้ตรวจพบการพลาดของเอไอได้ยากกว่าสัญญาณเตือนผิด ซึ่งเป็นเหตุผลที่คำอธิบายซ่อมแซมสิ่งแรกได้แต่ไปไม่ถึงสิ่งหลัง
 
 ## จุดที่หลักฐานยังบาง ปนกัน หรือกลับทิศ
 

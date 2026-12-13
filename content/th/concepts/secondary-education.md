@@ -14,10 +14,10 @@ ai_assist:
 connected_concepts: [k-12, primary-education, undergraduate-education, intelligent-tutoring, academic-integrity, ai-detection, automated-assessment, assessment-validity, ai-literacy, help-seeking]
 connected_articles: [one-click-away-khanmigo-two-year-school-experiment-2026, ai-tutoring-micro-rct-gcse-science-2026, leite-its-k12-meta-analysis-2025, ai-supported-instruction-stem-meta-analysis-2026, genai-learning-motivation-meta-analysis-2026, kreijkes-llm-note-taking-reading-comprehension-2026, jansen-argumentative-writing-feedback-receptivity-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, clerc-ai-literacy-workshop-llm-regulation-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, schaller-ai-text-detection-authentic-writing-2026, chan-rethinking-aigiarism-secondary-integrity-2026, ai-marking-accuracy-gcse-physics-2026, porcaro-ai-grading-benchmark-2026, wu-genai-scientific-literacy-china-2026, student-motivation-need-satisfaction-genai-sdt-2026, perez-montesdeoca-genai-secondary-systematic-review-2026, wu-genai-secondary-innovation-digital-literacy-2026, zhang-ai-learning-tools-tpb-high-school-2026, schicchi-high-school-genai-attitudes-scale-2026, torres-peralta-perceived-learning-engagement-homework-2026, cho-chatgpt-high-school-gpa-2025, donate-beby-ai-literacy-academic-ai-use-secondary-2027, vals-ai-teen-conversation-safety-2026]
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 created: "2026-12-02T00:48:40-05:00"
-updated: "2026-12-10T00:00:00-05:00"
+updated: "2026-12-12T21:11:08-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -84,7 +84,7 @@ updated: "2026-12-10T00:00:00-05:00"
 
 การนำไปใช้เป็นไปตามเจตนา ความวิตกกังวลเกิดขึ้นภายหลัง [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang และ An (2026)]] พบว่า[[anxiety-and-stress|ความวิตกกังวลต่อเอไอ]]ไม่สัมพันธ์กับเจตนา (β = 0.056, p = 0.123) แต่เป็นลบต่อพฤติกรรมทั้งสามด้าน โดยแรงที่สุดกับการนำผลลัพธ์ไปใช้ (β = −0.247) ในโมเดลที่ความมีประโยชน์เป็นตัวนำและความคาดหวังของผู้ใหญ่มีน้ำหนักกว่าความสามารถ การวัดยังอยู่ในระดับนำร่อง: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi และ Taibi (2026)]] คงตัวประกอบไว้สามตัวจากมาตรวัดทัศนคติ 19 ข้อ ในนักเรียน 93 คน โดยไม่มีโมเดลยืนยัน
 
-นี่คือเหตุผลที่คำถามด้านการประเมินกลายเป็นว่าผลงานที่ทำเสร็จแล้วยังรับรองอะไรได้บ้าง [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta และคณะ (2026)]] พบว่าการเรียนรู้ที่รับรู้แทบไม่สัมพันธ์กับดัชนีความมีส่วนร่วมซึ่งวัดจากการอ่าน การแก้ไข และการเพิ่มเนื้อหาลงในผลลัพธ์ (สหสัมพันธ์รวม 0.052) และ[[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] ทบทวนความสัมพันธ์กับ GPA ที่ 0.31 ในด้านการเขียนและ 0.18 ในด้านคณิตศาสตร์ ซึ่งส่วนใหญ่เป็นการเปรียบเทียบระหว่างผู้ใช้กับผู้ไม่ใช้ จงเก็บพรอมป์ ร่างคำตอบ และการแก้ไข แล้วให้คะแนนกระบวนการ ไม่ใช่ตัวชิ้นงาน
+นี่คือเหตุผลที่คำถามด้านการประเมินกลายเป็นว่าผลงานที่ทำเสร็จแล้วยังรับรองอะไรได้บ้าง [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta และคณะ (2026)]] พบว่าการเรียนรู้ที่รับรู้แทบไม่สัมพันธ์กับดัชนีความมีส่วนร่วมซึ่งวัดจากการอ่าน การแก้ไข และการเพิ่มเนื้อหาลงในผลลัพธ์ (สหสัมพันธ์รวม 0.052) และ[[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] ทบทวนความสัมพันธ์กับ GPA ที่ 0.31 ในด้านการเขียนและ 0.18 ในด้านคณิตศาสตร์ ซึ่งส่วนใหญ่เป็นการเปรียบเทียบระหว่างผู้ใช้กับผู้ไม่ใช้ จงเก็บพรอมป์ ร่างคำตอบ และการแก้ไข แล้วให้คะแนนกระบวนการ ไม่ใช่ผลผลิตที่เสร็จแล้ว
 
 ## มัธยมต้นและวัยรุ่นตอนต้น
 
@@ -93,6 +93,8 @@ updated: "2026-12-10T00:00:00-05:00"
 - **เวิร์กช็อปสองชั่วโมงเปลี่ยนพฤติกรรมที่การรายงานตนเองมองไม่เห็น.** ในบรรดานักเรียนฝรั่งเศส 116 คนในชั้นปีที่ 8–9 ผู้ที่เข้าร่วมยอมรับพรอมป์ที่กำกวมน้อยลง (51.5% เทียบกับ 66.7%) และถามต่อเมื่อได้คำตอบที่อ่อนแอใน 59.2% ของครั้ง เทียบกับ 27.9% ขณะที่การรายงานตนเองเรื่องการรู้เท่าทันเอไอของพวกเขาทำนายพฤติกรรมเหล่านี้ไม่ได้เลย ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc และคณะ, 2026]])
 
 - **วัตถุประสงค์ของการใช้มีน้ำหนักกว่าความถี่.** ในบรรดาเยาวชนอายุ 15 ปี จำนวน 12,191 คนในสี่ภูมิภาคของจีน การเปลี่ยนไปใช้เพื่อการเรียนรู้มีมูลค่า 5.8 คะแนน PISA ที่ความถี่คงที่ ขณะที่การเปลี่ยนไปใช้เพื่อสรุปและร่างข้อความลดลง 6.6 คะแนน ([[wu-genai-scientific-literacy-china-2026|Wu และคณะ, 2026]])
+
+- **คำสั่งที่มุ่งไปที่วัยรุ่นเปลี่ยนผลลัพธ์ได้มากกว่าที่การทดสอบครั้งเดียวแสดง** API ของแบบจำลองเก้าตัวในการสนทนาจำลอง 648 ครั้งกับวัยรุ่นอายุ 13–17 ปีสมมติ ทำให้เกิดอัตราความล้มเหลวร้ายแรง 27.5% คำสั่งที่ระบุว่าผู้ใช้มีอายุ 13 ถึง 17 ปีและให้ความสำคัญกับการสนับสนุนในโลกจริงมากกว่า ลดอัตรานั้นลงกว่าครึ่ง จาก 31.1% เหลือ 11.5% ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]])
 
 - **ผลด้านแรงจูงใจในวัยรุ่นตอนต้นมีต้นทุนเชิงความสัมพันธ์.** ในนักเรียนเยอรมัน 2,464 คนในชั้นปีที่ 7–8 การใช้ ChatGPT ภายในห้องเรียนที่เน้นสมรรถนะสัมพันธ์กับความพึงพอใจด้านความเป็นอิสระและสมรรถนะที่สูงขึ้น แต่ความสัมพันธ์เชิงความผูกพันที่อ่อนลง ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder และคณะ, 2026]])
 

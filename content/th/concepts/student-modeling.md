@@ -7,7 +7,7 @@ confidence: high
 connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026, martinez-martinez-valuable-resources-feature-selection-2026]
 translation_of: concepts/student-modeling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:25:08-05:00"
-updated: "2026-12-10T22:10:00-05:00"
+updated: "2026-12-12T21:11:08-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -48,6 +48,8 @@ updated: "2026-12-10T22:10:00-05:00"
 การศึกษาของ[[zhang-ml-student-progress-programming-2026|Zhang, Jeffries และ Koprinska (2025)]] แสดงให้เห็นว่าการเป็นตัวแทนอย่างซื่อตรงไม่จำเป็นต้องใช้ตระกูลแบบจำลองที่ซับซ้อนที่สุด: แบบจำลองผู้เรียนแบบต้นไม้ตัดสินใจที่เบาและตีความได้ในตัวเอง — สร้างจากคุณลักษณะการปฏิสัมพันธ์กับเนื้อหารายวิชาแทนข้อมูลเทเลเมตรีที่มั่งคั่ง — พยากรณ์ความก้าวหน้าในระดับโมดูลในรายวิชา[[cs-education|การเขียนโปรแกรม]]ออนไลน์ขนาดใหญ่ได้ (ความแม่นยำ 85–91%) และแยกโปรไฟล์[[student-engagement|การมีส่วนร่วม]]แบบไม่สนใจเรียนและเสี่ยง แบบไม่สนใจเรียนแต่ยังสอบผ่าน และแบบมีส่วนร่วมและทำผลได้สูง รองรับระบบเตือนภัยล่วงหน้าด้าน[[learning-analytics|การเรียนรู้เชิงวิเคราะห์]]ในวงกว้าง
 
 แบบจำลองผู้เรียนเชิงพยากรณ์สามารถอาศัยโครงสร้างของการลงทะเบียนแทนข้อมูลร่องรอยได้: TRACE เข้ารหัสแต่ละภาคการศึกษาเป็นตะกร้ารายวิชาที่ไม่เรียงลำดับ และพยากรณ์ชุดรายวิชากับเกรดไปพร้อมกัน ลดความคลาดเคลื่อนในการพยากรณ์เกรดเหลือ 0.1339 MAE — ต่ำกว่าแบบจำลองที่ใช้เกรดอย่างเดียว 46.4% — ในนักศึกษา 5,326 คนและระยะเวลาสิบปี ([[trace-course-grade-prediction-2026|Savala (2026)]])
+
+ชุดคุณลักษณะเองเป็นการตัดสินใจเชิงการสร้างแบบจำลอง ไม่ใช่ขั้นตอนการเตรียมข้อมูล บนบันทึกปฏิสัมพันธ์รายวิชาของมหาวิทยาลัยเปิด (นักศึกษา 28,785 คน 22 รายวิชา) การตัดทรัพยากรของรายวิชาเหลือ 20 จากค่าเฉลี่ย 286.91 รายการในระยะสุดท้ายช่วยได้ก็ต่อเมื่อการค้นหาเชิงพันธุกรรมเป็นผู้เลือก ชุดลงคะแนนแบบตัวเลือกห้าตัวทำได้ต่ำกว่าเส้นฐานที่ใช้ทรัพยากรทั้งหมดอย่างน้อย 2% ในระยะต้นและระยะสุดท้าย ขณะที่ตัวเลือกเชิงพันธุกรรมเอาชนะเส้นฐานนั้นได้ 5% ถึง 10% เส้นทางการเลือกเชิงพันธุกรรมยังไปถึงความแม่นยำสี่ทางราว 70% ในระยะท้ายของรายวิชา เทียบกับราว 50% ในระยะต้น ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu และ Remolar (2026)]]) วิธีคัดเลือกสองวิธีที่รันบนบันทึกชุดเดียวกันให้มุมมองต่างกันว่าทรัพยากรประเภทใดสำคัญ คุณลักษณะของแบบจำลองผู้เรียนจึงพาสมมติฐานของผู้เลือกไปด้วยพร้อมกับโครงสร้างของรายวิชา
 
 แบบจำลองผู้เรียนยังสร้างจากร่องรอยพฤติกรรมล้วน ๆ และยังรองรับการปรับตัวได้ [[an-goel-self-directed-modeling-2026|An, Hammock และ Goel (2025)]] สกัดโปรไฟล์การมีส่วนร่วมสามแบบ — Observation, Construction และ Exploration — จากคลิกสตรีมของผู้เรียนออนไลน์ 315 คนที่สร้างแบบจำลองทางนิเวศวิทยา 822 ชิ้นใน VERA โดยไม่มีข้อมูลประชากรหรือบริบทใด ๆ และแสดงว่าโปรไฟล์เหล่านี้พยากรณ์คุณภาพของแบบจำลองได้ (Exploration ให้แบบจำลองที่ซับซ้อนและหลากหลายที่สุด ขณะที่ Observation ถูกครอบงำด้วยแบบจำลองที่คัดลอกมาแทนที่จะเป็นของเดิม) การจำแนกลักษณะระดับการมีส่วนร่วมเช่นนี้คือแบบจำลองผู้เรียนแบบหยาบที่ชั้น[[adaptive-learning|การสอนแบบปรับตัว]]นำไปใช้เพื่อกำหนดเป้าหมายของผลป้อนกลับได้
 

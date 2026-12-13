@@ -8,7 +8,7 @@ confidence: high
 connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027]
 translation_of: concepts/simulation
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -17,7 +17,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:26:37-05:00"
-updated: "2026-12-10T22:10:00-05:00"
+updated: "2026-12-12T21:10:57-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -95,6 +95,8 @@ updated: "2026-12-10T22:10:00-05:00"
 กรอบนี้ใช้ได้ในฐานะการทดสอบ ไม่ใช่บัญชีรายการ คำถามสามข้อตัดสินหน้าที่ใด ๆ: อะไรจะส่งต่อไปยังตัวแทน ครูจะแก้ไขความล้มเหลวได้หรือไม่ และใครจะถูกเรียกให้ยืนยันถ้อยคำของตัวแทน หน้าที่ที่ไม่ตอบคำถามข้อที่สามไม่ใช่ตัวเลือก เมื่อนำไปใช้กับการเตรียมการ การทดสอบให้คำตัดสินหกข้อ — การวินิจฉัยและงานธุรการมอบหมายได้ วัตถุประสงค์ที่ระบุไว้มอบหมายได้บางส่วน และสัญญาว่าด้วยเรื่องสมมติ [[pedagogical-safety|ความปลอดภัยทางการสอน]] และเงื่อนไขการประเมินถูกปฏิเสธ ในการถอดบทเรียน บทความระบุจุดยืนสามแบบที่ตัวแทนอาจถือ คือผู้เชี่ยวชาญ ตัวละคร และแบบไมอิวติก (Maieutic) และรายงานโหมดล้มเหลวแบบไมอิวติก: ตัวแทนที่ถูกสร้างให้สอนโดยไม่ตอบเลยทำให้ผู้เรียนหงุดหงิด นี่คือกรอบการออกแบบ ไม่ใช่การศึกษาผลลัพธ์ ผู้เขียนระบุว่าไม่มีการเก็บข้อมูลเพื่อการวิจัย และการใช้งานที่รายงานเป็นการนำร่องที่อ่านผ่านการสังเกตของครูเอง
 
 การที่ผู้ป่วยจำลองบรรลุผลลัพธ์ด้านอารมณ์ที่มันถูกสร้างมาเพื่อนั้นเป็นคำถามแยกต่างหาก [[ismail-affective-domain-ai-healthcare-review-2026|การทบทวนโดเมนอารมณ์ในการศึกษาสุขภาพที่หนุนด้วยเอไอ]] พบว่าวรรณกรรมยังมีน้อยและผลลัพธ์ส่วนใหญ่เป็นความมั่นใจที่[[self-report-measures|รายงานด้วยตนเอง]] โดยมีการศึกษาน้อยชิ้นที่วัดการสื่อสารที่สังเกตได้
+
+การทบทวนเชิงบรรยายของการศึกษาด้านเภสัชศาสตร์ที่อิงการจำลองวางตำแหน่งเอไอเชิงสร้างสรรค์เป็นชั้นขยายบนการจำลองที่มีอยู่แล้ว มากกว่าจะเป็นรูปแบบใหม่ [[john-currie-pharmacy-simulation-ai-2027|John และ Currie]] เครื่องมือเชิงทำนาย เชิงสร้างสรรค์ และเชิงตัวแทนมีความเสี่ยงต่างกันภายในชั้นนั้น หลักฐานของการทบทวนบางที่สุดในจุดที่สถาปัตยกรรมของมันละเอียดที่สุด: การถ่ายโอนจากการจำลองไปสู่การปฏิบัติงานจริงเป็นสมมติฐานตั้งต้นของการออกแบบ มากกว่าผลลัพธ์ที่แสดงให้เห็นแล้ว
 
 ## ความเข้าใจผิดที่พบบ่อย
 

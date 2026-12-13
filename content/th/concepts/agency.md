@@ -1,7 +1,7 @@
 ---
 title: "ความเป็นผู้กระทำของผู้เรียน (Learner Agency)"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-12-10T00:00:00-05:00"
+updated: "2026-12-12T21:13:43-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -14,7 +14,7 @@ confidence: high
 connected_concepts: [learners, pedagogical-partnerships, learner-identity, self-directed-learning, self-regulated-learning, motivation, self-efficacy, student-experience, metacognition, ethics, cognitive-offloading, educational-robotics, behaviorism, framing-ai-use-for-students, human-ai-collaboration, agentic-ai, chemistry-education, social-emotional-learning, cognitive-surrender]
 connected_articles: [tench-ai-policy-isnt-a-playbook-2026, genai-reliance-human-agency-collaborative-learning-2026, yan-agentivism-learning-theory-ai-2026, dang-human-ai-collaboration-competency-2026, learner-agency-ai-simulation-2026, guarded-adoption-genai-higher-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-mediated-research-agency-formation-2026, layer-sensitive-cognitive-offloading-writing-2026, school-ai-education-readiness-gaps-agency-2026, reclaiming-epistemic-agency-co-agency-2026, du-yuan-epistemic-dependence-2026, ai-pedagogical-accompaniment-amico, t2i-competence-paradox-2026, jin-emergent-learner-agency-implicit-hai-2026, de-barba-srl-genai-2026, mishra-control-vs-agency-history-2025, daoism-ai-education-philosophy-2026, human-autonomy-agency-hri-review-2025, roboblockly-conversational-block-robotics-ct-2026, teachy-mini-generative-social-robot-higher-ed-2026, knowledge-based-design-generative-social-robots-2026, young-people-learning-generative-ai-rapid-review-2026, shaw-nave-cognitive-surrender-2026, preservice-teacher-agency-genai-design-learning-2026, emancipatory-ai-learner-flourishing-2026, chen-zou-genai-group-assessment-agency-2026, ai-integrated-teaching-identity-tensions, ai-refusal-higher-education-diagnostic-non-use-2026, obyrne-co-constructing-ai-boundaries-agency-judgment-2026, genai-higher-ed-agency-responsibility-discourse-2026, skill-sustaining-reliance-reflective-ai-engagement-2026, fagerlund-competency-agency-purposes-ai-education-2026, canonigo-teacher-mediation-generative-ai-mathematics-2026, charles-teacher-readiness-by-design-ai-rich-2026, yang-balancing-teacher-student-agency-2026, porath-interpretive-authority-2026, gyekye-selves-apprenticeship-2026, chang-shared-epistemic-agency-gai-scientific-writing-2026, jelson-students-chatgpt-essay-writing-2026, shakiba-human-agency-depth-taxonomy-2026, wang-consequential-human-agency-higher-education-2026, dibane-human-centred-ai-pedagogy-primary-math-2026, zu-teacher-autonomy-human-ai-efl-2026, porat-learner-genai-partnership-2027]
 translation_of: "concepts/agency"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:
@@ -147,6 +147,8 @@ Bauschard ให้เหตุผลว่าความเป็นผู้�
 ## หลักฐานล่าสุด
 
 การศึกษาเชิงคุณภาพปี 2026 ของครูการสอนภาษาอังกฤษเป็นภาษาต่างประเทศชาวจีน 30 คนเพิ่มบัญชีระดับเหตุการณ์: ความเป็นผู้กระทำยังคงอยู่เมื่อครูรักษาอำนาจในการประเมินและการตัดสินใจไว้ขณะมอบงานสร้างสรรค์ออกไป และถูกกัดกร่อนเมื่อครูยอมรับผลลัพธ์ที่อธิบายเหตุผลไม่ได้ ความถี่ในการใช้ไม่ได้ทำนายรูปแบบนี้ ผู้ใช้รายวันบรรยายทั้งสองเส้นทาง การศึกษาแยกการตัดสินใจที่เอไอช่วย (ครูอธิบายทางเลือกได้) ออกจากการตัดสินใจที่เอไอนำ (เหตุผลตามผลลัพธ์ของแบบจำลอง) ซึ่งทำให้บัญชีเรื่องความเป็นผู้กระทำในฐานะอำนาจมิใช่ความเป็นอิสระคมชัดขึ้น ดู[[zu-teacher-autonomy-human-ai-efl-2026]]
+
+การเข้ารหัสแบบหุ้นส่วนของคำบอกเล่าจากนักศึกษาในระดับอุดมศึกษา 19 คนเกี่ยวกับการทำงานกับเอไอเชิงสร้างสรรค์พบว่าการปฏิสัมพันธ์ที่ผู้เรียนนำเป็นรูปแบบเด่น: 397 จาก 602 ข้อความบรรยายว่านักศึกษาเป็นผู้กำหนดงานและปรึกษาแบบจำลอง เทียบกับ 148 ข้อความที่แบบจำลองนำ และ 57 ตอนที่เป็นการร่วมมือกัน [[porat-learner-genai-partnership-2027|Porat และคณะ]] รูปแบบใดปรากฏขึ้นนั้นเป็นไปตามข้อกำหนดของงานชิ้นนั้นมากกว่าตัวนักศึกษา ความเป็นผู้นำของงานจึงเคลื่อนไปตามภาระงาน ไม่ใช่ตามตัวบุคคล
 
 ## ความเข้าใจผิดที่พบบ่อย
 
