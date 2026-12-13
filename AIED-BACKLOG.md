@@ -84,22 +84,18 @@ Open-access candidates screened in scope and ranked worth ingesting, held back b
 - [UDGames v1: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource Language-Learning Games](https://arxiv.org/abs/2612.08544)
 - [Different Students, Different Physics: Teacher-Student Comparisons on Physics-IQ Verified](https://arxiv.org/abs/2612.09119)
 
-## Ranked for a later run — 2026-12-13
+## Backlog cleared — 2026-12-13
 
-Screened from the weekly OpenAlex sweep (541 candidates returned, 76 already rejected) and the journal feeds. These are in scope and worth ingesting; the run's three page slots went to a privacy benchmark, a contestability framework and an AI literacy test. The two BJET items are in a hybrid journal, so their licence needs checking before ingestion; the Elsevier items may be blocked by ScienceDirect.
-
-- [AI feedback literacy behavior scale (AI-FLBS): Mapping item-level network structures among university students in generative AI-supported learning](https://doi.org/10.1016/j.caeai.2026.100703) — DOI: 10.1016/j.caeai.2026.100703
-- [Reduction in cognitive load mediates effect of help from GenAI Chatbot: evidence from a randomized trial](https://doi.org/10.1007/s40692-026-00415-z) — DOI: 10.1007/s40692-026-00415-z
-- [Impacts of customized GenAI chatbots on students' abilities to write for a specific audience](https://doi.org/10.1016/j.compcom.2026.103044) — DOI: 10.1016/j.compcom.2026.103044
-- [ChatGPT-supported academic writing among English majors: Measured writing outcomes and reported self-regulatory and critical-engagement experiences](https://doi.org/10.1016/j.actpsy.2026.108315) — DOI: 10.1016/j.actpsy.2026.108315
-- [Generative AI Dependence and Students' Psychological Distress: A Systematic Review and Meta-Analysis](https://doi.org/10.17605/osf.io/drv5h) — DOI: 10.17605/osf.io/drv5h
-- [Learning to Challenge AI: Error-Based Instruction, Scientific Reasoning, and Independent Problem-Solving in STEM Education](https://doi.org/10.21203/rs.3.rs-11558894/v1) — DOI: 10.21203/rs.3.rs-11558894/v1 (Research Square preprint)
-- [How do constructivist teaching beliefs reach students? The mediating role of AI-integrated teaching competence](https://doi.org/10.3389/fpsyg.2026.2004262) — DOI: 10.3389/fpsyg.2026.2004262
-- [Students' multimodal participation patterns in GenAI-assisted collaborative problem solving: A comparison of well-structured and ill-structured tasks](https://doi.org/10.1111/bjet.70104) — DOI: 10.1111/bjet.70104 (BJET, hybrid; check licence)
-- [Cautious or dependent? The relationship between DHH students' GenAI use behaviours and digital literacy development](https://doi.org/10.1111/bjet.70103) — DOI: 10.1111/bjet.70103 (BJET, hybrid; check licence)
-- [Available but Seldom Used: A Quasi-Experiment of a Course-Specific AI Chatbot in Sport Science Education](https://doi.org/10.83834/ijths.0204061) — DOI: 10.83834/ijths.0204061
-- [Offline LLM Math Tutors for Low-Resource Students: Reasoning Reliability, Retrieval Grounding, and Quantization](https://doi.org/10.7274/35055805) — DOI: 10.7274/35055805
-- [Clarifying prompt engineering for direct user interactions with generative AI: An integrative review of prompting logics and the GRIP framework](https://www.sciencedirect.com/science/article/pii/S2666920X26001621) — DOI unresolved (the feed carried a truncated PII-based identifier)
+Screened from the weekly OpenAlex sweep (541 candidates returned, 76 already rejected) and the journal
+feeds. Twelve were in scope. The maintainer supplied eight of them as PDFs: seven were ingested
+(cognitive-load RCT, customized chatbots for audience writing, ChatGPT writing feedback for English
+majors, error-based instruction for challenging AI, constructivist beliefs to AI-integrated competence,
+the course-specific sport-science chatbot, and offline math tutors), and the eighth, the GRIP prompting
+review, was already in the corpus at full text as `ali-grip-goal-responsive-prompting-2026`. The other
+four were withdrawn without a PDF and are recorded as rejected in `rejected-sources.yaml`, so future
+sweeps skip them: the AI-FLBS scale (already ingested as
+`hwang-ai-feedback-literacy-behavior-scale-2026`), the OSF GenAI-dependence meta-analysis, and the two
+BJET items on multimodal participation and DHH students.
 
 ## Ingested pages whose source text is truncated (PDF needed)
 
