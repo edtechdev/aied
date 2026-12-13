@@ -62,7 +62,10 @@ for spec in "${shards[@]}"; do
     [ "$keep" = 1 ] || mv "content/$l" "$HOLD/"
   done
   rm -rf dist
-  npx astro build
+  # An edition build needs the pages, not the Pagefind index: the index is the
+  # memory hog, and a shard of en plus four locales dies in Zone Allocation with
+  # it on. The heap cap keeps one shard from taking the machine down with it.
+  SKIP_INDEX=1 NODE_OPTIONS=--max-old-space-size=4608 npx astro build
   mv dist "$WORK/shard-$g"
   for d in "$HOLD"/*; do
     [ -e "$d" ] || continue

@@ -112,7 +112,14 @@ def check_pdf(path):
                     m = SITE_RE.match(uri)
                     if m:
                         seg = [s for s in m.group(1).split('/') if s]
-                        if seg and seg[0] in ('concepts', 'faqs', 'resources') and len(seg) > 1:
+                        # Only a leak if the book actually holds that page: a
+                        # curated edition links the concepts it does not carry
+                        # out to the site on purpose, and those are chapters of
+                        # full editions only. Named destinations are the slugs.
+                        slug = seg[1] if len(seg) > 1 else ''
+                        frag = m.group(2) or ''
+                        if (seg and seg[0] in ('concepts', 'faqs', 'resources')
+                                and (slug in names or frag in names)):
                             leaks.append((uri, 'site URI to an in-book page'))
                 dest = a.get('/Dest')
                 if dest is not None and names and str(dest) not in names:

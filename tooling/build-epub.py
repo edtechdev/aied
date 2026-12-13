@@ -101,6 +101,10 @@ if LOCALE not in content_paths.LOCALES:
     raise SystemExit(f'build-epub: unknown locale {LOCALE!r}; configured locales: '
                      f'{", ".join(content_paths.LOCALES)}')
 SUFFIX = '' if IS_DEFAULT else f'.{LOCALE}'
+# The parallel PDF stages write chunk files named body-chunkN.md / pdf-chunkN.md
+# into their tmpdir. Two editions building at once against the same work dir
+# would overwrite each other's chunks, so each locale gets its own scratch dir.
+BUILD_TMP = os.path.join(WORK_DIR, f'.build{SUFFIX}')
 
 # The locale's own metadata: the label that identifies the language in the book
 # title, and the machine-translation note the front matter must carry. The label
@@ -1642,7 +1646,7 @@ def build_epub():
         body_html = os.path.join(WORK_DIR, f'aied-body{SUFFIX}.html')
         t = pdf_parallel.assemble_body_html(md_path, body_html,
                                            chunks=PARALLEL_CHUNKS,
-                                           tmpdir=WORK_DIR)
+                                           tmpdir=BUILD_TMP)
         print(f'parallel parse: {len(t)} stage(s), {t["parse"]:.1f}s')
         epub_input, epub_reader = body_html, 'html'
     cmd = (['pandoc', epub_input, '-o', OUT]
@@ -2057,7 +2061,7 @@ def build_pdf():
             title=BOOK_TITLE,
             css_files=[PDF_CSS] + [a.split('=', 1)[1] for a in PDF_CSS_ARGS[1:]],
             extra_css='h3.conceptpage { break-before: page; }\n' + rtl_css,
-            pre_html=pre_html, tmpdir=WORK_DIR)
+            pre_html=pre_html, tmpdir=BUILD_TMP)
         print('parallel pdf timings: ' +
               ', '.join(f'{k} {v:.1f}s' for k, v in t.items()))
         ok = os.path.exists(PDF_OUT)
