@@ -7,6 +7,7 @@ discipline: [stem education]
 audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
+connected_resources: [learncard]
 level: [adult learning]
 updated: "2026-12-10T20:21:31-05:00"
 translation_of: "concepts/learner-identity"

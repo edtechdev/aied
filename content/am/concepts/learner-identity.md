@@ -11,6 +11,7 @@ discipline: [stem education]
 audience: [learners]
 confidence: high
 connected_faqs: [how-ai-impacts-students]
+connected_resources: [learncard]
 level: [adult learning]
 contributors: [editor]
 ai_assist:
