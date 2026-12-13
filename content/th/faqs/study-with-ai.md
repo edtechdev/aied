@@ -1,7 +1,7 @@
 ---
 title: "ฉันควรใช้เอไอเพื่อเรียนและเรียนรู้อย่างมีประสิทธิผลได้อย่างไร?"
 created: "2026-11-30T15:47:40-05:00"
-updated: "2026-11-30T15:47:40-05:00"
+updated: "2026-12-12T21:41:48-05:00"
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
@@ -15,7 +15,7 @@ audience: [learners, instructors]
 level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
 translation_of: "faqs/study-with-ai"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 contributors: [editor]
 ai_assist:
