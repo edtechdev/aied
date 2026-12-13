@@ -12,10 +12,10 @@ assessment: [ai-detection, assessment-validity, feedback-literacy, academic-inte
 ethics: [equity-in-ai-education, pedagogical-safety, trust-calibration]
 weight: 95
 institutions: [governance]
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-12T20:30:00-05:00"
 type: faq
 translation_of: faqs/addressing-common-misconceptions-ai-education
-source_updated: "2026-11-18T16:55:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -326,6 +326,6 @@ L'interferenza avviene dentro la disciplina, al passo in cui lo strumento esegue
 
 ## Dove andare adesso
 
-[[misconceptions|Misconceptions about AI]] è la sintesi dietro queste correzioni, e [[refutation-text|Refutation Text]] è il metodo per usarla davanti a una stanza. [[reduce-ai-cheating|How Can We Reduce AI Cheating?]] tratta le decisioni sull'integrità, [[redesign-assessment-ai-era|How Should Assessment Be Redesigned for the AI Era?]] tratta cosa un voto può sostenere, e [[ai-ed-evaluation|AI Ed Evaluation]] è la guida per giudicare un progetto pilota o una piattaforma. Sul lato dell'insegnamento, [[teacher-ai-competency|Teacher AI Competency]] e [[ai-literacy|AI Literacy]] coprono ciò che le persone nella stanza devono saper fare.
+[[misconceptions|Fraintendimenti sull'IA]] è la sintesi dietro queste correzioni, e [[refutation-text|Testo di confutazione]] è il metodo per usarla davanti a una stanza. [[reduce-ai-cheating|Come possiamo ridurre le frodi con l'IA?]] tratta le decisioni sull'integrità, [[redesign-assessment-ai-era|Come dovrebbe essere riprogettata la valutazione per l'era dell'IA?]] tratta cosa un voto può sostenere, e [[ai-ed-evaluation|Valutazione dell'IA in educazione]] è la guida per giudicare un progetto pilota o una piattaforma. Sul lato dell'insegnamento, [[teacher-ai-competency|Competenza in IA dei docenti]] e [[ai-literacy|Alfabetizzazione sull'IA]] coprono ciò che le persone nella stanza devono saper fare.
 
 L'idea da tenere, nella forma in cui puoi dirla ad alta voce: l'IA è una risorsa cognitiva fallibile, non un'autorità, non una mente e non una prova che l'apprendimento sia avvenuto. L'uso responsabile mantiene una persona responsabile, preserva il pensiero che l'apprendimento richiede, verifica ciò che conta e giudica il successo dalla capacità duratura ed equa invece che dalla fluidità, dalla velocità, dal coinvolgimento o da un compito finito.
