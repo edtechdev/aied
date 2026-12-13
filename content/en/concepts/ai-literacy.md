@@ -1,7 +1,7 @@
 ---
 title: AI Literacy
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-13T11:05:00-05:00"
+updated: "2026-12-13T08:09:00-05:00"
 source_updated: "2026-12-11T11:55:55-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, educational-development]
