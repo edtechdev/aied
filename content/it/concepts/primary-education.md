@@ -1,14 +1,14 @@
 ---
 title: Istruzione primaria
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-12-10T19:20:40-05:00"
+updated: "2026-12-12T19:40:34-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
 level: [primary education, k 12]
 confidence: medium
 translation_of: concepts/primary-education
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 contributors: [editor]
 ai_assist:
@@ -47,7 +47,7 @@ I bambini hanno capacità di tastiera limitate, una [[metacognition|metacognizio
 
 ## Cosa può sostenere la base di evidenze
 
-- **La letteratura è ampia ma poco profonda.** Una rassegna di 31 studi sull'IA nell'[[language-learning|educazione linguistica]] primaria dal 2013 al 2025 ha trovato il lavoro concentrato su parlato, alfabetizzazione e vocabolario, con grammatica, comprensione orale e lingua dei segni appena studiate. La maggior parte era [[qualitative-research|qualitativa]] o [[mixed-methods-research|a metodi misti]], con campioni medi e nessuna fascia scolastica.
+- **La letteratura è ampia ma poco profonda.** [[ai-elementary-language-education-review-2026|Hamasha, Boulhrir e Tiernan]] hanno passato in rassegna 31 studi sull'IA nell'[[language-learning|educazione linguistica]] primaria dal 2013 al 2025, trovando il lavoro concentrato su parlato, alfabetizzazione e vocabolario, con grammatica, comprensione orale e lingua dei segni appena studiate. La maggior parte era [[qualitative-research|qualitativa]] o [[mixed-methods-research|a metodi misti]], con campioni medi e nessuna fascia scolastica.
 
 - **Il trial linguistico primario più forte è modesto.** Una [[meta-analysis-systematic-review|rassegna sistematica]] di 119 rapporti sugli strumenti basati sull'IA nell'inglese primario includeva un [[rct|trial randomizzato a grappolo]] con 217 [[multilingual-learning|studenti di inglese]] di seconda elementare. Ha trovato una dimensione dell'effetto di ,38 sulle parole insegnate ed effetti non significativi sul vocabolario standardizzato e sulla [[reading-education|comprensione della lettura]] ([[li-zhou-ai-tools-primary-english-scoping-review-2026|Li e Zhou, 2026]]).
 
@@ -106,6 +106,8 @@ Un progetto che raggiunge più filoni insieme è possibile. Bambini dagli otto a
 L'insegnamento segue la logica costruzionista, ma con agenti piuttosto che con la carta. Gli agenti sono apparsi in 15 dei 25 studi, i dispositivi incentrati sul software in 8 e le attività unplugged in 3; Teachable Machine, Jibo, Cozmo e Alexa hanno permesso ai bambini di addestrare un modello senza scrivere codice. Dei 16 studi che nominano un framework, 8 usavano il costruzionismo o il costruttivismo e 6 il modello ARCS. I revisori mettono in discussione la sequenza comune che insegna la programmazione basata su regole prima dell'apprendimento basato sui dati, poiché il machine learning chiede a un bambino di curare [[rubrics|esempi]] piuttosto che scrivere regole.
 
 Ciò che conta come evidenza è più sottile di ciò che si insegna. I questionari sono apparsi in 19 dei 25 studi, spesso come item unici su prontezza o intenzione, e solo 15 dei 25 riportavano qualche esito di apprendimento. Le interviste (11) e le rubriche di artefatti (8) erano dove compariva la comprensione concettuale. Questa è la base sotto la scala [[self-assessment|di autovalutazione]] validata sopra: uno strumento solido per la competenza percepita, in una letteratura che raramente verifica la competenza dimostrata.
+
+Ricezione e apprendimento richiedono anche domande diverse. A Taiwan, [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang e Wu]] hanno trovato che gli studenti dai 9 ai 12 anni valutavano una guida all'IA per la primaria più favorevolmente di quanto studenti più grandi valutassero un'edizione diversa dopo circa trenta minuti d'uso. Età, edizione e guida dell'insegnante variavano insieme. Una scuola può usare quelle valutazioni per scegliere attività da sperimentare, e poi verificare che cosa i bambini sanno fare da soli.
 
 Una mappa sistematica della ricerca sulla scienza nelle elementari arriva allo stesso problema da un corpus diverso. Tra 103 pubblicazioni indicizzate su Scopus dal 2023 all'inizio del 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita e Putra (2026)]] hanno trovato esiti che si allargavano nel territorio affettivo e autorregolatorio mentre gli esiti epistemici restavano sottili. Pochi studi chiedevano se i bambini potessero separare osservazione da inferenza o giudicare i limiti di un'affermazione generata dall'IA. Il loro avvertimento sulla valutazione è specifico per questa fascia: i compiti di prestazione nella primaria superiore producono spiegazioni parziali, disegni e gesti, e un correttore che segna sbagliata una risposta produttiva sul piano evolutivo elimina il valore formativo. I contributori di entrambe le letterature si concentrano in Cina, Stati Uniti e Hong Kong, e la rassegna primaria aggiunge un divario di genere, con i maschi che dichiarano più fiducia e prontezza (Dai et al., 2020, come riportato in Yim e Su).
 

@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: Tutoraggio Intelligente
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T19:05:30-05:00"
+updated: "2026-12-12T19:36:26-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -211,6 +211,8 @@ Un tutoraggio efficace richiede un adattamento continuo: [[zhang-tutormoments-20
 Due nuovi studi testano chi controlla il momento dell'aiuto, e nessuno trova una vittoria semplice. In un esperimento controllato con 90 studenti, l'iniziativa proattiva del tutor non ha prodotto alcun guadagno medio rispetto al supporto reattivo (0,14 contro 0,13 di crescita della competenza CT su pseudocoding, p = ,81) ed è interagita negativamente con la competenza iniziale (β = −0,48) ([[rai-calibrating-tutor-initiation-2026|Rai et al., 2026]]). Una politica di apprendimento per rinforzo che decideva quando gli studenti potessero aprire un LLM ha ottenuto 5,11 a un post-test non assistito contro 4,03 con accesso illimitato (t(71) = 2,51, p = ,014, d = 0,59) e non differiva significativamente dal non accedere affatto ([[rotter-access-timing-scaffolding-2026|Rotter et al., 2026]]).
 
 **Le stime di padronanza ereditano tutto ciò che il modello lascia fuori.** Il knowledge tracing bayesiano su due anni di log MATHia di 8.549 studenti ha tracciato un divario reale nella padronanza alla prima risposta tra lettori emergenti e non emergenti, 0,687 contro 0,776, e ha predetto approssimativamente lo stesso divario ([[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al., 2026]]). Le metriche aggregate di equità apparivano miti, con parità statistica a −0,077, ma abilità individuali come applicare gli esponenti producevano divari di predizione del 26%. Il modello di knowledge tracing non ha creato lo svantaggio; ha riprodotto una difficoltà di lettura che non aveva mai modellato, il che basta a rendere sbagliata la sequenza di pratica per quegli studenti.
+
+Lezioni basate sul dialogo generate con un LLM e una voce di sintesi vocale sono state mostrate in tre formati — docente–studente, studente–studente e docente–docente — a 222 studenti del primo anno di scuola secondaria [[watanabe-dialogue-format-learner-characteristics-2026|Watanabe et al.]]. Interazioni con le caratteristiche dei discenti sono comparse solo per la motivazione; i giudizi di comprensione non differivano per formato, e non è stata presa alcuna misura oggettiva o differita. Il formato si comporta come una variabile di progetto anziché come una regola di abbinamento.
 
 ## Idee sbagliate comuni
 

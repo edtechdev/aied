@@ -1,7 +1,7 @@
 ---
 title: Istruzione di livello magistrale e dottorale
 created: "2026-11-22T11:00:00-05:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-12T19:43:46-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -14,7 +14,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 translation_of: concepts/graduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua."
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
 connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026]
@@ -119,6 +119,12 @@ L'istruzione di livello magistral e dottorale eredita i problemi di integrità, 
 - Decidere cosa misura il saggio personale prima di decidere cosa fare dell'IA; se conta l'autenticità, valutare la scrittura in condizioni che il candidato non può delegare.
 - Sostituire i contratti di [[ai-detection|rilevamento]] con evidenze di processo: conversazioni supervisionate, riflessioni individuali e discussioni che chiedono a ogni candidato di spiegare il proprio contributo.
 
+## La GenAI nello sviluppo dottorale
+
+I programmi dottorali adottano la GenAI in due direzioni contemporaneamente — come strumento di ricerca e come qualcosa che i candidati devono imparare a usare insegnando — e uno studio del 2026 di ricerca-azione partecipativa a Cuba ha testato se una sequenza può servire entrambe. Trentaquattro dottorandi che insegnavano hanno lavorato su un unico modello integrato (il modello Dr. I.D.E.A.) in cui ricerca e competenze digitali e creative-pedagogiche sostenute dall'IA venivano esercitate sullo stesso compito autentico. Tutti e 34 hanno integrato la GenAI in un corso, 26 hanno mantenuto un ridisegno documentato per almeno tre settimane, e 25 usavano ancora la pratica sostenuta dall'IA al follow-up. ([[idea-model-doctoral-education-genai-2026|Padrón Alvarez ed Estrada Molina, 2026]])
+
+I guadagni di competenza autovalutati (d = 1,69–2,10) vanno letti come cambiamento percepito senza gruppo di confronto; il contributo durevole è lo strato operativo — categorie d'uso co-costruite, registri individuali dell'uso dell'IA e verifica obbligatoria in database indicizzati.
+
 ## Idee sbagliate comuni
 
 - **"Il supporto decisionale dell'IA insegna il giudizio clinico."** Lo studio di patologia ha misurato l'accuratezza con annotazioni visibili, in un ordine fisso prima senza assistenza e poi con assistenza, e ha trovato il 3,9% di diagnosi corrette invertite. La ritenzione non è stata testata.
@@ -128,9 +134,3 @@ L'istruzione di livello magistral e dottorale eredita i problemi di integrità, 
 - **"L'IA può sostituire il facilitatore senza costi."** I guadagni nei test a scelta multipla erano equivalenti nell'apprendimento basato su problemi guidato dall'IA, ma non il pensiero critico e il processo di gruppo, e solo il 15,8% dei docenti intervistati aveva scritto una politica sull'uso dell'IA.
 
 - **"L'[[ai-literacy|AI literacy]] di livello magistral e dottorale significa competenza sugli strumenti."** Il framework di livello magistrale separa fondazione cognitiva, competenze operative, pensiero di ordine superiore, riflessione metacognitiva e responsabilità etica.
-
-## La GenAI nello sviluppo dottorale
-
-I programmi dottorali adottano la GenAI in due direzioni contemporaneamente — come strumento di ricerca e come qualcosa che i candidati devono imparare a usare insegnando — e uno studio del 2026 di ricerca-azione partecipativa a Cuba ha testato se una sequenza può servire entrambe. Trentaquattro dottorandi che insegnavano hanno lavorato su un unico modello integrato (il modello Dr. I.D.E.A.) in cui ricerca e competenze digitali e creative-pedagogiche sostenute dall'IA venivano esercitate sullo stesso compito autentico. Tutti e 34 hanno integrato la GenAI in un corso, 26 hanno mantenuto un ridisegno documentato per almeno tre settimane, e 25 usavano ancora la pratica sostenuta dall'IA al follow-up. ([[idea-model-doctoral-education-genai-2026|Padrón Alvarez ed Estrada Molina, 2026]])
-
-I guadagni di competenza autovalutati (d = 1,69–2,10) vanno letti come cambiamento percepito senza gruppo di confronto; il contributo durevole è lo strato operativo — categorie d'uso co-costruite, registri individuali dell'uso dell'IA e verifica obbligatoria in database indicizzati.

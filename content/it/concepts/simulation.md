@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: Simulazione
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T19:50:16-05:00"
+updated: "2026-12-12T19:36:26-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -116,6 +116,8 @@ La maggior parte del lavoro sulla conversazione simulata chiede quanto fedelment
 Il framework viaggia come test anziché come catalogo. Tre domande decidono qualsiasi funzione: che cosa passerebbe all'agente, se l'insegnante potrebbe correggere un fallimento, e chi potrebbe essere chiamato a rispondere delle parole dell'agente. Una funzione senza risposta alla terza non è candidata. Applicato alla preparazione, il test produce sei verdetti — diagnosi e logistica delegabili, obiettivi dichiarati parzialmente delegabili, e contratto di finzione, [[pedagogical-safety|sicurezza psicologica]] e termini della valutazione rifiutati. Nel debriefing il paper espone tre posizioni che un agente potrebbe tenere, esperto, personaggio e maieutica, e riporta la modalità di fallimento maieutica: un agente costruito per insegnare non rispondendo mai ha lasciato gli studenti frustrati. È un framework progettuale, non uno studio sugli esiti. Gli autori dichiarano che nessun dato è stato raccolto per la ricerca, e la messa in esercizio riportata è un pilota letto attraverso le osservazioni dell'insegnante stesso.
 
 Se i pazienti simulati raggiungano gli esiti affettivi per cui sono costruiti è una questione separata. [[ismail-affective-domain-ai-healthcare-review-2026|Una revisione del dominio affettivo nell'educazione sanitaria supportata dall'IA]] trova che la letteratura è esigua e che gli esiti sono per lo più [[self-report-measures|autodichiarazioni]] di fiducia, con pochi studi che misurano la comunicazione osservata.
+
+Una revisione narrativa della formazione farmaceutica basata sulla simulazione colloca l'IA generativa come uno strato di amplificazione sopra la simulazione esistente anziché come una nuova modalità [[john-currie-pharmacy-simulation-ai-2027|John e Currie]]. Gli strumenti predittivi, generativi e agentici comportano rischi diversi dentro quello strato. L'evidenza della revisione è più sottile proprio dove la sua architettura è più elaborata: il trasferimento dalla prestazione simulata a quella sul posto di lavoro è la premessa del progetto anziché un esito dimostrato.
 
 ## Idee sbagliate comuni
 

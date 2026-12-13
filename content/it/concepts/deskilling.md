@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-10T21:06:14-05:00"
+updated: "2026-12-12T19:43:48-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ Il secondo studio è più ampio e più diagnostico. Un esperimento preregistrato
 
 Quella coppia è la prova più forte disponibile, e vale la pena dichiararne i limiti. Entrambi sono a orizzonte breve e specifici del compito, entrambi riguardano la pratica più che il lavoro professionale, e nessuno segue qualcuno oltre una sessione di test.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali et al. (2025)]] mappano la perdita sul framework di competenza della professione stessa. Rivedendo la letteratura medica rispetto alle competenze PACES dei Royal Colleges, hanno trovato 12 delle 17 preoccupazioni riportate che cadevano su abilità cliniche nominate — esame obiettivo, diagnosi differenziale, giudizio clinico, comunicazione — e il resto fuori da ogni categoria di competenza, nel lavoro operativo e specifico dell'IA. Il loro meccanismo è la perdita di opportunità anziché la pigrizia: gli specializzandi perdono il case mix che un tempo costruiva l'abilità, quindi il deficit sta nel sistema formativo, non nell'individuo.
+
 ## La scala: quali passi una persona può consegnare
 
 [[prior-knowledge|Le conoscenze pregresse]] decidono se un compito è di ordine superiore o di routine per la persona che lo fa. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] costruisce su quell'osservazione la *scala dell'offloading*: man mano che l'esperienza si accumula, più passi diventano di routine e possono essere delegati, liberando tempo per il lavoro che l'educazione valorizza. La scala si ferma al nucleo che una persona deve continuare a fare per arrivare al [[evaluative-judgment|giudizio valutativo]] sull'output dello strumento.
@@ -83,6 +85,8 @@ Il loro quarto studio complica la rassicurazione. Quando interrogati direttament
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim et al. (2026)]] rinominano il problema nell'[[medical-education|educazione medica]] come classificazione errata più che uso improprio, e dividono il fallimento in *de-skilling*, *never-skilling* e *mis-skilling*. Il loro framework SCAN chiede quale modalità di interazione un dato compito possa sopportare, il che mette la decisione al livello della persona e del compito più che della coorte.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila et al. (2023)]] tracciano il circuito dentro un singolo studio contabile. Il software gestiva in silenzio i differenziali di ammortamento, i contabili persero la capacità di calcolarli, e a guidare la perdita fu l'affidabilità anziché il fallimento: il sistema aveva ragione, quindi nessuno controllava, e il controllo si atrofizzò. La loro descrizione dei rimedi è quella che conta per la progettazione, perché la conduzione consapevole paga dopo un ritardo mentre l'affidamento paga subito, quindi ovunque nulla faccia da contrappeso il circuito veloce si assume il carico.
+
 ## Il divario nella misurazione
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] nomina ciò che quasi nessuno ha misurato: che cosa accade dopo che l'assistente viene ritirato per giorni o settimane. Il lavoro propone una curva di washout con parametri stimabili, quattro esiti qualitativi (rimbalzo elastico, plateau parziale, impalcatura latente, iper-recupero) e sei previsioni falsificabili. Non riporta dati propri. [[favero-critical-ai-tutors-empower-enslave-2025|Il position paper di Favero (2025)]] ha fissato il vocabolario che gli studi successivi testano, avvertendo di una generazione di studenti cognitivamente atrofizzati senza offrirne prova.
@@ -95,6 +99,8 @@ Lo strumento non fissa la direzione; la fissa la modalità di interazione. In un
 
 Due meccanismi sono verificabili anziché aspirazionali. Rendere visibile la conseguenza prima di ogni scelta ha ridotto l'offloading e alzato il successo successivo senza aiuto, il che trasforma la decisione stessa nella lezione. Richiedere una domanda specifica è l'altro: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] interviene solo quando una domanda è troppo vaga, e definisce la [[help-seeking|ricerca di aiuto]] mirata in base alla componente di conoscenza di cui uno studente ha bisogno e dal tipo di scaffold che vuole.
 
+Chi guadagna è una domanda separata da quanto. Su otto domande intorno all'impatto dell'IA sulle persone, l'AI Security Institute britannico si aspetta due conseguenze distributive dai pattern d'uso attuali: una disuguaglianza crescente tra gli studenti che convertono lo strumento in accelerazione e quelli che vi si arrendono, e uno spostamento di quali competenze segnala una credenziale ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al., 2026]]). Tratta l'effetto di ritiro come stabilito e la perdita permanente di abilità come non dimostrata. Nessuna delle due conseguenze attese è stata misurata a livello di coorte.
+
 Una cautela va qui. [[hahn-ai-worked-examples-physics-undergraduate-2026|Un esempio svolto intelligente erogato da chatbot]] in un corso [[undergraduate-education|universitario]] di elettrodinamica non ha prodotto alcun vantaggio di apprendimento rispetto a uno statico; è cresciuta solo l'usabilità. “Supportato dall'IA” non è di per sé l'ingrediente attivo.
 
 ## Usare bene l'IA è un'abilità che va insegnata
@@ -102,6 +108,8 @@ Una cautela va qui. [[hahn-ai-worked-examples-physics-undergraduate-2026|Un esem
 Orchestrare un sistema uomo–IA è una capacità a sé, che il quadro dei beni comuni cognitivi chiama Padronanza Distribuita. Non è gratuita, e non è generale. L'alfabetizzazione alla verifica prediceva l'autoregolazione metacognitiva in quello stesso studio su 533 studenti (0,167) ma non direttamente il pensiero critico o la risoluzione di problemi.
 
 La posizione onesta è che l'[[ai-literacy|alfabetizzazione sull'IA]] riduce il rischio senza rimuoverlo. Le parti che contano sono strette e insegnabili: sapere che cosa delegare, come controllare il risultato, e quando smettere di chiedere. La [[trust-calibration|calibrazione della fiducia]] e il [[evaluative-judgment|giudizio valutativo]] nominano la stessa capacità da altre direzioni, e il risultato sul feedback metacognitivo mostra che un breve prompt al momento della scelta può muoverla.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] rende esplicito l'obiettivo didattico per la chirurgia. Lo strato erodibile è la supervisione cognitiva — accorgersi che un overlay, un prompt o un avviso è sbagliato — anziché il controllo manuale, quindi l'override è scritto come competenza graduata con comportamenti osservabili, valutata in entrambe le direzioni: accettare un buon consiglio e rifiutare un cattivo consiglio. L'articolo è un viewpoint senza specializzandi né misure di esito, quindi il curricolo è una proposta, non un intervento testato.
 
 ## Progettare contro la dequalificazione
 

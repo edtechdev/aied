@@ -12,8 +12,8 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: "concepts/agentic-ai"
-updated: "2026-12-10T18:19:12-05:00"
-source_updated: "2026-12-08T03:20:00-05:00"
+updated: "2026-12-12T19:36:26-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -89,6 +89,8 @@ Laddove [[agentic-ai-education-scoping-review|la revisione d'ambito su 474 studi
 **Una scala di responsabilità è più utile di un elenco di capacità.** Un articolo di design science delinea cinque livelli di agentività dell'IA nell'istruzione superiore a distanza, da uno strumento che lo studente consulta a un sistema che agisce su più passaggi, e limita ciascuno di nove compiti didattici in base alla posta in gioco, alla verificabilità del lavoro e alla possibilità di annullare un errore ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). Valutazione, sorveglianza degli esami, ammissione e progressione restano alle persone a ogni livello, la delega è condizionata a un checkpoint non assistito, e nessun compito si colloca al livello più alto. Lo schema risponde a dove un agente può agire, non a cosa un agente può fare.
 
 **Lo stesso comportamento agentico non è percepito allo stesso modo tra ruoli e culture.** Un quadro concettuale sostiene che interattività, autonomia limitata e adattabilità sono lette diversamente da docenti e studenti: i docenti pesano l'iniziativa rispetto all'autorità professionale e alla centralità relazionale, mentre gli studenti la pesano rispetto all'autonomia e alla dipendenza ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj e Gupta, 2026]]). Propone che le norme di distanza dal potere e di autorità epistemica allarghino quel divario, e genera otto proposizioni senza metterle alla prova. Per il dispiegamento, un comportamento che appare partnership a uno studente può apparire sostituzione a un docente, e un avallo politico non risolve nessuna delle due percezioni.
+
+Una revisione PRISMA di 22 studi trova che gli agenti di IA negli ambienti di apprendimento immersivi occupano quattro ruoli — impalcatura, orchestrazione, valutazione e compagnia — spesso più di uno alla volta [[ding-song-ai-agents-immersive-learning-review-2026|Ding e Song]]. Le sfide riportate si concentrano sull'allineamento tra il ruolo dell'agente e il compito di apprendimento, e sulla latenza, il carico fisico e l'integrazione con la piattaforma. La revisione mappa uno spazio di progetto anziché stimare effetti.
 
 ## Progettazione e valutazione dei sistemi agentici
 

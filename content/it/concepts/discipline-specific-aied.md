@@ -1,13 +1,13 @@
 ---
 title: "L'AIEd nelle discipline"
 created: "2026-10-14T22:25:00-04:00"
-updated: "2026-12-10T21:32:00-05:00"
+updated: "2026-12-12T19:43:46-05:00"
 type: concept
 foundations: [ai-education]
 discipline: [stem education, math education, physics education, cs education, language learning, writing education, medical education, humanities education, business education, design education, information technology, vocational education, nursing education, learning sciences]
 confidence: high
 translation_of: "concepts/discipline-specific-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -29,19 +29,19 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
 
-> **L'AIEd nelle discipline** — l'applicazione dell'intelligenza artificiale all'insegnamento e all'apprendimento all'interno di specifiche materie accademiche, dove le pedagogie, i metodi, le teorie e le problematiche distintive di ciascuna disciplina plasmano il modo in cui l'IA viene progettata, usata e valutata. Anziché trattare l'[[ai-education|IA nell'educazione]] come un unico fenomeno generico, questa panoramica organizza la copertura specifica per disciplina della knowledge base e mette in luce i temi trasversali che attraversano la ricerca sull'AIEd per aree disciplinari.
+> **L'AIEd nelle discipline** — l'applicazione dell'[[ai-technologies|intelligenza artificiale]] all'insegnamento e all'apprendimento all'interno di specifiche materie accademiche, dove le pedagogie, i metodi, le teorie e le problematiche distintive di ciascuna disciplina plasmano il modo in cui l'IA viene progettata, usata e valutata. Anziché trattare l'[[ai-education|IA nell'educazione]] come un unico fenomeno generico, questa panoramica organizza la copertura specifica per disciplina della knowledge base e mette in luce i temi trasversali che attraversano la ricerca sull'AIEd per aree disciplinari.
 
 ## Domande da considerare
 
 - Un tutor di matematica eccellente nel feedback giusto/sbagliato può fallire nelle discipline umanistiche, dove l'interpretazione e la paternità dell'opera contano più della correttezza. Come definisce la tua disciplina ciò che conta come "buon feedback"?
 - Una ricerca su 560 studenti ha rilevato che l'affiliazione disciplinare predice quanto spesso e apertamente gli studenti usino l'[[generative-ai|IA generativa]]. Perché una disciplina potrebbe agire come un intero "sistema di attività" che plasma l'uso dell'IA — anziché lasciare l'IA uno strumento neutrale ovunque?
-- L'"atto cognitivo" delegato all'IA è specifico della disciplina: il calcolo in matematica, il codice in informatica, la composizione nella scrittura. Se l'eccesso di dipendenza assume forme diverse in ogni campo, come lo rileveresti nel tuo?
+- L'"atto cognitivo" delegato all'IA è specifico della disciplina: il calcolo in matematica, il codice in informatica, la [[composition|composizione]] nella scrittura. Se l'eccesso di dipendenza assume forme diverse in ogni campo, come lo rileveresti nel tuo?
 - Che cosa significa l'IA per una disciplina la cui pedagogia distintiva è il lavoro di [[virtual-labs|laboratorio]] pratico, o la produzione interpretativa di significato, anziché il [[problem-solving|problem solving]]? Esiste una materia in cui l'IA dovrebbe avere un ruolo marginale?
 - Diverse discipline — diritto, storia, arti — restano poco esplorate nella ricerca sull'IA in educazione. Quale disciplina merita maggiore attenzione per l'uso dell'IA, e che cosa dovrebbe onorare una buona IA in quel campo che gli strumenti generici non onorano?
 
 ## Introduzione
 
-L'IA nell'educazione si manifesta in modo diverso nelle discipline perché ogni campo ha una propria pedagogia distintiva — i modi caratteristici in cui la conoscenza viene costruita, praticata e insegnata. I tutor di IA che eccellono nella [[math-education|matematica]] possono fallire nelle [[humanities-education|discipline umanistiche]], dove l'interpretazione e la paternità dell'opera contano più delle risposte corrette. Le pagine per materia sono raggruppate in quattro cluster: [[humanities-education|discipline umanistiche e arti]], [[social-sciences-education|scienze sociali]], [[stem-education|STEM]] e [[professions-education|professioni]] — l'ultimo dei quali copre i programmi il cui curricolo è ordinato da licenze, accreditamenti e pratica supervisionata. I filoni specifici per disciplina vanno dalle materie scolastiche alla formazione professionale fino alla pratica di studio. Un membro del filone non è affatto una materia insegnata: le [[learning-sciences|scienze dell'apprendimento]] sono l'ambito di ricerca intorno all'IA in educazione, che fornisce i meccanismi che i sistemi di IA rendono operativi e gli standard in base ai quali vengono giudicati — esse assumono il punto di vista trasversale, contro la premessa secondo cui è la materia a cambiare ciò che il supporto dovrebbe fare.
+L'IA nell'educazione si manifesta in modo diverso nelle discipline perché ogni campo ha una propria pedagogia distintiva — i modi caratteristici in cui la conoscenza viene costruita, praticata e insegnata. I tutor di IA che eccellono nella [[math-education|matematica]] possono fallire nelle [[humanities-education|discipline umanistiche]], dove l'interpretazione e la paternità dell'opera contano più delle risposte corrette. Le pagine per materia sono raggruppate in quattro cluster: [[humanities-education|discipline umanistiche e arti]], [[social-sciences-education|scienze sociali]], [[stem-education|STEM]] e [[professions-education|professioni]]. Un gruppo di [[writing-education|scrittura e comunicazione]] si colloca accanto a essi, perché composizione, scrittura creativa, scrittura tecnica e oratoria si insegnano in quasi tutti i programmi anziché dentro un unico cluster — l'ultimo dei quali copre i programmi il cui curricolo è ordinato da licenze, accreditamenti e pratica supervisionata. I filoni specifici per disciplina vanno dalle materie scolastiche alla formazione professionale fino alla pratica di studio. Un membro del filone non è affatto una materia insegnata: le [[learning-sciences|scienze dell'apprendimento]] sono l'ambito di ricerca intorno all'IA in educazione, che fornisce i meccanismi che i sistemi di IA rendono operativi e gli standard in base ai quali vengono giudicati — esse assumono il punto di vista trasversale, contro la premessa secondo cui è la materia a cambiare ciò che il supporto dovrebbe fare.
 
 ## Concetti specifici per disciplina
 
@@ -53,7 +53,7 @@ Diverse aree disciplinari hanno pagine di concetto dedicate:
 - **[[biology-education|educazione alla biologia]]** — IA nell'insegnamento di laboratorio, alfabetizzazione sull'IA integrata nei curricoli di biologia, pensiero critico nell'era dell'IA e strumenti specializzati (identificazione di specie, bioimaging, modellizzazione predittiva).
 - **[[cs-education|educazione informatica]]** — IA per la generazione di codice, il debugging e il supporto alla programmazione per principianti.
 - **[[information-technology|istruzione in information technology]]** — l'ala applicata dell'informatica, che prepara i professionisti a selezionare, mettere in sicurezza, amministrare e governare i sistemi dispiegati che le organizzazioni gestiscono: la sua unità di analisi è il sistema dispiegato e il giudizio del professionista su di esso, laddove la [[science-education|formazione in informatica]] assume il programma e l'algoritmo come propri oggetti.
-- **[[writing-education|scrittura]]** — composizione assistita dall'IA, valutazione automatica dei temi e feedback sulla scrittura.
+- **[[writing-education|scrittura]]** — composizione assistita dall'IA, valutazione automatica dei temi e feedback sulla scrittura. Il gruppo di scrittura e comunicazione si colloca accanto ai quattro cluster disciplinari, e le sue pagine dividono il lavoro per genere: [[composition|composizione]] per i corsi di scrittura del primo anno e generali, [[creative-writing|scrittura creativa]] per il laboratorio e la cura artigianale del testo, [[technical-and-professional-writing|scrittura tecnica e professionale]] per relazioni di laboratorio, documentazione e generi professionali, e [[speaking-and-presentation|oratoria e presentazione]] per il lavoro orale e multimodale.
 - **[[language-learning|apprendimento delle lingue]]** — interlocutori di IA, [[speech-and-voice-technologies|feedback sulla pronuncia]] e pratica conversazionale in lingue seconde/straniere.
 - **[[english-education|educazione all'inglese]]** — inglese per scopi accademici (EAP) e insegnamento della lingua inglese (EFL/ESL/L2): registro accademico dell'inglese, scrittura basata sui generi e feedback e valutazione specifici dell'inglese — distinti dall'apprendimento linguistico generale e dalla scrittura generale.
 - **[[stem-education|educazione STEM]]** — l'ombrello interdisciplinare per scienza, tecnologia, ingegneria e matematica.
@@ -121,7 +121,7 @@ Diverse discipline restano poco studiate e sono buone candidate per ulteriori ap
 - **Diritto ed [[legal-education|educazione giuridica]]** — copertura minima: [[llm-turing-test-italian-legal-exams-2026|LLM ed esami di giurisprudenza italiani]].
 - **Psicologia e counseling** — pochi articoli sull'IA in educazione: [[hawkins-feedback-literacy-ai-essay-writing|alfabetizzazione al feedback con IA]], [[critical-genai-use-predictors|uso critico della GenAI]], [[adaptive-virtual-patient-psychotherapy-training|addestramento con pazienti virtuali in psicoterapia]].
 - **Storia** — solo articoli isolati: [[paternalistic-filter-llm-history-education|LLM e ragionamento storico]].
-- **Educazione fisica** — finora un solo studio qualitativo: 16 docenti universitari descrivono un *effetto repellente della disciplinarità incarnata*, sostenendo che l'IA non possa fornire correzione corporea o conoscenza tacita, e riferiscono che le attrezzature di IA del dipartimento vanno alle squadre d'élite anziché alle classi generali ([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen & Rao, 2026]]).
+- **Educazione fisica** — finora un solo studio [[qualitative-research|qualitativo]]: 16 docenti universitari descrivono un *effetto repellente della disciplinarità incarnata*, sostenendo che l'IA non possa fornire correzione corporea o conoscenza tacita, e riferiscono che le attrezzature di IA del dipartimento vanno alle squadre d'élite anziché alle classi generali ([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen & Rao, 2026]]).
 - **Le arti (arti visive, design, musica, performance)** — copertura emergente, ora ordinata per casa: [[design-education|educazione al design]] accoglie il lavoro di studio su architettura, design d'interni e text-to-image; [[music-education|educazione musicale]] accoglie performance, abilità uditiva e l'economia della musica registrata; [[arts-and-media-education|educazione artistica e ai media]] mantiene arte visiva, media digitali e tecnologia scenica, dove le evidenze sono più sottili.
 
 Ciascuna trarrebbe beneficio da un'attenzione di ricerca costante man mano che il campo cresce.

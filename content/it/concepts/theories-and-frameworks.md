@@ -1,7 +1,7 @@
 ---
 title: Teorie e quadri di riferimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T21:21:20-05:00"
+updated: "2026-12-12T19:36:26-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -131,6 +131,8 @@ Gli [[learning-environments-as-systems|ambienti di apprendimento intesi come sis
 I quadri di riferimento non sono evidenza. Sono di solito presi a prestito da contesti pre-LLM e adattati da chi li applica, possono funzionare da marchio, e i modelli a stadi invitano a un'adozione a caselle di spunta che riporta il movimento tra livelli anziché l'apprendimento. Le affermazioni che poggiano su un quadro di riferimento andrebbero lette insieme a [[limitations-in-aied-research|i limiti trasversali del campo]], alla [[assessment-validity|validità]] di qualunque strumento abbia misurato l'esito, e ai limiti noti delle [[self-report-measures|misure di autovalutazione]].
 
 L'allineamento tra meccanismo e teoria può comunque essere decisivo: una sintesi tematica di 55 studi sull'[[game-based-learning|apprendimento basato sul gioco]] supportato dall'IA ha rilevato che l'efficacia dipendeva dal fatto che il meccanismo di IA attuasse la pedagogia che avrebbe dovuto servire, anziché dalla raffinatezza algoritmica ([[ai-game-based-learning-systematic-review-2026|Kaşarcı e Yurt (2026)]]).
+
+Una revisione integrativa critica ordina il modo in cui i quadri educativi assorbono l'IA in cinque modalità: applicazione, specificazione contestuale, estensione di costrutto, riconfigurazione relazionale e sintesi specifica dell'IA [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas e Kotsis]]. Il supporto si assottiglia man mano che l'affermazione cresce. Le prime due si fondano su dimostrazioni e ridefinizioni, l'estensione sullo sviluppo di scale e sul consenso degli esperti, e le ultime due solo sull'argomentazione.
 
 ## Idee sbagliate comuni
 

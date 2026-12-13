@@ -1,7 +1,7 @@
 ---
 title: Prompt engineering
 created: "2026-10-14T22:50:00-04:00"
-updated: "2026-12-10T20:39:56-05:00"
+updated: "2026-12-12T19:43:46-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -111,6 +111,8 @@ Il prompt engineering è centrale per un uso efficace dell'[[generative-ai|IA ge
 - **Il prompting come progettazione della valutazione.** [[ecd-prompts-automated-essay-scoring-2026|Xiong et al. (2026)]] mappano i modelli di studente, evidenza e compito dell'Evidence-Centered Design sulle parti di un prompt di valutazione, derivando cinque principi — intenzionalità, tracciabilità, responsabilità, iterazione ed equità; i loro prompt costruiti con l'ECD valutavano i temi narrativi in modo più accurato delle baseline zero-shot, few-shot e chain-of-thought.
 
 Il prompting appare diverso quando il compito è il debugging. Tra futuri insegnanti di informatica che lavoravano a problemi di programmazione con ChatGPT, [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov e colleghi]] hanno trovato pratiche di prompt che andavano dall'incollare il messaggio di errore allo specificare il caso che falliva, il comportamento atteso e ciò che era già stato provato, e gli studenti che descrivevano una strategia di debugging riportavano anche pattern di prestazione più solidi. I loro resoconti su cosa significhi fare buoni prompt erano più sviluppati della loro pratica, che è il divario su cui dovrebbe puntare un corso di metodi: il prompt utile è un'ipotesi sul bug, non una richiesta della risposta.
+
+Il vibe coding — descrivere il software in linguaggio naturale e accettare il codice generato con un'ispezione limitata — sposta il lavoro dello sviluppatore dalla scrittura del codice alla dichiarazione dell'intento e al giudizio sull'output [[aribe-vibe-coding-computing-education-2026|Aribe]]. Una revisione narrativa della pratica sostiene che l'abilità su cui si risparmia è quella che manca di più ai principianti: sapere che cosa specificare e come verificarlo. Le sue proposte di valutazione sono la parte meno supportata da evidenze dell'argomentazione.
 
 ## Connessioni con concetti più ampi
 

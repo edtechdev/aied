@@ -1,7 +1,7 @@
 ---
 title: Bias di automazione
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-12T19:36:26-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,8 @@ Una parte consistente del corpus elenca il bias di automazione in un modello di 
 Un bias diverso sta nell'output piuttosto che nell'utente. A Esmeraldas, Ecuador, 90 attori educativi e comunitari hanno descritto strumenti di immagine che alteravano il tono della pelle, la texture dei capelli e i tratti dei partecipanti afro-ecuadoriani, uno dei quali lo ha definito "una forma di razzismo, anche se digitale" — un danno rappresentazionale che nessuna metrica di accuratezza registra ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 Un esperimento in ambito odontoiatrico ha manipolato solo l'etichetta della fonte su raccomandazioni identiche e ha trovato tassi di deferenza e di correzione vicini sotto attribuzione all'IA e al corpo docente, con stime troppo imprecise per stabilire equivalenza [[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]].
+
+[[automation-bias-human-ai-review-2025|Romeo e Conti (2025)]] sostengono che il costrutto è stato trattato come un unico errore quando ne è due. Gli errori di commissione accettano un consiglio sbagliato; gli errori di omissione non agiscono quando il sistema tace. Su 35 studi, l'esperienza riduceva gli errori di commissione lasciando invariati quelli di omissione — in uno studio su 27 radiologi, l'accettazione dei falsi allarmi è scesa dal 79,7% al 19,8% — e gli utenti rilevavano le mancanze dell'IA meno prontamente dei falsi allarmi, il che spiega perché una spiegazione può riparare la prima e non raggiungere la seconda.
 
 ## Dove l'evidenza è sottile, mista o invertita
 

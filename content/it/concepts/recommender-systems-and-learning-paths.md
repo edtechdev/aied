@@ -1,7 +1,7 @@
 ---
 title: Sistemi di raccomandazione e percorsi di apprendimento
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-12-10T20:21:54-05:00"
+updated: "2026-12-12T19:43:46-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners, researchers, instructional designers, software
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ Una volta modellate le dipendenze, un percorso diventa un problema di ottimizzaz
 PersonaPath spinge oltre la questione del sequenziamento contestando l'*unità* della decisione. [[personapath-personalized-learning-paths-2026|Liu et al. (2026)]] contrappongono la raccomandazione Exercise-Centric — inferire l'elemento successivo dai log di interazione — alla pianificazione Knowledge-Centric, in cui un planner legge una persona esplicita dello studente, uno stato di padronanza e un'unità bersaglio dichiarata, e seleziona il manuale, l'unità e il concetto successivi da una gerarchia curricolare (347 manuali, 1.751 unità, 4.092 concetti su 77 materie, con 411 archi di prerequisito verificati al 99,5% di precisione con κ di Cohen = 0,93). Il caso distintivo è quello che i log non possono vedere: due studenti con identici registri di correttezza ma bersagli diversi necessitano di percorsi diversi, e solo l'obiettivo lo rende visibile. La loro valutazione closed-loop di dieci LLM (1B–30B+) separa le dimensioni che una metrica aggregata confonde — DeepSeek-V3.1 raggiunge il 90,9% di validità prerequisito/[[hallucination-risk|allucinazione]] ma solo il 44,3% di adattività, per un tasso finale di superamento del 29,5% nell'Educazione di Base e del 14,6% nell'[[higher-ed|Istruzione Superiore]], e nessun modello supera il 44,7% di adattività in alcun contesto. Due ablazioni affinano la diagnosi: rimuovere il campo di padronanza dalla persona costa fino a 26,1 punti di adattività muovendo a malapena la validità, e la generazione del percorso in one-shot eleva la validità fino a 30,8 punti tagliando l'adattività di 28,8 — il sequenziamento conforme al curricolo è un bersaglio molto più facile del sequenziamento condizionato allo studente, il che è un monito contro il riportare la qualità di un percorso senza un vincolo di allineamento allo studente ([[personapath-personalized-learning-paths-2026|Liu, 2026]]).
 
 La struttura dei prerequisiti funziona anche come lente diagnostica sul curricolo anziché sullo studente. [[knowledge-gap-detection-ai-tas|Medhat e colleghi (2026)]] classificano le domande degli studenti a un assistente didattico di IA rispetto a un grafo di prerequisiti estratto con GPT-4, raggiungendo l'80,0% di accuratezza su 43 etichette con 1.340 eventi-domanda da 164 studenti laureati, e hanno rilevato che il volume di domande a livello di argomento correlava con la difficoltà [[self-report-measures|auto-riportata]] dagli studenti (ρ di Spearman = 0,491, p = 0,008). Il log di interazione diventa una mappa di dove l'ordinamento del curricolo sta fallendo nei confronti degli studenti, senza alcun onere valutativo aggiuntivo.
+
+L'avvio a freddo è lo stesso grafo letto prima che esista qualsiasi interazione. Una diagnostica di collocamento per chi apprende da zero deve identificare la frontiera delle abilità i cui prerequisiti sono verificati, e Goh (2026) seleziona ogni domanda in base al suo effetto atteso su quell'intero insieme anziché sull'incertezza di una singola abilità ([[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]]). Su tre grafi di corso simulati di 25, 72 e 34 abilità, quella selezione riduceva le domande medie del 24,1–35,3% rispetto a un interrogatorio indipendente abilità per abilità, con precisione di rilascio e richiamo della frontiera che si muovevano di meno di 0,1 punti percentuali. Gli studenti erano simulati, quindi il risparmio è una stima di punto operativo anziché un onere misurato.
 
 ## Spiegare e verificare le raccomandazioni
 

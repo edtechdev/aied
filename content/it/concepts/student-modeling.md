@@ -1,13 +1,13 @@
 ---
 title: "Modellamento dello studente e istruzione adattiva"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T18:32:08-05:00"
+updated: "2026-12-12T19:36:26-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -52,6 +52,8 @@ Questi concetti rispondono alla domanda «che cosa questo studente sa, prova e d
 Lo studio di [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries & Koprinska (2025)]] illustra che una rappresentazione fedele non richiede la famiglia di modelli più complessa: un modello dello studente basato su un albero decisionale snello e intrinsecamente interpretabile — costruito a partire da caratteristiche di interazione con il contenuto del corso anziché da una telemetria ricca — prevede il progresso a livello di modulo in corsi di [[cs-education|programmazione]] online su larga scala (accuratezza dell'85–91%) e separa i profili di [[student-engagement|coinvolgimento]] corrispondenti allo studente a rischio disimpegnato, allo studente disimpegnato ma di successo e allo studente ad alte prestazioni coinvolto, sostenendo l'allerta precoce dell'[[learning-analytics|analisi dell'apprendimento]] su larga scala.
 
 Un modello predittivo dello studente può poggiare sulla struttura delle iscrizioni anziché sui dati di traccia: TRACE codifica ogni semestre come un insieme non ordinato di corsi e prevede congiuntamente l'insieme dei corsi e i voti, riducendo l'errore di previsione dei voti a un MAE di 0,1339 — inferiore del 46,4% a quello di un modello basato soltanto sui voti — su 5.326 studenti e dieci anni ([[trace-course-grade-prediction-2026|Savala (2026)]]).
+
+L'insieme di feature è di per sé una decisione di modellizzazione, non un passo di pre-elaborazione. Sui log di interazione dei corsi dell'Open University (28.785 studenti, 22 corsi), ridurre le risorse di un corso a 20 su una media di 286,91 nella fase finale ha aiutato solo quando a sceglierle era una ricerca genetica. Un insieme di voto a cinque selettori è sceso di almeno il 2% sotto la linea di base con tutte le risorse nelle fasi iniziale e finale, mentre il selettore genetico ha superato quella linea di base dal 5% al 10%. Il percorso genetico ha anche raggiunto circa il 70% di accuratezza a quattro esiti nella fase avanzata di un corso contro circa il 50% in quella iniziale ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu e Remolar (2026)]]). Due metodi di selezione eseguiti sugli stessi log hanno prodotto viste diverse su quali tipi di risorsa contino, quindi le feature di un modello dello studente portano con sé le assunzioni del selettore oltre alla struttura del corso.
 
 I modelli dello studente possono essere costruiti anche unicamente a partire da tracce comportamentali e sostenere comunque l'adattamento. [[an-goel-self-directed-modeling-2026|An, Hammock & Goel (2025)]] hanno derivato tre profili di coinvolgimento — Observation, Construction ed Exploration — dai clickstream di 315 studenti online che costruivano 822 modelli ecologici in VERA, senza alcun dato demografico o contestuale, e hanno mostrato che tali profili prevedono la qualità dei modelli (Exploration produce i modelli più complessi e diversificati, mentre Observation è dominata da modelli copiati anziché originali). Caratterizzazioni a livello di coinvolgimento di questo tipo sono i modelli dello studente a grana grossa che lo strato di [[adaptive-learning|istruzione adattiva]] può consumare per indirizzare il riscontro.
 

@@ -1,7 +1,7 @@
 ---
 title: "Insegnamento"
 created: "2026-10-14T22:34:00-04:00"
-updated: "2026-12-10T19:24:23-05:00"
+updated: "2026-12-12T19:43:46-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-12-08T02:36:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,10 @@ Qui l'insegnamento nomina il ruolo professionale così come l'IA lo rimodella: m
 
 - **Scrivere un bot non equivale a controllare che cosa insegna.** Ventisette docenti della [[k-12|scuola media]] che hanno configurato uno strumento di authoring di chatbot basato su scopo e regole hanno osservato una fedeltà solo parziale nel comportamento generato: l'allineamento scendeva dall'88,9% per la reattività e dall'81,5% per la persona al 70,4% per le regole e al 59,3% per lo scopo, e l'aderenza alle regole variava in base al modello scelto — il divario esecuzione/valutazione che rende il ruolo del docente come progettista una prova d'intenti piuttosto che una garanzia di essa ([[teachers-configure-educational-chatbots-2026|Riahi et al. (2026)]]).
 - **Il controllo durante la lezione, non solo in fase di authoring.** In una lezione di programmazione di 75 minuti, il docente ha modificato in tempo reale il livello di supporto dell'[[pedagogical-agent|agente TA]] — tra silenzioso, basato su suggerimenti, tecnico e automatico — otto volte per l'intera classe e per 22 singoli studenti, mentre 15 avvisi segnalavano la ricerca della risposta e un completamento superficiale ([[zhang-classaid-instructor-orchestration-2026|Zhang et al. (2026)]]). L'autorità del docente si esercita stabilendo quale tipo di aiuto l'agente può offrire, non approvando ogni risposta.
+
+- **Interpretare un avviso.** [[ai-emotional-alerts-teachers-mathematics-classroom-2026|Swidan]] ha osservato un docente e otto studenti di geometria della scuola superiore. Un grappolo di avvisi emotivi ha portato a un re-inquadramento del problema per tutta la classe. In un'altra occasione il docente ha lasciato che lo studente continuasse. Per un insegnante, la decisione è se qualcosa nel lavoro dello studente richieda aiuto. Lo studio non ha stabilito con quanta accuratezza il sistema inferisse l'emozione.
+
+- **Decidere chi interpreta un display.** Nei piloti di CoBi di [[breideband-community-builder-cobi-2026|Breideband e colleghi]], alcuni docenti invitavano gli studenti a mettere in discussione come il sistema classificava il parlato di gruppo. Altri usavano il display per monitorare la prestazione. Un workshop per docenti potrebbe provare la prima discussione con un commento classificato male. I piloti hanno esaminato l'uso in classe e la fattibilità, senza alcuna misura di miglioramento della collaborazione.
 - **L'authoring è la parte del ruolo educativo che la letteratura sugli ITS per lo più nega.** Su 21 studi in classe, solo 2 descrivevano sistemi indipendenti dal dominio che richiedevano agli educatori di produrre i contenuti da soli, mentre 66 di 160 affermazioni dal punto di vista dell'educatore riguardavano analytics e monitoraggio dei discenti ([[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger e Kriglstein, 2026]]). Dove materiali e valutazione arrivano prefabbricati, la posizione di co-progettista è già stata decisa dal fornitore.
 
 - **Preparazione [[teacher-education|pre-servizio]]:** la [[ai-tpack-preservice-math-teachers|formazione basata sul TPACK]] e i programmi di [[educational-development|sviluppo professionale]] preparano i futuri docenti alle classi potenziate dall'IA prima che vi entrino. Il [[zhuang-zhang-chatgpt-math-teacher-education-2026|role-play con studenti simulati]] estende questo alla pratica diretta: un bot ChatGPT personalizzato (Student GPT) che interpreta uno studente della scuola media afflitto da [[misconceptions|concetti errati]] matematici permette ai docenti pre-servizio di esercitarsi a diagnosticare e guidare il ragionamento degli studenti in un contesto a basso rischio, preparandoli a un compito didattico centrale — leggere e rimediare il pensiero degli studenti.

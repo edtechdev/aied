@@ -1,7 +1,7 @@
 ---
 title: AI multimodale
 created: "2026-10-14T23:10:00-04:00"
-updated: "2026-12-10T21:32:00-05:00"
+updated: "2026-12-12T19:36:26-05:00"
 connected_resources: [splatworks]
 type: concept
 foundations: [ai-education, ai-literacy]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-12-09T09:07:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -61,7 +61,7 @@ L'AI multimodale consente agli apprendenti di produrre e con cui confrontarsi co
 - **La scelta della modalità è un giudizio educativo, non un contenitore.** [[elkington-human-centred-assessment-value-2026|Elkington (2026)]] sostiene che scegliere tra formati scritti, orali, digitali e multimodali decide che cosa diventa possibile per chi apprende e visibile ai valutatori, e conta la scelta controllata tra modalità come un vincolo generativo anziché un dettaglio amministrativo.
 
 - **La composizione multimodale dello studente come impalcatura del pensiero critico comporta un trade-off.** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu et al. (2027)]] mostrano che far trasformare a studenti dell'ultimo ciclo della primaria narrazioni scritte in immagini e brevi video generati dall'AI ha sostenuto guadagni duraturi in interpretazione, analisi, valutazione e spiegazione — ma non in inferenza. Poiché gli elementi visivi rendevano esplicito il significato della storia, gli studenti riportavano un minor bisogno di inferire il significato implicito dal solo testo; la collaborazione tra pari, non lo strumento multimodale, ha ripristinato le occasioni di inferenza. Il valore dell'AI multimodale come partner della costruzione di significato è dunque specifico per dimensione e dipende da un [[learning-design|design didattico]] che reintroduca deliberatamente il lavoro inferenziale e [[self-regulated-learning|autoregolativo]] che l'esternalizzazione può aggirare.
-- **La [[writing-education|composizione]] multimodale dello studente come alfabetizzazione critica sull'AI.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] analizzano 22 annunci di servizio pubblico video, della durata da 90 secondi a 3 minuti, realizzati da studenti di undicesima anno su temi di [[ethics|etica]] dell'AI scelti da loro — la sorveglianza tramite laptop regolati dalla scuola e "passaggi di corridoio" elettronici, il [[privacy|consenso informato]], e l'accusa algoritmica punitiva — come [[ai-literacy|alfabetizzazione critica sull'AI]] realizzata attraverso la composizione su immagine in movimento, suono, testo e i corpi stessi degli studenti. In tutti e sette i film il danno era rappresentato come emergente dall'intreccio uomo-macchina anziché dal solo strumento (uno "stalker AI" antropomorfizzato era interpretato da un attore umano in tre dei sette), e 15 delle 18 risposte di fine unità affermavano che la composizione aveva cambiato la loro comprensione dell'etica dell'AI. Gli autori sostengono che i prodotti multimodali sia *dimostrano* sia *comunicano* competenza critica — artefatti produttivi, riflessioni e discorso civico possono servire come evidenza di [[assessment|valutazione]] che le scale strutturali della sola literacy testuale trascurano.
+- **La [[composition|composizione]] multimodale dello studente come alfabetizzazione critica sull'AI.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] analizzano 22 annunci di servizio pubblico video, della durata da 90 secondi a 3 minuti, realizzati da studenti di undicesima anno su temi di [[ethics|etica]] dell'AI scelti da loro — la sorveglianza tramite laptop regolati dalla scuola e "passaggi di corridoio" elettronici, il [[privacy|consenso informato]], e l'accusa algoritmica punitiva — come [[critical-ai-literacy|alfabetizzazione critica sull'AI]] realizzata attraverso la composizione su immagine in movimento, suono, testo e i corpi stessi degli studenti. In tutti e sette i film il danno era rappresentato come emergente dall'intreccio uomo-macchina anziché dal solo strumento (uno "stalker AI" antropomorfizzato era interpretato da un attore umano in tre dei sette), e 15 delle 18 risposte di fine unità affermavano che la composizione aveva cambiato la loro comprensione dell'etica dell'AI. Gli autori sostengono che i prodotti multimodali sia *dimostrano* sia *comunicano* competenza critica — artefatti produttivi, riflessioni e discorso civico possono servire come evidenza di [[assessment|valutazione]] che le scale strutturali della sola literacy testuale trascurano.
 
 ### 2. Tutoring multimodale e confine delle capacità
 

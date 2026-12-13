@@ -1,7 +1,7 @@
 ---
 title: "Formazione degli insegnanti"
 created: "2026-10-14T22:12:00-04:00"
-updated: "2026-12-10T20:16:41-05:00"
+updated: "2026-12-12T19:43:46-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,7 +10,7 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -112,7 +112,11 @@ Un risultato chiave nella ricerca sulla formazione dei docenti è il divario tra
 
 Al di là dei contenuti e delle credenze, la preparazione dei docenti ricorre sempre più a **classi simulate** per una pratica diretta che scala. [[educasim-cs1-instructional-practice|EducaSim]] usa agenti studenteschi generativi (con persone, memorie fondate sul corso e un oracolo del parlato [[llm|grandi modelli di linguaggio]]-as-judge) per simulare una sezione in piccolo gruppo per docenti in formazione in un corso CS1 che supporta ~20.000 studenti. Distribuito come strumento opzionale di preparazione in 254 sessioni (media ~16 min), fornisce una pratica di role-play a basso costo (\$0,05–\$0,10 per sessione) con feedback strutturato post-sessione (statistiche sul tempo di parola, comportamenti didattici individuati dall'LLM) e domande di auto-riflessione. Questo integra il paradigma [[simulating-students|della simulazione degli studenti]]: gli studenti simulati servono non solo alla valutazione, ma a una preparazione docente esperienziale e ad alta frequenza, specialmente per i corsi online di massa in cui il coaching dal vivo non può scalare. Un'istanza specifica per disciplina è **Student GPT** ([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang & Zhang 2025]]), un chatbot ChatGPT personalizzato che interpreta il ruolo di uno studente della scuola media portatore di comuni concetti errati sul ragionamento proporzionale; i docenti pre-servizio di matematica della secondaria si sono esercitati a diagnosticare e rimediare tali concetti errati in interazioni a basso rischio e personalizzate all'interno di un corso di metodo, mostrando come un role-play leggero con la [[generative-ai|GenAI]] possa sostenere un insegnamento fondato sulla pratica.
 
-37 futuri docenti di matematica e scienze della secondaria si sono esercitati con [[simulating-students|agenti studenteschi virtuali]] che potevano passare dal ruolo di studente a quello di co-analista, in due sessioni di circa due ore in un mondo multiplayer. In una prova di conoscenza e abilità basata su scenari di 10 item hanno guadagnato modestamente, t(35) = 2,40, d = 0,40; sull'[[self-efficacy|autoefficacia]] didattica hanno guadagnato a d = 0,74. Non c'era alcuna condizione di confronto. Il numero più grande appartiene alla fiducia, quindi un programma che lo leggesse come preparazione starebbe contando l'esito più facile ([[ke-role-fluid-ai-partnership-skills-2026|Ke et al., 2026]]).
+In uno studio sulle partnership a ruolo fluido, 37 futuri docenti di matematica e scienze della secondaria si sono esercitati con [[simulating-students|agenti studenteschi virtuali]] che potevano passare dal ruolo di studente a quello di co-analista, in due sessioni di circa due ore in un mondo multiplayer. In una prova di conoscenza e abilità basata su scenari di 10 item hanno guadagnato modestamente, t(35) = 2,40, d = 0,40; sull'[[self-efficacy|autoefficacia]] didattica hanno guadagnato a d = 0,74. Non c'era alcuna condizione di confronto. Il numero più grande appartiene alla fiducia, quindi un programma che lo leggesse come preparazione starebbe contando l'esito più facile ([[ke-role-fluid-ai-partnership-skills-2026|Ke et al., 2026]]).
+
+Un secondo studio individua la ragione nel progetto della preparazione anziché nella misura. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] hanno mappato un modulo di cinque settimane sul pensiero computazionale con attività sull'IA rispetto al modello SQD2: 39 docenti in formazione della scuola primaria hanno avuto esplorazione ripetuta degli strumenti di IA, discussione riflessiva e progettazione collaborativa, ma nessuna attività in cui insegnassero l'IA ai bambini o vedessero le risposte degli alunni. L'autoefficacia didattica personale nei confronti dell'IA è salita da 22,08 a 31,56 su una scala a nove item, mentre entrambe le sottoscale dell'aspettativa di risultato si sono mosse di meno di un punto e nessuna delle due era significativa. La loro lettura è che la fiducia cresce dove il modulo ha fornito esperienza, e che l'aspettativa di risultato — la convinzione che insegnare cambi ciò che gli studenti imparano — richiede la parte del ciclo che il modulo ha lasciato fuori.
+
+Una metodologia Q con 42 docenti in servizio ha prodotto tre punti di vista su chi debba decidere quando la GenAI entra nella progettazione didattica [[ozmen-teacher-pedagogical-decisions-genai-2026|Özmen]]. Due conservano l'autorità umana pur accettando la delega di compiti circoscritti; uno tratta l'IA come primo attore nell'esecuzione senza cedere la decisione finale. Tutti e tre hanno respinto l'idea che la valutazione sia lavoro a basso costo, che è ciò che molta politica valutativa presume implicitamente.
 
 ## Implicazioni per i formatori di docenti
 

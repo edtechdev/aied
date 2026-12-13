@@ -1,7 +1,7 @@
 ---
 title: Agentività di chi apprende
 created: "2026-10-14T23:12:00-04:00"
-updated: "2026-12-10T18:21:02-05:00"
+updated: "2026-12-12T19:43:46-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_videos: [critiques-of-ai-in-education]
 audience: [learners]
 confidence: high
 translation_of: "concepts/agency"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -152,6 +152,8 @@ Un'inquadratura strettamente correlata è l'**agentività epistemica relazionale
 ## Evidenza recente
 
 Uno studio qualitativo del 2026 su 30 docenti cinesi di inglese come lingua straniera aggiunge un resoconto a livello di episodi: l'agentività era conservata quando i docenti mantenevano l'autorità valutativa e decisionale delegando il lavoro generativo, ed erosa quando accettavano output di cui non sapevano giustificare la ratio. La frequenza d'uso non prediceva il pattern; gli utenti quotidiani descrivevano entrambi i percorsi. Lo studio distingue le decisioni assistite dall'IA (il docente sa spiegare la scelta) dalle decisioni guidate dall'IA (la ratio segue l'output del modello), il che affina il resoconto dell'agentività come autorità anziché indipendenza. Si veda [[zu-teacher-autonomy-human-ai-efl-2026]].
+
+Una codifica di partnership dei resoconti di 19 studenti dell'istruzione superiore sul lavoro con l'IA generativa ha trovato dominante l'interazione guidata da chi apprende: 397 di 602 affermazioni descrivevano lo studente che imposta il compito e consulta il modello, contro 148 in cui era il modello a guidare e 57 episodi collaborativi [[porat-learner-genai-partnership-2027|Porat et al.]]. Quale pattern comparisse seguiva più i requisiti del compito che lo studente, quindi la guida sul lavoro si spostava con il compito anziché con la persona.
 
 ## Idee sbagliate comuni
 

@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Apprendimento delle lingue
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T19:00:08-05:00"
+updated: "2026-12-12T19:43:46-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -11,7 +11,7 @@ discipline: [language learning, writing education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: "concepts/language-learning"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -86,6 +86,8 @@ La qualità della progettazione, non la frequenza d'uso, ha veicolato l'effetto 
 **L'istruzione grammaticale con la GenAI funziona attraverso la revisione, non il commento.** In un quasi-esperimento di dieci settimane con 88 studenti etiopi di EFL, i cicli bozza–prompt–riflessione–revisione hanno innalzato la grammatica (η² = 0,499) e la scrittura complessiva, e i punteggi sui contenuti sono saliti benché il prompt vietasse il feedback sui contenuti ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa & Abo, 2026]]).
 
 Chi apprende con lo stesso chatbot non regola l'apprendimento grammaticale allo stesso modo. In un modulo DeepSeek di 10 settimane con 55 studenti EFL cinesi, tre profili cognitivo-motivazionali hanno prodotto reti di strategie diverse: il gruppo ad alto carico pertinente seguiva un ciclo chiuso esplicito–monitoraggio–implicito–feedback, il gruppo ad alto carico oscillava tra pratica implicita e feedback correttivo, e un piccolo gruppo a basso carico restava centrato sulla pianificazione ([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang e Hao, 2026]]). Gli autori propongono brevi check-in sulla difficoltà percepita e sulla soddisfazione dei bisogni per decidere quali studenti necessitano di una routine di prompt più strutturata.
+
+Una revisione di scoping di 263 studi indicizzati SSCI sugli agenti di IA per l'apprendimento delle lingue rileva una crescita netta dell'output dopo il 2023 e uno spostamento dai sistemi dialogici e dai tutor intelligenti verso agenti generativi orientati al feedback [[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra e Jaliliy]]. Gli studi di progettazione e sviluppo superano quelli sperimentali 172 a 99, e l'inglese domina le lingue studiate con 219 record. Il campo documenta i propri strumenti più a fondo di quanto documenti il proprio apprendimento.
 
 ## Implicazioni per gli insegnanti di lingue
 

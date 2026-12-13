@@ -1,7 +1,7 @@
 ---
 title: IA spiegabile
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T21:32:00-05:00"
+updated: "2026-12-12T19:43:46-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,8 @@ Kainth (2026) sostiene che se una decisione possa essere contestata si decide pr
 Le metriche usate per certificare la qualità della spiegazione non misurano l'adeguatezza. In uno studio preregistrato con 166 partecipanti che confrontava tre metodi di salienza (LIME, Grad-CAM, Guided Backpropagation), i giudizi di soddisfazione e fiducia sono rimasti piatti tra le condizioni, una misura di compito favoriva Grad-CAM e le metriche matematiche di fedeltà favorivano Guided Backpropagation — tre famiglie di evidenze puntate verso tre metodi diversi ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Alcune relazioni metrica–prestazione correvano nella direzione opposta a quella che le metriche sono destinate a certificare. Un punteggio di fedeltà è un'evidenza sul modello, non sul fatto che un utente possa agire sulla spiegazione.
 
 Un sistema di raccomandazione può portare spiegazioni e fallire comunque la tesi che dovevano sostenere: su log Moodle di singoli corsi, le spiegazioni basate su percorso e controfattuali mantenevano alta la qualità del ranking mentre il bias di popolarità a livello di catalogo persisteva dopo l'addestramento all'equità e la riclassifica per diversità, e la stabilità controfattuale reggeva solo moderatamente ([[fair-explainable-edu-recommendations|Evangelista e Bukhari (2026)]]). Nominare le caratteristiche dietro una raccomandazione non dice nulla sull'equità del bacino da cui è stata tratta.
+
+Il test non è se una spiegazione venga creduta, ma se consenta una correzione. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] hanno confrontato una regione evidenziata con una motivazione scritta e hanno trovato che l'evidenziazione riduceva l'eccesso di dipendenza di 1,63 punti su un compito medio e di 1,632 su uno difficile, con l'errore saliente che portava l'eccesso di dipendenza a una media dello 0% nella condizione difficile; la spiegazione scritta del percorso, che i partecipanti preferivano, si muoveva meno. La qualità della spiegazione qui è la verificabilità rispetto al caso, non la fluidità della motivazione.
 
 ## Insegnare la spiegabilità come pratica di responsabilità
 

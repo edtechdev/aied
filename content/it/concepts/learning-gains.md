@@ -1,19 +1,19 @@
 ---
 title: Incrementi di apprendimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T18:30:13-05:00"
+updated: "2026-12-12T19:44:19-05:00"
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 type: concept
 assessment: [assessment]
 audience: [learners]
 level: [higher ed, k 12]
 page_kind: [evaluation]
 connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods]
-connected_podcasts: [the-performance-gap]
-connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:

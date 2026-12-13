@@ -1,7 +1,7 @@
 ---
 title: "Analitiche dell'apprendimento"
 created: "2026-10-14T22:45:00-04:00"
-updated: "2026-12-10T19:00:47-05:00"
+updated: "2026-12-12T19:36:26-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -54,6 +54,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 
 - **Modellizzazione federata e spiegabile del rischio tra istituzioni (2026).** [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al. (2026)]] estendono la modellizzazione del rischio oltre la predizione su singola istituzione addestrando un modello multi-compito (prestazione + abbandono) su istituzioni simulate tramite apprendimento federato, così che i dati grezzi degli studenti non lascino mai ciascuna istituzione. Sotto eterogeneità controllata (asimmetria delle etichette, sbilanciamento delle classi, deriva temporale, mancanza strutturale) il modello preserva l'accuratezza di ordinamento (AUC OULAD 0,918) e graduatorie strutturalmente stabili dell'importanza delle feature, eppure la calibrazione probabilistica deriva — disaccoppiando la prestazione di ordinamento dall'affidabilità delle probabilità. Per i sistemi di allerta precoce questo è un avvertimento che gli interventi basati su soglie possono richiedere una calibrazione per istituzione, e un argomento per valutare le analitiche lungo discriminazione, calibrazione, robustezza e spiegabilità insieme.
 - **La validazione su dati sintetici è un prerequisito per analitiche che preservano la privacy.** Un controllo strutturale su versioni sintetiche di quattro coorti annuali di abitudini di studio (117-120 studenti su diciotto settimane) ha trovato i descrittori di partizione in stretto accordo in due delle quattro coorti mentre la variazione da settimana a settimana risultava da 2,6 a 4,9 volte più bassa senza eccezioni (coefficiente di variazione 0,086-0,152 contro 0,399-0,539 per le coorti reali), e solo il 36% dei risultati raggiunti su dati pilota sintetici veniva confermato sui dati reali su venticinque richieste di validazione ([[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake (2026)]]).
+- **Il segnale sta in una fetta piccola del catalogo, e a decidere quale fetta è il selettore.** Mantenere 20 delle 286,91 risorse medie nella fase finale di un corso ha fatto salire l'accuratezza a quattro esiti da circa il 50% nella fase iniziale a circa il 70% in quella finale — ma solo quando a sceglierle era una ricerca genetica. Un insieme di voto a cinque selettori è sceso di almeno il 2% sotto la linea di base con tutte le risorse nelle fasi iniziale e finale. Il selettore genetico ha superato quella linea di base dal 5% al 10%, e il selettore di voto fino all'8% ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu e Remolar (2026)]]). I materiali `oucontent` di base dominavano entrambe le selezioni, eppure il selettore di voto traeva circa metà delle sue scelte da essi e usava solo 10 dei 20 tipi di risorsa — quindi quali risorse "contano" è un prodotto del metodo di selezione, non una proprietà del corso.
 - **Analitiche dell'impegno:** la [[student-engagement|misura dell'impegno]] e la [[engagement-intensity-learner-modeling|modellizzazione dell'intensità]] quantificano come gli studenti interagiscono con i sistemi di IA.
 - **I tassi di completamento possono nascondere un crollo dell'impegno.** In uno studio randomizzato per gruppi in ambito [[higher-ed|universitario]], un [[intelligent-tutoring|tutor di IA]] integrato nel corso ha lasciato invariata la consegna dei compiti mentre la partecipazione alla piattaforma è calata bruscamente — visualizzazioni di pagina di 0,37 deviazioni standard, giorni attivi di 0,51 — quindi il segnale analitico che contava era l'attività che lo strumento ha spostato, non la metrica di completamento rimasta piatta ([[liu-course-integrated-ai-tutoring-rct-2026|Liu et al. (2026)]]).
 - **Analitiche del feedback:** la [[teaching-feedback-classification-benchmark|classificazione del feedback]] e la [[ai-feedback-quality|valutazione della qualità]] analizzano il feedback che gli studenti ricevono.

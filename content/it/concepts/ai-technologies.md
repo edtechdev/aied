@@ -1,13 +1,13 @@
 ---
 title: Tecnologie
 created: "2026-10-14T21:57:00-04:00"
-updated: "2026-11-28T21:15:00-05:00"
+updated: "2026-12-12T19:36:26-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: "concepts/ai-technologies"
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -47,9 +47,10 @@ L'[[ai-education|IA in educazione]] gira su uno stack tecnico specifico, e compr
 - **Grandi modelli linguistici (LLM).** La spina dorsale computazionale della maggior parte dell'[[ai-education|AIED]] moderna — gli [[llm|LLM]] generano testo simile a umano per tutoraggio, valutazione e generazione di contenuti, e sono la tecnologia più referenziata nella knowledge base. [[llm-training-and-fine-tuning|Addestramento e fine-tuning]] adatta gli LLM generali all'uso educativo.
 - **IA generativa.** La categoria più ampia di sistemi che producono testo, codice, immagini e altri contenuti — l'[[generative-ai|IA generativa]] (guidata principalmente dagli LLM) è la tecnologia dietro l'attuale ondata di ricerca sull'[[ai-education|AIED]]. Vedi anche i [[multimodal|modelli multimodali]] (testo, immagine, audio) e la [[simulation|simulazione]].
 - **Robot e sistemi [[embodied-learning|incarnati]].** I [[educational-robotics|robot in educazione]] aggiungono una presenza incarnata e spesso [[community-of-inquiry|sociale]] — kit programmabili per il [[computational-thinking|pensiero computazionale]] e robot umanoidi/sociali per tutoraggio, [[storytelling-in-education|narrazione]] e gioco di ruolo. La robotica è un filone tecnico distinto che si sovrappone all'[[agentic-ai|IA agentica]] e al design [[human-in-the-loop-ai|human-in-the-loop]].
+- **Ambienti simulati e laboratori remoti.** Le [[simulation|simulazioni]] e gli [[virtual-and-augmented-reality|ambienti immersivi]] offrono pratica che altrimenti sarebbe costosa, pericolosa o indisponibile; i [[virtual-labs|laboratori virtuali e remoti]] sono il caso di laboratorio, dove il software deve riprodurre sia l'apparato sia il ragionamento che l'apparato dovrebbe insegnare.
 - **Sistemi basati sulla conoscenza.** I [[knowledge-graph|grafi di conoscenza]] e l'[[educational-nlp|NLP educativa]] rappresentano ed elaborano la conoscenza di dominio, sempre più combinati con gli LLM per un tutoraggio fondato e spiegabile.
 
-Una tassonomia basata sulle funzioni arriva più lontano nella formazione professionale dei docenti di un elenco di architetture di modelli. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf e Massey (2025)]] hanno organizzato un workshop di una giornata per nove docenti di scuola secondaria intorno a sei famiglie di applicazioni dell'IA — classificazione, riconoscimento, memoria, processo decisionale, ottimizzazione e previsione — ciascuna abbinata a un'applicazione che i docenti usavano già, dal filtro antispam alla valutazione del credito. I docenti sono arrivati divisi sulla questione se l'IA fosse una minaccia: il 40% la considerava tale e il 40% era indeciso, e ogni partecipante ha riferito di aver imparato qualcosa di nuovo. L'unità organizzativa è ciò che il sistema fa, che un docente può riconoscere in uno strumento didattico senza sapere come è stato addestrato.
+Una tassonomia basata sulle funzioni arriva più lontano nella [[educational-development|formazione professionale]] dei docenti di un elenco di architetture di modelli. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf e Massey (2025)]] hanno organizzato un workshop di una giornata per nove docenti di scuola secondaria intorno a sei famiglie di applicazioni dell'IA — classificazione, riconoscimento, memoria, processo decisionale, ottimizzazione e previsione — ciascuna abbinata a un'applicazione che i docenti usavano già, dal filtro antispam alla valutazione del credito. I docenti sono arrivati divisi sulla questione se l'IA fosse una minaccia: il 40% la considerava tale e il 40% era indeciso, e ogni partecipante ha riferito di aver imparato qualcosa di nuovo. L'unità organizzativa è ciò che il sistema fa, che un docente può riconoscere in uno strumento didattico senza sapere come è stato addestrato.
 
 ## Tecniche e metodi
 

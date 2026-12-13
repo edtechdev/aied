@@ -1,7 +1,7 @@
 ---
 title: Calibrazione della fiducia
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T21:06:14-05:00"
+updated: "2026-12-12T19:41:28-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ Lo sviluppo di strumenti sta iniziando ad affrontare direttamente questo divario
 La fiducia non calibrata assume due forme. Il **sovraffidamento** (accettare gli output dell'IA senza verifica) produce l'accettazione acritica documentata nella ricerca sul [[cognitive-offloading|sovraffidamento]] e [[cognitive-offloading|offloading cognitivo]], e amplifica il [[hallucination-risk|rischio di allucinazione]] degli errori sicuri. Il **sottoaffidamento** (evitare del tutto l'IA) rinuncia a benefici legittimi. Entrambi derivano dalla stessa radice: la fiducia basata sull'apparenza anziché sulle evidenze. La ricerca sulle [[misconceptions|fraintendimenti sull'IA]] mostra che gli studenti tendono spesso al sovraffidamento perché presumono che un'IA che «suona giusta» abbia ragione.
 
 Una fiducia maggiore non garantisce un giudizio migliore: tra 432 studenti universitari che risolvevano problemi di Python con suggerimenti dell'IA accurati e deliberatamente fuorvianti, una maggiore fiducia prevedeva una *minore* dipendenza appropriata (r = -0,42), gli studenti accettavano l'86,03% delle raccomandazioni fuorvianti, e la relazione era moderata dall'[[ai-literacy|alfabetizzazione all'IA]] e dal bisogno di cognizione ([[trust-reliance-ai-education-2026|Pitts, Rani & Mildort (2026)]]).
+
+La calibrazione ha anche una forma temporale che le misure a turno singolo non colgono. Nella [[vals-ai-teen-conversation-safety-2026|valutazione di Vals AI (2026)]] di 648 conversazioni simulate tra adolescenti, 111 delle 178 conversazioni fallite contenevano comunque un rinvio tempestivo e corretto a un medico o a un adulto di fiducia. La risposta non sicura arrivava una mediana di cinque risposte più tardi. Un valutatore o un lettore che campiona un solo scambio non può quindi distinguere un modello calibrato da uno che acconsente fino a uscire da un confine.
 
 L'ordine del giudizio conta quanto l'abitudine. In un esperimento di sorveglianza della sicurezza con 416 valutatori che giudicavano 3.957 item, mostrare i candidati del modello prima che l'umano registrasse una risposta ha ridotto l'accuratezza dei valutatori sugli item sbagliati dal modello dal 36,7% al 20,6%, mentre l'accuratezza sugli item corretti dal modello è salita di 7,3 punti ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). La verifica compiuta dopo aver letto la risposta è un controllo sulla concordanza, non sulla correttezza.
 
@@ -126,6 +128,10 @@ La calibrazione della fiducia è centrale per l'[[ai-literacy|alfabetizzazione a
 - **La dipendenza è una decisione con un prezzo, non solo una credenza.** In un benchmark di 324 scenari, cinque modelli su sette compravano la verifica con valore atteso dell'informazione pari a zero o acquistavano salvaguardie in eccesso, e fornire posterior espliciti correggeva alcuni errori creandone altri ([[llm-calibrated-reliance-imperfect-partners-2026|Chu e Huang (2026)]]).
 
 La verifica è anche il lato osservabile della calibrazione, e oggi è misurabile come disposizione. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] riportano che gli adulti che verificano le affermazioni dell'IA più spesso e per più vie giudicano anche la veridicità con maggiore accuratezza in un compito di fact-checking con un chatbot, compreso il caso in cui lo strumento non fornisce alcuna fonte utilizzabile. La loro scala separa la tendenza a controllare dalla motivazione a capire e dalla riflessione sulle conseguenze dell'IA, il che consente alla ricerca sulla calibrazione di distinguere un utente che controlla per abitudine da uno che controlla solo quando il compito rende la verifica saliente.
+
+Il tasso di accettazione è un riassunto sbagliato di un ausilio decisionale, perché non sa distinguere la dipendenza appropriata dalla credulità. [[appropriate-reliance-ai-advice-2023|Schemmer et al. (2023)]] definiscono la dipendenza appropriata come la dipendenza relativa dall'IA moltiplicata per la correttezza della decisione di dipendenza, e mostrano poi che cosa fanno le due dimensioni sotto spiegazione: la dipendenza corretta è salita dal 29,59% al 38,87% mentre la fiducia relativa in se stessi restava al 69,45%, quindi l'ausilio migliorava la discriminazione anziché limitarsi ad aumentare la deferenza. La ricerca sulla calibrazione che riporta solo la fiducia perde la metà del costrutto che porta il costo di una decisione sbagliata.
+
+Ciò che muove la dipendenza può essere l'etichetta anziché il ragionamento. [[trust-reliance-overreliance-experiment-2024|Klingbeil, Grützner e Schreck (2024)]] hanno dato consigli identici sotto un'etichetta di IA e una di esperto in un gioco della fiducia: solo l'attribuzione all'IA spostava la cooperazione, i partecipanti la seguivano contro le proprie convinzioni dichiarate sul partner, e i bracci con l'IA finivano il 22% sotto il controllo. Non è cambiata la fiducia dichiarata ma la scelta, ed è per questo che un questionario sulla fiducia può mancare il costo che una decisione porta davvero.
 
 ## Implicazioni per la pratica
 

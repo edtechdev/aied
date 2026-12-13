@@ -1,7 +1,7 @@
 ---
 title: Sviluppo della teoria nell'IA nell'educazione
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T21:06:14-05:00"
+updated: "2026-12-12T19:36:26-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -79,7 +79,7 @@ L'output del modello assurge allo status di conoscenza collettiva senza il manda
 
 ## Far avanzare la teoria consolidata
 
-Altri lavori estendono la teoria esistente nel contesto dell'IA anziché fondare nuovi paradigmi: i lavori su [[critical-thinking-paradox-genai-learning-2026|critical-thinking-paradox]] integrano la [[cognitive-offloading|teoria del carico cognitivo]] con l'istruzione di riduzione del carico in un quadro a tre livelli; [[dollinger-equitable-assessment-ai-2026|equitable assessment]] ri-teorizza la [[assessment|valutazione]] sotto la perturbazione di GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] riconcettualizzano il quadro della [[community-of-inquiry|Community of Inquiry]] stesso: anziché inquadrare GenAI come strumento, partner dialogico o una speculativa "quarta presenza", lo riposizionano come *condizione epistemica* che riconfigura come le presenze cognitiva, sociale e [[teacher-role|didattica]] sono attuate, testimoniate e governate — rifondando le presenze CoI come compimenti sociotecnici degli assemblaggi umano–GenAI e proponendo un'euristica basata sulle configurazioni in cui il coinvolgimento di GenAI e la qualità dell'inchiesta sono legati condizionalmente attraverso la responsabilità umana. Gran parte di questo è lavoro di quadro concettuale ([[drummond-genai-business-schools-framework-2026|quadri per le business school]], [[valid-student-simulation-llm-2026|simulazione valida]]) che operazionalizza la teoria per la pratica.
+Altri lavori estendono la teoria esistente nel contesto dell'IA anziché fondare nuovi paradigmi: i lavori su [[critical-thinking-paradox-genai-learning-2026|critical-thinking-paradox]] integrano la [[cognitive-load-theory|teoria del carico cognitivo]] con l'istruzione di riduzione del carico in un quadro a tre livelli; [[dollinger-equitable-assessment-ai-2026|equitable assessment]] ri-teorizza la [[assessment|valutazione]] sotto la perturbazione di GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] riconcettualizzano il quadro della [[community-of-inquiry|Community of Inquiry]] stesso: anziché inquadrare GenAI come strumento, partner dialogico o una speculativa "quarta presenza", lo riposizionano come *condizione epistemica* che riconfigura come le presenze cognitiva, sociale e [[teacher-role|didattica]] sono attuate, testimoniate e governate. Riformulano le presenze CoI come compimenti sociotecnici degli assemblaggi umano–GenAI e propongono un'euristica basata sulle configurazioni in cui il coinvolgimento di GenAI e la qualità dell'inchiesta sono legati condizionalmente attraverso la responsabilità umana. Gran parte di questo è lavoro di quadro concettuale ([[drummond-genai-business-schools-framework-2026|quadri per le business school]], [[valid-student-simulation-llm-2026|simulazione valida]]) che operazionalizza la teoria per la pratica.
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin e Chang (2026)]] estendono l'[[self-regulated-learning|apprendimento autoregolato]] e la regolazione umano–IA nominando ciò che lo studente governa — standard, [[evaluative-judgment|giudizi valutativi]] e autorizzazione del controllo — anziché solo ciò che l'IA fa.
 

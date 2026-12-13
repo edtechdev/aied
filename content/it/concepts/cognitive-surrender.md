@@ -1,7 +1,7 @@
 ---
 title: Resa cognitiva
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T21:06:14-05:00"
+updated: "2026-12-12T19:43:46-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-11T14:10:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -57,10 +57,12 @@ Nessuno dei tre è lo stesso fallimento della [[deskilling|dequalificazione]], c
 | Costrutto | Domanda centrale | Meccanismo di danno tipico | Dove viene misurato |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|offloading cognitivo]] | Quanto lavoro mentale è delegato, ed è calibrato? | Pratica dislocata: chi apprende salta [[desirable-difficulties|l'attrito benefico]] che costruisce un'abilità | TR e accuratezza in condizioni con strumento vs. senza strumento; pannelli di tempo di risposta |
-| [[ai-misuse-learning-harm|Eccessiva dipendenza]] | La delega è cronica e non calibrata anziché strategica? | Erosione dell'abilità, perdita di motivazione e di autoefficacia, debito di alfabetizzazione | Scale di autovalutazione, dati di log, performance su compiti di trasferimento senza aiuto |
+| [[cognitive-offloading|eccessiva dipendenza]] | La delega è cronica e non calibrata anziché strategica? | Erosione dell'abilità, perdita di motivazione e di autoefficacia, debito di alfabetizzazione | Scale di autovalutazione, dati di log, performance su compiti di trasferimento senza aiuto |
 | Resa cognitiva | Il proprio [[evaluative-judgment|giudizio valutativo]] di chi apprende è mobilitato prima che la risposta venga accettata? | Accettazione non verificata di output errati, fiducia gonfiata, perdita di paternità | Prove in cui il consiglio dell'IA è corretto vs. difettoso; comportamento di sovrascrittura e verifica |
 
-I tre giacciono su un'unica scala piuttosto che sostituirsi l'un l'altro. Lo scaricamento è spesso produttivo; diventa eccessiva dipendenza quando smette di essere strategico; la resa è la versione in cui il passo valutativo va perduto. Le distinzioni sono tracciate nella pratica oltre che nella teoria: la [[young-people-learning-generative-ai-rapid-review-2026|rassegna rapida di Sydney]] di 271 articoli empirici sull'[[generative-ai|IA generativa]] per la fascia PreK-12 organizza il comportamento degli studenti esattamente in queste tre categorie — resa, scaricamento e [[agency|agentività]] — e le distribuisce lungo dimensioni cognitive, [[metacognition|metacognitive]] e affettive. [[du-yuan-epistemic-dependence-2026|Du e Yuan (2026)]] tagliano lo stesso confine dall'altro lato: l'assistenza strumentale produce output, l'assistenza portatrice di giudizio fornisce il *criterio in base al quale l'output è giudicato*, e solo la seconda disloca in modo affidabile il lavoro che sviluppa l'esperienza. I loro sei criteri — contestabilità, recuperabilità, trasferibilità, tracciabilità, responsabilità distribuita e pluralità epistemica — sono un diagnostico della resa piuttosto che una misura d'uso.
+La scala stessa è definita sull'[[cognitive-offloading|offloading cognitivo]]: lo scaricamento è spesso produttivo, diventa eccessiva dipendenza quando smette di essere strategico, e la resa è la versione in cui il passo valutativo va perduto. Le righe qui sopra registrano ciò che cambia a ogni passaggio.
+
+Le distinzioni sono tracciate nella pratica oltre che nella teoria: la [[young-people-learning-generative-ai-rapid-review-2026|rassegna rapida di Sydney]] di 271 articoli empirici sull'[[generative-ai|IA generativa]] per la fascia PreK-12 organizza il comportamento degli studenti esattamente in queste tre categorie — resa, scaricamento e [[agency|agentività]] — e le distribuisce lungo dimensioni cognitive, [[metacognition|metacognitive]] e affettive. [[du-yuan-epistemic-dependence-2026|Du e Yuan (2026)]] tagliano lo stesso confine dall'altro lato: l'assistenza strumentale produce output, l'assistenza portatrice di giudizio fornisce il *criterio in base al quale l'output è giudicato*, e solo la seconda disloca in modo affidabile il lavoro che sviluppa l'esperienza. I loro sei criteri — contestabilità, recuperabilità, trasferibilità, tracciabilità, responsabilità distribuita e pluralità epistemica — sono un diagnostico della resa piuttosto che una misura d'uso.
 
 ## Il resoconto dei Tre Sistemi
 
@@ -100,7 +102,6 @@ I risultati di laboratorio si allineano con lavori sul campo e osservativi che a
 ## Progettare e insegnare contro la resa
 
 - **Rendere la verifica il compito, non il consiglio.** Richiedere una prima risposta dichiarata prima che l'IA sia consultata, e richiedere agli studenti di nominare i punti in cui l'hanno sovrascritta. Questo trasforma un passo di giudizio invisibile in un artefatto valutabile.
-
 - **Il modello di Cao colloca il confine dove cambia di mano la regola di arresto.** Il modello dell'Epistemic Delegation Boundary ([[cao-epistemic-delegation-boundary-genai-2026|Cao, 2026]]) propone che chi apprende mantenga soglie separate per l'inquadramento della domanda, la selezione delle evidenze, la valutazione della garanzia e la chiusura, e colloca l'attraversamento decisivo nel trasferimento congiunto delle ultime due: se anche una sola resta, rimane un controllo interno prima che la risposta diventi la ragione per fermarsi. Delinea nove proposizioni e un programma di quattro studi senza dati alle spalle, quindi il confine è una specifica da verificare anziché una linea osservata. Questo dà al compito di verifica il suo bersaglio: ciò che deve restare con lo studente non è la risposta ma lo standard che autorizza a chiudere la questione.
 - **Premiare le sovrascritture, non l'uso.** Negli esperimenti, incentivi legati all'accuratezza innalzavano lo scaricamento verso il 37% senza eliminare la resa; gli incentivi funzionano quando rendono consequenziale la verifica, ed è anche il risultato dietro la regola di collocamento di [[brcic-effortless-trap-productive-struggle-2026|the Effortless Trap]] — un aiutante non presidiato lasciava gli studenti circa il 17% peggiori a un esame senza aiuto, e un modello ricostruito che tratteneva le risposte annullava il danno.
 - **Insegnare a discriminare, non solo a diffidare.** Poiché il bisogno di cognizione e l'intelligenza fluida predicevano la resistenza mentre la fiducia autodichiarata prediceva la vulnerabilità, l'obiettivo addestrabile è la capacità di distinguere il buon output dal cattivo su un compito specifico. Il [[metacognitive-training-optimal-cognitive-offloading-2026|training di calibrazione]] con prove di previsione-più-feedback è il prototipo realizzato: un breve intervento riduceva il bias di promemoria in un analogo di laboratorio dell'eccessiva dipendenza.

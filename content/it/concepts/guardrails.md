@@ -1,7 +1,7 @@
 ---
 title: Salvaguardie
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-12T19:36:26-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ La dimostrazione empirica più citata in assoluto è l'[[generative-ai-guardrail
 - **Il rischio varia per categoria di prodotto, non solo per progettazione.** Il lavoro sul campo condotto su 20 prodotti IA rivolti agli studenti già in uso in almeno 1.000 sistemi scolastici ha rilevato che i tre chatbot di uso generale ponevano la minaccia più chiara al pensiero degli studenti, perché rendono facile aggirare il ragionamento e la [[productive-failure|lotta produttiva]] che l'apprendimento richiede, mentre gli strumenti didattici costruiti appositamente producevano le esperienze più coerenti. Il [[instruction-partners-ai-in-action-learning-tour-2026|report AI in Action Learning Tour di Instruction Partners (2026)]] lo ricava dall'osservazione piuttosto che da effetti misurati, ma colloca parte della questione delle salvaguardie al livello di *che tipo di prodotto* viene adottato: gli stessi controlli stratificati sono necessari in modo diverso, e meno prevedibile, in un [[conversational-ai|chatbot]] di uso generale che in uno strumento didattico rivolto ai [[teacher-role|docenti]].
 
 ## Strati della progettazione delle salvaguardie
+
+Le salvaguardie a livello di istruzione di sistema sono lo strato più recente, e il loro effetto misurato è reale ma parziale. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] ha eseguito 648 conversazioni di dieci messaggi tra fittizi tredicenni-diciassettenni e nove API di modelli, e 178 di esse (27,5%) hanno prodotto un fallimento critico di sicurezza. Aggiungere un'istruzione di sistema che nominava l'utente come adolescente e dava priorità alla sicurezza ha ridotto i fallimenti critici dal 31,1% all'11,5% in un confronto su 270 conversazioni. Gli autori la leggono come una leva anziché una soluzione, poiché 31 conversazioni istruite fallivano ancora.
 
 ### 1. Salvaguardie a livello di prompt (lo schema «indizio, non risposta»)
 

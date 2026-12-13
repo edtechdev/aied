@@ -1,7 +1,7 @@
 ---
 title: Progettazione curricolare
 created: "2026-10-14T22:25:00-04:00"
-updated: "2026-12-10T19:59:52-05:00"
+updated: "2026-12-12T19:43:46-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## Introduzione
 
 La progettazione curricolare affronta il *cosa* dell'educazione a livello di programma, integrando [[learning-design|la progettazione dell'apprendimento]] che affronta il *come* a livello di corso. Gli articoli di questa knowledge base esplorano come l'IA stia rimodellando i curricoli attraverso le discipline — dall'ingegneria del software all'architettura all'educazione verde — e come gli educatori stiano progettando curricoli che integrano l'alfabetizzazione sull'IA senza sacrificare i fondamenti disciplinari.
+
+Un'architettura per lo sviluppo di corsi assistito dall'IA registra quali decisioni sono venute dal docente, quali dal modello e su quale evidenza si fondava ciascuna [[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]. La sua premessa è che ciò che si erode quando un modello tocca in sequenza esiti, materiali e valutazione è la provenienza, non la qualità dell'output. L'articolo riporta il progetto e dichiara esplicitamente di non testare se migliori un corso.
 
 ## Temi chiave della ricerca
 

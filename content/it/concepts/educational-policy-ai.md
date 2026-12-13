@@ -1,7 +1,7 @@
 ---
 title: Politica sull'IA nell'istruzione
 created: "2026-10-14T22:45:00-04:00"
-updated: "2026-12-10T19:43:13-05:00"
+updated: "2026-12-12T19:36:26-05:00"
 type: concept
 foundations: [educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -15,7 +15,7 @@ institutions: [governance, regulation]
 assessment: [academic-integrity]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: "concepts/educational-policy-ai"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:

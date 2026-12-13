@@ -1,7 +1,7 @@
 ---
 title: "Competenza in IA dei docenti"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T19:51:06-05:00"
+updated: "2026-12-12T19:39:55-05:00"
 connected_faqs: [faculty-ai-competencies, addressing-common-misconceptions-ai-education, faculty-development-ai]
 type: concept
 foundations: [ai-literacy, educational-development, teacher-role]
@@ -13,7 +13,7 @@ level: [k 12, higher ed]
 confidence: high
 connected_resources: [claw-ed, eduprompts, playlab, teacher-hive, teacherserver]
 translation_of: concepts/teacher-ai-competency
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -108,11 +108,15 @@ I framework specificano ciò che un docente dovrebbe sapere e tacciono sulle con
 
 Un risultato chiave è il **divario tra competenza [[self-report-measures|auto-riferita]] e competenza basata sulla performance**. La [[ai-literacy-assessment-misalignment|ricerca sulla valutazione dell'alfabetizzazione in IA]] documenta una discrepanza sostanziale (fino a ~40%) tra ciò che i docenti *credono* di saper fare e ciò che sanno effettivamente *dimostrare* — i docenti fiduciosi nelle proprie competenze in IA spesso mancano delle abilità fondamentali di prompt e valutazione. Questo motiva la **[[assessment|valutazione basata sulla performance]]** della competenza docente anziché l'affidamento sull'autorapporto, e si collega all'[[self-assessment|auto-valutazione calibrata]]. Un'indagine nazionale su 2.586 docenti della secondaria nigeriana ha misurato le due facce con strumenti separati — consapevolezza dell'IA moderata (M = 3,13 su 8) contro una competenza pedagogica in IA più bassa (M = 2,47 su 5) — con i docenti a inizio e metà carriera che riportavano una competenza più alta dei colleghi esperti ([[nigerian-teachers-ai-awareness-pedagogical-skills-2026|Olurinola et al., 2026]]).
 
+Due ulteriori distinzioni contano quando la competenza è misurata tramite autorapporto. La prima è che la fiducia e l'impatto percepito sono convinzioni separate: in [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]], un modulo sull'IA di cinque settimane ha spostato l'efficacia didattica personale in IA di 39 insegnanti elementari in formazione da 22,08 a 31,56 su una scala di nove item, mentre entrambe le sottoscale di aspettativa di esito restavano entro un punto e non significative, quindi un unico punteggio di «efficacia» avrebbe nascosto la dissociazione. La seconda è che il profilo di preparazione, anziché lo strumento, può determinare quale convinzione possa muoversi: la loro mappatura SQD2 non trovava alcuna attività in cui i partecipanti insegnassero l'IA ai bambini, e solo quella parte mancante del ciclo corrisponde al credere che il proprio insegnamento cambi l'apprendimento degli studenti.
+
 **La preparazione è l'ostacolo più documentato nella letteratura matematica.** Una revisione di 54 studi sull'educazione matematica ha trovato l'integrazione tecnologico-pedagogica e la preparazione dei docenti come la sfida più frequentemente riportata (38 su 54), davanti alla validità e integrità della valutazione (26) e all'eccessiva dipendenza (24) ([[manto-ai-integration-mathematics-education-systematic-review-2026|Manto et al. (2026)]]).
 
 Il divario non riguarda solo la distanza tra abilità percepita ed effettiva, ma l'*ampiezza* di ciò che i docenti sanno: un'indagine nazionale su 2.018 educatori della secondaria ucraina ha rilevato che l'84% dichiarava di usare l'IA nella pratica professionale, mentre solo l'11% era in grado di nominare un servizio di IA specializzato oltre a ChatGPT ([[ukraine-ai-literacy-secondary-framework-2026|Marienko, Markova & Semerikov (2026)]]). Una seconda ristrettezza emerge da ciò che i docenti segnalano spontaneamente piuttosto che da ciò che sanno nominare: 53 docenti in servizio hanno etichettato i propri casi di classe rispetto all'OECD AI Literacy Framework descrivendo 43 pratiche di alfabetizzazione in IA contro solo 10 insuccessi ([[ailithub-ai-literacy-case-infrastructure-2026|Wang et al., 2026]]). Le loro selezioni di competenza si concentravano sul giudizio pratico (valutare gli output dell'IA, N = 38) e raggiungevano raramente i pregiudizi sociali (N = 5), l'allineamento etico (N = 6) o il consumo energetico dell'IA (N = 9).
 
 Un'indagine su 132 docenti in Indonesia ha trovato un'accettazione quasi universale accanto a una comprensione meccanicistica sottile: il 96,2% approvava l'uso dell'IA da parte dei docenti, eppure solo il 4,6% nominava la tokenizzazione o la decodifica e il 21,5% credeva che ChatGPT cercasse in un database o su internet ([[ai-misconceptions-indonesian-k12-teachers-2026|Aji et al. (2026)]]). Un atteggiamento favorevole non è prova di un modello mentale utilizzabile dello strumento.
+
+Il divario è anche una differenza in quali capacità i docenti possiedono insieme. Un'analisi dei profili latenti su 372 docenti della secondaria catalani ha trovato cinque configurazioni, la più ampia con il 69,1 per cento del campione a bassa conoscenza e adozione dell'IA con uso moderato dei dati, e la preoccupazione per l'IA separava appena i gruppi (medie condizionate da 0,517 a 0,600) ([[lopez-costa-teacher-ai-data-literacy-profiles-2026|López-Costa, Donate-Beby e Amo-Filvà, 2026]]). Una conoscenza e adozione dell'IA forte conviveva con una capacità moderata sui dati in un profilo e l'inverso in un altro, quindi né la fluenza analitica né la sperimentazione con l'IA si possono presumere trasferibili all'altro dominio.
 
 - **L'uso e la formazione specifica sulla GenAI stabilizzano gli atteggiamenti; la fiducia generale no.** In TALIS 2024, i docenti scandinavi che avevano usato la [[generative-ai|GenAI]] ottenevano 0,72 DS in più nell'accordo sui benefici e 0,26 DS in meno nell'incertezza al loro riguardo, lo sviluppo professionale specifico sulla GenAI aggiungeva 0,20 DS, e gli utenti concordavano anche più spesso con le preoccupazioni sulla misrepresentation ([[white-scandinavian-teachers-genai-attitudes-2026|White et al., 2026]]). Tra 425 professionisti della K-12, la capacità di vigilanza epistemica prediceva una prontezza all'IA calibrata a β = 0,675 mentre la motivazione autonoma no (β = 0,076), e solo 143 riportavano una politica scritta chiara sull'IA ([[song-calibrated-ai-readiness-k12-2026|Song, 2026]]).
 

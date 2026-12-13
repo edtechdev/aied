@@ -1,12 +1,12 @@
 ---
 title: "Analisi del profilo latente"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T21:06:14-05:00"
+updated: "2026-12-12T19:43:46-05:00"
 type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
 translation_of: concepts/latent-profile-analysis
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,7 @@ Nessuna statistica singola seleziona la soluzione; il corpus tratta la ritenzion
 
 - **Il controllo del rapporto di verosimiglianza che questo corpus omette altrimenti.** [[ai-attitude-latent-profiles-career-development-2026|Song et al. (2026)]] hanno trattenuto quattro profili (entropia 0,824) da 379 studenti di economia e riportato la decisione di Lo–Mendell–Rubin: significativa a quattro (p = 0,035) e non significativa a cinque (p = 0,376).
 - **Ritenzione difesa con la soluzione rivale e un test del rapporto di verosimiglianza.** [[suria-martinez-academic-self-efficacy-motor-disabilities-2026|Suriá-Martínez et al. (2026)]] riportano che una soluzione a quattro profili si adattava ai 102 studenti leggermente meglio ma non migliorava in modo significativo e lasciava una classe minima al 12,7 per cento, perciò trattengono tre profili (entropia 0,89) anziché il modello numericamente meglio adattante. Riportare la soluzione perdente e che cosa l'ha squalificata è ciò che rende il numero di classi trattenuto un giudizio che i lettori possono verificare, e la misura dell'uso dell'IA in 12 item costruita appositamente per lo studio — validata su un campione separato di 85 che gli autori definiscono preliminare — segna l'altro confine della sua evidenza.
+- **Un modello vincolato può essere difeso ri-stimandolo più libero.** López-Costa e colleghi hanno riportato valori p del BLRT fissati allo stesso limite inferiore per soluzioni adiacenti, quindi il test non poteva separare cinque profili da sei ([[lopez-costa-teacher-ai-data-literacy-profiles-2026|López-Costa, Donate-Beby e Amo-Filvà, 2026]]). La loro soluzione a cinque profili nasce dal confronto tra una specificazione a covarianza zero (entropia 0,914) e una più libera che si adattava meglio (BIC −1409,15 contro −1305,93) ma lasciava otto docenti nella classe più piccola. Le assegnazioni modali concordavano all'83,06% (indice Rand aggiustato 0,554), ed è per questo che due profili periferici sono rimasti provvisori anziché stabilizzarsi come tipi stabili.
 
 Riportate i confronti, non solo il vincitore: una pagina che dice "abbiamo trattenuto cinque profili" senza la soluzione rivale, i valori di entropia e la numerosità del profilo più piccolo non dà ai lettori modo di giudicare la scelta.
 
