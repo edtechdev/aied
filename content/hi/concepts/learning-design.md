@@ -1,7 +1,7 @@
 ---
 title: "सीखने का डिज़ाइन"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T20:17:00-05:00"
+updated: "2026-12-12T21:50:41-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-12-03T06:35:00-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -37,7 +37,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [interpreting-and-applying-aied-research, pedagogical-partnerships, online-teaching-and-learning, curriculum-design, scaffolding, educational-development, teacher-role, ai-literacy, generative-ai, intelligent-tutoring, personalized-learning, adaptive-learning, formative-assessment, higher-ed, k-12, agentic-ai, inclusive-learning, universal-design-for-learning, learning-theories, learning-sciences, learning-gains, behaviorism, educational-technology-developers, pedagogy, stakeholders]
-connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-learning-with-emerging-technology-2025, claassen-learning-analytics-genai-learning-design-2026, tang-chatbots-learning-design-2026, choi-teacher-ai-interaction-lesson-design-2026, curriculum-as-code-instructional-design-2026, dohn-boundary-object-classifying-genai-learning-activities-2026, instructional-agents-multi-agent-course-gen, didactical-teacher-assistant-dimensional-modeling, instructional-guidance-genai-learning, courseblueprint-adaptive-video-generation, bridging-instructional-design-framework-math, cotal-formative-assessment-scoring-2026, genai-mindtool-generative-learning, ludia-udl-ai-thought-partner-2026, pchl-he-framework-genai-content-creation-2026, jeon-isd-agent-bench-2026, ai-web-agents-lesson-design-2025, airis-cognitively-activated-ai-physics-2026, wang-multi-agent-systems-learning-designers-2025, ai-tpack-teacher-multi-agent-workflow, halani-designing-for-reach-2026, fowlin-operationalizing-learning-principles-ai, ai-video-dual-gatekeeping-2026, rhaimi-productivemath-2025, kibar-ilgaz-ai-instructional-design-review-2026, graph-its-adaptive-algorithms-2026, making-ai-annoying-constrained-writing-2026, instructional-design-proficiency-masters-math-2026, ai-modeling-problem-generation-platform-2026, wang-teacher-ai-co-design-review-2026, talebzadeh-ai-group-activity-roles-2026, yasar-llms-iterative-pedagogical-design-2026, zeivots-postdigital-co-design-genai-2025, zhang-genai-l2-learning-meta-analysis-2026, williams-coding-curriculum-critique-2026, chng-ai-instructional-design-2023, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-learning-with-emerging-technology-2025, claassen-learning-analytics-genai-learning-design-2026, tang-chatbots-learning-design-2026, choi-teacher-ai-interaction-lesson-design-2026, curriculum-as-code-instructional-design-2026, dohn-boundary-object-classifying-genai-learning-activities-2026, instructional-agents-multi-agent-course-gen, didactical-teacher-assistant-dimensional-modeling, instructional-guidance-genai-learning, courseblueprint-adaptive-video-generation, bridging-instructional-design-framework-math, cotal-formative-assessment-scoring-2026, genai-mindtool-generative-learning, ludia-udl-ai-thought-partner-2026, pchl-he-framework-genai-content-creation-2026, jeon-isd-agent-bench-2026, ai-web-agents-lesson-design-2025, airis-cognitively-activated-ai-physics-2026, wang-multi-agent-systems-learning-designers-2025, ai-tpack-teacher-multi-agent-workflow, halani-designing-for-reach-2026, fowlin-operationalizing-learning-principles-ai, ai-video-dual-gatekeeping-2026, rhaimi-productivemath-2025, kibar-ilgaz-ai-instructional-design-review-2026, graph-its-adaptive-algorithms-2026, making-ai-annoying-constrained-writing-2026, instructional-design-proficiency-masters-math-2026, ai-modeling-problem-generation-platform-2026, wang-teacher-ai-co-design-review-2026, talebzadeh-ai-group-activity-roles-2026, yasar-llms-iterative-pedagogical-design-2026, zeivots-postdigital-co-design-genai-2025, zhang-genai-l2-learning-meta-analysis-2026, williams-coding-curriculum-critique-2026, chng-ai-instructional-design-2023, bubnys-sustainable-ai-reflective-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026]
 connected_videos: [ai-adapted-learning-designer]
 connected_podcasts: [friction-is-your-friend]
 ---
@@ -69,6 +69,8 @@ connected_podcasts: [friction-is-your-friend]
 अइला परीक्षण उस पैटर्न पर एक नियोजन-समय संख्या रखता है। इसके यादृच्छिक [[primary-education|प्राथमिक विद्यालयों]] के शिक्षकों ने उपकरण के साथ पाठ तैयार करने में सप्ताह में 2.51 घंटे बिताए बनाम उसके बिना 3.32 घंटे, फिर भी माध्यिक शिक्षक ने केवल 21% से 40% पाठ शून्य से योजनाबद्ध किए, जो वह मामला है जिसे शून्य-से-उपकरण संबोधित करता है ([[roy-aila-lesson-planning-teacher-choices-2026|रॉय सहित, 2026]])।
 
 जहाँ उत्पन्न सामग्री कम पड़ती है वह पाठ्यक्रम फिट है: सात गणित शिक्षकों ने AI-निर्मित [[productive-failure|उत्पादक-विफलता]] समस्याओं को समग्र गुणवत्ता पर मानव वालों के करीब रेट किया (M = 17.19 बनाम 25 में से 17.43) लेकिन पाठ्यक्रम संरेक्षण पर कम (M = 2.57 बनाम 3.29), इसलिए उत्पन्न समस्याओं को अभी भी लंबाई, [[reading-education|पढ़ने के स्तर]] और दृश्यों के लिए संपादन की आवश्यकता थी ([[rhaimi-productivemath-2025|रहैमी सहित (2025)]]))।
+
+एक विभाग में सामग्री कार्यप्रवाह का अनुकूल मूल्यांकन स्थानीय प्रमाण है, कोई पूर्वानुमान नहीं। सामग्री डिज़ाइन के लिए जनरेटिव AI की स्वीकृति क्षेत्र के अनुसार बदलती है, और जो पूर्ववर्ती आशय की भविष्यवाणी करता है वह उसके साथ बदल जाता है, इसलिए किसी पायलट का परिणाम अगले क्षेत्र के लिए गारंटी के बजाय एक प्रश्न के रूप में आगे बढ़ना चाहिए ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu et al., 2026]]).
 
 गद्य की गुणवत्ता दूसरी कमी है, और वह पठन स्तर से अलग चीज़ है। Clark एवं सहयोगी (2026) दिखाते हैं कि मॉडल आउटपुट उन संरचनाओं का अति-उपयोग करता है जिनकी समझ-लागत ज्ञात है — कम-आवृत्ति n-ग्राम, स्तरित संज्ञाएँ, संज्ञा-व्युत्पन्न क्रियाएँ, लंबी निर्भरताएँ, लघुकृत वस्तु-संबंधी — अर्थ-संरक्षी पुनर्वाक्यों और मानव आधारों की तुलना में, इसलिए AI-लिखित व्याख्याओं और पठन सामग्री को एक संपादन-चक्र चाहिए जिसे ग्रेड-स्तरीय सूत्र नहीं पकड़ पाएगा ([[clark-ai-generated-language-readability-2026|Clark, 2026]])।
 

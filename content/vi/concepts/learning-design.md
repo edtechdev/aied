@@ -1,7 +1,7 @@
 ---
 title: "Thiết kế học tập (Learning Design)"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-12-11T00:05:06-05:00"
+updated: "2026-12-12T21:50:07-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -14,7 +14,7 @@ connected_videos: [ai-adapted-learning-designer]
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: "concepts/learning-design"
-source_updated: "2026-12-03T06:35:00-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 connected_concepts: [interpreting-and-applying-aied-research, pedagogical-partnerships, online-teaching-and-learning, curriculum-design, scaffolding, educational-development, teacher-role, ai-literacy, generative-ai, intelligent-tutoring, personalized-learning, adaptive-learning, formative-assessment, higher-ed, k-12, agentic-ai, inclusive-learning, universal-design-for-learning, learning-theories, learning-sciences, learning-gains, behaviorism, educational-technology-developers, pedagogy, stakeholders]
-connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-learning-with-emerging-technology-2025, claassen-learning-analytics-genai-learning-design-2026, tang-chatbots-learning-design-2026, choi-teacher-ai-interaction-lesson-design-2026, curriculum-as-code-instructional-design-2026, dohn-boundary-object-classifying-genai-learning-activities-2026, instructional-agents-multi-agent-course-gen, didactical-teacher-assistant-dimensional-modeling, instructional-guidance-genai-learning, courseblueprint-adaptive-video-generation, bridging-instructional-design-framework-math, cotal-formative-assessment-scoring-2026, genai-mindtool-generative-learning, ludia-udl-ai-thought-partner-2026, pchl-he-framework-genai-content-creation-2026, jeon-isd-agent-bench-2026, ai-web-agents-lesson-design-2025, airis-cognitively-activated-ai-physics-2026, wang-multi-agent-systems-learning-designers-2025, ai-tpack-teacher-multi-agent-workflow, halani-designing-for-reach-2026, fowlin-operationalizing-learning-principles-ai, ai-video-dual-gatekeeping-2026, rhaimi-productivemath-2025, kibar-ilgaz-ai-instructional-design-review-2026, graph-its-adaptive-algorithms-2026, making-ai-annoying-constrained-writing-2026, instructional-design-proficiency-masters-math-2026, ai-modeling-problem-generation-platform-2026, wang-teacher-ai-co-design-review-2026, talebzadeh-ai-group-activity-roles-2026, yasar-llms-iterative-pedagogical-design-2026, zeivots-postdigital-co-design-genai-2025, zhang-genai-l2-learning-meta-analysis-2026, williams-coding-curriculum-critique-2026, chng-ai-instructional-design-2023, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-learning-with-emerging-technology-2025, claassen-learning-analytics-genai-learning-design-2026, tang-chatbots-learning-design-2026, choi-teacher-ai-interaction-lesson-design-2026, curriculum-as-code-instructional-design-2026, dohn-boundary-object-classifying-genai-learning-activities-2026, instructional-agents-multi-agent-course-gen, didactical-teacher-assistant-dimensional-modeling, instructional-guidance-genai-learning, courseblueprint-adaptive-video-generation, bridging-instructional-design-framework-math, cotal-formative-assessment-scoring-2026, genai-mindtool-generative-learning, ludia-udl-ai-thought-partner-2026, pchl-he-framework-genai-content-creation-2026, jeon-isd-agent-bench-2026, ai-web-agents-lesson-design-2025, airis-cognitively-activated-ai-physics-2026, wang-multi-agent-systems-learning-designers-2025, ai-tpack-teacher-multi-agent-workflow, halani-designing-for-reach-2026, fowlin-operationalizing-learning-principles-ai, ai-video-dual-gatekeeping-2026, rhaimi-productivemath-2025, kibar-ilgaz-ai-instructional-design-review-2026, graph-its-adaptive-algorithms-2026, making-ai-annoying-constrained-writing-2026, instructional-design-proficiency-masters-math-2026, ai-modeling-problem-generation-platform-2026, wang-teacher-ai-co-design-review-2026, talebzadeh-ai-group-activity-roles-2026, yasar-llms-iterative-pedagogical-design-2026, zeivots-postdigital-co-design-genai-2025, zhang-genai-l2-learning-meta-analysis-2026, williams-coding-curriculum-critique-2026, chng-ai-instructional-design-2023, bubnys-sustainable-ai-reflective-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -53,6 +53,8 @@ Công việc thiết kế đó bao gồm những gì trên thực tế lại ch�
 Cuộc thử nghiệm Aila đưa ra một con số về thời gian lập kế hoạch cho mô thức đó. Giáo viên ở các [[primary-education|trường tiểu học]] được phân bố ngẫu nhiên của cuộc thử nghiệm này dành 2.51 giờ mỗi tuần để chuẩn bị bài học với công cụ, so với 3.32 giờ khi không có công cụ, nhưng giáo viên ở mức trung vị chỉ lập kế hoạch từ đầu cho 21% đến 40% số bài học, đúng là trường hợp mà một công cụ làm từ đầu nhắm tới ([[roy-aila-lesson-planning-teacher-choices-2026|Roy và cộng sự, 2026]]).
 
 Chỗ mà tài liệu được tạo sinh còn thiếu là sự phù hợp với chương trình: bảy giáo viên toán đánh giá các bài toán [[productive-failure|thất bại sinh lợi]] do AI tạo ra gần bằng các bài toán do con người tạo về chất lượng tổng thể (M = 17.19 so với 17.43 trên 25) nhưng thấp hơn về mức độ thẳng hàng với chương trình (M = 2.57 so với 3.29), nên các bài toán được tạo sinh vẫn cần được biên tập về độ dài, [[reading-education|trình độ đọc]] và hình ảnh minh họa ([[rhaimi-productivemath-2025|Rhaimi và cộng sự (2025)]]).
+
+Một đánh giá thuận lợi về quy trình tạo tài liệu ở một khoa là bằng chứng cục bộ, không phải một dự báo. Việc chấp nhận AI sinh tạo cho thiết kế tài liệu thay đổi theo ngành, và yếu tố dự báo ý định thay đổi theo đó, nên kết quả của một thử nghiệm thí điểm nên được chuyển sang ngành tiếp theo như một câu hỏi chứ không phải một bảo đảm ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu và cộng sự, 2026]]).
 
 Chất lượng văn xuôi là thiếu hụt còn lại, và nó không đồng nhất với trình độ đọc. Clark và cộng sự (2026) chỉ ra rằng đầu ra của mô hình lạm dụng những cấu trúc có chi phí hiểu đã được biết - n-gram tần suất thấp, danh từ xếp chồng, động từ phi danh từ hóa, phụ thuộc dài, mệnh đề quan hệ rút gọn - so với các cách diễn đạt lại giữ nguyên nghĩa và đường cơ sở của con người, nên các giải thích và bài đọc do AI viết cần một lượt biên tập mà một công thức cấp độ đọc sẽ không bắt được ([[clark-ai-generated-language-readability-2026|Clark và cộng sự, 2026]]).
 

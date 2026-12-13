@@ -1,6 +1,6 @@
 ---
 title: Athari Tofauti Kati ya Vikundi vya Wanafunzi
-updated: "2026-12-10T22:47:19-05:00"
+updated: "2026-12-12T21:50:07-05:00"
 created: "2026-10-13T04:41:00-04:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-11-29"
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027, lu-genai-acceptance-disciplinary-contexts-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -129,6 +129,8 @@ Historia ya kielimu ni mhimili tofauti ambao ramani ya kikundi-kwa-kikundi ya uk
 - **Zana inaweza kuvutia fani moja na kupunguza nyingine.** Katika utafiti wa quasi-mjaribio wa wiki mbili na [[undergraduate-education|wanafunzi 130 wa shahada ya kwanza]] katika timu za fani mchanganyiko, [[generative-ai|ChatGPT]] iliongeza [[student-engagement|mvutano]] wa kimwili kwa wanafunzi wa STEM na ikapunguza kwa wanafunzi wasio-STEM (Q = 9.87, p < .05), na maelezo yaliyoandikwa bila ChatGPT yalipata alama za juu zaidi katika utofauti na muunganiko wa mawazo ya fani ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu na wengine (2026)]]).
 
 - **Mkondo wa masomo, si uwezo.** Katika sampuli ya mikondo mitatu ya wanafunzi 1,025 wa [[secondary-education|sekondari]], njia kutoka mitazamo ya AI hadi uwezo unaohisiwa ilikuwa na nguvu zaidi katika Sayansi ya Jamii (β = 0.611, 95% CI 0.518 hadi 0.697, R² = 0.374) na dhaifu zaidi katika Teknolojia (β = 0.463, 95% CI 0.358 hadi 0.644, R² = 0.214). Sayansi ya Jumla ilikaa katikati (β = 0.488, 95% CI 0.410 hadi 0.564, R² = 0.238). Pengo la Sayansi ya Jamii–Sayansi ya Jumla pekee lilikuwa na umuhimu (0.123, p = 0.041); waandishi wanasoma mpangilio kama mfiduo wa mtaala badala ya uwezo ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana et al. (2027)]]).
+
+- **Fani ya masomo hubadilisha sababu ipi inatabiri upitishaji.** Katika dodoso la wanafunzi na wafanyakazi 605 katika vyuo vikuu sita vya Vietnam walioainishwa katika mawasiliano, uhandisi na uchumi, kitabiri chenye umuhimu cha nia ya kutumia AI Inayozalisha kwa ubunifu wa vifaa vya kujifunza kilitofautiana kwa fani: ushawishi wa kijamii katika mawasiliano, manufaa yanayohisiwa katika uchumi na hatari inayohisiwa katika uhandisi. Manufaa yanayohisiwa yalitoka −0.012 hadi 0.344 kati ya fani na yalikuwa sifuri wakati sampuli iliunganishwa; hatari inayohisiwa ilitoka −0.037 hadi 0.214 na ilihusiana kwa usawa na nia katika fani zote tatu. Waandishi wanaripoti tofauti kati ya fani kama za uchunguzi, kwa kuwa hakuna iliyostahimili marekebisho ya Holm ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu na wenzake, 2026]]).
 
 ## Pale ambapo ushahidi unakosekana
 

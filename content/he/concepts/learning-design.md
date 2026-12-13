@@ -1,7 +1,7 @@
 ---
 title: עיצוב למידה
 created: "2026-10-12T19:15:00-04:00"
-updated: "2026-12-10T20:17:00-05:00"
+updated: "2026-12-12T21:52:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, incorporating-ai-lite
 confidence: high
 connected_resources: [claw-ed, education-agent-skills, eduprompts, id-toolbox, idstack, lesson-md, liascript, master-instructional-design, onmicro-ai, pedagogical-promptbook, playlab, vibes-diy, intelligent-textbooks, learning-design-wiki, repertoire, elearning-prompt-library]
 translation_of: concepts/learning-design
-source_updated: "2026-12-03T06:35:00-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -41,7 +41,7 @@ ai_assist:
     date: "2026-11-17"
     agent: hermes-agent
 connected_concepts: [interpreting-and-applying-aied-research, pedagogical-partnerships, online-teaching-and-learning, curriculum-design, scaffolding, educational-development, teacher-role, ai-literacy, generative-ai, intelligent-tutoring, personalized-learning, adaptive-learning, formative-assessment, higher-ed, k-12, agentic-ai, inclusive-learning, universal-design-for-learning, learning-theories, learning-sciences, learning-gains, behaviorism, educational-technology-developers, pedagogy, stakeholders]
-connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-learning-with-emerging-technology-2025, claassen-learning-analytics-genai-learning-design-2026, tang-chatbots-learning-design-2026, choi-teacher-ai-interaction-lesson-design-2026, curriculum-as-code-instructional-design-2026, dohn-boundary-object-classifying-genai-learning-activities-2026, instructional-agents-multi-agent-course-gen, didactical-teacher-assistant-dimensional-modeling, instructional-guidance-genai-learning, courseblueprint-adaptive-video-generation, bridging-instructional-design-framework-math, cotal-formative-assessment-scoring-2026, genai-mindtool-generative-learning, ludia-udl-ai-thought-partner-2026, pchl-he-framework-genai-content-creation-2026, jeon-isd-agent-bench-2026, ai-web-agents-lesson-design-2025, airis-cognitively-activated-ai-physics-2026, wang-multi-agent-systems-learning-designers-2025, ai-tpack-teacher-multi-agent-workflow, halani-designing-for-reach-2026, fowlin-operationalizing-learning-principles-ai, ai-video-dual-gatekeeping-2026, rhaimi-productivemath-2025, kibar-ilgaz-ai-instructional-design-review-2026, graph-its-adaptive-algorithms-2026, making-ai-annoying-constrained-writing-2026, instructional-design-proficiency-masters-math-2026, ai-modeling-problem-generation-platform-2026, wang-teacher-ai-co-design-review-2026, talebzadeh-ai-group-activity-roles-2026, yasar-llms-iterative-pedagogical-design-2026, zeivots-postdigital-co-design-genai-2025, zhang-genai-l2-learning-meta-analysis-2026, williams-coding-curriculum-critique-2026, chng-ai-instructional-design-2023, bubnys-sustainable-ai-reflective-learning-2026]
+connected_articles: [roy-aila-lesson-planning-teacher-choices-2026, powerful-learning-with-emerging-technology-2025, claassen-learning-analytics-genai-learning-design-2026, tang-chatbots-learning-design-2026, choi-teacher-ai-interaction-lesson-design-2026, curriculum-as-code-instructional-design-2026, dohn-boundary-object-classifying-genai-learning-activities-2026, instructional-agents-multi-agent-course-gen, didactical-teacher-assistant-dimensional-modeling, instructional-guidance-genai-learning, courseblueprint-adaptive-video-generation, bridging-instructional-design-framework-math, cotal-formative-assessment-scoring-2026, genai-mindtool-generative-learning, ludia-udl-ai-thought-partner-2026, pchl-he-framework-genai-content-creation-2026, jeon-isd-agent-bench-2026, ai-web-agents-lesson-design-2025, airis-cognitively-activated-ai-physics-2026, wang-multi-agent-systems-learning-designers-2025, ai-tpack-teacher-multi-agent-workflow, halani-designing-for-reach-2026, fowlin-operationalizing-learning-principles-ai, ai-video-dual-gatekeeping-2026, rhaimi-productivemath-2025, kibar-ilgaz-ai-instructional-design-review-2026, graph-its-adaptive-algorithms-2026, making-ai-annoying-constrained-writing-2026, instructional-design-proficiency-masters-math-2026, ai-modeling-problem-generation-platform-2026, wang-teacher-ai-co-design-review-2026, talebzadeh-ai-group-activity-roles-2026, yasar-llms-iterative-pedagogical-design-2026, zeivots-postdigital-co-design-genai-2025, zhang-genai-l2-learning-meta-analysis-2026, williams-coding-curriculum-critique-2026, chng-ai-instructional-design-2023, bubnys-sustainable-ai-reflective-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026]
 connected_videos: [ai-adapted-learning-designer]
 connected_podcasts: [friction-is-your-friend]
 ---
@@ -73,6 +73,8 @@ connected_podcasts: [friction-is-your-friend]
 הניסוי של Aila שם מספר על דפוס הזמן בתכנון. מורים ב[[primary-education|בתי הספר היסודיים]] שבהם הוגרל הניסוי השקיעו 2.51 שעות בשבוע בהכנת שיעורים עם הכלי לעומת 3.32 שעות בלעדיו, ובכל זאת המורה החציוני תכנן מאפס רק 21% עד 40% מהשיעורים, וזה המקרה שכלי לתכנון מאפס עונה עליו ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al., 2026]]).
 
 היכן שהחומרים המיוצרים נכשלים היא התאמת תוכנית הלימודים: שבעה מורי מתמטיקה דרגו בעיות [[productive-failure|כישלון-פרודוקטיבי]] המיוצרות על ידי AI כקרובות לאלה האנושיות באיכות כוללת (M = 17.19 מול 17.43 מתוך 25) אך נמוכות יותר ביישור תוכנית הלימודים (M = 2.57 מול 3.29), ולכן הבעיות המיוצרות עדיין דרשו עריכה של אורך, [[reading-education|רמת קריאה]] וויזואליה ([[rhaimi-productivemath-2025|Rhaimi et al. (2025)]]).
+
+הערכה חיובית של זרימת עבודה לחומרים במחלקה אחת היא ראיה מקומית, לא תחזית. הקבלה של בינה מלאכותית יוצרת לעיצוב חומרים משתנה בין תחומים, והמנבא של הכוונה משתנה איתה, ולכן תוצאת פיילוט צריכה לעבור לתחום הבא כשאלה ולא כהבטחה ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu ואח', 2026]]).
 
 איכות הפרוזה היא החסר השני, והיא אינה זהה לרמת קריאה. Clark et al. (2026) מראים שפלט המודל עושה שימוש-יתר במבנים עם עלויות הבנה ידועות — n-גרמים בתדירות נמוכה, שמות עצם מוערמים, פעלים דנומינליים, תלויות ארוכות, משפטי-יחס מוקטנים — לעומת פרפרזות משמרות-משמעות וקווי בסיס אנושיים, ולכן הסברים וקריאות שנכתבו בידי AI צריכים מעבר עריכה שפורמולת רמת-כיתה לא תתפוס ([[clark-ai-generated-language-readability-2026|Clark, 2026]]).
 

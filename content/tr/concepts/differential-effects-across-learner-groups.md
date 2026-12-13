@@ -1,7 +1,7 @@
 ---
 title: Öğrenen Grupları Arasındaki Farklı Etkiler
 created: "2026-10-14T22:50:00-04:00"
-updated: "2026-12-10T23:45:57-05:00"
+updated: "2026-12-12T21:53:00-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027, lu-genai-acceptance-disciplinary-contexts-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -127,6 +127,8 @@ Disipliner geçmiş, bir başka farklılık eksenidir: aynı araç yararını ö
 
 - **Bir araç bir disiplini katılıma çekebilir, diğerini bağlılıktan çıkarabilir.** Karma disiplinli ekiplerde 130 [[undergraduate-education|lisans öğrencisiyle]] iki haftalık bir yarı-deneyde, [[generative-ai|ChatGPT]] STEM öğrencileri için fiziksel [[student-engagement|katılımı]] yükseltmiş, STEM dışı öğrenciler için düşürmüştür (Q = 9,87, p < .05) ve ChatGPT olmadan yazılan notlar disipliner fikirlerin çeşitliliği ve bütünleşimi açısından daha yüksek puan almıştır ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu ve ark. (2026)]]).
 - **Akademik iz, yetenek değil.** 1.025 [[secondary-education|ortaöğretim]] öğrencisinden oluşan üç izli bir örneklemde, YZ tutumlarından algılanan yetkinliğe giden yol en güçlü Sosyal Bilimlerde (β = 0,611, %95 GA 0,518–0,697, R² = 0,374) ve en zayıf Teknolojide (β = 0,463, %95 GA 0,358–0,644, R² = 0,214) olmuştur. Genel Bilim ikisinin arasında yer almıştır (β = 0,488, %95 GA 0,410–0,564, R² = 0,238). Yalnızca Sosyal Bilimler–Genel Bilim farkı anlamlıdır (0,123, p = 0,041); yazarlar bu sıralamayı yetenekten çok müfredat maruziyeti olarak okur ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana ve ark. (2027)]]).
+
+- **Bölüm, benimsemeyi hangi gerekçenin öngördüğünü değiştirir.** Vietnam’daki altı üniversitede iletişim, mühendislik ve ekonomi olarak gruplanan 605 öğrenci ve personelle yapılan ankette, öğrenme materyali tasarlamak için üretken YZ kullanma niyetinin anlamlı öncülü alana göre değişmiştir: iletişimde sosyal etki, ekonomide algılanan yararlılık ve mühendislikte algılanan risk. Algılanan yararlılık alanlar arasında −0,012’den 0,344’e uzanmış ve örneklem havuzlandığında sıfırlanmıştır; algılanan risk −0,037’den 0,214’e uzanmış ve her üç alanda da niyetle pozitif ilişkili olmuştur. Yazarlar alanlar arası farkları keşifsel olarak raporlar, çünkü hiçbiri bir Holm düzeltmesinden sağ çıkmamıştır ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu ve ark., 2026]]).
 
 ## Kanıtın eksik olduğu yerler
 

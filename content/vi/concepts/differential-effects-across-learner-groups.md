@@ -1,7 +1,7 @@
 ---
 title: "Hiệu ứng khác biệt giữa các nhóm người học (Differential Effects Across Learner Groups)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-12-10T22:57:49-05:00"
+updated: "2026-12-12T21:50:07-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -12,7 +12,7 @@ audience: [instructors, instructional designers, administrators, researchers, le
 page_kind: [evaluation, synthesis]
 confidence: medium
 translation_of: "concepts/differential-effects-across-learner-groups"
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -22,7 +22,7 @@ ai_assist:
     agent: hermes-agent
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027, lu-genai-acceptance-disciplinary-contexts-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -122,6 +122,8 @@ Nền tảng ngành học là một trục khác biệt tiếp theo: cùng một
 - **Một công cụ có thể gắn kết ngành này và làm ngành khác xa rời.** Trong một bán thực nghiệm hai tuần với 130 [[undergraduate-education|sinh viên đại học]] làm việc trong các nhóm liên ngành, [[generative-ai|ChatGPT]] làm tăng [[student-engagement|gắn kết]] thể chất ở sinh viên STEM và làm giảm ở sinh viên ngoài STEM (Q = 9.87, p < .05), và các ghi chú viết không có ChatGPT đạt điểm cao hơn về tính đa dạng và tích hợp các ý tưởng chuyên ngành ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu và cộng sự (2026)]]).
 
 - **Ngành học, không phải năng lực.** Trong một mẫu ba ngành gồm 1,025 học sinh [[secondary-education|trung học]], đường đi từ thái độ với AI đến năng lực được cảm nhận mạnh nhất ở Khoa học Xã hội (β = 0.611, 95% CI 0.518 đến 0.697, R² = 0.374) và yếu nhất ở Công nghệ (β = 0.463, 95% CI 0.358 đến 0.644, R² = 0.214). Khoa học Tự nhiên nằm giữa (β = 0.488, 95% CI 0.410 đến 0.564, R² = 0.238). Chỉ khoảng cách Khoa học Xã hội–Khoa học Tự nhiên có ý nghĩa (0.123, p = 0.041); các tác giả đọc thứ tự này là mức phơi nhiễm chương trình chứ không phải năng lực ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana và cộng sự (2027)]]).
+
+- **Ngành học thay đổi lý do nào dự báo việc áp dụng.** Trong một khảo sát 605 sinh viên và nhân viên tại sáu trường đại học Việt Nam được nhóm thành truyền thông, kỹ thuật và kinh tế, yếu tố dự báo có ý nghĩa của ý định sử dụng AI sinh tạo để thiết kế tài liệu học tập khác nhau theo ngành: ảnh hưởng xã hội ở truyền thông, nhận thức về tính hữu ích ở kinh tế và nhận thức rủi ro ở kỹ thuật. Nhận thức về tính hữu ích dao động từ −0.012 đến 0.344 giữa các ngành và bằng không khi gộp mẫu; nhận thức rủi ro dao động từ −0.037 đến 0.214 và tương quan dương với ý định ở cả ba ngành. Các tác giả báo cáo những khác biệt giữa các ngành là thăm dò, vì không khác biệt nào sống sót qua hiệu chỉnh Holm ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu và cộng sự, 2026]]).
 
 ## Nơi bằng chứng còn thiếu
 

@@ -1,7 +1,7 @@
 ---
 title: אפקטים דיפרנציאליים בין קבוצות לומדים
 created: "2026-10-12T20:30:00-04:00"
-updated: "2026-12-10T19:26:30-05:00"
+updated: "2026-12-12T21:52:00-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -34,7 +34,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027, lu-genai-acceptance-disciplinary-contexts-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -134,6 +134,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 - **כלי יכול לגייס תחום אחד ולשחרר אחר.** בניסוי קווזי-אקספירימנטלי של שבועיים עם 130 [[undergraduate-education|סטודנטים לתואר ראשון]] על צוותים בעלי-תחום-מעורב, [[generative-ai|ChatGPT]] העלה את מעורבות ה[[student-engagement|פיזית]] עבור תלמידי STEM והורידה עבור תלמידים שאינם STEM (Q = 9.87, p < .05), והערות שנכתבו ללא ChatGPT קיבלו דיר גבוה יותר על גיוון ושילוב רעיונות תחום ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
 
 - **מסלול אקדמי, לא יכולת.** במדגם תלת-מסלולי של 1,025 תלמידי [[secondary-education|תיכון]], הנתיב מגישות ל-AI לכשירות נתפסת היה החזק ביותר במדעי החברה (β = 0.611, 95% CI 0.518 עד 0.697, R² = 0.374) והחלש ביותר בטכנולוגיה (β = 0.463, 95% CI 0.358 עד 0.644, R² = 0.214). מדעים כלליים ישבו ביניהם (β = 0.488, 95% CI 0.410 עד 0.564, R² = 0.238). רק הפער בין מדעי החברה למדעים כלליים היה מובהק (0.123, p = 0.041); המחברים קוראים את הסדר כחשיפה לתכנית לימודים ולא כיכולת ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana et al. (2027)]]).
+
+- **תחום הלימוד משנה איזה נימוק מנבא אימוץ.** בסקר של 605 סטודנטים ואנשי סגל בשישה אוניברסיטאות בווייטנאם, בחלוקה לתקשורת, להנדסה ולכלכלה, המנבא המובהק של הכוונה להשתמש בבינה מלאכותית יוצרת לעיצוב חומרי למידה השתנה בין תחום לתחום: השפעה חברתית בתקשורת, תועלת נתפסת בכלכלה וסיכון נתפס בהנדסה. תועלת נתפסת נעה בין −0.012 ל-0.344 בין התחומים ולא הייתה מובהקת כשהמדגם אוגד; סיכון נתפס נע בין −0.037 ל-0.214 והתאם באופן חיובי עם הכוונה בכל שלושת התחומים. המחברים מציגים את ההבדלים בין התחומים כגישושיים, משום שאף אחד מהם לא שרד תיקון של Holm ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu ואח', 2026]]).
 
 ## היכן הראיות חסרות
 

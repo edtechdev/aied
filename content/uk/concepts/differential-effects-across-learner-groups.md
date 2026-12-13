@@ -1,6 +1,6 @@
 ---
 title: Диференційовані ефекти в різних групах здобувачів
-updated: "2026-12-10T23:29:29-05:00"
+updated: "2026-12-12T21:50:07-05:00"
 created: "2026-10-13T22:05:00-04:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027, lu-genai-acceptance-disciplinary-contexts-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -128,6 +128,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 - **Інструмент може залучати одну дисципліну й відштовхувати іншу.** У двотижневому квазіексперименті з 130 [[undergraduate-education|студентами бакалаврату]] в міждисциплінарних командах [[generative-ai|ChatGPT]] підвищив фізичну [[student-engagement|залученість]] студентів STEM і знизив її для студентів не-STEM (Q = 9.87, p < .05), а нотатки, написані без ChatGPT, набрали вище за різноманітність і інтеграцію дисциплінарних ідей ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu та співавт. (2026)]]).
 
 - **Академічний профіль, а не здібності.** У вибірці з 1 025 [[secondary-education|учнів середньої школи]] трьох профілів шлях від ставлення до ШІ до сприйнятої компетентності був найсильнішим у суспільних науках (β = 0.611, 95% CI від 0.518 до 0.697, R² = 0.374) і найслабшим у технологіях (β = 0.463, 95% CI від 0.358 до 0.644, R² = 0.214). Загальні природничі науки стояли між ними (β = 0.488, 95% CI від 0.410 до 0.564, R² = 0.238). Значущою була лише різниця між суспільними та загальними природничими науками (0.123, p = 0.041); автори читають цей порядок як вплив навчальної програми, а не здібностей ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana та співавт. (2027)]]).
+
+- **Галузь навчання змінює те, яка причина передбачає впровадження.** В опитуванні 605 студентів і співробітників шести в’єтнамських університетів, згрупованих у комунікацію, інженерію та економіку, значущий чинник наміру використовувати генеративний ШІ для дизайну навчальних матеріалів різнився за галуззю: соціальний вплив у комунікації, сприйнята корисність в економіці та сприйнятий ризик в інженерії. Сприйнята корисність коливалася від −0,012 до 0,344 між галузями й була нульовою, коли вибірку об’єднали; сприйнятий ризик коливався від −0,037 до 0,214 і позитивно корелював із наміром у всіх трьох галузях. Автори повідомляють міжгалузеві відмінності як розвідувальні, оскільки жодна не пережила поправки Голма ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu та співавт., 2026]]).
 
 ## Де бракує доказів
 

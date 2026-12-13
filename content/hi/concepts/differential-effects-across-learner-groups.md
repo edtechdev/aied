@@ -1,7 +1,7 @@
 ---
 title: अध्येताओं के वर्गों में असमान प्रभाव
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-12-10T19:17:29-05:00"
+updated: "2026-12-12T21:50:41-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।
 contributors: [editor]
 ai_assist:
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027, lu-genai-acceptance-disciplinary-contexts-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -130,6 +130,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 - **एक उपकरण एक अनुशासन में संलग्न कर सकता है और दूसरे को विलग।** मिश्र-अनुशासन दलों के 130 [[undergraduate-education|स्नातक]] छात्रों के साथ एक दो-सप्ताह के अर्ध-प्रायोग में, [[generative-ai|ChatGPT]] ने STEM छात्रों के लिए शारीरिक [[student-engagement|संलग्नता]] बढ़ाई और गैर-STEM छात्रों के लिए घटाई (Q = 9.87, p < .05), और ChatGPT के बिना लिखे गए नोट्स अनुशासनात्मक विचारों की विविधता और एकीकरण में उच्च स्कोर प्राप्त किए ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu et al. (2026)]]).
 
 - **शैक्षणिक ट्रैक, योग्यता नहीं।** 1,025 [[secondary-education|माध्यमिक]] छात्रों के तीन-ट्रैक नमूने में, AI दृष्टिकोणों से अनुभूत क्षमता तक का मार्ग सामाजिक विज्ञान में सबसे मजबूत (β = 0.611, 95% CI 0.518 से 0.697, R² = 0.374) और प्रौद्योगिकी में सबसे कमजोर (β = 0.463, 95% CI 0.358 से 0.644, R² = 0.214) था। सामान्य विज्ञान उनके बीच रहा (β = 0.488, 95% CI 0.410 से 0.564, R² = 0.238)। केवल सामाजिक विज्ञान–सामान्य विज्ञान अंतराल महत्वपूर्ण था (0.123, p = 0.041); लेखक इस क्रम को योग्यता के बजाय पाठ्यचर्या-संपर्क के रूप में पढ़ते हैं ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana एट अल. (2027)]])।
+
+- **अध्ययन का क्षेत्र बदल देता है कि कौन-सा कारण अपनाने की भविष्यवाणी करता है।** वियतनाम के छह विश्वविद्यालयों के 605 छात्रों और कर्मचारियों के सर्वेक्षण में, जिन्हें संचार, इंजीनियरिंग और अर्थशास्त्र के समूहों में बाँटा गया था, अधिगम सामग्री डिज़ाइन करने के लिए जनरेटिव AI के उपयोग के आशय का महत्वपूर्ण पूर्ववर्ती क्षेत्र के अनुसार भिन्न था: संचार में सामाजिक प्रभाव, अर्थशास्त्र में कथित उपयोगिता और इंजीनियरिंग में अनुभूत जोखिम। कथित उपयोगिता क्षेत्रों के आर-पार -0.012 से 0.344 तक रही और नमूने के संयुक्त होने पर शून्य थी; अनुभूत जोखिम -0.037 से 0.214 तक रहा और तीनों क्षेत्रों में आशय के साथ सकारात्मक रूप से सहसंबद्ध था। लेखक क्षेत्रों के बीच के अंतरों को खोजपरक बताते हैं, क्योंकि कोई भी Holm संशोधन के बाद टिक नहीं पाया ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu et al., 2026]]).
 
 ## प्रमाण कहाँ गायब है
 

@@ -1,6 +1,6 @@
 ---
 title: Различия в эффектах между группами учащихся
-updated: "2026-12-10T21:53:06-05:00"
+updated: "2026-12-12T21:53:23-05:00"
 created: "2026-10-13T20:20:00-04:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
@@ -13,7 +13,7 @@ page_kind: [evaluation, synthesis]
 confidence: medium
 connected_faqs: [equity-ethics-pedagogical-safety-research, research-gaps-aied, ai-bias-fairness-education]
 translation_of: concepts/differential-effects-across-learner-groups
-source_updated: "2026-12-08T09:19:12-05:00"
+source_updated: "2026-12-12T18:25:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -30,7 +30,7 @@ ai_assist:
     date: "2026-10-13"
     agent: hermes-agent
 connected_concepts: [equity-in-ai-education, inclusive-learning, digital-divide, neurodiversity, accessibility, special-education, multilingual-learning, language-learning, bias-mitigation, culturally-relevant-pedagogy, universal-design-for-learning, assistive-technology, global-south, personalized-learning, learners, learner-identity, interpreting-and-applying-aied-research]
-connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027]
+connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-video-segmentation-computing-education, ai-divide-ses-personality-primary-education-2026, ai-tutoring-micro-rct-gcse-science-2026, all-girls-genai-makerspace-gender-equity-2026, arc-hubs-k12-ai-robotics-rural-2026, assistive-tech-neurodivergent-higher-ed-review-2026, bjet-genai-engagement-minority-ethnic-students-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, demographic-signals-llm-student-assessment-2026, edufair-bench-pedagogical-fairness-llm-tutors-2026, fairness-theatre-early-warning-systems-2026, genai-minoritized-knowledges-disability, gender-bias-transfer-llm-writing, hadra-ai-detector-accuracy-efl-2026, international-students-conversational-ai-adaptation, liu-course-integrated-ai-tutoring-rct-2026, marked-pedagogies-linguistic-bias-writing-feedback, nagy-ai-use-domestic-international-students-2026, neurodivergent-computing-students, petricini-ai-literacy-communication-equity-2026, porcaro-ai-grader-reliability-2026, porcaro-ai-grading-benchmark-2026, robot-assisted-language-learning-meta-analysis-2026, structural-silence-underrepresented-language-ai-2026, student-ai-inquiry-types-cs2-2026, student-attention-estimation-fairness-2026, wang-genai-metacognitive-prompting-preconceptions-2026, zhang-ai-students-disabilities-meta-analysis-2024, li-visual-ai-equity-tension-2026, sultana-ai-attitudes-competence-academic-tracks-2027, lu-genai-acceptance-disciplinary-contexts-2026]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -128,6 +128,8 @@ connected_articles: [ada-female-coded-chatbot-gender-stereotypes-2026, adhd-vide
 - **Инструмент может вовлечь одну дисциплину и отключить другую.** В двухнедельном квази-эксперименте со 130 [[undergraduate-education|студентами]] в междисциплинарных командах [[generative-ai|ChatGPT]] повысил физическое [[student-engagement|вовлечение]] у студентов STEM и снизил его у не-STEM студентов (Q = 9,87, p < .05), а заметки, написанные без ChatGPT, получили более высокие оценки по разнообразию и интеграции дисциплинарных идей ([[caeai-chatgpt-interdisciplinary-stem-nonstem-2026|Zhu и др. (2026)]]).
 
 - **Академический трек, а не способность.** В выборке из 1 025 [[secondary-education|учащихся средней школы]] трёх треков путь от установок к ИИ до воспринимаемой компетентности был наиболее сильным в социальных науках (β = 0,611, 95% ДИ от 0,518 до 0,697, R² = 0,374) и наиболее слабым в технологии (β = 0,463, 95% ДИ от 0,358 до 0,644, R² = 0,214). Общее естествознание располагалось между ними (β = 0,488, 95% ДИ от 0,410 до 0,564, R² = 0,238). Значимым был только разрыв между социальными науками и общим естествознанием (0,123, p = 0,041); авторы читают этот порядок как следствие учебного воздействия, а не способностей ([[sultana-ai-attitudes-competence-academic-tracks-2027|Sultana et al. (2027)]]).
+
+- **Область обучения меняет то, какой мотив предсказывает принятие.** В опросе 605 студентов и сотрудников в шести вьетнамских университетах, разделённых на коммуникацию, инженерию и экономику, значимый предиктор намерения использовать генеративный ИИ для проектирования учебных материалов различался по областям: социальное влияние в коммуникации, воспринимаемая полезность в экономике и воспринимаемый риск в инженерии. Воспринимаемая полезность варьировалась от −0,012 до 0,344 по областям и была нулевой при объединении выборки; воспринимаемый риск варьировался от −0,037 до 0,214 и положительно коррелировал с намерением во всех трёх областях. Авторы сообщают межгрупповые различия как поисковые, поскольку ни одно не пережило поправку Холма ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu и др., 2026]]).
 
 ## Где отсутствуют доказательства
 
