@@ -1,7 +1,7 @@
 ---
 title: "Apa yang Harus Dihindari Pendidik Saat Menggunakan AI?"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-15T16:03:21-05:00"
+updated: "2026-12-12T20:22:00-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
 weight: 90
@@ -12,7 +12,7 @@ assessment: [assessment-validity, ai-detection, self-report-measures, feedback]
 ethics: [privacy, pedagogical-safety, equity-in-ai-education, accessibility, automation-bias]
 audience: [instructors, learners, parents and families, faculty developers, software developers, administrators, researchers]
 translation_of: faqs/what-not-to-do-ai-education
-source_updated: "2026-11-14T04:30:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -24,31 +24,31 @@ ai_assist:
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
 
-Sebagian besar panduan tentang AI dalam pendidikan menjelaskan apa yang perlu dicoba. Halaman ini adalah daftar sebaliknya: praktik yang menurut bukti harus dihentikan, disusun menurut peran yang harus menghentikannya. Keyakinan yang keliru sengaja tidak dibahas di sini: [[addressing-common-misconceptions-ai-education|FAQ miskonsepsi]] menanganinya, dan halaman konsep [[misconceptions|miskonsepsi tentang AI]] menjelaskan mengapa keyakinan itu bertahan. Hal yang belum dapat dikatakan penelitian termasuk dalam [[limitations-in-aied-research|keterbatasan dalam penelitian AIEd]]. Fokus di sini adalah langkah setelah keyakinan, yaitu apa yang sebenarnya dilakukan orang, berapa biayanya, dan apa yang harus dilakukan sebagai gantinya.
+Sebagian besar panduan tentang AI dalam pendidikan mengatakan apa yang perlu dicoba. Praktik yang menurut bukti harus dihentikan disusun menurut peran yang harus menghentikannya. Keyakinan yang keliru sengaja tidak dibahas di sini: [[addressing-common-misconceptions-ai-education|FAQ miskonsepsi]] menanganinya, dan halaman konsep [[misconceptions|miskonsepsi tentang AI]] menjelaskan mengapa keyakinan itu bertahan. Hal yang belum dapat dikatakan penelitian termasuk dalam [[limitations-in-aied-research|keterbatasan dalam penelitian AIEd]]. Yang berikut ini adalah apa yang sebenarnya dilakukan orang, berapa biayanya, dan apa yang harus dilakukan sebagai gantinya.
 
 Tiga kegagalan berulang di setiap peran.
 
-1. **Substitusi.** Sebuah alat mengerjakan pemikiran yang seharusnya dilakukan pembelajar, dan keluarannya dinilai seolah-olah pembelajar yang mengerjakannya. Esai yang dikumpulkan adalah catatan tentang apa yang dapat dilakukan model, bukan tentang apa yang dapat dilakukan siswa.
-2. **Bukti tanpa dasar.** Sinyal yang murah dikumpulkan, seperti kepercayaan diri, kelancaran, keterlibatan, atau tingkat penyelesaian, diperlakukan sebagai bukti sesuatu yang tidak dapat ditunjukkannya. Dasbor dapat melaporkan empat puluh menit dalam sesi bimbingan; dasbor tidak dapat melaporkan apakah ada yang mempelajari rumus kuadrat.
-3. **Struktur yang dibiarkan pada imbauan.** Peringatan, satu kalimat kebijakan, atau satu sesi pelatihan diminta melakukan pekerjaan yang harus dilakukan desain antarmuka, desain penilaian, atau tata kelola. Silabus mengatakan agar AI digunakan secara bertanggung jawab, dan tutor tetap menyerahkan jawaban jadi pada prompt pertama.
+1. **Alat yang mengerjakan pemikirannya.** Seorang pembelajar seharusnya memikirkan sesuatu, tetapi alat itulah yang mengerjakan bagian itu, sementara hasilnya dinilai sebagai milik pembelajar. Esai yang dikumpulkan menunjukkan apa yang dapat dilakukan model, bukan apa yang dapat dilakukan siswa.
+2. **Angka yang tidak menunjukkan pembelajaran.** Sesuatu yang mudah dihitung, seperti kepercayaan diri, kelancaran, keterlibatan, atau tingkat penyelesaian, diperlakukan sebagai bukti bahwa pembelajaran terjadi. Dasbor dapat menunjukkan empat puluh menit dalam sesi bimbingan. Dasbor tidak dapat menunjukkan apakah ada yang mempelajari rumus kuadrat.
+3. **Aturan, padahal tatanannya yang seharusnya bekerja.** Peringatan, satu kalimat di silabus, atau satu sesi pelatihan diminta melakukan pekerjaan yang hanya dapat dilakukan oleh tugas, perangkat lunak, atau kebijakannya. Silabus mengatakan agar AI digunakan secara bertanggung jawab, tugasnya tetap dapat diselesaikan chatbot dalam satu menit, dan tutor tetap menyerahkan jawaban jadi pada prompt pertama. Memberi tahu orang agar berperilaku berbeda tidak mengubah apa yang diizinkan oleh tugas atau alat itu.
 
 ## Versi singkat
 
-**1.** Jangan pernah menilai, mengutip, atau mempromosikan keluaran sebagai bukti kemampuan yang menghasilkannya.
+**1.** Jangan pernah menilai, mengutip, atau mempromosikan sesuatu yang dihasilkan alat seolah-olah siswa yang menghasilkannya.
 
-**2.** Kumpulkan ukuran tanpa bantuan bersama ukuran berbantuan, setiap kali.
+**2.** Ukur apa yang dapat dilakukan siswa tanpa alat, di samping apa yang dapat mereka lakukan dengannya.
 
 **3.** Perlakukan kelancaran, kepercayaan diri, dan keterlibatan sebagai fitur penggunaan, bukan sebagai pembelajaran.
 
-**4.** Letakkan pengaman dalam alur kerja, bukan dalam peringatan.
+**4.** Letakkan pengaman dalam tugas atau perangkat lunaknya, bukan dalam peringatan.
 
-**5.** Anggap semua data yang dapat dilihat alat akan disimpan, digabungkan, dan bocor.
+**5.** Anggap apa pun yang dapat dilihat alat akan disimpan, digabungkan dengan data lain, dan akhirnya bocor.
 
 **6.** Jika klaim datang dengan demo tetapi tanpa perbandingan, itu pemasaran.
 
 ## Untuk pengajar
 
-**Jangan mensertifikasi keluaran sebagai kemampuan.** Kiriman yang rapi adalah bukti kiriman yang rapi. Jika seorang siswa mengumpulkan tinjauan pustaka yang sumbernya tidak dapat Anda periksa terhadap apa pun yang diajarkan mata kuliah, dan penilaian tidak dapat membedakan apa yang dapat dilakukan siswa itu tanpa bantuan, penilaian telah berhenti mengukur hal yang diklaim oleh kredensial ([[assessment-validity|validitas penilaian]], [[authentic-assessment|penilaian autentik]]). Perbaikannya adalah perancangan ulang tugas; kode kehormatan yang lebih ketat tidak akan melakukannya.
+**Jangan memperlakukan kiriman yang rapi sebagai bukti pembelajaran.** Kiriman yang rapi adalah bukti kiriman yang rapi. Jika seorang siswa mengumpulkan tinjauan pustaka yang sumbernya tidak dapat Anda periksa terhadap apa pun yang diajarkan mata kuliah, dan penilaian tidak dapat membedakan apa yang dapat dilakukan siswa itu tanpa bantuan, penilaian telah berhenti mengukur hal yang diklaim oleh kredensial ([[assessment-validity|validitas penilaian]], [[authentic-assessment|penilaian autentik]]). Perbaikannya adalah perancangan ulang tugas; kode kehormatan yang lebih ketat tidak akan melakukannya.
 
 **Jangan gunakan skor detektor sebagai bukti kecurangan.** Dalam studi terkontrol atas 642 abstrak terbitan, detektor menandai 38–80% penyuntingan AI ringan yang sesuai panduan dan 9–15% tulisan manusia yang tidak diubah, sementara menangkap kurang dari 4% tulisan ulang yang dijalankan melalui layanan penghumanisasi ([[karr-ai-detection-humanization-2026|Karr et al., 2026]]). Tolok ukur independen menemukan bahwa tidak ada dari 14 alat komersial yang mencapai akurasi 80%, dan parafrase sederhana memotongnya menjadi separuh ([[teichmann-detecting-undetectable-misconduct-2026|Teichmann et al., 2026]]). Pada laju dasar yang realistis, positif palsu lebih banyak daripada positif benar ([[should-we-use-ai-detectors|apakah kita perlu memakai detektor AI?]]). Detektor dapat memulai percakapan; detektor tidak dapat mengakhirinya.
 
@@ -56,7 +56,7 @@ Tiga kegagalan berulang di setiap peran.
 
 **Jangan memperlakukan keterlibatan sebagai pembelajaran.** Waktu pengerjaan, kepuasan, volume pencarian bantuan, dan aktivitas obrolan semuanya mudah diinstrumentasi dan semuanya kompatibel dengan tidak adanya pembelajaran sama sekali. Dalam eksperimen 3 × 2 dengan 186 peserta yang menilai perkara perdata pada platform berbantuan LLM, pagar pengaman yang menurunkan peralihan ke posisi AI yang keliru dari 42–60,5% menjadi 5,7–8,2% tidak menghasilkan efek pembelajaran yang terukur dalam sesi itu (β = 0,03, p = 0,18; [[tuo-armada-multi-agent-debate-overreliance-2026|Tuo et al., 2026]]). Perilakunya berubah; ukuran pembelajarannya tidak ([[student-engagement|keterlibatan siswa]]).
 
-**Jangan bersandar pada peringatan di tempat antarmuka dapat membatasi.** Tutor yang dapat menghasilkan jawaban jadi akan menghasilkannya di bawah tekanan tenggat, apa pun yang dikatakan silabus. Pagar pengaman yang berhasil tertanam dalam interaksi ([[reducing-ai-misuse|mengurangi penyalahgunaan AI]], [[pedagogical-safety|keselamatan pedagogis]]). Menahan jawaban akhir untuk dua percobaan pertama adalah keputusan desain; meminta siswa agar tidak memintanya adalah permohonan.
+**Jangan bersandar pada peringatan ketika perangkat lunak dapat menghentikannya.** Tutor yang dapat menghasilkan jawaban jadi akan menghasilkannya di bawah tekanan tenggat, apa pun yang dikatakan silabus. Pagar pengaman yang berhasil tertanam dalam interaksi ([[reducing-ai-misuse|mengurangi penyalahgunaan AI]], [[pedagogical-safety|keselamatan pedagogis]]). Menahan jawaban akhir untuk dua percobaan pertama adalah keputusan desain; meminta siswa agar tidak memintanya adalah permohonan.
 
 **Jangan menempelkan pekerjaan siswa, IEP, catatan disiplin, atau draf yang dapat diidentifikasi ke alat konsumen.** Minimalisasi data adalah keputusan desain yang Anda ambil atas nama siswa, apakah Anda sudah memikirkannya atau belum ([[privacy|privasi]]). Akun chatbot gratis yang menjawab pertanyaan tentang rencana perilaku seorang siswa juga merupakan salinan rencana itu di server orang lain.
 
@@ -142,7 +142,7 @@ Tiga kegagalan berulang di setiap peran.
 
 ## Mengapa hal-hal ini saling terkait
 
-Setiap butir di atas menaikkan proksi menjadi putusan. Esai mewakili penulisnya, skor mewakili kecurangannya, senyum mewakili empatinya, dan demo mewakili pembelajarannya. Koreksinya selalu sama: sebutkan konstruknya, temukan ukuran yang bisa saja keluar sebaliknya, dan kumpulkan bersama ukuran yang nyaman.
+Setiap butir di atas mengira pengganti sebagai hal yang sebenarnya. Esai mewakili penulisnya, skor detektor mewakili pelanggarannya, senyum mewakili empatinya, dan demo mewakili pembelajarannya. Koreksinya selalu sama: sebutkan apa yang sebenarnya ingin Anda ketahui, temukan ukuran yang bisa saja keluar sebaliknya, dan kumpulkan bersama ukuran yang mudah.
 
 Tidak satu pun peringatan ini berarti alatnya selalu salah. Detektor dapat menjadi alasan untuk berbicara dengan siswa. Chatbot dapat menjadi latihan yang berguna. Dasbor dapat menjadi dorongan untuk mengajukan pertanyaan. Yang menyebabkan kerugian adalah substitusinya.
 
@@ -158,7 +158,7 @@ Tidak satu pun peringatan ini berarti alatnya selalu salah. Detektor dapat menja
 
 - [[addressing-common-misconceptions-ai-education|Bagaimana kita dapat menangani kesalahpahaman umum tentang AI dalam pendidikan?]]: keyakinan di balik praktik-praktik ini, dan cara mengoreksinya tanpa merendahkan.
 - [[limitations-in-aied-research|Keterbatasan dalam penelitian AIEd]]: apa yang belum dapat didukung basis bukti.
-- [[reducing-ai-misuse|Mengurangi penyalahgunaan AI]]: tuas struktural untuk penyalahgunaan, dan mengapa tuas itu mengalahkan imbauan.
+- [[reducing-ai-misuse|Mengurangi penyalahgunaan AI]]: perubahan pada tugas dan perangkat lunak yang mencegah penyalahgunaan, dan mengapa perubahan itu lebih baik daripada pengingat.
 - [[pedagogical-safety|Keselamatan pedagogis]]: apa yang dapat dilakukan tutor terhadap pembelajar sambil lolos setiap pemeriksaan konten.
 - [[should-we-use-ai-detectors|Apakah kita perlu memakai detektor AI?]]: bukti detektor secara lengkap.
 - [[checking-whether-educational-ai-works|Bagaimana kita tahu bahwa AI pendidikan bekerja dengan benar, bukan hanya memberi skor yang baik?]]: cara mengevaluasi klaim sebelum mengadopsinya.
