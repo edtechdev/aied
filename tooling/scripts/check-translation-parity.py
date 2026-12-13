@@ -55,9 +55,12 @@ REQUIRED = ('title', 'translation_of', 'source_updated', 'translation_note', 'ai
 BIDI = ('\u200e', '\u200f', '\u202a', '\u202b', '\u202c', '\u202d', '\u202e', '\u2066',
         '\u2067', '\u2068', '\u2069')
 CJK = {'zh', 'zh-hant', 'ja', 'ko'}
-# Scripts written without spaces between words inside a clause: a whitespace word count
-# understates them by 2-3x, so the length check compares characters instead.
-NO_SPACE_WORD_COUNT = {'th'}
+# Locales whose orthography makes a whitespace word count a bad length proxy. Thai writes
+# no spaces inside a clause, so its count runs 0.20-0.27 of English; Vietnamese separates
+# every syllable, so its count runs 1.6-1.8x. Character counts over the same pages sit at
+# 0.98-1.20 and 0.84-1.13 respectively, which is what the 0.55-1.60 band was meant to
+# measure. Only length moves to characters here - every structural check is unchanged.
+LENGTH_IN_CHARACTERS = {'th', 'vi'}
 
 
 def read(path):
@@ -359,7 +362,7 @@ def check_pair(en_path, loc, collection, slug, body_changed=True):
 
     en_words, got_words = len(en_body.split()), len(body.split())
     if en_words and loc not in CJK:
-        if loc in NO_SPACE_WORD_COUNT:
+        if loc in LENGTH_IN_CHARACTERS:
             en_chars, got_chars = len(en_body.strip()), len(body.strip())
             ratio = got_chars / en_chars
             if not 0.55 <= ratio <= 1.60:
