@@ -1,7 +1,7 @@
 ---
 title: "Thất bại có ích (Productive Failure)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-11-30T10:28:08-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -13,12 +13,16 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 contributors: [editor]
 translation_of: "concepts/productive-failure"
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -62,6 +66,8 @@ Một sự phân biệt hữu ích: **sai sót** thường là những sơ suấ
 
 ### Vai trò của phản hồi sửa chữa
 Học từ lỗi phụ thuộc vào phản hồi giúp người học thấy điều gì sai và vì sao. Phản hồi dựa trên gợi ý và phản hồi khai triển (dẫn người học tới chỗ sửa) hiệu quả hơn việc chỉ cung cấp đáp án đúng — một nhận định nối lý thuyết [[feedback|phản hồi]] trực tiếp với thiết kế thất bại có ích, và với cách các [[intelligent-tutoring|gia sư AI]] nên phản ứng trước sai sót của học sinh.
+
+**Lợi thế của gợi ý trước có một ranh giới nơi các gợi ý thay thế phần diễn giải mở rộng.** Trong một so sánh ngẫu nhiên với 302 sinh viên đại học Hoa Kỳ học nguyên lý Đa phương tiện, thiết kế gợi ý trước giữ lại câu trả lời cho đến một lần thử thất bại sau đó. Nó thua phản hồi đưa ra câu trả lời, phần giải thích và các gợi ý tự điều chỉnh ngay ở lần thử đầu tiên, kém .85 điểm trên bài kiểm tra 20 điểm (SE = .35, p = .044), trong khi cả hai nhánh AI đều ngang bằng phản hồi cố định do giáo viên viết ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Nhánh thua giữ lại phần giải thích mà người học cần, còn các nghiên cứu clue-before-correction so sánh gợi ý với một câu trả lời trần. Lợi ích thuộc về phần diễn giải mở rộng chứ không phải việc giữ lại.
 
 ## Thất bại có ích và AI trong giáo dục
 

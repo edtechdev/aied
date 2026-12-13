@@ -1,15 +1,19 @@
 ---
 title: 學習分析
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-12T12:23:39-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_of: "concepts/learning-analytics"
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
     agent: hermes-agent
 type: concept
 pedagogy: [student-engagement]
@@ -21,7 +25,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
-connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026, martinez-martinez-valuable-resources-feature-selection-2026]
+connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026, martinez-martinez-valuable-resources-feature-selection-2026, glandorf-discoagent-context-operationalization-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -67,6 +71,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 ## 學習分析循環
 
 學習分析的典型框架是一個循環：學習者活動產生資料，資料經處理轉化為測量與指標，再轉譯為**介入**——而介入又回饋到學習者活動，閉合迴路。介入這一步正是分析有別於單純的監控或預測之處：少了它，分析只會描述與標記，永遠不會改變學習。這個循環是理解 AI 工具（儀表板、回饋產生器、處方性推薦系統）位於流程何處、自動化了哪一步的組織框架。
+
+**指標之前的那一步——決定哪些軌跡能操作化一個構念——可以委派，但結論不能。** 名為 DiscoAgent 的 LLM 智慧體會瀏覽學習環境及其日誌，記錄任務要求、鷹架與介面限制，然後為一份構念清單寫出指標規格與 Python 實作（[[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]）。在六個情境、1,064 名學習者中，它正確回答了專家編排的情境問題中的 92.6%，專家判定其 72 個指標中有 86% 與構念相關，其中 53% 主要由構念驅動。限制在於證據而非情境：58% 的相關指標引發了證據忠實度的疑慮，最常見的是軌跡過濾器過窄或過寬，而十位專家對生成程式碼（在該場次的量表上為 3.6 至 4.2）的信任高於對構念判斷（3.2 至 3.1）的信任。
 
 兩個程式代理拿到同一份課程資料與三份規格書，各自建出可用的儀表板，而兩者都新增了一個規格未要求的風險欄位：On Track、Monitor 與 At Risk。該欄位是在合併六個 CSV 檔的程式碼中建立的，因此它先於每一張圖表，而介面審查永遠不會遇到設定其閾值的規則（[[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia，2026]]）。
 

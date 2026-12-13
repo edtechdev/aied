@@ -1,7 +1,7 @@
 ---
 title: Verimli Başarısızlık
 created: "2026-10-14T21:20:00-04:00"
-updated: "2026-12-10T23:09:02-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -21,8 +21,12 @@ ai_assist:
     role: translation
     date: "2026-11-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -66,6 +70,8 @@ Yararlı bir ayrım: **hatalar** tipik olarak (sıklıkla dikkatsizlikten veya a
 
 ### Düzeltici geri bildirimin rolü
 Hatalardan öğrenme, öğrenenlerin neyin yanlış olduğunu ve nedenini görmelerine yardımcı olan geri bildirime bağlıdır. Doğru cevabı vermekten ziyade (öğrenenleri düzeltmeye yönlendiren) ipucu temelli ve ayrıntılı geri bildirim daha etkilidir — [[feedback|geri bildirim]] kuramını doğrudan verimli başarısızlık tasarımına ve [[intelligent-tutoring|AI tutors]] öğrenci hatalarına nasıl yanıt vermesi gerektiğine bağlayan bir içgörü.
+
+**İpucu önce avantajının, ipuçlarının ayrıntılandırmayı ikame ettiği bir sınırı vardır.** Multimedia İlkesi'ni öğrenen 302 ABD'li üniversite öğrencisiyle yapılan randomize bir karşılaştırmada, ipucu önce gelen bir tasarım yanıtı daha sonraki başarısız bir denemeye kadar sakladı. Bu tasarım, ilk denemede yanıtı, açıklamayı ve öz-düzenleme önerilerini veren geri bildirime 20 puanlık bir testte .85 puan farkla yenildi (SE = .35, p = .044); buna karşılık her iki YZ kolu da eğitimcilerin yazdığı sabit geri bildirimle eşleşti ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Kaybeden kol, öğrenenin ihtiyaç duyduğu açıklamayı saklıyordu; clue-before-correction çalışmaları ise ipuçlarını çıplak bir yanıtla karşılaştırır. Kazanç, saklamaya değil ayrıntılandırmaya aittir.
 
 ## Eğitimde verimli başarısızlık ve YZ
 

@@ -1,7 +1,7 @@
 ---
 title: "Năng lực phản hồi (Feedback Literacy)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-12-11T00:04:10-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -12,7 +12,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: "concepts/feedback-literacy"
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -20,8 +20,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -55,6 +59,8 @@ Năng lực phản hồi thường được định khung như một tập hợp
 ## Năng lực phản hồi xuất hiện thế nào trong nghiên cứu
 
 - **Năng lực phản hồi như biến điều tiết giá trị của phản hồi AI:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza và cộng sự (2026)]] cho thấy năng lực phản hồi điều tiết mối liên hệ giữa việc chấp nhận ChatGPT và [[self-regulated-learning|học tập tự điều chỉnh]]: người học có năng lực mạnh hơn cảm nhận được lợi ích tự điều chỉnh lớn hơn từ phản hồi AI, trong khi người học có năng lực yếu hơn cho thấy hiệu ứng tối thiểu hoặc thậm chí tiêu cực ([[cognitive-offloading|Phụ thuộc quá mức]]). Năng lực phản hồi là một điều kiện biên quyết định liệu người học có thể "tạo nghĩa" từ phản hồi AI hay không.
+
+- **So sánh AI với con người có thể đảo chiều theo năng lực phản hồi.** So với một đường cơ sở con người cố định, người học có năng lực phản hồi yếu hơn thu được nhiều lợi ích từ phản hồi AI hơn là từ nhận xét do giáo viên viết, trong khi ở mức năng lực trung bình các điều kiện là tương đương ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Cả hai tương tác với năng lực phản hồi đều âm: B = -2.72, SE = 1.09, p = .013 đối với câu trả lời tức thời kèm giải thích và B = -2.10, SE = 0.96, p = .029 đối với cách xếp lớp bắt đầu bằng gợi ý. Điều này ngược với [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], những người thấy rằng năng lực phản hồi mạnh hơn dự báo lợi ích lớn hơn từ AI. Hai kết quả tương thích khi gọi tên phép so sánh: Mendoza đo lợi ích chỉ từ AI, còn Cao đo AI so với một phương án thay thế của con người. Độ tin cậy ở mức khiêm tốn (11 mục, α = .62), nên các tương tác chỉ mang tính gợi ý.
 
 - **Năng lực phản hồi như con đường từ việc dùng GenAI đến tư duy phản biện:** ở 421 [[undergraduate-education|sinh viên đại học]] Trung Quốc, liên hệ giữa việc dùng GenAI và tư duy phản biện [[self-report-measures|tự báo cáo]] gần như chạy hoàn toàn qua năng lực phản hồi GenAI (β=0.185, 71.98% tổng hiệu ứng), và con đường đó mạnh lên khi tư duy phản tư tăng (chỉ số điều tiết qua trung gian = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan và cộng sự (2026)]]).
 

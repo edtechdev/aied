@@ -1,7 +1,7 @@
 ---
 title: Letramento em feedback
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-10T21:08:53-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -12,7 +12,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -28,8 +28,12 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa.*
@@ -63,6 +67,8 @@ O letramento em feedback é amplamente enquadrado como um conjunto de capacidade
 ## Como o letramento em feedback aparece na pesquisa
 
 - **O letramento em feedback como moderador do valor do feedback por IA:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] mostram que o letramento em feedback modera a ligação entre a aceitação do ChatGPT e a [[self-regulated-learning|aprendizagem autorregulada]]: estudantes com letramento mais forte percebem maior benefício de ARS no feedback por IA, enquanto estudantes com letramento mais fraco mostram efeitos mínimos ou até negativos ([[cognitive-offloading|dependência excessiva]]). O letramento em feedback é uma condição de contorno para que os estudantes consigam "dar sentido" ao feedback por IA.
+
+- **A comparação entre IA e pessoa pode se inverter com o letramento.** Diante de uma linha de base humana fixa, estudantes com letramento mais fraco obtiveram mais ganho com o feedback por IA do que com comentários escritos por educadores, enquanto as condições foram equivalentes com letramento médio ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). As duas interações com o letramento foram negativas: B = -2.72, SE = 1.09, p = .013 para resposta imediata com explicação e B = -2.10, SE = 0.96, p = .029 para a estratificação com dica primeiro. Isso corre no sentido oposto ao de [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], que encontram letramento mais forte prevendo maior benefício da IA. Os dois são compatíveis assim que se nomeia a comparação: Mendoza mede o benefício da IA sozinha, Cao mede a IA contra uma alternativa humana. A confiabilidade foi modesta (11 itens, α = .62), então as interações são indicativas.
 
 - **O letramento em feedback como via do uso da GenAI para o pensamento crítico:** em 421 [[undergraduate-education|estudantes de graduação]] chineses, a associação do uso de GenAI com o [[self-report-measures|pensamento crítico autorrelatado]] passava quase inteiramente pelo letramento em feedback em GenAI (β=0,185, 71,98% do efeito total), e essa via se fortalecia à medida que o pensamento reflexivo subia (índice de mediação moderada = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 

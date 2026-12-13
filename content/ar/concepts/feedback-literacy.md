@@ -11,8 +11,8 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-08T23:20:00-05:00"
-updated: "2026-12-10T22:25:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -28,8 +28,12 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -63,6 +67,8 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 ## كيف تظهر ثقافة التغذية الراجعة في الأبحاث
 
 - **ثقافة التغذية الراجعة بوصفها مُعدِّلًا لقيمة تغذية الذكاء الاصطناعي الراجعة:** يُظهر [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] أن ثقافة التغذية الراجعة تعدّل العلاقة بين قبول ChatGPT و[[self-regulated-learning|التعلّم الذاتي التنظيم]]: فالطلاب الأقوى ثقافةً يدركون فائدة أكبر للتعلّم الذاتي التنظيم من تغذية الذكاء الاصطناعي الراجعة، بينما يُظهر الطلاب الأضعف ثقافةً آثارًا ضئيلة أو حتى سلبية ([[cognitive-offloading|الإفراط في الاعتماد]]). وثقافة التغذية الراجعة شرط حدودي لقدرة الطلاب على "صناعة معنى" تغذية الذكاء الاصطناعي الراجعة.
+
+- **قد تنقلب المقارنة بين الذكاء الاصطناعي والإنسان مع ثقافة التغذية الراجعة.** في مقابل خط أساس بشري ثابت، حصّل المتعلّمون الأضعف ثقافةً فائدة أكبر من تغذية الذكاء الاصطناعي الراجعة مقارنةً بالتعليقات التي يكتبها المعلّمون، بينما تكافأت الشروط عند مستوى الثقافة المتوسط ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). وكان التفاعلان مع الثقافة سلبيين: B = -2.72, SE = 1.09, p = .013 للإجابة الفورية المشفوعة بالتفسير، وB = -2.10, SE = 0.96, p = .029 للطبقات التي تبدأ بالتلميح. ويأتي ذلك على عكس ما يجده [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] من أن الثقافة الأقوى تتنبأ بفائدة أكبر من الذكاء الاصطناعي. والنتيجتان متوافقتان متى سُمّيت المقارنة: فمندوزا تقيس الفائدة من الذكاء الاصطناعي وحده، وكاو يقيس الذكاء الاصطناعي في مقابل بديل بشري. وكانت الموثوقية متواضعة (11 بندًا، α = .62)، لذا فالتفاعلات إرشادية.
 
 - **ثقافة التغذية الراجعة بوصفها المسار من استخدام الذكاء الاصطناعي التوليدي إلى التفكير النقدي:** عند 421 [[undergraduate-education|طالبًا جامعيًا]] صينيًا، جرى ارتباط استخدام الذكاء الاصطناعي التوليدي بـ[[self-report-measures|التفكير النقدي المبلَّغ عنه ذاتيًا]] كليًا تقريبًا عبر ثقافة التغذية الراجعة للذكاء الاصطناعي التوليدي (β=0.185، 71.98% من الأثر الكلي)، وقوي ذلك المسار مع ارتفاع التفكير التأملي (مؤشر الوساطة المعدَّلة = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 - **تتوقّع ثقافة التغذية الراجعة التعلّم من الكتابة المعاناة بالذكاء الاصطناعي:** يجد [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et al. (2026)]] أن ثقافة التغذية الراجعة كانت المتنبّئ الإيجابي المهم الوحيد لدرجة المقال في مهمة كتابة مقال معزّزة بالذكاء الاصطناعي، بينما يطوّر [[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]] مقياس ثقافة التغذية الراجعة للذكاء الاصطناعي (AIFL) ويتحققان منه ويُظهران أنه يتنبأ باقتناص التغذية الراجعة.

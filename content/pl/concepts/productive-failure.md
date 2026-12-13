@@ -7,18 +7,22 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: '2026-12-01'
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 contributors: [editor]
 created: "2026-12-01T23:59:58-05:00"
-updated: "2026-12-01T23:59:58-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -62,6 +66,8 @@ Użyteczne rozróżnienie: **pomyłki** to zazwyczaj potknięcia lub lapsusy (cz
 
 ### Rola informacji zwrotnej korygującej
 Uczenie się z błędów zależy od informacji zwrotnej, która pomaga uczącym się zobaczyć, co było niepoprawne i dlaczego. Informacja zwrotna oparta na wskazówkach i wyjaśniająca (prowadząca uczących się do korekty) jest skuteczniejsza niż samo podanie poprawnej odpowiedzi — to spostrzeżenie łączy teorię [[feedback|informacji zwrotnej]] bezpośrednio z projektowaniem produktywnych porażek oraz z tym, jak [[intelligent-tutoring|korepetytorzy SI]] powinni reagować na błędy uczniów.
+
+**Przewaga podpowiedzi najpierw ma granicę tam, gdzie podpowiedzi zastępują przetwarzanie elaboracyjne.** W randomizowanym porównaniu 302 studentów ze Stanów Zjednoczonych uczących się zasady multimediów projekt z podpowiedzią najpierw wstrzymywał odpowiedź do późniejszej nieudanej próby. Przegrał z informacją zwrotną, która od pierwszej próby dawała odpowiedź, wyjaśnienie i wskazówki samoregulacji, o .85 punktu w teście na 20 punktów (SE = .35, p = .044), podczas gdy oba ramiona SI dorównały stałej informacji zwrotnej napisanej przez nauczycieli ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Przegrywające ramię wstrzymywało wyjaśnienie, którego uczący się potrzebował, tymczasem badania clue-before-correction porównują podpowiedzi z samą odpowiedzią. Zysk należy do elaboracji, a nie do wstrzymywania.
 
 ## Produktywne porażki a SI w edukacji
 

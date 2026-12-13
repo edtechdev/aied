@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: Агентный ИИ
 created: "2026-10-13T20:15:00-04:00"
-updated: "2026-12-12T18:36:20-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,10 +13,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-01"
@@ -33,7 +37,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 ---
@@ -104,6 +108,7 @@ PRISMA-обзор 22 исследований находит, что ИИ-аге
 Агентные архитектуры покупают охват по измеримой цене в точности. На бенчмарке [[nkrumah-ai-skill-extraction-engineering-2026|Nkrumah et al. (2026)]] из 926 образцов вакансий и 1 696 эталонных навыков ReAct-агент с инструментом поиска по ESCO лидировал по расширенной полноте с 89,7% против 83,7% у лучшей генеративной конфигурации и 49,1% у лучшей embedding-модели. Его точность составила 22,7%, оставив F1 на 36,3% — ниже, чем у заземлённого инструментами Gemini 2.5 Flash с 51,6%, — и он работал около 16 секунд на образец. Полнота — правильная метрика, когда человек-консультант отсеивает список; неопосредованный вывод требует заземлённой альтернативы.
 
 - **Веб-агенты как оценщики учебного опыта:** единый автономный «описывающий» веб-агент, который навигирует онлайн-[[learning-design|занятие]] как студент — [[ai-web-agents-lesson-design-2025|Wang, Mitchell & Piech (2025)]] — производит описание, достаточно богатое для предсказания отсева студентов и предоставления проектировщику действенной обратной связи до того, как в него включатся реальные обучающиеся, превосходя полную симулированную группу и каждый базовый уровень на глобальном курсе CS1. Это позиционирует агентное оценивание (агент как заместитель-критик учебного опыта) как отдельное, недорогое применение агентного ИИ наряду с агентами, которые обучают или проектируют.
+- **Веб-агент может освоить контекст, не усвоив, что считается доказательством.** DiscoAgent просмотрел шесть учебных сред, правильно ответил на 92.6% отобранных экспертами контекстных вопросов и написал реализации индикаторов для теоретических конструктов — однако 58% его индикаторов, связанных с конструктами, вызвали замечание о достоверности доказательств, и эксперты больше доверяли его коду (от 3.6 до 4.2), чем его суждениям о конструктах (от 3.2 до 3.1) ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). Исследование интерфейса даёт знание контекста; решение о том, какие следы составляют валидное доказательство конструкта, — отдельная проблема на стороне валидности, которую исследование не поставляет.
 
 ### Мультиагентные системы
 

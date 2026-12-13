@@ -1,9 +1,9 @@
 ---
 title: Eșecul productiv
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_of: "concepts/productive-failure"
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [cognitive-offloading]
@@ -12,12 +12,16 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
     agent: hermes-agent
 ---
 
@@ -65,6 +69,8 @@ O distincție utilă: **greșelile** sunt de obicei neglijențe sau scăpări (a
 ### Rolul feedbackului corectiv
 
 Învățarea din erori depinde de un feedback care îi ajută pe învățăcei să vadă ce a fost greșit și de ce. Feedbackul bazat pe indicii și cel elaborativ (care îi ghidează pe învățăcei spre corectare) sunt mai eficace decât simpla furnizare a răspunsului corect — o idee care leagă direct teoria [[feedback|feedbackului]] de designul eșecului productiv și de felul în care ar trebui să răspundă [[intelligent-tutoring|tutorii de IA]] la greșelile studenților.
+
+**Avantajul indiciului mai întâi are o limită acolo unde indiciile înlocuiesc elaborarea.** Într-o comparație randomizată cu 302 studenți americani care învățau principiul multimedia, un design cu indiciu mai întâi a reținut răspunsul până la o încercare eșuată ulterioară. A pierdut în fața unui feedback care oferea răspunsul, o explicație și sugestii de autoreglare de la prima încercare, cu .85 puncte la un test de 20 de puncte (SE = .35, p = .044), în timp ce ambele brațe IA au egalat feedbackul fix scris de instructori ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Brațul perdant reținea explicația de care avea nevoie învățăcelul, în timp ce studiile clue-before-correction compară indiciile cu un răspuns gol. Câștigul aparține elaborării, nu reținerii.
 
 ## Eșecul productiv și IA în educație
 

@@ -1,14 +1,14 @@
 ---
 title: 生産的失敗
 created: "2026-10-10T22:45:45-04:00"
-updated: "2026-12-10T19:07:59-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
 technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_of: concepts/productive-failure
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -17,8 +17,12 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -62,6 +66,8 @@ PFの枠組みは、**代理的な失敗**、**解決策の多様性**、**適�
 
 ### 訂正的なフィードバックの役割
 エラーから学ぶことは、学習者が何が間違っていたか、なぜかを理解するのを助けるフィードバックに依存します。手がかりに基づくフィードバックと精緻化されたフィードバック(学習者を訂正へと導くもの)は、単に正しい答えを供給するよりも効果的です——これは、[[feedback|フィードバック]]理論を生産的失敗の設計に、そして[[intelligent-tutoring|AIの個別指導者]]が生徒の誤りにどう応えるべきかに直接結びつける知見です。
+
+**手がかり先行の利点には、手がかりが精緻化を置き換えてしまう境界がある。** マルチメディア原理を学ぶ米国の大学生302人を対象としたランダム化比較で、ヒント先行型の設計は後の失敗した試行まで答えを保留した。それは、最初の試行で答え・説明・自己調整の提案を与えるフィードバックに、20点満点のテストで .85 点差で敗れた（SE = .35, p = .044）。一方、AIの両群は教育者が書いた固定フィードバックと同等だった（[[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]）。負けた群は学習者が必要とする説明を保留していたのに対し、clue-before-correction の研究はヒントを裸の答えと比較している。利得は保留ではなく精緻化に属する。
 
 ## 教育における生産的失敗とAI
 

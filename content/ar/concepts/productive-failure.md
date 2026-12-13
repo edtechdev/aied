@@ -1,7 +1,7 @@
 ---
 title: الفشل المنتج
 created: "2026-10-12T16:20:00-04:00"
-updated: "2026-12-10T21:08:48-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -25,8 +25,12 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*
@@ -70,6 +74,8 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 
 ### دور التغذية الراجعة التصحيحية
 يعتمد التعلّم من الأخطاء على تغذية راجعة تساعد المتعلّمين على رؤية ما كان خاطئًا ولماذا. فالتغذية الراجعة القائمة على الأدلة والإيضاحية (التي تُرشد المتعلّمين إلى التصحيح) أفعل من مجرد تقديم الإجابة الصحيحة — وهي بصيرة تربط نظرية [[feedback|التغذية الراجعة]] اتصالًا مباشرًا بتصميم الفشل المنتج، وبكيف ينبغي لـ[[intelligent-tutoring|مدرّسي الذكاء الاصطناعي]] أن يستجيبوا لأخطاء الطلاب.
+
+**لميزة التلميح أولًا حدٌّ تتولى فيه التلميحات محلَّ التوسُّع في الشرح.** في مقارنة عشوائية شملت 302 طالب جامعي أمريكي يتعلّمون مبدأ الوسائط المتعددة، احتجز تصميم يبدأ بالتلميح الإجابةَ حتى محاولة فاشلة لاحقة. وقد خسر أمام تغذية راجعة قدّمت الإجابة والتفسير واقتراحات التنظيم الذاتي من المحاولة الأولى، بفارق .85 نقطة في اختبار من 20 نقطة (SE = .35, p = .044)، بينما ساوى كلا ذراعَي الذكاء الاصطناعي التغذية الراجعة الثابتة التي كتبها المعلّمون ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). فقد احتجز الذراع الخاسر التفسير الذي يحتاجه المتعلّم، بينما تقارن دراسات الإشارة قبل التصحيح التلميحات بإجابة مجرّدة. والكسب يعود إلى التوسّع في الشرح لا إلى الاحتجاز.
 
 ## الفشل المنتج والذكاء الاصطناعي في التعليم
 

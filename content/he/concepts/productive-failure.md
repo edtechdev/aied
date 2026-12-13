@@ -1,7 +1,7 @@
 ---
 title: כישלון פרודוקטיבי
 created: "2026-10-12T19:30:00-04:00"
-updated: "2026-12-10T18:28:27-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -25,8 +25,12 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -70,6 +74,8 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 
 ### תפקיד המשוב המתוקן
 למידה משגיאות תלויה במשוב המסייע ללומדים לראות מה היה שגוי ומדוע. משוב מבוסס רמזים ומשוב מורחב (הכוונת הלומדים לתיקון) יעילים יותר מאשר מסירת התשובה הנכונה פשוטה — תובנה המקשרת את תיאוריית [[feedback|המשוב]] ישירות לעיצוב של כישלון פרודוקטיבי, ולצורת התגובה ש[[intelligent-tutoring|מורות AI]] אמורים לתת לטעויות התלמידים.
+
+**ליתרון הרמז תחילה יש גבול שבו הרמזים מחליפים את ההעמקה.** בהשוואה אקראית של 302 סטודנטים בארצות הברית שלמדו את עקרון המולטימדיה, עיצוב שמתחיל ברמז עיכב את התשובה עד ניסיון כושל מאוחר יותר. הוא הפסיד למשוב שנתן בניסיון הראשון את התשובה, הסבר והצעות לוויסות עצמי, ב-.85 נקודות במבחן בן 20 נקודות (SE = .35, p = .044), בעוד שני זרועות ה-AI השתוו למשוב הקבוע שנכתב בידי מורים ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). הזרוע המפסידה עיכבה את ההסבר שהלומד היה זקוק לו, ואילו מחקרי clue-before-correction משווים רמזים לתשובה חשופה. הרווח שייך להעמקה ולא לעיכוב.
 
 ## כישלון פרודוקטיבי ו-AI בחינוך
 

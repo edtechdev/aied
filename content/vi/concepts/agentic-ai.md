@@ -4,7 +4,7 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: "AI tác tử (Agentic AI)"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-12-12T18:02:37-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -15,12 +15,16 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 translation_of: "concepts/agentic-ai"
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-30"
@@ -93,6 +97,7 @@ Một tổng quan PRISMA trên 22 nghiên cứu cho thấy các tác tử AI tro
 Các kiến trúc tác tử mua được độ bao phủ với một chi phí đo lường được về độ chính xác. Trên bộ đánh giá chuẩn của [[nkrumah-ai-skill-extraction-engineering-2026|Nkrumah và cộng sự (2026)]] gồm 926 mẫu tin tuyển dụng và 1,696 kỹ năng chuẩn vàng, một tác tử ReAct có công cụ tra cứu ESCO dẫn đầu về độ phủ nâng cao ở 89.7%, so với 83.7% của cấu hình sinh tạo tốt nhất và 49.1% của mô hình embedding tốt nhất. Độ chính xác của nó là 22.7%, để F1 ở 36.3%, thấp hơn Gemini 2.5 Flash được đặt nền trên công cụ ở 51.6%, và nó chạy khoảng 16 giây mỗi mẫu. Độ phủ là thước đo đúng khi một cố vấn con người lọc danh sách; đầu ra không qua trung gian cần đến phương án được đặt nền.
 
 - **Các tác tử web như những người đánh giá trải nghiệm học tập:** một tác tử web tự chủ duy nhất "mô tả" điều hướng một [[learning-design|bài học]] trực tuyến như một sinh viên — [[ai-web-agents-lesson-design-2025|Wang, Mitchell & Piech (2025)]] — tạo ra một mô tả đủ phong phú để dự báo việc sinh viên bỏ học và cho nhà thiết kế phản hồi có thể hành động trước khi người học thật tham gia, vượt qua cả một nhóm mô phỏng đầy đủ và mọi đường cơ sở trên một khóa CS1 toàn cầu. Điều này định vị việc đánh giá bằng tác tử (một tác tử như một nhà phê bình thay thế cho một trải nghiệm học tập) như một cách sử dụng AI tác tử riêng biệt, chi phí thấp, song song với các tác tử dạy hoặc thiết kế.
+- **Một tác tử web có thể học một ngữ cảnh mà không học điều gì được tính là bằng chứng.** DiscoAgent đã duyệt sáu môi trường học tập, trả lời đúng 92.6% các câu hỏi ngữ cảnh do chuyên gia tuyển chọn và viết các bản triển khai chỉ báo cho những cấu trúc lý thuyết — vậy mà 58% chỉ báo gắn với cấu trúc của nó làm dấy lên lo ngại về độ trung thực của bằng chứng, và các chuyên gia tin vào mã của nó (3.6 đến 4.2) hơn là những đánh giá về cấu trúc (3.2 đến 3.1) ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). Khám phá giao diện mua được hiểu biết về ngữ cảnh; việc quyết định dấu vết nào tạo thành bằng chứng hợp lệ cho một cấu trúc là một vấn đề riêng, ở phía hiệu lực, mà khám phá không cung cấp.
 
 ### Các hệ thống đa tác tử
 

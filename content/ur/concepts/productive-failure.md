@@ -7,9 +7,9 @@ pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, me
 technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
-updated: "2026-12-10T22:58:17-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_of: "concepts/productive-failure"
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -21,8 +21,12 @@ ai_assist:
     role: translation
     date: "2026-11-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -66,6 +70,8 @@ PF فریم ورک کو متعلقہ ڈیزائنوں کے ذریعے بڑھای
 
 ### اصلاحی فیڈبیک کا کردار
 خطاؤں سے سیکھنا ایسے فیڈبیک پر منحصر ہے جو سیکھنے والوں کو دکھائے کہ کیا غلط تھا اور کیوں۔ اشارے پر مبنی اور تفصیلی فیڈبیک (جو سیکھنے والوں کو اصلاح تک لے جاتا ہے) محض درست جواب دے دینے سے زیادہ مؤثر ہے — یہ بصیرت [[feedback|فیڈبیک]] کے نظریے کو براہِ راست پیداواری ناکامی کے ڈیزائن سے، اور اِس سے جوڑتی ہے کہ [[intelligent-tutoring|AI ٹیوٹرز]] کو طلبہ کی غلطیوں پر کیسا ردِعمل دینا چاہیے۔
+
+**اشارہ پہلے کی برتری کی ایک حد ہے جہاں اشارے تفصیل کی جگہ لے لیتے ہیں۔** ملٹی میڈیا اصول سیکھنے والے 302 امریکی یونیورسٹی طلبہ کے بے ترتیب موازنے میں، اشارہ پہلے والا ڈیزائن جواب کو بعد کی ناکام کوشش تک روکے رکھتا تھا۔ یہ ایسے فیڈبیک سے ہار گیا جو پہلی کوشش ہی میں جواب، وضاحت اور خود ضابطگی کی تجاویز دیتا تھا، 20 نمبر کے امتحان میں .85 نمبر کے فرق سے (SE = .35, p = .044)، جبکہ AI کے دونوں بازو اساتذہ کے لکھے مستقل فیڈبیک کے برابر رہے ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]])۔ ہارنے والا بازو وہ وضاحت روکے رکھتا تھا جس کی سیکھنے والے کو ضرورت تھی، جبکہ clue-before-correction مطالعات اشاروں کا موازنہ ننگے جواب سے کرتے ہیں۔ یہ فائدہ تفصیل کا ہے، روکنے کا نہیں۔
 
 ## پیداواری ناکامی اور تعلیم میں AI
 

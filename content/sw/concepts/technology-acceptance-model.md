@@ -1,7 +1,7 @@
 ---
 title: Miundo ya Kupokea Teknolojia
 created: "2026-10-13T06:30:00-04:00"
-updated: "2026-12-12T21:54:53-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-12T18:25:00-05:00"
+source_updated: "2026-12-13T08:07:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -22,8 +22,12 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026, mahande-multidimensional-ai-literacy-tam-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -138,6 +142,10 @@ Kipimo cha upitishaji kinaweza kutoshea vizuri na kuwa tupu ya tokeo ambalo lina
 Dai la karatasi kuhusu udhibiti wa uzoefu ni dhaifu kuliko masimulizi yake — thamani kadhaa za p za tofauti za makundi katika jedwali lake yenyewe zinapita vizingiti vya kawaida — na muundo wa sehemu-mbali hauwezi kusema kama uwezo binafsi na uaminifu huzalisha matumizi au matumizi huyazalisha. Kwa familia ya mifano, nyongeza muhimu si mgawo mwingine wa njia bali ukumbusho kwamba upitishaji unaweza kuendeshwa na kujiamini kwa mwanafunzi na mazoea ya data ya taasisi, si kwa manufaa yanayohisiwa peke yake.
 
 **Mgawo uliounganishwa unaweza usieleze kundi lolote.** Katika dodoso la wanafunzi na wafanyakazi 605 katika vyuo vikuu sita vya Vietnam, waliogawanywa katika mawasiliano, uhandisi na uchumi, utafiti uliokadiria mfano huu kwanza kwa pamoja kisha kwa kila fani uligundua kwamba toleo la pamoja lilificha muundo ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu na wenzake, 2026]]). Manufaa yanayohisiwa hayakuwa na umuhimu katika toleo la pamoja na yalitoka −0.012 katika mawasiliano hadi 0.344 katika uchumi. Hatari inayohisiwa pia haikuwa na umuhimu katika toleo la pamoja na ilitoka −0.037 katika uchumi hadi 0.214 katika uhandisi. Ushawishi wa kijamii ulitawala katika mawasiliano kwa 0.491, ulikuwa mdogo katika uchumi kwa 0.276 na haukuwa na umuhimu katika uhandisi kwa 0.170. Waandishi wanasoma kadirio la pamoja kama wastani wa uzito wa taratibu zisizofanana. Pia wanatumia upimaji wa kutobadilika kama lango badala ya urasmi: muundo mmoja ulibainika kutoweza kulinganishwa katika jozi mbili kati ya tatu za fani, hivyo tofauti zake zilizoonekana kubwa ziliwekwa kando. Hoja yao ya kimetodolojia iliyo kali zaidi ni kwamba utabiri wa kutosha haitoi ruhusa kwa dai la kimaudhui, kwa kuwa mfano wa pamoja ulitabiri kwa kiwango kinachokubalika huku haukubaliane na fani yoyote kati ya tatu.
+
+**Uwezo wa mwanafunzi unaweza kuingia kama kijenzi kimoja kabla ya imani.** Sehemu kubwa ya nyongeza za upande wa mwanafunzi huongeza kigeugeu tofauti kando ya vijenzi vya TAM. Utafiti wa wanafunzi 528 katika vyuo vikuu vitatu vya Indonesia badala yake ulijaribu kama vipimo vinne vya ujuzi wa AI hufanya kazi kama uwezo mmoja wa kiakisi wa ngazi ya juu kabla ya tathmini zote tatu ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande na wenzake (2026)]]). Ufahamu, stadi za matumizi, uelewa makini na ufahamu wa maadili hupakia kati ya .860 na .884 kwenye kijenzi kimoja katika PLS-SEM ya hatua mbili zisizounganishwa. Uwezo huo wa pamoja ulihusishwa kwa nguvu zaidi na urahisi wa matumizi unaohisiwa (β = .777, f² = 1.519), kisha manufaa (.406, f² = .182) na mtazamo (.276, f² = .062).
+
+Ndani ya mnyororo wa TAM, mtazamo ulibeba njia ya moja kwa moja kuelekea nia (.510, f² = .333) wakati manufaa yalibakiza njia ndogo tu ya moja kwa moja (.110, p = .028, f² = .013). Waandishi wanasoma hilo kama wanafunzi wanaoona kifaa kina manufaa na bado hawapangi matumizi ya kawaida wakati kanuni za tathmini na faragha zikiwa wazi. Njia ya urahisi pia ni udhaifu wa utafiti: uwiano wake wa heterotrait-monotrait kati ya ujuzi na urahisi ulikuwa .880, vijenzi vyote viwili vilitoka katika kifaa kimoja cha kujiripoti kwenye kikao kimoja, na ni kazi ya muda mrefu au inayotegemea utendaji pekee inayoweza kutenganisha uwezo na tofauti ya pamoja ya mbinu. Karatasi ni preprint, na migawo yake ni mahusiano ya wakati mmoja, si athari.
 
 ## Dhana Potofu za Kawaida
 

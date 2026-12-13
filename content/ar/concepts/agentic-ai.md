@@ -12,11 +12,15 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-11T16:40:00-05:00"
-updated: "2026-12-12T16:41:57-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-29"
@@ -34,7 +38,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 ---
@@ -106,6 +110,7 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 تشتري البنى الوكيلية تغطيةً بكلفة قابلة للقياس في الدقة. ففي [[nkrumah-ai-skill-extraction-engineering-2026|معيار Nkrumah et al. (2026)]] المكوّن من 926 عيّنة إعلان وظيفة و1,696 مهارة معيارية ذهبية، قاد وكيل ReAct مزوّد بأداة بحث في ESCO الاستدعاء المعزَّز بنسبة 89.7%، مقابل 83.7% لأفضل تهيئة توليدية و49.1% لأفضل نموذج تضمين. وكانت دقته 22.7%، فبقي F1 عند 36.3%، دون Gemini 2.5 Flash المسنود بأداة عند 51.6%، وعمل بنحو 16 ثانية للعيّنة. فالاستدعاء هو المقياس الصحيح حين يشذّب مستشار بشري القائمة؛ والمخرَج غير المتوسط يحتاج البديل المسنود.
 
 - **وكلاء الويب كمُقوّمين لتجربة التعلّم:** ينتج وكيل ويب «وصفي» مستقل واحد يتنقّل في [[learning-design|درس]] على الإنترنت كما يفعل الطالب — [[ai-web-agents-lesson-design-2025|Wang وMitchell وPiech (2025)]] — وصفًا غنيًّا بما يكفي للتنبّؤ بتسرّب الطلاب ومنح المصمّم تغذية راجعة قابلة للتنفيذ قبل أن يتعامل المتعلّمون الحقيقيون، متفوّقًا على مجموعة محاكاة كاملة وعلى كل خطوط الأساس في مقرر CS1 عالمي. وهذا يضع التقويم الوكيلي (الوكيل ناقد بديل لتجربة تعلّم) استخدامًا مميّزًا ومنخفض الكلفة للذكاء الاصطناعي الوكيلي إلى جانب الوكلاء الذين يدرّسون أو يصمّمون.
+- **يمكن لوكيل ويب أن يتعلم سياقًا دون أن يتعلم ما يُعدّ دليلًا.** تصفّح DiscoAgent ستة بيئات تعلّم، وأجاب إجابة صحيحة عن 92.6% من أسئلة السياق التي أعدّها الخبراء، وكتب تطبيقات مؤشرات للبنى النظرية — ومع ذلك أثار 58% من مؤشراته المرتبطة بالبنى قلقًا بشأن أمانة الأدلة، ووثق الخبراء بشفرته (من 3.6 إلى 4.2) أكثر من أحكامه على البنى (من 3.2 إلى 3.1) ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). استكشاف الواجهة يشتري معرفة بالسياق؛ أما تحديد أيّ الآثار تُعدّ دليلًا صالحًا على بنية فهي مشكلة منفصلة على جانب الصدق، لا يوفّرها الاستكشاف.
 
 ### أنظمة الوكلاء المتعددين
 

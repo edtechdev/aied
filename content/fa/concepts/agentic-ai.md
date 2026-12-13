@@ -4,9 +4,9 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: "هوش مصنوعی عاملیتی (Agentic AI)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-12T16:36:29-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_of: "concepts/agentic-ai"
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
@@ -18,9 +18,13 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-05"
@@ -95,6 +99,7 @@ Muhammad و Maliki ([[muhammad-maliki-agentic-learning-human-ai-collaboration-20
 معماری‌های عاملیتی پوشش را با هزینه‌ای قابل اندازه‌گیری در دقت می‌خرند. در محک [[nkrumah-ai-skill-extraction-engineering-2026|Nkrumah et al. (2026)]] با 926 نمونهٔ آگهی شغلی و 1,696 مهارت استاندارد طلایی، یک عامل ReAct با ابزار جست‌وجوی ESCO در بازخوانی تقویت‌شده با 89.7% پیشتاز بود، در برابر 83.7% برای بهترین پیکربندی مولد و 49.1% برای بهترین مدل تعبیه‌سازی. دقت آن 22.7% بود و F1 را در 36.3% می‌گذاشت، پایین‌تر از Gemini 2.5 Flash مبتنی بر ابزار با 51.6%، و حدود 16 ثانیه برای هر نمونه اجرا می‌شد. وقتی مشاور انسانی فهرست را هرس می‌کند، بازخوانی معیار درست است؛ خروجی بی‌واسطه به گزینهٔ مبتنی بر ابزار نیاز دارد.
 
 - **عامل‌های وب به‌عنوان ارزشیاب تجربهٔ یادگیری:** یک عامل وب خودمختار «توصیف‌گر» که همچون دانشجو در یک [[learning-design|درس]] آنلاین پیمایش می‌کند — [[ai-web-agents-lesson-design-2025|Wang, Mitchell & Piech (2025)]] — توصیفی به‌قدر کافی غنی تولید می‌کند که ترک تحصیل دانشجو را پیش‌بینی کند و پیش از ورود یادگیرندگان واقعی به طراح بازخورد کنش‌پذیر بدهد، و در یک درس جهانی CS1 از یک هم‌گروه شبیه‌سازی‌شدهٔ کامل و همهٔ مبناها بهتر عمل می‌کند. این ارزشیابی عاملیتی (عاملی به‌عنوان منتقد جانشین یک تجربهٔ یادگیری) را به‌عنوان کاربردی متمایز و کم‌هزینه از AI عاملیتی، در کنار عامل‌هایی که آموزش می‌دهند یا طراحی می‌کنند، قرار می‌دهد.
+- **یک عامل وب می‌تواند یک بافت را بیاموزد بی‌آنکه بیاموزد چه چیزی شاهد به شمار می‌آید.** DiscoAgent شش محیط یادگیری را گشت، به 92.6% پرسش‌های بافتی گردآوری‌شده به دست متخصصان درست پاسخ داد و پیاده‌سازی‌هایی از شاخص‌ها برای سازه‌های نظری نوشت — با این حال 58% از شاخص‌های مرتبط با سازه‌هایش دغدغه‌ای درباره وفاداری شواهد برانگیخت، و متخصصان بیش از داوری‌هایش درباره سازه‌ها (از 3.2 تا 3.1) به کدش (از 3.6 تا 4.2) اعتماد کردند ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). کاوش در رابط، دانش بافت را می‌خرد؛ تصمیم درباره اینکه کدام ردها شاهد معتبر یک سازه را می‌سازند مسئله‌ای جداست در سمت روایی، که کاوش آن را فراهم نمی‌کند.
 
 ### سامانه‌های چندعاملی
 

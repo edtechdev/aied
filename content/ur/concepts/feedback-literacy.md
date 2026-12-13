@@ -10,9 +10,9 @@ pedagogy: [self-regulated-learning]
 assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessment, peer-assessment]
 discipline: [writing education]
 confidence: high
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_of: "concepts/feedback-literacy"
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -24,8 +24,12 @@ ai_assist:
     role: translation
     date: "2026-11-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -59,6 +63,8 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 ## تحقیق میں فیڈبیک لیٹریسی کیسے ظاہر ہوتی ہے
 
 - **فیڈبیک لیٹریسی بطور AI فیڈبیک کی قدر کا اعتدال کنندہ:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] دکھاتے ہیں کہ فیڈبیک لیٹریسی ChatGPT کی قبولیت اور [[self-regulated-learning|خود ضابطگی والی سیکھنا]] کے درمیان رشتے میں اعتدال پیدا کرتی ہے: زیادہ مضبوط لیٹریسی والے طلبہ AI فیڈبیک سے زیادہ خود ضابطگی کا فائدہ محسوس کرتے ہیں، جبکہ کمزور لیٹریسی والے طلبہ میں اثرات کم سے کم یا منفی بھی ([[cognitive-offloading|حد سے زیادہ انحصار]]) ہوتے ہیں۔ فیڈبیک لیٹریسی اس بات کی شرط ہے کہ طلبہ AI فیڈبیک کو "سمجھ" سکیں۔
+
+- **AI بمقابلہ انسان کا موازنہ لیٹریسی کے ساتھ الٹ سکتا ہے۔** ایک مستحکم انسانی بنیادی خط کے مقابلے میں، کمزور لیٹریسی والے سیکھنے والوں کو اساتذہ کے لکھے تبصروں کی نسبت AI فیڈبیک سے زیادہ فائدہ ہوا، جبکہ اوسط لیٹریسی پر شرائط برابر تھیں ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]])۔ لیٹریسی کے ساتھ دونوں تفاعل منفی تھے: فوری جواب مع وضاحت کے لیے B = -2.72, SE = 1.09, p = .013، اور اشارہ پہلے کی تہہ بندی کے لیے B = -2.10, SE = 0.96, p = .029۔ یہ [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] کے برعکس ہے، جو پاتے ہیں کہ مضبوط لیٹریسی AI سے زیادہ فائدے کی پیش گوئی کرتی ہے۔ دونوں اُس وقت ہم آہنگ ہو جاتے ہیں جب موازنے کا نام لیا جائے: مینڈوزا صرف AI سے فائدہ ناپتے ہیں، کاؤ AI کو انسانی متبادل کے مقابل ناپتے ہیں۔ اعتبار معمولی تھا (11 اشیاء، α = .62)، لہٰذا تفاعل صرف اشارتی ہیں۔
 
 - **فیڈبیک لیٹریسی بطور GenAI استعمال سے تنقیدی سوچ تک راستہ:** 421 چینی [[undergraduate-education|انڈرگریجویٹس]] میں GenAI استعمال کا [[self-report-measures|خود اطلاعی]] تنقیدی سوچ سے رشتہ تقریباً مکمل طور پر GenAI فیڈبیک لیٹریسی کے ذریعے چلا (β=0.185، کل اثر کا 71.98%)، اور یہ راستہ غور و فکر کے بڑھنے کے ساتھ مضبوط ہوا (اعتدال شدہ واسطے کا اشاریہ = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]])۔
 

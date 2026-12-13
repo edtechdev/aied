@@ -1,7 +1,7 @@
 ---
 title: Kushindwa kwa Zao (Productive Failure)
 created: "2026-10-13T06:05:00-04:00"
-updated: "2026-12-10T22:25:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -21,8 +21,12 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -66,6 +70,8 @@ Tofauti muhimu: **makosa** (mistakes) kwa kawaida ni telezi au kupotea kwa muda 
 
 ### Jukumu la maoni ya kusahihisha
 Kujifunza kutoka kwa makosa makubwa kunategemea maoni yanayowasaidia wanafunzi kuona kilichokuwa kibaya na kwa nini. Maoni ya vidokezo na ya kina (yanayowaongoza wanafunzi kuelekea marekebisho) yana ufanisi zaidi kuliko kutoa tu jibu sahihi — ufahamu unaounganisha nadhari ya [[feedback|maoni]] moja kwa moja na kubuni ya kushindwa kwa zao, na jinsi [[intelligent-tutoring|wataalam wa AI]] wanavyopaswa kuitikia makosa ya wanafunzi.
+
+**Faida ya kidokezo kwanza ina mpaka ambapo vidokezo huchukua nafasi ya ufafanuzi.** Katika ulinganisho wa nasibu wa wanafunzi 302 wa chuo kikuu nchini Marekani wanaojifunza kanuni ya Multimedia, muundo wa kidokezo kwanza ulizuia jibu hadi jaribio lililofuata lililoshindwa. Ulipoteza kwa maoni yaliyotoa jibu, maelezo na mapendekezo ya kujidhibiti katika jaribio la kwanza, kwa .85 alama katika mtihani wa alama 20 (SE = .35, p = .044), ilhali mikono yote miwili ya AI ililingana na maoni thabiti yaliyoandikwa na walimu ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Mkono ulioshindwa ulizuia maelezo ambayo mwanafunzi aliyajitaji, wakati tafiti za clue-before-correction hulinganisha vidokezo na jibu tupu. Faida ni ya ufafanuzi, si ya kuzuia.
 
 ## Kushindwa kwa zao na AI katika elimu
 

@@ -1,7 +1,7 @@
 ---
 title: איכות המשוב של בינה מלאכותית
 created: "2026-10-12T21:29:00-04:00"
-updated: "2026-12-10T18:28:27-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop]
@@ -12,7 +12,7 @@ assessment: [ai-feedback-quality, automated-assessment, feedback, formative-asse
 confidence: high
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T08:06:30-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -35,8 +35,12 @@ ai_assist:
     role: translation
     date: "2026-11-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, formative-assessment, automated-assessment, feedback, ai-literacy, cognitive-offloading, bias-mitigation, automated-essay-scoring, assessment-validity, writing-education, higher-ed, teacher-role, feedback-literacy, ai-sycophancy, trust-calibration]
-connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026, wells-ai-assessment-partner-administrative-services-2026, jin-feedback-engagement-ideation-support-2026]
+connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026, wells-ai-assessment-partner-administrative-services-2026, jin-feedback-engagement-ideation-support-2026, cao-one-layer-two-layer-ai-feedback-2026]
 connected_resources: [my-essay-feedback]
 ---
 
@@ -389,6 +393,8 @@ connected_resources: [my-essay-feedback]
   הכיסוי וההתאמה ההתפלגותית הם אותות-איכות נבדלים
   ([[llm-feedback-focus-adaptivity-student-writing-2026|אלמוסה ושות' (2026)]]).
 - **המבנה נשא את הרווח, לא המודל.** ארבעה שלבים — עידוד, חקירה, חידוד מחדש, וגיבוש — הניבו יתרון של 5.64 נקודות בחשיבה ביקורתית על פני הערות מדריך בקורס מדע-נתונים ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**טענות השוויון מוגבלות על ידי האופן שבו נבנה בסיס ההשוואה האנושי.** דיווח שלפיו משוב של בינה מלאכותית השווה למשוב אנושי אומר מעט כל עוד לא מפורטת הזרוע האנושית. בהשוואה אקראית של 302 סטודנטים, המצב האנושי כלל משוב הסברי שנכתב על ידי מחנכים בתוספת קישור לחפיסת השקופיות כולה ([[cao-one-layer-two-layer-ai-feedback-2026|Cao ואח' (2026)]]). שתי זרועות הבינה המלאכותית שליפו את השקופית המסופרת שענתה לתשובה הממשית של הלומד, ושתיהן לא היו ניתנות להבחנה סטטיסטית מהזרוע האנושית (B = .35, p = .343 ו-B = -.50, p = .187). שוויון מול טקסט קבוע הוא המספר שמשנה בקורס גדול שאינו יכול לקרוא עבודות אישיות. זה אינו שוויון עם מורה שמגיב לסטודנט, וחלק ממה שהשווה לבסיס ההשוואה היה יכולת שליפה שלבסיס ההשוואה מעולם לא הייתה.
 
 אחריותיות היא ממד נפרד: משוב שאף מחנך אינו יכול להסביר או להגן עליו מסמן דילול חינוכי, בלי קשר לדיוקו (Zagami, 2026). תהליך משוב בר-הגנה זקוק אפוא לאדם בשם שיכול לערוב לשיפוט, ולא רק למודל שהפיק אותו ([[zagami-connection-requires-refusal-2026|Zagami, 2026]]).
 

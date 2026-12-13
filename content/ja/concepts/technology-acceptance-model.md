@@ -1,7 +1,7 @@
 ---
 title: 技術受容モデル
 created: "2026-10-10T22:54:32-04:00"
-updated: "2026-12-12T21:57:18-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -9,7 +9,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
-source_updated: "2026-12-12T18:25:00-05:00"
+source_updated: "2026-12-13T08:07:00-05:00"
 translation_of: concepts/technology-acceptance-model
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -22,8 +22,12 @@ ai_assist:
     role: translation
     date: "2026-10-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026, mahande-multidimensional-ai-literacy-tam-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -134,6 +138,10 @@ TAMの認知的焦点は、AI使用の感情的・関係的次元も捉えきれ
 論文の経験による調整の主張は、その語りよりも弱い——自身の表にあるいくつかの群間差の p 値は慣例的なしきい値を超えている——そして横断的な設計は、効力感と信頼が使用を生むのか、使用がそれらを生むのかを区別できない。このモデル群にとって有用な追加は、もう一つの経路係数ではなく、採用が知覚された有用性だけでなく、学習者の自信と機関のデータ慣行によっても駆動されうるという注意である。
 
 **プールした係数は、どの集団も記述していないことがある。** ベトナムの6大学の学生と職員605名を対象に、コミュニケーション、工学、経済の3分野に分けてこのモデルを推定した研究は、まずプールし、次に分野別に推定したところ、プールした版が構造を隠していたことを見出しました（[[lu-genai-acceptance-disciplinary-contexts-2026|Lu ら、2026]]）。知覚された有用性はプール時には有意でなく、コミュニケーションの -0.012 から経済の 0.344 まで幅がありました。知覚されたリスクもプール時には有意でなく、経済の -0.037 から工学の 0.214 まで幅がありました。社会的影響はコミュニケーションで 0.491 と支配的で、経済では 0.276 とより小さく、工学では 0.170 で有意ではありませんでした。著者らはプールした推定を、似ていない機構の重み付き平均として読み解いています。また彼らは不変性の検定を、形式を整えるための手続きではなく関門として用います。ある構成概念は3つの分野対のうち2つで比較不能であることが示され、その見かけ上大きな差は脇に置かれました。最も鋭い方法論上の指摘は、十分な予測が実質的な主張を許すわけではないということで、プールしたモデルは許容できる水準で予測しながら、3分野のいずれにも当てはまっていませんでした。
+
+**学習者の能力は、信念の上流に一つの構成概念として入りうる。** 学習者側の拡張の多くは、TAMの構成概念の横に別の変数を加える。3つのインドネシアの大学の学生528人を対象とした調査は、代わりに、AIリテラシーの4つの次元が3つすべての評価の手前に一つの反射的な高次能力として振る舞うかどうかを検証した（[[mahande-multidimensional-ai-literacy-tam-2026|Mahande ら（2026）]]）。気づき、使用スキル、批判的理解、倫理的気づきは、非連結の2段階PLS-SEMにおいて単一の構成概念に .860 から .884 の負荷を示す。この共有された能力は、知覚された使いやすさと最も強く関連し（β = .777, f² = 1.519）、次いで有用性（.406, f² = .182）と態度（.276, f² = .062）と関連した。
+
+TAMの連鎖の内部では、態度が意図への直接経路を担い（.510, f² = .333）、有用性は小さな直接経路しか保たなかった（.110, p = .028, f² = .013）。著者らはこれを、道具を有用だと判断しながら、評価規則とプライバシーが未解決のままでは日常的な利用を計画しない学生として読んでいる。使いやすさの経路はこの研究の弱点でもある。リテラシーと使いやすさの間の異特性―単特性比は .880 で、両方の構成概念は一度の調査で単一の自己報告尺度から得られており、能力を共通方法分散から分離できるのは縦断的またはパフォーマンスに基づく研究だけである。本論文はプレプリントであり、その係数は効果ではなく横断的な関連である。
 
 ## よくある誤解
 

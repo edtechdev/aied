@@ -1,9 +1,9 @@
 ---
 title: Alfabetizarea în feedback
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:13:48-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_of: "concepts/feedback-literacy"
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
@@ -15,12 +15,16 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
     agent: hermes-agent
 ---
 
@@ -55,6 +59,8 @@ Alfabetizarea în feedback este încadrată pe scară largă ca un set de capaci
 ## Cum apare alfabetizarea în feedback în cercetare
 
 - **Alfabetizarea în feedback ca moderator al valorii feedbackului oferit de IA:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] arată că alfabetizarea în feedback modulează legătura dintre acceptarea ChatGPT și [[self-regulated-learning|învățarea autoreglată]]: studenții cu o alfabetizare mai puternică percep un beneficiu mai mare pentru învățarea autoreglată din feedbackul oferit de IA, în timp ce studenții cu o alfabetizare mai slabă arată efecte minime sau chiar negative ([[cognitive-offloading|supra-dependență]]). Alfabetizarea în feedback este o condiție-limită pentru ca studenții să poată „descifra sensul” feedbackului oferit de IA.
+
+- **Comparația dintre IA și om poate să se inverseze odată cu alfabetizarea.** Față de o bază umană fixă, învățăceii cu alfabetizare mai slabă au câștigat mai mult din feedbackul oferit de IA decât din comentariile scrise de instructori, în timp ce condițiile au fost echivalente la o alfabetizare medie ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Ambele interacțiuni cu alfabetizarea au fost negative: B = -2.72, SE = 1.09, p = .013 pentru răspunsul imediat însoțit de explicație și B = -2.10, SE = 0.96, p = .029 pentru stratificarea cu indiciu mai întâi. Aceasta merge în direcția opusă față de [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], care constată că o alfabetizare mai puternică prezice un beneficiu mai mare din IA. Cele două sunt compatibile odată ce comparația este numită: Mendoza măsoară beneficiul IA singure, Cao măsoară IA față de o alternativă umană. Fiabilitatea a fost modestă (11 itemi, α = .62), așa că interacțiunile sunt orientative.
 
 - **Alfabetizarea în feedback ca traseu de la folosirea IA generative la gândirea critică:** la 421 de [[undergraduate-education|studenți]] chinezi, asocierea dintre folosirea IA generative și gândirea critică [[self-report-measures|autodeclarată]] a trecut aproape în întregime prin alfabetizarea în feedback privind IA generativă (β=0,185, 71,98% din efectul total), iar acel traseu s-a întărit pe măsură ce gândirea reflexivă a crescut (indicele de mediere moderată = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 

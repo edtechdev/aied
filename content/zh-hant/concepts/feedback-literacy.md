@@ -1,15 +1,19 @@
 ---
 title: 回饋素養
 created: "2026-12-09T04:20:46-05:00"
-updated: "2026-12-09T04:20:46-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_of: "concepts/feedback-literacy"
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-12-09"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
     agent: hermes-agent
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
@@ -21,7 +25,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -54,6 +58,8 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 ## 研究中的回饋素養
 
 - **回饋素養作為 AI 回饋價值的調節變項：** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] 顯示，回饋素養調節 ChatGPT 接受度與[[self-regulated-learning|自我調節學習]]之間的關聯：素養較強的學生從 AI 回饋中感知到更大的 SRL 效益，素養較弱的學生則效果有限、甚至為負（[[cognitive-offloading|過度依賴]]）。回饋素養是學生能否「理解」AI 回饋的邊界條件。
+
+- **AI 與人的比較會隨回饋素養而反轉。** 相較於固定的人類基準，回饋素養較弱的學習者從 AI 回饋得到的收益多於教育者撰寫的評語，而在平均素養水準上兩種條件相當（[[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]）。兩個素養交互項皆為負：立即給出答案加解釋為 B = -2.72，SE = 1.09，p = .013；提示優先的分層為 B = -2.10，SE = 0.96，p = .029。這與[[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]]的發現相反——他們認為素養越強，從 AI 獲益越多。一旦點明比較對象，兩者便可相容：Mendoza 只測量從 AI 獲得的收益，Cao 則測量 AI 相對於人類替代方案的收益。信度偏低（11 個題項，α = .62），因此這些交互項僅具提示性。
 
 - **回饋素養作為從 GenAI 使用到批判性思考的路徑：** 在 421 位中國[[undergraduate-education|大學部學生]]中，GenAI 使用與[[self-report-measures|自陳]]批判性思考的關聯幾乎完全透過 GenAI 回饋素養（β=0.185，佔總效果的 71.98%），且該路徑隨反思性思考上升而增強（調節式中介指數 = 0.030）（[[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]）。
 

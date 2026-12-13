@@ -1,7 +1,7 @@
 ---
 title: 생산적 실패
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-10T19:06:17-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -17,8 +17,12 @@ ai_assist:
     role: translation
     date: "2026-10-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -62,6 +66,8 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 
 ### 교정적 피드백의 역할
 오류로부터의 학습은 학습자가 무엇이 잘못되었고 왜 그런지를 볼 수 있게 하는 피드백에 의존합니다. 정답을 그냥 제시하는 것보다 학습자를 정정으로 이끄는 단서 기반 및 정교화 피드백이 더 효과적입니다. 이 통찰은 [[feedback|피드백]] 이론을 생산적 실패 설계와, [[intelligent-tutoring|AI 튜터]]가 학생의 실수에 응답하는 방식에 직접 연결합니다.
+
+**힌트 우선의 이점에는 힌트가 정교화를 대체하는 경계가 있다.** 멀티미디어 원리를 배우는 미국 대학생 302명을 대상으로 한 무작위 비교에서, 힌트 우선 설계는 이후의 실패한 시도까지 답을 보류했다. 이 설계는 첫 시도에서 답, 설명, 자기조절 제안을 제공하는 피드백에 20점 만점 시험에서 .85점 차로 졌으며(SE = .35, p = .044), 두 AI 군은 교육자가 작성한 고정 피드백과 동등했다([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). 진 군은 학습자에게 필요한 설명을 보류한 반면, clue-before-correction 연구는 힌트를 아무 설명 없는 답과 비교한다. 이득은 보류가 아니라 정교화에 속한다.
 
 ## 교육에서의 생산적 실패와 AI
 

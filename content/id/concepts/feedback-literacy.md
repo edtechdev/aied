@@ -11,16 +11,20 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
-updated: "2026-12-10T20:05:02-05:00"
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
+updated: "2026-12-13T09:30:00-05:00"
 translation_of: "concepts/feedback-literacy"
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
     agent: hermes-agent
 ---
 
@@ -55,6 +59,8 @@ Literasi umpan balik umumnya dibingkai sebagai seperangkat kapabilitas yang sali
 ## Bagaimana literasi umpan balik muncul dalam penelitian
 
 - **Literasi umpan balik sebagai moderator nilai umpan balik AI:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] menunjukkan bahwa literasi umpan balik memoderasi kaitan antara penerimaan ChatGPT dan [[self-regulated-learning|regulasi diri]]: siswa berliterasi lebih kuat mempersepsikan manfaat regulasi diri yang lebih besar dari umpan balik AI, sementara siswa berliterasi lemah menunjukkan efek minimal atau bahkan negatif ([[cognitive-offloading|Ketergantungan Berlebih]]). Literasi umpan balik adalah syarat batas bagi apakah siswa dapat "memaknai" umpan balik AI.
+
+- **Perbandingan AI versus manusia dapat berbalik dengan literasi.** Dibandingkan dengan garis dasar manusia yang tetap, pelajar dengan literasi lebih lemah memperoleh lebih banyak manfaat dari umpan balik AI daripada dari komentar yang ditulis pendidik, sementara pada literasi rata-rata kedua kondisi setara ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Kedua interaksi dengan literasi bernilai negatif: B = -2.72, SE = 1.09, p = .013 untuk jawaban langsung disertai penjelasan dan B = -2.10, SE = 0.96, p = .029 untuk pelapisan dengan petunjuk lebih dahulu. Ini berlawanan dengan [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], yang menemukan bahwa literasi lebih kuat memprediksi manfaat lebih besar dari AI. Keduanya sejalan begitu perbandingannya disebutkan: Mendoza mengukur manfaat dari AI saja, Cao mengukur AI terhadap alternatif manusia. Reliabilitasnya sederhana (11 butir, α = .62), jadi interaksinya bersifat indikatif.
 
 - **Literasi umpan balik sebagai jalur dari penggunaan GenAI ke berpikir kritis:** pada 421 [[undergraduate-education|mahasiswa sarjana]] Tiongkok, kaitan penggunaan GenAI dengan [[self-report-measures|pikiran kritis yang dilaporkan sendiri]] hampir seluruhnya melewati literasi umpan balik GenAI (β=0,185; 71,98% dari efek total), dan jalur itu menguat seiring naiknya berpikir reflektif (indeks mediasi termoderasi = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 

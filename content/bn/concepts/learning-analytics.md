@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষণ বিশ্লেষণ"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-12T20:50:12-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,9 +12,9 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
-connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026, martinez-martinez-valuable-resources-feature-selection-2026]
+connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026, martinez-martinez-valuable-resources-feature-selection-2026, glandorf-discoagent-context-operationalization-2026]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-11-25"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
     agent: hermes-agent
 ---
 
@@ -71,6 +75,8 @@ ai_assist:
 ## শিক্ষণ বিশ্লেষণের চক্র
 
 শিক্ষণ বিশ্লেষণ প্রামাণ্যরূপে একটি চক্র হিসেবে বর্ণিত যা শিক্ষার্থীর কার্যকলাপ দিয়ে শুরু হয় যা তথ্য উৎপাদন করে, যা পরিমাপ ও সূচকে প্রক্রিয়াজাত হয় যা পরে **হস্তক্ষেপে** রূপান্তরিত হয় — এবং হস্তক্ষেপ শিক্ষার্থীর কার্যকলাপে ফিরে গিয়ে চক্রটি বন্ধ করে। হস্তক্ষেপ ধাপটিই বিশ্লেষণকে কেবল পর্যবেক্ষণ বা পূর্বাভাস থেকে আলাদা করে: এটি ছাড়া, বিশ্লেষণ বর্ণনা করে ও চিহ্নিত করে কিন্তু কখনো শিক্ষণ পরিবর্তন করে না। এই চক্রটি বোঝার সংগঠক কাঠামো যে এআই সরঞ্জামগুলো (ড্যাশবোর্ড, প্রতিক্রিয়া জেনারেটর, নির্দেশনামূলক সুপারিশকারী) পাইপলাইনে কোথায় অবস্থান করে এবং কোন ধাপটি স্বয়ংক্রিয় করে।
+
+**সূচকের আগের ধাপ — কোন ট্রেস কোন গঠনকে পরিচালনযোগ্য করে তা নির্ধারণ — অর্পণ করা যায়, কিন্তু রায় নয়।** DiscoAgent নামের একটি LLM এজেন্ট একটি শিক্ষণ পরিবেশ ও তার লগ পরিদর্শন করে, কাজের চাহিদা, স্ক্যাফোল্ড ও ইন্টারফেসের সীমাবদ্ধতা নথিভুক্ত করে, তারপর গঠনের একটি তালিকার জন্য সূচকের স্পেসিফিকেশন ও Python বাস্তবায়ন লেখে ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]])। ছয়টি প্রেক্ষাপটে এবং 1,064 শিক্ষার্থীর মধ্যে এটি বিশেষজ্ঞ-নির্বাচিত প্রেক্ষাপট-প্রশ্নের 92.6% সঠিকভাবে উত্তর দিয়েছে, এবং বিশেষজ্ঞরা এর 72টি সূচকের 86% গঠন-সম্পর্কিত বলে রায় দিয়েছেন, যার 53% মূলত গঠন দ্বারা চালিত। সীমাটি প্রমাণগত, প্রেক্ষাপটগত নয়: সম্পর্কিত সূচকগুলোর 58% প্রমাণ-নিষ্ঠা নিয়ে উদ্বেগ তৈরি করেছে, বেশিরভাগ ক্ষেত্রে খুব সংকীর্ণ বা খুব প্রশস্ত ট্রেস-ফিল্টার, এবং দশজন বিশেষজ্ঞ গঠন-সংক্রান্ত রায়ের (3.2 থেকে 3.1) চেয়ে উৎপন্ন কোডে (সেশনের স্কেলে 3.6 থেকে 4.2) বেশি আস্থা রেখেছেন।
 
 একই কোর্স-তথ্য ও তিনটি স্পেসিফিকেশন দেওয়া দুটি কোডিং এজেন্ট প্রত্যেকে একটি কার্যকর ড্যাশবোর্ড তৈরি করেছে, এবং দুটিই এমন একটি ঝুঁকি-কলাম যোগ করেছে — On Track, Monitor ও At Risk — যা কোনো স্পেসিফিকেশন চায়নি। কলামটি ছয়টি CSV ফাইল একীভূত করা কোডেই তৈরি হয়েছিল, তাই এটি প্রতিটি চার্টের আগে থাকে এবং ইন্টারফেস পর্যালোচনায় কখনোই সেই নিয়মের মুখোমুখি হয় না যা এর থ্রেশহোল্ড নির্ধারণ করেছিল ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]])।
 

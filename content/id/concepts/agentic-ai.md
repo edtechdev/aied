@@ -12,11 +12,15 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: "concepts/agentic-ai"
-source_updated: "2026-12-11T16:40:00-05:00"
-updated: "2026-12-12T19:58:26-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: "2026-10-27"
@@ -34,7 +38,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 ---
@@ -104,6 +108,7 @@ Sebuah tinjauan PRISMA atas 22 studi menemukan agen AI dalam lingkungan pembelaj
 
 Arsitektur agensik membeli cakupan dengan biaya presisi yang terukur. Pada tolok ukur [[nkrumah-ai-skill-extraction-engineering-2026|Nkrumah et al. (2026)]] atas 926 sampel lowongan kerja dan 1.696 keterampilan berstandar-emas, agen ReAct dengan alat pencarian ESCO memimpin recall yang ditingkatkan pada 89.7%, melawan 83.7% untuk konfigurasi generatif terbaik dan 49.1% untuk model embedding terbaik. Presisinya 22.7%, menyisakan F1 pada 36.3%, di bawah Gemini 2.5 Flash yang berlandaskan alat pada 51.6%, dan ia berjalan sekitar 16 detik per sampel. Recall adalah metrik yang tepat ketika seorang penasihat manusia memangkas daftarnya; keluaran tanpa mediasi membutuhkan alternatif yang berlandaskan alat.
 - **Agen web sebagai evaluator pengalaman belajar:** satu agen web otonom yang "mendeskripsikan" dan menavigasi [[learning-design|pelajaran]] daring seperti seorang siswa, yaitu [[ai-web-agents-lesson-design-2025|Wang, Mitchell & Piech (2025)]], menghasilkan deskripsi yang cukup kaya untuk memprediksi putus kuliah siswa dan memberikan umpan balik yang dapat ditindaklanjuti kepada perancang sebelum pembelajar nyata terlibat, mengungguli kohort simulasi penuh dan setiap garis dasar pada mata kuliah CS1 global. Ini menempatkan evaluasi agensik (agen sebagai kritikus pengganti atas suatu pengalaman belajar) sebagai penggunaan AI agensik yang berbeda dan berbiaya rendah, di samping agen yang mengajar atau merancang.
+- **Agen web dapat mempelajari sebuah konteks tanpa mempelajari apa yang dihitung sebagai bukti.** DiscoAgent menjelajahi enam lingkungan belajar, menjawab dengan benar 92.6% pertanyaan konteks yang dikurasi pakar, dan menulis implementasi indikator untuk konstruk teoretis — namun 58% indikatornya yang terkait konstruk menimbulkan kekhawatiran tentang kesetiaan bukti, dan para pakar lebih mempercayai kodenya (3.6 hingga 4.2) daripada penilaiannya atas konstruk (3.2 hingga 3.1) ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). Penjelajahan antarmuka membeli pengetahuan konteks; memutuskan jejak mana yang merupakan bukti sah bagi suatu konstruk adalah persoalan terpisah di sisi validitas yang tidak disediakan oleh penjelajahan.
 
 ### Sistem multiagen
 

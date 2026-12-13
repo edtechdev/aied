@@ -1,7 +1,7 @@
 ---
 title: "উৎপাদনশীল ব্যর্থতা"
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-10T19:02:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,14 +9,18 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
     agent: hermes-agent
 ---
 *ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।*
@@ -63,6 +67,8 @@ PF কাঠামো সম্পর্কিত নকশার মাধ্�
 ### সংশোধনমূলক প্রতিক্রিয়ার ভূমিকা
 
 ত্রুটি থেকে শিখন এমন প্রতিক্রিয়ার ওপর নির্ভর করে, যা শিক্ষার্থীদের কী ভুল হয়েছে এবং কেন তা বুঝতে সাহায্য করে। ইঙ্গিত-ভিত্তিক ও বিস্তারিত প্রতিক্রিয়া (শিক্ষার্থীদের সংশোধনের দিকে পরিচালিত করা) কেবল সঠিক উত্তর দেওয়ার চেয়ে বেশি কার্যকর — এই উপলব্ধি [[feedback|প্রতিক্রিয়া]] তত্ত্বকে সরাসরি উৎপাদনশীল-ব্যর্থতা নকশার সঙ্গে এবং [[intelligent-tutoring|এআই টিউটর]]-দের শিক্ষার্থীর ভুলের প্রতি কীভাবে সাড়া দেওয়া উচিত তার সঙ্গে যুক্ত করে।
+
+**সংকেত-প্রথম সুবিধার একটি সীমা আছে যেখানে সংকেতগুলি বিস্তারকে প্রতিস্থাপিত করে।** মাল্টিমিডিয়া নীতিমালা শিখছেন এমন 302 জন মার্কিন বিশ্ববিদ্যালয় শিক্ষার্থীর একটি এলোমেলো তুলনায়, সংকেত-প্রথম নকশা পরবর্তী একটি ব্যর্থ প্রচেষ্টা পর্যন্ত উত্তর ধরে রেখেছিল। এটি সেই প্রতিক্রিয়ার কাছে হেরে যায় যা প্রথম প্রচেষ্টাতেই উত্তর, ব্যাখ্যা ও আত্মনিয়ন্ত্রণের পরামর্শ দিয়েছিল — 20 নম্বরের পরীক্ষায় .85 নম্বরের ব্যবধানে (SE = .35, p = .044) — যেখানে এআই-এর উভয় শাখা শিক্ষকদের লেখা স্থির প্রতিক্রিয়ার সমান ছিল ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]])। হেরে যাওয়া শাখাটি শিক্ষার্থীর প্রয়োজনীয় ব্যাখ্যাটি ধরে রেখেছিল, অথচ clue-before-correction গবেষণাগুলি সংকেতকে নগ্ন উত্তরের সঙ্গে তুলনা করে। এই লাভ বিস্তারের, ধরে রাখার নয়।
 
 ## শিক্ষায় এআই ও উৎপাদনশীল ব্যর্থতা
 

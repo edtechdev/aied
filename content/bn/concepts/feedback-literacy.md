@@ -1,7 +1,7 @@
 ---
 title: "এআই শিক্ষায় ফিডব্যাক সাক্ষরতা"
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-10T20:44:08-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -12,14 +12,18 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
     agent: hermes-agent
 ---
 
@@ -53,6 +57,8 @@ ai_assist:
 ## গবেষণায় ফিডব্যাক সাক্ষরতা কীভাবে প্রকাশ পায়
 
 - **এআই ফিডব্যাকের মূল্যের মডারেটর হিসেবে ফিডব্যাক সাক্ষরতা:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] দেখান যে ফিডব্যাক সাক্ষরতা ChatGPT গ্রহণযোগ্যতা ও [[self-regulated-learning|স্ব-নিয়ন্ত্রিত শিক্ষণ]]-এর মধ্যেকার সংযোগকে মডারেট করে: যাদের সাক্ষরতা শক্তিশালী, তারা এআই ফিডব্যাক থেকে অধিকতর SRL উপকারিতা অনুভব করেন, আর দুর্বল সাক্ষরতার শিক্ষার্থীরা ন্যূনতম এমনকি নেতিবাচক ([[cognitive-offloading|অতি-নির্ভরতা]]) প্রভাব দেখান। শিক্ষার্থীরা এআই ফিডব্যাক "বুঝতে" পারেন কিনা তা ফিডব্যাক সাক্ষরতার একটি সীমা-শর্ত।
+
+- **AI বনাম মানব তুলনা সাক্ষরতার সঙ্গে উল্টে যেতে পারে।** একটি স্থির মানব ভিত্তিরেখার বিপরীতে, দুর্বল সাক্ষরতার শিক্ষার্থীরা শিক্ষক-লিখিত মন্তব্যের চেয়ে AI ফিডব্যাক থেকে বেশি লাভ করেছে, অথচ গড় সাক্ষরতায় শর্তগুলি সমতুল্য ছিল ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]])। সাক্ষরতার সঙ্গে উভয় মিথস্ক্রিয়াই নেতিবাচক ছিল: তাৎক্ষণিক উত্তর ও ব্যাখ্যার জন্য B = -2.72, SE = 1.09, p = .013, এবং সংকেত-প্রথম স্তরের জন্য B = -2.10, SE = 0.96, p = .029। এটি [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]]-এর বিপরীত, যাঁরা দেখেন যে শক্তিশালী সাক্ষরতা AI থেকে বেশি লাভের পূর্বাভাস দেয়। তুলনাটি নাম দেওয়া হলে দুটোই সামঞ্জস্যপূর্ণ: মেন্দোজা কেবল AI থেকে লাভ মাপেন, কাও AI-কে একটি মানব বিকল্পের বিপরীতে মাপেন। নির্ভরযোগ্যতা মাঝারি ছিল (11টি বিষয়, α = .62), তাই মিথস্ক্রিয়াগুলি নির্দেশক।
 - **GenAI ব্যবহার থেকে সমালোচনামূলক চিন্তার দিকে পথ হিসেবে ফিডব্যাক সাক্ষরতা:** 421 জন চীনা [[undergraduate-education|স্নাতক]] শিক্ষার্থীর মধ্যে, GenAI ব্যবহারের সঙ্গে [[self-report-measures|স্ব-প্রতিবেদিত]] সমালোচনামূলক চিন্তার সংযোগ প্রায় সম্পূর্ণরূপে GenAI ফিডব্যাক সাক্ষরতার মাধ্যমে চলে (β=0.185, মোট প্রভাবের 71.98%), এবং প্রতিফলিত চিন্তা বৃদ্ধির সঙ্গে সেই পথ আরও শক্তিশালী হয় (মডারেটেড মধ্যস্থতা-এর সূচক = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]])।
 
 - **ফিডব্যাক সাক্ষরতা এআই-সহায়িত লেখার শিক্ষণ ভবিষ্যদ্বাণী করে:** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et al. (2026)]] দেখতে পান যে এআই-উন্নত নিবন্ধ-লেখার কাজে ফিডব্যাক সাক্ষরতাই নিবন্ধের গ্রেডের একমাত্র উল্লেখযোগ্য ইতিবাচক ভবিষ্যদ্বাণীকারক ছিল, অন্যদিকে [[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]] একটি AI Feedback Literacy (AIFL) স্কেল তৈরি ও বৈধতা প্রদান করেন এবং দেখান যে এটি ফিডব্যাক গ্রহণ ভবিষ্যদ্বাণী করে।

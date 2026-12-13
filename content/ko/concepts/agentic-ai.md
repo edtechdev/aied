@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: 에이전틱 AI
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-12T14:25:18-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,10 +13,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-11"
@@ -30,7 +34,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 ---
@@ -101,6 +105,7 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 에이전틱 구조는 정밀도의 측정 가능한 대가를 치르고 포괄성을 삽니다. [[nkrumah-ai-skill-extraction-engineering-2026|Nkrumah 등(2026)]]의 채용 공고 표본 926건과 금본위 기술 1,696건 벤치마크에서, ESCO 조회 도구를 갖춘 ReAct 에이전트가 향상된 재현율 89.7%로 선두였으며, 최선의 생성 구성은 83.7%, 최선의 임베딩 모형은 49.1%였습니다. 정밀도는 22.7%로 F1은 36.3%에 그쳐 도구에 접지된 Gemini 2.5 Flash의 51.6%보다 낮았고, 표본당 약 16초가 걸렸습니다. 인간 조언자가 목록을 정리하는 상황에서는 재현율이 옳은 지표이고, 중재 없는 산출물에는 접지된 대안이 필요합니다.
 
 - **학습 경험 평가자로서의 웹 에이전트:** 온라인 [[learning-design|lesson]]을 학생처럼 탐색하는 단일 자율 "서술" 웹 에이전트 — [[ai-web-agents-lesson-design-2025|Wang, Mitchell & Piech (2025)]] — 는 학생 이탈을 예측하고 실제 학습자가 참여하기 전에 설계자에게 실행 가능한 피드백을 줄 만큼 풍부한 서술을 산출하여, 전체 CS1 강좌에서 전체 모의 집단과 모든 기준선을 능가합니다. 이는 에이전틱 평가(학습 경험의 대리 비평자로서의 에이전트)를 가르치거나 설계하는 에이전트들과 나란히 에이전틱 AI의 구별되고 저비용인 용도를 자리매김합니다.
+- **웹 에이전트는 무엇이 증거로 간주되는지는 배우지 않고 맥락을 배울 수 있다.** DiscoAgent는 여섯 개의 학습 환경을 탐색하고 전문가가 선별한 맥락 질문의 92.6%에 정확히 답했으며 이론적 구성개념을 위한 지표 구현을 작성했다 — 그러나 구성개념과 관련된 지표의 58%가 증거 충실성에 대한 우려를 불러일으켰고, 전문가들은 구성개념 판단(3.2에서 3.1)보다 코드(3.6에서 4.2)를 더 신뢰했다 ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). 인터페이스 탐색은 맥락 지식을 사지만, 어떤 흔적이 구성개념의 타당한 증거가 되는지를 결정하는 것은 탐색이 제공하지 않는 타당도 측의 별개 문제다.
 
 ### 다중 에이전트 시스템
 

@@ -1,7 +1,7 @@
 ---
 title: 生产性失败
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -21,8 +21,12 @@ ai_assist:
     role: translation
     date: "2026-11-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -66,6 +70,8 @@ PF 框架已通过若干相关设计得到扩展，包括**替代性失败（vic
 
 ### 纠正性反馈的作用
 从错误中学习依赖能帮助学习者看清错在哪、为何错的反馈。基于线索与精细加工的反馈（把学习者引向纠正）比直接给出正确答案更有效——这一洞察把[[feedback|反馈]]理论直接与生产性失败设计、以及与[[intelligent-tutoring|AI 辅导系统]]应如何回应学生的错误连在一起。
+
+**线索优先的优势有一个边界：当线索取代了精细加工时，优势便消失。** 在一项针对 302 名学习多媒体原理的美国大学生的随机比较中，线索优先的设计把答案保留到之后一次失败的尝试。它输给了在首次尝试就给出答案、解释与自我调节建议的反馈，在 20 分测验中相差 .85 分（SE = .35，p = .044），而两个 AI 组都与教育者撰写的固定反馈持平（[[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]）。落败的一组保留了学习者所需的解释，而线索先于纠正的研究比较的是线索与单纯答案。收益属于精细加工，而不属于保留答案。
 
 ## 生产性失败与教育中的 AI
 

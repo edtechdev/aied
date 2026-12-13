@@ -12,11 +12,15 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-11T16:40:00-05:00"
-updated: "2026-12-12T20:40:00-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-23"
@@ -34,7 +38,7 @@ ai_assist:
     date: "2026-11-17"
     agent: hermes-agent
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 ---
@@ -101,6 +105,7 @@ Muhammad and Maliki ([[muhammad-maliki-agentic-learning-human-ai-collaboration-2
 - **בדיקת עמידות אדברסרית:** [[adversarial-stress-testing-role-playing-agents|בדיקת עומס מרובת-סוכנים]] מתאמת סוכני חוקר, מטרה ושופט לחשיפת מצבי כשל בלתי-נראים לבדיקת אסטרטגיה בודדת, ומורידה את ציוני העמידות ב-0.17–0.20 נקודות — קריטי לעקביות פרסונה ול[[pedagogical-safety|פריסה בטוחה]] עם לומדים.
 - **יישומי תחום:** מערכות סוכניות מופיעות בתחומים שונים, ובהם [[learnmate2-llm-adaptive-learning|סוכני למידה אדפטיבית]], [[educlaw-bench-pedagogical-llm-agents-2026|סוכני LLM פדגוגיים]], [[guided-llm-scaffolding-independent-learning|פיגום LLM מונחה]], [[cyberagents-gamified-cybersecurity-learning-2026|סוכני למידה בסייברבקורת ממותחת]] ו[[hdr-brachytherapy-agentic-ai-simulation-2026|סוכני סימולציה קלינית]].
 - **סוכני אינטרנט כמעריכי חוויית למידה:** סוכן אינטרנט אוטונומי "מתואר" בודד שמנווט [[learning-design|שיעור]] מקוון כמו תלמיד — [[ai-web-agents-lesson-design-2025|Wang, Mitchell & Piech (2025)]] — מפיק תיאור עשיר דיו בכדי לחזות נשירת סטודנטים ולתת למעצב משוב בר-פעולה עוד לפני שהלומדים האמיתיים נפגשים עמו, ועולה על מחזור מדומה שלם ועל כל קו-בסיס בקורס CS1 גלובלי. מצב זה את ההערכה הסוכנית (סוכן כמבקר חלופי של חוויית למידה) כשימוש נפרד, בעלות נמוכה, בבינה מלאכותית סוכנית לצד סוכנים שמלמדים או מעצבים.
+- **סוכן רשת יכול ללמוד הקשר בלי ללמוד מה נחשב לראיה.** DiscoAgent סייר בשישה סביבות למידה, השיב נכון ל-92.6% משאלות ההקשר שנבחרו על ידי מומחים, וכתב מימושים של מדדים עבור מבנים תאורטיים — ובכל זאת 58% מהמדדים שלו הקשורים למבנים עוררו חשש לנאמנות הראיות, והמומחים סמכו יותר על הקוד שלו (3.6 עד 4.2) מאשר על שיפוטיו לגבי המבנים (3.2 עד 3.1) ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). חקר הממשק קונה ידע על ההקשר; ההכרעה אילו עקבות מהוות ראיה תקפה למבנה היא בעיה נפרדת, בצד התוקף, שהחקר אינו מספק.
 
 ### מערכות מרובות-סוכנים
 

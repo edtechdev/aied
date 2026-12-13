@@ -1,7 +1,7 @@
 ---
 title: Produktives Scheitern
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -21,8 +21,12 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*
@@ -66,6 +70,8 @@ Eine nützliche Unterscheidung: **Versprecher** sind typischerweise Ausrutscher 
 
 ### Die Rolle korrigierenden Feedbacks
 Lernen aus Irrtümern hängt von Feedback ab, das Lernenden hilft zu sehen, was falsch war und warum. Hinweisbasiertes und elaboratives Feedback (Lernende zur Korrektur leiten) ist wirksamer als einfach die richtige Antwort zu liefern — eine Einsicht, die [[feedback|Feedback]]theorie direkt mit Design für produktives Scheitern verbindet, und damit, wie [[intelligent-tutoring|KI-Tutoren]] auf Fehler Studierender reagieren sollten.
+
+**Der Vorteil „Hinweis zuerst“ hat eine Grenze, wo die Hinweise die Elaboration ersetzen.** In einem randomisierten Vergleich von 302 US-amerikanischen Studierenden, die das Multimedia-Prinzip lernten, hielt ein Hinweis-zuerst-Design die Antwort bis zu einem späteren erfolglosen Versuch zurück. Es unterlag Feedback, das beim ersten Versuch die Antwort, eine Erklärung und Selbstregulationshinweise gab, um .85 Punkte in einem Test mit 20 Punkten (SE = .35, p = .044), während beide KI-Arme mit dem von Lehrenden verfassten festen Feedback gleichzogen ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Der unterlegene Arm hielt die Erklärung zurück, die die lernende Person brauchte, wohingegen die Clue-before-correction-Studien Hinweise mit einer bloßen Antwort vergleichen. Der Gewinn gehört zur Elaboration, nicht zum Zurückhalten.
 
 ## Produktives Scheitern und KI in der Bildung
 

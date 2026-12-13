@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: Akili Bandia Inayojitegemea
 created: "2026-10-13T05:34:00-04:00"
-updated: "2026-12-12T18:21:12-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding]
@@ -13,10 +13,14 @@ level: [higher ed, k 12]
 confidence: high
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-13"
@@ -30,7 +34,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 ---
@@ -104,6 +108,7 @@ Mapitio ya PRISMA ya masudio 22 yanagundua mawakala wa AI katika mazingira ya ku
 - **Kupiga alama kwa wakala ni swali la kuaminika kabla ya kuwa swali la mzigo wa kazi.** Utekelezaji wa Claude Code wenye wakala ulipewa [[rubrics|faili tatu za rubriki]] na karatasi 60 zilizopigwa picha kwa mkono za mtihani wa kati wa kozi ya michoro ya kompyuta. Alama zake zilikubaliana na mkufunzi kwa r = 0.97, na hitilafu ya wastani kamili ya alama 0.85 kwenye karatasi ya alama 20, upendeleo wa wastani wa AI-upande wa 0.68, na ICC ya mtihani-urejeshaji wa 0.96 katika vikao viwili kwa wiki moja kando. Jumla inaficha mahali inaposhindwa: kappa yenye uzito ilianzia 0.98 kwenye maswali ya chaguo moja hadi 0.65 kwenye vitu vya tathmini, huku michoro iliyochorwa kwa mkono ikiwa kesi dhaifu zaidi ([[alghamdi-claude-code-agentic-grading-2026|AlGhamdi, 2026]]). Kozi moja, mkufunzi mmoja na seti moja ya rubriki hupima tofauti; hazithibitishi kwamba kupiga alama kwa wakala kunaweza kujumuishwa kwa jumla.
 
 - **Mawakala wa wavuti kama wathaminishaji wa uzoefu wa kujifunza:** wakala mmoja huru wa wavuti wa "kuelezea" anayesogeza [[learning-design|somo]] la mtandaoni kama mwanafunzi — [[ai-web-agents-lesson-design-2025|Wang, Mitchell & Piech (2025)]] — huzalisha maelezo yenye utajiri wa kutosha kutabiri kuacha kwa wanafunzi na kumpa mbunzi maoni yanayoweza kutumiwa kabla wanafunzi halisi hawajashiriki, akifanya vizuri zaidi ya kikundi kamili cha wanafunzi wa kuigiza na kila msingi katika kozi ya kimataifa ya CS1. Hii huweka tathmini inayojitegemea (wakala kama mkosoaji anayechukua nafasi ya uzoefu wa kujifunza) kama matumizi tofauti, ya gharama ndogo ya AI inayojitegemea kando ya mawakala wanaofundisha au wanaobuni.
+- **Wakala wa wavuti anaweza kujifunza muktadha bila kujifunza kile kinachohesabiwa kama ushahidi.** DiscoAgent ilivinjari mazingira sita ya kujifunzia, ilijibu kwa usahihi 92.6% ya maswali ya muktadha yaliyoandaliwa na wataalamu, na ikaandika utekelezaji wa viashiria kwa miundo ya kinadharia — lakini 58% ya viashiria vyake vinavyohusiana na miundo viliibua wasiwasi kuhusu uaminifu wa ushahidi, na wataalamu waliamini zaidi msimbo wake (3.6 hadi 4.2) kuliko hukumu zake kuhusu miundo (3.2 hadi 3.1) ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). Ugunduzi wa kiolesura hununua maarifa ya muktadha; kuamua ni alama gani zinazounda ushahidi halali wa muundo ni tatizo tofauti upande wa uhalali ambalo ugunduzi hautoi.
 
 ### Mifumo ya mawakala wengi
 

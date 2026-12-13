@@ -10,18 +10,22 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: '2026-12-01'
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:27:25-05:00"
-updated: "2026-12-10T21:46:47-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -55,6 +59,8 @@ Umiejętność korzystania z informacji zwrotnej jest szeroko ujmowana jako zbi�
 ## Jak umiejętność korzystania z informacji zwrotnej pojawia się w badaniach
 
 - **Umiejętność korzystania z informacji zwrotnej jako moderator wartości informacji zwrotnej SI:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza i in. (2026)]] pokazują, że umiejętność korzystania z informacji zwrotnej moderuje związek między akceptacją ChatGPT a [[self-regulated-learning|samoregulowanym uczeniem się]]: uczniowie z silniejszą umiejętnością postrzegają większą korzyść dla SRL z informacji zwrotnej SI, podczas gdy uczniowie ze słabszą umiejętnością wykazują efekty minimalne lub nawet negatywne ([[cognitive-offloading|nadmierne poleganie]]). Umiejętność korzystania z informacji zwrotnej jest warunkiem brzegowym tego, czy uczniowie potrafią „nadać sens" informacji zwrotnej SI.
+
+- **Porównanie SI z człowiekiem może się odwrócić wraz z umiejętnością korzystania z informacji zwrotnej.** Wobec stałej podstawy odniesienia, jaką był człowiek, osoby z słabszą umiejętnością zyskały więcej dzięki informacji zwrotnej od SI niż dzięki komentarzom pisanym przez nauczycieli, a przy przeciętnej umiejętności warunki były równoważne ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Obie interakcje z umiejętnością były ujemne: B = -2.72, SE = 1.09, p = .013 dla natychmiastowej odpowiedzi z wyjaśnieniem oraz B = -2.10, SE = 0.96, p = .029 dla warstwowania z podpowiedzią najpierw. Stoi to w sprzeczności z [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], którzy stwierdzają, że silniejsza umiejętność przewiduje większą korzyść z SI. Oba wyniki są zgodne, gdy nazwie się porównanie: Mendoza mierzy korzyść z samego SI, Cao mierzy SI wobec alternatywy ludzkiej. Rzetelność była skromna (11 pozycji, α = .62), więc interakcje mają charakter orientacyjny.
 
 - **Umiejętność korzystania z informacji zwrotnej jako ścieżka od korzystania z GenAI do krytycznego myślenia:** u 421 chińskich [[undergraduate-education|studentów]] związek korzystania z GenAI z [[self-report-measures|samoocenianym]] krytycznym myśleniem przebiegał niemal w całości przez umiejętność korzystania z informacji zwrotnej GenAI (β=0.185, 71.98% całkowitego efektu), a ta ścieżka wzmacniała się wraz ze wzrostem myślenia refleksyjnego (wskaźnik moderowanej mediacji = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan i in. (2026)]]).
 

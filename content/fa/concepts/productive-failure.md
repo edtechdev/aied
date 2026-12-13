@@ -1,7 +1,7 @@
 ---
 title: "شکست مولد (Productive Failure)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: "concepts/productive-failure"
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -17,8 +17,12 @@ ai_assist:
     role: translation
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است.*
@@ -65,6 +69,8 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 ### نقش بازخورد اصلاحی
 
 یادگیری از خطاها به بازخوردی وابسته است که به یادگیرندگان کمک می‌کند ببینند چه چیزی نادرست بود و چرا. بازخورد مبتنی بر سرنخ و تفصیلی (راهنمایی یادگیرندگان به سوی تصحیح) از صرفاً دادن پاسخ درست اثربخش‌تر است — بینشی که نظریهٔ [[feedback|بازخورد]] را مستقیم به طراحی شکست مولد پیوند می‌دهد، و به اینکه [[intelligent-tutoring|معلمان AI]] چگونه باید به اشتباهات دانش‌آموزان پاسخ دهند.
+
+**مزیت راهنمایی در ابتدا مرزی دارد که در آن راهنمایی‌ها جای بسط توضیح را می‌گیرند.** در مقایسه‌ای تصادفی با 302 دانشجوی آمریکایی که اصل چندرسانه‌ای را می‌آموختند، طرحی که با راهنمایی آغاز می‌شد پاسخ را تا یک تلاش ناموفق بعدی بازداشت. این طرح به بازخوردی باخت که در نخستین تلاش پاسخ، توضیح و پیشنهادهای خودتنظیمی می‌داد، با .85 امتیاز در آزمونی 20 امتیازی (SE = .35, p = .044)، در حالی که هر دو بازوی AI با بازخورد ثابت نوشتهٔ مدرسان برابر شدند ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). بازوی بازنده توضیحی را بازداشت که یادگیرنده به آن نیاز داشت، حال آنکه مطالعات clue-before-correction راهنمایی را با پاسخی صرف مقایسه می‌کنند. این بهره از آنِ بسط توضیح است، نه بازداشتن.
 
 ## شکست مولد و AI در آموزش
 

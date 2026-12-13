@@ -1,7 +1,7 @@
 ---
 title: Fracaso productivo
 created: "2026-09-28T20:10:47-04:00"
-updated: "2026-11-30T08:26:04-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,9 +9,9 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: translation
     date: "2026-09-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
     agent: hermes-agent
 ---
 
@@ -66,6 +70,8 @@ Una distinción útil: los **descuidos** son típicamente lapsus o fallos (a men
 
 ### El papel de la retroalimentación correctiva
 Aprender de los errores depende de una retroalimentación que ayude a quienes aprenden a ver qué estaba mal y por qué. La retroalimentación basada en pistas y la elaborativa (que guía hacia la corrección) es más eficaz que simplemente dar la respuesta correcta — una idea que vincula directamente la teoría de la [[feedback|retroalimentación]] con el diseño del fracaso productivo y con cómo deberían responder los [[intelligent-tutoring|tutores de IA]] a los errores del estudiantado.
+
+**La ventaja de la pista primero tiene un límite donde las pistas sustituyen a la elaboración.** En una comparación aleatorizada de 302 estudiantes universitarios estadounidenses que aprendían el principio multimedia, un diseño de pista primero retuvo la respuesta hasta un intento fallido posterior. Perdió frente a una retroalimentación que daba la respuesta, una explicación y sugerencias de autorregulación en el primer intento, por .85 puntos en una prueba de 20 puntos (SE = .35, p = .044), mientras que ambos brazos de IA igualaron la retroalimentación fija escrita por docentes ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). El brazo perdedor retenía la explicación que el estudiante necesitaba, mientras que los estudios clue-before-correction comparan pistas con una respuesta desnuda. La ganancia pertenece a la elaboración y no a la retención de la información.
 
 ## El fracaso productivo y la IA en la educación
 

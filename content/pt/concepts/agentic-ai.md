@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: IA agêntica
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-13T02:25:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,10 +13,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-10"
@@ -34,7 +38,7 @@ ai_assist:
     date: "2026-11-23"
     agent: hermes-agent
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 ---
@@ -100,6 +104,7 @@ A [[research-methods-aied|pesquisa]] da base de conhecimento abrange desenho e a
 - **Teste de robustez adversarial:** o [[adversarial-stress-testing-role-playing-agents|teste de estresse multiagente]] coordena agentes Interrogador, Alvo e Juiz para revelar modos de falha invisíveis a testes de estratégia única, reduzindo as pontuações de robustez em 0,17–0,20 pontos — crítico para a consistência de persona e a [[pedagogical-safety|implantação segura]] com estudantes.
 - **Aplicações por domínio:** sistemas agênticos aparecem em vários domínios, incluindo [[learnmate2-llm-adaptive-learning|agentes de aprendizagem adaptativa]], [[educlaw-bench-pedagogical-llm-agents-2026|agentes pedagógicos de LLM]], [[guided-llm-scaffolding-independent-learning|andaimento por LLM guiado]], [[cyberagents-gamified-cybersecurity-learning-2026|agentes gamificados de aprendizagem em segurança cibernética]], e [[hdr-brachytherapy-agentic-ai-simulation-2026|agentes de simulação clínica]].
 - **Agentes web como avaliadores da experiência de aprendizagem:** um agente web autônomo "descritivo" que navega por uma [[learning-design|lição]] on-line como um estudante — [[ai-web-agents-lesson-design-2025|Wang, Mitchell e Piech (2025)]] — produz uma descrição rica o bastante para prever a evasão de estudantes e dar ao desenhista um feedback acionável antes que estudantes reais se engajem, superando uma coorte simulada completa e todas as linhas de base em um curso global de CS1. Isso posiciona a avaliação agêntica (um agente como crítico substituto de uma experiência de aprendizagem) como um uso distinto e de baixo custo da IA agêntica, ao lado dos agentes que ensinam ou desenham.
+- **Um agente web pode aprender um contexto sem aprender o que conta como evidência.** O DiscoAgent explorou seis ambientes de aprendizagem, respondeu corretamente a 92.6% das perguntas de contexto curadas por especialistas e escreveu implementações de indicadores para construtos teóricos — mas 58% dos seus indicadores relacionados a construtos suscitaram uma preocupação de fidelidade da evidência, e os especialistas confiaram mais no seu código (3.6 a 4.2) do que nos seus julgamentos sobre construtos (3.2 a 3.1) ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). Explorar a interface compra conhecimento do contexto; decidir quais rastros constituem evidência válida de um construto é um problema separado, do lado da validade, que a exploração não fornece.
 
 - **A marcação agêntica é uma questão de confiabilidade antes de ser uma questão de carga de trabalho.** Uma implantação agêntica do Claude Code recebeu três [[rubrics|arquivos de rubrica]] e 60 provas manuscritas digitalizadas de meio de semestre de um curso de computação gráfica. Suas notas concordaram com o instrutor em r = 0.97, com erro absoluto médio de 0.85 em uma prova de 20 pontos, viés médio positivo de 0.68 em favor da IA e ICC de teste-reteste = 0.96 em duas sessões com uma semana de intervalo. O agregado esconde onde ela falha: o kappa ponderado variou de 0.98 em múltipla escolha a 0.65 em itens avaliativos, com diagramas desenhados à mão como o pior caso ([[alghamdi-claude-code-agentic-grading-2026|AlGhamdi, 2026]]). Um curso, um instrutor e um conjunto de rubricas localizam a variância; eles não estabelecem que a marcação agêntica generaliza.
 

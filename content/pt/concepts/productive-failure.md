@@ -1,7 +1,7 @@
 ---
 title: Falência produtiva
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-10T19:22:51-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -21,8 +21,12 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa.*
@@ -66,6 +70,8 @@ Uma distinção útil: **enganos** são tipicamente deslizes ou lapsos (frequent
 
 ### O papel do feedback corretivo
 Aprender com erros depende de feedback que ajude os estudantes a ver o que estava errado e por quê. O feedback baseado em pistas e elaborativo (guiar os estudantes rumo à correção) é mais eficaz que simplesmente fornecer a resposta certa — um insight que liga a teoria de [[feedback|feedback]] diretamente ao desenho de falência produtiva, e a como os [[intelligent-tutoring|tutores de IA]] deveriam responder aos erros dos estudantes.
+
+**A vantagem da dica primeiro tem um limite onde as dicas substituem a elaboração.** Em uma comparação randomizada de 302 estudantes universitários norte-americanos aprendendo o princípio multimídia, um desenho com dica primeiro retinha a resposta até uma tentativa malsucedida posterior. Perdeu para um feedback que dava a resposta, uma explicação e sugestões de autorregulação já na primeira tentativa, por .85 ponto em uma prova de 20 pontos (SE = .35, p = .044), enquanto ambos os braços de IA igualaram o feedback fixo escrito por educadores ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). O braço perdedor retinha a explicação de que o estudante precisava, ao passo que os estudos clue-before-correction comparam dicas com uma resposta nua. O ganho pertence à elaboração, não à retenção da informação.
 
 ## Falência produtiva e IA na educação
 

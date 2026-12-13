@@ -1,7 +1,7 @@
 ---
 title: Teknoloji Benimseme Modelleri
 created: "2026-10-14T21:35:00-04:00"
-updated: "2026-12-12T21:53:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-12T18:25:00-05:00"
+source_updated: "2026-12-13T08:07:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -30,8 +30,12 @@ ai_assist:
     role: translation
     date: "2026-11-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026, mahande-multidimensional-ai-literacy-tam-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -142,6 +146,10 @@ Bir benimseme ölçüsü iyi uyum verebilir ve açıkladığı görünen sonuçt
 Makalenin deneyim düzenlemesi iddiası anlatısından daha zayıftır — kendi tablosundaki birkaç grup farkı p değeri geleneksel eşikleri aşmaktadır — ve kesitsel tasarım, yeterlilik ve güvenin kullanımı mı doğurduğunu yoksa kullanımın mı onları doğurduğunu söyleyemez. Model ailesi için yararlı ekleme bir yol katsayısı daha değil, benimsemenin yalnızca algılanan yararlılıkla değil öğrenenin kendine güveni ve kurumun veri uygulamalarıyla da sürüklenebileceğine dair bir hatırlatmadır.
 
 **Havuzlanmış bir katsayı hiçbir grubu betimlemiyor olabilir.** Vietnam’daki altı üniversitede iletişim, mühendislik ve ekonomi olarak gruplanan 605 öğrenci ve personelle yapılan bir ankette, bu modeli önce havuzlanmış sonra ayrı ayrı tahmin eden bir çalışma, havuzlanmış sürümün yapıyı gizlediğini bulmuştur ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu ve ark., 2026]]). Algılanan yararlılık havuzlanmış halde anlamlı değildi ve iletişimde −0,012’den ekonomide 0,344’e uzanıyordu. Algılanan risk de havuzlanmış halde anlamlı değildi ve ekonomide −0,037’den mühendislikte 0,214’e uzanıyordu. Sosyal etki iletişimde 0,491 ile baskındı, ekonomide 0,276 ile daha küçüktü ve mühendislikte 0,170 ile anlamlı değildi. Yazarlar havuzlanmış tahmini benzemez mekanizmaların ağırlıklı ortalaması olarak okur. Değişmezlik testini de bir formaliteden çok kapı olarak uygularlar: bir yapı üç alan çiftinden ikisinde karşılaştırılamaz çıkmış, bu yüzden görünüşte büyük farkları bir yana bırakılmıştır. En keskin yöntemsel noktaları, yeterli öngörünün tözsel bir iddiaya izin vermediğidir; çünkü havuzlanmış model kabul edilebilir düzeyde öngörmüş ama üç alanın hiçbirine uymamıştır.
+
+**Öğrenen kapasitesi, inançların yukarısında tek bir yapı olarak girebilir.** Öğrenen tarafındaki uzantıların çoğu TAM yapılarının yanına ayrı bir değişken ekler. Üç Endonezya üniversitesinde 528 öğrenciyle yapılan bir anket ise YZ okuryazarlığının dört boyutunun her üç değerlendirmenin önünde tek bir yansıtıcı üst düzey kapasite olarak davranıp davranmadığını test etti ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande ve ark. (2026)]]). Farkındalık, kullanım becerileri, eleştirel anlama ve etik farkındalık, ayrık iki aşamalı bir PLS-SEM'de tek bir yapı üzerinde .860 ile .884 arasında yükleniyor. Bu ortak kapasite en güçlü biçimde algılanan kullanım kolaylığıyla ilişkiliydi (β = .777, f² = 1.519), ardından yararlılık (.406, f² = .182) ve tutum (.276, f² = .062) geldi.
+
+TAM zinciri içinde tutum, niyete giden doğrudan yolu taşıdı (.510, f² = .333), yararlılık ise yalnızca küçük bir doğrudan yol korudu (.110, p = .028, f² = .013). Yazarlar bunu, bir aracı yararlı bulan ve yine de değerlendirme kuralları ile mahremiyet açık kaldıkça düzenli kullanım planlamayan öğrenciler olarak okuyor. Kolaylık yolu aynı zamanda çalışmanın zayıf noktası: okuryazarlık ile kolaylık arasındaki heterotrait-monotrait oranı .880'di, her iki yapı da tek bir oturumda tek bir öz bildirim aracından geldi ve yalnızca boylamsal veya performans temelli çalışmalar kapasiteyi ortak yöntem varyansından ayırabilir. Makale bir ön baskıdır ve katsayıları etki değil, kesitsel ilişkilerdir.
 
 ## Yaygın yanlış anlamalar
 

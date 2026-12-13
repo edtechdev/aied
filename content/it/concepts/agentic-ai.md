@@ -12,11 +12,15 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: "concepts/agentic-ai"
-updated: "2026-12-12T19:36:26-05:00"
-source_updated: "2026-12-11T16:40:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -34,7 +38,7 @@ ai_assist:
     date: "2026-11-22"
     agent: hermes-agent
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 ---
@@ -106,6 +110,7 @@ La [[research-methods-aied|ricerca]] nella knowledge base abbraccia progettazion
 Le architetture agentiche comprano copertura a un costo misurabile in precisione. Sul benchmark di [[nkrumah-ai-skill-extraction-engineering-2026|Nkrumah et al. (2026)]] su 926 campioni di annunci di lavoro e 1.696 competenze di riferimento, un agente ReAct con uno strumento di lookup ESCO guidava il recall potenziato all'89,7%, contro l'83,7% della migliore configurazione generativa e il 49,1% del miglior modello di embedding. La sua precisione era del 22,7%, lasciando l'F1 al 36,3%, sotto un Gemini 2.5 Flash ancorato agli strumenti al 51,6%, e girava a circa 16 secondi per campione. Il recall è la metrica giusta quando un consulente umano pota la lista; l'output non mediato richiede l'alternativa ancorata.
 
 - **Agenti web come valutatori dell'esperienza di apprendimento:** un singolo agente web autonomo che "descrive" e che naviga una [[learning-design|lezione]] online come uno studente — [[ai-web-agents-lesson-design-2025|Wang, Mitchell e Piech (2025)]] — produce una descrizione abbastanza ricca da predire l'abbandono degli studenti e dare al progettista un feedback azionabile prima che studenti reali si impegnino, superando un'intera coorte simulata e ogni baseline su un corso globale di CS1. Questo posiziona la valutazione agentica (un agente come critico supplente di un'esperienza di apprendimento) come uso distintivo e a basso costo dell'IA agentica accanto agli agenti che insegnano o progettano.
+- **Un agente web può apprendere un contesto senza apprendere che cosa vale come prova.** DiscoAgent ha esplorato sei ambienti di apprendimento, ha risposto correttamente al 92.6% delle domande di contesto curate dagli esperti e ha scritto implementazioni di indicatori per costrutti teorici; eppure il 58% dei suoi indicatori relativi ai costrutti ha sollevato una preoccupazione sulla fedeltà delle prove, e gli esperti si sono fidati più del suo codice (da 3.6 a 4.2) che dei suoi giudizi sui costrutti (da 3.2 a 3.1) ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). L'esplorazione dell'interfaccia compra conoscenza del contesto; decidere quali tracce costituiscono prova valida di un costrutto è un problema separato, sul versante della validità, che l'esplorazione non fornisce.
 
 ### Sistemi multi-agente
 

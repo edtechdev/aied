@@ -7,18 +7,22 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: '2026-12-01'
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 contributors: [editor]
 created: "2026-12-01T23:59:55-05:00"
-updated: "2026-12-01T23:59:55-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -62,6 +66,8 @@ updated: "2026-12-01T23:59:55-05:00"
 
 ### บทบาทของผลป้อนกลับเชิงแก้ไข
 การเรียนรู้จากข้อผิดพลาดขึ้นอยู่กับผลป้อนกลับที่ช่วยให้ผู้เรียนเห็นว่าอะไรผิดและเพราะเหตุใด ผลป้อนกลับแบบให้คำใบ้และแบบขยายความ (การชี้แนะผู้เรียนไปสู่การแก้ไข) ได้ผลกว่าการให้คำตอบที่ถูกต้องตรง ๆ — ข้อค้นพบนี้เชื่อมทฤษฎี[[feedback|ผลป้อนกลับ]]เข้ากับการออกแบบความล้มเหลวอย่างเกิดผลโดยตรง และเชื่อมกับวิธีที่[[intelligent-tutoring|ติวเตอร์ AI]]ควรตอบสนองต่อข้อผิดพลาดของผู้เรียน
+
+**ข้อได้เปรียบของการให้คำใบ้ก่อนมีขอบเขตที่คำใบ้เข้าแทนที่การขยายความ** ในการเปรียบเทียบแบบสุ่มกับนักศึกษามหาวิทยาลัยชาวสหรัฐ 302 คนที่เรียนหลักการมัลติมีเดีย การออกแบบที่ให้คำใบ้ก่อนได้กักคำตอบไว้จนถึงความพยายามที่ล้มเหลวในภายหลัง การออกแบบนี้แพ้ผลป้อนกลับที่ให้คำตอบ คำอธิบาย และข้อเสนอแนะการกำกับตนเองตั้งแต่ความพยายามแรก ไป .85 คะแนนในการทดสอบ 20 คะแนน (SE = .35, p = .044) ขณะที่แขน AI ทั้งสองเท่ากับผลป้อนกลับคงที่ที่ผู้สอนเขียนขึ้น ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]) แขนที่แพ้ได้กักคำอธิบายที่ผู้เรียนต้องการไว้ ในขณะที่การศึกษา clue-before-correction เปรียบเทียบคำใบ้กับคำตอบเปล่า ๆ ผลประโยชน์เป็นของการขยายความ ไม่ใช่การกักไว้
 
 ## ความล้มเหลวอย่างเกิดผลกับ AI ในการศึกษา
 

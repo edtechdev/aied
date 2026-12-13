@@ -1,9 +1,9 @@
 ---
 title: 生產性失敗
 created: "2026-12-09T04:13:18-05:00"
-updated: "2026-12-09T04:13:18-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_of: "concepts/productive-failure"
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [cognitive-offloading]
@@ -17,8 +17,12 @@ ai_assist:
     role: translation
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -61,6 +65,8 @@ PF 架構已透過相關設計延伸，包括**替代性失敗**、**解法多�
 
 ### 矯正性回饋的角色
 從錯誤中學習，取決於能幫助學習者看見哪裡錯、為什麼錯的回饋。線索式與闡述性回饋（引導學習者走向更正）比直接給出正確答案更有效——這項洞見把[[feedback|回饋]]理論直接連到生產性失敗的設計，也連到[[intelligent-tutoring|AI 家教]]應如何回應學生的錯誤。
+
+**線索優先的優勢有一個邊界：當線索取代了精細加工時，優勢便消失。** 在一項針對 302 名學習多媒體原理的美國大學生的隨機比較中，線索優先的設計把答案保留到之後一次失敗的嘗試。它輸給了在首次嘗試就給出答案、解釋與自我調節建議的回饋，在 20 分測驗中相差 .85 分（SE = .35，p = .044），而兩個 AI 組都與教育者撰寫的固定回饋持平（[[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]）。落敗的一組保留了學習者所需的解釋，而線索先於糾正的比較研究比較的是線索與單純答案。收益屬於精細加工，而不屬於保留答案。
 
 ## 生產性失敗與教育中的 AI
 

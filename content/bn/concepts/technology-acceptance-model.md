@@ -1,7 +1,7 @@
 ---
 title: "মডেল গ্রহণের ধারণা"
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-12-12T21:52:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,9 +10,9 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026, mahande-multidimensional-ai-literacy-tam-2026]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-12T18:25:00-05:00"
+source_updated: "2026-12-13T08:07:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,6 +22,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: translation
     date: "2026-11-25"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
     agent: hermes-agent
 ---
 
@@ -131,6 +135,10 @@ TAM-এর জ্ঞানীয় ফোকাস এআই ব্যবহা
 পত্রিকার অভিজ্ঞতা-মধ্যস্থতার দাবি তার বর্ণনার চেয়ে দুর্বল — তার নিজস্ব সারণিতে কয়েকটি দল-পার্থক্যের p-মান প্রচলিত সীমা ছাড়িয়ে যায় — এবং প্রস্থচ্ছেদমূলক নকশা বলতে পারে না আত্ম-কার্যকারিতা ও বিশ্বাস ব্যবহার তৈরি করে নাকি ব্যবহার তাদের তৈরি করে। মডেল-পরিবারের জন্য উপযোগী সংযোজন আরেকটি পথ-সহগ নয়, বরং একটি স্মারক যে গ্রহণ শিক্ষার্থীর আত্মবিশ্বাস ও প্রতিষ্ঠানের উপাত্ত-অনুশীলন দ্বারা চালিত হতে পারে, কেবল অনুভূত উপযোগিতা দ্বারা নয়।
 
 **পুল করা একটি সহগ কোনো গোষ্ঠীকে আদৌ বর্ণনা নাও করতে পারে।** ভিয়েতনামের ছয়টি বিশ্ববিদ্যালয়ের 605 জন শিক্ষার্থী ও কর্মীর একটি জরিপে, যোগাযোগ, প্রকৌশল ও অর্থনীতিতে বিভক্ত, এই মডেলটি যে অধ্যয়ন অনুমান করেছে, সেটি প্রথমে পুল করে এবং তারপর পৃথকভাবে অনুমান করে দেখেছে যে পুল করা সংস্করণটি গঠনটিকে লুকিয়ে রেখেছিল ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu প্রমুখ, 2026]])। অনুভূত উপযোগিতা পুল করা অবস্থায় তাৎপর্যহীন ছিল এবং যোগাযোগে −0.012 থেকে অর্থনীতিতে 0.344 পর্যন্ত বিস্তৃত ছিল। অনুভূত ঝুঁকিও পুল করা অবস্থায় তাৎপর্যহীন ছিল এবং অর্থনীতিতে −0.037 থেকে প্রকৌশলে 0.214 পর্যন্ত বিস্তৃত ছিল। সামাজিক প্রভাব যোগাযোগে 0.491-এ প্রাধান্য পেয়েছে, অর্থনীতিতে 0.276-এ ছোট ছিল এবং প্রকৌশলে 0.170-এ তাৎপর্যপূর্ণ ছিল না। লেখকেরা পুল করা অনুমানটিকে অসদৃশ প্রক্রিয়াগুলোর ভারিত গড় হিসেবে পড়েন। তাঁরা ইনভেরিয়েন্স পরীক্ষাকে আনুষ্ঠানিকতা নয়, একটি গেট হিসেবে প্রয়োগ করেন: একটি গঠন তিনটি ক্ষেত্র-জোড়ার দুইটিতে তুলনাহীন প্রমাণিত হয়, তাই তার আপাতদৃষ্টিতে বড় পার্থক্যগুলো একপাশে রাখা হয়। তাঁদের সবচেয়ে তীক্ষ্ণ পদ্ধতিগত বিন্দু হলো পর্যাপ্ত পূর্বানুমান কোনো সারবত্তামূলক দাবিকে অনুমোদন দেয় না, কারণ পুল করা মডেলটি গ্রহণযোগ্যভাবে পূর্বানুমান করেছিল অথচ তিনটি ক্ষেত্রের কোনোটিতেই খাপ খায়নি।
+
+**শিক্ষার্থীর সক্ষমতা বিশ্বাসের আগে একটি একক গঠন হিসেবে প্রবেশ করতে পারে।** বেশিরভাগ শিক্ষার্থী-পক্ষীয় সম্প্রসারণ TAM গঠনগুলোর পাশে একটি আলাদা চলক যোগ করে। তিনটি ইন্দোনেশীয় বিশ্ববিদ্যালয়ের 528 শিক্ষার্থীর একটি জরিপ বরং পরীক্ষা করেছে যে এআই-সাক্ষরতার চারটি মাত্রা তিনটি মূল্যায়নের আগে একটি একক প্রতিফলনমূলক উচ্চতর-ক্রম সক্ষমতা হিসেবে আচরণ করে কি না ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande প্রমুখ (2026)]]). সচেতনতা, ব্যবহার-দক্ষতা, সমালোচনামূলক বোঝাপড়া এবং নৈতিক সচেতনতা একটি অসংযুক্ত দুই-পর্যায়ের PLS-SEM-এ একটি একক গঠনের উপর .860 থেকে .884-এর মধ্যে লোড করে। এই যৌথ সক্ষমতা সবচেয়ে শক্তিশালীভাবে অনুভূত ব্যবহার-সহজতার সঙ্গে সম্পর্কিত ছিল (β = .777, f² = 1.519), তারপর উপযোগিতা (.406, f² = .182) এবং মনোভাবের (.276, f² = .062) সঙ্গে।
+
+TAM শৃঙ্খলের ভিতরে, মনোভাব অভিপ্রায়ের দিকে সরাসরি পথ বহন করেছে (.510, f² = .333) যেখানে উপযোগিতা কেবল একটি ছোট সরাসরি পথ রেখেছে (.110, p = .028, f² = .013). লেখকেরা এটিকে এমন শিক্ষার্থী হিসেবে পড়েন যারা একটি সরঞ্জামকে উপযোগী মনে করে এবং তবুও মূল্যায়ন-নিয়ম ও গোপনীয়তা খোলা থাকা পর্যন্ত নিয়মিত ব্যবহারের পরিকল্পনা করে না। সহজতার পথটিই এই গবেষণার দুর্বল দিক: সাক্ষরতা ও সহজতার মধ্যে এর হেটেরোট্রেইট-মনোট্রেইট অনুপাত ছিল .880, দুটি গঠনই এক বসায় একটি স্ব-প্রতিবেদন উপকরণ থেকে এসেছে, এবং কেবল দীর্ঘমেয়াদি বা কার্যসম্পাদন-ভিত্তিক কাজই সক্ষমতাকে যৌথ পদ্ধতি-ভেদাঙ্ক থেকে আলাদা করতে পারে। নিবন্ধটি একটি প্রিপ্রিন্ট, এবং এর সহগগুলি প্রভাব নয়, প্রস্থচ্ছেদিক সংশ্লেষ।
 
 ## সাধারণ ভুল ধারণা
 

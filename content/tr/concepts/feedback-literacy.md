@@ -1,7 +1,7 @@
 ---
 title: Geri Bildirim Okuryazarlığı
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-12-12T17:20:17-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -12,7 +12,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -28,8 +28,12 @@ ai_assist:
     role: translation
     date: "2026-11-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir.*
@@ -63,6 +67,8 @@ Geri bildirim okuryazarlığı yaygın biçimde birbiriyle ilişkili yetenekler 
 ## Geri bildirim okuryazarlığı araştırmada nasıl görünüyor
 
 - **YZ geri bildiriminin değerini dengeleyici biçimde etkileyen geri bildirim okuryazarlığı:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], geri bildirim okuryazarlığının ChatGPT kabulü ile [[self-regulated-learning|öz düzenlemeli öğrenme]] arasındaki bağlantıyı dengeleyici biçimde etkilediğini gösterir: okuryazarlığı daha güçlü olan öğrenciler YZ geri bildiriminden daha büyük öz-düzenlemeli öğrenme yararı algılar, okuryazarlığı daha zayıf olanlar ise asgari hatta olumsuz ([[cognitive-offloading|Over-Reliance]]) etkiler gösterir. Geri bildirim okuryazarlığı, öğrencilerin YZ geri bildirimini “anlamlandırıp anlamlandıramayacağı”na ilişkin bir sınır koşuludur.
+
+- **YZ ile insan karşılaştırması okuryazarlıkla tersine dönebilir.** Sabit bir insan referansına karşı, okuryazarlığı daha zayıf olan öğrenenler eğitimcilerin yazdığı yorumlardan çok YZ geri bildiriminden daha fazla kazanç elde etti; ortalama okuryazarlıkta ise koşullar eşdeğerdi ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Okuryazarlıkla olan iki etkileşim de negatifti: hemen yanıt artı açıklama için B = -2.72, SE = 1.09, p = .013 ve ipucu önce gelen katmanlama için B = -2.10, SE = 0.96, p = .029. Bu, daha güçlü okuryazarlığın YZ'den daha fazla kazanç öngördüğünü bulan [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] ile çelişir. Karşılaştırma adlandırıldığında ikisi bağdaşır: Mendoza yalnızca YZ'den sağlanan kazancı ölçer, Cao ise YZ'yi bir insan alternatifine karşı ölçer. Güvenilirlik ölçülüydü (11 madde, α = .62), dolayısıyla etkileşimler göstergeseldir.
 
 - **GenAI kullanımından kritik düşünmeye giden yol olarak geri bildirim okuryazarlığı:** 421 Çinli [[undergraduate-education|lisans öğrencisinde]], GenAI kullanımının [[self-report-measures|öz bildirimli]] kritik düşünmeyle ilişkisi neredeyse tamamen GenAI geri bildirim okuryazarlığı üzerinden yürüdü (β = 0.185, toplam etkinin %71,98’i) ve bu yol, yansımalı düşünme arttıkça güçlendi (dengelemeli aracılık indeksi = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 

@@ -1,7 +1,7 @@
 ---
 title: उत्पादक विफलता
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-10T18:33:51-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
@@ -21,8 +21,12 @@ ai_assist:
     role: translation
     date: "2026-11-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*
@@ -66,6 +70,8 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 
 ### सुधारात्मक प्रतिपुष्टि की भूमिका
 त्रुटियों से सीखना उस प्रतिपुष्टि पर निर्भर करती है जो शिक्षार्थियों को यह देखने में मदद करे कि क्या गलत था और क्यों। संकेत-आधारित और विस्तृत प्रतिपुष्टि (शिक्षार्थियों को सुधार की ओर मार्गदर्शन करना) केवल सही उत्तर देने से अधिक प्रभावी है — यह अंतर्दृष्टि [[feedback|प्रतिपुष्टि]] सिद्धांत को सीधे उत्पादक-विफलता डिज़ाइन से जोड़ती है, और यह भी कि [[intelligent-tutoring|एआई शिक्षकों]] को विद्यार्थियों की त्रुटियों पर कैसे प्रतिक्रिया देनी चाहिए।
+
+**संकेत-पहले के लाभ की एक सीमा है जहाँ संकेत विस्तार की जगह ले लेते हैं।** मल्टीमीडिया सिद्धांत सीख रहे 302 अमेरिकी विश्वविद्यालय के छात्रों की एक यादृच्छिक तुलना में, संकेत-पहले डिज़ाइन ने उत्तर को बाद के असफल प्रयास तक रोके रखा। वह उस प्रतिपुष्टि से हार गया जो पहले प्रयास में ही उत्तर, व्याख्या और आत्म-नियमन के सुझाव देती थी — 20 अंकों की परीक्षा में .85 अंक से (SE = .35, p = .044) — जबकि एआई के दोनों शाखाओं ने शिक्षकों द्वारा लिखी स्थिर प्रतिपुष्टि के बराबर प्रदर्शन किया ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]])। हारने वाली शाखा वह व्याख्या रोके रखती थी जिसकी शिक्षार्थी को आवश्यकता थी, जबकि clue-before-correction अध्ययन संकेतों की तुलना नंगे उत्तर से करते हैं। यह लाभ विस्तार का है, रोके रखने का नहीं।
 
 ## शिक्षा में उत्पादक विफलता और एआई
 

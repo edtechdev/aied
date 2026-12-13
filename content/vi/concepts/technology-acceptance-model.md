@@ -1,7 +1,7 @@
 ---
 title: "Các mô hình chấp nhận công nghệ (Technology Adoption Models)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-12T21:54:53-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: "concepts/technology-acceptance-model"
-source_updated: "2026-12-12T18:25:00-05:00"
+source_updated: "2026-12-13T08:07:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -18,8 +18,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026, mahande-multidimensional-ai-literacy-tam-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -128,6 +132,10 @@ Một thước đo chấp nhận có thể khớp tốt mà rỗng đúng kết 
 Tuyên bố về điều tiết của kinh nghiệm trong bài yếu hơn câu chuyện của nó — một số p-value khác biệt nhóm trong chính bảng của bài vượt ngưỡng thông thường — và thiết kế cắt ngang không thể cho biết tự hiệu quả và niềm tin tạo ra việc sử dụng hay việc sử dụng tạo ra chúng. Với họ mô hình, phần bổ sung hữu ích không phải một hệ số đường dẫn nữa mà là lời nhắc rằng việc chấp nhận có thể được thúc đẩy bởi sự tự tin của người học và thực hành dữ liệu của cơ sở, không chỉ bởi nhận thức về tính hữu ích.
 
 **Một hệ số gộp có thể không mô tả nhóm nào cả.** Trong khảo sát 605 sinh viên và nhân viên tại sáu trường đại học Việt Nam, được nhóm thành truyền thông, kỹ thuật và kinh tế, một nghiên cứu ước lượng mô hình gộp trước rồi riêng từng ngành đã phát hiện bản gộp che khuất cấu trúc ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu và cộng sự, 2026]]). Nhận thức về tính hữu ích không có ý nghĩa khi gộp và dao động từ −0.012 ở truyền thông đến 0.344 ở kinh tế. Nhận thức rủi ro cũng không có ý nghĩa khi gộp và dao động từ −0.037 ở kinh tế đến 0.214 ở kỹ thuật. Ảnh hưởng xã hội chiếm ưu thế ở truyền thông với 0.491, nhỏ hơn ở kinh tế với 0.276 và không có ý nghĩa ở kỹ thuật với 0.170. Các tác giả đọc ước lượng gộp như một trung bình có trọng số của những cơ chế khác nhau. Họ cũng áp dụng kiểm định bất biến như một cổng chặn thay vì một thủ tục hình thức: một cấu trúc tỏ ra không thể so sánh giữa hai trong ba cặp lĩnh vực, nên những khác biệt có vẻ lớn của nó đã bị gác lại. Điểm phương pháp sắc bén nhất của họ là dự báo đầy đủ không cho phép đưa ra một tuyên bố thực chất, vì mô hình gộp dự báo ở mức chấp nhận được trong khi không khớp với lĩnh vực nào trong ba lĩnh vực.
+
+**Năng lực của người học có thể đi vào như một cấu trúc duy nhất ở thượng nguồn các niềm tin.** Hầu hết các mở rộng phía người học thêm một biến riêng bên cạnh các cấu trúc của TAM. Một khảo sát 528 sinh viên tại ba trường đại học Indonesia thay vào đó kiểm tra liệu bốn chiều của năng lực AI có hành xử như một năng lực phản thân bậc cao duy nhất trước cả ba đánh giá hay không ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande và cộng sự (2026)]]). Nhận thức, kỹ năng sử dụng, hiểu biết phê phán và nhận thức đạo đức tải giữa .860 và .884 trên một cấu trúc duy nhất trong một PLS-SEM hai giai đoạn rời rạc. Năng lực chung đó liên hệ mạnh nhất với nhận thức về tính dễ sử dụng (β = .777, f² = 1.519), rồi đến tính hữu ích (.406, f² = .182) và thái độ (.276, f² = .062).
+
+Bên trong chuỗi TAM, thái độ mang đường dẫn trực tiếp tới ý định (.510, f² = .333) trong khi tính hữu ích chỉ giữ một đường dẫn trực tiếp nhỏ (.110, p = .028, f² = .013). Các tác giả đọc điều đó như những sinh viên đánh giá một công cụ là hữu ích mà vẫn không dự định dùng thường xuyên khi các quy định đánh giá và quyền riêng tư còn bỏ ngỏ. Đường dẫn của tính dễ cũng là điểm yếu của nghiên cứu: tỷ số heterotrait-monotrait giữa năng lực và tính dễ là .880, cả hai cấu trúc đến từ một công cụ tự báo cáo duy nhất trong một lần đo, và chỉ công trình dọc hay dựa trên kết quả thực hiện mới có thể tách năng lực khỏi phương sai phương pháp chung. Bài báo là bản tiền ấn phẩm, và các hệ số của nó là tương quan cắt ngang chứ không phải hiệu ứng.
 
 ## Những hiểu lầm phổ biến
 

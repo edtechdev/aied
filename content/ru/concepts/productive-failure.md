@@ -1,7 +1,7 @@
 ---
 title: Продуктивная неудача
 created: "2026-10-13T20:50:00-04:00"
-updated: "2026-12-10T21:46:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -21,8 +21,12 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -66,6 +70,8 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 
 ### Роль корректирующей обратной связи
 Учение из ошибок зависит от обратной связи, помогающей учащимся увидеть, что было неверно и почему. Обратная связь на основе подсказок и развёрнутая (направляющая учащихся к исправлению) эффективнее, чем просто предъявление правильного ответа — это наблюдение связывает теорию [[feedback|обратной связи]] напрямую с дизайном продуктивной неудачи и с тем, как [[intelligent-tutoring|ИИ-тьюторы]] должны реагировать на ошибки студентов.
+
+**У преимущества «сначала подсказка» есть граница: там, где подсказки заменяют проработку.** В рандомизированном сравнении 302 американских студентов, изучавших принцип мультимедиа, схема «сначала подсказка» удерживала ответ до более поздней неудачной попытки. Она проиграла обратной связи, которая с первой попытки давала ответ, объяснение и рекомендации по саморегуляции, на .85 балла в тесте из 20 баллов (SE = .35, p = .044), тогда как обе ветви с ИИ сравнялись с фиксированной обратной связью, написанной преподавателями ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Проигравшая ветвь удерживала объяснение, необходимое учащемуся, тогда как исследования clue-before-correction сравнивают подсказки с голым ответом. Выигрыш принадлежит проработке, а не утаиванию.
 
 ## Продуктивная неудача и ИИ в образовании
 

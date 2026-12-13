@@ -1,7 +1,7 @@
 ---
 title: "Analitiche dell'apprendimento"
 created: "2026-10-14T22:45:00-04:00"
-updated: "2026-12-12T19:36:26-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -24,8 +24,12 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
-connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026, martinez-martinez-valuable-resources-feature-selection-2026]
+connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026, martinez-martinez-valuable-resources-feature-selection-2026, glandorf-discoagent-context-operationalization-2026]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
@@ -72,6 +76,8 @@ Le analitiche da sensori e sguardo sono una seconda famiglia di strumenti che al
 ## Il ciclo delle analitiche dell'apprendimento
 
 Le analitiche dell'apprendimento sono canonicamente inquadrate come un ciclo che inizia con l'attività degli studenti che produce dati, i quali sono elaborati in misure e indicatori che vengono poi tradotti in **interventi** — e l'intervento si riversa nell'attività degli studenti chiudendo il ciclo. Il passo dell'intervento è ciò che distingue le analitiche dalla mera sorveglianza o predizione: senza di esso, le analitiche descrivono e segnalano ma non cambiano mai l'apprendimento. Questo ciclo è la cornice organizzatrice per capire dove si collocano nella catena gli strumenti di IA (cruscotti, generatori di feedback, raccomandatori prescrittivi) e quale passo essi automatizzano.
+
+**Il passo che precede l'indicatore — decidere quali tracce operazionalizzano un costrutto — può essere delegato, ma non il verdetto.** DiscoAgent, un agente LLM, esplora un ambiente di apprendimento e i suoi log, documenta i requisiti del compito, gli scaffolding e i vincoli dell'interfaccia, poi scrive specifiche di indicatori e implementazioni Python per una lista di costrutti ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). Su sei contesti e 1,064 studenti ha risposto correttamente al 92.6% delle domande di contesto curate da esperti, e gli esperti hanno giudicato l'86% dei suoi 72 indicatori legato al costrutto, il 53% di essi guidato principalmente dal costrutto. Il limite è probatorio più che contestuale: il 58% degli indicatori legati ha sollevato una preoccupazione di fedeltà dell'evidenza, il più delle volte un filtro delle tracce troppo stretto o troppo ampio, e i dieci esperti si sono fidati più del codice generato (3.6-4.2 sulla scala della sessione) che dei giudizi sul costrutto (3.2-3.1).
 
 Due agenti di codifica, a cui sono stati dati gli stessi dati di corso e tre specifiche, hanno costruito ciascuno un cruscotto funzionante, ed entrambi hanno aggiunto una colonna di rischio — On Track, Monitor e At Risk — che nessuna specifica richiedeva. La colonna è stata creata nel codice che univa i sei file CSV, quindi precede ogni grafico e una revisione dell'interfaccia non incontra mai la regola che ne fissava le soglie ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
 

@@ -11,8 +11,8 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: "concepts/feedback-literacy"
-updated: "2026-12-10T20:39:56-05:00"
-source_updated: "2026-12-08T23:20:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -28,8 +28,12 @@ ai_assist:
     role: translation
     date: "2026-11-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*
@@ -63,6 +67,8 @@ La literacy del feedback è ampiamente inquadrata come un insieme di capacità i
 ## Come la literacy del feedback appare nella ricerca
 
 - **La literacy del feedback come moderatore del valore del feedback basato sull'IA:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] mostrano che la literacy del feedback modera il legame tra accettazione di ChatGPT e [[self-regulated-learning|apprendimento autoregolato]]: gli studenti con literacy più forte percepiscono un beneficio SRL maggiore dal feedback basato sull'IA, mentre quelli con literacy più debole mostrano effetti minimi o addirittura negativi ([[cognitive-offloading|Over-Reliance]]). La literacy del feedback è una condizione limite perché gli studenti possano "dare senso" al feedback dell'IA.
+
+- **Il confronto tra IA e persona può invertirsi con la literacy.** Rispetto a una base umana fissa, chi aveva una literacy più debole ha tratto maggior beneficio dal feedback basato sull'IA che dai commenti scritti dai docenti, mentre le condizioni erano equivalenti con una literacy media ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Entrambe le interazioni con la literacy erano negative: B = -2.72, SE = 1.09, p = .013 per la risposta immediata con spiegazione e B = -2.10, SE = 0.96, p = .029 per la stratificazione con suggerimento per primo. Questo va nella direzione opposta a [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], che rilevano come una literacy più forte predica un maggiore beneficio dall'IA. I due risultati sono compatibili una volta nominato il confronto: Mendoza misura il beneficio della sola IA, Cao misura l'IA contro un'alternativa umana. L'attendibilità era modesta (11 item, α = .62), quindi le interazioni sono indicative.
 
 - **La literacy del feedback come percorso dall'uso della GenAI al pensiero critico:** in 421 [[undergraduate-education|studenti universitari]] cinesi, l'associazione tra uso della GenAI e pensiero critico [[self-report-measures|auto-riportato]] passava quasi interamente attraverso la literacy del feedback relativa alla GenAI (β=0,185, 71,98% dell'effetto totale), e tale percorso si rafforzava all'aumentare del pensiero riflessivo (indice di mediazione moderata = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 - **La literacy del feedback predice l'apprendimento dalla scrittura assistita dall'IA:** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et al. (2026)]] rilevano che la literacy del feedback era l'unico predittore positivo significativo del voto del saggio in un compito di scrittura del saggio potenziato dall'IA, mentre [[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]] sviluppano e validano una scala AI Feedback Literacy (AIFL) e mostrano che predice l'adozione del feedback.

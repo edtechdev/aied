@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: "एजेंटिक AI"
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-12T20:15:02-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,10 +13,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
 translation_note: "यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-12"
@@ -30,7 +34,7 @@ ai_assist:
     date: "2026-11-20"
     agent: hermes-agent
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 ---
@@ -98,6 +102,7 @@ Muhammad और Maliki ([[muhammad-maliki-agentic-learning-human-ai-collaboratio
 - **प्रतिकूल दृढ़ता परीक्षण:** [[adversarial-stress-testing-role-playing-agents|बहु-एजेंट तनाव-परीक्षण]] Interrogator, Target और Judge एजेंटों का समन्वय करती है ताकि एकल-रणनीति परीक्षण में अदृश्य विफलता तरीके उजागर हों, जो दृढ़ता स्कोर को 0.17–0.20 अंक घटाती है — व्यक्तित्व-संगतता और [[pedagogical-safety|सुरक्षित तैनाती]] के लिए महत्वपूर्ण जिसमें शिक्षार्थी हों।
 - **डोमेन अनुप्रयोग:** एजेंटिक प्रणालियाँ कई डोमेनों में दिखती हैं, जिनमें [[learnmate2-llm-adaptive-learning|अनुकूली सीखने के एजेंट]], [[educlaw-bench-pedagogical-llm-agents-2026|शिक्षाशास्त्रीय LLM एजेंट]], [[guided-llm-scaffolding-independent-learning|निर्देशित LLM स्कैफ़ोल्डिंग]], [[cyberagents-gamified-cybersecurity-learning-2026|गेमिफाइड साइबरसुरक्षा सीखने के एजेंट]], और [[hdr-brachytherapy-agentic-ai-simulation-2026|नैदानिक सिमुलेशन एजेंट]] शामिल हैं।
 - **वेब एजेंट सीखने-अनुभव मूल्यांकनकर्ता के रूप में:** एक एकल स्वायत्त "वर्णन" वेब एजेंट जो एक ऑनलाइन [[learning-design|पाठ]] को एक छात्र की तरह नेविगेट करता है — [[ai-web-agents-lesson-design-2025|वांग, मिचेल और पिएच (2025)]] — एक वर्णन पैदा करता है जो छात्र पड़े रह जाने की भविष्यवाणी करने और डिज़ाइनर को कार्यरत प्रतिक्रिया देने के लिए पर्याप्त समृद्ध होता है, इससे पहले कि वास्तविक शिक्षार्थी जुड़ें, एक पूर्ण सिमुलेटेड सामूहिक और वैश्विक CS1 पाठ्यक्रम पर हर आधाररेखा को हराकर। यह एजेंटिक मूल्यांकन (सीखने-अनुभव के स्थान-लेने आलोचक के रूप में एक एजेंट) को एजेंटिक AI के एक अलग, कम-लागत उपयोग के रूप में रखता है, उन एजेंटों के साथ जो सिखाते या डिज़ाइन करते हैं।
+- **एक वेब एजेंट किसी संदर्भ को सीख सकता है, बिना यह सीखे कि साक्ष्य किसे माना जाता है।** DiscoAgent ने छह शिक्षण वातावरणों को ब्राउज़ किया, विशेषज्ञों द्वारा तैयार संदर्भ प्रश्नों में से 92.6% का सही उत्तर दिया, और सैद्धांतिक संरचनाओं के लिए संकेतक कार्यान्वयन लिखे — फिर भी इसके संरचना-संबंधी संकेतकों में से 58% ने साक्ष्य-निष्ठा की चिंता उठाई, और विशेषज्ञों ने इसकी संरचना-संबंधी राय (3.2 से 3.1) की तुलना में इसके कोड (3.6 से 4.2) पर अधिक भरोसा किया ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]])। इंटरफ़ेस की खोज संदर्भ-ज्ञान खरीदती है; यह तय करना कि कौन-से चिह्न किसी संरचना के वैध साक्ष्य हैं, वैधता की ओर एक अलग समस्या है जो खोज प्रदान नहीं करती।
 
 - **एजेंटिक अंकन कार्यभार का प्रश्न होने से पहले विश्वसनीयता का प्रश्न है।** एक एजेंटिक Claude Code परिनियोजन को तीन [[rubrics|रूब्रिक]] फ़ाइलें और कंप्यूटर-ग्राफ़िक्स पाठ्यक्रम के 60 स्कैन किए गए हस्तलिखित मध्य-सत्र पत्र दिए गए। इसके अंक प्रशिक्षक से r = 0.97 पर मेल खाए, 20-अंक के पत्र पर 0.85 अंक की औसत निरपेक्ष त्रुटि, 0.68 का औसत AI-सकारात्मक पूर्वाग्रह, और एक सप्ताह के अंतर पर दो सत्रों में परीक्षण-पुनःपरीक्षण ICC = 0.96। समग्रांक छिपा देता है कि यह कहाँ विफल होता है: भारित काप्पा बहुविकल्पीय पर 0.98 से मूल्यांकनात्मक मदों पर 0.65 तक रहा, हस्त-निर्मित आरेख सबसे कमज़ोर स्थिति थे ([[alghamdi-claude-code-agentic-grading-2026|अलघामदी, 2026]])। एक पाठ्यक्रम, एक प्रशिक्षक और एक रूब्रिक सेट विचरण को स्थान देते हैं; वे यह स्थापित नहीं करते कि एजेंटिक अंकन सामान्यीकृत होता है।
 

@@ -1,7 +1,7 @@
 ---
 title: Грамотність у зворотному зв’язку
 created: "2026-10-14T01:00:00-04:00"
-updated: "2026-12-12T17:37:10-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -12,7 +12,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -24,8 +24,12 @@ ai_assist:
     role: translation
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -59,6 +63,8 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 ## Як грамотність у зворотному зв’язку з’являється в дослідженнях
 
 - **Грамотність у зворотному зв’язку як модератор цінності зворотного зв’язку ШІ:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] показують, що грамотність у зворотному зв’язку модерує зв’язок між прийняттям ChatGPT і [[self-regulated-learning|саморегульоване навчання]]: студенти з сильнішою грамотністю сприймають більшу вигоду SRL від зворотного зв’язку ШІ, тоді як студенти зі слабкішою грамотністю показують мінімальні або навіть негативні ([[cognitive-offloading|Over-Reliance]]) ефекти. Грамотність у зворотному зв’язку — гранична умова того, чи можуть студенти «осмислити» зворотний зв’язок ШІ.
+
+- **Порівняння ШІ з людиною може перевернутися разом із грамотністю.** На тлі фіксованої людської базової лінії учні з слабшою грамотністю отримали більше користі від зворотного зв’язку ШІ, ніж від коментарів, написаних викладачами, тоді як за середньої грамотності умови були рівноцінні ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Обидві взаємодії з грамотністю були від’ємними: B = -2.72, SE = 1.09, p = .013 для негайної відповіді з поясненням і B = -2.10, SE = 0.96, p = .029 для подачі «спершу підказка». Це суперечить [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], які виявляють, що сильніша грамотність передбачає більшу користь від ШІ. Обидва результати сумісні, щойно назвати порівняння: Мендоса вимірює користь від самого ШІ, Као вимірює ШІ проти людської альтернативи. Надійність була скромною (11 пунктів, α = .62), тож взаємодії мають орієнтовний характер.
 
 - **Грамотність у зворотному зв’язку як шлях від використання GenAI до критичного мислення:** у 421 китайського [[undergraduate-education|студента бакалаврату]] асоціація використання GenAI з [[self-report-measures|самооголошеним]] критичним мисленням проходила майже цілком через грамотність у зворотному зв’язку GenAI (β = 0,185; 71,98 % усього ефекту), і цей шлях посилювався з ростом рефлексивного мислення (індекс модерованого посередництва = 0,030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 - **Грамотність у зворотному зв’язку передбачає навчання з письма з допомогою ШІ:** [[hawkins-feedback-literacy-ai-essay-writing|Hawkins et al. (2026)]] виявляють, що грамотність у зворотному зв’язку була єдиним значним позитивним предиктором оцінки есея в завданні письма есея з посиленням від ШІ, тоді як [[liu-deris-ai-feedback-literacy-uptake|Liu & Deris (2025)]] розробляють і валідують шкалу AI Feedback Literacy (AIFL) і показують, що вона передбачає засвоєння зворотного зв’язку.

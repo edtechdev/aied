@@ -11,9 +11,9 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
-updated: "2026-12-10T23:48:35-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
@@ -24,8 +24,12 @@ ai_assist:
     role: translation
     date: "2026-11-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -59,6 +63,8 @@ Ujuzi wa maoni unaeleweka kwa upana kama seti ya uwezo unaohusiana — uwezo wa 
 ## Jinsi ujuzi wa maoni unavyoonekana katika utafiti
 
 - **Ujuzi wa maoni kama kigezo cha kurekebisha cha thamani ya maoni ya AI:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] wanaonyesha kuwa ujuzi wa maoni unarekebisha uhusiano kati ya kukubali ChatGPT na [[self-regulated-learning|kujifunza kwa kujidhibiti]]: wanafunzi wenye ujuzi mkubwa zaidi wanahisi faida kubwa ya SRL kutoka maoni ya AI, huku wanafunzi wenye ujuzi dhaifu zaidi wakionyesha athari ndogo au hata hasi ([[cognitive-offloading|Kutegemea Kupita Kiasi]]). Ujuzi wa maoni ni hali ya mipaka ya iwapo wanafunzi wanaweza 'kuelewa maana ya' maoni ya AI.
+
+- **Kulinganisha AI na mwanadamu kunaweza kugeuka kwa ujuzi wa maoni.** Dhidi ya msingi thabiti wa kibinadamu, wanafunzi wenye ujuzi hafifu walipata faida zaidi kutoka kwa maoni ya AI kuliko kutoka kwa maoni yaliyoandikwa na walimu, ilhali katika ujuzi wa wastani masharti yalikuwa sawa ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Mwingiliano wote wa ujuzi na hali ulikuwa hasi: B = -2.72, SE = 1.09, p = .013 kwa jibu la papo hapo pamoja na maelezo, na B = -2.10, SE = 0.96, p = .029 kwa matabaka yanayoanza na kidokezo. Hii inapingana na [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], wanaogundua kwamba ujuzi imara zaidi hutabiri faida kubwa zaidi kutoka kwa AI. Mambo mawili yanaafikiana mara tu kulinganisha kunapotajwa: Mendoza hupima faida kutoka kwa AI pekee, Cao hupima AI dhidi ya mbadala wa kibinadamu. Uaminifu ulikuwa wa kiasi (vipengele 11, α = .62), kwa hiyo mwingiliano ni dalili tu.
 
 - **Ujuzi wa maoni kama njia ya matumizi ya GenAI hadi ufikiri mahususi:** katika [[undergraduate-education|wanafunzi 421 wa shahada ya kwanza wa Kichina]], uhusiano wa matumizi ya GenAI na ufikiri mahususi [[self-report-measures|unaojiripoti]] ulipita karibu kabisa kupitia ujuzi wa maoni ya GenAI (β=0.185, 71.98% ya athari ya jumla), na njia hiyo ilimarika kadiri tafakuri ilivyopanda (kielelezo cha maadilisho yaliyorekebishwa = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 

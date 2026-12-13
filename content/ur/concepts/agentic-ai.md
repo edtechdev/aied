@@ -12,11 +12,15 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-11T16:40:00-05:00"
-updated: "2026-12-12T17:16:00-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_note: "*انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*"
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: meituan/longcat-2.5:free
     role: translation
     date: "2026-11-24"
@@ -34,7 +38,7 @@ ai_assist:
     date: "2026-11-17"
     agent: hermes-agent
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 ---
@@ -105,6 +109,7 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 ایجنٹک معماریاں کوریج کو درستگی کی ناپی ہوئی قیمت پر خریدتی ہیں۔ [[nkrumah-ai-skill-extraction-engineering-2026|Nkrumah et al. (2026)]] کے 926 نوکری کی تشہیر کے نمونوں اور 1,696 معیاری مہارتوں کے بینچ مارک پر، ESCO lookup ٹول والا ایک ReAct ایجنٹ 89.7% پر بہتر recall لے گیا، بمقابلہ بہترین generative ترتیب کے 83.7% اور بہترین embedding ماڈل کے 49.1%۔ اُس کی precision 22.7% تھی، جس سے F1 36.3% رہ گیا، ٹول پر مبنی Gemini 2.5 Flash کے 51.6% سے کم، اور یہ فی نمونہ تقریباً 16 سیکنڈ چلا۔ جب کوئی انسانی مشیر فہرست چھانٹتا ہے تو recall درست میٹرک ہے؛ بغیر ثالثی آؤٹ پٹ کو ٹول پر مبنی متبادل چاہیے۔
 
 - **سیکھنے کے تجربے کے جائزہ کار کے طور پر ویب ایجنٹس:** ایک خودمختار "describing" ویب ایجنٹ جو طالب علم کی طرح آن لائن [[learning-design|سبق]] میں چلتا ہے — [[ai-web-agents-lesson-design-2025|Wang، Mitchell اور Piech (2025)]] — اتنی بھرپور وضاحت پیدا کرتا ہے کہ طلبہ کے کورس چھوڑنے کی پیش گوئی ہو سکے اور ڈیزائنر کو حقیقی سیکھنے والوں کے آنے سے پہلے قابلِ عمل فیڈبیک ملے، اور ایک عالمی CS1 کورس پر پورے نقلی cohort اور ہر baseline سے بہتر کارکردگی دکھاتا ہے۔ یہ ایجنٹک جائزے (سیکھنے کے تجربے کا ایجنٹ بطور نائب نقاد) کو سکھانے یا ڈیزائن کرنے والے ایجنٹس کے ساتھ ایجنٹک AI کا ایک الگ، کم لاگت استعمال قرار دیتا ہے۔
+- **ایک ویب ایجنٹ سیاق سیکھ سکتا ہے بغیر یہ سیکھے کہ ثبوت کیا شمار ہوتا ہے۔** DiscoAgent نے چھ سیکھنے کے ماحول کا جائزہ لیا، ماہرین کے تیار کردہ سیاقی سوالات میں سے 92.6% کے درست جواب دیے، اور نظریاتی ساختوں کے لیے اشاریوں کی تطبیق لکھی — پھر بھی اس کے ساخت سے متعلق 58% اشاریوں نے ثبوت کی وفاداری پر تشویش پیدا کی، اور ماہرین نے اس کی ساخت سے متعلق فیصلوں (3.2 تا 3.1) سے زیادہ اس کے کوڈ (3.6 تا 4.2) پر اعتماد کیا ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). انٹرفیس کی کھوج سیاق کا علم خریدتی ہے؛ یہ فیصلہ کرنا کہ کون سے نشانات کسی ساخت کا معتبر ثبوت ہیں، توثیق کی طرف ایک الگ مسئلہ ہے جو کھوج فراہم نہیں کرتی۔
 
 ### ملٹی ایجنٹ نظام
 

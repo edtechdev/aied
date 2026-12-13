@@ -1,7 +1,7 @@
 ---
 title: AI 反馈质量
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T14:05:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop]
@@ -11,7 +11,7 @@ technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, feedback, formative-assessment]
 confidence: high
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-12-09T14:05:00-05:00"
+source_updated: "2026-12-13T08:06:30-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -27,8 +27,12 @@ ai_assist:
     role: translation
     date: "2026-11-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, formative-assessment, automated-assessment, feedback, ai-literacy, cognitive-offloading, bias-mitigation, automated-essay-scoring, assessment-validity, writing-education, higher-ed, teacher-role, feedback-literacy, ai-sycophancy, trust-calibration]
-connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026, wells-ai-assessment-partner-administrative-services-2026, jin-feedback-engagement-ideation-support-2026]
+connected_articles: [lu-ai-mediated-feedback-feedbackwriter-rct-2026, xin-auditable-automated-essay-scoring-2026, mihaylova-llm-feedback-live-programming-course-2026, wu-lam-genai-writing-assessment-professors-2026, genai-l2-written-feedback-scoping-review-2026, ai-feedback-violin-intonation-2026, wraft-automated-writing-evaluation-argumentative-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, luo-eaton-ai-student-feedback-ethics-2026, coach-not-crutch-ai-writing, zhao-learnlens-feedback-educators-loop, melo-llm-classroom-observation-teach-2026, learner-centered-feedback-ai, ai-generated-feedback-higher-ed, teaching-feedback-classification-benchmark, becerra-aicofe-feedback-2026, cong-confidence-asag-2026, choi-anchor-aes-prompting-2025, ai-assistance-discretionary-feedback, sequenced-ai-feedback-learning, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, genai-educational-outcomes-meta-analysis, marked-pedagogies-linguistic-bias-writing-feedback, gpt4-feedback-student-activation-2026, reddig-maclellan-personalized-feedback-llm-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, teacher-ai-literacy-prompt-feedback-quality-2026, perceptions-teacher-vs-ai-feedback-bias-2026, peer-group-vs-ai-feedback-2026, ai-assisted-physics-lab-report-assessment-2026, llm-feedback-focus-adaptivity-student-writing-2026, risk-adaptive-genai-feedback-programming-2026, real-time-ai-feedback-technical-skills-2026, teacher-vs-ai-peer-feedback-l2-writing-2026, nazaretsky-feedback-source-bias-2025, intelligent-tutoring-mathematics-education-review-2026, agent-type-feedback-style-self-directed-learning-2026, when-students-prefer-ai-scoring-feedback-2026, lin-rag-lesson-generation-tutor-training-2026, evidence-grounded-framework-ai-generated-educational-feedback-2026, llm-feedback-handwritten-mathematics-exam-performance-2026, liu-educational-sycophancy-2026, kim-ai-simbot-nursing-communication-2026, al-washahi-ai-adaptive-feedback-meta-analysis-2026, sharmin-micro-level-ai-feedback-studychat-tutoring-2026, yap-liu-ai-hybrid-feedback-performance-2026, wells-ai-assessment-partner-administrative-services-2026, jin-feedback-engagement-ideation-support-2026, cao-one-layer-two-layer-ai-feedback-2026]
 connected_resources: [my-essay-feedback]
 ---
 
@@ -128,6 +132,8 @@ AI 反馈质量横跨知识库所记录的多个维度：
 - **长度比信息的任何其他被测属性都更具预测力。** 在一门真实编程课程中三次部署 LLM 提示系统时，204.9 个字符的每一个标准差都预测了更低的下次提交正确率（−0.733）、更多的剩余尝试次数（0.187）以及更长的重交前等待（0.226），而 Flesch-Kincaid 年级水平对前两者并不确定（[[mihaylova-llm-feedback-live-programming-course-2026|Mihaylova et al.，2026]]）。格式同样重要，但体现为一种权衡：诊断性提示更常产出正确的下次提交、更少的尝试次数，以及更慢的重交。
 - **学生说困惑之后，什么才有帮助。** 在 1,718 次自然发生的导学互动中，具体化的延伸——类比、比较、[[worked-examples|示例讲解]]——使学生恢复理解的几率翻倍，而更长的回答反而提高了再次困惑；鼓励与道歉则没有可检测的关联（[[sharmin-micro-level-ai-feedback-studychat-tutoring-2026|Sharmin 等（2026）]]）。
 - **带来增益的是结构，而不是模型。**在数据科学课程中，引发、探询、重构与巩固四个阶段相对于教师评语产生了 5.64 分的批判性思维优势（[[structured-genai-feedback-critical-thinking-data-science-2026|Yin 等人（2026）]]）。
+
+**同等性主张受限于人类对照条件是如何构建的。** 一份称 AI 反馈与人类反馈相当的报告，在人类条件未被说明之前说明不了什么。在一项涉及 302 名学生的随机比较中，人类条件是由教育者撰写的解释性反馈加上整份幻灯片组的链接（[[cao-one-layer-two-layer-ai-feedback-2026|Cao 等（2026）]]）。两个 AI 组都检索到了针对学习者实际作答的有讲解幻灯片，且两者在统计上都与人类组无法区分（B = .35, p = .343 和 B = -.50, p = .187）。与固定文本的同等性，才是对无法阅读个人作业的大规模课程真正重要的数字。它不是与回应学生的导师之间的同等性，而与对照条件相当的部分原因，是一种对照条件从未具备的检索能力。
 
 架构可能比作者身份更重要。[[yap-liu-ai-hybrid-feedback-performance-2026|Yap 与 Liu（2026）]]让教育者依据标准、题目映射与表现档位编写基于规则的反馈，然后只用模型为其补充前瞻性建议。学生对这种混合反馈的总体评分与完全由 AI 生成的反馈没有差异，但中等表现者更偏好纯 AI 版本，而高表现者给混合版本更高的评分。
 

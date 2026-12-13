@@ -1,7 +1,7 @@
 ---
 title: Échec productif
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -25,8 +25,12 @@ ai_assist:
     role: translation
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*
@@ -70,6 +74,8 @@ Une distinction utile : les **bévues** sont généralement des lapsus ou des d�
 
 ### Le rôle du retour d'information correctif
 L'apprentissage par les erreurs dépend d'un retour d'information qui aide les apprenants à voir ce qui était faux et pourquoi. Le retour fondé sur les indices et le retour élaboratif (qui guident les apprenants vers la correction) sont plus efficaces que le fait de simplement fournir la bonne réponse — un aperçu qui relie directement la théorie du [[feedback|retour d'information]] à la conception de l'échec productif, et à la manière dont les [[intelligent-tutoring|tuteurs IA]] devraient réagir aux erreurs des étudiants.
+
+**L'avantage de l'indice d'abord a une limite là où les indices remplacent l'élaboration.** Dans une comparaison randomisée de 302 étudiants américains apprenant le principe multimédia, un dispositif « indice d'abord » retenait la réponse jusqu'à une tentative ultérieure échouée. Il a perdu face à un retour d'information donnant la réponse, une explication et des suggestions d'autorégulation dès la première tentative, de .85 point sur un test de 20 points (SE = .35, p = .044), tandis que les deux bras IA égalaient le retour fixe rédigé par des enseignants ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Le bras perdant retenait l'explication dont l'apprenant avait besoin, alors que les études clue-before-correction comparent des indices à une réponse nue. Le gain revient à l'élaboration plutôt qu'à la rétention de l'information.
 
 ## L'échec productif et l'IA dans l'éducation
 

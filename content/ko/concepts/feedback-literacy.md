@@ -1,7 +1,7 @@
 ---
 title: 피드백 리터러시
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-10T20:37:28-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -12,7 +12,7 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,8 +24,12 @@ ai_assist:
     role: translation
     date: "2026-10-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -59,6 +63,8 @@ connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feed
 ## 피드백 리터러시가 연구에 나타나는 모습
 
 - **AI 피드백 가치의 조절 변수로서의 피드백 리터러시:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]]는 피드백 리터러시가 ChatGPT 수용과 [[self-regulated-learning|자기조절 학습]]의 연결을 조절한다고 보입니다. 리터러시가 높은 학생은 AI 피드백에서 더 큰 자기조절 학습의 이득을 지각하고, 리터러시가 낮은 학생은 효과가 미미하거나 오히려 부정적인([[cognitive-offloading|과잉 의존]]) 결과를 보입니다. 피드백 리터러시는 학생이 AI 피드백을 "의미 구성"할 수 있는지의 경계 조건입니다.
+
+- **AI 대 인간 비교는 리터러시에 따라 뒤집힐 수 있다.** 고정된 인간 기준선에 맞서, 리터러시가 약한 학습자는 교육자가 작성한 논평보다 AI 피드백에서 더 많은 이득을 얻었으며, 평균 리터러시에서는 두 조건이 동등했다([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). 리터러시와의 두 상호작용은 모두 부적이었다: 즉각적 답변과 설명의 경우 B = -2.72, SE = 1.09, p = .013, 힌트 우선 계층화의 경우 B = -2.10, SE = 0.96, p = .029였다. 이는 리터러시가 강할수록 AI로부터 더 큰 이득을 예측한다고 보는 [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]]과 상반된다. 비교 대상을 명시하면 둘은 양립한다. 멘도사는 AI 단독의 이득을 측정하고, 카오는 인간 대안에 대비한 AI를 측정한다. 신뢰도는 낮은 편이어서(11문항, α = .62) 상호작용은 시사적이다.
 - **생성형 AI 사용에서 비판적 사고로 가는 경로로서의 피드백 리터러시:** 중국 [[undergraduate-education|학부생]] 421명을 대상으로 한 연구에서 생성형 AI 사용과 [[self-report-measures|자기보고식]] 비판적 사고의 연관성은 거의 전적으로 생성형 AI 피드백 리터러시(β=0.185, 전체 효과의 71.98%)를 통해 나타났으며, 성찰적 사고가 높아질수록 그 경로가 강화되었습니다(조절된 매개 지수 = 0.030)([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 
 - **리터러시와 관여의 순환은 양방향으로 작동합니다.** 중국 학부생 399명을 대상으로 한 3차 웨이브 확률절편 패널 연구에서 AI 피드백 리터러시는 이후의 주체적 관여를 예측했고(β = 0.222), 반대 방향의 경로도 그에 못지않게 강했습니다(β = 0.263). Wald 검정은 두 효과의 크기를 구분하지 못했습니다([[ai-feedback-literacy-agentic-engagement-panel-2026|Xu (2026)]]).

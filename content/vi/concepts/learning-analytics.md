@@ -1,7 +1,7 @@
 ---
 title: "Phân tích học tập (Learning Analytics)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-12T17:54:36-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: "concepts/learning-analytics"
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -20,8 +20,12 @@ ai_assist:
     role: translation
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
-connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026, martinez-martinez-valuable-resources-feature-selection-2026]
+connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026, martinez-martinez-valuable-resources-feature-selection-2026, glandorf-discoagent-context-operationalization-2026]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*
@@ -68,6 +72,8 @@ Phân tích cảm biến và ánh mắt là một họ công cụ thứ hai nuô
 ## Chu trình phân tích học tập
 
 Phân tích học tập được định khung kinh điển như một chu trình bắt đầu từ hoạt động của người học tạo ra dữ liệu, dữ liệu được xử lý thành các đại lượng và chỉ báo rồi được chuyển hóa thành các **can thiệp** — và can thiệp lại quay trở lại hoạt động của người học để khép vòng. Bước can thiệp là điều phân biệt phân tích với việc giám sát hay dự báo thuần túy: không có nó, phân tích mô tả và gắn cờ nhưng không bao giờ thay đổi việc học. Chu trình này là khung tổ chức để hiểu các công cụ AI (bảng điều khiển, bộ tạo phản hồi, hệ thống khuyến nghị chỉ dẫn) nằm ở đâu trong pipeline và chúng tự động hóa bước nào.
+
+**Bước trước chỉ báo — quyết định những vết nào hiện thực hóa một cấu trúc — có thể giao phó, nhưng không phải phán quyết.** DiscoAgent, một tác nhân LLM, duyệt qua một môi trường học tập và nhật ký của nó, ghi lại các yêu cầu nhiệm vụ, giàn giáo và ràng buộc giao diện, rồi viết đặc tả chỉ báo và triển khai Python cho một danh sách cấu trúc ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). Trên sáu bối cảnh và 1,064 người học, nó trả lời đúng 92.6% các câu hỏi bối cảnh do chuyên gia tuyển chọn, và các chuyên gia đánh giá 86% trong số 72 chỉ báo của nó là có liên quan đến cấu trúc, 53% trong số đó chủ yếu do cấu trúc dẫn dắt. Giới hạn nằm ở bằng chứng chứ không phải ở bối cảnh: 58% các chỉ báo liên quan làm dấy lên lo ngại về độ trung thực của bằng chứng, thường nhất là bộ lọc vết quá hẹp hoặc quá rộng, và mười chuyên gia tin mã được tạo (3.6 đến 4.2 trên thang của phiên) hơn là các phán đoán về cấu trúc (3.2 đến 3.1).
 
 Hai tác tử lập trình được cho cùng dữ liệu khóa học và ba đặc tả đều xây dựng một bảng điều khiển hoạt động được, và cả hai đều thêm một cột rủi ro, On Track, Monitor và At Risk, mà không đặc tả nào yêu cầu. Cột đó được tạo trong đoạn mã hợp nhất sáu tệp CSV, nên nó đi trước mọi biểu đồ và một đợt đánh giá giao diện không bao giờ gặp quy tắc đặt ngưỡng của nó ([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
 

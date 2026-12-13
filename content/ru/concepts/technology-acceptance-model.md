@@ -1,7 +1,7 @@
 ---
 title: Модели принятия технологий
 created: "2026-10-13T21:20:00-04:00"
-updated: "2026-12-12T21:53:23-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-12T18:25:00-05:00"
+source_updated: "2026-12-13T08:07:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -22,8 +22,12 @@ ai_assist:
     role: translation
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026, mahande-multidimensional-ai-literacy-tam-2026]
 
 ---
 
@@ -136,6 +140,10 @@ TOE обрамляет внедрение как формируемое техн
 Заявление работы о модерации опытом слабее её нарратива — несколько p-значений групповых различий в её собственной таблице превышают обычные пороги, — а поперечный дизайн не может сказать, порождают ли самоэффективность и доверие использование или использование порождает их. Для семейства моделей полезное дополнение — не ещё один коэффициент пути, а напоминание, что принятие может определяться уверенностью учащегося и практиками работы с данными в учреждении, а не только воспринимаемой полезностью.
 
 **Объединённый коэффициент может не описывать ни одну группу.** В опросе 605 студентов и сотрудников в шести вьетнамских университетах, разделённых на коммуникацию, инженерию и экономику, исследование, оценивавшее эту модель, сначала объединило выборку, а затем оценило её по отдельности и обнаружило, что объединённая версия скрывала структуру ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu и др., 2026]]). Воспринимаемая полезность была незначимой при объединении и варьировалась от −0,012 в коммуникации до 0,344 в экономике. Воспринимаемый риск также был незначимым при объединении и варьировался от −0,037 в экономике до 0,214 в инженерии. Социальное влияние доминировало в коммуникации при 0,491, было меньше в экономике при 0,276 и незначимым в инженерии при 0,170. Авторы читают объединённую оценку как взвешенное среднее несходных механизмов. Они также применяют проверку инвариантности как ворота, а не формальность: один конструкт оказался несопоставимым в двух из трёх пар областей, поэтому его внешне крупные различия были отложены. Их самый острый методологический тезис состоит в том, что адекватное предсказание не даёт права на содержательное утверждение: объединённая модель предсказывала приемлемо, но не соответствовала ни одной из трёх областей.
+
+**Способность учащегося может входить как единый конструкт выше убеждений.** Большинство расширений со стороны учащегося добавляют отдельную переменную рядом с конструктами TAM. Опрос 528 студентов в трёх индонезийских университетах вместо этого проверил, ведут ли себя четыре измерения ИИ-грамотности как единая рефлексивная способность более высокого порядка перед всеми тремя оценками ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande et al. (2026)]]). Осведомлённость, навыки использования, критическое понимание и этическая осведомлённость нагружают от .860 до .884 на единственный конструкт в двухэтапной PLS-SEM с несвязанными этапами. Эта общая способность была наиболее сильно связана с воспринимаемой простотой использования (β = .777, f² = 1.519), затем с полезностью (.406, f² = .182) и отношением (.276, f² = .062).
+
+Внутри цепочки TAM отношение несло прямой путь к намерению (.510, f² = .333), тогда как полезность сохранила лишь небольшой прямой путь (.110, p = .028, f² = .013). Авторы читают это как студентов, которые считают инструмент полезным и всё же не планируют регулярного использования, пока правила оценивания и приватность остаются открытыми. Путь через простоту использования — и слабое место исследования: его отношение гетеротрейт-монотрейт между грамотностью и простотой составило .880, оба конструкта получены из одного инструмента самоотчёта за одно измерение, и только лонгитюдные или основанные на результативности работы могут отделить способность от общей дисперсии метода. Статья — препринт, а её коэффициенты являются поперечными ассоциациями, а не эффектами.
 
 ## Распространённые заблуждения
 

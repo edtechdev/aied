@@ -1,7 +1,7 @@
 ---
 title: Modelos de adopción tecnológica
 created: "2026-09-28T20:10:39-04:00"
-updated: "2026-12-12T21:58:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026, mahande-multidimensional-ai-literacy-tam-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -32,8 +32,12 @@ ai_assist:
     role: revision
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-12T18:25:00-05:00"
+source_updated: "2026-12-13T08:07:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -145,6 +149,10 @@ Un instrumento de adopción puede ajustar bien y estar vacío del resultado que 
 La afirmación de moderación por experiencia es más débil que la narrativa: varios valores p de diferencias entre grupos en su propia tabla superan los umbrales convencionales, y el diseño transversal no puede decir si la autoeficacia y la confianza producen el uso o si el uso las produce. Para la familia de modelos, la adición útil no es otro coeficiente de vía sino un recordatorio de que la adopción puede depender de la confianza del estudiantado y de las prácticas de datos de la institución, no solo de la utilidad percibida.
 
 **Un coeficiente agrupado puede no describir a ningún grupo.** Un estudio que estimó este modelo con 605 estudiantes y personal de seis universidades vietnamitas, agrupados en comunicación, ingeniería y economía, agrupó primero y estimó después por separado, y encontró que la versión agrupada ocultaba la estructura ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu et al., 2026]]). La utilidad percibida no fue significativa en el conjunto y fue de −0,012 en comunicación a 0,344 en economía. La percepción de riesgo tampoco fue significativa en el conjunto y fue de −0,037 en economía a 0,214 en ingeniería. La influencia social dominó en comunicación con 0,491, fue menor en economía con 0,276 y no significativa en ingeniería con 0,170. Las autorías leen la estimación agrupada como un promedio ponderado de mecanismos distintos. También aplican las pruebas de invarianza como una puerta y no como una formalidad: un constructo resultó incomparable en dos de los tres pares de campos, así que sus diferencias aparentemente grandes se dejaron a un lado. Su punto metodológico más agudo es que una predicción adecuada no autoriza una afirmación sustantiva, porque el modelo agrupado predijo de forma aceptable sin ajustarse a ninguno de los tres campos.
+
+**La capacidad del estudiante puede entrar como un solo constructo aguas arriba de las creencias.** La mayoría de las extensiones del lado del estudiante añaden una variable aparte junto a los constructos del TAM. Una encuesta de 528 estudiantes en tres universidades indonesias probó en cambio si cuatro dimensiones de la alfabetización en IA se comportan como una única capacidad reflexiva de orden superior por delante de las tres evaluaciones ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande et al. (2026)]]). La conciencia, las habilidades de uso, la comprensión crítica y la conciencia ética cargan entre .860 y .884 sobre un solo constructo en un PLS-SEM de dos etapas disjuntas. Esa capacidad compartida se asoció con más fuerza a la facilidad de uso percibida (β = .777, f² = 1.519), luego a la utilidad (.406, f² = .182) y a la actitud (.276, f² = .062).
+
+Dentro de la cadena del TAM, la actitud cargó la vía directa a la intención (.510, f² = .333), mientras que la utilidad conservó solo una vía directa pequeña (.110, p = .028, f² = .013). Los autores lo leen como estudiantes que juzgan útil una herramienta y aun así no planean un uso rutinario mientras las reglas de evaluación y la privacidad siguen abiertas. La vía de la facilidad es también el punto débil del estudio: su razón heterorrasgo-monorrasgo entre alfabetización y facilidad fue de .880, ambos constructos provinieron de un único instrumento de autoinforme en una sola sesión, y solo trabajos longitudinales o basados en desempeño pueden separar la capacidad de la varianza compartida por el método. El artículo es una preimpresión y sus coeficientes son asociaciones transversales, no efectos.
 
 ## Concepciones erróneas comunes
 

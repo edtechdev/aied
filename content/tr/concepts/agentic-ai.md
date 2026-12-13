@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-12T18:20:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: Etkenik YZ
 created: "2026-10-14T21:45:00-04:00"
@@ -13,10 +13,14 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T08:12:30-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
   - model: stepfun/step-5-preview:free
     role: translation
     date: "2026-10-14"
@@ -30,7 +34,7 @@ ai_assist:
     date: "2026-11-21"
     agent: hermes-agent
 connected_concepts: [scaffolding, intelligent-tutoring, ai-literacy, prompt-engineering, curriculum-design, metacognition, adaptive-learning, educational-development, human-in-the-loop-ai, agency, cognitive-offloading, desirable-difficulties, sociocultural-learning, simulation, pedagogical-safety, ai-education, equity-in-ai-education, authentic-assessment, teacher-role, learning-design, teacher-ai-competency, academic-integrity, online-teaching-and-learning, educational-policy-ai]
-connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026]
+connected_articles: [adversarial-stress-testing-role-playing-agents, agentic-ai-education-scoping-review, agentic-ai-pedagogical-best-practice-2026, ai-agents-complete-lms-assessment-validity-2026, ai-agents-constructive-conflict-design-education-2026, ai-agents-joyful-assessment-third-space-2026, ai-standardized-patient-scaffolding-medical-2026, ai-tpack-teacher-multi-agent-workflow, ai-web-agents-lesson-design-2025, alghamdi-claude-code-agentic-grading-2026, baradziej-agentic-ai-higher-education-2026, beyond-agent-label-agentic-ai-governance-2026, bozkurt-ghost-students-agentic-ai-2026, code-gen, cyberagents-gamified-cybersecurity-learning-2026, educlaw-bench-pedagogical-llm-agents-2026, ethics-training-agents-group-ethics-discussion-2026, guided-llm-scaffolding-independent-learning, hdr-brachytherapy-agentic-ai-simulation-2026, ilieva-agentic-genai-higher-education-2026, jeon-isd-agent-bench-2026, jingru-fan-agentic-university-collaborative-agents-2026, kostopoulos-agentic-ai-education-2025, learnmate2-llm-adaptive-learning, nkrumah-ai-skill-extraction-engineering-2026, pinto-student-ownership-ai-agents-code-2026, pramod-agentic-ai-motivational-pathways-2026, raman-agentic-ai-delegation-diffusion-2026, spec-driven-development-ai-agents-sdpbl-2026, sudarshan-agentic-ai-ecosystems-higher-education-2026, tool-invariant-framework-agentic-ai, raman-agentic-ai-design-logic-evidence-theory-2026, niu-multi-agent-questioning-patterns-2026, gupta-crosscultural-agentic-ai-perceptions-2026, ding-song-ai-agents-immersive-learning-review-2026, glandorf-discoagent-context-operationalization-2026]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 connected_podcasts: [pedagogical-agents-textbook-that-watches]
 ---
@@ -97,6 +101,7 @@ Bilgi tabanındaki [[research-methods-aied|araştırma]] tasarım ve değerlendi
 - **Saldırgan dayanıklılık testi:** [[adversarial-stress-testing-role-playing-agents|Çok aracılı stres testi]], tek strateji testlerinde görünmez hata kiplerini ortaya çıkarmak için Sorgulayıcı, Hedef ve Yargıç aracılarını koordine eder, dayanıklılık puanlarını 0,17–0,20 puan azaltır — kişilik tutarlılığı ve öğrenenlerle [[pedagogical-safety|güvenli konuşlandırma]] için kritiktir.
 - **Alan uygulamaları:** etkenik sistemler alanlar boyunca görünür; bunlar arasında [[learnmate2-llm-adaptive-learning|uyarlanabilir öğrenme aracıları]], [[educlaw-bench-pedagogical-llm-agents-2026|pedagojik YZ aracıları]], [[guided-llm-scaffolding-independent-learning|yönlendirmeli YZ iskelelemesi]], [[cyberagents-gamified-cybersecurity-learning-2026|oyunlaştırılmış siber güvenlik öğrenme aracıları]] ve [[hdr-brachytherapy-agentic-ai-simulation-2026|klinik simülasyon aracıları]] vardır.
 - **Öğrenme deneyimi değerlendiricileri olarak web aracıları:** bir çevrimiçi [[learning-design|ders]] boyunca bir öğrenci gibi gezinen tek özerk bir "tarif eden" web aracısı — [[ai-web-agents-lesson-design-2025|Wang, Mitchell ve Piech (2025)]] — öğrenci bırakışını öngörmeye ve tasarımcıya gerçek öğrenenler katılmadan önce eyleme dönüştürülebilir geri bildirim sağlamaya yetecek kadar zengin bir tarif üretir; genel bir CS1 kursunda tam bir simüle kohortu ve her temel referanstan üstün performans gösterir. Bu, etkenik değerlendirmeyi (bir öğrenme deneyiminin vekil eleştirmeni olarak bir aracı) öğreten veya tasarlayan aracıların yanında etkenik YZ'nin ayrı, düşük maliyetli bir kullanımı olarak konumlandırır.
+- **Bir web ajanı, neyin kanıt sayıldığını öğrenmeden bir bağlamı öğrenebilir.** DiscoAgent altı öğrenme ortamını gezdi, uzmanların derlediği bağlam sorularının 92.6%'sini doğru yanıtladı ve kuramsal yapılara yönelik gösterge uygulamaları yazdı — yine de yapılarla ilişkili göstergelerinin 58%'i kanıt sadakati kaygısı doğurdu ve uzmanlar onun koduna (3.6 ile 4.2 arası), yapı yargılarından (3.2 ile 3.1 arası) daha çok güvendi ([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). Arayüz keşfi bağlam bilgisi satın alır; hangi izlerin bir yapı için geçerli kanıt oluşturduğuna karar vermek, keşfin sağlamadığı, geçerlik tarafında ayrı bir sorundur.
 
 - **Etkenik notlandırma, iş yükü değil güvenilirlik sorunudur.** Etkenik bir Claude Code kurulumuna üç [[rubrics|rubrik]] dosyası ve bir bilgisayar grafiği dersinden 60 taranmış el yazısı ara sınav kâğıdı verilmiştir. Notları eğitmenle r = 0,97 düzeyinde uyuşmuş; 20 puanlık bir kâğıtta ortalama mutlak hata 0,85 puan, ortalama YZ lehine yanlılık 0,68 ve bir hafta arayla iki oturumda test-tekrar test ICC = 0,96 olmuştur. Toplam, nerede başarısız olduğunu gizler: ağırlıklı kappa çoktan seçmelide 0,98'den değerlendirici maddelerde 0,65'e inmiş, en zayıf durum elle çizilmiş şemalar olmuştur ([[alghamdi-claude-code-agentic-grading-2026|AlGhamdi, 2026]]). Tek bir ders, tek bir eğitmen ve tek bir rubrik kümesi varyansın yerini gösterir; etkenik notlandırmanın genellenebilir olduğunu kanıtlamaz.
 

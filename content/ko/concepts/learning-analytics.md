@@ -1,7 +1,7 @@
 ---
 title: 학습 분석
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-12T14:22:20-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -24,8 +24,12 @@ ai_assist:
     role: translation
     date: "2026-10-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [automation-bias, explainable-ai, knowledge-tracing, student-modeling, formative-assessment, privacy, edtech-platform, student-engagement, ai-ed-evaluation, feedback, higher-ed, k-12, llm, simulating-students, self-report-measures, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
-connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026, martinez-martinez-valuable-resources-feature-selection-2026]
+connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, taufer-human-ai-interaction-haidl-2026, ai-integrated-math-argumentation-teacher-noticing-2026, factria-responsible-institutional-analytics-2026, ai-supported-lecturer-decision-making-2026, villegas-ch-federated-explainable-learning-analytics-2026, llm-interaction-depth-task-quality-recall-2026, learning-analytics-to-educational-interventions-2026, claassen-learning-analytics-genai-learning-design-2026, at-risk-students-ml-prediction, engagement-intensity-learner-modeling, misiejuk-cognitive-offloading-prompting-2026, teaching-feedback-classification-benchmark, wordstream-glass-learning-analytics, trace-course-grade-prediction-2026, student-llm-interaction-taxonomy-review-2026, sc2r-counterfactual-recourse-educational-2026, bayesian-cognitive-diagnosis-personalized-learning-paths, distilling-self-explaining-lm-learning-analytics-2026, lopez-pernas-llm-appropriate-student-support-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, determinants-chatgpt-use-higher-education-2026, mejia-domenzain-ml-findings-teachers-blended-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, learning-paths-patterns-learning-design-2026, pulla-parsons-problem-tool-2026, a4l-analytics-pipeline, league-ethical-governance-student-data-2026, learning-analytics-genai-secondary-writing-2026, edtech-privacy-deferral-2026, synthetic-educational-data-structural-fidelity-2026, akcapinar-ai-cheating-risk-lms-prediction-2026, thomas-breaking-learning-system-wall-2026, liu-course-integrated-ai-tutoring-rct-2026, kim-ai-embodied-learning-review-2026, liu-teaching-analytics-dashboard-2026, wang-yi-semantic-learning-analytics-moral-reasoning-2026, reding-discussion-boards-tam-ai-analytics-2026, wyszynski-genai-user-input-engineering-statics-2026, konca-digital-traces-critical-online-reasoning-2026, lluch-learning-analytics-self-regulation-2026, martinez-martinez-valuable-resources-feature-selection-2026, glandorf-discoagent-context-operationalization-2026]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*
@@ -72,6 +76,8 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 ## 학습 분석 주기
 
 학습 분석은 전형적으로, 학습자 활동이 데이터를 만들어내고 그것이 측정치와 지표로 처리되며, 다시 **개입**으로 번역되고, 그 개입이 학습자 활동으로 되먹임되어 고리를 닫는 주기로 규정됩니다. 개입 단계야말로 분석을 단순한 감시나 예측과 구분하는 것입니다. 그것이 없으면 분석은 기술하고 표시할 뿐 학습을 결코 바꾸지 않습니다. 이 주기는 AI 도구(대시보드, 피드백 생성기, 처방적 추천기)가 파이프라인의 어디에 놓이고 어느 단계를 자동화하는지를 이해하는 구성 틀입니다.
+
+**지표 이전의 단계 — 어떤 흔적이 구인을 조작적으로 정의하는지 결정하는 일 — 는 위임할 수 있지만 판정은 위임할 수 없습니다.** LLM 에이전트인 DiscoAgent는 학습 환경과 그 로그를 탐색하고 과제 요구 사항, 스캐폴드, 인터페이스 제약을 문서화한 뒤, 구인 목록에 대한 지표 명세와 Python 구현을 작성합니다([[glandorf-discoagent-context-operationalization-2026|Glandorf et al. (2026)]]). 여섯 개 맥락과 1,064명의 학습자에 걸쳐 전문가가 선별한 맥락 질문의 92.6%를 정확히 답했고, 전문가들은 72개 지표 중 86%를 구인과 관련 있다고 판정했으며, 그중 53%는 주로 구인에 의해 이끌렸습니다. 한계는 맥락적이라기보다 증거적입니다. 관련 지표의 58%가 증거 충실성에 대한 우려를 불러일으켰고, 대개 흔적 필터가 너무 좁거나 너무 넓은 경우였으며, 열 명의 전문가들은 구인 판단(3.2에서 3.1)보다 생성된 코드(세션 척도에서 3.6에서 4.2)를 더 신뢰했습니다.
 
 두 개의 코딩 에이전트에게 같은 강좌 데이터와 세 가지 명세를 주었더니 각각 작동하는 대시보드를 만들었고, 둘 다 어느 명세에서도 요청하지 않은 위험 열(On Track, Monitor, At Risk)을 추가했습니다. 이 열은 여섯 개의 CSV 파일을 병합하는 코드에서 만들어졌으므로 모든 차트보다 앞서 존재하고, 인터페이스 검토에서는 그 임계값을 정한 규칙을 결코 마주치지 못합니다([[bakharia-hidden-inference-agentic-dashboards-2026|Bakharia, 2026]]).
 

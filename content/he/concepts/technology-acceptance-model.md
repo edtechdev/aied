@@ -1,7 +1,7 @@
 ---
 title: מודלים של אימוץ טכנולוגיה
 created: "2026-10-12T19:30:00-04:00"
-updated: "2026-12-12T21:52:00-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-12T18:25:00-05:00"
+source_updated: "2026-12-13T08:07:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -30,8 +30,12 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
-connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026]
+connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026, mahande-multidimensional-ai-literacy-tam-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -142,6 +146,10 @@ TOE מעצבת אימוץ כמושפע מהקשרים הטכנולוגי, האר
 טענת התיווך של ניסיון במאמר חלשה יותר מהנרטיב שלו — כמה מערכי p של הבדלי קבוצה בטבלה של המאמר עצמו עוברים את הספים המקובלים — והעיצוב החתכי אינו יכול לומר אם מסוגלות ואמון מייצרים שימוש או שהשימוש מייצר אותם. עבור משפחת המודלים, התוספת השימושית אינה עוד מקדם נתיב אלא תזכורת שאימוץ יכול להיות מונע על ידי הביטחון של הלומד ופרקטיקות הנתונים של המוסד, ולא רק על ידי תועלת נתפסת.
 
 **מקדם מאוגד עשוי שלא לתאר אף קבוצה.** בסקר של 605 סטודנטים ואנשי סגל בשישה אוניברסיטאות בווייטנאם, בחלוקה לתקשורת, להנדסה ולכלכלה, מחקר שהעריך את המודל הזה העריך תחילה גרסה מאוגדת ורק אחר כך כל תחום בנפרד, ומצא שהגרסה המאוגדת הסתירה את המבנה ([[lu-genai-acceptance-disciplinary-contexts-2026|Lu ואח', 2026]]). תועלת נתפסת לא הייתה מובהקת באופן מאוגד ונעה בין −0.012 בתקשורת ל-0.344 בכלכלה. סיכון נתפס גם הוא לא היה מובהק באופן מאוגד ונע בין −0.037 בכלכלה ל-0.214 בהנדסה. השפעה חברתית שלטה בתקשורת ב-0.491, הייתה קטנה יותר בכלכלה ב-0.276 ולא מובהקת בהנדסה ב-0.170. המחברים קוראים את האומדן המאוגד כממוצע משוקלל של מנגנונים שונים זה מזה. הם גם מיישמים בדיקת אינווריאנטיות כשער ולא כפורמליות: מבנה אחד התברר כבלתי-בר-השוואה בשני זוגות תחומים מתוך שלושה, ולכן ההבדלים הגדולים לכאורה שלו הונחו בצד. הנקודה המתודולוגית החדה ביותר שלהם היא שחיזוי הולם אינו מקנה לגיטימציה לטענה מהותית, שכן המודל המאוגד חזה באופן סביר ובכל זאת לא התאים לאף אחד משלושת התחומים.
+
+**יכולת הלומד יכולה להיכנס כמבנה אחד במעלה הזרם של האמונות.** רוב ההרחבות בצד הלומד מוסיפות משתנה נפרד לצד מבני ה-TAM. סקר של 528 סטודנטים בשלוש אוניברסיטאות באינדונזיה בחן במקום זאת אם ארבעה ממדים של אוריינות בינה מלאכותית מתנהגים כיכולת רפלקטיבית אחת מסדר גבוה לפני כל שלוש ההערכות ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande ואח' (2026)]]). מודעות, מיומנויות שימוש, הבנה ביקורתית ומודעות אתית נטענים בין .860 ל-.884 על מבנה אחד ב-PLS-SEM דו-שלבי מפורק. אותה יכולת משותפת הייתה קשורה ביותר לקלות השימוש הנתפסת (β = .777, f² = 1.519), אחר כך לתועלת (.406, f² = .182) ולעמדה (.276, f² = .062).
+
+בתוך שרשרת ה-TAM, העמדה נשאה את המסלול הישיר לכוונה (.510, f² = .333) בעוד התועלת שמרה רק מסלול ישיר קטן (.110, p = .028, f² = .013). המחברים קוראים זאת כסטודנטים ששופטים כלי כמועיל ובכל זאת אינם מתכננים שימוש שגרתי כל עוד כללי ההערכה והפרטיות נותרו פתוחים. מסלול הקלות הוא גם נקודת התורפה של המחקר: יחס ההטרוטרייט-מונוטרייט שלו בין אוריינות לקלות היה .880, שני המבנים באו מכלי דיווח עצמי אחד בישיבה אחת, ורק עבודה אורכית או מבוססת ביצוע יכולה להפריד בין יכולת לשונות שיטה משותפת. המאמר הוא קדם-פרסום, והמקדמים שלו הם קשרים חתכיים ולא אפקטים.
 
 ## תפיסות מוטעות נפוצות
 

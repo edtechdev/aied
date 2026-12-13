@@ -7,9 +7,9 @@ pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, me
 technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
-updated: "2026-12-10T18:28:09-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 translation_of: "concepts/productive-failure"
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-13T08:06:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -17,8 +17,12 @@ ai_assist:
     role: translation
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
-connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026]
+connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*
@@ -62,6 +66,8 @@ Sebuah pembedaan yang berguna: **kekeliruan** biasanya berupa slip atau kelalaia
 
 ### Peran umpan balik korektif
 Belajar dari galat bergantung pada umpan balik yang membantu siswa melihat apa yang salah dan mengapa. Umpan balik berbasis petunjuk dan elaboratif (mengantar siswa menuju koreksi) lebih efektif daripada sekadar menyodorkan jawaban yang benar — wawasan yang menghubungkan teori [[feedback|umpan balik]] secara langsung dengan desain kegagalan produktif, dan dengan bagaimana [[intelligent-tutoring|tutor AI]] seharusnya merespons kesalahan siswa.
+
+**Keunggulan petunjuk lebih dahulu memiliki batas ketika petunjuk menggantikan penjabaran.** Dalam perbandingan acak terhadap 302 mahasiswa Amerika Serikat yang mempelajari prinsip Multimedia, desain dengan petunjuk lebih dahulu menahan jawaban hingga percobaan gagal berikutnya. Desain itu kalah dari umpan balik yang memberikan jawaban, penjelasan, dan saran pengaturan diri pada percobaan pertama, sebesar .85 poin pada tes 20 poin (SE = .35, p = .044), sementara kedua lengan AI menyamai umpan balik tetap yang ditulis pendidik ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Lengan yang kalah menahan penjelasan yang dibutuhkan pelajar, sedangkan studi clue-before-correction membandingkan petunjuk dengan jawaban telanjang. Keuntungan itu milik penjabaran, bukan penahanan.
 
 ## Kegagalan produktif dan AI dalam pendidikan
 

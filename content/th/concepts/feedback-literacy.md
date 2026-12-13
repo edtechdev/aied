@@ -1,7 +1,7 @@
 ---
 title: การรู้เท่าทันผลป้อนกลับ (Feedback Literacy)
 translation_of: concepts/feedback-literacy
-source_updated: "2026-12-08T23:20:00-05:00"
+source_updated: "2026-12-13T08:05:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
@@ -13,15 +13,19 @@ assessment: [ai-feedback-quality, feedback, feedback-literacy, formative-assessm
 discipline: [writing education]
 confidence: high
 connected_concepts: [pedagogical-patterns, eportfolio, ai-feedback-quality, feedback, formative-assessment, self-regulated-learning, ai-literacy, peer-assessment, self-assessment, writing-education, metacognition, trust-calibration, cognitive-offloading, higher-ed, reflection]
-connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026]
+connected_articles: [ai-feedback-literacy-agentic-engagement-panel-2026, ai-feedback-literacy-assessment-as-learning-2026, ai-peer-feedback-stem-teacher-education-2026, brunnstrom-ai-interaction-literacy-srl-2026, sutama-chatgpt-eportfolio-speaking-2026, mendoza-ai-feedback-feedback-literacy-srl, hawkins-feedback-literacy-ai-essay-writing, liu-deris-ai-feedback-literacy-uptake, zhan-boud-dawson-genai-feedback-engagement, rethinking-ai-writing-feedback-literacy, feedback-literacy-scripts-eap-writing, tubino-adachi-ai-automated-feedback-literacy, irwin-muller-efl-peer-feedback-literacy, scaffolding-srl-feedback-genai-human-peers, jin-genai-learning-analytics-feedback-literacy, richmond-nicholls-genai-psych-feedback-ai-literacies, learner-centered-feedback-ai, care-full-feedback-genai, ai-generated-feedback-higher-ed, ai-feedback-ecosystem-higher-education-2026, ai-feedback-critical-thinking-writing-2026, repeated-ai-writing-feedback-semester, student-perspectives-ai-writing-grading-2026, yan-genai-use-critical-thinking-feedback-literacy-2026, automated-scoring-learning-diagnosis-mechanism-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, yuan-genai-feedback-writing-self-regulation-2026, hwang-ai-feedback-literacy-behavior-scale-2026, cao-one-layer-two-layer-ai-feedback-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
     date: '2026-12-01'
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: translation
+    date: "2026-12-13"
+    agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:27:25-05:00"
-updated: "2026-12-10T22:43:17-05:00"
+updated: "2026-12-13T09:30:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -55,6 +59,8 @@ updated: "2026-12-10T22:43:17-05:00"
 ## การรู้เท่าทันผลป้อนกลับปรากฏในงานวิจัยอย่างไร
 
 - **การรู้เท่าทันผลป้อนกลับในฐานะตัวแปรกำกับคุณค่าของผลป้อนกลับจากเอไอ:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza และคณะ (2026)]] แสดงว่าการรู้เท่าทันผลป้อนกลับกำกับความเชื่อมโยงระหว่างการยอมรับ ChatGPT กับ[[self-regulated-learning|การเรียนรู้แบบกำกับตนเอง]]: นักเรียนที่รู้เท่าทันแข็งแกร่งรับรู้ประโยชน์ต่อ SRL มากกว่าจากผลป้อนกลับของเอไอ ขณะที่นักเรียนที่รู้เท่าทันอ่อนแสดงผลน้อยมากหรือแม้แต่เป็นลบ ([[cognitive-offloading|การพึ่งพามากเกินไป]]) การรู้เท่าทันผลป้อนกลับเป็นเงื่อนไขขอบเขตว่านักเรียนจะ "ทำความเข้าใจ" ผลป้อนกลับของเอไอได้หรือไม่
+
+- **การเปรียบเทียบ AI กับมนุษย์อาจพลิกกลับได้ตามการรู้เท่าทันผลป้อนกลับ** เมื่อเทียบกับเส้นฐานมนุษย์ที่คงที่ ผู้เรียนที่มีการรู้เท่าทันอ่อนกว่าจะได้ประโยชน์จากผลป้อนกลับของ AI มากกว่าความเห็นที่ผู้สอนเขียนขึ้น ขณะที่เมื่อการรู้เท่าทันอยู่ในระดับปานกลาง เงื่อนไขทั้งสองกลับเท่าเทียมกัน ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]) ปฏิสัมพันธ์กับการรู้เท่าทันทั้งสองรายการเป็นลบ: B = -2.72, SE = 1.09, p = .013 สำหรับการให้คำตอบพร้อมคำอธิบายทันที และ B = -2.10, SE = 0.96, p = .029 สำหรับการจัดชั้นที่เริ่มด้วยคำใบ้ ซึ่งตรงข้ามกับ [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] ที่พบว่าการรู้เท่าทันที่แข็งแรงกว่าทำนายประโยชน์ที่มากกว่าจาก AI ทั้งสองผลเข้ากันได้เมื่อระบุการเปรียบเทียบให้ชัด: เมนโดซาวัดประโยชน์จาก AI เพียงอย่างเดียว ส่วนเกาวัด AI เทียบกับทางเลือกที่เป็นมนุษย์ ความเชื่อถือได้อยู่ในระดับปานกลาง (11 ข้อ, α = .62) ปฏิสัมพันธ์จึงเป็นเพียงข้อบ่งชี้
 
 - **การรู้เท่าทันผลป้อนกลับในฐานะเส้นทางจากการใช้ GenAI สู่การคิดเชิงวิพากษ์:** ใน[[undergraduate-education|นักศึกษาจีนระดับปริญญาตรี]] 421 คน ความสัมพันธ์ของการใช้ GenAI กับ[[self-report-measures|การคิดเชิงวิพากษ์ที่รายงานตนเอง]]ดำเนินไปเกือบทั้งหมดผ่านการรู้เท่าทันผลป้อนกลับของ GenAI (β=0.185, 71.98% ของผลรวม) และเส้นทางนั้นแข็งแกร่งขึ้นเมื่อการคิดเชิงไตร่ตรองสูงขึ้น (ดัชนีการไกล่เกลี่ยแบบมีตัวกำกับ = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan และคณะ (2026)]])
 
