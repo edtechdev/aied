@@ -13,9 +13,9 @@ research_method: [experiment, literature review, survey]
 audience: [learners, instructors]
 level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
-updated: "2026-11-15T15:49:44-05:00"
+updated: "2026-12-12T19:44:48-05:00"
 translation_of: faqs/study-with-ai
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
 
 Jest 11 wieczorem, zestaw zadań jest na dziewiątą rano, a okno czatu już jest otwarte. Czwarte zadanie przestało mieć sens godzinę temu. Narzędzie odpowie w dziesięć sekund czymś, co czyta się jak praca studenta, który to rozumie, i trzeba zdecydować, czy wkleić zadanie, czy najpierw własny bałagan.
 
-Zdanie warte zabrania z tej strony: ten sam model, otwarty w innym punkcie procesu nauki, robi przeciwne rzeczy z uczeniem się. Otwarty, zanim podejmie się próbę, kończy myślenie, zostawiając czysty plik i cieńszą pamięć. Otwarty po próbie, by przepytać, wyjaśnić, czego się nie zauważyło, pokazać, gdzie rozumowanie się załamało, działa jak tutor. Druga rzecz do zapamiętania: praca, która wyszła dobrze, nie jest dowodem, że się czegoś nauczyło. Wypolerowany tekst pokazuje, co student i model potrafią razem. Egzamin, test plasujący i następny kurs w sekwencji sprawdzają, co student potrafi sam, i to badacze nazywają [[learning-gains|przyrostami uczenia się]].
+Zdanie warte zabrania ze sobą: ten sam model, otwarty w innym punkcie procesu nauki, robi przeciwne rzeczy z uczeniem się. Otwarty, zanim podejmie się próbę, kończy myślenie, zostawiając czysty plik i cieńszą pamięć. Otwarty po próbie, by przepytać, wyjaśnić, czego się nie zauważyło, pokazać, gdzie rozumowanie się załamało, działa jak tutor. Druga rzecz do zapamiętania: praca, która wyszła dobrze, nie jest dowodem, że się czegoś nauczyło. Wypolerowany tekst pokazuje, co student i model potrafią razem. Egzamin, test plasujący i następny kurs w sekwencji sprawdzają, co student potrafi sam, i to badacze nazywają [[learning-gains|przyrostami uczenia się]].
 
 ## W skrócie
 
@@ -77,7 +77,7 @@ Nawyki, które dzielą te dwie grupy, ujęte jako instrukcje dla siebie:
 
 Trzy ustalenia czynią problem konkretnym. Dávila i wsp. (2025) dawali uczącym się porady poprawne mniej więcej w połowie przypadków i stwierdzili, że to, ile im przypisywali wagi, zmieniało się wraz z ich [[prior-knowledge|wiedzą wstępną]] i płcią, więc zaufanie nie śledziło trafności. Zheng i wsp. (2025) udokumentowali wzorzec „nieudanego zastosowania”, w którym student poprawnie zastosował poprawną wskazówkę i mimo to doszedł do błędnej odpowiedzi. [[self-efficacy|Pewność siebie]] też nie jest przewodnikiem: Rheu i Cho (2025) stwierdzili, że rozumienie, jak działają modele językowe, wiązało się z częstszym [[self-report-measures|samoopisowym sprawdzaniem faktów]], podczas gdy niektóre formy pewności i wiedzy o funkcjach wiązały się z rzadszym.
 
-Trzeba więc sprawdzać wszystko, co jest oceniane, wobec źródła, które można nazwać. Studenci z badania Viberga sprawdzali wyniki wobec materiałów kursu i prowadzących, a jedna osoba wyjaśniała: „idę do asystenta tylko wtedy, gdy nie da się stwierdzić, czy ChatGPT zmyśla”. Gdy naprawdę nie da się tego stwierdzić, trzeba oznaczyć punkt jako nierozstrzygnięty i zapytać człowieka. Przyjęcie twierdzenia, by dokończyć stronę, to sposób, w jaki drobna niepewność staje się wyćwiczoną błędną odpowiedzią.
+Trzeba więc sprawdzać wszystko, co jest oceniane, wobec źródła, które można nazwać. Studenci z badania Viberga sprawdzali wyniki wobec materiałów kursu i prowadzących, a jedna osoba wyjaśniała: „idę do asystenta tylko wtedy, gdy nie da się stwierdzić, czy ChatGPT zmyśla”. Gdy naprawdę nie da się tego stwierdzić, trzeba oznaczyć punkt jako nierozstrzygnięty i zapytać człowieka. Przyjęcie twierdzenia, by dokończyć zadanie, to sposób, w jaki drobna niepewność staje się wyćwiczoną błędną odpowiedzią.
 
 Zasady trzeba ustalić, zanim staną się potrzebne. [[ethical-conditions-llm-exam-preparation-2026|Pérez-Portabella i współpracownicy (2026)]] przebadali 151 studentów studiów licencjackich i stwierdzili, że osądy etyczne były warunkami koniecznymi zamiaru użycia [[llm|dużego modelu językowego]] do przygotowania do egzaminu, przy czym rozumowanie konsekwencjalistyczne i deontologiczne przewidywało ten zamiar, a zamiar silnie przewidywał faktyczne użycie. To, co ustali się zawczasu o tym, co się zrobi, a czego nie, jest tym, za czym zachowanie idzie o 11 wieczorem.
 
@@ -119,7 +119,7 @@ Przypominanie wymaga harmonogramu. [[memdora-ai-spaced-repetition|Zhang (2026)]]
 
 **„Nie wiem dość, by najpierw spróbować.”** Próba jest sposobem znalezienia granicy tego, co się wie, a test wstępny pomagał nawet wtedy, gdy pierwsze odpowiedzi były błędne. Trzeba zapisać, co się uważa za treść pytania, i gdzie się utknęło, a potem otworzyć czat z tym.
 
-**„Mój prowadzący tego zakazał, więc nie ma się tu czego uczyć.”** 38 studentów w badaniu Yana relacjonowało, że prowadzący zakazywali kopiowania i prawie nie dawali konkretnych wskazówek, a ta próżnia popychała nawet dobrze zamierzających studentów ku outsourcingowi poznawczemu. Zakaz nie daje nic do zrobienia w dniu, w którym narzędzie jest dozwolone, a nawyki z tej strony są tym, co wnosi się do takich kursów.
+**„Mój prowadzący tego zakazał, więc nie ma się tu czego uczyć.”** 38 studentów w badaniu Yana relacjonowało, że prowadzący zakazywali kopiowania i prawie nie dawali konkretnych wskazówek, a ta próżnia popychała nawet dobrze zamierzających studentów ku outsourcingowi poznawczemu. Zakaz nie daje nic do zrobienia w dniu, w którym narzędzie jest dozwolone, a nawyki zbudowane teraz są tym, co wnosi się do takich kursów.
 
 ## Co zrobić w tym tygodniu
 
