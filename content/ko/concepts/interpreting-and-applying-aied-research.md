@@ -12,6 +12,7 @@ audience: [instructors, administrators, instructional designers, software develo
 page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
+connected_resources: [meet2learn]
 translation_of: concepts/interpreting-and-applying-aied-research
 source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."

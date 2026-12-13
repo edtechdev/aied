@@ -12,6 +12,7 @@ audience: [instructors, administrators, instructional designers, software develo
 page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
+connected_resources: [meet2learn]
 translation_of: concepts/interpreting-and-applying-aied-research
 source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
