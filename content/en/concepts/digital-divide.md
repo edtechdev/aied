@@ -1,7 +1,7 @@
 ---
 title: Digital Divide
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-12-08T05:40:00-05:00"
+updated: "2026-12-13T11:40:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
@@ -10,7 +10,7 @@ ethics: [accessibility, equity-in-ai-education]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
-connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026]
+connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026, offline-llm-math-tutors-low-resource-2026]
 ---
 
 > **Digital divide** — the unequal distribution of access to, skills for, and benefits from digital (and increasingly AI) [[ai-technologies|technologies]] across individuals, communities, and nations. In AI education, the digital divide is a central equity concern: [[generative-ai|generative AI]] is rapidly reshaping learning, and the gap between those who can use it effectively and critically and those who cannot threatens to deepen existing educational inequalities.
@@ -77,11 +77,11 @@ Structured school AI instruction is a psychological catalyst but not a cognitive
 
 [[kreutz-media-repertoires-2026|Kreutz (2026)]] reframes the third level as a property of repertoire structure: the AI gap is the unequal opportunity to build a learning-related media repertoire in which generative AI is combined with textbooks, specialist sources and social support for verification, rather than access or competence alone.
 
-
 ## Connections to related concepts
 
 The digital divide is a core concern of [[equity-in-ai-education|equity]] research, closely tied to [[ai-literacy|AI literacy]] (which is positioned as a central mechanism for addressing structural barriers), and to [[ethics|ethics]] and [[bias-mitigation|bias mitigation]] (since algorithmic bias disproportionately affects marginalized groups). It connects to [[ai-education|AI education]] and [[higher-ed|higher education]] as the settings where access and capability gaps manifest, and relates to [[student-experience|student experience]] as it shapes who can participate meaningfully in AI-shaped learning. Rural and remote schooling is one setting where those gaps compound; see [[rural-education|rural education]].
 
+**Offline models are a technical option now, not only a policy aspiration.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]] evaluated eight open models from 1.1 to 7 billion parameters, compressed to 4-bit precision, as offline math tutors on MathDial-Bridge, with retrieval of solved examples as the augmentation. The quantized models ran without a network connection and the retrieval layer changed their tutorial behavior, though the evaluation is on simulated tutorial dialogue rather than students. That distinction matters for equity claims: the hardware barrier is demonstrably surmountable, while the learning benefit for students without connectivity remains unmeasured.
 ## Implications for Practice
 
 **For instructors**
