@@ -1,7 +1,7 @@
 ---
 title: Transfer of Learning
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-12-13T10:20:00-05:00"
+updated: "2026-12-13T10:35:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -10,7 +10,7 @@ level: [k 12]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
-connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026]
+connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026, wan-ai-radiology-education-meta-analysis-2026]
 ---
 
 > **Transfer of Learning** — the extent to which knowledge or skills acquired in one context (e.g., practice with an AI tool) persist and apply in a different context (e.g., independent performance without the tool). In [[ai-education|AI in education]], transfer is the central open question: whether performance gains students show *with* AI tools translate into durable learning they can demonstrate *without* them.
@@ -97,6 +97,8 @@ Nor is the gap confined to the studies above. A review of 41 ESL/EFL studies of 
 **Withdrawing the tool changes the conditions rather than the task, so a same-task retest measures independence and not transfer.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] proposes scoring AI-mediated learning by residual competence: independent performance after the AI is removed, referenced to a baseline and reported at one of four levels. Only the outer two, near and far transfer, are transfer in the strict sense, while the first two test withdrawal and delay. The same accounting turns dependence into something measurable, since two learners can show the same assisted-to-independent drop while one gained far more on the unassisted measure. It is a theoretical paper with no data, and its contribution is the bookkeeping rather than evidence that any program produces residual competence.
 
 Transfer across languages is the thinnest form in the record. In a fifteen-week [[english-education|EAP]] study in Saudi Arabia, the claim that argument strategies carried into Arabic rested on 18 self-reported segments out of 330 coded reflections, and no argumentation task was run in the first language to check it; the same logs that supplied the evidence also supplied the instruction to reflect. Self-reported transfer is a statement about what learners believe they did, and it cannot separate generalization from a student learning what a reflection should contain ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+**Assistance that raises the score may not survive its own removal.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] pooled 23 randomized trials of AI-supported radiology instruction and found a large gain on short-term test performance (g = 0.96, 95% CI 0.75–1.16), but only four trials with 252 learners assessed interpretation without the tool, and those were too heterogeneous to pool (I² = 89.5%; prediction interval −0.60 to 3.07). The authors name retention and unaided transfer as the outcome the field has not measured.
 
 ### Connections to related concepts
 
