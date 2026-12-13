@@ -18,7 +18,7 @@ audience: [instructors, faculty developers]
 confidence: high
 connected_resources: [eduprompts]
 translation_of: resources/teacherserver
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-13T13:22:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -34,7 +34,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 **TeacherServer** er en gratis samling AI-generatorer rettet mot undervisere, organisert i to sett: femten mest brukte verktøy for lærere i grunnskole og videregående og femten for universitetsansatte, innenfor totalt 1 194 verktøy. Hvert verktøy er et skjema: du beskriver hva du trenger, forfiner svaret i samtale og lagrer eller deler resultatet.
 
 ## Hva du kan gjøre med det
-For grunnskole og videregående: generatorer for undervisningsopplegg, arbeidsark, [[special-education|IEP-mål]], matematiske tekstoppgaver, leseaktiviteter, naturfagsopplegg og naturfagseksperimenter, en foni- og lesecoach, en Lexile-justering, en [[automated-question-generation|quizgenerator for læreplanen]], en generator for historiske perspektiver og scenarier i teknologietikk. For universitetsansatte: korrekturlesing, omskriving, casestudiegenerator, generator for forskningsideer, [[feedback|tilbakemelding på oppgaver]], diskusjonsspørsmål og en generator for [[rubrics|vurderingskriterier]]. Nettstedet publiserer også sammendrag av ny forskning om AI i utdanning.
+For grunnskole og videregående: generatorer for undervisningsopplegg, arbeidsark, [[special-education|IEP-mål]], matematiske tekstoppgaver, leseaktiviteter, naturfagsopplegg og naturfagseksperimenter, en foni- og lesecoach, en Lexile-justering, en [[automated-question-generation|quizgenerator for læreplanen]], en generator for historiske perspektiver og scenarier i teknologietikk. For universitetsansatte: korrekturlesing, omskriving, casestudiegenerator, generator for forskningsideer, [[feedback|tilbakemelding på oppgaver]], diskusjonsspørsmål og en generator for [[rubrics|vurderingskriterier]]. Nettstedet publiserer også sammendrag av ny forskning om AI i utdanning, samlet hos [[meet2learn|Meet2Learn]].
 
 ## Merknader
 Prosjektet hevder å bruke en lokalt installert AI-server for hastighet, at data behandles lokalt og aldri lagres, og at det følger retningslinjene fra U.S. Department of Education; [teamsiden](https://teacherserver.com/index-team.php) navngir Zafer Unal, professor ved University of South Florida, som grunnlegger og utvikler, sammen med et rådgivende styre på fire faglig ansatte fra andre universiteter. Disse påstandene er fortsatt verdt å verifisere før bruk med studentarbeid. Tilgang krever registrering, og det finnes en tilhørende plattform, som senere blir betalt, for å bygge egne verktøy.

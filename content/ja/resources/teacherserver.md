@@ -1,7 +1,7 @@
 ---
 title: "TeacherServer"
 created: "2026-10-10T21:52:22-04:00"
-updated: "2026-10-24T08:38:48-04:00"
+updated: "2026-12-13T14:40:00-05:00"
 type: resource
 summary: "K-12 の教師と大学の教員のための、単一用途の教材生成ツールの大規模な無料ライブラリ — 授業計画、ワークシート、IEP 目標、ルーブリック、ケーススタディ、数学の問題など。"
 url: https://teacherserver.com/
@@ -19,7 +19,7 @@ audience: [instructors, faculty developers]
 confidence: high
 connected_resources: [eduprompts]
 translation_of: resources/teacherserver
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-13T13:22:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -36,7 +36,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 
 ## できること
 
-K-12 向け：授業計画、ワークシート、[[special-education|IEP 目標]]、算数・数学の文章題、読解活動、理科の授業計画と理科実験の各生成ツール、フォニックスと読解のコーチ、Lexile スコア調整ツール、[[automated-question-generation|カリキュラム連携クイズ作成ツール]]、歴史的視点の生成ツール、テクノロジー倫理のシナリオ。大学の教員向け：英文校正ツール、言い換えツール、ケーススタディ生成ツール、研究アイデア生成ツール、[[feedback|課題のフィードバック]]、討論用の問い、[[rubrics|ルーブリック]]生成ツール。このサイトはまた、AI 教育に関する最近の研究の要約も再掲載しています。
+K-12 向け：授業計画、ワークシート、[[special-education|IEP 目標]]、算数・数学の文章題、読解活動、理科の授業計画と理科実験の各生成ツール、フォニックスと読解のコーチ、Lexile スコア調整ツール、[[automated-question-generation|カリキュラム連携クイズ作成ツール]]、歴史的視点の生成ツール、テクノロジー倫理のシナリオ。大学の教員向け：英文校正ツール、言い換えツール、ケーススタディ生成ツール、研究アイデア生成ツール、[[feedback|課題のフィードバック]]、討論用の問い、[[rubrics|ルーブリック]]生成ツール。このサイトはまた、AI 教育に関する最近の研究の要約も再掲載しており、それらは [[meet2learn|Meet2Learn]] に集められています。
 
 ## 注記
 

@@ -18,7 +18,7 @@ audience: [instructors, faculty developers]
 confidence: high
 connected_resources: [eduprompts]
 translation_of: resources/teacherserver
-source_updated: "2026-10-24T08:37:08-04:00"
+source_updated: "2026-12-13T13:22:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -35,7 +35,7 @@ connected_concepts: [generative-ai, llm, formative-assessment, teacher-ai-compet
 
 ## Neler yapabilirsiniz
 
-K-12 için: ders planı, çalışma sayfası, [[special-education|IEP hedefi]], matematik sözel problem, okuma etkinliği, fen ders planı ve fen deneyi üreticileri, bir sesletim (phonics) ve okuma koçu, bir Lexile puanı ayarlayıcı, bir [[automated-question-generation|müfredat sınavı yapıcı]], bir tarihsel perspektif üreticisi ve teknoloji etiği senaryoları. Üniversite öğretim üyeleri için: bir metin düzeltmeni, yeniden ifade ettirici, vaka çalışması üreticisi, araştırma fikri üreticisi, [[feedback|ödev geri bildirimi]], tartışma istem metinleri ve bir [[rubrics|rubrik]] üreticisi. Site ayrıca eğitimde YZ üzerine son araştırmaların özetlerini yeniden yayımlar.
+K-12 için: ders planı, çalışma sayfası, [[special-education|IEP hedefi]], matematik sözel problem, okuma etkinliği, fen ders planı ve fen deneyi üreticileri, bir sesletim (phonics) ve okuma koçu, bir Lexile puanı ayarlayıcı, bir [[automated-question-generation|müfredat sınavı yapıcı]], bir tarihsel perspektif üreticisi ve teknoloji etiği senaryoları. Üniversite öğretim üyeleri için: bir metin düzeltmeni, yeniden ifade ettirici, vaka çalışması üreticisi, araştırma fikri üreticisi, [[feedback|ödev geri bildirimi]], tartışma istem metinleri ve bir [[rubrics|rubrik]] üreticisi. Site ayrıca eğitimde YZ üzerine son araştırmaların özetlerini yeniden yayımlar, bunlar [[meet2learn|Meet2Learn]] adresinde toplanmıştır.
 
 ## Notlar
 
