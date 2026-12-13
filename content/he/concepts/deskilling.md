@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-10T20:33:21-05:00"
+updated: "2026-12-12T20:44:23-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,8 @@ ai_assist:
 
 הזוג הזה הוא הראיות החזקות ביותר הקיימות, וכדאי להצהיר על גבולותיהן. שתיהן קצרות-טווח וספציפיות למשימה, שתיהן עוסקות בתרגול ולא בעבודה מקצועית, ואף אחת מהן אינה עוקבת אחרי מישהו מעבר למפגש מבחן.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali וחבריו (2025)]] ממפים את האובדן על מסגרת הכשירויות של המקצוע עצמו. בסקירת הספרות הרפואית מול כשירויות PACES של הקולג'ים המלכותיים, הם מצאו ש-12 מתוך 17 החששות המדווחים נופלים על כישורים קליניים בשמם — בדיקה גופנית, אבחנה מבדלת, שיפוט קליני, תקשורת — והשאר נופלים מחוץ לכל קטגוריית כשירות, בעבודה תפעולית ובעבודה ייחודית ל-AI. המנגנון שלהם הוא אובדן הזדמנות ולא עצלות: מתמחים מאבדים את תמהיל המקרים שבעבר בנה את המיומנות, ולכן החסר יושב במערכת ההכשרה, לא ביחיד.
+
 ## הסולם: אילו שלבים אדם רשאי למסור
 
 [[prior-knowledge|ידע קודם]] קובע אם משימה היא מסדר גבוה או שגרתית עבור האדם שמבצע אותה. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] בונה על התצפית הזו את *סולם הפריקה*: ככל שהניסיון מצטבר, יותר שלבים נעשים שגרתיים ואפשר להאציל אותם, וכך מפנים זמן לעבודה שהחינוך מעריך. הסולם עוצר בליבה שאדם חייב להמשיך לעשות כדי להגיע ל[[evaluative-judgment|שיפוט מעריך]] על פלט הכלי.
@@ -83,6 +85,8 @@ ai_assist:
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim וחבריו (2026)]] מכנים את הבעיה ב[[medical-education|חינוך הרפואי]] סיווג שגוי ולא שימוש לרעה, ומפצלים את הכשל לאובדן מיומנות, לאי-יצירת מיומנות ולמיומנות שגויה. מסגרת SCAN שלהם שואלת איזה מצב אינטראקציה משימה נתונה יכולה לשאת, וכך מציבה את ההחלטה ברמה של האדם והמשימה ולא של הקבוצה.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila וחבריו (2023)]] עוקבים אחרי הלופ בתוך משרד ראיית חשבון אחד. התוכנה טיפלה בפערי פחת בשקט, רואי החשבון איבדו את היכולת לחשב אותם, והאמינות ולא הכשל הניעה את האובדן: המערכת צדקה, ולכן איש לא בדק, והבדיקה קהתה. תיאור התרופות שלהם הוא החשוב לעיצוב, משום שהולכה קשובה משתלמת באיחור בעוד הסתמכות משתלמת עכשיו, ולכן בכל מקום שבו דבר אינו מאזן, הלופ המהיר לוקח את העומס.
+
 ## פער המדידה
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] נותן שם למה שכמעט איש לא מדד: מה קורה אחרי שהעוזר מוסר לימים או לשבועות. המאמר מציע עקומת דעיכה עם פרמטרים ניתנים להערכה, ארבעה תוצאים איכותניים (התקפלות אלסטית, מישור חלקי, פיגום סמוי, התאוששות יתר) ושש תחזיות הניתנות להפרכה. הוא אינו מדווח נתונים משל עצמו. [[favero-critical-ai-tutors-empower-enslave-2025|מאמר העמדה של Favero (2025)]] קבע את אוצר המילים שהמחקרים המאוחרים בודקים, בהזהירו מפני דור של לומדים מנוונים קוגניטיבית בלי להציע ראיה לקיומו.
@@ -95,6 +99,8 @@ ai_assist:
 
 שני מנגנונים ניתנים לבדיקה ולא רק לשאיפה. הפיכת התוצאה לגלויה לפני כל בחירה הפחיתה פריקה והעלתה הצלחה מאוחרת ללא סיוע, וכך הפכה את ההחלטה עצמה לשיעור. דרישה לבקשה ממוקדת היא האחר: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] מתערב רק כששאלה מעורפלת מדי, ומגדיר [[help-seeking|בקשת עזרה]] ממוקדת לפי מרכיב הידע שהסטודנט זקוק לו ולפי סוג הפיגום שהוא רוצה.
 
+מי מרוויח היא שאלה נפרדת מכמה. על פני שמונה שאלות על השפעת הבינה המלאכותית על אנשים, המכון הבריטי לאבטחת בינה מלאכותית מצפה משתי השלכות חלוקתיות מדפוסי השימוש הנוכחיים: פער מתרחב בין סטודנטים שהופכים את הכלי להאצה ובין אלה שנכנעים לו, ושינוי בכך אילו כשירויות תעודה מסמנת ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al., 2026]]). הוא מתייחס לאפקט הנסיגה כמוכח ולאובדן מיומנות קבוע כלא-מוכח. אף אחת מההשלכות הצפויות לא נמדדה ברמת מחזור.
+
 אזהרה אחת שייכת לכאן. [[hahn-ai-worked-examples-physics-undergraduate-2026|דוגמה פתורה חכמה שנמסרה בצ'אטבוט]] בקורס אלקטרודינמיקה [[undergraduate-education|לתואר ראשון]] לא הניבה יתרון למידה על פני דוגמה סטטית; רק שמישות עלתה. "נתמך ב-AI" אינו המרכיב הפעיל בפני עצמו.
 
 ## שימוש טוב ב-AI הוא מיומנות שחייבים ללמד
@@ -102,6 +108,8 @@ ai_assist:
 הפעלת מערכת אדם–AI היא יכולת בזכות עצמה, שמסגרת הנחלה הקוגניטיבית המשותפת מכנה מומחיות מבוזרת. היא אינה בחינם, והיא אינה כללית. אוריינות אימות ניבאה ויסות עצמי מטאקוגניטיבי באותו מחקר של 533 סטודנטים (.167) אך לא חשיבה ביקורתית או פתרון בעיות ישירות.
 
 העמדה ההגונה היא ש[[ai-literacy|אוריינות AI]] מפחיתה סיכון בלי להסיר אותו. החלקים החשובים צרים וניתנים ללימוד: לדעת מה להאציל, איך לבדוק את התוצאה, ומתי להפסיק לשאול. [[trust-calibration|כיול אמון]] ו[[evaluative-judgment|שיפוט מעריך]] נותנים שם לאותה יכולת מכיוונים אחרים, ותוצאת המשוב המטאקוגניטיבי מראה שהנחיה קצרה ברגע הבחירה יכולה להזיז אותה.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] הופך את יעד ההוראה למפורש בכירורגיה. השכבה הניתנת-לשחיקה היא פיקוח קוגניטיבי — להבחין ששכבת-על, הנחיה או התראה שגויות — ולא שליטה ידנית, ולכן עקיפה נכתבת ככשירות מדורגת עם התנהגויות נצפות, הנמדדת בשני הכיוונים: קבלת עצה טובה ודחיית עצה גרועה. המאמר הוא עמדת דעה בלי מתמחים ומדדי תוצאה, ולכן תכנית הלימודים היא הצעה, לא התערבות שנבדקה.
 
 ## תכנון כנגד אובדן מיומנות
 

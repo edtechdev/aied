@@ -1,7 +1,7 @@
 ---
 title: רווחה
 created: "2026-10-12T19:25:00-04:00"
-updated: "2026-12-10T19:26:30-05:00"
+updated: "2026-12-12T20:40:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 translation_of: concepts/well-being
-source_updated: "2026-12-05T09:55:00-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-10-30"
     agent: hermes-agent
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -55,6 +55,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 ## כיצד רווחה מופיעה במחקר
 
 - **[[ai-literacy|אוריינות AI]] ולמידה חברתית-רגשית:** [[sec-ai-literacy-narrative-review-2026|מחקר המשייג SEC לתוך אוריינות AI]] טוען שטיפוח האינטליגנציה הרגשית והרווחה של המחנכים והסטודנטים הוא חיוני לנווט בסביבות למידה המומתכות על ידי בינה מלאכותית, ומתחבר ל[[social-emotional-learning|למידה חברתית-רגשית]] ולממדים אפקטיביים של בינה מלאכותית המומתכת בסביבות [[sociocultural-learning|למידה סוציו-תרבותיות]].
+- **רוב המשתמשים מדווחים על היעדר אפקט, והנזק מתרכז במיעוט.** סקירה של שמונה שאלות על השפעת הבינה המלאכותית על אנשים אינה מוצאת ראיה לפגיעה המונית בבריאות הנפש, בעוד שהיא מתעדת שימוש יתר, תלות רגשית באפליקציות ליווי ומקרים של פסיכוזה הקשורה ל-AI אצל משתמשים פגיעים ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al., 2026]]). המִסגור שלה הוא שבינה מלאכותית צריכה להיות בטוחה לכל המשתמשים, ולא למשתמש הממוצע.
 - **חרדת AI וחוויית הסטודנט:** מחקרים על מעורבות הסטודנטים עם בינה מלאכותית (למשל, [[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|מחקר מבוסס SDT]]) מוצאים ששימוש בבינה מלאכותית שזור עם חרדה, אמון וביטחון, כאשר רווחת הסטודנטים מושפעת מחששות לגבי יושרה אקדמית, [[creativity|יצירתיות]] ו[[cognitive-offloading|הסתמכות מופרזת]].
 - **חרדת מבחן מופצת מחדש, לא מוסרת.** [[mulvenon-test-anxiety-ai-accountability-2026|Mulvenon (2026)]] טוען שככל שה[[assessment|הערכה]] עוברת מבחינה אפיזודית בעלת-הימור גבוה להערכה רציפה מבוססת-נתונים, אחריותיות אלגוריתמית מוסיפה מערכת לחץ חדשה שמנגנוניה — מיידיות, נראות וקביעות נתונים — הופכים מתח מבחן חריף לערנות ביצועים מפוזרת ומתמשכת שלעיתים רחוקות מדווחת.
 - **הפחתת חרדה אינה מועילה באופן אחיד.** במחקר בתוך-נושאים מאוזן של 35 סטודנטים טרום-אוניברסיטאיים, סוכן שיחתי מועצם LLM הוריד [[self-report-measures|חרדה מדווחת-עצמית]] במהלך [[oral-assessment|הערכות בעל-פה]] (רוגע 6.50 מול 5.86, p = .028), אך המחברים מזהירים שחרדה מתונה יכולה להיות מקלה ורשמו ציוני הישג כלל לא ([[aivaluate-anxiety-assessment-2026|Yusuf, Money and Daylamani-Zad (2026)]]).
@@ -77,7 +78,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 
 סקירת מיפוי של 28 מחקרים על בינה מלאכותית שיחתית בהשכלה גבוהה מצאה שררווחה דיגיטלית נחשבה רק לעתים רחוקות ליעד עיצוב מפורש, כאשר רוב המחקרים העריכו במקומה ביצועי למידה, שמישות, שביעות רצון או קבלת טכנולוגיה. זהו פער ההערכה שהראיות מותירות פתוח, והעקרון הרביעי של הסקירה — שימוש אחראי ב-AI ורווחה דיגיטלית — קיים רק משום שהעיצובים שנסקרו לא סיפקו אותו ([[akhtar-compassionate-conversational-ai-sdt-2026|Akhtar, 2026]]).
 
-- **צפיפות יחסים כקריטריון הערכה לפיתוח מורים נתמך AI:** [[ai-emotional-intelligence-teacher-development-2026|Aponte et al. (2026)]] טוענים ש-AI תומך בהתפתחות החברתית-רגשית של המורים רק כאשר הוא מתפקד כתשתית יחסים ולא כתחליף סמלי לליווי אנושי. הם מציעים את **צפיפות היחסים** כקריטריון לשיפוט יוזמות פיתוח מקצועי נתמכות AI — האם הן מחזקות אמון, מנטורינג, תמיכת עמיתים, שיתוף פעולה, [[pedagogical-safety|בטיחות פסיכולוגית]], והפחתת בידוד — ומציינים לקשרים אלה אפקטים במורד הזרם על הסטודנטים באמצעות אקלים כיתתי, [[pedagogy|תגובתיות פדגוגית]], ותמיכה חברתית-רגשית. הסינתזה גם מזהירה שהממשל על נתונים אפקטיביים והכלכלה הפוליטית של בינה מלאכותית חינוכית נושאים סיכונים אתיים נבדלים תחת [[governance|ממשל]], וממסגרת [[ai-literacy|אוריינות AI ביקורתית]] ככושר חברותי-רגשי.
+- **צפיפות יחסים כקריטריון הערכה לפיתוח מורים נתמך AI:** [[ai-emotional-intelligence-teacher-development-2026|Aponte et al. (2026)]] טוענים ש-AI תומך בהתפתחות החברתית-רגשית של המורים רק כאשר הוא מתפקד כתשתית יחסים ולא כתחליף סמלי לליווי אנושי. הם מציעים את **צפיפות היחסים** כקריטריון לשיפוט יוזמות פיתוח מקצועי נתמכות AI — האם הן מחזקות אמון, מנטורינג, תמיכת עמיתים, שיתוף פעולה, [[pedagogical-safety|בטיחות פסיכולוגית]], והפחתת בידוד — ומציינים לקשרים אלה אפקטים במורד הזרם על הסטודנטים באמצעות אקלים כיתתי, [[pedagogy|תגובתיות פדגוגית]], ותמיכה חברתית-רגשית. הסינתזה גם מזהירה שהממשל על נתונים אפקטיביים והכלכלה הפוליטית של בינה מלאכותית חינוכית נושאים סיכונים אתיים נבדלים תחת [[governance|ממשל]], וממסגרת [[critical-ai-literacy|אוריינות AI ביקורתית]] ככושר חברותי-רגשי.
 - **אתיקה ובינה מלאכותית אחראית:** רווחה היא שיקול אתי מרכזי ב[[ai-education|בינה מלאכותית בחינוך]], המתחבר ל[[ethics|אתיקה]] ולציווי לעצב בינה מלאכותית שתתמוך בבריאות הנפשית ובשייכות של הלומדים במקום לפגוע בהן.
 - **חרדת גלאים כסיכון לרווחה.** [[sovereign-hive-titl-further-education-2026|Herron (2026)]] נותן שם ל"flagxiety" — חרדה שנגרמת מחשש מהאשמות בלתי-מהימנות של [[ai-detection|גילוי בינה מלאכותית]] — וטוען שלומדים מודרים בהשכלה ממשיכה, שייחודם הקוגניטיבי עלול להיקרא כעבירת משמעת, זקוקים לוויסות יחסי ולא לממשק בלתי-מווסת שעלול לעורר כיבוי קוגניטיבי.
 

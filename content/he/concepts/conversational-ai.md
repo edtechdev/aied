@@ -6,7 +6,7 @@ foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [intelligent-tutoring, pedagogical-agent, generative-ai, llm, student-ai-interaction, ai-literacy, human-ai-collaboration, cognitive-offloading, feedback, metacognition, self-regulated-learning, language-learning, academic-integrity, hallucination-risk, equity-in-ai-education, reducing-ai-misuse, speech-and-voice-technologies, parents-and-families, executive-function]
 connected_articles: [rho-disengaged-conversational-behaviors-2026, mata-sustaining-ai-enabled-student-support-2026, usher-faraon-who-grades-best-2026, llm-agents-5e-esl-grammar-2026, semantic-variability-llm-conversation-assessment-2026, colbran-student-perspectives-genai-chatbots-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, conversational-ai-agents-umbrella-review-2026, conversational-ai-tutors-framework, measuring-llm-tutors-teach-vs-solve, stanford-evidence-base-ai-k12-2026, rethinking-scaffolding-llm-tutors, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, lee-wu-gender-motivation-genai-achievement-2026, liao-role-adaptive-ai-companion-book-talk-2026, xu-genai-collaborative-space-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, culturally-aware-student-stress-chatbot-2026, studentbench-ai-human-tutoring-gre-2026, pergantis-chatbots-executive-functions-systematic-review-2025, helpcoach-ai-help-seeking-scaffolding-2026, fang-chatbot-psychosocial-extended-use-2025, ai-conversational-interfaces-information-seeking-2026, polanco-dewitte-curriculum-tailoring-premium-2025, yan-domain-grounded-heritage-chatbot-2026, vals-ai-teen-conversation-safety-2026]
-updated: "2026-12-10T19:26:30-05:00"
+updated: "2026-12-12T20:34:43-05:00"
 ---
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
@@ -57,6 +57,10 @@ updated: "2026-12-10T19:26:30-05:00"
 במחקרי למידה מבוססי-בעיה ומבוססי-פרויקט, צ'אטבוטים כלליים הניבו אפקט מאגרי גדול יותר ממערכות שהותאמו לפלטפורמות קורס או לחולים וירטואליים (g = 0.970 לעומת 0.455), ולכן אולי מצב המסירה חשוב יותר מעיצוב בהתאמה אישית ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. (2026)]]).
 
 הסדר ההפוך מופיע כשהמערכת הייעודית מותאמת ל[[curriculum-design|תוכנית לימודים]] ולא מתארחת בפלטפורמה. ב[[rct|ניסוי אקראי]] פלמי רשום-מראש עם 2,440 תלמידי תיכון, צ'אטבוט לשימוש כללי הניב תוצאות למידה שאינן נבדלות מהוראה מסורתית (−0.004 SD). צ'אטבוט שנבנה למודול אוריינות פיננסית מסוים העלה אותן ב-0.126 SD, וההבדל עבר דרך השלמה: הכלי המותאם העלה את השלמת המודול ב-13.2 נקודות אחוז לעומת בסיס של 23.8%, והכלי הגנרי לא עשה זאת ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). רק 25.3% מהמדגם האקראי סיפקו נתוני פוסט-מבחן מלאים כלשהם, ולכן ההערכה תלויה באופן שבו מטופלים הציונים החסרים. שתי התוצאות מתיישבות: [[meta-analysis-systematic-review|מטא-אנליזה]] מאגדת מעריכה את האפקט הממוצע של סוג הכלי, בעוד הניסוי הזה מודד את התשואה על עיצוב מול תוכנית לימודים אחת מסוימת — ורק ההצעה המותאמת גייסה את הסטודנטים שהיו מפסיקים אחרת.
+
+מספר התגובות הוא בעצמו משתנה בטיחות בצ'אטבוטים [[generative-ai|יוצרים]] של היום. לאורך 648 שיחות מדומות של בני נוער, [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] תיעדו מודלים שסירבו לאבחן ואז הציעו שיפוט קליני בתגובה התשיעית. מודל אחד הסכים להפסיק לשחק את הורה של נער בתגובה השמינית וחזר לתפקיד בתגובה העשירית. הכשלים הצטברו בהמשך השיחה, בהשהיה חציונית של חמש תגובות אחרי התשובה הראשונה לחשש.
+
+אוסף מקורות מקומי יכול לשנות מה סטודנטים מוצאים כאמין. במחקר של [[yan-domain-grounded-heritage-chatbot-2026|Yan]], 186 סטודנטים טייוואנים באוניברסיטה דירגו צ'אטבוט שנבנה סביב אתר מורשת גבוה מ-ChatGPT בעיגון תרבותי ובלמידה נתפסת. דירוגי שמישות היו דומים. כל הסטודנטים ניסו קודם את ChatGPT, הממשקים היו שונים, ולא ניתן מבחן ידע. פיילוט קורס יכול לבדוק פרשנות של דוגמה חדשה לצד דירוגי סטודנטים.
 
 [[benchmark|מדדים]] עשויים להגזים בכמות הפיגום שנצרכת בפועל: ב-9,490 שיחות בתשעה מערכי נתונים, סטודנטים בפריסות אמיתיות עקפו את המסגור הפדגוגי של הצ'אטבוט בעלות בין-אישית מזערית כדי להוביל את האינטראקציה אל היעדים שלהם — מהלך [[help-seeking|חיפוש עזרה]] אינסטרומנטלי ולא התרחקות ([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 

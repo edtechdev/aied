@@ -1,7 +1,7 @@
 ---
 title: פיתוח תיאוריה ב-AI בחינוך
 created: "2026-10-12T19:55:00-04:00"
-updated: "2026-12-10T20:33:21-05:00"
+updated: "2026-12-12T20:40:00-05:00"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
 pedagogy: [learning-theories]
@@ -10,7 +10,7 @@ page_kind: [framework]
 confidence: medium
 methods: [research-methods-aied]
 translation_of: concepts/theory-development-aied
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -78,7 +78,7 @@ connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, y
 
 ## קידום תיאוריה מבוססת
 
-עבודה אחרת מרחיבה תיאוריה קיימת להקשר ה-AI במקום להקים פרדיגמות חדשות: עבודת [[critical-thinking-paradox-genai-learning-2026|הפרדוקס של החשיבה הביקורתית]] משלבת [[cognitive-offloading|תיאוריית העומס הקוגניטיבי]] עם הוראה להפחתת-עומס למסגרת תלת-רמית; [[dollinger-equitable-assessment-ai-2026|הערכה שוויונית]] מתייחס תיאורטית ל מחדש את ה[[assessment|הערכה]] תחת שיבוש GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] קונספטואליזציה מחדש את מסגרת [[community-of-inquiry|קהילת החקירה]] עצמה: במקום למסגר את GenAI ככלי, שותף דיאלוגי או "נוכחות רביעית" ספקולטיבית, הם ממקמים אותה מחדש כ*תנאי אפיסטמי* שמשנה מחדש כיצד נוכחות קוגניטיבית, חברתית ו[[teacher-role|הוראה]] מופעלות, מתעדות ומנוהלות — המהווה מחדש נוכחויות CoI כהישגים סוציוטכניים של אסמבלאז'ים אנוש-GenAI, ומציע היוריסטיקה מבוססת-תצורה שבה מעורבות GenAI ואיכות חקירה קשורות מותנית באמצעות אחריותיות אנושית. רב מהעבודה הזו היא עבודת מסגרת קונספטואלית ([[drummond-genai-business-schools-framework-2026|מסגרות בית-ספר לניהול]], [[valid-student-simulation-llm-2026|סימולציה תקפה]]) המבצעת תיאוריה לפרקטיקה.
+עבודה אחרת מרחיבה תיאוריה קיימת להקשר ה-AI במקום להקים פרדיגמות חדשות: עבודת [[critical-thinking-paradox-genai-learning-2026|הפרדוקס של החשיבה הביקורתית]] משלבת [[cognitive-load-theory|תיאוריית העומס הקוגניטיבי]] עם הוראה להפחתת-עומס למסגרת תלת-רמית; [[dollinger-equitable-assessment-ai-2026|הערכה שוויונית]] מתייחס תיאורטית ל מחדש את ה[[assessment|הערכה]] תחת שיבוש GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] קונספטואליזציה מחדש את מסגרת [[community-of-inquiry|קהילת החקירה]] עצמה: במקום למסגר את GenAI ככלי, שותף דיאלוגי או "נוכחות רביעית" ספקולטיבית, הם ממקמים אותה מחדש כ*תנאי אפיסטמי* שמשנה מחדש כיצד נוכחות קוגניטיבית, חברתית ו[[teacher-role|הוראה]] מופעלות, מתעדות ומנוהלות — המהווה מחדש נוכחויות CoI כהישגים סוציוטכניים של אסמבלאז'ים אנוש-GenAI, ומציע היוריסטיקה מבוססת-תצורה שבה מעורבות GenAI ואיכות חקירה קשורות מותנית באמצעות אחריותיות אנושית. רב מהעבודה הזו היא עבודת מסגרת קונספטואלית ([[drummond-genai-business-schools-framework-2026|מסגרות בית-ספר לניהול]], [[valid-student-simulation-llm-2026|סימולציה תקפה]]) המבצעת תיאוריה לפרקטיקה.
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin and Chang (2026)]] מרחיבים את [[self-regulated-learning|למידה מוסדרת-עצמית]] ורגולציית אנוש-AI על ידי מתן שם למה שהלומד שולט עליו — תקנים, [[evaluative-judgment|שיפוטים הערכתיים]] ואישור שליטה — ולא רק למה שה-AI עושה.
 

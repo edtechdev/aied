@@ -1,7 +1,7 @@
 ---
 title: הטיית אוטומציה
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-12T20:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,8 @@ connected_articles: [shi-human-ai-complementarity-safety-2026, hoppe-teachers-di
 הטיה אחרת יושבת בפלט ולא במשתמש. באסמרלדס שבאקוודור, 90 שחקנים חינוכיים וקהילתיים תיארו כלי תמונה המשנים את גוון העור, מרקם השיער ומאפייני הפנים של משתתפים אפרו-אקוודורים, כשאחד מהם כינה זאת "צורה של גזענות, גם אם היא דיגיטלית" — נזק ייצוגי שאף מדד דיוק אינו רושם אותו ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 ניסוי בחינוך לרפואת שיניים שינה רק את תווית המקור על המלצות זהות ומצא שיעורי הישענות ותיקון קרובים תחת ייחוס ל-AI ותחת ייחוס לסגל, כשההערכות אינן מדויקות דיין כדי לקבוע שקילות ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]]).
+
+[[automation-bias-human-ai-review-2025|Romeo and Conti (2025)]] טוענים שהבנייה טופלה כשגיאה אחת כשהיא שתיים. שגיאות עשייה מקבלות עצה שגויה; שגיאות מחדל נכשלות לפעול כשהמערכת שותקת. על פני 35 מחקרים, מומחיות הפחיתה שגיאות עשייה בעוד שהותירה שגיאות מחדל שטוחות — במחקר אחד של 27 רדיולוגים, קבלת אזעקת שווא ירדה מ-79.7% ל-19.8% — ומשתמשים זיהו החמצות של AI פחות בקלות מאזעקות שווא, ולכן הסבר יכול לתקן את הראשונה ואינו יכול להגיע לשנייה.
 
 ## היכן הראיות דקות, מעורבות או הפוכות
 

@@ -1,7 +1,7 @@
 ---
 title: בינה מלאכותית בחינוך
 created: "2026-09-22T14:34:58-04:00"
-updated: "2026-12-10T20:01:00-05:00"
+updated: "2026-12-12T20:43:43-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-education
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -52,7 +52,7 @@ connected_notebooks:
 
 *תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם.*
 
-> **בינה מלאכותית בחינוך (AIED)**: התחום הרחב והבין-תחומי שמיישם בינה מלאכותית על הוראה ולמידה, וחוקר את העיצוב, השימוש, ההערכה וההשלכות שלה. בתור מושג-העל של מאגר הידע, בינה מלאכותית בחינוך מקיפה את **בינה מלאכותית למען החינוך** (שימוש בבינה מלאכותית לשיפור ההוראה וההערכה) ואת **חינוך אודות הבינה המלאכותית** (פיתוח אוריינות AI והבנה ביקורתית). היא נמצאת במפגש שבין טכנולוגיית ההוראה, [[learning-sciences|מדעי הלמידה]] (שדה המחקר האמפירי ששואל אם הלומד השתנה, ולא רק אם הכלי תפקד), מדעי המחשב, [[educational-policy-ai|מדיניות חינוכית]], [[ethics|אתיקה]] ו[[equity-in-ai-education|שוויון]]. העמוד הזה הוא מבוא לתחום ומפה לכל מושג שמאגר הידע מכסה.
+> **בינה מלאכותית בחינוך (AIED)**: התחום הרחב והבין-תחומי שמיישם בינה מלאכותית על הוראה ולמידה, וחוקר את העיצוב, השימוש, ההערכה וההשלכות שלה. בתור מושג-העל של מאגר הידע, בינה מלאכותית בחינוך מקיפה את **בינה מלאכותית למען החינוך** (שימוש בבינה מלאכותית לשיפור ההוראה וההערכה) ואת **חינוך אודות הבינה המלאכותית** (פיתוח [[ai-literacy-development|אוריינות AI]] והבנה ביקורתית). היא נמצאת במפגש שבין טכנולוגיית ההוראה, [[learning-sciences|מדעי הלמידה]] (שדה המחקר האמפירי ששואל אם הלומד השתנה, ולא רק אם הכלי תפקד), מדעי המחשב, [[educational-policy-ai|מדיניות חינוכית]], [[ethics|אתיקה]] ו[[equity-in-ai-education|שוויון]]. העמוד הזה הוא מבוא לתחום ומפה לכל מושג שמאגר הידע מכסה.
 
 ## שאלות למחשבה
 
@@ -78,7 +78,7 @@ connected_notebooks:
 - **[[pedagogy|פדגוגיות ואסטרטגיות הוראה]]**: המטרייה לאופן שבו מתרחשת ההוראה, כלומר שיטות ההוראה והאסטרטגיות שבינה מלאכותית פועלת בתוכן ([[active-learning|למידה פעילה]], [[collaborative-learning|למידה שיתופית]], [[project-based-learning|למידה מבוססת פרויקטים]], [[problem-based-learning|למידה מבוססת בעיות]], [[experiential-learning|למידה חווייתית]], [[game-based-learning|למידה מבוססת משחק]], [[worked-examples|דוגמאות פתורות]], [[socratic-method|השיטה הסוקרטית]], [[scaffolding|פיגום]] ועוד), כולל ההקשר הנפרד של [[online-teaching-and-learning|הוראה ולמידה מקוונות]].
 - **[[learning-theories|תיאוריות למידה]]**: המטרייה לאופן שבו מתרחשת הלמידה, כלומר המסגרות התיאורטיות ([[behaviorism|ביהביוריזם]], [[cognitive-psychology|קוגניטיביזם]], [[constructivist|קונסטרוקטיביזם]], [[sociocultural-learning|סוציו-תרבותיות]], קוגניטיביות, [[motivation|מוטיבציוניות]]) שמעצבות את העיצוב ואת ההערכה של בינה מלאכותית.
 - **[[ai-technologies|טכנולוגיות]]**: המטרייה לשכבה הטכנית, כלומר מערכות הבינה המלאכותית ([[llm|מודלים לשוניים גדולים]], [[generative-ai|בינה מלאכותית יוצרת]], [[multimodal|רב-מודאליות]], [[educational-robotics|רובוטיקה]]) והטכניקות ([[rag|הפקה מוגברת באחזור]], [[prompt-engineering|הנדסת הנחיות]], [[reinforcement-learning|למידת חיזוק]], [[llm-training-and-fine-tuning|אימון מודלים]], [[agentic-ai|תזמור סוכני]]) שמפעילות את התחום. משפחת מידול הלומד ([[knowledge-tracing|מעקב אחר ידע]], [[cognitive-diagnosis|אבחון קוגניטיבי]], [[simulating-students|סימולציית סטודנטים]], והמערכות שנעזרות בהן: [[intelligent-tutoring|הוראה חכמה]], [[adaptive-learning|למידה אדפטיבית]], [[personalized-learning|למידה מותאמת אישית]]) מקובצת תחת מטריית [[student-modeling|מידול הלומד והוראה אדפטיבית]] בתוך האשכול הטכני הזה.
-- **[[discipline-specific-aied|בינה מלאכותית בתחומי הדעת]]**: המטרייה לאופן שבו בינה מלאכותית מיושמת על פני תחומי דעת, מקובצת לארבעה אשכולות. [[humanities-education|מדעי הרוח והאמנויות]] מכסים היסטוריה, פילוסופיה, ספרות ושפות, ולצידם [[arts-and-media-education|אמנויות ומדיה]] ו[[music-education|מוזיקה]]. [[social-sciences-education|מדעי החברה]] מכסים אזרחות, עסקים וכלכלה, ומדעי הסביבה. [[stem-education|STEM]] מכסים מתמטיקה, פיזיקה, כימיה, ביולוגיה, מחשוב והנדסה. [[professions-education|מקצועות]] מכסים את התוכניות המוכרות — [[medical-education|רפואה ומקצועות הבריאות]], [[nursing-education|סיעוד]], [[legal-education|משפטים]], [[teacher-education|הכשרת מורים]], [[design-education|חינוך לעיצוב]] ו[[libraries|ספריות ומדעי המידע]] — שבהן ההערכה צריכה להראות שהשיפוט המוסמך היה של המועמד. האשכולות חלים גם על רמות חינוך ולא רק על תחומי דעת.
+- **[[discipline-specific-aied|בינה מלאכותית בתחומי הדעת]]**: המטרייה לאופן שבו בינה מלאכותית מיושמת על פני תחומי דעת, מקובצת לארבעה אשכולות. [[humanities-education|מדעי הרוח והאמנויות]] מכסים היסטוריה, פילוסופיה, ספרות ושפות, ולצידם [[arts-and-media-education|אמנויות ומדיה]] ו[[music-education|מוזיקה]]. [[social-sciences-education|מדעי החברה]] מכסים אזרחות, עסקים וכלכלה, ומדעי הסביבה. [[stem-education|STEM]] מכסים מתמטיקה, פיזיקה, כימיה, ביולוגיה, מחשוב והנדסה. [[professions-education|מקצועות]] מכסים את התוכניות המוכרות — [[medical-education|רפואה ומקצועות הבריאות]], [[nursing-education|סיעוד]], [[legal-education|משפטים]], [[teacher-education|הכשרת מורים]], [[design-education|חינוך לעיצוב]] ו[[libraries|ספריות ומדעי המידע]] — שבהן ההערכה צריכה להראות שהשיפוט המוסמך היה של המועמד. האשכולות חלים גם על רמות חינוך ולא רק על תחומי דעת. לצידם יושב אשכול [[writing-education|כתיבה ותקשורת]] — [[composition|קומפוזיציה]], [[creative-writing|כתיבה יוצרת]], [[technical-and-professional-writing|כתיבה טכנית ומקצועית]] ו[[speaking-and-presentation|דיבור והצגה]] — משום שהז'אנרים האלה נבחנים בכל תוכנית ולא בתוך אשכול אחד.
 - **[[assessment|הערכה]]** (עם אשכולות [[formative-assessment|מעצבת]], [[summative-assessment|מסכמת]], [[authentic-assessment|אותנטית]], [[oral-assessment|בעל-פה]] ו[[automated-assessment|אוטומטית]]): המטרייה לאופן שבו בינה מלאכותית גם מעריכה לומדים וגם מעצבת מחדש את תוקף ההערכה ואת יושרה.
 - **[[feedback|משוב]]**: המטרייה לאופן שבו משוב נוצר, נמסר ומשמש: לולאת המשוב, [[ai-feedback-quality|איכות המשוב]], [[feedback-literacy|אוריינות משוב]], והקשרי ההערכה שלו ([[formative-assessment|מעצבת]], [[peer-assessment|עמיתים]], [[automated-assessment|אוטומטית]]).
 - **[[stakeholders|בעלי עניין בחינוך עם בינה מלאכותית]]**: המטרייה לשאלה מי הם השחקנים: לומדים, [[teacher-role|מורים]], [[learning-design|מעצבי למידה]], [[administrator|מנהלים]] ו[[educational-policy-ai|קובעי מדיניות]].

@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: חונך אינטליגנטי
 created: "2026-10-12T19:02:00-04:00"
-updated: "2026-12-10T18:28:27-05:00"
+updated: "2026-12-12T20:40:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -200,6 +200,8 @@ Effective tutoring requires continual adaptation: [[zhang-tutormoments-2026|Zhan
 שני מחקרים חדשים בודקים מי שולט בתזמון העזרה, ואף אחד מהם לא מוצא ניצחון פשוט. בניסוי מבוקר עם 90 תלמידים, יזימה פרואקטיבית של החונך לא הניבה רווח ממוצע על פני תמיכה ריאקטיבית (צמיחה של .14 מול .13 במיומנות CT בפסאודו-קוד, p = .81) והשתלבה באופן שלילי עם מיומנות ראשונית (β = −0.48) ([[rai-calibrating-tutor-initiation-2026|Rai et al., 2026]]). מדיניות למידת-חיזוק שקבעה מתי תלמידים יכולים לפתוח LLM קיבלה 5.11 במבחן סיכום ללא עזרה מול 4.03 עם גישה בלתי מוגבלת (t(71) = 2.51, p = .014, d = 0.59) ולא השתנתה באופן מובהק לעומת מצב ללא גישה כלל ([[rotter-access-timing-scaffolding-2026|Rotter et al., 2026]]).
 
 **אומדני שליטה יורשים כל מה שהמודל משמיט.** עקיבה בייסיאנית אחר ידע על שנתיים של יומני MATHia מ-8,549 תלמידים עקבה אחר פער אמיתי בשליטה בתשובה ראשונה בין קוראים מתפתחים לכאלה שאינם, .687 מול .776, וחזה פער בקירוב זהה ([[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar ואח', 2026]]). מדדי הוגנות מצטברים נראו מתונים, עם שוויון סטטיסטי של −0.077, אך מיומנויות בודדות כמו החלת חזקות הפיקו פערי חיזוי של 26%. מודל העקיבה אחר ידע לא יצר את הנחיתות; הוא שיחזר קושי בקריאה שלא מידל אף פעם, וזה מספיק כדי שהרצף התרגולי יהיה שגוי עבור אותם תלמידים.
+
+שיעורים מבוססי-דיאלוג שנוצרו עם מודל שפה גדול וקול טקסט-לדיבור הוצגו בשלושה פורמטים — מורה–תלמיד, תלמיד–תלמיד ומורה–מורה — ל-222 תלמידי כיתה ט' בשנתם הראשונה ([[watanabe-dialogue-format-learner-characteristics-2026|Watanabe et al.]]). אינטראקציות עם מאפייני לומד הופיעו במוטיבציה בלבד; דירוגי הבנה לא נבדלו לפי פורמט, ולא ננקט מדד אובייקטיבי או מושהה. הפורמט מתנהג כמשתנה עיצובי ולא ככלל התאמה.
 
 ## תפיסות מוטעות נפוצות
 

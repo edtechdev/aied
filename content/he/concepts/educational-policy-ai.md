@@ -1,7 +1,7 @@
 ---
 title: מדיניות חינוכית לבינה מלאכותית
 created: "2026-10-12T20:10:00-04:00"
-updated: "2026-12-10T19:26:30-05:00"
+updated: "2026-12-12T20:40:00-05:00"
 type: concept
 foundations: [educational-development]
 ethics: [equity-in-ai-education, ethics]
@@ -15,7 +15,7 @@ institutions: [governance, regulation]
 assessment: [academic-integrity]
 connected_resources: [campus-ai-framework, institutional-ai-readiness-pack, campus-ai-development, okstate-ai-oer-case-studies-doers-2026]
 translation_of: concepts/educational-policy-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:

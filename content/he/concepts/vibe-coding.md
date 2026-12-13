@@ -11,9 +11,9 @@ confidence: high
 discipline: [cs education, writing education]
 connected_concepts: [generative-ai, llm, prompt-engineering, cs-education, computational-thinking, writing-education, agentic-ai, human-ai-collaboration, ai-literacy, teacher-role, cognitive-offloading]
 connected_articles: [vibe-coding-writing-cs-achievement-2026, gaide-vibe-coding-k12-teachers, vibe-coding-programming-process-visualizer, caee-vibe-coding-simulation-development-engineering-education-2026, prompt-problems-nl-programming-mistakes, reshaping-cs-education-genai, flowcode-ai-creative-coding, zimmer-ai-intrapreneurship-faculty-innovation-2026, vibe-coding-design-diversity-2026, ho-invariant-core-faculty-development-2027, lin-teacher-vibe-coding-uncertainty-2026, parlant-teachers-as-makers-genai-2026, code-to-learn-genai-artifact-construction-2026]
-updated: "2026-11-29T13:13:17-05:00"
+updated: "2026-12-12T20:40:00-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ ai_assist:
 ## למידה, סוכנות, והסיכון של הסתמכות-יתר
 
 קידוד אווירה פותח מחדש שאלות יסוד על מה נלמד כאשר בינה מלאכותית מבצעת יישום. מכיוון שהמשתמש לא קורא קוד, הוא חייב לבטוח בהתנהגות המודל — דבר הופך קידוד אווירה למקרה בעל-השלכות גבוהות של המתיחות בין [[agency|סוכנות הלומד]] ל[[cognitive-offloading|הסתמכות-יתר]] שרצה דרך תכנות בסיוע בינה מלאכותית. תוכניות לימודים מגיבות על ידי מעבר מהוראת יישום להוראת כיצד להנחות, לאמת ולבקר ארטיפקטים שנוצרו על ידי בינה מלאכותית (ראו [[reshaping-cs-education-genai|עיצוב מחדש של CS לתואר ראשון]] ו[[agentic-ai|הנדסת תוכנה סוכנית]]). קידוד אווירה משנה גם את העמדה האפיסטמית של הלומד: הצלחה תלויה פחות בכתיבת קוד ויותר בביטוי כוונה בדיוק ובהערכת התנהגות מול מטרות, כשירות הקרובות יותר ל[[computational-thinking|חשיבה חישובית]] ולכתיבה מובנית מאשר לשליטה בתחביר מסורתי.
+
+מה צריך להיחשב כעבודת סטודנט כאשר מטרת הלמידה היא [[physics-education|פיזיקה]]? בפרה-פרינט מושגי, [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] מציע שתלמידי תיכון עילי יפרטו את היחסים במודל, יאצילו את יצירת הקוד, ויבחנו את התוצאה מול ידע תחומי. מרצה יכול להעריך תחזית, את המבחן שהסטודנט בחר, ואת הסברו לפער. האם זה מפתח הבנה ניתנת-להעברה נותר לא נבחן.
 
 מגבלה שנייה מתגלה בבנייה עצמה: הסרת חסם הקידוד עלולה להשאיר את עומס האבחון ללא נגיעה. שני מחקרי מקרה בהנדסה ראו מרצה בונה [[simulation|סימולציות]] ווב עובדות של מערכת ניהול תרמית לסוללה ושלושת פרוטוקולי ARQ על ידי הנחיית Gemini בשפה פשוטה בתוך שעות ספורות ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]]). שגיאת חבילת-כפולה שרדה אז הנחיות חוזרות, כולל אחת שציינה את ההתנהגות הנדרשת. היא תוקנה רק כאשר המרצה חישב מהתנהגות הפרוטוקול למרווח פסק-זמן לא-מספיק, פרמטר שהממשק מעולם לא חשף. השפעת שתי הסימולציות על למידה לא נמדדה, ולכן החשבון מבסס היתכנות ולא יעילות.
 

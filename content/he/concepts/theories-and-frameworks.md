@@ -1,7 +1,7 @@
 ---
 title: תיאוריות ומסגרות
 created: "2026-10-12T19:20:00-04:00"
-updated: "2026-12-10T20:48:19-05:00"
+updated: "2026-12-12T20:40:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -130,6 +130,8 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 מסגרות אינן ראיה. הן לרוב שאולות מהקשרים טרם-LLM וממוקמות על ידי מי שמחיל אותן, הן יכולות לתפקד כמתן-מותג, ומודלי שלבים מזמינים אימוץ תיבות-סימון שדווח תנועה דרך רמות ולא למידה. טענות הנשענות על מסגרת צריכות להיקרא לצד [[limitations-in-aied-research|המגבלות החוצות-תחום של התחום]], את [[assessment-validity|התוקף]] של כל שמדד את התוצאה, ואת המגבלות הידועות של [[self-report-measures|דיווח עצמי]].
 
 יישור מנגנון-לתיאוריה עשוי עם זאת להיות מכריע: סינתזה נושאית של 55 מחקרי [[game-based-learning|למידה מבוססת-משחק]] נתמכת-AI מצאה שהיעילות תלויה בשאלה אם מנגנון ה-AI מִלא את הפדגוגיה שהוא אמור לשרת ולא במורכבות אלגוריתמית ([[ai-game-based-learning-systematic-review-2026|Kaşarcı and Yurt (2026)]]).
+
+סקירה אינטגרטיבית ביקורתית ממיינת כיצד מסגרות חינוכיות קולטות AI לחמישה אופנים: יישום, מפרט הקשרי, הרחבת בנייה, תצורה מחודשת של יחסים וסינתזה ייחודית ל-AI ([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas and Kotsis]]). התמיכה מדלדלת ככל שהטענה גדלה. שני הראשונים נשענים על הדגמות והגדרות מחדש, ההרחבה על פיתוח סולמות וקונצנזוס מומחים, והשניים האחרונים על טיעון בלבד.
 
 ## תפיסות מוטעות נפוצות
 

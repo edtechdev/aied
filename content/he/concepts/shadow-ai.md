@@ -1,7 +1,7 @@
 ---
 title: בינה מלאכותית צללית
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-12-10T20:17:00-05:00"
+updated: "2026-12-12T20:43:43-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,14 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 
 ראשי מחלקות יכולים לבנות את התמיכה העמיתית שאפשרה לחלק מהמורים לפתח גבולות והשאירה אחרים בלעדיה. הפער שמתחיל ככוח-אדם הופך להבדל במה שמבקשים מסטודנטים.
 
+## משאבים מחוברים
+
+שלושה מקורות עוסקים בבינה מלאכותית צללית ישירות ולא ניתן לשלול אותם כאן: שני מחקרים בגישה סגורה ומאמר מסחרי אחד. הם מקושרים ולא מופים, ולכן אף טענה כאן אינה נשענת על ממצאיהם.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett and Yang, *Computers in Human Behavior*, article 109243, November 2026. ראיה מסקר ממשתמשי בינה מלאכותית אחרצים בעבודה, כשההרגל נושא את משקל החשיבות היחסית הגדול ביותר ותשלום אישי עבור כלים מקושר לבינה מלאכותית צללית מוגברת.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, February 2026. טיעון יישומי ששימוש לא-מורשה מדווח על צורך שלא נענה: סגל שכותב תוכניות שיעור, חוקרים שמפעילים מעבדות ענן על כרטיסי מחלקה, ועובדים שמדביקים נתונים רגישים בכלי צרכניים כי הנתיב המאושר היה איטי יותר.
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan and colleagues, Springer, 2026. PLS-SEM על 214 עובדי מגזר ציבורי, שמתייחס לבינה מלאכותית צללית כמנגנון המקשר תנאי ממשל לשימוש אחראי.
+
 ## תפיסות מוטעות נפוצות
 
 **"בינה מלאכותית צללית היא רק IT צללי עם שם חדש."** המחקר הגרמני מפריד את ההבדל: סיכוני IT צללי מחוברים לתשתית, בעוד סיכוני בינה מלאכותית צללית מחוברים לתוכן, לשיפוט ולרישום של מה שהופק.
@@ -107,11 +115,3 @@ connected_articles: [robert-educause-impact-ai-work-higher-education-2026, rames
 **סטודנטים מגיעים לזה אחרת.** Grammarly הוזכרה על ידי סטודנטים בראיונות בליברפול ככלי דקדוק וליטוש ולא כ[[generative-ai|כלי בינה מלאכותית]], והדוח מציין שסטודנטים רבים אולי לא יודעים שתוכנה כזאת משלבת בינה מלאכותית בכלל, ולכן שימוש שמפעיל חובת [[ai-use-disclosure|גילוי]] יכול להתרחש בלי שאיש יזהה אותו כשימוש בבינה מלאכותית. שבעה ראיונות ו-331 הערות בטקסט חופשי אינם יכולים למדוד את היקף הבעיה; הם מאתרים את המנגנון, שהוא פער הגדרתי ולא הסתרה. הכלי מעולם לא אושר, ואיש לא החליט להסתיר אותו ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **"הכשרת מודעות פותרת את זה."** 94% השתמשו בכלים ו-54% ידעו את המדיניות, ופער 40 הנקודות לא נסגר כשאמרו לאנשים. מה שסוגר אותו הוא אלטרנטיבה שמישה עם מסלול אישור קצר.
-
-## משאבים מחוברים
-
-שלושה מקורות עוסקים בבינה מלאכותית צללית ישירות ולא ניתן לשלול אותם כאן: שני מחקרים בגישה סגורה ומאמר מסחרי אחד. הם מקושרים ולא מופים, ולכן אף טענה כאן אינה נשענת על ממצאיהם.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett and Yang, *Computers in Human Behavior*, article 109243, November 2026. ראיה מסקר ממשתמשי בינה מלאכותית אחרצים בעבודה, כשההרגל נושא את משקל החשיבות היחסית הגדול ביותר ותשלום אישי עבור כלים מקושר לבינה מלאכותית צללית מוגברת.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, February 2026. טיעון יישומי ששימוש לא-מורשה מדווח על צורך שלא נענה: סגל שכותב תוכניות שיעור, חוקרים שמפעילים מעבדות ענן על כרטיסי מחלקה, ועובדים שמדביקים נתונים רגישים בכלי צרכניים כי הנתיב המאושר היה איטי יותר.
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan and colleagues, Springer, 2026. PLS-SEM על 214 עובדי מגזר ציבורי, שמתייחס לבינה מלאכותית צללית כמנגנון המקשר תנאי ממשל לשימוש אחראי.

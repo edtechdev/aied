@@ -1,7 +1,7 @@
 ---
 title: עיצוב תוכנית לימודים
 created: "2026-10-12T20:55:00-04:00"
-updated: "2026-12-10T19:26:30-05:00"
+updated: "2026-12-12T20:39:30-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## מבוא
 
 עיצוב תוכנית לימודים מתייחס ל*מה* של החינוך ברמת התוכנית, ומשלים את ה[[learning-design|עיצוב למידה]] שמתייחס ל*כיצד* ברמת הקורס. המאמרים במאגר הידע הזה חוקרים כיצד בינה מלאכותית מעקמת מחדש תוכניות לימודים על פני תחומי דעת — מהנדסת תוכנה, אדריכלות וחינוך ירוק — וכיצד מחנכים מתכננים תוכניות לימודים שמטמיעות אוריינות בינה מלאכותית בלי להקריב יסודות תחומיים.
+
+ארכיטקטורה לפיתוח קורסים בסיוע בינה מלאכותית מתעדת אילו החלטות באו מהמרצה, אילו מהמודל, ועל איזו ראיה נשענה כל אחת מהן [[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]. ההנחה שלה היא שהמקור (provenance), ולא איכות הפלט, הוא מה שנשחק כשמודל נוגע בתוצאות, בחומרים ובהערכה ברצף. המאמר מדווח על העיצוב ואינו בודק במפורש אם הוא משפר קורס.
 
 ## נושאי מחקר מרכזיים
 

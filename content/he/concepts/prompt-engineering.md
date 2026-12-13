@@ -1,7 +1,7 @@
 ---
 title: הנדסת הנחיות
 created: "2026-10-12T20:05:00-04:00"
-updated: "2026-12-10T20:17:00-05:00"
+updated: "2026-12-12T20:41:20-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,9 @@ connected_articles: [ali-grip-goal-responsive-prompting-2026, li-who-benefits-ll
 - ארבע דוגמאות מאומתות העלו את שיעור מסיחי ה-Parsons המיוצרים שניתן להרכיבם מ-0.5787 ל-0.6417, עלייה יחסית של 10.91%, בעוד שהסטייה עלתה עבור מסיחים מבוססי-לוגיקה (30.4% ל-34.2%) אך לא עבור מבוססי-שיטה (22.1% ל-21.3%) ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 ההנחיה נראית אחרת כשהמשימה היא דיבוג. בקרב מורים עתידיים למדעי המחשב שעבדו על בעיות תכנות עם ChatGPT, [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov ושות']] מצאו פרקטיקות הנחיה שנעות מהדבקת הודעת השגיאה ועד פירוט המקרה הכושל, ההתנהגות הצפויה ומה כבר נוסה, והסטודנטים שתיארו אסטרטגיית דיבוג דיווחו גם על דפוסי ביצועים חזקים יותר. התיאורים שלהם של מהי הנחיה טובה היו מפותחים יותר מהפרקטיקה שלהם, וזה הפער שקורס מתודולוגי צריך לכוון אליו: ההנחיה השימושית היא השערה על הבאג, לא בקשה לתשובה.
+
+וייב קודינג — תיאור תוכנה בשפה טבעית וקבלת קוד שנוצר בבדיקה מוגבלת — מעביר את עבודת המפתח מכתיבת קוד להצהרת כוונה ולשיפוט הפלט [[aribe-vibe-coding-computing-education-2026|Aribe]]. סקירה נרטיבית של הפרקטיקה טוענת שהמיומנות שהיא חוסכת היא דווקא זו שחסרה למתחילים ביותר: לדעת מה לציין ואיך לאמת אותו. הצעות ההערכה שלה הן החלק הפחות מבוסס בראיות בטיעון.
+
 ## קשרים למושגים רחבים יותר
 
 הנדסת הנחיות מתחברת ל[[scaffolding|פיגום]] — הנחיות מתוכננות היטב יכולות לספק פיגום לחשיבת התלמיד במקום לעקוף אותה. היא מצטלבת עם [[metacognition|מטאקוגניציה]] ועם [[ai-literacy|אוריינות בינה מלאכותית]], מכיוון שהנחיה יעילה דורשת הבנה הן של יכולות הבינה המלאכותית והן של מטרות הלמידה של האדם עצמו. מחקר ה[[cognitive-offloading|העמסה חוץ-קוגניטיבית]] מקשר ישירות איכות הנחיה לכך האם שימוש בבינה מלאכותית תומך בלמידה או פוגע בה.
