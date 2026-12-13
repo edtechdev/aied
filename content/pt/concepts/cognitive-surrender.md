@@ -1,7 +1,7 @@
 ---
 title: Rendição cognitiva
 created: "2026-09-20T15:37:15-04:00"
-updated: "2026-12-10T21:25:54-05:00"
+updated: "2026-12-13T02:24:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -13,7 +13,7 @@ connected_faqs: [reducing-over-reliance, verify-ai-output, does-ai-help-students
 connected_resources: [pause-ai-use-self-examination]
 confidence: high
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-11T14:10:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -57,10 +57,12 @@ Nenhuma das três é a mesma falha que a [[deskilling|perda de habilidades]], qu
 | Construto | Pergunta central | Mecanismo típico de dano | Onde é mensurado |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|descarregamento cognitivo]] | Quanto trabalho mental é delegado, e isso é calibrado? | Prática deslocada: o estudante pula o [[desirable-difficulties|atrito benéfico]] que constrói uma habilidade | TR e precisão em condições com e sem ferramenta; painéis de tempo de resposta |
-| [[ai-misuse-learning-harm|Excesso de confiança]] | A delegação é crônica e descalibrada em vez de estratégica? | Erosão de habilidades, perda de motivação e autoeficácia, dívida de letramento | Escalas de autorrelato, dados de log, desempenho em tarefas de transferência sem ajuda |
+| [[cognitive-offloading|Excesso de confiança]] | A delegação é crônica e descalibrada em vez de estratégica? | Erosão de habilidades, perda de motivação e autoeficácia, dívida de letramento | Escalas de autorrelato, dados de log, desempenho em tarefas de transferência sem ajuda |
 | Rendição cognitiva | O [[evaluative-judgment|julgamento avaliativo]] do próprio estudante é engajado antes de a resposta ser aceita? | Aceitação não verificada de produto errado, confiança inflada, perda da autoria | Ensaios em que o conselho da IA está certo versus falho; comportamento de rejeição e verificação |
 
-As três ficam em uma única escada, em vez de se substituírem. O descarregamento é frequentemente produtivo; ele se torna excesso de confiança quando deixa de ser estratégico; a rendição é a versão em que a etapa avaliativa desaparece. As distinções são traçadas na prática tanto quanto na teoria: a [[young-people-learning-generative-ai-rapid-review-2026|revisão rápida de Sydney]] de 271 artigos empíricos sobre [[generative-ai|IA generativa]] no PreK-12 organiza o comportamento do estudante exatamente nessas três categorias — rendição, descarregamento e [[agency|autonomia]] — e as distribui pelas dimensões cognitiva, [[metacognition|metacognitiva]] e afetiva. [[du-yuan-epistemic-dependence-2026|Du e Yuan (2026)]] cortam a mesma fronteira pelo outro lado: a assistência instrumental produz produto, a assistência portadora de julgamento fornece o *critério pelo qual o produto é julgado*, e apenas a segunda desloca confiavelmente o trabalho que desenvolve a expertise. Seus seis critérios — contestabilidade, recuperabilidade, transferência, rastreabilidade, responsabilidade distribuída e pluralidade epistêmica — são um diagnóstico de rendição, e não uma medida de uso.
+As três ficam em uma única escada, em vez de se substituírem. O [[cognitive-offloading|descarregamento]] é frequentemente produtivo; ele se torna excesso de confiança quando deixa de ser estratégico; a rendição é a versão em que a etapa avaliativa desaparece. As linhas acima registram o que muda em cada degrau.
+
+As distinções são traçadas na prática tanto quanto na teoria: a [[young-people-learning-generative-ai-rapid-review-2026|revisão rápida de Sydney]] de 271 artigos empíricos sobre [[generative-ai|IA generativa]] no PreK-12 organiza o comportamento do estudante exatamente nessas três categorias — rendição, descarregamento e [[agency|autonomia]] — e as distribui pelas dimensões cognitiva, [[metacognition|metacognitiva]] e afetiva. [[du-yuan-epistemic-dependence-2026|Du e Yuan (2026)]] cortam a mesma fronteira pelo outro lado: a assistência instrumental produz produto, a assistência portadora de julgamento fornece o *critério pelo qual o produto é julgado*, e apenas a segunda desloca confiavelmente o trabalho que desenvolve a expertise. Seus seis critérios — contestabilidade, recuperabilidade, transferência, rastreabilidade, responsabilidade distribuída e pluralidade epistêmica — são um diagnóstico de rendição, e não uma medida de uso.
 
 ## A conta dos Três Sistemas
 

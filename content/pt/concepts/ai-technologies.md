@@ -1,13 +1,13 @@
 ---
 title: Tecnologias
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-11-28T20:50:00-05:00"
+updated: "2026-12-13T02:24:00-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
 confidence: high
 translation_of: concepts/ai-technologies
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -46,9 +46,10 @@ A [[ai-education|IA na educação]] roda sobre uma pilha técnica específica, e
 - **Grandes modelos de linguagem (LLMs).** A espinha dorsal computacional da maior parte da [[ai-education|AIED]] moderna — os [[llm|LLMs]] geram texto semelhante ao humano para tutoria, avaliação e geração de conteúdo, e são a tecnologia mais referenciada nesta base de conhecimento. O [[llm-training-and-fine-tuning|treinamento e o ajuste fino]] adaptam LLMs gerais para uso educacional.
 - **IA generativa.** A categoria mais ampla de sistemas que produzem texto, código, imagens e outros conteúdos — a [[generative-ai|IA generativa]] (impulsionada sobretudo por LLMs) é a tecnologia por trás da atual onda de pesquisa em [[ai-education|AIED]]. Veja também os [[multimodal|modelos multimodais]] (texto, imagem, áudio) e a [[simulation|simulação]].
 - **Robôs e sistemas corporificados.** Os [[educational-robotics|robôs na educação]] acrescentam uma [[embodied-learning|presença corporificada]] e [[community-of-inquiry|frequentemente social]] — kits programáveis para [[computational-thinking|pensamento computacional]] e robôs humanoides/sociais para tutoria, [[storytelling-in-education|narrativa]] e dramatização. A robótica é uma vertente técnica distinta que se sobrepõe à [[agentic-ai|IA agêntica]] e ao desenho [[human-in-the-loop-ai|com humano no circuito]].
+- **Ambientes simulados e laboratórios remotos.** As [[simulation|simulações]] e os [[virtual-and-augmented-reality|ambientes imersivos]] oferecem prática que de outra forma seria cara, perigosa ou indisponível; os [[virtual-labs|laboratórios virtuais e remotos]] são o caso laboratorial, em que o software precisa reproduzir tanto o aparato quanto o raciocínio que o aparato deve ensinar.
 - **Sistemas baseados em conhecimento.** Os [[knowledge-graph|grafos de conhecimento]] e a [[educational-nlp|PLN educacional]] representam e processam conhecimento de domínio, cada vez mais combinados com LLMs para tutoria fundamentada e explicável.
 
-Uma taxonomia baseada em funções vai mais longe no desenvolvimento profissional de professores do que uma lista de arquiteturas de modelos. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf e Massey (2025)]] organizaram um workshop de um dia para nove professores do ensino médio em torno de seis famílias de aplicação de IA — classificação, reconhecimento, memória, tomada de decisão, otimização e predição —, cada uma pareada com uma aplicação que os professores já usavam, da filtragem de spam à pontuação de crédito. Os professores chegaram divididos sobre se a IA era uma ameaça, com 40% dizendo que sim e 40% indecisos, e todos os participantes relataram ter aprendido algo novo. A unidade organizadora é o que o sistema faz, algo que um professor consegue reconhecer em uma ferramenta de sala de aula sem saber como ela foi treinada.
+Uma taxonomia baseada em funções vai mais longe no [[educational-development|desenvolvimento profissional]] de professores do que uma lista de arquiteturas de modelos. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf e Massey (2025)]] organizaram um workshop de um dia para nove professores do ensino médio em torno de seis famílias de aplicação de IA — classificação, reconhecimento, memória, tomada de decisão, otimização e predição —, cada uma pareada com uma aplicação que os professores já usavam, da filtragem de spam à pontuação de crédito. Os professores chegaram divididos sobre se a IA era uma ameaça, com 40% dizendo que sim e 40% indecisos, e todos os participantes relataram ter aprendido algo novo. A unidade organizadora é o que o sistema faz, algo que um professor consegue reconhecer em uma ferramenta de sala de aula sem saber como ela foi treinada.
 
 ## Técnicas e métodos
 

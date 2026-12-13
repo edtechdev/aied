@@ -1,7 +1,7 @@
 ---
 title: Viés de automação
 created: "2026-11-04T19:42:56-05:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-12-13T02:24:00-05:00"
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [instructors, learners, administrators, software developers]
 confidence: high
 connected_faqs: [reducing-over-reliance, verify-ai-output]
 translation_of: concepts/automation-bias
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,8 @@ Uma grande parte do corpus lista o viés de automação em um modelo de ameaças
 Um viés diferente se situa na saída, e não no usuário. Em Esmeraldas, Equador, 90 atores educacionais e comunitários descreveram ferramentas de imagem alterando o tom de pele, a textura do cabelo e os traços faciais de participantes afro-equatorianos, um deles chamando isso de "uma forma de racismo, mesmo que digital" — um dano representacional que nenhuma métrica de acurácia registra ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 Um experimento na educação odontológica manipulou apenas o rótulo de fonte em recomendações idênticas e encontrou taxas próximas de deferência e de correção sob atribuições de IA e de docentes, com estimativas imprecisas demais para estabelecer equivalência ([[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]]).
+
+[[automation-bias-human-ai-review-2025|Romeo e Conti (2025)]] argumentam que o construto tem sido tratado como um único erro quando são dois. Erros de comissão aceitam um conselho errado; erros de omissão deixam de agir quando o sistema permanece em silêncio. Ao longo de 35 estudos, a expertise reduziu os erros de comissão e deixou os de omissão inalterados — em um estudo com 27 radiologistas, a aceitação de falsos alarmes caiu de 79,7% para 19,8% —, e os usuários detectaram ausências da IA com menos facilidade do que falsos alarmes, razão pela qual uma explicação consegue reparar o primeiro e não alcança o segundo.
 
 ## Onde a evidência é escassa, mista ou invertida
 

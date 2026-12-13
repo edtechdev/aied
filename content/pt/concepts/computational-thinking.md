@@ -1,7 +1,7 @@
 ---
 title: Pensamento computacional
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T02:24:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -9,7 +9,7 @@ discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
 translation_of: concepts/computational-thinking
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ Um objetivo central do PC na era da IA é levar estudantes e instrutores para al
 A nova evidência metanalítica aguça esse quadro. A [[astor-computational-thinking-meta-review-2026|metarrevisão de 128 revisões sistemáticas de PC]] constata que o campo converge para uma definição unificada de PC como raciocinar com modelos abstratos que usam passos computacionais e algoritmos para resolver problemas — precisamente o tipo de pensamento de construção de modelos (em vez de consumo de respostas) que a aprendizagem orientada à produção exige. A [[tsingidou-ct-robotics-kindergarten-2026|pesquisa de PC com robótica na educação infantil]] mostra que até estudantes bem pequenos se tornam produtores por meio da construção lúdica com robôs, usando aprendizagem baseada em problemas, [[storytelling-in-education|narrativa]] e andaimento — um primeiro passo de desenvolvimento rumo a ver a tecnologia como algo que se constrói, e não apenas se opera. E a [[solving-vs-evaluating-genai-solutions|pesquisa sobre avaliação e crítica]] demonstra que o PC pode ser exercitado por meio do julgamento e da depuração de soluções defeituosas de IA — uma postura de produtor em relação à saída da IA que resiste à armadilha do consumo passivo.
 
 A consequência prática é que a instrução em PC deveria ser desenhada para que os estudantes *façam coisas com a IA* — produzindo modelos, construindo agentes, construindo artefatos e criticando as saídas da IA — em vez de receber soluções prontas. Isso tanto aprofunda o PC quanto constrói o [[ai-literacy|letramento em IA]] como participativo e criativo, e não meramente conceitual. Os professores, por sua vez, precisam de apoio para passar do uso de ferramentas de IA para o desenho de atividades de aprendizagem aprimoradas por IA (veja [[teacher-role|papel do professor]] e [[professional-training|formação profissional]]).
+
+A distinção PC 1.0 / PC 2.0 é uma verificação de desenho para esses cursos. O enquadramento de Tedre e colegas de 2021 mantém o núcleo baseado em regras — abstração, decomposição, algoritmos — e acrescenta práticas orientadas por dados: limpar e rotular dados e então treinar um modelo para um propósito. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] construíram um módulo de formação de professores de cinco semanas cobrindo as duas metades em dez atividades — Scratch e Zoombinis, um robô Finch, o AI for Oceans do Code.org, Teachable Machine, discussões sobre ética —, e ele elevou acentuadamente a confiança de 39 professores do ensino fundamental em formação para ensinar IA, enquanto deixou estável a crença deles de que ensinar muda os resultados dos estudantes. Produzir um modelo e ensinar outra pessoa a produzi-lo revelam-se competências separadas, e um módulo pode fornecer a primeira sem tocar na segunda.
 
 Reutilizar modelos de outras pessoas pertence à postura de produtor: implementar um modelo de IA publicado — selecioná-lo, instalá-lo, executá-lo e validá-lo — pode ser ensinado como uma habilidade estruturada e aprendível, com uma rota alternativa para cada falha antecipada, e três estudantes de graduação em [[chemistry-education|química]], sem formação em programação, reproduziram e estenderam um modelo de previsão de interação enzima-substrato em quatro meses ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 
