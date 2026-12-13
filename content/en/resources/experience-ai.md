@@ -1,7 +1,7 @@
 ---
 title: "Experience AI"
-created: "2026-12-13T11:40:00-05:00"
-updated: "2026-12-13T11:40:00-05:00"
+created: "2026-12-13T09:13:17-05:00"
+updated: "2026-12-13T09:14:17-05:00"
 type: resource
 summary: "Free classroom-ready AI and machine-learning lessons for ages 8 to 16 from the Raspberry Pi Foundation and Google DeepMind: lesson plans, slide decks, worksheets, videos, assessments and glossaries, downloadable with a free account."
 url: https://experience-ai.org/

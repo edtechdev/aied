@@ -1,7 +1,7 @@
 ---
 title: "Using generative AI to scaffold questioning practices in mathematics teacher education"
-created: "2026-12-09T13:40:00-05:00"
-updated: "2026-12-09T13:40:00-05:00"
+created: "2026-12-09T12:42:11-05:00"
+updated: "2026-12-09T12:43:11-05:00"
 type: article
 authors: ["Saxena, P."]
 published: "2026"

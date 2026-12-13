@@ -1,7 +1,7 @@
 ---
 title: "Preservice Elementary Teachers’ AI Teaching Efficacy Following a Computational Thinking Module Incorporating AI Education"
-created: "2026-12-12T14:05:00-05:00"
-updated: "2026-12-12T14:05:00-05:00"
+created: "2026-12-12T12:49:59-05:00"
+updated: "2026-12-12T12:50:59-05:00"
 type: article
 authors: ["Erdogan Kaya", "Dai Gu", "Ezgi Yesilyurt", "Eter Mjavanadze", "Hasan Deniz"]
 venue: "Computers & Education"

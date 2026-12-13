@@ -1,7 +1,7 @@
 ---
 title: "Integrating AI Chatbots With Gamification to Enhance Learning With Teachers"
-created: "2026-12-09T13:20:00-05:00"
-updated: "2026-12-09T13:20:00-05:00"
+created: "2026-12-09T12:42:11-05:00"
+updated: "2026-12-09T12:43:11-05:00"
 type: article
 authors: ["Paganelli, A.", "Logsdon, J."]
 published: "2026"

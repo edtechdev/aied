@@ -1,7 +1,7 @@
 ---
 title: "EmbedMy Lesson"
-created: "2026-12-13T12:05:00-05:00"
-updated: "2026-12-13T12:05:00-05:00"
+created: "2026-12-13T09:16:40-05:00"
+updated: "2026-12-13T09:17:40-05:00"
 type: resource
 summary: "An open-source app and connector for ChatGPT, Claude and Grok that turns a described lesson into a playable H5P activity — any of 55 content types — inside the chat reply, and hands back a .h5p file for Moodle or WordPress."
 url: https://embed-my.org/

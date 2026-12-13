@@ -1,7 +1,7 @@
 ---
 title: "How K-12 Teachers Adapt Generative AI to Local Classroom Demands: Cultural Distance Between GenAI Defaults and Everyday Teaching Practices"
-created: "2026-12-13T09:40:00-05:00"
-updated: "2026-12-13T09:40:00-05:00"
+created: "2026-12-13T08:54:10-05:00"
+updated: "2026-12-13T08:55:10-05:00"
 type: article
 foundations: [theory-development-aied, teacher-role]
 pedagogy: [situated-learning, student-engagement]

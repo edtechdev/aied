@@ -4,8 +4,8 @@ doi: "10.5281/zenodo.24679460"
 source_url: "https://doi.org/10.5281/zenodo.24679460"
 published: "2026"
 venue: "Artificial Intelligence in Educational Research, 3(2), 64-76"
-created: "2026-12-13T09:40:00-05:00"
-updated: "2026-12-13T09:40:00-05:00"
+created: "2026-12-13T08:54:10-05:00"
+updated: "2026-12-13T08:55:10-05:00"
 type: article
 sources: ['raw/papers/alkhalidi-ai-animated-materials-efl-classroom-2026.md']
 confidence: medium

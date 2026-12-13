@@ -1,7 +1,7 @@
 ---
 title: "Between Prompt and Regulation: Conceptualising Uptake of AI-Generated Trigger Feedback in Collaborative Learning"
-created: "2026-12-13T09:40:00-05:00"
-updated: "2026-12-13T09:40:00-05:00"
+created: "2026-12-13T08:54:10-05:00"
+updated: "2026-12-13T08:55:10-05:00"
 type: article
 sources: ['raw/papers/zhang-uptake-ai-trigger-feedback-collaborative-learning-2026.md']
 confidence: medium

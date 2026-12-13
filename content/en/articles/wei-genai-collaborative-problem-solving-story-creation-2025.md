@@ -1,7 +1,7 @@
 ---
 title: "The effects of generative AI on collaborative problem-solving and team creativity performance in digital story creation: an experimental study"
-created: "2026-12-13T09:40:00-05:00"
-updated: "2026-12-13T09:40:00-05:00"
+created: "2026-12-13T08:54:10-05:00"
+updated: "2026-12-13T08:55:10-05:00"
 type: article
 published: "2025"
 doi: "10.1186/s41239-025-00526-0"

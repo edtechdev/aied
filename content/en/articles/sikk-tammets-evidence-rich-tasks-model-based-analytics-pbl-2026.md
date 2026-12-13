@@ -1,7 +1,7 @@
 ---
 title: "Designing Evidence-Rich Tasks for Model-Based Learning Analytics in Problem-Based Learning"
-created: "2026-12-13T09:40:00-05:00"
-updated: "2026-12-13T09:40:00-05:00"
+created: "2026-12-13T08:54:10-05:00"
+updated: "2026-12-13T08:55:10-05:00"
 type: article
 authors: ["Jörgen Ivar Sikk", "Kairit Tammets"]
 venue: "Technology, Knowledge and Learning"

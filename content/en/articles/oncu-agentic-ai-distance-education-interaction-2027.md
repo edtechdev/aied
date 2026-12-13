@@ -1,7 +1,7 @@
 ---
 title: "Questions awaiting answers: Interaction with agentic AI in distance education"
-created: "2026-12-13T09:40:00-05:00"
-updated: "2026-12-13T09:40:00-05:00"
+created: "2026-12-13T08:54:10-05:00"
+updated: "2026-12-13T08:55:10-05:00"
 type: article
 sources: ['raw/papers/oncu-agentic-ai-distance-education-interaction-2027.md']
 source_depth: full text

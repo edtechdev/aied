@@ -1,7 +1,7 @@
 ---
 title: "Empirical evidence for eight ways that AI is impacting people"
-created: "2026-12-12T17:05:00-05:00"
-updated: "2026-12-12T17:05:00-05:00"
+created: "2026-12-12T16:46:34-05:00"
+updated: "2026-12-12T16:47:34-05:00"
 type: article
 authors: ["Christopher Summerfield", "Rebecca Anselmetti", "Shahar Avin", "Vanessa Cheung", "Madga Dubois", "Tom Eccles", "Anna Gausen", "Kobi Hackenburg", "Keno Juechems", "Hannah Rose Kirk", "Lennart Luettgau", "Brendan McGrath", "Ishan Mishra", "Aidan Peppin", "Jorge Perez", "Nadine Staes-Polet", "Merlin Stein", "Andrew Strait", "Sarenne Wallbridge"]
 venue: "Nature Human Behaviour"

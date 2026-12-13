@@ -1,7 +1,7 @@
 ---
 title: "Mapping General-Purpose Generative Artificial Intelligence (GenAI) Chatbots in Language Education: A Systematic Domain-Based Comparison"
-created: "2026-12-13T09:40:00-05:00"
-updated: "2026-12-13T09:40:00-05:00"
+created: "2026-12-13T08:54:10-05:00"
+updated: "2026-12-13T08:55:10-05:00"
 type: article
 published: "2026"
 doi: "10.1111/modl.70104"

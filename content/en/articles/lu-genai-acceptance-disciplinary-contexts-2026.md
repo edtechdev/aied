@@ -1,7 +1,7 @@
 ---
 title: "Generative AI Acceptance for Learning-Material Design Across Three Disciplinary-Institutional Contexts: Symmetric, Configurational and Predictive Evidence"
-created: "2026-12-12T18:20:00-05:00"
-updated: "2026-12-12T18:20:00-05:00"
+created: "2026-12-12T17:56:09-05:00"
+updated: "2026-12-12T17:57:09-05:00"
 type: article
 authors: ["Dang-Nhac Lu", "Nhat-Quang Le", "Gia-Bao Lu", "Tuan-Ha Vu"]
 venue: "Education Sciences"

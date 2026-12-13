@@ -1,7 +1,7 @@
 ---
 title: "Beyond content delivery: Transforming preservice teachers’ lesson planning in integrated mathematics and science through generative AI"
-created: "2026-12-09T13:30:00-05:00"
-updated: "2026-12-09T13:30:00-05:00"
+created: "2026-12-09T12:42:11-05:00"
+updated: "2026-12-09T12:43:11-05:00"
 type: article
 authors: ["Cho, H."]
 published: "2026"
