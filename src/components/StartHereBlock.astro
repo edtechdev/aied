@@ -4,6 +4,7 @@
 import { getCollection } from 'astro:content';
 
 import { localizeHref } from '../i18n/config';
+import { FAQ_ROLE_ANCHORS } from '../data/faqRoleAnchors';
 
 const { locale = 'en' } = Astro.props as { locale?: string };
 const articles = await getCollection('articles');
@@ -16,9 +17,17 @@ try {
 }
 
 const faq = localizeHref('/aied/faqs/takeaways/', locale as any);
-const student = `${faq}#if-you-are-a-student`;
-const instructor = `${faq}#if-you-are-an-instructor-or-teacher`;
-const roles = `${faq}#who-are-you`;
+// The anchors are heading ids in the page's own language, so the English ones
+// exist only on the English page: a translated home page that used them scrolled
+// nowhere. Read the locale's own anchors; when this locale has no takeaways page
+// localizeHref already returned the English one, whose anchors are the English
+// pair. "All eight audiences" points at the page itself, whose role list is near
+// the top, so it needs no anchor at all.
+const anchors =
+  FAQ_ROLE_ANCHORS[faq === '/aied/faqs/takeaways/' ? 'en' : (locale as string)] ?? FAQ_ROLE_ANCHORS.en;
+const student = `${faq}#${anchors.student}`;
+const instructor = `${faq}#${anchors.instructor}`;
+const roles = faq;
 const englishNote = locale === 'en' ? '' : ' (in English)';
 ---
 

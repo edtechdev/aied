@@ -251,6 +251,11 @@ python3 tooling/scripts/wiki_config.py --cap run_python     # your agent's pytho
 # Build the Astro site (also emits the PWA: manifest.webmanifest + sw.js + workbox runtime)
 npm run build
 
+# Regenerate the per-locale anchors the home page's role links use. The anchors
+# are heading ids in the page's own language, so they are read from each locale's
+# "Who are you?" list rather than hardcoded; --check fails when the map is stale.
+python3 tooling/scripts/gen-faq-role-anchors.py
+
 # Regenerate the committed offline artifacts after content changes (the Notice page reads
 # site.config.json, so a change to the AI-use disclosure also needs a rebuild)
 python3 tooling/scripts/generate-llms-files.py
