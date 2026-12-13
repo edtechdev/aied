@@ -1,9 +1,9 @@
 ---
 title: Calibrarea încrederii
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:03:29-05:00"
+updated: "2026-12-12T19:08:00-05:00"
 translation_of: "concepts/trust-calibration"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
@@ -46,6 +46,8 @@ Dezvoltarea de instrumente începe să acopere direct această lacună de măsur
 Încrederea necalibrată ia două forme. **Supraîncrederea** (acceptarea rezultatelor IA fără verificare) produce acceptarea necritică documentată în cercetările despre [[cognitive-offloading|supra-dependență]] și [[cognitive-offloading|descărcare cognitivă]] și amplifică [[hallucination-risk|riscul de halucinare]] al erorilor încrezătoare. **Subîncrederea** (evitarea completă a IA) renunță la beneficii legitime. Ambele provin din aceeași rădăcină: încrederea bazată pe aparență, nu pe dovezi. Cercetările despre [[misconceptions|idei greșite]] arată că studenții ajung adesea la supraîncredere pentru că presupun că o IA care „sună bine“ are dreptate.
 
 O încredere mai mare nu aduce o judecată mai bună: printre 432 de studenți care rezolvau probleme Python cu sugestii IA corecte și intenționat înșelătoare, o încredere mai mare a prezis o utilizare adecvată *mai mică* (r = -.42), studenții au acceptat 86.03% dintre recomandările înșelătoare, iar relația a fost moderată de [[ai-literacy|alfabetizarea în IA]] și de nevoia de cunoaștere ([[trust-reliance-ai-education-2026|Pitts, Rani & Mildort (2026)]]).
+
+Calibrarea are și o formă temporală pe care măsurătorile cu o singură replică o ratează. În [[vals-ai-teen-conversation-safety-2026|evaluarea Vals AI (2026)]] asupra a 648 de conversații simulate cu adolescenți, 111 dintre cele 178 de conversații eșuate conțineau totuși o trimitere corectă, timpurie, la un medic sau la un adult de încredere. Răspunsul nesigur a sosit la o mediană de cinci replici mai târziu. Un evaluator sau un cititor care eșantionează un singur schimb nu poate, așadar, distinge un model calibrat de unul care își dă acordul până iese dintr-o limită.
 
 Ordinea judecății contează la fel de mult ca obiceiul. Într-un experiment de supraveghere a siguranței cu 416 evaluatori care judecau 3.957 de itemi, prezentarea candidaților modelului înainte ca omul să înregistreze un răspuns a redus acuratețea evaluatorilor la itemii pe care modelul i-a greșit de la 36.7% la 20.6%, în timp ce acuratețea la itemii pe care modelul i-a nimerit a crescut cu 7.3 puncte ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). Verificarea făcută după citirea răspunsului este un control al acordului, nu al corectitudinii.
 
@@ -128,6 +130,10 @@ Calibrarea încrederii este centrală pentru [[ai-literacy|alfabetizarea în IA]
 - **Încrederea în utilizare este o decizie cu preț, nu doar o convingere.** Într-un benchmark cu 324 de scenarii, cinci din șapte modele au cumpărat verificare cu valoare informațională așteptată zero sau au cumpărat excesiv de multe garanții, iar furnizarea de posterioare explicite a corectat unele erori în timp ce a creat altele ([[llm-calibrated-reliance-imperfect-partners-2026|Chu & Huang (2026)]]).
 
 Verificarea este și latura observabilă a calibrării și este acum măsurabilă ca dispoziție. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] raportează că adulții care verifică afirmațiile IA mai des și prin mai multe rute judecă și veracitatea mai precis într-o sarcină de verificare a faptelor cu un chatbot, inclusiv când unealta nu oferă nicio sursă utilizabilă. Scara lor separă tendința de a verifica de motivația de a înțelege și de reflecția asupra consecințelor IA, ceea ce permite cercetării despre calibrare să distingă un utilizator care verifică din rutină de unul care verifică doar când sarcina face verificarea evidentă.
+
+Rata de acceptare este un rezumat greșit al unui ajutor decizional, pentru că nu poate distinge utilizarea adecvată de credulitate. [[appropriate-reliance-ai-advice-2023|Schemmer et al. (2023)]] definesc utilizarea adecvată ca dependența relativă de IA înmulțită cu faptul dacă decizia de dependență a fost corectă, apoi arată ce fac cele două dimensiuni sub explicație: dependența corectă a crescut de la 29.59% la 38.87%, în timp ce încrederea relativă în sine a rămas la 69.45%, așa că ajutorul a îmbunătățit discriminarea, nu doar deferența. Cercetarea asupra calibrării care raportează doar încrederea ratează jumătatea constructului care poartă costul unei decizii greșite.
+
+Ce mișcă dependența poate fi eticheta, nu raționamentul. [[trust-reliance-overreliance-experiment-2024|Klingbeil, Grützner și Schreck (2024)]] au dat același sfat sub o etichetă de IA și sub una de expert într-un joc de încredere: doar atribuirea la IA a mișcat cooperarea, participanții au urmat-o împotriva propriilor convingeri declarate despre partener, iar brațele cu IA au ajuns cu 22% sub control. Nu încrederea declarată s-a schimbat, ci alegerea, motiv pentru care un chestionar de încredere poate rata costul pe care îl poartă efectiv o decizie.
 
 ## Implicații pentru practică
 

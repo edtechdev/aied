@@ -11,9 +11,9 @@ audience: [instructors, faculty developers]
 level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
-updated: "2026-12-10T18:02:34-05:00"
+updated: "2026-12-12T18:56:00-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## Introducere
 
 Designul curriculumului abordează *ce* anume se predă la nivel de program, completând [[learning-design|designul învățării]], care abordează *cum* la nivel de curs. Articolele din această bază de cunoștințe explorează felul în care IA remodelează programele de studiu în diverse discipline — de la ingineria software la arhitectură și educația ecologică — și felul în care educatorii proiectează curricule care încorporează alfabetizarea în IA fără a sacrifica fundamentele disciplinare.
+
+O arhitectură pentru dezvoltarea de cursuri asistate de IA consemnează care decizii au venit de la instructor, care de la model și pe ce dovezi s-a sprijinit fiecare [[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]. Premisa ei este că proveniența, nu calitatea rezultatului, este ce se erodează atunci când un model atinge, în succesiune, rezultatele, materialele și evaluarea. Lucrarea raportează proiectarea și nu testează în mod explicit dacă aceasta îmbunătățește un curs.
 
 ## Teme cheie de cercetare
 

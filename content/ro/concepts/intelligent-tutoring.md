@@ -1,9 +1,9 @@
 ---
 title: Tutorat inteligent
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:02:27-05:00"
+updated: "2026-12-12T18:55:36-05:00"
 translation_of: "concepts/intelligent-tutoring"
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
@@ -192,6 +192,8 @@ Tutoratul eficace cere adaptare continuă: [[zhang-tutormoments-2026|Zhang et al
 Două studii noi testează cine controlează momentul ajutorului, iar niciunul nu găsește un câștig simplu. Într-un experiment controlat cu 90 de studenți, inițierea proactivă a tutorului nu a produs niciun câștig mediu față de sprijinul reactiv (.14 față de .13 creștere a competenței CT la pseudocod, p = .81) și a interacționat negativ cu competența inițială (β = −0.48) ([[rai-calibrating-tutor-initiation-2026|Rai et al., 2026]]). O politică de învățare prin întărire care decidea când pot studenții să deschidă un LLM a obținut 5.11 la un post-test fără asistență, față de 4.03 cu acces nerestricționat (t(71) = 2.51, p = .014, d = 0.59), și nu a diferit semnificativ de lipsa completă de acces ([[rotter-access-timing-scaffolding-2026|Rotter et al., 2026]]).
 
 **Estimările de stăpânire moștenesc tot ce lasă modelul pe dinafară.** Urmărirea bayesiană a cunoștințelor pe doi ani de jurnale MATHia de la 8.549 de studenți a urmărit un decalaj real în stăpânirea primului răspuns între cititorii emergenți și cei non-emergenți, .687 față de .776, și a prezis aproximativ același decalaj ([[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al., 2026]]). Metricile agregate de corectitudine păreau blânde, cu paritate statistică la -0.077, însă abilitățile individuale, precum aplicarea exponenților, produceau decalaje de predicție de 26%. Modelul de urmărire a cunoștințelor nu a creat dezavantajul; a reprodus o dificultate de citire pe care nu a modelat-o niciodată, ceea ce este suficient pentru a face secvența de practică greșită pentru acei studenți.
+
+Lecții bazate pe dialog generate cu un LLM și cu o voce de sinteză a vorbirii au fost prezentate în trei formate — profesor–student, student–student și profesor–profesor — unui număr de 222 de elevi din primul an de liceu [[watanabe-dialogue-format-learner-characteristics-2026|Watanabe et al.]]. Interacțiunile cu caracteristicile învățăceilor au apărut doar pentru motivație; evaluările comprehensiunii nu au diferit după format, iar nicio măsură obiectivă sau întârziată nu a fost luată. Formatul se comportă ca o variabilă de proiectare, nu ca o regulă de potrivire.
 
 ## Idei greșite frecvente
 

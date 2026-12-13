@@ -1,7 +1,7 @@
 ---
 title: "Educația și formarea profesională"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:55:58-05:00"
 type: concept
 technology: [human-in-the-loop-ai, intelligent-tutoring, simulation]
 assessment: [authentic-assessment]
@@ -11,7 +11,7 @@ audience: [instructors, curriculum designers, institutions]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: "concepts/vocational-education"
-source_updated: "2026-11-28T17:05:00-05:00"
+source_updated: "2026-12-11T23:00:37-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ Un curriculum care urmează orice performează acum instrumentul riscă să prod
 - **Simularea absoarbe actorul rar.** [[astra-atco-training-simulator|Chew et al. (2026)]] vizează o constrângere de capacitate în instruirea pentru controlul traficului aerian: *simpiloții*, formatori umani specializați care joacă rolul atât al piloților, cât și al controlorilor într-un spațiu aerian simulat. ASTRA înlocuiește simpiloții autonomi conduși de [[llm|LLM]], păstrând complexitatea scenariului și eliminând blocajul de personal, ceea ce permite practică [[adaptive-learning|adaptivă]] la scară. Este o descriere de sistem, nu un trial de eficacitate, dar numește un mecanism care se repetă în IA aplicată în VET: acolo unde inputul rar este un om calificat care joacă rolul unui omolog, un agent poate ține rolul și poate lăsa practica să se extindă.
 
 - **Munca de proiect imersivă, asistată de agenți, poate ridica abilitatea de proiectare — selectiv.** [[ai-ive-pbl-vocational-design-creativity-2026|Jin et al., 2027]] specifică AI-IVE-PBL, un model cu patru dimensiuni și cinci faze (descoperire, vizualizare, modelare, comunicare, rafinare), desfășurat în VR cu un asistent uman digital susținut de LLM, într-un curs de design interior de anul întâi la un colegiu vocațional chinez. Într-un cvasi-experiment cu două grupuri, de 12 săptămâni (63 de răspunsuri valide; 31 față de 32), condiția cu agent imersiv a obținut scoruri mai mari la abilitatea de proiectare (η²p = .138) și la abilitatea creativă (η²p = .111) sub ANCOVA. Angajamentul cognitiv a fost d = 0.90, [[student-engagement|angajamentul comportamental]] d = 0.75, motivația d = 0.74, satisfacția d = 0.69, iar încărcarea cognitivă mai mică (d = −0.52). Gândirea inovatoare și angajamentul afectiv nu au atins semnificația, ceea ce autorii atribuie plafoanelor pe termen scurt ale tiparelor cognitive înrădăcinate. Fiecare rezultat este [[self-report-measures|autoreportat]], fără artefacte de proiectare sau evaluări ale experților. Citit alături de [[genai-xr-architectural-design-education-2026|Xiao et al. (2026)]], unde un flux [[generative-ai|GenAI]] plus XR a produs o [[self-efficacy|autoeficacitate]] de proiectare în scădere și niciun avantaj într-un panel orb, diferența pare mai puțin legată de hardware și mai mult de cine deține structura fazelor și [[rubrics|grila de evaluare]].
+
+- **Un protocol etapizat păstrează prima încercare fără ajutor.** Tukeyev, Rysbek și Mansurova (2026) au pilotat o secvență de programare în limba kazahă într-un singur colegiu vocațional, cu 22 de studenți perechi, ordonând o încercare fără ajutor, verificarea critică a codului unui LLM și transferul independent la o sarcină nouă ([[kazakh-programming-education-genai-2026|Tukeyev, Rysbek & Mansurova, 2026]]). Scorurile înregistrate oficial au crescut cu 2.50 puncte, dar perioadele au acoperit module diferite și nu a existat un control concurent, așa că autorii prezintă rezultatul drept dovadă de fezabilitate, nu drept efect.
 
 - **Evaluarea este locul unde problema autenticității este cea mai ascuțită.** [[ai-supported-oral-assessment-tvet-2026|Adams, 2026]] documentează AkoVoice, testat în patru clase de mecanică auto de nivel 3 și una de inginerie de nivel 3, proiectat astfel încât IA să aducă dovezi conform grilei, iar evaluatorul uman să judece. Din 33 de învățăcei chestionați, 21 (64%) au fost de acord că sarcina vocală a fost realistă, iar aceeași proporție a spus că le-a oferit o modalitate clară de a comunica ce știau; niciunul nu a contrazis că vorbirea în timp real se potrivea mai bine acestei [[authentic-assessment|evaluări autentice]] decât un portofoliu scris. Numărul de cuvinte pentru întrebări identice a variat de cinci până la opt ori între învățăcei, fără a îmbunătăți acuratețea la întrebările factuale, iar nouă învățăcei care au răspuns în 2 până la 13 cuvinte au fost notați corect, cel mai scurt având două cuvinte, „3500 kgs”, potrivit după valoare. Un ciclu complet de captare, stocare, redactare a judecății IA și raportare către profesor a rulat offline pe un singur laptop Windows cu 8 GB de memorie grafică (Mistral 7B prin Ollama, faster-whisper, Chatterbox), evaluând până la 12 învățăcei simultan într-un atelier unde structura de oțel împiedică wifi, cu înregistrările criptate și șterse după 90 de zile. Lucrarea notează că Regulamentul UE privind IA tratează IA care evaluează rezultatele învățării în formarea profesională ca fiind cu risc ridicat, în timp ce Noua Zeelandă nu are un cadru TVET specific sectorului.
 

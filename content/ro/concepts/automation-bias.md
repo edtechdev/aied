@@ -1,9 +1,9 @@
 ---
 title: "Părtinirea automatizării"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:55:36-05:00"
 translation_of: "concepts/automation-bias"
-source_updated: "2026-11-29T08:55:00-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [cognitive-offloading, human-ai-collaboration, ai-literacy]
@@ -101,6 +101,8 @@ O mare parte a literaturii enumeră părtinirea automatizării într-un model de
 O altă părtinire stă în rezultat, nu în utilizator. În Esmeraldas, Ecuador, 90 de actori educaționali și comunitari au descris instrumente de imagine care alterează tonul pielii, textura părului și trăsăturile faciale ale participanților afro-ecuadorieni, unul numind-o „o formă de rasism, chiar dacă este digital” — un prejudiciu de reprezentare pe care nicio metrică de acuratețe nu îl înregistrează ([[medranda-morales-ethnoeducation-ai-literacy-ecuador-2026|Medranda Morales & García Iturralde, 2026]]).
 
 Un experiment din educația stomatologică a manipulat doar eticheta sursei pe recomandări identice și a găsit rate de supunere și de corectare apropiate sub atribuiri de IA și de facultate, cu estimări prea imprecise pentru a stabili echivalența [[surdilovic-diagnostic-deference-ai-faculty-2026|Surdilovic et al. (2026)]].
+
+[[automation-bias-human-ai-review-2025|Romeo și Conti (2025)]] susțin că acest construct a fost tratat ca o singură eroare atunci când sunt două. Erorile de comisie acceptă un sfat greșit; erorile de omisiune constau în a nu acționa atunci când sistemul rămâne tăcut. Pe 35 de studii, expertiza a redus erorile de comisie lăsând erorile de omisiune neschimbate — într-un studiu cu 27 de radiologi, acceptarea alarmelor false a scăzut de la 79.7% la 19.8% — iar utilizatorii au detectat mai greu ratările IA decât alarmele false, motiv pentru care o explicație poate repara prima categorie și nu poate ajunge la a doua.
 
 ## Unde dovezile sunt subțiri, amestecate sau inversate
 

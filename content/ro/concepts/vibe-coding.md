@@ -2,9 +2,9 @@
 connected_resources: [vibes-diy, vibe-coding-center, agentic-builds, vibe-coded-classroom-examples]
 title: "Vibe coding"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:55:58-05:00"
 translation_of: "concepts/vibe-coding"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 type: concept
@@ -73,6 +73,8 @@ Promisiunea de dezvoltare de către utilizatorul final a vibe coding privește c
 ## Învățare, agentivitate și riscul supra-dependenței
 
 Vibe coding redeschide întrebări centrale despre ce se învață atunci când IA automatizează implementarea. Pentru că utilizatorul nu citește codul, trebuie să aibă încredere în comportamentul modelului — ceea ce face din vibe coding un caz cu mize mari al tensiunii dintre [[agency|agentivitate]] și [[cognitive-offloading|supra-dependență]] care traversează programarea asistată de IA. Curriculumurile răspund deplasându-se de la predarea implementării către predarea modului de a dirija, verifica și audita artefactele generate de IA (vezi [[reshaping-cs-education-genai|remodelarea licenței în informatică]] și [[agentic-ai|ingineria de software agentică]]). Vibe coding schimbă și poziția epistemică a învățăcelului: succesul depinde mai puțin de scrierea codului și mai mult de exprimarea precisă a intenției și de evaluarea comportamentului față de obiective, competențe mai apropiate de [[computational-thinking|gândirea computațională]] și de scrierea structurată decât de stăpânirea sintaxei tradiționale.
+
+Ce ar trebui să conteze drept munca studentului atunci când obiectivul de învățare este [[physics-education|fizica]]? Într-un preprint conceptual, [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] propune ca elevii de liceu să specifice relațiile dintr-un model, să delege generarea codului și să testeze rezultatul față de cunoștințele de domeniu. Un instructor ar putea evalua o predicție, testul ales de student și explicația acestuia pentru o discrepanță. Dacă aceasta dezvoltă o înțelegere transferabilă rămâne netestat.
 
 O a doua limită apare în chiar actul construirii: eliminarea barierei de cod poate lăsa neatinsă povara diagnosticării. Două studii de caz din inginerie au implicat un instructor care a construit [[simulation|simulări]] web funcționale ale unui sistem de management termic al bateriei și ale trei protocoale ARQ, promptând Gemini în limbaj simplu în câteva ore ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]]). O eroare de pachet duplicat a supraviețuit apoi unor prompturi repetate, inclusiv unuia care enunța comportamentul cerut. Ea a fost rezolvată doar când instructorul a raționat de la comportamentul protocolului la un interval de timeout insuficient, un parametru pe care interfața nu îl expunea niciodată. Efectul asupra învățării nu a fost măsurat pentru niciuna dintre simulări, astfel încât relatarea stabilește fezabilitatea, nu eficacitatea.
 

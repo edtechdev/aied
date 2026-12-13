@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-12-10T18:13:01-05:00"
+updated: "2026-12-12T18:53:11-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -125,6 +125,8 @@ Două pagini vecine sunt în mod deliberat despre altceva. [[philosophy-of-ai-in
 Cadrele nu sunt dovezi. Ele sunt de obicei împrumutate din contexte pre-LLM și localizate de cine le aplică, pot funcționa ca branding, iar modelele pe stadii invită la o adoptare bifată care raportează mișcarea prin niveluri, nu învățarea. Afirmațiile care se sprijină pe un cadru ar trebui citite alături de [[limitations-in-aied-research|limitările transversale ale domeniului]], de [[assessment-validity|validitatea]] a ceea ce a măsurat rezultatul și de limitele cunoscute ale [[self-report-measures|autoevaluării]].
 
 Alinierea mecanism–teorie poate fi totuși decisivă: o sinteză tematică a 55 de studii de [[game-based-learning|învățare bazată pe joc]] sprijinită de IA a constatat că eficacitatea depindea de dacă mecanismul IA punea în act pedagogia pe care trebuia să o servească, nu de sofisticarea algoritmică ([[ai-game-based-learning-systematic-review-2026|Kaşarcı și Yurt (2026)]]).
+
+O revizuire integrativă critică ordonează modul în care cadrele educaționale absorb IA în cinci moduri: aplicare, specificare contextuală, extinderea constructului, reconfigurare relațională și sinteză specifică IA [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas și Kotsis]]. Sprijinul se subțiază pe măsură ce afirmația crește. Primele două se sprijină pe demonstrații și redefiniri, extinderea pe dezvoltarea de scale și pe consensul experților, iar ultimele două doar pe argument.
 
 ## Idei greșite frecvente
 

@@ -1,9 +1,9 @@
 ---
 title: "Educația medicală și a profesiilor din sănătate"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T19:08:00-05:00"
 translation_of: "concepts/medical-education"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -93,7 +93,9 @@ HPE este un domeniu cu mize mari și bazat pe competențe, unde beneficiile IA (
 - **Ce predau curriculele despre proveniența datelor.** [[giancotti-data-provenance-health-ai-curricula-2026|Giancotti et al. (2026)]] au codificat curriculele promovate public ale 36 de programe americane de IA în sănătate și au constatat că etica era acoperită în 29 (80.6%), dar proveniența datelor la nivel structural sau al limitărilor setului de date doar în 8 (22.2%), niciun program nu aborda costul de mediu al calculului și niciunul dintre cele șapte programe de masterat nu atingea pragul de proveniență. Din 92 de instructori nominalizați, 76.1% proveneau din discipline computaționale și 3.3% din științele sociale sau umaniste. Lacuna are consecințe clinice: eșecurile de implementare cu care începe lucrarea au fost introduse în amonte, în modul în care datele de antrenament au fost generate sau etichetate, ceea ce este o competență predabilă pe care curriculumul pare să nu o conțină.
 - **Utilizarea a depășit instruirea.** La 310 studenți în științele sănătății, 90% folosiseră ChatGPT, în timp ce 82.6% nu primiseră nicio instruire formală despre IA; frecvența utilizării urmărea un GPA mai mare, iar 61% raportau preocupări [[ethics|etice]] ([[alshahrani-health-sciences-ai-use-2026|Alshahrani et al., 2026]]).
 
-Dovezile din Africa subsahariană fac această lacună concretă sub constrângere materială. Sondând 417 [[undergraduate-education|studenți licențiați]] din șase programe de sănătate aliată dintr-o universitate publică ghaneză, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] au constatat că 76.3% (n = 318) nu primiseră anterior predare despre utilizarea responsabilă a IA, iar studenții au numit abonamentele plătite și conectivitatea la internet între constrângerile asupra utilizării. Ce au cerut a fost curriculum, nu interdicție: alfabetizarea în IA și consolidarea capacităților au atras 185 de coduri, peste trei sferturi dintre strategiile de sprijin sugerate.
+Dovezile din Africa subsahariană fac această lacună concretă sub constrângere materială. Sondând 417 [[undergraduate-education|studenți licențiați]] din șase programe de sănătate aliată de la o universitate publică din Ghana, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] au constatat că 76.3% (n = 318) nu primiseră nicio predare anterioară despre utilizarea responsabilă a IA, iar studenții au numit abonamentele plătite și conectivitatea la internet între constrângerile asupra utilizării. Ceea ce au cerut a fost curriculum, nu interdicție: alfabetizarea în IA și construirea capacității au atras 185 de coduri, peste trei sferturi dintre strategiile de sprijin sugerate.
+
+Un sondaj într-o singură instituție, pe 475 de studenți la medicină din Kuweit, a găsit o utilizare academică aproape universală a IA (418 studenți, 88%), concentrată pe pregătirea pentru examene, nu pe raționamentul clinic ([[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]). Majoritatea utilizatorilor se bazau pe ea săptămânal sau zilnic, iar o treime au raportat că nu cunosc regulile instituției. Beneficiul auto-raportat într-un eșantion de conveniență nu poate separa ajutorul de studiu de învățare.
 
 ## Implicații pentru educatorii din profesiile din sănătate
 
@@ -103,6 +105,12 @@ Dovezile din Africa subsahariană fac această lacună concretă sub constrânge
 - **Adaptați cu grijă IA gamificată și interdisciplinară.** [[medgame-llm-medical-education-gamification|Învățarea gamificată cu LLM]] și [[alrazeeni-transforming-nursing-education-ai-2026|transformarea educației în asistență medicală]] arată promisiuni, dar au nevoie de evaluare pentru siguranță și rezultate privind competențele; pentru asistența medicală în special, acele dovezi de siguranță și competență — inclusiv RCT-ul în care simularea asistată de IA a performat sub pacienții standardizați — sunt adunate la [[nursing-education|educația în asistență medicală]].
 - **Ordonează curriculumul după dovezi, nu după instrumentele disponibile.** Aceeași hartă KAS arată unde dovezile sunt groase și unde sunt subțiri: cunoașterea etică (14 studii), responsabilitatea (14), competențele de aplicare (16) și competențele de evaluare (18) au consens, în timp ce cunoașterea tehnică, cunoașterea aplicării și competențele operaționale stau la 9 fiecare, iar colaborarea la 7. Acolo unde infrastructura este nesigură, ajungeți la stratul tehnic prin cazuri pe ecran și demonstrații cu modele cu acces liber, în loc să așteptați simularea de înaltă fidelitate.
 
+## Predare fundamentată pe grafuri în cursurile de laborator
+
+Un cvasi-experiment din 2026 într-un curs chinezesc de [[virtual-labs|laborator]] de virologie a reconstruit modulul în jurul unui graf de cunoaștere al cursului, al unui asistent de recuperare fundamentat pe graf, al rutării adaptive cu praguri publicate și al simulării virtuale, apoi a comparat 30 de studenți cu 30 din cursul neschimbat. Clasa experimentală a obținut cu 11.4 puncte mai mult la examenul final de teorie (d = 1.39) și cu 13.3 puncte mai mult la lista de verificare a operațiunilor de laborator (d = 1.61).([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]])
+
+Două precauții însoțesc cifrele: alocarea s-a făcut pe clase intacte, astfel încât clusteringul nu este modelat și intervalele sunt probabil prea înguste, iar cele patru componente au fost introduse împreună, deci efectul aparține pachetului, nu grafului de cunoaștere sau asistentului.
+
 ## Idei greșite frecvente
 
 - **„Beneficiile simulării sunt stabilite în educația medicală, deci și simularea cu IA le va avea.”** O revizuire sistematică cu metode mixte a **19 studii (N = 1,253)** constată că simulările bazate pe IA produc efecte în acea literatură — o bază modestă, iar 1,253 de participanți în 19 studii este o fundație îngustă pentru o tehnologie implementată la scară.
@@ -110,8 +118,4 @@ Dovezile din Africa subsahariană fac această lacună concretă sub constrânge
 - **„Pacienții standardizați sunt prea costisitori pentru a fi scalați.”** Un **studiu controlat randomizat cu 95 de studenți la medicină analizați** a folosit **pacienți standardizați multi-agent cu IA** în formarea interviului clinic. Constrângerea abordată este disponibilitatea actorilor umani instruiți, ceea ce este o problemă de personal, nu una de fidelitate.
 - **„Adoptarea unui cadru publicat de competențe IA rezolvă întrebarea de curriculum.”** [[xiang-ai-nursing-education-kas-framework-2026|Xiang et al. (2026)]] au filtrat 1,750 de înregistrări până la 23 de studii — 15 revizuiri, 4 [[qualitative-research|calitative]] și 4 [[quantitative-research|cantitative]], din 15 țări și între 2022 și 2026 — și le-au cartografiat pe modelul Cunoaștere, Atitudine și Competență. Domeniile de aplicare s-au concentrat în educația medicală (n = 11, 47.8%), educația generală (n = 9, 39.1%) și alte educații (n = 3, 13.0%), iar cadrele de asistență medicală pe care le-au comparat — N.U.R.S.E.S., AI-ABCs și CARE — fie nu au căi clare de implementare pedagogică, fie acoperă competențe izolate fără metode de evaluare. Harta cu 12 subdimensiuni pe care o construiesc este o propunere în așteptarea validării, ceea ce o face ceva față de care să predai, nu un curriculum stabilit.
 
-## Predare fundamentată pe grafuri în cursurile de laborator
 
-Un cvasi-experiment din 2026 într-un curs chinezesc de [[virtual-labs|laborator]] de virologie a reconstruit modulul în jurul unui graf de cunoaștere al cursului, al unui asistent de recuperare fundamentat pe graf, al rutării adaptive cu praguri publicate și al simulării virtuale, apoi a comparat 30 de studenți cu 30 din cursul neschimbat. Clasa experimentală a obținut cu 11.4 puncte mai mult la examenul final de teorie (d = 1.39) și cu 13.3 puncte mai mult la lista de verificare a operațiunilor de laborator (d = 1.61).([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]])
-
-Două precauții însoțesc cifrele: alocarea s-a făcut pe clase intacte, astfel încât clusteringul nu este modelat și intervalele sunt probabil prea înguste, iar cele patru componente au fost introduse împreună, deci efectul aparține pachetului, nu grafului de cunoaștere sau asistentului.

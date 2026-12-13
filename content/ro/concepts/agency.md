@@ -1,7 +1,7 @@
 ---
 title: "Agentivitatea învățăcelului"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:05:43-05:00"
+updated: "2026-12-12T18:56:00-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_videos: [critiques-of-ai-in-education]
 audience: [learners]
 confidence: high
 translation_of: "concepts/agency"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -147,6 +147,8 @@ O încadrare strâns înrudită este **agentivitatea epistemică relațională**
 ## Dovezi recente
 
 Un studiu calitativ din 2026 cu 30 de profesori chinezi de engleză ca limbă străină adaugă o relatare la nivel de episod: agentivitatea se păstra când profesorii își păstrau autoritatea evaluativă și decizională delegând munca generativă și se eroda când acceptau un rezultat a cărui rațiune nu o puteau justifica. Frecvența utilizării nu a prezis tiparul; utilizatorii zilnici au descris ambele trasee. Studiul distinge deciziile asistate de IA (profesorul poate explica alegerea) de deciziile conduse de IA (rațiunea urmează rezultatul modelului), ceea ce ascuțește relatarea agentivității ca autoritate, iar nu ca independență. Vezi [[zu-teacher-autonomy-human-ai-efl-2026]].
+
+O codificare a parteneriatului în relatările a 19 studenți din învățământul superior despre lucrul cu IA generativă a constatat dominația interacțiunii conduse de învățăcel: 397 din 602 afirmații descriau studentul care stabilea sarcina și consulta modelul, față de 148 în care modelul conducea și 57 de episoade de colaborare [[porat-learner-genai-partnership-2027|Porat et al.]]. Tiparul care apărea urmărea cerințele sarcinii mai mult decât studentul, astfel încât conducerea asupra muncii se deplasa odată cu sarcina, iar nu cu persoana.
 
 ## Idei greșite frecvente
 

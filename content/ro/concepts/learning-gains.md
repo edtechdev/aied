@@ -1,9 +1,9 @@
 ---
 title: "Câștigurile de învățare"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:59:01-05:00"
 translation_of: "concepts/learning-gains"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:

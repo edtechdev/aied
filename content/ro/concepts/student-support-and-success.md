@@ -1,9 +1,9 @@
 ---
 title: Sprijinul și succesul studenților
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:13:01-05:00"
+updated: "2026-12-12T19:08:00-05:00"
 translation_of: "concepts/student-support-and-success"
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-education, human-ai-collaboration]
@@ -68,7 +68,9 @@ Ce înlocuiește un canal de sprijin bazat pe IA merită aceeași contabilitate.
 
 ## De la predicție la sprijin
 
-Predicția riscului — sistemele de avertizare timpurie, modelele de abandon, clasificatorii de risc — este teritoriul **[[learning-analytics|analiticii învățării]]**, iar *analitica predictivă* este tratată ca același lucru. Munca de modelare este substanțială. Clasificatori supervizați identifică studenții înainte de retragere pe baza performanței academice, a datelor demografice și a evidențelor de înmatriculare ([[at-risk-students-ml-prediction|Gheisari & Salarian, 2026]]). Un cadru pe două niveluri combină jurnalele comportamentale Codeforces (n = 1,816) cu date de sondaj psihografice din zece universități pentru a prezice abandonul în programarea competitivă ([[predicting-attrition-competitive-programming|Alam et al., 2026]]). O arhitectură federată prezice performanța și abandonul între instituții fără a partaja date brute despre studenți, ajungând la AUC = 0.918 pe OULAD față de 0.925 în varianta centralizată ([[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al., 2026]]). O viziune de educație de precizie extinde logica la gemenii digitali ai studenților și la „succesul preventiv al studentului” ([[precision-education-student-digital-twins-2026|Han et al., 2026]]).
+Predicția riscului — sistemele de avertizare timpurie, modelele de abandon, clasificatorii de risc — este teritoriul **[[learning-analytics|analiticii învățării]]**, iar *analitica predictivă* este tratată ca același lucru. Munca de modelare este substanțială. Clasificatori supervizați identifică studenții înainte de retragere pe baza performanței academice, a datelor demografice și a evidențelor de înmatriculare ([[at-risk-students-ml-prediction|Gheisari & Salarian, 2026]]). Un cadru pe două niveluri combină jurnalele comportamentale Codeforces (n = 1,816) cu date de sondaj psihografice din zece universități pentru a prezice abandonul în programarea competitivă ([[predicting-attrition-competitive-programming|Alam et al., 2026]]). O arhitectură federată prezice performanța și abandonul între instituții fără a partaja date brute despre studenți, ajungând la AUC = 0.918 pe OULAD față de 0.925 în varianta centralizată ([[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al., 2026]]). O viziune de educație de precizie extinde logica la gemenii digitali ai studenților și la „succesul preventiv al studentului” ([[precision-education-student-digital-twins-2026|Han et al., 2026]]). Predicția poate rula și fără nicio caracteristică demografică: pe jurnalele de curs ale Open University (28,785 de studenți, 22 de cursuri), un Random Forest limitat la numărările de interacțiuni cu resursele a atins aproximativ 70% acuratețe în patru clase până la etapa finală a unui curs, iar autorii au exclus deliberat tabelele demografice din motive etice ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu și Remolar (2026)]]).
+
+Compromisul este dur — etapele timpurii se situau aproape de 50% acuratețe —, așa că un model fără variabile demografice este o opțiune cu cost de guvernanță mai mic, nu un substitut egal.
 
 Ce aparține *aici* este pasul de după scor: **alocarea sprijinului**. Două constatări îi stabilesc limitele. Întâi, separarea dintre ierarhizare și calibrare — modelele federate de risc și-au păstrat AUC-ul sub schimbare distribuțională, în timp ce calibrarea lor s-a degradat marcat, așa că un model care încă ierarhizează corect studenții poate greși cu privire la cât de probabil este ca fiecare să aibă nevoie de ajutor. În al doilea rând, studiul despre factorii favorizanți: o analiză internațională Delphi și AHP/SNAP a trecerii de la analitica învățării la intervenție a identificat șapte factori favorizanți și a clasat **orientarea strategică instituțională** pe primul loc (prioritate 0.2072) și ca cel mai influent asupra celorlalți (PageRank 0.2430), localizând blocajul în planificarea instituțională, nu în modele ([[learning-analytics-to-educational-interventions-2026|Svetec, Divjak & Kadoić, 2026]]). Clusteringul comportamental al 14,003 evidențe de studenți în șase profiluri, mapate pe obiecte de învățare recomandate, este stratul de recomandare spre care aceasta indică ([[najem-behavioral-clustering-adaptive-learning-recommendation-2026|Najem et al., 2026]]).
 
@@ -104,6 +106,12 @@ Sprijinul pentru studenți se conectează la [[student-experience|experiența st
 
  [[learning-gains|Câștigurile de învățare]] este nodul de măsurare adiacent: rezultatele sale sunt administrative, nu instrucționale, iar cele două nu se mișcă împreună.
 
+## Chatboți versus site-uri web pentru informații instituționale
+
+Serviciile pentru studenți primesc tot mai multe întrebări printr-un asistent conversațional, iar un experiment randomizat din 2026 a testat direct compromisul: 299 de adulți cu vârste între 18 și 25 de ani au căutat cinci informații despre program fie printr-un site universitar, fie printr-un asistent GPT-4o fundamentat pe PDF-urile programului. Chatbotul a fost mai rapid (312 s față de 505 s) și mai exact (95.6% față de 78.5%, OR = 7.84) și a fost evaluat mai bine pe fiecare măsură perceptivă, cu excepția intenției comportamentale, care nu a diferit.([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]])
+
+Excepția este cea importantă operațional: la întrebarea privind persoana cu care trebuie luat legătura pentru o derogare de la un curs, site-ul a câștigat, 96.5% la 85.2%. Informația legată de o persoană sau un birou anume este locul în care un site navigabil încă bate un răspuns generat, așa că asistentul este mai bine implementat ca strat peste site decât ca înlocuitor al lui.
+
 ## Idei greșite frecvente
 
 **„A prezice ce studenți vor avea dificultăți este intervenția.”** Predicția este inputul pentru sprijin și nu este sprijin. Dovezile le separă în mod deliberat. Un tablou de bord de avertizare timpurie care se termină într-un scor a adăugat măsurare fără a adăuga ajutor.
@@ -113,9 +121,3 @@ Sprijinul pentru studenți se conectează la [[student-experience|experiența st
 **„Scara rezultatelor se prăbușește: implicarea este retenție.”** Fiecare treaptă măsoară altceva — a opta, a răspunde, a persevera, a finaliza — iar un program poate mișca treptele inferioare lăsându-le plate pe cele superioare. Raportarea cotei de respondenți ca succes comite exact această substituire.
 
 **„O îngrijorare privind echitatea este un motiv să nu mai folosești datele.”** Este un motiv să acționezi cu grijă pe baza scorurilor. Acțiunea pe baza unui predictor poate distribui sprijin și poate distribui suspiciune, iar riscul se concentrează asupra studenților pe care modelul îi clasifică cel mai nefavorabil — ceea ce face din remediu guvernanța utilizării, nu abandonarea măsurării.
-
-## Chatboți versus site-uri web pentru informații instituționale
-
-Serviciile pentru studenți primesc tot mai multe întrebări printr-un asistent conversațional, iar un experiment randomizat din 2026 a testat direct compromisul: 299 de adulți cu vârste între 18 și 25 de ani au căutat cinci informații despre program fie printr-un site universitar, fie printr-un asistent GPT-4o fundamentat pe PDF-urile programului. Chatbotul a fost mai rapid (312 s față de 505 s) și mai exact (95.6% față de 78.5%, OR = 7.84) și a fost evaluat mai bine pe fiecare măsură perceptivă, cu excepția intenției comportamentale, care nu a diferit.([[ai-conversational-interfaces-information-seeking-2026|Goebert et al., 2026]])
-
-Excepția este cea importantă operațional: la întrebarea privind persoana cu care trebuie luat legătura pentru o derogare de la un curs, site-ul a câștigat, 96.5% la 85.2%. Informația legată de o persoană sau un birou anume este locul în care un site navigabil încă bate un răspuns generat, așa că asistentul este mai bine implementat ca strat peste site decât ca înlocuitor al lui.

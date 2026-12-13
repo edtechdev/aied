@@ -1,9 +1,9 @@
 ---
 title: "Învățământ secundar"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:07:31-05:00"
+updated: "2026-12-12T18:56:00-05:00"
 translation_of: "concepts/secondary-education"
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
@@ -82,9 +82,9 @@ Ceea ce revizuirea stabilește este condiționat. Feedbackul a fost cea mai pute
 
 **Utilizarea este structurată de descărcarea cognitivă, nu de intenția de adoptare.** Într-un sondaj pe 3.415 elevi din secundar, descărcarea cognitivă a avut cele mai puternice asocieri cu crearea de conținut și rezolvarea de probleme (β = 0.615), producția creativă (β = 0.412) și formularea de prompturi (β = 0.407), în timp ce cunoașterea operațională a GenAI s-a asociat cel mai puternic cu evaluarea critică (β = 0.340). Modelul a explicat 37.9% din varianța creării de conținut și 17.9% din cea a evaluării critice, iar autorii tratează căile drept specificări direcționale, iar nu efecte cauzale ([[donate-beby-ai-literacy-academic-ai-use-secondary-2027|Donate-Beby et al., 2027]]).
 
-Adoptarea urmează intenția; anxietatea acționează ulterior. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang și An (2026)]] au constatat că [[anxiety-and-stress|anxietatea față de IA]] nu era legată de intenție (β = 0.056, p = 0.123), dar era negativă pentru toate cele trei comportamente, cel mai puternic pentru aplicarea rezultatului (β = −0.247), într-un model în care utilitatea conducea, iar așteptările adulților depășeau capacitatea. Măsurarea este și ea la nivel de proiect-pilot: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi și Taibi (2026)]] au reținut trei factori dintr-o scală de atitudini cu 19 itemi, pe 93 de studenți, fără un model confirmatoriu.
+Adoptarea urmează intenției; anxietatea acționează ulterior. [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang și An (2026)]] au constatat că [[anxiety-and-stress|anxietatea față de IA]] nu era legată de intenție (β = 0.056, p = 0.123), dar era negativă pentru toate cele trei comportamente, cel mai puternic pentru aplicarea rezultatului (β = −0.247), într-un model în care utilitatea conducea, iar așteptările adulților depășeau capacitatea. Măsurarea este și ea la nivel de proiect-pilot: [[schicchi-high-school-genai-attitudes-scale-2026|Schicchi și Taibi (2026)]] au reținut trei factori dintr-o scală de atitudini cu 19 itemi, pe 93 de studenți, fără un model confirmatoriu.
 
-De aceea întrebarea despre evaluare devine ce certifică încă un produs finalizat. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] au constatat că învățarea percepută era aproape fără legătură cu un indice de implicare constând în citirea, modificarea și adăugarea la rezultat (corelație cumulată 0.052), iar [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] a revizuit asocieri cu GPA de 0.31 la scriere și 0.18 la matematică, care sunt în mare parte comparații între utilizatori și neutilizatori. Colectează promptul, răspunsul în schiță și revizuirile și notează procesul, nu pagina.
+De aceea întrebarea despre evaluare devine ce certifică încă un produs finalizat. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] au constatat că învățarea percepută era aproape fără legătură cu un indice de implicare constând în citirea, modificarea și adăugarea la rezultat (corelație cumulată 0.052), iar [[cho-chatgpt-high-school-gpa-2025|Cho (2025)]] a revizuit asocieri cu GPA de 0.31 la scriere și 0.18 la matematică, care sunt în mare parte comparații între utilizatori și neutilizatori. Colectează promptul, răspunsul în schiță și revizuirile și notează procesul, nu produsul finalizat.
 
 ## Gimnaziu și adolescență timpurie
 
@@ -93,6 +93,8 @@ De aceea întrebarea despre evaluare devine ce certifică încă un produs final
 - **Un atelier de două ore schimbă comportamente pe care auto-raportările le ratează.** Printre 116 studenți francezi din clasele 8–9, cei care au participat au acceptat mai rar prompturi sub-specificate (51.5% vs. 66.7%) și au adresat o întrebare suplimentară după un răspuns slab în 59.2% din cazuri, față de 27.9%; auto-raportările lor despre alfabetizarea în IA nu au prezis niciuna dintre cele două ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc et al., 2026]]).
 
 - **Scopul utilizării contează mai mult decât frecvența.** Printre 12,191 de tineri de 15 ani din patru regiuni chineze, trecerea spre o utilizare orientată spre învățare valora 5.8 puncte PISA la frecvență fixă, în timp ce trecerea spre rezumare și schițare costa 6.6 ([[wu-genai-scientific-literacy-china-2026|Wu et al., 2026]]).
+
+- **O instrucțiune adresată adolescenților schimbă rezultatul mai mult decât arată un singur test.** Nouă API-uri de modele, în 648 de conversații simulate cu tineri fictivi de 13–17 ani, au produs o rată de eșec critic de 27.5%. O instrucțiune care identifică utilizatorul ca având 13–17 ani și prioritizează sprijinul pentru lumea reală a înjumătățit-o, de la 31.1% la 11.5% ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]]).
 
 - **Câștigurile de motivație din adolescența timpurie au un cost relațional.** Pe 2,464 studenți germani din clasele 7–8, ChatGPT în învățarea bazată pe competențe a fost asociat cu mai multă satisfacție privind autonomia și competența, dar cu o relaționare mai slabă ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder et al., 2026]]).
 

@@ -1,9 +1,9 @@
 ---
 title: IA explicabilă
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:56:00-05:00"
 translation_of: "concepts/explainable-ai"
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-literacy]
@@ -95,6 +95,8 @@ Kainth (2026) susține că dacă o decizie poate fi contestată se decide înain
 Metricile folosite pentru a certifica calitatea explicației nu măsoară potrivirea. Într-un studiu preregistrat cu 166 de participanți care compară trei metode de saliență (LIME, Grad-CAM, Guided Backpropagation), evaluările de satisfacție și încredere au fost plate între condiții, o măsură de sarcină a favorizat Grad-CAM, iar metricile matematice de fidelitate au favorizat Guided Backpropagation — trei familii de dovezi care indică trei metode diferite ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Unele relații metrică–performanță au mers în direcția opusă celei pe care metricile ar trebui să o certifice. Un scor de fidelitate este o dovadă despre model, nu despre dacă un utilizator poate acționa pe baza explicației.
 
 Un sistem de recomandare poate purta explicații și tot nu îndeplini afirmația pe care trebuiau să o susțină: pe jurnalele Moodle pentru un singur curs, explicațiile bazate pe traseu și cele contrafactuale au menținut calitatea clasamentului ridicată, în timp ce părtinirea de popularitate la nivel de catalog a persistat după antrenarea pentru echitate și reordonarea pentru diversitate, iar stabilitatea contrafactuală s-a menținut doar moderat ([[fair-explainable-edu-recommendations|Evangelista și Bukhari (2026)]]). A numi caracteristicile din spatele unei recomandări nu spune nimic despre dacă rezervorul din care a fost extrasă era corect.
+
+Testul nu este dacă o explicație este de încredere, ci dacă permite o corectare. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] au comparat o regiune evidențiată cu o justificare scrisă și au constatat că evidențierea a redus supra-dependența cu 1.63 puncte la o sarcină medie și cu 1.632 la una dificilă, eroarea saliantă ducând supra-dependența la o medie de 0% în condiția dificilă; explicația scrisă pe traseu, pe care participanții au preferat-o, s-a mișcat mai puțin. Calitatea explicației înseamnă aici verificabilitate față de caz, nu fluența justificării.
 
 ## Predarea explicabilității ca practică de responsabilizare
 

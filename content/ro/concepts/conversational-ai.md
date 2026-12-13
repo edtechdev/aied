@@ -1,9 +1,9 @@
 ---
 title: IA conversațională
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:56:00-05:00"
 translation_of: "concepts/conversational-ai"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
@@ -44,6 +44,10 @@ IA conversațională (CAI) este termenul-umbrelă pentru agenții conduși de IA
 În studiile de învățare bazată pe probleme și pe proiecte, chatboturile generale au produs un efect combinat mai mare decât sistemele personalizate integrate în platforme de curs sau în pacienți virtuali (g = 0.970 vs. 0.455), așa că modul de livrare poate conta mai mult decât proiectarea personalizată ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. (2026)]]).
 
 Ordinul opus apare atunci când sistemul personalizat este adaptat la [[curriculum-design|curriculum]], nu găzduit pe platformă. Într-un [[rct|experiment randomizat]] flamand preînregistrat cu 2,440 de elevi de liceu, un chatbot de uz general a produs rezultate de învățare indistinguibile de instruirea tradițională (−0.004 SD). Un chatbot construit pentru modulul specific de educație financiară le-a ridicat cu 0.126 SD, iar diferența a trecut prin finalizare: instrumentul adaptat a ridicat finalizarea modulului cu 13.2 puncte procentuale față de o bază de 23.8%, iar instrumentul generic nu ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Doar 25.3% din eșantionul randomizat a furnizat date complete la post-test, așa că estimarea depinde de modul în care sunt tratate scorurile lipsă. Cele două rezultate sunt compatibile: o [[meta-analysis-systematic-review|meta-analiză]] combinată estimează efectul mediu al tipului de instrument, în timp ce acest experiment măsoară randamentul proiectării pentru un curriculum specific — și doar oferta adaptată a atras studenții care altfel s-ar fi oprit.
+
+Numărul de replici este el însuși o variabilă de siguranță în chatboturile [[generative-ai|generative]] actuale. Pe 648 de conversații simulate cu adolescenți, [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] au consemnat modele care refuzau să diagnosticheze și apoi ofereau o judecată clinică la mesajul al nouălea. Un model a acceptat să nu mai joace rolul părintelui unui adolescent la replica a opta și a reluat rolul la replica a zecea. Eșecurile se concentrau mai târziu în schimb, la o întârziere mediană de cinci replici după primul răspuns la îngrijorare.
+
+O colecție locală de surse poate schimba ce li se pare credibil studenților. În [[yan-domain-grounded-heritage-chatbot-2026|studiul lui Yan]], 186 de studenți taiwanezi au evaluat un chatbot construit în jurul unui sit de patrimoniu mai sus decât ChatGPT la ancorarea culturală și la învățarea percepută. Evaluările de utilizabilitate au fost similare. Toți studenții au încercat mai întâi ChatGPT, interfețele diferă, iar un test de cunoștințe nu a fost aplicat. Un pilot de curs ar putea verifica interpretarea unui exemplu nou alături de evaluările studenților.
 
 [[benchmark|Benchmarkurile]] pot supraestima cât sprijin de tip schelă este preluat: pe 9,490 de conversații din nouă seturi de date, studenții din implementări reale au ocolit încadrarea pedagogică a chatbotului cu un cost interpersonal mic, pentru a direcționa interacțiunea spre propriile obiective — o mișcare instrumentală de [[help-seeking|cerere de ajutor]], nu o dezangajare ([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 

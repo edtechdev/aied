@@ -2,9 +2,9 @@
 connected_resources: [openmaic, primer]
 title: "Simulare"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:53:11-05:00"
 translation_of: "concepts/simulation"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 pedagogy: [active-learning, experiential-learning]
@@ -95,6 +95,8 @@ Cea mai mare parte a lucrărilor despre conversația simulată întreabă cât d
 Cadrul circulă ca test, nu ca catalog. Trei întrebări decid orice funcție: ce ar trece la agent, dacă profesorul ar putea corecta un eșec și cine ar putea fi rugat să răspundă pentru cuvintele agentului. O funcție fără răspuns la a treia nu este candidat. Aplicat pregătirii, testul dă șase verdicturi — diagnosticul și logistica delegabile, obiectivele declarate parțial delegabile, iar contractul ficțiunii, [[pedagogical-safety|siguranța psihologică]] și termenii evaluării refuzate. În debriefing, lucrarea expune trei poziții pe care le poate lua un agent — expert, personaj și maieutică — și raportează modul de eșec al celei maieutice: un agent construit să predea fără a răspunde niciodată i-a lăsat pe studenți frustrați. Este un cadru de proiectare, nu un studiu de rezultat. Autorii declară că nu au fost colectate date pentru cercetare, iar implementarea raportată este un pilot citit prin observațiile proprii ale profesorului.
 
 Dacă pacienții simulați ating rezultatele afective pentru care sunt construiți este o întrebare separată. [[ismail-affective-domain-ai-healthcare-review-2026|O revizuire a domeniului afectiv în educația pentru sănătate asistată de IA]] găsește literatura mică și rezultatele în mare parte încredere [[self-report-measures|autoevaluată]], cu puține studii care măsoară comunicarea observată.
+
+O revizuire narativă a educației farmaceutice bazate pe simulare poziționează IA generativă ca pe un strat amplificator peste simularea existentă, nu ca pe o modalitate nouă [[john-currie-pharmacy-simulation-ai-2027|John și Currie]]. Uneltele predictive, generative și agentice poartă riscuri diferite în interiorul acelui strat. Dovezile revizuirii sunt cele mai subțiri exact acolo unde arhitectura ei este cea mai elaborată: transferul de la performanța simulată la cea la locul de muncă este premisa designului, nu un rezultat demonstrat.
 
 ## Idei greșite frecvente
 

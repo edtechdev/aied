@@ -1,9 +1,9 @@
 ---
 title: Descalificarea
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T19:08:00-05:00"
 translation_of: "concepts/deskilling"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -61,6 +61,8 @@ Al doilea studiu este mai amplu și mai diagnostic. Un experiment preregistrat c
 
 Acea pereche este cea mai puternică dovadă disponibilă și merită să-i enunțăm limitele. Ambele au orizont scurt și sunt specifice sarcinii, ambele privesc exersarea, nu munca profesională, și niciuna nu urmărește pe cineva dincolo de o sesiune de test.
 
+[[ai-induced-deskilling-medicine-review-2025|Natali și colaboratorii (2025)]] așază pierderea pe grila de competențe a unei profesii. Trecând în revistă literatura medicală în raport cu competențele PACES ale colegiilor regale, au constatat că 12 din 17 preocupări raportate se așezau pe deprinderi clinice numite — examinarea fizică, diagnosticul diferențial, judecata clinică, comunicarea —, iar restul cădeau în afara oricărei categorii de competență, în munca operațională și în cea specifică IA. Mecanismul lor este pierderea de oportunitate, nu lenea: stagiarilor le lipsește mixul de cazuri care construia deprinderea, așa că deficitul stă în sistemul de formare, nu în individ.
+
 ## Scara: ce pași poate preda o persoană
 
 [[prior-knowledge|Cunoașterea anterioară]] decide dacă o sarcină este de ordin superior sau de rutină pentru persoana care o face. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] construiește *scara descărcării* pe această observație: pe măsură ce experiența se acumulează, mai mulți pași devin de rutină și pot fi delegați, eliberând timp pentru munca pe care educația o valorizează. Scara se oprește la nucleul pe care o persoană trebuie să-l continue pentru a ajunge la [[evaluative-judgment|judecata evaluativă]] asupra rezultatului instrumentului.
@@ -83,6 +85,8 @@ Al patrulea studiu al lor complică reasigurarea. Întrebați direct, participan
 
 [[ai-teammate-task-distribution-medical-training-2026|Tsim și colaboratorii (2026)]] redenumesc problema în [[medical-education|educația medicală]] ca o clasificare greșită, nu o utilizare greșită, și despart eșecul în descalificare, niciodată-calificare și calificare greșită. Cadrul lor SCAN întreabă ce mod de interacțiune poate suporta o sarcină dată, ceea ce mută decizia la nivelul persoanei și al sarcinii, nu al cohortei.
 
+[[vicious-circles-skill-erosion-2023|Rinta-Kahila și colaboratorii (2023)]] urmăresc bucla în interiorul unei firme de contabilitate. Software-ul trata în tăcere diferențele de amortizare, contabilii au pierdut capacitatea de a le calcula, iar pierderea a fost provocată de fiabilitate, nu de eșec: sistemul avea dreptate, așa că nimeni nu verifica, iar verificarea s-a atrofiat. Descrierea lor a remediilor este cea care contează pentru proiectare, pentru că conducerea atentă plătește după o întârziere, în timp ce încrederea plătește imediat, așa că, oriunde nimic nu contrabalansează, bucla rapidă preia povara.
+
 ## Decalajul de măsurare
 
 [[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] numește ceea ce aproape nimeni nu a măsurat: ce se întâmplă după ce asistentul este retras zile sau săptămâni. Lucrarea propune o curbă de estompare cu parametri estimabili, patru rezultate calitative (revenire elastică, platou parțial, schelă latentă, supra-recuperare) și șase predicții falsificabile. Nu raportează date proprii. [[favero-critical-ai-tutors-empower-enslave-2025|Lucrarea de poziție a lui Favero (2025)]] a stabilit vocabularul pe care studiile ulterioare îl testează, avertizând despre o generație de învățăcei atrofiați cognitiv fără a oferi dovezi despre vreuna.
@@ -95,6 +99,8 @@ Instrumentul nu stabilește direcția; modul de interacțiune o face. Într-un s
 
 Două mecanisme sunt testabile, nu aspiraționale. Faptul de a face consecința vizibilă înainte de fiecare alegere a redus descărcarea și a crescut succesul ulterior fără ajutor, ceea ce transformă decizia însăși în lecție. Cerința unei formulări specifice este celălalt: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] intervine doar când o întrebare este prea vagă și definește [[help-seeking|cererea de ajutor]] țintită prin componenta de cunoaștere de care are nevoie studentul și prin tipul de schelă pe care îl dorește.
 
+Cine câștigă este o întrebare separată de cât de mult. Analizând opt întrebări despre impactul IA asupra oamenilor, Institutul pentru Securitate în IA al Regatului Unit se așteaptă la două consecințe distributive ale modelelor actuale de utilizare: adâncirea inegalității între studenții care transformă instrumentul într-o accelerare și cei care i se predau, și o schimbare a competențelor pe care le semnalează o diplomă ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield și colaboratorii, 2026]]). Tratează efectul de retragere ca stabilit și pierderea permanentă de deprinderi ca nedovedită. Niciuna dintre consecințele așteptate nu a fost măsurată la nivelul unei cohorte.
+
 O precauție își are locul aici. [[hahn-ai-worked-examples-physics-undergraduate-2026|Un exemplu lucrat inteligent livrat prin chatbot]] într-un curs de electrodinamică [[undergraduate-education|universitar de licență]] nu a produs niciun avantaj de învățare față de unul static; doar utilizabilitatea a crescut. „Susținut de IA” nu este în sine ingredientul activ.
 
 ## Utilizarea bună a IA este o deprindere care trebuie predată
@@ -102,6 +108,8 @@ O precauție își are locul aici. [[hahn-ai-worked-examples-physics-undergradua
 Orchestrarea unui sistem om–IA este o capacitate în sine, pe care cadrul bunurilor cognitive comune o numește măiestrie distribuită. Nu este gratuită și nu este generală. Alfabetizarea în verificare a prezis autoreglarea metacognitivă în același studiu cu 533 de studenți (.167), dar nu direct gândirea critică sau rezolvarea de probleme.
 
 Poziția onestă este că [[ai-literacy|alfabetizarea în IA]] reduce riscul fără a-l elimina. Părțile care contează sunt înguste și predabile: să știi ce să delegi, cum să verifici rezultatul și când să te oprești din întrebat. [[trust-calibration|Calibrarea încrederii]] și [[evaluative-judgment|judecata evaluativă]] numesc aceeași capacitate din alte direcții, iar rezultatul privind feedbackul metacognitiv arată că un scurt îndemn în momentul alegerii o poate mișca.
+
+[[surgical-trainees-ai-override-2026|Ngwu (2026)]] face explicită ținta didactică pentru chirurgie. Stratul erodabil este supravegherea cognitivă — observarea faptului că o suprapunere, un îndemn sau o alertă este greșită —, nu controlul manual, așa că preluarea controlului este formulată ca o competență gradată, cu comportamente observabile, punctată în ambele direcții: acceptarea unui sfat bun și respingerea unuia prost. Lucrarea este un punct de vedere, fără cursanți sau măsuri de rezultat, așa că programul este o propunere, nu o intervenție testată.
 
 ## Proiectarea împotriva descalificării
 

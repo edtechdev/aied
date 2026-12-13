@@ -1,9 +1,9 @@
 ---
 title: "Munca în grup"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:55:36-05:00"
 translation_of: "concepts/group-work"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [agency]
@@ -44,7 +44,7 @@ Munca în grup ocupă un loc distinct în [[higher-ed|învățământul superior
 
 ## De ce munca în grup este dificilă prin proiectare
 
-- **Sustragerea de la efort și lenevirea socială.** Unii membri își reduc contribuția, iar volumul de muncă este redistribuit către colegii mai implicați. Amploarea sarcinii, dimensiunea grupului și [[writing-education|compoziția]] cresc probabilitatea; mecanismele de responsabilizare și eficacitatea grupului o reduc.
+- **Sustragerea de la efort și lenevirea socială.** Unii membri își reduc contribuția, iar volumul de muncă este redistribuit către colegii mai implicați. Amploarea sarcinii, dimensiunea grupului și compoziția cresc probabilitatea; mecanismele de responsabilizare și eficacitatea grupului o reduc.
 - **Responsabilizarea este relațională, precum și structurală.** În Hong Kong, unde a fost realizat unul dintre studiile privind evaluarea în grup, [[undergraduate-education|studenții de licență]] au ales adesea *să nu* raporteze sustragerea de la efort pentru a proteja relațiile interpersonale, ducând munca la capăt ei înșiși în loc să confrunte problema. [[agency|Agentivitatea]] studenților poate lua prin urmare forma urmăririi notei cu evitarea conflictului.
 - **Colaborarea trebuie proiectată, nu presupusă.** Acolo unde o sarcină poate fi împărțită în subsarcini independente, studenții aleg această cale, iar grupul devine un format de depunere, nu o întreprindere intelectuală comună. [[chen-zou-genai-group-assessment-agency-2026|Chen și Zou (2026)]] au constatat că trei dintre cele cincisprezece grupuri ale lor făceau exact acest lucru — împărțeau munca, lucrau pe „platforme individuale” și nu își puneau niciodată în comun capacitățile individuale de GenAI, chiar și atunci când coerența era un criteriu de evaluare explicit.
 - **Proces versus produs.** Munca în grup este cea mai puternică atunci când procesul este evaluat alături de rezultat, ceea ce cere [[peer-assessment|evaluare între colegi]] sau alte produse intermediare vizibile, iar nu un singur artefact final.

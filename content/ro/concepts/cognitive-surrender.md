@@ -12,8 +12,8 @@ level: [higher ed, adult learning]
 confidence: high
 connected_resources: [pause-ai-use-self-examination]
 translation_of: concepts/cognitive-surrender
-source_updated: "2026-12-09T12:30:00-05:00"
-updated: "2026-12-10T18:04:43-05:00"
+source_updated: "2026-12-11T14:10:00-05:00"
+updated: "2026-12-12T18:56:00-05:00"
 translation_note: "*Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*"
 contributors: [editor]
 ai_assist:
@@ -57,10 +57,12 @@ Niciuna dintre cele trei nu este același eșec ca [[deskilling|pierderea compet
 | Construct | Întrebarea centrală | Mecanismul tipic al prejudiciului | Unde este măsurat |
 | --- | --- | --- | --- |
 | [[cognitive-offloading|descărcarea cognitivă]] | Cât efort mental este delegat și este această delegare calibrată? | Practică deplasată: învățăcelul sare peste [[desirable-difficulties|fricțiunea benefică]] care construiește o abilitate | Timp de reacție și acuratețe cu instrument versus fără instrument; panouri de timp de răspuns |
-| [[ai-misuse-learning-harm|Supra-dependență]] | Delegarea este cronică și necalibrată, în loc să fie strategică? | Eroziunea abilităților, pierderea motivației și a autoeficacității, datorie de alfabetizare | Scale de auto-raportare, date din jurnale, performanță la sarcini de transfer neasistate |
+| [[cognitive-offloading|supra-dependență]] | Delegarea este cronică și necalibrată, în loc să fie strategică? | Eroziunea abilităților, pierderea motivației și a autoeficacității, datorie de alfabetizare | Scale de auto-raportare, date din jurnale, performanță la sarcini de transfer neasistate |
 | Capitularea cognitivă | Este propria [[evaluative-judgment|judecată evaluativă]] a învățăcelului angajată înainte de acceptarea răspunsului? | Acceptarea necontrolată a unui rezultat greșit, încredere umflată, pierderea autoriei | Încercări în care sfatul IA este corect versus defectuos; comportamentul de infirmare și de verificare |
 
-Cele trei stau pe o singură scară, nu se înlocuiesc reciproc. Descărcarea este adesea productivă; ea se transformă în supra-dependență când încetează să fie strategică; capitularea este versiunea în care pasul evaluativ lipsește. Distincțiile sunt trasate atât în practică, cât și în teorie: [[young-people-learning-generative-ai-rapid-review-2026|revizuirea rapidă din Sydney]] a 271 de lucrări empirice despre [[generative-ai|IA generativă]] în PreK-12 organizează comportamentul elevilor exact în aceste trei categorii - capitulare, descărcare și [[agency|autonomie]] - și le distribuie pe dimensiuni cognitive, [[metacognition|metacognitive]] și afective. [[du-yuan-epistemic-dependence-2026|Du și Yuan (2026)]] taie aceeași graniță din cealaltă parte: asistența instrumentală produce rezultat, asistența purtătoare de judecată furnizează *standardul după care este judecat rezultatul*, și doar al doilea tip deplasează în mod fiabil munca ce dezvoltă expertiza. Cele șase criterii ale lor - contestabilitate, recuperabilitate, transfer, trasabilitate, responsabilitate distribuită și pluralitate epistemică - sunt un diagnostic al capitulării, nu o măsură a folosirii.
+Scara însăși este definită pe [[cognitive-offloading|descărcarea cognitivă]]: descărcarea este adesea productivă, ea devine supra-dependență când încetează să fie strategică, iar capitularea este versiunea în care pasul evaluativ lipsește. Rândurile de mai sus consemnează ce se schimbă la fiecare treaptă.
+
+Distincțiile sunt trasate atât în practică, cât și în teorie: [[young-people-learning-generative-ai-rapid-review-2026|revizuirea rapidă din Sydney]] a 271 de lucrări empirice despre [[generative-ai|IA generativă]] în PreK-12 organizează comportamentul elevilor exact în aceste trei categorii - capitulare, descărcare și [[agency|autonomie]] - și le distribuie pe dimensiuni cognitive, [[metacognition|metacognitive]] și afective. [[du-yuan-epistemic-dependence-2026|Du și Yuan (2026)]] taie aceeași graniță din cealaltă parte: asistența instrumentală produce rezultat, asistența purtătoare de judecată furnizează *standardul după care este judecat rezultatul*, și doar al doilea tip deplasează în mod fiabil munca ce dezvoltă expertiza. Cele șase criterii ale lor - contestabilitate, recuperabilitate, transfer, trasabilitate, responsabilitate distribuită și pluralitate epistemică - sunt un diagnostic al capitulării, nu o măsură a folosirii.
 
 ## Relatarea celor trei sisteme
 

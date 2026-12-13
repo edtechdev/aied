@@ -1,9 +1,9 @@
 ---
 title: Tehnologii
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:54:36-05:00"
 translation_of: "concepts/ai-technologies"
-source_updated: "2026-11-28T20:50:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [agentic-ai]
@@ -43,9 +43,10 @@ connected_articles: [beyond-chatgpt-stem-ai-tool-mapping-2026, agentic-ai-educat
 - **Modelele lingvistice mari (LLM).** Coloana vertebrală computațională a celei mai mari părți a [[ai-education|AIED]] moderne — [[llm|LLM]] generează text asemănător celui uman pentru tutorat, evaluare și generare de conținut și sunt tehnologia cea mai citată în domeniu. [[llm-training-and-fine-tuning|Antrenarea și ajustarea fină]] adaptează LLM generale pentru uz educațional.
 - **IA generativă.** Categoria mai largă de sisteme care produc text, cod, imagini și alte conținuturi — [[generative-ai|IA generativă]] (condusă în principal de LLM) este tehnologia din spatele valului actual de cercetare în [[ai-education|AIED]]. Vezi și [[multimodal|modelele multimodale]] (text, imagine, audio) și [[simulation|simularea]].
 - **Roboți și sisteme [[embodied-learning|întrupate]].** [[educational-robotics|Roboții în educație]] adaugă o prezență întrupată și adesea [[community-of-inquiry|socială]] — kituri programabile pentru [[computational-thinking|gândirea computațională]] și roboți umanoizi sau sociali pentru tutorat, [[storytelling-in-education|povestire]] și joc de rol. Robotica este un filon tehnic distinct care se suprapune cu [[agentic-ai|IA agentică]] și cu proiectarea [[human-in-the-loop-ai|cu omul în buclă]].
+- **Medii simulate și laboratoare la distanță.** [[simulation|Simulările]] și [[virtual-and-augmented-reality|mediile imersive]] oferă practică altfel costisitoare, nesigură sau indisponibilă; [[virtual-labs|laboratoarele virtuale și la distanță]] sunt cazul de laborator, unde software-ul trebuie să reproducă atât aparatura, cât și raționamentul pe care aparatura este menită să îl predea.
 - **Sisteme bazate pe cunoștințe.** [[knowledge-graph|Grafurile de cunoștințe]] și [[educational-nlp|NLP educațional]] reprezintă și prelucrează cunoștințe de domeniu, tot mai des combinate cu LLM pentru un tutorat ancorat și explicabil.
 
-O taxonomie bazată pe funcții pătrunde mai departe în dezvoltarea profesională a profesorilor decât o listă de arhitecturi de modele. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf și Massey (2025)]] au organizat un atelier de o zi pentru nouă profesori de liceu în jurul a șase familii de aplicații de IA — clasificare, recunoaștere, memorie, luare de decizii, optimizare și predicție — fiecare asociată cu o aplicație pe care profesorii o foloseau deja, de la filtrarea spamului la scorul de credit. Profesorii au venit împărțiți în privința întrebării dacă IA este o amenințare, 40% spunând că da și 40% nehotărâți, iar fiecare participant a raportat că a învățat ceva nou. Unitatea de organizare este ceea ce face sistemul, ceea ce un profesor poate recunoaște într-un instrument de clasă fără să știe cum a fost antrenat.
+O taxonomie bazată pe funcții pătrunde mai departe în [[educational-development|dezvoltarea profesională]] a profesorilor decât o listă de arhitecturi de modele. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf și Massey (2025)]] au organizat un atelier de o zi pentru nouă profesori de liceu în jurul a șase familii de aplicații de IA — clasificare, recunoaștere, memorie, luare de decizii, optimizare și predicție — fiecare asociată cu o aplicație pe care profesorii o foloseau deja, de la filtrarea spamului la scorul de credit. Profesorii au venit împărțiți în privința întrebării dacă IA este o amenințare, 40% spunând că da și 40% nehotărâți, iar fiecare participant a raportat că a învățat ceva nou. Unitatea de organizare este ceea ce face sistemul, ceea ce un profesor poate recunoaște într-un instrument de clasă fără să știe cum a fost antrenat.
 
 ## Tehnici și metode
 

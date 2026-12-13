@@ -1,9 +1,9 @@
 ---
 title: "Sisteme de recomandare și trasee de învățare"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:56:00-05:00"
 translation_of: "concepts/recommender-systems-and-learning-paths"
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [curriculum-design]
@@ -64,6 +64,8 @@ Odată ce dependențele sunt modelate, un traseu devine o problemă de optimizar
 PersonaPath împinge întrebarea secvențierii mai departe, contestând *unitatea* deciziei. [[personapath-personalized-learning-paths-2026|Liu et al. (2026)]] contrastează recomandarea centrată pe exerciții — inferarea itemului următor din jurnalele de interacțiune — cu planificarea centrată pe cunoștințe, în care un planificator citește o persona explicită a învățăcelului, o stare de stăpânire și o unitate-țintă declarată și selectează următorul manual, unitatea și conceptul dintr-o ierarhie curriculară (347 de manuale, 1,751 de unități, 4,092 concepte în 77 de discipline, cu 411 muchii de prerechizit verificate la 99.5% precizie la Cohen's κ = 0.93). Cazul distinctiv este cel pe care jurnalele nu îl pot vedea: doi învățăcei cu înregistrări de corectitudine identice, dar cu ținte diferite, au nevoie de rute diferite, iar doar obiectivul face asta vizibil. Evaluarea lor în buclă închisă pe zece LLM-uri (1B–30B+) separă dimensiunile pe care o metrică agregată le confundă — DeepSeek-V3.1 ajunge la 90.9% la validitatea prerechizitelor/[[hallucination-risk|halucinațiilor]], dar doar la 44.3% la adaptivitate, pentru o rată finală de promovare de 29.5% în învățământul de bază și 14.6% în [[higher-ed|învățământul superior]], și niciun model nu depășește 44.7% la adaptivitate, nicăieri. Două ablații ascuțesc diagnoza: eliminarea câmpului de stăpânire din persona costă până la 26.1 puncte de adaptivitate mișcând abia validitatea, iar generarea traseului dintr-o singură trecere ridică validitatea cu până la 30.8 puncte reducând adaptivitatea cu 28.8 — secvențierea conformă cu curriculumul este o țintă mult mai ușoară decât secvențierea condiționată de învățăcel, ceea ce este o precauție împotriva raportării calității traseului fără o constrângere de aliniere la învățăcel ([[personapath-personalized-learning-paths-2026|Liu et al., 2026]]).
 
 Structura de prerechizite funcționează și ca lentilă diagnostică asupra curriculumului, nu asupra învățăcelului. [[knowledge-gap-detection-ai-tas|Medhat și colegii (2026)]] clasifică întrebările studenților către un asistent didactic IA față de un graf de prerechizite extras cu GPT-4, atingând 80.0% acuratețe pe 43 de etichete la 1,340 de evenimente de întrebare de la 164 de studenți absolvenți, și au constatat că volumul întrebărilor la nivel de temă corela cu dificultatea [[self-report-measures|auto-raportată]] a studenților (ρ Spearman = 0.491, p = 0.008). Jurnalul de interacțiune devine o hartă a locurilor unde ordonarea curriculumului îi lasă pe învățăcei în urmă, fără nicio povară suplimentară de evaluare.
+
+Startul rece este același graf citit înainte de a exista vreo interacțiune. Un diagnostic de plasare pentru un cursant nou trebuie să identifice frontiera competențelor ale căror prerechizite sunt verificate, iar Goh (2026) selectează fiecare întrebare după efectul ei așteptat asupra întregului set, nu asupra incertitudinii unei singure competențe ([[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]]). Pe trei grafuri de curs simulate cu 25, 72 și 34 de competențe, această selecție a redus numărul mediu de întrebări cu 24.1% până la 35.3% față de întrebarea independentă pe fiecare competență, iar precizia eliberării și recuperarea frontierei s-au mișcat cu mai puțin de 0.1 puncte procentuale. Cursanții erau simulați, așa că economisirea este o estimare a punctului de operare, nu o povară măsurată.
 
 ## Explicarea și auditarea recomandărilor
 

@@ -1,9 +1,9 @@
 ---
 title: Dezvoltarea teoriei în IA în educație
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:55:36-05:00"
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
@@ -71,7 +71,7 @@ Rezultatul modelului urcă la statutul de cunoaștere colectivă fără garanți
 
 ## Avansarea teoriei consacrate
 
-Alte lucrări extind teoria existentă în contextul IA, în loc să fondeze paradigme noi: munca despre [[critical-thinking-paradox-genai-learning-2026|paradoxul gândirii critice]] integrează [[cognitive-offloading|teoria încărcării cognitive]] cu instruirea pentru reducerea încărcării într-un cadru pe trei niveluri; [[dollinger-equitable-assessment-ai-2026|evaluarea echitabilă]] re-teoretizează [[assessment|evaluarea]] sub disrupția GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] reconceptualizează cadrul [[community-of-inquiry|Comunitatea de anchetă]] însuși: în loc să încadreze GenAI ca instrument, partener dialogic sau „a patra prezență” speculativă, îl repozitionează ca *condiție epistemică* ce reconfigurează modul în care prezența cognitivă, socială și de [[teacher-role|predare]] este enactată, evidențiată și guvernată — reîncadrând prezențele CoI ca realizări sociotehnice ale ansamblurilor om–GenAI și propunând o euristică bazată pe configurație în care implicarea GenAI și calitatea anchetei sunt corelate condiționat prin responsabilitatea umană. O mare parte din aceasta este muncă de cadru conceptual ([[drummond-genai-business-schools-framework-2026|cadre pentru școlile de afaceri]], [[valid-student-simulation-llm-2026|simulare validă]]) care operaționalizează teoria pentru practică.
+Alte lucrări extind teoria existentă în contextul IA, în loc să fondeze paradigme noi: munca despre [[critical-thinking-paradox-genai-learning-2026|paradoxul gândirii critice]] integrează [[cognitive-load-theory|teoria încărcării cognitive]] cu instruirea pentru reducerea încărcării într-un cadru pe trei niveluri; [[dollinger-equitable-assessment-ai-2026|evaluarea echitabilă]] re-teoretizează [[assessment|evaluarea]] sub disrupția GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] reconceptualizează cadrul [[community-of-inquiry|Comunitatea de anchetă]] însuși: în loc să încadreze GenAI ca instrument, partener dialogic sau „a patra prezență” speculativă, îl repozitionează ca *condiție epistemică* ce reconfigurează modul în care prezența cognitivă, socială și de [[teacher-role|predare]] este enactată, evidențiată și guvernată. Ei reîncadrează prezențele CoI ca realizări sociotehnice ale ansamblurilor om–GenAI și propun o euristică bazată pe configurație în care implicarea GenAI și calitatea anchetei sunt corelate condiționat prin responsabilitatea umană. O mare parte din aceasta este muncă de cadru conceptual ([[drummond-genai-business-schools-framework-2026|cadre pentru școlile de afaceri]], [[valid-student-simulation-llm-2026|simulare validă]]) care operaționalizează teoria pentru practică.
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin și Chang (2026)]] extind [[self-regulated-learning|învățarea autoreglată]] și reglarea om–IA numind ce guvernează învățăcelul — standarde, [[evaluative-judgment|judecăți evaluative]] și autorizarea controlului — nu doar ce face IA.
 

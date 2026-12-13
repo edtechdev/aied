@@ -1,9 +1,9 @@
 ---
 title: "Căutarea de ajutor"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T19:08:00-05:00"
 translation_of: "concepts/help-seeking"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-literacy]
@@ -113,7 +113,7 @@ Jurnalele așază cererea pe un ceas și pe un item. Într-un curs de statică c
 
 [[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg et al. (2026)]] arată că, în studiul STEM cotidian, căutarea de ajutor prin LLM nu este un act unic, ci un proces stratificat și dependent de context, cu patru etape: (1) *deciderea dacă este nevoie de ajutor* — studenții încearcă mai întâi sarcinile independent, pentru a păstra valoarea de învățare; (2) *alegerea cui să se adreseze* — ChatGPT ca prim pas cu barieră joasă, apoi colegii pentru negocierea conceptuală, apoi cadrele didactice pentru probleme complexe sau cu miză mare; (3) *determinarea tipului de ajutor* — de la indicii și explicații la sprijin de tip schelă pentru [[problem-solving|rezolvarea de probleme]], fluidizarea muncii de rutină și extinderea învățării; și (4) *judecarea ajutorului primit* — exercitarea unei încrederi selective și verificarea rezultatelor IA față de materialele cursului sau cu oameni. Esențial, studenții au preferat **căutarea instrumentală a ajutorului** (îmbunătățirea înțelegerii) în fața **căutării executive** (obținerea soluțiilor), o distincție pe care autorii propun să o adapteze în noi itemi de măsurare a autoreglării pentru LLM.
 
-În [[english-education|compoziția]] integral online, disponibilitatea instrumentului nu este blocajul. [[reed-resource-literacy-genai-composition-2026|Reed (2026)]] a observat că studenții care se luptau nu erau cei fără sprijin, ci cei care nu recunoșteau când era nevoie de ajutor, ce resursă se potrivea sarcinii sau cum să judece feedbackul odată ce sosea — iar rezultatul fluent al [[generative-ai|IA generative]] este ușor confundat cu un sprijin autoritativ. Răspunsul ei a fost să facă căutarea ajutorului *structurată*, iar nu doar disponibilă: puncte de contact obligatorii care descifrează cerințele sarcinii, cartografiază resursele cu justificare, compară sursele de feedback și închid bucla printr-o reflecție.
+În [[composition|compunerea]] integral online, disponibilitatea instrumentului nu este blocajul. [[reed-resource-literacy-genai-composition-2026|Reed (2026)]] a observat că studenții care se luptau nu erau cei fără sprijin, ci cei care nu recunoșteau când era nevoie de ajutor, ce resursă se potrivea sarcinii sau cum să judece feedbackul odată ce sosea — iar rezultatul fluent al [[generative-ai|IA generative]] este ușor confundat cu un sprijin autoritativ. Răspunsul ei a fost să facă căutarea ajutorului *structurată*, iar nu doar disponibilă: puncte de contact obligatorii care descifrează cerințele sarcinii, cartografiază resursele cu justificare, compară sursele de feedback și închid bucla printr-o reflecție.
 
 ### Facerea contextului comportamental vizibil: TutorTrace
 
@@ -134,12 +134,6 @@ Jurnalele așază cererea pe un ceas și pe un item. Într-un curs de statică c
 5. **Susține monitorizarea și agentivitatea.** Sprijinul de tip schelă pentru căutarea ajutorului ar trebui să întărească [[metacognition|metacogniția]] și [[self-regulated-learning|învățarea autoreglată]], ferind de [[cognitive-offloading|supra-dependență]].
 6. **Ajunge la studenții care nu întreabă.** Sensibilizarea poate crește căutarea ajutorului fără a atinge materialele de învățare: un experiment preînregistrat în cursuri universitare cu efective mari a trimis mesaje studenților printr-un chatbot academic, crescând preluarea tutoratului și a instruirii suplimentare, iar medierea a atribuit 17,8% din efectul asupra notei creșterii căutării de ajutor (p = .041) ([[chatbot-outreach-course-performance-2026|Meyer et al., 2026]]).
 
-## Idei greșite frecvente
-
-- **„Studenții care au nevoie de ajutor nu îl cer.”** Un **experiment preînregistrat** în cursuri universitare cu efective mari a trimis mesaje studenților printr-un chatbot academic și a constatat **o preluare mai mare a tutoratului și a sprijinului suplimentar**. Stimularea a mișcat comportamentul, deci bariera ținea de [[prompt-engineering|formularea cererii]], iar nu de disponibilitate.
-- **„Cererile de ajutor privesc învățarea.”** **Cererea de sprijin operațional** complică această presupunere: în **4.093 interogări**, cel puțin **20,4% se refereau la stadiul unei lucrări aflate în curs de predare, iar nu la cunoaștere**. O cincime din cererea de ajutor era administrativă.
-- **„Folosirea unui tutor IA înseamnă să îți monitorizezi propria învățare.”** Într-un studiu cu **98 de elevi de clasa a IX-a** care foloseau un tutor GenAI, interacțiunile au fost **dominate de cereri instrumentale, cu aproape nicio monitorizare sau evaluare a propriei învățări**. A cere răspunsuri nu este căutare a ajutorului în sensul pe care îl are constructul.
-
 ## Când obișnuința înlocuiește întrebarea
 
 Căutarea de ajutor este de obicei studiată ca decizie — o judecată privind dacă merită să întrebi, dat fiind costul. Un studiu PLS-SEM din 2026 cu 392 de studenți și cadre didactice din inginerie din Filipine sugerează că, odată ce [[generative-ai|IA generativă]] este încorporată, decizia a fost în mare măsură luată deja: **obișnuința a prezis deplasarea căutării umane de ajutor la β = 0.711**, în timp ce [[technology-acceptance-model|intenția comportamentală]] a prezis-o la β = 0.039, o cale indistinguibilă statistic de zero. Jumătate dintre utilizatorii de GenAI din acel eșantion (49,6%) au raportat că cer ajutor unei persoane mai rar, iar doar 15,8% au numit un om ca primă resursă când se blochează, față de 30,4% care au numit un instrument.
@@ -149,3 +143,9 @@ Urmează două implicații pentru modul în care este sprijinită căutarea ajut
 Sondajul măsoară obișnuința; interviurile pot spune cum se formează ea. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg și colegii (2026)]] descriu o buclă la 15 studenți norvegieni: fricțiunea academică face instrumentul atractiv, asistența repetată și utilă scade deliberarea dinaintea următoarei utilizări, iar practica recurentă asistată de IA schimbă felul în care se simte munca singur. Temele lor — trasarea unor limite și protejarea sinelui gânditor — arată că studenții rezistă ei înșiși buclei, ceea ce așază pârghia practică la disponibilitate în timpul muncii dificile, iar nu la intenție.
 
 Anonimatul decide dacă un chatbot devine substitutul unei persoane. [[zhao-help-seeking-avoidance-gai-anonymity-2026|Zhao și colegii]] au chestionat de două ori studenți universitari chinezi și au constatat că evitarea căutării interpersonale de ajutor a prezis tendința de a duce problemele academice la IA generativă, asocierea fiind puternică doar acolo unde studenții credeau că cererea lor nu este identificabilă: panta simplă a mers de la 0.779 cu o abatere standard peste media anonimatului perceput la 0.089 sub ea. Anonimatul în sine nu era legat de tendință. Substituția este relațională, iar nu tehnică, pentru că ceea ce împinge un student spre instrument este costul de a fi văzut că are nevoie de ajutor, un cost pe care designul cursului îl poate reduce, iar un chatbot nu.
+
+## Idei greșite frecvente
+
+- **„Studenții care au nevoie de ajutor nu îl cer.”** Un **experiment preînregistrat** în cursuri universitare cu efective mari a trimis mesaje studenților printr-un chatbot academic și a constatat **o preluare mai mare a tutoratului și a sprijinului suplimentar**. Stimularea a mișcat comportamentul, deci bariera ținea de [[prompt-engineering|formularea cererii]], iar nu de disponibilitate.
+- **„Cererile de ajutor privesc învățarea.”** **Cererea de sprijin operațional** complică această presupunere: în **4.093 interogări**, cel puțin **20,4% se refereau la stadiul unei lucrări aflate în curs de predare, iar nu la cunoaștere**. O cincime din cererea de ajutor era administrativă.
+- **„Folosirea unui tutor IA înseamnă să îți monitorizezi propria învățare.”** Într-un studiu cu **98 de elevi de clasa a IX-a** care foloseau un tutor GenAI, interacțiunile au fost **dominate de cereri instrumentale, cu aproape nicio monitorizare sau evaluare a propriei învățări**. A cere răspunsuri nu este căutare a ajutorului în sensul pe care îl are constructul.

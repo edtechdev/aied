@@ -7,9 +7,9 @@ technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
 discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-12T19:08:00-05:00"
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Un obiectiv central pentru GC în era IA este să îi ducă pe studenți și pe 
 Noile dovezi meta-analitice nuanțează această imagine. [[astor-computational-thinking-meta-review-2026|O meta-revizuire a 128 de revizuiri sistematice despre GC]] constată că domeniul converge spre o definiție unificată a GC ca raționament cu modele abstracte care folosesc pași computaționali și algoritmi pentru a rezolva probleme, exact tipul de gândire prin construirea de modele (iar nu prin consumul de răspunsuri) pe care îl cere învățarea orientată spre producție. [[tsingidou-ct-robotics-kindergarten-2026|Cercetarea privind GC și robotica în grădiniță]] arată că până și învățăceii din educația timpurie devin producători prin construire bazată pe joc cu roboți, folosind învățarea bazată pe probleme, [[storytelling-in-education|povestirea]] și sprijinul structurat, un prim pas dezvoltativ spre a vedea tehnologia ca ceva ce construiești, nu doar operezi. Iar [[solving-vs-evaluating-genai-solutions|cercetarea privind evaluarea și critica]] demonstrează că GC poate fi exersată prin judecarea și depanarea unor soluții IA defectuoase, o poziție de producător față de rezultatul IA care rezistă capcanei consumului pasiv.
 
 Concluzia practică este că instruirea în GC ar trebui proiectată astfel încât învățăceii *să facă lucruri cu IA* (să creeze modele, să construiască agenți, să construiască artefacte și să critice rezultatele IA), iar nu să primească soluții gata făcute. Aceasta aprofundează GC și construiește [[ai-literacy|alfabetizarea în IA]] ca participativă și creativă, iar nu doar conceptuală. Profesorii, la rândul lor, au nevoie de sprijin pentru a trece de la folosirea instrumentelor de IA la proiectarea activităților de învățare îmbogățite cu IA (vezi [[teacher-role|predarea]] și [[professional-training|formarea profesională]]).
+
+Distincția GC 1.0 / GC 2.0 este o verificare de proiectare pentru astfel de cursuri. Încadrarea din 2021 a lui Tedre și a colegilor păstrează nucleul bazat pe reguli — abstractizare, descompunere, algoritmi — și adaugă practici bazate pe date: curățarea și etichetarea datelor, apoi antrenarea unui model pentru un scop. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] au construit un modul de formare a profesorilor de cinci săptămâni care acoperă ambele jumătăți prin zece activități — Scratch și Zoombinis, un robot Finch, AI for Oceans de la Code.org, Teachable Machine, dezbateri etice —, iar el a ridicat puternic încrederea a 39 de profesori în formare pentru învățământul primar în predarea IA, lăsând plată convingerea lor că predarea schimbă rezultatele elevilor. A produce un model și a-i învăța pe alții să producă unul se dovedesc competențe separate, iar un modul poate furniza prima fără a atinge a doua.
 
 Reutilizarea modelelor altora ține de poziția de producător: implementarea unui model de IA publicat (selectarea, instalarea, rularea și validarea lui) poate fi predată ca o competență structurată, învățabilă, cu o rută de rezervă pentru fiecare eșec anticipat, iar trei studenți de licență la [[chemistry-education|chimie]] fără pregătire în programare au reprodus și extins un model de predicție a interacțiunii enzimă-substrat în patru luni ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 

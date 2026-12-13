@@ -1,9 +1,9 @@
 ---
 title: "AIEd în discipline"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:56:00-05:00"
 translation_of: "concepts/discipline-specific-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-education]
@@ -21,19 +21,19 @@ connected_articles: [yang-pe-teachers-ai-perceptions-2026, xia-ai-interdisciplin
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*
 
-> **AIEd în discipline** — aplicarea inteligenței artificiale la predare și învățare în interiorul unor materii academice specifice, unde pedagogiile semnătură, metodele, teoriile și preocupările fiecărei discipline modelează modul în care IA este proiectată, utilizată și evaluată. În loc să trateze [[ai-education|IA în educație]] ca un fenomen generic unic, această prezentare organizează acoperirea specifică fiecărei discipline și scoate la suprafață temele transversale care străbat cercetarea AIEd pe arii curriculare.
+> **AIEd în discipline** — aplicarea [[ai-technologies|inteligenței artificiale]] la predare și învățare în interiorul unor materii academice specifice, unde pedagogiile semnătură, metodele, teoriile și preocupările fiecărei discipline modelează modul în care IA este proiectată, utilizată și evaluată. În loc să trateze [[ai-education|IA în educație]] ca un fenomen generic unic, această prezentare organizează acoperirea specifică fiecărei discipline și scoate la suprafață temele transversale care străbat cercetarea AIEd pe arii curriculare.
 
 ## Întrebări de reflecție
 
 - Un tutor de matematică care excelează la feedbackul corect/greșit poate eșua în științele umaniste, unde interpretarea și autoratul contează mai mult decât corectitudinea. Cum definește propria ta disciplină ce înseamnă „feedback bun”?
 - Cercetarea pe 560 de studenți a constatat că apartenența disciplinară prezice cât de des și cât de deschis folosesc studenții [[generative-ai|IA generativă]]. De ce ar acționa o disciplină ca un întreg „sistem de activitate” care modelează utilizarea IA — în loc ca IA să fie un instrument neutru peste tot?
-- „Actul cognitiv” descărcat către IA este specific disciplinei: calcul în matematică, cod în informatică, compunere în scriere. Dacă supra-dependența arată diferit în fiecare domeniu, cum ai detecta-o în al tău?
+- „Actul cognitiv” descărcat către IA este specific disciplinei: calcul în matematică, cod în informatică, [[composition|compunere]] în scriere. Dacă supra-dependența arată diferit în fiecare domeniu, cum ai detecta-o în al tău?
 - Ce înseamnă IA pentru o disciplină a cărei pedagogie semnătură este munca practică de [[virtual-labs|laborator]] sau producerea interpretativă de sens, mai degrabă decât [[problem-solving|rezolvarea de probleme]]? Există vreo materie în care IA ar trebui să joace un rol mic?
 - Mai multe discipline — dreptul, istoria, artele — rămân subțiri în cercetarea despre IA în educație. A cărei discipline utilizare a IA merită cel mai mult atenție și ce ar trebui să onoreze o IA bună în acel domeniu, ce instrumentele generice nu fac?
 
 ## Introducere
 
-IA în educație se manifestă diferit între discipline pentru că fiecare domeniu are propria pedagogie semnătură — modurile distinctive în care cunoașterea este construită, practicată și predată. Tutorii de IA care strălucesc în [[math-education|matematică]] pot eșua în [[humanities-education|științele umaniste]], unde interpretarea și autoratul contează mai mult decât răspunsurile corecte. Paginile de materie sunt grupate în patru clustere: [[humanities-education|științe umaniste și arte]], [[social-sciences-education|științe sociale]], [[stem-education|STEM]] și [[professions-education|profesii]] — ultimul acoperind programe al căror curriculum este ordonat de licențiere, acreditare și practică supervizată. Firele specifice disciplinelor merg de la materiile școlare prin formarea profesională până la practica de studio. Un membru al firului nu este deloc o materie predată: [[learning-sciences|științele învățării]] sunt domeniul de cercetare din jurul IA în educație, care furnizează mecanismele pe care sistemele de IA le operaționalizează și standardele după care sunt judecate. Ia perspectiva transversală, împotriva premisei că materia de studiu este ce schimbă ce ar trebui să facă sprijinul.
+IA în educație se manifestă diferit între discipline pentru că fiecare domeniu are propria pedagogie semnătură — modurile distinctive în care cunoașterea este construită, practicată și predată. Tutorii de IA care strălucesc în [[math-education|matematică]] pot eșua în [[humanities-education|științele umaniste]], unde interpretarea și autoratul contează mai mult decât răspunsurile corecte. Paginile de materie sunt grupate în patru clustere: [[humanities-education|științe umaniste și arte]], [[social-sciences-education|științe sociale]], [[stem-education|STEM]] și [[professions-education|profesii]]. Alături de ele se află un grup de [[writing-education|scriere și comunicare]], pentru că compunerea, scrierea creativă, scrierea tehnică și prezentarea orală se predau în aproape orice program, iar nu în interiorul unui singur cluster — ultimul acoperind programe al căror curriculum este ordonat de licențiere, acreditare și practică supervizată. Firele specifice disciplinelor merg de la materiile școlare prin formarea profesională până la practica de studio. Un membru al firului nu este deloc o materie predată: [[learning-sciences|științele învățării]] sunt domeniul de cercetare din jurul IA în educație, care furnizează mecanismele pe care sistemele de IA le operaționalizează și standardele după care sunt judecate. Ia perspectiva transversală, împotriva premisei că materia de studiu este ce schimbă ce ar trebui să facă sprijinul.
 
 ## Concepte specifice disciplinelor
 
@@ -45,7 +45,7 @@ Mai multe arii curriculare au pagini de concept dedicate:
 - **[[biology-education|educația în biologie]]** — IA în instruirea de laborator, alfabetizarea în IA integrată în curriculumul de biologie, gândirea critică în era IA și instrumente specializate (identificarea speciilor, imagistica biologică, modelarea predictivă).
 - **[[cs-education|educația în informatică]]** — IA pentru generarea de cod, depanare și sprijin pentru programatorii începători.
 - **[[information-technology|tehnologia informației]]** — aripa aplicată a informaticii, care pregătește practicieni să selecteze, să securizeze, să administreze și să guverneze sistemele implementate pe care le rulează organizațiile: unitatea ei de analiză este sistemul implementat și judecata practicianului asupra lui, în timp ce [[science-education|educația în științe]] ia programul și algoritmul ca obiecte.
-- **[[writing-education|educația pentru scriere]]** — compunere asistată de IA, notarea automată a eseurilor și feedback de scriere.
+- **[[writing-education|educația pentru scriere]]** — compunere asistată de IA, notarea automată a eseurilor și feedback de scriere. Grupul scrierii și comunicării se află alături de cele patru clustere de materii, iar paginile sale împart munca pe genuri: [[composition|compunere]] pentru cursurile de scriere din primul an și cele generale, [[creative-writing|scriere creativă]] pentru atelier și meșteșug, [[technical-and-professional-writing|scriere tehnică și profesională]] pentru rapoarte de laborator, documentație și genuri de la locul de muncă, și [[speaking-and-presentation|vorbire și prezentare]] pentru munca orală și multimodală.
 - **[[language-learning|învățarea limbilor]]** — interlocutori IA, [[speech-and-voice-technologies|feedback de pronunție]] și practică conversațională în limbi secunde/străine.
 - **[[english-education|educația în limba engleză]]** — engleza pentru scopuri academice (EAP) și predarea limbii engleze (EFL/ESL/L2): registrul academic englez, scrierea bazată pe genuri și feedbackul și evaluarea specifice limbii engleze — distincte de învățarea generală a limbilor și de scrierea generală.
 - **[[stem-education|educația STEM]]** — umbrela transdisciplinară pentru științe, tehnologie, inginerie și matematică.
@@ -114,7 +114,7 @@ Mai multe discipline rămân slab studiate și sunt candidați buni pentru munc�
 - **Dreptul și [[legal-education|educația juridică]]** — acoperire minimă: [[llm-turing-test-italian-legal-exams-2026|LLM-uri și examenele juridice italiene]].
 - **Psihologia și consilierea** — puține articole despre IA în educație: [[hawkins-feedback-literacy-ai-essay-writing|alfabetizarea feedbackului cu IA]], [[critical-genai-use-predictors|utilizarea critică a GenAI]], [[adaptive-virtual-patient-psychotherapy-training|instruire în psihoterapie cu pacienți virtuali]].
 - **Istoria** — doar articole izolate: [[paternalistic-filter-llm-history-education|LLM-uri și raționamentul istoric]].
-- **Educația fizică** — un singur studiu calitativ până acum: 16 profesori universitari descriu un *efect respingător al disciplinarității întrupate*, argumentând că IA nu poate furniza corecție corporală sau cunoaștere tacită, și raportează că echipamentul de IA al departamentului merge la echipele de elită, nu la clasele generale ([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen & Rao, 2026]]).
+- **Educația fizică** — un singur studiu [[qualitative-research|calitativ]] până acum: 16 profesori universitari descriu un *efect respingător al disciplinarității întrupate*, argumentând că IA nu poate furniza corecție corporală sau cunoaștere tacită, și raportează că echipamentul de IA al departamentului merge la echipele de elită, nu la clasele generale ([[yang-pe-teachers-ai-perceptions-2026|Yang, Chen & Rao, 2026]]).
 - **Artele (artă vizuală, design, muzică, spectacol)** — acoperire emergentă, acum sortată după gazdă: [[design-education|educația în design]] preia munca de studio în arhitectură, design de interior și text-to-image; [[music-education|educația muzicală]] preia spectacolul, competența auditivă și economia muzicii înregistrate; [[arts-and-media-education|educația artistică și mediatică]] păstrează arta vizuală, media digitală și tehnologia de scenă, unde dovezile sunt cele mai subțiri.
 
 Fiecare ar beneficia de atenție susținută din partea cercetării, pe măsură ce domeniul crește.

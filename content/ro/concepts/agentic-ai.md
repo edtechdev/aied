@@ -4,9 +4,9 @@ connected_podcasts: [pedagogical-agents-textbook-that-watches]
 connected_videos: [ai-as-pedagogical-partner, agentic-ai-overview]
 title: IA agentică
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:02:16-05:00"
+updated: "2026-12-12T18:54:36-05:00"
 translation_of: "concepts/agentic-ai"
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
@@ -76,6 +76,8 @@ Acolo unde [[agentic-ai-education-scoping-review|revizuirea de amploare a 474 de
 **O scară a responsabilității este mai utilă decât o listă de capabilități.** O lucrare de design science propune cinci niveluri de agentivitate a IA în învățământul superior la distanță, de la un instrument pe care studentul îl consultă la un sistem care acționează pe mai mulți pași, și plafonează fiecare dintre nouă sarcini didactice în funcție de miza, de verificabilitatea muncii și de posibilitatea de a anula o greșeală ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). Notarea, supravegherea examinărilor, admiterea și progresia rămân la oameni la fiecare nivel, delegarea este condiționată de un punct de control fără asistență, iar nicio sarcină nu se situează la nivelul superior. Schema răspunde unde poate acționa un agent, nu ce poate face un agent.
 
 **Același comportament agentic nu este perceput la fel în funcție de rol sau cultură.** Un cadru conceptual susține că interactivitatea, autonomia delimitată și adaptabilitatea sunt citite diferit de profesori și de învățăcei: profesorii le cântăresc față de autoritatea profesională și centralitatea relațională, în timp ce învățăceii le cântăresc față de autonomie și dependență ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj și Gupta, 2026]]). El propune că normele de distanță față de putere și de autoritate epistemică lărgesc acest decalaj și generează opt propoziții fără a le testa. Pentru implementare, un comportament care se citește ca parteneriat pentru un învățăcel poate fi citit ca înlocuire pentru un profesor, iar o aprobare politică nu tranșează niciuna dintre percepții.
+
+O revizuire PRISMA a 22 de studii constată că agenții de IA din mediile de învățare imersive ocupă patru roluri — schelărie, orchestrare, evaluare și însoțire — de obicei mai mult de unul simultan [[ding-song-ai-agents-immersive-learning-review-2026|Ding și Song]]. Provocările raportate se grupează în jurul alinierii dintre rolul agentului și sarcina de învățare și în jurul latenței, al încărcării fizice și al integrării cu platforma. Revizuirea cartografiază un spațiu de proiectare, nu estimează efecte.
 
 ## Proiectarea și evaluarea sistemelor agentice
 

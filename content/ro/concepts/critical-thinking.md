@@ -9,9 +9,9 @@ technology: [generative-ai]
 connected_faqs: [verify-ai-output]
 level: [higher ed]
 confidence: medium
-updated: "2026-12-10T18:08:40-05:00"
+updated: "2026-12-12T19:08:00-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -123,12 +123,6 @@ Gândirea critică se intersectează cu [[scaffolding|sprijinirea structurată]]
 
 - **Structura parteneriatului, nu expunerea, poartă asocierea.** [[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun și Toker (2026)]] au modelat 891 de studenți americani și turci cu teoria sistemelor de memorie tranzacțională și au constatat că nici capacitatea de gândire autoapreciată, nici încrederea în parteneriatul cu IA nu au prezis direct manifestarea gândirii critice. Ambele alimentau familiaritatea cu GenAI, care la rândul ei prezicea doar două comportamente: specializarea și coordonarea muncii (b = 0,636) și transformarea reflexivă a rezultatului (b = 0,367). Acele comportamente preziceau gândirea critică (b = 0,230 și b = 0,175) fără să rămână vreo cale directă (CFI = 0,974, RMSEA = 0,048). Aceasta este versiunea la nivel de mecanism a rezultatului nul recurent al domeniului: orele de folosire și competența autoevaluată nu sunt proxy pentru gândirea critică, iar ceea ce măsoară un studiu când întreabă despre expunere este inputul lanțului, nu rezultatul lui.
 
-## Idei greșite frecvente
-
-- **„Un prompt mai bun produce o gândire critică mai bună.”** **Controlul structurat al dialogului, nu un prompt mai bun**, separă un tutor de sofisme de un chatbot de dezbateri: dirijarea fiecărei replici prin **detectarea intenției bazate pe Toulmin** a făcut treaba. Mecanismul este structura interacțiunii, iar nu formularea.
-- **„Folosirea GenAI ridică direct gândirea critică.”** Legătura dintre folosirea GenAI și gândirea critică **autoevaluată** a trecut **aproape în întregime prin [[feedback-literacy|alfabetizarea în feedback]] la GenAI** — la **421 de studenți de licență chinezi**, alfabetizarea în feedback a mediat **71%** din asociere. Alfabetizarea este calea.
-- **„Efectul meta-analitic este uniform.”** În **29 de experimente**, GenAI a ridicat moderat gândirea de ordin superior (**g = 0,609**), cu gândirea critică la **ES = 0,691**. Efectele cumulate moderate peste intervenții eterogene susțin categoria, iar nu un anumit design.
-
 ## Două căi, un singur efect net
 
 Dacă utilizarea IA ajută sau dăunează gândirii critice depinde de care mecanism este măsurat. Un model structural meta-analitic din 2026, agreghind 31 de studii și 16.357 de cursanți, a găsit **două căi indirecte de mărime aproape egală, care merg în direcții opuse**: utilizarea IA a ridicat dependența, care a coborât gândirea critică (β = −0,212), și a ridicat [[motivation|motivația de învățare]], care a ridicat-o (β = +0,217). Căile s-au anulat aproape exact — efectul indirect total β = 0,004 — lăsând un mic efect direct pozitiv (β = 0,149) și 40% din varianță explicată.([[motivational-gain-trumping-cognitive-offloading-2026|Wang et al., 2026]])
@@ -138,3 +132,9 @@ Corelația zero-ordine din acea literatură nu este semnificativă (r = 0,156, I
 **O a treia cale trece prin implicare și doar pentru unele forme de alfabetizare.** Explicația celor două căi de mai sus presupune că folosirea IA acționează asupra gândirii critice prin dependență și motivație. Ma (2026) adaugă o rută prin [[student-engagement|implicare]] și arată că este selectivă. Într-un sondaj pe 72 de studenți la design după un curs de opt săptămâni, scorul compozit de [[ai-literacy|alfabetizare în IA]] a ajuns la gândirea critică parțial prin implicare, cu o cale indirectă de 0,113 față de o cale directă de 0,285. La nivel de dimensiune, doar *conștientizarea* a trecut în întregime prin implicare; *evaluarea* a avut o cale directă fără una indirectă semnificativă, iar *utilizarea* nu a mișcat niciunul dintre rezultate. Datele sunt auto-raportate dintr-un singur curs mic, ceea ce exclude tratarea căii drept stabilită, dar tiparul arată într-adevăr că ruta depinde de forma de alfabetizare pe care o predă cursul ([[ma-ai-literacy-critical-thinking-design-education-2026|Ma, 2026]]).
 
 Gândirea critică poate acționa și mai devreme, pe ruta spre dependență, iar nu pe consecințele ei. Într-un sondaj pe 1.178 de studenți universitari chinezi, gândirea critică autoevaluată în contextul IA a slăbit asocierea dintre stresul academic și motivația de a descărca munca cognitivă ([[li-academic-stress-ai-dependence-2026|Li și Xu, 2026]]). Asocierea indirectă condiționată cu dependența de IA a scăzut de la 0,138 la scoruri mici de gândire critică la 0,046 la scoruri mari. Măsura a surprins tendințe raportate de a contesta informația IA și de a reflecta asupra raționamentului, iar nu verificarea observată, iar designul transversal lasă secvența netestată.
+
+## Idei greșite frecvente
+
+- **„Un prompt mai bun produce o gândire critică mai bună.”** **Controlul structurat al dialogului, nu un prompt mai bun**, separă un tutor de sofisme de un chatbot de dezbateri: dirijarea fiecărei replici prin **detectarea intenției bazate pe Toulmin** a făcut treaba. Mecanismul este structura interacțiunii, iar nu formularea.
+- **„Folosirea GenAI ridică direct gândirea critică.”** Legătura dintre folosirea GenAI și gândirea critică **autoevaluată** a trecut **aproape în întregime prin [[feedback-literacy|alfabetizarea în feedback]] la GenAI** — la **421 de studenți de licență chinezi**, alfabetizarea în feedback a mediat **71%** din asociere. Alfabetizarea este calea.
+- **„Efectul meta-analitic este uniform.”** În **29 de experimente**, GenAI a ridicat moderat gândirea de ordin superior (**g = 0,609**), cu gândirea critică la **ES = 0,691**. Efectele cumulate moderate peste intervenții eterogene susțin categoria, iar nu un anumit design.

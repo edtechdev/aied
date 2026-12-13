@@ -1,9 +1,9 @@
 ---
 title: Ingineria prompturilor
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:56:00-05:00"
 translation_of: "concepts/prompt-engineering"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
@@ -94,6 +94,9 @@ Ingineria prompturilor este centrală pentru utilizarea eficientă a [[generativ
 
 
 Promptingul arată altfel când sarcina este depanarea. Între viitorii profesori de informatică care lucrau la probleme de programare cu ChatGPT, [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov și colegii]] au găsit practici de prompting variind de la lipirea mesajului de eroare la specificarea cazului care eșuează, a comportamentului așteptat și a ceea ce fusese deja încercat, iar studenții care descriau o strategie de depanare raportau și tipare de performanță mai puternice. Relatările lor despre ce înseamnă promptingul bun erau mai dezvoltate decât practica lor, ceea ce este decalajul pe care ar trebui să îl vizeze un curs de metode: promptul util este o ipoteză despre eroare, nu o cerere pentru răspuns.
+
+Vibe coding-ul — descrierea software-ului în limbaj natural și acceptarea codului generat cu o inspectare limitată — mută munca dezvoltatorului de la scrierea codului la enunțarea intenției și judecarea rezultatului [[aribe-vibe-coding-computing-education-2026|Aribe]]. O revizuire narativă a practicii argumentează că abilitatea pe care o economisește este exact cea care le lipsește cel mai mult începătorilor: să știe ce să specifice și cum să verifice. Propunerile sale de evaluare sunt partea cel mai puțin susținută de dovezi a argumentului.
+
 ## Legături cu concepte mai largi
 
 Ingineria prompturilor se leagă de [[scaffolding|sprijinul de tip schelă]] — prompturile bine proiectate pot sprijini gândirea studentului în loc să o ocolească. Se intersectează cu [[metacognition|metacogniția]] și [[ai-literacy|alfabetizarea în IA]], întrucât promptingul eficient cere înțelegerea atât a capacităților IA, cât și a propriilor obiective de învățare. Cercetarea privind [[cognitive-offloading|descărcarea cognitivă]] leagă direct calitatea promptului de întrebarea dacă utilizarea IA susține sau subminează învățarea.

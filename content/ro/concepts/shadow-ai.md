@@ -1,9 +1,9 @@
 ---
 title: IA din umbră
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T19:08:00-05:00"
 translation_of: "concepts/shadow-ai"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 technology: [generative-ai, llm]
@@ -96,6 +96,14 @@ Personalul de IT și de politică poate transforma aprobarea într-o decizie de 
 
 Șefii de departament pot construi sprijinul colegial care le-a permis unor profesori să-și dezvolte limite și i-a lăsat pe alții fără ele. Decalajul care începe ca o problemă de personal devine o diferență în ceea ce li se cere studenților să facă.
 
+## Resurse conexe
+Trei surse abordează direct IA din umbră și nu pot fi ingerate aici: două studii cu acces închis și un articol de presă de specialitate. Ele sunt legate, nu ingerate, astfel încât nicio afirmație de aici nu se sprijină pe constatările lor.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett și Yang, *Computers in Human Behavior*, articolul 109243, noiembrie 2026. Dovezi din sondaje asupra utilizatorilor recenți de IA la locul de muncă, cu obiceiul având cea mai mare pondere de importanță relativă și plata personală pentru instrumente asociată cu o IA din umbră mai pronunțată.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, februarie 2026. Un argument practic potrivit căruia utilizarea neautorizată semnalează o nevoie nesatisfăcută: profesori care redactează planuri de lecție, cercetători care pornesc GPU-uri în cloud pe cardurile departamentului și personal care lipește date sensibile în instrumente de consum pentru că calea aprobată era mai lentă.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan și colegii, Springer, 2026. PLS-SEM pe 214 angajați din sectorul public, tratând IA din umbră ca mecanismul care leagă condițiile de guvernanță de utilizarea responsabilă.
+
 ## Idei greșite frecvente
 
 **„IA din umbră este doar IT din umbră cu un nume nou.”** Studiul german face distincția: riscurile IT-ului din umbră se atașează de infrastructură, în timp ce riscurile IA din umbră se atașează de conținut, de judecată și de evidența a ceea ce a fost produs.
@@ -107,11 +115,3 @@ Personalul de IT și de politică poate transforma aprobarea într-o decizie de 
 **Studenții ajung la ea altfel.** Grammarly a fost numită de studenții din interviurile de la Liverpool ca instrument de gramatică și lustruire, nu ca [[generative-ai|instrument de IA]], iar raportul notează că mulți studenți s-ar putea să nu știe deloc că un astfel de software încorporează IA, astfel încât o utilizare care declanșează o obligație de [[ai-use-disclosure|declarare]] poate avea loc fără ca cineva să o recunoască drept utilizare de IA. Șapte interviuri și 331 de comentarii libere nu pot dimensiona problema; ele localizează mecanismul, care este o lacună definițională, nu o disimulare. Instrumentul nu fusese niciodată sancționat și nimeni nu a decis să îl ascundă ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **„Formarea de conștientizare rezolvă problema.”** 94% foloseau instrumentele și 54% cunoșteau politica, iar decalajul de 40 de puncte nu s-a închis când oamenilor li s-a spus. Ceea ce îl închide este o alternativă utilizabilă, cu o cale scurtă spre aprobare.
-
-## Resurse conexe
-Trei surse abordează direct IA din umbră și nu pot fi ingerate aici: două studii cu acces închis și un articol de presă de specialitate. Ele sunt legate, nu ingerate, astfel încât nicio afirmație de aici nu se sprijină pe constatările lor.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett și Yang, *Computers in Human Behavior*, articolul 109243, noiembrie 2026. Dovezi din sondaje asupra utilizatorilor recenți de IA la locul de muncă, cu obiceiul având cea mai mare pondere de importanță relativă și plata personală pentru instrumente asociată cu o IA din umbră mai pronunțată.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, februarie 2026. Un argument practic potrivit căruia utilizarea neautorizată semnalează o nevoie nesatisfăcută: profesori care redactează planuri de lecție, cercetători care pornesc GPU-uri în cloud pe cardurile departamentului și personal care lipește date sensibile în instrumente de consum pentru că calea aprobată era mai lentă.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan și colegii, Springer, 2026. PLS-SEM pe 214 angajați din sectorul public, tratând IA din umbră ca mecanismul care leagă condițiile de guvernanță de utilizarea responsabilă.

@@ -1,9 +1,9 @@
 ---
 title: "Modelarea învățăcelului și instruirea adaptivă"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:53:11-05:00"
 translation_of: "concepts/student-modeling"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
@@ -48,6 +48,8 @@ Aceste concepte răspund la „ce știe, ce simte și de ce are nevoie acest în
 Studiul lui [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries & Koprinska (2025)]] ilustrează că reprezentarea fidelă nu cere cea mai complexă familie de modele: un model al studentului de tip arbore de decizie, ușor și intrinsec interpretabil — construit din caracteristici de interacțiune cu conținutul cursului, nu din telemetrie bogată — prezice progresul la nivel de modul în cursuri online de [[cs-education|programare]] la scară mare (85–91% acuratețe) și separă profiluri de [[student-engagement|implicare]] de tip dezangajat în risc, dezangajat dar reușit și performant implicat, sprijinind avertizarea timpurie prin [[learning-analytics|analitica învățării]] la scară.
 
 Un model predictiv al învățăcelului se poate sprijini pe structura înscrierilor, nu pe date de urmărire: TRACE codifică fiecare semestru ca un coș neordonat de cursuri și prezice împreună setul de cursuri și notele, reducând eroarea de predicție a notelor la 0.1339 MAE — cu 46.4% sub un model bazat doar pe note — pe 5,326 de studenți și zece ani ([[trace-course-grade-prediction-2026|Savala (2026)]]).
+
+Setul de caracteristici este el însuși o decizie de modelare, nu un pas de preprocesare. Pe jurnalele de interacțiune cu cursurile ale Open University (28,785 de studenți, 22 de cursuri), reducerea resurselor unui curs la 20 dintr-o medie de 286.91 în etapa finală a ajutat doar atunci când o căutare genetică le-a ales. Un ansamblu de vot cu cinci selectori a căzut cu cel puțin 2% sub linia de referință cu toate resursele în etapele inițială și finală, în timp ce selectorul genetic a depășit această linie de referință cu 5% până la 10%. Ruta genetică a atins, de asemenea, o acuratețe pe patru clase de aproximativ 70% spre finalul unui curs, față de aproximativ 50% la început ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu și Remolar (2026)]]). Două metode de selecție rulate pe aceleași jurnale au produs vederi diferite asupra tipurilor de resurse care contează, așa că caracteristicile unui model al învățăcelului poartă atât ipotezele selectorului, cât și structura cursului.
 
 Modelele studentului pot fi construite și pur din urme comportamentale și tot pot susține adaptarea. [[an-goel-self-directed-modeling-2026|An, Hammock & Goel (2025)]] au derivat trei profiluri de implicare — Observare, Construcție și Explorare — din fluxurile de clicuri a 315 învățăcei online care construiau 822 de modele ecologice în VERA, fără date demografice sau contextuale, și au arătat că aceste profiluri prezic calitatea modelului (Explorarea produce cele mai complexe și diverse modele, în timp ce Observarea este dominată de modele copiate, nu originale). Astfel de caracterizări la nivel de implicare sunt modelele de student cu granulație grosieră pe care stratul de [[adaptive-learning|instruire adaptivă]] le poate consuma pentru a ținti feedbackul.
 

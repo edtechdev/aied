@@ -1,14 +1,14 @@
 ---
 title: Studii universitare de masterat și doctorat
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:56:00-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: "concepts/graduate-education"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -119,6 +119,12 @@ Studiile universitare de masterat și doctorat moștenesc problemele de sector p
 - Decide ce măsoară eseul personal înainte de a decide ce să faci cu IA; dacă autenticitatea contează, evaluează scrierea în condiții pe care candidatul nu le poate delega.
 - Înlocuiește contractele de [[ai-detection|detectare]] cu dovezi de proces: conversații supravegheate, reflecții per persoană și susțineri care îi cer fiecărui candidat să își explice contribuția.
 
+## GenAI în dezvoltarea doctorală
+
+Programele doctorale adoptă GenAI în două direcții deodată — ca instrument de cercetare și ca ceva cu ce doctoranzii trebuie să învețe să predea —, iar un studiu de cercetare-acțiune participativă din 2026, din Cuba, a testat dacă o singură secvență poate servi ambele scopuri. Treizeci și patru de doctoranzi care predau și ei au parcurs un singur model integrat (modelul Dr. I.D.E.A.), în care competențele de cercetare, de competențe digitale asistate de IA și de pedagogie creativă au fost exersate pe aceeași sarcină autentică. Toți cei 34 au integrat GenAI într-un curs, 26 au susținut o reproiectare documentată timp de cel puțin trei săptămâni, iar 25 încă foloseau practica asistată de IA la urmărire ([[idea-model-doctoral-education-genai-2026|Padrón Alvarez și Estrada Molina, 2026]]).
+
+Câștigurile de competență autoevaluate (d = 1.69 până la 2.10) trebuie citite ca schimbare percepută, fără grup de comparație; contribuția durabilă este stratul operațional — categorii de utilizare co-construite, jurnale individuale de utilizare a IA și verificare obligatorie în baze de date indexate.
+
 ## Idei greșite frecvente
 
 - **„Sprijinul decizional bazat pe IA predă judecata clinică.”** Studiul de patologie a măsurat precizia cu adnotările afișate, într-o ordine fixă fără ajutor-apoi-cu ajutor, și a găsit 3.9% dintre diagnosticele corecte inversate. Retenția nu a fost testată.
@@ -128,9 +134,3 @@ Studiile universitare de masterat și doctorat moștenesc problemele de sector p
 - **„IA poate înlocui facilitatorul fără costuri.”** Câștigurile la variante multiple au fost echivalente în învățarea bazată pe probleme condusă de IA, dar gândirea critică și procesul de grup nu au fost, iar doar 15.8% dintre cadrele didactice anchetate scriseseră vreo politică de utilizare a IA.
 
 - **„[[ai-literacy|Alfabetizarea în IA]] la nivel masteral și doctoral înseamnă competență în folosirea instrumentelor.”** Cadrul pentru acest nivel separă fundamentul cognitiv, deprinderile operaționale, gândirea de ordin superior, reflecția metacognitivă și responsabilitatea etică.
-
-## GenAI în dezvoltarea doctorală
-
-Programele doctorale adoptă GenAI în două direcții deodată — ca instrument de cercetare și ca ceva cu ce doctoranzii trebuie să învețe să predea —, iar un studiu de cercetare-acțiune participativă din 2026, din Cuba, a testat dacă o singură secvență poate servi ambele scopuri. Treizeci și patru de doctoranzi care predau și ei au parcurs un singur model integrat (modelul Dr. I.D.E.A.), în care competențele de cercetare, de competențe digitale asistate de IA și de pedagogie creativă au fost exersate pe aceeași sarcină autentică. Toți cei 34 au integrat GenAI într-un curs, 26 au susținut o reproiectare documentată timp de cel puțin trei săptămâni, iar 25 încă foloseau practica asistată de IA la urmărire ([[idea-model-doctoral-education-genai-2026|Padrón Alvarez și Estrada Molina, 2026]]).
-
-Câștigurile de competență autoevaluate (d = 1.69 până la 2.10) trebuie citite ca schimbare percepută, fără grup de comparație; contribuția durabilă este stratul operațional — categorii de utilizare co-construite, jurnale individuale de utilizare a IA și verificare obligatorie în baze de date indexate.

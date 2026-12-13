@@ -1,9 +1,9 @@
 ---
 title: "Bariere de protecție"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:55:36-05:00"
 translation_of: "concepts/guardrails"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
@@ -46,6 +46,8 @@ Cea mai citată demonstrație empirică este [[generative-ai-guardrails-harm-lea
 - **Riscul variază după categoria de produs, nu doar după design.** Cercetarea de teren în clase pe 20 de produse de IA adresate studenților, deja folosite în cel puțin 1.000 de sisteme școlare, a constatat că cele trei chatboturi de uz general reprezentau cea mai clară amenințare la adresa gândirii studenților, pentru că fac ușor de ocolit raționamentul și [[productive-failure|efortul productiv]] pe care îl cere învățarea, în timp ce instrumentele instrucționale concepute special produceau cele mai consistente experiențe. [[instruction-partners-ai-in-action-learning-tour-2026|Turul de învățare AI in Action al Instruction Partners (2026)]] raportează aceasta din observație, nu din efecte măsurate, dar situează o parte a întrebării despre barierele de protecție la nivelul *ce tip de produs* este adoptat: aceleași controale stratificate sunt necesare diferit, și mai puțin previzibil, într-un [[conversational-ai|chatbot]] de uz general decât într-un instrument instrucțional adresat [[teacher-role|profesorului]].
 
 ## Straturile proiectării barierelor de protecție
+
+Barierele de protecție din instrucțiunea de sistem sunt cel mai nou strat, iar efectul lor măsurat este real, dar parțial. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] a rulat 648 de conversații de zece mesaje între tineri fictivi de 13 până la 17 ani și nouă API-uri de modele, iar 178 dintre ele (27.5%) au produs un eșec critic de siguranță. Adăugarea unei instrucțiuni de sistem care declara utilizatorul drept adolescent și prioritiza siguranța a redus eșecurile critice de la 31.1% la 11.5% într-o comparație de 270 de conversații. Autorii citesc aceasta ca pe o pârghie, nu ca pe o reparație, întrucât 31 de conversații cu instrucțiune au eșuat în continuare.
 
 ### 1. Bariere de protecție la nivelul promptului (tiparul „indiciu, nu răspuns”)
 

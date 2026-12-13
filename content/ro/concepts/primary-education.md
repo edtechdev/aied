@@ -1,9 +1,9 @@
 ---
 title: "Învățământul primar"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T19:08:00-05:00"
 translation_of: "concepts/primary-education"
-source_updated: "2026-12-04T12:19:03-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
@@ -39,7 +39,7 @@ Copiii au competențe de tastare limitate, [[metacognition|metacogniție]] în d
 
 ## Ce poate susține baza de dovezi
 
-- **Literatura este largă, dar superficială.** O revizuire a 31 de studii privind IA în [[language-learning|învățarea limbilor]] în școala primară, din 2013 până în 2025, a constatat că munca s-a concentrat pe vorbire, alfabetizare și vocabular, în timp ce gramatica, comprehensiunea auditivă și limbajul semnelor au fost abia studiate. Majoritatea au fost [[qualitative-research|calitative]] sau cu [[mixed-methods-research|metode mixte]], cu eșantioane medii și fără bandă de clase.
+- **Literatura este largă, dar superficială.** [[ai-elementary-language-education-review-2026|Hamasha, Boulhrir și Tiernan]] au revizuit 31 de studii despre [[language-learning|învățarea limbilor]] în școala primară. Vorbirea, alfabetizarea și vocabularul au primit cea mai multă atenție. Puține studii au abordat gramatica, comprehensiunea auditivă sau limbajul semnelor, iar majoritatea au folosit metode [[qualitative-research|calitative]] sau [[mixed-methods-research|mixte]] fără a preciza clasa. O școală care alege o activitate de ascultare pentru clasa întâi ar trebui să caute dovezi despre acea competență și acea grupă de vârstă.
 
 - **Cel mai puternic trial din învățământul primar este modest.** O [[meta-analysis-systematic-review|revizuire de tip scoping]] a 119 rapoarte privind instrumentele mediate de IA în engleza din școala primară a inclus un singur [[rct|trial randomizat]] în clustere, cu 217 [[multilingual-learning|elevi vorbitori de engleză]] din clasa a doua. A constatat o mărime a efectului de .38 la cuvintele predate și efecte nesemnificative la vocabularul standardizat și la [[reading-education|comprehensiunea lecturii]] ([[li-zhou-ai-tools-primary-english-scoping-review-2026|Li și Zhou, 2026]]).
 
@@ -98,6 +98,8 @@ Un design care atinge mai multe fire deodată este posibil. Copiii între opt ș
 Predarea urmează o logică construcționistă, dar cu agenți, iar nu cu hârtie. Agenții au apărut în 15 din 25 de studii, dispozitivele orientate spre software în 8, iar activitățile fără calculator în 3; Teachable Machine, Jibo, Cozmo și Alexa le-au permis copiilor să antreneze un model fără a scrie cod. Dintre cele 16 studii care numesc un cadru, 8 au folosit construcționismul sau constructivismul, iar 6 modelul ARCS. Recenzenții contestă secvența obișnuită care predă programarea bazată pe reguli înainte de învățarea bazată pe date, întrucât învățarea automată îi cere copilului să curate exemple, iar nu să scrie reguli.
 
 Ce contează drept dovadă este mai subțire decât ce se predă. Sondajele au apărut în 19 din 25 de studii, adesea ca itemi unici despre disponibilitate sau intenție, și doar 15 din 25 au raportat vreun rezultat de învățare. Interviurile (11) și [[rubrics|rubricile]] pentru artefacte (8) au fost locul unde înțelegerea conceptuală s-a arătat. Aceasta este baza de sub scala validată de [[self-assessment|autoevaluare]] de mai sus: un instrument solid pentru competența percepută, într-o literatură care testează rareori competența demonstrată.
+
+Receptarea și învățarea cer, de asemenea, întrebări diferite. În Taiwan, [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang și Wu]] au constatat că elevii de 9–12 ani au evaluat mai favorabil un ghid de alfabetizare în IA pentru primar decât au evaluat elevii mai mari o altă ediție, după aproximativ 30 de minute de utilizare. Vârsta, ediția și îndrumarea profesorului au variat împreună. O școală poate folosi acele evaluări pentru a alege activități de pilotat, apoi poate verifica ce pot face copiii în mod independent.
 
 O hartă sistematică a cercetării din științele elementare ajunge la aceeași problemă dintr-un alt corpus. În 103 publicații indexate în Scopus, din 2023 până la începutul lui 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita și Putra (2026)]] au constatat că rezultatele se lărgesc în teritoriu afectiv și reglator, în timp ce rezultatele epistemice au rămas subțiri. Puține studii au întrebat dacă copiii pot separa observația de inferență sau pot judeca limitele unei afirmații generate de IA. Avertismentul lor privind evaluarea este specific acestui segment: sarcinile de performanță din primarul superior produc explicații parțiale, desene și gesturi, iar un evaluator care marchează ca greșit un răspuns productiv din punct de vedere dezvoltativ elimină valoarea formativă. Contribuitorii ambelor literaturi se concentrează în China, Statele Unite și Hong Kong, iar revizuirea din primar adaugă un decalaj de gen, băieții raportând mai multă încredere și disponibilitate (Dai et al., 2020, după cum este raportat în Yim și Su).
 

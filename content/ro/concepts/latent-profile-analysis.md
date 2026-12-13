@@ -1,12 +1,12 @@
 ---
 title: "Analiza profilului latent"
 created: "2026-09-20T12:39:59-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:56:00-05:00"
 type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
 translation_of: "concepts/latent-profile-analysis"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -63,11 +63,12 @@ Nicio singură statistică nu selectează soluția; reținerea este o judecată 
 - **Entropia.** O sinteză a certitudinii clasificării, mai aproape de 1 însemnând o atribuire mai curată. Chen și colegii raportează 0.985 pentru patru profiluri; Acquah și colegii raportează 0.816 pentru cinci profiluri, față de 0.929 pentru patru, și sugerează ei înșiși consolidarea pentru o grupare mai stabilă.
 - **[[explainable-ai|Interpretabilitatea]] și mărimea profilului.** Studiul de profilare a încrederii în IA a păstrat trei clustere, deși indicele Calinski–Harabasz prefera două, pentru că trei erau interpretabile, și notează că un coeficient de siluetă de 0.288 semnalează o separare slabă sau la limită. Chen și colegii avertizează că cel mai mic profil al lor (14.06 la sută din 128 de cazuri) poate fi instabil, iar cel mai mic profil din studiul ghanez cuprinde doar 23 de studenți, pe care autorii propun să îl fuzioneze.
 - **Stabilitatea la reeșantionare.** Stabilitatea bootstrap este verificarea onestă a faptului dacă profilurile ar reapărea într-un eșantion nou: indicele Rand ajustat mediu a fost 0.385 pentru soluția ucraineană cu șase clase, dar 0.989 în 100 de inițializări aleatoare în studiul încrederii în IA — același design nominal, o greutate probatorie foarte diferită.
-- **Testele de raport de verosimilitate bootstrap (BLRT)** și testul Lo–Mendell–Rubin sunt însoțitori standard ai BIC și ai entropiei în literatura mai largă a modelării mixte, dar studiile de profilare examinate nu le raportează. Acolo unde o pagină raportează doar BIC și entropie, tratează numărul de clase ca provizoriu.
+- **Testele de raport de verosimilitate bootstrap (BLRT)** și testul Lo–Mendell–Rubin sunt însoțitori standard ai BIC și ai entropiei în literatura mai largă a modelării mixte, dar studiile de profilare examinate aici le raportează rareori. Acolo unde o pagină raportează doar BIC și entropie, tratează numărul de clase ca provizoriu.
 - Entropia măsoară cât de curat sortează o soluție cazurile, nu cât de mult explică. O analiză a profilului latent al angajamentului a 412 studenți universitari cu [[generative-ai|IA generativă]] a clasificat mai curat la nivel de fațetă decât la nivel de trăsătură — entropie .983 față de .891 — și a returnat aceleași trei profiluri cu ponderi diferite, însă autorii nu raportează nicio validitate predictivă incrementală clară pentru vreun rezultat de angajament. Ei localizează valoarea soluției mai fine în diferențierea și descrierea profilurilor, nu în predicție. Ascuțirea atribuirii și îmbunătățirea predicției sunt realizări separate, și doar a doua justifică preferința pentru un model mai bogat atunci când rezultatul este scopul analizei ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
 
 - **Verificarea raportului de verosimilitate pe care majoritatea studiilor de profilare o omit.** [[ai-attitude-latent-profiles-career-development-2026|Song et al. (2026)]] au reținut patru profiluri (entropie 0.824) din 379 de studenți la afaceri și au raportat decizia Lo–Mendell–Rubin: semnificativă la patru (p = 0.035) și nesemnificativă la cinci (p = 0.376).
 - **Reținere apărată cu soluția rivală și cu un test al raportului de verosimilitate.** [[suria-martinez-academic-self-efficacy-motor-disabilities-2026|Suriá-Martínez et al. (2026)]] raportează că o soluție cu patru profiluri s-a potrivit ceva mai bine celor 102 studenți, dar nu a îmbunătățit semnificativ și a lăsat cea mai mică clasă la 12.7 la sută, astfel încât rețin trei profiluri (entropie .89) în locul modelului cu potrivire numeric mai bună. Raportarea soluției pierdute și a ceea ce a descalificat-o este ceea ce face din numărul de clase reținut o judecată pe care cititorii o pot verifica, iar măsura de utilizare a IA cu 12 itemi, construită special pentru studiu și validată pe un eșantion separat de 85 pe care autorii îl numesc preliminar, marchează cealaltă limită a dovezilor sale.
+- **Un model constrâns poate fi apărat prin reajustarea lui mai liberă.** López-Costa și colegii au raportat valori p BLRT fixate la aceeași limită inferioară pentru soluții adiacente, așa că testul nu a putut separa cinci profiluri de șase ([[lopez-costa-teacher-ai-data-literacy-profiles-2026|López-Costa, Donate-Beby & Amo-Filvà, 2026]]). Soluția lor cu cinci profiluri provine din compararea unei specificații cu covarianță zero (entropie 0.914) cu una mai liberă care s-a potrivit mai bine (BIC −1409.15 față de −1305.93), dar a lăsat opt profesori în cea mai mică clasă. Atribuirile modale au coincis în 83.06% (indicele Rand ajustat 0.554), motiv pentru care două profiluri periferice au rămas provizorii, iar nu stabilite ca tipuri stabile.
 
 Raportează comparațiile, nu doar câștigătorul: o pagină care spune „am reținut cinci profiluri” fără soluția rivală, fără valorile entropiei și fără mărimea celui mai mic profil nu le oferă cititorilor nicio modalitate de a judeca alegerea.
 

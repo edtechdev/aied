@@ -1,9 +1,9 @@
 ---
 title: Învățarea limbilor
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:01:18-05:00"
+updated: "2026-12-12T18:56:00-05:00"
 translation_of: "concepts/language-learning"
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 connected_resources: [mglearn]
@@ -74,6 +74,8 @@ Calitatea designului, nu frecvența utilizării, a purtat efectul motivațional 
 **Instruirea gramaticală cu GenAI funcționează prin revizuire, nu prin comentariu.** Într-un cvasi-experiment de zece săptămâni cu 88 de studenți etiopieni EFL, ciclurile schiță–prompt–reflecție–revizuire au ridicat gramatica (η² = 0.499) și scrierea în ansamblu, iar scorurile de conținut au crescut deși promptul interzicea feedback pe conținut ([[wordofa-genai-grammar-instruction-efl-2026|Wordofa & Abo, 2026]]).
 
 Cursanții care folosesc același chatbot nu își reglează învățarea gramaticii la fel. Într-un modul DeepSeek de 10 săptămâni cu 55 de studenți chinezi de licență EFL, trei profiluri cognitive-motivaționale au produs rețele de strategii diferite: grupul cu încărcare germane ridicată a parcurs un ciclu închis explicit–monitorizare–implicit–feedback, grupul cu încărcare ridicată a oscilat între practică implicită și feedback corectiv, iar un grup mic cu încărcare scăzută a rămas centrat pe planificare ([[zhang-cognitive-motivational-profiles-srll-chatbot-2026|Zhang & Hao, 2026]]). Autorii propun verificări scurte ale dificultății percepute și ale satisfacerii nevoilor pentru a decide care cursanți au nevoie de o rutină de prompturi mai structurată.
+
+O revizuire de tip scoping a 263 de studii indexate SSCI despre agenți de IA pentru învățarea limbilor constată o creștere abruptă a producției după 2023 și o deplasare de la sistemele de dialog și tutorii inteligenți spre agenți generativi, orientați spre feedback [[saputra-jaliliy-ai-agents-language-learning-review-2026|Saputra și Jaliliy]]. Studiile de proiectare și dezvoltare le depășesc pe cele experimentale cu 172 la 99, iar engleza domină limbile studiate, cu 219 înregistrări. Domeniul își documentează instrumentele mai temeinic decât învățarea.
 
 ## Implicații pentru instructorii de limbi
 

@@ -1,9 +1,9 @@
 ---
 title: Metode de cercetare în AIEd
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T18:55:36-05:00"
 translation_of: "concepts/research-methods-aied"
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-education]
@@ -137,7 +137,7 @@ Dincolo de marile familii, cercetătorii folosesc și designuri **[[longitudinal
 Metoda Delphi este o tehnică structurată pentru stabilirea **consensului experților** asupra unei întrebări la care răspunsul nu este încă cunoscut empiric — cel mai des folosită pentru a dezvolta cadre, liste de competențe și definiții asupra cărora practicienii și cercetătorii pot cădea de acord. Într-un studiu Delphi, un panel de experți răspunde la runde succesive de chestionare; după fiecare rundă, un rezumat anonimizat al răspunsurilor grupului este transmis înapoi, iar experții își revizuiesc răspunsurile până când grupul converge asupra unui acord (definit de obicei printr-un prag prestabilit, de exemplu 75%). Este o cale de a construi validitate de construct și consens profesional prin consultare iterativă și anonimizată, nu printr-o singură anchetă sau un vot.
 
 - **Puncte forte:** produce consens dintr-un panel divers de experți fără presiunile de grup în prezență fizică (anonimitatea reduce efectele de dominare); bine adaptată pentru definirea constructelor, competențelor și cadrelor când nu există o măsură validată; rundele iterative le permit experților să rafineze și să convergă; fezabilă acolo unde experimentele complete sau eșantioanele mari sunt nepractice.
-- **Limite:** consensul reflectă judecata experților, nu dovezi empirice — stabilește acord, nu efect; rezultatele depind de [[writing-education|compoziția]] panelului și de pragul (subiectiv) de consens; poate fi lentă pe mai multe runde; judecata unui singur panel poate să nu se generalizeze.
+- **Limite:** consensul reflectă judecata experților, nu dovezi empirice — stabilește acord, nu efect; rezultatele depind de compoziția panelului și de pragul (subiectiv) de consens; poate fi lentă pe mai multe runde; judecata unui singur panel poate să nu se generalizeze.
 - **Exemple:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|studiul cadrului SAIL]] (trei runde, 17 experți, rafinând nivelurile de competență în alfabetizarea în IA), [[hcap-human-centric-ai-pedagogy-framework-2026|studiul cadrului HCAP]] (trei runde, 30 de profesori, definind 25 de competențe ale profesorului IA), [[ai-literacy-heptagon-2026|Heptagonul alfabetizării în IA]] (care a folosit aportul/consensul experților alături de o revizuire ghidată PRISMA) și.
 
 Delphi este adesea combinată cu alte metode — de exemplu, consensul experților poate fi folosit pentru a valida un cadru (ca în SAIL și HCAP) care este apoi testat sau implementat prin cercetare bazată pe design ori prin anchete. Ea stă alături de abordările calitative și de judecată expertă și contribuie la [[educational-measurement|validitatea]] instrumentelor bazate pe cadre.

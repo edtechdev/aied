@@ -1,9 +1,9 @@
 ---
 title: Evaluarea orală
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-12T19:08:00-05:00"
 translation_of: "concepts/oral-assessment"
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T18:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
@@ -42,6 +42,8 @@ ai_assist:
 Evaluarea orală este unul dintre cele mai vechi formate de evaluare și, pentru cea mai mare parte a secolului trecut, unul dintre cele mai puțin la modă: greu de scalat, greu de standardizat, greu de apărat într-un proces de contestație. [[generative-ai|IA generativă]] i-a inversat soarta. Când o lucrare scrisă poate fi produsă la cerere de un model, valoarea evaluativă a artefactului se prăbușește, iar atenția se mută către evaluarea persoanei. Un învățăcel care trebuie să răspundă cu voce tare la o întrebare necunoscută, în timp real, este cel puțin în mod demonstrabil prezent și gândind.
 
 Această inversare este acum vizibilă în întreaga cercetare, dar inegal. Unele lucrări tratează examenul oral ca răspuns de politică la [[academic-integrity|integritatea academică]], altele proiectează un sistem automatizat care să livreze sau să puncteze performanța orală la scară, iar altele întreabă ce poate și ce nu poate arăta vorbirea însăși despre înțelegere. Paginile conectate mai jos nu sunt de acord cu privire la cât de mult dovedesc de fapt examenele orale. Citite împreună, ele susțin o afirmație mai îngustă și mai defendabilă decât cea care li se atribuie de obicei.
+
+Subiectul aici este formatul de evaluare. A-i învăța pe oameni să vorbească bine — repetiție, coaching, proiectarea prezentărilor, dezbatere — este o altă întrebare, cu dovezile ei, și se află pe pagina [[speaking-and-presentation|vorbire și prezentare]]. Unde cele două se întâlnesc este viva: o evaluare orală este și o prestație, iar anxietatea pe care o aduce un student la ea este aceeași anxietate pe care o măsoară studiile despre repetiție.
 
 ## Ce poate certifica o prestație live
 
@@ -100,6 +102,18 @@ Rațiunea de integritate a oralului este și ea limitată în timp: [[corbin-ai-
 - **Plafonul de scală este constrângerea de design.** Într-un atelier cu 73 de educatori din [[cs-education|calculatoare]], evaluarea orală și interactivă a fost raportată ca cea mai puternică dovadă disponibilă a înțelegerii individuale și ca remediul cel mai puțin scalabil. Atenuările descrise de participanți erau distribuirea și eșantionarea: grupuri comune de asistenți didactici, [[peer-assessment|evaluare de către colegi]] ponderată sub un [[summative-assessment|examen final]] și chemarea unui subset rotativ de studenți ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 - **Conversația punctată de mașină devine indulgentă acolo unde intervievatorul oferă schelă.** [[challen-conversational-assessment-chat-exams-2026|Challen și Zilles (2026)]] separă un intervievator orb la [[rubrics|rubrică]] de un evaluator ascuns; o renotare oarbă a 40 de încercări a fost de acord în 35% dintre cazuri și a acordat nota maximă de două ori, acolo unde evaluatorul implementat a acordat-o de 20 de ori.
 - Momentul își are locul în design, nu doar în format. Într-un studiu cu un singur grup, de 15 săptămâni, din anul pregătitor, 54 de studenți la nivel CEFR A2 până la B1 au dezbătut săptămânal și au fost notați pe o [[rubrics|rubrică]] de argumentare orală în patru puncte la săptămâna 1, săptămâna 4 și la final. Doi evaluatori cu kappa Cohen de 0.82 au notat separat patru domenii, câte 162 de observații fiecare, iar domeniile au divergat: claritatea afirmației a urcat de la 2.10 la 2.78, folosirea dovezilor nu a părăsit niciodată banda 2.14–2.20, iar organizarea logică a scăzut de la 2.32 la 2.05. Un oral dat o singură dată eșantionează domeniile care se întâmplă să se miște în acel moment al semestrului ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+## Implicații pentru practică
+
+- **Instructorii.** Decideți ce certifică oralul înainte de a alege un format. O sarcină care le cere studenților să selecteze un răspuns măsoară recunoaștere, nu vorbire reactivă, iar formatul ar trebui să decurgă din construct, nu invers.
+- **Coordonatorii de curs.** Calculați costul de personal înainte de a promite formatul. Douăzeci și opt de ore de contact pe semestru pentru cincisprezece studenți este aritmetica ce ține vivalele rare, iar utilizările IA care ajută sunt cele care taie acel cost — generarea de întrebări pornind de la propria trimitere a fiecărui student, pentru ca lectorul să le revizuiască —, nu cele care judecă.
+- **Examinatorii.** Respectați cele patru condiții de credibilitate când eșantionați: mai mult de un sondor, sesiuni înregistrate și auditabile, o rută de contestație și un certificator care nu a consultat. Eșantionarea unei extrageri din propria lucrare a studentului este defendabilă; acoperirea tuturor nu este accesibilă.
+- **Directorii de program.** Tratați scorurile orale ca pe o problemă de moderare. Concordanța instructor-versus-model de ICC 0.73 la mijlocul semestrului și 0.60 la final nu este o scală pe care o puteți compara între secții fără o verificare.
+- **Dezvoltatorii de personal didactic.** Exersați formatul, în loc să reasigurați despre el. Anxietatea pe care o produce o apărare este socială și evaluativă, așa că condițiile previzibile și încercările de practică fac mai mult decât un memento general că examenul are miză mică.
+
+## Unde dovezile sunt subțiri
+
+Aproape fiecare design de aici este un pilot de un singur curs, cu un eșantion autoselectat, iar formatele diferă atât prin miză, cât și prin tehnologie, ceea ce confundă formatul cu consecința. Niciun studiu nu urmărește studenții dincolo de curs pentru a vedea dacă oralul a schimbat ce puteau face mai târziu și niciunul nu testează două formate contra aceluiași construct cu aceeași cohortă. Părtinirea este catalogată, nu măsurată: provocările după gen, etnie, mediu lingvistic și dizabilitate sunt numite din practică, iar niciun studiu din acest set nu raportează o mărime a efectului pentru vreuna. Cifrele de fiabilitate care există vin dintr-un singur pilot asincron și dintr-un trial vocațional, iar niciunul nu raportează un studiu de generalizare între sarcini, evaluatori și ocazii, care este designul de care ar avea nevoie un scor folosit pentru certificare.
 
 ## Idei greșite frecvente
 
