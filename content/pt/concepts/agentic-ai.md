@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, learnharness, primer, canvas-mcp]
 title: IA agêntica
 created: "2026-08-01T04:07:54-04:00"
-updated: "2026-12-10T18:45:34-05:00"
+updated: "2026-12-13T02:25:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 type: concept
 foundations: [agency, agentic-ai, ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/agentic-ai
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -87,6 +87,8 @@ Onde a [[agentic-ai-education-scoping-review|revisão de escopo de 474 estudos]]
 **Uma escada de responsabilidade é mais útil do que uma lista de capacidades.** Um artigo de ciência do desenho apresenta cinco níveis de agência de IA no ensino superior a distância, de uma ferramenta que o estudante consulta a um sistema que age ao longo de vários passos, e limita cada uma de nove tarefas de ensino pela aposta em jogo, pela verificabilidade do trabalho e por se um erro pode ser desfeito ([[yakhshiboev-generative-ai-agentic-learning-systems-distance-he-2026|Yakhshiboev, 2026]]). Avaliação, proctoring, admissão e progressão permanecem com pessoas em todos os níveis, a delegação é condicional a um ponto de verificação sem assistência, e nenhuma tarefa se situa no nível superior. O esquema responde onde um agente pode agir, não o que um agente consegue fazer.
 
 **O mesmo comportamento agêntico não é percebido da mesma forma entre papéis ou culturas.** Um framework conceitual argumenta que interatividade, autonomia delimitada e adaptabilidade são lidas de forma diferente por professores e aprendizes: os professores pesam a iniciativa contra a autoridade profissional e a centralidade relacional, enquanto os aprendizes a pesam contra autonomia e dependência ([[gupta-crosscultural-agentic-ai-perceptions-2026|Gupta, Raj e Gupta, 2026]]). Ele propõe que distância de poder e normas de autoridade epistêmica ampliam essa lacuna, e gera oito proposições sem testá-las. Para a implantação, um comportamento que soa como parceria para um aprendiz pode soar como deslocamento para um professor, e um endosso de política não resolve nenhuma das duas percepções.
+
+Uma revisão PRISMA de 22 estudos encontra agentes de IA em ambientes de aprendizagem imersiva ocupando quatro papéis — andaimento, orquestração, avaliação e companhia —, geralmente mais de um ao mesmo tempo [[ding-song-ai-agents-immersive-learning-review-2026|Ding e Song]]. Os desafios relatados se concentram no alinhamento entre o papel do agente e a tarefa de aprendizagem, e na latência, na carga física e na integração de plataformas. A revisão mapeia um espaço de desenho, em vez de estimar efeitos.
 
 ## Desenho e avaliação de sistemas agênticos
 

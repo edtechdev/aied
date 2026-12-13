@@ -1,7 +1,7 @@
 ---
 title: "제 강의에 AI 리터러시를 어떻게 통합해야 할까요?"
 created: "2026-08-24T09:50:00-04:00"
-updated: "2026-12-09T22:45:00-05:00"
+updated: "2026-12-13T02:10:16-05:00"
 type: faq
 connected_faqs: [verify-ai-output, how-ai-impacts-students, ai-literacy-evidence]
 connected_podcasts: [friction-is-your-friend]
@@ -93,7 +93,7 @@ ai_assist:
 
 주의 하나에는 숫자가 따라붙습니다. 재설계된 입문 입자물리학 강좌가 연구형 문제에서 생성형 AI를 명시적 파트너로 허용했는데, 도움 없는 필기 시험의 평균은 80점 만점에 20.6점이었고 40점에 도달한 학생은 두 명뿐이었습니다 ([[ai-particle-physics-education-redesign-2026|AI in particle physics education]]). 도움을 받은 수행과 독립적으로 인출 가능한 지식은 별개의 성취입니다. 저자들은 검증을 포함한 AI 리터러시를, 그리고 AI를 베끼는 도구가 아니라 [[teacher-role|교사]]로 다루는 태도를 일찍 가르치면서 전용의 도움 없는 연습을 함께 두라고 주장합니다. 더 완전한 사례는 [[physics-education|물리교육]]에 있습니다.
 
-실제 독자를 위해 학생들이 무언가를 만드는 판본도 있습니다. Burriss 등은 11학년 학생 22명에게 자신들이 겪은 AI [[ethics|윤리]] 문제, 곧 학교 감시, 전자 "복도 통행증", 알고리즘에 의한 [[academic-integrity|표절]] 고발에 관한 공익광고 영상을 제작하게 했습니다. 이 단원은 Critical Posthumanist Literacy와 [[multimodal|복합양식 작문]]에 기대었습니다. 학생들은 해악을 악당 같은 도구가 아니라 인간과 기계의 뒤엉킨 책임에서 나오는 것으로 그렸고, 부정행위 서사를 결함 있는 AI에 과잉 의존하는 어른들 쪽으로 돌려세웠으며, [[agency|주체성]]로 마무리했습니다("해법은 우리 손이 닿는 곳에 있습니다"). 저자들은 [[storytelling-in-education|스토리텔링]]과 협력적 제작을 [[critical-pedagogy|비판적 AI 리터러시 교수법]]의 중심에 두고, 실제 독자를 위해 AI *에 관해* 작문하는 일이 역량 척도로는 볼 수 없는 비판적 능력을 발달시킨다고 주장합니다 ([[burriss-multimodal-composition-critical-ai-literacy-2026|"Young Scholar[s] on the Beat"]]). 그 주장은 학생 22명의 한 단원에서 나온 논변이므로, 효과 크기가 아니라 설계 아이디어로 읽으십시오.
+실제 독자를 위해 학생들이 무언가를 만드는 판본도 있습니다. Burriss 등은 11학년 학생 22명에게 자신들이 겪은 AI [[ethics|윤리]] 문제, 곧 학교 감시, 전자 "복도 통행증", 알고리즘에 의한 [[academic-integrity|표절]] 고발에 관한 공익광고 영상을 제작하게 했습니다. 이 단원은 Critical Posthumanist Literacy와 [[multimodal|복합양식 작문]]에 기대었습니다. 학생들은 해악을 악당 같은 도구가 아니라 인간과 기계의 뒤엉킨 책임에서 나오는 것으로 그렸고, 부정행위 서사를 결함 있는 AI에 과잉 의존하는 어른들 쪽으로 돌려세웠으며, [[agency|주체성]]로 마무리했습니다("해법은 우리 손이 닿는 곳에 있습니다"). 저자들은 [[storytelling-in-education|스토리텔링]]과 협력적 제작을 [[critical-ai-literacy|비판적 AI 리터러시 교수법]]의 중심에 두고, 실제 독자를 위해 AI *에 관해* 작문하는 일이 역량 척도로는 볼 수 없는 비판적 능력을 발달시킨다고 주장합니다 ([[burriss-multimodal-composition-critical-ai-literacy-2026|"Young Scholar[s] on the Beat"]]). 그 주장은 학생 22명의 한 단원에서 나온 논변이므로, 효과 크기가 아니라 설계 아이디어로 읽으십시오.
 
 ## 값싼 곳에서는 사회적으로 하십시오
 

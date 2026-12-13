@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-12-12T15:28:00-05:00"
+updated: "2026-12-13T02:10:16-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-11T13:25:00-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -98,6 +98,8 @@ ai_assist:
 방향을 정하는 것은 도구가 아니라 상호작용 방식입니다. 대학생 533명을 대상으로 한 조사에서 [[davor-ai-supported-learning-higher-order-outcomes-2026|AI 과제 비계]]는 비판적 사고(.185)와 기술적 문제 해결(.170)과 정적으로 연합되었습니다. 같은 모형에서 인지적 외주화는 −.240과 −.312로 반대 방향을 향했습니다. 설계가 횡단적이고 자기보고이므로 이것은 상관입니다. 그래도 이 연구들은 부호가 학생이 도구로 무엇을 하는지에 달려 있음을 가장 분명하게 진술합니다.
 
 두 가지 메커니즘은 열망이 아니라 검증 가능합니다. 각 선택 전에 결과를 가시화하는 것은 외주화를 줄이고 이후 무보조 성공을 높였으며, 이는 결정 자체를 수업으로 바꿉니다. 특정한 요청을 요구하는 것이 다른 하나입니다. [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]는 질문이 너무 모호할 때만 개입하며, 표적화된 [[help-seeking|도움 요청]]을 학생이 필요로 하는 지식 요소와 원하는 비계 유형으로 정의합니다.
+
+누가 이득을 보는가는 얼마나 이득을 보는가와 별개의 질문입니다. AI가 사람들에게 미치는 영향에 관한 여덟 가지 질문에 걸쳐, 영국 AI 안전연구소는 현재의 사용 패턴에서 두 가지 분포적 결과를 예상합니다. 도구를 가속으로 바꾸는 학습자와 그것에 몸을 맡기는 학습자 사이에서 벌어지는 불평등의 확대, 그리고 자격이 어떤 역량을 뜻하는지의 변화입니다([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al., 2026]]). 연구소는 조력자를 거둔 뒤의 효과를 확립된 것으로, 영구적인 기술 상실을 입증되지 않은 것으로 다룹니다. 예상된 두 결과 가운데 어느 것도 집단 수준에서 측정된 적이 없습니다.
 
 여기에는 경고 하나가 해당합니다. [[undergraduate-education|학부]] 전기역학 강좌에서 [[hahn-ai-worked-examples-physics-undergraduate-2026|챗봇이 전달한 지능형 풀이 예시]]는 정적 예시에 비해 학습 이점을 내지 못했고 사용성만 올랐습니다. "AI 지원"은 그 자체로 유효 성분이 아닙니다.
 

@@ -1,7 +1,7 @@
 ---
 title: 幸福感（Well-Being）
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-12T12:23:54-05:00"
+updated: "2026-12-13T02:08:57-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [motivation, social-emotional-learning]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 translation_of: concepts/well-being
-source_updated: "2026-12-11T17:25:00-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-11-18"
     agent: hermes-agent
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*
@@ -51,6 +51,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 ## 幸福感在研究中如何出现
 
 - **[[ai-literacy|AI 素养]]与社会情感学习：** [[sec-ai-literacy-narrative-review-2026|把 SEC 整合进 AI 素养的研究]]主张，培养教育者和学生的情商与幸福感，对在 AI[[sociocultural-learning|中介的学习]]环境中前行至关重要，连接到[[social-emotional-learning|社会情感学习]]和 AI 的情感维度。
+- **多数用户报告没有影响，伤害集中于少数人。** 一项审视 AI 对人的影响的八个问题的综述发现，没有证据表明心理健康存在普遍损害，同时记录了过度使用、对陪伴类应用的情感依赖，以及易受伤害用户中与 AI 相关的精神病性案例（[[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield 等，2026]]）。它的立场是：AI 应当对所有用户安全，而不是对平均用户安全。
 - **AI 焦虑与学生体验：** 关于学生与 AI 互动的研究（如[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|基于 SDT 的研究]]）发现，AI 使用与焦虑、信任和信心交织，学生的幸福感受关于学术诚信、[[creativity|创造力]]和[[cognitive-offloading|过度依赖]]的担忧影响。
 - **焦虑的降低并非一致有益。** 在一项对 35 名大学预科学生的被试内平衡设计中，一个 LLM 增强的对话智能体在[[oral-assessment|口头评估]]中降低了[[self-report-measures|自报]]焦虑（平静感 6.50 对 5.86，p = .028），但作者提醒，中度焦虑可能有促进作用，且未记录任何成绩分数（[[aivaluate-anxiety-assessment-2026|Yusuf、Money 与 Daylamani-Zad（2026）]]）。
 - **考试焦虑被重新分配，而非被消除。** [[mulvenon-test-anxiety-ai-accountability-2026|Mulvenon (2026)]] 主张，随着 [[assessment|评估]] 从偶发性的高风险考试转向持续的、数据驱动的评估，算法问责增加了一套新的压力系统，其机制，即即时性、可见性与数据永久性，把急性考试压力转化为弥漫的、持续的表现警觉，而后者很少被报告。

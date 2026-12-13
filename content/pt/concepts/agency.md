@@ -1,7 +1,7 @@
 ---
 title: Autonomia de quem aprende
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-10T18:45:34-05:00"
+updated: "2026-12-13T02:25:00-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [motivation, self-regulated-learning]
@@ -12,7 +12,7 @@ connected_videos: [critiques-of-ai-in-education]
 audience: [learners]
 confidence: high
 translation_of: concepts/agency
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -157,6 +157,8 @@ Um enquadramento intimamente relacionado é a **autonomia epistêmica relacional
 ## Evidência recente
 
 Um estudo qualitativo de 2026 com 30 professores chineses de EFL acrescenta um relato no nível do episódio: a agência era retida quando os professores mantinham autoridade avaliativa e decisória ao delegar trabalho generativo, e erodida quando aceitavam saída cuja razão não conseguiam justificar. A frequência de uso não previu o padrão; usuários diários descreveram os dois caminhos. O estudo distingue decisões assistidas por IA (o professor consegue explicar a escolha) de decisões lideradas pela IA (a razão acompanha a saída do modelo), o que afina o relato da agência como autoridade e não como independência. Ver [[zu-teacher-autonomy-human-ai-efl-2026]].
+
+Uma codificação de parceria dos relatos de 19 estudantes do ensino superior sobre o trabalho com IA generativa encontrou a interação liderada pelo estudante como dominante: 397 de 602 enunciados descreviam o estudante definindo a tarefa e consultando o modelo, contra 148 em que o modelo liderou e 57 episódios colaborativos [[porat-learner-genai-partnership-2027|Porat et al.]]. Qual padrão aparecia acompanhava mais os requisitos da tarefa do que o estudante, de modo que a liderança sobre o trabalho se movia com a tarefa, e não com a pessoa.
 
 ## Ideias equivocadas comuns
 

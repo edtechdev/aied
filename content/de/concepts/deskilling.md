@@ -1,7 +1,7 @@
 ---
 title: "Dequalifizierung"
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-13T02:09:45-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -10,10 +10,10 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 translation_of: concepts/deskilling
-source_updated: "2026-12-11T13:25:00-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -103,6 +103,8 @@ Behandeln Sie Behauptungen über dauerhaften Verlust als Vorhersagen, bis diese 
 Das Werkzeug setzt die Richtung nicht; der Interaktionsmodus tut es. In einer Befragung von 533 Universitätsstudierenden ging [[davor-ai-supported-learning-higher-order-outcomes-2026|KI-Aufgaben-Scaffolding]] positiv mit kritischem Denken einher (0,185) und mit technischem Problemlösen (0,170). Kognitive Auslagerung in demselben Modell lief in die andere Richtung, bei −0,240 und −0,312. Das Design ist querschnittlich und selbstberichtet, also ist dies eine Korrelation. Es ist dennoch die klarste Aussage in diesen Studien, dass das Vorzeichen davon abhängt, was die studierende Person mit dem Werkzeug tut.
 
 Zwei Mechanismen sind prüfbar statt aspirational. Die Konsequenz vor jeder Entscheidung sichtbar zu machen, senkte die Auslagerung und hob späteren Erfolg ohne Hilfe, was die Entscheidung selbst zur Lektion macht. Eine konkrete Anfrage zu verlangen, ist der andere: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] greift nur ein, wenn eine Frage zu vage ist, und definiert gezielte [[help-seeking|Hilfesuche]] über die Wissenskomponente, die eine studierende Person braucht, und den Typ des Scaffolds, den sie möchte.
+
+Wer gewinnt, ist eine andere Frage als wie viel. Über acht Fragen zur Wirkung von KI auf Menschen hinweg erwartet das britische AI Security Institute zwei distributive Folgen der derzeitigen Nutzungsmuster: eine wachsende Ungleichheit zwischen Studierenden, die das Werkzeug in Beschleunigung verwandeln, und solchen, die sich ihm ergeben, sowie eine Verschiebung dessen, welche Kompetenzen ein Abschluss signalisiert ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al., 2026]]). Den Rückzugseffekt behandelt es als belegt, dauerhaften Fähigkeitsverlust als unbelegt. Keine der beiden erwarteten Folgen ist auf der Ebene einer Kohorte gemessen worden.
 
 Eine Warnung gehört hierher. [[hahn-ai-worked-examples-physics-undergraduate-2026|Ein chatbot-vermitteltes intelligentes ausgearbeitetes Beispiel]] in einem Elektrodynamikkurs im [[undergraduate-education|Bachelorstudium]] erzeugte keinen Lernvorteil gegenüber einem statischen; nur die Usability stieg. „KI-unterstützt“ ist für sich genommen nicht der Wirkstoff.
 

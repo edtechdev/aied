@@ -9,8 +9,8 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
-updated: "2026-12-12T14:23:52-05:00"
-source_updated: "2026-12-11T17:25:00-05:00"
+updated: "2026-12-13T02:10:16-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_of: concepts/well-being
 translation_note: 英語ページの自動翻訳です。母語話者による確認はまだ行われていません。
 contributors:
@@ -25,7 +25,7 @@ ai_assist:
     date: '2026-10-11'
     agent: hermes-agent
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -48,6 +48,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 ## 研究におけるウェルビーイングの現れ
 
 - **[[ai-literacy|AIリテラシー]]と社会情緒的学習：** [[sec-ai-literacy-narrative-review-2026|SECをAIリテラシーに統合する研究]]は、教育者と学生の感情的知性とウェルビーイングを育むことが、AI[[sociocultural-learning|媒介]]学習環境を航走するために不可欠だと論じ、[[social-emotional-learning|社会情緒的学習]]とAIの感情的次元に接続します。
+- **ほとんどのユーザーは効果を報告せず、害は少数に集中します。** AIが人々に与える影響についての八つの問いを扱ったレビューは、精神衛生への大規模な害の証拠を見出さない一方で、過剰な利用、コンパニオンアプリへの感情的依存、脆弱なユーザーにおけるAI関連の精神病の事例を記録しています（[[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al.（2026）]]）。その枠組みは、AIを平均的なユーザーのためではなく、すべてのユーザーのために安全にすべきだというものです。
 
 - **AI不安と学生体験：** AIへの関与に関する研究（例：[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|SDTベースの研究]]）は、AIの利用が不安、信頼、自信と絡み合っており、学生のウェルビーイングが学術的誠実性、[[creativity|創造性]]、[[cognitive-offloading|過度な依存]]についての懸念に影響されることを見出します。
 - **試験不安は取り除かれるのではなく再分配されます。** [[mulvenon-test-anxiety-ai-accountability-2026|Mulvenon(2026)]]は、[[assessment|評価]]が断続的な高利害の試験から継続的でデータに駆動された評価へと移るにつれ、アルゴリズム的な説明責任が新たな圧力の体系を加えると論じます。その機構(即時性、可視性、データの永続性)は、急性の試験ストレスを、ほとんど報告されない拡散した持続的なパフォーマンスへの警戒に変えるのです。

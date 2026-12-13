@@ -10,7 +10,7 @@ confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
 connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:50:00-05:00"
-updated: "2026-12-12T17:10:53-05:00"
+updated: "2026-12-13T02:10:16-05:00"
 translation_of: concepts/deskilling
 source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
@@ -99,7 +99,7 @@ ai_assist:
 
 دو طریقۂ کار آزمائشی ہیں، محض خواہش نہیں۔ ہر انتخاب سے پہلے نتیجے کو نمایاں کرنا بوجھ اتارنا کم کرتا ہے اور بعد میں بغیر مدد کامیابی بڑھاتا ہے، جو فیصلے کو بذاتِ خود سبق بنا دیتا ہے۔ مخصوص درخواست لازمی قرار دینا دوسرا طریقہ ہے: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] صرف اُس وقت مداخلت کرتا ہے جب سوال بہت مبہم ہو، اور ہدف شدہ [[help-seeking|مدد طلب کرنے]] کی تعریف اُس علمی جزو سے کرتا ہے جس کی طالب علم کو ضرورت ہے اور اُس سہارے کی قسم سے جو وہ چاہتا ہے۔
 
-ایک قومی جائزہ دوسری سمت سے اسی نتیجے پر پہنچتا ہے۔ لوگوں پر AI کے اثر سے متعلق آٹھ سوالات میں، برطانیہ کا AI سیکیورٹی انسٹیٹیوٹ پاتا ہے کہ سیکھنے کا خالص اثر اِس پر منحصر ہے کہ اوزار کیسے استعمال ہوتا ہے ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al., 2026]])۔ وہ دو نتائج کی توقع رکھتا ہے: اُن طلبہ کے درمیان بڑھتی عدم مساوات جو اوزار کو تیزی میں بدلتے ہیں اور وہ جو اُس کے آگے ہتھیار ڈال دیتے ہیں، اور اِس بات میں تبدیلی کہ کوئی سند کن قابلیتوں کی علامت ہے۔ وہ واپسی کے اثر کو مستقر اور مستقل مہارت کے نقصان کو غیر ثابت شدہ سمجھتا ہے۔
+کون فائدہ اٹھاتا ہے، یہ کتنا فائدہ اٹھاتا ہے سے الگ سوال ہے۔ لوگوں پر AI کے اثر سے متعلق آٹھ سوالات میں، برطانیہ کا AI سیکیورٹی انسٹیٹیوٹ موجودہ استعمال کے نمونوں سے دو تقسیمی نتائج کی توقع رکھتا ہے: اُن طلبہ کے درمیان بڑھتی عدم مساوات جو اوزار کو تیزی میں بدلتے ہیں اور وہ جو اُس کے آگے ہتھیار ڈال دیتے ہیں، اور اِس بات میں تبدیلی کہ کوئی سند کن قابلیتوں کی علامت ہے ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al., 2026]])۔ وہ معاون کے ہٹا دیے جانے کے اثر کو مستقر اور مستقل مہارت کے نقصان کو غیر ثابت شدہ سمجھتا ہے۔ اِن دونوں متوقع نتائج میں سے کوئی بھی کوہورٹ کی سطح پر نہیں ناپا گیا۔
 
 یہاں ایک تنبیہ بنتی ہے۔ [[hahn-ai-worked-examples-physics-undergraduate-2026|چیٹ بوٹ کے ذریعے دی گئی ذہین حل شدہ مثال]] نے [[undergraduate-education|انڈرگریجویٹ]] برقی حرکیات کے کورس میں کسی ساکن مثال پر کوئی سیکھنے کا فائدہ پیدا نہیں کیا؛ صرف استعمال پذیری بڑھی۔ ”AI کی معاونت“ بذاتِ خود فعال جزو نہیں ہے۔
 

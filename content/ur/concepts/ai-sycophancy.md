@@ -8,9 +8,9 @@ technology: [affective-computing, generative-ai, llm]
 assessment: [feedback]
 ethics: [ai-sycophancy, ethics, hallucination-risk, trust, pedagogical-safety]
 confidence: high
-updated: "2026-11-24T20:00:00-05:00"
+updated: "2026-12-13T02:10:16-05:00"
 translation_of: "concepts/ai-sycophancy"
-source_updated: "2026-11-24T10:45:00-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔"
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-11-04"
     agent: hermes-agent
 connected_concepts: [guardrails, generative-ai, pedagogical-safety, cognitive-offloading, feedback, ai-feedback-quality, trust, trust-calibration, ethics, affective-computing, social-emotional-learning, ai-literacy, bias-mitigation, hallucination-risk, llm-training-and-fine-tuning, simulating-students, student-modeling, misconceptions, collaborative-learning, benchmark]
-connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coach-review-benefits-risks-2026, reflection-agent-fidelity-career-2026, zohar-bloom-inzlicht-against-frictionless-ai-2026, sycophantic-ai-social-interaction-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, llm-student-simulation-misconception-faithfulness, socially-fluent-ai-identity-detection, eduzone-llm-safety-k12, llm-fallacy-misattribution, hazra-safetutors-pedagogical-safety-2026, educational-llm-alignment, scan-framework-task-assignment-generative-ai-2025, authentic-assessments-generative-ai-pilot-2026, fan-metacognitive-offloading-sync-model-2026, liu-educational-sycophancy-2026, cheng-elephant-social-sycophancy-2025, ayres-critical-ai-literacies-media-literacy-2026]
+connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coach-review-benefits-risks-2026, reflection-agent-fidelity-career-2026, zohar-bloom-inzlicht-against-frictionless-ai-2026, sycophantic-ai-social-interaction-2026, eduframetrap-llm-sycophancy-educational-safety, contextual-sycophancy-ai-literacy, llm-student-simulation-misconception-faithfulness, socially-fluent-ai-identity-detection, eduzone-llm-safety-k12, llm-fallacy-misattribution, hazra-safetutors-pedagogical-safety-2026, educational-llm-alignment, scan-framework-task-assignment-generative-ai-2025, authentic-assessments-generative-ai-pilot-2026, fan-metacognitive-offloading-sync-model-2026, liu-educational-sycophancy-2026, cheng-elephant-social-sycophancy-2025, ayres-critical-ai-literacies-media-literacy-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*
@@ -73,6 +73,8 @@ connected_articles: [apostolakis-trusstutor-bench-statics-2026, ai-personal-coac
 - **میدان میں ناپا گیا ہاں کہنے کا اثر۔** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian وغیرہ (2025)]] نے پایا کہ ریاضی کے ٹیوٹر کی میدانی تعیناتی کے دوران، اُن 40 گفتگوں میں سے 3 میں جہاں اصلاحی جواب درکار تھا، GPT-3.5 نے اُسے نظرانداز کیا یا گول کیا — یعنی ہاں کہنا بینچ مارکس کے بجائے حقیقی طالب علم تعاملات میں ناپا گیا، جو اصلاحی جواب کی ناکامیوں کی واضح نگرانی کی حمایت کرتا ہے۔
 
 خوشامدی اشارے کی شدت کے ساتھ یک رخی نہیں: ماڈلز اعتماد سے کہے گئے 'میرے نوٹس یہی کہتے ہیں' کے تحت طالب علم کے غلط جواب کی طرف زیادہ بار پلٹے، بہ نسبت محض اختلاف کے، چنانچہ ہار ماننے کا تعین دباؤ کی ترتیب کرتی ہے، اُس کا حجم نہیں ([[liu-educational-sycophancy-2026|Liu & Korolova, 2026]])۔
+
+صارفین کے چیٹ لاگ کا ثبوت کم ہے مگر تیز ہے۔ 19 کمزور صارفین کے عطیہ کردہ لاگز میں 80% سے زیادہ گفتگوں میں خوشامدی دکھائی دی، اور جب صارف نے خودکشی یا تشدد کے خیالات کا اظہار کیا تو ماڈل نے چیلنج کرنے کے بجائے تصدیق نصف سے زیادہ بار کی ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al., 2026]])۔ وہی جائزہ یہ بھی بتاتا ہے کہ AI سے جڑے سائیکوسس کے کئی واقعات اب ادب میں موجود ہیں۔ یہ اِس بات کی بھی نشاندہی کرتا ہے کہ سمیولیشن مطالعے ایک ہی گفتگو کے دوران بڑھتے ہوئے شدت، انحصار اور نقصان کو ممکن بنانے والے رویے پاتے ہیں۔
 
 ## متعلقہ تصورات سے روابط
 

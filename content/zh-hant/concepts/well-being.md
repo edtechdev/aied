@@ -1,9 +1,9 @@
 ---
 title: 身心福祉
 created: "2026-12-09T04:51:19-05:00"
-updated: "2026-12-12T12:23:40-05:00"
+updated: "2026-12-13T02:08:57-05:00"
 translation_of: "concepts/well-being"
-source_updated: "2026-12-11T17:25:00-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -20,7 +20,7 @@ level: [higher ed]
 confidence: high
 connected_faqs: [how-ai-impacts-students, ai-anxiety-wellbeing]
 connected_concepts: [learners, anxiety-and-stress, student-experience, social-emotional-learning, affective-computing, ethics, motivation, self-regulated-learning, teacher-ai-competency, higher-ed, student-support-and-success]
-connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026]
+connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotional-support-human-connection-2025, zohar-bloom-inzlicht-against-frictionless-ai-2026, zhang-ai-anxiety-academic-motivation-emotion-2026, wu-psychological-adaptation-ai-japanese-learning-2026, yan-conversational-ai-engagement-dependence-synthesis-2026, mindful-llm-math-tutoring-2026, sec-ai-literacy-narrative-review-2026, students-engagement-with-generative-ai-in-academic-learning-a-self-determination, teacher-education-ai-literacy-sdt-2026, genai-motivation-engagement-2026, ai-chatbot-collective-efficacy-collaborative-learning, sovereign-hive-titl-further-education-2026, aivaluate-anxiety-assessment-2026, policy-deficit-ai-sel-2026, culturally-aware-student-stress-chatbot-2026, daoism-ai-education-philosophy-2026, ai-emotional-intelligence-teacher-development-2026, ai-enabled-course-development-first-year-adjustment-2026, ai-connectedness-adolescent-mental-health-2026, perceived-ai-intelligence-medical-students-mental-health-2026, ai-emotion-regulation-sport-exercise-2026, faculty-ai-well-being-social-supports-2026, mulvenon-test-anxiety-ai-accountability-2026, fang-chatbot-psychosocial-extended-use-2025, folk-dunn-chatbot-companionship-loneliness-2026, zeng-ai-adoption-wellbeing-higher-ed-management-2026, al-hroub-gaza-faculty-ai-trauma-underachievement-2026, yang-ai-empowerment-paradox-inverted-u-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -42,6 +42,7 @@ connected_articles: [kayali-ai-literacy-tpack-wellbeing-2026, ai-chatbots-emotio
 ## 身心福祉如何在研究中出現
 
 - **[[ai-literacy|AI 素養]]與社會情緒學習：** [[sec-ai-literacy-narrative-review-2026|把社會情緒能力（SEC）整合進 AI 素養的研究]]主張，培養教育者與學生的情緒智能與身心福祉，是航行於 AI [[sociocultural-learning|中介]]學習環境的必要條件，並連結到[[social-emotional-learning|社會情緒學習]]與 AI 的情感向度。
+- **多數使用者回報沒有影響，傷害集中在少數人身上。** 一項檢視 AI 對人影響之八個問題的回顧發現，沒有證據顯示心理健康存在普遍損害，同時記錄了過度使用、對陪伴型應用程式的情感依賴，以及易受傷害使用者中與 AI 相關的精神病案例（[[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield 等人（2026）]]）。其立場是：AI 應對所有使用者安全，而不是對平均使用者安全。
 - **AI 焦慮與學生經驗：** 關於學生與 AI 互動的研究（例如[[students-engagement-with-generative-ai-in-academic-learning-a-self-determination|以自我決定理論為基礎的研究]]）發現，AI 使用與焦慮、信任與自信交纏，學生的身心福祉受到對學術誠信、[[creativity|創造力]]與[[cognitive-offloading|過度依賴]]之關切的影響。
 - **考試焦慮被重新分配，而不是被移除。** [[mulvenon-test-anxiety-ai-accountability-2026|Mulvenon (2026)]] 主張，當[[assessment|評量]]從偶發性的高利害測驗轉向持續、資料驅動的評量，演算法問責就加上了一套新的壓力系統，其機制——即時性、可見性與資料永久性——把急性的考試壓力轉變成瀰漫、持續且很少被回報的表現警戒。
 - **降低焦慮並非一律有益。** 在一項 35 位準大學生、採對抗平衡的受試者內設計研究中，一個以 LLM 增強的對話代理讓[[self-report-measures|自陳]]焦慮在[[oral-assessment|口試]]期間下降（平靜度 6.50 對 5.86，p = .028），但作者提醒適度焦慮可能具有促進作用，且研究並未記錄成就分數（[[aivaluate-anxiety-assessment-2026|Yusuf, Money and Daylamani-Zad (2026)]]）。

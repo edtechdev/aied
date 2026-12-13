@@ -1,9 +1,9 @@
 ---
 title: 技能退化
 created: "2026-12-09T04:13:18-05:00"
-updated: "2026-12-12T12:20:46-05:00"
+updated: "2026-12-13T02:08:57-05:00"
 translation_of: "concepts/deskilling"
-source_updated: "2026-12-11T13:25:00-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -19,7 +19,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 ---
 *此頁面為英文頁面的機器翻譯，尚未經母語者審閱。*
 
@@ -97,6 +97,8 @@ connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-f
 決定方向的不是工具，而是互動模式。在一項 533 位大學生的調查中，[[davor-ai-supported-learning-higher-order-outcomes-2026|AI 任務鷹架]]與批判性思考（.185）及技術問題解決（.170）呈正相關。同一個模型中的認知卸載則反向而行，分別為 −.240 與 −.312。此設計為橫斷面、自我報告，因此這是相關。但它仍是這批研究中最清楚的陳述：正負號取決於學生怎麼使用工具。
 
 有兩個機制是可檢驗的，而不只是願景。在每次選擇前讓後果可見，降低了卸載並提高了日後無協助的成功，把決策本身變成了課程。要求具體的提問則是另一個：[[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]]只在問題過於模糊時介入，並以學生所需的知識成分與想要的鷹架類型，來界定有針對性的[[help-seeking|求助行為]]。
+
+誰受益與受益多少是兩個不同的問題。在關於 AI 對人影響的八個問題中，英國人工智慧安全研究所（UK AI Security Institute）預期，當前的使用模式會帶來兩項分布性後果：把工具轉化為加速的學生與向工具屈服的學生之間的不平等擴大，以及文憑所標示的勝任力發生轉移（[[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield 等人（2026）]]）。該所把撤走效應視為已經確立，而把永久性技能流失視為尚未證實。這兩項預期後果都尚未在世代層面得到測量。
 
 這裡需要一則提醒。[[hahn-ai-worked-examples-physics-undergraduate-2026|一個由聊天機器人提供的智慧型範例]]，在[[undergraduate-education|大學部]]電動力學課程中，並未比靜態範例帶來任何學習優勢；只有可用性提升。「有 AI 支持」本身並不是有效成分。
 

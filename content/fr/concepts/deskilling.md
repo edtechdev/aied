@@ -8,11 +8,11 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-13T02:09:45-05:00"
 translation_of: concepts/deskilling
-source_updated: "2026-12-11T13:25:00-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -102,6 +102,8 @@ Traitez les affirmations sur une perte permanente comme des prédictions jusqu'�
 L'outil ne fixe pas la direction ; le mode d'interaction le fait. Dans une enquête auprès de 533 étudiants universitaires, l'[[davor-ai-supported-learning-higher-order-outcomes-2026|étayage des tâches par l'IA]] était associé positivement à la pensée critique (0,185) et à la résolution de problèmes techniques (0,170). Le délestage cognitif dans le même modèle allait en sens inverse, à −0,240 et −0,312. Le plan d'étude est transversal et auto-déclaré, si bien qu'il s'agit d'une corrélation. C'est néanmoins l'énoncé le plus clair de ces études : le signe dépend de ce que l'étudiant fait de l'outil.
 
 Deux mécanismes sont testables plutôt qu'aspirationnels. Rendre la conséquence visible avant chaque choix a réduit le délestage et élevé la réussite ultérieure sans aide, ce qui transforme la décision elle-même en leçon. Exiger une demande spécifique est l'autre : [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] n'intervient que lorsqu'une question est trop vague, et définit la [[help-seeking|recherche d'aide]] ciblée par la composante de connaissance dont un étudiant a besoin et le type d'étayage qu'il souhaite.
+
+Qui gagne est une question distincte de combien. À travers huit questions sur l'impact de l'IA sur les personnes, l'AI Security Institute britannique attend deux conséquences distributives des modes d'usage actuels : un creusement des inégalités entre les étudiants qui convertissent l'outil en accélération et ceux qui s'y abandonnent, ainsi qu'un déplacement des compétences qu'un diplôme signale ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al., 2026]]). Il traite l'effet de retrait comme établi et la perte durable de compétence comme non démontrée. Aucune des deux conséquences attendues n'a été mesurée à l'échelle d'une cohorte.
 
 Une mise en garde a sa place ici. [[hahn-ai-worked-examples-physics-undergraduate-2026|Un exemple travaillé intelligent fourni par agent conversationnel]] dans un cours d'[[undergraduate-education|premier cycle]] en électrodynamique n'a produit aucun avantage d'apprentissage sur un exemple statique ; seule l'utilisabilité a augmenté. « Soutenu par l'IA » n'est pas en soi l'ingrédient actif.
 

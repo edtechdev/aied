@@ -1,7 +1,7 @@
 ---
 title: "我应当如何把人工智能素养融入我的课程？"
 created: "2026-09-22T19:48:12-04:00"
-updated: "2026-11-29T04:35:00-05:00"
+updated: "2026-12-13T02:08:57-05:00"
 type: faq
 weight: 86
 foundations: [ai-literacy, cognitive-offloading, learning-design]
@@ -95,7 +95,7 @@ ai_assist:
 
 有一条警示带着数字。一门重新设计的粒子物理导论课允许生成式 AI 作为研究型问题的明确伙伴，而无辅助笔试的平均分是 80 分中的 20.6 分，只有两名学生达到 40 分（[[ai-particle-physics-education-redesign-2026|AI in particle physics education]]）。有辅助的表现与可独立提取的知识是不同的成就。作者主张尽早教授 AI 素养——包括核查、把 AI 当[[teacher-role|教师]]而不是复印机——并同时安排专门的无辅助练习。[[physics-education|物理教育]]有更完整的案例。
 
-还有一种版本，让学生为真实受众做点东西。Burriss 等让 22 名十一年级学生制作视频公益广告，主题是他们亲身经历的 AI [[ethics|伦理]]问题：校园监控、电子“通行证”，以及算法性的[[academic-integrity|抄袭]]指控。该单元借鉴了批判后人文主义素养与[[multimodal|多模态写作]]。学生把伤害描绘为纠缠的人机责任所致，而不是某个邪恶工具；他们把作弊的叙事反转，指向成人对易错 AI 的过度依赖；并以[[agency|能动性]]收尾（“解决办法在我们手中”）。作者把[[storytelling-in-education|叙事]]与协作生产置于[[critical-pedagogy|批判性 AI 素养教学法]]的中心，并主张为真实受众*围绕* AI 进行写作，能发展出能力量表看不见的批判素养（[[burriss-multimodal-composition-critical-ai-literacy-2026|“Young Scholar[s] on the Beat”]]）。这一主张来自一个只有 22 名学生的单元，所以请把它读作设计思路，而不是效应量。
+还有一种版本，让学生为真实受众做点东西。Burriss 等让 22 名十一年级学生制作视频公益广告，主题是他们亲身经历的 AI [[ethics|伦理]]问题：校园监控、电子“通行证”，以及算法性的[[academic-integrity|抄袭]]指控。该单元借鉴了批判后人文主义素养与[[multimodal|多模态写作]]。学生把伤害描绘为纠缠的人机责任所致，而不是某个邪恶工具；他们把作弊的叙事反转，指向成人对易错 AI 的过度依赖；并以[[agency|能动性]]收尾（“解决办法在我们手中”）。作者把[[storytelling-in-education|叙事]]与协作生产置于[[critical-ai-literacy|批判性 AI 素养教学法]]的中心，并主张为真实受众*围绕* AI 进行写作，能发展出能力量表看不见的批判素养（[[burriss-multimodal-composition-critical-ai-literacy-2026|“Young Scholar[s] on the Beat”]]）。这一主张来自一个只有 22 名学生的单元，所以请把它读作设计思路，而不是效应量。
 
 ## 在便宜的地方保持社交性
 

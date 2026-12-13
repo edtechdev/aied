@@ -1,7 +1,7 @@
 ---
 title: "Pérdida de habilidades"
 created: "2026-11-28T18:40:00-05:00"
-updated: "2026-12-12T07:00:00-05:00"
+updated: "2026-12-13T02:09:45-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, learners]
 level: [higher ed, secondary]
 confidence: medium
 connected_concepts: [cognitive-offloading, cognitive-surrender, prior-knowledge, transfer-of-learning, metacognition, mastery-learning, professional-training, lifelong-learning, vocational-education, empathy, evaluative-judgment, automation-bias]
-connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026]
+connected_articles: [akcaoglu-offloading-ladder-experience-2026, metacognitive-feedback-anti-deskilling-offloading-2026, cognitive-washout-ai-skill-decay-2026, diener-incentivizing-learning-ai-assisted-work-2026, ai-teammate-task-distribution-medical-training-2026, shastry-gray-empathy-offloading-2026, chatgpt-programming-performance-retention-ownership-2026, cognitive-commons-ai-expertise-regeneration, favero-critical-ai-tutors-empower-enslave-2025, davor-ai-supported-learning-higher-order-outcomes-2026, helpcoach-ai-help-seeking-scaffolding-2026, hahn-ai-worked-examples-physics-undergraduate-2026, zhao-genai-techno-efficacy-stress-cognitive-crafting-2026, ai-induced-deskilling-medicine-review-2025, vicious-circles-skill-erosion-2023, surgical-trainees-ai-override-2026, summerfield-empirical-evidence-eight-ways-ai-impacting-2026]
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/deskilling
-source_updated: "2026-12-11T13:25:00-05:00"
+source_updated: "2026-12-12T17:12:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 ---
 
@@ -106,6 +106,8 @@ Trate las afirmaciones sobre una pérdida permanente como predicciones hasta que
 La herramienta no fija la dirección; la fija el modo de interacción. En una encuesta a 533 estudiantes universitarios, el [[davor-ai-supported-learning-higher-order-outcomes-2026|andamiaje de tareas con IA]] se asoció positivamente con el pensamiento crítico (0,185) y la resolución técnica de problemas (0,170). La descarga cognitiva en el mismo modelo iba en la dirección contraria, con −0,240 y −0,312. El diseño es transversal y autoinformado, así que esto es una correlación. Sigue siendo la afirmación más clara de estos estudios de que el signo depende de lo que el estudiante hace con la herramienta.
 
 Dos mecanismos son verificables y no solo aspiracionales. Hacer visible la consecuencia antes de cada elección redujo la descarga y elevó el éxito posterior sin ayuda, lo que convierte la propia decisión en la lección. Exigir una petición específica es el otro: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] interviene solo cuando una pregunta es demasiado vaga, y define la [[help-seeking|búsqueda de ayuda]] dirigida por el componente de conocimiento que el estudiante necesita y el tipo de andamiaje que quiere.
+
+Quién gana es una pregunta distinta de cuánto. A lo largo de ocho preguntas sobre el impacto de la IA en las personas, el AI Security Institute del Reino Unido espera dos consecuencias distributivas de los patrones de uso actuales: una mayor desigualdad entre el estudiantado que convierte la herramienta en aceleración y quienes se rinden ante ella, y un desplazamiento de las competencias que señala una credencial ([[summerfield-empirical-evidence-eight-ways-ai-impacting-2026|Summerfield et al., 2026]]). Trata el efecto de retirada como establecido y la pérdida permanente de habilidad como no demostrada. Ninguna de las dos consecuencias esperadas se ha medido a escala de una cohorte.
 
 Aquí corresponde una advertencia. [[hahn-ai-worked-examples-physics-undergraduate-2026|Un ejemplo resuelto inteligente entregado por chatbot]] en un curso de electrodinámica de [[undergraduate-education|grado]] no produjo ninguna ventaja de aprendizaje sobre uno estático; solo subió la usabilidad. «Apoyado por IA» no es por sí mismo el ingrediente activo.
 

@@ -1,7 +1,7 @@
 ---
 title: "我該怎麼把 AI 素養放進我的課程？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T02:08:57-05:00"
 translation_of: "faqs/incorporating-ai-literacy"
 source_updated: "2026-11-20T07:39:42-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
@@ -87,7 +87,7 @@ ai_assist:
 
 有一個警告帶著一個數字。一門重新設計的粒子物理導論課允許生成式 AI 作為研究型問題的明確夥伴，而在沒有輔助的筆試裡，平均分是 80 分中的 20.6 分，只有兩位學生達到 40 分（[[ai-particle-physics-education-redesign-2026|粒子物理教育中的 AI]]）。有輔助的表現與能獨立提取的知識是兩種不同的成就。作者主張要及早教 AI 素養——包括核實，以及把 AI 當成[[teacher-role|老師]]而不是複印機——同時搭配專門的無輔助練習。[[physics-education|物理教育]]有更完整的案例。
 
-還有一種版本，是讓學生為真實的觀眾做出一件作品。Burriss 等人讓 22 位十一年級學生製作影片公益廣告，談他們自己身處其中的 AI [[ethics|倫理]]議題：校園監控、電子「通行證」，以及演算法式的[[academic-integrity|抄襲]]指控。這個單元援引批判後人類主義素養與[[multimodal|多模態寫作]]。學生把傷害描繪成糾纏的人機責任所生，而不是一個邪惡的工具；把作弊的敘事翻轉成大人對有問題的 AI 的過度依賴；最後收在[[agency|能動性]]上（「解法就在我們伸手可及之處」）。作者把[[storytelling-in-education|說故事]]與協作產製放在[[critical-pedagogy|批判性 AI 素養教學法]]的核心，並主張為真實觀眾書寫*關於* AI 的作品，會發展出素養量表看不見的批判能力（[[burriss-multimodal-composition-critical-ai-literacy-2026|〈Young Scholar[s] on the Beat〉]]）。那個主張來自一個 22 人的單元，所以把它讀成一個設計想法，而不是一個效果量。
+還有一種版本，是讓學生為真實的觀眾做出一件作品。Burriss 等人讓 22 位十一年級學生製作影片公益廣告，談他們自己身處其中的 AI [[ethics|倫理]]議題：校園監控、電子「通行證」，以及演算法式的[[academic-integrity|抄襲]]指控。這個單元援引批判後人類主義素養與[[multimodal|多模態寫作]]。學生把傷害描繪成糾纏的人機責任所生，而不是一個邪惡的工具；把作弊的敘事翻轉成大人對有問題的 AI 的過度依賴；最後收在[[agency|能動性]]上（「解法就在我們伸手可及之處」）。作者把[[storytelling-in-education|說故事]]與協作產製放在[[critical-ai-literacy|批判性 AI 素養教學法]]的核心，並主張為真實觀眾書寫*關於* AI 的作品，會發展出素養量表看不見的批判能力（[[burriss-multimodal-composition-critical-ai-literacy-2026|〈Young Scholar[s] on the Beat〉]]）。那個主張來自一個 22 人的單元，所以把它讀成一個設計想法，而不是一個效果量。
 
 ## 在便宜的地方讓它社會化
 
