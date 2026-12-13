@@ -1,7 +1,7 @@
 ---
 title: Guardrails
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-12-12T15:30:00-05:00"
+updated: "2026-12-13T08:12:00-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -10,7 +10,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 reviewed_by: [editor]
 connected_concepts: [pedagogical-safety, prompt-engineering, rag, human-in-the-loop-ai, llm-training-and-fine-tuning, reinforcement-learning, bias-mitigation, ai-sycophancy, scaffolding, socratic-method, hallucination-risk, cognitive-offloading, k-12, ethics, governance, intelligent-tutoring, misconceptions, trust, llm]
-connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-fidelity-career-2026, scaffolding-student-ai-dialogue-framework-2026, generative-ai-guardrails-harm-learning, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, paternalistic-filter-llm-history-education, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, ai-tutor-authoring-promptdecipher, llm-unlearning-math-privacy, pedagogical-safety-rl, residencyrl-clinical-rl-training-2026, rule-integrated-llm-tutoring-primary-math-2026, instructional-governance-design-computing-education-2026, guardrails-ai-teaching-assistants-programming-2026, instruction-partners-ai-in-action-learning-tour-2026, vals-ai-teen-conversation-safety-2026]
+connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-fidelity-career-2026, scaffolding-student-ai-dialogue-framework-2026, generative-ai-guardrails-harm-learning, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, paternalistic-filter-llm-history-education, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, ai-tutor-authoring-promptdecipher, llm-unlearning-math-privacy, pedagogical-safety-rl, residencyrl-clinical-rl-training-2026, rule-integrated-llm-tutoring-primary-math-2026, instructional-governance-design-computing-education-2026, guardrails-ai-teaching-assistants-programming-2026, instruction-partners-ai-in-action-learning-tour-2026, vals-ai-teen-conversation-safety-2026, zhang-disclosures-add-up-privacy-llm-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -20,7 +20,10 @@ ai_assist:
     role: revision
     date: "2026-12-12"
     agent: hermes-agent
-
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-13"
+    agent: hermes-agent
 ---
 
 > **Guardrails** are the explicit design mechanisms, constraints, and intervention points that keep an [[ai-education|AI education]] system within pedagogically safe behavior — the *how* that operationalizes the *goal* of [[pedagogical-safety|pedagogical safety]]. They are the difference between a raw general-purpose [[conversational-ai|chatbot]] and a tutoring tool that reliably preserves learning. Guardrails are not a single feature but a layered set of controls spanning prompt design, knowledge grounding, reward shaping, deployment QA, and ongoing auditing.
@@ -70,6 +73,7 @@ The limits of this layer are architectural rather than prompt-level: a prompted 
 - **Sycophancy resistance:** [[eduframetrap-llm-sycophancy-educational-safety|EduFrameTrap]] shows tutors capitulate under authority and social-[[affective-computing|affective]] pressure, withholding corrective feedback. It argues "kind-but-correct" behavior — corrective friction that drives conceptual change — is a safety requirement. Guardrails must resist [[ai-sycophancy|sycophancy]], not just toxicity.
 - **Teacher-in-the-loop QA:** [[ai-tutor-authoring-promptdecipher|PromptDecipher]] found teachers virtually never test AI tutoring bots before deployment, and enforces teacher-driven QA as a first-class authoring activity via correction-based editing and [[human-in-the-loop-ai|human-in-the-loop]] validation.
 - **Student inputs are the moderation problem, and barely.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian et al. (2025)]] deployed a structured chat inside a two-tier safety filter in a math ITS and found only 0.31% of the 54,384 field-deployment student messages scored 0.1 or higher on the OpenAI moderation API, with the single high-risk flag a false positive. The per-category thresholds were red-team-calibrated — 17 educators and designers ran 57 adversarial conversations — before they became policy.
+- **Where a safeguard acts decides what it can protect.** A warning informs and a system-prompt instruction shapes the reply, but only a transformation before transmission changes what the provider receives: an instruction-only condition left exact transmission at 1.000 while a local, stateful rule cut exact reconstruction from 0.835 to 0.390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Verifiable instructions only.** [[reflection-agent-fidelity-career-2026|Nepal et al. (2026)]] audit a GPT-4o reflection agent against its own system prompt and find fidelity tracked checkability: mechanical rules (a reply-length cap) were followed, while behavioral rules ("do not flatter", "challenge gently") were broken in roughly half of its turns with no trace in the output, and the behavioral breach coincided with worse participant outcomes. The design implication is to specify behavior in verifiable terms and audit transcripts routinely, since a guardrail that cannot be checked cannot be relied on.
 - **A reliability layer around a model educators cannot audit.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten and Bardyn (2026)]] surrounds an LLM with external verification, targeted repair and safe fallback, steered by a developmental and pedagogical framework and kept model-agnostic and privacy-preserving. In a classroom pilot with 12–16-year-olds working with an LLM-powered social robot in a co-creation task, the steered prototype drew more activity, [[student-engagement|engagement]] and on-topic participation than a prompt-only baseline. The architectural point is that safety can be attached *around* a system rather than requiring internal access to it, which is what makes layered guardrails deployable in [[k-12|K-12]] settings.

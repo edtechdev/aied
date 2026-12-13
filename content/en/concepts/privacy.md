@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Privacy
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-06T08:55:00-05:00"
+updated: "2026-12-13T08:12:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -12,11 +12,15 @@ confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 reviewed_by: [editor]
 connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
-connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026]
+connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-06"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-13"
     agent: hermes-agent
 ---
 
@@ -53,6 +57,7 @@ A two-stage verifier lifted precision to 0.8893 where false positives would corr
 - **Privacy is deferred rather than decided.** Twelve interviews with edtech professionals and an audit of 48 platform privacy policies show privacy recognized as important and then postponed across the product lifecycle, with responsibility delegated to cloud providers, policy documents and downstream schools - a pattern that weak privacy feedback keeps invisible, since silence looks like proof of safety ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 - **The proctoring evidence base is thin on ethics.** A review of 80 studies found 35% did not disclose their dataset, 40% evaluated a single model, 30% could not be reproduced and only 25% addressed ethical issues; false positives — flagging normal behavior — remain a core reliability risk ([[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]]).
 - **Chat interfaces leak the conversation itself.** Auditing 42 AI chat platforms, [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] found 21 sending conversation titles to third-party trackers, and the seven education platforms averaged about 367 tracker requests each, with five leaking context.
+- **Disclosure accumulates across turns.** In a synthetic benchmark of six-turn advising conversations, a local safeguard that retained what earlier turns revealed cut exact reconstruction of quasi-identifiers and third-party identities from 0.835 to 0.390 while the meaning of an educational record stayed recoverable at 0.939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Competence and authority fail separately.** A Hypothesis and Theory framework for learner data protection names two contrasting failures: teachers who recognize a privacy problem but lack the authority or an approved alternative to act on it, and institutions that provide safeguarded services while teachers disclose unnecessary information or accept unsupported inferences ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). It treats each decision to collect, transmit, infer or disclose learner data as the unit of analysis, with demonstrated competence and institutional enablement measured separately.
 
