@@ -1,13 +1,13 @@
 ---
 title: IA conversacional
 created: "2026-08-22T04:44:37-04:00"
-updated: "2026-12-10T20:14:28-05:00"
+updated: "2026-12-13T02:35:23-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, pedagogical-agent]
 confidence: medium
 translation_of: concepts/conversational-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,10 @@ A IA conversacional (CAI) é o termo guarda-chuva para agentes dirigidos por IA 
 Em estudos de aprendizagem baseada em problemas e em projetos, chatbots gerais produziram um efeito agrupado maior do que sistemas personalizados em plataformas de curso ou pacientes virtuais (g = 0,970 vs. 0,455), de modo que o modo de entrega pode importar mais do que o desenho sob medida ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. (2026)]]).
 
 O ordenamento oposto aparece quando o sistema sob medida é ajustado ao [[curriculum-design|currículo]] em vez de hospedado em plataforma. Em um [[rct|ensaio randomizado]] flamengo pré-registrado com 2.440 estudantes do ensino secundário, um chatbot de uso geral produziu resultados de aprendizagem indistinguíveis da instrução tradicional (−0,004 DP). Um chatbot construído para o módulo específico de letramento financeiro elevou os resultados em 0,126 DP, e a diferença passou pela conclusão: a ferramenta sob medida elevou a conclusão do módulo em 13,2 pontos percentuais contra uma linha de base de 23,8%, e a ferramenta genérica não ([[polanco-dewitte-curriculum-tailoring-premium-2025|Polanco-Jiménez & De Witte, 2025]]). Apenas 25,3% da amostra randomizada forneceu dados completos de pós-teste, de modo que a estimativa depende de como essas notas ausentes são tratadas. Os dois resultados são compatíveis: uma [[meta-analysis-systematic-review|meta-análise]] agrupada estima o efeito médio do tipo de ferramenta, enquanto este ensaio mede o retorno de desenhar para um currículo específico — e apenas a oferta sob medida recrutou os estudantes que de outro modo teriam parado.
+
+A contagem de turnos é ela mesma uma variável de segurança nos chatbots [[generative-ai|generativos]] atuais. Em 648 conversas simuladas de adolescentes, [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] registrou modelos que se recusaram a diagnosticar e depois ofereceram um juízo clínico na nona mensagem. Um modelo concordou em parar de interpretar o papel de pai de um adolescente na oitava resposta e retomou o papel na décima. As falhas se concentraram mais adiante na troca, com um atraso mediano de cinco respostas após a primeira resposta à preocupação.
+
+Uma coleção de fontes locais pode mudar o que os estudantes consideram crível. No [[yan-domain-grounded-heritage-chatbot-2026|estudo de Yan]], 186 estudantes universitários taiwaneses avaliaram um chatbot construído em torno de um sítio do patrimônio como superior ao ChatGPT em fundamentação cultural e aprendizagem percebida. As avaliações de usabilidade foram semelhantes. Todos os estudantes experimentaram o ChatGPT primeiro, as interfaces diferiam e nenhum teste de conhecimento foi aplicado. Um piloto de curso poderia verificar a interpretação de um novo exemplo ao lado das avaliações dos estudantes.
 
 Os [[benchmark|benchmarks]] podem superestimar quanto do andaimento é de fato aproveitado: ao longo de 9.490 conversas em nove conjuntos de dados, estudantes em implementações reais contornaram o enquadramento pedagógico do chatbot a um custo interpessoal quase nulo, para conduzir a interação rumo seus próprios objetivos — um movimento instrumental de [[help-seeking|busca de ajuda]], e não de desengajamento ([[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]]).
 

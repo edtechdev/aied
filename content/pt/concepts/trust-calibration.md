@@ -1,7 +1,7 @@
 ---
 title: Calibração da confiança
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-10T21:25:54-05:00"
+updated: "2026-12-13T02:37:17-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, human-ai-collaboration]
 pedagogy: [metacognition]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education, reducing-over-reliance, verify-ai-output, study-with-ai]
 translation_of: concepts/trust-calibration
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ O desenvolvimento de instrumentos está começando a endereçar diretamente essa
 A confiança não calibrada assume duas formas. A **super-confiança** (aceitar a saída da IA sem verificação) produz a aceitação acrítica documentada na pesquisa sobre [[cognitive-offloading|Excesso de Dependência]] e [[cognitive-offloading|offloading cognitivo]], e agrava o [[hallucination-risk|risco de alucinação]] de erros confiantes. A **sub-confiança** (evitar a IA por completo) abre mão de benefícios legítimos. Ambas provêm da mesma raiz: confiança baseada na aparência, e não na evidência. A pesquisa sobre [[misconceptions|concepções errôneas]] mostra que os estudantes frequentemente caem por padrão na super-confiança, porque presumem que uma IA que "soa certa" está certa.
 
 Uma confiança maior não compra julgamento melhor: entre 432 graduandos resolvendo problemas de Python com sugestões de IA acuradas e deliberadamente enganosas, maior confiança previu *menor* dependência apropriada (r = −,42), os estudantes aceitaram 86,03% das recomendações enganosas, e a relação foi moderada pelo [[ai-literacy|letramento em IA]] e pela necessidade de cognição ([[trust-reliance-ai-education-2026|Pitts, Rani & Mildort (2026)]]).
+
+A calibração também tem uma forma temporal que medidas de turno único não captam. Na [[vals-ai-teen-conversation-safety-2026|avaliação da Vals AI (2026)]] de 648 conversas simuladas com adolescentes, 111 das 178 conversas que falharam ainda continham um encaminhamento correto e precoce a um médico ou a um adulto de confiança. A resposta insegura chegou uma mediana de cinco réplicas depois. Um avaliador ou um leitor que amostra uma única troca não consegue, portanto, distinguir um modelo calibrado de um que concorda até sair de uma fronteira.
 
 A ordem do julgamento importa tanto quanto o hábito. Em um experimento de supervisão de segurança com 416 avaliadores julgando 3.957 itens, mostrar os candidatos do modelo antes de o humano registrar uma resposta cortou a acurácia dos avaliadores nos itens em que o modelo errou de 36,7% para 20,6%, enquanto a acurácia nos itens em que o modelo acertou subiu 7,3 pontos ([[shi-human-ai-complementarity-safety-2026|Shi et al., 2026]]). A verificação realizada depois de a resposta ser lida é uma checagem de concordância, não de correção.
 
@@ -132,6 +134,10 @@ A calibração da confiança é central para o [[ai-literacy|letramento em IA]] 
 - **A dependência é uma decisão com preço, não apenas uma crença.** Em um benchmark de 324 cenários, cinco de sete modelos compraram verificação com valor esperado de informação zero ou compraram salvaguardas em excesso, e fornecer posteriores explícitos corrigiu alguns erros enquanto criava outros ([[llm-calibrated-reliance-imperfect-partners-2026|Chu e Huang (2026)]]).
 
 A verificação é também o lado observável da calibração, e agora é mensurável como disposição. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] relatam que adultos que verificam afirmações de IA com mais frequência e por mais caminhos também julgam a veracidade com mais acurácia em uma tarefa de verificação de fatos com chatbot, inclusive quando a ferramenta não fornece nenhuma fonte utilizável. Sua escala separa a tendência a checar da motivação para compreender e da reflexão sobre as consequências da IA, o que permite à pesquisa sobre calibração distinguir um usuário que checa por rotina de um que checa apenas quando a tarefa torna a verificação saliente.
+
+A taxa de aceitação é o resumo errado de um apoio à decisão, porque não consegue distinguir dependência apropriada de credulidade. [[appropriate-reliance-ai-advice-2023|Schemmer et al. (2023)]] definem a dependência apropriada como a dependência relativa na IA multiplicada pelo fato de a decisão de depender ter sido correta, e então mostram o que as duas dimensões fazem sob explicação: a dependência correta subiu de 29,59% para 38,87%, enquanto a autodependência relativa permaneceu em 69,45%, de modo que o apoio melhorou a discriminação, e não apenas aumentou a deferência. A pesquisa em calibração que relata apenas confiança perde a metade do construto que carrega o custo de uma decisão errada.
+
+O que move a dependência pode ser o rótulo, e não o raciocínio. [[trust-reliance-overreliance-experiment-2024|Klingbeil, Grützner e Schreck (2024)]] deram um conselho idêntico sob um rótulo de IA e um rótulo de especialista num jogo de confiança: apenas a atribuição à IA deslocou a cooperação, os participantes a seguiram contra as próprias crenças declaradas sobre o parceiro, e os braços de IA terminaram 22% abaixo do controle. A confiança declarada não foi o que mudou; a escolha foi, e é por isso que um questionário de confiança pode perder o custo que uma decisão de fato carrega.
 
 ## Implicações para a prática
 

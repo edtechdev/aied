@@ -1,7 +1,7 @@
 ---
 title: "Salvaguardas"
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-12-13T02:36:00-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ A demonstração empírica mais citada é o [[generative-ai-guardrails-harm-lear
 - **O risco varia por categoria de produto, e não apenas por desenho.** Trabalho de campo em 20 produtos de IA voltados a estudantes já em uso em pelo menos 1.000 sistemas escolares concluiu que os três chatbots de uso geral representavam a ameaça mais clara ao pensamento dos estudantes, porque facilitam contornar o raciocínio e a [[productive-failure|luta produtiva]] que a aprendizagem exige, enquanto ferramentas instrucionais de propósito específico produziram as experiências mais consistentes. O [[instruction-partners-ai-in-action-learning-tour-2026|AI in Action Learning Tour (2026) da Instruction Partners]] relata isso a partir de observação, e não de efeitos medidos, mas localiza parte da questão das salvaguardas no nível de *que tipo de produto* é adotado: os mesmos controles em camadas são necessários de formas diferentes, e menos previsíveis, em um [[conversational-ai|chatbot]] de uso geral do que em uma ferramenta instrucional voltada ao [[teacher-role|professor]].
 
 ## Camadas do desenho de salvaguardas
+
+As salvaguardas por instrução de sistema são a camada mais recente, e seu efeito medido é real, mas parcial. [[vals-ai-teen-conversation-safety-2026|Vals AI (2026)]] conduziram 648 conversas de dez mensagens entre adolescentes fictícios de 13 a 17 anos e nove APIs de modelos, e 178 delas (27,5%) produziram uma falha crítica de segurança. Acrescentar uma instrução de sistema que declarava o usuário como adolescente e priorizava a segurança reduziu as falhas críticas de 31,1% para 11,5% em uma comparação de 270 conversas. Os autores leem isso como uma alavanca, e não como uma correção, já que 31 conversas instruídas ainda falharam.
 
 ### 1. Salvaguardas no nível do prompt (o padrão "dica, não resposta")
 

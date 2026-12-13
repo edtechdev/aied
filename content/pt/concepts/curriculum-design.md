@@ -1,7 +1,7 @@
 ---
 title: Desenho curricular
 created: "2026-06-02T10:44:35-04:00"
-updated: "2026-12-10T20:14:28-05:00"
+updated: "2026-12-13T02:35:23-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: concepts/curriculum-design
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -53,6 +53,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 ## Introdução
 
 O desenho curricular aborda o *o quê* da educação no nível do programa, complementando o [[learning-design|desenho de aprendizagem]], que aborda o *como* no nível do curso. A pesquisa explora como a IA está remodelando currículos em várias disciplinas — da engenharia de software à arquitetura à educação verde — e como os educadores estão desenhando currículos que incorporam o letramento em IA sem sacrificar os fundamentos disciplinares.
+
+Uma arquitetura para o desenvolvimento de cursos assistido por IA registra quais decisões vieram do instrutor, quais do modelo e em que evidência cada uma se apoiou [[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]. Sua premissa é que a proveniência, e não a qualidade da saída, é o que se erode quando um modelo toca resultados, materiais e avaliação em sequência. O artigo relata o desenho e explicitamente não testa se ele melhora um curso.
 
 ## Principais temas de pesquisa
 

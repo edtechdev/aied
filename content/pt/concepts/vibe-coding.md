@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy, vibe-coding-center, agentic-builds, vibe-coded-classroom-examples]
 title: "Vibe coding"
 created: "2026-09-08T01:30:00-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-13T02:37:17-05:00"
 type: concept
 foundations: [agentic-ai, ai-literacy, computational-thinking, human-ai-collaboration, teacher-role]
 technology: [generative-ai, llm, prompt-engineering]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: high
 discipline: [cs education, writing education]
 translation_of: concepts/vibe-coding
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -82,6 +82,8 @@ A promessa de desenvolvimento por usuário final do vibe coding é sobre quem po
 ## Aprendizagem, autonomia e o risco de excesso de dependência
 
 O vibe coding reabre questões centrais sobre o que é aprendido quando a IA automatiza a implementação. Como o usuário não lê o código, ele precisa confiar no comportamento do modelo —, o que faz do vibe coding um caso de alto impacto da tensão entre [[agency|autonomia]] e [[cognitive-offloading|excesso de dependência]] que percorre a programação assistida por IA. Os currículos estão respondendo deslocando-se do ensino da implementação para o ensino de como dirigir, verificar e auditar artefatos gerados por IA (veja [[reshaping-cs-education-genai|remodelar a graduação em ciência da computação]] e [[agentic-ai|engenharia de software agêntica]]). O vibe coding também muda a posição epistêmica de quem aprende: o sucesso depende menos de escrever código que de expressar a intenção com precisão e avaliar o comportamento contra os objetivos, competências mais próximas do [[computational-thinking|pensamento computacional]] e da escrita estruturada que do domínio tradicional da sintaxe.
+
+O que deveria contar como trabalho do estudante quando o objetivo de aprendizagem é a [[physics-education|física]]? Em um preprint conceitual, [[code-to-learn-genai-artifact-construction-2026|Gousopoulos]] propõe que estudantes do ensino médio especifiquem as relações de um modelo, deleguem a geração do código e testem o resultado contra o conhecimento de domínio. Um instrutor poderia avaliar uma previsão, o teste que o estudante escolheu e sua explicação de uma discrepância. Se isso desenvolve compreensão transferível permanece não testado.
 
 Um segundo limite aparece na própria construção: remover a barreira da codificação pode deixar intocado o fardo do diagnóstico. Dois estudos de caso de engenharia tiveram um instrutor construindo [[simulation|simulações]] web funcionais de um sistema de gestão térmica de baterias e de três protocolos ARQ fazendo prompts ao Gemini em linguagem comum em poucas horas ([[caee-vibe-coding-simulation-development-engineering-education-2026|Tarasak et al. (2026)]]). Um erro de pacote duplicado então sobreviveu a prompts repetidos, incluindo um que declarava o comportamento exigido. Ele só foi corrigido quando o instrutor raciocinou a partir do comportamento do protocolo até um intervalo de timeout insuficiente, um parâmetro que a interface nunca expunha. O efeito de nenhuma das simulações sobre a aprendizagem foi mensurado, de modo que o relato estabelece viabilidade, e não eficácia.
 

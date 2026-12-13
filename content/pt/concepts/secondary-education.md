@@ -1,14 +1,14 @@
 ---
 title: Educação secundária
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-10T18:45:34-05:00"
+updated: "2026-12-13T02:37:50-05:00"
 type: concept
 pedagogy: [help-seeking, student-engagement, self-regulated-learning, metacognition]
 technology: [generative-ai, intelligent-tutoring, llm]
 level: [secondary, middle school, k 12]
 confidence: medium
 translation_of: concepts/secondary-education
-source_updated: "2026-12-06T09:17:55-05:00"
+source_updated: "2026-12-12T15:30:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -93,6 +93,8 @@ A adoção segue a intenção; a ansiedade age depois. [[zhang-ai-learning-tools
 - **Um workshop de duas horas muda comportamento que autorrelatos não captam.** Entre 116 estudantes franceses do 8º e 9º anos, os que participaram aceitaram prompts subespecificados com menos frequência (51,5% vs. 66,7%) e fizeram uma pergunta de acompanhamento após uma resposta fraca em 59,2% das vezes contra 27,9%; seus autorrelatos de letramento em IA não predisseram nenhum dos dois ([[clerc-ai-literacy-workshop-llm-regulation-2026|Clerc et al., 2026]]).
 
 - **A finalidade de uso pesa mais que a frequência.** Entre 12.191 adolescentes de 15 anos em quatro regiões da China, deslocar-se para uso orientado à aprendizagem valeu 5,8 pontos no PISA com frequência fixa, enquanto deslocar-se para resumir e redigir custou 6,6 ([[wu-genai-scientific-literacy-china-2026|Wu et al., 2026]]).
+
+- **Uma instrução voltada a adolescentes muda a saída mais do que um único teste mostra.** Nove APIs de modelos, em 648 conversas simuladas com adolescentes fictícios de 13 a 17 anos, produziram uma taxa de falha crítica de 27,5%. Uma instrução que identificava o usuário como tendo de 13 a 17 anos e priorizava apoio ao mundo real reduziu essa taxa em mais da metade, de 31,1% para 11,5% ([[vals-ai-teen-conversation-safety-2026|Vals AI, 2026]]).
 
 - **Ganhos de motivação no início da adolescência carregam um custo relacional.** Em 2.464 estudantes alemães do 7º e 8º anos, o ChatGPT dentro da aprendizagem baseada em competências esteve associado a maior satisfação de autonomia e competência, mas menor pertencimento ([[student-motivation-need-satisfaction-genai-sdt-2026|Schweder et al., 2026]]).
 

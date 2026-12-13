@@ -1,14 +1,14 @@
 ---
 title: Educação de pós-graduação
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-11-29T13:51:48-05:00"
+updated: "2026-12-13T02:39:53-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
 level: [graduate, higher ed]
 confidence: medium
 translation_of: concepts/graduate-education
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -123,6 +123,12 @@ A educação de pós-graduação herda os problemas de todo o setor de integrida
 - Decida o que a redação pessoal mede antes de decidir o que fazer sobre a IA; se a autenticidade importa, avalie a escrita em condições que o candidato não possa delegar.
 - Substitua contratos de [[ai-detection|detecção]] por evidência de processo: conversas supervisionadas, reflexões por pessoa e defesas que peçam a cada candidato explicar sua contribuição.
 
+## GenAI no desenvolvimento doutoral
+
+Os programas de doutorado adotam GenAI em duas direções ao mesmo tempo — como instrumento de pesquisa e como algo com que os candidatos devem aprender a ensinar — e um estudo de pesquisa-ação participativa de 2026 em Cuba testou se uma única sequência pode servir a ambas. Trinta e quatro doutorandos que também ensinam percorreram um único modelo integrado (o modelo Dr. I.D.E.A.) no qual pesquisa, competências digitais e criativo-pedagógicas apoiadas por IA foram exercidas na mesma tarefa autêntica. Todos os 34 integraram GenAI em um curso, 26 sustentaram um redesenho documentado por pelo menos três semanas, e 25 ainda usavam prática apoiada por IA no acompanhamento.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez e Estrada Molina, 2026]])
+
+Os ganhos de competência autorrelatados (d = 1,69 a 2,10) devem ser lidos como mudança percebida sem grupo de comparação; a contribuição durável é a camada operacional — categorias de uso co-construídas, diários de bordo individuais de uso de IA e verificação obrigatória em bases indexadas.
+
 ## Ideias equivocadas comuns
 
 - **"O apoio à decisão por IA ensina julgamento clínico."** O estudo de patologia mediu acurácia com anotações exibidas, em uma ordem fixa sem auxílio e depois assistida, e encontrou 3,9% dos diagnósticos corretos revertidos. A retenção não foi testada.
@@ -132,9 +138,3 @@ A educação de pós-graduação herda os problemas de todo o setor de integrida
 - **"A IA pode substituir o facilitador sem custo."** Os ganhos em múltipla escolha foram equivalentes na aprendizagem baseada em problemas conduzida por IA, mas o pensamento crítico e o processo de grupo não foram, e apenas 15,8% dos docentes pesquisados haviam escrito alguma política de uso de IA.
 
 - **"O letramento em [[ai-literacy|IA]] na pós-graduação significa proficiência com ferramentas."** O framework de pós-graduação separa fundação cognitiva, habilidades operacionais, pensamento de ordem superior, reflexão metacognitiva e responsabilidade ética.
-
-## GenAI no desenvolvimento doutoral
-
-Os programas de doutorado adotam GenAI em duas direções ao mesmo tempo — como instrumento de pesquisa e como algo com que os candidatos devem aprender a ensinar — e um estudo de pesquisa-ação participativa de 2026 em Cuba testou se uma única sequência pode servir a ambas. Trinta e quatro doutorandos que também ensinam percorreram um único modelo integrado (o modelo Dr. I.D.E.A.) no qual pesquisa, competências digitais e criativo-pedagógicas apoiadas por IA foram exercidas na mesma tarefa autêntica. Todos os 34 integraram GenAI em um curso, 26 sustentaram um redesenho documentado por pelo menos três semanas, e 25 ainda usavam prática apoiada por IA no acompanhamento.([[idea-model-doctoral-education-genai-2026|Padrón Alvarez e Estrada Molina, 2026]])
-
-Os ganhos de competência autorrelatados (d = 1,69 a 2,10) devem ser lidos como mudança percebida sem grupo de comparação; a contribuição durável é a camada operacional — categorias de uso co-construídas, diários de bordo individuais de uso de IA e verificação obrigatória em bases indexadas.

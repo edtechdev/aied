@@ -1,7 +1,7 @@
 ---
 title: Analítica de aprendizagem
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-10T20:45:00-05:00"
+updated: "2026-12-13T02:36:00-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [knowledge-tracing, student-modeling, edtech-platform]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-analytics
-source_updated: "2026-12-10T09:15:41-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,7 @@ connected_articles: [radmehr-clicksight-clickstream-learning-strategies-2026, ta
 - **Modelagem de risco federada e explicável entre instituições (2026).** [[villegas-ch-federated-explainable-learning-analytics-2026|Villegas-Ch et al. (2026)]] estendem a modelagem de risco além da previsão de instituição única ao treinar um modelo multitarefa (desempenho + evasão) entre instituições simuladas via aprendizagem federada, de modo que os dados brutos de estudantes nunca deixam cada instituição. Sob heterogeneidade controlada (inclinação de rótulos, desequilíbrio de classes, deriva temporal, ausência estrutural) o modelo preserva a precisão de ordenação (AUC do OULAD 0,918) e ordenações de importância de características estruturalmente estáveis, mas a calibração probabilística deriva — desacoplando o desempenho de ordenação da confiabilidade probabilística. Para sistemas de alerta precoce, isso é um cuidado de que intervenções baseadas em limiar podem precisar de calibração por instituição, e um argumento por avaliar a analítica ao longo de discriminação, calibração, robustez e explicabilidade de uma só vez.
 - **A validação com dados sintéticos é um pré-requisito para a analítica que preserva a privacidade.** Uma verificação estrutural sobre versões sintéticas de quatro turmas anuais de hábitos de estudo (117–120 estudantes ao longo de dezoito semanas) constatou que os descritores de partição concordavam de perto em duas das quatro turmas, enquanto a variação de semana a semana corria 2,6 a 4,9 vezes menor, sem exceção (coeficiente de variação 0,086–0,152 contra 0,399–0,539 para as turmas reais), e apenas 36% dos achados obtidos em dados piloto sintéticos foram confirmados nos dados reais ao longo de vinte e cinco pedidos de validação ([[synthetic-educational-data-structural-fidelity-2026|Inoue & Yasutake (2026)]]).
 - **Analítica de engajamento:** a [[student-engagement|mensuração do engajamento]] e a [[engagement-intensity-learner-modeling|modelagem de intensidade]] quantificam como os estudantes interagem com os sistemas de IA.
+- **O sinal está em uma pequena fatia do catálogo, e o seletor decide qual fatia.** Manter 20 dos 286,91 recursos médios no estágio final de um curso elevou a precisão de resultados em quatro classes de cerca de 50% no início para cerca de 70% no final — mas apenas quando uma busca genética os escolheu. Um conjunto de votação de cinco seletores ficou pelo menos 2% abaixo da linha de base de todos os recursos nos estágios inicial e final. O seletor genético superou essa linha de base em 5% a 10%, e superou o seletor de votação em até 8% ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu e Remolar (2026)]]). Materiais centrais de `oucontent` dominaram ambas as seleções, mas o seletor de votação tirou cerca de metade de suas escolhas deles e usou apenas 10 dos 20 tipos de recurso — então quais recursos "importam" é uma saída do método de seleção, e não uma propriedade do curso.
 - **As taxas de conclusão podem esconder um colapso do engajamento.** Em um ensaio randomizado por grupo em uma [[higher-ed|universidade]], um [[intelligent-tutoring|tutor de IA]] integrado ao curso deixou a entrega de tarefas inalterada enquanto a participação na plataforma caiu acentuadamente — visualizações de página em 0,37 desvios-padrão, dias ativos em 0,51 —, de modo que o sinal analítico que importava era a atividade que a ferramenta deslocou, e não a métrica de conclusão que permaneceu estável ([[liu-course-integrated-ai-tutoring-rct-2026|Liu et al. (2026)]]).
 - **Analítica de feedback:** a [[teaching-feedback-classification-benchmark|classificação de feedback]] e a [[ai-feedback-quality|avaliação de qualidade]] analisam o feedback que os estudantes recebem.
 - **Análise de redes:** a [[misiejuk-cognitive-offloading-prompting-2026|Análise de Redes de Coocorrência]] e a [[epistemic-emotions-collaborative-problem-solving|análise de redes epistêmicas]] revelam padrões de interação.

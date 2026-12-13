@@ -1,12 +1,12 @@
 ---
 title: "Análise de Perfil Latente"
 created: "2026-09-20T12:39:59-04:00"
-updated: "2026-12-10T21:25:54-05:00"
+updated: "2026-12-13T02:36:00-05:00"
 type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
 translation_of: concepts/latent-profile-analysis
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -74,6 +74,8 @@ Nenhuma estatística única seleciona a solução; a retenção é um juízo fei
 - A entropia mede com que clareza uma solução separa os casos, não quanto ela explica. Uma análise de perfil latente do engajamento de 412 estudantes universitários com [[generative-ai|IA generativa]] classificou com mais clareza no nível das facetas do que no nível dos traços — entropia 0,983 contra 0,891 — e retornou os mesmos três perfis com proporções diferentes, porém os autores não relatam validade preditiva incremental clara para nenhum desfecho de engajamento. Eles localizam o valor da solução mais fina na diferenciação e descrição dos perfis, e não na predição. Afinar a atribuição e melhorar a predição são conquistas separadas, e só a segunda justifica preferir um modelo mais rico quando o desfecho é a finalidade da análise ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
 - **A verificação de razão de verossimilhança que este corpus de outra forma omite.** [[ai-attitude-latent-profiles-career-development-2026|Song et al. (2026)]] retiveram quatro perfis (entropia 0,824) de 379 estudantes de negócios e relataram a decisão de Lo–Mendell–Rubin: significativa em quatro (p = 0,035) e não significativa em cinco (p = 0,376).
 - **Retenção defendida com a solução rival e um teste de razão de verossimilhança.** [[suria-martinez-academic-self-efficacy-motor-disabilities-2026|Suriá-Martínez et al. (2026)]] relatam que uma solução de quatro perfis ajustou os 102 estudantes ligeiramente melhor, mas não melhorou significativamente e deixou uma menor classe em 12,7 por cento, de modo que retêm três perfis (entropia ,89) em vez do modelo numericamente melhor ajustado. Relatar a solução perdedora e o que a desqualificou é o que torna a contagem de classes retida um juízo que os leitores podem verificar, e a medida de uso de IA de 12 itens construída para o propósito do estudo — validada em uma amostra separada de 85 que os autores chamam de preliminar — marca a outra fronteira de sua evidência.
+
+- **Um modelo restrito pode ser defendido ao reajustá-lo de forma mais livre.** López-Costa e colegas relataram valores p de BLRT fixados no mesmo limite inferior para soluções adjacentes, de modo que o teste não conseguiu separar cinco perfis de seis ([[lopez-costa-teacher-ai-data-literacy-profiles-2026|López-Costa, Donate-Beby & Amo-Filvà, 2026]]). A solução de cinco perfis deles vem da comparação de uma especificação de covariância zero (entropia 0,914) com uma mais livre que se ajustou melhor (BIC −1409,15 contra −1305,93), mas deixou oito professores em sua menor classe. As atribuições modais concordaram em 83,06% (índice Rand ajustado 0,554), e é por isso que dois perfis periféricos permaneceram provisórios em vez de se fixarem como tipos estáveis.
 
 Relate as comparações, não apenas o vencedor: uma página que diz "retivemos cinco perfis" sem a solução rival, os valores de entropia e o tamanho do menor perfil não dá aos leitores nenhuma forma de julgar a escolha.
 

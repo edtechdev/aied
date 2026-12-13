@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: IA Multimodal
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T21:36:01-05:00"
+updated: "2026-12-13T02:35:23-05:00"
 type: concept
 foundations: [ai-education, ai-literacy]
 technology: [generative-ai, intelligent-tutoring, llm, multimodal]
@@ -11,7 +11,7 @@ discipline: [stem education]
 level: [higher ed]
 confidence: high
 translation_of: concepts/multimodal
-source_updated: "2026-12-09T09:07:00-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ A IA multimodal permite aos aprendizes produzir e se engajar com conteúdo por m
 - A **avaliação multimodal** desloca-se dos ensaios para artefatos que combinam texto, imagem, áudio e vídeo, com educadores usando a IA para [[scaffolding|dar suporte]] à criação e ao feedback, em vez de substituir a própria produção do aprendiz. ([[multimodal-learning-genai|Varga-Atkins, 2026]])
 - **A escolha da modalidade é um julgamento educacional, e não um recipiente.** [[elkington-human-centred-assessment-value-2026|Elkington (2026)]] argumenta que escolher entre formatos escrito, oral, digital e multimodal decide o que se torna possível para quem aprende e visível para quem avalia, e conta a escolha controlada entre modalidades como uma restrição generativa, e não como um detalhe administrativo.
 - **A composição multimodal do aprendiz como suporte ao pensamento crítico carrega um trade-off.** [[lu-ai-multimodal-writing-critical-thinking-2026|Lu et al. (2027)]] mostram que fazer estudantes do fundamental 2 transformarem narrativas escritas em imagens e vídeos curtos gerados por IA apoiou ganhos sustentados em interpretação, análise, avaliação e explicação — mas não em inferência. Como os visuais tornaram explícito o significado da história, os estudantes relataram menor necessidade de inferir significado implícito do texto sozinho; a colaboração entre pares, e não a ferramenta multimodal, restaurou as ocasiões de inferência. O valor da IA multimodal como parceira na construção de significado é, portanto, específico por dimensão e depende de [[learning-design|design instrucional]] que reintroduza deliberadamente o trabalho inferencial e [[self-regulated-learning|autorregulador]] que a externalização pode cortar.
-- **A [[writing-education|composição]] multimodal do aprendiz como letramento crítico em IA.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] analisam anúncios de serviço público em vídeo de 90 segundos a 3 minutos de 22 estudantes do décimo primeiro ano sobre questões de [[ethics|ética]] em IA escolhidas por eles mesmos — vigilância por meio de laptops regulados pela escola e "passes de corredor" eletrônicos, [[privacy|consentimento informado]] e acusação algorítmica punitiva — como [[ai-literacy|letramento crítico em IA]] encenado por meio da composição em imagem em movimento, som, texto e os próprios corpos dos estudantes. Ao longo dos sete filmes, o dano foi retratado como emergente do entrelaçamento humano–máquina em vez de da ferramenta sozinha (um "perseguidor de IA" antropomorfizado foi interpretado por um ator humano em três de sete), e 15 de 18 respostas de fim de unidade disseram que compor mudou sua compreensão da ética em IA. Os autores argumentam que os produtos multimodais tanto *demonstram* quanto *comunicam* competência crítica — artefatos produtivos, reflexões e discurso cívico podem servir como evidência de [[assessment|avaliação]] que a literacia apenas de texto perde estruturalmente em escala.
+- **A [[composition|composição]] multimodal do aprendiz como letramento crítico em IA.** [[burriss-multimodal-composition-critical-ai-literacy-2026|Burriss et al. (2026)]] analisam anúncios de serviço público em vídeo de 90 segundos a 3 minutos de 22 estudantes do décimo primeiro ano sobre questões de [[ethics|ética]] em IA escolhidas por eles mesmos — vigilância por meio de laptops regulados pela escola e "passes de corredor" eletrônicos, [[privacy|consentimento informado]] e acusação algorítmica punitiva — como [[critical-ai-literacy|letramento crítico em IA]] encenado por meio da composição em imagem em movimento, som, texto e os próprios corpos dos estudantes. Ao longo dos sete filmes, o dano foi retratado como emergente do entrelaçamento humano–máquina em vez de da ferramenta sozinha (um "perseguidor de IA" antropomorfizado foi interpretado por um ator humano em três de sete), e 15 de 18 respostas de fim de unidade disseram que compor mudou sua compreensão da ética em IA. Os autores argumentam que os produtos multimodais tanto *demonstram* quanto *comunicam* competência crítica — artefatos produtivos, reflexões e discurso cívico podem servir como evidência de [[assessment|avaliação]] que a literacia apenas de texto perde estruturalmente em escala.
 
 ### 2. A tutoria multimodal e a fronteira de capacidade
 

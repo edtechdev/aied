@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: Simulação
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-10T19:22:51-05:00"
+updated: "2026-12-13T02:37:50-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -94,6 +94,8 @@ A maior parte do trabalho sobre conversa simulada pergunta com que fidelidade um
 O framework viaja como teste, não como catálogo. Três perguntas decidem qualquer função: o que passaria ao agente, se o professor conseguiria corrigir uma falha, e a quem se poderia pedir que assumisse as palavras do agente. Uma função sem resposta à terceira não é candidata. Aplicado à preparação, o teste produz seis veredictos — diagnóstico e logística delegáveis, objetivos declarados parcialmente delegáveis, e o contrato de ficção, a [[pedagogical-safety|segurança psicológica]] e os termos de avaliação recusados. No debriefing, o artigo apresenta três posturas que um agente poderia assumir — especialista, personagem e maiêutica — e relata o modo de falha da maiêutica: um agente construído para ensinar sem nunca responder deixou os estudantes frustrados. É um framework de desenho, não um estudo de resultados. Os autores afirmam que nenhum dado foi coletado para pesquisa, e a implantação relatada é um piloto lido pelas próprias observações do professor.
 
 Se os pacientes simulados alcançam os resultados afetivos para os quais foram construídos é uma questão separada. [[ismail-affective-domain-ai-healthcare-review-2026|Uma revisão do domínio afetivo na educação em saúde apoiada por IA]] constata que a literatura é pequena e que os resultados são em sua maioria confiança [[self-report-measures|autorrelatada]], com poucos estudos medindo a comunicação observada.
+
+Uma revisão narrativa da educação farmacêutica baseada em simulação posiciona a IA generativa como uma camada amplificadora sobre a simulação existente, e não como uma nova modalidade ([[john-currie-pharmacy-simulation-ai-2027|John e Currie]]). Ferramentas preditivas, generativas e agênticas carregam riscos diferentes dentro dessa camada. A evidência da revisão é mais fina justamente onde sua arquitetura é mais elaborada: a transferência do desempenho simulado para o desempenho no trabalho é a premissa do desenho, e não um desfecho demonstrado.
 
 ## Ideias equivocadas comuns
 

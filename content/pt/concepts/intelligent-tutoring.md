@@ -2,7 +2,7 @@
 connected_resources: [deeptutor, openmaic, learnharness, ai-tutor-pro-teaching-assistant-pro]
 title: Tutoria inteligente
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T19:22:51-05:00"
+updated: "2026-12-13T02:36:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors, developing-ai-tutor, training-ai-tutors-to-guide-rather-than-answer, checking-whether-educational-ai-works, making-simulated-students-behave-like-learners]
 type: concept
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ discipline: [stem education]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/intelligent-tutoring
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -196,6 +196,8 @@ A tutoria eficaz exige adaptação contínua: [[zhang-tutormoments-2026|Zhang et
 Dois novos estudos testam quem controla o momento da ajuda, e nenhum encontra uma vitória simples. Num experimento controlado com 90 estudantes, a iniciação proativa do tutor não produziu ganho médio sobre o apoio reativo (crescimento de proficiência em CT de 0,14 vs. 0,13 em pseudocodificação, p = 0,81) e interagiu negativamente com a proficiência inicial (β = −0,48) ([[rai-calibrating-tutor-initiation-2026|Rai et al., 2026]]). Uma política de aprendizagem por reforço que decidia quando os estudantes podiam abrir um LLM pontuou 5,11 num pós-teste sem assistência contra 4,03 com acesso irrestrito (t(71) = 2,51, p = 0,014, d = 0,59) e não diferiu significativamente de nenhum acesso ([[rotter-access-timing-scaffolding-2026|Rotter et al., 2026]]).
 
 **As estimativas de domínio herdam tudo o que o modelo deixa de fora.** O rastreamento de conhecimento bayesiano sobre dois anos de logs do MATHia de 8.549 estudantes acompanhou uma lacuna real na maestria na primeira resposta entre leitores emergentes e não emergentes, 0,687 contra 0,776, e previu aproximadamente a mesma lacuna ([[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al., 2026]]). As métricas agregadas de equidade pareciam brandas, com paridade estatística em −0,077, mas habilidades individuais como aplicar expoentes produziram lacunas de previsão de 26%. O modelo de rastreamento de conhecimento não criou a desvantagem; ele reproduziu uma dificuldade de leitura que nunca modelou, o que já basta para tornar a sequência de prática errada para esses estudantes.
+
+Lições dialógicas geradas com um LLM e uma voz de texto para fala foram apresentadas em três formatos — professor–estudante, estudante–estudante e professor–professor — a 222 estudantes do primeiro ano do ensino médio [[watanabe-dialogue-format-learner-characteristics-2026|Watanabe et al.]]. Interações com características de quem aprende apareceram apenas na motivação; as avaliações de compreensão não diferiram por formato, e nenhuma medida objetiva ou tardia foi tomada. O formato se comporta como uma variável de desenho, e não como uma regra de pareamento.
 
 ## Ideias equivocadas comuns
 

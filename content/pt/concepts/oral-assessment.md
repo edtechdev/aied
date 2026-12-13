@@ -1,7 +1,7 @@
 ---
 title: Avaliação Oral
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-12-10T20:34:00-05:00"
+updated: "2026-12-13T02:39:53-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 foundations: [critical-thinking]
@@ -13,7 +13,7 @@ audience: [instructors, administrators]
 level: [higher ed]
 confidence: medium
 translation_of: concepts/oral-assessment
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T18:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -50,6 +50,8 @@ connected_resources: [code-viva]
 A avaliação oral é um dos formatos de avaliação mais antigos e, durante a maior parte do século passado, um dos menos na moda: difícil de escalar, difícil de padronizar, difícil de defender em um processo de recurso. A [[generative-ai|IA generativa]] reverteu sua sorte. Quando uma submissão escrita pode ser produzida sob demanda por um modelo, o valor avaliativo do artefato desmorona, e a atenção passa para a avaliação da pessoa. Um aprendiz que precisa responder a uma pergunta não familiar em voz alta, em tempo real, está ao menos demonstrativamente presente e pensando.
 
 Essa reversão agora é visível ao longo do corpus de pesquisa, mas de forma desigual. Alguns trabalhos tratam o exame oral como uma resposta de política à [[academic-integrity|integridade acadêmica]], alguns projetam um sistema automatizado para entregar ou pontuar desempenho oral em escala, e alguns perguntam o que a própria fala pode e não pode mostrar sobre a compreensão. As páginas conectadas abaixo discordam sobre quanto os orais de fato provam. Lidas em conjunto, elas apoiam uma afirmação mais estreita e mais defensável do que a habitualmente feita para eles.
+
+O formato de avaliação é o tema aqui. Ensinar pessoas a falar bem — ensaio, coaching, desenho de apresentações, debate — é uma questão diferente, com evidência própria, e fica em [[speaking-and-presentation|fala e apresentação]]. Onde os dois se encontram é a viva: uma avaliação oral também é uma performance, e a ansiedade que um estudante traz para ela é a mesma ansiedade que os estudos de ensaio medem.
 
 ## O que uma performance ao vivo pode certificar
 
@@ -107,7 +109,19 @@ A justificativa de integridade do oral também tem prazo: [[corbin-ai-glasses-we
 
 - **O teto da escala é a restrição de design.** Em um workshop com 73 educadores de [[cs-education|computação]], a avaliação oral e interativa foi relatada como a evidência mais forte disponível de compreensão individual e o remédio menos escalável. As mitigações que os participantes descreveram foram distribuição e amostragem: pools compartilhados de assistentes de ensino, [[peer-assessment|avaliação por pares]] ponderada abaixo de um [[summative-assessment|exame final]], e chamar um subconjunto rotativo de estudantes ([[computing-assessment-genai-workshop-report-2026|Akbar et al., 2026]]).
 - **A conversa pontuada por máquina fica leniente onde o entrevistador dá andaimes.** [[challen-conversational-assessment-chat-exams-2026|Challen e Zilles (2026)]] separaram um entrevistador cego à [[rubrics|rubrica]] de um avaliador oculto; uma recorregação cega de 40 tentativas concordou em 35% e concedeu a nota máxima duas vezes onde o avaliador implantado a deu 20 vezes.
-- O momento pertence ao desenho, e não apenas ao formato. Em um estudo de grupo único de quinze semanas em um ano de fundamentação, 54 estudantes de CEFR A2 a B1 debateram semanalmente e foram avaliados em uma [[rubrics|rubrica]] de argumentação falada de quatro pontos nas semanas 1, 4 e no final. Dois avaliadores com kappa de Cohen de 0,82 pontuaram quatro domínios separadamente, 162 observações cada, e os domínios divergiram: a clareza da tese subiu de 2,10 para 2,78, o uso de evidências nunca saiu da faixa de 2,14 a 2,20, e a organização lógica caiu de 2,32 para 2,05. Um oral aplicado uma única vez amostra quaisquer domínios que estejam se movendo naquele ponto do semestre ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+- O momento pertence ao desenho, e não apenas ao formato. Em um estudo de grupo único de quinze semanas em um ano de fundamentação, 54 estudantes de CEFR A2 a B1 debateram semanalmente e foram avaliados em uma [[rubrics|rubrica]] de argumentação falada de quatro pontos nas semanas 1, 4 e no final. Dois avaliadores com kappa de Cohen de 0,82 pontuaram quatro domínios separadamente, 162 observações cada, e os domínios divergiram: a clareza da tese subiu de 2,10 para 2,78, o uso de evidências nunca saiu da faixa de 2,14 a 2,20, e a organização lógica caiu de 2,32 para 2,05. Um oral aplicado uma única vez amostra quaisquer domínios que estejam se movendo naquele ponto do semestre ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026)]]).
+
+## Implicações para a prática
+
+- **Instrutores.** Decida o que o oral está certificando antes de escolher um formato. Uma tarefa que pede aos estudantes que selecionem uma resposta mede reconhecimento, não fala reativa, e o formato deveria decorrer do construto, e não o contrário.
+- **Coordenadores de curso.** Calcule o custo de pessoal antes de prometer o formato. Vinte e oito horas de contato por semestre para quinze estudantes é a aritmética que mantém as vivas raras, e os usos de IA que ajudam são os que cortam esse custo — gerar perguntas a partir da submissão de cada estudante para um docente revisar —, e não os que julgam.
+- **Examinadores.** Siga as quatro condições de credibilidade ao amostrar: mais de um sondador, sessões gravadas e auditáveis, uma via de recurso e um certificador que não consultou. Amostrar um sorteio do próprio trabalho do estudante é defensável; cobrir tudo não é acessível.
+- **Diretores de programa.** Trate as pontuações orais como um problema de moderação. Uma concordância instrutor-versus-modelo de ICC 0,73 no meio do semestre e 0,60 na final não é uma escala que você possa comparar entre turmas sem uma verificação.
+- **Desenvolvedores de corpo docente.** Ensaie o formato em vez de tranquilizar sobre ele. A ansiedade que uma defesa produz é social e avaliativa, de modo que condições previsíveis e tentativas de prática fazem mais do que um lembrete geral de que o exame vale pouco.
+
+## Onde a evidência é escassa
+
+Quase todo desenho aqui é um piloto de curso único com uma amostra autosselecionada, e os formatos diferem em risco e em tecnologia, o que confunde formato com consequência. Nenhum estudo acompanha os estudantes para além do curso para ver se o oral mudou o que eles conseguiam fazer depois, e nenhum testa dois formatos contra o mesmo construto na mesma coorte. O viés é catalogado, não medido: os desafios por gênero, etnia, origem linguística e deficiência são nomeados a partir da prática, e nenhum estudo deste conjunto relata um tamanho de efeito para qualquer deles. As cifras de confiabilidade que existem vêm de um piloto assíncrono e de um ensaio vocacional, e nenhum dos dois relata um estudo de generalizabilidade entre tarefas, avaliadores e ocasiões, que é o desenho de que uma pontuação usada para certificação precisaria.
 
 ## Ideias equivocadas comuns
 

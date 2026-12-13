@@ -1,7 +1,7 @@
 ---
 title: IA sombra
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-12-10T21:08:53-05:00"
+updated: "2026-12-13T02:39:53-05:00"
 type: concept
 technology: [generative-ai, llm]
 ethics: [privacy, equity-in-ai-education]
@@ -10,7 +10,7 @@ level: [higher ed, k 12]
 discipline: [information technology]
 confidence: high
 translation_of: concepts/shadow-ai
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,15 @@ As equipes de TI e de política podem transformar a aprovação em uma decisão 
 
 Chefes de departamento podem construir o apoio colegial que permitiu a alguns professores desenvolver limites e deixou outros sem eles. A lacuna que começa como pessoal torna-se uma diferença no que se pede aos estudantes que façam.
 
+## Recursos conectados
+
+Três fontes tratam da IA sombra diretamente e não podem ser ingeridas aqui: dois estudos de acesso fechado e um artigo de imprensa especializada. Elas estão linkadas em vez de ingeridas, de modo que nenhuma afirmação aqui se apoia em seus achados.
+
+- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett e Yang, *Computers in Human Behavior*, artigo 109243, novembro de 2026. Evidência de levantamento com usuários recentes de IA no trabalho, com o hábito carregando o maior peso de importância relativa e o pagamento pessoal por ferramentas associado a IA sombra elevada.
+- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, fevereiro de 2026. Um argumento de praticante de que o uso não autorizado relata uma necessidade não atendida: docentes redigindo planos de aula, pesquisadores ativando GPUs na nuvem com cartões departamentais e funcionários colando dados sensíveis em ferramentas de consumo porque o caminho aprovado era mais lento.
+
+- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan e colegas, Springer, 2026. PLS-SEM com 214 funcionários do setor público, tratando a IA sombra como o mecanismo que liga condições de governança ao uso responsável.
+
 ## Ideias equivocadas comuns
 
 **"IA sombra é apenas shadow IT com um nome novo."** O estudo alemão traça a distinção: os riscos de shadow IT se ligam à infraestrutura, enquanto os riscos da IA sombra se ligam ao conteúdo, ao julgamento e ao registro do que foi produzido.
@@ -107,12 +116,3 @@ Chefes de departamento podem construir o apoio colegial que permitiu a alguns pr
 **Os estudantes chegam a isso de outro modo.** O Grammarly foi nomeado por estudantes nas entrevistas de Liverpool como uma ferramenta de gramática e polimento, e não como uma [[generative-ai|ferramenta de IA]], e o relatório observa que muitos estudantes podem nem saber que esse tipo de software incorpora IA, de modo que um uso que aciona uma obrigação de [[ai-use-disclosure|divulgação]] pode acontecer sem que ninguém o reconheça como uso de IA. Sete entrevistas e 331 comentários livres não conseguem dimensionar o problema; eles localizam o mecanismo, que é uma lacuna de definição, e não ocultação. A ferramenta nunca foi sancionada, e ninguém decidiu escondê-la ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 **"Treinamento de conscientização resolve."** 94% usavam as ferramentas e 54% conheciam a política, e a lacuna de 40 pontos não se fechou quando as pessoas foram informadas. O que a fecha é uma alternativa utilizável com um caminho curto até a aprovação.
-
-## Recursos conectados
-
-Três fontes tratam da IA sombra diretamente e não podem ser ingeridas aqui: dois estudos de acesso fechado e um artigo de imprensa especializada. Elas estão linkadas em vez de ingeridas, de modo que nenhuma afirmação aqui se apoia em seus achados.
-
-- [Beyond Curiosity: Habit and Organizational Learning Capability as Predictors of Shadow AI](https://doi.org/10.1016/j.chb.2026.109243) — Lovett e Yang, *Computers in Human Behavior*, artigo 109243, novembro de 2026. Evidência de levantamento com usuários recentes de IA no trabalho, com o hábito carregando o maior peso de importância relativa e o pagamento pessoal por ferramentas associado a IA sombra elevada.
-- [Shadow AI Isn't a Threat: It's a Signal](https://campustechnology.com/articles/2026/02/04/shadow-ai-isnt-a-threat-its-a-signal.aspx) — Damien Eversmann, *Campus Technology*, fevereiro de 2026. Um argumento de praticante de que o uso não autorizado relata uma necessidade não atendida: docentes redigindo planos de aula, pesquisadores ativando GPUs na nuvem com cartões departamentais e funcionários colando dados sensíveis em ferramentas de consumo porque o caminho aprovado era mais lento.
-
-- [Shadow AI, Human Oversight, and Institutional Trust: A Socio-technical Model of Responsible AI Governance in the Public Sector](https://doi.org/10.1007/978-3-032-38498-0_11) — Jonathan e colegas, Springer, 2026. PLS-SEM com 214 funcionários do setor público, tratando a IA sombra como o mecanismo que liga condições de governança ao uso responsável.

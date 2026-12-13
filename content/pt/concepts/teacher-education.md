@@ -1,7 +1,7 @@
 ---
 title: "Formação de professores"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-12-10T20:34:00-05:00"
+updated: "2026-12-13T02:37:17-05:00"
 type: concept
 foundations: [ai-literacy, teacher-role]
 connected_faqs: [faculty-development-ai]
@@ -10,7 +10,7 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 translation_of: concepts/teacher-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -111,6 +111,10 @@ Um achado-chave ao longo da pesquisa em formação de professores é a lacuna en
 Além de conteúdo e crenças, a preparação de professores usa cada vez mais **salas de aula simuladas** para prática prática que escala. O [[educasim-cs1-instructional-practice|EducaSim]] usa agentes de estudantes generativos (com personas, memórias ancoradas na disciplina e um oráculo falante de [[llm|LLM]]-como-juiz) para simular uma seção de pequeno grupo para professores em formação em uma disciplina de CS1 que apoia ~20.000 estudantes. Implantado como ferramenta opcional de preparação ao longo de 254 sessões (média ~16 min), ele fornece prática de dramatização de papéis de baixo custo (\$0,05–\$0,10/sessão) com feedback estruturado pós-sessão (estatísticas de tempo de fala, comportamentos instrucionais identificados por LLM) e prompts de autorreflexão. Isso complementa o paradigma de [[simulating-students|simulação de estudantes]]: quem aprende simulado serve não apenas à avaliação, mas à preparação docente experiencial e de alta frequência, especialmente para cursos online massivos em que o coaching ao vivo não consegue escalar. Uma instância específica de disciplina é o **Student GPT** ([[zhuang-zhang-chatgpt-math-teacher-education-2026|Zhuang & Zhang 2025]]), um chatbot ChatGPT personalizado que dramatiza o papel de um estudante do ensino fundamental que sustenta concepções errôneas comuns de raciocínio de razões; futuros professores de matemática do ensino médio praticaram diagnosticar e remediar essas concepções errôneas em interações personalizadas e de baixo risco dentro de uma disciplina de métodos, mostrando como a dramatização de papéis leve com [[generative-ai|IA generativa]] pode apoiar o ensino baseado na prática.
 
 37 futuros professores de matemática e ciências do ensino médio ensaiaram com [[simulating-students|agentes virtuais de estudantes]] capazes de mudar do papel de estudante para o de coanalista, ao longo de duas sessões de cerca de duas horas num mundo multijogador. Num teste de conhecimentos e competências de 10 itens baseado em cenários, ganharam modestamente, t(35) = 2,40, d = 0,40; na [[self-efficacy|autoeficácia]] docente, ganharam d = 0,74. Não houve condição de comparação. O número maior pertence à confiança, de modo que um programa que o lesse como preparação estaria contando o desfecho mais fácil ([[ke-role-fluid-ai-partnership-skills-2026|Ke et al., 2026]]).
+
+Um segundo estudo localiza a razão no desenho da preparação, e não na medida. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] mapearam um módulo de cinco semanas de pensamento computacional com atividades de IA contra o SQD2: 39 futuros professores dos anos iniciais tiveram exploração repetida de ferramentas de IA, discussão reflexiva e desenho colaborativo, mas nenhuma atividade em que ensinassem IA a crianças ou vissem respostas de aprendizes. A autoeficácia no ensino de IA pessoal subiu de 22,08 para 31,56 numa escala de nove itens, enquanto ambas as subescalas de expectativa de resultado se moveram menos de um ponto e nenhuma foi significativa. A leitura dos autores é que a confiança cresce onde o módulo forneceu experiência, e que a expectativa de resultado — a crença de que ensinar muda o que os estudantes aprendem — exige a parte do ciclo que o módulo deixou de fora.
+
+Uma metodologia Q com 42 professores em exercício produziu três pontos de vista sobre quem deve decidir quando a IA generativa entra no desenho instrucional ([[ozmen-teacher-pedagogical-decisions-genai-2026|Özmen]]). Dois mantêm a autoridade humana ao mesmo tempo que aceitam a delegação de tarefas delimitadas; um trata a IA como primeira agente na execução sem ceder a decisão final. Todos os três rejeitaram a ideia de que avaliar é trabalho barato, que é o que boa parte da política de avaliação pressupõe implicitamente.
 
 ## Implicações para formadores de professores
 

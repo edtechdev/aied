@@ -1,7 +1,7 @@
 ---
 title: Métodos de pesquisa em AIED
 created: "2026-08-13T05:48:37-04:00"
-updated: "2026-12-10T20:14:28-05:00"
+updated: "2026-12-13T02:35:23-05:00"
 type: concept
 foundations: [ai-education]
 assessment: [educational-measurement]
@@ -12,7 +12,7 @@ confidence: high
 connected_faqs: [research-gaps-aied, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, rct, research-methods-aied]
 translation_of: concepts/research-methods-aied
-source_updated: "2026-11-30T13:51:58-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -144,7 +144,7 @@ Além das grandes famílias, os pesquisadores também usam desenhos **[[longitud
 O método Delphi é uma técnica estruturada para estabelecer **consenso de especialistas** sobre uma questão cuja resposta ainda não é conhecida empiricamente — usado na base de conhecimento mais frequentemente para desenvolver frameworks, listas de competências e definições sobre as quais praticantes e pesquisadores podem concordar. Em um estudo Delphi, um painel de especialistas responde a rodadas sucessivas de questionários; após cada rodada, um resumo anonimizado das respostas do grupo é devolvido, e os especialistas revisam suas respostas até o grupo convergir para um acordo (tipicamente definido por um limiar preestabelecido, por exemplo, 75%). É uma forma de construir validade de construto e consenso profissional por meio de consulta iterativa e anonimizada, em vez de uma única pesquisa ou votação.
 
 - **Forças:** produz consenso a partir de um painel diverso de especialistas sem as pressões de grupo presenciais (o anonimato reduz os efeitos de dominância); bem adequado a definir construtos, competências e frameworks quando não existe uma medida validada; rodadas iterativas permitem aos especialistas refinar e convergir; viável onde experimentos completos ou amostras grandes são impraticáveis.
-- **Limitações:** o consenso reflete o juízo de especialistas, e não a evidência empírica — ele estabelece acordo, e não efeito; os resultados dependem da [[writing-education|composição]] do painel e do limiar de consenso (subjetivo); pode ser lento ao longo de múltiplas rodadas; o juízo de um único painel pode não generalizar.
+- **Limitações:** o consenso reflete o juízo de especialistas, e não a evidência empírica — ele estabelece acordo, e não efeito; os resultados dependem da composição do painel e do limiar de consenso (subjetivo); pode ser lento ao longo de múltiplas rodadas; o juízo de um único painel pode não generalizar.
 - **Exemplares:** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|o estudo do framework SAIL]] (três rodadas, 17 especialistas, refinando os níveis de competência em letramento em IA), [[hcap-human-centric-ai-pedagogy-framework-2026|o estudo do framework HCAP]] (três rodadas, 30 professores, definindo 25 competências de professor em IA), [[ai-literacy-heptagon-2026|o Heptágono do Letramento em IA]] (que usou insumo/consenso de especialistas ao lado de uma revisão guiada pela PRISMA), e.
 
 O Delphi é frequentemente combinado com outros métodos — por exemplo, o consenso de especialistas pode ser usado para validar um framework (como no SAIL e no HCAP) que depois é testado ou implementado por estudos de pesquisa ou baseados em design. Ele fica ao lado das abordagens qualitativas e de juízo de especialistas e contribui para a [[educational-measurement|validade]] dos instrumentos baseados em framework.

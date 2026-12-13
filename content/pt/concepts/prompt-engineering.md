@@ -1,7 +1,7 @@
 ---
 title: Engenharia de prompts
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-10T21:08:53-05:00"
+updated: "2026-12-13T02:37:50-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning, training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy]
@@ -12,7 +12,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [eduprompts, matt-pocock-skills, pedagogical-promptbook, writing-rhetoric-studies-in-the-loop, elearning-prompt-library]
 translation_of: concepts/prompt-engineering
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -93,6 +93,8 @@ A engenharia de prompts é central para o uso eficaz de [[generative-ai|IA gener
 - Na geração de imagens, a frase é apenas metade da entrada. Uma imagem-base, mais um ajuste de quão fortemente ela restringe o produto, carrega uma intenção que um prompt não consegue: em uma [[design-education|competição de arquitetura]] de três dias para 20 estudantes, os parâmetros do Midjourney e as imagens-base foram ensinados no segundo dia, e os estudantes então alimentaram seus próprios esboços como semente. Apenas a redação deixa relações espaciais e programáticas opcionais; o desenho as torna exigência. Fazer prompt para um modelo texto-imagem é, portanto, uma especificação de dois canais — palavras para a intenção, uma imagem de referência para a restrição —, de modo que controlar a influência da referência é uma habilidade a ensinar, e não um padrão a deixar como está ([[medel-vera-generative-ai-architectural-pedagogy-competition-2026|Medel-Vera e Britton, 2026]]).
 
 O prompting parece diferente quando a tarefa é depuração. Entre futuros professores de ciência da computação trabalhando em problemas de programação com o ChatGPT, [[rakhmetov-prompt-literacy-cs-teachers-2026|Rakhmetov e colegas]] encontraram práticas de prompt que iam de colar a mensagem de erro a especificar o caso que falha, o comportamento esperado e o que já havia sido tentado, e os estudantes que descreviam uma estratégia de depuração também relatavam padrões de desempenho mais fortes. Seus relatos sobre o que significa um bom prompt eram mais desenvolvidos que sua prática, o que é a lacuna que um curso de métodos deveria mirar: o prompt útil é uma hipótese sobre o bug, não um pedido da resposta.
+
+Vibe coding — descrever software em linguagem natural e aceitar o código gerado com inspeção limitada — desloca o trabalho de quem desenvolve da escrita de código para a declaração de intenção e o julgamento da saída ([[aribe-vibe-coding-computing-education-2026|Aribe]]). Uma revisão narrativa da prática argumenta que a habilidade que ela economiza é justamente a que mais falta aos novatos: saber o que especificar e como verificar. Suas propostas de avaliação são a parte menos sustentada por evidência do argumento.
 
 ## Conexões com conceitos mais amplos
 

@@ -1,7 +1,7 @@
 ---
 title: "Educação médica e em profissões de saúde"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-10T19:59:00-05:00"
+updated: "2026-12-13T02:37:50-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -106,6 +106,8 @@ A HPE é um domínio de alto impacto e baseado em competências, onde os benefí
 
 A evidência da África Subsaariana torna essa lacuna concreta sob restrição material. Em um levantamento com 417 [[undergraduate-education|estudantes de graduação]] de seis programas de profissões de saúde afins em uma universidade pública de Gana, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] constataram que 76,3% (n = 318) não haviam recebido ensino prévio sobre uso responsável de IA, e os estudantes nomearam assinaturas pagas e conectividade à internet entre as restrições ao seu uso. O que pediram foi currículo, e não proibição: letramento em IA e capacitação receberam 185 códigos, mais de três quartos das estratégias de apoio sugeridas.
 
+Um levantamento de uma única instituição com 475 estudantes de medicina kuwaitianos constatou uso acadêmico quase universal da IA (418 estudantes, 88%), concentrado na preparação para provas em vez do raciocínio clínico ([[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]). A maioria dos usuários recorria a ela semanal ou diariamente, e um terço relatou não conhecer as regras da instituição. O benefício autorrelatado em uma amostra de conveniência não consegue separar apoio ao estudo de aprendizagem.
+
 ## Implicações para educadores de profissões de saúde
 
 - **Use a IA para operacionalizar princípios de aprendizagem, não para substituir o educador.** [[fowlin-operationalizing-learning-principles-ai|Fowlin et al.]] argumentam que a IA deveria operacionalizar a aprendizagem experiencial, situada e de cognição distribuída, enquanto o professor permanece central para engajamento e resultados.
@@ -115,6 +117,12 @@ A evidência da África Subsaariana torna essa lacuna concreta sob restrição m
 
 - **Ordene o currículo pela evidência, e não pelas ferramentas disponíveis.** O mesmo mapa KAS mostra onde a evidência é espessa e fina: conhecimento em ética (14 estudos), responsabilidade (14), habilidades de aplicação (16) e habilidades de avaliação (18) carregam consenso, enquanto conhecimento técnico, conhecimento de aplicação e habilidades operacionais ficam em 9 cada e a colaboração em 7. Onde a infraestrutura é não confiável, alcance a camada técnica por casos baseados em tela e demonstração de modelos de acesso aberto, em vez de esperar por simulação de alta fidelidade.
 
+## Ensino ancorado em grafos em cursos de laboratório
+
+Um quase-experimento de 2026 em um curso de [[virtual-labs|laboratório]] de virologia na China reconstruiu o módulo em torno de um grafo de conhecimento do curso, um assistente de recuperação ancorado no grafo, roteamento adaptativo com limiares publicados e simulação virtual, e então comparou 30 estudantes com 30 no curso inalterado. A turma experimental pontuou 11,4 pontos a mais na prova teórica final (d = 1,39) e 13,3 pontos a mais no checklist de operação laboratorial (d = 1,61).([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]])
+
+Duas cautelas acompanham os números: a alocação foi por turma intacta, de modo que o agrupamento não foi modelado e os intervalos provavelmente são estreitos demais, e os quatro componentes foram introduzidos juntos, de modo que o efeito pertence ao pacote, e não ao grafo de conhecimento ou ao assistente.
+
 ## Ideias equivocadas comuns
 
 - **"Os benefícios da simulação estão estabelecidos na educação médica, então a simulação com IA também estará."** Uma revisão sistemática de métodos mistos de **19 estudos (N = 1.253)** constata que as simulações movidas por IA produzem efeitos nessa literatura — uma base modesta, e 1.253 participantes ao longo de 19 estudos é um fundamento estreito para uma tecnologia que está sendo implantada em escala.
@@ -122,9 +130,3 @@ A evidência da África Subsaariana torna essa lacuna concreta sob restrição m
 - **"Pacientes padronizados são caros demais para escalar."** Um **ensaio controlado aleatorizado com 95 estudantes de medicina analisados** usou **pacientes padronizados de IA multiagente** no treinamento de entrevista clínica. A restrição abordada é a disponibilidade de atores humanos treinados, o que é um problema de pessoal, e não de fidelidade.
 
 - **"Adotar um framework publicado de competência em IA resolve a questão curricular."** [[xiang-ai-nursing-education-kas-framework-2026|Xiang et al. (2026)]] triaram 1.750 registros até 23 estudos — 15 revisões, 4 [[qualitative-research|qualitativos]] e 4 [[quantitative-research|quantitativos]], em 15 países e de 2022 a 2026 — e os mapearam no modelo de Conhecimento, Atitude e Habilidade. Os domínios de aplicação se concentraram em educação médica (n = 11, 47,8%), educação geral (n = 9, 39,1%) e outra educação (n = 3, 13,0%), e os frameworks de enfermagem nomeados que compararam — N.U.R.S.E.S., AI-ABCs e CARE — ou carecem de caminhos claros para implementação pedagógica ou cobrem habilidades isoladas sem métodos de avaliação. O mapa de 12 subdimensões que constroem é uma proposta à espera de validação, o que o torna algo contra o que ensinar, e não um currículo estabelecido.
-
-## Ensino ancorado em grafos em cursos de laboratório
-
-Um quase-experimento de 2026 em um curso de [[virtual-labs|laboratório]] de virologia na China reconstruiu o módulo em torno de um grafo de conhecimento do curso, um assistente de recuperação ancorado no grafo, roteamento adaptativo com limiares publicados e simulação virtual, e então comparou 30 estudantes com 30 no curso inalterado. A turma experimental pontuou 11,4 pontos a mais na prova teórica final (d = 1,39) e 13,3 pontos a mais no checklist de operação laboratorial (d = 1,61).([[ai-multifactorial-virology-lab-teaching-2026|Liu et al., 2026]])
-
-Duas cautelas acompanham os números: a alocação foi por turma intacta, de modo que o agrupamento não foi modelado e os intervalos provavelmente são estreitos demais, e os quatro componentes foram introduzidos juntos, de modo que o efeito pertence ao pacote, e não ao grafo de conhecimento ou ao assistente.

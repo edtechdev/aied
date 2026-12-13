@@ -1,7 +1,7 @@
 ---
 title: IA explicável
 created: "2026-09-07T10:15:00-04:00"
-updated: "2026-12-10T21:35:57-05:00"
+updated: "2026-12-13T02:36:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [metacognition]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, trust-calibration, pedagogical-safety]
 audience: [learners, researchers, instructional designers, instructors]
 confidence: high
 translation_of: concepts/explainable-ai
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-11T13:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,8 @@ Kainth (2026) argumenta que a possibilidade de contestar uma decisão se decide 
 As métricas usadas para certificar a qualidade da explicação não medem o ajuste. Em um estudo pré-registrado com 166 participantes comparando três métodos de saliência (LIME, Grad-CAM, Guided Backpropagation), as avaliações de satisfação e de confiança foram constantes entre as condições, uma medida de tarefa favoreceu o Grad-CAM, e as métricas matemáticas de fidelidade favoreceram o Guided Backpropagation — três famílias de evidência apontando para três métodos diferentes ([[kares-xai-evaluation-alignment-2027|Kares et al., 2027]]). Algumas relações métrica–desempenho correram na direção oposta àquela que as métricas deveriam certificar. Uma pontuação de fidelidade é evidência sobre o modelo, não sobre se um usuário consegue agir a partir da explicação.
 
 Um recomendador pode carregar explicações e ainda assim falhar na alegação que elas deveriam sustentar: em registros de Moodle de curso único, explicações baseadas em caminho e contrafactuais mantiveram a qualidade de ranqueamento alta enquanto o viés de popularidade no nível do catálogo persistia após o treinamento de justiça e o rerranqueamento por diversidade, e a estabilidade contrafactual se manteve apenas moderada ([[fair-explainable-edu-recommendations|Evangelista & Bukhari (2026)]]). Nomear as características por trás de uma recomendação não diz nada sobre se o conjunto de onde ela partiu era justo.
+
+O teste não é se uma explicação é confiável, mas se ela possibilita uma correção. [[explanations-reduce-overreliance-decision-2023|Vasconcelos et al. (2023)]] compararam uma região destacada com uma justificativa escrita e constataram que o destaque reduziu o excesso de dependência em 1,63 ponto em uma tarefa de dificuldade média e em 1,632 em uma tarefa difícil, com o erro saliente levando o excesso de dependência a uma média de 0% na condição difícil; a justificativa escrita do caminho, que os participantes preferiram, moveu menos. A qualidade da explicação aqui é a verificabilidade contra o caso, e não a fluência da justificativa.
 
 ## Ensinar explicabilidade como prática de responsabilização
 

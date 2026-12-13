@@ -1,7 +1,7 @@
 ---
 title: "Teorias e frameworks"
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-12-10T21:45:00-05:00"
+updated: "2026-12-13T02:37:17-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: concepts/theories-and-frameworks
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -129,6 +129,8 @@ Duas páginas vizinhas tratam deliberadamente de outra coisa. A [[philosophy-of-
 Frameworks não são evidência. Costumam ser emprestados de contextos pré-LLM e localizados por quem os aplica, podem funcionar como marca, e modelos de etapas convidam à adoção de *checklist* que relata movimento por níveis em vez de aprendizagem. Afirmações que repousam sobre um framework deveriam ser lidas junto com [[limitations-in-aied-research|as limitações transversais do campo]], a [[assessment-validity|validade]] do que quer que tenha medido o desfecho, e os limites conhecidos do [[self-report-measures|autorrelato]].
 
 O alinhamento entre mecanismo e teoria pode, no entanto, ser decisivo: uma síntese temática de 55 estudos de [[game-based-learning|aprendizagem baseada em jogos]] com apoio de IA concluiu que a eficácia dependia de o mecanismo de IA encenar a pedagogia que deveria servir, e não da sofisticação algorítmica ([[ai-game-based-learning-systematic-review-2026|Kaşarcı e Yurt (2026)]]).
+
+Uma revisão integrativa crítica organiza como os referenciais educacionais absorvem a IA em cinco modos: aplicação, especificação contextual, extensão de construto, reconfiguração relacional e síntese específica de IA ([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas e Kotsis]]). O apoio se afina à medida que a alegação cresce. Os dois primeiros repousam em demonstrações e redefinições, a extensão em desenvolvimento de escala e consenso de especialistas, e os dois últimos apenas em argumento.
 
 ## Ideias equivocadas comuns
 

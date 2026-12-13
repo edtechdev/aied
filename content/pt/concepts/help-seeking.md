@@ -1,7 +1,7 @@
 ---
 title: Busca de ajuda
 created: "2026-08-06T10:20:04-04:00"
-updated: "2026-12-10T19:50:00-05:00"
+updated: "2026-12-13T02:36:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [help-seeking, metacognition, scaffolding, self-regulated-learning]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/help-seeking
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T18:44:48-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -121,7 +121,7 @@ Os logs colocam a demanda num relógio e no item. Num curso de Estática com 215
 
 [[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg et al. (2026)]] mostram que, no estudo cotidiano de STEM, a busca de ajuda por LLM não é um ato único, mas um processo em camadas e dependente de contexto com quatro estágios: (1) *decidir se a ajuda é necessária* — os estudantes tentam as tarefas de forma independente primeiro para preservar o valor de aprendizagem; (2) *escolher a quem perguntar* — o ChatGPT como primeiro passo de baixa barreira, depois os colegas para negociação conceitual, depois os instrutores para questões complexas ou de alto impacto; (3) *determinar o tipo de ajuda* — de dicas e explicações ao scaffolding de [[problem-solving|resolução de problemas]], simplificação do trabalho rotineiro e extensão da aprendizagem; e (4) *julgar a ajuda recebida* — exercendo confiança seletiva e verificando as saídas da IA contra os materiais do curso ou com humanos. Crucialmente, os estudantes favoreceram a **busca instrumental de ajuda** (melhorar a compreensão) em relação à **busca executiva de ajuda** (obter soluções), uma distinção que os autores propõem adaptar em novos itens de mensuração de autorregulação para LLM.
 
-Na [[english-education|composição]] totalmente online, a disponibilidade da ferramenta não é o gargalo. [[reed-resource-literacy-genai-composition-2026|Reed (2026)]] observou que os estudantes com dificuldade não eram os que não tinham apoio, mas os que não reconheciam quando a ajuda era necessária, qual recurso se encaixava na tarefa ou como julgar o feedback quando ele chegava — e a saída fluente de [[generative-ai|IA generativa]] é facilmente confundida com apoio autorizado. Sua resposta foi tornar a busca de ajuda *estruturada* em vez de meramente disponível: pontos de contato obrigatórios que decodificam as demandas da tarefa, mapeiam recursos com justificativa, comparam fontes de feedback e fecham o ciclo com reflexão.
+Na [[composition|composição]] totalmente online, a disponibilidade da ferramenta não é o gargalo. [[reed-resource-literacy-genai-composition-2026|Reed (2026)]] observou que os estudantes com dificuldade não eram os que não tinham apoio, mas os que não reconheciam quando a ajuda era necessária, qual recurso se encaixava na tarefa ou como julgar o feedback quando ele chegava — e a saída fluente de [[generative-ai|IA generativa]] é facilmente confundida com apoio autorizado. Sua resposta foi tornar a busca de ajuda *estruturada* em vez de meramente disponível: pontos de contato obrigatórios que decodificam as demandas da tarefa, mapeiam recursos com justificativa, comparam fontes de feedback e fecham o ciclo com reflexão.
 
 ### Tornando visível o contexto comportamental: TutorTrace
 
@@ -142,12 +142,6 @@ Na [[english-education|composição]] totalmente online, a disponibilidade da fe
 5. **Apoie o monitoramento e a agência.** Os scaffolds de busca de ajuda deveriam fortalecer [[metacognition|metacognição]] e [[self-regulated-learning|aprendizagem autorregulada]], protegendo contra o [[cognitive-offloading|Excesso de Dependência]].
 6. **Alcance os estudantes que não pedem.** O alcance proativo pode aumentar a busca de ajuda sem qualquer mudança nos materiais de aprendizagem: um experimento pré-registrado em cursos de graduação com grande número de matriculados enviou mensagens aos estudantes por um chatbot acadêmico e encontrou maior adesão à tutoria e à instrução suplementar; a análise de mediação atribuiu 17,8% do efeito nas notas a esse aumento da busca de ajuda (p = 0,041) ([[chatbot-outreach-course-performance-2026|Meyer et al., 2026]]).
 
-## Ideias equivocadas comuns
-
-- **"Estudantes que precisam de ajuda não a pedem."** Um **experimento pré-registrado** em cursos de graduação com grande número de matriculados enviou mensagens aos estudantes por um chatbot acadêmico e encontrou **maior adesão à tutoria e ao apoio suplementar**. O lembrete moveu o comportamento, de modo que a barreira era o [[prompt-engineering|chamado]], e não a disposição.
-- **"Os pedidos de ajuda são sobre aprendizagem."** A **demanda por apoio operacional** complica esse pressuposto: ao longo de **4.093 consultas**, pelo menos **20,4% perguntavam sobre o status de uma submissão pendente em vez de pedir conhecimento**. Um quinto da demanda por ajuda era administrativa.
-- **"Usar um tutor de IA significa monitorar a própria aprendizagem."** Em um estudo com **98 estudantes do 9º ano** usando um tutor de GenAI, as interações foram **dominadas por pedidos instrumentais, com quase nenhum monitoramento ou avaliação da própria aprendizagem**. Pedir respostas não é busca de ajuda no sentido que o construto designa.
-
 ## Quando o hábito substitui o pedir
 
 A busca de ajuda é geralmente estudada como uma decisão — um julgamento sobre se pedir vale o custo. Um estudo PLS-SEM de 2026 com 392 estudantes e educadores de engenharia nas Filipinas sugere que, uma vez que a [[generative-ai|IA generativa]] está incorporada, a decisão já foi em grande parte tomada: **o hábito previu o deslocamento da busca humana de ajuda com β = 0,711**, enquanto a [[technology-acceptance-model|intenção comportamental]] o previu com β = 0,039, um caminho estatisticamente indistinguível de zero. Metade dos usuários de GenAI nessa amostra (49,6%) relatou pedir ajuda a uma pessoa com menos frequência, e apenas 15,8% nomearam um humano como seu primeiro recurso quando empacavam, contra 30,4% que nomearam uma ferramenta.
@@ -157,3 +151,9 @@ Duas implicações se seguem para como a busca de ajuda recebe scaffolding. Prim
 Essa pesquisa mede o hábito; entrevistas podem dizer como ele se forma. [[traberg-help-becomes-habit-genai-reliance-2026|Traberg e colegas (2026)]] descrevem um ciclo em 15 estudantes noruegueses: o atrito acadêmico torna a ferramenta atraente, a assistência útil repetida reduz a deliberação antes do uso seguinte, e a prática recorrente assistida por IA muda a sensação de trabalhar sozinho. Seus temas de traçar limites e proteger o eu pensante mostram os estudantes resistindo ao ciclo por conta própria, o que coloca a alavanca prática na disponibilidade durante o trabalho difícil, e não na intenção.
 
 O anonimato decide se um chatbot se torna o substituto de uma pessoa. [[zhao-help-seeking-avoidance-gai-anonymity-2026|Zhao e colegas]] pesquisaram estudantes universitários chineses duas vezes e constataram que a evitação da busca de ajuda interpessoal previa a tendência de levar problemas acadêmicos à IA generativa, com a associação forte apenas onde os estudantes acreditavam que seu pedido não era identificável: a inclinação simples ia de 0,779 um desvio-padrão acima da média de anonimato percebido até 0,089 abaixo dela. O anonimato por si só não estava relacionado à tendência. A substituição é relacional, e não técnica, porque o que empurra um estudante para a ferramenta é o custo de ser visto como alguém que precisa de ajuda, que o desenho do curso pode baixar e um chatbot não.
+
+## Ideias equivocadas comuns
+
+- **"Estudantes que precisam de ajuda não a pedem."** Um **experimento pré-registrado** em cursos de graduação com grande número de matriculados enviou mensagens aos estudantes por um chatbot acadêmico e encontrou **maior adesão à tutoria e ao apoio suplementar**. O lembrete moveu o comportamento, de modo que a barreira era o [[prompt-engineering|chamado]], e não a disposição.
+- **"Os pedidos de ajuda são sobre aprendizagem."** A **demanda por apoio operacional** complica esse pressuposto: ao longo de **4.093 consultas**, pelo menos **20,4% perguntavam sobre o status de uma submissão pendente em vez de pedir conhecimento**. Um quinto da demanda por ajuda era administrativa.
+- **"Usar um tutor de IA significa monitorar a própria aprendizagem."** Em um estudo com **98 estudantes do 9º ano** usando um tutor de GenAI, as interações foram **dominadas por pedidos instrumentais, com quase nenhum monitoramento ou avaliação da própria aprendizagem**. Pedir respostas não é busca de ajuda no sentido que o construto designa.

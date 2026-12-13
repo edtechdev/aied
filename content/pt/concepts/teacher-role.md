@@ -1,7 +1,7 @@
 ---
 title: Docência
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-10T20:16:00-05:00"
+updated: "2026-12-13T02:37:17-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-12-08T02:36:00-05:00"
+source_updated: "2026-12-10T19:20:01-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,8 @@ Docência aqui nomeia o papel profissional tal como a IA o remodela: menos entre
 
 - **Criar um bot não é o mesmo que controlar o que ele ensina.** Vinte e sete professores de [[k-12|ensino fundamental II]] que configuraram uma ferramenta de autoria de chatbots com propósito e regras viram apenas fidelidade parcial no comportamento gerado — o alinhamento caiu de 88.9% para responsividade e 81.5% para persona a 70.4% para regras e 59.3% para propósito, e a adesão às regras variou conforme o modelo escolhido. Essa é a lacuna entre execução e avaliação que faz do papel de professor como designer um ensaio da intenção, e não uma garantia dela ([[teachers-configure-educational-chatbots-2026|Riahi et al. (2026)]]).
 - **Controle durante a aula, não apenas no momento da autoria.** Em uma aula de programação de 75 minutos, o professor alterou ao vivo o nível de suporte do [[pedagogical-agent|agente de TA]] — entre silencioso, baseado em dicas, técnico e automático — oito vezes para a turma inteira e para 22 estudantes individuais, enquanto 15 alertas sinalizavam busca por respostas e conclusão superficial ([[zhang-classaid-instructor-orchestration-2026|Zhang et al. (2026)]]). A autoridade do professor é exercida ao definir que tipo de ajuda o agente pode oferecer, não ao aprovar cada resposta.
+- **Interpretar um alerta.** [[ai-emotional-alerts-teachers-mathematics-classroom-2026|Swidan]] observou um professor e oito estudantes do ensino médio em geometria. Um conjunto de alertas de emoção levou a um reenquadramento do problema para toda a turma. Em outra ocasião, o professor deixou o estudante continuar. Para um instrutor, a decisão é se algo no trabalho do estudante pede ajuda. O estudo não estabeleceu com que acurácia o sistema inferia emoção.
+- **Decidir quem interpreta um painel.** Nos pilotos do CoBi de [[breideband-community-builder-cobi-2026|Breideband e colegas]], alguns professores convidaram os estudantes a questionar como o sistema classificava a conversa de grupo. Outros usaram o painel para monitorar o desempenho. Uma oficina docente poderia ensaiar a primeira discussão com um comentário mal classificado. Os pilotos examinaram o uso em sala e a viabilidade, sem qualquer medida de melhoria na colaboração.
 - **A autoria é a parte do papel do educador que a literatura sobre sistemas tutores inteligentes em grande parte retira.** Em 21 estudos de sala de aula, apenas 2 descreviam sistemas agnósticos de domínio que exigiam que os educadores criassem o conteúdo eles mesmos, enquanto 66 de 160 afirmações na perspectiva do educador diziam respeito a analíticas e monitoramento de quem aprende ([[gnadlinger-educator-perspectives-its-design-2026|Gnadlinger e Kriglstein, 2026]]). Onde materiais e avaliação chegam prefabricados, a postura de codesenhador já foi decidida pelo fornecedor.
 - **Preparação de [[teacher-education|licenciandos]]:** [[ai-tpack-preservice-math-teachers|treinamento baseado em TPACK]] e programas de [[educational-development|desenvolvimento educacional]] preparam futuros professores para salas de aula ampliadas por IA antes que entrem nelas. [[zhuang-zhang-chatgpt-math-teacher-education-2026|O role-play com estudante simulado]] estende isso à prática mão na massa: um bot de ChatGPT personalizado (Student GPT) que interpreta um estudante do ensino fundamental II cheio de [[misconceptions|concepções errôneas]] matemáticas permite que licenciandos ensaiem diagnosticar e conduzir o raciocínio do estudante em um ambiente de baixo risco, preparando-os para uma tarefa central do ensino — ler e remediar o pensamento do estudante.
 - **A unidade de design é um parâmetro pedagógico, não uma linha de código.** Quatro licenciandos dos anos iniciais do ensino fundamental constroem agentes Gemini ao longo de oito semanas e transferem parte dos agentes para um robô Raspberry Pi 5, ajustando parâmetros em vez de código: feedback reescrito como convite a tentar de novo, dicas invertidas, perguntas reduzidas a uma, respostas encurtadas, ritmo de turnos mais lento. Seus critérios para essas edições vêm de exemplos de prompts de um professor em exercício, de modo que a [[agency|agência]] fica distribuída entre um mentor e um conjunto de materiais, e não concentrada em um único designer ([[lee-kim-vibe-coding-agents-educational-robot-2026|Lee e Kim, 2026]]).

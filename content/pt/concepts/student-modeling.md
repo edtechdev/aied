@@ -1,13 +1,13 @@
 ---
 title: "Modelagem de quem aprende e instrução adaptativa"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T18:45:34-05:00"
+updated: "2026-12-13T02:37:50-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-12T11:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,8 @@ Esses conceitos respondem "o que quem aprende sabe, sente e precisa?" — o lado
 O estudo de [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries & Koprinska (2025)]] ilustra que a representação fiel não exige a família de modelos mais complexa: um modelo de estudante leve e intrinsecamente interpretável baseado em árvore de decisão — construído a partir de características de interação com o conteúdo do curso, e não de telemetria rica — prediz o progresso no nível do módulo em cursos online de [[cs-education|programação]] em grande escala (85–91% de precisão) e separa perfis de [[student-engagement|engajamento]] desengajado em risco, desengajado mas bem-sucedido, e engajado de alto desempenho, apoiando o alerta precoce de [[learning-analytics|learning analytics]] em escala.
 
 Um modelo preditivo de quem aprende pode repousar sobre a estrutura da matrícula, e não sobre dados de rastro: o TRACE codifica cada semestre como uma cesta desordenada de cursos e prevê o conjunto de cursos e as notas juntos, reduzindo o erro de previsão de notas para 0,1339 de MAE — 46,4% abaixo de um modelo apenas com notas — ao longo de 5.326 estudantes e dez anos ([[trace-course-grade-prediction-2026|Savala (2026)]]).
+
+O conjunto de atributos é ele mesmo uma decisão de modelagem, e não uma etapa de pré-processamento. Nos registros de interação de cursos da Open University (28.785 estudantes, 22 cursos), reduzir os recursos de um curso a 20 de uma média de 286,91 no estágio final só ajudou quando uma busca genética os escolheu. Um ensemble de votação com cinco seletores ficou pelo menos 2% abaixo da linha de base com todos os recursos nos estágios inicial e final, enquanto o seletor genético superou essa linha de base em 5% a 10%. A rota genética também alcançou cerca de 70% de acurácia de quatro vias no final de um curso, contra cerca de 50% no início ([[martinez-martinez-valuable-resources-feature-selection-2026|Martínez-Martínez, Montoliu e Remolar (2026)]]). Dois métodos de seleção executados sobre os mesmos registros produziram visões diferentes de quais tipos de recurso importam, de modo que os atributos de um modelo de quem aprende carregam as suposições do seletor, assim como a estrutura do curso.
 
 Os modelos de estudante também podem ser construídos puramente a partir de rastros comportamentais e ainda assim apoiar a adaptação. [[an-goel-self-directed-modeling-2026|An, Hammock & Goel (2025)]] derivaram três perfis de engajamento — Observação, Construção e Exploração — dos clickstreams de 315 aprendentes online construindo 822 modelos ecológicos no VERA, sem nenhum dado demográfico ou contextual, e mostraram que esses perfis predizem a qualidade do modelo (a Exploração produz os modelos mais complexos e diversos, enquanto a Observação é dominada por modelos copiados, e não originais). Tais caracterizações no nível do engajamento são os modelos de estudante granulares que a camada de [[adaptive-learning|instrução adaptativa]] pode consumir para direcionar o feedback.
 

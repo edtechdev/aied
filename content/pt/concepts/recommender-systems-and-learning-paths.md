@@ -1,7 +1,7 @@
 ---
 title: Sistemas de recomendação e trajetórias de aprendizagem
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-10T21:08:53-05:00"
+updated: "2026-12-13T02:37:50-05:00"
 type: concept
 foundations: [curriculum-design]
 technology: [adaptive-learning, knowledge-graph, learning-analytics, personalized-learning]
@@ -12,7 +12,7 @@ audience: [instructors, learners, researchers, instructional designers, software
 level: [higher ed, k 12]
 discipline: [cs education, learning sciences]
 translation_of: concepts/recommender-systems-and-learning-paths
-source_updated: "2026-11-30T08:26:04-05:00"
+source_updated: "2026-12-11T09:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Uma vez modeladas as dependências, uma trajetória se torna um problema de otim
 O PersonaPath leva a questão do sequenciamento mais longe ao disputar a *unidade* da decisão. [[personapath-personalized-learning-paths-2026|Liu et al. (2026)]] contrastam a recomendação Exercício-Cêntrica — inferir o próximo item a partir dos registros de interação — com o planejamento Conhecimento-Cêntrico, no qual um planejador lê uma persona explícita de quem aprende, um estado de domínio e uma unidade-alvo declarada, e seleciona o próximo livro didático, unidade e conceito a partir de uma hierarquia curricular (347 livros didáticos, 1.751 unidades, 4.092 conceitos em 77 disciplinas, com 411 arestas de pré-requisito verificadas a 99,5% de precisão com κ de Cohen = 0,93). O caso distintivo é o que os registros não conseguem ver: dois estudantes com registros de correção idênticos, mas alvos diferentes, precisam de rotas diferentes, e só o objetivo torna isso visível. Sua avaliação de laço fechado de dez LLMs (1B–30B+) separa as dimensões que uma métrica agregada confunde — o DeepSeek-V3.1 alcança 90,9% em validade de pré-requisito/[[hallucination-risk|alucinação]], mas apenas 44,3% em adaptatividade, para uma taxa final de aprovação de 29,5% na Educação Básica e 14,6% no [[higher-ed|Ensino Superior]], e nenhum modelo supera 44,7% em adaptatividade em lugar algum. Duas ablações afiam o diagnóstico: remover o campo de domínio da persona custa até 26,1 pontos de adaptatividade, quase sem mover a validade, e a geração de trajetória em uma única passada eleva a validade em até 30,8 pontos, ao mesmo tempo que corta a adaptatividade em 28,8 — o sequenciamento conforme ao currículo é um alvo muito mais fácil que o sequenciamento condicionado a quem aprende, o que é uma ressalva contra relatar a qualidade da trajetória sem uma restrição de alinhamento a quem aprende ([[personapath-personalized-learning-paths-2026|Liu et al., 2026]]).
 
 A estrutura de pré-requisitos também funciona como lente diagnóstica sobre o currículo, e não sobre quem aprende. [[knowledge-gap-detection-ai-tas|Medhat e colegas (2026)]] classificam as questões dos estudantes a um assistente de ensino com IA contra um grafo de pré-requisitos extraído por GPT-4, alcançando 80,0% de precisão em 43 rótulos sobre 1.340 eventos de questão de 164 estudantes de pós-graduação, e constataram que o volume de questões por tópico se correlacionava com a dificuldade [[self-report-measures|autorrelatada]] dos estudantes (ρ de Spearman = 0,491, p = 0,008). O registro de interação se torna um mapa de onde a ordenação do currículo está falhando com quem aprende, sem nenhum ônus adicional de avaliação.
+
+A partida a frio (*cold start*) é o mesmo grafo lido antes de existir qualquer interação. Um diagnóstico de posicionamento para um novo estudante precisa identificar a fronteira de habilidades cujos pré-requisitos estão verificados, e Goh (2026) seleciona cada questão pelo efeito esperado sobre esse conjunto inteiro, e não sobre a incerteza de uma única habilidade ([[goh-mastery-frontier-prerequisite-placement-2026|Goh, 2026]]). Em três grafos de curso simulados de 25, 72 e 34 habilidades, essa seleção cortou a média de questões em 24,1% a 35,3% contra o questionamento independente habilidade por habilidade, com a precisão de liberação e a recuperação da fronteira variando menos de 0,1 ponto percentual. Os estudantes eram simulados, de modo que a economia é uma estimativa de ponto de operação, e não um ônus medido.
 
 ## Explicar e auditar recomendações
 

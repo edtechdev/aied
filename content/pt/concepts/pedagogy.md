@@ -1,7 +1,7 @@
 ---
 title: Pedagogias e Estratégias de Ensino
 created: "2026-08-19T17:45:00-04:00"
-updated: "2026-11-29T13:55:17-05:00"
+updated: "2026-12-13T02:37:50-05:00"
 connected_faqs: [designing-ai-into-learning]
 type: concept
 foundations: [ai-education, learning-design]
@@ -9,7 +9,7 @@ pedagogy: [pedagogy]
 level: [higher ed, k 12]
 confidence: high
 translation_of: concepts/pedagogy
-source_updated: "2026-11-22T12:23:33-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ A base de conhecimento documenta um rico conjunto de estratégias de ensino e pe
 
 **As abordagens não são sequências, e a diferença decide os resultados.** Tudo acima descreve *que tipo* de ensino está acontecendo. Os [[pedagogical-patterns|padrões pedagógicos]] descrevem a *ordem* das jogadas dentro de uma aula — o que os estudantes fazem primeiro, onde a IA entra e onde o juízo humano permanece —, e a base de conhecimento documenta essas sequências testadas separadamente, porque a mesma ferramenta ajuda ou prejudica dependendo de sua posição na ordem. Tentar um problema antes de a IA oferecer ajuda, e receber dicas em vez de respostas, é o arranjo mais consistentemente apoiado na base de evidências; colocar o assistente primeiro é uma das formas mais bem documentadas de deprimir o desempenho posterior sem assistência. Uma pedagogia adotada sem decidir essa ordem deixa a variável decisiva indefinida.
 
+Na [[medical-education|educação em profissões de saúde]], [[fowlin-operationalizing-learning-principles-ai|Fowlin e colegas (2025)]] propõem construir uma habilidade central de forma independente antes de introduzir a IA como uma parceira cujas sugestões os estudantes criticam. Em uma [[case-based-learning|discussão de caso]], os estudantes poderiam primeiro explicar sua interpretação, depois compará-la com uma alternativa da IA e defender quais detalhes deveriam mudar seu raciocínio. Os autores oferecem um framework de design. Não testaram se essa sequência previne a [[deskilling|perda de habilidades]].
+
 ## Como a pedagogia aparece na IA na educação
 
 A [[research-methods-aied|pesquisa]] da base de conhecimento examina a pedagogia na interseção entre IA e ensino de várias formas:
@@ -69,7 +71,7 @@ A [[research-methods-aied|pesquisa]] da base de conhecimento examina a pedagogia
 - **A pedagogia determina o efeito da IA.** Um achado recorrente é que *como* a IA é usada importa tanto quanto *se* ela é usada. A [[instructional-guidance-genai-learning|pesquisa de orientação instrucional]] e os [[generative-ai-guardrails-harm-learning|RCTs de tutores com guardrails]] mostram que a mesma IA pode prejudicar ou ajudar dependendo do invólucro pedagógico (dicas vs. respostas, uso estruturado vs. aberto).
 - **O conhecimento pedagógico supera o conhecimento técnico.** Ao longo de 46 professores e 2.832 estudantes, o conhecimento pedagógico de IA dos professores previu as percepções dos estudantes sobre a IA para o bem social e sua intenção de aprender IA, enquanto o conhecimento técnico por si só foi insuficiente — e nenhum dos dois previu o conhecimento de IA dos estudantes ([[pedagogy-first-technology-second-teacher-knowledge-2026|Shen et al. (2026)]]).
 - **Descarregar trabalho administrativo é onde a IA contribui mais claramente.** Uma revisão PRISMA de 28 estudos descobriu que a IA mais frequentemente melhorou o planejamento instrucional e o [[assessment|design da avaliação]], com seu benefício mais relatado sendo a automação da correção, do feedback e do monitoramento de progresso (18 estudos, 64,2%) — enquanto o alinhamento pedagógico foi o desafio mais citado (14) ([[kibar-ilgaz-ai-instructional-design-review-2026|Kibar & Ilgaz (2026)]]).
-- Um RCT em cluster com 108 escolas delimita essa afirmação: o Aila cortou o tempo de planejamento em 0,81 horas por semana com 7% de cobertura das aulas, com o uso declinando ao longo de dez semanas e nenhum desfecho de aluno medido ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]).
+- Um [[rct|RCT]] em cluster com 108 escolas delimita essa afirmação: o Aila cortou o tempo de planejamento em 0,81 horas por semana com 7% de cobertura das aulas, com o uso declinando ao longo de dez semanas e nenhum desfecho de aluno medido ([[roy-aila-lesson-planning-teacher-choices-2026|Roy et al. (2026)]]).
 **Automação e aprendizagem fazem um trade-off direto.** [[agentic-ai-pedagogical-best-practice-2026|Woollaston et al. (2026)]] passam seis princípios pedagógicos — ativação de [[prior-knowledge|conhecimento prévio]], [[collaborative-learning|aprendizagem colaborativa]], [[problem-based-learning|aprendizagem baseada em problemas]], [[formative-assessment|avaliação formativa]], [[scaffolding|suporte]], [[metacognition|metacognição]] — pelo que a iniciativa agentiva proativa faz a cada um, argumentando que quanto mais um agente automatiza, menos trabalho cognitivo o aprendiz faz, a menos que atrito, esmaecimento dinâmico e [[human-in-the-loop-ai|supervisão humana]] sejam projetados para dentro.
 - **A reflexão é uma pedagogia que a IA tanto possibilita quanto ameaça.** Prompts estruturados, diários e comentários de [[eportfolio|portfólio]] são o mecanismo pelo qual a experiência se torna aprendizagem, e a página [[reflection|reflexão]] carrega a evidência. Um experimento pré-registrado descobriu que prompts que dobraram o tempo no feedback e cortaram o volume de prática em 40% sem elevar o ganho por problema. Uma auditoria codificada de um parceiro de reflexão por IA descobriu que ele quebrou todas as instruções comportamentais sem deixar rastro visível. Desenhe o prompt em torno de uma tentativa concluída, e exija o rastro em vez da entrada polida.
 - **Estratégias de ensino para o letramento em IA.** Ensinar os estudantes *a usar bem a IA* é ele mesmo uma tarefa pedagógica — as pesquisas de [[ai-literacy|letramento em IA]] e de [[reducing-ai-misuse|redução do uso indevido da IA]] desenvolvem estratégias (pense primeiro/IA depois/refita, declaração de IA, treinamento de calibragem) que pertencem a esse guarda-chuva.
