@@ -2,7 +2,7 @@
 connected_resources: [idstack, lesson-md, master-instructional-design, designing-university-assessment-ai-2027]
 title: Assessment
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-11T21:48:23-05:00"
+updated: "2026-12-14T05:45:00-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, reduce-ai-cheating, course-ai-policy, group-work-ai, asynchronous-online-courses-ai]
 type: concept
@@ -14,11 +14,15 @@ confidence: high
 methods: [ai-ed-evaluation]
 reviewed_by: [editor]
 connected_concepts: [learners, pedagogical-partnerships, formative-assessment, automated-assessment, authentic-assessment, assessment-validity, educational-measurement, automated-essay-scoring, automated-question-generation, oral-assessment, summative-assessment, item-response-theory, psychometrically-aware-ai, learning-analytics, feedback, feedback-literacy, academic-integrity, ai-detection, ai-ed-evaluation, eportfolio, speech-and-voice-technologies, peer-assessment]
-connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-agents-joyful-assessment-third-space-2026, mccorkle-aligned-genai-course-policy-2025, usher-faraon-who-grades-best-2026, responsible-assessment-ai-era-stanford-2026, beyond-detection-authentic-assessment-ai-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, competency-based-education-genai-production-2026, genai-assessment-governance, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, aivaluate-anxiety-assessment-2026, graph-its-adaptive-algorithms-2026, asynchronous-oral-assessment-2026, assessing-student-drive-framework-2025, walton-bearman-assessment-judgment-2025, stamatoulis-genai-use-patterns-2026, luo-dawson-value-judgments-grading-2026, razavi-powers-item-difficulty-llm-2026, pecuchova-automated-grading-open-ended-genai-2026, mesny-innovative-assessment-grading-management-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, computing-assessment-genai-workshop-report-2026, koretsky-genai-stem-assessment-2026, rubrics-genai-process-based-assessment-2026, nerantzi-traffic-light-assessment-genai-2026, zhang-teachers-judge-creativity-genai-2026, foster-ai-assessment-leadership-community-practice-2026, mejia-faculty-ai-use-assessment-tasks-2026]
+connected_articles: [multimodal-assessment-literacy-l2-teachers-genai-2026, ai-agents-joyful-assessment-third-space-2026, mccorkle-aligned-genai-course-policy-2025, usher-faraon-who-grades-best-2026, responsible-assessment-ai-era-stanford-2026, beyond-detection-authentic-assessment-ai-2025, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, competency-based-education-genai-production-2026, genai-assessment-governance, ssaho-ai-academic-integrity-review-2025, bassett-ai-detectors-education-2026, aivaluate-anxiety-assessment-2026, graph-its-adaptive-algorithms-2026, asynchronous-oral-assessment-2026, assessing-student-drive-framework-2025, walton-bearman-assessment-judgment-2025, stamatoulis-genai-use-patterns-2026, luo-dawson-value-judgments-grading-2026, razavi-powers-item-difficulty-llm-2026, pecuchova-automated-grading-open-ended-genai-2026, mesny-innovative-assessment-grading-management-2026, olvet-genai-scoring-open-ended-medical-2026, jukiewicz-chatgpt-teacher-assessment-feedback-2026, computing-assessment-genai-workshop-report-2026, koretsky-genai-stem-assessment-2026, rubrics-genai-process-based-assessment-2026, nerantzi-traffic-light-assessment-genai-2026, zhang-teachers-judge-creativity-genai-2026, foster-ai-assessment-leadership-community-practice-2026, mejia-faculty-ai-use-assessment-tasks-2026, kilby-dialogue-as-assessment-ai-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-07"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-14"
     agent: hermes-agent
 
 ---
@@ -63,6 +67,8 @@ AI raises fundamental [[assessment-validity|validity]] questions: do AI-graded a
 - **Evaluation of AI assessors:** [[ai-ed-evaluation|AI ed evaluation]] provides the methods and [[benchmark|benchmarks]] for determining whether automated assessors actually work — on reliability, [[pedagogy|pedagogy]], and [[equity-in-ai-education|equity]] — rather than headline accuracy alone.
 - **Quality-dependent reliability of AI and peer grading (2026):** Comparing ChatGPT, peer, and [[teacher-role|instructor]] grading of the same [[higher-ed|undergraduate]] [[group-work|group projects]], [[usher-faraon-who-grades-best-2026|Usher & Faraon (2026)]] showed grading alignment with the instructor is *conditional on the quality of student work*: ChatGPT inflated low-quality submissions most and aligned better with the instructor on high-quality work, while peers aligned best on weaker work and under-graded strong projects. The finding challenges the binary "reliable vs unreliable" framing, pointing toward conditional-reliability models in which alternative assessors are matched to task and performance level.
 - **Human grading is itself value-laden (2026):** [[luo-dawson-value-judgments-grading-2026|Luo & Dawson (2026)]] show that even human grading of GenAI-assisted work is not a neutral, criteria-based act. Scenario-based interviews with 33 university teachers revealed grading decisions driven by person-oriented (honesty, diligence), capability-oriented (independence, GenAI skill, disciplinary mastery), relation-oriented (trust), and justice-oriented (fairness, beneficence) values — extending beyond the assignment to teachers' conjecture about the student. The study reframes the assessment question from "is GenAI use cheating?" to "how do teachers' value judgments shape grades, and are those values relevant to the outcomes being assessed?" — foregrounding [[assessment-validity|validity]] and "two-way [[explainable-ai|transparency]]" about how GenAI use will affect grades.
+
+- **The artifact's evidential authority is where the validity problem now sits.** Kilby (2026) argues that inferring a student's reasoning from a finished text was always a convention, and that [[generative-ai|generative AI]] removed the condition that sustained it ([[kilby-dialogue-as-assessment-ai-2026|Kilby, 2026]]). His alternative is participation: claims stated, objected to, revised and applied while an assessor can observe the exchange.
 
 ## Integrity and the debate over detection
 
