@@ -8,9 +8,9 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 created: "2026-10-27T03:59:43-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-13T22:49:30-05:00"
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -63,11 +63,13 @@ En andre tråd spør hva som skjer med dataene selv. Syntetisk datagenerering pr
 
 ## Å bygge stillas for fagets verktøy
 
-De klareste positive resultatene gjelder verktøy bygget for et bestemt kurs og et bestemt språk. En formålsbygget [[intelligent-tutoring|AI-veileder]] pakket rundt et hostet API, med systemprompt om å lede snarere enn å svare, ble tatt i bruk i et semesterlangt R-programmeringskurs for psykologistudenter på bachelornivå ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76 % til 84 % av studentene brukte den i eksamensrelevante uker, de [[self-report-measures|rapporterte selv]] å bruke 53 % av tiden sin på studieredskap på den mot 8 % for ikke-veiledede [[generative-ai|generative AI]]-verktøy, bruken falt til 50 % til 58 % da ukentlig innhold sluttet å telle for eksamen, og steg til 64 % i uken før [[oral-assessment|muntlig eksamen]]. At adopsjonen følger vurderingskalenderen så tett, er en påminnelse om at verktøyopptak er et studieatferdsfenomen, ikke bare et kvalitetssignal.
+De klareste positive resultatene gjelder verktøy bygget for et bestemt kurs og et bestemt språk. En formålsbygget [[intelligent-tutoring|AI-veileder]] pakket rundt et hostet API, med systemprompt om å lede snarere enn å svare, ble tatt i bruk i et semesterlangt R-programmeringskurs for psykologistudenter på [[undergraduate-education|bachelornivå]] ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76 % til 84 % av studentene brukte den i eksamensrelevante uker, de [[self-report-measures|rapporterte selv]] å bruke 53 % av tiden sin på studieredskap på den mot 8 % for ikke-veiledede [[generative-ai|generative AI]]-verktøy, bruken falt til 50 % til 58 % da ukentlig innhold sluttet å telle for eksamen, og steg til 64 % i uken før [[oral-assessment|muntlig eksamen]]. At adopsjonen følger vurderingskalenderen så tett, er en påminnelse om at verktøyopptak er et studieatferdsfenomen, ikke bare et kvalitetssignal.
 
 Kvaliteten på stillaset betyr noe uavhengig av tilgang. En eksperimentell sammenligning av veiledet mot ubegrenset [[llm]]-tilgang fant at eksplisitt opplæring i resonneringsfokusert stillasbygging — trinnvise hint, verifisering — ga bedre uavhengig prestasjon og bedre [[self-assessment]]-kalibrering enn ukritisk avhengighet, noe som plasserer det pedagogiske arbeidet i den strukturerte interaksjonen snarere enn i modellen. Tilgjengelighetstråden gjør en liknende bevegelse for artefakten: en pipeline på rundt 1 500 linjer JavaScript utleder taktile designparametere fra platens mål, tilbyr fem modulære diagrambyggere og produserer utskriftsklar STL på under 250 millisekunder med [[assistive-technology|blindskrift]] og engelsk merking i én passering, eventuelt brukes en [[multimodal|multimodal]] modell til å hente ut diagramspesifikasjoner fra et opplastet bilde, med obligatorisk [[teacher-role|lærerkontroll]] før utskrift. Generering er paret med en menneskelig sjekk i begge designene.
 
 - **Firefaset AI-tilbakemelding flyttet kritisk tenkning.** I et analytisk emne på bachelornivå ga en strukturert syklus av fremkalling, undersøkelse, omramming og konsolidering en justert fordel på 5,64 poeng over lærerkommentarer, mens formell deduksjon stod uendret ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**Muntlig eksamen er formatet en chatbot ikke kan ta for deg.** En konversasjonseksaminator med to modeller, forankret i emnets PDF-er, ble kjørt i et bacheloremne i statistikk, og elleve av nitten studenter brukte den til formativ øving i uken før eksamen ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al. (2026)]]). De seks som også kom tilbake for en summativ økt uten konsekvenser, fikk i snitt 42,57 av 46 på emneeksamen mot 39,2 for de tretten som ikke gjorde det, mens de summative karakterene boten satte knapt fulgte eksamenskarakterene i det hele tatt. De to armene peker motsatte veier: som øving er dialogen verdt å sette av tid til; som karakter er den ennå ikke en måling. Det skillet er fagets eget argument for å beholde muntlig eksamen der konstruktet er resonnering under spørring.
 
 ## Hva bevisgrunnlaget ennå ikke fastslår
 
@@ -76,6 +78,7 @@ Kvaliteten på stillaset betyr noe uavhengig av tilgang. En eksperimentell samme
 - **Adopsjon er ikke læring.** R-veilederbeviset er bruk, selvrapport og prediksjon, fra 49 deltakere i fortest og 34 i ettertest i ett kurs ved ett universitet.
 - **De fleste stillaser er enkeltsiterte og ikke replikert**, og rammeverket for pensum i ansvarlig datavitenskap beskrives av forfatterne som konseptuelt og utestet.
 - **Ingen studie tester overføring til praksis med virkelige data**, som er utfallet faget faktisk bryr seg om: hvorvidt en elev som lærte på generert materiale, kan undersøke virkelige data.
+- **På skolenivå inverteres rolledistribusjonen.** På tvers av tolv studier silt ut fra 490 poster kodet åtte AI som faget elevene skulle forstå, tre som et verktøy og én som konteksten for sannsynlighet, og ingen sammenlignet læring med og uten AI. Den underviste syklusen stoppet også tidlig: å analysere data forekom i alle de 11 studiene som beskrev læringsaktiviteter og å tolke resultater i ti, men å samle inn eller vurdere data i åtte og å formulere undersøkende spørsmål i bare to. Den ene effektstørrelsen, d = 0.21 på tvers av 94 matchede studenter, kom fra en vurdering av [[machine-learning|maskinlæringskonsepter]] som ikke dekket datatolkning ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Implikasjoner for AI i undervisning
 

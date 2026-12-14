@@ -10,8 +10,8 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-29T09:15:00-05:00"
-updated: "2026-11-29T13:43:28-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
+updated: "2026-12-13T22:50:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -157,6 +157,9 @@ Deelname en inhoud kunnen tegengesteld bewegen, en de reden is structureel in pl
 Een uitgewerkt voorbeeld van het cohortmodel komt uit een universiteitsbibliotheek. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] betaalden zeven docenten een stipendium voor een programma van acht weken dat vier weken instructie, onafhankelijke projectontwikkeling en peerfeedback combineerde, geworteld in Knowles' principes van volwasseneneducatie en het CLEAR-promptkader. De winst was bescheiden in AI-bekendheid en groter in OER-bekendheid, en de auteurs behandelen het stipendium en de cao-afspraak die het mogelijk maakte adjuncten te betalen als deel van de interventie in plaats van als administratie.
 
 Onderwijsgevenden ontwijken professionele ontwikkeling die zij als een toolupdate lezen. In dezelfde interviews met onderwijsgevenden, studenten en educatieve ontwikkelaars was de AI-training die weerstand opriep de technische walkthrough. Wat deelnemers als bruikbaar beschreven, was ondersteuning die aan hun eigen vak en aan beslissingen die zij al nemen was gekoppeld, en de deelname werd begrensd door werklast en door een cultuur van onderzoeksbeloningen die onderwijsontwikkeling als optioneel behandelt ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Dat verplaatst het probleem van een vaardigheidstekort naar een prikkelprobleem, dat geen enkele hoeveelheid workshopinhoud oplost.
+
+Wat docenten geloven over institutioneel beleid bepaalt of zij hun praktijk veranderen. In een enquête onder 374 docenten aan 18 instellingen vond [[li-faculty-readiness-responsible-ai-integration-2026|Li en collega's]] dat ervaren beleidsondersteuning samenhing met psychologische gereedheid, en gereedheid met betrokkenheid, innovatie en verantwoorde praktijk; het directe pad van ervaren beleid naar betrokkenheid was niet significant, terwijl een klein direct pad naar verantwoorde praktijk standhield. De praktische lezing voor een onderwijscentrum is dat het publiceren van een beleid niet de interventie is: docenten moeten het beleid als steun ervaren voordat het hun klaspraktijk bereikt.
+**Praktisch oordeel is het doel, en het kan niet worden gedelegeerd.** Een bedrijfsonderwijskundig betoog stelt dat generatieve AI een al bestaande gewoonte blootlegt om gepolijste informatieproductie als bewijs van begrip te behandelen, en stelt in plaats daarvan *phronesis* voor als het organiserende doel: het vermogen om te beraadslagen over wat goed en passend is in een bepaalde situatie ([[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron en Meekins, 2026]]). De hermeneutiek levert de methode: begrip is gesitueerd, dialogisch en herzienbaar, dus het curriculum werkt via interpretatie van een geval in plaats van reproductie van een procedure. Professioneel oordeel hangt af van het onderzoeken van de eigen vooronderstellingen, wat een systeem dat opties genereert zonder verantwoording niet kan.
 
 ## Veelvoorkomende misverstanden
 

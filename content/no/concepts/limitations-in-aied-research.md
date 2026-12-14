@@ -10,9 +10,9 @@ page_kind: [evaluation]
 confidence: high
 connected_faqs: [research-gaps-aied, reporting-interpreting-aied-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-13T22:49:30-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -78,11 +78,13 @@ Kunnskapsbasens side om [[research-methods-aied|forskningsmetoder]] detaljerer s
 
 **Gjennomførbarhet er en utfallsklasse, ikke et opplegg på forhånd.** En pilot med to kohorter av en AI-simulert pasient rekrutterte 19 av 72 inviterte studenter (26 %), fullførte alle møter og undersøkelser (100 %) og avsluttet ingen økt med teknisk feil — reelle resultater, men gjennomførbarhets- og akseptabilitetsutfallene ble definert etter datainnsamlingen, og ingen progresjonskriterier var forhåndsspesifisert ([[tischkau-ai-simulated-patient-formats-2026|Tischkau et al. (2026)]]). En fullføringsrate er bare informativ mot kriterier fastsatt på forhånd; ellers er «den kjørte» og «den virket» den samme setningen.
 
+- **Leverandørinterne utfallsmål gjør effekten og praksisen uatskillelige.** I evalueringen av Amira i Nord-Irland ble alle sju lesemål samlet inne i veiledningsplattformen, så forbedring på Amiras oppgaver kunne ikke skilles fra forbedring i lesing ([[afonso-reading-with-ai-northern-ireland-2026|Afonso og Alexander, 2026]]). Forfatterne sier at studien ikke kan si om mønsteret ville reprodusert på uavhengige standardiserte prøver, og at noe av gevinsten kan være kjennskap til plattformen. Et utfall som intervensjonen selv genererer, er ikke en uavhengig test av intervensjonen.
+
 ## Hastighetsproblemet: AI utvikler seg raskere enn funnene
 
 AI endrer seg kontinuerlig, og konklusjonene som trekkes fra en gitt modell eller et gitt system, kan bli **utdaterte raskt**. En studie av én [[llm|LLM]]-generasjon beskriver kanskje ikke den neste; benchmark-skårer, veiledningskvalitet og til og med den praktiske nytten av et funn forskyves når modellene forbedres. Forsterkende for dette er **publiseringsprosessen langsom** — fra studiedesign til fagfellevurdert publisering kan det ta et år eller mer — så et publisert resultat kan allerede beskrive et foreldet system. Vurderere og lesere bør derfor behandle funn om AI i utdanning som foreløpige, datofølsomme påstander snarere enn stabile sannheter, og foretrekke nyere, replikasjonsorientert og versjonseksplisitt arbeid.
 
-[[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni og Fryer (2026)]] gjør konsekvensen konkret for én litteratur: fordi [[rag|RAG]]-baserte systemer først ble offentlig tilgjengelige i november 2023, argumenterer de for at funn om [[intelligent-tutoring|intelligent veiledning]] før 2023 — som hviler på regelbaserte, nøkkelordmatchende eller heuristiske NLP-systemer som har liten funksjonell likhet med dagens store språkmodeller — bør behandles som historisk kontekst snarere enn direkte sammenlignbart belegg, og rapporterer at gjennomgangen deres ikke fant noen publisert [[rct]] som undersøkte en RAG-basert AI-[[conversational-ai|chatbot]] i bachelorutdanning over et helt akademisk semester. Implikasjonen er at grunnleggende spørsmål om hvordan genAI påvirker læring, kanskje må stilles på nytt mot hver ny modellgenerasjon snarere enn avgjøres ved å slå sammen eldre resultater.
+[[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni og Fryer (2026)]] gjør konsekvensen konkret for én litteratur: fordi [[rag|RAG]]-baserte systemer først ble offentlig tilgjengelige i november 2023, argumenterer de for at funn om [[intelligent-tutoring|intelligent veiledning]] før 2023 — som hviler på regelbaserte, nøkkelordmatchende eller heuristiske NLP-systemer som har liten funksjonell likhet med dagens store språkmodeller — bør behandles som historisk kontekst snarere enn direkte sammenlignbart belegg, og rapporterer at gjennomgangen deres ikke fant noen publisert [[rct]] som undersøkte en RAG-basert AI-[[conversational-ai|chatbot]] i [[undergraduate-education|bachelorutdanning]] over et helt akademisk semester. Implikasjonen er at grunnleggende spørsmål om hvordan genAI påvirker læring, kanskje må stilles på nytt mot hver ny modellgenerasjon snarere enn avgjøres ved å slå sammen eldre resultater.
 
 ## Begrensninger i forskning og praksis
 
@@ -91,6 +93,8 @@ Flere begrensninger gjelder gjennomføringen og infrastrukturen i forskningen se
 - **Manglende reproduserbarhet.** Studier rapporterer ofte ikke nok detaljer (prompter, modellversjoner, hyperparametere, data, analysekode) til at andre kan reprodusere eller verifisere resultatene — et særlig problem gitt hvor følsom LLM-utdata er for prompter og innstillinger.
 - **FAIR forskningspraksis.** Åpen og reproduserbar praksis — **F**indable, **A**ccessible, **I**nteroperable og **R**eusable — altså finnbare, tilgjengelige, samtalbare og gjenbrukbare data og kode, forhåndsregistrering og delte benchmarks — er ujevnt adoptert i forskning på AI i utdanning. Svak etterlevelse av FAIR-prinsippene gjør det vanskeligere å gjenbruke, sammenligne og bygge videre på studier.
 - **Proprietære verktøy og modeller.** Mye forskning avhenger av lukkede, proprietære [[ai-technologies|AI-systemer]] hvis interne atferd, treningsdata og modelloppdateringer er ugjennomsiktige og kan endres uten varsel. Dette begrenser reproduserbarheten, gjør eksakt replikasjon umulig og kan binde funn til en leverandørs veikart. Det reiser også spørsmål om evalueringens uavhengighet (se [[ai-ed-evaluation|AIEd-evaluering]]).
+
+- **Nøyaktighet er ikke handlingsrettethet.** Et systematisk evidenskart over 71 prediktive og adaptive studier ([[pedagogical-actionability-ai-education-evidence-map-2026|Harshvardhan et al., 2026]]) fant at 60,6 % endte ved prediksjon og bare 19,7 % nådde operativ bruk, så et rapportert nøyaktighetstall spesifiserer sjelden hvilken aktør som handler på det eller hvilken respons systemet støtter.
 
 ## Svak eller begrenset teoribruk
 

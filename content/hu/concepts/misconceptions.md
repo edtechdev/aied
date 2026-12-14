@@ -1,7 +1,7 @@
 ---
 title: "Tévhitek a MI-ről"
 created: "2026-11-12T03:59:53-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:28:46-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -12,7 +12,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: "concepts/misconceptions"
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ A MI-vel kapcsolatos tévhitek azért számítanak, mert ezek a kognitív előzm
 
 ## Mik az MI-tévhitek
 
-Egy tévhit itt nem pusztán tudatlanság arról, hogyan működik egy modell — hanem aktívan tartott, gyakran önmagát erősítő hiedelem, amely rendszeres hibákat okoz abban, ahogy a diákok a MI-vel érintkeznek. Közvetlenül analógok a [[learning-sciences|tanulástudomány]]ban vizsgált szakterületi tévhitekkel: stabilak, hihetők és a szembesítésig ellenállnak a korrekciónak. Korrekciójuk az [[ai-literacy|MI-írástudás]] és a [[trust-calibration|bizalmi kalibráció]] oktatásának központi célja.
+Egy tévhit itt nem pusztán tudatlanság arról, hogyan működik egy modell — hanem aktívan tartott, gyakran önmagát erősítő hiedelem, amely rendszeres hibákat okoz abban, ahogy a diákok a MI-vel érintkeznek. Közvetlenül analógok a [[learning-sciences|tanulástudomány]]ban vizsgált szakterületi tévhitekkel: stabilak, hihetők és a szembesítésig ellenállnak a korrekciónak. Korrekciójuk az [[ai-literacy|MI-írástudás]] és a [[trust-calibration|bizalmi kalibráció]] oktatásának központi célja. A számítástechnikai tantermekben konkrét formát öltenek: 145 informatikus hallgató közül 56,6% téves hiedelmet tartott arról, miért hiúsul meg a kódkiegészítés, és 29-en azt hitték, hogy az eszköz más felhasználók tárolt kódját keresi elő ([[misconceptions-cs-mental-models-code-completion-2026|Nabid és mtsai., 2026]]).
 
 ## Gyakori tévhitek akadémiai környezetben
 
@@ -69,6 +69,8 @@ Egy tévhit itt nem pusztán tudatlanság arról, hogyan működik egy modell �
 - **A barátságosság-biztonság illúziója (gyerekek)** — hinni, hogy egy barátságosnak tűnő MI eleve biztonságos, és kevésbé valószínű, hogy kémkedik. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] 71 gyereket kérdezett meg 10–16 éves korban (*M*életkor = 12,90), és hat fókuszcsoportot tartott (n = 36) a [[open-source|nyílt forráskódú]] Blossom társas robot körül; azt találták, hogy az MI-vel kapcsolatos alapvető tudás megbízhatóan nőtt az életkorral (*M* = 4,41 a 6-ból; β = 0,17), míg a biztonsági attitűdök ambivalensek maradtak (fontosság *M* = 2,51, jelenlegi biztonság *M* = 2,77 egy 1–4-es skálán), amit egy 12–13 éves gyerek hite is megragad: „talán ha jó barátok, akkor nem kémkedik annyira” — együtt azzal a hittel, hogy az MI tudása egy gombnyomásra törölhető, hogy a hackelés emberrabláshoz vezet, és hogy „a wifi kisugárzik az agyba”.
 
 Az integritás szürke zónájának szerkezete van, nem csupán két véglete. Húsz diákkal készült interjú, valamint a csevegési naplóik és kurzusdokumentumaik öt különálló helyet találtak, ahol a MI-szakpolitika él, a tanári szándéktól a formális szabályzaton és a diák önszabályán át a tényleges gyakorlatig, valamint 23 különböző racionalizálást hat osztályban ([[student-rationalization-ai-writing|Kim et al., 2026]]). A racionalizálások ad hoc és utólagos jellegűek voltak, olyan használat magyarázatára álltak össze, amely már megtörtént, nem annak irányítására. A szigorú tiltás nem annyira megakadályozta a használatot, mint inkább felerősítette az erkölcsi konfliktust azokban a diákokban, akik be akartak tartani, ami a korrekció célpontját a szabályzat szintjére teszi, nem a szabály kimondására.
+
+Egy diák egyszerre túl- és alábecsülheti ugyanazt a gépet. Tíz, 11 és 13 év közötti ausztrál diákkal folytatott fókuszcsoportokban [[mills-genai-misconceptions-middle-school-2026|Mills és Morrison]] a generatív MI-t hol mindent tudó trezorként, hol olyan webkeresésként írták le, amely a leghiszőkenyebb forrást adja vissza. Ugyanezek a diákok az ellenkező hiedelmet is tartották, hogy az eszköz csak annyira okos, mint a felhasználója, és szinte egyikük sem nevezte meg a fabrikálást, amikor közvetlenül a korlátokról kérdezték. A tévhitleltárakról szóló beszámolók nagyrészt a felsőoktatásból származnak. A középiskolás változat hozzáadja a gép visszakeresési modelljét, amelyhez a hallucinációra vonatkozó figyelmeztetésnek nincs mihez kapcsolódnia.
 
 ## Intézményi és nyilvános MI-mítoszok
 
@@ -95,6 +97,8 @@ A tanárok pedagógiai tévhitei ennek a tükörképei: nem a MI-ről szóló f�
 ## A tévhitek korrigálása
 
 A korrekció nem egyszeri leleplezés, hanem folyamatos [[ai-literacy|MI-írástudási]] folyamat, amely a [[metacognition|metakogníciót]] és az [[self-regulated-learning|önszabályozott tanulást]] fejleszti: segít a diákoknak (és a körülöttük lévő felnőtteknek) figyelni a támaszkodásukat, kalibrálni, mikor bízzanak és mikor kérdőjelezzék meg a modellt, és meglátni a saját [[cognitive-offloading|kognitív munkájuk]] megkerülésének árát. Mivel a tévhitek ellenállók, a legjobban a bizonyítékokkal való közvetlen szembesítés útján kezelhetők — beleértve azt a felismerést, hogy a diákok gyakran *nem érzékelik* a MI-visszaélés tanulási ártalmát.
+
+A szembesítés nem kiszorítás. Egy hatvanperces műhely, amelynek technikai szakasza az előképzésen, a finomhangoláson és a megerősítéses tanuláson vezetett végig, ott hagyta a visszakeresési hiedelmet, ahol találta: a válaszadók 35%-a továbbra is azt mondta, hogy a ChatGPT az interneten keres, szemben a 36%-kal korábban, és a 36-ból 53% egyetértett az ülés során azzal, hogy a modellt emberi beavatkozás nélkül, internetes anyagon tanították. A zavaró tényező éppen az volt, amelyet a szakasz eltávolítani hivatott, ami amellett érvel, hogy az adott hiedelmet az oktatás mindkét oldalán mérni kell, nem pedig arra következtetni, hogy egy helyes magyarázat célba ért ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault és mtsai., 2025]]).
 
 **A cáfoló szöveg központi korrekciós technika.** Mivel a tévhiteket aktívan tartják és ellenállnak, a legközvetlenebb bizonyítékalapú stratégia a [[refutation-text|cáfoló szöveg]] — olyan oktató szöveg, amely kimondja a tévhitet, kifejezetten cáfolja, és bemutatja a helyes koncepciót. Ugyanaz a technikacsalád ez, amelyet a [[learning-theories|tanulástudomány]]ban vizsgált szakterületi tévhitek korrigálására használnak, itt a diákok MI-ről alkotott hiedelmeire alkalmazva. A tudásbázis [[refutation-text]] fogalomoldala három egymást kiegészítő módon szintetizálja, hogyan zajlik ez az [[ai-education|MI az oktatásban]] terén:
 

@@ -1,7 +1,7 @@
 ---
 title: "Onderwijs in statistiek en datawetenschap"
 created: "2026-10-27T03:59:50-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-13T23:00:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
@@ -10,7 +10,7 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -63,11 +63,13 @@ Een tweede stroom vraagt wat er met de data zelf gebeurt. Synthetische datagener
 
 ## Scaffolding van de instrumenten van de discipline
 
-De duidelijkste positieve resultaten betreffen tools die voor een specifiek vak en een specifieke taal zijn gebouwd. Een speciaal gebouwde [[intelligent-tutoring|AI-tutor]] rond een gehoste API, met een systeemprompt om te begeleiden in plaats van te antwoorden, werd ingezet in een semesterlang programmeervak R voor bachelorstudenten psychologie ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% tot 84% van de studenten gebruikte hem in weken die voor het tentamen relevant waren, ze [[self-report-measures|rapporteerden zelf]] 53% van hun studietooltijd ermee door te brengen tegen 8% voor niet-gecontroleerde [[generative-ai|generatieve AI]]-tools, het gebruik viel terug naar 50% tot 58% zodra de weekinhoud niet meer voor het tentamen telde, en veerde terug naar 64% in de week voor het [[oral-assessment|mondeling]]. Adoptie die zo nauw de beoordelingskalender volgt, herinnert eraan dat toolopname een studiegedragsfenomeen is en niet alleen een kwaliteitssignaal.
+De duidelijkste positieve resultaten betreffen tools die voor een specifiek vak en een specifieke taal zijn gebouwd. Een speciaal gebouwde [[intelligent-tutoring|AI-tutor]] rond een gehoste API, met een systeemprompt om te begeleiden in plaats van te antwoorden, werd ingezet in een semesterlang programmeervak R voor [[undergraduate-education|bachelorstudenten]] psychologie ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% tot 84% van de studenten gebruikte hem in weken die voor het tentamen relevant waren, ze [[self-report-measures|rapporteerden zelf]] 53% van hun studietooltijd ermee door te brengen tegen 8% voor niet-gecontroleerde [[generative-ai|generatieve AI]]-tools, het gebruik viel terug naar 50% tot 58% zodra de weekinhoud niet meer voor het tentamen telde, en veerde terug naar 64% in de week voor het [[oral-assessment|mondeling]]. Adoptie die zo nauw de beoordelingskalender volgt, herinnert eraan dat toolopname een studiegedragsfenomeen is en niet alleen een kwaliteitssignaal.
 
 De kwaliteit van de scaffolding doet er los van toegang toe. Een experimentele vergelijking van begeleide tegen onbeperkte [[llm]]-toegang vond dat expliciete training in redeneergerichte scaffolding — stapsgewijze hints, verificatie — betere zelfstandige prestaties en betere [[self-assessment]]-kalibratie opleverde dan onkritisch vertrouwen, wat het onderwijskundige werk in de gestructureerde interactie plaatst in plaats van in het model. De toegankelijkheidsstroom maakt een vergelijkbare beweging voor het artefact: een JavaScript-pijplijn van ongeveer 1,500 regels leidt tactiele ontwerpparameters af uit plaatafmetingen, biedt vijf modulaire grafiekbouwers, en produceert printklare STL in minder dan 250 milliseconden met [[assistive-technology|Braille]]- en Engelse labelling in één doorgang. Optioneel wordt een [[multimodal|multimodaal]] model gebruikt om grafiekspecificaties uit een geüpload beeld te halen, met verplichte [[teacher-role|beoordeling door de docent]] vóór het printen. Generatie wordt in beide ontwerpen aan een menselijke controle gekoppeld.
 
 - **AI-feedback in vier fasen bewoog het kritisch denken.** In een bachelorvak analytics leverde een gestructureerde cyclus van eliciteren, onderzoeken, herkaderen en consolideren een gecorrigeerd voordeel van 5,64 punten ten opzichte van commentaar van de docent, terwijl formele deductie onveranderd bleef ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**Het mondelinge examen is het format waar een chatbot niet voor je kan gaan zitten.** Een tweemodel-conversatieonderzoeker, gegrond in de cursus-PDF's, draaide in een bachelorvak statistiek, en elf van de negentien studenten gebruikten hem voor formatieve oefening in de week voor het examen ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al. (2026)]]). De zes die ook terugkwamen voor een summatieve sessie zonder gevolgen scoorden gemiddeld 42,57 van 46 op het cursexamen tegen 39,2 voor de dertien die dat niet deden, terwijl hun door de bot toegekende summatieve cijfers de examenresultaten nauwelijks volgden. De twee armen wijzen tegengesteld: als oefening is de dialoog de moeite van het inplannen waard; als cijfer is hij nog geen meting. Dat onderscheid is het argument van de discipline zelf om het mondelinge examen te houden waar het construct redeneren onder ondervraging is.
 
 ## Wat het bewijs nog niet vaststelt
 
@@ -76,6 +78,7 @@ De kwaliteit van de scaffolding doet er los van toegang toe. Een experimentele v
 - **Adoptie is geen leren.** Het R-tutor-bewijs is gebruik, zelfrapportage en voorspelling, van 49 pretest- en 34 posttestrespondenten in één vak aan één universiteit.
 - **De meeste scaffolds zijn single-site en niet gerepliceerd**, en het curriculumkader voor verantwoorde datawetenschap wordt door de auteurs zelf als conceptueel en ongetest beschreven.
 - **Geen enkele studie test transfer naar echte datapraktijk**, en dat is nu juist de uitkomst die de discipline aangaat: of een student die op gegenereerd materiaal heeft geleerd, echt data kan onderzoeken.
+- **Op schoolniveau keert de rolverdeling om.** Over twaalf studies, gescreend uit 490 records, codeerden acht AI als het onderwerp dat studenten moesten begrijpen, drie als een tool en één als de context voor kansrekening, en geen enkele vergeleek leren met en zonder AI. De onderwezen cyclus stopte ook vroeg: data analyseren kwam voor in alle 11 studies die leeractiviteiten beschreven en resultaten interpreteren in tien, maar data verzamelen of overwegen in acht en onderzoeksvragen formuleren in slechts twee. De enige effectgrootte, d = 0,21 over 94 gematchte studenten, kwam uit een beoordeling van [[machine-learning|machine-learning-concepten]] die data-interpretatie niet dekte ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Implicaties voor AI in het onderwijs
 

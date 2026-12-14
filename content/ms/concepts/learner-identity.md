@@ -1,9 +1,9 @@
 ---
 title: Identiti Pelajar
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 foundations: [agency, learner-identity]
@@ -56,6 +56,7 @@ Satu keadaan kepengarangan yang berbeza, bukan sekadar ancaman kepada kepengaran
 ## Identiti dalam penyelidikan
 
 - **Identiti kreatif:** **[[t2i-competence-paradox-2026|paradoks kecekapan T2I]]** menangkap bagaimana kemudahan penggunaan boleh melemahkan identiti berasaskan kerja tangan pelajar seni dan reka bentuk.
+- **Identiti sains adalah khusus domain — dan alat itu sendiri boleh menjadi pengiktiraf.** Satu tinjauan sistematik terhadap 19 kajian empirikal chatbot AI dalam [[science-education|pendidikan sains]] mendapati kebanyakan reka bentuk menyasarkan minat pelajar terhadap sains, manakala model identiti sains yang diperhalusi bidang itu menambah afek epistemik disiplin, kompetensi dalam amalan saintifik, dan pengiktirafan sebagai "orang sains" oleh rakan sebaya dan chatbot. Tiada kajian yang disemak melatih chatbot untuk mengiktiraf pelajar dengan cara itu, walaupun pengiktirafan ialah komponen yang menjadikan alat itu peserta dalam pembentukan identiti dan bukan hanya sumber kandungan ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Kepengarangan yang dirasakan boleh terpisah daripada keaslian sebenar.** Pelajar reka bentuk yang membina laman web dengan AI menilai kepengarangan mereka tinggi (67/100, kepuasan 6.4/7, kualiti yang dirasakan 6.1/7), namun penilaian itu tidak mengesan apa-apa yang boleh diukur: reka bentuk mereka lebih homogen berbanding tanpa AI, dan kepengarangan yang dirasakan berkorelasi dengan keaslian yang diukur pada r ≤ +0.13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **Identiti profesional:** beberapa kajian menganggap kesan AI terhadap **identiti profesional** — contohnya, **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]** berhujah bahawa graduan memerlukan *keupayaan adaptif* ([[ai-literacy|literasi AI]], [[distributed-cognition|kognisi teragih]], [[metacognition|metakognisi]]) justeru supaya mereka dapat mengekalkan identiti profesional yang berdaya maju dalam masa depan yang bersepadu dengan AI, dan bukannya ditakrifkan oleh — atau disingkirkan oleh — alat mereka. Pertimbangan GenAI boleh terbelah mengikut konteks masa serta kepengarangan: orang yang ditemu bual menilai penggunaan AI tidak sesuai untuk pembelajaran namun sah atau dijangka dalam kerja profesional masa depan — "Sebagai pelajar saya mesti belajar, sebagai profesional saya mesti menghasilkan" ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 - **Identiti pasca-human dan hibrid:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** menterorikan **pelajar pasca-human**, yang kognisinya benar-benar hibrid dan teragih merentas sistem [[biology-education|biologi]] dan buatan — satu pembingkaian semula pembentukan identiti itu sendiri dalam zaman AI kognitif.

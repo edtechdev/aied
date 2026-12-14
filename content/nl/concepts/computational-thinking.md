@@ -7,9 +7,9 @@ technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
 discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:35:00-05:00"
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ Een centraal doel voor CT in het AI-tijdperk is studenten en docenten voorbij de
 Het nieuwe meta-analytische bewijs scherpt dit beeld aan. [[astor-computational-thinking-meta-review-2026|Een meta-review van 128 systematische reviews over CT]] vindt dat het veld convergeert op een eenduidige definitie van CT als redeneren met abstracte modellen die computationele stappen en algoritmen gebruiken om problemen op te lossen — precies het soort modelbouw (in plaats van antwoordconsumptie) dat productiegericht leren vraagt. [[tsingidou-ct-robotics-kindergarten-2026|Onderzoek naar CT-robotica in de kleuterklas]] laat zien dat zelfs leerlingen in de vroege kinderjaren producenten worden door spelend bouwen met robots, met probleemgestuurd leren, [[storytelling-in-education|verhalen vertellen]] en scaffolding — een eerste ontwikkelingsstap naar het zien van technologie als iets dat men construeert, niet alleen bedient. En [[solving-vs-evaluating-genai-solutions|onderzoek naar evalueren en bekritiseren]] toont aan dat CT kan worden geoefend door gebrekkige AI-oplossingen te beoordelen en te debuggen — een producentenhouding tegenover AI-output die de val van passieve consumptie vermijdt.
 
 De praktische conclusie is dat CT-onderwijs zo moet worden ontworpen dat leerlingen *dingen met AI maken* — modellen schrijven, agenten bouwen, artefacten construeren en AI-output bekritiseren — in plaats van kant-en-klare oplossingen te ontvangen. Dat verdiept CT en bouwt tegelijk [[ai-literacy|AI-geletterdheid]] op als participatief en creatief in plaats van louter conceptueel. Leraren hebben op hun beurt ondersteuning nodig om van het gebruiken van AI-tools te komen tot het ontwerpen van AI-verrijkte leeractiviteiten (zie [[teacher-role|de rol van de leraar]] en [[professional-training|professionele training]]).
+
+Het onderscheid tussen CT 1.0 en CT 2.0 is een ontwerptoets voor zulke cursussen. Het kader van Tedre en collega's uit 2021 behoudt de regelgebaseerde kern — abstractie, decompositie, algoritmen — en voegt datagedreven praktijken toe: data opschonen en labelen en vervolgens een model trainen voor een doel. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] bouwden een vijfweekse module voor de docentenopleiding die beide helften bestreek over tien activiteiten — Scratch en Zoombinis, een Finch-robot, Code.org's AI for Oceans, Teachable Machine, ethische nabesprekingen — en die verhoogde het vertrouwen van 39 aanstaande basisschooldocenten in het onderwijzen van AI sterk, terwijl hun overtuiging dat lesgeven de leeruitkomsten van leerlingen verandert vlak bleef. Een model produceren en iemand anders leren er een te produceren blijken afzonderlijke competenties, en een module kan de eerste leveren zonder de tweede aan te raken.
 
 Het hergebruiken van modellen van anderen hoort bij de producentenhouding: een gepubliceerd AI-model implementeren — selecteren, installeren, draaien en valideren — kan worden onderwezen als een leerbare, gestructureerde vaardigheid met een terugvalroute voor elke verwachte fout, en drie bachelorstudenten [[chemistry-education|scheikunde]] zonder programmeerachtergrond reproduceerden en breidden binnen vier maanden een model voor enzym-substraatvoorspelling uit ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 

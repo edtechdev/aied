@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-13T22:50:00-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ Deze verklaren mechanismen: ze benoemen de onderdelen die het werk doen en voors
 - **[[tpack|TPACK]]** — de docentkennis die technologie, pedagogiek en inhoud vermengt; het standaardkader voor docentgerichte AI-studies.
 - **[[bloom-taxonomy|Blooms taxonomie]]** — de gedeelde woordenschat voor de cognitieve eis van taken, gebruikt om items te coderen en om ze te sequenceren; in AI in het onderwijs is het net zozeer een meetprobleem geworden als een ontwerprobleem.
 - **[[technology-acceptance-model|Adoptiemodellen]]** — intentie als functie van waargenomen bruikbaarheid en gebruiksgemak. Zo breed gebruikt dat de neiging van het veld om op intentie in plaats van gedrag te leunen een staande kritiek is. [[theory-of-planned-behavior|De theorie van gepland gedrag]] is de andere helft van die familie: ze behoudt de sociale verwachting die adoptiemodellen laten vallen, en ze verklaart intentie-gedragsverschillen die waargenomen bruikbaarheid alleen niet kan verklaren.
-- **Expectation-confirmation model (ECM)** — tevredenheid als de bevestiging van eerdere verwachtingen, met continuering in plaats van initiële adoptie als uitkomst. In een pilot van één semester sociologiemethoden met 24 bachelorstudenten beoordeelde 87% Copilot als goed of uitstekend en zou 91% hem aanbevelen, maar slechts 57% nam het voortzetting van gebruik in de intentie op ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Die kloof is precies het punt van het model: een tevreden gebruiker kan nog weigeren terug te keren, dus tevredenheid en continuering vereisen aparte maten.
+- **Expectation-confirmation model (ECM)** — tevredenheid als de bevestiging van eerdere verwachtingen, met continuering in plaats van initiële adoptie als uitkomst. In een pilot van één semester sociologiemethoden met 24 [[undergraduate-education|bachelorstudenten]] beoordeelde 87% Copilot als goed of uitstekend en zou 91% hem aanbevelen, maar slechts 57% nam het voortzetting van gebruik in de intentie op ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Die kloof is precies het punt van het model: een tevreden gebruiker kan nog weigeren terug te keren, dus tevredenheid en continuering vereisen aparte maten.
 - **[[icap-framework|ICAP]]** — rangschikt betrokkenheid als passief, actief, constructief, interactief; nuttig om te vragen welke modus een [[student-ai-interaction|AI-interactie]] werkelijk mogelijk maakt.
 - **[[samr-model|SAMR]]** — van substitutie tot herdefiniëring. Populair als volwassenheidsverhaal, zwak als meetinstrument.
 - **[[universal-design-for-learning|Universal design for learning]]**, **[[inclusive-learning|inclusief leren]]** en **[[accessibility|toegankelijkheid]]** — ontwerpkaders voor wie wordt bediend, en die het vaakst worden aangeroepen in werk rond handicap en [[equity-in-ai-education|rechtvaardigheid]].
@@ -125,6 +125,8 @@ Twee naburige pagina's gaan bewust over iets anders. [[philosophy-of-ai-in-educa
 Kaders zijn geen bewijs. Ze zijn meestal geleend uit contexten van vóór LLM's en worden gelokaliseerd door wie ze toepast, ze kunnen als branding functioneren, en fasemodellen nodigen uit tot adoptie als vinkje die beweging door niveaus rapporteert in plaats van leren. Claims die op een kader rusten, moeten worden gelezen naast [[limitations-in-aied-research|de doorsnijdende beperkingen van het veld]], de [[assessment-validity|validiteit]] van wat de uitkomst ook mat, en de bekende grenzen van [[self-report-measures|zelfrapportage]].
 
 Afstemming van mechanisme op theorie kan niettemin beslissend zijn: een thematische synthese van 55 AI-ondersteunde studies naar [[game-based-learning|game-based learning]] vond dat de effectiviteit afhing van of het AI-mechanisme de pedagogiek ten uitvoer bracht die het moest dienen, en niet van algoritmische verfijning ([[ai-game-based-learning-systematic-review-2026|Kaşarcı en Yurt (2026)]]).
+
+Een kritische integratieve review rangschikt hoe onderwijskundige kaders AI opnemen in vijf modi: toepassing, contextuele specificatie, constructuitbreiding, relationele herconfiguratie en AI-specifieke synthese [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas en Kotsis]]. De onderbouwing wordt dunner naarmate de claim groeit. De eerste twee rusten op demonstraties en herdefinities, uitbreiding op schaalontwikkeling en expertconsensus, en de laatste twee op argument alleen.
 
 ## Veelvoorkomende misverstanden
 

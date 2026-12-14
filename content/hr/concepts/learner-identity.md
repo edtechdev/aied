@@ -9,9 +9,9 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 connected_resources: [learncard]
 level: [adult learning]
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ Identitet učenika tiče se toga kako učenik razumije sebe i toga što postaje 
 
 Ocjene su odnos, a ne samo simbol: studenti se kroz njih doživljavaju, pa reforma koja ostavlja protok netaknutim ostavlja netaknutim i taj odnos ([[nieminen-grading-assessment-reform-2026|Nieminen i sur., 2026.]]).
 
+Identitet može biti ugrožen i s institucionalne strane, bez ikakva pitanja o tome tko je napisao rad. U studiji s petnaest intervjua na jednom britanskom sveučilištu sudionici su [[educational-policy-ai|neodređena pravila o umjetnoj inteligenciji]] opisali kao obezvrjeđivanje same diplome: list papira koji potvrđuje visoku ocjenu ne govori ništa o tome je li nositelj obavio rad. Autori gubitak čitaju kao gubitak identiteta koji je svjedodžba trebala dati, a ne kao postupovnu pritužbu. Obezvrjeđivanje diplome kodirano je sedam puta. Ta prijetnja ide kroz priznanje, a ne kroz autorstvo: učenikov je trud netaknut, dok institucionalno jamstvo za polaganje prava na njega slabi, što je drukčiji neuspjeh od paradoksa kompetentnosti opisanoga gore ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde i sur., 2026.]]).
+
 ## Zašto je identitet važan za umjetnu inteligenciju u obrazovanju
 
 Identitet je motivacijski i razvojni konstrukt različit od (ali povezan s) srodnim sposobnostima i uvjerenjima. Dok se [[self-efficacy|samoučinkovitost]] tiče pitanja *mogu li to učiniti?*, identitet se tiče pitanja *tko sam ja — i tko postajem?* Gradi se kroz sudjelovanje, priznanje i autorstvo — kroz gledanje sebe u nekoj domeni i potvrdu tog pogleda na sebe. Umjetna inteligencija preoblikuje uvjete pod kojima se identitet oblikuje jer mijenja *tko obavlja rad*, *što se računa kao vlastiti doprinos* i *osjeća li se učenik prepoznat kao autor svoga učenja*. Zbog toga je identitet pitanje dizajna prvoga reda, a ne sporedni „meki“ čimbenik.
@@ -58,6 +60,7 @@ Zaseban uvjet autorstva, a ne samo prijetnja autorstvu: kada se samotvorni dijal
 ## Identitet u istraživanjima ove baze znanja
 
 - **Kreativni identitet:** **[[t2i-competence-paradox-2026|paradoks kompetentnosti u tekstno-slikovnoj generativnoj umjetnoj inteligenciji]]** zahvaća kako lakoća upotrebe može potkopati identitet studenata umjetnosti i dizajna utemeljen na ručnom radu.
+- **Znanstveni identitet specifičan je za domenu — i sam alat može biti prepoznavatelj.** Sustavni pregled 19 empirijskih studija o AI chatbotovima u [[science-education|prirodoslovnom obrazovanju]] utvrdio je da je većina nacrta ciljala interes učenika za prirodne znanosti, dok rafinirani model znanstvenog identiteta u polju dodaje disciplinarni epistemički afekt, kompetenciju u znanstvenim praksama i prepoznavanje kao „znanstvene osobe“ od vršnjaka i chatbota. Nijedna pregledana studija nije trenirala chatbot da prepoznaje učenike na taj način, iako je prepoznavanje upravo komponenta koja alat čini sudionikom u oblikovanju identiteta, a ne samo izvorom sadržaja ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung (2026.)]]).
 - **Osjećaj autorstva može se odvojiti od stvarne originalnosti.** Studenti dizajna koji su uz pomoć umjetne inteligencije gradili web-stranice visoko su ocijenili svoje autorstvo (67/100, zadovoljstvo 6,4/7, percipirana kvaliteta 6,1/7), no te ocjene nisu pratile ništa mjerljivo: njihovi su dizajni bili homogeniji nego bez umjetne inteligencije, a osjećaj autorstva korelirao je s izmjerenom originalnošću na r ≤ +0,13 ([[vibe-coding-design-diversity-2026|Boussioux i sur., 2026.]]).
 - **Profesionalni identitet:** više studija bavi se učinkom umjetne inteligencije na **profesionalni identitet** — primjerice, **[[lodge-adaptive-capabilities-genai-future-2026|Lodge i sur. (2026.)]]** tvrde da su diplomantima potrebne *adaptivne sposobnosti* ([[ai-literacy|pismenost u području umjetne inteligencije]], [[distributed-cognition]], [[metacognition]]) upravo kako bi u budućnosti integriranoj s umjetnom inteligencijom održali održiv profesionalni identitet, umjesto da budu definirani svojim alatima — ili njima isključeni. Prosudbe o generativnoj umjetnoj inteligenciji mogu se razdvojiti i po vremenskom kontekstu, ne samo po autorstvu: ispitanici su upotrebu umjetne inteligencije ocijenili neprikladnom za učenje, ali legitimnom ili očekivanom u budućem profesionalnom radu — „Kao student moram učiti, kao profesionalac moram proizvoditi“ ([[sun-governing-genai-policy-cross-national-2026|Sun i sur. (2026.)]]).
 - **Posthumani i hibridni identitet:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026.)]]** teoretizira **posthumanog učenika**, čija je kognicija doista hibridna i raspodijeljena između [[biology-education|bioloških]] i umjetnih sustava — što je preoblikovanje samog oblikovanja identiteta u doba kognitivne umjetne inteligencije.

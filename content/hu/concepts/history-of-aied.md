@@ -6,9 +6,9 @@ foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:27:12-05:00"
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ A [[generative-ai|generatív MI]] megjelenése — egy széles család, amely ma
 
 **Újfajta képesség.** A korábbi AIED-rendszerek a kogníciót modellezték és strukturált tanítást nyújtottak (az Anderson-hagyomány). Az LLM-ek nyitott végű generálást végeznek — esszéket, magyarázatokat, kódot és párbeszédet állítanak elő —, ami a tanulói ügynökséget és kreativitást (a Papert-hagyományt) oly módon helyezi előtérbe, amire a korábbi ITS-ek nem voltak képesek. Ezért lobbantja fel a jelenlegi pillanat olyan élesen a kontroll kontra ügynökség feszültségét: ugyanaz az eszköz bevethető következő generációs intelligens tutorként (az eredmények kontrollálásával) vagy kreatív társszerzőként és gondolkodási partnerként (az ügynökség felerősítésével).
 
-**A hozzáférés egyenletének megfordulása.** Történetileg a személyre szabott tutorálás szűkös és drága volt; a GenAI a adaptív, egyéni támogatást csaknem ingyenessé és egyetemessé tette — drámaian csökkentve a korábbi AIED-et alakító hozzáférhetőségi és költségkorlátokat. Új kockázatokat is behozott azonban: [[bias-mitigation|algoritmikus elfogultság]], [[hallucination-risk|hallucináció]], felügyelet, adatgyűjtés és a nevelők készségeinek leépülése.
+**A hozzáférés egyenletének megfordulása.** Történetileg a személyre szabott tutorálás szűkös és drága volt; a GenAI a adaptív, egyéni támogatást csaknem ingyenessé és egyetemessé tette — drámaian csökkentve a korábbi AIED-et alakító hozzáférhetőségi és költségkorlátokat. Új kockázatokat is behozott azonban: [[bias-mitigation|algoritmikus elfogultság]], [[hallucination-risk|hallucináció]], felügyelet, adatgyűjtés és a nevelők [[deskilling|készségleépülése]].
 
 **Megújult aggodalom a MI-írástudás és a visszaélés miatt.** A generatív MI korszaka sürgőssé tette az [[ai-literacy|MI-írástudást]] és újrakeretezte az [[academic-integrity|akadémiai integritás]] vitáit (detektálás kontra párbeszéd), miközben felújította az automatizálás, a standardizálás és az episztemikai függőség régóta fennálló aggodalmait. Ezek a terület eredeti feszültségeinek mai kifejeződései.
 
@@ -76,7 +76,7 @@ A [[generative-ai|generatív MI]] megjelenése — egy széles család, amely ma
 - **Mérlegeljük szándékosan a kontrollt és az ügynökséget.** Hogy a MI a standard eredmények felé optimalizáljon-e, vagy sokféle, tanuló által irányított eredményt tegyen lehetővé, valódi választás intézményi és politikai következményekkel, nem technikai adottság.
 - **Őrizzük meg a tanulói ügynökséget.** A standardizálással és a kontrollal szembeni visszatérő ellenállás, az nyitott végű, tanulóközpontú megközelítések javára, tartós szál, amelyet érdemes védeni.
 
-## Megvalósítás a gyakorlatban
+## Következmények a gyakorlatra
 
 **Oktatók és tanulástervezők számára**
 

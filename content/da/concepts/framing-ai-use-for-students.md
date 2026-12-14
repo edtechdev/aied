@@ -11,8 +11,8 @@ confidence: high
 institutions: [educational-policy-ai, governance]
 assessment: [academic-integrity]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-18T16:50:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T22:30:00-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ Fordi regelbevidsthed alene ikke flytter adfærd, parrer effektiv indramning kla
 
 Den mest direkte indramningsløftestang i vidensbasen er at levere *begrundelsen* for en grænse opgave for opgave, formuleret som om man taler til elever ("du vil...", "vi vil..."). [[mccorkle-aligned-genai-course-policy-2025|McCorkles (2025)]] designcase dokumenterer mekanismen: efter at samtaler i træffetiden havde afsløret, at elever, der havde læst et forbud, ikke troede, at det gjaldt dem, genopbyggede hun politikken, så hver tilladt eller ikke tilladt brug af GenAI blev begrundet med den specifikke [[assessment|evaluering]], den beskytter; for eksempel er GenAI-hjælp til læringsmål ikke tilladt, fordi "jeg evaluerer din evne til at formulere læringsmål, der er specifikke, målbare og på et passende niveau", og hun leverede den begrundelse både i studieordningen og som rettidige påmindelser inde i opgaveinstruktionerne. Indramning via begrundelse er en [[equity-in-ai-education|ligestillings]]manøvre lige så meget som en overbevisende: den forudsætter mindre fælles baggrundsviden om forfatterskab, originalitet og kreditering, og den gør politik til en dialog frem for en dom ([[academic-integrity|akademisk integritet]]).
 
+Elever behandler præcedens som reglen. På tværs af syv interviews og 331 fritekstkommentarer på ét universitet blev den bindende regel beskrevet som institutionens og den enkelte lærers, med [[educational-policy-ai|universitetets vejledning]] som baggrund, og forfatterne beskriver deltagernes greb om dens indhold som overfladisk: mange skimmede den eller antog, og flere sammenblandede regler for generativ AI med generelle integritetsregler. Det operative spørgsmål blev "er dette tilladt her", besvaret ud fra, hvad en bedømmer allerede havde accepteret, og eleverne bad om cases frem for prosa — "de har brug for eksempler, så eleverne ved det. Okay. Altså hvad er fair, og hvad er ikke?" [[worked-examples|Gennemarbejdede eksempler]] pr. opgave bærer derfor rammen ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
+
 ### Omformuler bekymring og usikkerhed til evaluerende kompetence
 
 En [[mixed-methods-research|mixed-methods]]undersøgelse af akademisk [[writing-education|skrivning]] fandt, at [[anxiety-and-stress|AI-bekymring]] ikke blot er en barriere: elever, der var bekymrede for nøjagtighed og plagiering, var *mere* tilbøjelige til at verificere, krydstjekke og revidere AI-output frem for at acceptere det ukritisk. Undersøgelsen indrammer [[ai-literacy|AI-kompetence]] mindre som accept og mere som **regulatorisk kompetence**, altså evnen til at stille spørgsmålstegn ved output, revidere selektivt og fastholde forfatterskabsansvar.([[ai-anxiety-strategic-regulation-writing-2026|Kim, 2026]]) At indramme AI-brug for elever betyder at kanalisere produktiv bekymring mod evaluering, ikke at undertrykke den.
@@ -75,6 +77,10 @@ En [[mixed-methods-research|mixed-methods]]undersøgelse af akademisk [[writing-
 ### Brug målrettede budskaber til at forme specifikke adfærdsmønstre
 
 Små, veldesignede budskaber kan flytte adfærd. Et **inokulationsbudskab** om ChatGPTs fejlbarlighed øgede elevernes intention om at verificere AI-leveret information og deres faktiske verifikationsadfærd.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Tilsvarende øgede blot en advarsel til eleverne om AI-fejlbarlighed [[help-seeking|hjælpsøgning]] i et [[intelligent-tutoring|intelligent vejledningssystem]]; en ramme af *kalibreret forsigtighed* frem for blanket mistillid.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Disse peger på et generelt princip: indram værktøjets grænser ærligt, og eleverne kalibrerer deres adfærd derefter i stedet for enten at stole for meget på det eller afvise det.
+
+En påmindelse på to sætninger er nok til at ændre, hvad eleverne spørger om, og ændringen varer ved kurset ud. I et semesterlangt randomiseret forsøg med 1.024 førsteårsstuderende i programmering hævede det at læse blot, at GenAI skulle fungere som vejleder frem for svarkilde — uden øvelse, feedback eller opfølgningssession — læringsorienteret prompting med 8 procentpoint med det samme og med 6 ved eksamen i slutningen af semesteret seks uger senere. Gevinsten lå præcis i de komponenter, budskabet nævner: sikkerhedsrammer steg 21,7 point og tutorprotokollen 22,3, mens de øvrige fire komponenter næsten ikke flyttede sig ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
+
+Undersøgelsen afgrænser også påstanden. At undervise eksplicit i de seks komponenter gav 39 til 51 point, og ingen af de fire betingelser adskilte sig på eksamensresultater, så et indramningsbudskab er et varigt gulv for, hvordan eleverne forespørger værktøjet, snarere end en vej til præstation. Det, det ændrer, er standardfortolkningen — værktøjet som svarkilde eller som vejleder — hvilket er grunden til, at den mindste version af budskabet stadig virker.
 
 ### Sikr opbakning og faktisk brug, ikke kun adgang
 
@@ -98,6 +104,7 @@ Rammen prissætter også meritedet længere nede i forløbet: blandt ca. 1.750 a
 - **Brug ærlige, målrettede budskaber** (fx inokulation og fejlbarlighedsadvarsler), der opbygger kalibreret forsigtighed frem for blanket tillid eller mistillid.
 - **Sekventér værktøjet efter læringens fase.** Den 30-ekspertkonsensusrapports centrale praktiske påstand er en rækkefølge: tilegn dig idéer først uden GenAI, brug den derefter til at styrke og konsolidere det lærte, og prioriter derefter din egen tænkning, når du anvender idéerne i nye kontekster ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Dens råd til elever er mere direkte: kortsigtede præstationsgevinster omgår den læring, der er nødvendig for langsigtet succes.
 - **Sælg formålet.** Forbind AI-brug til varig læring og elevens [[agency|handlingsrum]], og par budskaber med den støtte, der omsætter intention til faktisk brug.
+- **Gør rækkefølgen selv til rammen.** At sætte tilladelse som trin 1 i en 16-trins guide indrammer AI-brug som noget, en elev beder om tilladelse til, før den begynder, snarere end en [[ai-use-disclosure|åbenhed om AI-brug]] ved aflevering, og ved at parre hver mulighed med sin risiko inde i ét dokument med seks sektioner forhindres begge lister i at blive selve budskabet. Rækkefølgen blev revideret ud fra elevforvirring snarere end forfattet én gang: minutopgaver, der rapporterede usikkerhed om, hvor meget outputkontrol der var krævet, producerede verifikations- og etikovervejelsestrinene, og 22 konferencedeltagere, der bad om noget hurtigt at slå op i midt i en opgave, producerede en infografik, der kondenserede trin 1–8 og 9–16 ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
 
 ## Almindelige fejlopfattelser
 

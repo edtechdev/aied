@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -73,6 +73,8 @@ Dokazi baze znanja pokazuju da je suradnja čovjeka i umjetne inteligencije dvos
 
 To suradnju čovjeka i umjetne inteligencije čini *pedagoškim* konstruktom koliko i tehničkim: vrijednost partnerstva oblikuju to kako nastavnici osmišljavaju interakciju, kako je učenici reguliraju i kako sustav poziva na produktivan angažman ili ga obeshrabruje.
 
+- **Odgovornost bez preuzimanja nije nosila angažman.** U anketi u četiri vala s 492 studenta preddiplomskog studija i kontrolama na početku, [[chen-human-ai-collaboration-study-engagement-2026|Chen (2026.)]] pronašao je da je ukupna povezanost kvalitete suradnje s kasnijim angažmanom (0,286, interval [0,169; 0,402]) išla kroz povratne informacije. I sekvencijalni put kroz kognitivnu odgovornost i preuzimanje povratnih informacija (0,049) i put samo preuzimanja (0,070) isključili su nulu, dok put samo odgovornosti (0,059, interval [−0,002; 0,121]) i preostali izravni put (0,098) nisu. Vjerovanje da ste odgovorni preduvjet je za upotrebu UI povratnih informacija, a ne njihova zamjena, što načelo *tko stvara i odlučuje* kvalificira time što učenik čini s odgovorom.
+
 ## Kako se suradnja čovjeka i umjetne inteligencije pojavljuje u istraživanjima
 
 - **Povjerenje i očekivanja:** [[human-ai-collaboration-trust-expectations|Očekivanja povjerenja]] ispituju kako učenikova očekivanja od umjetne inteligencije oblikuju je li suradnja produktivna ili vodi u [[cognitive-offloading|pretjerano oslanjanje]].
@@ -110,6 +112,13 @@ To suradnju čovjeka i umjetne inteligencije čini *pedagoškim* konstruktom kol
 - **Rotacija uloga poluga je suradnje neovisna o umjetnoj inteligenciji.** [[zhu-ai-pair-programming-secondary-2026|Zhu i sur. (2026)]] otkrili su da je rotiranje uloga vozača i navigatora u parenju za programiranje snizilo kognitivno opterećenje i anksioznost pri programiranju bez obzira je li bila prisutna UI podrška, pa dio dobitka pripada ljudskom uparenju, a ne alatut.
 
 - **Kompetencija kao odgovorno delegiranje.** [[li-human-ai-professional-competence-2026|Li i Torrisi-Steele (2026)]] uvode kompetenciju suradnje čovjeka i umjetne inteligencije i, na 560 učenika i 240 nastavnika, nalaze da samo kognitivno delegiranje ne predviđa tu kompetenciju (β = −0,041, p = 0,242), dok je predviđaju kognitivno vlasništvo i iskustvena prosudba; nastavnici isto tako odvajaju izvršno delegiranje od ne-delegirane provjere i prosudbe.
+
+- **Prilagodljivost uloge ima arhitekturu, a njezina polovica su-učenja slabija je.** ALPHA ugrađuje prebacivanje u sustav umjesto u poticaj: prilagodba domene fino podešava modele na odabranim transkriptima, modeliranje uloga i osobina definira stavove u ponudi, a praćenje stanja pomiče partnera među njima, pa je jedan partner i [[simulating-students|virtualni student]] na kojem se vježba i suanalitičar. Su-učenje je mjesto neuspjeha: UI partneri standardizirali su duljinu kodirnih segmenata dok su ljudi varirali od fraza do dugih odlomaka i rjeđe su revidirali svoje kodove nakon čitanja obrazloženja vršnjaka, pa agent koji se ne može pomaknuti ostaje stabilan bez učenja s vama ([[ke-role-fluid-ai-partnership-skills-2026|Ke i sur., 2026.]]).
+- **Suradnja u fazi dizajna, ne samo u fazi učenja:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan i Kang (2026.)]] prate jednog srednjoškolskog nastavnika prirodnih znanosti koji sustvara ulogu agenta unutar kolaborativne simulacije gibanja planeta. Nastavnikova prosudba o tome kada agent treba šutjeti postala je dizajnerski potez, što je partnerstvo koje okvir zamjene izostavlja. Dokaz je jedna dvosatna radionica sa sedam nastavnika, a ne razredni pokus.
+
+**Preokret uloga može se prenijeti u utjelovljena okruženja.** Istraživanje upotrebe s 21 mladom osobom, uključujući 10 s intelektualnim teškoćama, pokazalo je da su ND sudionici robotu pokretanom LLM-om davali više korektivnih povratnih informacija i više smjernica o okruženju od NT sudionika, tretirajući ga kao partnera koji može učiti, a ne kao alat kojim se upravlja ([[jin-neurodivergent-teachers-llm-robot-2026|Jin i sur., 2026.]]). Nalaz dolazi iz simuliranog doma, ali proširuje obrazac poučljivog agenta izvan razgovora na zaslonu.
+
+**Su-učenje čini kliničara trećom stranom u razmjeni, a ne posrednikom.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li i Ma (2026.)]] tražili su od studenata da se obvežu na diferencijalnu dijagnozu prije nego se model upita, a zatim usporede njegov odgovor s kliničarem koji je mogao reći zašto je pogrešan. Redoslijed nosi dizajnersku tvrdnju: čovjek odlučuje prvi, pa model širi prostor pretrage umjesto da ga zatvara. Edukatori su izvijestili da je revidiranje pogrešaka modela pred studentima vratilo njihov status, što otpor nastavnika preokviruje kao problem uloge, a ne kao jaz u obuci.
 
 Jedinica suradnje također se opisuje kao trijada, a ne dijada. U tom prikazu sustav pridonosi dijaloški responzivnim sadržajem, dok epistemička odgovornost ostaje na čovjeku, a kompetencija koja je nosi jest generativno-evaluativno rasuđivanje o trećem elementu čiji se doprinos mora i sam vrednovati ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026.]]). Način neuspjeha koji se ondje imenuje jest uzajamno delegiranje, u kojem zadatak i osmišljava sustav i dovršava ga, a osobi ostaje da čita rezultat.
 

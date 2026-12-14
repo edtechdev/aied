@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-13T22:27:12-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ Ezek mechanizmusokat magyaráznak: megnevezik azokat a részeket, amelyek a munk
 - **[[tpack|TPACK]]** — a tanári tudás, amely a technológiát, a pedagógiát és a tartalmat ötvözi; a tanárokat célzó MI-tanulmányok alapértelmezett keretrendszere.
 - **[[bloom-taxonomy|Bloom-féle taksonómia]]** — a feladatok kognitív igényének közös szókincse, amely egyszerre szolgál a tételek kódolására és sorrendezésére; az MI-oktatásban legalább annyira mérési, mint tervezési problémává vált.
 - **[[technology-acceptance-model|Elfogadási modellek]]** — a szándék az észlelt hasznosság és a használat könnyűségének függvényében. Olyan széles körben használják, hogy a területnek a szándékra, nem pedig a viselkedésre támaszkodása állandó kritika tárgya. A [[theory-of-planned-behavior|tervezett viselkedés elmélete]] e család másik fele: megtartja azt a társas elvárást, amelyet az elfogadási modellek elhagynak, és megmagyarázza a szándék és a viselkedés közötti szakadékokat, amelyeket az észlelt hasznosság önmagában nem tud.
-- **Elvártás-konfirmációs modell (ECM)** — az elégedettség a korábbi elvárások megerősítéseként, a kimenet pedig a folytatás, nem a kezdeti elfogadás. Egy féléves szociológiai módszertani kísérletben 24 egyetemista körében a Copilotot a résztvevők 87%-a jónak vagy kiválóanak ítélte, 91% ajánlaná, de csak 57% akarta továbbra is használni ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). A rés maga a modell lényege: az elégedett felhasználó mégis lemondhat a visszatérésről, ezért az elégedettséget és a folytatást külön kell mérni.
+- **Elvártás-konfirmációs modell (ECM)** — az elégedettség a korábbi elvárások megerősítéseként, a kimenet pedig a folytatás, nem a kezdeti elfogadás. Egy féléves szociológiai módszertani kísérletben 24 [[undergraduate-education|egyetemista]] körében a Copilotot a résztvevők 87%-a jónak vagy kiválóanak ítélte, 91% ajánlaná, de csak 57% akarta továbbra is használni ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). A rés maga a modell lényege: az elégedett felhasználó mégis lemondhat a visszatérésről, ezért az elégedettséget és a folytatást külön kell mérni.
 - **[[icap-framework|ICAP]]** — az elköteleződést passzív, aktív, konstruktív és interaktív szintekbe rendezi; hasznos annak megkérdezésére, milyen módot tesz lehetővé valójában egy [[student-ai-interaction|MI-interakció]].
 - **[[samr-model|SAMR]]** — a helyettesítéstől az újradefiniálásig. Népszerű érettségtörténetként, gyenge mérőműszerként.
 - **[[universal-design-for-learning|Univerzális tervezés a tanuláshoz]]**, **[[inclusive-learning|befogadó tanulás]]** és **[[accessibility|hozzáférhetőség]]** — tervezési keretek arra, hogy kit szolgálnak ki, és a leggyakrabban hivatkozott keretek a fogyatékosság és az [[equity-in-ai-education|esélyegyenlőség]] terén.
@@ -125,6 +125,8 @@ Két szomszédos oldal szándékosan valami másról szól. A [[philosophy-of-ai
 A keretrendszerek nem bizonyítékok. Rendszerint LLM előtti kontextusokból kölcsönzik őket, és az lokalizálja, aki alkalmazza; márkaként is működhetnek, a szakaszmodellek pedig kipipálható elfogadást hívnak elő, amely szinteken át vezető mozgást jelent, nem tanulást. A keretrendszerre támaszkodó állításokat a [[limitations-in-aied-research|terület átfogó korlátai]] mellett kell olvasni, valamint annak [[assessment-validity|érvényessége]] mellett, ami az eredményt mérte, és a [[self-report-measures|önjelentés]] ismert korlátai mellett.
 
 A mechanizmus és az elmélet összehangolása mégis döntő lehet: 55 MI-támogatott [[game-based-learning|játékalapú tanulási]] tanulmány tematikus szintézise azt találta, hogy a hatékonyság azon múlott, hogy az MI-mechanizmus megvalósította-e a pedagógiát, amelyet szolgálnia kellett, nem pedig az algoritmikus kifinomultságon ([[ai-game-based-learning-systematic-review-2026|Kaşarcı és Yurt (2026)]]).
+
+Egy kritikus integráló áttekintés öt módba sorolja, ahogyan az oktatási keretrendszerek befogadják az MI-t: alkalmazás, kontextuális specifikáció, konstruktumkiterjesztés, relációs újrakonfigurálás és MI-specifikus szintézis [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas és Kotsis]]. A támogatás halványul, ahogy az állítás nő. Az első kettő bemutatásokon és újradefiniálásokon nyugszik, a kiterjesztés skálafejlesztésen és szakértői konszenzuson, az utolsó kettő pedig pusztán érvelésen.
 
 ## Gyakori tévhitek
 

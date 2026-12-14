@@ -11,9 +11,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-13T22:49:30-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ Den tredje er kapasitet. I en undersøkelse blant 412 akademiske bibliotekarer v
 
 Mediekompetansens grunnleggende spørsmål forutsatte en skaper med et formål. Deepfakes, stemmekloning og automatiserte boter bryter den antakelsen på tre måter: artefakten kan mangle en menneskelig forfatter, publikumet kan være syntetisk, og hensikten kan være optimalisering for engasjement snarere enn overtalelse fra noen.
 
+Et fjerde brudd er stillere: personen i bildet kan være noens valg uten å være det. Prompter som var strippet for kjønn, returnerte likevel en hvit, mannlig professor i dress for en generisk forelesningsforespørsel i ett medieseminar på masternivå, og en forespørsel om en forsker som driver med medieforskning returnerte en asiatisk mann. Å navngi temaet gjorde det verre: med «om feminisme» lagt til forsvant forskeren, og bildet ble en plakat med slagord. Mediekompetanse har derfor et representasjonsobjekt ved siden av proveniens, fordi en umerket prompt fylles fra treningsfordelingen og sletting ankommer som et plausibelt bilde snarere enn som en avvisning — noe som plasserer lesingen av disse standardene innenfor [[ai-literacy|AI-kompetanse]] ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
 **Personlig tilpasset argumentasjon er det gjeldende trusselbildet for overtalelse.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] randomiserte 900 amerikanske voksne til tidvis ti minutters debatter på nett mot en menneskelig motstander eller GPT-4, med eller uten seks vanlige demografiske felt. Upersonliggjort GPT-4 var statistisk umulig å skille fra en menneskelig motstander, mens personlig tilpasset GPT-4 økte sjansen for enighet etter debatten med 81.2% og var mer overbevisende i 64.4% av tilfellene. Deltakerne identifiserte en AI-motstander i omtrent tre av fire debatter, men skiftet likevel ytterligere når de trodde motstanderen var AI, så kildeoppdagelse fungerte ikke som vaksinasjon. Manipulasjonen var usynlig i selve teksten: stilmålinger skilte seg lite mellom betingelsene, noe som plasserer fordelen i hvilke argumenter som ble valgt, snarere enn i hvordan de ble skrevet.
 
 Læreplansevidenen tyder på at skolene ikke har hengt med. Ekspertintervjuene beskriver [[teacher-education|lærerutdanning]] som den bindende begrensningen snarere enn elevmotstand, og argumenterer for en [[critical-pedagogy]]-innramming som behandler vurdering som etisk og deltakende praksis i stedet for verktøyopplæring. En bestilt rapport for allmennkringkasting fant at tilbudet for 14–19-åringer hellet mot funksjonelle AI-ferdigheter og bort fra kritisk vurdering, til tross for gjennomgang av mer enn 40 rammeverk og intervjuer med 35 eksperter ([[ai-literacies-young-adults-2025|rapporten om AI-kompetanser, 2025]]).
@@ -94,7 +96,7 @@ Behandle en detektors resultat som evidens, ikke som dom. Det er en sannsynlighe
 
 Behold produksjonen i læreplanen. Å lage medier var det som gjorde kritikken konkret i studiene som er gjennomgått her, og generering med AI støtter den bare når elevene gransker valgene verktøyet tok for dem.
 
-Å poengsette konstruktet som prestasjon heller enn holdning bringer den svake siden inn i syne. I et åtteukerlangt Code Craft-forsøk med 28 thailandske universitetsstudenter steg digital kompetanse fra 1.51 til 2.82 på en trepunkts-[[rubrics|rubrikk]], mens å håndtere informasjon i snitt ga 1.92 og å skape informasjon 2.05, mot 2.36 for å kommunisere og samarbeide ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij og Khlaisang, 2026]]). De laveste poengene lå på den produserende siden av konstruktet, der et kurs som stopper ved søk og vurdering aldri kommer frem.
+Å poengsette konstruktet som prestasjon heller enn holdning bringer den svake siden inn i syne. I et åtteukerlangt Code Craft-forsøk med 28 thailandske [[undergraduate-education|universitetsstudenter]] steg digital kompetanse fra 1.51 til 2.82 på en trepunkts-[[rubrics|rubrikk]], mens å håndtere informasjon i snitt ga 1.92 og å skape informasjon 2.05, mot 2.36 for å kommunisere og samarbeide ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij og Khlaisang, 2026]]). De laveste poengene lå på den produserende siden av konstruktet, der et kurs som stopper ved søk og vurdering aldri kommer frem.
 
 Sett en bibliotekar eller mediespesialist inn i arbeidsflyten. Det sterkeste undervisningsresultatet i denne litteraturen kommer fra et design der menneskelig konsultasjon var innebygd, ikke tilbudt i etterkant.
 
@@ -102,7 +104,7 @@ Vurder personalets kapasitet før en avdeling skriver pensum. Det målte undersk
 
 ## Begrensninger i evidensen
 
-De fleste studiene her er små, [[self-report-measures|selvrapporterte]] eller begge deler: 236 studenter i én undersøkelse, 36 barn i én intervensjon, 412 bibliotekarer som vurderte seg selv. Bibliometrisk synlighet er ikke praksis, og de scientometriske forfatterne sier det eksplisitt. Ingen studie i korpuset evaluerer en kombinert læreplan for informasjons- og mediekompetanse, og detektor- og faktasjekkingsverktøyene som praksislitteraturen anbefaler, er i stor grad umålte i disse kildene. Påstanden om at AI-drevet verifisering forbedrer utfall, bør behandles som en designhypotese til noen tester den mot en kontroll.
+De fleste studiene her er små, [[self-report-measures|selvrapporterte]] eller begge deler: 236 studenter i én undersøkelse, 36 barn i én intervensjon, 412 bibliotekarer som vurderte seg selv. Bibliometrisk synlighet er ikke praksis, og de scientometriske forfatterne sier det eksplisitt. Ingen studie i korpuset evaluerer en kombinert læreplan for informasjons- og mediekompetanse, og detektor- og faktasjekkingsverktøyene som praksislitteraturen anbefaler, er i stor grad umålte i disse kildene. Påstanden om at AI-drevet verifisering forbedrer utfall, bør behandles som en designhypotese til noen tester den mot en kontroll. Den tilstøtende tråden om makt og motstand er utviklet på [[critical-ai-literacy|kritisk AI-kompetanse]].
 
 ## Vanlige misforståelser
 

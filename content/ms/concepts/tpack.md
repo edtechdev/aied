@@ -1,9 +1,9 @@
 ---
 title: Pengetahuan Teknologi, Pedagogi dan Kandungan (TPACK)
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "concepts/tpack"
-source_updated: "2026-11-30T14:12:33-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
@@ -102,6 +102,8 @@ TPACK ialah rangka kerja penyusun bagi sisi guru dalam asas bukti. Ia menerangka
 **Pelaksanaan, bukan semakan, di bawah kekangan sumber.** Pensyarah di sebuah universiti Somaliland menggambarkan penggunaan yang dibentuk oleh sokongan institusi, ketiadaan dasar dan langganan bulanan \$20 yang mereka bayar sendiri — konteks yang TPACK tampung tanpa mengubah komponennya ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 - **Keberkesanan diri bukan kompetensi.** Satu kajian berasaskan reka bentuk latihan literasi GenAI untuk 29 pelajar pendidikan guru mendapati satu bengkel tunggal meningkatkan keberkesanan diri kompetensi AI tetapi tidak meningkatkan kompetensi pedagogi atau pentaksiran, dengan rancangan pelajaran rubrik TPACK memperoleh skor terendah dalam aplikasi GenAI kreatif (M = 1.64) ([[genai-literacy-training-teacher-education-dbr-2026|Le et al., 2026]]).
+
+- **TPACK menamakan apa yang berubah apabila perancangan menjadi berbantukan AI.** Tiga puluh empat guru praperkhidmatan sekolah rendah merancang pelajaran 5E yang sama secara tradisional dan kemudian dengan AI generatif dalam kursus kaedah matematik dan sains bersepadu, dan Cho (2026) membaca refleksi mereka melalui TPACK, Model Penerimaan Teknologi dan Teori Aktiviti ([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). Peserta memerihalkan peralihan daripada penyampai kandungan kepada fasilitator pembelajaran sambil menegaskan bahawa penilaian sama ada sesuatu pautan merentas kurikulum itu autentik, atau sesuatu varian terbeza itu wajar, kekal milik mereka — komponen pedagogi dan kandungan yang menentukan nilai output teknologi itu. Kajian itu melaporkan pengalaman, dan bukan kualiti pelan.
 
 ## Implikasi Reka Bentuk
 

@@ -1,7 +1,7 @@
 ---
 title: "Hoe controleer ik of door AI gegenereerde quiz- en examenvragen echt goed zijn?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:46:36-05:00"
+updated: "2026-12-13T23:50:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
@@ -65,6 +65,8 @@ Bekijk de opties en de scoringsregels samen. Zijn de afleiders plausibel en onde
 Vraag ten slotte wie het item uitsluit. Leeslast, culturele context, beeldmateriaal en opmaak kunnen eisen stellen die niets met de uitkomst te maken hebben. Voor een meertalige of gehandicapte student meet een item dat snel lezen beloont iets wat u niet bedoelde, en [[differential-effects-across-learner-groups|prestaties per subgroep]] is waar dat zichtbaar wordt.
 
 Een tweede model kan u helpen problemen te vinden, en overeenstemming tussen twee modellen is geen onafhankelijke verificatie van juistheid. Ze delen trainingsdata en faalwijzen. Los het item op, en laat dan een bekwame persoon kijken naar de items die gaan meetellen.
+
+Zes dimensies die item voor item worden beoordeeld missen nog steeds wat de set als geheel doet. Tel de taaktypen over de batch — wat het beantwoorden van elk item een student vraagt te doen — en vergelijk die mix met een door mensen geschreven eenheid over dezelfde uitkomst. Tegenover 1.477 curriculumproblemen produceerden zes modellen sets waarin compute-items ongeveer 81% van het totaal waren waar de menselijke set 49% had, compute en construct samen ongeveer 96% uitmaakten, en analyze en connect elk onder 1% bleven ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Het model om variatie vragen herstelt de mix niet: twee diversiteitspromptmethoden brachten compute terug tot 64%, nog steeds ruim boven het menselijke aandeel, en lieten de zeldzame typen waar ze waren. Een gegenereerde vragenbank kan accuraat zijn, goed gesleuteld en goed afgestemd, en toch stilletjes het meeste interpreterende werk uit een eenheid hebben verwijderd.
 
 ## Laat het moeilijkheidslabel niet beslissen
 

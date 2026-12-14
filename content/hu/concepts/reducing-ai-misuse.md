@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: "concepts/reducing-ai-misuse"
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T22:38:20-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 A fogalom azon a bizonyítékon nyugszik, hogy az MI-visszaélés aktívan árt a tartós tanulásnak (a [[ai-misuse-learning-harm]] oldalon dokumentált teljesítmény-tanulás szakadék), miközben felfújja az azonnali teljesítményt. A beavatkozások ezért az ártalom mechanizmusait célozzák: válaszmásolás, [[cognitive-offloading|kognitív tehermentesítés]], a motiváció eróziója és a tanulás kiszorítása. Ezek nem zárják ki egymást; egy robusztus megközelítés strukturális padlót kombinál nevelő kapacitásépítéssel.
 
-**A visszaélés kialakulásának mechanizmusa mögött immár mért lánc áll.** [[guo-overreliance-genai-feedback-2026|Guo és Dong (2026)]] 600 egyetemi hallgatót kérdeztek meg, és azt találták, hogy az észlelt kognitív terhelés az alacsony monitorozású csoportban β = 0,844, a magasban β = 0,840 értékkel jelezte előre a kognitív leterhelést. A leterhelés ezután az MI-visszajelzésre való túlzott támaszkodást jelezte előre β = 0,396, illetve β = 0,506 értékkel, 0,335 [0,069; 0,611] és 0,426 [0,149; 0,648] közvetett hatásokkal. A terhelés közvetlenül is előre jelezte a túlzott támaszkodást (β = 0,560 és 0,419), így a leterhelés részleges közvetítő, és az az előzmény, amelyet egy strukturális kar megtámadhat, maga a terhelés.
+**A visszaélés kialakulásának mechanizmusa mögött immár mért lánc áll.** [[guo-overreliance-genai-feedback-2026|Guo és Dong (2026)]] 600 [[undergraduate-education|egyetemi hallgatót]] kérdeztek meg, és azt találták, hogy az észlelt kognitív terhelés az alacsony monitorozású csoportban β = 0,844, a magasban β = 0,840 értékkel jelezte előre a kognitív leterhelést. A leterhelés ezután az MI-visszajelzésre való túlzott támaszkodást jelezte előre β = 0,396, illetve β = 0,506 értékkel, 0,335 [0,069; 0,611] és 0,426 [0,149; 0,648] közvetett hatásokkal. A terhelés közvetlenül is előre jelezte a túlzott támaszkodást (β = 0,560 és 0,419), így a leterhelés részleges közvetítő, és az az előzmény, amelyet egy strukturális kar megtámadhat, maga a terhelés.
 
 ## Miért a strukturális eszközök számítanak a legtöbbet
 

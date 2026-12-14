@@ -1,7 +1,7 @@
 ---
 title: Okruženja učenja kao sustavi
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Stav je brikolaž i vrijedi biti izričit o tome koja se tradicija posuđuje, je
 
 **Teorija akter-mreže.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] tretira neljudske artefakte kao konstitutivne sudionike mreže, a ne kao alate koje ljudi upotrebljavaju, i modelira kreativnost kao emergentan učinak socio-tehničkih mreža — trostruku međuigru stabilizacije, destabilizacije i ponovne stabilizacije praćenu kroz problematizaciju, interesiranje, upisivanje i mobilizaciju. Njezin je doprinos ovdje inzistiranje da je UI agent akter u mreži, a ne instrument jednog aktera, te da se njegovi učinci pojavljuju kroz ponovnu stabilizaciju mreže, a ne kroz njezine značajke.
 
+Prostor učenja je proizveden, a ne zadan, i njegova proizvodnja presijeca razine. Čitajući 16 sesija s 22 mlade osobe kroz Lefebvreovu trijadu, Dyer i suradnici smještaju zadane postavke treniranja modela i njegove pretpostavke o invaliditetu u zamišljeni prostor, želju učenika da vidi sebe na slici u proživljeni prostor, a njegovo klikanje na „recreate“ u prostornu praksu. Isključenje se pojavljuje u sudaru tih triju, pa se ništa na razini kolegija ili ustanove ne mijenja prije nego namjenski alat za slike izbriše dijete koje je tražilo sebe i svog prijatelja. Reprezentacijske zadane postavke svojstvo su okruženja, provjerljivo u [[learning-design|dizajnu učenja]], a ne samo putem [[bias-mitigation|revizije pristranosti]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer i sur. (2026.)]]).
+
 **Konektivizam.** Konektivizam je tradicija koja najizravnije ovlaštuje tretiranje okruženja učenja kao mreže čvorova i poveznica, a ne kao spremnika za pojedinačne umove.
 
 ## Upotreba stava u istraživanju
@@ -100,7 +102,7 @@ Dizajnerska upotreba jest planirati posljedice na razinama različitim od one ko
 
 [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner i Brezovec (2026)]] tvrde da generativna umjetna inteligencija manje važi kroz izolirane izlaze nego kao **infrastruktura koja posreduje značenje**: semantičkom transdukcijom ona preoblikuje poticaje, [[rubrics|rubrike]], povratne informacije i disciplinske žanrove u komunikativno uvjerljive oblike, mijenjajući tko može biti prepoznat kao legitimni sudionik. To je sustavska tvrdnja o okruženju, a ne o alatku, i povezuje stav s [[equity-in-ai-education|ravnopravnošću]] — uključivanje i isključivanje postaju selektivni komunikacijski procesi, a ne svojstva individualne sposobnosti.
 
-## Veze s povezanim konceptima
+## Granice sa susjednim konceptima
 
 [[ai-education|Umjetna inteligencija u obrazovanju]] jest krovni koncept, a taj je stav jedna od njezinih analitičkih leća. Stav je najbliži [[learning-design|oblikovanju učenja]] i [[curriculum-design|oblikovanju kurikuluma]] na razini kolegija, te [[research-methods-aied|istraživačkim metodama]] i [[ai-ed-evaluation|evaluaciji]], koje odlučuju koju razinu istraživanje mjeri. [[governance|Upravljanje]], [[educational-policy-ai|politika]] i [[institutional-ai-infrastructure|institucionalna infrastruktura]] pripadaju institucionalnoj razini; [[change-management|upravljanje promjenama]] jest praksa premještanja ustanove iz jednog stabilnog stanja u drugo.
 

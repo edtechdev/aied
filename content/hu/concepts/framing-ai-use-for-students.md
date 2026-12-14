@@ -11,8 +11,8 @@ confidence: high
 institutions: [educational-policy-ai, governance]
 assessment: [academic-integrity]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-18T16:50:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T22:37:37-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ Mivel a szabályok puszta ismerete nem változtat a viselkedésen, a hatékony k
 
 A tudásbázis legközvetlenebb keretezési karja az, hogy feladatról feladatra megadjuk a határ *okát*, úgy megfogalmazva, mintha a diákokhoz beszélnénk („Önök…”, „Mi…”). [[mccorkle-aligned-genai-course-policy-2025|McCorkle (2025)]] tervezési esettanulmánya dokumentálja a mechanizmust: miután a fogadóórai beszélgetések felfedték, hogy a tiltást elolvasó diákok nem hitték, hogy az rájuk vonatkozik, úgy építette újra a szabályzatot, hogy minden engedélyezett vagy nem engedélyezett GenAI-használatot az a konkrét [[assessment]] igazolt, amelyet véd, például a tanulási célokkal kapcsolatos GenAI-segítség azért nem engedélyezett, mert „azt értékelem, hogy Ön képes-e konkrét, mérhető és megfelelő szintű tanulási célokat megfogalmazni”, és ezt az indokolást a tantervben és a feladatleírásokon belüli, időben érkező emlékeztetők formájában is átadta. Az indoklással való keretezés [[equity-in-ai-education|esélyegyenlőségi]] lépés éppúgy, mint meggyőzési: kevesebb közös háttértudást feltételez a szerzőségről, az eredetiségről és a hivatkozásról, és a szabályzatot párbeszéddé alakítja, nem ítéletté ([[academic-integrity|akadémiai integritás]]).
 
+A diákok a precedenst tekintik szabálynak. Egy egyetemen folytatott hét interjú és 331 szabadszöveges hozzászólás alapján a kötelező szabály a tanszék és az egyes tanár szabályaként íródott le, háttérként az [[educational-policy-ai|egyetemi útmutatással]], és a szerzők a résztvevők tartalomismeretét felszínesnek írják le: sokan átfutották vagy feltételezték, és többen összekeverték a generatív MI szabályait az általános integritási szabályokkal. A működő kérdés az lett, hogy „ez itt megengedett-e”, amit abból válaszoltak meg, amit egy értékelő már elfogadott, és a diákok próza helyett eseteket kértek — „példák kellenek, hogy a diákok tudják. Oké. Mi az, ami fair és mi nem?” A feladatonkénti [[worked-examples|kidolgozott példák]] hordozzák tehát a keretet ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands és mtsai., 2026]]).
+
 ### Alakítsuk át a szorongást és a bizonytalanságot értékelő kompetenciává
 
 Egy [[mixed-methods-research|mixed-methods]] vizsgálat az akadémiai [[writing-education|írástudásról]] azt találta, hogy az [[anxiety-and-stress|MI-szorongás]] nem egyszerűen akadály: azok a diákok, akik aggódtak a pontosság és a plágium miatt, *nagyobb* valószínűséggel ellenőrizték, keresztezték és javították az MI-kimenetet, ahelyett hogy kritikátlanul elfogadták volna. A vizsgálat az [[ai-literacy|MI-írástudást]] kevésbé elfogadásként, inkább **szabályozási kompetenciaként** keretezi: a kimenet megkérdőjelezésének, a szelektív javításnak és a szerzőségi felelősség megtartásának képességeként.([[ai-anxiety-strategic-regulation-writing-2026|Kim, 2026]]) Az MI-használat keretezése a diákok számára azt jelenti, hogy a produktív szorongást az értékelés felé csatornázzuk, nem hogy elnyomjuk.
@@ -75,6 +77,10 @@ Egy [[mixed-methods-research|mixed-methods]] vizsgálat az akadémiai [[writing-
 ### Célzott üzenetekkel formáljunk konkrét viselkedéseket
 
 Kicsi, jól megtervezett üzenetek eltolhatják a viselkedést. Egy **inokulációs üzenet** a ChatGPT tévedhetőségéről növelte a diákok szándékát arra, hogy ellenőrizzék az MI által adott információt, és a tényleges ellenőrzési viselkedésüket is.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Hasonlóképpen, pusztán figyelmeztetni a diákokat az MI tévedhetőségére növelte a [[help-seeking|segítségkérést]] egy [[intelligent-tutoring|intelligens tutoráló]] rendszerben: ez a *kalibrált óvatosság* kerete, nem a globális bizalmatlanságé.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Ezek egy általános elvre mutatnak: keretezzük őszintén az eszköz korlátait, és a diákok ennek megfelelően kalibrálják a viselkedésüket, ahelyett hogy túlzottan megbíznának benne vagy elutasítanák.
+
+Két mondatos emlékeztető is elég ahhoz, hogy megváltoztassa, mit kérdeznek a diákok, és a változás túléli a kurzust. Egy féléves, 1 024 elsőéves programozó diákot érintő randomizált kísérletben pusztán annak elolvasása, hogy a GenAI-nak tutorként, nem válaszforrásként kell működnie — gyakorlás, visszajelzés vagy megerősítő ülés nélkül — 8 százalékponttal növelte a tanulásorientált promptolást azonnal, és 6 százalékponttal a hat héttel későbbi félévvégi vizsgán. A nyereség pontosan azokban az összetevőkben jelentkezett, amelyeket az üzenet megnevez: a védőkorlátok 21,7 ponttal, a tutori protokoll 22,3 ponttal nőtt, míg a másik négy összetevő alig mozdult ([[xiao-brief-instruction-prompting-skills-2026|Xiao és mtsai., 2026]]).
+
+A vizsgálat az állítást is behatárolja. A hat összetevő kifejezett tanítása 39–51 pontot hozott, és a négy feltétel egyike sem különbözött a félévi vizsgapontszámban, tehát a keretező üzenet tartós alsó korlát arra, hogyan kérdeznek a diákok az eszköztől, nem pedig az eredményhez vezető út. Amit megváltoztat, az az alapértelmezett értelmezés — az eszköz mint válaszforrás vagy mint tutor —, ezért működik az üzenet legkisebb változata is.
 
 ### Szerezzünk elköteleződést és használatot, ne csupán hozzáférést
 
@@ -98,6 +104,7 @@ A keret a végzet piaci értékét is befolyásolja: körülbelül 1 750 amerika
 - **Használjunk őszinte, célzott üzeneteket** (például inokulációs és tévedhetőségi figyelmeztetéseket), amelyek kalibrált óvatosságot építenek, nem globális bizalmat vagy bizalmatlanságot.
 - **Soroljuk az eszközt a tanulás szakaszához.** A 30 szakértő konszenzusjelentésének központi gyakorlati állítása egy sorrend: először GenAI nélkül sajátítsuk el az ötleteket, aztán használjuk arra, hogy megerősítsük és konszolidáljuk a megtanultakat, majd új kontextusokban való alkalmazáskor helyezzük előtérbe a saját gondolkodásunkat ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene és Nixon és mtsai., 2026]]). A diákoknak szóló tanácsa nyersebb: a rövid távú teljesítménynövekedés megkerüli a hosszú távú sikerhez szükséges tanulást.
 - **Adjuk el a célt.** Kapcsoljuk az MI-használatot a tartós tanuláshoz és a tanulói [[agency|önállósághoz]], és párosítsuk az üzeneteket azzal a támogatással, amely a szándékot használattá alakítja.
+- **Maga a sorrend legyen a keret.** Ha az engedélyezés egy 16 lépéses útmutató 1. lépése, az MI-használat olyasmiként kereteződik, amire a diák a kezdés előtt engedélyt kér, nem pedig olyan [[ai-use-disclosure|közzétételként]], amelyet beadáskor tesz meg, és ha minden lehetőség a kockázatával együtt szerepel egy hatrészes dokumentumban, egyik lista sem válik magává az üzenetté. A sorrendet a tanulói zavar alakította, nem egyszeri szerzői döntés: a percek alatt írt jegyzetek, amelyek bizonytalanságot jeleztek arról, mennyi ellenőrzés szükséges a kimeneten, hozták létre az ellenőrzési és etikai megfontolási lépéseket, és 22 konferenciarésztvevő azon kérése, hogy legyen valami gyorsan átnézhető a feladat közben, hozta létre az 1–8. és 9–16. lépést tömörítő infografikát ([[khan-student-guide-responsible-genai-2026|Khan és mtsai., 2026]]).
 
 ## Gyakori tévhitek
 

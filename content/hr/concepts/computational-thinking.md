@@ -7,9 +7,9 @@ technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
 discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ Središnji cilj RM-a u doba umjetne inteligencije je pomaknuti učenike i nastav
 Novi metaanalitički dokazi izoštravaju tu sliku. [[astor-computational-thinking-meta-review-2026|Metapregled 128 sustavnih pregleda RM-a]] nalazi da se područje usklađuje oko jedinstvene definicije RM-a kao rasuđivanja apstraktnim modelima koji rabe računalne korake i algoritme za rješavanje problema — upravo one vrste mišljenja koje gradi modele (a ne konzumira odgovore) kakvo zahtijeva proizvodno usmjereno učenje. [[tsingidou-ct-robotics-kindergarten-2026|Istraživanje RM-a i robotike u vrtiću]] pokazuje da čak i učenici rane dobi postaju proizvođači kroz igrom zasnovanu izgradnju s robotima, koristeći učenje utemeljeno na problemima, [[storytelling-in-education|pripovijedanje]] i postupnu potporu — razvojni prvi korak prema viđenju tehnologije kao nečega što se gradi, a ne samo upravlja. A [[solving-vs-evaluating-genai-solutions|istraživanje procjenjivanja i kritike]] pokazuje da se RM može uvježbavati prosudbom i otklanjanjem pogrešaka u pogrešnim UI rješenjima — proizvođački stav prema UI rezultatu koji se odupire zamci pasivne konzumacije.
 
 Praktični zaključak je da poučavanje RM-a treba osmisliti tako da učenici *stvaraju stvari s umjetnom inteligencijom* — autorski oblikuju modele, grade agente, konstruiraju artefakte i kritiziraju UI rezultate — umjesto da primaju gotova rješenja. To i produbljuje RM i gradi [[ai-literacy|pismenost o umjetnoj inteligenciji]] kao participativnu i kreativnu, a ne tek konceptualnu. Nastavnici zauzvrat trebaju podršku da prijeđu s upotrebe UI alata na osmišljavanje UI-obogaćenih aktivnosti učenja (vidi [[teacher-role|ulogu nastavnika]] i [[professional-training|profesionalno usavršavanje]]).
+
+Razlika između RM-a 1.0 i RM-a 2.0 dizajnerska je provjera za takve kolegije. Tedre i suradnici iz 2021. zadržavaju pravilima utemeljenu jezgru — apstrakciju, razlaganje, algoritme — i dodaju prakse vođene podatcima: čišćenje i označavanje podataka, a zatim treniranje modela u određenu svrhu. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya i sur. (2026.)]] izradili su petotjedni modul za obrazovanje nastavnika koji pokriva obje polovice kroz deset aktivnosti — Scratch i Zoombinis, robota Finch, Code.orgov AI for Oceans, Teachable Machine, etičke osvrte — i on je znatno podigao samopouzdanje 39 budućih nastavnika razredne nastave u poučavanju umjetne inteligencije, dok je njihovo uvjerenje da poučavanje mijenja učeničke ishode ostalo nepromijenjeno. Ispostavlja se da su stvaranje modela i poučavanje nekoga drugoga da ga stvori odvojene kompetencije, a modul može osigurati prvu, a da ne dotakne drugu.
 
 Ponovna upotreba tuđih modela pripada proizvođačkom stavu: implementacija objavljenog UI modela — odabir, instalacija, pokretanje i validacija — može se poučavati kao naučiva, strukturirana vještina s rezervnim putem za svaki predviđeni neuspjeh, a tri studenta prijediplomskog studija [[chemistry-education|kemije]] bez programerskog iskustva reproducirala su i proširila model predviđanja enzim–supstrat u roku od četiri mjeseca ([[praise-non-programmer-ai-model-implementation-2026|Achterweust i sur. (2026.)]]).
 

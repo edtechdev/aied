@@ -1,7 +1,7 @@
 ---
 title: "Statisztika- és adattudomány-oktatás"
 created: "2026-10-27T04:00:14-04:00"
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-13T22:27:12-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
@@ -10,7 +10,7 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -63,11 +63,13 @@ Egy második szál azt kérdezi, mi történik magával az adattal. A szintetiku
 
 ## A tudományterület eszközeinek vázolása
 
-A legtisztább pozitív eredmények egy adott kurzushoz és egy adott nyelvhez épített eszközökre vonatkoznak. Egy célra szabott [[intelligent-tutoring|MI-tutor]], amelyet egy hosztolt API köré csomagoltak, rendszerprompttal arra, hogy vezessen, ne válaszoljon, egy féléves R-programozási kurzuson működött pszichológia szakos alapképzéses hallgatók számára ([[ai-tutor-statistical-programming-adoption-2026|Préau és mtsai., 2026]]): a diákok 76%–84%-a használta a vizsga szempontjából releváns heteken, saját [[self-report-measures|bevallásuk]] szerint tanulási eszközeikkel töltött idejük 53%-át vele töltötték, szemben a nem ellenőrzött [[generative-ai|generatív MI]] eszközök 8%-ával, a használat 50%–58%-ra esett, amikor a heti tartalom már nem számított a vizsgába, és 64%-ra ugrott vissza a [[oral-assessment|szóbeli vizsga]] előtti héten. Az, hogy a bevezetés ennyire szorosan követi az értékelési naptárat, emlékeztető arra, hogy az eszközfelvétel tanulmányi viselkedési jelenség, nem csupán minőségi jel.
+A legtisztább pozitív eredmények egy adott kurzushoz és egy adott nyelvhez épített eszközökre vonatkoznak. Egy célra szabott [[intelligent-tutoring|MI-tutor]], amelyet egy hosztolt API köré csomagoltak, rendszerprompttal arra, hogy vezessen, ne válaszoljon, egy féléves R-programozási kurzuson működött pszichológia szakos [[undergraduate-education|alapképzéses hallgatók]] számára ([[ai-tutor-statistical-programming-adoption-2026|Préau és mtsai., 2026]]): a diákok 76%–84%-a használta a vizsga szempontjából releváns heteken, saját [[self-report-measures|bevallásuk]] szerint tanulási eszközeikkel töltött idejük 53%-át vele töltötték, szemben a nem ellenőrzött [[generative-ai|generatív MI]] eszközök 8%-ával, a használat 50%–58%-ra esett, amikor a heti tartalom már nem számított a vizsgába, és 64%-ra ugrott vissza a [[oral-assessment|szóbeli vizsga]] előtti héten. Az, hogy a bevezetés ennyire szorosan követi az értékelési naptárat, emlékeztető arra, hogy az eszközfelvétel tanulmányi viselkedési jelenség, nem csupán minőségi jel.
 
 A vázolás minősége a hozzáféréstől függetlenül számít. A vezetett és a korlátlan [[llm]]-hozzáférés kísérleti összehasonlítása azt találta, hogy az érvelésre fókuszáló vázolásban — lépésenkénti tippek, ellenőrzés — adott kifejezett képzés jobb önálló teljesítményt és jobb [[self-assessment|önértékelési]] kalibrációt eredményezett, mint a kritikátlan támaszkodás, ami az oktatási munkát a strukturált interakcióba helyezi, nem a modellbe. Az akadálymentesítési szál hasonló lépést tesz az artefaktumért: egy nagyjából 1 500 soros JavaScript-folyamat a lemezméretekből vezeti le a tapintható tervezési paramétereket, öt moduláris diagramépítőt kínál, és 250 milliszekundum alatt nyomtatásra kész STL-t állít elő egymenetes [[assistive-technology|Braille]]- és angol címkézéssel. Opcionálisan [[multimodal|multimodális]] modellt használ a diagramspecifikációk feltöltött képből való kinyerésére, kötelező [[teacher-role|tanári ellenőrzéssel]] a nyomtatás előtt. A generálás mindkét tervezésben emberi ellenőrzéssel párosul.
 
 - **A négyfázisú MI-visszajelzés elmozdította a kritikai gondolkodást.** Egy alapképzéses analitikai kurzuson a kiváltás, a vizsgálódás, az újrakeretezés és a konszolidáció strukturált ciklusa 5,64 pontos, korrigált előnyt hozott az oktatói megjegyzésekkel szemben, miközben a formális dedukció nem mozdult ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin és mtsai. (2026)]]).
+
+**A szóbeli vizsga az a formátum, amelyet egy chatbot nem tud helyetted leülni.** Egy kétmodelles, beszélgető vizsgáztató, amely a kurzus PDF-jeire épült, egy alapképzéses statisztika-kurzuson futott, és a tizenkilenc diákból tizenegyen használták formatív gyakorlásra a vizsga előtti héten ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji és mtsai. (2026)]]). Az a hat diák, aki egy tét nélküli szummatív ülésre is visszatért, átlagosan 42,57 pontot ért el a 46-ból a kurzusvizsgán, szemben a tizenhárom vissza nem térő 39,2 pontjával, miközben a bot által adott szummatív jegyek alig követték a vizsgajegyeket. A két ág ellentétes irányba mutat: gyakorlásként a dialógust érdemes beütemezni; jegyzésként még nem mérés. Ez a különbségtétel maga a tudományterület érve amellett, hogy a szóbeli vizsgát ott tartsuk meg, ahol a konstruktum a kikérdezés alatti érvelés.
 
 ## Amit a bizonyítékok még nem igazolnak
 
@@ -76,6 +78,7 @@ A vázolás minősége a hozzáféréstől függetlenül számít. A vezetett é
 - **A bevezetés nem tanulás.** Az R-tutorra vonatkozó bizonyíték használat, önbevallás és előrejelzés, egyetlen egyetem egyetlen kurzusának 49 előteszt- és 34 utóteszt-válaszadójától.
 - **A legtöbb váz egyetlen helyszínen készült és nem replikált**, a felelős adattudomány tantervi keretrendszerét pedig szerzői fogalminak és kipróbálatlannak írják le.
 - **Egyetlen vizsgálat sem teszteli a valódi adatokkal végzett gyakorlatra való átvitelt**, pedig ez az az eredmény, amely igazán számít a tudományterületnek: képes-e az a diák, aki generált anyagon tanult, valódi adatokat vizsgálni.
+- **Iskolai szinten a szerepek megoszlása megfordul.** A 490 rekordból szűrt tizenkét tanulmányban nyolc az MI-t úgy kódolta, mint a tantárgyat, amelyet a diákoknak meg kellett érteniük, három eszközként, egy pedig a valószínűség kontextusaként, és egyik sem hasonlította össze a tanulást MI-vel és MI nélkül. A tanított ciklus is korán megállt: az adatelemzés mind a 11 tanulmányban megjelent, amely tanulási tevékenységeket írt le, az eredmények értelmezése tízben, de az adatok gyűjtése vagy figyelembevétele nyolcban, a vizsgálati kérdések megfogalmazása pedig csak kettőben. Az egyetlen hatásnagyság, d = 0,21, 94 párosított diáknál, egy [[machine-learning|gépi tanulási fogalmakat]] mérő értékelésből származott, amely nem terjedt ki az adatértelmezésre ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Következmények az oktatásban használt MI-re
 

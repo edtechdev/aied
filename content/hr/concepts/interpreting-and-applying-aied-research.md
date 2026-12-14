@@ -12,9 +12,9 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 connected_resources: [meet2learn]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 translation_of: "concepts/interpreting-and-applying-aied-research"
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -115,6 +115,7 @@ Jednostavni prijevodi, kako biste mogli preletjeti studiju ili stranicu dobavlja
 - **Automatizirano ocjenjivanje tretira se kao riješen problem.** Visoko slaganje s ljudskim ocjenjivačima je pouzdanost, a ne kvaliteta. U jednoj studiji ocjenjivanja ljudski su se ocjenjivači slagali s konsenzusom više ocjenjivača na oko r = 0,88, pa su automatizirani rezultati blizu r = 0,85 već bili na vlastitom mjernom plafonu zadatka ([[know-when-to-trust-ai-scoring-reliability-2026|Kada vjerovati UI ocjenjivanju]]).
 - **Popis referenci nosi težak teret.** Trideset referenci koje sadrže provjerljivo izmišljene bibliografske podatke potvrđeno je u 14 radova iz [[cs-education|računalnog obrazovanja]], svi iz 2025. i 2026. ([[citation-errors-hallucinations-computing-education-2026|Denny i sur., 2026.]]). Ako se tvrdnja oslanja na citat, provjerite citat.
 - **Nitko nije izmjerio ponašanje o kojem ovisi vaša politika.** Kroz 493 deduplicirana zapisa i 14 prioritetnih studija nijedna studija nije izmjerila je li verifikacija uspjela *i* što je učenik zatim učinio s njom, prosuđeno prema neovisnom standardu kvalitete rezultata ([[verification-quality-reliance-calibration-genai-2026|verifikacija i kalibracija oslanjanja]]). Politike kolegija ovise upravo o tom ponašanju.
+- **Tvrdnja je o tome gdje je pozornost, a ne o tome što djeluje.** Nalaz da je [[language-learning|učenje jezika]] najbrže rastuće područje umjetne inteligencije u obrazovanju dolazi iz tematskog modela 5.821 sažetka u jednom indeksu, samo na engleskom, 2016.–2025., razvrstanih u deset tema. Pitajte za svaki od tih podataka i za to kako su oznake dodijeljene, jer veličina teme broji sažetke koji rabe njezin rječnik. Kad svaki sažetak ide u temu s najvećom vjerojatnošću, padajući udio može značiti reklasifikaciju, a ne manje rada, pa crta trenda opisuje pisanje, a ne učenje ([[askarnia-aied-topic-modeling-2026|Askarnia (2026.)]]).
 
 ## Ako gradite ili kupujete alat
 

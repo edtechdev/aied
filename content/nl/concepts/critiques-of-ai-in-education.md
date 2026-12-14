@@ -1,7 +1,7 @@
 ---
 title: Kritieken op AI in het onderwijs
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T22:35:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,8 @@ Een tweede cluster valt niet de machinerie maar de woordenschat aan. Wang en Jin
 ## Infrastructuur, transductie en miskenning
 
 Een derde cluster verschuift de aandacht van het hulpmiddel naar de infrastructuur eromheen. Watson, Morgner en Brezovec behandelen generatieve AI als betekenis-bemiddelende infrastructuur en noemen het mechanisme *semantische transductie*: het herformen van een onderwijsvraag — een prompt, briefing, [[rubrics|rubric]], tentamenopgave, genre of beleid — tot een communicatief aannemelijke vorm ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner en Brezovec, 2026]]). Omdat transductie selectief is, kan ze opnemen of uitsluiten. Drie plaatsen keren terug: toegangs- en capaciteitskloven, miskenning via sjablonen van hoe een goed antwoord of een goede student klinkt, en normatieve drift in wat als pedagogiek wordt begrepen. De uitsluiting is vaak een tang in plaats van een verbod — instellingen verhogen de verwachtingen over tempo, polijsting en idiomatische vloeiendheid terwijl ze tegelijk de authenticiteitsregimes aanscherpen.
+
+De kritiek heeft ook een materieel doel dat de lijst hierboven weglaat. Gevraagd wat er in hun leeromgevingen op het spel stond, noemden 22 jongeren verspreid over drie Britse locaties de energie en data die de systemen verbruiken, het ongeoorloofde gebruik van creatief werk bij training en het verlies van banen en creatieve toekomsten. Ze behandelden alle drie als onderwijskosten in plaats van als [[sustainability|externaliteiten]], en vroegen om 'transparantie, volledig begrip van wat ze gebruiken'. Ook de arbeid die de tools toevoegen telden ze mee: de tijd om vast te stellen waar een output vandaan kwam en hoe je moest prompten voor wat je wilde, afgezet tegen de belofte van efficiëntie. De doelen zijn de inputs van de systemen, niet alleen hun pedagogiek ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 ## Wat de ontwerplogica is, volgens het bewijs
 

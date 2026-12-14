@@ -12,9 +12,9 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 connected_resources: [meet2learn]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:49:30-05:00"
 translation_of: "concepts/interpreting-and-applying-aied-research"
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -115,6 +115,7 @@ Enkle oversettelser, slik at du kan skumme en studie eller en leverandørside ut
 - **Automatisert skåring behandles som løst.** Høy enighet med menneskelige vurderere er reliabilitet, ikke kvalitet. I en skåringsstudie var menneskelige vurderere enige med flerraterkonsensusen på omtrent r = 0.88, så automatiserte skårer nær r = 0.85 var allerede ved oppgavens eget måletak ([[know-when-to-trust-ai-scoring-reliability-2026|Når du kan stole på AI-skåring]]).
 - **Referanselisten gjør tungt arbeid.** Tretti referanseoppføringer med verifiserbart fabrikkert bibliografisk informasjon ble bekreftet på tvers av 14 [[cs-education|informatikkutdannings]]-artikler, alle fra 2025 og 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]]). Hvis en påstand hviler på en sitering, sjekk siteringen.
 - **Ingen målte atferden policyen din avhenger av.** På tvers av 493 dedupliserte oppføringer og 14 prioriterte studier målte ingen studie om verifisering lyktes *og* hva eleven deretter gjorde med den, vurdert mot en uavhengig standard for utdatakvalitet ([[verification-quality-reliance-calibration-genai-2026|verifisering og avhengighetskalibrering]]). Kursretningslinjer avhenger av nøyaktig den atferden.
+- **Påstanden handler om hvor oppmerksomheten ligger, ikke om hva som virker.** Et funn om at [[language-learning|språklæring]] er det raskest voksende området for AI i utdanning, kommer fra en temamodell over 5 821 sammendrag i én indeks, kun engelsk, 2016–2025, sortert i ti temaer. Be om hvert av disse og om hvordan etikettene ble tildelt, fordi et temas størrelse teller sammendrag som bruker temaets vokabular. Når hvert sammendrag går til emnet med høyest sannsynlighet, kan en fallende andel bety omklassifisering snarere enn mindre arbeid, så trendlinjen beskriver skriving snarere enn læring ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Hvis du bygger eller kjøper et verktøy
 

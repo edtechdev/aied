@@ -10,8 +10,8 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-29T09:15:00-05:00"
-updated: "2026-11-29T13:43:28-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
+updated: "2026-12-13T22:49:30-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -157,6 +157,9 @@ Deltakelse og substans kan bevege seg i motsatte retninger, og årsaken er struk
 Undervisere går utenom profesjonell utvikling de leser som en verktøyoppdatering. I de samme intervjuene med undervisere, studenter og utdanningsutviklere var det den tekniske gjennomgangen av verktøyet som vakte motstand. Det deltakerne beskrev som brukbart, var støtte knyttet til deres eget fag og til beslutninger de allerede tar, og opptaket var begrenset av arbeidsbelastning og av en forskningsbelønningskultur som behandler undervisningsutvikling som valgfritt ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Det flytter opptaksproblemet fra et ferdighetsunderskudd til et insentivproblem, som ingen mengde workshopinnhold retter opp.
 
 Et gjennomarbeidet eksempel på kohortmodellen kommer fra et universitetsbibliotek. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] betalte sju fakultetsstipender for et åtteukersprogram som kombinerte fire uker med undervisning, selvstendig prosjektutvikling og fagfellevurdering, forankret i Knowles' prinsipper for voksenlæring og CLEAR-promptrammeverket. Gevinstene var moderate i AI-kjennskap og større i OER-kjennskap, og forfatterne behandler stipendet og tariffavtalen som gjorde det mulig å betale timelærere, som en del av intervensjonen snarere enn som administrasjon.
+
+Hva fakultetsansatte tror om institusjonell politikk, former hvorvidt de endrer praksis. I en undersøkelse blant 374 ansatte ved 18 institusjoner fant [[li-faculty-readiness-responsible-ai-integration-2026|Li og kolleger]] at opplevd politikkstøtte var forbundet med psykologisk beredskap, og beredskap med engasjement, innovasjon og ansvarlig praksis; den direkte banen fra opplevd politikk til engasjement var ikke signifikant, mens en liten direkte bane til ansvarlig praksis overlevde. Den praktiske lesningen for et universitetspedagogisk senter er at det å publisere en policy ikke er intervensjonen: de ansatte må oppleve policyen som støtte før den når det de gjør i klasserommet.
+**Praktisk skjønn er målet, og det kan ikke delegeres.** Et forretningsutdanningsargument hevder at generativ AI avdekker en allerede eksisterende vane med å behandle polert informasjonsproduksjon som bevis på forståelse, og foreslår phronesis — evnen til å overveie hva som er godt og passende i en bestemt situasjon — som det organiserende målet i stedet ([[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron og Meekins, 2026]]). Hermeneutikk leverer metoden: forståelse er situert, dialogisk og reviderbar, så læreplanen arbeider gjennom tolkning av en case snarere enn reproduksjon av en prosedyre. Profesjonelt skjønn avhenger av å granske egne forforståelser, noe et system som genererer alternativer uten ansvarlighet ikke kan gjøre.
 
 ## Vanlige misoppfatninger
 

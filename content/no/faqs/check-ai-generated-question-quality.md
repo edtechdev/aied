@@ -1,7 +1,7 @@
 ---
 title: "Hvordan kan jeg sjekke om AI-genererte quiz- og eksamensspørsmål faktisk er gode?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:16:29-05:00"
+updated: "2026-12-13T22:49:34-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
@@ -65,6 +65,8 @@ Se på alternativene og poengreglene sammen. Er distraktorene plausible og tydel
 Til slutt: spør hvem oppgaven utelukker. Lesemengde, kulturell kontekst, visuelle elementer og formatering kan stille krav som ikke har med utbyttet å gjøre. For en flerspråklig eller funksjonshemmet student måler en oppgave som belønner rask lesing noe du ikke hadde til hensikt, og [[differential-effects-across-learner-groups|undergruppeprestasjon]] er der det viser seg.
 
 En andre modell kan hjelpe deg å oppdage problemer, og enighet mellom to modeller er ikke uavhengig verifisering av korrekthet. De deler treningsdata og feilmåter. Løs oppgaven, og la deretter en kvalifisert person se på dem som skal telle.
+
+Seks dimensjoner vurdert oppgave for oppgave går likevel glipp av det settet gjør som helhet. Tell oppgavetypene på tvers av bunken — hva det å svare på hver oppgave krever at en student gjør — og sammenlign den blandingen med en menneskeskrevet enhet på samme læringsmål. Mot 1 477 læreplanoppgaver produserte seks modeller sett der regneoppgaver utgjorde omtrent 81 % av totalen, der det menneskelige settet hadde 49 %, regne- og konstruksjonsoppgaver sammen utgjorde omtrent 96 %, og analyse og kobling hver falt under 1 % ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Å be modellen om variasjon reparerer ikke blandingen: to metoder med mangfoldsprompting brakte regning ned til 64 %, fortsatt godt over den menneskelige raten, og lot de sjeldne typene stå der de var. En generert oppgavebank kan være nøyaktig, godt nøklet og godt justert, og likevel stille ha slettet mesteparten av det tolkende arbeidet fra en enhet.
 
 ## Ikke la vanskelighetsetiketten bestemme
 

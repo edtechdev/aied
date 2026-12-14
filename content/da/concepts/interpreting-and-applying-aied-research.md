@@ -12,9 +12,9 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 connected_resources: [meet2learn]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:30:00-05:00"
 translation_of: "concepts/interpreting-and-applying-aied-research"
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -115,6 +115,8 @@ Almindelige oversættelser, så du kan skimme et studium eller en leverandørsid
 - **Automatisk scoring behandles som løst.** Høj enighed med menneskelige bedømmere er reliabilitet, ikke kvalitet. I et scoringsstudium var menneskelige bedømmere enige med multi-rater-konsensus ved omkring r = 0,88, så automatiske scorer nær r = 0,85 var allerede ved opgavens eget måleloft ([[know-when-to-trust-ai-scoring-reliability-2026|Hvornår du kan stole på AI-scoring]]).
 - **Referencelisten løfter et tungt læs.** 30 referencer med verificerbart fabrikerede bibliografiske oplysninger blev bekræftet på tværs af 14 [[cs-education|datalogiuddannelses]]-artikler, alle fra 2025 og 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny m.fl., 2026]]). Hvis en påstand hviler på en citation, så tjek citationen.
 - **Ingen målte den adfærd, din politik afhænger af.** På tværs af 493 deduplikerede poster og 14 prioritetsstudier målte intet studium, om verifikation lykkedes *og* hvad den lærende derefter gjorde med den, bedømt mod en uafhængig standard for outputkvalitet ([[verification-quality-reliance-calibration-genai-2026|verifikation og afhængighedskalibrering]]). Kursuspolitikker afhænger af netop den adfærd.
+
+- **Påstanden handler om, hvor opmærksomheden ligger, ikke om hvad der virker.** Et fund om, at [[language-learning|sproglæring]] er det hurtigst voksende område inden for AI i uddannelse, kommer fra en emnemodel over 5.821 abstracts i ét indeks, kun på engelsk, 2016–2025, sorteret i ti temaer. Spørg til hvert af dem og til, hvordan etiketterne blev tildelt, fordi et temas størrelse tæller abstracts, der bruger dets ordforråd. Når hvert abstract går til det emne, det har højest sandsynlighed for, kan en faldende andel betyde omklassificering snarere end mindre arbejde, så tendenslinjen beskriver skrivning snarere end læring ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Hvis du bygger eller køber et værktøj
 

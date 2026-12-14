@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ One objašnjavaju mehanizme: imenuju dijelove koji obavljaju posao i predviđaju
 - **[[tpack|TPACK]]** — nastavničko znanje koje spaja tehnologiju, pedagogiju i sadržaj; zadani okvir za studije o umjetnoj inteligenciji usmjerene na nastavnike.
 - **[[bloom-taxonomy|Bloomova taksonomija]]** — zajednički rječnik za kognitivnu zahtjevnost zadataka, koji se koristi i za kodiranje stavki i za njegov slijed; u umjetnoj inteligenciji u obrazovanju postala je ujedno mjernim i dizajnerskim problemom.
 - **[[technology-acceptance-model|Modeli usvajanja]]** — namjera kao funkcija percipirane korisnosti i lakoće upotrebe. Rabi se dovoljno široko da je oslanjanje područja na namjeru, a ne na ponašanje, stalna kritika. [[theory-of-planned-behavior|teorija planiranog ponašanja]] druga je polovica te obitelji: zadržava društveno očekivanje koje modeli usvajanja ispuštaju i objašnjava jazove između namjere i ponašanja koje percipirana korisnost sama ne može objasniti.
-- **Model potvrđivanja očekivanja (ECM)** — zadovoljstvo kao potvrda prethodnih očekivanja, s nastavkom kao ishodom, a ne početnim usvajanjem. U pilotu iz sociologije metoda tijekom jednog semestra s 24 studenta preddiplomskog studija, 87 % ih je ocijenilo Copilot dobrim ili odličnim, a 91 % bi ga preporučilo, ali ih je samo 57 % namjeravalo nastaviti koristiti ([[wells-genai-research-assistant-sociology-2026|Wells, 2026.]]). Taj jaz srž je samega modela: zadovoljan korisnik ipak se može odlučiti ne vratiti, pa zadovoljstvo i nastavak trebaju zasebne mjere.
+- **Model potvrđivanja očekivanja (ECM)** — zadovoljstvo kao potvrda prethodnih očekivanja, s nastavkom kao ishodom, a ne početnim usvajanjem. U pilotu iz sociologije metoda tijekom jednog semestra s 24 [[undergraduate-education|studenta preddiplomskog studija]], 87 % ih je ocijenilo Copilot dobrim ili odličnim, a 91 % bi ga preporučilo, ali ih je samo 57 % namjeravalo nastaviti koristiti ([[wells-genai-research-assistant-sociology-2026|Wells, 2026.]]). Taj jaz srž je samega modela: zadovoljan korisnik ipak se može odlučiti ne vratiti, pa zadovoljstvo i nastavak trebaju zasebne mjere.
 - **[[icap-framework|ICAP]]** — rangira angažman kao pasivan, aktivan, konstruktivan i interaktivan; koristan za pitanje koji način [[student-ai-interaction|interakcija s umjetnom inteligencijom]] doista omogućuje.
 - **[[samr-model|SAMR]]** — od supstitucije do redefinicije. Popularan kao priča o zrelosti, slab kao mjerni instrument.
 - **[[universal-design-for-learning|Univerzalni dizajn za učenje]]**, **[[inclusive-learning|uključivo učenje]]** i **[[accessibility|pristupačnost]]** — dizajnerski okviri za pitanje kome se služi, i oni koji se najčešće zazivaju u radu na invaliditetu i [[equity-in-ai-education|ravnopravnosti]].
@@ -125,6 +125,8 @@ Dvije susjedne stranice namjerno se bave nečim drugim. [[philosophy-of-ai-in-ed
 Okviri nisu dokaz. Obično su posuđeni iz konteksta prije LLM-ova i lokaliziraju ih oni koji ih primjenjuju, mogu djelovati kao brendiranje, a fazni modeli potiču usvajanje po kontrolnom popisu, koje izvješćuje o kretanju kroz razine, a ne o učenju. Tvrdnje koje počivaju na okviru treba čitati uz [[limitations-in-aied-research|prekogranična ograničenja područja]], [[assessment-validity|valjanost]] svega što je mjerilo ishod i poznate granice [[self-report-measures|samoprocjene]].
 
 Poravnanje mehanizma s teorijom ipak može biti odlučujuće: tematska sinteza 55 studija [[game-based-learning|učenja temeljenog na igri]] uz potporu umjetne inteligencije utvrdila je da je djelotvornost ovisila o tome provodi li UI mehanizam pedagogiju kojoj je trebao služiti, a ne o algoritamskoj sofisticiranosti ([[ai-game-based-learning-systematic-review-2026|Kaşarcı i Yurt (2026.)]]).
+
+Kritički integrativni pregled razvrstava kako obrazovni okviri upijaju umjetnu inteligenciju u pet načina: primjena, kontekstualna specifikacija, proširenje konstrukta, relacijsko preustrojavanje i sinteza specifična za umjetnu inteligenciju [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas i Kotsis]]. Potpora slabi kako tvrdnja raste. Prva dva počivaju na demonstracijama i redefinicijama, proširenje na razvoju ljestvica i stručnom konsenzusu, a posljednja dva samo na argumentu.
 
 ## Uobičajene zablude
 

@@ -1,9 +1,9 @@
 ---
 title: Membingkai Penggunaan AI untuk Pelajar
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "concepts/framing-ai-use-for-students"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 foundations: [ai-literacy]
@@ -64,7 +64,7 @@ Kerana kesedaran peraturan sahaja tidak mengubah tingkah laku, pembingkaian yang
 
 Tuas pembingkaian yang paling langsung ialah memberikan *sebab* bagi sesuatu sempadan, tugasan demi tugasan, yang digubah seolah-olah bercakap kepada pelajar ("anda akan…", "kami akan…"). Kes reka bentuk [[mccorkle-aligned-genai-course-policy-2025|McCorkle (2025)]] mendokumentasikan mekanisme ini: selepas perbualan waktu pejabat mendedahkan bahawa pelajar yang telah membaca larangan tidak percaya larangan itu terpakai kepada mereka, beliau membina semula dasar itu supaya setiap penggunaan GenAI yang dibenarkan atau tidak dibenarkan dijustifikasikan oleh [[assessment|pentaksiran]] khusus yang dilindunginya. Satu contoh: bantuan GenAI untuk objektif pembelajaran tidak dibenarkan kerana "saya menilai keupayaan anda menggubah objektif pembelajaran yang khusus, boleh diukur dan pada tahap yang sesuai." Beliau menyampaikan rasional itu dalam sukatan pelajaran dan sebagai peringatan tepat pada masanya dalam arahan tugasan. Pembingkaian melalui rasional ialah langkah [[equity-in-ai-education|ekuiti]] sama seperti langkah memujuk: ia mengandaikan kurang pengetahuan latar yang dikongsi tentang kepengarangan, keaslian dan atribusi, dan ia mengubah dasar menjadi dialog dan bukan keputusan hakim ([[academic-integrity|integriti akademik]]).
 
-Pelajar menganggap preseden sebagai peraturan. Merentas tujuh temu bual dan 331 ulasan teks bebas di satu universiti, peraturan yang mengikat digambarkan sebagai peraturan jabatan dan guru individu, dengan [[educational-policy-ai|panduan universiti]] sebagai latar, dan penulis menggambarkan pemahaman peserta tentang kandungannya sebagai cetek: ramai yang membacanya sekilas atau membuat andaian, dan beberapa orang mengelirukan peraturan AI generatif dengan peraturan integriti am. Persoalan operatifnya menjadi "adakah ini dibenarkan di sini," yang dijawab berdasarkan apa yang telah diterima oleh pemeriksa, dan pelajar meminta contoh dan bukan prosa — "mereka perlukan contoh supaya pelajar tahu. OK. Seperti apa yang adil dan apa yang tidak?" Oleh itu contoh kerja bagi setiap tugasan membawa bingkai itu ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
+Pelajar menganggap preseden sebagai peraturan. Merentas tujuh temu bual dan 331 ulasan teks bebas di satu universiti, peraturan yang mengikat digambarkan sebagai peraturan jabatan dan guru individu, dengan [[educational-policy-ai|panduan universiti]] sebagai latar, dan penulis menggambarkan pemahaman peserta tentang kandungannya sebagai cetek: ramai yang membacanya sekilas atau membuat andaian, dan beberapa orang mengelirukan peraturan AI generatif dengan peraturan integriti am. Persoalan operatifnya menjadi "adakah ini dibenarkan di sini," yang dijawab berdasarkan apa yang telah diterima oleh pemeriksa, dan pelajar meminta contoh dan bukan prosa — "mereka perlukan contoh supaya pelajar tahu. OK. Seperti apa yang adil dan apa yang tidak?" Oleh itu [[worked-examples|contoh kerja]] bagi setiap tugasan membawa bingkai itu ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
 
 ### Bingkai semula kebimbangan dan ketidakpastian kepada kecekapan menilai
 
@@ -73,6 +73,10 @@ Satu kajian [[mixed-methods-research|kaedah campuran]] tentang [[writing-educati
 ### Gunakan mesej bersasar untuk membentuk tingkah laku tertentu
 
 Mesej kecil yang direka dengan baik boleh mengubah tingkah laku. Satu **mesej inokulasi** tentang kebolehcelaan ChatGPT meningkatkan niat pelajar untuk mengesahkan maklumat yang diberikan AI dan tingkah laku pengesahan sebenar mereka.([[chatgpt-inoculation-training-verification-2026|Vu et al., 2026]]) Begitu juga, sekadar memberi amaran kepada pelajar tentang kebolehcelaan AI meningkatkan [[help-seeking|tingkah laku mencari bantuan]] dalam sistem [[intelligent-tutoring|tutoran pintar]] — satu bingkai *kehati-hatian yang terkalibrasi* dan bukan ketidakpercayaan menyeluruh.([[ai-fallibility-warning-help-seeking|Nagashima et al., 2026]]) Semua ini menunjuk kepada prinsip umum: bingkaikan had alat itu secara jujur, dan pelajar akan mengkalibrasi tingkah laku mereka dengan sewajarnya dan bukan terlebih percaya atau menolaknya.
+
+Peringatan dua ayat sudah cukup untuk mengubah apa yang pelajar tanyakan, dan perubahan itu kekal melebihi kursus. Dalam percubaan rawak selama satu semester dengan 1,024 pelajar pengaturcaraan tahun pertama, hanya membaca bahawa GenAI patut bertindak sebagai tutor dan bukannya sumber jawapan — tanpa latihan, maklum balas atau sesi pengukuhan — meningkatkan pemberian prompt berorientasikan pembelajaran sebanyak 8 mata peratusan serta-merta dan sebanyak 6 pada peperiksaan akhir semester enam minggu kemudian. Keuntungan itu terletak tepat pada komponen yang dinamakan oleh mesej itu: pagar keselamatan meningkat 21.7 mata dan protokol tutoran 22.3, manakala empat komponen lain hampir tidak bergerak ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
+
+Kajian itu juga mengehadkan dakwaan itu. Mengajar keenam-enam komponen secara eksplisit memperoleh 39 hingga 51 mata, dan tiada satu pun daripada empat keadaan itu berbeza pada skor peperiksaan akhir, jadi mesej pembingkaian ialah lantai yang tahan lama bagi cara pelajar menyoal alat itu dan bukannya laluan kepada pencapaian. Apa yang diubahnya ialah tafsiran lalai — alat sebagai sumber jawapan atau sebagai tutor — itulah sebabnya versi mesej yang paling kecil pun masih berkesan.
 
 ### Dapatkan sokongan dan pengambilan, bukan sekadar akses
 

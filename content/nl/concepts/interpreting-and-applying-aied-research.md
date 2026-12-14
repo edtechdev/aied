@@ -12,9 +12,9 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 connected_resources: [meet2learn]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T23:12:00-05:00"
 translation_of: "concepts/interpreting-and-applying-aied-research"
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -115,6 +115,8 @@ Gewone vertalingen, zodat u een onderzoek of leverancierspagina kunt scannen zon
 - **Geautomatiseerde scoring wordt als opgelost beschouwd.** Hoge overeenstemming met menselijke beoordelaars is betrouwbaarheid, geen kwaliteit. In één scoringsonderzoek waren menselijke beoordelaars het met de multi-beoordelaarsconsensus eens op ongeveer r = 0.88, dus geautomatiseerde scores rond r = 0.85 zaten al op het eigen meetplafond van de taak ([[know-when-to-trust-ai-scoring-reliability-2026|Wanneer u AI-scoring kunt vertrouwen]]).
 - **De referentielijst draagt zwaar werk.** Dertig referenties met verifieerbaar verzonnen bibliografische informatie werden bevestigd in 14 [[cs-education|informaticaonderwijs]]-artikelen, alle uit 2025 en 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]]). Als een bewering op een citaat rust, controleer het citaat.
 - **Niemand mat het gedrag waarvan uw beleid afhangt.** Bij 493 gededupliceerde records en 14 prioriteitsstudies mat geen enkele studie zowel of verificatie slaagde *en* wat de lerende daarna ermee deed, afgemeten tegen een onafhankelijke standaard voor outputkwaliteit ([[verification-quality-reliance-calibration-genai-2026|verificatie- en reliance-kalibratie]]). Cursusbeleid hangt precies van dat gedrag af.
+
+- **De bewering gaat over waar de aandacht zit, niet over wat werkt.** Een bevinding dat [[language-learning|taalonderwijs]] het snelst groeiende gebied van AI in het onderwijs is, komt uit een topicmodel van 5.821 abstracts in één index, alleen Engels, 2016–2025, gesorteerd in tien thema's. Vraag voor elk daarvan en voor hoe de labels zijn toegekend, want de omvang van een thema telt abstracts die het vocabulaire ervan gebruiken. Waar elke abstract naar zijn meest waarschijnlijke topic gaat, kan een dalend aandeel herclassificatie betekenen in plaats van verval ([[askarnia-aied-topic-modeling-2026|Askarnia et al., 2026]]).
 
 ## Als u een tool bouwt of koopt
 

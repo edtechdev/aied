@@ -11,9 +11,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-13T22:28:46-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ A harmadik a kapacitás. 412 akadémiai könyvtáros felmérésében 38 nigéria
 
 A médiaírástudás alapító kérdései egy célirányos alkotót feltételeztek. A deepfake-ek, a hangklónozás és az automatizált botok három módon törik meg ezt a feltevést: az artefaktumnak nem is lehet emberi szerzője, a közönség lehet szintetikus, a szándék pedig az elköteleződésre való optimalizálás lehet, nem pedig bárki meggyőzése.
 
+A negyedik törés csendesebb: lehet, hogy a képben szereplő személy senki választása nem volt. A nemre vonatkozó utasításoktól megfosztott promptok egy általános előadáskérésre mégis öltönyös, fehér férfi professzort adtak vissza egy posztgraduális Médium-szemináriumon, a médiakutatást végző tudósra vonatkozó kérés pedig egy ázsiai férfit. A téma megnevezése rontott a helyzeten: a „feminizmusról” szóló kiegészítéssel a tudós eltűnt, a kép pedig szlogenek plakátjává vált. A médiaírástudásnak tehát a proveniencia mellett reprezentációs tárgya is van, mert egy jelöletlen promptot a tanítási eloszlás tölt ki, a törlés pedig hihető képként érkezik, nem elutasításként, ami ezeknek az alapértékeknek az olvasását az [[ai-literacy|MI-írástudás]] részévé teszi ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
 **A személyre szabott érvelés a jelenlegi meggyőzési fenyegetési modell.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi és mtsai. (2025)]] 900 amerikai felnőttöt véletlenletes osztottak tízperces online vitákba ember vagy GPT-4 ellen, hat közönséges demográfiai mezővel vagy anélkül. A nem személyre szabott GPT-4 statisztikailag nem különböztethető meg az emberi ellenféltől, míg a személyre szabott GPT-4 81,2%-kal növelte a vita utáni egyetértés esélyét, és 64,4%-ban volt meggyőzőbb. A résztveők körülbelül négyből három vitában azonosították az MI-ellenfelet, mégis akkor is erősebben tolódtak el, ha azt hitték, hogy az ellenfél MI, tehát a forrásfelismerés nem működött oltásként. A manipuláció a prózában láthatatlan maradt: a stílusjellemzők különbségei kicsik voltak a feltételek között, ami az előnyt abban mutatja, hogy mely érveket választották, nem abban, hogy hogyan írták volna meg.
 
 A tantervi bizonyíték arra utal, hogy az iskolák nem tartottak lépést. A szakértői interjúk a [[teacher-education|tanárképzést]] nevezik meg szűk keresztmetszetként, nem a diákok ellenállását, és olyan [[critical-pedagogy|kritikai pedagógiai]] keretezést sürgetnek, amely az értékelést etikai és részvételi gyakorlatként kezeli, nem eszközképzésként. A közszolgálati média számára készült megbízott jelentés azt találta, hogy a 14–19 évesek ellátása a funkcionális MI-készségek felé billen, a kritikai értékeléstől elfelé, annak ellenére, hogy több mint 40 keretrendszert tekintettek át, és 35 szakértőt interjúvoltak meg ([[ai-literacies-young-adults-2025|az AI literacies jelentés, 2025]]).
@@ -94,7 +96,7 @@ A tanárok a detektor kimenetét bizonyítékként kezelhetik, ne ítéletként.
 
 A tantervtervezők megtarthatják az alkotást a kurzusban. A média készítése tette konkráttá a kritikát az itt áttekintett tanulmányokban, és a MI-vel való generálás csak akkor támogatja ezt, ha a diákok megvizsgálják azokat a választásokat, amelyeket az eszköz meghozott helyettük.
 
-Ha a konstrukciót teljesítményként, nem attitűdként értékeljük, a gyenge pont láthatóvá válik. Egy nyolc hetes Code Craft-kísérletben 28 thai egyetemista esetében az információs írástudás 1,51-ről 2,82-re nőtt egy hárompontos [[rubrics|értékelőlapon]], de az információk kezelése átlagosan 1,92, az információk létrehozása pedig 2,05 lett, míg a kommunikáció és az együttműködés 2,36 ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij és Khlaisang, 2026]]). A legalacsonyabb eredmények a konstrukció termelő oldalán voltak, ahová egy olyan kurzus soha nem ér el, amely a keresésnél és az értékelésnél áll meg.
+Ha a konstrukciót teljesítményként, nem attitűdként értékeljük, a gyenge pont láthatóvá válik. Egy nyolc hetes Code Craft-kísérletben 28 thai [[undergraduate-education|egyetemista]] esetében az információs írástudás 1,51-ről 2,82-re nőtt egy hárompontos [[rubrics|értékelőlapon]], de az információk kezelése átlagosan 1,92, az információk létrehozása pedig 2,05 lett, míg a kommunikáció és az együttműködés 2,36 ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij és Khlaisang, 2026]]). A legalacsonyabb eredmények a konstrukció termelő oldalán voltak, ahová egy olyan kurzus soha nem ér el, amely a keresésnél és az értékelésnél áll meg.
 
 A programvezetők beépíthetnek egy könyvtárost vagy médiaszakembert a munkafolyamatba. E szakirodalom legerősebb tanítási eredménye olyan dizájnból származik, amelybe az emberi konzultáció be volt építve, nem utólag kínálták.
 
@@ -102,7 +104,7 @@ Az oktatató-fejlesztők a személyzet kapacitását értékeljék a szak tanter
 
 ## A bizonyítékok korlátai
 
-Az itteni tanulmányok többsége kicsi, [[self-report-measures|önbevalláson alapul]], vagy mindkettő: 236 diák egy felmérésben, 36 gyermek egy beavatkozásban, 412 könyvtáros, aki önmagát értékeli. A bibliometriai láthatóság nem gyakorlat, és a scientometriai szerzők ezt ki is mondják. A korpuszban egyetlen tanulmány sem értékel kombinált információs- és médiaírástudás-tantervet, a gyakorlati szakirodalom által ajánlott detektor- és tényellenőrző eszközök pedig nagyrészt mérés nélkül maradnak ezekben a forrásokban. Azt az állítást, hogy az MI-vezérelt ellenőrzés javítja az eredményeket, tervezési hipotézisként kell kezelni, amíg valaki kontrollal szemben nem teszteli.
+Az itteni tanulmányok többsége kicsi, [[self-report-measures|önbevalláson alapul]], vagy mindkettő: 236 diák egy felmérésben, 36 gyermek egy beavatkozásban, 412 könyvtáros, aki önmagát értékeli. A bibliometriai láthatóság nem gyakorlat, és a scientometriai szerzők ezt ki is mondják. A korpuszban egyetlen tanulmány sem értékel kombinált információs- és médiaírástudás-tantervet, a gyakorlati szakirodalom által ajánlott detektor- és tényellenőrző eszközök pedig nagyrészt mérés nélkül maradnak ezekben a forrásokban. Azt az állítást, hogy az MI-vezérelt ellenőrzés javítja az eredményeket, tervezési hipotézisként kell kezelni, amíg valaki kontrollal szemben nem teszteli. A szomszédos hatalmi és ellenállási szálat a [[critical-ai-literacy|kritikus MI-írástudás]] fejti ki.
 
 ## Gyakori félreértések
 

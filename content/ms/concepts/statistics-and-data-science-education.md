@@ -1,9 +1,9 @@
 ---
 title: Pendidikan Statistik dan Sains Data
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "concepts/statistics-and-data-science-education"
-source_updated: "2026-11-30T06:37:31-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -59,11 +59,13 @@ Untaian kedua bertanya apa yang berlaku kepada data itu sendiri. Penjanaan data 
 
 ## Memperancah alat disiplin
 
-Hasil positif yang paling jelas berkaitan alat yang dibina untuk kursus tertentu dan bahasa tertentu. Satu [[intelligent-tutoring|tutor AI]] yang dibina khas di sekeliling API yang dihoskan, diberi gesaan sistem untuk membimbing dan bukannya menjawab, telah digunakan dalam kursus pengaturcaraan R selama satu semester untuk mahasiswa psikologi ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% hingga 84% pelajar menggunakannya pada minggu-minggu yang relevan dengan peperiksaan. Mereka [[self-report-measures|melaporkan sendiri]] menghabiskan 53% masa alat pembelajaran mereka dengannya berbanding 8% untuk alat [[generative-ai|AI generatif]] yang tidak disemak, penggunaan menurun kepada 50% hingga 58% apabila kandungan mingguan berhenti dikira untuk peperiksaan, dan melonjak semula kepada 64% pada minggu sebelum [[oral-assessment|peperiksaan lisan]]. Penerimaan yang mengikut kalendar pentaksiran sebegitu rapat merupakan peringatan bahawa pengambilan alat ialah fenomena tingkah laku belajar, bukan hanya isyarat kualiti.
+Hasil positif yang paling jelas berkaitan alat yang dibina untuk kursus tertentu dan bahasa tertentu. Satu [[intelligent-tutoring|tutor AI]] yang dibina khas di sekeliling API yang dihoskan, diberi gesaan sistem untuk membimbing dan bukannya menjawab, telah digunakan dalam kursus pengaturcaraan R selama satu semester untuk [[undergraduate-education|mahasiswa]] psikologi ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% hingga 84% pelajar menggunakannya pada minggu-minggu yang relevan dengan peperiksaan. Mereka [[self-report-measures|melaporkan sendiri]] menghabiskan 53% masa alat pembelajaran mereka dengannya berbanding 8% untuk alat [[generative-ai|AI generatif]] yang tidak disemak, penggunaan menurun kepada 50% hingga 58% apabila kandungan mingguan berhenti dikira untuk peperiksaan, dan melonjak semula kepada 64% pada minggu sebelum [[oral-assessment|peperiksaan lisan]]. Penerimaan yang mengikut kalendar pentaksiran sebegitu rapat merupakan peringatan bahawa pengambilan alat ialah fenomena tingkah laku belajar, bukan hanya isyarat kualiti.
 
 Kualiti perancah penting secara berasingan daripada akses. Satu perbandingan eksperimen antara akses [[llm|LLM]] berpandu dan tanpa sekatan mendapati bahawa latihan eksplisit dalam perancah yang berfokus pada penaakulan — petunjuk berperingkat, pengesahan — menghasilkan prestasi bebas yang lebih baik dan kalibrasi [[self-assessment|penilaian kendiri]] yang lebih baik berbanding kebergantungan tidak kritis, yang meletakkan kerja pendidikan itu dalam interaksi berstruktur dan bukannya dalam model. Untaian kebolehcapaian membuat langkah yang serupa untuk artifak: saluran paip JavaScript kira-kira 1,500 baris menerbitkan parameter reka bentuk taktil daripada dimensi plat, menawarkan lima pembina carta modular, dan menghasilkan STL sedia cetak dalam masa kurang 250 milisaat dengan pelabelan [[assistive-technology|Braille]] dan bahasa Inggeris satu-laluan. Secara pilihan ia menggunakan model [[multimodal|multimodal]] untuk mengekstrak spesifikasi carta daripada imej yang dimuat naik, dengan semakan [[teacher-role|guru]] wajib sebelum dicetak. Penjanaan dipasangkan dengan pemeriksaan manusia dalam kedua-dua reka bentuk.
 
 - **Maklum balas AI empat fasa menggerakkan pemikiran kritis.** Dalam satu kursus analitik peringkat sarjana muda, satu kitaran berstruktur penjanaan, penyiasatan, pembingkaian semula dan pengukuhan menghasilkan kelebihan terlaras 5.64 mata berbanding komen pengajar, dengan deduksi formal tidak berganjak ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**Peperiksaan lisan ialah format yang tidak boleh diduduki oleh chatbot bagi pihak pelajar.** Seorang pemeriksa perbualan dua model yang berasaskan PDF kursus dijalankan dalam kursus sarjana statistik, dan sebelas daripada sembilan belas pelajar menggunakannya untuk latihan formatif pada minggu sebelum peperiksaan ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al. (2026)]]). Enam yang turut kembali untuk sesi sumatif tanpa taruhan memperoleh purata 42.57 daripada 46 dalam peperiksaan kursus berbanding 39.2 bagi tiga belas yang tidak, manakala gred sumatif yang diberikan oleh bot hampir tidak menjejaki gred peperiksaan langsung. Kedua-dua lengan menunjuk ke arah bertentangan: sebagai latihan, dialog itu wajar dijadualkan; sebagai gred, ia belum lagi menjadi ukuran. Perbezaan itulah hujah disiplin ini sendiri untuk mengekalkan peperiksaan lisan di tempat konstruknya ialah penaakulan di bawah penyoalan.
 
 ## Apa yang belum dibuktikan oleh bukti
 

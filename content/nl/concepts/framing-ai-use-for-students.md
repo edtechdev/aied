@@ -11,8 +11,8 @@ institutions: [educational-policy-ai, governance]
 assessment: [academic-integrity]
 confidence: high
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-18T16:50:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T23:25:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ Het kader bepaalt ook of studenten AI ervaren als een **bedreiging die moet word
 
 De meest direct getoetste kaderinterventie in de kennisbank is een natuurlijk experiment over zes jaar dat een data-[[visualization|visualisatie]]cursus volgt in drie condities: vóór GenAI, GenAI beschikbaar (aanwezig maar niet geïntegreerd) en GenAI geïntegreerd (expliciete instructie plus aanmoediging om AI te gebruiken bij toegepast werk, alleen verboden bij het kenniscontroledeel). De bevinding: AI alleen *beschikbaar maken* hing samen met ineffectief of onethisch gebruik door studenten, terwijl *expliciet kaderen en inbedden* van passend gebruik de uitkomsten op toegepaste vragen herstelde en verbeterde.([[moral-panic-genai-classroom|Krebsbach and Cross, 2026]]) De les is dat het kaderen (hoe AI wordt gepositioneerd en onderwezen) evenveel uitmaakt als de aanwezigheid van de tool: passend gebruik aanmoedigen werkt beter dan het veroordelen of negeren.
 
+Studenten behandelen precedent als de regel. Over zeven interviews en 331 vrije-tekstreacties aan één universiteit werd de bindende regel beschreven als die van de vakgroep en van de individuele docent, met [[educational-policy-ai|universitaire richtlijnen]] op de achtergrond, en de auteurs beschrijven de greep van deelnemers op de inhoud als oppervlakkig: velen scanden die of gingen ervan uit, en verschillende verwarden regels voor generatieve AI met algemene integriteitsregels. De werkzame vraag werd 'is dit hier toegestaan', beantwoord vanuit wat een beoordelaar al had geaccepteerd, en studenten vroegen om gevallen in plaats van proza — "ze hebben voorbeelden nodig zodat studenten het weten. Oké. Zoals wat eerlijk is en wat niet?" [[worked-examples|Uitgewerkte voorbeelden]] per opdracht dragen daarom het kader ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
+
 ### Communiceer verwachtingen duidelijk en herhaald, en ontwerp rond studenten
 
 Omdat regelbewustzijn alleen het gedrag niet verschuift, koppelt effectief kaderen heldere verwachtingen aan structurele versterking. Studenten construeren hun eigen beeld van wat aanvaardbaar is via wat een interviewstudie de 'sites' noemt waar AI-beleid wordt geïnterpreteerd: intenties van docenten, cursusdocumenten, peernormen en institutionele boodschappen lopen vaak uiteen, wat rationalisaties oplevert als 'het kopiëren van AI-tekst heeft geen slachtoffers'.([[student-rationalization-ai-writing|Kim, 2026]]) Kaderen moet daarom de kloof dichten tussen wat docenten bedoelen en wat studenten afleiden, en de sociale en emotionele context erkennen: schaamte en schuld reguleren wanneer en hoe studenten AI-gebruik zichtbaar maken, en drijven verbergingsgedrag en selectieve onthulling voort in plaats van eerlijke betrokkenheid.([[shame-guilt-ai-regulation-computing-education|Hamilton, 2026]])
@@ -75,6 +77,10 @@ Een [[mixed-methods-research|mixed-methods]]-studie naar academisch [[writing-ed
 ### Gebruik gerichte boodschappen om specifiek gedrag te vormen
 
 Kleine, goed ontworpen boodschappen kunnen gedrag verschuiven. Een **inoculatieboodschap** over de feilbaarheid van ChatGPT verhoogde de intenties van studenten om door AI verstrekte informatie te verifiëren en hun feitelijke verificatiegedrag.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Evenzo verhoogde het simpelweg waarschuwen van studenten voor de feilbaarheid van AI de [[help-seeking|hulpvraag]] in een [[intelligent-tutoring|intelligent tutoringsysteem]]: een kader van *gekalibreerde voorzichtigheid* in plaats van blanket wantrouwen.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Dit wijst op een algemeen principe: kader de grenzen van de tool eerlijk, en studenten kalibreren hun gedrag daarop in plaats van hetzij overmatig te vertrouwen, hetzij het af te wijzen.
+
+Een herinnering van twee zinnen volstaat om te veranderen wat studenten vragen, en de verandering overleeft de cursus. In een semesterlange gerandomiseerde trial met 1.024 eerstejaars programmeerstudenten verhoogde alleen het lezen dat GenAI als tutor in plaats van als antwoordbron moest optreden — zonder oefening, feedback of boostersessie — het leren-gericht prompten met 8 procentpunten onmiddellijk en met 6 bij het tentamen aan het einde van het semester, zes weken later. De winst zat precies in de componenten die de boodschap noemt: guardrails stegen 21,7 punten en het tutoringprotocol 22,3, terwijl de andere vier componenten nauwelijks bewogen ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
+
+De studie begrenst de claim ook. Expliciet onderwijzen van de zes componenten leverde 39 tot 51 punten op, en geen van de vier condities verschilde op de eindcijfers, dus een kaderboodschap is een duurzame vloer voor hoe studenten de tool bevragen in plaats van een route naar prestatie. Wat ze verandert is de standaardinterpretatie — de tool als antwoordbron of als tutor — en daarom werkt de kleinste versie van de boodschap nog steeds.
 
 ### Zorg voor draagvlak en gebruik, niet alleen toegang
 
@@ -98,6 +104,8 @@ Het kader prijst ook het credential stroomafwaarts: bij circa 1.750 Amerikaanse 
 - **Gebruik eerlijke, gerichte boodschappen** (bijvoorbeeld inoculatie en waarschuwingen voor feilbaarheid) die gekalibreerde voorzichtigheid opbouwen in plaats van blanket vertrouwen of wantrouwen.
 - **Sequentieer de tool naar de fase van het leren.** De centrale praktische claim van het consensusrapport van 30 experts is een volgorde: verwerf eerst ideeën zonder GenAI, gebruik het dan om te versterken en te consolideren wat is geleerd, en geef voorrang aan het eigen denken bij het toepassen van die ideeën in nieuwe contexten ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Het advies aan studenten is ronduit: winst op korte termijn slaat het leren over dat voor succes op lange termijn nodig is.
 - **Verkoop het doel.** Koppel AI-gebruik aan duurzaam leren en aan de [[agency|agency]] van de leerling, en combineer boodschappen met de ondersteuning die intentie omzet in daadwerkelijk gebruik.
+
+- **Maak de volgorde zelf het kader.** Autorisatie op stap 1 van een gids met 16 stappen plaatsen kadert AI-gebruik als iets waarvoor een student vooraf toestemming vraagt in plaats van een [[ai-use-disclosure|verklaring]] bij inlevering, en elke kans naast het bijbehorende risico zetten binnen één document met zes secties voorkomt dat een van beide lijsten de boodschap wordt. De volgorde werd herzien op basis van verwarring bij leerlingen in plaats van in één keer geschreven: minutenpapers die onzekerheid meldden over hoeveel controle van output nodig was, leverden de verificatie- en ethische-overwegingsstappen op, en 22 congresdeelnemers die iets snel raadpleegbaars tijdens de taak vroegen, leverden een infographic op die stappen 1–8 en 9–16 samenvat ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
 
 ## Veelvoorkomende misverstanden
 
