@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "managed_release_tag": "offline-latest",
-  "catalog_verified_at": "2026-12-14T01:27:43Z",
+  "catalog_verified_at": "2026-12-14T20:25:37Z",
   "editions": [
     {
       "locale": "en",
@@ -1557,6 +1557,118 @@
       "build_id": "20261214T010142Z-4099719",
       "imported_from_commit": null,
       "provenance": "Built from the Romanian/Persian locale translation wave on 2026-12-05."
+    },
+    {
+      "locale": "ms",
+      "format": "epub",
+      "filename": "aied.ms.epub",
+      "bytes": 3777210,
+      "sha256": "77ae2583c43e82f0472aa5165a7a206962299eabf9f29e24e68d0da8177fa0fc",
+      "source_commit": "6f882c19b",
+      "built_at": "2026-12-14T19:50:00Z",
+      "published_at": "2026-12-14T20:24:00Z",
+      "verified_at": "2026-12-14T20:24:00Z",
+      "asset_id": 881576317,
+      "build_id": "20261214T202346Z-1005293",
+      "provenance": "Built 2026-12-14 from commit 6f882c19b after the Malay and Tagalog translation catch-up; not imported from public/."
+    },
+    {
+      "locale": "ms",
+      "format": "pdf",
+      "filename": "aied.ms.pdf",
+      "bytes": 10083901,
+      "sha256": "6852ec0c5fa36384bb7e1323f86cdcee3794b33bd7255773504924e0dbb2fa78",
+      "source_commit": "6f882c19b",
+      "built_at": "2026-12-14T19:50:00Z",
+      "published_at": "2026-12-14T20:24:16Z",
+      "verified_at": "2026-12-14T20:24:16Z",
+      "asset_id": 881577266,
+      "build_id": "20261214T202346Z-1005293",
+      "provenance": "Built 2026-12-14 from commit 6f882c19b after the Malay and Tagalog translation catch-up; not imported from public/."
+    },
+    {
+      "locale": "ms",
+      "format": "llms",
+      "filename": "llms.ms.txt",
+      "bytes": 59198,
+      "sha256": "0a5e7d9e46b73f20dae2669d729ac95aadd10c6705ae61faa5fbd0a8d3a28c14",
+      "source_commit": "6f882c19b",
+      "built_at": "2026-12-14T19:50:00Z",
+      "published_at": "2026-12-14T20:24:26Z",
+      "verified_at": "2026-12-14T20:24:26Z",
+      "asset_id": 881578264,
+      "build_id": "20261214T202346Z-1005293",
+      "provenance": "Built 2026-12-14 from commit 6f882c19b after the Malay and Tagalog translation catch-up; not imported from public/."
+    },
+    {
+      "locale": "ms",
+      "format": "llmsConcepts",
+      "filename": "llms.ms-concepts.txt",
+      "bytes": 6090795,
+      "sha256": "d76678d6adb64fa5aca54bd41b64ed84e19ef90d780f805a299d2d5cd03485d1",
+      "source_commit": "6f882c19b",
+      "built_at": "2026-12-14T19:50:00Z",
+      "published_at": "2026-12-14T20:24:40Z",
+      "verified_at": "2026-12-14T20:24:40Z",
+      "asset_id": 881578874,
+      "build_id": "20261214T202346Z-1005293",
+      "provenance": "Built 2026-12-14 from commit 6f882c19b after the Malay and Tagalog translation catch-up; not imported from public/."
+    },
+    {
+      "locale": "tl",
+      "format": "epub",
+      "filename": "aied.tl.epub",
+      "bytes": 4021846,
+      "sha256": "652364ec2870d91be05f76c90bf57f76d1a2a6d911cd6cea58e62049431f7a82",
+      "source_commit": "6f882c19b",
+      "built_at": "2026-12-14T19:50:00Z",
+      "published_at": "2026-12-14T20:24:54Z",
+      "verified_at": "2026-12-14T20:24:54Z",
+      "asset_id": 881579639,
+      "build_id": "20261214T202346Z-1005293",
+      "provenance": "Built 2026-12-14 from commit 6f882c19b after the Malay and Tagalog translation catch-up; not imported from public/."
+    },
+    {
+      "locale": "tl",
+      "format": "pdf",
+      "filename": "aied.tl.pdf",
+      "bytes": 10784231,
+      "sha256": "8ade8f9866b483ce87da94d129ca07a539dce02142c6129de9b4510d738d453f",
+      "source_commit": "6f882c19b",
+      "built_at": "2026-12-14T19:50:00Z",
+      "published_at": "2026-12-14T20:25:11Z",
+      "verified_at": "2026-12-14T20:25:11Z",
+      "asset_id": 881580565,
+      "build_id": "20261214T202346Z-1005293",
+      "provenance": "Built 2026-12-14 from commit 6f882c19b after the Malay and Tagalog translation catch-up; not imported from public/."
+    },
+    {
+      "locale": "tl",
+      "format": "llms",
+      "filename": "llms.tl.txt",
+      "bytes": 70748,
+      "sha256": "2dae173d25ab3f1cad5dcff79cadb18b6c39009c0d789c549ed3ffa874da2890",
+      "source_commit": "6f882c19b",
+      "built_at": "2026-12-14T19:50:00Z",
+      "published_at": "2026-12-14T20:25:21Z",
+      "verified_at": "2026-12-14T20:25:21Z",
+      "asset_id": 881581642,
+      "build_id": "20261214T202346Z-1005293",
+      "provenance": "Built 2026-12-14 from commit 6f882c19b after the Malay and Tagalog translation catch-up; not imported from public/."
+    },
+    {
+      "locale": "tl",
+      "format": "llmsConcepts",
+      "filename": "llms.tl-concepts.txt",
+      "bytes": 6626823,
+      "sha256": "b95b41820e4047015460827657e0ec137b224097708b4b2348a86c05850244c8",
+      "source_commit": "6f882c19b",
+      "built_at": "2026-12-14T19:50:00Z",
+      "published_at": "2026-12-14T20:25:37Z",
+      "verified_at": "2026-12-14T20:25:37Z",
+      "asset_id": 881582285,
+      "build_id": "20261214T202346Z-1005293",
+      "provenance": "Built 2026-12-14 from commit 6f882c19b after the Malay and Tagalog translation catch-up; not imported from public/."
     }
   ]
 }
