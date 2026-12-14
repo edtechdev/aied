@@ -24,6 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Ng, Wagstaff and Naval (2026) gave sport science students a course-specific [[generative-ai|generative AI]] chatbot: every volunteer tried it, most found no reason to return, and the attitudinal gains that accompanied the trial dissolved once the study corrected for the number of outcomes it tested.
 

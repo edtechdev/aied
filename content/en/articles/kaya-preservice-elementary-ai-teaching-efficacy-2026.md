@@ -23,6 +23,11 @@ ai_assist:
     role: drafting
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Kaya and colleagues put a five-week computational thinking module with AI activities in front of 39 preservice elementary teachers and measured two different beliefs before and after. Confidence in teaching AI jumped hard — 22.08 to 31.56 on a nine-item scale, one of the largest gains this literature reports. Belief that good teaching moves student outcomes barely moved at all: the small gains on both outcome-expectancy subscales were statistically indistinguishable from no change. The SQD2 preparation profile explains the split. The module gave repeated practice exploring AI tools, discussing pedagogy, and designing collaboratively, but no opportunity to teach AI to children and no structured feedback from learners' responses. Confidence grew where the module supplied experience; outcome expectancy stayed flat where it supplied none. That is the [[teacher-education|teacher education]] version of a pattern the authors say recurred in computational thinking and engineering preparation, and it argues that a course module cannot substitute for the field component.

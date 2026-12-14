@@ -18,6 +18,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Zhang-Wu (2026) follows one Chinese international student through a five-month accounting internship at a US financial institution, tracing how she used ChatGPT and three companion tools to write emails, draft market reports, and summarize meetings she could not follow. Cara calls the arrangement a "tutor in pocket," a stand-in for the writing center visits her schedule no longer allowed. Her report workflow, which she names "article laundry," runs drafts through four platforms until the prose stops sounding machine-made. The study's value lies in the detail of that workflow and in the policy vacuum around it, which left her fluent at home and nearly silent in the office.

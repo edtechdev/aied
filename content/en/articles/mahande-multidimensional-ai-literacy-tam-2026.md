@@ -23,6 +23,11 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 source_depth: full text
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Mahande and colleagues (2026) surveyed 528 students at three Indonesian universities to ask whether four AI-literacy competencies — awareness, usage skills, critical understanding and ethics awareness — behave as one higher-order learner capability inside the [[technology-acceptance-model|Technology Acceptance Model]]. They do: the four dimensions load on a single reflective construct, and that construct is most strongly associated with perceived ease of use, then perceived usefulness, then attitude. Inside the TAM sequence, attitude rather than usefulness carries the direct association with intention. The authors are explicit that these are associations from one self-reported survey, and the paper is a Research Square preprint that has not been peer reviewed.

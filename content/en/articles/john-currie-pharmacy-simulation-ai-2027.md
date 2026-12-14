@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** John and Currie ask whether artificial intelligence can strengthen pharmacy [[simulation]] rather than replace it, and answer with a staged framework rather than a trial. The review is conceptual and its searches purposive: sources were chosen to build an argument, not gathered exhaustively or counted. The claim is that generative and agentic tools add a layer on top of role-play, standardized patients and virtual patients, and should be judged by whether graduates become safer and more reflective. The paper concedes the awkward part: almost every benefit it describes is anticipated rather than demonstrated in pharmacy, the transfer evidence is mostly from nursing and medicine, and the implementation framework is borrowed from nuclear medicine and unvalidated.
 

@@ -20,6 +20,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Manteufel and Karimi (2024) compared thermodynamics reports from Spring 2022, before ChatGPT existed, with reports from Spring 2024, when the instructor allowed the tool if students disclosed it. The later reports were shorter but cleaner: fewer late submissions, fewer incomplete reports, fewer grammar problems, and a vocabulary tilted toward words such as "delve," "underscore," and "comprehensive" that barely appeared two years earlier. Students said the tool helped most with life-cycle assessment and least with references, and they wanted faculty to teach responsible use rather than ban it.

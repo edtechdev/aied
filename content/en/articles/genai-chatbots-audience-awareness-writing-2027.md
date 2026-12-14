@@ -24,6 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Pottmeyer and colleagues (2027) placed three short, [[scaffolding|scaffolded]] audience-awareness exercises before a graded writing assignment. They raised the quality of students' audience tailoring whether a customized [[generative-ai|generative AI]] chatbot delivered them or an equivalent non-AI version did — the technology matched good practice but added nothing to it.
 

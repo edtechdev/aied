@@ -22,6 +22,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Natali, Marconi, Dias Duran and Cabitza review how AI decision support erodes medical expertise, pairing a [[meta-analysis-systematic-review|PRISMA systematic review]] of 22 papers with a narrative synthesis of 62. Coding 17 distinct concerns against the clinical competencies tested by the Royal Colleges' PACES examination, they find the vulnerabilities concentrated in differential diagnosis, clinical judgment and physician–patient communication. They argue that [[deskilling]] follows from removed practice opportunities rather than individual carelessness, that the loss propagates to teams and institutions, and that it requires longitudinal study, in-situ monitoring and practice without AI.

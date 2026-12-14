@@ -25,6 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Pugh, Guo and Alves had a [[generative-ai|generative model]] write a differential-diagnosis cognitive model before writing each multiple-choice question, then compared those items with prompt-only items and with questions already in a national licensing bank. Hybrid items matched human items on overall quality and were judged more often to test application. Human writers kept the advantage where fairness is decided — one unambiguously correct answer and plausible distractors — and human items were more reliable. Expert review rejected a third of generated items, so the study describes a division of labor: models draft at volume, experts decide what survives.
 

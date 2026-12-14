@@ -27,6 +27,11 @@ ai_assist:
 page_kind: [evaluation]
 research_method: [survey, interviews]
 discipline: [humanities education, science education]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Jabali and Alawneh (2026) survey 320 Palestinian university students and interview 12 of them about using ChatGPT on their phones and whether it supports their [[critical-thinking|critical thinking]]. The survey finds uniformly high perceived support across four dimensions — logical, analytical, inferential and evaluative — with means between 3.91 and 3.95 on a five-point scale. The interviews complicate that picture. The same students describe questioning answers, asking for alternative explanations and weighing a response against lecture material; they also describe taking the first answer and moving on when time is short. The study's contribution is the gap between perceived support and reported practice, and the conditions that produce both: AI use that is student-led, phone-first and largely unguided by institutions, in universities operating under chronic constraint.

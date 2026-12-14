@@ -23,6 +23,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Zhong and Wang matched teachers' beliefs, their AI capability in a course, and their students' ratings of that course, to test whether [[teacher-ai-competency|AI-integrated teaching competence]] is the route by which [[constructivist|constructivist teaching beliefs]] reach students. The route held, but part of the association ran straight from beliefs to satisfaction, so the mechanism is partial. The ordering is argued from theory and from timing across a semester, not from manipulation.
 

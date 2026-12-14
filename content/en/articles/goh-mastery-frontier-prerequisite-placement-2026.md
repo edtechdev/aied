@@ -26,6 +26,11 @@ ai_assist:
     date: "2026-12-11"
     agent: hermes-agent
 source_depth: full text
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Goh (2026) treats cold-start placement as a set-identification problem: what a new learner needs from a diagnostic is the mastery frontier, the skills whose prerequisites are already mastered and whose instruction can therefore begin. His uncertainty-minimization question selection picks each question by its expected effect on that whole set, so one answer can settle several downstream skills at once. In paired simulations on three course graphs, it cut the number of questions by roughly a third against a baseline that selected among eligible skills independently, while prerequisite-valid release precision and frontier recall barely moved. The learners were simulated, so real placement burden remains untested. The accompanying authoring pipeline turns lecture notes or textbooks into a source-linked skill graph and question bank for instructor review, and cut extraction time by about a third on one textbook.

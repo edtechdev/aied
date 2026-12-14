@@ -24,6 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Veng and Rutherford (2027) gave students in an asynchronous statistics course for English language learners optional on-demand access to a GenAI chatbot while they read. End-of-course comprehension scores rose, and that gain ran through lower extraneous [[cognitive-load-theory|cognitive load]] rather than through easier texts, lighter vocabulary demands, or the act of monitoring one's own effort.
 

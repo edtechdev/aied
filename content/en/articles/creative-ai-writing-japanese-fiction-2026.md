@@ -17,6 +17,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Asano and Bastos asked fifty-eight Japanese readers with creative writing backgrounds to rank four endings of each of twenty-five short stories: the author's own, a zero-shot [[generative-ai|generative AI]] continuation, one written under a detailed prompt, and one produced jointly by the model and the original author. Collaboration drew the highest average quality ranking and the lowest originality ranking, a split the authors treat as their central contribution. Human writing drew both the strongest praise and the harshest rejection. On their reading, the technology's main effect is to narrow the range of responses rather than to raise the ceiling.

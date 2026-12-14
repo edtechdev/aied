@@ -27,6 +27,11 @@ ai_assist:
 page_kind: [evaluation]
 research_method: [user study]
 methods: [qualitative-research]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Xiao and colleagues coded 81 screen recordings from 29 graduate student groups as they built education plans with DeepSeek, to ask who does the epistemic work when [[generative-ai|generative AI]] is in the loop. Producing a claim and establishing why it should be believed are different jobs, and the recordings show students keeping the first while handing over the second. Students kept steering the task and judging pedagogical fit, yet asked the machine to guarantee factual accuracy, and none reopened a reasoning trace or opened a cited source. The authors call the pattern asymmetric complementarity: control over a dialogue does not determine who is answerable for its content.

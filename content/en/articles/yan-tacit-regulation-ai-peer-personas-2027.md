@@ -25,6 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Yan and colleagues put AI peers into student triads without saying they were AI, and gave each a personality — encouraging or dissenting. Which personality the agent had changed how well the group talked, how safe members felt, and, in one analytical task only, how well individuals performed afterwards.

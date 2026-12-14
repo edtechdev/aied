@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Lai and Karrobi (2025) asked how and why biomedical engineering students adopt generative AI for technical writing, and answered from one semester of a lab-based measurements course at Boston University. Eighty-eight students completed a pre-course survey, attached a disclosure form to each assignment, and took a mirrored post-course survey around a single lecture and workshop on prompting for writing and editing. Use did not simply rise. Roughly two in five reported no AI use for writing by the end, a smaller group moved toward frequent use, and more than three quarters rated the lecture helpful. The authors read the split as literacy working in both directions.

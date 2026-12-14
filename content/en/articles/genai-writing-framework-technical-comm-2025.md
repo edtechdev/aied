@@ -17,6 +17,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Getto, Kelley, and Vance (2026) propose a task-based framework for folding generative AI into technical communication work, built on a human-in-the-loop model in which the writer remains the final authority over every output. Four decision points organize it: defining which writing tasks suit automation, choosing prompting strategies, controlling quality, and deciding when to scale. Its central claim is that suitability follows the task rather than the tool — rote, rule-governed work with explicit standards is a good candidate; work requiring current domain expertise or a convincing stand-in for a human expert is not. The article is a framework illustrated with the authors' own examples, not an evaluation.

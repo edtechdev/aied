@@ -23,6 +23,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Glandorf and colleagues introduce [[agentic-ai|DiscoAgent]] for trace-based [[learning-analytics|learning analytics]]: logs become indicators of theoretical constructs only through a mapping that depends on the learning context, so every new platform restarts an expert's work. The agent first browses a digital learning environment and its logs to document task requirements, scaffolds and interface constraints, then uses that documentation to specify and implement per-learner indicators in Python. Across six contexts it answered 92.6% of expert-curated context questions correctly, and experts rated 86% of its indicators as related to the intended construct while flagging evidence-fidelity problems in 58% of those. Implementation is delegable, [[theory-development-aied|theory operationalization]] is not.

@@ -18,6 +18,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Saputra and Jaliliy map 263 SSCI-indexed Web of Science studies published between 2016 and 2026 on AI agents for language learning, following PRISMA-ScR and JBI guidance and coding each record for agent type, skill, outcomes, design and stated gaps. Publication was modest until 2023, rose sharply afterwards and peaked in 2025, with 2026 only a partial export. Chatbots dominate the agent list, speaking dominates the skills, and English contexts account for most studies. Most of the reviewed studies build or survey systems rather than testing them. The review names five recurring gaps — short interventions, perception-heavy outcomes, thin reporting of agent versions and prompting, neglected self-regulation and ethics, and English-dominant settings — and argues agents should be judged as pedagogical systems, not technologies.
 

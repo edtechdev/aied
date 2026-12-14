@@ -24,6 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Li, Li and Ma (2026) report a retrospective comparison at one Chinese teaching hospital: students and residents who worked infectious-disease cases with faculty and a retrieval-augmented AI decision support tool outscored a matched traditional cohort on a blinded examination, reached independent entrustment sooner, and described a reversal of the faculty anxiety that usually greets new technology.
 

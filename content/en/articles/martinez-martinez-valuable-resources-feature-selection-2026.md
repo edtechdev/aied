@@ -21,6 +21,11 @@ ai_assist:
     role: drafting
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Martínez-Martínez, Montoliu and Remolar ask a narrower question than most [[learning-analytics|learning analytics]] work: not which students will pass, but which *course resources* carry the predictive signal. Using the Open University Learning Analytics Dataset (28,785 students, 22 courses) and only interaction and outcome data — no demographics — they split each course into ten stages and compare two ways of keeping 20 resources out of a catalogue that averaged about 287 by the final stage: a voting ensemble of five selectors, and a genetic algorithm searching subsets directly. The genetic selector beat the full-feature baseline and the voting selector, which was worse than using every resource in every stage. Both improved from first to last stage, reaching about 70% accuracy on a four-way outcome across just a fraction of the materials.

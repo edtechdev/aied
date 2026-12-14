@@ -27,6 +27,11 @@ ai_assist:
 page_kind: [evaluation]
 research_method: [user study]
 audience: [researchers, instructors]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Beauchamp, Walkington, and Pruitt-Britton watched seven seventh-grade teachers spend two 120-minute sessions rewriting Illustrative Mathematics word problems with ChatGPT-4.0, then gave the results to 534 students and asked how interesting each problem was and how closely it matched their interests. Three interaction styles emerged — teacher-dominated rigid, AI-dominated passive prompt, and human-AI collaborative — but the styles did not track student ratings: the most controlling teacher and the most delegating teacher produced almost identically negative student intercepts. The paper's argument is a distinction rather than a typology: what matters is whether the teacher keeps **epistemic** authority — responsibility for judging mathematical, contextual, and pedagogical fit — while granting the model **generative** authority to propose contexts. Collaboration is an allocation pattern that shifts problem by problem, not a midpoint on a control dial.

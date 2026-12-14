@@ -18,6 +18,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Kangasharju, Ilomäki, and Toom (2024) followed 97 Finnish seventh graders through three language-arts lessons in which each student wrote poems alone and then in groups of three, sharing a Google Doc. Students enjoyed the group task more, judged their joint poems better than their solo ones, and credited teammates with developing ideas they would have abandoned alone. The 226 poems complicate the verdict. Group poems favored a narrator speaker, dropped the ironic and meta-lyric structures that appeared in solo work, and used less rhyme, so what a group could agree on was narrower than what one student would risk.

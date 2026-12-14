@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Ding and Song report selected findings from a systematic review of 22 empirical studies on AI agents in immersive learning environments — virtual, augmented and mixed reality, and metaverse settings — asking what roles those agents play, how they are built, and what goes wrong in implementation. They sort agents into four roles: scaffolding and instructional mediation, orchestration and adaptation, assessment and diagnosis, and companion or persona. Techniques fall into four families, and the authors argue the field has moved from single-algorithm designs toward multimodal hybrids wired into immersive platforms. Challenges divide into pedagogical tensions — support against learner [[agency]], personalization against appropriateness, presence against coherence — and infrastructural constraints such as latency and fragile real-time integration. The authors concede that 22 heterogeneous studies cannot be compared directly, so the review maps a design space rather than estimating effects.
 

@@ -28,6 +28,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Tan and colleagues (2026) find that generated math problems and generated essay [[feedback|feedback]] are more alike than the human materials they imitate, and the repertoire they narrow to is the least ambitious part of each. Comparing six models with human-authored reference sets, the authors find model outputs far more similar on lexical and embedding similarity, with math problems collapsing into computation and feedback collapsing into corrections and commands. Two prompting methods built to increase diversity and supervised or preference post-training move the surface — vocabulary, numbers, phrasing — without restoring the underrepresented instructional forms, and post-training costs acceptability. The finding matters for [[teacher-role|teaching as a profession]]: if the material that fills a curriculum is generated, the routines easiest to automate become what teaching looks like.

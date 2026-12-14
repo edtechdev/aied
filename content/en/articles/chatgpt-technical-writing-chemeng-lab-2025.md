@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Das reports one instructor's attempt to see what happens when senior chemical engineering students may, but need not, use ChatGPT while writing two laboratory reports in a Fall 2024 course of 24 students. Self-reported use rose from a third of the class on the first report to a larger share on the second, which carried a pharmacokinetic model. Students who earned an A had mostly written unaided, and no unaided writer scored below a B. Das reads the pattern as compensatory: weaker students reach for the tool, and the ones who profit from it prompt with structure and specificity.

@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Porat and colleagues asked 19 Israeli students, ten of them design majors, to describe how they use generative AI in their own academic work, and then to demonstrate a real workflow, so that their accounts could be checked against what they did on screen. What emerged was a division of labor that moved with the task: 397 of 602 coded interactions were ones the student directed, 148 were ones the model carried and 57 were shared. Students also named the skills they believed they had built — prompting, briefing, breaking problems down, checking output — and described thanking software that has no feelings. The paper is careful about what its counts are: statements, not students.
 

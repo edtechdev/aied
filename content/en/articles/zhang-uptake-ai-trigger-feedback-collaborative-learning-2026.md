@@ -25,6 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Proactive AI now interrupts groups mid-task with claims about their work, but research has mostly measured what learners do afterward rather than how they decided — a gap Zhang, Yin and Zhao name *group uptake*: the exchange in which members interpret an AI-generated trigger prompt, negotiate its relevance and credibility, and work toward a collective position on responding, held analytically apart from the position reached and the behavior that follows. They then draw an operational boundary against [[self-regulated-learning|socially shared regulation of learning]], requiring an identifiable shared learning object, a regulatory function aimed at it, and contributions that build the regulation jointly before an uptake exchange can also count as regulation. A table of constructed exchanges shows why the line matters: a group that appraises the prompt's basis and stops has engaged in uptake without [[metacognition|shared monitoring]], while a group that checks its own claims against agreed criteria and declines the suggested addition has regulated together and still rejected the advice. The paper's contribution is a coding scheme, four access arrangements, and three propositions; it reports no data, and its criteria have not yet been applied to recorded collaboration.

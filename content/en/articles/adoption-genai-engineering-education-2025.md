@@ -18,6 +18,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Ovi, Fierro and Smith (2025) surveyed the entire student body at the Colorado School of Mines twice, in May 2023 and September 2024, to track how engineering students adopted generative AI, what they used it for, what worried them, and how they weighed benefits against harms. Never-use fell to about one in six, and nearly half used a chatbot weekly or daily by 2024. Students mostly asked chatbots to explain material, debug code, and revise drafts rather than to produce work outright. Nearly all rated their own use ethical, yet misinformation led their concerns and estimates of catastrophic risk split the campus in two.

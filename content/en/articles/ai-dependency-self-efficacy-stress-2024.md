@@ -23,6 +23,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Zhang, Zhao, Zhou, and Kim surveyed 300 university students in Seoul who had used ChatGPT and tested a serial mediation model built on the I-PACE account of problematic technology use. Academic [[self-efficacy]] did not predict AI dependency directly. It reached dependency only through [[anxiety-and-stress|academic stress]], which raised students' performance expectations of the tool, which in turn drove dependency; those expectations were the strongest proximal predictor in the model. Students described the harm as lost capacity — laziness first, then reduced creativity and weaker critical and independent thinking — with the tool's inaccuracy ranked behind them.

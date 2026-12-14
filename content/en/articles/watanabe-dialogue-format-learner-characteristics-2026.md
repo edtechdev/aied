@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Watanabe and colleagues showed 222 first-year [[secondary-education|high school]] students three [[generative-ai|AI-generated]] dialogue lessons in one sitting — teacher with student, student with student, teacher with teacher — and asked whether learners with different dispositions responded differently to each. Mostly they did not. Experiential learning style interacted with lesson condition for motivation: learners who learn by reflecting on experience were more motivated by the two formats containing a learner role. Self-reported understanding and overall rating produced no interactions, though teacher–teacher was rated slightly lower. Because each format was also a different topic, length and fixed position in the sequence, the authors call these differences among lesson conditions, not effects of format.
 

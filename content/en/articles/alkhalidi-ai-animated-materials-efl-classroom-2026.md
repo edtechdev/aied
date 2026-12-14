@@ -28,6 +28,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Al-Khalidi asked 100 Level 4 foundation students at the University of Technology and Applied Sciences in Nizwa, Oman, to rate [[generative-ai|AI-generated]] animated materials in their English classes on a self-developed 23-item Likert questionnaire administered once. Students rated the materials favorably on every item: means ran from 3.49 to 4.20 on a five-point scale, with understanding abstract concepts highest and suitability as a textbook replacement lowest. The study reports only [[self-report-measures|perceptions]], analyzed with descriptive statistics. No language test, pre/post measure, comparison group, or reliability statistic was collected, so the findings document how students felt about the materials rather than what they learned from them.

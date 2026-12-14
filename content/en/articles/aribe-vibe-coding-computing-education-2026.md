@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Aribe reviews vibe coding, one expression of [[generative-ai]] in which software is described in natural language and a model writes it, and asks what it means for engineering practice and for the people being taught to program. The review is narrative rather than systematic, so its conclusions are argued positions drawn from selected literature, not pooled findings. It argues that the practice lowers the cost of a first working prototype and redistributes expertise toward specification and judgment rather than removing the need for it. The one controlled comparison it cites found tasks finished 27% faster than hand-coding, while the same outputs were less maintainable and carried more security vulnerabilities. The remedy proposed is a six-stage [[human-in-the-loop-ai]] workflow whose review burden rises with the cost of failure.
 

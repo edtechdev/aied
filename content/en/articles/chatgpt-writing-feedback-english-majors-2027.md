@@ -24,6 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Dinh (2027) followed one English-major class at a Vietnamese university that used [[generative-ai|ChatGPT]] for [[feedback|writing feedback]] while a parallel class did not; course grades showed no measurable difference and no movement within the ChatGPT class, even as students described real help with grammar, organization and revision alongside generic suggestions and a pull toward habitual reliance.
 

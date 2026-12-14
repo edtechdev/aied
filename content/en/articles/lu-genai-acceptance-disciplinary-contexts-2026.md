@@ -25,6 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Lu and colleagues (2026) surveyed 605 students and staff at six Vietnamese universities and grouped them into communication, engineering and economics. A technology acceptance model estimated on the pooled sample can report that a construct does not matter when it matters a great deal in some parts of that sample: perceived usefulness and perceived risk both look null when pooled, then diverge sharply by field — usefulness has no effect in communication and a substantial one in economics, while risk predicts intention only among engineering respondents. Using three analytical frames on the same respondents, they argue the acceptance mechanism is not one mechanism but three, and that [[differential-effects-across-learner-groups|averaging across disciplines]] describes no actual group. Their second finding runs against [[technology-acceptance-model|TAM]]'s dual-factor expectation: perceived risk correlates positively with intention in every field, which they read as salience — concern grows with exposure — rather than as deterrence.
