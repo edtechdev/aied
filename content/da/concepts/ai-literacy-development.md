@@ -1,7 +1,7 @@
 ---
 title: "Udvikling af AI-kompetence"
 created: "2026-12-14T04:10:00-05:00"
-updated: "2026-12-14T04:10:00-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: concepts/ai-literacy-development
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -156,9 +156,9 @@ Et gennemarbejdet eksempel på den sekvensering kommer fra [[secondary-education
 
 - **Programdesignere:** planlæg efter tilstanden, ikke efter emnet. Interventioner, der ændrer adfærd, giver de lærende noget at konstruere eller udfordre — forudsige, om en prompt virker, sammenligne to output, revidere et svagt svar — snarere end noget at høre. En workshop på to timer bygget sådan ændrede, hvordan studerende regulerede AI-brug to dage senere; en forelæsning om samme indhold har ingen sammenlignelig evidens.
 
-— **Fakultetsudviklere:** sæt træningen før adgangen, ikke efter hændelsen. Adgang betinget af et kort modul, der kan gennemføres uden at bruge værktøjerne, producerer kompetence før brug snarere end afhjælpning efter misbrug.
+- **Fakultetsudviklere:** sæt træningen før adgangen, ikke efter hændelsen. Adgang betinget af et kort modul, der kan gennemføres uden at bruge værktøjerne, producerer kompetence før brug snarere end afhjælpning efter misbrug.
 
-— **Læseplansledere:** køb tid, ikke dokumenter. En national ramme er en hensigtserklæring; skemaet er den beslutning, der når et klasseværelse, og det er den, en skole skal træffe.
+- **Læseplansledere:** køb tid, ikke dokumenter. En national ramme er en hensigtserklæring; skemaet er den beslutning, der når et klasseværelse, og det er den, en skole skal træffe.
 
 - **Fagledere:** indlejr arbejdet i kursusarbejde, som en studerende allerede skal udføre. Fagligt indlejrede og vedvarende designs viser bevægelse på tværs af niveauer; enkeltstående workshops viser kortvarige gevinster, hvis holdbarhed er utestet. En trindelt sekvensering — operationel flydendhed først, evaluativ kompetence derefter, adaptiv kapacitet sidst — fortæller dig også, hvad du skal stoppe med at undervise i, når tiden er knap, da det billigste niveau er det, der forældes hurtigst.
 

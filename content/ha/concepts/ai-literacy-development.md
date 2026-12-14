@@ -1,7 +1,7 @@
 ---
 title: "Haɓaka Ilimin AI (AI Literacy Development)"
 created: "2026-12-14T03:51:39-05:00"
-updated: "2026-12-14T03:51:39-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: concepts/ai-literacy-development
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 contributors: [editor]
 ai_assist:
@@ -157,9 +157,9 @@ Bayyanan misali na wannan jerin lokaci ya fito daga fasahar gani na [[secondary-
 
 - **Masu tsara shirin:** tsara don yanayin, ba batun ba. Ayyukan da ke canza hali suna ba ɗalibai abin da za su gina ko ƙalubalanta — hasashen ko prompt zai yi aiki, kwatanta fitarwa biyu, gyara amsa mai rauni — maimakon abin da za su ji. Taron bita na awa biyu da aka gina haka ya canza yadda ɗalibai ke sarrafa amfani da AI kwana biyu bayan haka; lacca kan abu ɗaya ba ta da kwatankwacin shaida.
 
-— **Masu haɓaka malamai:** sanya horo kafin samun dama, ba bayan lamari ba. Samun dama da ya dogara da ɗan sashe, wanda za a iya kammalawa ba tare da amfani da kayan aikin ba, yana samar da ilimi kafin amfani maimakon gyara bayan ɓarna.
+- **Masu haɓaka malamai:** sanya horo kafin samun dama, ba bayan lamari ba. Samun dama da ya dogara da ɗan sashe, wanda za a iya kammalawa ba tare da amfani da kayan aikin ba, yana samar da ilimi kafin amfani maimakon gyara bayan ɓarna.
 
-— **Shugabannin manhaja:** sayi lokaci, ba takardu. Tsarin ƙasa bayanin niyya ne; jadawalin lokaci shi ne shawarar da ke isa aji, kuma ita ce wadda makaranta dole ta yanke.
+- **Shugabannin manhaja:** sayi lokaci, ba takardu. Tsarin ƙasa bayanin niyya ne; jadawalin lokaci shi ne shawarar da ke isa aji, kuma ita ce wadda makaranta dole ta yanke.
 
 - **Jagororin fanni:** sanya aikin cikin aikin kwas da ɗalibi ya riga ya yi. Ƙira da ke cikin fanni kuma mai ɗorewa tana nuna motsi tsakanin matakai; taron bita na kansa yana nuna ɗan gajeren lokaci da ba a gwada dorewarsa ba. Jeri mai matakai — ƙwarewar aiki da farko, ilimin kimantawa na biyu, iyawa mai daidaitawa na ƙarshe — yana kuma gaya maka abin da za ka daina koyarwa idan lokaci ya yi ƙaranci, domin matakin mafi arha shi ne wanda ke raguwa cikin sauri.
 

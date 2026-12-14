@@ -1,7 +1,7 @@
 ---
 title: "Tekoälylukutaidon kehittäminen"
 created: "2026-12-14T03:30:00-05:00"
-updated: "2026-12-14T03:30:00-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -155,9 +155,9 @@ Työstetty esimerkki tuosta sekvensoinnista tulee [[secondary-education|yläkoul
 
 - **Ohjelmasuunnittelijat:** suunnittele tilan eikä aiheen mukaan. Käyttäytymistä muuttavat interventiot antavat oppijoille jotain rakennettavaa tai kiistettävää — sen ennustamista, toimiiko kehote, kahden tuotoksen vertaamista, heikon vastauksen parantamista — eikä jotain kuunneltavaa. Näin rakennettu kahden tunnin työpaja muutti sitä, miten opiskelijat sääntelivät tekoälyn käyttöä kaksi päivää myöhemmin; samasta sisällöstä pidetystä luennosta ei ole vastaavaa näyttöä.
 
-— **Opettajakunnan kehittäjät:** laita koulutus ennen pääsyä, ei välikohtauksen jälkeen. Lyhyestä moduulista riippuvainen pääsy, jonka voi suorittaa käyttämättä työkaluja, tuottaa lukutaidon ennen käyttöä eikä korjausta väärinkäytön jälkeen.
+- **Opettajakunnan kehittäjät:** laita koulutus ennen pääsyä, ei välikohtauksen jälkeen. Lyhyestä moduulista riippuvainen pääsy, jonka voi suorittaa käyttämättä työkaluja, tuottaa lukutaidon ennen käyttöä eikä korjausta väärinkäytön jälkeen.
 
-— **Opetussuunnitelman johtajat:** osta aikaa, älä asiakirjoja. Kansallinen viitekehys on aikomuksen ilmaisu; lukujärjestys on päätös, joka saavuttaa luokkahuoneen, ja se on koulun tehtävä.
+- **Opetussuunnitelman johtajat:** osta aikaa, älä asiakirjoja. Kansallinen viitekehys on aikomuksen ilmaisu; lukujärjestys on päätös, joka saavuttaa luokkahuoneen, ja se on koulun tehtävä.
 
 - **Ainejohtajat:** upota työ kurssityöhön, joka opiskelijan on joka tapauksessa tehtävä. Oppiaineeseen upotetut ja kestävät suunnitelmat osoittavat liikettä tasojen välillä; erilliset työpajat osoittavat lyhyen aikavälin voittoja, joiden kestävyyttä ei ole testattu. Kerrostettu sekvensointi — toiminnallinen sujuvuus ensin, evaluatiivinen lukutaito toiseksi, mukautuva kyvykkyys viimeiseksi — kertoo myös, mitä opettaminen lopetetaan, kun aikaa on vähän, koska halvin kerros on se, joka menettää arvonsa nopeimmin.
 

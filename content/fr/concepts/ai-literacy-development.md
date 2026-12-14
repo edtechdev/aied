@@ -1,7 +1,7 @@
 ---
 title: "Le développement de la littératie en IA"
 created: "2026-12-11T09:40:00-05:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: concepts/ai-literacy-development
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -160,9 +160,9 @@ Un exemple travaillé de ce séquencement vient des arts visuels au [[secondary-
 
 - **Concepteurs de programmes :** planifiez le mode, pas le sujet. Les interventions qui changent le comportement donnent aux apprenants quelque chose à construire ou à contester — prédire si une invite fonctionnera, comparer deux productions, réviser une réponse faible — plutôt que quelque chose à écouter. Un atelier de deux heures construit ainsi a changé la manière dont les étudiants régulaient leur usage de l'IA deux jours plus tard ; un cours magistral sur le même contenu n'a pas de preuve comparable.
 
-— **Développeurs de corps enseignant :** placez la formation avant l'accès, et non après l'incident. Un accès subordonné à un court module, réalisable sans utiliser les outils, produit la littératie avant l'usage plutôt qu'une remédiation après le mésusage.
+- **Développeurs de corps enseignant :** placez la formation avant l'accès, et non après l'incident. Un accès subordonné à un court module, réalisable sans utiliser les outils, produit la littératie avant l'usage plutôt qu'une remédiation après le mésusage.
 
-— **Responsables de curriculum :** achetez du temps, pas des documents. Un cadre national est un énoncé d'intention ; l'emploi du temps est la décision qui atteint une salle de classe, et c'est celle qu'une école doit prendre.
+- **Responsables de curriculum :** achetez du temps, pas des documents. Un cadre national est un énoncé d'intention ; l'emploi du temps est la décision qui atteint une salle de classe, et c'est celle qu'une école doit prendre.
 
 - **Responsables de discipline :** intégrez le travail dans des cours que l'étudiant doit déjà suivre. Les conceptions intégrées à la discipline et durables montrent un mouvement entre les niveaux ; les ateliers autonomes montrent des gains à court terme dont la durabilité n'est pas testée. Un séquencement à niveaux — fluidité opérationnelle d'abord, littératie évaluative ensuite, capacité adaptative en dernier — indique aussi quoi arrêter d'enseigner quand le temps manque, puisque le niveau le moins coûteux est celui qui se déprécie le plus vite.
 

@@ -1,7 +1,7 @@
 ---
 title: Desenvolvimento do letramento em IA
 created: "2026-12-11T09:40:00-05:00"
-updated: "2026-12-13T02:20:00-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: concepts/ai-literacy-development
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -156,9 +156,9 @@ Um exemplo concreto dessa sequenciação vem das artes visuais no [[secondary-ed
 
 - **Designers de programa:** planeje o modo, não o tópico. Intervenções que mudam comportamento dão a quem aprende algo para construir ou contestar — prever se um prompt funcionará, comparar dois produtos, revisar uma resposta fraca —, e não algo para ouvir. Uma oficina de duas horas construída assim mudou como os estudantes regulavam o uso de IA dois dias depois; uma aula expositiva sobre o mesmo conteúdo não tem evidência comparável.
 
-— **Desenvolvedores de corpo docente:** coloque o treinamento antes do acesso, e não depois do incidente. Acesso condicionado a um módulo curto, completável sem usar as ferramentas, produz letramento antes do uso em vez de remediação depois do uso indevido.
+- **Desenvolvedores de corpo docente:** coloque o treinamento antes do acesso, e não depois do incidente. Acesso condicionado a um módulo curto, completável sem usar as ferramentas, produz letramento antes do uso em vez de remediação depois do uso indevido.
 
-— **Lideranças curriculares:** compre tempo, não documentos. Um referencial nacional é uma declaração de intenção; o horário é a decisão que chega a uma sala de aula, e é a que uma escola precisa tomar.
+- **Lideranças curriculares:** compre tempo, não documentos. Um referencial nacional é uma declaração de intenção; o horário é a decisão que chega a uma sala de aula, e é a que uma escola precisa tomar.
 
 - **Lideranças de disciplina:** embuta o trabalho no curso que o estudante já precisa fazer. Desenhos embutidos na disciplina e sustentados mostram movimento entre níveis; oficinas autônomas mostram ganhos de curto prazo cuja durabilidade não é testada. Uma sequenciação em níveis — fluência operacional primeiro, letramento avaliativo depois, capacidade adaptativa por último — também diz o que parar de ensinar quando o tempo é curto, já que o nível mais barato é o que se desvaloriza mais rápido.
 

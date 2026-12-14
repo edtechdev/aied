@@ -1,7 +1,7 @@
 ---
 title: Utvikling av AI-kompetanse
 created: "2026-12-14T04:34:00-05:00"
-updated: "2026-12-14T04:34:00-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -11,7 +11,7 @@ confidence: medium
 connected_concepts: [ai-literacy, critical-ai-literacy, teacher-ai-competency, teacher-education, educational-development, curriculum-design, icap-framework, active-learning, project-based-learning, scaffolding, motivation, self-regulated-learning, metacognition, early-childhood-elementary-ai-education, primary-education, k-12, higher-ed, digital-divide, equity-in-ai-education, professional-training]
 connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, burriss-multimodal-composition-critical-ai-literacy-2026, ai-intuition-ai-literacy-k12-2026, early-childhood-ai-holistic-competencies-review-2026, liang-ai-learning-motivation-sdt-2026, yu-designing-ai-literacy-self-determination-2026, ai-literacy-correlates-affective-behavioral-cognitive-2025, faculty-ai-well-being-social-supports-2026, ai-literacy-determinants-university-students-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, hu-psychological-predictors-continued-chatgpt-use-2026, mu-ai-competence-ethical-awareness-anxiety-2026, ai-play-framework-early-childhood-2026, vahedian-children-attitudes-ai-chatbot-2026, konca-preschool-genai-storytelling-ai-literacy-2026, ai-literacy-course-satisfaction-pbl-scale-2026, liu-ai-literacy-interventions-meta-analysis-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, clerc-ai-literacy-workshop-llm-regulation-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, ai-literacy-heptagon-2026, hingle-collaborative-ai-literacy-2025, ethics-education-meta-analysis-moral-outcomes-2026, metacognitive-ai-literacy-beyond-skills-gap-2026, ai-literacy-continuum-higher-education, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, sager-middle-school-girls-genai-cybersecurity-2026, ai-literacies-young-adults-2025, making-ai-work-for-students-ofs-2026, ago-prompt-literacy-allied-health-2026, powell-chatbot-enhanced-oer-composition-2026, jordan-faculty-ai-oer-creation-2025, ke-three-tier-ai-literacy-architecture-2026, ma-ai-medical-education-lmic-2026, ukraine-ai-literacy-secondary-framework-2026, science-integrated-ai-literacy-curriculum-dbr-2026, guo-ai-literacy-developmental-paces-2026, zhang-ai-literacy-continuum-agentic-2026, niri-steam-ai-literacy-review-2026, ai-integration-instructional-design-collaboratory-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, fagerlund-competency-agency-purposes-ai-education-2026, charles-teacher-readiness-by-design-ai-rich-2026, dumancic-tool-to-method-ai-literacy-history-2026, brunnstrom-ai-interaction-literacy-srl-2026, cerioli-human-centered-ai-literacy-schools-2026, lindsay-ai-power-up-ai-literacy-resource-2025, miller-creative-agency-genai-visual-arts-2026, mills-genai-misconceptions-middle-school-2026, conversational-ai-agents-umbrella-review-2026, demir-akar-ai-media-literacy-children-2026, ai-literacy-assessment-misalignment, dohn-boundary-object-classifying-genai-learning-activities-2026, contextual-sycophancy-ai-literacy]
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -156,9 +156,9 @@ Et gjennomarbeidet eksempel på den sekvenseringen kommer fra [[secondary-educat
 
 - **Programdesignere:** planlegg for modusen, ikke for temaet. Intervensjoner som endrer atferd, gir de lærende noe å konstruere eller utfordre — forutsi om en prompt vil virke, sammenligne to resultater, revidere et svakt svar — i stedet for noe å høre på. En workshop på to timer bygget slik endret hvordan studentene regulerte AI-bruken to dager senere; en forelesning med det samme innholdet har ikke sammenlignbart belegg.
 
-— **Fakultetsutviklere:** legg opplæringen før tilgangen, ikke etter hendelsen. Tilgang betinget av en kort modul, som kan fullføres uten å bruke verktøyene, gir kompetanse før bruk i stedet for utbedring etter misbruk.
+- **Fakultetsutviklere:** legg opplæringen før tilgangen, ikke etter hendelsen. Tilgang betinget av en kort modul, som kan fullføres uten å bruke verktøyene, gir kompetanse før bruk i stedet for utbedring etter misbruk.
 
-— **Læreplansledere:** kjøp tid, ikke dokumenter. Et nasjonalt rammeverk er en intensjonserklæring; timeplanen er beslutningen som når et klasserom, og det er den en skole må ta.
+- **Læreplansledere:** kjøp tid, ikke dokumenter. Et nasjonalt rammeverk er en intensjonserklæring; timeplanen er beslutningen som når et klasserom, og det er den en skole må ta.
 
 - **Fagledere:** forankre arbeidet i kursarbeid en student allerede må gjøre. Faginntegrerte og vedvarende design viser bevegelse mellom nivåer; frittstående workshoper viser kortsiktige gevinster hvis varighet er utestet. En lagdelt sekvensering — operativ flyt først, evaluerende kompetanse andre, adaptiv kapabilitet sist — forteller deg også hva du skal slutte å undervise når tiden er knapp, siden det billigste laget er det som taper verdi raskest.
 

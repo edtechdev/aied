@@ -1,8 +1,8 @@
 ---
 title: "Desarrollo de la alfabetización en IA"
 created: "2026-12-11T09:40:00-05:00"
-updated: "2026-12-12T07:00:00-05:00"
-source_updated: "2026-12-12T04:07:28-05:00"
+updated: "2026-12-14T05:05:00-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -160,9 +160,9 @@ Un ejemplo trabajado de esa secuenciación viene de las artes visuales en [[seco
 
 - **Diseñadores de programas:** planifiquen para el modo, no para el tema. Las intervenciones que cambian el comportamiento dan a quien aprende algo que construir o impugnar —predecir si un prompt funcionará, comparar dos salidas, revisar una respuesta débil— en lugar de algo que escuchar. Un taller de dos horas construido así cambió cómo el estudiantado regulaba el uso de la IA dos días después; una clase expositiva sobre el mismo contenido no tiene evidencia comparable.
 
-— **Responsables de desarrollo docente:** pongan la formación antes del acceso, no después del incidente. Un acceso condicionado a un módulo breve, que puede completarse sin usar las herramientas, produce alfabetización antes del uso y no remediación después del mal uso.
+- **Responsables de desarrollo docente:** pongan la formación antes del acceso, no después del incidente. Un acceso condicionado a un módulo breve, que puede completarse sin usar las herramientas, produce alfabetización antes del uso y no remediación después del mal uso.
 
-— **Responsables de currículo:** compren tiempo, no documentos. Un marco nacional es una declaración de intención; el horario es la decisión que llega a un aula, y es la que una escuela tiene que tomar.
+- **Responsables de currículo:** compren tiempo, no documentos. Un marco nacional es una declaración de intención; el horario es la decisión que llega a un aula, y es la que una escuela tiene que tomar.
 
 - **Responsables de disciplina:** incrusten el trabajo en el curso que el estudiantado ya tiene que hacer. Los diseños integrados en la disciplina y sostenidos muestran movimiento entre niveles; los talleres aislados muestran ganancias de corto plazo cuya durabilidad no se ha probado. Una secuenciación escalonada —fluidez operativa primero, alfabetización evaluativa después, capacidad adaptativa al final— también indica qué dejar de enseñar cuando el tiempo es escaso, ya que el escalón más barato es el que se deprecia más rápido.
 

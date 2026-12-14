@@ -1,7 +1,7 @@
 ---
 title: "Entwicklung von KI-Kompetenz"
 created: "2026-12-11T09:40:00-05:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: concepts/ai-literacy-development
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -160,9 +160,9 @@ Ein ausgearbeitetes Beispiel dieser Sequenzierung kommt aus dem visuellen Kunstu
 
 - **Programmdesigner:** für den Modus planen, nicht für das Thema. Interventionen, die Verhalten ändern, geben Lernenden etwas zu konstruieren oder zu bestreiten — vorhersagen, ob ein Prompt funktioniert, zwei Ausgaben vergleichen, eine schwache Antwort überarbeiten —, statt etwas zu hören. Ein so gebauter zweistündiger Workshop veränderte zwei Tage später, wie Studierende die KI-Nutzung regulierten; eine Vorlesung über denselben Inhalt hat keine vergleichbare Evidenz.
 
-— **Faculty Developers:** die Schulung vor den Zugang stellen, nicht nach dem Vorfall. Zugang abhängig von einem kurzen Modul, das ohne Nutzung der Werkzeuge abschließbar ist, erzeugt Kompetenz vor der Nutzung statt Nachbesserung nach Missbrauch.
+- **Faculty Developers:** die Schulung vor den Zugang stellen, nicht nach dem Vorfall. Zugang abhängig von einem kurzen Modul, das ohne Nutzung der Werkzeuge abschließbar ist, erzeugt Kompetenz vor der Nutzung statt Nachbesserung nach Missbrauch.
 
-— **Curriculum-Verantwortliche:** Zeit kaufen, nicht Dokumente. Ein nationales Rahmenwerk ist eine Absichtserklärung; der Stundenplan ist die Entscheidung, die ein Klassenzimmer erreicht, und sie ist es, die eine Schule treffen muss.
+- **Curriculum-Verantwortliche:** Zeit kaufen, nicht Dokumente. Ein nationales Rahmenwerk ist eine Absichtserklärung; der Stundenplan ist die Entscheidung, die ein Klassenzimmer erreicht, und sie ist es, die eine Schule treffen muss.
 
 - **Fachbereichsleitungen:** die Arbeit in Kursarbeit einbetten, die eine studierende Person ohnehin leisten muss. Fachlich eingebettete und anhaltende Designs zeigen Bewegung über Stufen; eigenständige Workshops zeigen kurzfristige Zuwächse, deren Dauerhaftigkeit ungetestet ist. Eine gestaffelte Sequenz — operative Flüssigkeit zuerst, evaluative Kompetenz zweitens, adaptive Fähigkeit zuletzt — sagt Ihnen zudem, was Sie weglassen können, wenn die Zeit knapp ist, da die günstigste Stufe die ist, die am schnellsten an Wert verliert.
 

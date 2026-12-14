@@ -1,7 +1,7 @@
 ---
 title: "Phát triển năng lực AI (AI Literacy Development)"
 created: "2026-12-12T18:21:54-05:00"
-updated: "2026-12-12T18:21:54-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -11,7 +11,7 @@ confidence: medium
 connected_concepts: [ai-literacy, critical-ai-literacy, teacher-ai-competency, teacher-education, educational-development, curriculum-design, icap-framework, active-learning, project-based-learning, scaffolding, motivation, self-regulated-learning, metacognition, early-childhood-elementary-ai-education, primary-education, k-12, higher-ed, digital-divide, equity-in-ai-education, professional-training]
 connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, burriss-multimodal-composition-critical-ai-literacy-2026, ai-intuition-ai-literacy-k12-2026, early-childhood-ai-holistic-competencies-review-2026, liang-ai-learning-motivation-sdt-2026, yu-designing-ai-literacy-self-determination-2026, ai-literacy-correlates-affective-behavioral-cognitive-2025, faculty-ai-well-being-social-supports-2026, ai-literacy-determinants-university-students-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, hu-psychological-predictors-continued-chatgpt-use-2026, mu-ai-competence-ethical-awareness-anxiety-2026, ai-play-framework-early-childhood-2026, vahedian-children-attitudes-ai-chatbot-2026, konca-preschool-genai-storytelling-ai-literacy-2026, ai-literacy-course-satisfaction-pbl-scale-2026, liu-ai-literacy-interventions-meta-analysis-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, clerc-ai-literacy-workshop-llm-regulation-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, ai-literacy-heptagon-2026, hingle-collaborative-ai-literacy-2025, ethics-education-meta-analysis-moral-outcomes-2026, metacognitive-ai-literacy-beyond-skills-gap-2026, ai-literacy-continuum-higher-education, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, sager-middle-school-girls-genai-cybersecurity-2026, ai-literacies-young-adults-2025, making-ai-work-for-students-ofs-2026, ago-prompt-literacy-allied-health-2026, powell-chatbot-enhanced-oer-composition-2026, jordan-faculty-ai-oer-creation-2025, ke-three-tier-ai-literacy-architecture-2026, ma-ai-medical-education-lmic-2026, ukraine-ai-literacy-secondary-framework-2026, science-integrated-ai-literacy-curriculum-dbr-2026, guo-ai-literacy-developmental-paces-2026, zhang-ai-literacy-continuum-agentic-2026, niri-steam-ai-literacy-review-2026, ai-integration-instructional-design-collaboratory-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, fagerlund-competency-agency-purposes-ai-education-2026, charles-teacher-readiness-by-design-ai-rich-2026, dumancic-tool-to-method-ai-literacy-history-2026, brunnstrom-ai-interaction-literacy-srl-2026, cerioli-human-centered-ai-literacy-schools-2026, lindsay-ai-power-up-ai-literacy-resource-2025, miller-creative-agency-genai-visual-arts-2026, mills-genai-misconceptions-middle-school-2026, conversational-ai-agents-umbrella-review-2026, demir-akar-ai-media-literacy-children-2026, ai-literacy-assessment-misalignment, dohn-boundary-object-classifying-genai-learning-activities-2026, contextual-sycophancy-ai-literacy]
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -156,9 +156,9 @@ Một ví dụ mẫu về trình tự đó đến từ môn nghệ thuật thị
 
 - **Nhà thiết kế chương trình:** lập kế hoạch cho chế độ, không phải cho chủ đề. Các can thiệp thay đổi hành vi cho người học một thứ để kiến tạo hoặc tranh cãi — dự đoán liệu một prompt có hiệu quả, so sánh hai đầu ra, sửa một câu trả lời yếu — chứ không phải một thứ để nghe. Một buổi thực hành hai giờ được xây như vậy đã thay đổi cách sinh viên điều tiết việc dùng AI hai ngày sau; một bài giảng về cùng nội dung đó không có bằng chứng tương đương.
 
-— **Nhà phát triển giảng viên:** đặt việc huấn luyện trước quyền truy cập, không phải sau sự cố. Quyền truy cập có điều kiện theo một mô-đun ngắn, hoàn thành được mà không cần dùng các công cụ, tạo ra năng lực trước khi sử dụng thay vì khắc phục sau khi lạm dụng.
+- **Nhà phát triển giảng viên:** đặt việc huấn luyện trước quyền truy cập, không phải sau sự cố. Quyền truy cập có điều kiện theo một mô-đun ngắn, hoàn thành được mà không cần dùng các công cụ, tạo ra năng lực trước khi sử dụng thay vì khắc phục sau khi lạm dụng.
 
-— **Lãnh đạo chương trình:** mua thời gian, không mua tài liệu. Một khung quốc gia là một phát biểu ý định; thời khóa biểu là quyết định chạm tới được một lớp học, và đó là quyết định mà một trường phải đưa ra.
+- **Lãnh đạo chương trình:** mua thời gian, không mua tài liệu. Một khung quốc gia là một phát biểu ý định; thời khóa biểu là quyết định chạm tới được một lớp học, và đó là quyết định mà một trường phải đưa ra.
 
 - **Trưởng bộ môn:** lồng công việc vào các môn học mà sinh viên vốn đã phải làm. Các thiết kế gắn với ngành và bền vững cho thấy sự chuyển dịch qua các mức; các buổi thực hành độc lập cho thấy những mức tăng ngắn hạn mà độ bền chưa được kiểm nghiệm. Một trình tự phân tầng — trôi chảy vận hành trước, năng lực đánh giá sau, năng lực thích ứng cuối cùng — cũng cho bạn biết nên ngừng dạy gì khi thời gian eo hẹp, vì tầng rẻ nhất là tầng mất giá nhanh nhất.
 

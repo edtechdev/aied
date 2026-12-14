@@ -1,7 +1,7 @@
 ---
 title: "YZ Okuryazarlığı Gelişimi"
 created: "2026-12-12T17:39:07-05:00"
-updated: "2026-12-12T17:39:07-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: concepts/ai-literacy-development
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -156,9 +156,9 @@ Bu sıralamanın işlenmiş bir örneği [[secondary-education|ortaokul]] görse
 
 - **Program tasarımcıları:** konu için değil kip için plan yapın. Davranışı değiştiren müdahaleler öğrenenlere duyacakları bir şey değil inşa edecekleri ya da itiraz edecekleri bir şey verir — bir istek metninin işe yarayıp yaramayacağını tahmin etmek, iki çıktıyı karşılaştırmak, zayıf bir yanıtı gözden geçirmek. Bu biçimde kurulmuş iki saatlik bir atölye öğrencilerin iki gün sonra YZ kullanımını düzenleme biçimini değiştirmiştir; aynı içerik üzerine bir dersin karşılaştırılabilir kanıtı yoktur.
 
-— **Öğretim üyesi geliştiricileri:** eğitimi erişimden önce koyun, olaydan sonra değil. Kısa bir modüle bağlı erişim, araçları kullanmadan tamamlanabildiğinde kullanımdan önce okuryazarlık üretir, kötüye kullanımdan sonra telafi değil.
+- **Öğretim üyesi geliştiricileri:** eğitimi erişimden önce koyun, olaydan sonra değil. Kısa bir modüle bağlı erişim, araçları kullanmadan tamamlanabildiğinde kullanımdan önce okuryazarlık üretir, kötüye kullanımdan sonra telafi değil.
 
-— **Müfredat liderleri:** belge değil zaman satın alın. Ulusal bir çerçeve bir niyet beyanıdır; bir sınıfa ulaşan karar ders programıdır ve bir okulun vermesi gereken karar odur.
+- **Müfredat liderleri:** belge değil zaman satın alın. Ulusal bir çerçeve bir niyet beyanıdır; bir sınıfa ulaşan karar ders programıdır ve bir okulun vermesi gereken karar odur.
 
 - **Disiplin liderleri:** işi öğrencinin zaten yapmak zorunda olduğu ders çalışmasına gömün. Disipline gömülü ve sürekli tasarımlar düzeyler arasında hareket gösterir; tek başına atölyeler dayanıklılığı sınanmamış kısa vadeli kazançlar gösterir. Katmanlı bir sıralama — önce işlevsel akıcılık, sonra değerlendirici okuryazarlık, en son uyarlanabilir kapasite — zaman kısa olduğunda neyi öğretmeyi bırakacağınızı da söyler, çünkü en ucuz katman en hızlı değer kaybeden katmandır.
 
