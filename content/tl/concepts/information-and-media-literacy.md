@@ -1,7 +1,7 @@
 ---
 title: "Information at Media Literacy (Information and Media Literacy)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking]
 pedagogy: [critical-pedagogy]
@@ -15,7 +15,7 @@ confidence: high
 connected_concepts: [ai-literacy, libraries, librarians, critical-thinking, critical-pedagogy, academic-integrity, trust-calibration, generative-ai, higher-ed, critical-ai-literacy]
 connected_articles: [cerioli-human-centered-ai-literacy-schools-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, ai-assisted-seminar-learning-information-literacy-2026, clinton-lisell-open-pedagogy-ai-tools-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026, offem-ai-information-literacy-library-users-2026, critical-media-literacy-education-2026, demir-akar-ai-media-literacy-children-2026, ai-literacies-young-adults-2025, salvi-conversational-persuasiveness-gpt4-2025, koraneekij-codecraft-computational-thinking-2026, ayres-critical-ai-literacies-media-literacy-2026, kreutz-media-repertoires-2026]
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ai_assist:
@@ -92,14 +92,14 @@ Maaaring ituring ng mga guro ang output ng detector bilang ebidensya sa halip na
 
 Mapapanatili ng mga tagadisenyo ng kurikulum ang produksyon sa kurso. Ang paggawa ng media ang nagpakatotoo sa kritika sa mga pag-aaral na sinuri rito, at sinusuportahan lamang ito ng paglikha sa AI kapag sinusuri ng mga mag-aaral ang mga pagpiling ginawa ng kasangkapan para sa kanila.
 
-Ang pagmamarka sa konstrukto bilang pagganap sa halip na saloobin ay naglalantad sa mahinang punto. Sa isang walong linggong Code Craft trial na may 28 na Thai undergraduate, tumaas ang digital literacy mula 1.51 tungo sa 2.82 sa isang [[rubrics|rubric]] na may tatlong puntos, ngunit ang pamamahala ng impormasyon ay nag-average ng 1.92 at ang paglikha ng impormasyon 2.05 laban sa 2.36 para sa pakikipag-usap at pagtrabaho kasama ang iba ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij at Khlaisang, 2026]]). Ang pinakamababang marka ay nasa panig ng paglikha ng konstrukto, kung saan ang kursong humihinto sa paghahanap at ebalwasyon ay hindi umaabot.
+Ang pagmamarka sa konstrukto bilang pagganap sa halip na saloobin ay naglalantad sa mahinang punto. Sa isang walong linggong Code Craft trial na may 28 na Thai [[undergraduate-education|undergraduate]], tumaas ang digital literacy mula 1.51 tungo sa 2.82 sa isang [[rubrics|rubric]] na may tatlong puntos, ngunit ang pamamahala ng impormasyon ay nag-average ng 1.92 at ang paglikha ng impormasyon 2.05 laban sa 2.36 para sa pakikipag-usap at pagtrabaho kasama ang iba ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij at Khlaisang, 2026]]). Ang pinakamababang marka ay nasa panig ng paglikha ng konstrukto, kung saan ang kursong humihinto sa paghahanap at ebalwasyon ay hindi umaabot.
 
 Maipapasok ng mga pinuno ng programa ang isang librarian o media specialist sa loob ng workflow. Ang pinakamatibay na resultang pang-instruction sa literaturang ito ay nagmumula sa isang disenyo kung saan ang konsultasyon ng tao ay isinama sa halip na inalok pagkatapos.
 
 Masusuri ng mga faculty developer ang kapasidad ng kawani bago magsulat ng syllabus ang isang departamento. Nasa pagdidisenyo ng layunin at pagtatasa ng kinalabasan ang sinukat na kakulangan, hindi sa paggamit ng kasangkapan.
 
 ## Saan manipis ang ebidensya
-Karamihan sa mga pag-aaral dito ay maliit, [[self-report-measures|self-reported]] o pareho: 236 mag-aaral sa isang survey, 36 bata sa isang interbensyon, 412 librarian na nagtatasa sa sarili. Ang bibliometric visibility ay hindi praktika, at hayag itong sinasabi ng mga may-akda ng scientometric. Walang pag-aaral na sinuri rito ang sumusuri ng pinagsamang kurikulum ng information at media literacy, at ang detector at fact-checking tool na inirerekomenda ng literaturang pang-praktika ay halos hindi sinusukat sa mga pinagmulang ito. Ang pag-angkin na pinapabuti ng AI-powered verification ang mga kinalabasan ay dapat ituring na design hypothesis hanggang may sumubok nito laban sa kontrol.
+Karamihan sa mga pag-aaral dito ay maliit, [[self-report-measures|self-reported]] o pareho: 236 mag-aaral sa isang survey, 36 bata sa isang interbensyon, 412 librarian na nagtatasa sa sarili. Ang bibliometric visibility ay hindi praktika, at hayag itong sinasabi ng mga may-akda ng scientometric. Walang pag-aaral na sinuri rito ang sumusuri ng pinagsamang kurikulum ng information at media literacy, at ang detector at fact-checking tool na inirerekomenda ng literaturang pang-praktika ay halos hindi sinusukat sa mga pinagmulang ito. Ang pag-angkin na pinapabuti ng AI-powered verification ang mga kinalabasan ay dapat ituring na design hypothesis hanggang may sumubok nito laban sa kontrol. Ang katabi nitong hiblang pangkapangyarihan at paglaban ay binubuo sa [[critical-ai-literacy|kritikal na AI literacy]].
 
 ## Mga karaniwang maling kuru-kuro
 

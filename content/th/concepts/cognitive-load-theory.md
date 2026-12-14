@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [cognitive-offloading, cognitive-surrender, worked-examples, scaffolding, desirable-difficulties, prior-knowledge, metacognition, self-regulated-learning, distributed-cognition, learning-design]
 connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027]
 translation_of: "concepts/cognitive-load-theory"
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-12T21:10:17-05:00"
-updated: "2026-12-12T21:10:17-05:00"
+updated: "2026-12-13T22:56:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -99,6 +99,8 @@ updated: "2026-12-12T21:10:17-05:00"
 **หน่วยการวิเคราะห์** [[distributed-cognition|การรู้คิดแบบกระจาย]]และ[[sidorkin-extended-executive-cognition-2025|การรู้คิดบริหารแบบขยายของ Sidorkin (2025)]] โต้แย้งว่าในงานที่อุดมด้วยเครื่องมือ ภาระถูกถือร่วมกันโดยคนและระบบ ทฤษฎีภาระทางปัญญาแบบจำลองหน่วยความจำใช้งานหนึ่งหน่วย ผู้เรียนบวกกับตัวแทนไม่ใช่หน่วยความจำใช้งานหนึ่งหน่วย และทฤษฎีไม่มีคำอธิบายที่ลงตัวสำหรับคู่นี้
 
 **เวลา** [[critical-thinking-paradox-genai-learning-2026|Lin และ Al-Hada (2026)]] ตั้งชื่อ *หนี้ทางปัญญา*: การลดลงสะสมที่เป็นไปได้ของผลการปฏิบัติแบบไม่ใช้ตัวช่วยซึ่งอยู่ยาวกว่าช่วงที่ได้รับการช่วยเหลือ มาตรวัดภาระในช่วงเดียวมองไม่เห็นมัน และมโนทัศน์นี้คือเหตุผลหลักที่ต้องถือว่าช่วงเรียนที่สบายเป็นหลักฐานอ่อนของการเรียนรู้
+
+**การทดลองแบบสุ่มพบการลดภาระเมื่อความช่วยเหลือเป็นทางเลือกและยึดกับข้อความที่มอบหมาย** [[cognitive-load-genai-reading-rct-2027|Veng และ Rutherford (2026)]] ให้ผู้เรียนภาษาอังกฤษ 92 คนเข้าถึงแชตบอตแบบทางเลือกระหว่างอ่านข้อความสถิติ เทียบกับกลุ่มควบคุมที่ใช้งานซึ่งตอบแบบสำรวจภาระแบบป๊อปอัปชุดเดียวกัน และกลุ่มที่เรียนตามปกติ ความเข้าใจเพิ่มขึ้นเหนือทั้งสองกลุ่ม และมีเพียงเส้นทางภาระภายนอกเท่านั้นที่มีผลทางอ้อมอย่างมีนัยสำคัญ: ภาระภายนอกลดลง ภาระที่เกี่ยวข้องกับการเรียนรู้เพิ่มขึ้น และภาระภายในไม่ขยับ การออกแบบคือความต่าง: การเข้าถึงเป็นทางเลือกและยึดกับข้อความที่มอบหมาย ความช่วยเหลือจึงมาถึงจุดที่การอ่านติดขัด แทนที่จะแทนที่การอ่านเอง
 
 ## นัยสำหรับการปฏิบัติ
 

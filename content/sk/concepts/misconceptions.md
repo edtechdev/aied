@@ -1,7 +1,7 @@
 ---
 title: "Mylné predstavy o AI"
 created: "2026-11-12T04:04:17-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:59:15-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -12,7 +12,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Mylné predstavy o AI majú význam, pretože sú kognitívnym predstupňom ško
 
 ## Čo sú mylné predstavy o AI
 
-Mylná predstava tu nie je iba neznalosť toho, ako model funguje — je to aktívne zastávané, často sebautvrdzujúce presvedčenie, ktoré vytvára systematické chyby v tom, ako študenti s AI pracujú. Sú priamo analogické odborovým mylným predstavám študovaným v [[learning-sciences|vede o učení]]: stabilné, plausibilné a odolné voči korekcii, kým im človek nečelí priamo. Ich náprava je jedným z hlavných cieľov vzdelávania v oblasti [[ai-literacy|AI gramotnosť]] a [[trust-calibration]].
+Mylná predstava tu nie je iba neznalosť toho, ako model funguje — je to aktívne zastávané, často sebautvrdzujúce presvedčenie, ktoré vytvára systematické chyby v tom, ako študenti s AI pracujú. Sú priamo analogické odborovým mylným predstavám študovaným v [[learning-sciences|vede o učení]]: stabilné, plausibilné a odolné voči korekcii, kým im človek nečelí priamo. Ich náprava je jedným z hlavných cieľov vzdelávania v oblasti [[ai-literacy|AI gramotnosť]] a [[trust-calibration]]. V triedach informatiky nadobúdajú konkrétne podoby: zo 145 študentov informatiky malo 56,6 % nesprávne presvedčenie o tom, prečo dopĺňanie kódu zlyháva, a 29 verilo, že nástroj načítava kód uložený inými používateľmi ([[misconceptions-cs-mental-models-code-completion-2026|Nabid a spol., 2026]]).
 
 ## Bežné mylné predstavy v akademickom kontexte
 
@@ -69,6 +69,8 @@ Mylná predstava tu nie je iba neznalosť toho, ako model funguje — je to akt�
 - **Ilúzia priateľskosti a bezpečia (deti)** — veriť, že priateľsky pôsobiaca AI je inherentne bezpečná a menej pravdepodobne špehuje. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] sa pýtali 71 detí vo veku 10–16 rokov (*M*vek = 12,90) a viedli šesť ohniskových skupín (n = 36) okolo sociálneho robota Blossom s [[open-source|otvoreným zdrojom]], pričom zistili, že základné vedomosti o AI spoľahlivo rástli s vekom (*M* = 4,41 zo 6; β = 0,17), zatiaľ čo bezpečnostné postoje zostávali ambivalentné (dôležitosť *M* = 2,51, súčasná bezpečnosť *M* = 2,77 na škále 1–4), čo zachytilo presvedčenie dieťaťa vo veku 12–13 rokov, že „možno ak sú dobrí priatelia, tak veľa nešpehuje" — popri presvedčení, že vedomosti AI možno vymazať stlačením tlačidla, že hacking vedie k únosu a že „wifi vyžaruje do mozgu".
 
 Šedá zóna integrity má štruktúru, nie len dva extrémy. Rozhovory s 20 študentmi spolu s ich chatovými záznamami a dokumentmi kurzu našli päť samostatných miest, kde žije politika AI, od zámeru fakulty cez formálnu politiku a vlastnú politiku študenta až po skutočnú prax, plus 23 odlišných racionalizácií v šiestich triedach ([[student-rationalization-ai-writing|Kim et al., 2026]]). Racionalizácie boli ad hoc a post hoc, zostavené tak, aby vysvetlili použitie, ktoré už prebehlo, skôr než aby ho viedli. Striktný zákaz používania skôr nezabránil použitiu, než zosilnil morálny konflikt u študentov, ktorí chceli vyhovieť, čo stavia cieľ korekcie do miesta politiky, nie do formulácie pravidla.
+
+Študent môže ten istý stroj zároveň preceniť aj podceniť. V ohniskových skupinách s desiatimi austrálskymi študentmi vo veku 11 až 13 rokov [[mills-genai-misconceptions-middle-school-2026|Mills a Morrison]] zaznamenali, že generatívnu AI opisovali ako vševědúci trezor aj ako webové vyhľadávanie, ktoré vracia najdôveryhodnejší zdroj. Tí istí študenti zároveň zastávali opačné presvedčenie, že nástroj môže byť len taký inteligentný ako jeho používateľ, a takmer nikto pri priamej otázke o limitoch nespomenul fabrikáciu. Existujúce opisy inventárov mylných predstáv pochádzajú prevažne z vysokého školstva. Stredoškolská verzia pridáva model stroja ako vyhľadávača, na ktorý sa varovanie pred halucináciami nemá o čo zachytiť.
 
 ## Inštitucionálne a verejné mýty o AI
 
@@ -95,6 +97,8 @@ Pedagogické mylné predstavy učiteľov sú zrkadlovým obrazom tohto: nejde o 
 ## Náprava mylných predstáv
 
 Náprava nie je jednorazové oznámenie, ale priebežný proces [[ai-literacy|AI gramotnosť]], ktorý rozvíja [[metacognition]] a [[self-regulated-learning]]: pomáha študentom (a dospelým okolo nich) sledovať svoje spoliehanie, kalibrovať, kedy modelu veriť a kedy ho spochybniť, a vidieť cenu obchádzania vlastnej [[cognitive-offloading|kognitívnej práce]]. Pretože sú mylné predstavy odolné, najlepšie sa riešia priamym konfrontovaním s dôkazmi — vrátane zistenia, že študenti často *nevnímajú* ujmu na učení spôsobenú zneužitím AI.
+
+Konfrontácia nie je vytlačenie. Šesťdesiatminútová dielňa, ktorej technická časť prechádzala predtrénovaním, doladením a učením s posilňovaním, nechala presvedčenie o vyhľadávaní tam, kde ho našla: 35 % respondentov stále tvrdilo, že ChatGPT prehľadáva internet, oproti 36 % predtým, a 53 % z 36 počas sedenia súhlasilo, že model je trénovaný na internetovom materiáli bez ľudského zásahu. Distraktorom bol ten, ktorý mala tá časť odstrániť, čo je argument pre meranie konkrétneho presvedčenia na oboch stranách výučby namiesto usudzovania, že správne vysvetlenie zapadlo ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault a spol., 2025]]).
 
 **Refutačný text je kľúčovou technikou korekcie.** Pretože mylné predstavy sú aktívne zastávané a odolné, najpriamejšou dôkazne podloženou stratégiou je [[refutation-text|refutačný text]] — výučbový text, ktorý uvedie mylnú predstavu, výslovne ju vyvráti a predstaví správne poňatie. Ide o rovnakú rodinu techník, aká sa používa na korekciu odborových mylných predstáv študovaných v [[learning-theories|vede o učení]], tu aplikovanú na presvedčenia študentov o AI samotnej. Koncepčná stránka [[refutation-text]] znalostnej bázy syntetizuje, ako sa to odohráva v [[ai-education|AI vo vzdelávaní]], tromi komplementárnymi spôsobmi:
 

@@ -1,7 +1,7 @@
 ---
 title: "Историја AI у образовању (History of AI in Education)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:58:33-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [ai-education, intelligent-tutoring, constructivist, agency, personalized-learning, generative-ai, learning-theories, adaptive-learning, ai-literacy, creativity, teacher-role, ethics]
 connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-centered-ai-aided-learning, cognitive-commons-ai-expertise-regeneration, programming-its, lak2026-hint-button-unproductive-use, socrates-students-instructors-llms-lbt-2025, rismanchian-ai-education-four-decades-aixed-2026, wu-fifty-years-ai-reach-computers-education-2026]
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ ai_assist:
 
 **Нова врста способности.** Ранији AIED системи моделовали су когницију и испоручивали структурисану наставу (традиција Андерсона). LLM изводе отворену генерацију — производе есеје, објашњења, код и дијалог — што у први план ставља агентивност и креативност ученика (традиција Паперта) на начин који ранији ITS нису могли. Зато овај тренутак тако оштро поново распламсава напетост контроле и агентивности: исти алат може бити распоређен као интелигентни тутор нове генерације (који контролише исходе) или као креативни коаутор и мисаони партнер (који појачава агентивност).
 
-**Преокрет једначине приступа.** Историјски, персонализовано подучавање било је ретко и скупо; GenAI је учинио адаптивну подршку један-на-један готово бесплатном и универзалном — драматично снизивши баријере приступачности и трошка које су обликовале ранији AIED. Али увео је и нове ризике: [[bias-mitigation|алгоритамску пристрасност]], [[hallucination-risk|халуцинације]], надзор, прикупљање података и депрофесионализацију наставника.
+**Преокрет једначине приступа.** Историјски, персонализовано подучавање било је ретко и скупо; GenAI је учинио адаптивну подршку један-на-један готово бесплатном и универзалном — драматично снизивши баријере приступачности и трошка које су обликовале ранији AIED. Али увео је и нове ризике: [[bias-mitigation|алгоритамску пристрасност]], [[hallucination-risk|халуцинације]], надзор, прикупљање података и [[deskilling|депрофесионализацију]] наставника.
 
 **Обновљена забринутост због AI писмености и злоупотребе.** Ера генеративне AI учинила је [[ai-literacy|AI писменост]] хитном и преуоквирила расправе о [[academic-integrity|академском интегритету]] (детекција наспрам дијалога), оживљавајући дугогодишње бриге о аутоматизацији, стандардизацији и епистемичкој зависности. То су савремени изрази изворних напетости поља.
 

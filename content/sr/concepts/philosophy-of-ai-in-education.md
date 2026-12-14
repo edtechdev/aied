@@ -1,7 +1,7 @@
 ---
 title: "Филозофија AI у образовању (Philosophy of AI in Education)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T23:19:20-05:00"
 type: concept
 foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -12,7 +12,7 @@ connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cog
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 translation_of: "concepts/philosophy-of-ai-in-education"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 contributors: [editor]
 ai_assist:

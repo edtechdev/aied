@@ -9,9 +9,9 @@ methods: [research-methods-aied, design-based-research, network-analysis, ai-ed-
 institutions: [governance, educational-policy-ai, change-management, institutional-ai-infrastructure]
 level: [higher ed, k 12]
 confidence: medium
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T23:08:04-05:00"
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Postoj je bricoláž a oplatí byť výslovný v tom, ktorú tradíciu si poži�
 
 **Teória aktorových sietí.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] sa k neludským artefaktom stavia ako ku konštitutívnym účastníkom siete a nie ako k nástrojom, ktoré používajú ľudia, a modeluje kreativitu ako emergentný efekt sociotechnických sietí — trojitú hru stabilizácie, destabilizácie a restabilizácie, sledovanú cez problematizáciu, zainteresovanie, enrolment a mobilizáciu. Jej prínos tu je trvanie na tom, že AI agent je aktérom v sieti, nie jej nástrojom, a že jeho účinky sa objavujú cez restabilizáciu siete a nie cez jej vlastnosti.
 
+Učebný priestor je produkovaný, nie daný, a jeho produkcia prechádza naprieč úrovňami. Čítajúc 16 sedení s 22 mladými ľuďmi cez Lefebvrovu triádu, Dyer a spol. umiestňujú predvolené nastavenia trénovania modelu a jeho predpoklady o postihnutí do koncipovaného priestoru, túžbu študenta vidieť sám seba na obrázku do žitého priestoru a jeho kliknutie na „vytvoriť znova“ do priestorovej praxe. Vylúčenie sa objaví v zrážke všetkých troch, takže na úrovni kurzu ani inštitúcie sa nič nezmení, kým nástroj na tvorbu obrázkov na mieru vymaže dieťa, ktoré požiadalo o seba a svojho priateľa. Predvolené nastavenia reprezentácie sú vlastnosťou prostredia, testovateľnou v [[learning-design|návrhu učenia]], a nie len cez [[bias-mitigation|audit predpojatosti]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer a spol., 2026]]).
+
 **Konektivizmus.** Konektivizmus je tradícia, ktorá najpriamejšie opravňuje pokladať učebné prostredie za sieť uzlov a spojení a nie za kontajner individuálnych myslí.
 
 ## Použitie postoja vo výskume
@@ -100,7 +102,7 @@ Použitie na úrovni dizajnu spočíva v plánovaní dôsledkov na úrovniach in
 
 [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner a Brezovec (2026)]] tvrdia, že generatívna AI záleží menej na izolovaných výstupoch než na tom, čo je **infraštruktúrou sprostredkovávajúcou zmysel**: cez semantickú transdukciu preformátuje prompty, [[rubrics|rubriky]], spätnú väzbu a disciplinárne žánre do komunikatívne uveriteľných podob, čím mení, kto môže byť uznaný za legitímneho účastníka. Je to systémové tvrdenie o prostredí a nie o nástroji a spája postoj s [[equity-in-ai-education|rovnosťou]] — začlenenie a vylúčenie sa stávajú selektívnymi komunikatívnymi procesmi a nie vlastnosťami individuálnej schopnosti.
 
-## Spojenia so súvisiacimi pojmami
+## Hranice so susediacimi konceptmi
 
 [[ai-education|AI vo vzdelávaní]] je zastrešujúci pojem a tento postoj je jedným z jeho analytických pohľadov. Postoj je najbližší [[learning-design|návrhu učenia]] a [[curriculum-design|návrhu kurikula]] na úrovni kurzu a [[research-methods-aied|výskumným metódam]] a [[ai-ed-evaluation|hodnoteniu]], ktoré určujú, akú úroveň štúdia meria. Inštitucionálnu úroveň majú na starosti [[governance|riadenie]], [[educational-policy-ai|politika]] a [[institutional-ai-infrastructure|inštitucionálna infraštruktúra]]; [[change-management|riadenie zmien]] je praxou presunu inštitúcie z jedného stabilného stavu do druhého.
 

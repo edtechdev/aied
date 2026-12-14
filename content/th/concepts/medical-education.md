@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [problem-based-learning, higher-ed, simulation, adaptive-learning, personalized-learning, game-based-learning, experiential-learning, situated-learning, distributed-cognition, teacher-role, assessment, feedback, ai-education, discipline-specific-aied, nursing-education, virtual-and-augmented-reality]
 connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-digital-pathology-residents-2026, giancotti-data-provenance-health-ai-curricula-2026, virtual-standardized-patients-osce-evaluation-2026, genai-medical-education-transformation-review-2026, ai-standardized-patient-scaffolding-medical-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, sun-llm-nursing-education-professional-identity-2026, ai-teammate-task-distribution-medical-training-2026, genai-simulate-patient-history-pbl-2026, fowlin-operationalizing-learning-principles-ai, residencyrl-clinical-rl-training-2026, medgame-llm-medical-education-gamification, hdr-brachytherapy-agentic-ai-simulation-2026, alrazeeni-transforming-nursing-education-ai-2026, jiang-ai-powered-simulation-nursing-education-2026, wang-safety-gap-productive-struggle-2026, gen-mentor-dental-radiography-2026, genai-scenario-based-healthcare-education-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, sophie-clinical-communication-ai-assessment-2026, sriram-ethical-ai-medical-education-bibliometric-2026, llm-grading-assistants-public-health-2026, xiang-ai-nursing-education-kas-framework-2026, agency-gap-ai-writing, federated-learning-at-risk-student-prediction-2026, rony-nursing-educators-ai-tpack-2025, bursic-ai-residency-education-curriculum-2026, alshahrani-health-sciences-ai-use-2026, ago-prompt-literacy-allied-health-2026, ai-multifactorial-virology-lab-teaching-2026, ma-ai-medical-education-lmic-2026, koirala-llm-creativity-knowledge-scoping-2026, almutairi-medical-students-ai-use-kuwait-2026, li-faculty-student-co-learning-ume-gme-2026, wan-ai-radiology-education-meta-analysis-2026]
 translation_of: concepts/medical-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T22:48:37-05:00"
-updated: "2026-12-12T21:11:26-05:00"
+updated: "2026-12-13T22:56:00-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -95,6 +95,10 @@ HPE เป็นโดเมนเดิมพันสูงที่ยึด�
 หลักฐานจากแอฟริกาใต้สะฮาราทำให้ช่องว่างนั้นเป็นรูปธรรมภายใต้ข้อจำกัดทางวัตถุ จากการสำรวจ[[undergraduate-education|นักศึกษาปริญญาตรี]] 417 คนในหกหลักสูตรสหเวชศาสตร์ที่มหาวิทยาลัยรัฐแห่งหนึ่งในกานา [[ago-prompt-literacy-allied-health-2026|Ago และคณะ (2026)]] พบว่า 76.3% (n = 318) ไม่เคยได้รับการสอนการใช้เอไออย่างรับผิดชอบมาก่อน และนักศึกษาเอ่ยถึงการสมัครสมาชิกแบบเสียเงินและการเชื่อมต่ออินเทอร์เน็ตในข้อจำกัดการใช้ของตน สิ่งที่พวกเขาขอคือหลักสูตรมากกว่าการห้าม: การรู้เท่าทันเอไอและการเสริมสร้างศักยภาพได้รหัส 185 รหัส เกินสามในสี่ของกลยุทธ์สนับสนุนที่เสนอ
 
 การสำรวจนักศึกษาแพทยศาสตร์คูเวต 475 คนในสถาบันเดียว พบการใช้เอไอเพื่อการเรียนเกือบทั้งกลุ่ม (418 คน ร้อยละ 88) โดยกระจุกอยู่ที่การเตรียมสอบมากกว่าการให้เหตุผลทางคลินิก [[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]] ผู้ใช้ส่วนใหญ่ใช้ทุกสัปดาห์หรือทุกวัน และหนึ่งในสามรายงานว่าไม่รู้กฎของสถาบัน ผลประโยชน์ที่รายงานเองในกลุ่มตัวอย่างแบบตามสะดวกไม่อาจแยกตัวช่วยในการเรียนออกจากการเรียนรู้ได้
+
+**รูปแบบการเรียนรู้ร่วมวางครูผู้สอนไว้ในบทสนทนากับเอไอ** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li และ Ma (2026)]] เปรียบเทียบนักศึกษา 124 คนในเวรโรคติดเชื้อ กลุ่มละ 62 คน โดยกลุ่มทดลองแทนที่การอภิปรายแบบการเรียนรู้โดยใช้ปัญหาเป็นฐานด้วยการอภิปรายที่นักศึกษาให้คำตอบตั้งต้นก่อนสอบถามแบบจำลองที่เสริมด้วยการค้นคืน แล้วตรวจสอบผลผลิตของมันร่วมกับคณาจารย์ กลุ่มการเรียนรู้ร่วมได้ 86.45 เทียบกับ 75.23 ในการสอบ OSCE สี่สถานีแบบปกปิด และถึงระดับการมอบหมายความไว้วางใจให้ทำงานอิสระสำหรับการให้เหตุผลเรื่องไข้ที่ไม่ทราบสาเหตุใน 11.4 วัน เทียบกับ 16.8 วัน นักการศึกษาในการสัมภาษณ์บรรยายถึงความกังวลเรื่องดิจิทัลที่ลดลง จุดอ่อนของการออกแบบคือกลุ่มเรียนเรียงตามลำดับเวลาและองค์ประกอบทั้งสามไม่เคยถูกแยกออกจากกัน
+
+**ในรังสีวิทยา หลักฐานรวมเป็นบวกแต่ความเชื่อมั่นต่ำ** [[wan-ai-radiology-education-meta-analysis-2026|Wan และคณะ (2026)]] รวมการทดลองแบบสุ่ม 23 การทดลองกับผู้เรียน 1,233 คน และพบว่าการสอนที่หนุนด้วยเอไอนำหน้าการสอนที่ไม่ใช้เอไอในผลการสอบระยะสั้น (g = 0.96, 95% CI 0.75–1.16; I² = 57.7%) โดย 16 จาก 23 การทดลองมีความเสี่ยงอคติสูง มีหลักฐานของผลการศึกษาเล็ก (Egger P = 0.03) และความเชื่อมั่นตาม GRADE อยู่ในระดับต่ำ ผลลัพธ์ที่รวมส่วนใหญ่เป็นการสอบความรู้แบบเขียน ไม่ใช่การตีความภาพโดยไม่ใช้เครื่องมือ
 
 ## ข้อนัยสำหรับผู้สอนวิชาชีพสุขภาพ
 

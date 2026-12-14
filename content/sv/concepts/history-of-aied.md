@@ -6,9 +6,9 @@ foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T23:09:00-05:00"
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ Ankomsten av [[generative-ai|generativ AI]] — en bred familj som omfattar [[ll
 
 **En ny sorts förmåga.** Tidigare AIED-system modellerade kognition och levererade strukturerad undervisning (Andersons tradition). LLM:er utför öppen generering — producerar uppsatser, förklaringar, kod och dialog — vilket för fram elevens handlingsutrymme och kreativitet (Paperts tradition) på sätt som tidigare ITS inte kunde. Det är därför det nuvarande ögonblicket åter tänder spänningen kontroll kontra handlingsutrymme så skarpt: samma verktyg kan användas som en intelligent handledare av nästa generation (som kontrollerar utfall) eller som en kreativ medförfattare och tankepartner (som förstärker handlingsutrymmet).
 
-**En omkastning av tillgångsekvationen.** Historiskt var individualiserad handledning sällsynt och dyr; GenAI gjorde adaptivt en-till-en-stöd nästan gratis och allmänt — vilket dramatiskt sänkte de tillgänglighets- och kostnadsbarriärer som formade tidigare AIED. Men det införde också nya risker: [[bias-mitigation|algoritmisk bias]], [[hallucination-risk|hallucination]], övervakning, datainsamling och färdighetsförlust bland utbildare.
+**En omkastning av tillgångsekvationen.** Historiskt var individualiserad handledning sällsynt och dyr; GenAI gjorde adaptivt en-till-en-stöd nästan gratis och allmänt — vilket dramatiskt sänkte de tillgänglighets- och kostnadsbarriärer som formade tidigare AIED. Men det införde också nya risker: [[bias-mitigation|algoritmisk bias]], [[hallucination-risk|hallucination]], övervakning, datainsamling och [[deskilling|färdighetsförlust]] bland utbildare.
 
 **Förnyad oro för AI-kompetens och missbruk.** Generativ-AI-eran gjorde [[ai-literacy|AI-kompetens]] akut och omramade [[academic-integrity|akademisk integritet]]-debatterna (detektering kontra dialog), samtidigt som den återupplivade långvarig oro för automatisering, standardisering och epistemiskt beroende. Dessa är de moderna uttrycken för fältets ursprungliga spänningar.
 

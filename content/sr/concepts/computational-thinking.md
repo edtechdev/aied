@@ -1,7 +1,7 @@
 ---
 title: "Рачунарско мишљење (Computational Thinking)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:59:34-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [cs-education, stem-education, ai-literacy, k-12, prompt-engineering, adaptive-learning, llm, generative-ai, higher-ed, educational-robotics, game-based-learning, project-based-learning, physics-education, scaffolding, critical-thinking, teacher-education, simulation, socratic-method, misconceptions, agentic-ai]
 connected_articles: [ai-pbl-computational-thinking-2026, computational-thinking-ai-agent-creation, reshaping-cs-education-genai, prompt-problems-nl-programming-mistakes, llm-computational-thinking-physics-2026, hashmi-socratic-physics-chatbot-2025, visual-query-tracer-declarative-logic-learning, llm-intervention-design-cs-review, academic-league-of-ai-2026, ai-play-framework-early-childhood-2026, edusim-llm-robotic-simulation-education-2026, computational-thinking-educational-robotics-secondary-2026, microbit-robotics-machine-learning-teacher-training-2026, chat-debugging-human-ai-collaboration-circuits, student-misconceptions-conditionals-loops-taxonomy, genai-oop-programming-assessments-2026, game-based-gamified-robotics-education-review-2026, solving-vs-evaluating-genai-solutions, zhang-ct-ai-training-test-2026, computational-thinking-aica-2026, ai-writes-code-student-writes-model-2026, code-to-learn-genai-artifact-construction-2026, astor-computational-thinking-meta-review-2026, tsingidou-ct-robotics-kindergarten-2026, praise-non-programmer-ai-model-implementation-2026, koraneekij-codecraft-computational-thinking-2026, muniz-samayoa-genai-erosion-critical-democratic-citizenship-2026, huang-ai-literacy-vocational-problem-solving-2026, gutierrez-genai-pedagogical-agent-esd-scoping-review-2026, kaya-preservice-elementary-ai-teaching-efficacy-2026]
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 contributors: [editor]
 ai_assist:
@@ -74,6 +74,8 @@ ai_assist:
 Нови метааналитички докази изоштравају ту слику. [[astor-computational-thinking-meta-review-2026|Метапреглед 128 систематских прегледа CT-а]] налази да се поље приближава јединственој дефиницији CT-а као резоновања апстрактним моделима који користе рачунарске кораке и алгоритме за решавање проблема — управо врсту мишљења која гради моделе (а не конзумира одговоре), а коју учење усмерено на производњу захтева. [[tsingidou-ct-robotics-kindergarten-2026|Истраживање CT-а у вртићу с роботиком]] показује да и ученици раног детињства постају произвођачи кроз играње и грађење с роботима, користећи учење засновано на проблему, [[storytelling-in-education|приповедање]] и постављање скела — први развојни корак ка виђењу технологије као нечега што се гради, а не само покреће. [[solving-vs-evaluating-genai-solutions|Истраживање процене и критике]] показује да се CT може вежбати кроз просуђивање о погрешним AI решењима и њихово отклањање грешака — став произвођача према излазу AI који се опире замци пасивне потрошње.
 
 Практични закључак је да наставу CT-а треба дизајнирати тако да ученици *стварају ствари с AI* — ауторују моделе, граде агенте, конструишу артефакте и критикују излаз AI — а не да примају готова решења. То истовремено продубљује CT и гради [[ai-literacy|AI писменост]] као партиципативну и креативну, а не само појмовну. Наставницима је, опет, потребна подршка да пређу од коришћења AI алата ка дизајнирању активности учења обогаћених AI-јем (види [[teacher-role|улогу наставника]] и [[professional-training|професионалну обуку]]).
+
+Разлика CT 1.0 / CT 2.0 је провера дизајна за такве курсеве. Оквир Тедреа и сарадника из 2021. задржава језгро засновано на правилима — апстракцију, декомпозицију, алгоритме — и додаје праксе вођене подацима: чишћење и означавање података, затим тренирање модела за неку сврху. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya и сарадници (2026)]] изградили су петонедељни модул за образовање наставника који покрива обе половине кроз десет активности — Scratch и Zoombinis, робот Finch, Code.org AI for Oceans, Teachable Machine, етичке дебрифинге — и он је нагло подигао самопоуздање 39 будућих наставника разредне наставе у подучавању AI, али је њихово уверење да настава мења исходе ученика остало непромењено. Произвести модел и подучити некога другог да га произведе испостављају се као одвојене компетенције, а модул може да пружи прву, а да не такне другу.
 
 Поновно коришћење туђих модела припада ставу произвођача: имплементација објављеног AI модела — његов избор, инсталација, покретање и валидација — може се подучавати као вештина која се учи, структурирана, са резервним путем за сваки предвиђени неуспех; три студента основних студија [[chemistry-education|хемије]] без програмерске основе репродуковала су и проширила модел предвиђања ензим–супстрат у року од четири месеца ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 

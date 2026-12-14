@@ -1,7 +1,7 @@
 ---
 title: "Шта образовни радници треба да избегавају у раду с AI?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T23:19:20-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
 weight: 90
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "faqs/what-not-to-do-ai-education"
-source_updated: "2026-11-14T04:30:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 ---
 

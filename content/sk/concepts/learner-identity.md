@@ -9,9 +9,9 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 connected_resources: [learncard]
 level: [adult learning]
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-13T23:13:06-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ Identita študenta sa týka toho, kým sa študent rozumie byť a kým sa v rám
 
 Známky sú aj vzťah, nie len symbol: študenti sa cez ne začnú vidieť sami seba, takže reforma, ktorá zanechá preukaz známok nedotknutý, zachová nedotknutý aj tento vzťah ([[nieminen-grading-assessment-reform-2026|Nieminen a spol. (2026)]]).
 
+Identita môže byť ohrozená zo strany inštitúcie bez akejkoľvek otázky o tom, kto prácu napísal. V štúdii s pätnástimi rozhovormi na jednej britskej univerzite účastníci opísali [[educational-policy-ai|nejasné pravidlá AI]] ako znehodnocujúce samotný titul: papier osvedčujúci vysokú známku nehovorí nič o tom, či držiteľ prácu urobil. Autori čítajú stratu ako identitu, ktorú mal titul udeľovať, a nie ako procedurálnu sťažnosť. Znehodnotenie titulu bolo kódované 7-krát. Táto hrozba prechádza cez uznanie, a nie cez autorstvo: úsilie študenta zostáva nedotknuté, kým inštitucionálne oprávnenie si ho nárokovať slabne, čo je iná porucha než paradox kompetencie vyššie ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde a spol., 2026]]).
+
 ## Prečo na identite záleží pri AI vo vzdelávaní
 
 Identita je motivačný a vývinový konštrukt odlišný od (ale spojený s) súvisiacimi schopnosťami a presvedčeniami. Kým [[self-efficacy|sebaúčinnosť]] sa týka *dokážem to?*, identita sa týka *kto som — a kým sa stávam?* Buduje sa účasťou, uznaním a autorstvom — videním seba zrkadlene v odbore a potvrdením toho sebapohľadu. AI pretvára podmienky, za ktorých sa identita formuje, pretože mení *kto prácu robí*, *čo sa počíta ako vlastný prínos* a *či sa študent cíti uznaný ako autor svojho učenia*. To robí z identity prvotriednu dizajnovú otázku, nie okrajový „soft" faktor.
@@ -58,6 +60,7 @@ Odlišná podmienka autorstva, nie len hrozba pre autorstvo: keď sa sebaformuj�
 ## Identita vo výskume tejto vedomostnej bázy
 
 - **Tvorivá identita:** **[[t2i-competence-paradox-2026|paradox kompetencie T2I]]** zachytáva, ako ľahkosť používania môže podkopať na remesle založenú identitu študentov umenia a dizajnu.
+- **Vedecká identita je doménovo špecifická — a nástroj sám môže byť rozpoznávateľom.** Systematický prehľad 19 empirických štúdií o chatbotoch AI vo [[science-education|vzdelávaní prírodných vied]] zistil, že väčšina dizajnov cielila na záujem študentov o vedu, kým prepracovaný model vedeckej identity odboru pridáva disciplinárnu epistemickú afektivitu, kompetenciu vo vedeckých praktikách a uznanie ako „človeka vedy“ zo strany rovesníkov a chatbotov. Žiadna preskúmaná štúdia netrénovala chatbota, aby študentov takto rozpoznával, hoci uznanie je komponent, ktorý robí z nástroja účastníka formovania identity, a nie len zdroj obsahu ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Vnímané autorstvo sa môže oddeliť od skutočnej originality.** Študenti dizajnu, ktorí stavali webové stránky s AI, hodnotili svoje autorstvo vysoko (67/100, spokojnosť 6,4/7, vnímaná kvalita 6,1/7), no tie hodnotenia nesledovali nič merateľné: ich dizajny boli homogénnejšie ako bez AI a vnímané autorstvo korelovalo s meranou originalitou na r ≤ +0,13 ([[vibe-coding-design-diversity-2026|Boussioux a spol., 2026]]).
 - **Profesijná identita:** viacero štúdií sa zaoberá vplyvom AI na **profesijnú identitu** — napríklad **[[lodge-adaptive-capabilities-genai-future-2026|Lodge a spol. (2026)]]** argumentujú, že absolventi potrebujú *adaptívne schopnosti* ([[ai-literacy|AI gramotnosť]], [[distributed-cognition|distribuované poznávanie]], [[metacognition|metakognícia]]) práve preto, aby si udržali životaschopnú profesijnú identitu v budúcnosti integrovanej s AI, namiesto toho, aby boli definovaní — alebo vyradení — svojimi nástrojmi. Úsudky o GenAI sa môžu štiepiť podľa časového kontextu rovnako ako podľa autorstva: respondenti pokladali používanie AI za nevhodné pre učenie, a zároveň legitímne alebo očakávané v budúcej profesijnej práci — „Ako študent sa musím učiť, ako profesionál musím produkovať" ([[sun-governing-genai-policy-cross-national-2026|Sun a spol. (2026)]]).
 - **Posthumánna a hybridná identita:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** teoretizuje **posthumánneho študenta**, ktorého poznávanie je skutočne hybridné a distribuované naprieč [[biology-education|biologickými]] a umelými systémami — čo je preformulovanie samotného formovania identity v ére kognitívnej AI.

@@ -1,13 +1,13 @@
 ---
 title: 학습자 모델링과 적응형 수업
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-12T14:24:08-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -102,6 +102,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 **모델이 검증되는 방식 자체가 타당성 질문입니다.** [[schuetze-knowledge-tracing-forgetting-2026|Schuetze, Yan, Carvalho(2025)]]는 널리 쓰이는 학습자 모델(BKT, BKT-with-Forgetting, AFM)이 다중 세션 데이터 전체에 사후적으로 적합될 때에만 인간 학습을 포착하는 것처럼 보임을 보여 줍니다. 시간 기반(워크포워드) 교차 검증 — 그러한 모델이 실제로 배치되는 방식인, 이전 세션으로부터 미래 세션을 예측하는 방식 — 하에서는 성능을 과대추정하고, [[retrieval-spacing-interleaving|간격 효과]]를 놓치며, 연습 조건의 순서를 잘못 매깁니다. 망각 증강 모델과 망각 없는 모델이 세션 전반에 걸쳐 거의 비슷하게 수행되었기 때문에, 저자들은 망각이 흔히 학습자 매개변수에 흡수될 뿐 진정으로 표현되지는 않는다고 결론짓습니다. 이 계열에 대한 교훈은, 충실한 학습자 표현은 그것이 사용되는 방식으로 검증되어야 하며, 순간의 성과를 장기 유지와 혼동하면 정확해 보이면서도 학습자를 왜곡하는 모델이 만들어진다는 것입니다. [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi and Robb (2026)]]는 분류기 쪽에서 같은 실패를 보여 줍니다. 153명 [[undergraduate-education|학부생]]의 [[problem-solving|문제 해결]] 대화에서 학습 양식 차원을 추론한 결과는 정확도만 보면 중간 정도였지만, 클래스별 재현율에서 지배 레이블 예측이 드러났으며, 직관형 및 전체형 학습자는 체계적으로 과소 식별되었고 소수 샷 예시는 때때로 다수 클래스 편향을 증폭했습니다.
 
 **갱신은 새로운 것을 배우지 않은 학습자를 수정할 수 있습니다.** 학생, 연습, 개념이 하나의 메시지 전달 그래프를 공유할 때, 다음 새로고침에서 학생 한 명을 등록하면 여러 홉 떨어진 이웃의 임베딩이 흔들리므로, 돌아온 학생의 프로파일이 그 학생에 관한 새 증거 없이 움직입니다. 세 개의 그래프 [[cognitive-diagnosis|인지 진단]] 백본을 감싼 지속 학습 래퍼는 대부분의 설정에서 순진한 미세조정을 앞서지만, 망각은 모든 쌍에서 음수로 남고 ASSIST-17에서 SeGCD를 쓴 경우 래퍼가 미세조정보다 더 많이 망각했으므로(AF-ACC −0.2093 대 −0.1654), 어떤 학습자가 움직였는지는 집단별 보고로만 드러납니다([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu 등, 2026]]).
+
+**후보 학습자 모형 변수는 실행 가능성을 두 번 획득해야 합니다.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk과 Tammets (2026)]]는 이중 감사를 제안합니다. 변수는 학습자 프로필을 분리해야 하고, 지원이 줄어든 뒤에도 수행과 연관되어야 합니다. 프로필이 바로 그 변수들로 만들어졌다면 분리만으로는 순환적입니다. 모형이 자기 입력을 복원하는 것으로 보여지기 때문입니다. 두 번째 조건은 모형이 산출하지 않은 결과를 더하는데, 시스템이 도움을 선택하거나 철회하기 전에 필요한 것이 바로 그것입니다. 이 감사는 부담을 상류로 옮깁니다. 변수가 통과할 수 있는지는 과제가 무엇을 관찰 가능하게 만드는지에 달려 있기 때문입니다. 클릭과 완료 흔적은 추론이 아니라 참여를 확인합니다.
 
 ## LLM 시대의 모델링
 

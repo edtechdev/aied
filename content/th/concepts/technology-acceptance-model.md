@@ -1,7 +1,7 @@
 ---
 title: แบบจำลองการยอมรับเทคโนโลยี (Technology Adoption Models)
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-13T08:07:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 type: concept
 foundations: [ai-literacy]
@@ -23,7 +23,7 @@ connected_concepts: [business-education, generative-ai, ai-literacy, student-exp
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026, mahande-multidimensional-ai-literacy-tam-2026, tang-acceptance-genai-institution-wide-2026, course-chatbot-sport-science-seldom-used-2026]
 contributors: [editor]
 created: "2026-12-02T02:25:08-05:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T22:56:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -136,6 +136,10 @@ TOE วางกรอบการยอมรับว่าถูกกำห�
 **ความสามารถของผู้เรียนสามารถเข้ามาเป็นโครงสร้างเดียวเหนือความเชื่อ** ส่วนขยายฝั่งผู้เรียนส่วนใหญ่มักเพิ่มตัวแปรแยกต่างหากข้างโครงสร้างของ TAM แต่การสำรวจนักศึกษา 528 คนในสามมหาวิทยาลัยอินโดนีเซียกลับทดสอบว่ามิติทั้งสี่ของความรอบรู้ด้าน AI ทำหน้าที่เป็นความสามารถสะท้อนกลับเดียวระดับสูงกว่าก่อนการประเมินทั้งสามหรือไม่ ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande และคณะ (2026)]]) ความตระหนัก ทักษะการใช้ ความเข้าใจเชิงวิพากษ์ และความตระหนักด้านจริยธรรมมีน้ำหนักบรรจุระหว่าง .860 ถึง .884 บนโครงสร้างเดียวใน PLS-SEM สองขั้นตอนแบบไม่เชื่อมโยง ความสามารถร่วมนั้นสัมพันธ์แรงที่สุดกับการรับรู้ความง่ายในการใช้งาน (β = .777, f² = 1.519) จากนั้นการรับรู้ประโยชน์ (.406, f² = .182) และทัศนคติ (.276, f² = .062)
 
 ภายในห่วงโซ่ TAM ทัศนคติแบกเส้นทางตรงสู่ความตั้งใจ (.510, f² = .333) ขณะที่การรับรู้ประโยชน์เหลือเพียงเส้นทางตรงเล็ก ๆ (.110, p = .028, f² = .013) ผู้เขียนอ่านสิ่งนี้ว่านักศึกษาที่เห็นว่าเครื่องมือมีประโยชน์แต่ยังไม่วางแผนใช้เป็นกิจวัตรตราบใดที่กฎการประเมินและความเป็นส่วนตัวยังเปิดอยู่ เส้นทางของความง่ายยังเป็นจุดอ่อนของการศึกษานี้: อัตราส่วนเฮเทอโรเทรต-โมโนเทรตระหว่างความรอบรู้กับความง่ายอยู่ที่ .880 โครงสร้างทั้งสองมาจากเครื่องมือรายงานตนเองชิ้นเดียวในการวัดครั้งเดียว และมีเพียงงานระยะยาวหรืออิงผลการปฏิบัติงานเท่านั้นที่แยกความสามารถจากความแปรปรวนร่วมของวิธีการได้ บทความนี้เป็น preprint และค่าสัมประสิทธิ์เป็นการเชื่อมโยงภาคตัดขวาง ไม่ใช่ผล
+
+**ข้อเชื่อมกลางของห่วงโซ่ขึ้นอยู่กับว่าผู้เรียนถูกขอให้ตัดสินอะไร** การศึกษาของ Mahande ข้างต้นพบว่าทัศนคติแบกความตั้งใจ ขณะที่การรับรู้ประโยชน์แทบไม่มีผล การสำรวจระดับทั้งสถาบันในมหาวิทยาลัยแห่งหนึ่งของสหรัฐกลับให้ผลตรงกันข้าม: ในนักศึกษา 189 คนที่เรียนกับอาจารย์นักวิจัยเอไอเก้าคน การรับรู้ประโยชน์ทำนายทัศนคติแรงพอที่เส้นทางตรงจากความง่ายในการใช้งานสู่ทัศนคติจะไม่มีนัยสำคัญ ([[tang-acceptance-genai-institution-wide-2026|Tang และคณะ (2026)]]) กลุ่มตัวอย่างทั้งสองอยู่ในรายวิชาที่ผู้สอนฝังเอไอไว้ ความต่างจึงไม่ใช่ความต่างของประชากร แต่เป็นความต่างของวัตถุแห่งการตัดสิน: ความสามารถทั่วไปเทียบกับการบูรณาการในรายวิชาเฉพาะ และอย่างหลังทำให้คุณค่า ไม่ใช่ความสะดวก เป็นความเชื่อที่ชี้ขาด กลุ่มตัวอย่างของ Tang ยังให้คะแนนความง่ายสูงที่สุดและมีความแปรปรวนน้อยที่สุด ซึ่งทำให้เส้นทางของการยอมรับทุกเส้นแบนราบลงเมื่อเครื่องมือคุ้นเคยแล้ว
+
+**แชตบอตประจำรายวิชาอาจยกระดับมาตรวัดความตั้งใจทุกตัวแล้วยังไม่ถูกใช้** [[course-chatbot-sport-science-seldom-used-2026|Ng, Wagstaff และ Naval (2026)]] ติดตามนักศึกษาวิทยาศาสตร์การกีฬา 85 คนเป็นเวลาหกสัปดาห์ โดย 41 คนเลือกใช้แชตบอตเฉพาะรายวิชาและ 44 คนเรียนต่อตามปกติ ทั้ง 41 คนลองใช้ 46 เปอร์เซ็นต์ใช้เพียงครั้งเดียว และค่ามัธยฐานคือสองครั้ง ในกลุ่มที่ใช้แชตบอต ความมั่นใจ ความคาดหวังความสำเร็จ คุณค่าแห่งการบรรลุ อิทธิพลทางสังคม และความสัมพันธ์ล้วนเพิ่มขึ้น แต่หลังปรับตามการทดสอบก่อนเรียน มีเพียงคุณค่าแห่งการบรรลุที่ต่างกันระหว่างกลุ่ม และความต่างนั้นไม่รอดการแก้ไขเมื่อเทียบ 15 ผลลัพธ์ ความตั้งใจใช้เอไอไม่เปลี่ยน ห่วงโซ่ของแบบจำลอง จากความเชื่อสู่ความตั้งใจสู่การใช้ อธิบายสิ่งที่นักศึกษาพูด ไม่ใช่สิ่งที่พวกเขาทำ
 
 ## ความเข้าใจผิดที่พบบ่อย
 

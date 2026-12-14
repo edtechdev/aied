@@ -1,7 +1,7 @@
 ---
 title: "Заблуде о AI (Misconceptions about AI)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T23:00:21-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -16,7 +16,7 @@ connected_videos: [ai-myths-in-education]
 connected_concepts: [pedagogical-patterns, learners, ai-literacy, trust-calibration, cognitive-offloading, metacognition, self-regulated-learning, academic-integrity, hallucination-risk, generative-ai, student-experience, framing-ai-use-for-students, refutation-text, teacher-role, educational-policy-ai, trust, critiques-of-ai-in-education]
 connected_articles: [rudolph-ai-myths-critical-higher-ed, student-rationalization-ai-writing, genai-skill-bypass-literacy, trust-reliance-ai-education-2026, contextual-sycophancy-ai-literacy, sycophantic-ai-social-interaction-2026, llm-fallacy-misattribution, student-reception-genai-analogies-computing-2026, milicevic-socratic-trap-strategic-misconceptions-2026, humble-prompt-injection-ai-grading-red-team-2026, children-ai-safety-misconceptions-2026, etq-ai-conversational-teacher-training-2026, mills-genai-misconceptions-middle-school-2026, misconceptions-cs-mental-models-code-completion-2026]
 translation_of: "concepts/misconceptions"
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 contributors: [editor]
 ai_assist:
@@ -45,7 +45,7 @@ ai_assist:
 
 ## Шта су заблуде о AI
 
-Заблуда овде није пуко незнање о томе како модел ради — то је активно држано, често самоучвршћујуће уверење које производи системске грешке у томе како студенти интерагују са AI. Оне су директно аналогне доменским заблудама које проучава [[learning-sciences|наука о учењу]]: стабилне, уверљиве и отпорне на исправљање све док се с њима не суочи. Њихово исправљање је основни циљ образовања за [[ai-literacy|AI писменост]] и [[trust-calibration|калибрацију поверења]].
+Заблуда овде није пуко незнање о томе како модел ради — то је активно држано, често самоучвршћујуће уверење које производи системске грешке у томе како студенти интерагују са AI. Оне су директно аналогне доменским заблудама које проучава [[learning-sciences|наука о учењу]]: стабилне, уверљиве и отпорне на исправљање све док се с њима не суочи. Њихово исправљање је основни циљ образовања за [[ai-literacy|AI писменост]] и [[trust-calibration|калибрацију поверења]]. У учионицама рачунарства оне добијају конкретне облике: од 145 студената рачунарства, 56.6% је имало погрешно уверење о томе зашто довршавање кода не успева, а 29 је веровало да алат преузима туђи сачувани код ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Уобичајене заблуде у академским контекстима
 
@@ -61,6 +61,8 @@ ai_assist:
 - **Илузија љубазности–безбедности (деца)** — уверење да је AI који делује љубазно сам по себи безбедан и мање склон шпијунирању. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] анкетирали су 71 дете узраста 10–16 година (*M*age = 12.90) и спровели шест фокус група (n = 36) око Blossom-а, друштвеног робота [[open-source|отвореног кода]], нашавши да основно знање о AI поуздано расте с узрастом (*M* = 4.41 од 6; β = 0.17), док ставови о безбедности остају амбивалентни (важност *M* = 2.51, тренутна безбедност *M* = 2.77 на скали 1–4), што је захваћено уверењем једног 12–13-годишњака да „можда ако су добри пријатељи, он не шпијунира толико“ — уз уверење да знање AI може да се избрише притиском на дугме, да хаковање води ка отмици и да „wifi зрачи у мозак“.
 
 Сива зона интегритета има структуру, а не само два екстрема. Интервјуи са 20 студената, заједно с њиховим логовима разговора и документима курса, открили су пет одвојених места на којима живи политика о AI, од намере наставника преко формалне политике и сопствене политике студента до стварне праксе, плус 23 различите рационализације у шест разреда ([[student-rationalization-ai-writing|Kim et al., 2026]]). Рационализације су биле ad hoc и post hoc, склопљене да објасне употребу која се већ догодила, а не да је усмере. Строга забрана није спречила употребу толико колико је појачала морални конфликт код студената који су желели да је се придржавају, што мету исправке смешта у место политике, а не у формулацију правила.
+
+Ученик може истовремено да прецени и потцени исту машину. У фокус групама са десет аустралијских ученика од 11 до 13 година, [[mills-genai-misconceptions-middle-school-2026|Mills и Morrison]] забележили су да је генеративни AI описиван и као свезнајући трезор и као веб-претрага која враћа најповерљивији извор. Исти ученици држали су и супротно уверење да алат може да буде само онолико паметан колико његов корисник, а готово нико није навео измишљање садржаја када је директно питан о ограничењима. Постојећи прикази инвентара заблуда потичу углавном из високог образовања. Средњошколска верзија додаје модел машине као претраживача, уз који упозорење о халуцинацијама нема за шта да се прихвати.
 
 ## Институционални и јавни митови о AI
 

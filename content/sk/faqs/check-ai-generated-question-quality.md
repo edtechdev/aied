@@ -1,7 +1,7 @@
 ---
 title: "Ako zistím, či sú kvízové a skúšobné otázky vytvorené AI skutočne dobré?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-29T16:12:48-05:00"
+updated: "2026-12-13T23:14:10-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
@@ -65,6 +65,8 @@ Pozrite sa na možnosti a pravidlá skórovania spolu. Sú distraktory vierohodn
 Nakoniec sa spýtajte, koho položka vylučuje. Čítacia záťaž, kultúrny kontext, vizuály a formátovanie môžu uvaliť nároky nesúvisiace s výsledkom. Pre viacjazyčného študenta alebo študenta s postihnutím položka, ktorá odmeňuje rýchle čítanie, meria niečo, čo ste nezamýšľali, a [[differential-effects-across-learner-groups|výkon podskupín]] je miesto, kde sa to ukáže.
 
 Druhý model vám môže pomôcť nájsť problémy a zhoda medzi dvoma modelmi nie je nezávislé overenie správnosti. Zdieľajú trénovacie dáta aj spôsoby zlyhania. Položku vyriešte a potom na tie, ktoré sa budú počítať, nechajte pozrieť kvalifikovanú osobu.
+
+Šesť dimenzií posudzovaných položku po položke stále míňa to, čo robí súbor ako celok. Spočítajte typy úloh naprieč dávkou — čo odpovedanie na každú položku od študenta žiada — a porovnajte ten mix s ľudsky písanou jednotkou na ten istý cieľ. Proti 1 477 kurikulárnym úlohám šesť modelov vyprodukovalo súbory, v ktorých výpočtové položky tvorili približne 81 % celku, kým v ľudskom súbore 49 %, výpočet a konštrukcia spolu tvorili zhruba 96 % a analýza a prepájanie klesli každé pod 1 % ([[tan-llm-homogenization-teaching-2026|Tan a spol., 2026]]). Požiadať model o rozmanitosť mix neopraví: dve metódy promptovania na rozmanitosť znížili výpočet na 64 %, stále výrazne nad ľudskou mierou, a zriedkavé typy nechali tam, kde boli. Vygenerovaná banka otázok môže byť presná, dobre kľúčovaná a dobre zosúladená, a napriek tomu potichu vymazať väčšinu interpretačnej práce z jednotky.
 
 ## Nedovoľte, aby rozhodoval štítok obtiažnosti
 

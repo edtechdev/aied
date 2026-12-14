@@ -1,7 +1,7 @@
 ---
 title: "Kaalamang Teknolohikal, Pedagogikal, at Pangnilalaman (Technological Pedagogical Content Knowledge, TPACK)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ pedagogy: [tpack]
 connected_concepts: [teacher-ai-competency, educational-development, teacher-role, generative-ai, learning-design, ai-literacy, scaffolding, metacognition, higher-ed, k-12, meta-analysis-systematic-review, teacher-education]
 connected_articles: [riandi-chatbot-tpack-ecopedagogy-green-energy-2026, ai-literacy-tpack-preservice-2026, wu-li-evaluation-indicator-ai-certificate-programs-2026, pedagogy-first-technology-second-teacher-knowledge-2026, tpack-genai-inservice-teachers-mediation-2026, reclaiming-epistemic-agency-co-agency-2026, crompton-faculty-technology-integration-standards-2026, edurev-100741-tpack-genai-review, ai-tpack-teacher-multi-agent-workflow, ai-tpack-preservice-math-teachers, choi-teacher-ai-interaction-lesson-design-2026, genai-pd-ai-pck-learning-gain-2026, teacher-ai-teaming-five-levels, teacher-ai-adoption-confidence, teacher-education-ai-literacy-sdt-2026, genai-literacy-training-teacher-education-dbr-2026, rail-ed-genai-literacy-teacher-education, sec-ai-literacy-narrative-review-2026, genai-runaway-object-math-higher-ed, ai-changing-teaching-workflows, sutedjo-faculty-genai-tpack-21-2026, ethically-mediated-ai-tpack-china-2026, ai-training-science-teacher-tpack-distance-2026, ai-literacy-ai-integrated-inquiry-science-teaching-2026, chen-osman-preservice-physics-tpack-ctd-pbl-2026, intelligent-tpack-pd-intervention-hongkong-2025, human-ai-collaboration-design-education-rubric-2026, capability-decision-model-teacher-readiness-2026, digital-competence-ai-responsive-pedagogy-2026, khalil-tpack-preservice-genai-attitudes-2026, shenoy-genai-teacher-professional-development-framework-2026, wang-faculty-aitpack-support-2026, cho-beyond-content-delivery-lesson-planning-2026]
 translation_of: "concepts/tpack"
-source_updated: "2026-11-30T14:12:33-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ai_assist:
@@ -110,6 +110,8 @@ Ang TPACK ang nag-oorganisang balangkas para sa panig ng guro sa base ng ebidens
 **Pagpapasagawa, hindi rebisyon, sa ilalim ng limitasyon sa yaman.** Inilarawan ng mga lecturer sa isang unibersidad sa Somaliland ang paggamit na hinuhubog ng suporta ng institusyon, kawalan ng patakaran at \$20 buwanang subscription na sila mismo ang nagbabayad — kontekstong tinatanggap ng TPACK nang hindi binabago ang mga bahagi nito ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 - **Ang self-efficacy ay hindi kasanayan.** Natuklasan ng isang design-based na pag-aaral ng pagsasanay sa GenAI literacy para sa 29 mag-aaral sa edukasyon ng guro na itinaas ng isang workshop ang self-efficacy sa kasanayan sa AI ngunit hindi ang kasanayan sa pedagohiya o pagtatasa, at ang mga plano sa aralin na may TPACK-rubric ang pinakamababa ang iskor sa malikhaing aplikasyon ng GenAI (M = 1.64) ([[genai-literacy-training-teacher-education-dbr-2026|Le et al., 2026]]).
+
+- **Pinapangalanan ng TPACK ang nagbabago kapag naging tinulungan ng AI ang pagpaplano.** Tatlumpu't apat na preservice na guro sa elementarya ang nagplano ng parehong 5E na aralin sa tradisyonal na paraan at pagkatapos ay gamit ang generative AI sa isang integradong kurso sa pamamaraan ng matematika at agham, at binasa ni Cho (2026) ang kanilang mga pagninilay sa pamamagitan ng TPACK, Technology Acceptance Model at Activity Theory ([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). Inilarawan ng mga kalahok ang paglipat mula tagapaghatid ng nilalaman tungo sa facilitator ng pagkatuto habang iginiit na kanila pa ring mananatili ang paghuhusga kung tunay ang isang cross-curricular na ugnay, o angkop ang isang diferensyadong baryante — ang pedagohikal at pangnilalamang komponente ang nagtatakda ng halaga ng teknolohikal na output. Iniulat ng pag-aaral ang karanasan, hindi ang kalidad ng plano.
 
 ## Mga Implikasyon sa Disenyo
 

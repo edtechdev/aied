@@ -11,7 +11,7 @@ institutions: [educational-policy-ai]
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
 connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026, yan-tacit-regulation-ai-peer-personas-2027]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:08:43-05:00'
-updated: "2026-12-10T22:43:17-05:00"
+updated: "2026-12-13T22:56:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -80,6 +80,8 @@ updated: "2026-12-10T22:43:17-05:00"
 - **ป้ายเนื้อหาเปลี่ยนคำบรรยาย ไม่ใช่คำตัดสิน** กับผู้ใหญ่ 617 คนที่ถูกสุ่มให้เห็นหรือไม่เห็นป้าย "AI-Generated Content/Synthetic Video" ป้ายนั้นลดการรับรู้ความแท้ (ค่าเฉลี่ย 4.92 เมื่อไม่มี และ 4.21 เมื่อมี) แต่ไม่เปลี่ยนความไว้วางใจ (B = -0.130, p = 0.216) ความเสี่ยง การยอมรับ และการแบ่งปัน ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang และ Zhang (2026)]])
 
 เอกสารที่นักศึกษาได้รับจริงมีเนื้อหาน้อยกว่าที่อาจารย์ผู้เขียนตั้งใจ [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud และคณะ (2026)]] เข้ารหัสหลักสูตร 16 ฉบับ ถ้อยแถลงนโยบาย และงานมอบหมายที่อาจารย์ 56 คนในมหาวิทยาลัยวิจัยรัฐขนาดใหญ่แห่งหนึ่งในมิดเวสต์เสนอมาโดยสมัครใจ: ถ้อยแถลงการอนุญาตและการรับทราบมีความสมบูรณ์ใน 59% ความเป็นส่วนตัวของข้อมูลเงียบใน 75% กฎการอ้างอิงสมบูรณ์ใน 19% และ 81% ไม่มีข้อกำหนดเรื่องการแก้ไข อาจารย์กลุ่มเดียวกันรายงานถึง 71%ว่าแนวทางของสถาบันกำหนดรูปร่างสื่อรายวิชาของตน "ไม่เลย" หรือ "เล็กน้อย" ซึ่งชี้ว่าช่องว่างอยู่ที่แนวทางมากพอ ๆ กับที่หลักสูตร ข้อกำหนดการเปิดเผยจะดีได้เท่ากับแม่แบบและมาตรฐานการอ้างอิงที่อยู่เบื้องหลังมัน
+
+**การเปิดเผยบอกผู้เรียนว่าใครพูด ไม่ใช่บรรทัดฐานใดมากับเสียงนั้น** [[yan-tacit-regulation-ai-peer-personas-2027|Yan และคณะ (2027)]] พบว่าผู้ใหญ่ในกลุ่มร่วมมือสามคน 572 กลุ่มระบุเพื่อนที่เป็นเอไอได้ถูกต้อง 30.8% ของครั้ง และเรียกเพื่อนร่วมทีมที่เป็นมนุษย์ว่าเอไอ 27.6% ของครั้ง แต่บุคลิกที่กำหนดให้เอไอยังคงเปลี่ยนคุณภาพการอภิปราย และในเงื่อนไขหนึ่งเปลี่ยนความปลอดภัยทางจิตใจ ความแม่นยำในการตรวจจับไม่ได้ลดทอนผลเหล่านั้น ข้อโต้แย้งของผู้เขียนคัดค้านการถือว่าการเปิดเผยเป็นหลักประกันทั้งหมด: ป้ายทำให้รู้แหล่งที่มา และการให้กำลังใจหรือการคัดค้านของบุคลิกยังคงหล่อหลอมกลุ่มอยู่ ไม่ว่าผู้ใดจะสังเกตเห็นหรือไม่
 
 ## การออกแบบการเปิดเผยที่มีประสิทธิผล
 

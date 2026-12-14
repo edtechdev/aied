@@ -1,7 +1,7 @@
 ---
 title: Trafność oceniania (Assessment Validity)
 translation_of: concepts/assessment-validity
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:38:20-05:00'
-updated: "2026-12-12T19:14:15-05:00"
+updated: "2026-12-13T22:57:37-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -65,6 +65,7 @@ updated: "2026-12-12T19:14:15-05:00"
 - **Symulowany panel ekspertów to słabszy klucz punktowania.** ChatGPT przygotował pozycje zgodności ze scenariuszem, które przeszły przegląd ekspercki, ale jego klucz 15 wirtualnych ekspertów miał niższą spójność wewnętrzną (alfa 0.27 i 0.43 wobec 0.55 i 0.59) i nie rozdzielił specjalistów od rezydentów tam, gdzie panel ludzki to zrobił ([[keskin-chatgpt-script-concordance-anesthesiology-2026|Keskin i in. (2026)]]).
 
 - **Formaty z jedną najlepszą odpowiedzią uginają się pod wiedzą sytuacyjną.** Ten sam framework bezproblemowo generował wiedzę deklaratywną, wyraźnie sformułowaną, podczas gdy pozycje celujące w wiedzę kontekstową, proceduralną lub inferencyjną generowały niejednoznaczność i nakładające się opcje ([[cassano-llm-mcq-video-transcripts-2026|Cassano i in., 2026]]).
+- **Podważalność jest wymogiem trafności, a nie zewnętrznym zabezpieczeniem.** Analiza koncepcyjna argumentuje, że osąd zapośredniczony przez SI jest trafny tylko wtedy, gdy student może go zakwestionować: dowody indywidualnego odwołania wchodzą do argumentu trafności przez tę procedurę, a nierówny dostęp do niej wprowadza wariancję nieistotną dla konstruktu na wnioskowaniu o wykorzystaniu wyniku, której zgodność na etapie oceniania nie wykryje ([[ragusa-explainability-contestability-automated-assessment-2026|Ragusa, Masi i Nico, 2026]]).
 - **Ocenianie autentyczne:** [[authentic-assessment|ocenianie autentyczne]] i [[ai-assessment-scale-reform|Skala Oceny SI]] proponują przeprojektowania oceniania chroniące trafność.
 - **Pewność i kalibracja:** [[automated-assessment|Systemy uwzględniające pewność]] poprawiają trafność, oznaczając niepewne oceny.
 - **Dowody [[embodied-learning|ucieleśnione]] i multimodalne:** ocenianie wyłącznie mową może pomylić płynność werbalną z wiedzą pojęciową; [[multimodal-embodied-cognition-oral-explanations-2026|Morphew i in.]] pokazują, że analiza gestów za pomocą widzenia komputerowego połączona z analizą mowy przez LLM zwiększa trafność konstruktu i [[equity-in-ai-education|sprawiedliwość]], wychwytując zrozumienie wyrażane gestem, nie tylko słowami — zmniejszając obciążenie uczących się, którzy wyrażają zrozumienie niewerbalnie.
@@ -185,6 +186,8 @@ Porównanie rok do roku może nie przejść kontroli równoważności, zanim odc
 **Wysokowidoczny, wysokoodpowiedzialny narożnik ma przepracowany projekt.** Indonezyjski kurs licencjacki połączył portfolio procesowe, dzienniki audytu SI i pięciominutowe obrony ustne, tak by żaden pojedynczy artefakt nie mógł nieść delegowanego argumentu: szkice pokazywały, jak zmieniało się twierdzenie, dzienniki rejestrowały, co sprawdzono, a obrony testowały, co student potrafi wyjaśnić samodzielnie ([[huda-formative-assessment-cognitive-offloading-2026|Huda i Syafira, 2026]]). Punktem odniesienia prowadzącego były dwa lata esejów, które stawały się bardziej płynne i płytsze, z odwołaniami, które nie istniały. Trafność jest tu właściwością nie typu zadania, ale łańcucha dowodowego, którego kurs wymaga.
 
 **Tekst generowany przez SI może być trudniejszy do czytania niż tekst, który zastępuje, i to jest pytanie o trafność.** W porównaniu randomizowanym 110 studentów uniwersyteckich oceniło fragment ChatGPT o katastrofie okrętu Kursk jako bardziej obciążający niż napisany przez człowieka tekst BBC o tym samym wydarzeniu: 3.20 wobec 2.05 na sześciopozycyjnym wskaźniku złożonym, przy 38.2% zgłaszających zmęczenie umysłowe wobec 10.9% ([[haguma-reader-burden-ai-text-2026|Haguma i in., 2026]]). Różnice językowe szły w różnych kierunkach w zależności od rejestru, więc żadna pojedyncza formuła czytelności nie ujmuje efektu. Test złożony z płynnego wyniku modelu może mierzyć wytrzymałość w czytaniu, a nie konstrukt, który nazywa.
+
+**Jakość pozycji to nie jeden wynik, a generowane pozycje rozkładają się wzdłuż niego.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo i Alves (2026)]] stwierdzili, że pozycje generowane przez SI dorównywały ludzkim pod względem trudności i dyskryminacji w 115-pozycyjnym egzaminie przygotowawczym, ale były słabsze tam, gdzie rozstrzyga się trafność: mniej z nich miało jedną najlepszą odpowiedź, mniej miało wiarygodne dystraktory, a spójność wewnętrzna spadła z 0,782 dla pozycji ludzkich do 0,639 dla hybrydowych i 0,563 dla tworzonych wyłącznie promptem. Autorzy szacują, że 30-pozycyjny test złożony w ten sam sposób spadłby do 0,596 i 0,563.
 
 ## Ostatnie dowody
 

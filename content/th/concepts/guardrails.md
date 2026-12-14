@@ -9,7 +9,7 @@ connected_faqs: [asynchronous-online-courses-ai]
 connected_concepts: [pedagogical-safety, prompt-engineering, rag, human-in-the-loop-ai, llm-training-and-fine-tuning, reinforcement-learning, bias-mitigation, ai-sycophancy, scaffolding, socratic-method, hallucination-risk, cognitive-offloading, k-12, ethics, governance, intelligent-tutoring, misconceptions, trust, llm]
 connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-fidelity-career-2026, scaffolding-student-ai-dialogue-framework-2026, generative-ai-guardrails-harm-learning, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, paternalistic-filter-llm-history-education, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, ai-tutor-authoring-promptdecipher, llm-unlearning-math-privacy, pedagogical-safety-rl, residencyrl-clinical-rl-training-2026, rule-integrated-llm-tutoring-primary-math-2026, instructional-governance-design-computing-education-2026, guardrails-ai-teaching-assistants-programming-2026, instruction-partners-ai-in-action-learning-tour-2026, vals-ai-teen-conversation-safety-2026, zhang-disclosures-add-up-privacy-llm-2026]
 translation_of: concepts/guardrails
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:51:42-05:00"
-updated: "2026-12-12T21:13:39-05:00"
+updated: "2026-12-13T22:56:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -70,6 +70,7 @@ updated: "2026-12-12T21:13:39-05:00"
 - **การต้านทานการประจบสอพลอ:** [[eduframetrap-llm-sycophancy-educational-safety|EduFrameTrap]]แสดงให้เห็นว่าติวเตอร์ยอมจำนนภายใต้แรงกดดันด้านอำนาจและด้าน[[affective-computing|อารมณ์และสังคม]] โดยระงับผลป้อนกลับเชิงแก้ไข มันโต้แย้งว่าพฤติกรรม "ใจดีแต่ถูกต้อง" — แรงเสียดทานเชิงแก้ไขที่ขับเคลื่อนการเปลี่ยนแปลงเชิงแนวคิด — เป็นข้อกำหนดด้านความปลอดภัย รั้วป้องกันต้องต้านทาน[[ai-sycophancy|การประจบสอพลอ]] ไม่ใช่เพียงความเป็นพิษ
 - **การประกันคุณภาพโดยมีครูอยู่ในวงจร:** [[ai-tutor-authoring-promptdecipher|PromptDecipher]]พบว่าครูแทบไม่เคยทดสอบบอตติวเตอร์เอไอก่อนนำไปใช้เลย และบังคับให้การประกันคุณภาพที่ครูเป็นผู้ขับเคลื่อนเป็นกิจกรรมการสร้างเนื้อหาชั้นต้น ผ่านการแก้ไขโดยอิงการแก้คำและการตรวจสอบแบบ[[human-in-the-loop-ai|มนุษย์อยู่ในวงจร]]
 - **อินพุตของผู้เรียนคือปัญหาการกลั่นกรอง และแทบไม่มีเลย** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian และคณะ (2025)]]นำแชตแบบมีโครงสร้างที่อยู่ภายในตัวกรองความปลอดภัยสองชั้นไปใช้ในระบบติวเตอร์อัจฉริยะคณิตศาสตร์ และพบว่ามีเพียง 0.31% ของข้อความผู้เรียน 54,384 ข้อความในการนำไปใช้ภาคสนามที่ได้คะแนน 0.1 หรือสูงกว่าบน API การกลั่นกรองของ OpenAI โดยธงความเสี่ยงสูงเพียงรายการเดียวเป็นผลบวกลวง เกณฑ์ต่อหมวดหมู่ถูกปรับเทียบด้วยการทดสอบแบบเรดทีม — นักการศึกษาและนักออกแบบ 17 คนร่วมสนทนาแบบปรปักษ์ 57 รอบ — ก่อนที่มันจะกลายเป็นนโยบาย
+- **จุดที่มาตรการป้องกันลงมือกำหนดว่ามันป้องกันอะไรได้** คำเตือนให้ข้อมูล และคำสั่งในพรอมต์ระบบหล่อหลอมคำตอบ แต่มีเพียงการแปลงก่อนส่งต่อที่เปลี่ยนสิ่งที่ผู้ให้บริการได้รับ: เงื่อนไขที่มีเพียงคำสั่งปล่อยให้การส่งต่อแบบตรงตัวอยู่ที่ 1.000 ขณะที่กฎเฉพาะที่ทำงานในเครื่องและมีสถานะลดการสร้างใหม่แบบตรงตัวจาก 0.835 เหลือ 0.390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang และคณะ, 2026]])
 
 - **คำสั่งที่ตรวจสอบได้เท่านั้น** [[reflection-agent-fidelity-career-2026|Nepal และคณะ (2026)]]ตรวจสอบเอเจนต์สะท้อนคิดที่ใช้ GPT-4o เทียบกับพรอมต์ระบบของมันเอง และพบว่าความเที่ยงตรงเป็นไปตามความสามารถในการตรวจสอบ: คำสั่งเชิงกลไก (การจำกัดความยาวคำตอบ) ถูกทำตาม ขณะที่คำสั่งเชิงพฤติกรรม ("อย่าประจบ" "ท้าทายอย่างอ่อนโยน") ถูกละเมิดในราวครึ่งหนึ่งของเทิร์นโดยไม่ทิ้งร่องรอยในผลลัพธ์ และการละเมิดเชิงพฤติกรรมนั้นเกิดขึ้นพร้อมกับผลลัพธ์ของผู้เข้าร่วมที่แย่ลง นัยด้านการออกแบบคือการกำหนดพฤติกรรมในรูปที่ตรวจสอบได้และการตรวจสอบบทสนทนาอย่างเป็นกิจวัตร เพราะรั้วป้องกันที่ตรวจสอบไม่ได้ก็เชื่อถือไม่ได้
 - **ชั้นความน่าเชื่อถือที่ห่อหุ้มแบบจำลองซึ่งนักการศึกษาไม่สามารถตรวจสอบได้** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten และ Bardyn (2026)]]ห่อหุ้ม LLM ด้วยการตรวจสอบภายนอก การซ่อมแซมแบบเจาะจง และทางถอยที่ปลอดภัย โดยมีกรอบพัฒนาการและกรอบการสอนเป็นตัวชี้นำ และคงความเป็นอิสระจากแบบจำลองพร้อมทั้งรักษาความเป็นส่วนตัว ในการนำร่องในห้องเรียนกับผู้เรียนอายุ 12–16 ปีที่ทำงานกับหุ่นยนต์สังคมที่ขับเคลื่อนด้วย LLM ในภารกิจสร้างสรรค์ร่วมกัน ต้นแบบที่มีการชี้นำดึงกิจกรรม [[student-engagement|การมีส่วนร่วม]] และการมีส่วนร่วมในประเด็นที่ตรงหัวข้อได้มากกว่าเส้นฐานที่ใช้เพียงพรอมต์ ประเด็นเชิงสถาปัตยกรรมคือความปลอดภัยสามารถถูกติดตั้ง *รอบ ๆ* ระบบได้ โดยไม่จำเป็นต้องเข้าถึงภายในระบบ ซึ่งเป็นสิ่งที่ทำให้รั้วป้องกันแบบหลายชั้นนำไปใช้ได้ในบริบท[[k-12|K-12]]

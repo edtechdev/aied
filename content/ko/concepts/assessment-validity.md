@@ -1,7 +1,7 @@
 ---
 title: 평가 타당도
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-12T15:00:00-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
 translation_of: concepts/assessment-validity
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,7 @@ connected_resources: [vfwa]
 - **지각된 품질은 타당도 논증이 아닙니다.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]]는 강사 일곱 명에게 257개의 생성 문항을 명료성, 오답지 그럴듯함, 관련성, 난이도에 따라 평정하게 했습니다. 그 문항은 학생에게 실시된 적이 없으므로, 이것은 문항이 무엇을 평가하는지가 아니라 강사의 지각을 측정합니다.
 - **시뮬레이션된 전문가 패널은 더 약한 채점 키입니다.** ChatGPT는 전문가 검토를 통과한 스크립트 일치 문항을 작성했지만, 15명의 가상 전문가로 만든 키는 내적 일관성이 더 낮았고(알파 0.27과 0.43 대 0.55와 0.59), 인간 패널이 구분한 전공의와 전임의를 구분하지 못했습니다([[keskin-chatgpt-script-concordance-anesthesiology-2026|Keskin 등(2026)]]).
 - **단일 정답 형식은 상황적 지식과 긴장합니다.** 같은 틀이 서술적이고 명시적으로 진술된 지식은 깔끔하게 생성한 반면, 맥락적·절차적·추론적 지식을 겨냥한 문항은 모호함과 중복되는 선택지를 낳았습니다([[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]]).
+- **논쟁 가능성은 외부 안전장치가 아니라 타당도 요구 사항입니다.** 한 개념적 분석은 AI 매개 판단이 학생이 그것에 이의를 제기할 수 있을 때에만 타당하다고 주장합니다. 개별 반박 증거가 그 절차를 통해 타당도 논증에 들어가며, 그것에 대한 불평등한 접근은 점수 사용 추론에서 구성과 무관한 변량을 도입하는데, 채점 단계의 일치도는 이를 탐지할 수 없습니다([[ragusa-explainability-contestability-automated-assessment-2026|Ragusa, Masi & Nico, 2026]]).
 
 - **학교 단위 시험이 시스템 증거로 읽힐 때의 표집틀 타당도:** [[el-salvador-ai-tutoring-selection-claim-2026|Restrepo Morales 등 (2026)]]은 점수로부터 *시스템*에 관한 주장으로 나아가는 추론에 정량적 분석을 적용합니다. 엘살바도르 학교 171곳의 자원봉사 학생 1,198명을 대상으로 한 PISA 기반 학교용 시험(Test for Schools) 파일럿 평가는 독일과 스웨덴에 비교 가능한 결과를 산출한다고 발표되었지만, 그 도구는 학교 단위의 추정치를 산출할 뿐 응답률 기준, 제외 한도, 가중치를 갖춘 국가 표집틀 하에서 시행되지 않았습니다. 따라서 학교 단위 추정치와 국가 평균 사이의 비교에는 최소한 세 가지 보고되지 않은 불확실성의 원천이 따릅니다(학교 단위 표집 오차, 국가 평균의 표집 오차, 척도 동등화의 연결 오차). 저자들은 학습 주장을 검증하기보다 그것을 구속합니다. 학습 효과가 전혀 없을 때 엘살바도르 [[math-education|수학]] 분포의 상위 5.5%가 독일 평균과 일치하고, 자발적 참여가 [[learning-gains|성취도]] 검사를 상향으로 편향시키는 것으로 이해되므로, 발표된 증거는 실제 효과와 선택된 표본을 구분할 수 없습니다. 이는 학생이나 도구가 아니라 그 비교의 타당도 추론의 실패입니다.
 
@@ -190,6 +191,8 @@ Winstone, Gravett, Elkington은 생성형 AI 평가 문제를 리텔과 웨버�
 **높은 가시성과 높은 책임의 구석에는 구체적인 설계가 있습니다.** 인도네시아의 학부 강좌는 과정 포트폴리오, AI 감사 로그, 5분 구술 변론을 결합하여 어떤 단일 산출물도 위임된 논증을 나르지 못하게 했습니다. 초안은 주장이 어떻게 바뀌었는지를 보여 주고, 로그는 무엇이 점검되었는지를 기록하며, 변론은 학생이 도움 없이 설명할 수 있는 것을 시험했습니다([[huda-formative-assessment-cognitive-offloading-2026|Huda와 Syafira, 2026]]). 교수자의 기저선은 더 유창해지고 얕아지며 존재하지 않는 참고문헌을 단 2년치 에세이였습니다. 여기서 타당도는 과제 유형의 속성이 아니라 강좌가 요구하는 증거 사슬의 속성입니다.
 
 **AI 생성 텍스트는 그것이 대체하는 텍스트보다 읽기 어려울 수 있고, 그것은 타당도 질문입니다.** 무작위 비교에서 대학생 110명은 쿠르스크 잠수함 사건에 관한 ChatGPT 글을 같은 사건을 다룬 인간 작성 BBC 기사보다 더 부담스럽다고 평정했습니다. 6문항 합성에서 3.20 대 2.05였고, 정신적 피로를 보고한 비율은 38.2% 대 10.9%였습니다([[haguma-reader-burden-ai-text-2026|Haguma 등, 2026]]). 언어적 차이는 문체에 따라 다른 방향으로 움직였으므로 어떤 단일 가독성 공식도 그 효과를 포착하지 못합니다. 유창한 모형 산출물로 조립된 시험은 그것이 지명하는 구성이 아니라 읽기 지구력을 측정할 수 있습니다.
+
+**문항의 질은 하나의 점수가 아니며, 생성 문항은 그 축에서 갈라집니다.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo와 Alves (2026)]]는 115문항 준비 시험에서 AI 생성 문항이 난이도와 변별도 면에서는 인간 문항과 비슷했지만, 타당도가 결정되는 지점에서는 더 약하다는 것을 발견했습니다. 단일 최선 답을 가진 문항이 더 적었고, 그럴듯한 오답지를 가진 문항도 더 적었으며, 내적 일관성은 인간 문항의 0.782에서 혼합형 0.639, 프롬프트만 사용한 문항 0.563으로 떨어졌습니다. 저자들은 같은 방식으로 구성한 30문항 시험이라면 0.596과 0.563으로 떨어질 것으로 추정합니다.
 
 ## 최근 증거
 

@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-13T22:58:11-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ De förklarar mekanismer: de namnger de delar som gör arbetet och förutsäger 
 - **[[tpack|TPACK]]** — lärarkunskapen som blandar teknik, pedagogik och ämne; standardramverket för lärarriktade AI-studier.
 - **[[bloom-taxonomy|Blooms taxonomi]]** — det gemensamma ordförrådet för uppgifters kognitiva krav, använt både för att koda item och för att sekvensera dem; inom AI i utbildningen har den blivit lika mycket ett mätproblem som ett designproblem.
 - **[[technology-acceptance-model|Adoptionsmodeller]]** — intention som funktion av upplevd användbarhet och användarvänlighet. Använda så brett att fältets tilltro till intention snarare än beteende är en stående kritik. [[theory-of-planned-behavior|Teorin om planerat beteende]] är den andra halvan av den familjen: den behåller den sociala förväntan som adoptionsmodellerna släpper, och den förklarar gapen mellan intention och beteende som upplevd användbarhet ensam inte kan förklara.
-- **Förväntansbekräftelsemodellen (ECM)** — tillfredsställelse som bekräftelse av tidigare förväntningar, med fortsatt användning snarare än initial adoption som utfall. I en pilotsociologimetodkurs på ett semester med 24 grundstuderande bedömde 87 % Copilot som bra eller utmärkt och 91 % skulle rekommendera den, men endast 57 % avsåg fortsätta använda den ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Luckan är modellens poäng: en nöjd användare kan ändå välja att inte återvända, så tillfredsställelse och fortsatt användning behöver separata mått.
+- **Förväntansbekräftelsemodellen (ECM)** — tillfredsställelse som bekräftelse av tidigare förväntningar, med fortsatt användning snarare än initial adoption som utfall. I en pilotsociologimetodkurs på ett semester med 24 [[undergraduate-education|grundstuderande]] bedömde 87 % Copilot som bra eller utmärkt och 91 % skulle rekommendera den, men endast 57 % avsåg fortsätta använda den ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Luckan är modellens poäng: en nöjd användare kan ändå välja att inte återvända, så tillfredsställelse och fortsatt användning behöver separata mått.
 - **[[icap-framework|ICAP]]** — rangordnar engagemang som passivt, aktivt, konstruktivt, interaktivt; användbart för att fråga vilket läge en [[student-ai-interaction|AI-interaktion]] faktiskt medger.
 - **[[samr-model|SAMR]]** — från substitution till omdefiniering. Populärt som mognadsberättelse, svagt som mätinstrument.
 - **[[universal-design-for-learning|Universell design för lärande]]**, **[[inclusive-learning|inkluderande lärande]]** och **[[accessibility|tillgänglighet]]** — designramar för vem som får del av undervisningen, och de som oftast åberopas i funktionshinder- och [[equity-in-ai-education|rättvise]]arbete.
@@ -125,6 +125,8 @@ Två närliggande sidor handlar medvetet om något annat. [[philosophy-of-ai-in-
 Ramverk är inte evidens. De är vanligen lånade från kontexter före LLM och lokaliseras av den som tillämpar dem, de kan fungera som varumärkesbyggande, och stadiemodeller inbjuder till kryssruteadoption som rapporterar rörelse genom nivåer snarare än lärande. Påståenden som vilar på ett ramverk bör läsas vid sidan av [[limitations-in-aied-research|fältets genomgående begränsningar]], [[assessment-validity|validiteten]] hos det som mätte utfallet och de kända gränserna för [[self-report-measures|självrapport]].
 
 Mekanism-till-teori-anpassning kan ändå vara avgörande: en tematisk syntes av 55 AI-stödda [[game-based-learning|spelbaserade lärande]]studier fann att effektiviteten avgjordes av om AI-mekanismen förverkligade den pedagogik den skulle tjäna, snarare än av algoritmisk sofistikering ([[ai-game-based-learning-systematic-review-2026|Kaşarcı och Yurt (2026)]]).
+
+En kritisk integrativ genomgång sorterar hur pedagogiska ramverk tar upp AI i fem lägen: tillämpning, kontextuell specifikation, konstruktutvidgning, relationell omkonfigurering och AI-specifik syntes [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas och Kotsis]]. Stödet tunnas ut i takt med att påståendet växer. De två första vilar på demonstrationer och omdefinieringar, utvidgningen på skalutveckling och expertkonsensus, och de två sista på enbart argument.
 
 ## Vanliga missuppfattningar
 

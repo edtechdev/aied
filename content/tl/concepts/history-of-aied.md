@@ -1,7 +1,7 @@
 ---
 title: "Kasaysayan ng AI sa Edukasyon (History of AI in Education)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [ai-education, intelligent-tutoring, constructivist, agency, personalized-learning, generative-ai, learning-theories, adaptive-learning, ai-literacy, creativity, teacher-role, ethics]
 connected_articles: [mishra-control-vs-agency-history-2025, prezenski-human-centered-ai-aided-learning, cognitive-commons-ai-expertise-regeneration, programming-its, lak2026-hint-button-unproductive-use, socrates-students-instructors-llms-lbt-2025, rismanchian-ai-education-four-decades-aixed-2026, wu-fifty-years-ai-reach-computers-education-2026]
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ai_assist:
@@ -59,7 +59,7 @@ Ang pagdating ng [[generative-ai|generative AI]] — isang malawak na pamilyang 
 
 **Isang bagong uri ng kakayahan.** Nagmodelo ng kognisyon at naghatid ng structured na pagtuturo ang mga naunang sistemang AIED (ang tradisyon ni Anderson). Nagsasagawa ang mga LLM ng bukas na henerasyon — gumagawa ng sanaysay, paliwanag, code, at diyalogo — na inilalagay sa harapan ang pagkukusa at pagkamalikhain ng mag-aaral (ang tradisyon ni Papert) sa mga paraang hindi kayang gawin ng naunang ITS. Ito ang dahilan kung bakit muling nag-aalab nang husto ang tensyon sa kontrol-laban-sa-pagkukusa sa kasalukuyang sandali: ang parehong kasangkapan ay maaaring gamitin bilang susunod na henerasyong intelligent tutor (kumokontrol sa outcome) o bilang malikhaing co-writer at katuwang sa pag-iisip (nagpapalakas sa pagkukusa).
 
-**Pagbaligtad ng ekwasyon ng access.** Sa kasaysayan, bihira at mahal ang personalisadong pagtuturo; ginawang halos libre at pandaigdigan ng GenAI ang adaptive na suportang isa-sa-isa — na lubhang nagbaba sa mga hadlang sa accessibility at gastos na humubog sa naunang AIED. Ngunit nagdala rin ito ng mga bagong panganib: [[bias-mitigation|algorithmic bias]], [[hallucination-risk|hallucination]], pagsubaybay, pagkolekta ng datos, at de-skilling ng mga tagapagturo.
+**Pagbaligtad ng ekwasyon ng access.** Sa kasaysayan, bihira at mahal ang personalisadong pagtuturo; ginawang halos libre at pandaigdigan ng GenAI ang adaptive na suportang isa-sa-isa — na lubhang nagbaba sa mga hadlang sa accessibility at gastos na humubog sa naunang AIED. Ngunit nagdala rin ito ng mga bagong panganib: [[bias-mitigation|algorithmic bias]], [[hallucination-risk|hallucination]], pagsubaybay, pagkolekta ng datos, at ang [[deskilling|de-skilling]] ng mga tagapagturo.
 
 **Panibagong alalahanin tungkol sa AI literacy at maling paggamit.** Ginawang apurahan ng panahon ng generative AI ang [[ai-literacy|AI literacy]] at muli nitong binangka ang mga debate sa [[academic-integrity|integridad akademiko]] (deteksyon laban sa diyalogo), habang binubuhay ang matagal nang alalahanin tungkol sa automasyon, standardisasyon, at epistemikong pagdepende. Ito ang mga makabagong pagpapahayag ng orihinal na tensyon ng larangan.
 

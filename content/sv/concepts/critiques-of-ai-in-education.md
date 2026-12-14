@@ -1,7 +1,7 @@
 ---
 title: Kritik av AI i utbildningen
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T23:01:36-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -59,6 +59,8 @@ En andra kluster angriper ordförrådet snarare än maskineriet. Wang och Jin l�
 ## Infrastruktur, transduction och felaktig erkännande
 
 En tredje kluster flyttar uppmärksamheten från verktyget till infrastrukturen runt omkring det. Watson, Morgner och Brezovec behandlar generativ AI som meningsmedierande infrastruktur och namnger dess mekanism *semantisk transduction*: ombildningen av en utbildningsfråga — en prompt, ett uppdrag, en [[rubrics|bedömningsmatris]], en tentamensfråga, en genre eller en policy — till en kommunikativt plausibel form ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner och Brezovec, 2026]]). Eftersom transduction är selektiv kan den inkludera eller exkludera. Tre platser återkommer: tillgångs- och förmågeklyftor, felaktigt erkännande genom mallar för hur ett bra svar eller en bra elev låter, och normativ drift i vad som pedagogik anses betyda. Exkluderingen är ofta en åtsnörning snarare än ett förbud — institutioner höjer förväntningarna på tempo, polering och idiomatiskt flyt samtidigt som de skärper autenticitetsregimer.
+
+Kritiken har ett materiellt mål som listan ovan utelämnar. Tillfrågade om vad som stod på spel i deras lärandeytor namngav 22 unga människor på tre brittiska platser den energi och data som systemen förbrukar, den otillåtna användningen av kreativt arbete i träningen och förlusten av jobb och kreativa framtider. De behandlade alla tre som utbildningskostnader snarare än som [[sustainability|externaliteter]] och bad om "transparens, full förståelse för vad de använder". De räknade också in det arbete verktygen lägger till: tid som går åt till att fastställa var ett resultat kom ifrån och hur man promptar för det man vill ha, ställt mot löftet om effektivitet. Målen är systemens indata, inte bara deras pedagogik ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer m.fl., 2026]]).
 
 ## Vad designrationalen är, med stöd av evidensen
 

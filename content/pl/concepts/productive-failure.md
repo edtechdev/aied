@@ -7,7 +7,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,7 +22,7 @@ connected_concepts: [pedagogical-patterns, constructivist, learning-theories, de
 connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026, error-based-instruction-challenge-ai-stem-2026]
 contributors: [editor]
 created: "2026-12-01T23:59:58-05:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:02:04-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -80,6 +80,8 @@ Głównym wątkiem w [[research-methods-aied|badaniach]] jest napięcie między 
 - **Błędy generowane przez SI jako prowokacje:** [[pedagogy-ai-mistakes|pedagogika błędów SI]] celowo wykorzystuje błędy SI i [[hallucination-risk|halucynacje]] jako narzędzia [[teacher-role|nauczania]], co jest zgodne z myśleniem o produktywnych porażkach przez traktowanie błędnego wyniku jako prowokacji poznawczej.
 
 To czyni produktywne porażki centralną soczewką [[ai-ed-evaluation|oceny SI w edukacji]]: pytanie nie brzmi, czy SI pomaga, ale czy pomaga w sposób, który **zachowuje zmaganie, przez które buduje się trwałe uczenie się**.
+
+**Błąd, którego się uczy, może należeć do modelu, a nie do studenta.** [[error-based-instruction-challenge-ai-stem-2026|Agastine i Badhri Narayanaa (2026)]] dali 480 uczniom w 12 wcześniej przydzielonych klasach fizyki cztery sesje porównujące wyjaśnienia SI: jedna grupa pracowała z trafnymi wyjaśnieniami, druga z wyjaśnieniami zawierającymi zasiane błędy do znalezienia i poprawienia. Warunek krytyki błędów zyskał więcej w kompetencjach w zakresie SI i rozumieniu pojęciowym po korekcie wyjściowej, a na odroczonym teście transferu bez SI, który ukończyło 459 uczniów, zachował przewagę na poziomie klasy około czterech i pół punktu. Uczenie studentów audytu rozumowania maszyny jest wariantem produktywnej porażki, który nie wymaga, by najpierw ponieśli porażkę.
 
 ## Konsekwencje dla nauczycieli i projektowania kształcenia
 

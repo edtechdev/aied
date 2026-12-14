@@ -7,9 +7,9 @@ technology: [generative-ai]
 connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
-updated: "2026-11-29T14:00:44-05:00"
+updated: "2026-12-13T23:11:27-05:00"
 translation_of: "concepts/tpack"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -101,9 +101,13 @@ TPACK je organizačný rámec pre učiteľskú stranu dôkazového základu tejt
 **Mediácia ide väčšinou cez ľahkosť používania.** [[ai-literacy-tpack-preservice-2026|Zhao (2026)]] testoval šesť nepriamych ciest od [[ai-literacy|AI gramotnosti]] a TPACK k hlbokému učeniu u 423 budúcich učiteľov: TPACK cez [[technology-acceptance-model|vnímanú ľahkosť používania]] bol najväčší (0,212) a AI gramotnosť cez užitočnosť najmenší (0,033), takže vedomosti o integrácii pôsobili cez [[usability-research|použiteľnosť]], a nie cez užitočnosť.
 **Komponenty nevážia v prípade AI rovnako.** Medzi 988 budúcimi učiteľmi TCK (β = 0,67) a TPK (β = 0,41) predikovali integrovaný AI-TPACK, kým TK samotné nie (β = −0,10, p = 0,066), a integrovaný TPACK predikoval postoj ku GenAI (β = 0,75) ([[khalil-tpack-preservice-genai-attitudes-2026|Khalil a spol., 2026]]).
 
+**Supresia, nie jednoduchá mediácia.** Medzi 469 čínskymi budúcimi učiteľmi TPACK zvýšil vnímanú ľahkosť používania (β = 0,44), kým jeho podmienená cesta k vnímanej užitočnosti bola negatívna (β = −0,26) oproti pozitívnej bivariačnej korelácii (r = 0,34) ([[guo-tpack-tam-preservice-teachers-genai-2026|Guo a spol. (2026)]]).
+
 **Uplatnenie, nie revízia, pri obmedzených zdrojoch.** Lektori na univerzite v Somalilande opísali používanie formované inštitucionálnou podporou, chýbajúcou politikou a mesačným predplatným \$20, ktoré si platili sami — kontext, ktorý TPACK pojme bez zmeny svojich komponentov ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 - **Sebaúčinnosť nie je kompetencia.** Dizajnová štúdia školenia GenAI gramotnosti pre 29 študentov vzdelávania učiteľov zistila, že jediné školenie zvýšilo sebaúčinnosť v AI kompetencii, ale nie pedagogickú ani hodnotiacu kompetenciu, pričom plány hodín hodnotené rubrikou TPACK dosiahli najnižšie skóre v kreatívnom uplatnení GenAI (M = 1,64) ([[genai-literacy-training-teacher-education-dbr-2026|Le a spol., 2026]]).
+
+- **TPACK pomenúva, čo sa mení, keď sa plánovanie stane asistovaným AI.** Tridsaťštyri budúcich učiteľov prvého stupňa plánovalo tú istú lekciu 5E tradične a potom s generatívnou AI v integrovanom kurze metód matematiky a prírodných vied a Cho (2026) čítal ich reflexie cez TPACK, model akceptácie technológie a teóriu činnosti ([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). Účastníci opisovali posun od odovzdávateľa obsahu k facilitátorovi učenia a trvali na tom, že posúdiť, či je medzipredmetové prepojenie autentické alebo diferencovaný variant vhodný, zostáva na nich — pedagogický a obsahový komponent rozhodujú, čo výstup technológie stojí. Štúdia hlási skúsenosť, a nie kvalitu plánu.
 
 ## Dizajnové dôsledky
 

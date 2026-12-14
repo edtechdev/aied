@@ -12,9 +12,9 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 connected_resources: [meet2learn]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T23:13:40-05:00"
 translation_of: "concepts/interpreting-and-applying-aied-research"
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -115,6 +115,8 @@ Jednoduché preklady, aby ste mohli preletieť štúdiu alebo stránku dodávate
 - **Automatizované skórovanie sa pokladá za vyriešené.** Vysoká zhoda s ľudskými hodnotiteľmi je spoľahlivosť, nie kvalita. V jednej štúdii skórovania sa ľudskí hodnotitelia zhodli s konsenzom viacerých hodnotiteľov približne na r = 0,88, takže automatizované skóre blízko r = 0,85 už bolo na vlastnom meracom strope úlohy ([[know-when-to-trust-ai-scoring-reliability-2026|Kedy dôverovať AI skórovaniu]]).
 - **Zoznam referencií robí ťažkú prácu.** Tridsať referenčných záznamov obsahujúcich overiteľne vyfabulované bibliografické informácie bolo potvrdených v 14 článkoch o [[cs-education|vzdelávaní v informatike]], všetky z rokov 2025 a 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny a spol., 2026]]). Ak tvrdenie stojí na citácii, skontrolujte citáciu.
 - **Nikto nemeral správanie, od ktorého závisí vaša politika.** Naprieč 493 deduplikovanými záznamami a 14 prioritnými štúdiami žiadna štúdia nemerala, či overenie uspelo *a* čo študent potom s ním urobil, posudzované proti nezávislému štandardu kvality výstupu ([[verification-quality-reliance-calibration-genai-2026|kalibrácia overovania a závislosti]]). Politiky kurzov závisia presne od tohto správania.
+
+- **Tvrdenie sa týka toho, kde sedí pozornosť, a nie toho, čo funguje.** Zistenie, že [[language-learning|učenie jazykov]] je najrýchlejšie rastúcou oblasťou AI vo vzdelávaní, pochádza z modelu tém 5 821 abstraktov v jednom indexe, len v angličtine, 2016–2025, roztriedených do desiatich tém. Pýtajte sa na každú z nich a na to, ako boli označenia priradené, pretože veľkosť témy počíta abstrakty, ktoré používajú jej slovník. Tam, kde každý abstrakt ide do témy s najvyššou pravdepodobnosťou, klesajúci podiel môže znamenať preklasifikovanie, a nie menej práce, takže trendová línia opisuje písanie, a nie učenie ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Ak nástroj staviate alebo kupujete
 

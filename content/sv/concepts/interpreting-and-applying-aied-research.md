@@ -12,9 +12,9 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 connected_resources: [meet2learn]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T23:05:34-05:00"
 translation_of: "concepts/interpreting-and-applying-aied-research"
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -115,6 +115,7 @@ Enkla översättningar, så att du kan skumma en studie eller en leverantörssid
 - **Automatisk bedömning behandlas som löst.** Hög överensstämmelse med mänskliga bedömare är reliabilitet, inte kvalitet. I en bedömningsstudie överensstämde mänskliga bedömare med multibedömarnas konsensus vid ungefär r = 0.88, så automatiska poäng nära r = 0.85 låg redan vid uppgiftens eget mättak ([[know-when-to-trust-ai-scoring-reliability-2026|När du kan lita på AI-bedömning]]).
 - **Referenslistan gör tungt arbete.** Trettio referensposter med verifierbart fabricerad bibliografisk information bekräftades i 14 artiklar inom [[cs-education|datavetenskapsutbildning]], alla från 2025 och 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny m.fl., 2026]]). Om ett påstående vilar på en citering, kontrollera citeringen.
 - **Ingen mätte det beteende som din policy bygger på.** Över 493 avdubblade poster och 14 prioriterade studier mätte ingen studie huruvida verifiering lyckades *och* vad eleven sedan gjorde med den, bedömt mot en oberoende standard för utdatakvalitet ([[verification-quality-reliance-calibration-genai-2026|verifiering och beroendekalibrering]]). Kursregler beror på exakt det beteendet.
+- **Påståendet gäller var uppmärksamheten ligger, inte vad som fungerar.** Fyndet att [[language-learning|språklärande]] är det snabbast växande området för AI i utbildningen kommer från en ämnesmodell över 5 821 sammanfattningar i ett enda index, enbart engelska, 2016–2025, sorterade i tio teman. Fråga efter vart och ett av dem och efter hur etiketterna tilldelades, för ett temas storlek räknar sammanfattningar som använder dess vokabulär. När varje sammanfattning går till sitt mest sannolika tema kan en fallande andel betyda omklassificering snarare än mindre arbete, så trendlinjen beskriver skrivande snarare än lärande ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Om du bygger eller köper ett verktyg
 

@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ connected_concepts: [remote-proctoring, learning-analytics, personalized-learnin
 connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026]
 contributors: [editor]
 created: "2026-12-01T23:59:58-05:00"
-updated: "2026-12-10T21:43:39-05:00"
+updated: "2026-12-13T23:03:13-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -58,6 +58,7 @@ Dwustopniowy weryfikator podniósł precyzję do 0.8893 tam, gdzie fałszywe tra
 - **Prywatność bywa odraczana, a nie rozstrzygana.** Dwanaście wywiadów z profesjonalistami edtech i audyt 48 polityk prywatności platform pokazują, że prywatność jest uznawana za ważną, a potem odraczana w cyklu życia produktu, z odpowiedzialnością delegowaną do dostawców chmury, dokumentów polityki i szkół na dalszym etapie łańcucha — wzorzec, który słabe sprzężenie zwrotne dotyczące prywatności utrzymuje niewidocznym, ponieważ cisza wygląda jak dowód bezpieczeństwa ([[edtech-privacy-deferral-2026|Nair i Greenstadt, 2026]]).
 - **Baza dowodowa nadzoru egzaminacyjnego jest cienka w kwestii etyki.** Przegląd 80 badań wykazał, że 35% nie ujawniło swojego zbioru danych, 40% oceniało jeden model, 30% nie dało się odtworzyć, a tylko 25% poruszało kwestie etyczne; fałszywe trafienia — oznaczanie normalnego zachowania — pozostają głównym ryzykiem dla niezawodności ([[automated-online-exam-proctoring-decade-review-2026|Malhotra i Chhabra (2026)]]).
 - **Interfejsy czatu ujawniają samą rozmowę.** Audytując 42 platform czatu z SI, [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos i wsp. (2026)]] stwierdzili, że 21 z nich wysyła tytuły rozmów do zewnętrznych trackerów, a siedem platform edukacyjnych miało średnio około 367 żądań trackerów każda, przy czym pięć ujawniało kontekst.
+- **Ujawnianie kumuluje się między turami.** W syntetycznym benchmarku sześcioturowych rozmów doradczych lokalne zabezpieczenie, które zachowywało to, co ujawniły wcześniejsze tury, obniżyło dokładną rekonstrukcję quasi-identyfikatorów i tożsamości osób trzecich z 0.835 do 0.390, podczas gdy znaczenie zapisu edukacyjnego pozostało odzyskiwalne na poziomie 0.939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang i in., 2026]]).
 
 - **Kompetencja i autorytet zawodzą osobno.** Rama hipotez i teorii dotycząca ochrony danych uczących się wskazuje dwa kontrastujące błędy: nauczycieli, którzy rozpoznają problem prywatności, ale nie mają autorytetu ani zatwierdzonej alternatywy, by działać, oraz instytucje, które zapewniają chronione usługi, podczas gdy nauczyciele ujawniają zbędne informacje albo akceptują nieuzasadnione wnioskowanie ([[kaziya-learner-data-privacy-governance-2026|Kaziya i Lungu (2026)]]). Traktuje ona każdą decyzję o zebraniu, przesłaniu, wywnioskowaniu lub ujawnieniu danych uczącego się jako jednostkę analizy, przy czym wykazana kompetencja i instytucjonalne umożliwienie są mierzone osobno.
 

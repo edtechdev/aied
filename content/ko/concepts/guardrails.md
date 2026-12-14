@@ -1,7 +1,7 @@
 ---
 title: 가드레일
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-12-12T16:21:03-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,7 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 
 - **학생 입력이 조정의 문제이며, 겨우 그 정도입니다.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian 등(2025)]]은 수학 ITS에서 2단계 안전 필터 안에 구조화된 채팅을 배치했고, 현장 배포된 학생 메시지 54,384건 가운데 0.31%만이 OpenAI 조정 API에서 0.1 이상 점수를 받았으며, 유일한 고위험 표시는 오탐이었습니다. 범주별 임계값은 정책이 되기 전에 레드팀으로 보정되었습니다 — 17명의 교육자와 설계자가 57건의 적대적 대화를 수행했습니다.
 
+- **안전장치가 어디에서 작동하는지가 무엇을 보호할 수 있는지를 결정합니다.** 경고는 알려 주고 시스템 프롬프트 지시는 응답을 형성하지만, 전송 전의 변환만이 제공자가 받는 것을 바꿉니다. 지시만 있는 조건은 정확한 전송을 1.000으로 남긴 반면, 국소적이고 상태를 지닌 규칙은 정확한 재구성을 0.835에서 0.390으로 낮추었습니다([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 - **검증 가능한 지시만.** [[reflection-agent-fidelity-career-2026|Nepal 등(2026)]]은 GPT-4o 성찰 에이전트를 그 자신의 시스템 프롬프트에 맞추어 감사하고, 충실도가 점검 가능성을 따라 감을 발견했습니다. 기계적 규칙(응답 길이 상한)은 지켜진 반면, 행동 규칙("아첨하지 말라", "부드럽게 이의를 제기하라")은 발화의 절반가량에서 깨졌고 산출물에 흔적이 없었으며, 행동 위반은 더 나쁜 참가자 결과와 동시에 나타났습니다. 설계 함의는 행동을 검증 가능한 용어로 규정하고 대화록을 정례적으로 감사하라는 것입니다. 점검할 수 없는 가드레일은 신뢰할 수 없기 때문입니다.
 - **교육자가 감사할 수 없는 모형 둘레의 신뢰성 층위.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten와 Bardyn(2026)]]은 LLM을 외부 검증, 표적화된 수리, 안전한 대체로 둘러싸고, 발달 및 교수법 프레임워크의 조종을 받으며 모형 비의존적이고 프라이버시를 보존하게 합니다. 12–16세가 LLM 기반 사회 로봇과 공동 창작 과제를 수행한 교실 파일럿에서, 조종된 프로토타입은 프롬프트만 있는 기준보다 더 많은 활동, [[student-engagement|참여]], 주제 내 참여를 끌어냈습니다. 아키텍처적 요점은 안전이 시스템 *둘레에* 부착될 수 있어 내부 접근을 요구하지 않는다는 것이며, 이것이 층위화된 가드레일을 [[k-12|K-12]] 환경에 배포 가능하게 만드는 것입니다.
 

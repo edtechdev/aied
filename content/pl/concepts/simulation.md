@@ -6,7 +6,7 @@ pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -17,7 +17,7 @@ connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, rein
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027, falling-carrington-ai-mirror-physiotherapy-2026]
 contributors: [editor]
 created: "2026-12-02T01:26:41-05:00"
-updated: "2026-12-12T19:12:26-05:00"
+updated: "2026-12-13T23:00:50-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -87,6 +87,8 @@ Uczenie się oparte na symulacji obejmuje obecnie syntetycznych pacjentów, uczn
 Trzy rzeczy nazywa się w tej literaturze symulacją, a uczą one różnych umiejętności. **Laboratorium wirtualne** symuluje aparaturę, więc każdy odczyt jest obliczany, a każda awaria zaprojektowana; jest modelem eksperymentu. **Laboratorium zdalne** niczego nie symuluje, ponieważ sprzęt i pomiar są rzeczywiste, a brakuje tylko sali. **Cyfrowy bliźniak** utrzymuje przy sobie działający odpowiednik obliczeniowy systemu fizycznego, więc uczeń może porównać to, co przewidział model, z tym, co zrobiło stanowisko.
 
 Rozróżnienie to ma znaczenie dla tego, co badanie może twierdzić. Porównanie, które nazywa laboratorium wirtualne „symulacją”, a laboratorium zdalne „praktyką ręczną”, testuje dwie różne rzeczy naraz, a opublikowane badania robią to rutynowo. [[virtual-labs|Laboratoria wirtualne i zdalne]] omawiają te układy i dowody na ich temat; symulacja dotyczy modelu zastępującego świat.
+
+**Wierność dzieli się na treść i proces, a proces jest tą częścią, którą agent zwykle zawodzi.** Tekstowy agent-pacjent zbudowany dla studentów fizjoterapii miał wiarygodne historie, objawy i emocje, ale pozostawał kooperatywny i przewidywalny ([[falling-carrington-ai-mirror-physiotherapy-2026|Falling i Carrington (2026)]]). Studenci uczyli się zadawać pytania jaśniejsze, bardziej jednoznaczne i linearne, bo na takie system odpowiadał, więc rozmowa zapadała się w zbieranie informacji. Trudność leżała w interakcji, a nie w pacjencie: ten sam agent jedni studenci nazywali trudnym do rozmowy, inni wciągającym. Ich agent zakorzeniony w maoryskich modelach zdrowia ujawnił kolejną lukę, ponieważ studenci i doświadczeni klinicyści wydobywali kontekst o pracy, whānau i mieszkaniu, a potem zostawiali go obok obrazu biomedycznego, zamiast pozwolić mu przekształcić kolejne pytanie.
 
 ## Czego nie można delegować
 

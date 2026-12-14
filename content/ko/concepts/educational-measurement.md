@@ -1,7 +1,7 @@
 ---
 title: 교육 측정
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-10T20:36:23-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -67,6 +67,7 @@ connected_articles: [acceptance-ai-english-tools-2026, age-tiered-ai-literacy-gu
 AI 리터러시는 이 지식 기반에서 가장 풍부한 검사 도구 보유량을 지닌 구인입니다. 크게 두 계열이 존재합니다. **수행 기반 검사**(객관적이며 자기보고 편향에 덜 취약)와 **자기보고 척도**(주관적이며 인식된 역량을 포착)입니다. 그 두 번째 계열의 절충점은 [[self-report-measures|자기보고식 측정]]의 주제입니다. 자기보고는 태도와 인식을 싸게 다다를 수 있지만, 역량이나 행동에 관한 주장을 담을 수는 없으며, 이 지식 기반은 평행한 자기보고와 수행 측정을 비교할 때 40%의 과대평가 격차를 기록합니다.
 
 - **수행 기반(객관적) 측정.** 대표작은 [[jin-glat-genai-literacy-assessment|GLAT(Generative AI Literacy Assessment Test)]]로, 네 차원(알고 이해하기, 사용하고 적용하기, 평가하고 만들기, [[ethics|윤리]])에 걸친 25개 개념 설계도를 기반으로 한 20문항 객관식 검사 도구이며, 355명의 학생을 대상으로 CTT + 2PL IRT로 타당화되었습니다(RMSEA = 0.03, CFI = 0.97, α = 0.80, ω = 0.81). 결정적으로, GLAT 점수는 자기보고가 그렇지 못한 곳에서 AI 지원 과제 수행을 예측했습니다. 이것은 AI 리터러시에 대해 **수행 기반 측정이 자기보고를 능가한다**는 증거입니다. [[ai-literacy-assessment-misalignment|Zhang (2026)]]의 관련 연구는 자기보고된 AI 리터러시와 수행 기반 AI 리터러시 사이의 격차를 정량화하며(교사가 약 40% 과대평가), [[tracing-genai-literacy-interaction-patterns|Chen and Jia (2026)]]는 보고된 사용에 의존하지 않고 실제 학생-AI 상호작용 양상을 추적합니다.
+- **집단 정밀도는 개별 분류 없이도 가능합니다.** GenAIT의 18개 문항은 에스토니아 고등학생 7,432명에게 3모수 IRT 모형을 적합시켰지만, 조건부 신뢰도는 5백분위에서 .55로 떨어졌습니다. 그 점수는 또한 보고된 LLM 사용과 음으로 상관했는데, 일반 사용에서 −.16, 학교 사용에서 −.19였습니다([[puppart-genait-ai-literacy-test-high-school-2026|Puppart, Laak & Aru, 2026]]).
 - **교사가 아는 것만이 아니라 하는 것을 측정하기.** 486명의 교사를 대상으로 한 타당화는 교사의 생성형 AI 교육적 사용에 대한 6차원 검사 도구 — 관리, 자료 제작, 평가, 역량 강화, 다양성, 동기 — 를 만들어 냈으며, 사용이 다차원적임을 확인했습니다. 다만 자기보고는 교실 실제 수행에 관한 주장을 담을 수는 없습니다([[questionnaire-teachers-genai-uses-validation-2026|Pérez-Montesdeoca 등(2026)]]).
 - **자기보고 척도.** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]은 세 영역(AI 개념; 응용과 기술 기술; AI 디지털 시민성)과 네 개의 비계화된 수준에 걸쳐 AI 리터러시를 실행 가능하게 하며, [[ai-literacy-heptagon-2026|AI Literacy Heptagon]]은 일곱 차원(기술, 응용, [[critical-thinking|비판적 사고]], 윤리, 사회적 영향, 통합, 법적/[[regulation|규제]])과 네 개의 Bloom 정렬 숙련 수준으로 구조화합니다. [[genai-skill-bypass-literacy|Oliveira et al. (2026)]]는 학생 대 교직원의 상이한 AI 리터러시 경로를 지도화하고, [[panciroli-ai-literacy-episodes-situated-learning|Panciroli (2023)]]은 리터러시 평가를 [[situated-learning|상황 학습]] 장면에 기반을 둡니다. 어린 학습자를 위한 검사 도구 개발도 진전되고 있습니다. [[ai-literacy-self-assessment-questionnaire-primary-2025|Thianwan과 Srikoon(2025)]]의 AI 리터러시 [[self-assessment|자기평가]] 질문지(AIL-SAQ)는 4~6학년 학생을 위한 15문항 자기보고 척도로, AI에 대해 배우기, AI가 어떻게 작동하는지 배우기, AI와 함께 살아가기 위해 배우기를 중심으로 구성되었으며, 335명의 학생에게 탐색적 요인분석으로, 추가 579명에게 확인적 요인분석으로 타당화되었고, 전체 Cronbach's alpha는 .934입니다.
 - **[[discipline-specific-aied|영역 특화]] AI 리터러시.** [[teacher-education-ai-literacy-sdt-2026|Chiu (2026)]]는 [[self-determination-theory|자기결정이론]] 프레임워크 안에서 [[teacher-role|교사]] AI 리터러시 측정을 개발하며(교사 382명, 요인 타당화), [[conceptualizing-preservice-teachers-ai-readiness-2026|Reyes-Rojas (2026)]]는 지능형-[[tpack|기술적 교수 내용 지식]]을 통해 예비 [[teacher-ai-competency|교사 AI 준비도]]를 측정하며, [[ai-literacy-career-adaptability-business-2026|Testa (2026)]]는 [[business-education|경영 교육]]에서 학생의 AI 준비도와 [[career-development-and-readiness|경력 적응성]]을 평가하며, [[llm-critical-thinking-teamwork-review|Martínez-Peláez (2025)]]는 LLM 지원 비판적 사고와 팀워크 결과를 위한 검사 도구를 검토합니다. 교육자 측정으로 확장하여, 교사 AI 리터러시 척도(TAILS)는 ED-AI 프레임워크의 여섯 차원을 실행 가능하게 하여, 특히 [[teacher-education|언어 교사 교육]] 안에서 AI 리터러시를 측정하며(요인분석으로 타당화), 학생이나 일반 사용자를 대상으로 하는 평가의 공백을 메웁니다.

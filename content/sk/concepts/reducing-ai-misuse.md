@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: "concepts/reducing-ai-misuse"
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T22:58:27-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 Koncept stojí na dôkaze, že zneužívanie AI aktívne škodí trvalému učeniu - medzera medzi výkonom a učením dokumentovaná v [[ai-misuse-learning-harm|zneužívaní AI a škode na učení]] - aj keď nafukuje okamžitý výkon. Intervencie preto cielia na mechanizmy tejto škody: kopírovanie odpovedí, [[cognitive-offloading|kognitívne odľahčenie]], eróziu motivácie a vytláčanie učenia. Nie sú vzájomne vylučujúce; robustný prístup kombinuje štrukturálnu podlahu s budovaním vzdelávacej kapacity.
 
-Mechanizmus, ktorým sa zneužívanie formuje, má teraz za sebou meranú reťaz. [[guo-overreliance-genai-feedback-2026|Guo a Dong (2026)]] skúmali 600 bakalárov a zistili, že vnímaná kognitívna záťaž predikuje kognitívne odľahčenie s β = 0,844 v skupine s nízkym monitorovaním a β = 0,840 v skupine s vysokým. Odľahčenie potom predikovalo nadmernú závislosť od spätnej väzby AI s β = 0,396, resp. 0,506, s nepriamymi efektmi 0,335 [0,069, 0,611] a 0,426 [0,149, 0,648]. Záťaž predikovala nadmernú závislosť aj priamo (β = 0,560 a 0,419), takže odľahčenie je čiastočný mediátor a antecedent, na ktorý môže zaútočiť štrukturálna páka, je samotná záťaž.
+Mechanizmus, ktorým sa zneužívanie formuje, má teraz za sebou meranú reťaz. [[guo-overreliance-genai-feedback-2026|Guo a Dong (2026)]] skúmali 600 [[undergraduate-education|bakalárov]] a zistili, že vnímaná kognitívna záťaž predikuje kognitívne odľahčenie s β = 0,844 v skupine s nízkym monitorovaním a β = 0,840 v skupine s vysokým. Odľahčenie potom predikovalo nadmernú závislosť od spätnej väzby AI s β = 0,396, resp. 0,506, s nepriamymi efektmi 0,335 [0,069, 0,611] a 0,426 [0,149, 0,648]. Záťaž predikovala nadmernú závislosť aj priamo (β = 0,560 a 0,419), takže odľahčenie je čiastočný mediátor a antecedent, na ktorý môže zaútočiť štrukturálna páka, je samotná záťaž.
 
 ## Prečo záležia štrukturálne páky najviac
 

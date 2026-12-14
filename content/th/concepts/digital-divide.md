@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026, offline-llm-math-tutors-low-resource-2026]
 translation_of: concepts/digital-divide
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:02:16-05:00"
-updated: "2026-12-10T23:34:20-05:00"
+updated: "2026-12-13T22:56:00-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -90,6 +90,8 @@ AI เพิ่มชั้นใหม่ให้กับนัยด้า�
 ## ความเชื่อมโยงกับแนวคิดที่เกี่ยวข้อง
 
 ช่องว่างดิจิทัลเป็นข้อกังวลหลักของงานวิจัยด้าน[[equity-in-ai-education|ความเป็นธรรม]] ผูกพันใกล้ชิดกับ[[ai-literacy|การรู้เท่าทัน AI]] (ซึ่งถูกวางตำแหน่งเป็นกลไกศูนย์กลางในการจัดการอุปสรรคเชิงโครงสร้าง) และกับ[[ethics|จริยธรรม]]และ[[bias-mitigation|การบรรเทาอคติ]] (เนื่องจากอคติเชิงขั้นตอนวิธีกระทบกลุ่มชายขอบอย่างไม่สมสัดส่วน) มันเชื่อมโยงกับ[[ai-education|การศึกษา AI]]และ[[higher-ed|อุดมศึกษา]]ในฐานะบริบทที่ช่องว่างการเข้าถึงและขีดความสามารถปรากฏ และเกี่ยวข้องกับ[[student-experience|ประสบการณ์ของผู้เรียน]]ในแง่ที่มันกำหนดว่าใครมีส่วนร่วมอย่างมีความหมายในการเรียนรู้ที่ถูกหล่อหลอมด้วย AI ได้ การศึกษาในโรงเรียนชนบทและพื้นที่ห่างไกลเป็นบริบทหนึ่งที่ช่องว่างเหล่านี้ทับซ้อนกัน ดู[[rural-education|การศึกษาในชนบท]]
+
+**แบบจำลองแบบออฟไลน์เป็นทางเลือกเชิงเทคนิคที่ทำได้แล้ว ไม่ใช่เพียงความมุ่งหวังเชิงนโยบาย** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]] ประเมินแบบจำลองเปิดแปดตัวตั้งแต่ 1.1 ถึง 7 พันล้านพารามิเตอร์ที่บีบอัดเป็นความแม่นยำ 4 บิต ในฐานะติวเตอร์คณิตศาสตร์แบบออฟไลน์บน MathDial-Bridge โดยมีการค้นคืนตัวอย่างที่แก้แล้วเป็นการเสริม แบบจำลองที่ควอนไทซ์ทำงานได้โดยไม่มีการเชื่อมต่อเครือข่าย และชั้นการค้นคืนเปลี่ยนพฤติกรรมการติวของมัน ถึงกระนั้นการประเมินทำบนบทสนทนาติวเตอร์จำลอง ไม่ใช่นักเรียน ความต่างนี้สำคัญต่อข้ออ้างด้านความเป็นธรรม: อุปสรรคด้านฮาร์ดแวร์พิสูจน์ได้ว่าข้ามพ้นได้ ขณะที่ประโยชน์การเรียนรู้สำหรับนักเรียนที่ไม่มีการเชื่อมต่อยังไม่ได้ถูกวัด
 
 ## นัยสำหรับการปฏิบัติ
 

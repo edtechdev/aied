@@ -1,7 +1,7 @@
 ---
 title: "AI가 생성한 퀴즈와 시험 문항이 실제로 좋은지 어떻게 확인할까요?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-29T16:05:32-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
@@ -65,6 +65,8 @@ ai_assist:
 마지막으로 그 문항이 누구를 배제하는지 물으십시오. 읽기 부담, 문화적 맥락, 시각 자료, 형식은 성취기준과 무관한 요구를 부과할 수 있습니다. 다국어 학습자나 장애가 있는 학생에게 빠른 읽기에 보상을 주는 문항은 여러분이 의도하지 않은 것을 재고 있으며, [[differential-effects-across-learner-groups|하위 집단 수행]]이 바로 그것이 드러나는 곳입니다.
 
 두 번째 모델이 문제를 찾아내는 데 도움이 될 수 있지만, 두 모델의 일치는 정확성에 대한 독립적 검증이 아닙니다. 그들은 훈련 데이터와 실패 방식을 공유합니다. 문항을 직접 풀고, 점수에 들어갈 문항은 자격 있는 사람이 살펴보게 하십시오.
+
+여섯 차원에서 문항별로 판단해도 그 집합이 전체로서 하는 일은 여전히 놓칩니다. 배치 전체의 과제 유형을 세어 보십시오. 각 문항에 답하는 것이 학생에게 무엇을 하라고 요구하는지 세고, 그 구성비를 같은 목표에 대한 인간 작성 단원과 비교하십시오. 교육과정 문제 1,477개에 대해, 여섯 모형은 계산 문항이 전체의 약 81%인 집합을 만들었고 인간 집합에서는 49%였으며, 계산과 구성이 합쳐 대략 96%를 차지했고 분석과 연결은 각각 1% 미만으로 떨어졌습니다([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). 모형에 다양성을 요청한다고 그 구성비가 고쳐지지는 않습니다. 두 가지 다양성 프롬프팅 방법은 계산을 64%로 낮추었지만 여전히 인간 비율보다 훨씬 높았고, 드문 유형은 있던 자리에 그대로 두었습니다. 생성된 문항 은행은 정확하고, 정답 키가 잘 갖추어지고, 정합적이면서도 한 단원의 해석적 작업 대부분을 조용히 지워 버렸을 수 있습니다.
 
 ## 난이도 표시가 결정하게 두지 마십시오
 

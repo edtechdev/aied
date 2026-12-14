@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: 프라이버시
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T21:24:00-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -77,6 +77,7 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 
 - **채팅 인터페이스는 대화 자체를 흘립니다.** 42개 AI 채팅 플랫폼을 감사한 [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos 외(2026)]]는 21개가 대화 제목을 제3자 추적기로 보내고 있음을 발견했고, 일곱 개 교육 플랫폼은 각각 평균 약 367건의 추적기 요청을 보냈으며 다섯 개는 맥락을 흘렸습니다.
 
+- **공개는 차례를 거치며 누적됩니다.** 6차례 상담 대화의 합성 벤치마크에서, 앞선 차례가 드러낸 것을 보존한 국소 안전장치는 준식별자와 제3자 신원의 정확한 재구성을 0.835에서 0.390으로 낮추면서도 교육 기록의 의미는 0.939로 복구 가능하게 유지했습니다([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 - **역량과 권한은 따로 실패합니다.** 학습자 데이터 보호를 위한 가설-이론 틀은 두 가지 대조적인 실패를 지명합니다. 프라이버시 문제를 알아보지만 그에 대해 행동할 권한이나 승인된 대안이 없는 교사, 그리고 보호된 서비스를 제공하면서도 교사가 불필요한 정보를 공개하거나 근거 없는 추론을 받아들이는 기관입니다([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). 이 틀은 학습자 데이터를 수집, 전송, 추론, 공개하는 각 결정을 분석 단위로 다루며, 입증된 역량과 기관적 가능화를 따로 측정합니다.
 
 **교수진은 학생을 지켜보는 바로 그 시스템으로 감시받습니다.** 2026년 AAUP 설문은 AI가 DEI나 젠더 같은 용어를 찾아 강의계획서를 스캔한 사례, 외부 업체가 사용하는 대학 이메일 계정, 필수 플랫폼 안에 끌 수 있는 스위치 없이 들어간 챗봇 기능에 관한 진술을 수집했습니다([[aaup-state-of-ai-in-higher-education-2026|AAUP, 2026]]). 이 가운데 동의를 받았다고 서술된 것은 없었고, 응답자들은 어떤 보호 장치가 적용되는지 알 수 없다고 말했습니다. 이것은 원격 감독과 구분할 가치가 있습니다. 시스템이 시험을 치르는 학생을 지켜보는 것이 아니라, 기관이 통제하고 공급업체가 읽을 수 있는 인프라를 통해 가르치도록 고용된 사람을 지켜보고 있습니다.

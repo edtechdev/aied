@@ -1,7 +1,7 @@
 ---
 title: "Lärmiljöer som system"
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T23:01:02-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Hållningen är en bricolage, och det är värt att vara explicit med vilken tra
 
 **Aktör-nätverksteori.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] behandlar icke-mänskliga artefakter som konstitutiva nätverksdeltagare snarare än som verktyg som används av människor, och modellerar kreativitet som en emergent effekt av sociotekniska nätverk — ett triadiskt samspel av stabilisering, destabilisering och omlabilisering som spåras genom problematisering, intressement, enrollering och mobilisering. Dess bidrag här är insisterandet på att en AI-agent är en aktör i nätverket, inte ett instrument för en, och att dess effekter framträder genom nätverkets omlabilisering snarare än genom dess funktioner.
 
+En lärandeyta är producerad, inte given, och dess produktion skär tvärs över nivåerna. Med Lefebvres triad som läsning av 16 sessioner med 22 unga människor placerar Dyer och kollegor en modells träningsdefaults och dess antaganden om funktionsnedsättning i det föreställda rummet, en elevs önskan att se sig själv på bilden i det levda rummet och hans klick på "återskapa" i den rumsliga praktiken. Uteslutning uppstår i kollisionen mellan de tre, så ingenting på kurs- eller institutionsnivå förändras förrän ett specialbyggt bildverktyg raderar barnet som bad om sig själv och sin vän. Representativa defaults är en egenskap hos miljön, prövbar i [[learning-design|lärandedesign]] snarare än enbart genom [[bias-mitigation|biasgranskning]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer m.fl., 2026]]).
+
 **Konnektivism.** Konnektivismen är den tradition som mest direkt ger tillstånd att behandla en lärmiljö som ett nätverk av noder och länkar snarare än som en behållare för enskilda medvetanden.
 
 ## Hållningen i forskning
@@ -100,7 +102,7 @@ Användningen på designnivå är att planera för konsekvenser på andra nivåe
 
 [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner och Brezovec (2026)]] hävdar att generativ AI betyder mindre genom isolerade outputs än som **meningsmedierande infrastruktur**: genom semantisk transduktion omformar den prompts, [[rubrics|bedömningsmatriser]], feedback och disciplinära genrer till kommunikativt plausibla former, och ändrar vem som kan erkännas som legitim deltagare. Det är ett systemsanspående om miljön snarare än om verktyget, och det kopplar hållningen till [[equity-in-ai-education|rättvisa]] — inklusion och exkludering blir selektiva kommunikativa processer snarare än egenskaper hos individuell förmåga.
 
-## Kopplingar till närbesläktade begrepp
+## Gränser mot närliggande begrepp
 
 [[ai-education|AI]] är paraplybegreppet, och denna hållning är en av dess analytiska linser. Hållningen ligger närmast [[learning-design|lärandedesign]] och [[curriculum-design|kurrikulumdesign]] på kursnivån, och [[research-methods-aied|forskningsmetoder]] och [[ai-ed-evaluation|utvärdering]], som avgör vilken nivå en studie mäter. [[governance|Styrning]], [[educational-policy-ai|policy]] och [[institutional-ai-infrastructure|institutionell infrastruktur]] äger institutionsnivån; [[change-management|förändringsledning]] är praktiken att förflytta en institution från ett stabilt tillstånd till ett annat.
 
@@ -115,6 +117,7 @@ Två gränser är värda att ange öppet. [[computational-thinking|Komputationel
 - **Lärarutvecklare.** Leta efter enkelriktade loopar: en instrumentpanel som rapporterar utan att möjliggöra handling lämnar lärarens omdöme där det var.
 - **Administratörer.** Planera arbetsbelastning, stöd och upphandling tillsammans med piloten, eftersom det är där en lyckad förändring på kursnivå oftast stannar.
 - **Forskare.** Ange nivån du mäter och nivån du hävdar separat och namnge sedan mekanismen genom vilken en effekt korsade mellan dem.
+
 ## Vanliga missuppfattningar
 
 - **Det är en lärandeteori.** Det är den inte. Den gör inget anspråk om vad som sker inne i en elev, och den konkurrerar inte med [[learning-theories|lärandeteori]]. Det är en hållning om enheten för analys och intervention, och den är förenlig med flera beskrivningar av lärande samtidigt.

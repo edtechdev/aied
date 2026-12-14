@@ -11,7 +11,7 @@ connected_concepts: [cognitive-offloading, cognitive-surrender, worked-examples,
 connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027]
 contributors: [editor]
 translation_of: concepts/cognitive-load-theory
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 created: "2026-12-12T19:14:59-05:00"
-updated: "2026-12-12T19:14:59-05:00"
+updated: "2026-12-13T22:59:27-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -99,6 +99,8 @@ Reguła projektowa, która z tego wynika, jest wąska i sprawdzalna. Usuń obci�
 **Jednostka analizy.** [[distributed-cognition|Poznanie rozproszone]] i [[sidorkin-extended-executive-cognition-2025|rozszerzone poznanie wykonawcze Sidorkina (2025)]] przekonują, że w pracy bogatej w narzędzia obciążenie jest trzymane wspólnie przez osobę i system. Teoria obciążenia poznawczego modeluje jedną pamięć roboczą; uczący się plus agent to nie jedna pamięć robocza, a teoria nie ma ustalonego ujęcia tej pary.
 
 **Czas.** [[critical-thinking-paradox-genai-learning-2026|Lin i Al-Hada (2026)]] nazywają *długiem poznawczym* możliwe kumulatywne obniżenie wyników bez pomocy, które przeżywa epizod wspomagany. Jednorazowe miary obciążenia tego nie widzą, i to jest główny powód, by komfortową sesję traktować jako słaby dowód uczenia się.
+
+**Badanie randomizowane odnajduje spadek obciążenia, gdy pomoc jest opcjonalna i zakotwiczona w zadanym tekście.** [[cognitive-load-genai-reading-rct-2027|Veng i Rutherford (2026)]] dali 92 uczącym się angielskiego opcjonalny dostęp do czatbota podczas czytania tekstów ze statystyki, wobec aktywnej grupy kontrolnej, która odpowiadała na te same wyskakujące ankiety obciążenia, i grupy kontynuującej zwykłą naukę. Rozumienie wzrosło ponad obie, a istotny efekt pośredni niosło wyłącznie obciążenie zewnętrzne: obciążenie zewnętrzne spadło, obciążenie istotne wzrosło, a obciążenie wewnętrzne się nie zmieniło. Różnicą jest projekt: dostęp był opcjonalny i zakotwiczony w zadanym tekście, więc pomoc docierała tam, gdzie czytanie się zatrzymywało, zamiast zastępować samo czytanie.
 
 ## Implikacje dla praktyki
 

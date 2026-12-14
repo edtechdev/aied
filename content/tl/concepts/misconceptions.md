@@ -1,7 +1,7 @@
 ---
 title: "Mga Maling Kuru-kuro Tungkol sa AI (Misconceptions about AI)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "concepts/misconceptions"
-source_updated: "2026-11-30T07:52:09-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -45,7 +45,7 @@ Mahalaga ang mga maling kuru-kuro tungkol sa AI dahil ang mga ito ang kognitibon
 
 ## Ano ang mga maling kuru-kuro tungkol sa AI
 
-Ang maling kuru-kuro dito ay hindi lamang kamangmangan sa kung paano gumagana ang isang modelo — ito ay isang aktibong pinanghahawakang paniniwala, kadalasan ay nagpapatibay sa sarili, na lumilikha ng sistematikong mga pagkakamali sa paraan ng pakikipag-ugnayan ng mga mag-aaral sa AI. Ang mga ito ay tuwirang kahalintulad ng mga maling kuru-kuro sa larangan na pinag-aaralan sa [[learning-sciences|agham ng pagkatuto]]: matatag, kapani-paniwala, at lumalaban sa pagwawasto hanggang sa harapin. Ang pagwawasto sa mga ito ay pangunahing layunin ng edukasyong [[ai-literacy|AI literacy]] at [[trust-calibration|pagkakalibrate ng tiwala]].
+Ang maling kuru-kuro dito ay hindi lamang kamangmangan sa kung paano gumagana ang isang modelo — ito ay isang aktibong pinanghahawakang paniniwala, kadalasan ay nagpapatibay sa sarili, na lumilikha ng sistematikong mga pagkakamali sa paraan ng pakikipag-ugnayan ng mga mag-aaral sa AI. Ang mga ito ay tuwirang kahalintulad ng mga maling kuru-kuro sa larangan na pinag-aaralan sa [[learning-sciences|agham ng pagkatuto]]: matatag, kapani-paniwala, at lumalaban sa pagwawasto hanggang sa harapin. Ang pagwawasto sa mga ito ay pangunahing layunin ng edukasyong [[ai-literacy|AI literacy]] at [[trust-calibration|pagkakalibrate ng tiwala]]. Sa mga silid-aralan ng computing, kumukuha ito ng kongkretong anyo: sa 145 mag-aaral sa CS, 56.6% ang may maling paniniwala tungkol sa dahilan ng pagkabigo ng code completion, at 29 ang naniniwalang kinukuha ng kasangkapan ang naka-store na code ng ibang gumagamit ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Mga karaniwang maling kuru-kuro sa kontekstong akademiko
 
@@ -61,6 +61,8 @@ Ang maling kuru-kuro dito ay hindi lamang kamangmangan sa kung paano gumagana an
 - **Ang ilusyon ng pagiging magiliw at kaligtasan (mga bata)** — ang paniniwalang ang isang AI na mukhang magiliw ay likas na ligtas at mas mababa ang posibilidad na mag-espiya. Sinuri ng [[children-ai-safety-misconceptions-2026|Leisten at mga kasamahan (2026)]] ang 71 batang may edad 10–16 (*M*edad = 12.90) at nagsagawa ng anim na focus group (n = 36) sa paligid ng [[open-source|open source]] na sosyal na robot na Blossom, at natuklasan na ang saligang kaalaman tungkol sa AI ay tumataas nang maaasahan sa edad (*M* = 4.41 sa 6; β = 0.17) samantalang ang mga saloobin sa kaligtasan ay nanatiling ambivalent (kahalagahan *M* = 2.51, kasalukuyang kaligtasan *M* = 2.77 sa isang 1–4 na iskala), na nakuhanan sa paniniwala ng isang 12–13 taong gulang na "marahil kung mabubuting kaibigan sila, hindi siya masyadong nag-eespiya" — kasama ang paniniwalang ang kaalaman ng AI ay maaaring burahin sa isang pindot ng buton, na ang pag-hack ay humahantong sa pagkakidnap, at na "ang wifi ay nagliliwanag nang pumasok sa utak."
 
 Ang abuhing sona ng integridad ay may istruktura, hindi lamang dalawang sukdulan. Ang mga panayam sa 20 mag-aaral, kasama ang kanilang mga chat log at dokumento ng kurso, ay nakakita ng limang hiwalay na lugar kung saan namamalagi ang patakaran sa AI, mula sa intensyon ng guro hanggang sa pormal na patakaran at sa sariling patakaran ng mag-aaral hanggang sa aktuwal na praktika, kasama ang 23 natatanging pagbibigay-katwiran sa anim na klase ([[student-rationalization-ai-writing|Kim at mga kasamahan, 2026]]). Ang mga pagbibigay-katwiran ay ad hoc at post hoc, na binubuo upang ipaliwanag ang paggamit na nangyari na sa halip na gabayan ito. Ang mahigpit na pagbabawal ay hindi naging hadlang sa paggamit kundi lalo pang nagpalakas ng moral na salungatan sa mga mag-aaral na gustong sumunod, na naglalagay sa pinagmumulan ng pagwawasto sa lugar ng patakaran kaysa sa pahayag ng tuntunin.
+
+Maaaring labis at kulang na tasahin ng isang mag-aaral ang parehong makina nang sabay. Sa mga focus group sa sampung mag-aaral sa Australia na edad 11 hanggang 13, naitala nina [[mills-genai-misconceptions-middle-school-2026|Mills at Morrison]] ang generative AI na inilarawan bilang isang all-knowing vault at bilang web search na nagbabalik ng pinakaaasahang pinagmulan. Hawak din ng parehong mga mag-aaral ang kabaligtaran: kasing-talino lamang ng gumagamit nito ang kasangkapan, at halos wala sa kanila ang tumukoy ng fabrication nang direktang tanungin tungkol sa mga limitasyon. Karamihan sa mga imbentaryo ng maling kuru-kuro ay hango sa mas mataas na edukasyon. Nagdaragdag ang bersyon sa middle school ng retrieval na modelo ng makina, kung saan walang makakapitan ang isang babala tungkol sa hallucination.
 
 ## Mga mito tungkol sa AI sa antas institusyonal at pampubliko
 

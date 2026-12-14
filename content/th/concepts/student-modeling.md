@@ -7,7 +7,7 @@ confidence: high
 connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026, martinez-martinez-valuable-resources-feature-selection-2026, sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026]
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -16,7 +16,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:25:08-05:00"
-updated: "2026-12-12T21:11:08-05:00"
+updated: "2026-12-13T22:56:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -99,6 +99,8 @@ updated: "2026-12-12T21:11:08-05:00"
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi และ Robb (2026)]] แสดงความล้มเหลวเดียวกันจากฝั่งของตัวจำแนก: การอนุมานมิติรูปแบบการเรียนรู้จากบทสนทนา[[problem-solving|การแก้ปัญหา]]ของ[[undergraduate-education|นักศึกษาระดับปริญญาตรี]] 153 คนดูปานกลางในแง่ความแม่นยำ จนกระทั่งค่าการเรียกคืนรายชั้นเผยให้เห็นการพยากรณ์ด้วยป้ายที่เด่นที่สุด โดยผู้เรียนแบบ Intuitive และ Global ถูกระบุต่ำกว่าจริงอย่างเป็นระบบ และตัวอย่างแบบ few-shot บางครั้งขยายอคติของชั้นส่วนใหญ่ให้แรงขึ้น
 
 **การอัปเดตสามารถแก้ไขผู้เรียนโดยไม่มีข้อมูลใหม่เกี่ยวกับเขาเลย** เมื่อนักเรียน แบบฝึกหัด และแนวคิดใช้กราฟส่งข้อความเดียวกัน การลงทะเบียนนักเรียนคนใหม่ในการรีเฟรชครั้งถัดไปก่อกวน embedding ของเพื่อนบ้านที่อยู่ห่างออกไปหลายฮอป โปรไฟล์ของนักศึกษาที่กลับมาเรียนจึงขยับโดยไม่มีหลักฐานใหม่เกี่ยวกับนักศึกษาคนนั้น ตัวห่อการเรียนรู้ต่อเนื่องรอบแกนหลัก[[cognitive-diagnosis|การวินิจฉัยทางปัญญา]]แบบกราฟสามตัวเอาชนะการปรับละเอียดแบบตรงไปตรงมาได้ในหลายสถานการณ์ แต่การลืมยังคงเป็นลบในทุกคู่ และบน ASSIST-17 กับ SeGCD ตัวห่อลืมมากกว่าการปรับละเอียด (AF-ACC −0.2093 เทียบกับ −0.1654) การรายงานรายกลุ่มผู้เรียนจึงเป็นวิธีเดียวที่แสดงว่าผู้เรียนคนใดขยับ ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu และคณะ, 2026]])
+
+**ตัวแปรที่เป็นไปได้ของแบบจำลองผู้เรียนต้องพิสูจน์ความนำไปใช้ได้สองครั้ง** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk และ Tammets (2026)]] เสนอการตรวจสอบคู่: ตัวแปรต้องแยกโปรไฟล์ผู้เรียนได้ และต้องสัมพันธ์กับผลการปฏิบัติงานเมื่อลดความช่วยเหลือลงด้วย การแยกโปรไฟล์เพียงอย่างเดียวเป็นวงจรปิดเมื่อโปรไฟล์ถูกสร้างจากตัวแปรชุดเดียวกัน เพราะตอนนั้นคือการแสดงว่าแบบจำลองกู้คืนข้อมูลนำเข้าของตัวเองได้ เงื่อนไขที่สองเพิ่มผลลัพธ์ที่แบบจำลองไม่ได้ผลิตขึ้น ซึ่งเป็นสิ่งที่ระบบต้องการก่อนจะเลือกหรือถอนความช่วยเหลือ การตรวจสอบยังย้ายภาระขึ้นต้นทาง เพราะตัวแปรจะผ่านได้หรือไม่ขึ้นกับว่าตัวงานทำให้อะไรสังเกตได้ ร่องรอยการคลิกและการทำเสร็จยืนยันการมีส่วนร่วม ไม่ใช่การให้เหตุผล
 
 ## การสร้างแบบจำลองในยุค LLM
 

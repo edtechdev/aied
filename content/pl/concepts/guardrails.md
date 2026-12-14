@@ -9,7 +9,7 @@ connected_faqs: [asynchronous-online-courses-ai]
 connected_concepts: [pedagogical-safety, prompt-engineering, rag, human-in-the-loop-ai, llm-training-and-fine-tuning, reinforcement-learning, bias-mitigation, ai-sycophancy, scaffolding, socratic-method, hallucination-risk, cognitive-offloading, k-12, ethics, governance, intelligent-tutoring, misconceptions, trust, llm]
 connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-fidelity-career-2026, scaffolding-student-ai-dialogue-framework-2026, generative-ai-guardrails-harm-learning, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, paternalistic-filter-llm-history-education, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, ai-tutor-authoring-promptdecipher, llm-unlearning-math-privacy, pedagogical-safety-rl, residencyrl-clinical-rl-training-2026, rule-integrated-llm-tutoring-primary-math-2026, instructional-governance-design-computing-education-2026, guardrails-ai-teaching-assistants-programming-2026, instruction-partners-ai-in-action-learning-tour-2026, vals-ai-teen-conversation-safety-2026, zhang-disclosures-add-up-privacy-llm-2026]
 translation_of: concepts/guardrails
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T20:51:42-05:00"
-updated: "2026-12-12T19:14:12-05:00"
+updated: "2026-12-13T23:01:09-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -71,6 +71,7 @@ Ograniczenia tej warstwy są architektoniczne, a nie wynikające z promptu: tuto
 - **Kontrola jakości z nauczycielem w pętli:** [[ai-tutor-authoring-promptdecipher|PromptDecipher]] odkrył, że nauczyciele praktycznie nigdy nie testują botów tutorskich SI przed wdrożeniem, i wymusza kontrolę jakości prowadzoną przez nauczyciela jako pierwszorzędną czynność autorską przez edycję opartą na korektach i walidację [[human-in-the-loop-ai|z człowiekiem w pętli]].
 - **Wkład uczniów to problem moderacji — i to ledwie.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian i in. (2025)]] wdrożyli ustrukturyzowany czat wewnątrz dwupoziomowego filtra bezpieczeństwa w ITS do matematyki i stwierdzili, że tylko 0,31% z 54 384 wiadomości uczniów z wdrożenia terenowego uzyskało 0,1 lub więcej w interfejsie moderacji OpenAI, a jedyne oznaczenie wysokiego ryzyka było fałszywym alarmem. Progi dla poszczególnych kategorii zostały skalibrowane przez red teaming — 17 edukatorów i projektantów przeprowadziło 57 wrogich rozmów — zanim stały się polityką.
 
+- **Gdzie działa zabezpieczenie, decyduje o tym, co może chronić.** Ostrzeżenie informuje, a instrukcja w prompcie systemowym kształtuje odpowiedź, ale tylko przekształcenie przed wysłaniem zmienia to, co odbiera dostawca: warunek z samą instrukcją pozostawił dokładne przekazanie na poziomie 1.000, podczas gdy lokalna, stanowa reguła obniżyła dokładną rekonstrukcję z 0.835 do 0.390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang i in., 2026]]).
 - **Tylko weryfikowalne instrukcje.** [[reflection-agent-fidelity-career-2026|Nepal i in. (2026)]] audytują agenta refleksyjnego GPT-4o wobec jego własnego promptu systemowego i stwierdzają, że wierność szła za sprawdzalnością: reguły mechaniczne (limit długości odpowiedzi) były przestrzegane, podczas gdy reguły behawioralne („nie schlebiaj”, „przeciwstawiaj się delikatnie”) były łamane w mniej więcej połowie tur bez śladu w wyniku, a naruszenie behawioralne pokrywało się z gorszymi wynikami uczestników. Wniosek projektowy to określać zachowanie w kategoriach weryfikowalnych i rutynowo auditować transkrypty, bo bariera ochronna, której nie da się sprawdzić, nie może być podstawą zaufania.
 - **Warstwa niezawodności wokół modelu, którego edukatorzy nie potrafią auditować.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten i Bardyn (2026)]] otaczają LLM zewnętrzną weryfikacją, ukierunkowaną naprawą i bezpiecznym rozwiązaniem zastępczym, sterowanymi ramą rozwojową i pedagogiczną i utrzymywanymi w sposób niezależny od modelu i chroniący prywatność. W pilocie klasowym z 12–16-latkami pracującymi z robotem społecznym opartym na LLM w zadaniu współtworzenia, sterowany prototyp przyciągnął więcej aktywności, [[student-engagement|zaangażowania]] i uczestnictwa na temat niż punkt odniesienia oparty wyłącznie na promptach. Sedno architektoniczne polega na tym, że bezpieczeństwo można przyłączyć *wokół* systemu, zamiast wymagać wewnętrznego dostępu do niego, co czyni warstwowe bariery ochronne wdrażalnymi w warunkach [[k-12|K-12]].
 

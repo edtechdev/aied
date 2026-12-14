@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026, wan-ai-radiology-education-meta-analysis-2026, error-based-instruction-challenge-ai-stem-2026]
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:25:08-05:00"
-updated: "2026-12-10T22:32:16-05:00"
+updated: "2026-12-13T23:00:19-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -104,11 +104,17 @@ Pytanie o skalę czasową ma teraz formalizację. [[cognitive-washout-ai-skill-d
 
 Luka nie ogranicza się też do powyższych badań. Przegląd 41 badań ESL/EFL nad akademickim pisaniem wspieranym przez generatywną SI znalazł jedno — Tekir — które zastosowało odroczony test końcowy, by sprawdzić, czy refleksyjne przyrosty się utrzymują, i żadnego, które wykazywałoby przyrosty przeżywające wycofanie narzędzia. Żadne inne uwzględnione badanie nie wraca do tych samych piszących, gdy model znika, więc w tej dziedzinie przedział po wycofaniu nie jest słabo zmierzony, lecz niezmierzony ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo i Ithindi, 2026]]).
 
+**Wycofanie narzędzia zmienia warunki, a nie zadanie, więc retest na tym samym zadaniu mierzy niezależność, a nie transfer.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] proponuje oceniać uczenie się zapośredniczone przez SI przez kompetencję szczątkową: samodzielne wykonanie po usunięciu SI, odniesione do poziomu wyjściowego i raportowane na jednym z czterech poziomów. Tylko dwa zewnętrzne, transfer bliski i daleki, są transferem w ścisłym sensie, podczas gdy dwa pierwsze sprawdzają wycofanie i opóźnienie. To samo rozliczenie czyni zależność czymś mierzalnym, ponieważ dwóch uczących się może pokazać ten sam spadek od wspomaganego do samodzielnego, a jeden zyskał znacznie więcej na miarze bez pomocy. To praca teoretyczna bez danych, a jej wkładem jest księgowanie, a nie dowód, że jakikolwiek program wytwarza kompetencję szczątkową.
+
 Transfer między językami jest najcieńszą formą w zapisie. W piętnastotygodniowym badaniu [[english-education|EAP]] w Arabii Saudyjskiej twierdzenie, że strategie argumentacyjne przeniosły się do arabskiego, opierało się na 18 samoopisowych segmentach z 330 zakodowanych refleksji, a żadnego zadania argumentacyjnego nie przeprowadzono w pierwszym języku, by to sprawdzić; te same logi, które dostarczyły dowodu, dostarczyły też instrukcji do refleksji. Samoopisowy transfer jest stwierdzeniem o tym, w co uczący się wierzą, że zrobili, i nie potrafi oddzielić generalizacji od tego, że uczeń uczy się, co powinna zawierać refleksja ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed i in., 2026]]).
+
+**Pomoc, która podnosi wynik, może nie przetrwać własnego usunięcia.** [[wan-ai-radiology-education-meta-analysis-2026|Wan i in. (2026)]] połączyli 23 badania randomizowane nad nauczaniem radiologii wspieranym przez SI i stwierdzili duży przyrost krótkoterminowego wyniku testu (g = 0,96, 95% CI 0,75–1,16), ale tylko cztery badania z 252 uczącymi się oceniały interpretację bez narzędzia, i były zbyt heterogeniczne, by je łączyć (I² = 89,5%; przedział predykcji −0,60 do 3,07). Autorzy wskazują retencję i transfer bez pomocy jako wynik, którego dziedzina nie zmierzyła.
 
 ### Powiązania z pokrewnymi koncepcjami
 
 Transfer uczenia się łączy się z [[metacognition|metakognicją]] (samomonitorowanie zrozumienia), teorią obciążenia poznawczego (obciążenie swoiste a zbędne), [[desirable-difficulties|pożądanymi trudnościami]] (produktywna walka), [[scaffolding|rusztowaniem]] (wygaszanie wsparcia), [[cognitive-offloading|nadmiernym poleganiem]] (zależność od narzędzia) i [[sociocultural-learning|uczeniem się społeczno-kulturowym]] (SI ogólnego przeznaczenia działa poza ZPD, wykonując pracę za uczniów). Jest mostem między wynikami wspieranymi a prawdziwym uczeniem się — rozróżnieniem [[stanford-evidence-base-ai-k12-2026|Walkera i in. (2026)]] i centralnym pytaniem o skuteczność [[intelligent-tutoring|korepetycji z SI]].
+
+**Drugi test bez SI pochodzi z badania klasowego, a nie z przeglądu.** [[error-based-instruction-challenge-ai-stem-2026|Agastine i Badhri Narayanaa (2026)]] zmierzyli opóźniony transfer z usuniętą SI w 12 wcześniej przydzielonych klasach fizyki: 459 z 480 uczniów ukończyło test bez SI, a warunek krytyki błędów zachował przewagę na poziomie klasy, która utrzymała się po wyłączeniu dowolnej pojedynczej klasy. Projekt nie jest randomizowany, więc oszacowanie opiera się na korekcie wyjściowej i modelowaniu na poziomie klasy, ale to jedna z niewielu prób sprawdzenia, czy praca z krytyką błędów podróżuje poza narzędzie.
 
 ## Częste błędne przekonania
 

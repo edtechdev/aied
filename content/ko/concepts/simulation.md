@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: 모의
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-12T14:23:50-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -86,6 +86,8 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 이 문헌에서 세 가지가 모의(simulation)라 불리며, 그것들은 서로 다른 기술을 가르칩니다. **가상 실험실**은 기구를 모의하므로 모든 판독값이 계산되고 모든 실패가 설계됩니다. 그것은 실험의 모형입니다. **원격 실험실**은 아무것도 모의하지 않습니다. 장비와 측정이 실제이고 방만 없는 것입니다. **디지털 트윈**은 물리 시스템의 살아 있는 계산 대응물을 옆에 두므로, 학생은 모형이 예측한 것과 실제 장치가 한 것을 비교할 수 있습니다.
 
 그 구분은 한 연구가 무엇을 주장할 수 있는지에 중요합니다. 가상 실험실을 "모의"라 부르고 원격 실험실을 "직접 실습"이라 부르는 비교는 서로 다른 두 가지를 동시에 시험하는 것이며, 발표된 연구들은 이를 일상적으로 합니다. [[virtual-labs|가상 및 원격 실험실]]은 그 배치와 그에 관한 증거를 다루고, 모의는 세계를 대체하는 모형을 다룹니다.
+
+**충실성은 내용과 과정으로 갈라지며, 과정이 에이전트가 대개 실패하는 부분입니다.** 물리치료 학생들을 위해 만든 텍스트 기반 환자 에이전트는 믿을 만한 병력, 증상, 감정을 갖추었지만 협조적이고 예측 가능한 상태에 머물렀습니다([[falling-carrington-ai-mirror-physiotherapy-2026|Falling과 Carrington (2026)]]). 학생들은 더 명확하고 더 노골적이며 더 선형적인 질문을 하도록 배웠는데, 시스템이 답한 것이 바로 그것이었기 때문이며, 그래서 대화는 정보 수집으로 붕괴했습니다. 어려움은 환자가 아니라 상호작용에 있었습니다. 같은 에이전트가 어떤 학생에게는 대화하기 어렵다고, 다른 학생에게는 매력적이라고 불렸습니다. 마오리 건강 모형에 근거한 그들의 에이전트는 추가적인 격차를 드러냈습니다. 학생과 경력 있는 임상의는 일, whānau, 주거에 관한 맥락을 이끌어냈지만, 그것이 다음 질문을 재구성하도록 두는 대신 생의학적 그림 옆에 두고 떠났습니다.
 
 ## 위임할 수 없는 것
 

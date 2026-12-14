@@ -12,11 +12,11 @@ ai_assist:
     date: '2026-12-01'
     agent: hermes-agent
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 contributors: [editor]
 created: "2026-12-02T01:55:20-05:00"
-updated: "2026-12-12T19:12:43-05:00"
+updated: "2026-12-13T23:00:50-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -99,6 +99,8 @@ Ukryte błędne przekonania pokazują tę samą porażkę z drugiej strony: [[co
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi i Robb (2026)]] pokazują tę samą porażkę od strony klasyfikatora: wnioskowanie o wymiarach stylu uczenia się z dialogów [[problem-solving|rozwiązywania problemów]] 153 [[undergraduate-education|studentów]] wyglądało umiarkowanie dobrze pod względem trafności, dopóki czułość na klasę nie ujawniła przewidywania dominującej etykiety, przy czym uczniowie Intuicyjni i Globalni byli systematycznie niedoidentyfikowani, a przykłady few-shot czasem wzmacniały obciążenie klasą większościową.
 
 **Aktualizacja może zmienić uczącego się, o którym nie dowiedziano się niczego nowego.** Gdy studenci, ćwiczenia i pojęcia dzielą jeden graf przekazywania wiadomości, zapisanie jednego studenta przy kolejnym odświeżeniu zaburza osadzenia sąsiadów o kilka kroków dalej, więc profil powracającego studenta zmienia się bez nowych dowodów o nim. Otoczka uczenia ciągłego wokół trzech grafowych szkieletów [[cognitive-diagnosis|diagnozy poznawczej]] bije naiwne dostrajanie w większości ustawień, a jednak zapominanie pozostaje ujemne w każdej parze, a na ASSIST-17 z SeGCD otoczka zapominała więcej niż dostrajanie (AF-ACC −0.2093 wobec −0.1654), więc tylko raportowanie per kohorta pokazuje, którzy uczący się się przesunęli ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu i in., 2026]]).
+
+**Zmienna kandydacka modelu uczącego się musi zasłużyć na działaniowość dwa razy.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk i Tammets (2026)]] proponują podwójny audyt: zmienna musi rozdzielać profile uczących się, a także być związana z wynikiem, gdy wsparcie zostaje ograniczone. Samo rozdzielenie jest cyrkularne, gdy profile zbudowano z tych samych zmiennych, bo model dowodzi wtedy, że odtwarza własne wejścia. Drugi warunek dodaje wynik, którego model nie wytworzył, i to jest to, czego system potrzebuje, zanim może wybierać pomoc lub ją wycofywać. Audyt przenosi też ciężar w górę, ponieważ to, czy zmienna go przejdzie, zależy od tego, co zadanie czyni obserwowalnym; ślady kliknięć i ukończeń potwierdzają uczestnictwo, a nie rozumowanie.
 
 ## Modelowanie w erze LLM
 

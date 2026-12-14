@@ -9,7 +9,7 @@ confidence: medium
 connected_concepts: [differential-effects-across-learner-groups, language-learning, llm, equity-in-ai-education, global-south, digital-divide, culturally-relevant-pedagogy, inclusive-learning, generative-ai]
 connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-companion-srl-2026, bush-quadrilingual-code-switching-conversational-ai-2026, genai-chatbots-language-learning-affordances-review-2026, iks-instruct-dataset-indian-knowledge, kutti-ai-voice-first-learning-companion, llm-comparative-judgment-writing-screening-2026, llm-cultural-relevance-k12, multilingual-adaptive-learning-nigeria-2026, scaffolding-critical-engagement-genai-minority-students, structural-silence-underrepresented-language-ai-2026, wang-lote-teachers-generative-ai-engagement-2026, xiao-k12-teachers-genai-cultural-distance-2026]
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T22:48:40-05:00"
-updated: "2026-12-01T22:48:40-05:00"
+updated: "2026-12-13T23:03:13-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -58,6 +58,8 @@ Translanguaging to możliwość, którą generatywne [[conversational-ai|czatbot
 Koszt językowy wdrożenia narzędzia jest mierzalny: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] stwierdzili, że uczący się angielskiego spędzali istotnie więcej czasu na samouczku budowania agenta z rusztowaniem niż rodzimi użytkownicy języka, podczas gdy otwarte zadanie projektowe nie wykazało różnicy.
 
 Angielski dominuje nawet tam, gdzie na co dzień używa się czterech języków. Wśród 42 studentów na Curaçao i Arubie dwie trzecie wskazało angielski jako preferowany język dla SI, a tylko sesje z GPT przesunęły się w stronę papiamento, gdy rozmowa stawała się lokalna ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
+
+**Języki bez wsparcia to ściana strukturalna, a nie problem promptowania.** W wywiadach z 30 nauczycielami K-12 z Republiki Południowej Afryki, Tajwanu i Stanów Zjednoczonych ośmiu nie potrafiło uzyskać użytecznego wyniku w sepedi, sesotho lub afrikaans, a tajwańska nauczycielka nie potrafiła uzyskać żadnego z dwóch języków lokalnych ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao i in. (2026)]]). Autorzy nazywają lukę między domyślnym repertuarem kulturowym modelu a wymaganiami klasy **dystansem kulturowym** i oceniają go wysiłkiem, jaki nauczyciel wkłada, i tym, czy ten wysiłek daje użyteczny wynik. Drobne poprawki oznaczają niski dystans, uparte przepromptowywanie średni, a brakujące języki, niezdigitalizowaną wiedzę i filtry treści wysoki, którego żaden wysiłek nauczyciela nie zamyka. Dystans przylega do zadania, a nie do narzędzia czy kultury, więc ten sam nauczyciel sytuował się na kilku poziomach.
 
 ## Stronniczość w ocenianiu
 

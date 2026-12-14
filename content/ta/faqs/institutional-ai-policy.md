@@ -1,9 +1,9 @@
 ---
 title: "நிறுவன AI கொள்கையை எவ்வாறு எழுதி நடைமுறைப்படுத்துவது?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-13T23:07:38-05:00"
 translation_of: "faqs/institutional-ai-policy"
-source_updated: "2026-11-29T08:20:00-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
 connected_podcasts: [the-policy-cascade]

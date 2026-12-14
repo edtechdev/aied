@@ -1,7 +1,7 @@
 ---
 title: "Критике AI у образовању"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T23:19:19-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -23,7 +23,7 @@ connected_articles: [watson-generative-ai-meaning-mediating-infrastructure-2026,
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 translation_of: "concepts/critiques-of-ai-in-education"
-source_updated: "2026-11-30T07:47:13-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 
 ---

@@ -7,9 +7,9 @@ technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
 discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:58:58-05:00"
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ Ett centralt mål för KT i AI-eran är att flytta elever och lärare bortom *pa
 Den nya metaanalytiska evidensen skärper bilden. [[astor-computational-thinking-meta-review-2026|En metagenomgång av 128 systematiska KT-genomgångar]] finner att fältet konvergerar mot en enhetlig definition av KT som resonemang med abstrakta modeller som använder komputationella steg och algoritmer för att lösa problem — precis den sorts modellbyggande (i stället för svarskonsumerande) tänkande som produktionsorienterat lärande kräver. [[tsingidou-ct-robotics-kindergarten-2026|Forskning om KT och robotik i förskolan]] visar att även de yngsta eleverna blir producenter genom lekbaserat byggande med robotar, med problembaserat lärande, [[storytelling-in-education|berättande]] och strukturering — ett utvecklingsmässigt första steg mot att se teknik som något man konstruerar, inte bara använder. Och [[solving-vs-evaluating-genai-solutions|forskning om utvärdering och kritik]] visar att KT kan utövas genom att bedöma och felsöka bristfälliga AI-lösningar — en producenthållning till AI-resultat som motstår fällan med passiv konsumtion.
 
 Den praktiska slutsatsen är att KT-undervisning bör utformas så att eleverna *skapar saker med AI* — författar modeller, bygger agenter, konstruerar artefakter och kritiserar AI-resultat — i stället för att ta emot färdiga lösningar. Detta fördjupar både KT och bygger [[ai-literacy|AI-kompetens]] som deltagande och kreativ snarare än bara begreppsmässig. Lärare behöver i sin tur stöd för att gå från att använda AI-verktyg till att designa AI-förstärkta lärandeaktiviteter (se [[teacher-role|undervisning]] och [[professional-training]]).
+
+Distinktionen KT 1.0 / KT 2.0 är en designkontroll för sådana kurser. Tedre och kollegors ramverk från 2021 behåller den regelbaserade kärnan — abstraktion, dekomposition, algoritmer — och lägger till datadrivna praktiker: att rensa och märka data och sedan träna en modell för ett syfte. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya m.fl. (2026)]] byggde en fem veckor lång lärarutbildningsmodul som täckte båda halvorna över tio aktiviteter — Scratch och Zoombinis, en Finch-robot, Code.orgs AI for Oceans, Teachable Machine, etiska uppföljningar — och den höjde 39 lärarstudenters tilltro till att undervisa om AI kraftigt medan deras tro att undervisning förändrar elevernas utfall låg kvar oförändrad. Att producera en modell och att lära någon annan att producera en visar sig vara separata kompetenser, och en modul kan leverera den första utan att röra den andra.
 
 Att återanvända andras modeller hör till producenthållningen: att implementera en publicerad AI-modell — välja, installera, köra och validera den — kan undervisas som en inlärbar, strukturerad färdighet med en reservväg för varje förutsett misslyckande, och tre kandidatstudenter i [[chemistry-education|kemi]] utan programmeringsbakgrund reproducerade och utvidgade en modell för enzym-substrat-förutsägelse inom fyra månader ([[praise-non-programmer-ai-model-implementation-2026|Achterweust m.fl. (2026)]]).
 

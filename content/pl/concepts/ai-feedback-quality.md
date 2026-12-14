@@ -1,7 +1,7 @@
 ---
 title: Jakość informacji zwrotnej SI (AI Feedback Quality)
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-12-13T08:06:30-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:08:46-05:00'
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:00:50-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -102,6 +102,7 @@ Kontrolowane porównanie izoluje komponent informacji zwrotnej od systemu adapta
 
 - **Językowa i percepcyjna jakość komentarzy dydaktycznych SI:** [[wang-chatgpt-comments-video-learning-scaffolding-2026|Wang, Du i Jin (2026)]] oceniają komentarze rusztujące generowane przez ChatGPT w filmach wobec komentarzy instruktora pod względem składu części mowy, różnorodności 3-gramów, zgodności z prawem Zipfa, czytelności, trafności tematycznej (TF-IDF i BERTScore) oraz ocen uczniów. Wygenerowane komentarze były *bardziej* złożone i bogatsze w przymiotniki, ale *mniej* zróżnicowane i mniej czytelne, i ustępowały komentarzom ludzkim w zgodności tematycznej (0.607 vs. 0.747 BERTScore dla wsparcia wiedzy) oraz w postrzeganym czasie i użyteczności — dowód, że jakość informacji zwrotnej od SI trzeba oceniać pod kątem językowej [[accessibility|dostępności]] i [[affective-computing|afektywnego]] dopasowania, a nie samej trafności. Ich bateria analityczna jest proponowana jako wielokrotnego użytku [[learning-analytics|potok analityki uczenia się]] do audytu treści dydaktycznych generowanych przez SI.
 
+- **O co informacja zwrotna prosi studenta, zapada się w korektę:** wymiary jakości powyżej oceniają, jak dobrze komentarz jest napisany i jak trafny jest; osobnym pytaniem jest, jakiego rodzaju pracę rewizyjną żąda. Na tle 3 021 komentarzy w tekście od 61 doświadczonych nauczycieli ELA do 448 esejów sześć modeli prosiło o poprawki mechaniczne w 73% komentarzy wobec 48% u ludzi, stosowało bezpośrednie korekty w 56% wobec 25% i polecenia w 73% wobec 47%. Prośby o interpretację, ocenę lub łączenie idei były rzadkie w ludzkiej informacji zwrotnej i rzadsze w informacji od modeli ([[tan-llm-homogenization-teaching-2026|Tan i in., 2026]]). Promptowanie różnorodności i douczanie zmieniły słownictwo i długość komentarzy, nie przywracając niedoreprezentowanych typów rewizji, więc zestaw komentarzy może przejść kontrole czytelności i akceptowalności, oferując studentom znacznie węższy zakres pracy niż ich nauczyciel.
 - **Projekt promptu i wybór modelu jako mierzone predyktory jakości:** [[teacher-ai-literacy-prompt-feedback-quality-2026|Jacobsen i wsp. (2026)]] rozkładają źródła jakości informacji zwrotnej od SI za pomocą regresji hierarchicznej na informacji zwrotnej generowanej dla celów planowania lekcji 153 przyszłych nauczycieli. Wśród 240 informacji zwrotnych z trzech modeli przy czterech systematycznie zmienianych promptach sam model wyjaśnił 26.9% wariancji w ocenach jakości w dziewięciu kategoriach, a dodanie promptu podniosło model do 42.8% (ΔR² = 15.9%); w replikacji z najsilniejszymi kombinacjami model–prompt (345 informacji zwrotnych) model wyjaśnił 18.4%, a prompt kolejne 5.7%. Największy pojedynczy efekt promptu był negatywny: zastąpienie technicznej terminologii dziedzinowej codziennymi parafrazami istotnie obniżyło jakość informacji zwrotnej (β = −0.412), podczas gdy dodanie konkretnych przykładów i usunięcie instrukcji łańcucha myśli nie były istotne w pierwszym badaniu. Jakość nie jest więc stałą właściwością „SI" — jest współtworzona przez to, który model wybrano i jak sformułowano zadanie, a oba elementy można nauczać.
 
 Styl jest wymiarem jakości z kosztem: przy tym samym modelu informacja zwrotna dyrektywna uzyskała wyższe oceny w zakresie priorytetyzacji istotnych cech i konkretności, podczas gdy informacja zwrotna w stylu [[socratic-method|sokratejskim]] podniosła monitorowanie rozumienia — a informacja zwrotna dyrektywna wiązała się z wyższym obciążeniem poznawczym ([[agent-type-feedback-style-self-directed-learning-2026|Han i wsp. (2026)]]).

@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: Pisanie
 translation_of: concepts/writing-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -22,7 +22,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T02:54:11-05:00"
-updated: "2026-12-12T19:20:00-05:00"
+updated: "2026-12-13T22:57:04-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -137,6 +137,7 @@ Ponieważ pisanie nie ma jednej poprawnej odpowiedzi, narzędzia SI do pisania w
 - **Traktuj etapy pisania odmiennie.** Udział SI w planowaniu obniża postrzegane właścicielstwo mniej niż w tworzeniu szkicu, a szkic wygenerowany przez SI daje największy spadek właścicielstwa. Coach może więc zadawać pytania i krytykować konspekty na etapie planowania, wymagając, by uczący się najpierw wytworzył prozę na etapie szkicu.
 - **Uczyń informację zwrotną priorytetyzowaną i refleksyjną.** Każda runda może zaproponować jedną mocną stronę do zachowania, jeden problem o wysokim wpływie, jedno pytanie wymagające osądu pisarza i jeden konkretny cel rewizji — a coach powinien prosić uczących się o ocenę, czy zgadzają się z sugestią, rozwijając osąd wartościujący, a nie posłuszeństwo.
 - **Chroń głos autorski i strzeż przed homogenizacją.** Coach powinien rozróżniać błędy, problemy z klarownością, wybory retoryczne i preferencje stylistyczne — i nie „poprawiać" automatycznie tych ostatnich, zwłaszcza u pisarzy wielojęzycznych i w niestandardowych stylach retorycznych.
+- **Sprawdzaj, o co prosi informacja zwrotna, a nie tylko jak brzmi.** Generowane komentarze są bardziej jednorodne niż komentarze nauczycieli w rodzaju rewizji, o którą proszą, a nie tylko w sformułowaniu. Na tle 3 021 komentarzy od 61 doświadczonych nauczycieli ELA sześć modeli prosiło o poprawki mechaniczne w 73% komentarzy wobec 48% u ludzi i stosowało bezpośrednie korekty w 56% wobec 25%. Prośby o interpretację, ocenę lub łączenie idei były rzadkie w ludzkiej informacji zwrotnej i jeszcze rzadsze w generowanej. Promptowanie różnorodności i douczanie zmieniły słownictwo i długość, nie zmieniając tej mieszanki ([[tan-llm-homogenization-teaching-2026|Tan i in., 2026]]). Kurs pisania, który oddaje komentowanie modelowi, wybiera więc węższy program rewizji, a lekarstwem jest określić typy rewizji, których zadanie wymaga, i sprawdzić rozkład wyniku względem nich.
 - **Zaplanuj etap redakcji, który tworzy szkic.** W projekcie pisania na pierwszym roku z 28 studentami centralnym odkryciem drugiej kohorty było to, że tekst modelu usuwa głos — jeden student nazwał go „mdłym blokiem albo listą tekstu". Kilku zauważyło, że użycie SI może wydłużyć, a nie skrócić czas zadania ([[dumin-ai-research-projects-first-year-writing-2026|Dumin, 2026]]). Nazwanie i ocenianie tego etapu uzgadniania uczy tej części, z którą studenci faktycznie się zmagają.
 - **Ucz procesu, nie tylko narzędzia.** Pięciotygodniowa jednostka procesowo-gatunkowa, która zbudowała planowanie, analizę gatunku i rewizję wokół wspieranego przez SI pisania multimodalnego, podniosła wszystkie trzy wyniki w 32-osobowym quasi-eksperymencie w siódmej klasie (tekst informacyjny r = 0.66; multimodalny r = 0.84; pisanie wspierane SI r = 0.86) ([[gunay-ozden-process-genre-ai-writing-2026|Günay i Özden, 2026]]).
 - **Czas planowania to nie praca planowania.** W porównaniu kohort 19 dzieci w wieku 8–14 lat te z przyciskiem pomysłów spędzały 49,9% czasu pisania na planowaniu wobec 39,8% i 47,5% na tłumaczeniu wobec 59,8%, a rewizja w obu wersjach pozostawała poniżej 3%. Ich opowieści zyskały różnorodność leksykalną (69,40 wobec 59,22), tracąc spójność referencyjną (24,50 wobec 51,67) — opisowa luka, a nie przetestowany efekt. Wsparcie na etapie planowania nie jest więc bezkosztowe: dostarczanie pomysłów z góry przenosi plan na początek i zostawia pisarzowi jego przepisywanie, co ogranicza opisaną wyżej wskazówkę etapową ([[han-ai-story-suggestions-childrens-writing-2026|Han i in., 2026]]).

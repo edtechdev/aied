@@ -6,9 +6,9 @@ foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:57:01-05:00"
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ Príchod [[generative-ai|generatívnej AI]] — širokej rodiny, ktorá zahŕňa
 
 **Nový druh schopnosti.** Skoršie systémy AIED modelovali poznávanie a dodávali štruktúrovanú výučbu (Andersonova tradícia). LLM vykonávajú otvorené generovanie — produkujú eseje, vysvetlenia, kód a dialóg — čo stavia do popredia agentúru študenta a kreativitu (Papertova tradícia) spôsobmi, aké skoršie ITS nedokázali. Preto súčasný moment tak ostro znovu zapaluje napätie kontroly verzus agentúry: ten istý nástroj možno nasadiť ako inteligentného tútora novej generácie (kontrolujúceho výsledky) alebo ako tvorivého spoluautora a mysliaceho partnera (zosilňujúceho agentúru).
 
-**Obrátenie rovnice prístupu.** Historicky bolo personalizované doučovanie zriedkavé a drahé; generatívna AI urobila adaptívnu individuálnu podporu takmer bezplatnou a univerzálnou — dramaticky znížila bariéry prístupnosti a nákladov, ktoré formovali skorší AIED. Priniesla však aj nové riziká: [[bias-mitigation|algoritmickú predpojatosť]], [[hallucination-risk|halucinácie]], dohľad, zber dát a znižovanie kvalifikácie pedagógov.
+**Obrátenie rovnice prístupu.** Historicky bolo personalizované doučovanie zriedkavé a drahé; generatívna AI urobila adaptívnu individuálnu podporu takmer bezplatnou a univerzálnou — dramaticky znížila bariéry prístupnosti a nákladov, ktoré formovali skorší AIED. Priniesla však aj nové riziká: [[bias-mitigation|algoritmickú predpojatosť]], [[hallucination-risk|halucinácie]], dohľad, zber dát a [[deskilling|znižovanie kvalifikácie]] pedagógov.
 
 **Obnovená obava o AI gramotnosť a zneužitie.** Éra generatívnej AI urobila [[ai-literacy|AI gramotnosť]] naliehavou a prerámovala debaty o [[academic-integrity|akademickej integrite]] (detekcia verzus dialóg), pričom oživila dlhodobé obavy o automatizáciu, štandardizáciu a epistemickú závislosť. To sú moderné prejavy pôvodných napätí oboru.
 

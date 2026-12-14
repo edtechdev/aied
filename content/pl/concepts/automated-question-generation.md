@@ -10,7 +10,7 @@ methods: [ai-ed-evaluation]
 connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, automated-essay-scoring, assessment, formative-assessment, adaptive-learning, personalized-learning, knowledge-tracing, student-modeling, rag, human-in-the-loop-ai, educational-measurement, item-response-theory, hallucination-risk, ai-ed-evaluation, benchmark, scaffolding, intelligent-tutoring, ai-education]
 connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026, pugh-cognitive-model-mcq-clinical-reasoning-2026, tan-llm-homogenization-teaching-2026]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:38:20-05:00'
-updated: "2026-12-10T21:58:03-05:00"
+updated: "2026-12-13T22:58:44-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -77,10 +77,14 @@ Największy test terenowy iteracyjnego dopracowywania wskazuje przeciwny kierune
 - **Zależność od zadania:** rzetelność generowania różni się w zależności od typu zadania. [[cong-confidence-asag-2026|Ocenianie krótkich odpowiedzi]] i [[self-referential-l2-writing-llm-assessment|analityczna ocena pisania]] pokazują, że zadania otwarte i pisemne są trudniejsze do rzetelnego wygenerowania i ocenienia niż zadania ustrukturyzowane.
 - **Jakość poznawcza:** [[llm-educational-question-cognitive-depth|ewaluacja głębi poznawczej]] pokazuje, że generowane zadania mogą przechylać się ku myśleniu niższego rzędu, jeśli nie są wyraźnie projektowane na wyniki wyższego rzędu.
 
+- **Zapadanie się typów zadań, mierzone wobec ludzkiego odniesienia:** najmocniejsze dotychczasowe dowody porównują *rozkład* tego, o co proszą generowane zadania, a nie ich poprawność. W 1 477 zadaniach Illustrative Mathematics i dopasowanych generacjach sześciu modeli zadania obliczeniowe stanowiły około 49% zbioru ludzkiego, ale 81% wyniku tworzonego bezpośrednio z promptu, a obliczanie i konstruowanie razem dawały około 96% generowanych zadań, podczas gdy analizowanie i łączenie spadały poniżej 1% każde ([[tan-llm-homogenization-teaching-2026|Tan i in., 2026]]). Dwie metody promptowania różnorodności i douczanie na ludzkich przykładach zredukowały obliczanie tylko do 64% i pozostawiły niedoreprezentowane typy tam, gdzie były: potok generowania odtwarza modalną rutynę swoich danych treningowych, więc kompozycję typów zadań trzeba określić i sprawdzić, a nie zakładać z promptu, który prosi o różnorodność.
+
 - **[[rubrics|Rubryki]] pisania zadań przechodzą, zanim przejdzie dopasowanie.** Dwadzieścia siedem zadań z chemii wygenerowanych przez GPT-4 spełniło średnio 87.71% z 22 binarnych kryteriów pisania zadań, ale tylko 33.33% ograniczyło język specjalistyczny, a 48.15% zrównoważyło długość opcji, a dopasowanie do poziomu kompetencji osiągnęło 25.93% dokładnej zgodności z trudnością wynikającą z Rascha ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer i in. (2026)]]). Kontrolą, która ma znaczenie, jest empiryczna trudność, a nie lista kontrolna.
 
 - **Automatyczne etykietowanie poziomu poznawczego nie przenosi się na generowane zadania.** Klasyfikator taksonomii Blooma wytrenowany na kuratorowanym banku zadań załamał się na pytaniach generowanych przez AI — makro F1 z 0.88 w rozkładzie do 0.48 i 0.20 poza nim — ponieważ generowane zadania mają średnio znacznie więcej słów (18.2 wobec 9.3) i dzielą jedynie medianę 10.5% czasowników wyzwalających Blooma z kuratorowanym korpusem, wobec 35.1% dla bliższego zbioru; ponowne trenowanie na oznaczonych danych spoza rozkładu było największym pojedynczym zyskiem, przy progu około N > 1000 oznaczonych próbek ([[bloom-classifier-ai-assisted-questions-2026|Castanares i in., 2026]]).
 - Gemini-2.5-flash wygenerował 1260 semantycznych dystraktorów do 315 zadań Parsonsa z data science w Pythonie, a 750 (59.52%) przeszło każdą kontrolę włączenia: nieco ponad połowa się kompilowała, podczas gdy 90.78% tych, które się kompilowały, zmieniało też wynik programu ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
+
+**Sformułowanie rozumowania przed napisaniem zadania zmienia to, co zadanie mierzy.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo i Alves (2026)]] kazali modelowi najpierw naszkicować model poznawczy diagnostyki różnicowej, a pytanie napisać drugie, a następnie porównali 50 takich pozycji z 50 tworzonymi wyłącznie z promptu i 50 ludzkimi, ocenianymi przez siedmiu zaślepionych ekspertów. Pozycje hybrydowe dorównywały ludzkim w ogólnej jakości i częściej oceniano je jako sprawdzające zastosowanie, ale ludzkie pozycje częściej miały jedną jednoznacznie poprawną odpowiedź (0.89 wobec 0.81) i wiarygodne dystraktory (0.87 wobec 0.80), a 66 ze 100 generowanych pozycji przetrwało przegląd i rewizję.
 
 ## Rola w uczeniu adaptacyjnym i personalizowanym
 

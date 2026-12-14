@@ -6,9 +6,9 @@ foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-
 pedagogy: [learning-theories]
 ethics: [ethics]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:57:19-05:00"
 translation_of: "concepts/philosophy-of-ai-in-education"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -87,6 +87,7 @@ Filosofin om AI i utbildningen och [[theory-development-aied|teoriutveckling ino
 
 - Ange vilken uppfattning om lärande din utvärdering förutsätter, eftersom en mätt förbättring bara är ett utbildningsgott i förhållande till någon redogörelse för vad utbildning är till för.
 - Finansiera det filosofiska arbetet vid sidan av det empiriska: frågor om vad som räknas som en elevs prestation fastställer de framgångskriterier som de empiriska studierna sedan använder.
+
 ## Vanliga missuppfattningar
 
 **"Filosofin om AI i utbildningen är detsamma som att katalogisera lärandeteorier."** De ligger på olika djup. Sidan om [[learning-theories]] frågar *hur lärande sker*; filosofin frågar *vad lärande, medvetande och eleven i grunden är* under AI-förmedlade villkor. En studie kan avgöra en lärandeteoretisk fråga och lämna den filosofiska orörd, vilket är varför en tekniskt lyckad intervention ändå kan vara fel sak att göra.

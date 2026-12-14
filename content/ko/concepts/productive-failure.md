@@ -1,7 +1,7 @@
 ---
 title: 생산적 실패
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 - **도발로서의 AI 생성 오류:** [[pedagogy-ai-mistakes|AI 실수의 교수법]]은 AI의 오류와 [[hallucination-risk|환각]]을 의도적으로 [[teacher-role|교수]] 도구로 활용하며, 잘못된 출력을 인지적 도발로 다루어 생산적 실패적 사고와 조화합니다.
 
 이것은 생산적 실패를 [[ai-ed-evaluation|교육에서의 AI 평가]]의 중심 렌즈로 만듭니다. 문제는 AI가 도움이 되는지가 아니라, 지속 가능한 학습이 구축되는 그 고군분투를 **보존하는 방식으로** 도움이 되는지입니다.
+
+**연구할 오류는 학생의 것이 아니라 모형의 것일 수 있습니다.** [[error-based-instruction-challenge-ai-stem-2026|Agastine과 Badhri Narayanaa (2026)]]는 미리 배정된 물리 교실 12곳의 학생 480명에게 AI 설명을 비교하는 네 번의 세션을 제공했습니다. 한 집단은 정확한 설명으로 작업했고, 다른 집단은 찾아내고 고쳐야 할 오류를 심어 둔 설명으로 작업했습니다. 오류 비평 조건은 기준선 조정 후 AI 리터러시와 개념 이해에서 더 많이 얻었고, 학생 459명이 치른 지연된 AI 없는 전이 시험에서 약 4.5점의 교실 수준 우위를 유지했습니다. 기계의 추론을 감사하도록 학생을 가르치는 것은 먼저 실패할 것을 요구하지 않는 생산적 실패의 변형입니다.
 
 ## 교수자와 교수 설계를 위한 시사점
 
