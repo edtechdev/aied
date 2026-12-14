@@ -1,7 +1,8 @@
 ---
 title: "Characterizing student adoption of generative AI in technical communication courses"
+source_url: "https://peer.asee.org/characterizing-student-adoption-of-generative-ai-in-technical-communication-courses"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-11T15:00:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/student-adoption-genai-technical-communication-2025.md']
@@ -46,7 +47,7 @@ What the design establishes is therefore narrower than an effectiveness claim an
 
 ## Connection to the broader knowledge base
 
-This sits at the meeting point of [[writing-education]] and [[engineering-education]], two areas the wiki treats separately. The writing pages carry a strong line on coaching rather than composing, and on surface-level versus deep delegation; this paper supplies a naturalistic account of students drawing that line themselves once shown the difference. The engineering pages document technology-acceptance studies that model intention and self-reported reliance across task types, usually cross-sectionally. What differs here is the per-assignment disclosure form, which yields behavior-adjacent evidence rather than attitudinal scales, plus an intervention landing between the surveys. Read against the wiki's [[scaffolding]] literature, the lecture and workshop work as a low-risk rehearsal space with boundaries, which is how the authors describe what students valued. The abstention finding complicates [[ai-literacy]] accounts that treat literacy as a driver of adoption; here it is equally a warrant for refusal.
+This sits at the meeting point of [[writing-education]] and [[engineering-education]], two areas usually treated separately. The writing pages carry a strong line on coaching rather than composing, and on surface-level versus deep delegation; this paper supplies a naturalistic account of students drawing that line themselves once shown the difference. The engineering pages document technology-acceptance studies that model intention and self-reported reliance across task types, usually cross-sectionally. What differs here is the per-assignment disclosure form, which yields behavior-adjacent evidence rather than attitudinal scales, plus an intervention landing between the surveys. Read against the [[scaffolding]] literature, the lecture and workshop work as a low-risk rehearsal space with boundaries, which is how the authors describe what students valued. The abstention finding complicates [[ai-literacy]] accounts that treat literacy as a driver of adoption; here it is equally a warrant for refusal.
 
 ## What this means for practice
 
@@ -58,8 +59,13 @@ This sits at the meeting point of [[writing-education]] and [[engineering-educat
 
 ## Limitations
 
-The authors lead with an instrument problem: the pre-course survey asked what students had used AI for before the course, while the post-course survey asked what they used it for during the course and offered a checklist plus a write-in field. Category shifts between the two tables therefore partly reflect a change in question format rather than behavior. They also note that requiring an answer to every item may have produced some non-meaningful responses, though they judged the number small. Beyond those, this is a single course at a single institution over one semester, with 88 enrolled and 70 to 83 responses, and no control group; it is a teaching case with before-and-after self-report, not a controlled study. Nothing measures writing quality, so no claim about whether AI use improved or degraded student writing can be tested with these data. The self-efficacy reading rests on open-response language rather than a validated scale, and the disclosure form depends on honest reporting even with the no-penalty assurance.
+- The authors lead with an instrument problem: the pre-course survey asked what students had used AI for before the course, while the post-course survey asked what they used it for during the course and offered a checklist plus a write-in field.
+- Category shifts between the two tables therefore partly reflect a change in question format rather than behavior.
+- They also note that requiring an answer to every item may have produced some non-meaningful responses, though they judged the number small.
+- Beyond those, this is a single course at a single institution over one semester, with 88 enrolled and 70 to 83 responses, and no control group; it is a teaching case with before-and-after self-report, not a controlled study.
+- Nothing measures writing quality, so no claim about whether AI use improved or degraded student writing can be tested with these data.
+- The self-efficacy reading rests on open-response language rather than a validated scale, and the disclosure form depends on honest reporting even with the no-penalty assurance.
 
 ## Citation
 
-Lai, A., & Karrobi, K. (2025). Characterizing student adoption of generative AI in technical communication courses. ASEE Annual Conference 2025, Paper ID #47660.
+Lai, A., & Karrobi, K. (2025). [*Characterizing student adoption of generative AI in technical communication courses*](https://peer.asee.org/characterizing-student-adoption-of-generative-ai-in-technical-communication-courses). ASEE Annual Conference 2025, Paper ID #47660.

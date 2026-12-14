@@ -1,5 +1,6 @@
 ---
 title: "Workflow-Focused Approach to K-12 AI Literacy"
+source_url: "https://doi.org/10.1109/FIE68827.2026.11806988"
 created: "2026-12-11T16:20:00-05:00"
 updated: "2026-12-11T16:20:00-05:00"
 type: article
@@ -27,7 +28,7 @@ ai_assist:
 2. **Line-of-sight is the paper's contribution.** It is the extent to which an environment lets a learner connect system behavior to the data, transformations and decisions that produced it. The property belongs to the design, not the learner, which makes it a criterion for choosing tools.
 3. **Five heuristic dimensions operationalise it.** Sequential visibility, causal traceability, iteration and refinement, human decision points, and ethical-societal connections. The authors call them analytical lenses rather than standardized measures and apply no scores across the cases.
 4. **Human decisions, not mechanisms, are the center of gravity.** Learners define categories, curate data, adjust models and decide what outputs do, which the paper says counters the belief that algorithmic behavior is inevitable by restoring visible [[agency]].
-5. **Learners' own data carries much of the argument.** Because students collected the images, produced the traces or chose the corpus, they can explain outputs from properties they already know — and motivation rises with comprehension.
+5. **Learners' own data carries much of the argument.** Because students collected the images, produced the traces or chose the source material, they can explain outputs from properties they already know — and motivation rises with comprehension.
 6. **The design hides scale, and the paper says so.** A classifier built from a handful of photographs appears to work because the model arrived pre-trained on millions of images; two-million-parameter models stand in for systems orders of magnitude larger.
 7. **The comparative learning claim is untested.** There are no outcome data and no comparison against concept, prompting or mechanism approaches. The authors call for research on whether workflow affordances are associated with learning, conceding that the pedagogical case is an argument.
 
@@ -59,7 +60,7 @@ The misconception risk is the sharpest practical point. A child who trains a cat
 
 ## Connection to the broader knowledge base
 
-The argument intersects the wiki's material on [[ai-literacy]] frameworks and on [[curriculum-design]] for school computing, where sequencing is usually settled before anyone asks what the sequence explains. It also speaks to work on [[critical-thinking]] with generative tools: prompting trains judgment about text while leaving its production opaque. Its closest relative is [[scaffolding]] research, since the workflow supports reasoning a learner must eventually supply alone. What it adds is a criterion testable at the level of a tool rather than a curriculum.
+The argument intersects work on [[ai-literacy]] frameworks and on [[curriculum-design]] for school computing, where sequencing is usually settled before anyone asks what the sequence explains. It also speaks to work on [[critical-thinking]] with generative tools: prompting trains judgment about text while leaving its production opaque. Its closest relative is [[scaffolding]] research, since the workflow supports reasoning a learner must eventually supply alone. What it adds is a criterion testable at the level of a tool rather than a curriculum.
 
 ## What this means for practice
 
@@ -78,4 +79,4 @@ The argument intersects the wiki's material on [[ai-literacy]] frameworks and on
 
 ## Citation
 
-Tedre, M., Pope, N., Vartiainen, H., & Roos, T. (2026). *Workflow-Focused Approach to K-12 AI Literacy*. 2026 IEEE Frontiers in Education Conference (FIE). https://doi.org/10.1109/FIE68827.2026.11806988
+Tedre, M., Pope, N., Vartiainen, H., & Roos, T. (2026). [*Workflow-Focused Approach to K-12 AI Literacy*](https://doi.org/10.1109/FIE68827.2026.11806988). 2026 IEEE Frontiers in Education Conference (FIE).

@@ -1,7 +1,7 @@
 ---
 title: "Beyond the written product: The importance of dialogue as assessment in the age of AI"
 created: "2026-12-14T04:58:00-05:00"
-updated: "2026-12-14T05:18:07-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 authors: [Kilby, B.]
 published: "2026"
@@ -68,10 +68,10 @@ The scope conditions keep the claim proportionate. The argument does not privile
 
 ## What this means for practice
 
-- **Assess the trajectory, not the artifact.** Sequence a task so a claim is stated, challenged, revised, and reapplied to a new case; grade the sequence rather than the final file.
-- **Write the four goods into task criteria.** Name them in rubric language: reasons open to challenge, prior positions taken up accurately, revisions shown when counterevidence lands, concepts applied to a case that can resist.
-- **Grade individual moves inside shared dialogue.** One well-run discussion can evidence several learners; record who introduced, restated, revised, or applied a claim instead of scoring airtime.
-- **Keep the essay, change what it certifies.** Use writing to seed inquiry, prepare positions, and preserve revisions; treat a submission as one node in the evidence, not the verdict.
+- **Instructors.** Assess the trajectory, not the artifact. Sequence a task so a claim is stated, challenged, revised, and reapplied to a new case; grade the sequence rather than the final file.
+- **Instructors.** Write the four goods into task criteria. Name them in rubric language: reasons open to challenge, prior positions taken up accurately, revisions shown when counterevidence lands, concepts applied to a case that can resist.
+- **Assessment designers.** Grade individual moves inside shared dialogue. One well-run discussion can evidence several learners; record who introduced, restated, revised, or applied a claim instead of scoring airtime.
+- **Program designers.** Keep the essay, change what it certifies. Use writing to seed inquiry, prepare positions, and preserve revisions; treat a submission as one node in the evidence, not the verdict.
 
 ## Limitations
 

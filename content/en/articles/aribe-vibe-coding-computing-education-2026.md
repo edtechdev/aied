@@ -1,7 +1,8 @@
 ---
 title: "Vibe Coding in the Age of Generative AI: Opportunities, Challenges, and Implications for Software Engineering and Computing Education"
+source_url: "https://doi.org/10.20944/preprints202612.1098.v1"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-11T16:20:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/aribe-vibe-coding-computing-education-2026.md']
@@ -53,7 +54,7 @@ This is coherent and the least evidenced part of the paper. No study is cited sh
 
 ## Connection to the broader knowledge base
 
-The page belongs with the corpus's work on assessment validity and academic integrity, where the same question appears in a sharper form: assessment exists to infer a competence from a performance, and vibe coding breaks the inference by making the performance cheap. It also connects to the deskilling debate, with the twist that computing education is the case where the skill under discussion is the discipline's own product rather than a means to an end. It shares ground with AI-literacy arguments that treat tool use as a workflow, which is essentially what the six-stage framework is.
+It belongs with work on assessment validity and academic integrity, where the same question appears in a sharper form: assessment exists to infer a competence from a performance, and vibe coding breaks the inference by making the performance cheap. It also connects to the deskilling debate, with the twist that computing education is the case where the skill under discussion is the discipline's own product rather than a means to an end. It shares ground with AI-literacy arguments that treat tool use as a workflow, which is essentially what the six-stage framework is.
 
 ## What this means for practice
 
@@ -64,12 +65,10 @@ The page belongs with the corpus's work on assessment validity and academic inte
 
 ## Limitations
 
-The first limitation is that this is an unrefereed preprint; no reviewer has tested its selection of sources or its inferences from them.
-
-The narrative design is the second. Without a registered protocol, defined inclusion criteria, or a quality appraisal, the reference set reflects the author's judgment about what is relevant. The paper is candid about this and asks that its recommendations be treated as evidence-informed implications requiring validation, which is the right hedge and an admission that the synthesis cannot establish completeness. A reader cannot tell what was left out, and eight references is a thin base for a claim about a discipline.
-
-The quantitative core is thinner than the prose suggests. A 30-person study supplies the 27% and 12% time figures, and the review does not describe the tasks, the measures, or the comparison conditions, so it is unclear what was faster and under what constraints. Usability and workload scores are reported with no benchmark for judging them. Because the same author conducted that study and wrote this review, evidence and synthesis are not independent. Definitions are contested too: the paper's own continuum means studies of vibe coding may examine quite different behavior. No classroom outcome data appears anywhere in the cited corpus, so the education claims are inferences from professional practice. And with an October 2026 cutoff in a field that changes monthly, the tool-specific details will date faster than the argument.
+- This is an unrefereed preprint; no reviewer has tested its selection of sources or its inferences from them.
+- The narrative design is a second constraint. Without a registered protocol, defined inclusion criteria, or a quality appraisal, the reference set reflects the author's judgment about what is relevant. The paper is candid about this and asks that its recommendations be treated as evidence-informed implications requiring validation, which is the right hedge and an admission that the synthesis cannot establish completeness. A reader cannot tell what was left out, and eight references is a thin base for a claim about a discipline.
+- The quantitative core is thinner than the prose suggests. A 30-person study supplies the 27% and 12% time figures, and the review does not describe the tasks, the measures, or the comparison conditions, so it is unclear what was faster and under what constraints. Usability and workload scores are reported with no benchmark for judging them. Because the same author conducted that study and wrote this review, evidence and synthesis are not independent. Definitions are contested too: the paper's own continuum means studies of vibe coding may examine quite different behavior. No classroom outcome data appears anywhere in the cited corpus, so the education claims are inferences from professional practice. And with an October 2026 cutoff in a field that changes monthly, the tool-specific details will date faster than the argument.
 
 ## Citation
 
-Aribe, S. G., Jr. (2026). *Vibe Coding in the Age of Generative AI: Opportunities, Challenges, and Implications for Software Engineering and Computing Education*. *Preprints* (not peer-reviewed). https://doi.org/10.20944/preprints202612.1098.v1
+Aribe, S. G., Jr. (2026). [*Vibe Coding in the Age of Generative AI: Opportunities, Challenges, and Implications for Software Engineering and Computing Education*](https://doi.org/10.20944/preprints202612.1098.v1). *Preprints* (not peer-reviewed).

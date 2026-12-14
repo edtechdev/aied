@@ -1,7 +1,8 @@
 ---
 title: "Can ChatGPT be an author? Generative AI creative writing assistance and perceptions of authorship, creatorship, responsibility, and disclosure"
+source_url: "https://doi.org/10.1007/s00146-024-02081-0"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-11T15:40:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/chatgpt-authorship-creative-writing-2024.md']
@@ -25,11 +26,12 @@ ai_assist:
 
 ## Key Findings
 
-1. More assistance meant less credit for the human author on every measure. As help rose from one page to the full text, ratings of the novelist's authorship fell from about 5.9 to about 4.0; creatorship fell from about 5.5 to about 3.1; and responsibility fell from about 6.0 to about 4.9.
-2. The duty to disclose rose with the size of the contribution: mean disclosure ratings climbed from 4.49 where ChatGPT wrote one page to 5.93 where a human assistant wrote the whole story, with every step between levels significant and the effect size medium to high.
-3. Who helped did not change judgments of the novelist. Authorship, creatorship, and responsibility for Lee were statistically indistinguishable across human and AI helpers (none of the three differences reached significance). Only disclosure varied by helper type: 5.58 for a human assistant against 5.14 for ChatGPT, a small difference.
-4. Helpers were credited differently by kind. A human assistant was rated a stronger author than ChatGPT at the same contribution (4.81 against 4.07), a stronger creator (4.35 against 3.94), and more responsible (4.28 against 3.75). At full assistance, ChatGPT's own ratings passed the midpoint: 4.66 for authorship, 5.45 for creatorship, 4.29 for responsibility.
-5. Open responses reproduced the pattern. Comments favoring the novelist as author or creator ran 16.6%, saying he deserves credit 7.5%, saying he need not disclose 2.0%; against him, the demand to disclose drew 12.2%, deceit 4.7%, denial of authorship 1.9%. Human helpers drew more positive (12.7% against 7.8%) and fewer negative (2.7% against 6.9%) themes than ChatGPT.
+
+1. **More assistance meant less credit for the human author on every measure.** As help rose from one page to the full text, ratings of the novelist's authorship, creatorship, and responsibility all fell.
+2. **The duty to disclose rose with the size of the contribution.** Disclosure ratings climbed steadily with the amount of help, with every step significant.
+3. **Who helped did not change judgments of the novelist.** Authorship, creatorship, and responsibility were statistically indistinguishable across human and AI helpers; only disclosure varied by helper type, slightly higher for a human assistant.
+4. **Helpers were credited differently by kind.** A human assistant was rated a stronger author, creator, and more responsible than ChatGPT at the same contribution; at full assistance, ChatGPT's own ratings passed the midpoint on all three.
+5. **Open responses reproduced the pattern.** Comments favored the novelist as author or creator far more often than they demanded disclosure, and human helpers drew more positive and fewer negative themes than ChatGPT.
 
 ## Study Design & Method
 
@@ -47,7 +49,7 @@ The full-assistance condition is where the two stages collide: ChatGPT's own aut
 
 ## Connection to the broader knowledge base
 
-The paper supplies the reader-side evidence that [[writing-education]] and [[academic-integrity]] debates usually assert without measuring. Institutional rules answer the authorship question categorically: a model cannot consent or be accountable, therefore cannot be an author. These respondents answered it proportionally, producing partial machine authorship at high assistance, closer to a creditworthiness standard than to the categorical rules journals apply. The discount-by-volume logic also bears on [[assessment]], where the question is usually whether a tool was used, not how much of the submitted text it produced. Set beside the wiki's [[creativity]] material on audience judgments of machine-made work, it separates a general devaluation of AI output from a specific refusal to grant a model standing as a contributor; only the second appears here. For [[generative-ai]] practice, the most transferable finding is that disclosure expectations run opposite to policy priority.
+The paper supplies the reader-side evidence that [[writing-education]] and [[academic-integrity]] debates usually assert without measuring. Institutional rules answer the authorship question categorically: a model cannot consent or be accountable, therefore cannot be an author. These respondents answered it proportionally, producing partial machine authorship at high assistance, closer to a creditworthiness standard than to the categorical rules journals apply. The discount-by-volume logic also bears on [[assessment]], where the question is usually whether a tool was used, not how much of the submitted text it produced. Set beside research on audience judgments of machine-made work, it separates a general devaluation of AI output from a specific refusal to grant a model standing as a contributor; only the second appears here. For [[generative-ai]] practice, the most transferable finding is that disclosure expectations run opposite to policy priority.
 
 ## What this means for practice
 
@@ -59,8 +61,12 @@ The paper supplies the reader-side evidence that [[writing-education]] and [[aca
 
 ## Limitations
 
-The stimuli are hypothetical, and one scenario about one novelist writing one genre cannot carry claims about nonfiction, journalism, scholarship, or images. The sample is a Prolific panel, not a representative public or a body of expert readers; working novelists or authorship scholars might reason differently. The measures were purpose-built and mostly single-item, so reliability is assumed rather than demonstrated, and the disclosure item has no counterpart for the helper by design. Qualitative frequencies come from optional open responses and indicate salience, not prevalence. One interaction (assistance by helper type on the helper's responsibility, p = .044) did not survive the covariate model, so the claim that assistance matters more for human helpers is tentative.
+- The stimuli are hypothetical, and one scenario about one novelist writing one genre cannot carry claims about nonfiction, journalism, scholarship, or images.
+- The sample is a Prolific panel, not a representative public or a body of expert readers; working novelists or authorship scholars might reason differently.
+- The measures were purpose-built and mostly single-item, so reliability is assumed rather than demonstrated, and the disclosure item has no counterpart for the helper by design.
+- Qualitative frequencies come from optional open responses and indicate salience, not prevalence.
+- One interaction (assistance by helper type on the helper's responsibility, p = .044) did not survive the covariate model, so the claim that assistance matters more for human helpers is tentative.
 
 ## Citation
 
-Formosa, P., Bankins, S., Matulionyte, R., & Ghasemi, O. (2025). *Can ChatGPT be an author? Generative AI creative writing assistance and perceptions of authorship, creatorship, responsibility, and disclosure*. *AI & Society, 40*, 3405–3417.
+Formosa, P., Bankins, S., Matulionyte, R., & Ghasemi, O. (2025). [*Can ChatGPT be an author? Generative AI creative writing assistance and perceptions of authorship, creatorship, responsibility, and disclosure*](https://doi.org/10.1007/s00146-024-02081-0). *AI & Society, 40*, 3405–3417.

@@ -2,7 +2,7 @@
 title: "DiscoAgent: LLM-Based Agents That Discover Context to Operationalize Theory in Trace-Based Learning Analytics"
 doi: "10.48550/arXiv.2612.14896"
 created: "2026-12-13T07:56:34-05:00"
-updated: "2026-12-13T07:56:34-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 sources: ['raw/papers/glandorf-discoagent-context-operationalization-2026.md']
 confidence: high
@@ -25,17 +25,18 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Trace-based [[learning-analytics|learning analytics]] turns logs into indicators of theoretical constructs, but the construct-to-trace mapping depends on the learning context, so every new platform restarts an expert's work. [[agentic-ai|DiscoAgent]] splits that work in two: an agent first browses a digital learning environment and its logs to document task requirements, scaffolds and interface constraints, then uses that documentation to specify and implement per-learner indicators in Python. Across six contexts it answered 92.6% of expert-curated context questions correctly, and experts rated 86% of its indicators as related to the intended construct while flagging evidence-fidelity problems in 58% of those. The interviews locate the division of labor: implementation is delegable, [[theory-development-aied|theory operationalization]] is not.
+> **Synthesis:** Glandorf and colleagues introduce [[agentic-ai|DiscoAgent]] for trace-based [[learning-analytics|learning analytics]]: logs become indicators of theoretical constructs only through a mapping that depends on the learning context, so every new platform restarts an expert's work. The agent first browses a digital learning environment and its logs to document task requirements, scaffolds and interface constraints, then uses that documentation to specify and implement per-learner indicators in Python. Across six contexts it answered 92.6% of expert-curated context questions correctly, and experts rated 86% of its indicators as related to the intended construct while flagging evidence-fidelity problems in 58% of those. Implementation is delegable, [[theory-development-aied|theory operationalization]] is not.
 
 ## Key Findings
 
-1. DiscoAgent answered 92.6% of expert-curated context questions correctly across the six learning contexts — 87.8% in the two development contexts and 95.0% in the four held-out ones, from 270 questions written by researchers who knew each context.
-2. The user interface, not the trace table, carried most of the contextual information: removing UI access dropped correctness to 67.8% in development and 79.4% in held-out contexts, while removing trace access left 90.0% and 88.9%.
-3. Static baselines and a non-expert human lagged the agent: a static LLM reached 47.8%/60.6%, a single-screenshot VLM 55.6%/57.8%, a random baseline 14.4%/17.8%, and the non-expert human who could inspect the same UI and traces 81.1%/66.1%.
-4. Experts rated 86% of DiscoAgent's 72 indicators as related to their intended construct — 53% primarily driven, 33% associated — with held-out contexts higher (90%) than development contexts (77%).
-5. The agentic advantage showed up in the strength of the mapping, not in how many indicators were related: the non-agentic LLM given the same framework and trace samples reached a similar 85% related, but only 35% primarily driven against 53%, and it failed the variability criterion in a third of the contexts.
-6. Evidence fidelity is the weak point. Among related indicators, 58% drew at least one expert concern (71% development, 53% held-out), most often a trace filter too narrow or too broad at 37%, and 76% of related indicators combined a less-than-primary rating with an issue, against 84% for the non-agentic baseline.
-7. Experts trusted the code most and the construct judgments least: trust in implementation rose from 3.6 to 4.2 across the session while trust in context understanding moved 3.0 to 3.2 and in indicator suggestions 3.2 to 3.1, and all ten asked for visible setup and a visible current objective.
+
+1. **DiscoAgent answered most expert-curated context questions correctly.** Across six learning contexts it reached 92.6% correct, with held-out contexts higher than development ones.
+2. **The user interface, not the trace table, carried most of the contextual information.** Removing UI access dropped correctness sharply, while removing trace access changed little.
+3. **Static baselines and a non-expert human lagged the agent.** A static LLM, a single-screenshot vision model, and a random baseline all scored well below; a non-expert human who could inspect the same interface and traces also fell short.
+4. **Experts rated most of DiscoAgent's indicators as related to their intended construct**, with held-out contexts higher, but fewer as primarily driven.
+5. **The agentic advantage showed up in the strength of the mapping, not in how many indicators were related.** The non-agentic LLM reached a similar share of related indicators but far fewer primarily driven ones and failed the variability criterion in some contexts.
+6. **Evidence fidelity is the weak point.** Many related indicators drew an expert concern, most often a trace filter too narrow or too broad, and most combined a less-than-primary rating with an issue.
+7. **Experts trusted the code most and the construct judgments least.** Trust in implementation rose across the session while trust in context understanding and indicator suggestions stayed low; all ten wanted visible setup and a visible current objective.
 
 ## How the agent discovers a context, and the taxonomy that scopes the search
 

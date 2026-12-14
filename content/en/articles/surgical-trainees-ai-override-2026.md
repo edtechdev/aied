@@ -1,7 +1,7 @@
 ---
 title: "From Open Conversion to AI Override: Preparing Surgical Trainees for Unreliable AI"
 created: "2026-12-11T13:13:29-05:00"
-updated: "2026-12-11T13:20:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 doi: "10.2196/104956"
 published: "2026"
@@ -73,9 +73,8 @@ The paper also sits against arguments that AI support builds [[self-efficacy]] w
 
 ## Limitations
 
-The argument is conceptual and precautionary, and the author says so: this is not proof that AI causes surgical deskilling. Direct longitudinal evidence in surgical trainees is sparse, and the supporting studies come from radiology, endoscopy, aviation, and automation research, differing in task, expertise, and consequence, so none establishes causation here. The endoscopy studies disagree in design, endpoint, and exposure, and a nonsignificant post-withdrawal result does not establish equivalence. Surgical AI ranges from after-the-fact coaching to real-time guidance, so risk is unlikely to be uniform, and no failure mode is quantified.
-
-Nothing proposed has been tested: the safeguards are principles, the measures candidates, and the blueprint illustrative, with no reliability or rater-agreement data and an explicit warning against high-stakes use before such evidence exists. The open-conversion analogy is a limited parallel about needing a safe fallback, not an equivalence. The view is one author's, at one institution, drawn from published literature rather than local data, and offers no estimate of the opposite failure it warns about, indiscriminate rejection of correct advice.
+- The argument is conceptual and precautionary, and the author says so: this is not proof that AI causes surgical deskilling. Direct longitudinal evidence in surgical trainees is sparse, and the supporting studies come from radiology, endoscopy, aviation, and automation research, differing in task, expertise, and consequence, so none establishes causation here. The endoscopy studies disagree in design, endpoint, and exposure, and a nonsignificant post-withdrawal result does not establish equivalence. Surgical AI ranges from after-the-fact coaching to real-time guidance, so risk is unlikely to be uniform, and no failure mode is quantified.
+- Nothing proposed has been tested: the safeguards are principles, the measures candidates, and the blueprint illustrative, with no reliability or rater-agreement data and an explicit warning against high-stakes use before such evidence exists. The open-conversion analogy is a limited parallel about needing a safe fallback, not an equivalence. The view is one author's, at one institution, drawn from published literature rather than local data, and offers no estimate of the opposite failure it warns about, indiscriminate rejection of correct advice.
 
 ## Citation
 

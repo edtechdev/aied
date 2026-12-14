@@ -1,7 +1,8 @@
 ---
 title: "Questions awaiting answers: Interaction with agentic AI in distance education"
+source_url: "https://etmaedu.com/index.php/education/article/view/323"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-13T08:55:10-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 sources: ['raw/papers/oncu-agentic-ai-distance-education-interaction-2027.md']
 source_depth: full text
@@ -78,4 +79,4 @@ Two expectations concern perception rather than performance. Learners told which
 
 ## Citation
 
-Öncü, S. E., Yardım Eray, G., & Bozkurt, A. (2027). *Questions awaiting answers: Interaction with agentic AI in distance education*. *Education@ETMA*, *6*(1), Article 323. No DOI printed. ISSN 2583-3928.
+Öncü, S. E., Yardım Eray, G., & Bozkurt, A. (2027). [*Questions awaiting answers: Interaction with agentic AI in distance education*](https://etmaedu.com/index.php/education/article/view/323). *Education@ETMA*, *6*(1), Article 323. ISSN 2583-3928.

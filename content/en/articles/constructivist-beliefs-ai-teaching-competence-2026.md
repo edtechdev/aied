@@ -1,5 +1,6 @@
 ---
 title: "How do constructivist teaching beliefs reach students? The mediating role of AI-integrated teaching competence"
+source_url: "https://doi.org/10.3389/fpsyg.2026.2004262"
 created: "2026-12-13T10:55:00-05:00"
 updated: "2026-12-13T10:55:00-05:00"
 type: article
@@ -86,4 +87,4 @@ The cross-source check is the strongest evidence against pure common-method infl
 
 ## Citation
 
-Zhong, P., & Wang, M. (2026). How do constructivist teaching beliefs reach students? The mediating role of AI-integrated teaching competence. *Frontiers in Psychology, 17*, Article 2004262. https://doi.org/10.3389/fpsyg.2026.2004262
+Zhong, P., & Wang, M. (2026). [*How do constructivist teaching beliefs reach students? The mediating role of AI-integrated teaching competence*](https://doi.org/10.3389/fpsyg.2026.2004262). *Frontiers in Psychology, 17*, Article 2004262.

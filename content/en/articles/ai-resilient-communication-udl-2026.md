@@ -1,7 +1,7 @@
 ---
 title: "Designing AI-Resilient Communication Instruction in Technical Disciplines: A Classroom Case Grounded in UDL and Reflective Assignment Design"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-11T15:00:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/ai-resilient-communication-udl-2026.md']
@@ -61,9 +61,8 @@ Most of the [[writing-education]] literature asks whether AI improves or degrade
 
 ## Limitations
 
-The authors are direct about the boundaries: this is a single-course case built on student reflections, which record perception rather than measured writing quality; it comes from one institution and one population; and the instructor was also the researcher, so responses may reflect what students believed he wanted. They propose longitudinal measures, performance-based assessment, and replication in engineering courses.
-
-Further constraints are visible from outside. Nothing here is a controlled study — no control condition, no counterfactual, no randomization — so the genre effect is an inference from two distributions. The samples are uneven and cannot be treated as paired, since the paper never establishes that the 28 memo students are the 50 press release students, and coding appears to have been done by one analyst with no reliability check. Genre is confounded with position in the term. Preference is a coarse three-way variable, and the artifact cross-tabulation reuses the submissions students were describing, so its alignment is consistency, not confirmation. The methods section also reports 78 artifacts "across these three components" for the memo assignment, which is the combined reflection count for both studies rather than a memo count.
+- The authors are direct about the boundaries: this is a single-course case built on student reflections, which record perception rather than measured writing quality; it comes from one institution and one population; and the instructor was also the researcher, so responses may reflect what students believed he wanted. They propose longitudinal measures, performance-based assessment, and replication in engineering courses.
+- Further constraints are visible from outside. Nothing here is a controlled study — no control condition, no counterfactual, no randomization — so the genre effect is an inference from two distributions. The samples are uneven and cannot be treated as paired, since the paper never establishes that the 28 memo students are the 50 press release students, and coding appears to have been done by one analyst with no reliability check. Genre is confounded with position in the term. Preference is a coarse three-way variable, and the artifact cross-tabulation reuses the submissions students were describing, so its alignment is consistency, not confirmation. The methods section also reports 78 artifacts "across these three components" for the memo assignment, which is the combined reflection count for both studies rather than a memo count.
 
 ## Citation
 

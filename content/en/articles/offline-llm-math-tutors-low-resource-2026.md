@@ -28,12 +28,13 @@ ai_assist:
 
 ## Key Findings
 
-1. **Compression makes a tutor portable, not trustworthy.** In 4-bit NormalFloat4, which cuts memory by about 75% against float32 — a 7 billion parameter model drops from around 28 gigabytes to roughly 4 to 5 gigabytes — the strongest configuration answered only 51.1% of the shorter-split problems correctly.
-2. **Retrieval's benefit tracks the model, not its size.** [[rag|RAG]] raised answer accuracy by 7 to 23 percentage points for Phi-3 Mini, Qwen3-4B, and Mistral 7B on both splits, moved it by under 5 points either way for TinyLlama, Qwen 1.5B, Gemma 2B, and Qwen 3B, and lowered it for Phi-2 by 5.4 and 6.4 points.
-3. **The best offline configuration sits below every baseline it was compared with.** Phi-3 Mini with RAG reached 51.1% answer accuracy against 0.60 for LLaMA3.2-3B-Instruct, the smallest MathTutorBench model — a 9 point gap on a related problem solving task.
-4. **The retrieval pipeline was contaminated by the dataset's own duplicates and had to be repaired.** The shorter split repeats problems at a 46.7% rate and the longer at 40.4%, with 125 problems in both, so an early pipeline could hand the model the problem under test as a "similar example."
-5. **Right answers rarely came with explanations that ignored the reference reasoning.** The answer-only outcome stayed under 1% in every model and condition and never exceeded 0.7%.
-6. **Offline inference was demonstrated on consumer hardware, not evaluated at scale.** On a MacBook Air with no GPU, 4-bit GGUF versions of TinyLlama and Phi-3 Mini ran at 58.3 and 9.1 tokens per second across 15 sampled problems.
+
+1. **Compression makes a tutor portable, not trustworthy.** In 4-bit quantization, which cuts memory by about three quarters, the strongest configuration answered only about half of the shorter-split problems correctly.
+2. **Retrieval's benefit tracks the model, not its size.** [[rag|RAG]] raised answer accuracy for some small models, moved it little for several others, and lowered it for one.
+3. **The best offline configuration sits below every baseline it was compared with.** Phi-3 Mini with RAG reached about 51% answer accuracy against 60% for the smallest MathTutorBench model, a large gap on a related problem-solving task.
+4. **The retrieval pipeline was contaminated by the dataset's own duplicates and had to be repaired.** The splits repeat problems at high rates, so an early pipeline could hand the model the problem under test as a "similar example."
+5. **Right answers rarely came with explanations that ignored the reference reasoning.** The answer-only outcome stayed under 1% in every model and condition, never exceeding 0.7%.
+6. **Offline inference was demonstrated on consumer hardware, not evaluated at scale.** On a MacBook Air with no GPU, 4-bit versions of two models ran at usable speeds across a small sample of problems.
 7. **What was measured is model output on dialogues, not learning.** No students or teachers took part, so the thesis can say how often a compressed model answers correctly, and nothing about whether a student learns more.
 
 ## The access problem the thesis starts from

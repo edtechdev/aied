@@ -1,7 +1,8 @@
 ---
 title: "How to Write With GenAI: A Framework for Using Generative AI to Automate Writing Tasks in Technical Communication"
+source_url: "https://doi.org/10.1177/00472816251332208"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-11T15:40:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/genai-writing-framework-technical-comm-2025.md']
@@ -59,14 +60,11 @@ The framework sits at the practitioner end of [[technical-and-professional-writi
 
 ## Limitations
 
-The paper reports no study: no sample, no comparison condition, no measured outcome for accuracy, speed, or quality. The worked examples are the authors' own [[generative-ai|ChatGPT]] sessions from December 2024, and the note names the model as "03-mini," so they illustrate the method rather than test it. The tables of suitable and unsuitable tasks rest on the authors' combined experience and one stated rule — automate what is rote and structured — with no independent check: expert judgment in tabular form.
-
-Scope is narrower than the title suggests. The analysis is built on technical writing task lists from O*NET and the Bureau of Labor Statistics and sets aside technical editing, content strategy, instructional design, and user experience, so the subfields named in the introduction are not covered by the framework's evidence. The authors also concede that the boundary is unstable: tasks now needing specialist knowledge may soon be automatable, and nothing in the framework predicts which.
-
-One defect is visible: a tokenization discussion cites "Figure 11" in an article with six figures, so the reference is broken, and the figures themselves survive only as captions in the extracted text.
-
-The paper does not evidence that writers using the framework produce more accurate or efficient work, that any named task is reliably automatable, or that the four questions predict model performance. Those remain open questions the framework proposes rather than answers.
+- The paper reports no study: no sample, no comparison condition, no measured outcome for accuracy, speed, or quality. The worked examples are the authors' own [[generative-ai|ChatGPT]] sessions from December 2024, and the note names the model as "03-mini," so they illustrate the method rather than test it. The tables of suitable and unsuitable tasks rest on the authors' combined experience and one stated rule — automate what is rote and structured — with no independent check: expert judgment in tabular form.
+- Scope is narrower than the title suggests. The analysis is built on technical writing task lists from O*NET and the Bureau of Labor Statistics and sets aside technical editing, content strategy, instructional design, and user experience, so the subfields named in the introduction are not covered by the framework's evidence. The authors also concede that the boundary is unstable: tasks now needing specialist knowledge may soon be automatable, and nothing in the framework predicts which.
+- One defect is visible: a tokenization discussion cites "Figure 11" in an article with six figures, so the reference is broken, and the figures themselves survive only as captions in the extracted text.
+- The paper does not evidence that writers using the framework produce more accurate or efficient work, that any named task is reliably automatable, or that the four questions predict model performance. Those remain open questions the framework proposes rather than answers.
 
 ## Citation
 
-Getto, G., Kelley, S., & Vance, B. (2026). *How to Write With GenAI: A Framework for Using Generative AI to Automate Writing Tasks in Technical Communication*. Journal of Technical Writing and Communication, 56(2), 111–144.
+Getto, G., Kelley, S., & Vance, B. (2026). [*How to Write With GenAI: A Framework for Using Generative AI to Automate Writing Tasks in Technical Communication*](https://doi.org/10.1177/00472816251332208). Journal of Technical Writing and Communication, 56(2), 111–144.

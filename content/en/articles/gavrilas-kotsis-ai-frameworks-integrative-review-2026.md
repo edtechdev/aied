@@ -1,7 +1,8 @@
 ---
 title: "Artificial Intelligence in Educational Frameworks—A Critical Integrative Review of Conceptual Change and Empirical Evidence"
+source_url: "https://doi.org/10.3390/aieduc2040037"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-11T16:20:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/gavrilas-kotsis-ai-frameworks-integrative-review-2026.md']
@@ -33,7 +34,7 @@ ai_assist:
 
 This is a critical integrative review, not a systematic one. Sources came from purposive, iterative web searching, with a chat model running the queries and publisher, repository and Crossref records used to confirm details. Eligibility required an explicit educational role for AI inside a framework, or evidence bearing on a framework claim; the window ran from 2019 to mid-October 2026, with earlier work kept for foundations, and only English full text counted. The retained record holds 344 exact queries and 621 source-location records across 617 addresses, but hits and rejects were not kept, so screening cannot be reconstructed.
 
-The corpus has three layers. The original cited set was 174 publications. From it the authors built an inventory of 120 analytical entries linked to 123 publications, grouped into 11 families across five purposes: professional knowledge, curriculum and literacy, learning, design and assessment, and adoption. A separate evidence layer holds 31 records, 30 empirical reports and one design case, chosen to contrast evidence types rather than exhaust the field: 22 also appear in the inventory and 42 of the 174 appear in neither table.
+The review is built in three layers. The original cited set was 174 publications. From it the authors built an inventory of 120 analytical entries linked to 123 publications, grouped into 11 families across five purposes: professional knowledge, curriculum and literacy, learning, design and assessment, and adoption. A separate evidence layer holds 31 records, 30 empirical reports and one design case, chosen to contrast evidence types rather than exhaust the field: 22 also appear in the inventory and 42 of the 174 appear in neither table.
 
 All 31 were read in full and appraised with the Mixed Methods Appraisal Tool, criterion by criterion and without a summed score. Coding compared the parent framework with the role assigned to AI. The first author did both, with no second coder; ambiguous cases carry the alternative reading beside the retained code, and partial-access classifications are provisional.
 
@@ -51,13 +52,13 @@ AI-specific synthesis assembles a new arrangement from established parts, a name
 
 ## The evidence answers a narrower question than the frameworks ask
 
-Most of the corpus cannot answer the question that matters, which is whether a teacher who rates their competence highly also chooses well for a particular class. Where studies do follow learners to unaided performance, the results are uncomfortable: practice gains and learning gains came apart in the mathematics trial, and the safeguard that protected practice produced no durable edge. A synthesis of 85 STEM studies reported a large average effect that a publication-bias adjustment reduced to almost nothing, which the review reads as interventions differing in the cognitive work they leave with the learner. Well-designed [[intelligent-tutoring|tutoring]] comparisons often find nothing on the outcome that matters: an apprenticeship agent beat a question-answering agent on application scores but not significantly, and an AI-supported problem-based learning condition beat conventional teaching on a knowledge test but not on clinical performance.
+Most of the studies cannot answer the question that matters, which is whether a teacher who rates their competence highly also chooses well for a particular class. Where studies do follow learners to unaided performance, the results are uncomfortable: practice gains and learning gains came apart in the mathematics trial, and the safeguard that protected practice produced no durable edge. A synthesis of 85 STEM studies reported a large average effect that a publication-bias adjustment reduced to almost nothing, which the review reads as interventions differing in the cognitive work they leave with the learner. Well-designed [[intelligent-tutoring|tutoring]] comparisons often find nothing on the outcome that matters: an apprenticeship agent beat a question-answering agent on application scores but not significantly, and an AI-supported problem-based learning condition beat conventional teaching on a knowledge test but not on clinical performance.
 
 That is why the review ends in three tensions rather than a verdict. Where ethical judgment is located, who holds cognitive responsibility, and at what level accomplishment is attributed determine what evidence would count. A group's fluent human–AI product is a legitimate measure of joint performance and an illegitimate measure of individual mastery, and [[assessment-validity|assessment validity]] depends on keeping the two apart.
 
 ## Connection to the broader knowledge base
 
-The review supplies a missing vocabulary. [[ai-literacy]] is taught and measured as though it were one thing, while the scales here divide it into technical understanding, critical appraisal, practical application, ethics and affect, and no two cover the same set. The taxonomy also names moves that otherwise pass as citation: adding an ethics column to a teacher-knowledge survey is construct extension, redefining presence in a discussion is relational reconfiguration, and only the second demands new observations. Read beside the wiki's pages on fading assistance and on assessment evidence, it says which claims a study is entitled to make.
+The review supplies a missing vocabulary. [[ai-literacy]] is taught and measured as though it were one thing, while the scales here divide it into technical understanding, critical appraisal, practical application, ethics and affect, and no two cover the same set. The taxonomy also names moves that otherwise pass as citation: adding an ethics column to a teacher-knowledge survey is construct extension, redefining presence in a discussion is relational reconfiguration, and only the second demands new observations. Read beside work on fading assistance and on assessment evidence, it says which claims a study is entitled to make.
 
 ## What this means for practice
 
@@ -69,8 +70,12 @@ The review supplies a missing vocabulary. [[ai-literacy]] is taught and measured
 
 ## Limitations
 
-The search was purposive, its hit counts and rejects were not preserved, and reference-following was not enumerated, so the corpus cannot be audited; the English-language restriction narrows coverage further. Coding and appraisal were single-authored, the five modes are an interpretive scheme rather than a validated taxonomy, and partial-access classifications are provisional. The 31 records illustrate contrasting designs rather than the field, and the review estimates neither pooled effects nor prevalence. Most included studies are small, short-term and often one class per condition, with baseline imbalances the review reports but cannot repair. It covers what was found rather than what exists, so absence of evidence is not evidence of absence.
+- The search was purposive, its hit counts and rejects were not preserved, and reference-following was not enumerated, so the search cannot be audited; the English-language restriction narrows coverage further.
+- Coding and appraisal were single-authored, the five modes are an interpretive scheme rather than a validated taxonomy, and partial-access classifications are provisional.
+- The 31 records illustrate contrasting designs rather than the field, and the review estimates neither pooled effects nor prevalence.
+- Most included studies are small, short-term and often one class per condition, with baseline imbalances the review reports but cannot repair.
+- It covers what was found rather than what exists, so absence of evidence is not evidence of absence.
 
 ## Citation
 
-Gavrilas, L., & Kotsis, K. T. (2026). *Artificial Intelligence in Educational Frameworks—A Critical Integrative Review of Conceptual Change and Empirical Evidence*. *AI Educ.*, 2, 37. https://doi.org/10.3390/aieduc2040037
+Gavrilas, L., & Kotsis, K. T. (2026). [*Artificial Intelligence in Educational Frameworks—A Critical Integrative Review of Conceptual Change and Empirical Evidence*](https://doi.org/10.3390/aieduc2040037). *AI Educ.*, 2, 37.

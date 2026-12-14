@@ -1,7 +1,8 @@
 ---
 title: "ChatGPT for Tailoring Software Documentation for Managers and Developers"
+source_url: "https://doi.org/10.1007/978-3-031-72781-8_11"
 created: "2026-12-11T14:50:00-05:00"
-updated: "2026-12-11T17:05:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/chatgpt-software-documentation-audience-2025.md']
@@ -22,11 +23,12 @@ ai_assist:
 
 ## Key Findings
 
-1. **Restructuring was large and visible.** Amazon's original documentation had one paragraph and 420 words; the developer version averaged 22.67 paragraphs, 3.33 headers and 571.33 words, and the manager version 12.50 paragraphs and 479.08 words. Facebook's original ran to 1,857 words in 61 sentences, and its manager version to 562.42 words.
-2. **Manager-adapted text was rated much better for managers.** On a five-point alignment item, the Amazon manager version scored 4.75 against 2.75 for the original, and the Euronym version 4.56 against 2.56.
-3. **Manager-adapted text was rated clearly worse for technical readers.** The Facebook manager version scored 1.63 on technical alignment against 4.00 for the original; Amazon 2.50 against 3.88, and Euronym 2.56 against 3.22.
-4. **Developer-adapted text held its own.** On the same technical-alignment item, the developer version scored above the original on two of three documents: Amazon 4.00 against 3.88, Euronym 3.56 against 3.22. It fell only on Facebook, 3.00 against 4.00.
-5. **Only the manager version was tested.** The paper reports four significance tests, every one of them a comparison involving manager-adapted text. No developer-version comparison was tested, though the developer version is the one the paper says partly failed.
+
+1. **Restructuring was large and visible.** ChatGPT rewrote the documentation sets into many more paragraphs and headers, with the manager versions shorter than the developer ones.
+2. **Manager-adapted text was rated much better for managers.** On a five-point alignment item, manager versions scored well above the originals for manager readers.
+3. **Manager-adapted text was rated clearly worse for technical readers.** Every manager version scored well below its original on technical alignment.
+4. **Developer-adapted text held its own.** On technical alignment the developer version scored above the original on two of three documents and fell only on the Facebook set.
+5. **Only the manager version was tested.** Every significance test involved manager-adapted text; no developer-version comparison was tested, though the paper says the developer version partly failed.
 
 ## Study Design & Method
 
@@ -63,8 +65,12 @@ It also bears on [[writing-education|writing education]]'s genre claim. The genr
 
 ## Limitations
 
-Three documents from open-source projects, 25 raters split 12 and 13, single items per rating dimension and no reliability statistic. Raters knew which version they were reading, so the manager-version advantage carries demand characteristics that a blind design would remove. Twelve generations per document are averaged, which stabilizes the text metrics but says nothing about how much the twelve varied. Readability indices are proxies for difficulty, and the paper concedes that the developer versions' lower scores may reflect technical vocabulary rather than worse prose. The four reported t-tests are a subset of the comparisons the design implies, with no correction for multiple testing, and three documents are too few to tell a per-document reversal from noise.
+- Three documents from open-source projects, 25 raters split 12 and 13, single items per rating dimension and no reliability statistic.
+- Raters knew which version they were reading, so the manager-version advantage carries demand characteristics that a blind design would remove.
+- Twelve generations per document are averaged, which stabilizes the text metrics but says nothing about how much the twelve varied.
+- Readability indices are proxies for difficulty, and the paper concedes that the developer versions' lower scores may reflect technical vocabulary rather than worse prose.
+- The four reported t-tests are a subset of the comparisons the design implies, with no correction for multiple testing, and three documents are too few to tell a per-document reversal from noise.
 
 ## Citation
 
-Bala, S., Sahling, K., Haase, J., & Mendling, J. (2025). *ChatGPT for Tailoring Software Documentation for Managers and Developers*. In L. Marchesi et al. (Eds.), XP 2024 Workshops, LNBIP 524 (pp. 103–109). Springer. https://doi.org/10.1007/978-3-031-72781-8_11
+Bala, S., Sahling, K., Haase, J., & Mendling, J. (2025). [*ChatGPT for Tailoring Software Documentation for Managers and Developers*](https://doi.org/10.1007/978-3-031-72781-8_11). In L. Marchesi et al. (Eds.), XP 2024 Workshops, LNBIP 524 (pp. 103–109). Springer.

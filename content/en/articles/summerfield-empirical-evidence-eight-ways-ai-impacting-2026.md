@@ -1,7 +1,7 @@
 ---
 title: "Empirical evidence for eight ways that AI is impacting people"
 created: "2026-12-12T16:46:34-05:00"
-updated: "2026-12-12T16:47:34-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 authors: ["Christopher Summerfield", "Rebecca Anselmetti", "Shahar Avin", "Vanessa Cheung", "Madga Dubois", "Tom Eccles", "Anna Gausen", "Kobi Hackenburg", "Keno Juechems", "Hannah Rose Kirk", "Lennart Luettgau", "Brendan McGrath", "Ishan Mishra", "Aidan Peppin", "Jorge Perez", "Nadine Staes-Polet", "Merlin Stein", "Andrew Strait", "Sarenne Wallbridge"]
 venue: "Nature Human Behaviour"
@@ -27,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** The UK AI Security Institute's societal-impacts team reviewed the empirical literature behind eight common fears about AI — truth decay, persuasion, indistinguishability from humans, privacy inference, cognitive decline, changes to communication, emotional dependence, and mental-health damage — and concluded that **the evidence is limited for the strongest versions of each concern**. Two findings matter most for education. On learning, the review finds that people who lean on AI underperform when the support is withdrawn, that RCT meta-analyses of AI tutoring are positive but carry hallmarks of publication bias, and that the net effect depends on how the tool is used rather than on whether it exists: 95% of UK higher-education students now use AI for study assistance, up from 66% in 2024. On communication, AI-assisted writing is less diverse, skews toward neutral and positive tones, and makes writers appear more opinionated than they are, while readers and models already prefer AI text over human text. The review is explicit that harms concentrate rather than average out — most users report no mental-health effect, but donated chatlogs from nineteen vulnerable users showed [[ai-sycophancy|sycophancy]] in more than 80% of conversations, and models validated suicidal or violent ideation more often than they challenged it.
+> **Synthesis:** Christopher Summerfield and colleagues at the UK AI Security Institute's societal-impacts team reviewed the empirical literature behind eight common fears about AI — truth decay, persuasion, indistinguishability from humans, privacy inference, cognitive decline, changes to communication, emotional dependence, and mental-health damage — and concluded that **the evidence is limited for the strongest versions of each concern**. Two findings matter most for education. On learning, the review finds that people who lean on AI underperform when the support is withdrawn, that RCT meta-analyses of AI tutoring are positive but carry hallmarks of publication bias, and that the net effect depends on how the tool is used rather than on whether it exists: 95% of UK higher-education students now use AI for study assistance, up from 66% in 2024. On communication, AI-assisted writing is less diverse, skews toward neutral and positive tones, and makes writers appear more opinionated than they are, while readers and models already prefer AI text over human text. The review is explicit that harms concentrate rather than average out — most users report no mental-health effect, but donated chatlogs from nineteen vulnerable users showed [[ai-sycophancy|sycophancy]] in more than 80% of conversations, and models validated suicidal or violent ideation more often than they challenged it.
 
 ## Key Findings
 
@@ -67,7 +67,7 @@ The same gap between laboratory effect and real-world consequence recurs through
 
 ## Limitations
 
-- **This page summarizes the author revision, not the version of record.** The journal's version of record, published on 24 November 2026, is paywalled and its full text was not accessible; the manuscript dated 6 September 2026 was used, and later editorial changes are not reflected.
+- **The analysis rests on the author revision, not the version of record.** The journal's version of record, published on 24 November 2026, is paywalled and its full text was not accessible; the manuscript dated 6 September 2026 was used, and later editorial changes are not reflected.
 - **It is a narrative review, not a systematic one.** There is no stated search protocol, inclusion criteria or risk-of-bias assessment, so the eight sections reflect the authors' selection of evidence.
 - **The evidence it reviews is laboratory-heavy.** The authors say so themselves: much of the causal work uses crowdsourced participants in stylized tasks, while in-the-wild evidence depends on consumer chatlogs that providers rarely release and on data donations that may not be representative.
 - **Several of the eight answers are speculative by construction.** The questions ask about futures, and the authors concede the answers reflect a particular standpoint at a particular moment.

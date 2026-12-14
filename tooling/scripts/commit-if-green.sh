@@ -60,6 +60,7 @@ fi
 if [ "${#articles[@]}" -gt 0 ]; then
   slugs=()
   for p in "${articles[@]}"; do slugs+=("$(basename "${p%.md}")"); done
+  run_gate "article-style" python3 tooling/scripts/check-article-style.py "${slugs[@]}"
   run_gate "number-grounding" python3 tooling/scripts/verify-number-grounding.py "${slugs[@]}"
 fi
 

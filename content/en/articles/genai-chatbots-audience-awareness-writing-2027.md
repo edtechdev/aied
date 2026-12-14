@@ -1,7 +1,8 @@
 ---
 title: "Customized GenAI Chatbots and Students' Ability to Write for a Specific Audience"
+source_url: "https://doi.org/10.1016/j.compcom.2026.103044)."
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-13T10:55:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 sources: ['raw/papers/genai-chatbots-audience-awareness-writing-2027.md']
 confidence: medium
@@ -24,7 +25,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 ---
-> **Synthesis:** Three short, [[scaffolding|scaffolded]] audience-awareness exercises placed before a graded writing assignment raised the quality of students' audience tailoring whether a customized [[generative-ai|generative AI]] chatbot delivered them or an equivalent non-AI version did — the technology matched good practice but added nothing to it.
+> **Synthesis:** Pottmeyer and colleagues (2027) placed three short, [[scaffolding|scaffolded]] audience-awareness exercises before a graded writing assignment. They raised the quality of students' audience tailoring whether a customized [[generative-ai|generative AI]] chatbot delivered them or an equivalent non-AI version did — the technology matched good practice but added nothing to it.
 
 ## Key Findings
 
@@ -84,4 +85,4 @@ An implementation warning applies. Building and testing the agents took signific
 
 ## Citation
 
-Pottmeyer, L. O., Ellington, H. E., Feng, Q., & Hershock, C. (2027). *Impacts of customized GenAI chatbots on students' abilities to write for a specific audience*. Computers and Composition, 83, 103044. https://doi.org/10.1016/j.compcom.2026.103044
+Pottmeyer, L. O., Ellington, H. E., Feng, Q., & Hershock, C. (2027). [*Impacts of customized GenAI chatbots on students' abilities to write for a specific audience*](https://doi.org/10.1016/j.compcom.2026.103044). Computers and Composition, 83, 103044.

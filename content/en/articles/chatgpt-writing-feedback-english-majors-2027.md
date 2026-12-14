@@ -1,7 +1,8 @@
 ---
 title: "ChatGPT-supported academic writing among English majors: Measured writing outcomes and reported self-regulatory and critical-engagement experiences"
+source_url: "https://doi.org/10.1016/j.actpsy.2026.108315"
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-13T10:55:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 sources: ['raw/papers/chatgpt-writing-feedback-english-majors-2027.md']
 confidence: medium
@@ -24,7 +25,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 ---
-> **Synthesis:** One English-major class at a Vietnamese university used [[generative-ai|ChatGPT]] for [[feedback|writing feedback]] while a parallel class did not; course grades showed no measurable difference and no movement within the ChatGPT class, even as students described real help with grammar, organization and revision alongside generic suggestions and a pull toward habitual reliance.
+> **Synthesis:** Dinh (2027) followed one English-major class at a Vietnamese university that used [[generative-ai|ChatGPT]] for [[feedback|writing feedback]] while a parallel class did not; course grades showed no measurable difference and no movement within the ChatGPT class, even as students described real help with grammar, organization and revision alongside generic suggestions and a pull toward habitual reliance.
 
 ## Key Findings
 
@@ -78,4 +79,4 @@ Two explanations remain untested: eight weeks, against roughly a semester in com
 
 ## Citation
 
-Dinh, C.-T. (2027). ChatGPT-supported academic writing among English majors: Measured writing outcomes and reported self-regulatory and critical-engagement experiences. *Acta Psychologica, 272*, Article 108315. https://doi.org/10.1016/j.actpsy.2026.108315
+Dinh, C.-T. (2027). [*ChatGPT-supported academic writing among English majors: Measured writing outcomes and reported self-regulatory and critical-engagement experiences*](https://doi.org/10.1016/j.actpsy.2026.108315). *Acta Psychologica, 272*, Article 108315.

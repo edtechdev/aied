@@ -1,7 +1,8 @@
 ---
 title: "Work-in-Progress: Leveraging ChatGPT to Support Technical Communication Skills (Writing) in a Senior Chemical Engineering Laboratory Course"
+source_url: "https://peer.asee.org/work-in-progress-leveraging-chatgpt-to-support-technical-communication-skills-writing-in-a-senior-chemical-engineering-laboratory-course"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-11T15:00:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/chatgpt-technical-writing-chemeng-lab-2025.md']
@@ -73,4 +74,4 @@ This is a laboratory-report case inside [[writing-education]], and it belongs wi
 
 ## Citation
 
-Das, G. K. (2025). *Work-in-Progress: Leveraging ChatGPT to Support Technical Communication Skills (Writing) in a Senior Chemical Engineering Laboratory Course*. ASEE Annual Conference & Exposition 2025, Paper ID #46722.
+Das, G. K. (2025). [*Work-in-Progress: Leveraging ChatGPT to Support Technical Communication Skills (Writing) in a Senior Chemical Engineering Laboratory Course*](https://peer.asee.org/work-in-progress-leveraging-chatgpt-to-support-technical-communication-skills-writing-in-a-senior-chemical-engineering-laboratory-course). ASEE Annual Conference & Exposition 2025, Paper ID #46722.

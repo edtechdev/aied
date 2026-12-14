@@ -1,7 +1,8 @@
 ---
 title: "AI Agents in Language Learning: A Scoping Review of SSCI-Indexed Research (2016-2026)"
+source_url: "https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/proceedings/paper_375.pdf"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-11T16:20:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/saputra-jaliliy-ai-agents-language-learning-review-2026.md']
@@ -18,16 +19,17 @@ ai_assist:
     date: "2026-12-11"
     agent: hermes-agent
 ---
-> **Synthesis:** Saputra and Jaliliy map 263 SSCI-indexed Web of Science studies published between 2016 and 2026 on AI agents for language learning, following PRISMA-ScR and JBI guidance and coding each record for agent type, skill, outcomes, design and stated gaps. Publication was modest until 2023, rose sharply afterwards and peaked in 2025, with 2026 only a partial export. Chatbots dominate the agent list at 209 studies and speaking dominates the skills at 149, while English contexts account for 219 of the 263. Most of the corpus builds or surveys systems rather than testing them. The review names five recurring gaps — short interventions, perception-heavy outcomes, thin reporting of agent versions and prompting, neglected self-regulation and ethics, and English-dominant settings — and argues agents should be judged as pedagogical systems, not technologies.
+> **Synthesis:** Saputra and Jaliliy map 263 SSCI-indexed Web of Science studies published between 2016 and 2026 on AI agents for language learning, following PRISMA-ScR and JBI guidance and coding each record for agent type, skill, outcomes, design and stated gaps. Publication was modest until 2023, rose sharply afterwards and peaked in 2025, with 2026 only a partial export. Chatbots dominate the agent list, speaking dominates the skills, and English contexts account for most studies. Most of the reviewed studies build or survey systems rather than testing them. The review names five recurring gaps — short interventions, perception-heavy outcomes, thin reporting of agent versions and prompting, neglected self-regulation and ethics, and English-dominant settings — and argues agents should be judged as pedagogical systems, not technologies.
 
 ## Key Findings
 
-1. **Growth is recent, steep and not yet finished.** Output stayed modest through 2022, climbed sharply after 2023 and peaked in 2025; the 2026 figure is a partial-year export. Education and Educational Research was the largest subject area with 235 records, then Linguistics at 118 and Computer Science at 18.
-2. **Chatbots are the dominant artifact, and the label conceals what the system does.** The agent counts are chatbot 209, generative or language-model agent 113, speech and pronunciation 69, conversational or dialogue 46, intelligent or adaptive tutor 37, pedagogical or virtual 12, and automated feedback or assessment 7. Those agent labels outnumber the 263 studies, so most records carry more than one, and five functions describe pedagogy better than product names: conversation and role-play, feedback and revision, adaptive tutoring, self-regulation support and automated assessment.
-3. **Speaking is studied more than twice as often as writing, the next skill.** Speaking appears in 149 studies, writing in 65, vocabulary in 40, reading in 30, grammar in 28, pronunciation in 24 and listening in 14. Listening is the least studied traditional skill, an odd gap for a conversation field.
-4. **Outcomes cluster on performance and engagement, with self-regulation and ethics trailing.** Performance appears in 160 studies, engagement or interaction in 143, affect in 106, acceptance or perceptions in 78, self-regulation and autonomy in 58, and ethics or AI literacy in 52. The abstract calls ethics and self-regulation limited, which is true only relatively: 52 ethics studies is one record in five.
-5. **The literature builds systems far more often than it tests them.** Design and system development accounts for 172 studies, survey or correlational work for 108, qualitative and case study for 103, experimental and quasi-experimental for 99, reviews for 56, mixed methods for 32. The categories overlap, but generously fewer than two in five studies report an experiment.
-6. **English and a narrow set of author locations dominate.** English, EFL, ESL and second-language settings account for 219 of the 263 studies; Chinese appears in 39, Korean in 17, Spanish in 5, German in 4, Japanese in 3 and French in 3. Author addresses concentrate in China (120), Hong Kong (55), the United States (45), South Korea (30) and Taiwan (29).
+
+1. **Growth is recent, steep and not yet finished.** Output stayed modest through 2022, climbed sharply after 2023 and peaked in 2025; the 2026 figure is a partial-year export. Education and Educational Research was the largest subject area, then Linguistics and Computer Science.
+2. **Chatbots are the dominant artifact, and the label conceals what the system does.** The agent labels outnumber the studies, so most records carry more than one; five functions describe pedagogy better than product names: conversation and role-play, feedback and revision, adaptive tutoring, self-regulation support, and automated assessment.
+3. **Speaking is studied more than twice as often as writing, the next skill.** Speaking appears in more studies than writing, vocabulary, reading, grammar, pronunciation and listening combined categories. Listening is the least studied traditional skill, an odd gap for a conversation field.
+4. **Outcomes cluster on performance and engagement, with self-regulation and ethics trailing.** Performance, engagement or interaction, and affect lead; acceptance or perceptions, self-regulation and autonomy, and ethics or AI literacy follow. The abstract calls ethics and self-regulation limited, which is true only relatively.
+5. **The literature builds systems far more often than it tests them.** Design and system development accounts for the largest share, with survey, qualitative and experimental work behind; generously fewer than two in five studies report an experiment.
+6. **English and a narrow set of author locations dominate.** English-language settings account for most of the 263 studies, and author addresses concentrate in a few East Asian and North American countries.
 
 ## Study Design & Method
 
@@ -51,21 +53,24 @@ The instructional counterpart is a three-phase sequence any language teacher wou
 
 ## Connection to the broader knowledge base
 
-This review gives the [[language-learning]] literature a quantitative shape it has mostly lacked. Its speaking findings connect to willingness to communicate and private rehearsal, and its writing findings describe a shift from error correction toward explanation and revision, the same move the [[feedback]] literature has been making. Its framing of generative agents belongs with [[generative-ai]] and [[llm]], where the unresolved question is whether fluent output produces durable proficiency, and its insistence that verification be taught as normal practice connects to [[academic-integrity]]. The teacher-mediation argument sharpens a claim already in the knowledge base: the agent does not replace the task design, it exposes it.
+This review gives the [[language-learning]] literature a quantitative shape it has mostly lacked. Its speaking findings connect to willingness to communicate and private rehearsal, and its writing findings describe a shift from error correction toward explanation and revision, the same move the [[feedback]] literature has been making. Its framing of generative agents belongs with [[generative-ai]] and [[llm]], where the unresolved question is whether fluent output produces durable proficiency, and its insistence that verification be taught as normal practice connects to [[academic-integrity]]. The teacher-mediation argument sharpens a familiar claim: the agent does not replace the task design, it exposes it.
 
 ## What this means for practice
 
 - **Language teachers.** Use the three-phase structure and keep the last phase unaided. If learners perform only with the agent present, the session trained use of the agent, not the language.
 - **Writing teachers.** Ask learners to compare and justify feedback rather than apply it, and to record which suggestions they rejected. Revision without judgment moves authorship to the model.
 - **Programme leads.** Match the agent to a mechanism before adopting it: speaking agents need communicative goals, rising difficulty and debriefing; tutor-like agents should give hints rather than answers.
-- **Researchers.** Report model version, prompt and feedback logic, autonomy level and teacher role in every study, then measure retention after a delay. Without those details the corpus cannot accumulate, which is the review's own conclusion about the last decade.
+- **Researchers.** Report model version, prompt and feedback logic, autonomy level and teacher role in every study, then measure retention after a delay. Without those details the evidence cannot accumulate, which is the review's own conclusion about the last decade.
 
 ## Limitations
 
-The SSCI filter buys consistency and costs coverage: work indexed only in Scopus, ERIC, IEEE Xplore, ACM Digital Library or regional databases is invisible, and those venues carry much development work. Coding relied mainly on metadata and abstracts, so intervention details, theory and effects need full-text verification. Keyword coding can miss alternative terms, and author addresses need not mark study sites.
-
-The non-exclusive counts mean a reader cannot convert any figure into a share of the corpus without double counting; the 219 English-context figure and the 263 total are the only straightforwardly comparable numbers. As conference proceedings reporting selected findings, it offers no quality appraisal, effect sizes or comparison between designs. Its claim that self-regulation, ethics and multilingual work are limited should be read as a statement about emphasis, not absence.
+- The SSCI filter buys consistency and costs coverage: work indexed only in Scopus, ERIC, IEEE Xplore, ACM Digital Library or regional databases is invisible, and those venues carry much development work.
+- Coding relied mainly on metadata and abstracts, so intervention details, theory and effects need full-text verification.
+- Keyword coding can miss alternative terms, and author addresses need not mark study sites.
+- The non-exclusive counts mean a reader cannot convert any figure into a share of the studies without double counting; the 219 English-context figure and the 263 total are the only straightforwardly comparable numbers.
+- As conference proceedings reporting selected findings, it offers no quality appraisal, effect sizes or comparison between designs.
+- Its claim that self-regulation, ethics and multilingual work are limited should be read as a statement about emphasis, not absence.
 
 ## Citation
 
-Saputra, R., & Jaliliy, T. (2026). *AI Agents in Language Learning: A Scoping Review of SSCI-Indexed Research (2016-2026)*. In Y. Song et al. (Eds.), *Proceedings of the 34th International Conference on Computers in Education (ICCE 2026)*. Asia-Pacific Society for Computers in Education.
+Saputra, R., & Jaliliy, T. (2026). [*AI Agents in Language Learning: A Scoping Review of SSCI-Indexed Research (2016-2026)*](https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/proceedings/paper_375.pdf). In Y. Song et al. (Eds.), *Proceedings of the 34th International Conference on Computers in Education (ICCE 2026)*. Asia-Pacific Society for Computers in Education.

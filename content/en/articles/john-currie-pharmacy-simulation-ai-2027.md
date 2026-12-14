@@ -1,5 +1,6 @@
 ---
 title: "Simulation-enhanced learning in pharmacy in the artificial intelligence era"
+source_url: "https://doi.org/10.1016/j.cptl.2026.102836"
 created: "2026-12-11T16:20:00-05:00"
 updated: "2026-12-11T16:20:00-05:00"
 type: article
@@ -57,7 +58,7 @@ Against that the review sets a counter-argument it takes seriously. Simulation o
 
 ## Connection to the broader knowledge base
 
-The argument sits close to work in [[medical-education]] on simulation and entrustment, and borrows the same evidence base, which is part of the problem it describes. Its insistence on [[human-in-the-loop-ai]] matches governance work on automated decisions in high-stakes settings. Where it differs from much of the generative-AI literature is in refusing to treat a new modality as a new pedagogy: the theoretical commitments are decades old, and the technology is asked to serve them. That makes the page a counterweight to claims that AI tutors will substitute for supervised practice.
+The argument sits close to work in [[medical-education]] on simulation and entrustment, and borrows the same evidence base, which is part of the problem it describes. Its insistence on [[human-in-the-loop-ai]] matches governance work on automated decisions in high-stakes settings. Where it differs from much of the generative-AI literature is in refusing to treat a new modality as a new pedagogy: the theoretical commitments are decades old, and the technology is asked to serve them. That makes the argument a counterweight to claims that AI tutors will substitute for supervised practice.
 
 ## What this means for practice
 
@@ -76,4 +77,4 @@ The argument sits close to work in [[medical-education]] on simulation and entru
 
 ## Citation
 
-John, G. K., & Currie, G. M. (2027). *Simulation-enhanced learning in pharmacy in the artificial intelligence era*. *Currents in Pharmacy Teaching and Learning*, 19, 102836. https://doi.org/10.1016/j.cptl.2026.102836
+John, G. K., & Currie, G. M. (2027). [*Simulation-enhanced learning in pharmacy in the artificial intelligence era*](https://doi.org/10.1016/j.cptl.2026.102836). *Currents in Pharmacy Teaching and Learning*, 19, 102836.

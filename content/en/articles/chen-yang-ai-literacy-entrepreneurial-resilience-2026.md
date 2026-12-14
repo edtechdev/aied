@@ -1,7 +1,8 @@
 ---
 title: "Fostering Sustainable Entrepreneurship Education: How AI Literacy Shapes College Students' Entrepreneurial Psychological Resilience"
+source_url: "https://doi.org/10.3390/su182312423"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-11T16:20:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/chen-yang-ai-literacy-entrepreneurial-resilience-2026.md']
@@ -56,7 +57,7 @@ The theoretical machinery inherits the problem. Calling AI literacy a resource a
 
 ## Connection to the broader knowledge base
 
-The page belongs with the [[ai-literacy|AI literacy]] literature, and its four-dimension operationalization is the useful part: awareness, usage, evaluation and ethics are scored separately, so any claim about AI literacy can be checked against which part moved. The evaluation dimension is essentially [[human-in-the-loop-ai|human oversight]] of outputs, choosing among candidate solutions a system produced. The theoretical move — delegating routine work frees capacity for better work — is the favorable reading of [[cognitive-offloading]], while the overreliance literature reads the same move as a risk, and nothing in this design distinguishes the two.
+The study belongs with the [[ai-literacy|AI literacy]] literature, and its four-dimension operationalization is the useful part: awareness, usage, evaluation and ethics are scored separately, so any claim about AI literacy can be checked against which part moved. The evaluation dimension is essentially [[human-in-the-loop-ai|human oversight]] of outputs, choosing among candidate solutions a system produced. The theoretical move — delegating routine work frees capacity for better work — is the favorable reading of [[cognitive-offloading]], while the overreliance literature reads the same move as a risk, and nothing in this design distinguishes the two.
 
 ## What this means for practice
 
@@ -68,8 +69,12 @@ The page belongs with the [[ai-literacy|AI literacy]] literature, and its four-d
 
 ## Limitations
 
-Cross-sectional, single-source, self-report: those three are the binding constraint, and the authors name them. The serial order cannot be tested, and null endogeneity checks only reduce the worry. The sample came from a commercial survey panel and was screened for prior entrepreneurship education and AI experience, over-representing students with interest and resources; two-thirds were women and over half had an entrepreneur in the family. Reliability for the four AI-literacy dimensions sat between 0.61 and 0.69, below the conventional threshold, which the authors defend because three-item scales get a lower bar; two resilience items loaded weakly and were kept for content coverage. The ethics review was waived rather than approved, and the data are available only on request, so the analysis cannot be re-run independently.
+- Cross-sectional, single-source, self-report: those three are the binding constraint, and the authors name them.
+- The serial order cannot be tested, and null endogeneity checks only reduce the worry.
+- The sample came from a commercial survey panel and was screened for prior entrepreneurship education and AI experience, over-representing students with interest and resources; two-thirds were women and over half had an entrepreneur in the family.
+- Reliability for the four AI-literacy dimensions sat between 0.61 and 0.69, below the conventional threshold, which the authors defend because three-item scales get a lower bar; two resilience items loaded weakly and were kept for content coverage.
+- The ethics review was waived rather than approved, and the data are available only on request, so the analysis cannot be re-run independently.
 
 ## Citation
 
-Chen, X., & Yang, B. (2026). *Fostering Sustainable Entrepreneurship Education: How AI Literacy Shapes College Students' Entrepreneurial Psychological Resilience*. *Sustainability*, 18, 12423. https://doi.org/10.3390/su182312423
+Chen, X., & Yang, B. (2026). [*Fostering Sustainable Entrepreneurship Education: How AI Literacy Shapes College Students' Entrepreneurial Psychological Resilience*](https://doi.org/10.3390/su182312423). *Sustainability*, 18, 12423.

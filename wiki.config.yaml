@@ -139,6 +139,12 @@ build:
     # existed; it is scoped to the touched pages so the backlog does not block a build while
     # new and edited pages cannot ship another coefficient dump.
     - python3 tooling/scripts/check-summary-plain-language.py --changed
+    # Article style: the synthesis names the authors in its first sentence, the Citation
+    # hyperlinks the title to the source, and neither summary nor Key Findings is a table
+    # flattened into prose. Four days of ingests shipped pages whose Key Findings carried
+    # 40-70 numeric tokens and citations that printed the DOI as bare text; the shape and
+    # plain-language gates saw none of it. Scoped to touched pages.
+    - python3 tooling/scripts/check-article-style.py --changed
     # A page that talks about the wiki instead of its subject ("this page", "the corpus",
     # "the knowledge base") tells a reader nothing they came for, and 1,273 such sentences
     # had accumulated because no gate read for them. A study's own text corpus is allowed.

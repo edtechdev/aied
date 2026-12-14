@@ -1,7 +1,7 @@
 ---
 title: "Learners’ AI dependence and critical thinking: The psychological mechanism of fatigue and the social buffering role of AI literacy"
 created: "2026-12-11T13:13:29-05:00"
-updated: "2026-12-11T13:20:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 doi: "10.1016/j.actpsy.2025.105725"
 published: "2025"
@@ -63,17 +63,16 @@ It complicates [[deskilling]] without settling it, since a cross-sectional surve
 
 ## What this means for practice
 
-Instruction should separate two things it usually bundles. Teaching students to evaluate AI output is one curriculum; teaching them to notice when they are too depleted to evaluate is another, and this model implies the second is missing. That means scheduling demanding verification early rather than late, teaching selective rather than exhaustive checking, and letting students apply a good-enough standard to low-stakes output so vigilance is spent where it pays.
-
-For [[assessment]], the dependence scale is the more interesting instrument: it asks whether a student has tried to cut down and failed, not how many hours the tool was open, so a course can distinguish compulsion from volume. Failed attempts plus exhaustion is a different case from long deliberate sessions; the claim about identical usage turning out differently lives in that gap.
+- **Instructors.** Separate two things teaching usually bundles: teaching students to evaluate AI output, and teaching them to notice when they are too depleted to evaluate. This model implies the second is missing.
+- **Instructors.** Schedule demanding verification early rather than late, teach selective rather than exhaustive checking, and let students apply a good-enough standard to low-stakes output so vigilance is spent where it pays.
+- **Assessment designers.** For [[assessment]], prefer a dependence scale to a usage measure: it asks whether a student has tried to cut down and failed, not how many hours the tool was open, so a course can distinguish compulsion from volume.
+- **Instructors.** Treat failed attempts plus exhaustion as a different case from long deliberate sessions; the claim about identical usage turning out differently lives in that gap.
 
 ## Limitations
 
-The sample is university students in one country at one time point, so generalization to professional learning is untested and causal order is unestablished; the authors call for longitudinal and experimental work. Every measure is self-report, and no confirmatory factor analysis or structural equation model was run, so measurement structure went untested. GPA, task accuracy, and retention were not collected, leaving practical significance inferred. A scenario-based demonstration preceded the questionnaires, which the authors flag as possible priming. Workload, task complexity, intrinsic [[motivation]], digital [[self-efficacy]], and cognitive reflection went unmeasured.
-
-The moderator needs caution. Information literacy was a fifteen-item self-assessment of information-technology application ability written for pre-service teachers, so the title's "AI literacy" names a broader construct than the instrument reaches, and self-rated confidence in judging reliability is not demonstrated skill at judging it.
-
-A published corrigendum (Acta Psychologica 267, 2026, 107179) replaced two background citations whose DOIs were matched to the wrong records, substituting Gerlich (2025) for Mun (2023) and Park (2025) for Paul et al. (2023). It states the corrections do not affect the design, data, analyses, results, interpretation, or conclusions, and no finding above changes; the original reference list should not be trusted for those two entries.
+- The sample is university students in one country at one time point, so generalization to professional learning is untested and causal order is unestablished; the authors call for longitudinal and experimental work. Every measure is self-report, and no confirmatory factor analysis or structural equation model was run, so measurement structure went untested. GPA, task accuracy, and retention were not collected, leaving practical significance inferred. A scenario-based demonstration preceded the questionnaires, which the authors flag as possible priming. Workload, task complexity, intrinsic [[motivation]], digital [[self-efficacy]], and cognitive reflection went unmeasured.
+- The moderator needs caution. Information literacy was a fifteen-item self-assessment of information-technology application ability written for pre-service teachers, so the title's "AI literacy" names a broader construct than the instrument reaches, and self-rated confidence in judging reliability is not demonstrated skill at judging it.
+- A published corrigendum (Acta Psychologica 267, 2026, 107179) replaced two background citations whose DOIs were matched to the wrong records, substituting Gerlich (2025) for Mun (2023) and Park (2025) for Paul et al. (2023). It states the corrections do not affect the design, data, analyses, results, interpretation, or conclusions, and no finding above changes; the original reference list should not be trusted for those two entries.
 
 ## Citation
 
