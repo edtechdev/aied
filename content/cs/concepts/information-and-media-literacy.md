@@ -11,9 +11,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-13T21:53:09-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -67,6 +67,8 @@ Třetí je kapacita. V průzkumu 412 akademických knihovníků z 38 nigerijský
 
 Zakládající otázky mediální gramotnosti předpokládaly tvůrce s úmyslem. Deepfakes, klonování hlasu a automatizovaní boti tento předpoklad narušují třemi způsoby: artefakt nemusí mít lidského autora, publikum může být syntetické a záměrem může být optimalizace pro angažovanost, nikoli přesvědčování někým konkrétním.
 
+Čtvrtý zlom je tišší: osoba v záběru nemusí být něčí volbou. Prompty zbavené rodu přesto vrátily běžný požadavek na přednášku jako bílého muže-profesora v obleku v jednom postgraduálním semináři o médiích a požadavek na vědce zabývajícího se mediálním výzkumem vrátil asijského muže. Pojmenování tématu to zhoršilo: s dodatkem „o feminismu“ vědec zmizel a obrázek se stal plakátem hesel. Mediální gramotnost proto má vedle provenience i reprezentační objekt, protože neoznačený prompt se vyplňuje z trénovací distribuce a vymazání přichází jako uvěřitelný obraz, nikoli jako odmítnutí, což čtení těchto výchozích nastavení posouvá do [[ai-literacy|gramotnosti v oblasti AI]] ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
 **Personalizovaný argument je současný model hrozby přesvědčování.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] randomizovali 900 amerických dospělých do desetiminutových online debat s člověkem nebo GPT-4, s šesti obyčejnými demografickými poli nebo bez nich. Nepersonalizované GPT-4 se statisticky neodlišovalo od lidského protivníka, zatímco personalizované GPT-4 zvýšilo pravděpodobnost souhlasu po debatě o 81,2 % a bylo přesvědčivější v 64,4 % případů. Úastníci rozpoznali AI protivníka asi ve třech ze čtyř debat, přesto se posouvali dál, když věřili, že protivníkem je AI, takž detekce zdroje neuplatnila jako inokulace. Manipulace byla v textu neviditelná: měry stylu se mezi podmínkami lišily jen málo, což přednost umisťuje tam, jaké argumenty byly vybrány, nikoli jak napsány.
 
 Důkazy z kurikula naznačují, že školy to zatím nedohonily. Expertní rozhovory popisují jako limitující podmínku [[teacher-education|vzdělávání učitelů]], nikoli odpor studentů, a argumentují pro rámec [[critical-pedagogy|kritické pedagogiky]], který pojímá hodnocení jako etickou a participativní praxi namísto školení v nástrojích. Zpráva objednaná pro veřejnoprávní média zjistila, že nabídka pro mladé ve věku 14–19 let se kloní k funkčním dovednostem v AI a odklání se od kritického hodnocení, a to i po přezkoumání více než 40 rámců a rozhovorech s 35 odborníky ([[ai-literacies-young-adults-2025|zpráva o gramotnostech v AI, 2025]]).
@@ -93,7 +95,7 @@ Názorový text z knihovnického sektoru posouvá stejnou myšlenku dál: AI by 
 
 **Zachovejte produkci v kurikulu.** Vytváření médií bylo pedagogikou, která činila kritiku konkrétní; generování s AI je může podpořit jen tehdy, když studenti zkoumají volby, které za ně nástroj učinil.
 
-**Hodnoťte konstrukt jako výkon, ne jako postoj.** Oslabuje se tam, kde je slabé místo. V osmoutýdenním experimentu Code Craft se 28 thajskými vysokoškoláky digitální gramotnost zvýšila z 1,51 na 2,82 na tříbodové [[rubrics|rubrice]], ale práce s informacemi dosáhla průměru 1,92 a vytváření informací 2,05 proti 2,36 u komunikace a práce s ostatními ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij a Khlaisang, 2026]]). Nejnižší skóre ležla na produktřicí straně konstruktu, kam kurz, který zůstane u hledání a hodnocení, nikdy nedojde.
+**Hodnoťte konstrukt jako výkon, ne jako postoj.** Oslabuje se tam, kde je slabé místo. V osmoutýdenním experimentu Code Craft se 28 thajskými [[undergraduate-education|vysokoškoláky]] digitální gramotnost zvýšila z 1,51 na 2,82 na tříbodové [[rubrics|rubrice]], ale práce s informacemi dosáhla průměru 1,92 a vytváření informací 2,05 proti 2,36 u komunikace a práce s ostatními ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij a Khlaisang, 2026]]). Nejnižší skóre ležla na produktřicí straně konstruktu, kam kurz, který zůstane u hledání a hodnocení, nikdy nedojde.
 
 **Začleňte knihovníka nebo mediálního specialistu do pracovního postupu.** Nejsilnější výukový výsledek v této literatuře pochází z designu, v němž byla lidská konzultace vestavěna, nikoli nabízena dodatečně.
 
@@ -101,7 +103,7 @@ Názorový text z knihovnického sektoru posouvá stejnou myšlenku dál: AI by 
 
 ## Omezení důkazů
 
-Většina zdejších studií je malá, [[self-report-measures|sebeposuzovací]], nebo obojí: 236 studentů v jednom průzkumu, 36 dětí v jedné intervenci, 412 knihovníků hodnotících sebe sama. Bibliometrická viditelnost není praxe a scientometričtí autoři to říkají výslovně. Žádná studie v korpusu nehodnotí kombinované kurikulum informační a mediální gramotnosti a detektory a nástroje ověřování faktů, které literatura o praxi doporučuje, jsou v těchto zdrojích z velké části neměřené. Tvrzení, že ověřování poháněné AI zlepšuje výsledky, je třeba pokládat za designovou hypotézu, dokud ji někdo neotestuje proti kontrole.
+Většina zdejších studií je malá, [[self-report-measures|sebeposuzovací]], nebo obojí: 236 studentů v jednom průzkumu, 36 dětí v jedné intervenci, 412 knihovníků hodnotících sebe sama. Bibliometrická viditelnost není praxe a scientometričtí autoři to říkají výslovně. Žádná studie v korpusu nehodnotí kombinované kurikulum informační a mediální gramotnosti a detektory a nástroje ověřování faktů, které literatura o praxi doporučuje, jsou v těchto zdrojích z velké části neměřené. Tvrzení, že ověřování poháněné AI zlepšuje výsledky, je třeba pokládat za designovou hypotézu, dokud ji někdo neotestuje proti kontrole. Přilehlá linie moci a rezistence je rozvinuta na stránce [[critical-ai-literacy|kritická gramotnost v oblasti AI]].
 
 ## Časté mylné představy
 

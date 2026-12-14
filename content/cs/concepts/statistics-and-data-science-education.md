@@ -1,7 +1,7 @@
 ---
 title: "Statistické a datově-vědní vzdělávání"
 created: "2026-10-27T03:54:37-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-13T21:53:09-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 connected_concepts: [math-education, cs-education, stem-education, discipline-specific-aied, assessment-validity, automated-question-generation, personalized-learning, inquiry-based-learning, situated-learning, intelligent-tutoring, explainable-ai]
 connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-tutor-statistical-programming-adoption-2026, student-llm-use-ai-question-difficulty-data-science-2026, tactile-statistical-graphs-accessibility, guided-llm-scaffolding-independent-learning, lund-socially-accountable-data-science-xai-2026]
@@ -63,11 +63,13 @@ Druhá větev se ptá, co se děje se samotnými daty. Generování syntetickýc
 
 ## Scaffolding nástrojů oboru
 
-Nejjasnější pozitivní výsledky se týkají nástrojů postavených pro konkrétní kurz a konkrétní jazyk. Účelový [[intelligent-tutoring|AI tutor]] obalený kolem hostovaného API, systémově naváděný k tomu, aby vedl, a ne odpovídal, byl nasazen v semestrálním kurzu programování v R pro studenty psychologie ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% až 84% studentů jej používalo v týdnech relevantních pro zkoušku, sami [[self-report-measures|uváděli]], že s ním trávili 53% času určeného na studijní nástroje oproti 8% u neověřených nástrojů [[generative-ai|generativní AI]], používání kleslo na 50% až 58%, jakmile týdenní obsah přestal platit pro zkoušku, a vzrostlo zpět na 64% v týdnu před [[oral-assessment|ústní zkouškou]]. To, že přijetí tak těsně sleduje hodnoticí kalendář, připomíná, že osvojení nástroje je jev studijního chování, nejen signál kvality.
+Nejjasnější pozitivní výsledky se týkají nástrojů postavených pro konkrétní kurz a konkrétní jazyk. Účelový [[intelligent-tutoring|AI tutor]] obalený kolem hostovaného API, systémově naváděný k tomu, aby vedl, a ne odpovídal, byl nasazen v semestrálním kurzu programování v R pro [[undergraduate-education|studenty psychologie]] ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% až 84% studentů jej používalo v týdnech relevantních pro zkoušku, sami [[self-report-measures|uváděli]], že s ním trávili 53% času určeného na studijní nástroje oproti 8% u neověřených nástrojů [[generative-ai|generativní AI]], používání kleslo na 50% až 58%, jakmile týdenní obsah přestal platit pro zkoušku, a vzrostlo zpět na 64% v týdnu před [[oral-assessment|ústní zkouškou]]. To, že přijetí tak těsně sleduje hodnoticí kalendář, připomíná, že osvojení nástroje je jev studijního chování, nejen signál kvality.
 
 Kvalita opor záleží nezávisle na přístupu. Experimentální srovnání vedeného a neomezeného přístupu k [[llm|LLM]] zjistilo, že explicitní trénink v scaffoldingu zaměřeném na uvažování — postupné nápovědy, verifikace — vedl k lepšímu samostatnému výkonu a lepší kalibraci [[self-assessment|sebehodnocení]] než nekritické spoléhání, což lokalizuje vzdělávací práci do strukturované interakce, nikoli do modelu. Větev přístupnosti dělá podobný krok pro artefakt: pipeline v JavaScriptu o zhruba 1 500 řádcích odvozuje parametry hmatatelného designu z rozměrů desky, nabízí pět modulárních stavitelů grafů a vytváří tisknutelné STL za méně než 250 milisekund s jednoprůchodovým [[assistive-technology|Braillovým]] a anglickým popisem. Volitelně využívá [[multimodal|multimodální]] model k extrakci specifikací grafu z nahraného obrázku s povinnou kontrolou [[teacher-role|učitele]] před tiskem. V obou návrzích je generování spárováno s lidskou kontrolou.
 
 - **Čtyřfázová zpětná vazba AI posunula kritické myšlení.** V bakalářském kurzu analytiky přinesl strukturovaný cyklus vyvolávání, zkoumání, přerámování a konsolidace adjustovaný náskok 5,64 bodu před komentáři vyučujícího, přičemž formální dedukce zůstala nezměněná ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**Ústní zkouška je formát, který za vás chatbot neabsolvuje.** Dvoumodelový konverzační zkoušející zakotvený v materiálech kurzu běžel v bakalářském kurzu statistiky a jedenáct z devatenácti studentů ho využilo k formativnímu procvičování v týdnu před zkouškou ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al. (2026)]]). Šest z nich, kteří se vrátili i na sumativní sezení bez důsledků, dosáhlo v průměru 42,57 z 46 bodů u zkoušky kurzu oproti 39,2 u třinácti, kteří tak neučinili, zatímco jejich sumativní známky přidělené botem známky ze zkoušky téměř nesledovaly. Obě ramena ukazují opačným směrem: jako procvičování má smysl dialog naplánovat, jako známka zatím měřením není. Právě tento rozdíl je vlastním argumentem oboru pro to, aby ústní zkouška zůstala tam, kde je konstruktem uvažování pod dotazováním.
 
 ## Co důkazy zatím neprokazují
 
@@ -76,6 +78,7 @@ Kvalita opor záleží nezávisle na přístupu. Experimentální srovnání ved
 - **Přijetí není učení.** Důkazy o tutorovi pro R jsou používání, sebehodnocení a predikce, od 49 respondentů pretestu a 34 respondentů posttestu v jednom kurzu na jedné univerzitě.
 - **Většina opor je z jednoho místa a nereplikovaná**, a rámec kurikula zodpovědné datové vědy jeho autoři popisují jako konceptuální a neotestovaný.
 - **Žádná studie netestuje transfer do práce se skutečnými daty**, což je výsledek, na němž oboru skutečně záleží: zda žák, který se učil na generovaném materiálu, dovede zkoumat skutečná data.
+- **Na školní úrovni se rozdělení rolí obrací.** Napříč dvanácti studiemi vybranými z 490 záznamů osm kódovalo AI jako předmět, kterému měli žáci rozumět, tři jako nástroj a jedna jako kontext pravděpodobnosti, a žádná neporovnávala učení s AI a bez ní. Vyučovaný cyklus se také zastavil brzy: analýza dat se objevila ve všech 11 studiích, které popisovaly učební činnosti, a interpretace výsledků v deseti, ale sběr nebo zvažování dat v osmi a formulování výzkumných otázek jen ve dvou. Jediná velikost účinku, d = 0,21 napříč 94 spárovanými žáky, pocházela z hodnocení [[machine-learning|konceptů strojového učení]], které interpretaci dat nepokrývalo ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Důsledky pro AI ve vzdělávání
 

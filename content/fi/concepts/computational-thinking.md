@@ -7,9 +7,9 @@ technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
 discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ Keskeinen tavoite laskennalliselle ajattelulle tekoälyaikakaudella on siirtää
 Uusi meta-analyyttinen näyttö terävöittää kuvaa. [[astor-computational-thinking-meta-review-2026|Meta-katsaus 128 laskennallisen ajattelun systemaattisesta katsauksesta]] havaitsee alan yhtyvän yhtenäiseen määritelmään laskennallisesta ajattelusta päättelynä abstrakteilla malleilla, jotka käyttävät laskennallisia vaiheita ja algoritmeja ongelmien ratkaisemiseen — juuri sellainen mallinrakennus- (eikä vastausten kuluttamis-) ajattelu, jota tuotantoorientoitunut oppiminen edellyttää. [[tsingidou-ct-robotics-kindergarten-2026|Laskennallisen ajattelun lastentarharobotiikan tutkimus]] osoittaa, että jo varhaiskasvatuksen oppijat tulevat tuottajiksi leikkipohjaisen robottirakentamisen kautta, käyttäen ongelmalähtöistä oppimista, [[storytelling-in-education|tarinankerrontaa]] ja tukemista — kehityksellinen ensimmäinen askel kohti teknologian näkemistä jonakin, jonka rakentaa eikä vain käytä. Ja [[solving-vs-evaluating-genai-solutions|arviointi- ja kritiikkitutkimus]] osoittaa, että laskennallista ajattelua voidaan harjoittaa arvioimalla ja virheenkorjaamalla puutteellisia tekoälyratkaisuja — tuottaja-asenne tekoälyn tuotosta kohtaan, joka vastustaa passiivisen kuluttamisen ansaa.
 
 Käytännön johtopäätös on, että laskennallisen ajattelun opetus tulisi suunnitella niin, että oppijat *tekevät asioita tekoälyn kanssa* — kirjoittavat malleja, rakentavat agentteja, konstruoivat artefakteja ja arvostelevat tekoälyn tuotosta — sen sijaan että he saisivat valmiita ratkaisuja. Tämä sekä syventää laskennallista ajattelua että rakentaa [[ai-literacy|tekoälylukutaitoa]] osallistavana ja luovana eikä vain käsitteellisenä. Opettajat puolestaan tarvitsevat tukea siirtyäkseen tekoälytyökalujen käytöstä tekoälyllä tehostettujen oppimisaktiviteettien suunnitteluun (ks. [[teacher-role|Opettaminen]] ja [[professional-training]]).
+
+CT 1.0 / CT 2.0 -erottelu on suunnittelun tarkistuskohta tällaisille kursseille. Tedren ja kollegoiden vuoden 2021 kehys pitää sääntöpohjaisen ytimen — abstraktio, hajottaminen, algoritmit — ja lisää datavetoiset käytännöt: datan puhdistamisen ja merkitsemisen sekä mallin kouluttamisen tiettyä tarkoitusta varten. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] rakensivat viiden viikon opettajankoulutusmoduulin, joka kattoi molemmat puolet kymmenessä aktiviteetissa — Scratch ja Zoombinis, Finch-robotti, Code.orgin AI for Oceans, Teachable Machine, etiikkadebriefit — ja se nosti 39 alakoulun opettajaopiskelijan luottamusta tekoälyn opettamiseen jyrkästi jättäen heidän uskomuksensa siitä, että opettaminen muuttaa oppilaiden tuloksia, ennalleen. Mallin tuottaminen ja toisen opettaminen tuottamaan sellainen ovat erillisiä kompetensseja, ja moduuli voi tarjota ensimmäisen koskematta toiseen.
 
 Toisten mallien uudelleenkäyttö kuuluu tuottaja-asenteeseen: julkaistun tekoälymallin toteuttaminen — valitseminen, asentaminen, ajaminen ja validoiminen — voidaan opettaa opittavana, jäsenneltynä taitona, jossa on varareitti jokaiseen ennakoituun epäonnistumiseen, ja kolme [[chemistry-education|kemian]] perusopiskelijaa ilman ohjelmointitaustaa toistivat ja laajensivat entsyymi-substraatti-ennustemallin neljässä kuukaudessa ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 

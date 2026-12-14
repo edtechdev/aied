@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T21:55:00-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,7 @@ connected_podcasts: [design-dont-detect]
 
 Begrebet hviler på evidensen for, at misbrug af AI aktivt skader holdbar læring - det præstations- og læringsgab, der er dokumenteret i [[ai-misuse-learning-harm]] - samtidig med at det oppuster den umiddelbare præstation. Interventioner retter sig derfor mod mekanismerne bag denne skade: kopiering af svar, [[cognitive-offloading|kognitiv udlicitering]], erosion af motivation og fortrængning af læring. De udelukker ikke hinanden; en robust tilgang kombinerer et strukturelt gulv med undervisningsmæssig kapacitetsopbygning.
 
-Den mekanisme, hvorved misbrug opstår, har nu en målt kæde bag sig. [[guo-overreliance-genai-feedback-2026|Guo og Dong (2026)]] spurgte 600 bachelorstuderende og fandt, at oplevet kognitiv belastning forudsagde kognitiv udlicitering med β = 0,844 i gruppen med lav monitorering og β = 0,840 i gruppen med høj. Udlicitering forudsagde derefter overafhængighed af AI-feedback med β = 0,396 henholdsvis 0,506, med indirekte effekter på 0,335 [0,069, 0,611] og 0,426 [0,149, 0,648]. Belastning forudsagde også overafhængighed direkte (β = 0,560 og 0,419), så udlicitering er en delvis mediator, og den forudgående faktor, en strukturel løftestang kan angribe, er belastningen selv.
+Den mekanisme, hvorved misbrug opstår, har nu en målt kæde bag sig. [[guo-overreliance-genai-feedback-2026|Guo og Dong (2026)]] spurgte 600 [[undergraduate-education|bachelorstuderende]] og fandt, at oplevet kognitiv belastning forudsagde kognitiv udlicitering med β = 0,844 i gruppen med lav monitorering og β = 0,840 i gruppen med høj. Udlicitering forudsagde derefter overafhængighed af AI-feedback med β = 0,396 henholdsvis 0,506, med indirekte effekter på 0,335 [0,069, 0,611] og 0,426 [0,149, 0,648]. Belastning forudsagde også overafhængighed direkte (β = 0,560 og 0,419), så udlicitering er en delvis mediator, og den forudgående faktor, en strukturel løftestang kan angribe, er belastningen selv.
 
 ## Hvorfor strukturelle løftestænger betyder mest
 

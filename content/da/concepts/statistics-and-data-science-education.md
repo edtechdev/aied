@@ -1,7 +1,7 @@
 ---
 title: "Statistik- og datavidenskabsundervisning"
 created: "2026-10-27T03:54:37-04:00"
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-13T22:05:00-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 connected_concepts: [math-education, cs-education, stem-education, discipline-specific-aied, assessment-validity, automated-question-generation, personalized-learning, inquiry-based-learning, situated-learning, intelligent-tutoring, explainable-ai]
 connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-tutor-statistical-programming-adoption-2026, student-llm-use-ai-question-difficulty-data-science-2026, tactile-statistical-graphs-accessibility, guided-llm-scaffolding-independent-learning, lund-socially-accountable-data-science-xai-2026]
@@ -63,11 +63,13 @@ En anden gren spørger, hvad der sker med selve dataene. Generering af syntetisk
 
 ## Stilladsning af fagets værktøjer
 
-De klareste positive resultater handler om værktøjer bygget til et bestemt kursus og et bestemt sprog. En specialbygget [[intelligent-tutoring|AI-vejleder]] viklet omkring et hostet API, systempromptet til at vejlede snarere end at svare, blev anvendt i et semesterlangt R-programmeringskursus for psykologistuderende ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% til 84% af de studerende brugte den i eksamensrelevante uger, de [[self-report-measures|selvrapporterede]] at bruge 53% af deres studieværktøjstid på den mod 8% på ikke-gennemgåede [[generative-ai|generativ AI]]-værktøjer, brugen faldt til 50% til 58%, da det ugentlige indhold holdt op med at tælle til eksamen, og steg igen til 64% i ugen før den [[oral-assessment|mundtlige eksamen]]. At adoptionen følger vurderingskalenderen så tæt er en påmindelse om, at værktøjsoptag er et studieadfærdsfænomen, ikke kun et kvalitetssignal.
+De klareste positive resultater handler om værktøjer bygget til et bestemt kursus og et bestemt sprog. En specialbygget [[intelligent-tutoring|AI-vejleder]] viklet omkring et hostet API, systempromptet til at vejlede snarere end at svare, blev anvendt i et semesterlangt R-programmeringskursus for psykologi[[undergraduate-education|studerende]] ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76% til 84% af de studerende brugte den i eksamensrelevante uger, de [[self-report-measures|selvrapporterede]] at bruge 53% af deres studieværktøjstid på den mod 8% på ikke-gennemgåede [[generative-ai|generativ AI]]-værktøjer, brugen faldt til 50% til 58%, da det ugentlige indhold holdt op med at tælle til eksamen, og steg igen til 64% i ugen før den [[oral-assessment|mundtlige eksamen]]. At adoptionen følger vurderingskalenderen så tæt er en påmindelse om, at værktøjsoptag er et studieadfærdsfænomen, ikke kun et kvalitetssignal.
 
 Kvaliteten af stilladseringen betyder noget uafhængigt af adgangen. En eksperimentel sammenligning af guidet og ubegrænset adgang til [[llm]] fandt, at eksplicit træning i ræsonnementsfokuseret stilladsering — trinvise hints, verifikation — gav bedre selvstændig præstation og bedre kalibrering af [[self-assessment|selvvurdering]] end ukritisk afhængighed, hvilket placerer undervisningsarbejdet i den strukturerede interaktion snarere end i modellen. Tilgængelighedsgrenen gør en tilsvarende bevægelse for artefakten: en JavaScript-pipeline på cirka 1.500 linjer udleder taktile designparametre fra pladedimensioner, tilbyder fem modulære diagrambyggere og producerer printklare STL-filer på under 250 millisekunder med [[assistive-technology|punktskrift]] og engelsk mærkning i ét gennemløb. Eventuelt bruges en [[multimodal|multimodal]] model til at udtrække diagramspecifikationer fra et uploadet billede med obligatorisk [[teacher-role|lærergennemgang]] før print. Generering er parret med et menneskeligt tjek i begge design.
 
 - **Firefaset AI-feedback flyttede kritisk tænkning.** I et bachelor-kursus i dataanalyse gav en struktureret cyklus af fremkaldelse, undersøgelse, omformulering og konsolidering en justeret fordel på 5,64 point over underviserkommentarer, mens formel deduktion var uændret ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**Den mundtlige eksamen er det format, en chatbot ikke kan gå til for dig.** En tomodellisk samtalende eksaminator forankret i kursets PDF'er kørte i et bachelorstatistikkursus, og elleve af nitten studerende brugte den til formativ træning i ugen før eksamen ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al. (2026)]]). De seks, der også vendte tilbage til en summativ session uden konsekvenser, fik i gennemsnit 42,57 af 46 på kursuseksamen mod 39,2 for de tretten, der ikke gjorde, mens deres bot-tildelte summative karakterer næsten ikke fulgte eksamenskaraktererne. De to arme peger i modsatte retninger: som træning er dialogen værd at planlægge efter; som karakter er den endnu ikke en måling. Den sondring er fagets eget argument for at beholde mundtlig eksamination, hvor konstruktet er ræsonnement under udspørgsel.
 
 ## Hvad evidensen endnu ikke fastslår
 
@@ -76,6 +78,7 @@ Kvaliteten af stilladseringen betyder noget uafhængigt af adgangen. En eksperim
 - **Adoption er ikke læring.** Evidensen for R-vejlederen er brug, selvrapport og prædiktion fra 49 prætest- og 34 posttestrespondenter i ét kursus på ét universitet.
 - **De fleste stilladseringer er enkeltsites og ikke replikerede**, og rammen for ansvarlig datavidenskabslæseplan beskrives af sine forfattere som konceptuel og uafprøvet.
 - **Ingen undersøgelse tester transfer til praksis med rigtige data**, hvilket er det udfald, faget faktisk bekymrer sig om: om en elev, der har lært på genereret materiale, kan undersøge rigtige data.
+- **På skoleniveau vender rolledelingen om.** På tværs af tolv studier screenet ud af 490 poster kodede otte AI som det fag, eleverne skulle forstå, tre som et værktøj og ét som konteksten for sandsynlighedsregning, og ingen sammenlignede læring med og uden AI. Den underviste cyklus stoppede også tidligt: at analysere data optrådte i alle 11 studier, der beskrev læringsaktiviteter, og at fortolke resultater i ti, men at indsamle eller overveje data i otte og at formulere undersøgelsesspørgsmål i kun to. Den ene effektstørrelse, d = 0,21 på tværs af 94 matchede elever, kom fra en vurdering af [[machine-learning|machine learning-begreber]], der ikke dækkede datafortolkning ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Implikationer for AI i uddannelse
 

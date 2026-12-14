@@ -7,9 +7,9 @@ technology: [generative-ai]
 connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_of: "concepts/tpack"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -100,9 +100,13 @@ TPACK on jäsentävä viitekehys tietopohjan opettajapuolen näyttöpohjalle. Se
 **Välitys kulkee pääosin käytön helppouden kautta.** [[ai-literacy-tpack-preservice-2026|Zhao (2026)]] testasi kuutta epäsuoraa polkua [[ai-literacy|tekoälylukutaidosta]] ja TPACKista syväoppimiseen 423 opettajaopiskelijalla: TPACK [[technology-acceptance-model|koetun käytön helppouden]] kautta oli suurin (0,212) ja tekoälylukutaito hyödyllisyyden kautta pienin (0,033), joten integraatiotietämys toimi [[usability-research|käytettävyyden]] eikä hyödyn kautta.
 **Komponentit eivät painotu yhtä paljon tekoälytapauksessa.** 988 opettajaopiskelijan joukossa TCK (β = 0,67) ja TPK (β = 0,41) ennustivat integroitunutta AI-TPACKia, kun taas pelkkä TK ei (β = −0,10, p = 0,066), ja integroitunut TPACK ennusti asennetta GenAI:ta kohtaan (β = 0,75) ([[khalil-tpack-preservice-genai-attitudes-2026|Khalil et al., 2026]]).
 
+**Vaimennus, ei yksinkertainen välitys.** 469 kiinalaisen opettajaopiskelijan joukossa TPACK nosti koettua käytön helppoutta (β = 0,44), kun taas sen ehdollinen polku koettuun hyödyllisyyteen oli negatiivinen (β = −0,26) positiivista bivariaattikorrelaatiota (r = 0,34) vastaan ([[guo-tpack-tam-preservice-teachers-genai-2026|Guo et al. (2026)]]).
+
 **Toteutus, ei revisio, resurssirajoitteen vallitessa.** Somalimaalaisen yliopiston luennoitsijat kuvasivat käyttöä, jota muovasivat institutionaalinen tuki, puuttuva politiikka ja 20 dollarin kuukausitilaus, jonka he maksoivat itse — konteksti, jonka TPACK ottaa vastaan muuttamatta komponenttejaan ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 - **Itsetehokkuus ei ole kompetenssia.** Design-pohjaisessa tutkimuksessa, jossa 29 opettajaopiskelijaa sai GenAI-lukutaidon koulutusta, yksittäinen työpaja nosti tekoälykompetenssin itsetehokkuutta mutta ei pedagogista tai arviointikompetenssia, ja TPACK-rubriikilla arvioidut oppituntisuunnitelmat saivat alimmat pisteet luovassa GenAI-soveltamisessa (M = 1,64) ([[genai-literacy-training-teacher-education-dbr-2026|Le et al., 2026]]).
+
+- **TPACK nimeää sen, mikä muuttuu, kun suunnittelusta tulee tekoälyavusteista.** Kolmekymmentäneljä alakoulun opettajaopiskelijaa suunnitteli saman 5E-oppitunnin ensin perinteisesti ja sitten generatiivisen tekoälyn kanssa integroidulla matematiikan ja luonnontieteiden menetelmäkurssilla, ja Cho (2026) luki heidän reflektionsa TPACKin, teknologian hyväksymismallin ja toiminnan teorian kautta ([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). Osallistujat kuvasivat siirtyvänsä sisällön välittäjästä oppimisen fasilitaattoriksi mutta pitivät itsellään arvion siitä, oliko oppiainerajat ylittävä kytkös aito tai eriytetty variantti tarkoituksenmukainen — pedagoginen ja sisältökomponentti päättivät, mitä teknologinen tuotos oli arvoista. Tutkimus raportoi kokemuksesta, ei suunnitelmien laadusta.
 
 ## Suunnitteluvaikutukset
 

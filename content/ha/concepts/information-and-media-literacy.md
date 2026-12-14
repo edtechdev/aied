@@ -1,9 +1,9 @@
 ---
 title: "Ilimin Bayanai da Kafofin Watsa Labarai (Information and Media Literacy)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T21:54:07-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking]
@@ -100,7 +100,7 @@ Shugabannin shirye-shirye na iya sanya maʼaikacin ɗakin karatu ko ƙwararre a 
 Masu haɓaka ƙwarewar malamai na iya auna ƙarfin maʼaikata kafin sashe ya rubuta manhajarsa. Ƙarancin da aka auna yana kan tsara manufofi da kimanta sakamako, ba kan amfani da kayan aiki ba.
 
 ## Inda shaidar ta fi siriri
-Yawancin binciken a nan ƙanana ne, [[self-report-measures|na rahoton kai]] ko duka biyu: ɗalibai 236 a wata bincike, yara 36 a wata shiga tsakani, maʼaikatan ɗakin karatu 412 da ke ƙimar da kansu. Ganuwa ta bibliometric ba aiki ba ce, kuma marubutan scientometric sun faɗi haka a fili. Babu wani bincike da aka yi bita a nan da ke kimanta haɗaɗɗiyar manhajar ilimin bayanai da kafofin watsa labarai, kuma kayan aikin ganowa da tabbatar da gaskiya da wallafe-wallafen aiki ke ba da shawara ba a auna su sosai a cikin waɗannan tushe. Daʼawar cewa tabbatarwa mai ƙarfin AI tana inganta sakamako ya kamata a ɗauke ta a matsayin hasashen ƙira har sai wani ya gwada ta a kan rukuni na kulawa.
+Yawancin binciken a nan ƙanana ne, [[self-report-measures|na rahoton kai]] ko duka biyu: ɗalibai 236 a wata bincike, yara 36 a wata shiga tsakani, maʼaikatan ɗakin karatu 412 da ke ƙimar da kansu. Ganuwa ta bibliometric ba aiki ba ce, kuma marubutan scientometric sun faɗi haka a fili. Babu wani bincike da aka yi bita a nan da ke kimanta haɗaɗɗiyar manhajar ilimin bayanai da kafofin watsa labarai, kuma kayan aikin ganowa da tabbatar da gaskiya da wallafe-wallafen aiki ke ba da shawara ba a auna su sosai a cikin waɗannan tushe. Daʼawar cewa tabbatarwa mai ƙarfin AI tana inganta sakamako ya kamata a ɗauke ta a matsayin hasashen ƙira har sai wani ya gwada ta a kan rukuni na kulawa. Wani reshe na dabam kan iko da tsayin daka an haɓaka shi a kan [[critical-ai-literacy|ilimin AI mai suka]].
 
 ## Kuskuren fahimta na gama gari
 

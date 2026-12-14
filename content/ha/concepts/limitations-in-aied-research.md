@@ -1,9 +1,9 @@
 ---
 title: "Iyakoki a Binciken AIEd (Limitations in AIEd Research)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T21:56:45-05:00"
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: concept
 foundations: [ai-education]
@@ -66,6 +66,8 @@ Wallafe-wallafen [[research-methods-aied|hanyoyin bincike]] suna bayanin ƙarfi 
 
 - **Ƙaruwar bayanai na iya ƙirƙirar adadin kanun labari.** A wani maʼaunin rubutun da aka yi atomatik wanda ɓangaren horonsa ke ɗauke da aikin ɗalibai 83, amsoshin matakin-1 da aka samar — samfura, yankewa, cire kalmomi — sun ɗaga yarjejeniyar Focus da +0.346 kappa mai nauyin murabbaʼi daga tushen 0.028, don haka ƙaƙƙarfan siginar tsari ya tsaya kan rubutun da wani ɗalibi bai rubuta ba ([[automated-essay-scoring-critical-thinking-physics-2026|Firdausi et al. (2026)]]).
 
+- **Maʼaunin sakamako na cikin kamfani yana sa tasiri da aikin ba za a raba su ba.** A kimantawar Amira ta Arewacin Ireland, dukan maʼaunan karatu bakwai an tattara su ne a cikin dandalin koyarwa, don haka ingantawa a ayyukan Amira ba za a raba shi da ingantawa a karatu ba ([[afonso-reading-with-ai-northern-ireland-2026|Afonso da Alexander, 2026]]). Marubutan sun faɗi cewa binciken ba zai iya faɗi ko tsarin zai sake bayyana a kan gwaje-gwajen daidaito masu zaman kansu ba, kuma wani ɓangare na riba na iya zama saba da dandalin. Sakamakon da shiga tsakani da kansa ke samarwa ba gwaji mai zaman kansa ba ne na shiga tsakanin.
+
 - **Adadin ƙarshe na iya ɓoye abin da ake nazari.** A wani nazari na PRISMA kan nazarin [[higher-ed|manyan makarantu]] 103, 56% sun ba da rahoton ƙaruwa da ta dogara kan tallafin koyo ko tabbatarwa, kuma bambancin maki mara amfani yakan kasance tare da canje-canje na gaske a tsarin aiki — ƙarin gyara kuskure, ƙarin zagayen dubawa — don haka maki kawai ba za su iya faɗa ko [[generative-ai|GenAI]] ya ƙarfafa ko ya ɓata aikin ba ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi da Samaha (2026)]]).
 
 - **Ƙirar tabbatarwa na iya ƙirƙirar adadin kanun labari.** [[eeg-familiarity-automated-assessment-2026|Nanayakkara da Halloluwa (2026)]] sun gwada samfura goma sha biyar kan sanin EEG kuma sun nuna cewa daidaitaccen tabbatarwar giciye mai matakai yana barin ɓarkewar lokaci kuma yana bayar da har zuwa 0.9853 F1, yayin da tabbatarwar Group K-Fold mai zaman kanta daga gwaji ta sa kololuwar ta sauka zuwa 0.6038 F1 — har yanzu sama da kwatsam, amma nesa da sakamakon da aka faɗa.
@@ -107,6 +109,8 @@ Iyakoki da yawa sun shafi gudanar da binciken da kansa da kuma kayan aikinsa:
 - **Ayyukan bincike na FAIR.** Ayyukan buɗaɗɗe da masu iya maimaitawa — bayanai da lambar bincike **F**indable, **A**ccessible, **I**nteroperable, **R**eusable, rijista kafin bincike, da maʼaunan gwaji da aka raba — ba a karɓe su daidai a AIED ba. Rashin bin kaʼidojin FAIR yana sa ya yi wuya a sake amfani da nazari, kwatanta su, da gina a kansu.
 
 - **Kayan aiki da samfura na mallakar kamfani.** Yawancin bincike sun dogara kan [[ai-technologies|tsarin AI]] na rufe, na mallakar kamfani waɗanda halinsu na ciki, bayanan horo, da sabuntawar samfur ba su bayyana kuma suna iya canzawa ba tare da sanarwa ba. Wannan yana takaita maimaitawa, yana sa maimaitawa daidai ba zai yiwu ba, kuma yana iya ɗaure sakamako da tsarin kasuwanci na mai bayarwa. Yana kuma tayar da tambayoyi kan ʼyancin kai na kimantawa (duba [[ai-ed-evaluation|kimantawar ilimin AI]]).
+
+- **Daidaito ba aiki ba ne.** Wani taswirar shaida mai tsari kan nazari 71 na hasashe da daidaitawa ([[pedagogical-actionability-ai-education-evidence-map-2026|Harshvardhan et al., 2026]]) ya gano cewa 60.6% sun tsaya a hasashe kuma 19.7% ne kawai suka kai amfani na aiki, don haka adadin daidaiton da aka bayar da rahoto ba kasafai yake bayyana wane ɗan takara ne zai yi aiki da shi ko wace amsa tsarin ke tallafa wa ba.
 
 ## Rashin ƙarfi ko iyakancewar amfani da kaʼida
 

@@ -1,9 +1,9 @@
 ---
 title: "Haɓaka kaʼida a fannin AI a ilimi (Theory Development in AI in Education)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T21:54:07-05:00"
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 contributors: [editor]
 ai_assist:
@@ -71,7 +71,7 @@ Fitowar samfurin tana tasowa zuwa matsayin ilimin gama gari ba tare da garantin 
 
 ## Inganta kaʼidar da ta wanzu
 
-Wani aiki yana faɗaɗa kaʼidar da ke akwai zuwa yanayin AI maimakon kafa sabbin tsare-tsare: aikin [[critical-thinking-paradox-genai-learning-2026|paradox na tunani mai zurfi]] yana haɗa [[cognitive-offloading|kaʼidar nauyin fahimi]] da koyarwar rage nauyi cikin tsari mai matakai uku; [[dollinger-equitable-assessment-ai-2026|kimantawa mai adalci]] yana sake kaʼidantar da [[assessment|kimantawa]] ƙarƙashin rikicewar GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim da Anderson (2026)]] sun sake siffanta tsarin [[community-of-inquiry|Alʼummar Bincike]] da kansa: maimakon ɗaukar GenAI a matsayin kayan aiki, abokin tattaunawa, ko "kasancewa na huɗu" mai hasashe, sun sake matsayar da shi a matsayin *sharadin ilimi* da ke sake tsara yadda ake aiwatar, tabbatar, da gudanar da kasancewar fahimi, zamantakewa, da [[teacher-role|koyarwa]] — suna sake siffanta kasancewar CoI a matsayin nasarorin zamantakewa da fasaha na haɗuwar ɗan adam da GenAI kuma suna gabatar da dabarar dogaro kan jeri wadda shigar GenAI da ingancin bincike ke da alaƙa ta sharadi ta hanyar alhakin ɗan adam. Yawancin wannan aikin tsarin raʼayi ne ([[drummond-genai-business-schools-framework-2026|tsare-tsaren makarantun kasuwanci]], [[valid-student-simulation-llm-2026|kwaikwayon ingantacce]]) wanda ke aiwatar da kaʼida don aiki.
+Wani aiki yana faɗaɗa kaʼidar da ke akwai zuwa yanayin AI maimakon kafa sabbin tsare-tsare: aikin [[critical-thinking-paradox-genai-learning-2026|paradox na tunani mai zurfi]] yana haɗa [[cognitive-load-theory|kaʼidar nauyin fahimi]] da koyarwar rage nauyi cikin tsari mai matakai uku; [[dollinger-equitable-assessment-ai-2026|kimantawa mai adalci]] yana sake kaʼidantar da [[assessment|kimantawa]] ƙarƙashin rikicewar GenAI. [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim da Anderson (2026)]] sun sake siffanta tsarin [[community-of-inquiry|Alʼummar Bincike]] da kansa: maimakon ɗaukar GenAI a matsayin kayan aiki, abokin tattaunawa, ko "kasancewa na huɗu" mai hasashe, sun sake matsayar da shi a matsayin *sharadin ilimi* da ke sake tsara yadda ake aiwatar, tabbatar, da gudanar da kasancewar fahimi, zamantakewa, da [[teacher-role|koyarwa]] — suna sake siffanta kasancewar CoI a matsayin nasarorin zamantakewa da fasaha na haɗuwar ɗan adam da GenAI kuma suna gabatar da dabarar dogaro kan jeri wadda shigar GenAI da ingancin bincike ke da alaƙa ta sharadi ta hanyar alhakin ɗan adam. Yawancin wannan aikin tsarin raʼayi ne ([[drummond-genai-business-schools-framework-2026|tsare-tsaren makarantun kasuwanci]], [[valid-student-simulation-llm-2026|kwaikwayon ingantacce]]) wanda ke aiwatar da kaʼida don aiki.
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin da Chang (2026)]] sun faɗaɗa [[self-regulated-learning|koyo mai sarrafa kai]] da tsari tsakanin ɗan adam da AI ta hanyar ambaton abin da ɗalibi ke gudanarwa — maʼauni, [[evaluative-judgment|hukunci na kimantawa]], da izinin sarrafawa — maimakon abin da AI ke yi kawai.
 

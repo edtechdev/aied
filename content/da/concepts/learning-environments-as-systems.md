@@ -1,7 +1,7 @@
 ---
 title: Læringsmiljøer som systemer
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T22:22:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Holdningen er en bricolage, og det er værd at være eksplicit omkring, hvilken 
 
 **Aktør-netværksteori.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] behandler ikke-menneskelige artefakter som konstitutive netværksdeltagere snarere end som værktøjer, der bruges af mennesker, og modellerer kreativitet som en emergente effekt af sosiotekniske netværk — et tredelt samspil af stabilisering, destabilisering og restabilisering, der spores gennem problematisering, interessement, enrolment og mobilisering. Dens bidrag her er insisteren på, at en AI-agent er en aktør i netværket, ikke et instrument for én, og at dens virkninger viser sig gennem netværkets restabilisering snarere end gennem dens funktioner.
 
+Et læringsrum produceres, det er ikke givet, og dets produktion skærer på tværs af niveauerne. Ved at læse 16 sessioner med 22 unge gennem Lefebvres triade placerede Dyer og kolleger en models træningsstandarder og dens antagelser om handicap i det tænkte rum, en lærendes ønske om at se sig selv på billedet i det levede rum og hans klik på "genskab" i den rumlige praksis. Eksklusion vises i sammenstødet mellem de tre, så intet ændrer sig på kursus- eller institutionsniveau, før et specialbygget billedværktøj sletter det barn, der bad om sig selv og sin ven. Repræsentationsmæssige standarder er en miljøegenskab, der kan testes i [[learning-design|læringsdesign]] snarere end ved [[bias-mitigation|biasrevision]] alene ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer m.fl., 2026]]).
+
 **Konnektivisme.** Konnektivisme er den tradition, der mest direkte berettiger til at behandle et læringsmiljø som et netværk af knuder og forbindelser snarere end som en beholder for enkelte sind.
 
 ## At bruge holdningen i forskning
@@ -100,7 +102,7 @@ Brugen på designniveau er at planlægge for konsekvenser på andre niveauer end
 
 [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner og Brezovec (2026)]] argumenterer for, at generativ AI betyder mindre gennem isolerede output end som **betydningsmedierende infrastruktur**: gennem semantisk transduction omformaterer den prompts, [[rubrics|rubrikker]], feedback og faglige genrer til kommunikativt plausible former og ændrer, hvem der kan anerkendes som legitim deltager. Det er en systemspåstand om miljøet snarere end om værktøjet, og den forbinder holdningen til [[equity-in-ai-education|ligestilling]] — inklusion og eksklusion bliver selektive kommunikative processer snarere end egenskaber ved individuel evne.
 
-## Forbindelser til beslægtede begreber
+## Grænser til nabobegreber
 
 [[ai-education|AI]] er overbegrebet, og denne holdning er en af dets analytiske linser. Holdningen er nærmest beslægtet med [[learning-design|læringsdesign]] og [[curriculum-design|pensum]] på kursusniveau og med [[research-methods-aied|forskningsmetoder]] og [[ai-ed-evaluation|evaluering]], der afgør, hvilket niveau en undersøgelse måler. [[governance|Styring]], [[educational-policy-ai|politik]] og [[institutional-ai-infrastructure|institutionel infrastruktur]] ejer institutionsniveauet; [[change-management|forandringsledelse]] er praksisen med at flytte en institution fra en stabil tilstand til en anden.
 

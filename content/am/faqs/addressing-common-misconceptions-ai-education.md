@@ -1,9 +1,9 @@
 ---
 title: "በትምህርት ውስጥ ስለ AI የተለመዱ የተሳሳቱ አመለካከቶችን እንዴት መፍታት እንችላለን?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-13T22:03:13-05:00"
 translation_of: "faqs/addressing-common-misconceptions-ai-education"
-source_updated: "2026-11-18T16:55:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: faq
 connected_faqs: [takeaways, top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education]

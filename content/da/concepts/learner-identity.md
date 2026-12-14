@@ -9,9 +9,9 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 connected_resources: [learncard]
 level: [adult learning]
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-13T22:00:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ Elevidentitet handler om, hvem en lærende forstår sig selv som, og hvem de er 
 
 Karakterer er både en relation og et symbol: studerende kommer til at se sig selv gennem dem, så reform, der lader betegnelsen uændret, også lader den relation uændret ([[nieminen-grading-assessment-reform-2026|Nieminen et al., 2026]]).
 
+Identitet kan også trues fra institutionens side uden noget spørgsmål om, hvem der har skrevet arbejdet. I et studie med femten interviews på et britisk universitet beskrev deltagerne [[educational-policy-ai|vage AI-regler]] som en devaluering af selve graden: et stykke papir, der bekræfter en høj karakter, siger intet om, hvorvidt indehaveren har udført arbejdet. Forfatterne læser tabet som den identitet, eksamensbeviset var ment at give, snarere end som en proceduremæssig klage. Devaluering af graden blev kodet 7 gange. Denne trussel går gennem anerkendelse snarere end forfatterskab: den lærendes indsats er intakt, mens institutionens grundlag for at hævde den bliver tyndere, hvilket er en anden fejl end kompetenceparadokset ovenfor ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 ## Hvorfor identitet betyder noget for AI i uddannelse
 
 Identitet er et motiverende og udviklingsmæssigt konstrukt, der adskiller sig fra (men er forbundet med) relaterede evner og overbevisninger. Hvor [[self-efficacy]] handler om *kan jeg gøre dette?*, handler identitet om *hvem er jeg — og hvem er jeg ved at blive?* Den bygges gennem deltagelse, anerkendelse og forfatterskab — gennem at se sig selv afspejlet i et domæne og få det selvsyn bekræftet. AI omformer betingelserne for, at identitet dannes, fordi det ændrer *hvem der udfører arbejdet*, *hvad der tæller som ens eget bidrag*, og *om en lærende føler sig anerkendt som forfatter til sin læring*. Det gør identitet til et designanliggende af første orden snarere end en perifer "blød" faktor.
@@ -58,6 +60,7 @@ En særskilt forfatterskabsbetingelse, ikke kun en trussel mod forfatterskab: n�
 ## Identitet i vidensbasens forskning
 
 - **Kreativ identitet:** **[[t2i-competence-paradox-2026|T2I-kompetenceparadokset]]** indfanger, hvordan brugervenlighed kan undergrave den håndværksbaserede identitet hos kunst- og designstuderende.
+- **Fagidentitet er domænespecifik — og værktøjet selv kan være en anerkender.** Et systematisk review af 19 empiriske studier af AI-chatbots i [[science-education|naturfagsundervisning]] fandt, at de fleste designs rettede sig mod de studerendes interesse for naturfag, mens feltets forfinede model for naturfagsidentitet tilføjer faglig epistemisk affekt, kompetence i naturfaglige praksisser og anerkendelse som en "naturfagsperson" af jævnaldrende og chatbots. Ingen af de gennemgåede studier trænede en chatbot til at anerkende studerende på den måde, selv om anerkendelse er den komponent, der gør værktøjet til en deltager i identitetsdannelse frem for blot en indholdskilde ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Oplevet forfatterskab kan afkoble sig fra faktisk originalitet.** Designstuderende, der byggede websites med AI, vurderede deres forfatterskab højt (67/100, tilfredshed 6,4/7, oplevet kvalitet 6,1/7), men vurderingerne sporede intet målbart: deres designs var mere homogene end uden AI, og oplevet forfatterskab korrelerede med målt originalitet ved r ≤ +0,13 ([[vibe-coding-design-diversity-2026|Boussioux m.fl., 2026]]).
 - **Professionel identitet:** flere studier behandler AI's indvirkning på **professionel identitet** — for eksempel argumenterer **[[lodge-adaptive-capabilities-genai-future-2026|Lodge m.fl. (2026)]]** for, at kandidater har brug for *adaptive kapaciteter* ([[ai-literacy|AI-kompetence]], [[distributed-cognition|distribueret kognition]], [[metacognition|metakognition]]), netop så de kan opretholde en levedygtig professionel identitet i en AI-integreret fremtid, snarere end at blive defineret af — eller defineret ud af — deres værktøjer. GenAI-vurderinger kan dele sig efter tidsmæssig kontekst såvel som efter forfatterskab: interviewpersoner vurderede AI-brug som upassende til læring, men legitimt eller forventet i fremtidigt professionelt arbejde — "Som studerende skal jeg lære, som professionel skal jeg producere" ([[sun-governing-genai-policy-cross-national-2026|Sun m.fl. (2026)]]).
 - **Posthuman og hybrid identitet:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** teoretiserer **den posthumane lærende**, hvis kognition er genuint hybrid og distribueret på tværs af [[biology-education|biologiske]] og kunstige systemer — en omformulering af selve identitetsdannelsen i kognitiv AI's tidsalder.

@@ -1,9 +1,9 @@
 ---
 title: "በትምህርት AI ምርምር ውስጥ አስተማሪዎች ማወቅ ያለባቸው አሥሩ ዋና ግኝቶች ምን ናቸው?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-13T22:03:13-05:00"
 translation_of: "faqs/top-10-findings-ai-education-instructors"
-source_updated: "2026-11-14T18:10:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]

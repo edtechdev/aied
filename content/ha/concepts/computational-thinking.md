@@ -1,7 +1,7 @@
 ---
 title: "Tunanin Kwamfuta (Computational Thinking)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T21:55:25-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
@@ -9,7 +9,7 @@ discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,8 @@ Babbar manufa ga CT a zamanin AI ita ce ta motsa ɗalibai da malamai fiye da *am
 Sabuwar shaidar nazari ta meta tana ƙara kaifin wannan hoto. [[astor-computational-thinking-meta-review-2026|Wani nazari na meta na nazarce-nazarce 128 na CT]] ya gano fannin yana haɗuwa kan wata maʼana ɗaya ta CT a matsayin tunani da samfura masu taƙaitawa waɗanda ke amfani da matakan kwamfuta da algorithm don warware matsaloli — daidai irin tunanin gina samfuri (maimakon karɓar amsa) da koyo mai da hankali kan samarwa ke buƙata. [[tsingidou-ct-robotics-kindergarten-2026|Binciken CT da fasahar robot a kindergarten]] ya nuna har ma ɗaliban farkon yara suna zama masu samarwa ta hanyar gini na wasa da robots, suna amfani da koyo na tushen matsala, [[storytelling-in-education|ba da labari]], da tallafin koyo — matakin farko na ci gaban ɗalibi zuwa ga ganin fasaha a matsayin abin da mutum ke ginawa, ba kawai ke sarrafawa ba. Kuma [[solving-vs-evaluating-genai-solutions|binciken kimantawa da yin suka]] ya nuna cewa CT za a iya atisayensa ta hanyar yin hukunci da gyara mafita na AI marasa kyau — matsayin mai samarwa ga abin da AI ya fitar wanda ke tsayayya da tarkon amfani a hankali.
 
 Sakamakon a aikace shi ne ya kamata a tsara koyar da CT don ɗalibai su *yi abubuwa da AI* — rubuta samfura, gina wakilai, gina kayan aiki, da yin suka kan abin da AI ya fitar — maimakon karɓar mafita da aka kammala. Wannan yana zurfafa CT kuma yana gina [[ai-literacy|ilimin AI]] a matsayin abin shiga da ƙirƙira maimakon raʼayi kawai. Malamai, a nasu ɓangaren, suna buƙatar tallafi don motsawa daga amfani da kayan aikin AI zuwa ƙirar ayyukan koyo da AI ke ƙarfafawa (duba [[teacher-role|rawar malami]] da [[professional-training|horon sanaʼa]]).
+
+Bambancin CT 1.0 da CT 2.0 bincike ne na ƙira ga irin waɗannan kwasa-kwasan. Tsarin Tedre da abokan aikinsa na 2021 yana riƙe da tushen da ya dogara kan ƙaʼida — taƙaitawa, rarrabawa, algorithm — kuma yana ƙara ayyukan da bayanai ke jagoranta: tsaftacewa da yiwa bayanai alama, sannan horar da samfuri don wata manufa. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] sun gina wani tsarin horon malamai na makonni biyar wanda ya rufe duka bangarorin biyu cikin ayyuka goma — Scratch da Zoombinis, robot ɗin Finch, AI for Oceans na Code.org, Teachable Machine, da tattaunawar ɗabiʼa — kuma ya ɗaga ƙarfin kai na malamai 39 na firamare kafin aiki kan koyar da AI sosai alhali imaninsu cewa koyarwa tana canza sakamakon ɗalibai ya tsaya cak. Samar da samfuri da koya wa wani samar da shi sun zama ƙwarewa dabam, kuma tsari zai iya bayar da ta farko ba tare da taɓa ta biyu ba.
 
 Sake amfani da samfuran wasu yana cikin matsayin mai samarwa: aiwatar da samfurin AI da aka buga — zaɓarsa, shigar da shi, tafiyar da shi, da tabbatar da ingancinsa — ana iya koyar da shi a matsayin ƙwarewa mai tsari da za a iya koya, inda kowane gazawar da ake tsammani yana da hanyar da za a bi, kuma ɗaliban BSc [[chemistry-education|ilimin sinadarai]] uku da ba su da tushen rubutun shirin sun sake gina kuma suka faɗaɗa samfurin hasashen enzyme-substrate cikin watanni huɗu ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 

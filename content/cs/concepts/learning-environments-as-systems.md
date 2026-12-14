@@ -1,7 +1,7 @@
 ---
 title: Učební prostředí jako systémy
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T21:53:09-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,8 @@ Postoj je mozaikou sestavenou z různých tradic a stojí za to říci explicitn
 **Teorie aktivity.** [[activity-theory-aied|Teorie aktivity]] (CHAT) analyzuje učení a práci jako nástroji zprostředkované, objektově orientované kolektivní aktivity tvořené subjektem, objektem, nástroji, komunitou, pravidly a dělbou práce. Její specifický přínos je, že **protiklady uvnitř aktivity jsou hnací silou rozvoje**, nikoli defekty, které je třeba eliminovat — což z ní činí diagnostický nástroj k nalezení toho, kde nástroj AI posunul dělbu práce, aniž by na posun přistoupil.
 
 **Teorie aktorů a sítí.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] pojímá nelidské artefakty jako konstitutivní účastníky sítě, nikoli jako nástroje používané lidmi, a modeluje tvořivost jako emergentní účinek sociotechnických sítí — triadickou interakci stabilizace, destabilizace a restabilizace sledovanou skrze problematizaci, zainteresování, zapojení a mobilizaci. Jejím přínosem zde je trvání na tom, že AI agent je aktérem v síti, nikoli nástrojem nějakého aktéra, a že jeho účinky se objevují skrze restabilizaci sítě, nikoli skrze jeho vlastnosti.
+
+Učební prostor je produkován, nikoli dán, a jeho produkce prochází napříč úrovněmi. Dyer a kolegové četli 16 sezení s 22 mladými lidmi optikou Lefebvrovy triády a umístili trénovací výchozí nastavení modelu a jeho předpoklady o postižení do pojímaného prostoru, přání studujícího vidět sám sebe na obrázku do žitého prostoru a jeho kliknutí na „vytvořit znovu“ do prostorové praxe. Vyloučení se objevuje ve srážce těchto tří rovin, takže na úrovni kurzu ani instituce se nic nezmění, dokud nástroj na míru vytvářející obrazy vymaže dítě, které požádalo o sebe a svého kamaráda. Reprezentační výchozí nastavení je vlastností prostředí, testovatelnou v [[learning-design|návrhu výuky]], nikoli jen [[bias-mitigation|auditem zaujatosti]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 **Konektivismus.** Konektivismus je tradice, která nejpřímo opravňuje pojímat učební prostředí jako síť uzlů a propojení, nikoli jako nádobu pro jednotlivé mysl.
 

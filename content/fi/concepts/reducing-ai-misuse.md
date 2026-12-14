@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 Käsite nojaa näyttöön siitä, että tekoälyn väärinkäyttö vahingoittaa aktiivisesti kestävää oppimista, mikä on [[ai-misuse-learning-harm]], suoriutumisen ja oppimisen kuilu, jota dokumentoidaan kyseisellä sivulla, samalla kun se paisuttaa välitöntä suoriutumista. Interventiot kohdistuvat siksi tuon haitan mekanismeihin: vastausten kopiointiin, [[cognitive-offloading|kognitiivinen siirtokuormitus]], motivaation rapautumiseen ja oppimisen syrjäyttämiseen. Ne eivät sulje toisiaan pois; vankka lähestymistapa yhdistää rakenteellisen lattian kasvatukselliseen kapasiteetin rakentamiseen.
 
-Mekanismilla, jolla väärinkäyttö muodostuu, on nyt mitattu ketju takanaan. [[guo-overreliance-genai-feedback-2026|Guo ja Dong (2026)]] kyselyttivät 600 perustutkinto-opiskelijaa ja havaitsivat koetun kognitiivisen kuormituksen ennustavan kognitiivista siirtokuormitusta β = 0,844 matalan seurannan ryhmässä ja β = 0,840 korkean ryhmässä. Siirtokuormitus ennusti edelleen liiallista nojautumista tekoälypalautteeseen β = 0,396 ja β = 0,506, epäsuorien vaikutusten ollessa 0,335 [0,069; 0,611] ja 0,426 [0,149; 0,648]. Kuormitus ennusti liiallista nojautumista myös suoraan (β = 0,560 ja 0,419), joten siirtokuormitus on osittainen välittäjä, ja se edeltävä tekijä, johon rakenteellinen vipu voi iskeä, on itse kuormitus.
+Mekanismilla, jolla väärinkäyttö muodostuu, on nyt mitattu ketju takanaan. [[guo-overreliance-genai-feedback-2026|Guo ja Dong (2026)]] kyselyttivät 600 [[undergraduate-education|perustutkinto-opiskelijaa]] ja havaitsivat koetun kognitiivisen kuormituksen ennustavan kognitiivista siirtokuormitusta β = 0,844 matalan seurannan ryhmässä ja β = 0,840 korkean ryhmässä. Siirtokuormitus ennusti edelleen liiallista nojautumista tekoälypalautteeseen β = 0,396 ja β = 0,506, epäsuorien vaikutusten ollessa 0,335 [0,069; 0,611] ja 0,426 [0,149; 0,648]. Kuormitus ennusti liiallista nojautumista myös suoraan (β = 0,560 ja 0,419), joten siirtokuormitus on osittainen välittäjä, ja se edeltävä tekijä, johon rakenteellinen vipu voi iskeä, on itse kuormitus.
 
 ## Miksi rakenteelliset vivut ovat tärkeimpiä
 

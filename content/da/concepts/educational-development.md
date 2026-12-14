@@ -10,8 +10,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: "concepts/educational-development"
-source_updated: "2026-11-29T09:15:00-05:00"
-updated: "2026-11-29T12:54:10-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
+updated: "2026-12-13T21:58:00-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -157,6 +157,9 @@ Deltagelse og substans kan bevæge sig i modsatte retninger, og årsagen er stru
 Et gennemarbejdet eksempel på kohortemodellen kommer fra et universitetsbibliotek. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] betalte stipendier til syv undervisere for et otteugers program, der kombinerede fire ugers undervisning, selvstændig projektudvikling og peer-feedback, forankret i Knowles' voksenlæringsprincipper og CLEAR-promptrammen. Gevinsterne var beskedne i AI-kendskab og større i OER-kendskab, og forfatterne behandler stipendiet og den overenskomst, der lod adjunkter blive betalt, som en del af interventionen snarere end som administration.
 
 Undervisere går uden om professionel udvikling, som de læser som en værktøjsopdatering. I de samme interviews med undervisere, studerende og uddannelsesudviklere var det den tekniske AI-gennemgang, der vakte modstand. Det, deltagerne beskrev som brugbart, var støtte knyttet til deres eget fag og til de beslutninger, de allerede træffer, og optaget var begrænset af arbejdsbyrde og af en forskningsbelønningskultur, der behandler undervisningsudvikling som valgfri ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Det flytter optagsproblemet fra en færdighedsmangel til et incitamentsproblem, som ingen mængde workshopindhold løser.
+
+Hvad undervisere tror om institutionel politik, former, hvorvidt de ændrer praksis. I en undersøgelse af 374 undervisere på 18 institutioner fandt [[li-faculty-readiness-responsible-ai-integration-2026|Li og kolleger]], at oplevet politisk støtte var forbundet med psykologisk parathed, og parathed med engagement, innovation og ansvarlig praksis; den direkte vej fra oplevet politik til engagement var ikke signifikant, mens en lille direkte vej til ansvarlig praksis bestod. Den praktiske læsning for et undervisningscenter er, at offentliggørelsen af en politik ikke er interventionen: undervisere skal opleve politikken som støtte, før den når, hvad de gør i klassen.
+**Praktisk dømmekraft er målet, og den kan ikke delegeres.** Et erhvervsøkonomisk argument hævder, at generativ AI blotlægger en allerede eksisterende vane med at behandle poleret informationsproduktion som bevis på forståelse, og foreslår phronesis — evnen til at overveje, hvad der er godt og passende i en given situation — som det organiserede mål i stedet ([[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron og Meekins, 2026]]). Hermeneutik leverer metoden: forståelse er situeret, dialogisk og reviderbar, så pensum arbejder gennem fortolkning af en case frem for reproduktion af en procedure. Professionel dømmekraft afhænger af at undersøge sine egne forforståelser, hvilket et system, der genererer muligheder uden ansvarlighed, ikke kan.
 
 ## Almindelige fejlopfattelser
 

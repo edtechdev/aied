@@ -9,9 +9,9 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 connected_resources: [learncard]
 level: [adult learning]
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ Oppijan identiteetti koskee sitä, keneksi oppija ymmärtää itsensä ja keneks
 
 Arvosanat ovat sekä suhde että symboli: opiskelijat alkavat nähdä itsensä niiden kautta, joten uudistus, joka jättää todistuksen ennalleen, jättää myös kyseisen suhteen ennalleen ([[nieminen-grading-assessment-reform-2026|Nieminen ym. (2026)]]).
 
+Identiteettiä voidaan uhata myös instituution puolelta ilman mitään kysymystä siitä, kuka työn kirjoitti. Yhden brittiyliopiston viidentoista haastattelun tutkimuksessa osallistujat kuvasivat [[educational-policy-ai|epämääräisiä tekoälysääntöjä]] tutkinnon itsensä arvon alentajina: paperi, joka todistaa korkeasta arvosanasta, ei kerro mitään siitä, tekikö sen haltija työn. Kirjoittajat lukevat menetyksen identiteetiksi, jonka pätevyystodistuksen oli tarkoitus antaa, eikä menettelylliseksi valitukseksi. Tutkinnon arvon aleneminen koodattiin 7 kertaa. Tämä uhka kulkee tunnustuksen eikä tekijyyden kautta: oppijan vaivannäkö on ennallaan, kun taas institutionaalinen oikeutus sen vaatimiseen ohenee — toisin kuin edellä kuvattu kompetenssiparadoksi ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 ## Miksi identiteetti merkitsee tekoälykoulutuksessa
 
 Identiteetti on motivoiva ja kehityksellinen konstrukti, joka eroaa (mutta liittyy) läheisiin kykyihin ja uskomuksiin. Siinä missä [[self-efficacy|itsetehokkuus]] koskee kysymystä *osaanko tämän?*, identiteetti koskee kysymystä *kuka olen — ja keneksi olen tulossa?* Se rakentuu osallistumisen, tunnustuksen ja tekijyyden kautta: näkemällä itsensä heijastuneena jollakin alalla ja saamalla tuo minäkäsitys vahvistetuksi. Tekoäly muovaa niitä ehtoja, joissa identiteetti muodostuu, koska se muuttaa sitä, *kuka tekee työn*, *mikä lasketaan omaksi panokseksi* ja *tunteeko oppija tulevansa tunnustetuksi oppimisensa tekijänä*. Tämä tekee identiteetistä ensisijaisen suunnittelukysymyksen eikä marginaalista "pehmeää" tekijää.
@@ -58,6 +60,7 @@ Oma tekijyysehtonsa, ei vain uhka tekijyydelle: kun itseä muovaava vuoropuhelu 
 ## Identiteetti tietopohjan tutkimuksessa
 
 - **Luova identiteetti:** **[[t2i-competence-paradox-2026|T2I-kompetenssiparadoksi]]** kuvaa, miten käytön helppous voi murentaa taide- ja muotoiluopiskelijoiden käsityöhön perustuvaa identiteettiä.
+- **Tiedeidentiteetti on alakohtainen — ja työkalu itsessään voi olla tunnustaja.** Systemaattinen katsaus 19 empiiriseen tutkimukseen tekoälychatboteista [[science-education|luonnontieteiden opetuksessa]] havaitsi, että useimmat suunnitelmat kohdistuivat opiskelijoiden kiinnostukseen luonnontieteitä kohtaan, kun taas alan tarkennettu tiedeidentiteettimalli lisää siihen alakohtaisen episteemisen affektin, kompetenssin tieteellisissä käytännöissä ja tunnustuksen "tiedeihmisenä" vertaisten ja chatbotien taholta. Mikään katsotuista tutkimuksista ei kouluttanut chatbotia tunnustamaan opiskelijoita tällä tavalla, vaikka tunnustus on se komponentti, joka tekee työkalusta identiteetin muodostumisen osallistujan eikä vain sisällön lähteen ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Koettu tekijyys voi irtautua todellisesta omaperäisyydestä.** Tekoälyn kanssa verkkosivuja rakentaneet muotoiluopiskelijat arvioivat tekijyytensä korkealle (67/100, tyytyväisyys 6.4/7, koettu laatu 6.1/7), mutta nuo arviot eivät seuranneet mitään mitattavissa olevaa: heidän suunnittelunsa olivat yhdenmukaisempia kuin ilman tekoälyä, ja koettu tekijyys korreloi mitatun omaperäisyyden kanssa vain r ≤ +0.13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **Ammatillinen identiteetti:** useat tutkimukset käsittelevät tekoälyn vaikutusta **ammatilliseen identiteettiin** — esimerkiksi **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]** väittävät, että valmistuneet tarvitsevat *mukautuvia kyvykkyyksiä* ([[ai-literacy|tekoälylukutaito]], [[distributed-cognition]], [[metacognition]]) juuri siksi, että he voivat säilyttää elinkelpoisen ammatillisen identiteetin tekoälyn läpäisemässä tulevaisuudessa sen sijaan, että työkalut määrittelisivät heidät tai sulkisivat heidät ulos. GenAI-arvioinnit voivat jakautua ajallisen kontekstin mukaan yhtä lailla kuin tekijyyden: haastateltavat pitivät tekoälyn käyttöä sopimattomana oppimiseen mutta legitiiminä tai odotettuna tulevassa ammatillisessa työssä — "Opiskelijana minun on opittava, ammattilaisena minun on tuotettava" ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 - **Posthumanistinen ja hybridi-identiteetti:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** teoretisoivat **posthumanistisen oppijan**, jonka kognitio on aidosti hybridi ja jakautunut [[biology-education|biologisten]] ja keinotekoisten järjestelmien kesken — uudelleenkehystys identiteetin muodostumiselle itselleen kognitiivisen tekoälyn aikakaudella.

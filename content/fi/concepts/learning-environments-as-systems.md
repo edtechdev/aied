@@ -1,7 +1,7 @@
 ---
 title: "Oppimisympäristöt järjestelminä"
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: "concepts/learning-environments-as-systems"
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -74,6 +74,8 @@ Asenne on *bricolage*, ja siinä on syytä olla eksplisiittinen siitä, mitä pe
 
 **Konnektivismi.** Konnektivismi on perinne, joka valtuuttaa suorimmin käsittelemään oppimisympäristöä solmujen ja linkkien verkkona eikä yksittäisten mielten säiliönä.
 
+Oppimistila tuotetaan, ei anneta, ja sen tuottaminen leikkaa tasojen läpi. Lukemalla 16 istuntoa 22 nuoren kanssa Lefebvren triadin kautta Dyer ja kollegat sijoittivat mallin koulutusasetuksen oletukset ja sen vammaisuutta koskevat oletukset *käsitettyyn* tilaan, oppijan toiveen nähdä itsensä kuvassa *elettyyn* tilaan ja hänen "luo uudelleen" -klikkauksensa spatiaaliseen käytäntöön. Poissulkeminen ilmenee näiden kolmen törmäyksessä, joten mikään kurssi- tai instituutiotasolla ei muutu ennen kuin tarkoitukseen rakennettu kuvatyökalu pyyhkii pois lapsen, joka pyysi kuvaa itsestään ja ystävästään. Representaation oletusasetukset ovat ympäristön ominaisuus, joka on testattavissa [[learning-design|oppimissuunnittelussa]] eikä vain [[bias-mitigation|vinouman auditoinnilla]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
+
 ## Asenteen käyttö tutkimuksessa
 
 Tutkimuksellinen käyttö tarkoittaa, että tason valinta tehdään eksplisiittiseksi ja puolustettavaksi eikä sattumanvaraiseksi.
@@ -100,7 +102,7 @@ Suunnittelullinen käyttö tarkoittaa, että seuraukset suunnitellaan myös niil
 
 [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner ja Brezovec (2026)]] väittävät, että generatiivisella tekoälyllä on vähemmän merkitystä erillisistä tuotoksista kuin **merkityksiä välittävänä infrastruktuurina**: semanttisen transduktion kautta se muotoilee uudelleen kehoitteet, [[rubrics|arviointikriteerit]], palautteen ja oppiainerenessit kommunikatiivisesti uskottaviksi muodoiksi, muuttaen sitä, kuka voidaan tunnustaa legitiimiksi osallistujaksi. Se on järjestelmäväite ympäristöstä eikä työkalusta, ja se yhdistää asenteen [[equity-in-ai-education|tasa-arvoon]] — osallistuminen ja poissulkeminen muuttuvat valikoiviksi kommunikatiivisiksi prosesseiksi eikä yksilön kykyjen ominaisuuksiksi.
 
-## Yhteydet muihin käsitteisiin
+## Rajaukset naapurikäsitteisiin
 
 [[ai-education|Tekoäly koulutuksessa]] on kattokäsite, ja tämä asenne on yksi sen analyytisistä linsseistä. Asemalle lähimpänä ovat kurssitasolla [[learning-design|oppimissuunnittelu]] ja [[curriculum-design|opetussuunnitelman suunnittelu]] sekä [[research-methods-aied|tutkimusmenetelmät]] ja [[ai-ed-evaluation|arviointi]], jotka ratkaisevat sen, mitä tasoa tutkimus mittaa. [[governance|Hallinto]], [[educational-policy-ai|politiikka]] ja [[institutional-ai-infrastructure|institutionaalinen infrastruktuuri]] omistavat institutionaalisen tason; [[change-management|muutosjohtaminen]] on käytäntö, joka siirtää instituution yhdestä vakaasta tilasta toiseen.
 

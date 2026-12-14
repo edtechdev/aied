@@ -1,9 +1,9 @@
 ---
 title: "Ƙirar Manhaja (Curriculum Design)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T21:54:07-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 contributors: [editor]
 type: concept
@@ -41,6 +41,8 @@ ai_assist:
 ## Gabatarwa
 
 Ƙirar manhaja tana magance *abin da* ake koyarwa a matakin shiri, tana ƙara wa [[learning-design|ƙirar koyo]] wadda ke magance *yadda* a matakin kwas. Binciken ya duba yadda AI ke sake siffanta manhajoji a fannoni daban-daban — daga injiniyan software zuwa gine-gine zuwa ilimin muhalli — da kuma yadda malamai ke ƙirƙirar manhajoji da ke shigar da ilimin AI ba tare da yin watsi da tushen fannin ba.
+
+Wani tsari na haɓaka kwas ɗin da AI ke taimakawa yana rubuta waɗanne yanke shawara suka fito daga malami, waɗanne daga samfurin, da wace shaida kowanne ya dogara a kanta ([[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]). Tushensa shi ne cewa asalin abu, ba ingancin fitarwa ba, shi ne ke lalacewa saʼad da samfuri ya taɓa sakamako, kayan koyarwa da kimantawa a jere. Takardar tana bayar da tsarin ne kuma a fili ba ta gwada ko yana inganta kwas ba.
 
 ## Muhimman jigogin bincike
 

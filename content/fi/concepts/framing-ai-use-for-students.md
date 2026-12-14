@@ -11,8 +11,8 @@ confidence: high
 institutions: [educational-policy-ai, governance]
 assessment: [academic-integrity]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-18T16:50:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ Koska pelkkä sääntötietoisuus ei siirrä käyttäytymistä, tehokas kehystä
 
 Suorin kehystämisvipu tietopohjassa on rajan *perustelun* tarjoaminen tehtävä tehtävältä, muotoiltuna ikään kuin puhuttaisiin opiskelijoille ("sinä tulet...", "me tulemme..."). [[mccorkle-aligned-genai-course-policy-2025|McCorklen (2025)]] suunnittelutapaus dokumentoi mekanismin: kun vastaanottokeskustelut paljastivat, että kiellon lukeneet opiskelijat eivät uskoneet sen koskevan itseään, hän rakensi käytännön uudelleen niin, että jokainen sallittu tai kielletty GenAI-käyttö perusteltiin sillä nimenomaisella [[assessment|arvioinnilla]], jota se suojaa - esimerkiksi GenAI-apu oppimistavoitteiden kanssa on kiellettyä, koska "arvioin kykyäsi muotoilla oppimistavoitteita, jotka ovat täsmällisiä, mitattavia ja asianmukaisella tasolla" - ja toimitti perustelun sekä opetussuunnitelmassa että juuri oikeaan aikaan annettuina muistutuksina tehtäväohjeiden sisällä. Perusteluun nojaava kehystäminen on [[equity-in-ai-education|tasa-arvon]] liike yhtä lailla kuin suostuttelun liike: se olettaa vähemmän jaettua taustatietoa tekijyydestä, omaperäisyydestä ja lähdeviittauksista, ja se muuttaa käytännön keskusteluksi tuomion sijaan ([[academic-integrity|akateeminen rehellisyys]]).
 
+Opiskelijat pitävät ennakkotapausta sääntönä. Yhden yliopiston seitsemän haastattelun ja 331 vapaamuotoisen kommentin läpi sitovaksi säännöksi kuvattiin osaston ja yksittäisen opettajan sääntö, kun taas [[educational-policy-ai|yliopiston ohjeistus]] oli taustaa, ja kirjoittajat kuvaavat osallistujien käsitystä sen sisällöstä pinnalliseksi: moni silmäili sen tai oletti, ja useat sekoittivat generatiivisen tekoälyn säännöt yleisiin rehellisyyssääntöihin. Ratkaisevaksi kysymykseksi tuli "saako tätä tehdä täällä", johon vastattiin sen perusteella, minkä arvioija oli jo hyväksynyt, ja opiskelijat pyysivät tapauksia proosan sijaan — "he tarvitsevat esimerkkejä, jotta opiskelijat tietävät. Niin. Mikä on reilua ja mikä ei?" [[worked-examples|Ratkaistut esimerkit]] tehtäväkohtaisesti kantavat siis kehyksen ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
+
 ### Kehystä ahdistus ja epävarmuus uudelleen arviointikyvyksi
 
 [[mixed-methods-research|Monimenetelmäinen]] tutkimus akateemisesta [[writing-education|kirjoittamisesta]] havaitsi, että [[anxiety-and-stress|tekoälyahdistus]] ei ole pelkästään este: opiskelijat, jotka olivat huolissaan tarkkuudesta ja plagioinnista, olivat *todennäköisemmin* tarkistamassa, ristiinvalidoimassa ja muokkaamassa tekoälyn tuotosta sen sijaan, että olisivat hyväksyneet sen kritiikittömästi. Tutkimus kehystää [[ai-literacy|tekoälylukutaidon]] vähemmän hyväksynnäksi ja enemmän **sääntelykyvyksi** - kyvyksi kyseenalaistaa tuotoksia, muokata valikoivasti ja säilyttää tekijyyden vastuu.([[ai-anxiety-strategic-regulation-writing-2026|Kim, 2026]]) Tekoälyn käytön kehystäminen oppilaille tarkoittaa tuottavan ahdistuksen ohjaamista arviointiin, ei sen tukahduttamista.
@@ -75,6 +77,10 @@ Suorin kehystämisvipu tietopohjassa on rajan *perustelun* tarjoaminen tehtävä
 ### Käytä kohdennettuja viestejä muokataksesi tiettyjä käyttäytymisiä
 
 Pienet, hyvin suunnitellut viestit voivat siirtää käyttäytymistä. **Inokulaatioviesti** ChatGPT:n virhealttiudesta lisäsi opiskelijoiden aikomuksia tarkistaa tekoälyn tarjoama tieto ja heidän todellista tarkistuskäyttäytymistään.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Vastaavasti pelkkä varoittaminen tekoälyn virhealttiudesta lisäsi [[help-seeking|avun hakemista]] [[intelligent-tutoring|älykkäässä opastusjärjestelmässä]] - kehyksenä *kalibroitu varovaisuus* yleisen epäluottamuksen sijaan.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Nämä osoittavat yleiseen periaatteeseen: kehystä työkalun rajat rehellisesti, ja opiskelijat kalibroivat käyttäytymistään sen mukaisesti sen sijaan, että he luottaisivat liikaa tai hylkäisivät sen.
+
+Kahden lauseen muistutus riittää muuttamaan sitä, mitä opiskelijat kysyvät, ja muutos kestää kurssin yli. Lukukauden mittaisessa satunnaistetussa kokeessa 1 024 ensimmäisen vuoden ohjelmointiopiskelijalle pelkkä lukeminen siitä, että GenAI:n tulisi toimia tutorina eikä vastauslähteenä — ilman harjoitusta, palautetta tai kertaavaa istuntoa — nosti oppimisorientoitunutta kehottamista 8 prosenttiyksikköä välittömästi ja 6 prosenttiyksikköä lukukauden lopun tentissä kuusi viikkoa myöhemmin. Hyöty osui täsmälleen niihin komponentteihin, jotka viesti nimeää: suojakaiteet nousivat 21,7 pistettä ja tutorointiprotokolla 22,3, kun taas muut neljä komponenttia liikkuivat tuskin lainkaan ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
+
+Tutkimus myös rajaa väitteen. Kuuden komponentin eksplisiittinen opettaminen tuotti 39–51 pisteen nousun, eivätkä mitkään neljästä ehdosta eronneet lopputenttien pisteissä, joten kehystämisviesti on kestävä lattia sille, miten opiskelijat kysyvät työkalulta, eikä reitti osaamiseen. Se muuttaa oletustulkintaa — työkalu vastauslähteenä tai tutorina — minkä vuoksi viestin pieninkin versio toimii.
 
 ### Varmista sitoutuminen ja käyttöönotto, ei vain pääsy
 
@@ -98,6 +104,7 @@ Kehys vaikuttaa myös opinahkon arvoon: noin 1 750 Yhdysvaltojen rekrytoijaa haa
 - **Käytä rehellisiä, kohdennettuja viestejä** (esim. inokulaatio ja virhealttiusvaroitukset), jotka rakentavat kalibroitua varovaisuutta yleisen luottamuksen tai epäluottamuksen sijaan.
 - **Järjestä työkalu oppimisen vaiheen mukaan.** 30 asiantuntijan konsensusraportin keskeinen käytännön väite on järjestys: hanki ideat ensin ilman GenAI:ta, käytä sitä sitten vahvistamaan ja kokoamaan opittua ja aseta oma ajattelusi etusijalle, kun sovellat näitä ideoita uusissa konteksteissa ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Sen neuvo opiskelijoille on suorasukaisempi: lyhyen aikavälin suoritusparannukset oikovat sen oppimisen, jota pitkän aikavälin menestys vaatii.
 - **Myy tarkoitus.** Yhdistä tekoälyn käyttö kestävään oppimiseen ja oppijan [[agency|toimijuuteen]], ja yhdistä viestit siihen tukeen, joka muuttaa aikomuksen käyttöönotoksi.
+- **Tee järjestyksestä itsessään kehys.** Luvan sijoittaminen 16-vaiheisen oppaan vaiheeseen 1 kehystää tekoälyn käytön asiaksi, johon opiskelija pyytää lupaa ennen aloittamista, ei [[ai-use-disclosure|ilmoitukseksi]], joka tehdään palautuksen yhteydessä, ja jokaisen mahdollisuuden parittaminen riskinsä kanssa yhdessä kuusiosaisessa asiakirjassa estää kumpaakaan luetteloa tulemasta viestiksi. Järjestys tarkistettiin oppijoiden hämmennyksestä eikä kirjoitettu kertaalleen: minuuttipaperit, joissa raportoitiin epävarmuutta siitä, kuinka paljon tuotoksen tarkistamista vaadittiin, tuottivat varmentamis- ja eettisen harkinnan vaiheet, ja 22 konferenssiosallistujaa, jotka pyysivät jotain nopeaa kesken tehtävän, tuottivat infografiikan, joka tiivistää vaiheet 1–8 ja 9–16 ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
 
 ## Yleiset väärinkäsitykset
 

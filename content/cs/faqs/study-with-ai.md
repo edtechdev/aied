@@ -13,9 +13,9 @@ level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
-updated: "2026-11-15T16:26:33-05:00"
+updated: "2026-12-13T21:53:09-05:00"
 translation_of: faqs/study-with-ai
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:

@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [learners]
 level: [higher ed]
 confidence: low
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Muotoiluajattelu sijaitsee luovuuden, käsityön ja kritiikin leikkauspisteessä
 
 - **Tekoäly suunnittelupedagogiikassa ja kouluttajien viitekehyksissä.** Se muovaa myös sitä, miten opettajat rakentavat tekoälytuettuja oppimiskokemuksia. [[gaide-vibe-coding-k12-teachers|GAIDE]] tarjoaa muotoiluajatteluun perustuvan viitekehyksen K-12-opettajille, jotka luovat tekoälyvoimaisia työkaluja [[vibe-coding|vibe codingin]] kautta, nostaa opettajien tekoälylukutaitoa ja tukee tekemällä oppimista [[educational-development|koulutuksen kehittämisenä]] ja [[professional-training|ammatillisena koulutuksena]]. [[dot-framework-survey-2026|DOT-viitekehyksen kysely]] (n = 72) ankkuroi muotoiluajattelun avoimien järjestelmien teoriaan ja havaitsi, että ammattilaiset käyttävät usein iteratiivista kehottamista ja sisällöntuotantoa mutta alikäyttävät tarvearviointia ja palautesilmukoita — käytännön ja teorian välinen kuilu, joka operationalisoi tekoälyn erehtyväksi yhteisälykkääksi kumppaniksi [[human-in-the-loop-ai|ihmisen valvonnan]] alaisuudessa. Jopa [[social-robot-study-companions|avoimien sosiaalisten robottien yhteisluominen]] opiskelijoiden kanssa sovelsi Double Diamonda (muotoiluajattelun varianttia) ja suunnitteli rakentamisen uudelleen saavutettavuuden ympärille niin, että korjattavuus ja [[open-source|avoin lähdekoodi]] -periaatteet muuttuvat jatkuvan oppimisen paikoiksi.
 
-**Ajattelutapa itsessään on mitattavissa, ja se liikkuu ohjelman aikana.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] validoi viisi muotoiluajattelun ajattelutavan ulottuvuutta 409 AIGC:tä käyttävällä muotielokuvan opiskelijalla ja havaitsi kolmannen vuoden opiskelijoiden olevan korkeammalla kaikissa viidessä, abduktiivisen päättelyn (0,865) ja luovan itseluottamuksen (0,760) ollessa suurimmat standardoidut erot — [[design-education|muotoilukoulutuksen]] tulos, jota pelkkä vaihtoehtojen tuottaminen ei todista.
+**[[mindset|Ajattelutapa]] itsessään on mitattavissa, ja se liikkuu ohjelman aikana.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] validoi viisi muotoiluajattelun ajattelutavan ulottuvuutta 409 AIGC:tä käyttävällä muotielokuvan opiskelijalla ja havaitsi kolmannen vuoden opiskelijoiden olevan korkeammalla kaikissa viidessä, abduktiivisen päättelyn (0,865) ja luovan itseluottamuksen (0,760) ollessa suurimmat standardoidut erot — [[design-education|muotoilukoulutuksen]] tulos, jota pelkkä vaihtoehtojen tuottaminen ei todista.
 
 ## Käytännön ohjeita
 

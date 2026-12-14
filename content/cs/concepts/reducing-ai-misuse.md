@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T21:53:09-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 Koncept stojí na důkazu, že zneužívání AI aktivně škodí trvalému učení, což je mezera mezi výkonem a učením dokumentovaná v [[ai-misuse-learning-harm|zneužívání AI a újmě na učení]], i když zároveň nafukuje okamžitý výkon. Intervence proto cílí na mechanismy této újmy: opisování odpovědí, [[cognitive-offloading|kognitivní odklánění]], erozi motivace a vytlačování učení. Nejsou vzájemně výlučné; robustní přístup kombinuje strukturální podlahu s budováním vzdělávací kapacity.
 
-Mechanismus, jímž zneužívání vzniká, má nyní za sebou změřený řetěz. [[guo-overreliance-genai-feedback-2026|Guo a Dong (2026)]] dotazovali 600 vysokoškolských studentů a zjistili, že vnímaná kognitivní zátěž předpovídala kognitivní odklánění s β = 0,844 ve skupině s nízkým monitorováním a β = 0,840 ve skupině s vysokým. Odklánění pak předpovídalo přehnané spoléhání na zpětnou vazbu AI s β = 0,396 a β = 0,506, s nepřímými efekty 0,335 [0,069; 0,611] a 0,426 [0,149; 0,648]. Zátěž předpovídala přehnané spoléhání i přímo (β = 0,560 a 0,419), takže odklánění je částečný mediátor a antecedent, na který může strukturální páka zaútočit, je zátěž sama.
+Mechanismus, jímž zneužívání vzniká, má nyní za sebou změřený řetěz. [[guo-overreliance-genai-feedback-2026|Guo a Dong (2026)]] dotazovali 600 [[undergraduate-education|vysokoškolských studentů]] a zjistili, že vnímaná kognitivní zátěž předpovídala kognitivní odklánění s β = 0,844 ve skupině s nízkým monitorováním a β = 0,840 ve skupině s vysokým. Odklánění pak předpovídalo přehnané spoléhání na zpětnou vazbu AI s β = 0,396 a β = 0,506, s nepřímými efekty 0,335 [0,069; 0,611] a 0,426 [0,149; 0,648]. Zátěž předpovídala přehnané spoléhání i přímo (β = 0,560 a 0,419), takže odklánění je částečný mediátor a antecedent, na který může strukturální páka zaútočit, je zátěž sama.
 
 ## Proč záleží nejvíce na strukturálních pákách
 

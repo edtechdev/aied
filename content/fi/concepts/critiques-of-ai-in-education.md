@@ -2,7 +2,7 @@
 title: Kriittinen näkökulma tekoälyyn koulutuksessa
 type: concept
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 research_method: [literature review]
 confidence: high
 foundations: [ai-education, philosophy-of-ai-in-education, theories-and-frameworks]
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ Toinen ryhmä hyökkää koneen sijaan sanaston kimppuun. Wang ja Jin lukevat UN
 
 Kolmas ryhmä siirtää huomion välineestä ympäröivään infrastruktuuriin. Watson, Morgner ja Brezovec pitävät generatiivista tekoälyä merkitystä välittävänä infrastruktuurina ja nimeävät sen mekanismin *semanttiseksi transduktioksi*: koulutuskysyntä — prompti, tehtävä, [[rubrics|rubriikki]], tenttikysymys, genre tai politiikka — muotoillaan uudelleen kommunikatiivisesti uskottavaan muotoon ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner, Brezovec, 2026]]). Koska transduktio on valikoiva, se voi sisällyttää tai rajoittaa. Kolme paikkaa toistuu: pääsyn ja kyvyn kuilut; väärät tunnistamiset siinä, miltä hyvän vastauksen tai hyvän oppilaan tulisi kuulostaa; ja normatiivinen driftaus siinä, mitä opetuskäytäntönä pidetään. Sulkeutuminen on useammin hakkasin kuin kielto — laitokset korottavat odotuksia tahdista, viimeistellyestä muodosta ja idioomaattisesta sujuvuudesta samalla kun kiristävät autenttisuusjärjestelmiä.
 
+Kritiikillä on materiaalinen kohde, jonka yllä oleva luettelo jättää pois. Kun 22 nuorta kolmessa brittiläisessä ympäristössä kysyttiin, mistä heidän oppimistiloissaan oli kyse, he nimesivät järjestelmien kuluttaman energian ja datan, luovan työn luvattoman käytön koulutuksessa sekä työpaikkojen ja luovien tulevaisuuksien menetyksen. He kohtelivat kaikkia kolmea koulutuksellisina kustannuksina eikä [[sustainability|ulkoisvaikutuksina]], ja pyysivät "läpinäkyvyyttä ja täyttä ymmärrystä siitä, mitä he käyttävät". He laskivat myös työkalun lisäämän työn: ajan, joka kuluu sen selvittämiseen, mistä tuotos tuli ja miten haluttua asiaa pitää kehotteistaa, tehokkuuslupauksen vastapainona. Kohteita ovat järjestelmien syötteet, eivät vain niiden pedagogiikka ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
+
 ## Mitä näyttö kertoo suunnittelun logiikasta
 
 Näiden käsitteellisten kritiikkien empiirinen vastine on systemaattinen katsaus 170:een agenttista tekoälyä koulutuksessa käsittelevään artikkeliin, jotka on koodattu otsikoista ja tiivistelmistä 23 ulottuvuudella ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman ja kollegat, 2026]]). Sen kritiikkipuolen havainnot kuvaavat alaa, joka rakentaa teknisen kyvykkyyden eikä dokumentoidun tarpeen varaan. Lähes puolet artikkeleista perustelee kehitystä tekoälyn kyvykkyyksien hyödyntämisellä (49,4 %) tai sitoutumisen lisäämisellä (47,6 %), kun taas yhdenvertaisuus esiintyy vain 9,4 %:ssa. Teoria puuttuu suurelta osin: 90,0 % ei käytä mitään oppimisteoriaa.
@@ -96,7 +98,7 @@ Nämä seuraavat yllä olevista argumenteista, eivät kriitikoista, jotka pääo
 - **Se on enimmäkseen ei-empiirinen.** Kriitikko voi olla täsmällinen ja silti väärässä siinä, miten opettajat ja oppijat todella käyttäytyvät.
 - **Se altistaa symmetriselle virheelle.** Pitää kaikki tekoälyn käyttö väärän tietoisuutena on yhtä karkeaa kuin pitää kaikki omaksuminen edistymisenä.
 - **Se on kirjoitettu suurelta osin globaalissa pohjoisessa.** Infrastruktuuri- ja transduktiokritiikki on osittainen poikkeus, ja sen evidenssipohja on epätasainen.
-- **Se ei kerro käytännön tekijöille, mitä tehdä maanantaina.** Sen arvo on kysymyksissä, jotka se tekee kysytyiksi, ei tarkistuslistassa.
+- **Se ei tarjoa ohjelmaa.** Käytännön seuraukset ovat harkintaa omaa ympäristöä vasten, eivät kriitikoiden määräämiä askeleita tai tarkistuslistaa, jonka he hyväksyisivät.
 
 ## Yleisiä väärinkäsityksiä
 
