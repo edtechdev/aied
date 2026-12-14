@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: 足場かけ
 created: "2026-10-10T22:53:44-04:00"
-updated: "2026-12-10T19:13:59-05:00"
+updated: "2026-12-13T21:22:00-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -11,7 +11,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -131,6 +131,10 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-i
 最も持ち運びやすい足場は、最も過剰に適用しやすい足場でもあります。[[worked-examples|例題]]は、初心者がまだ自力では構築できない構造を担いますが、学習者がそれを構築できるようになると、処理すべき素材を増やすだけになります。
 
 [[longitudinal-research|縦断的]]なランダム化比較試験(プレプリント)は、学生を足場先行条件と答え先行条件に割り当て、AIの撤回後に優位を保ったのは足場先行群だけだったことを見出しました。著者らはこれを条件付きスキリングと呼んでいます([[fan-human-first-scaffolding-diagnostic-2026|Fanら(2026)]])。
+
+**足場の存在は、足場の配分ではない。** [[wang-genai-chatbots-language-education-domain-comparison-2026|Wang、Walsh & Palmer（2026）]]は、初級ドイツ語で 13 のチャットボットを 936 の評価にわたって採点し、支援は欠けているのではなく、技能と段階によって偏っていることを見出しました。ほぼすべてのツールが作文の足場で上限に達し、読解でも大半がそうでしたが、話すことの支援は課題前の例文として前倒しで届き、聞くことの支援は汎用的なままでした。39 の話すことの評価では、音韻の支援はほぼ存在しませんでした。したがって教育者にとっての診断的な問いは、ツールが足場を提供するかどうかから、どの技能のどの段階を支援しないまま残すかへと変わり、その答えは技能をまたいで持ち越されません。
+
+**仕事をしているのは足場であり、チャットボットはその配達にすぎないかもしれない。** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer ら（2027）]]は、8 つのコースの 592 名の学生を、作文課題の前に 3 つの条件のいずれかに割り当てました。特定の読み手に向けて書くことを扱う 3 つの足場つき非同期モジュールをチャットボットとともに用いる条件、同じモジュールをチャットボットなしで構築する条件、そして統制条件です。両方の介入群は読み手への意識で統制群を上回り、2 群の間には差がありませんでした。成果を動かしたのは技能についての構造化された練習であり、チャットボットのアフォーダンスはその上に測定可能な何も加えませんでした。
 
 ## よくある誤解
 

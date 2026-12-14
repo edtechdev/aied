@@ -1,7 +1,7 @@
 ---
 title: 学習成果
 created: "2026-10-10T22:38:12-04:00"
-updated: "2026-12-12T14:27:04-05:00"
+updated: "2026-12-13T21:28:00-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -13,7 +13,7 @@ connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -77,6 +77,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 - **成果は、[[automated-assessment|AIによる採点]]ではなく教師の時間の再配分から生じうる。** ブラジルの178校(約19,000人の高校3年生)にわたる無作為化実験で、[[automated-essay-scoring|AIによる小論文採点]]と人間による採点は同一の試験上の向上を生み出しましたが、AIを使う教室ではライティングについての教師と生徒の1対1の会話が約35%増え、下位四分位の層はどちらの条件でも改善しませんでした([[ai-changing-teaching-workflows|Ler(2026年)]])。
 - **教師を介したAIでは、準備が成果を動かし、ツールは動かしませんでした。** ブラジルの公立学校の計算リテラシーの19クラスでは、訓練を受けた教師に教わった学生は対照群を上回りましたが、その訓練にAIED-Uシステムを加えても学習成果はさらに伸びず、教師の作業負荷は成果と負の関連を示しました（[[rodrigues-aied-unplugged-numeracy-2026|Rodriguesら（2026）]]）。
+- **報告された支援は、測定された成績から乖離しうる。** ベトナムのある大学の英語専攻の2つの既存クラスで、[[chatgpt-writing-feedback-english-majors-2027|Dinh（2027）]]は、作文フィードバックにChatGPTを使うクラスと従来どおり教えるクラスの間に、コース終了時で測定可能な差を見いだしませんでした。一方、振り返りのジャーナルとインタビューでは、文法、構成、推敲、提案の選択的な評価についての助けが語られ、併せて汎用的な出力と習慣的な依存も語られました。この研究は条件あたり1クラスで、成績は連続するコース間の比較であるため、関連は探索的なものです——しかし学生が報告するものと成績が示すものとの隔たりは、測定の問題を縮図で示しています。
 
 **要点:** 証拠の重みは、AIからの**わずかで条件付きで設計に依存する学習成果**を支持します——AIが答えるのではなくコーチするように構造化され、ガードレールが設けられ、非支援のアウトカム測定と結びつけられているときには実在し、学習者自身の努力を代替するときには存在しないか負になります。これが、アウトカムとしての学習成果が有効でAIに頑健な道具によって測定されなければならない理由であり、[[ai-ed-evaluation|AI教育の評価（AI ed evaluation）]]が効果性の主張を[[research-methods-aied|方法論的な]]精査と結びつける理由です。
 

@@ -1,14 +1,14 @@
 ---
 title: 人間とAIの協働
 created: "2026-10-10T22:38:05-04:00"
-updated: "2026-12-10T19:13:59-05:00"
+updated: "2026-12-13T21:16:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -117,6 +117,8 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai
 - **学習の時だけでなく、設計の時の協働:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan & Kang (2026)]]は、協働的な惑星運動のシミュレーションの中でエージェントの役割を共設計する一人の中等理科教師を追跡した。エージェントがいつ沈黙しているべきかについての教師の判断が設計上の動きとなり、それが置き換えという枠組みが抜き落とす協働である。証拠は7名の教師による2時間のワークショップ1回であり、教室での試行ではない。
 
 **役割の逆転は、身体を伴う環境にも持ち込める。** IDD(知的・発達障害)を含む21名の若年成人を対象としたユーザー研究では、ND(神経多様性)の参加者がNT(神経定型)の参加者よりも、LLMを搭載したロボットに対して多くの修正フィードバックと環境に関する助言を与え、命令すべき道具ではなく学びうる相手として扱った([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al. (2026)]])。この知見は模擬的な家庭環境から得られたものだが、教えられるエージェントというパターンを画面越しのチャットの外へ広げるものである。
+
+**共同学習は、臨床家を伝達者ではなく交換の中の第三者にする。** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li and Ma (2026)]]は、モデルに問い合わせる前に学生が鑑別診断を確定し、そのうえでモデルの答えを、なぜそれが誤りかと言える臨床家の見解と比較するよう設計した。この順序が設計上の主張を担っている。人間が先に決めるので、モデルは探索空間を閉じるのではなく広げるのである。教育者たちは、学生の前でモデルの誤りを監査することが自分たちの立場を回復したと報告しており、これは教員の抵抗を訓練の不足ではなく役割の問題として捉え直すものである。
 
 ## つながり
 

@@ -1,7 +1,7 @@
 ---
 title: "認知負荷理論"
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-12T14:30:00-05:00"
+updated: "2026-12-13T21:02:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -11,7 +11,7 @@ level: [higher ed, secondary]
 confidence: high
 contributors: [editor]
 translation_of: concepts/cognitive-load-theory
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -99,6 +99,8 @@ AI教育では、この理論は二つの仕事をします。援助がなぜ本
 **分析の単位。** [[distributed-cognition|分散認知]]と[[sidorkin-extended-executive-cognition-2025|Sidorkin (2025)の拡張実行認知]]は、ツールに富んだ仕事では負荷が人とシステムによって共同で保持されると主張します。認知負荷理論は一つの作業記憶をモデル化しますが、学習者とエージェントは一つの作業記憶ではなく、この理論にはそのペアについての確定した説明がありません。
 
 **時間。** [[critical-thinking-paradox-genai-learning-2026|Lin and Al-Hada (2026)]]は*認知的負債*を名づけます。支援されたエピソードを超えて持続する、支援なしのパフォーマンスの累積的な低下の可能性です。単一セッションの負荷測定ではそれを見ることができず、心地よいセッションを学習の弱い証拠として扱う主な理由がこの構成概念です。
+
+**無作為化試験は、助けが任意で、割り当てられたテキストに錨を下ろしているときに負荷の減少を見いだします。** [[cognitive-load-genai-reading-rct-2027|Veng and Rutherford (2026)]]は、英語学習者92人に、統計のテキストを読む間チャットボットへの任意のアクセスを与え、同じポップアップ式の負荷調査に答える能動的対照群と、通常どおりの群と比較しました。読解の理解は両群を上回り、有意な間接効果を担ったのは外在的負荷の経路だけでした——外在的負荷は下がり、有意味的負荷は上がり、内在的負荷は動きませんでした。違いを生んだのは設計です。アクセスは任意で、割り当てられたテキストに錨を下ろしていたため、助けは読解そのものを置き換えるのではなく、読解が止まったところに届きました。
 
 ## 実践への含意
 

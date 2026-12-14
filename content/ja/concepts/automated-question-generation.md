@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 自動問題生成
 created: "2026-10-10T22:09:46-04:00"
-updated: "2026-12-10T20:18:12-05:00"
+updated: "2026-12-13T21:38:00-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, automated-essay-scoring, assessment, formative-assessment, adaptive-learning, personalized-learning, knowledge-tracing, student-modeling, rag, human-in-the-loop-ai, educational-measurement, item-response-theory, hallucination-risk, ai-ed-evaluation, benchmark, scaffolding, intelligent-tutoring, ai-education]
-connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026, pugh-cognitive-model-mcq-clinical-reasoning-2026]
+connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026, pugh-cognitive-model-mcq-clinical-reasoning-2026, tan-llm-homogenization-teaching-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -80,11 +80,14 @@ AQGにおける中心的な課題は**品質管理**です。
 - **本番試験における見分けがつきにくさと、レビューが実際に除去するもの：** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt et al.（2026）]]は、AI生成の多肢選択問題30問と国家ライセンス試験の多肢選択問題30問を、119人の5年生[[medical-education|医学部生]]が受ける評価対象のタブレット試験に組み込み、AI項目はコース自身の教材からChatGPT-4oとGemini 1.5 Proによって起草され、専門家パネルが82%を採用し18.2%を問題ありとして除外しました。生徒の出所の推定は2種類の項目間で差がなく、項目の難易度、妨害選択肢の分布、カリキュラムとの整合性の認識は統計的に区別できませんでした。これは品質の結果ではなく*見分けがつきにくさ*の結果であり、著者らがこのワークフローの利点を、教員の労力を作成からレビューへ移すものであって、除去するものではないと述べている理由です。一つの探索的な差は残りました。Geminiの項目はライセンス試験の項目より難しく（p = 0.028）、ChatGPTの項目はそうではありませんでした（p = 0.984）。
 - **課題依存性：** 生成の信頼性は項目の種類によって異なります。[[cong-confidence-asag-2026|短答問題の採点]]と[[self-referential-l2-writing-llm-assessment|分析的作文評価]]は、自由記述や作文の項目は、構造化された項目よりも生成も採点も確実に行うのが難しいことを示しています。
 - **認知的品質：** [[llm-educational-question-cognitive-depth|認知的深さの評価]]は、生成された項目が高次の成果を意識して設計しない限り、低次の思考に偏りうることを示しています。
+- **人間の参照に対する項目タイプの崩壊：** これまでで最も強い証拠は、生成された項目が何を問うかの*分布*を、正しさではなく人間の参照と比較します。1,477 問の Illustrative Mathematics の問題と、6 つのモデルによる対応する生成を比べると、計算問題は人間の集合では約 49% だったのに対し、直接プロンプトした出力では 81% で、計算と作図が生成項目のほぼ 96% を占め、分析と関連づけはそれぞれ 1% を下回りました（[[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]）。2 つの多様性プロンプト法と人間の実演による事後訓練は、計算を 64% までしか下げず、過小に表れていたタイプはそのままでした。生成のパイプラインは訓練データの最頻の手続きを再現するので、項目タイプの構成は、多様性を求めるプロンプトから仮定するのではなく、指定して検査しなければなりません。
 
 - **項目作成[[rubrics|ルーブリック]]は、整合性より先に合格する。** GPT-4が生成した27問の化学項目は、22件の二値の項目作成基準のうち平均87.71%を満たしましたが、専門用語を抑えられたのは33.33%、選択肢の長さを揃えられたのは48.15%にとどまり、能力水準の整合性はラッシュモデルが示唆する難易度に対して25.93%の完全一致でした（[[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al.（2026）]]）。重要なのはチェックリストではなく、実測された難易度です。
 
 - **認知的レベルの自動ラベル付けは、生成項目にはそのまま適用できない。** 精選された項目バンクで訓練されたブルーム分類法の分類器は、AI生成の問題では性能が崩壊しました——分布内ではマクロF1が0.88から、分布外では0.48と0.20に低下しました——これは、生成項目が平均してはるかに多くの語数を含み（18.2語 対 9.3語）、精選されたコーパスと共有するブルーム誘発動詞が中央値で10.5%にとどまるためです（より近い項目集合では35.1%）。ラベル付けされた分布外データでの再訓練が最大の単一の改善となり、その基準はおよそN > 1,000個のラベル付きサンプルでした（[[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]）。
 - Gemini-2.5-flash は、315 個の Python データサイエンスの Parsons 問題に対して 1,260 個の意味的な妨害選択肢を生成し、750 個（59.52%）がすべての包含チェックに合格しました。コンパイルできたのはその半数強で、コンパイルできたものの 90.78% はプログラムの出力も変えていました（[[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]）。
+
+**項目を書く前に推論を述べることが、その項目が測るものを変えます。** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh、Guo & Alves（2026）]]は、モデルにまず鑑別診断の認知モデルを起草させ、その後に問題を書かせ、そうした項目50問を、プロンプトのみの50問、人間が作成した50問と比較し、7名の盲検の専門家に評定させました。ハイブリッドの項目は全体的な品質で人間の項目に匹敵し、応用を試すものと判断されることがより多かったものの、明確に正しい答えが一つであること（0.89 対 0.81）と、もっともらしい妨害選択肢があること（0.87 対 0.80）は人間の項目のほうが多く、生成した100問のうち66問がレビューと改訂を経て残りました。
 
 ## アダプティブ学習と個別最適化における役割
 

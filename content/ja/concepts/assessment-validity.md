@@ -1,7 +1,7 @@
 ---
 title: 評価の妥当性
 created: "2026-10-10T22:31:17-04:00"
-updated: "2026-12-12T14:24:09-05:00"
+updated: "2026-12-13T20:52:10-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
@@ -10,7 +10,7 @@ assessment: [authentic-assessment, automated-assessment, formative-assessment, a
 ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_of: concepts/assessment-validity
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -68,6 +68,7 @@ connected_resources: [vfwa]
 - **知覚的な質は、妥当性の論証ではない。** [[cassano-llm-mcq-video-transcripts-2026|Cassano 他（2026）]]は、7 名の指導者に 257 個の生成項目を、明瞭さ、妨害選択肢のもっともらしさ、関連性、難易度について評定させました。項目は学生には実施されなかったため、これは問題が何を評価するかではなく、指導者の知覚を測定しています。
 - **模擬的な専門家パネルは、より弱い採点の鍵です。** ChatGPT は専門家の審査を通過するスクリプト一致型の項目を起草しましたが、その 15 人の仮想専門家による鍵は内的整合性が低く（α 0.27 と 0.43 対 0.55 と 0.59）、人間のパネルが専門医と研修医を分けたところで、それができませんでした（[[keskin-chatgpt-script-concordance-anesthesiology-2026|Keskin 他（2026）]]）。
 - **単一最良解答の形式は、状況的な知識と緊張する。** 同じ枠組みは、宣言的で明示的に述べられた知識はきれいに生成しましたが、文脈的、手続き的、あるいは推論的な知識を狙った項目では、曖昧さと重複する選択肢が生じました（[[cassano-llm-mcq-video-transcripts-2026|Cassano 他（2026）]]）。
+- **異議申し立ての可能性は、外部的な安全装置ではなく、妥当性の要件です。** 概念分析は、AI に媒介された判断が妥当であるのは、学生がそれに異議を申し立てられるときに限られると論じます。個々の反駁の証拠はその手続きを通じて妥当性の論証に入り、それへのアクセスの不平等は、得点利用の推論において構成概念と無関係な分散をもたらします——それは採点段階での一致では検出できません（[[ragusa-explainability-contestability-automated-assessment-2026|Ragusa、Masi & Nico（2026）]]）。
 - **真正評価：** [[authentic-assessment|真正評価]]と[[ai-assessment-scale-reform|AI 評価尺度]]は、妥当性を保つ評価の再設計を提案しています。
 - **自信と較正：** [[automated-assessment|自信を意識するシステム]]は、不確実な評価にフラグを立てることで、妥当性を改善します。
 - **[[embodied-learning|身体に埋め込まれた]]そしてマルチモーダルな証拠：** 音声のみの評価は、言語的な流暢さを概念的な知識と取り違えうます。[[multimodal-embodied-cognition-oral-explanations-2026|Morphew 他]]は、コンピュータビジョンによる身ぶるの分析を LLM による音声の分析と組み合わせることが、構成概念妥当性と[[equity-in-ai-education|公平性]]を高めることを示しています。言葉だけではなく身ぶるを通じて表現される理解を捉えることで——理解を非言語的に表現する学習者に対する偏りを減らします。
@@ -189,6 +190,8 @@ Winstone、Gravett、Elkingtonは、GenAIのアセスメント問題をRittelと
 **可視性が高く責任の重い角落には、実践された設計があります。**インドネシアの学部のコースは、過程のポートフォリオ、AI の監査ログ、5 分間の口頭試問を組み合わせ、どの単一の成果物も委譲された論証を担えないようにしました。下書きは主張がどう変わったかを示し、ログは何が確認されたかを記録し、口頭試問は学生が無支援で説明できるかを試しました（[[huda-formative-assessment-cognitive-offloading-2026|Huda and Syafira, 2026]]）。教員の基準線は、より流暢でより浅くなり、存在しない参考文献を伴う 2 年分のエッセイでした。ここでの妥当性は課題の種類の性質ではなく、コースが要求する証拠の連鎖の性質です。
 
 **AI が生成したテキストは、それが置き換えるテキストより読みにくいことがあり、それは妥当性の問いです。**無作為化された比較で、大学生 110 人がクルスク潜水艦の事故についての ChatGPT の文章を、同じ出来事についての人間が書いた BBC の記事より負担が大きいと評しました。六項目の合成で 3.20 対 2.05 で、精神的疲労を報告したのは 38.2% 対 10.9% でした（[[haguma-reader-burden-ai-text-2026|Haguma 他（2026）]]）。言語的な違いはレジスターによって異なる方向に動いたので、単一の読みやすさの公式がこの効果を捉えることはありません。流暢なモデルの出力から組み立てられたテストは、それが名指す構成概念ではなく読解の持久力を測っているかもしれません。
+
+**項目の質は一つの得点ではなく、生成された項目はその軸に沿って分かれます。** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh、Guo & Alves（2026）]]は、115 項目の予備試験において、AI が生成した項目が難易度と識別力では人間の項目に匹敵する一方、妥当性が決まる点では弱いことを見出しました。単一の最良解答をもつ項目が少なく、もっともらしい妨害選択肢をもつ項目も少なく、内的整合性は人間の項目の 0.782 から、ハイブリッドで 0.639、プロンプトのみの項目で 0.563 に下がりました。著者らは、同じ作り方で組んだ 30 項目のテストは 0.596 と 0.563 まで下がると推計しています。
 
 ## 最近のエビデンス
 

@@ -1,14 +1,14 @@
 ---
 title: 生産的失敗
 created: "2026-10-10T22:45:45-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:20:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
 technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_of: concepts/productive-failure
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -80,6 +80,8 @@ PFの枠組みは、**代理的な失敗**、**解決策の多様性**、**適�
 - **刺激としてのAI生成の誤り:** [[pedagogy-ai-mistakes|AIの誤りの教育法]]は、AIの誤りと[[hallucination-risk|幻覚]]を、意図的に[[teacher-role|教育]]の道具として活用します。誤った成果物を認知的刺激として扱ることで、生産的失敗の考えと一致します。
 
 これは、生産的失敗を[[ai-ed-evaluation|教育におけるAIを評価する]]ための中心的なレンズにします。問いは、AIが助けになるかどうかではなく、AIが、**永続的な学習が築かれるあのものがきを保つ**仕方で助けになるかどうかです。
+
+**研究すべき誤りは、学生のものではなくモデルのものでありうる。** [[error-based-instruction-challenge-ai-stem-2026|Agastine and Badhri Narayanaa (2026)]]は、事前に割り当てられた12の物理の教室の480名の学生に、AIの説明を比較する4回のセッションを行った。一方の群は正確な説明で学び、他方の群は、見つけて訂正すべき誤りを仕込んだ説明で学んだ。誤り批判の条件は、基準線の調整後にAIリテラシーと概念理解でより多く伸び、459名が受験した遅延したAIなしの転移テストでも、教室レベルで約4.5ポイントの優位を保った。学生に機械の推論を監査することを教えるのは、学生がまず失敗することを必要としない生産的失敗の一変種である。
 
 ## 教授者と教授設計への含意
 
