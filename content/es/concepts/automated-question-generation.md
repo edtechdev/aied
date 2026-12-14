@@ -33,7 +33,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-13T10:35:00-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---

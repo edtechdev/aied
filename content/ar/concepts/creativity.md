@@ -8,7 +8,7 @@ technology: [generative-ai]
 audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
-source_updated: "2026-12-13T10:20:00-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 updated: "2026-12-13T21:34:00-05:00"
 translation_of: concepts/creativity
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."

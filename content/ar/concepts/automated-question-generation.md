@@ -3,7 +3,7 @@ connected_resources: [teacherserver]
 title: توليد الأسئلة الآلي
 created: "2026-10-12T18:31:00-04:00"
 updated: "2026-12-13T21:28:00-05:00"
-source_updated: "2026-12-13T10:35:00-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
