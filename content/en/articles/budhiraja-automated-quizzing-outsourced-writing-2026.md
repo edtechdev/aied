@@ -1,7 +1,7 @@
 ---
 title: "Discriminating original from outsourced writing using automated quizzing software under controlled laboratory conditions"
-created: "2026-12-14T05:20:00-05:00"
-updated: "2026-12-14T05:45:00-05:00"
+created: "2026-12-14T04:58:00-05:00"
+updated: "2026-12-14T05:01:00-05:00"
 type: article
 authors: ["Budhiraja, A.", "Wong, K.", "Quesnel, M.", "Stoesz, B."]
 published: "2026"

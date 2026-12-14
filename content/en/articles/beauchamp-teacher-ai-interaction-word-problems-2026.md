@@ -1,7 +1,7 @@
 ---
 title: "Mathematics Teacher Interaction Styles with Generative Artificial Intelligence: Personalization in Word-Problem Design"
-created: "2026-12-14T05:20:00-05:00"
-updated: "2026-12-14T05:45:00-05:00"
+created: "2026-12-14T04:58:00-05:00"
+updated: "2026-12-14T05:01:00-05:00"
 type: article
 authors: ["Beauchamp, T.", "Walkington, C.", "Pruitt-Britton, T."]
 published: "2026"
