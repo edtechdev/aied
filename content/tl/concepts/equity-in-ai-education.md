@@ -18,6 +18,7 @@ connected_articles: [nakata-cultural-interface-ai-education-2026, abikhair-expla
 translation_of: "concepts/equity-in-ai-education"
 source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

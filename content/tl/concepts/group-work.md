@@ -11,6 +11,7 @@ connected_faqs: [ai-help-hurt-collaborative-learning, group-work-ai]
 audience: [instructors, learners]
 level: [higher ed]
 confidence: high
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

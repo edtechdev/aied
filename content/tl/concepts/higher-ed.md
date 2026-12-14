@@ -3,6 +3,7 @@ connected_resources: [pressing-prompts, teacherserver]
 title: "Mas Mataas na Edukasyon (Higher Education)"
 created: "2026-12-14T06:32:47-05:00"
 updated: "2026-12-14T06:32:47-05:00"
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

@@ -13,6 +13,7 @@ discipline: [teacher education]
 level: [higher ed, k 12, adult learning]
 confidence: high
 pedagogy: [tpack]
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

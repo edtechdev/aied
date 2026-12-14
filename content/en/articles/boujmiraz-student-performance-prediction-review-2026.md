@@ -5,6 +5,7 @@ updated: "2026-12-14T08:52:05-05:00"
 type: article
 sources: ['raw/papers/boujmiraz-student-performance-prediction-review-2026.md']
 confidence: high
+evidence_context: educational
 page_kind: [synthesis]
 research_method: [literature review]
 audience: [researchers, learning analytics designers, administrators]

@@ -16,6 +16,7 @@ connected_articles: [ahman-thoren-processes-of-patterning-ai-literacy-2026, ai-i
 translation_of: "concepts/evaluative-judgment"
 source_updated: "2026-12-09T15:10:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

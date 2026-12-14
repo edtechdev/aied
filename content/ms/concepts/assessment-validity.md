@@ -14,6 +14,7 @@ assessment: [authentic-assessment, automated-assessment, formative-assessment, a
 ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

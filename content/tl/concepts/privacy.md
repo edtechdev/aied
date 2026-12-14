@@ -15,6 +15,7 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 translation_of: "concepts/privacy"
 source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

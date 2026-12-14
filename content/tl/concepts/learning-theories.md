@@ -14,6 +14,7 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, deceptive-overgener
 translation_of: "concepts/learning-theories"
 source_updated: "2026-11-24T01:20:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

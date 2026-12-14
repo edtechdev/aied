@@ -11,6 +11,7 @@ level: [higher ed, k 12]
 audience: [instructors, learners, instructional designers]
 page_kind: [synthesis]
 confidence: high
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

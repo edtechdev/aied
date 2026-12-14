@@ -5,6 +5,7 @@ updated: "2026-12-14T08:26:11-05:00"
 type: article
 sources: ['raw/papers/campos-teacher-facing-genai-district-achievement-2026.md']
 confidence: high
+evidence_context: educational
 page_kind: [evaluation]
 research_method: [quasi-experiment]
 audience: [policymakers, administrators, researchers, instructors]
@@ -46,7 +47,7 @@ The event study shows nothing before adoption and a positive, widening gap after
 
 Pooling grades hides a sharp split. Middle schools show 0.029 standard deviations in the first treated spring, 0.068 in the second and 0.136 in the third (p-value < 0.01); elementary schools stay near zero for two springs and reach 0.038 by the third. Nor is the middle-school result one test: pooled across grades the third-spring effect is 0.052 standard deviations in English language arts (p-value = 0.058) and 0.082 in mathematics (p-value < 0.01), and among middle schools 0.115 and 0.149. Elementary estimates turn positive by the third spring (0.030 and 0.049) but are imprecise alone. The authors explain the middle-grade lead by elementary teachers' greater access to aides and in-class support.
 
-To compare with student-level studies, the authors translate the middle-school effect of 0.13 school-level standard deviations into 0.061σ using an assumed intraclass correlation of 0.20. On that footing the effect is more than four times the average effect of school bond passage, nearly twice that of raising spending by $1,000 per pupil for four years, and essentially identical to the 0.06σ that Jackson and Makarin report for giving middle school math teachers ready-made lessons.
+To compare with student-level studies, the authors translate the middle-school effect of 0.13 school-level standard deviations into 0.061σ using an assumed intraclass correlation of 0.20. On that footing the effect is more than four times the average effect of school bond passage, nearly twice that of raising spending by \$1,000 per pupil for four years, and essentially identical to the 0.06σ that Jackson and Makarin report for giving middle school math teachers ready-made lessons.
 
 Heterogeneity is mostly absent. The pooled post-adoption effect in low-poverty schools is 0.019 standard deviations (p-value = 0.030), larger than in high-poverty schools but not significantly so; the one significant gap runs the other way, with low-English-learner schools gaining 0.024 more (p-value = 0.048). Nothing separates schools by special education share, Black and Hispanic share or baseline achievement, or districts by prior iReady purchase or students per teacher.
 
@@ -62,7 +63,7 @@ Adoption also arrives bundled with [[institutional-ai-infrastructure|organizatio
 
 Competing explanations come up thin. Student access to AI tools rises 6.6 percentage points and student [[educational-policy-ai|AI-use policies]] 10.1 points, but the authors read both as accompanying changes rather than as the cause. Spending does not rise: student services fall about 3.3 percent (p-value = 0.074), a change that would work against gains, and instructional salaries and total per-pupil spending show nothing. School-level teacher turnover falls approximately 1.6 percentage points, 7–9 percent of the pre-adoption rate.
 
-Then the price. The median annual license in the achievement sample is $3.8 per pupil — $3.71 median and $3.70 mean across first adoptions, $3.82 across all verified adoptions — against the thousands per pupil that class-size reduction and high-dosage tutoring cost, and against $40 to $70 per pupil for inexpensive online tutoring.
+Then the price. The median annual license in the achievement sample is \$3.8 per pupil — \$3.71 median and \$3.70 mean across first adoptions, \$3.82 across all verified adoptions — against the thousands per pupil that class-size reduction and high-dosage tutoring cost, and against \$40 to \$70 per pupil for inexpensive online tutoring.
 
 ## What this means for practice
 

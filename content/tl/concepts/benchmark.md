@@ -15,6 +15,7 @@ connected_articles: [tutor-case-bench-challenging-behaviors-2026, standardized-a
 translation_of: "concepts/benchmark"
 source_updated: "2026-11-27T06:02:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

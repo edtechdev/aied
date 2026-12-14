@@ -16,6 +16,7 @@ connected_articles: [face-value-how-avatar-identity-shapes-epistemic-trust-in-ai
 translation_of: "concepts/bias-mitigation"
 source_updated: "2026-11-30T08:20:44-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

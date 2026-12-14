@@ -8,6 +8,7 @@ translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum dise
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
