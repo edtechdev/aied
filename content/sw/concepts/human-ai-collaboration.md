@@ -1,14 +1,14 @@
 ---
 title: Ushirikiano wa Binadamu–AI
 created: "2026-10-13T06:05:00-04:00"
-updated: "2026-12-10T22:30:00-05:00"
+updated: "2026-12-13T23:58:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -120,6 +120,8 @@ Kitengo cha ushirikiano pia kinaelezewa kama utatu badala ya jozi. Katika akaunt
 - **Ushirikiano wakati wa ubuni, si wakati wa kujifunza pekee:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan & Kang (2026)]] wanamfuata mwalimu mmoja wa sayansi wa sekondari akibuni kwa pamoja jukumu la wakala ndani ya uigaji wa ushirikiano wa mwendo wa sayari. Hukumu ya mwalimu kuhusu ni lini wakala anapaswa kunyamaza ikawa hatua ya ubuni, ambayo ni ushirikiano ambao uwekaji wa uingizwaji unaiacha nje. Ushahidi ni warsha moja ya saa mbili na walimu saba, si jaribio la darasani.
 
 **Kugeuza majukumu kunaweza kuendelea katika mipangilio ya kimwili.** Utafiti wa watumiaji wa vijana 21 wazima, wakiwemo 10 wenye IDD, uligundua kuwa washiriki wa ND walitoa maoni zaidi ya kurekebisha na mwongozo zaidi wa kimazingira kwa roboti inayoendeshwa na LLM kuliko washiriki wa NT, wakichukulia kama mshirika anayeweza kujifunza badala ya chombo cha kuamuru ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Ugunduzi unatoka katika nyumba ya kuigwa, lakini unapanua muundo wa wakala anayefundishwa zaidi ya mazungumzo ya skrini.
+
+**Kujifunza pamoja humfanya mtaalam wa kitabibu kuwa mhusika wa tatu katika mazungumzo, si mfuatiliaji.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li na Ma (2026)]] waliwataka wanafunzi kujitolea utambuzi tofauti kabla mfano haujaulizwa, kisha kulinganisha jibu lake na mtaalam wa kitabibu ambaye angeweza kueleza kwa nini lilikuwa kosa. Mpangilio hubeba dai la ubuni: binadamu huamua kwanza, hivyo mfano hupanua nafasi ya utafutaji badala ya kuifunga. Waelimishaji waliripoti kuwa kukagua makosa ya mfano mbele ya wanafunzi kulirejesha hadhi yao, jambo ambalo linafanya upinzani wa kitivo kuwa tatizo la jukumu badala ya pengo la mafunzo.
 
 ## Mahusiano
 

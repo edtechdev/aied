@@ -1,9 +1,9 @@
 ---
 title: "Bariere de protecție"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-12T18:55:36-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/guardrails"
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
@@ -70,6 +70,8 @@ Limitele acestui strat sunt arhitecturale, nu de nivelul promptului: un tutore p
 - **Rezistența la lingușire:** [[eduframetrap-llm-sycophancy-educational-safety|EduFrameTrap]] arată că tutorii cedează sub presiune de autoritate și presiune social-[[affective-computing|afectivă]], reținând feedbackul corectiv. Ea susține că un comportament „binevoitor, dar corect” — frecare corectivă care generează schimbare conceptuală — este o cerință de siguranță. Barierele de protecție trebuie să reziste [[ai-sycophancy|lingușirii]], nu doar toxicității.
 - **Asigurarea calității cu profesorul în buclă:** [[ai-tutor-authoring-promptdecipher|PromptDecipher]] a constatat că profesorii practic nu testează niciodată boții de tutorat cu IA înainte de implementare și impune asigurarea calității condusă de profesor ca activitate de autorare de prim rang, prin editare bazată pe corectare și validare [[human-in-the-loop-ai|cu omul în buclă]].
 - **Intrările studenților sunt problema de moderare, și abia.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian et al. (2025)]] au implementat un chat structurat în interiorul unui filtru de siguranță cu două niveluri într-un ITS de matematică și au constatat că doar 0.31% din cele 54.384 de mesaje ale studenților din implementarea de teren au obținut 0.1 sau mai mult la API-ul de moderare OpenAI, singurul semnal de risc ridicat fiind un fals pozitiv. Pragurile pe categorii au fost calibrate prin red team — 17 educatori și designeri au purtat 57 de conversații adversariale — înainte de a deveni politică.
+
+- **Unde acționează o garanție decide ce poate proteja.** O avertizare informează, iar o instrucțiune din promptul de sistem modelează răspunsul, dar doar o transformare înainte de transmitere schimbă ce primește furnizorul: o condiție doar cu instrucțiune a lăsat transmisia exactă la 1.000, în timp ce o regulă locală, cu stare, a redus reconstrucția exactă de la 0.835 la 0.390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Doar instrucțiuni verificabile.** [[reflection-agent-fidelity-career-2026|Nepal et al. (2026)]] auditează un agent de reflecție GPT-4o față de propriul său prompt de sistem și constată că fidelitatea urma verificabilitatea: regulile mecanice (o limită a lungimii răspunsului) erau respectate, în timp ce regulile comportamentale („nu linguși”, „provocă cu blândețe”) erau încălcate în aproximativ jumătate din replicile sale fără nicio urmă în rezultat, iar încălcarea comportamentală coincidea cu rezultate mai slabe pentru participanți. Implicația de proiectare este să specifici comportamentul în termeni verificabili și să auditezi transcrierile în mod curent, pentru că o barieră de protecție care nu poate fi verificată nu poate fi de încredere.
 - **Un strat de fiabilitate în jurul unui model pe care educatorii nu îl pot audita.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten și Bardyn (2026)]] înconjoară un LLM cu verificare externă, reparare țintită și repliere sigură, conduse de un cadru developmental și pedagogic și menținute independente de model și cu protecția confidențialității. Într-un pilot de clasă cu tineri de 12–16 ani care lucrează cu un robot social alimentat de LLM într-o sarcină de co-creare, prototipul dirijat a atras mai multă activitate, [[student-engagement|implicare]] și participare pe temă decât o referință doar cu prompt. Punctul arhitectural este că siguranța poate fi atașată *în jurul* unui sistem, fără a cere acces intern la el, ceea ce face barierele de protecție stratificate implementabile în contexte [[k-12|K-12]].

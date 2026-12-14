@@ -1,7 +1,7 @@
 ---
 title: İşbirlikçi Öğrenme
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-12-11T00:00:14-05:00"
+updated: "2026-12-13T23:41:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-12-06T09:42:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -73,6 +73,8 @@ YZ destekli işbirlikçi çalışma için mevcut tek meta-analitik karşıtlık,
 
 Rastgele kanıt, o ilişkisel bedele bir sayı koyuyor. [[nixon-social-cost-ai-teammate-2026|Nixon ve ark. (2026)]], 33 öğrenci ekibini iki öğrenci artı bir YZ takım arkadaşı ya da üç öğrenci olacak biçimde atamıştır; YZ ekiplerinde öğrenciler birbirinin sözlerine daha az dayandı (duyarlılık g = −0,78) ve daha düşük aidiyet bildirdi (4,58’e karşı 5,27); düşüş, YZ’nin ne kadar konuşma payı aldığıyla izledi.
 
+**Odayı nasıl hissettirdiğine varlık değil kişilik karar verir.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan ve ark. (2027)]], bir makinenin varlığının söylenmediği 572 üç kişilik üçlüye teşvik edici ya da karşıt bir YZ yerleştirdi. Teşvik edici ajanlar her görevde tüm-insan üçlülerinin üzerinde grup tartışması kalitesini yükseltti (iki insan ve bir YZ'de 0,59'dan 0,73 standart birime), karşıt ajanlar ise onu yaratıcı (−0,86) ve etik (−0,72) görevlerde düşürdü ve yalnızca yaratıcı görevde psikolojik güvenliğe mal oldu (−0,67). Bireysel performans bir kez hareket etti: karşıt ajanlı iki insan analitik görevde tüm-insan gruplarını geçti (b = 0,85).
+
 Alan düzeyinde haritalama aynı sonuca diğer yönden ulaşır: 2010 ile 2023 arasındaki 1.048 YZ'nin çevrimiçi öğrenmede kullanımına ilişkin yayının BERTopic analizi, YZ destekli işbirlikçi öğrenme ve topluluk geliştirme üzerine toplumsal yönelimli çalışmanın hiçbir zaman baskın bir konu olarak ortaya çıkmadığını buldu; yazarlar bunu birey düzeyindeki [[learning-analytics|analitiklere]] odaklanmış bir literatüre bağlar ([[chen-bertopic-ai-online-learning-research-topics-2026|Chen ve ark. (2026)]]).
 
 **Rol tasarımı, işbirlikçi bilgi inşasının nicelik değil nitelik üzerinde bir kaldıraçtır.** [[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng ve ark. (2026)]], 16 gruptaki 58 [[higher-ed|lisansüstü öğrenciye]] ve YZ ortaklarına dönen moderatör, analist ve savunan rolleri atamış ve yapının grup zihin haritalarının *içeriğini* neredeyse tam bir SOLO bandı yükselttiğini (M = 3,65’ten 4,59’a, z = 3,771, p < 0,001) bulmuştur; oysa düğüm ve dal sayıları düz kalmıştır — kapsam değil organizasyon — buna karşılık işbirlikçi [[cognitive-offloading|bilişsel yükte]] orta düzeyde bir artış görülmüştür (p = 0,023). [[network-analysis|Gecikmeli sıralı analiz]], aracın tek başına üretmediği bir değerlendirme öz-geçişi ve bir çatışmadan savunmaya gidiş yolu eklemiştir; bu da [[human-ai-collaboration|insan–YZ işbirliğini]] bir araç sorunundan ziyade bir tasarım sorunu olarak konumlandırır.
@@ -108,6 +110,7 @@ Süreç madenciliği, YZ sorgusu müzakereyi çeşitli gruplarda üçü gelen ve
 - **Yeniden dağıtım değerlendirme ve meydan okuma lehinedir.** 71 öğrenciyle dengelenmiş bir çapraz geçişte, GenAI kolaylaştırması kanıt kullanımı, değerlendirme, meydan okuma ve onarım olasılığını yükseltirken sorgulama, açıklama, öneri ve karar olasılığını düşürmüştür ([[zhang-collaborative-knowledge-construction-genai-2026|Zhang ve ark., 2026]]).
 - **Düzenleme başlatma, stratejik uyarlamayı geride bırakır.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts ve ark. (2026)]], 60 dakikalık bir enerji sorgulaması sırasında 14 öğretmen adayı grubuna istem vermek için benzetilmiş bir üstbilişsel ajan kullandı; 58 istemin ardından gruplar %55’inde düzenlemeyi başlattı, ancak yalnızca %16’sında stratejik olarak uyum sağladı ve ortak bir bakış açısının eksikliğine ilişkin istemler en az kabul gördü, açık bir savunmacılık çekti.
 - **Etkileşimli olmak otomatik olarak daha derin değildir.** 87 lisans öğrencisiyle yürütülen sekiz haftalık yarı deneysel bir çalışmada, GenAI çok etmenli bir sistemle çalışan ikililer en iyi tasarım projelerini üretti (aynı sistemde solo çalışmanın 86,45’ine karşı M = 89,64). Eleştirel düşünme farkındalığı kazanımları ters yönde gitti: en büyük solo (M = 0,41), akran işbirliğinde neredeyse düz (M = 0,06) ve eşli YZ koşulunda hafif negatif (M = -0,04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai ve Zhai (2026)]]). Yapılanma, ne kadar düşünmenin harekete geçtiğini değil hangi türünün harekete geçtiğini değiştirdi.
+- **İleri sürülen bir istemi kabul etmek, onu alıp kullanmakla aynı şey değildir.** [[zhang-uptake-ai-trigger-feedback-collaborative-learning-2026|Zhang, Yin ve Zhao (2026)]], eksik etkileşimi *grup alımı* olarak adlandırır: üyelerin bir YZ tetikleyicisini yorumlaması, alaka ve güvenilirliğini müzakere etmesi ve ardından nasıl yanıt vereceklerine dair ortak bir konuma varması. İki grup aynı öneriyi kabul edebilir; biri kendi verilerine karşı denetledikten sonra, diğeri hemen anlaşarak — ve yalnızca birincisi bir şeyi düzenlemiştir. Çerçeve, bir düzenleme olan gerekçeli reddi, düzenleme olmayan incelenmemiş kabulden ayırır; bu nedenle yalnızca ortaya çıkan davranışı kaydeden bir çalışma ikisini ayırt edemez.
 
 ## Pratik rehberlik
 

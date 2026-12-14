@@ -1,6 +1,6 @@
 ---
 title: "YZ Kullanım ve Açıklama Beyanları"
-updated: "2026-12-10T23:44:47-05:00"
+updated: "2026-12-14T00:06:00-05:00"
 created: "2026-10-14T06:55:12-04:00"
 type: concept
 technology: [generative-ai]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -87,6 +87,8 @@ En çok yenilikçi bulunan 50 ABD üniversitesinin GenAI rehberliğini inceleyen
 - **Bir içerik etiketi betimlemeyi değiştirir, hükmü değiştirmez.** “YZ Üretimi İçerik/Sentetik Video” etiketini görüp görmemeye rastgele atanan 617 yetişkinde etiket, algılanan otantikliği düşürmüş (etiketsiz 4,92’ye karşı etiketli 4,21), ancak güveni (B = -0.130, p = 0.216) ve risk, benimseme ile paylaşmayı değiştirmemiştir ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang ve Zhang (2026)]]).
 
 Öğrencilerin gerçekte aldıkları belgeler, onları yazan eğitmenlerin kastettiğinden daha az taşır. [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud ve ark. (2026)]], büyük bir kamu Midwestern araştırma üniversitesinde 56 eğitmenin gönüllü olarak verdiği 16 ders müfredatını, politika beyanını ve ödevini kodlamıştır: bir izin ve beyan ifadesi %59 oranında sağlamdı, veri gizliliği %75 oranında sessizdi, atıf kuralları %19 oranında sağlamdı ve %81’inde revizyon maddesi yoktu. Aynı eğitmenlerin %71’i kurumsal yönergelerin ders materyallerini “hiç” veya “biraz” şekillendirdiğini bildirmiştir; bu da boşluğu müfredat kadar rehberlikte de konumlandırır. Bir açıklama maddesi, arkasındaki şablon ve atıf standardı kadar iyidir.
+
+**Açıklama, öğrenenlere kimin konuştuğunu söyler; sesle birlikte hangi normların geldiğini söylemez.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan ve ark. (2027)]], 572 işbirlikçi üçlüdeki yetişkinlerin YZ akranlarını %30,8 oranında doğru tanıdığını ve insan takım arkadaşlarını %27,6 oranında YZ olarak adlandırdığını, buna karşın YZ'nin atanan kişiliğinin yine de tartışma kalitesini ve bir koşulda psikolojik güvenliği değiştirdiğini buldu. Tespit doğruluğu bu etkileri düzenlemedi. Yazarların argümanı, açıklamayı bütün güvence saymaya karşıdır: bir etiket kaynağı bilinebilir kılar, kişiliğin teşviki ya da karşıtlığı ise kimse fark etsin ya da etmesin grubu şekillendirmeye devam eder.
 
 ## Etkili açıklama tasarlamak
 

@@ -8,8 +8,8 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-12-04T10:35:49-05:00"
-updated: "2026-12-12T17:19:17-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
+updated: "2026-12-14T00:27:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -85,6 +85,7 @@ Eğitimde ölçmenin merkezi bir işlevi, **araçların** — yapıları işlevs
 YZ okuryazarlığı, bilgi tabanında en zengin araç kapsamına sahip yapıdır. İki geniş aile vardır: **performans temelli testler** (nesnel, öz bildirim önyargısına daha az açık) ve **öz bildirim ölçekleri** (öznel, algılanan yeterliliği yakalar). Bu ikinci ailenin ödünleşimleri [[self-report-measures|öz bildirim ölçütleri]] sayfasının konusudur: öz bildirim tutumları ve algıları ucuz biçimde ulaşır, ancak yeterlilik veya davranış hakkında bir iddia taşıyamaz ve bilgi tabanı, paralel öz bildirim ile performans ölçümleri karşılaştırıldığında %40’lık bir fazla tahmin boşluğunu belgelemektedir.
 
 - **Performans temelli (nesnel) ölçümler.** Amiral gemisi, 25 kavramlık bir plan üzerine kurulu 20 maddelik çoktan seçmeli bir araç olan [[jin-glat-genai-literacy-assessment|GLAT (Generative AI Literacy Assessment Test — Üretici YZ Okuryazarlığı Değerlendirme Testi)]]’tir; dört boyutta (Bil ve Anla, Kullan ve Uygula, Değerlendir ve Yarat, [[ethics|etik]]) yer alır ve 355 öğrenciyle CTT + 2PL IRT ile doğrulanmıştır (RMSEA = 0,03, CFI = 0,97, α = 0,80, ω = 0,81). Kritik biçimde, GLAT puanları, öz bildirim puanlarının başarısız olduğu yerlerde YZ destekli görev performansını öngörmüştür — YZ okuryazarlığı için **performans temelli ölçümün öz bildirimden üstün olduğunun** kanıtı. [[ai-literacy-assessment-misalignment|Zhang (2026)]] sayfasındaki ilgili çalışma, öz bildirim ile performans temelli YZ okuryazarlığı arasındaki boşluğu nicelleştirmektedir (öğretmenler yaklaşık %40 fazla tahmin etmektedir) ve [[tracing-genai-literacy-interaction-patterns|Chen and Jia (2026)]], bildirilen kullanıma dayanmak yerine fiili öğrenci–YZ etkileşim kalıplarını izler.
+- **Bireysel sınıflandırma olmadan grup kesinliği.** GenAIT'in 18 maddesi, 7.432 Estonyalı lise öğrencisi üzerinde üç parametreli bir IRT modeline uydu, ancak koşullu güvenilirlik beşinci yüzdelikte ,55'e düştü. Puanları ayrıca bildirilen LLM kullanımıyla negatif ilişkiliydi: genel kullanımda −,16 ve okul kullanımında −,19 ([[puppart-genait-ai-literacy-test-high-school-2026|Puppart, Laak ve Aru, 2026]]).
 
 - **Öğretmenlerin ne bildiğini değil, ne yaptığını ölçmek.** 486 öğretmenle yürütülen bir doğrulama, öğretmenlerin üretici YZ’nin eğitsel kullanımları için altı boyutlu bir araç üretmiştir — yönetim, materyal oluşturma, değerlendirme, güçlendirme, çeşitlilik ve motivasyon — kullanımın çok boyutlu olduğunu doğrulamış; ancak öz bildirimler sınıf uygulaması hakkında bir iddia taşıyamaz ([[questionnaire-teachers-genai-uses-validation-2026|Pérez-Montesdeoca ve ark. (2026)]]).
 

@@ -1,9 +1,9 @@
 ---
 title: "Modelarea învățăcelului și instruirea adaptivă"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-12T18:53:11-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/student-modeling"
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
@@ -99,6 +99,8 @@ Ideile greșite ascunse arată aceeași defecțiune din cealaltă parte: [[corre
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi și Robb (2026)]] arată aceeași defecțiune din partea clasificatorului: deducerea dimensiunilor stilului de învățare din dialogurile de [[problem-solving|rezolvare de probleme]] a 153 de [[undergraduate-education|studenți]] a părut moderată ca acuratețe până când recall-ul pe clasă a expus predicția etichetei dominante, cu învățăceii Intuitivi și Globali sub-identificați sistematic și cu exemplele few-shot amplificând uneori biasul clasei majoritare.
 
 **O actualizare poate revizui un învățăcel despre care nu s-a aflat nimic nou.** Când studenții, exercițiile și conceptele împart un singur graf de transmitere a mesajelor, înscrierea unui student la următoarea reîmprospătare perturbează reprezentările vecinilor aflați la câțiva pași distanță, astfel încât profilul unui student care revine se schimbă fără dovezi noi despre acel student. Un înveliș de învățare continuă peste trei arhitecturi de bază de [[cognitive-diagnosis|diagnoză cognitivă]] pe graf depășește reglarea fină naivă în majoritatea situațiilor, însă uitarea rămâne negativă pentru fiecare pereche, iar pe ASSIST-17 cu SeGCD învelișul a uitat mai mult decât reglarea fină (AF-ACC −0.2093 față de −0.1654), așa că doar raportarea pe cohorte arată care învățăcei s-au mișcat ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
+
+**O variabilă candidată pentru modelul învățăcelului trebuie să își câștige acționabilitatea de două ori.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk și Tammets (2026)]] propun un audit dual: variabila trebuie să separe profilele de învățăcel și trebuie să fie asociată și cu performanța odată ce sprijinul este redus. Separarea singură este circulară când profilele au fost construite din aceleași variabile, pentru că modelul este atunci arătat că își recuperează propriile intrări. A doua condiție adaugă un rezultat pe care modelul nu l-a produs, ceea ce este necesar înainte ca un sistem să poată selecta sau retrage ajutorul. Auditul mută și povara în amonte, pentru că dacă o variabilă poate trece depinde de ce face sarcina observabil; urmele de clic și de finalizare confirmă participarea, nu raționamentul.
 
 ## Modelarea în epoca LLM
 

@@ -1,6 +1,6 @@
 ---
 title: Mgawanyo wa Kidijitali
-updated: "2026-12-11T00:00:55-05:00"
+updated: "2026-12-14T00:06:00-05:00"
 created: "2026-10-13T06:20:00-04:00"
 type: concept
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
@@ -8,7 +8,7 @@ foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -100,6 +100,7 @@ Mafunzo ya AI ya shule yaliyopangwa ni katalisi ya kisaikolojia lakini si sawa y
 
 Mgawanyo wa kidijitali ni wasiwasi wa msingi wa utafiti wa [[equity-in-ai-education|usawa katika elimu ya AI]], unaohusiana kwa karibu na [[ai-literacy|ujuzi wa AI]] (ambao unawekwa kama mbinu kuu ya kushughulikia vizuizi vya kimuundo), na na [[ethics|maadili]] na [[bias-mitigation|kupunguza upendeleo]] (kwa sababu upendeleo wa algoriti huathiri kwa kiasi kikubwa vikundi vilivyotengwa). Unaungana na [[ai-education|elimu ya AI]] na [[higher-ed|elimu ya juu]] kama miktadha ambapo mapengo ya upatikanaji na uwezo yanaonekana, na unahusiana na [[student-experience|ujuzi wa mwanafunzi]] inapounda nani anaweza kushiriki kwa maana katika kujifunza kulivyowekwa na AI. Shule za vijijini na za mbali ni mazingira moja ambapo mapengo hayo hujirundika; ona [[rural-education|elimu ya vijijini]].
 
+**Mifano ya nje ya mtandao ni chaguo la kiufundi sasa, si matarajio ya sera pekee.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]] alitathmini mifano minane iliyo wazi kutoka bilioni 1.1 hadi 7 za vigezo, iliyobanwa hadi usahihi wa 4-bit, kama wakufunzi wa hesabu wa nje ya mtandao kwenye MathDial-Bridge, pamoja na urejeshaji wa mifano iliyotatuliwa kama nyongeza. Mifano iliyopunguzwa ilifanya kazi bila muunganisho wa mtandao na tabaka la urejeshaji lilibadilisha tabia yao ya ualimu, ingawa tathmini ni kwenye mazungumzo ya ualimu yaliyoigwa badala ya wanafunzi. Tofauti hiyo ni muhimu kwa madai ya usawa: kizuizi cha maunzi kinaonekana kuweza kushindwa, wakati faida ya kujifunza kwa wanafunzi wasio na muunganisho inabaki bila kupimwa.
 ## Maana kwa Vitendo
 
 **Kwa wakufunzi**

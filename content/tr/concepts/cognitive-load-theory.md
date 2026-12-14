@@ -1,7 +1,7 @@
 ---
 title: "Bilişsel Yük Kuramı"
 created: "2026-12-12T17:37:41-05:00"
-updated: "2026-12-12T17:37:41-05:00"
+updated: "2026-12-13T23:47:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, researchers]
 level: [higher ed, secondary]
 confidence: high
 translation_of: concepts/cognitive-load-theory
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,8 @@ Bundan çıkan tasarım kuralı dar ve sınanabilirdir. Dışsal yükü kaldır�
 **Analiz birimi.** [[distributed-cognition|Dağıtık biliş]] ve [[sidorkin-extended-executive-cognition-2025|Sidorkin’in (2025) genişletilmiş yürütücü bilişi]], araç zengini işte yükün kişi ve sistem tarafından birlikte taşındığını savunur. Bilişsel yük kuramı tek bir çalışma belleğini modeller; bir öğrenen artı bir ajan tek bir çalışma belleği değildir ve kuramın bu çift için yerleşik bir anlatısı yoktur.
 
 **Zaman.** [[critical-thinking-paradox-genai-learning-2026|Lin ve Al-Hada (2026)]] *bilişsel borç*tan söz eder: destekli bölümü aşan, yardımsız performansta olası bir birikimli azalma. Tek oturumluk yük ölçüleri bunu göremez ve bu yapı, rahat bir oturumu öğrenmenin zayıf kanıtı saymak için ana nedendir.
+
+**Rastgele bir deneme, yük azalmasını yardım isteğe bağlı olduğunda ve atanan metne çıpalandığında buluyor.** [[cognitive-load-genai-reading-rct-2027|Veng ve Rutherford (2026)]], 92 İngilizce dil öğrencisine istatistik metinleri okurken bir sohbet robotuna isteğe bağlı erişim verdi; bu, aynı açılır yük anketlerini yanıtlayan etkin bir denetim grubuna ve her zamanki gibi devam eden bir gruba karşı sınandı. Kavrayış her ikisinin de üzerine çıktı ve anlamlı dolaylı etkiyi taşıyan tek yol dışsal yük yolu oldu: dışsal yük düştü, germane yük yükseldi ve içsel yük kımıldamadı. Fark tasarımdadır: erişim isteğe bağlıydı ve atanan metne çıpalanmıştı, böylece yardım okumanın kendisini ikame etmek yerine okumanın tıkandığı yere geldi.
 
 ## Uygulama için çıkarımlar
 

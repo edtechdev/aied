@@ -1,7 +1,7 @@
 ---
 title: "Thất bại có ích (Productive Failure)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -19,7 +19,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 translation_of: "concepts/productive-failure"
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
 connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026, error-based-instruction-challenge-ai-stem-2026]
@@ -80,6 +80,8 @@ Một chủ đề lớn trong [[research-methods-aied|nghiên cứu]] là căng 
 - **Lỗi do AI tạo ra như chất kích thích:** [[pedagogy-ai-mistakes|sư phạm về lỗi của AI]] cố ý tận dụng các lỗi và [[hallucination-risk|ảo giác]] của AI như công cụ [[teacher-role|giảng dạy]], ăn khớp với tư duy thất bại có ích bằng cách coi đầu ra sai là một chất kích thích nhận thức.
 
 Điều này khiến thất bại có ích trở thành một lăng kính trung tâm cho việc [[ai-ed-evaluation|đánh giá AI trong giáo dục]]: câu hỏi không phải là AI có giúp ích hay không, mà là nó có giúp ích theo cách **bảo tồn sự vất vả qua đó việc học bền vững được xây dựng** hay không.
+
+**Lỗi để nghiên cứu có thể là lỗi của mô hình, không phải của sinh viên.** [[error-based-instruction-challenge-ai-stem-2026|Agastine và Badhri Narayanaa (2026)]] cho 480 sinh viên trong 12 lớp vật lý được chỉ định trước bốn buổi so sánh các lời giải thích của AI: một nhóm làm việc với lời giải thích chính xác, nhóm kia với lời giải thích chứa lỗi được cài sẵn để tìm và sửa. Điều kiện phê bình lỗi thu được nhiều hơn về năng lực AI và sự hiểu khái niệm sau khi hiệu chỉnh đường cơ sở, và trên một bài kiểm tra chuyển giao trì hoãn không có AI do 459 sinh viên làm, nhóm này giữ được lợi thế ở cấp lớp học khoảng bốn điểm rưỡi. Dạy sinh viên kiểm toán lập luận của máy là một biến thể của thất bại có ích mà không đòi hỏi họ phải thất bại trước.
 
 ## Hàm ý cho giảng viên và thiết kế giảng dạy
 

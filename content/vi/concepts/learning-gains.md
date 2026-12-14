@@ -1,9 +1,9 @@
 ---
 title: "Thu hoạch học tập (Learning Gains)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-12T18:02:37-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 translation_of: "concepts/learning-gains"
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 type: concept
@@ -73,6 +73,8 @@ Xuyên suốt các [[rct|RCT]], [[meta-analysis-systematic-review|phân tích t�
 
 - **Thu hoạch có thể đến từ việc phân bổ lại thời gian của giáo viên, không phải từ [[automated-assessment|chấm điểm bằng AI]].** Trong một thí nghiệm ngẫu nhiên trên 178 trường học Brazil (~19,000 học sinh năm cuối), việc [[automated-essay-scoring|chấm bài luận]] bằng AI và bằng con người tạo ra mức tăng điểm thi giống hệt nhau, nhưng các lớp có AI có ~35% nhiều cuộc trò chuyện một-một với giáo viên về viết hơn, và nhóm tứ phân vị dưới không cải thiện trong cả hai điều kiện ([[ai-changing-teaching-workflows|Ler, 2026]]).
 - **Trong AI có giáo viên trung gian, sự chuẩn bị làm dịch chuyển thu hoạch còn công cụ thì không.** Trên 19 lớp học số học ở trường công Brazil, học sinh được dạy bởi giáo viên đã qua tập huấn vượt trội so với nhóm đối chứng, nhưng thêm hệ thống AIED-U vào tập huấn đó không tạo ra thêm thu hoạch học tập nào, và khối lượng công việc của giáo viên có liên hệ tiêu cực với thu hoạch ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues và cộng sự (2026)]]).
+
+- **Sự hỗ trợ được báo cáo có thể phân kỳ với điểm số được đo.** Trong hai lớp chuyên ngành tiếng Anh nguyên vẹn tại một trường đại học Việt Nam, [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]] không tìm thấy khác biệt đo được nào ở cuối khóa giữa một lớp dùng ChatGPT cho phản hồi viết và một lớp dạy theo cách truyền thống, trong khi nhật ký phản tư và phỏng vấn mô tả sự giúp đỡ về ngữ pháp, tổ chức, sửa bài và việc đánh giá chọn lọc các gợi ý, cùng với đầu ra chung chung và sự phụ thuộc theo thói quen. Nghiên cứu là một lớp cho mỗi điều kiện với điểm số của các khóa liên tiếp, nên mối liên hệ mang tính khám phá — nhưng khoảng cách giữa điều sinh viên báo cáo và điều điểm số cho thấy chính là vấn đề đo lường ở dạng thu nhỏ.
 
 **Kết luận:** trọng lượng bằng chứng ủng hộ **thu hoạch học tập khiêm tốn, có điều kiện và phụ thuộc thiết kế** từ AI — có thật khi AI được cấu trúc để huấn luyện thay vì đưa đáp án, được rào chắn, và đi kèm các thước đo kết quả không có hỗ trợ, và vắng mặt hoặc tiêu cực khi nó thay thế nỗ lực của chính người học. Đó là lý do vì sao thu hoạch học tập với tư cách một kết quả phải được đo bằng các công cụ hợp lệ, kháng AI, và vì sao [[ai-ed-evaluation|đánh giá AI trong giáo dục]] ghép các tuyên bố về hiệu quả với sự soi xét [[research-methods-aied|phương pháp luận]].
 

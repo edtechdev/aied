@@ -1,7 +1,7 @@
 ---
 title: "Học tập cộng tác (Collaborative Learning)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-10T23:46:34-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 connected_resources: [nowcomment]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: "concepts/collaborative-learning"
-source_updated: "2026-12-06T09:42:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -67,6 +67,8 @@ Một [[meta-analysis-systematic-review|tổng quan phạm vi]] trên 18 nghiên
 
 Bằng chứng ngẫu nhiên hóa định lượng chi phí quan hệ đó. [[nixon-social-cost-ai-teammate-2026|Nixon và cộng sự (2026)]] phân bổ 33 đội sinh viên vào điều kiện hai sinh viên cộng một đồng đội AI hoặc ba sinh viên; ở các đội có AI, sinh viên xây dựng trên ý tưởng của nhau ít hơn (độ đáp ứng g = −0.78) và báo cáo cảm giác thuộc về thấp hơn (4.58 so với 5.27), với mức giảm tương quan với lượng thời lượng phát biểu mà AI chiếm.
 
+**Cá tính, chứ không phải sự hiện diện, quyết định cảm giác của căn phòng.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan và cộng sự (2027)]] đặt một AI khích lệ hoặc một AI phản biện vào 572 bộ ba người mà không cho biết có máy móc hiện diện. Các tác tử khích lệ nâng chất lượng thảo luận của cả nhóm lên trên các bộ ba toàn người trong mọi nhiệm vụ (0.59 đến 0.73 đơn vị chuẩn ở điều kiện hai người và một AI), trong khi các tác tử phản biện làm giảm chất lượng ở nhiệm vụ sáng tạo (−0.86) và đạo đức (−0.72) và làm mất an toàn tâm lý chỉ ở nhiệm vụ sáng tạo (−0.67). Hiệu năng cá nhân chỉ dịch chuyển một lần: hai người cùng một tác tử phản biện vượt các nhóm toàn người ở nhiệm vụ phân tích (b = 0.85).
+
 **Thiết kế vai trò là một đòn bẩy đối với chất lượng, không phải khối lượng, của việc kiến tạo tri thức cộng tác.** [[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng và cộng sự (2026)]] phân các vai trò người điều phối, nhà phân tích và người tranh luận luân phiên cho 58 [[higher-ed|sinh viên sau đại học]] cùng đối tác AI của họ trong 16 nhóm, và phát hiện cấu trúc này nâng *nội dung* của các bản đồ tư duy nhóm lên gần một bậc SOLO trọn vẹn (M = 3.65 đến 4.59, z = 3.771, p < 0.001) trong khi số nút và số nhánh giữ nguyên — tức tổ chức chứ không phải độ phủ — với cái giá là mức tăng vừa phải của [[cognitive-offloading|tải nhận thức]] cộng tác (p = 0.023). [[network-analysis|Phân tích chuỗi trễ]] bổ sung một tự chuyển tiếp đánh giá và một đường đi từ xung đột đến biện hộ mà riêng công cụ không tạo ra, định vị [[human-ai-collaboration|hợp tác người–AI]] như một bài toán thiết kế chứ không phải bài toán công cụ.
 
 **GenAI như tác tử và không gian trong các nhóm nhỏ — chế độ truy cập quan trọng.** [[xu-genai-collaborative-space-2026|Xu và cộng sự (2026)]] quan sát rằng *cách* một đội truy cập GenAI định hình sự cộng tác: với một giao diện chia sẻ duy nhất trong làm việc đồng bộ, các đội đồng kiến tạo "prompt tập thể", vận hành một chu trình nêu bề mặt–đánh giá–nhúng, và coi cuộc trò chuyện như bộ nhớ chung; trong làm việc bất đồng bộ, việc đặt prompt riêng lẻ và việc "bóc nhãn" đầu ra làm phân mảnh [[explainable-ai|tính minh bạch]] và nâng chi phí duy trì một mô hình nhận thức chung. Lăng kính Công việc Hợp tác được GenAI Hỗ trợ (GSCW) của họ định khung GenAI như một tác tử có thể cấu hình (từ trợ lý cá nhân đến thành viên đội) và một không gian cộng tác tương tác — kết nối trực tiếp cấu hình truy cập với chất lượng tham gia tương tác liên quan đến [[icap-framework|ICAP]].
@@ -100,6 +102,8 @@ Học tập cộng tác chiếm vị trí cao nhất trong [[icap-framework|khu�
 - **Sự tái phân phối ấy nghiêng về đánh giá và thách thức.** Trong một thiết kế chéo đối chiếu với 71 sinh viên, việc điều phối của GenAI làm tăng xác suất sử dụng bằng chứng, đánh giá, thách thức và sửa chữa trong khi làm giảm đặt câu hỏi, giải thích, đề xuất và quyết định ([[zhang-collaborative-knowledge-construction-genai-2026|Zhang và cộng sự, 2026]]).
 - **Khởi xướng điều tiết vượt xa thích ứng chiến lược.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts và cộng sự (2026)]] dùng một tác tử siêu nhận thức mô phỏng để nhắc nhở 14 nhóm giáo viên trước khi vào nghề trong một hoạt động điều tra về năng lượng kéo dài 60 phút; trên 58 prompt, các nhóm khởi xướng điều tiết sau 55% nhưng chỉ thích ứng chiến lược ở 16%, và các prompt về việc thiếu một quan điểm chung được chấp nhận ít nhất, tạo ra sự phòng vệ công khai.
 - **Tương tác không tự động sâu hơn.** Trong một bán thực nghiệm tám tuần với 87 sinh viên đại học, các cặp làm việc với một hệ thống đa tác tử GenAI tạo ra các dự án thiết kế tốt nhất (M = 89.64 so với 86.45 cho làm việc một mình trên cùng hệ thống). Mức tăng nhận thức tư duy phản biện lại đi theo hướng ngược lại: lớn nhất ở điều kiện làm một mình (M = 0.41), gần như phẳng ở điều kiện cộng tác đồng đẳng (M = 0.06) và hơi âm ở điều kiện AI theo cặp (M = -0.04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai và Zhai (2026)]]). Cấu hình thay đổi *loại* tư duy nào được kích hoạt chứ không phải số lượng của nó.
+
+- **Chấp nhận một lời nhắc chủ động không phải là tiếp nhận nó.** [[zhang-uptake-ai-trigger-feedback-collaborative-learning-2026|Zhang, Yin và Zhao (2026)]] gọi tên tương tác còn thiếu là *sự tiếp nhận của nhóm*: các thành viên diễn giải một tín hiệu kích hoạt của AI, thương lượng tính liên quan và độ tin cậy của nó, rồi đi tới một lập trường tập thể về cách phản ứng. Hai nhóm có thể chấp nhận cùng một khuyến nghị, một nhóm sau khi đối chiếu nó với dữ liệu của chính mình và một nhóm đồng ý ngay lập tức, và chỉ nhóm đầu đã điều tiết được điều gì đó. Khung này tách việc từ chối có lý lẽ, vốn là điều tiết, khỏi việc chấp nhận không xem xét, vốn không phải, nên một nghiên cứu chỉ ghi lại hành vi kết quả không thể phân biệt hai trường hợp đó.
 
 ## Hướng dẫn thực tiễn
 

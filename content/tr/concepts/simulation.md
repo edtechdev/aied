@@ -1,14 +1,14 @@
 ---
 title: Simülasyon
 created: "2026-10-14T23:00:00-04:00"
-updated: "2026-12-12T18:08:00-05:00"
+updated: "2026-12-14T00:00:00-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 connected_resources: [openmaic, primer]
 translation_of: concepts/simulation
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -92,6 +92,8 @@ Simülasyon temelli öğrenme artık sentetik hastaları, öğrencileri ve rol y
 Bu literatürde üç şeye simülasyon deniyor ve bunlar farklı beceriler öğretiyor. Bir **sanal laboratuvar** aygıtı simüle eder; dolayısıyla her okuma hesaplanır ve her arıza tasarlanmıştır: bir deney modelidir. Bir **uzaktan laboratuvar** hiçbir şeyi simüle etmez, çünkü ekipman ve ölçüm gerçektir, yalnızca oda eksiktir. Bir **dijital ikiz**, fiziksel bir sistemin canlı hesaplamalı karşılığını onun yanında tutar; böylece öğrenci modelin öngördüğü ile düzeneğin yaptığını karşılaştırabilir.
 
 Bu ayrım, bir çalışmanın neyi iddia edebileceği açısından önemlidir. Bir sanal laboratuvarı “simülasyon”, bir uzaktan laboratuvarı “uygulamalı” diye adlandıran bir karşılaştırma aynı anda iki farklı şeyi sınamaktadır ve yayımlanmış çalışmalar bunu rutin olarak yapmaktadır. [[virtual-labs|Sanal ve uzaktan laboratuvarlar]] düzenlemeleri ve bunlara ilişkin kanıtları kapsar; simülasyon ise dünyanın yerine geçen modeli kapsar.
+
+**Gerçeklik ikiye ayrılır: içerik ve süreç; bir ajanın genellikle başarısız olduğu kısım süreçtir.** Fizyoterapi öğrencileri için kurulmuş metin tabanlı bir hasta ajanının inandırıcı öyküleri, belirtileri ve duyguları vardı, ama işbirlikçi ve öngörülebilir kaldı ([[falling-carrington-ai-mirror-physiotherapy-2026|Falling ve Carrington (2026)]]). Öğrenciler daha açık, daha belirtik ve daha doğrusal sorular sormayı öğrendi, çünkü sistem yanıtladığı şey buydu; böylece konuşma bilgi toplamaya indirgendi. Zorluk, hastada değil etkileşimdeydi: aynı ajan bazı öğrencilerce konuşması zor, bazılarınca ilgi çekici bulundu. Sağlığın Māori modellerine dayanan ajanları ise daha ileri bir boşluğu açığa çıkardı: öğrenciler ile deneyimli klinisyenler iş, whānau ve barınma hakkında bağlam topladı, sonra bunu sonraki soruyu yeniden biçimlendirmesine izin vermek yerine biyomedikal tablonun yanına bıraktı.
 
 ## Devredilemeyen
 

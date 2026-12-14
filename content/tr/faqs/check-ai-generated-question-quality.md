@@ -1,7 +1,7 @@
 ---
 title: "YZ ile Üretilen Test ve Sınav Sorularının Gerçekten İyi Olup Olmadığını Nasıl Kontrol Ederim?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:08:48-05:00"
+updated: "2026-12-14T00:42:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
@@ -65,6 +65,8 @@ Seçeneklere ve notlandırma kurallarına birlikte bakın. Çeldiriciler makul v
 Son olarak, maddenin kimi dışladığını sorun. Okuma yükü, kültürel bağlam, görseller ve biçimlendirme, çıktıyla ilgisiz talepler yükleyebilir. Çok dilli ya da engelli bir öğrenci için hızlı okumayı ödüllendiren bir madde, amaçlamadığınız bir şeyi ölçüyordur ve bu, [[differential-effects-across-learner-groups|alt grup performansında]] ortaya çıkar.
 
 İkinci bir model sorunları fark etmenize yardımcı olabilir; iki model arasındaki uzlaşma ise doğruluğun bağımsız doğrulanması değildir. Aynı eğitim verisini ve arıza kiplerini paylaşırlar. Maddeyi çözün, sonra sayılacak olanlara yetkin birinin bakmasını sağlayın.
+
+Altı boyutta madde madde yargılamak, kümenin bir bütün olarak ne yaptığını yine de kaçırır. Parti genelinde görev türlerini sayın — her maddeyi yanıtlamanın öğrenciden ne yapmasını istediğini — ve bu karışımı aynı hedefe yönelik insan yazımı bir üniteyle karşılaştırın. 1.477 müfredat problemine karşı altı model, hesaplama maddelerinin insan kümesinde %49 olduğu yerde toplamın yaklaşık %81'ini oluşturduğu kümeler üretti; hesaplama ile kurma birlikte kabaca %96'yı tuttu ve çözümleme ile bağlama ayrı ayrı %1'in altında kaldı ([[tan-llm-homogenization-teaching-2026|Tan ve ark., 2026]]). Modelden çeşitlilik istemek bu karışımı onarmaz: iki çeşitlilik istemi yöntemi hesaplamayı %64'e indirdi, yine insan oranının belirgin biçimde üzerinde kaldı ve seyrek türleri oldukları yerde bıraktı. Üretilmiş bir soru bankası doğru, iyi anahtarlanmış ve iyi hizalanmış olabilir ve yine de bir ünitedeki yorumlayıcı işin çoğunu sessizce silmiş olabilir.
 
 ## Zorluk etiketinin karar vermesine izin vermeyin
 

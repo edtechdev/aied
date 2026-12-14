@@ -1,9 +1,9 @@
 ---
 title: "Giá trị của đánh giá (Assessment Validity)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-12T18:05:34-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 translation_of: "concepts/assessment-validity"
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
@@ -65,6 +65,7 @@ connected_articles: [le-cognitive-offloading-competence-assessment-2026, ai-agen
 - **Một hội đồng chuyên gia mô phỏng là một đáp án chấm yếu hơn.** ChatGPT soạn các mục về sự đồng thuận kịch bản (script concordance) và chúng vượt qua được vòng chuyên gia xem xét, nhưng đáp án chấm dựa trên 15 chuyên gia ảo của nó có độ nhất quán nội tại thấp hơn (alpha 0.27 và 0.43 so với 0.55 và 0.59) và không tách được chuyên gia khỏi bác sĩ nội trú trong khi hội đồng con người làm được ([[keskin-chatgpt-script-concordance-anesthesiology-2026|Keskin và cộng sự (2026)]]).
 
 - **Định dạng một đáp án đúng nhất căng ra trước tri thức tình huống.** Cùng một khung sinh mục tạo ra tri thức khai báo, được nêu tường minh một cách trôi chảy, trong khi các mục nhắm tới tri thức theo ngữ cảnh, theo thủ tục hay theo suy luận lại tạo ra sự mơ hồ và các lựa chọn chồng lấn ([[cassano-llm-mcq-video-transcripts-2026|Cassano và cộng sự, 2026]]).
+- **Tính khả chống đối là một yêu cầu về giá trị, không phải một biện pháp bảo vệ bên ngoài.** Một phân tích khái niệm lập luận rằng một phán đoán qua trung gian AI chỉ có giá trị nếu sinh viên có thể phản biện nó: bằng chứng phản biện của từng cá nhân đi vào lập luận về giá trị qua chính thủ tục đó, và việc tiếp cận không bình đẳng với thủ tục ấy đưa vào phương sai không liên quan đến cấu trúc ở suy luận sử dụng điểm số, điều mà sự đồng thuận ở khâu chấm không thể phát hiện ([[ragusa-explainability-contestability-automated-assessment-2026|Ragusa, Masi & Nico, 2026]]).
 - **Đánh giá xác thực:** [[authentic-assessment|đánh giá xác thực]] và [[ai-assessment-scale-reform|Thang Đánh giá AI]] đề xuất những thiết kế lại đánh giá bảo toàn giá trị.
 - **Độ tin cậy và hiệu chuẩn:** [[automated-assessment|Các hệ thống nhận biết độ tin cậy]] cải thiện giá trị bằng cách đánh dấu những bài đánh giá không chắc chắn.
 - **Bằng chứng [[embodied-learning|nhập thân]] và đa phương thức:** đánh giá chỉ bằng lời nói có thể nhầm sự trôi chảy ngôn từ với kiến thức khái niệm; [[multimodal-embodied-cognition-oral-explanations-2026|Morphew và cộng sự]] cho thấy phân tích cử chỉ bằng thị giác máy tính kết hợp với phân tích lời nói bằng LLM làm tăng giá trị cấu trúc và [[equity-in-ai-education|tính công bằng]] nhờ ghi nhận sự hiểu biết được thể hiện qua cử chỉ, không chỉ qua lời nói — giảm thiên lệch đối với những người học thể hiện sự hiểu biết bằng phi ngôn ngữ.
@@ -185,6 +186,8 @@ Một so sánh theo năm có thể thất bại ở phép kiểm tra tính tươ
 **Góc có khả năng hiển thị cao và trách nhiệm cao đã có một thiết kế được triển khai.** Một học phần đại học ở Indonesia kết hợp danh mục quá trình, nhật ký kiểm toán AI và các buổi bảo vệ vấn đáp năm phút để không một hiện vật đơn lẻ nào có thể mang một lập luận được ủy thác: các bản nháp cho thấy một tuyên bố đã thay đổi ra sao, nhật ký ghi lại những gì đã được kiểm tra, và các buổi bảo vệ kiểm tra điều sinh viên có thể giải thích mà không có trợ giúp ([[huda-formative-assessment-cognitive-offloading-2026|Huda và Syafira, 2026]]). Đường cơ sở của giảng viên là hai năm bài luận ngày càng trôi chảy hơn nhưng nông hơn, với những tài liệu tham khảo không tồn tại. Giá trị ở đây không phải là một thuộc tính của loại nhiệm vụ mà là của chuỗi bằng chứng mà học phần yêu cầu.
 
 **Văn bản do AI tạo có thể khó đọc hơn văn bản mà nó thay thế, và đó là một câu hỏi về giá trị.** Trong một so sánh ngẫu nhiên, 110 sinh viên đại học đánh giá một đoạn do ChatGPT viết về thảm họa tàu ngầm Kursk là gây mệt mỏi hơn một bài của BBC do con người viết về cùng sự kiện: 3.20 so với 2.05 trên một chỉ số tổng hợp sáu mục, với 38.2% báo cáo mệt mỏi tinh thần so với 10.9% ([[haguma-reader-burden-ai-text-2026|Haguma và cộng sự, 2026]]). Các khác biệt ngôn ngữ đi theo những hướng khác nhau tùy thể loại, nên không có công thức khả đọc đơn lẻ nào nắm bắt được hiệu ứng này. Một bài kiểm tra được lắp ghép từ đầu ra trôi chảy của mô hình có thể đo sức bền đọc chứ không phải cấu trúc mà nó gọi tên.
+
+**Chất lượng mục thi không phải một điểm số duy nhất, và các mục được sinh ra tách ra theo đó.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo và Alves (2026)]] thấy các mục do AI tạo ra tương đương mục của con người về độ khó và độ phân biệt trong một bài thi chuẩn bị gồm 115 mục, song yếu hơn ở đúng nơi giá trị được quyết định: ít mục hơn có một đáp án đúng nhất, ít mục hơn có phương án nhiễu hợp lý, và độ nhất quán nội tại giảm từ 0.782 ở mục của con người xuống 0.639 ở mục lai và 0.563 ở mục chỉ dùng prompt. Các tác giả dự báo một bài kiểm tra 30 mục được lắp theo cùng cách sẽ giảm xuống 0.596 và 0.563.
 
 ## Bằng chứng gần đây
 

@@ -10,7 +10,7 @@ assessment: [feedback]
 confidence: high
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, problem-based-learning, learning-by-teaching, sociocultural-learning, cognitive-offloading, feedback, ai-literacy, intelligent-tutoring, socratic-method, metacognition, adaptive-learning, learning-design, help-seeking, teacher-role, pedagogy, agentic-ai, productive-failure]
 connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-instructional-design-collaboratory-2026, ai-literacy-tool-design-programming-education-2026, ai-standardized-patient-scaffolding-medical-2026, ai-supported-experimental-design-chemistry-2026, assistance-dilemma-rl-tutoring-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, brcic-effortless-trap-productive-struggle-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, concept-catalyst-engineering-scaffolds, correct-answer-trap-ai-tutor, critical-thinking-genai-scaffolding, cruz-structured-ai-tutoring-computer-architecture-2026, englmeier-ai-scaffolding-self-paced-learning-2025, etq-ai-conversational-teacher-training-2026, genai-cognitive-scaffold-geometric-reasoning-2026, guided-ai-tutor-impasse-resolution-2026, guided-llm-scaffolding-independent-learning, kim-ai-productive-failure-adult-2026, kozachek-orchestrating-scaffolding-agents-2026, kumar-genai-computing-education-systematic-review-2026, making-ai-tutoring-productive-mastery-math-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, preferred-scaffolding-ai-mathematical-modeling, preservice-teacher-agency-genai-design-learning-2026, puech-pedagogical-steering-llm-productive-failure-2025, rethinking-scaffolding-llm-tutors, scaffolding-critical-engagement-genai-minority-students, scaffolding-systematic-reviews-2026, scan-framework-task-assignment-generative-ai-2025, stone-gpt5-kinematics-sensemaking-2026, structured-genai-training-physics-problem-solving-rct-2026, substitution-to-scaffolding-ai-harm-cycle-2026, vega-baudrit-genai-university-chemistry-education-review-2026, veriforge-narrative-drafting-scaffolding-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, yu-verification-without-criteria-2026, zhang-tutormoments-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, fan-human-first-scaffolding-diagnostic-2026, liu-xin-cai-genai-self-explanation-2026, saxena-scaffolding-questioning-mathematics-2026, wang-genai-chatbots-language-education-domain-comparison-2026, genai-chatbots-audience-awareness-writing-2027]
-updated: "2026-12-10T22:30:00-05:00"
+updated: "2026-12-14T00:04:00-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -130,6 +130,9 @@ Ngazi za msaada za GenAI zilizowekwa kwa hatua katika taaluma ya kliniki kwa sas
 
 Uchunguzi wa mazungumzo unaweza kufanya umbo la kanuni lionekane: ETQ-AI hujibu pingamizi la mwalimu kwa kutaja ushahidi wa uchanganuzi wa jumla ambao kipengele kinategemea, ambayo ni tofauti kati ya ngazi ya msaada inayoweza kutetewa na dai la kujiamini ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
 
+**Uwepo wa ngazi za msaada si usambazaji wa ngazi za msaada.** Wang, Walsh na Palmer walipima chatbots 13 katika tathmini 936 katika Kijerumani cha mwanzo na kugundua msaada umepotoshwa kwa ujuzi na hatua badala ya kukosekana ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh na Palmer (2026)]]). Karibu kila chombo kilifikia kilele kwa ngazi za msaada za uandishi na vingi vilifanya hivyo kwa usomaji, wakati msaada wa kuzungumza ulifika mbele kama sentensi za mfano kabla ya kazi na msaada wa kusikiliza ulibaki wa jumla. Msaada wa kifonolojia ulikaribia kutokuwepo katika tathmini 39 za kuzungumza. Kwa mwalimu swali la uchunguzi kwa hivyo hubadilika kutoka iwapo chombo kinatoa ngazi za msaada hadi ni hatua ipi ya ujuzi upi inayoachwa bila msaada, na jibu hilo haliendelei katika ujuzi mwingine.
+
+**Ngazi ya msaada inaweza kuwa inafanya kazi, na chatbot ni njia ya utoaji pekee.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer na wenzake (2027)]] waliendesha wanafunzi 592 katika kozi nane kupitia mojawapo ya hali tatu kabla ya kazi ya uandishi: moduli tatu za asynchronous zenye ngazi za msaada kuhusu uandishi kwa hadhira maalum pamoja na chatbot, moduli zile zile zilizojengwa bila hiyo, au kikundi cha kudhibiti. Makundi yote mawili ya uingiliaji yalipata alama za juu kuliko kikundi cha kudhibiti kwenye ufahamu wa hadhira, na mawili hayakutofautiana. Kilichosogeza tokeo ni mazoezi yenye muundo kwenye ujuzi; uwezo wa chatbot haukuongeza chochote kinachopimika juu yake.
 ## Dhana Potofu za Kawaida
 
 - **"Ngazi ya msaada ni kiwango kisichobadilika cha usaidizi."** Uwekaji lebo wa wataalam wa **mashauriano 207** ulionyesha hitaji la ngazi ya msaada lilikuwa **kutegemea awamu kwa nguvu, likipanda kutoka takribani 16.1% ya matamshi ya mwanafunzi mapema** kwenye mashauriano. Kiwango kimoja cha ngazi ya msaada kinapangwa vibaya katika pande zote mbili za mashauriano yale yale.

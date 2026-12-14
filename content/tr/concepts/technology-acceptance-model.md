@@ -1,7 +1,7 @@
 ---
 title: Teknoloji Benimseme Modelleri
 created: "2026-10-14T21:35:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:35:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-13T08:07:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -150,6 +150,10 @@ Makalenin deneyim düzenlemesi iddiası anlatısından daha zayıftır — kendi
 **Öğrenen kapasitesi, inançların yukarısında tek bir yapı olarak girebilir.** Öğrenen tarafındaki uzantıların çoğu TAM yapılarının yanına ayrı bir değişken ekler. Üç Endonezya üniversitesinde 528 öğrenciyle yapılan bir anket ise YZ okuryazarlığının dört boyutunun her üç değerlendirmenin önünde tek bir yansıtıcı üst düzey kapasite olarak davranıp davranmadığını test etti ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande ve ark. (2026)]]). Farkındalık, kullanım becerileri, eleştirel anlama ve etik farkındalık, ayrık iki aşamalı bir PLS-SEM'de tek bir yapı üzerinde .860 ile .884 arasında yükleniyor. Bu ortak kapasite en güçlü biçimde algılanan kullanım kolaylığıyla ilişkiliydi (β = .777, f² = 1.519), ardından yararlılık (.406, f² = .182) ve tutum (.276, f² = .062) geldi.
 
 TAM zinciri içinde tutum, niyete giden doğrudan yolu taşıdı (.510, f² = .333), yararlılık ise yalnızca küçük bir doğrudan yol korudu (.110, p = .028, f² = .013). Yazarlar bunu, bir aracı yararlı bulan ve yine de değerlendirme kuralları ile mahremiyet açık kaldıkça düzenli kullanım planlamayan öğrenciler olarak okuyor. Kolaylık yolu aynı zamanda çalışmanın zayıf noktası: okuryazarlık ile kolaylık arasındaki heterotrait-monotrait oranı .880'di, her iki yapı da tek bir oturumda tek bir öz bildirim aracından geldi ve yalnızca boylamsal veya performans temelli çalışmalar kapasiteyi ortak yöntem varyansından ayırabilir. Makale bir ön baskıdır ve katsayıları etki değil, kesitsel ilişkilerdir.
+
+**Zincirin orta halkası, öğrencilerden neyi yargılamalarının istendiğine bağlıdır.** Yukarıdaki Mahande çalışması tutumun niyeti taşıdığını, yararlılığın ise neredeyse eylemsiz kaldığını bulmuştu. Bir ABD üniversitesinde kurum çapında yapılan bir anket bunu tersine çevirir: dokuz YZ fellow'unun öğrettiği 189 öğrencide yararlılık tutumu, kullanım kolaylığından tutuma giden doğrudan yol anlamlı olmayacak kadar güçlü öngördü ([[tang-acceptance-genai-institution-wide-2026|Tang ve ark. (2026)]]). Her iki örneklem de eğitmenlerin YZ'yi derse yerleştirdiği kurslardaydı, yani fark bir popülasyon karşıtlığı değildir. Yargının nesnesindeki bir karşıtlıktır: genel bir kapasite ile belirli bir ders bütünleşmesi; ikincisi, kararı belirleyen inancı kolaylık değil değer yapar. Tang örneklemi kolaylığı en yüksek ve en az varyansla derecelendirdi; bu, bir araç tanıdık olduğunda her benimseme yolunu düzleştirir.
+
+**Bir ders sohbet robotu her niyet ölçümünü yükseltip yine de kullanılmayabilir.** [[course-chatbot-sport-science-seldom-used-2026|Ng, Wagstaff ve Naval (2026)]], 85 spor bilimleri öğrencisini altı hafta izledi; 41'i derse özgü bir sohbet robotunu seçti, 44'ü her zamanki gibi devam etti. 41'inin tamamı onu denedi, yüzde 46'sı bir kez kullandı ve medyan iki oturumdu. Sohbet robotu grubunda güven, başarı beklentisi, kazanım değeri, sosyal etki ve ilişkililik yükseldi; ancak ön test düzeltmesinden sonra gruplar arasında yalnızca kazanım değeri farklıydı ve bu fark 15 sonuç genelinde düzeltmeden sağ çıkmadı. YZ kullanma niyeti değişmedi. Modelin zinciri — inançtan niyete, niyetten kullanıma — öğrencilerin ne yaptığını değil, ne söylediğini betimler.
 
 ## Yaygın yanlış anlamalar
 

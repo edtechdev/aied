@@ -2,14 +2,14 @@
 connected_resources: [mglearn]
 title: Çok Dilli Öğrenme
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-14T00:33:00-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ Diller arası geçiş (translanguaging), üretken [[conversational-ai|sohbet rob
 Araç kullanımına geçmenin dil maliyeti ölçülebilir: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari vd. (2026)]], İngilizce öğrenenlerin iskelemeli bir ajan oluşturma eğitiminde ana dili konuşanlara göre anlamlı biçimde daha uzun sürdüğünü, açık uçlu tasarım görevinde ise fark olmadığını buldu.
 
 İngilizce, günde dört dilin kullanıldığı yerlerde bile egemenliğini koruyor. Curaçao ve Aruba’daki 42 öğrenci arasında iki üçte biri YZ için tercih ettikleri dil olarak İngilizce’yi adadı; yalnızca GPT oturumları, konuşma yerel bir konuya döndükçe Papiamentu’ya kaydı ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush vd. (2026)]]).
+
+**Desteklenmeyen diller bir istek metni sorunu değil, yapısal bir duvardır.** Güney Afrika, Tayvan ve Amerika Birleşik Devletleri'nde 30 K-12 öğretmeniyle yapılan görüşmelerde sekiz öğretmen kullanılabilir Sepedi, Sesotho veya Afrikaans çıktısı alamadı ve bir Tayvanlı öğretmen iki yerel dilden hiçbirini alamadı ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao ve ark. (2026)]]). Yazarlar bir modelin varsayılan kültürel dağarcığı ile bir sınıfın talepleri arasındaki boşluğu **kültürel mesafe** olarak adlandırır ve bunu öğretmenin harcadığı çabayla ve bu çabanın kullanılabilir bir çıktı verip vermediğiyle derecelendirir. Küçük düzenlemeler düşük mesafeyi, sürekli yeniden istem yazma orta mesafeyi, eksik diller, sayısallaştırılmamış bilgi ve içerik filtreleri ise hiçbir öğretmen çabasının kapatamadığı yüksek mesafeyi işaretler. Mesafe bir araca ya da bir kültüre değil bir göreve bağlanır; bu yüzden aynı öğretmen birkaç düzeyde birden yer aldı.
 
 ## Değerlendirme önyargısı
 

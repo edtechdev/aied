@@ -1,13 +1,13 @@
 ---
 title: Uigaji
 created: "2026-10-13T06:25:00-04:00"
-updated: "2026-12-12T18:19:41-05:00"
+updated: "2026-12-13T23:50:00-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -89,6 +89,8 @@ Kujifunza kwa msingi wa uigaji sasa kunajumuisha wagonjwa, wanafunzi na wenzi wa
 Vitu vitatu huitwa uigaji katika fasihi hii, na vinafundisha ujuzi tofauti. **Maabara pepe** huiga vifaa, kwa hivyo kila kipimo huhesabiwa na kila kushindwa hubuniwa; ni mfano wa jaribio. **Maabara ya mbali** haiigi kitu chochote, kwa sababu vifaa na kipimo ni halisi na ni chumba tu kinachokosekana. **Pacha wa kidijitali** huweka mwenzake hai wa kikokotozi wa mfumo halisi kando yake, kwa hivyo mwanafunzi anaweza kulinganisha kile modeli ilitabiri na kile kifaa kilifanya.
 
 Tofauti hiyo ni muhimu kwa kile utafiti unaweza kudai. Ulinganisho unaoita maabara pepe "uigaji" na maabara ya mbali "kwa mikono" unajaribu vitu viwili tofauti kwa wakati mmoja, na tafiti zilizochapishwa hufanya hivi kwa kawaida. [[virtual-labs|Maabara pepe na za mbali]] inashughulikia mipangilio na ushahidi juu yao; uigaji unashughulikia modeli inayobadilisha ulimwengu.
+
+**Uaminifu hugawanyika katika maudhui na mchakato, na mchakato ni sehemu ambayo wakala kwa kawaida hushindwa.** Wakala wa mgonjwa wa maandishi aliyejengwa kwa wanafunzi wa tiba ya mwili alikuwa na historia, dalili na hisia zinazoaminika, lakini alibaki mshirika na anayeweza kutabirika ([[falling-carrington-ai-mirror-physiotherapy-2026|Falling na Carrington (2026)]]). Wanafunzi walijifunza kuuliza maswali yaliyo wazi zaidi, yaliyoelezwa zaidi na ya mstari zaidi kwa sababu ndivyo mfumo ulijibu, hivyo mazungumzo yalianguka kwenye kukusanya taarifa. Ugumu ulikaa katika mwingiliano badala ya mgonjwa: wakala huyo huyo aliitwa mgumu kuzungumza naye na wanafunzi wengine na wa kuvutia na wengine. Wakala wao uliojikita katika mifano ya afya ya Māori ulifichua pengo zaidi, kwa kuwa wanafunzi na matabibu wenye uzoefu walichota muktadha kuhusu kazi, whānau na makazi, kisha wakauacha kando ya picha ya kibayolojia badala ya kuuruhusu uunde swali lifuatalo.
 
 ## Kile kisichoweza kukabidhiwa
 

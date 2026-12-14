@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: "İskeleleme (Scaffolding)"
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-12-10T23:37:17-05:00"
+updated: "2026-12-14T00:21:00-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -11,7 +11,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -130,6 +130,10 @@ En taşınabilir iskele aynı zamanda aşırı uygulanması en kolay olanıdır:
 **Sunum sırası bir ayrıntı değil, tasarım değişkenidir.** İki düzenlenmiş YZ sistemi, 192 öğrenciye aynı kavramsal, prosedürel, stratejik ve üstbilişsel iskeleleri sundu; tek fark üstbilişin önce mi sonra mı geldiğiydi ve yalnızca üstbiliş-önce kolu genel bir ajana göre kazanç üretti ([[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek ve ark., 2027]]). İskele yoğunluğu sabit tutulduğundan etki sıraya aittir: içerikten önce bir yaklaşım planlayan öğrenen, o içeriğe onu alıp sonra yansıyan öğrenenden farklı davranır. Sıralama, solma ve koşulluluğun yanında aynı tasarım sözlüğüne aittir.
 
 Konuşmaya dayalı bir tanılama, kural yönlendirmeli biçimi görünür kılabilir: ETQ-AI, bir öğretmenin itirazına maddenin dayandığı meta-analitik kanıtı adlandırarak yanıt verir; bu da savunulabilir bir iskele ile kendinden emin bir iddia arasındaki farktır ([[etq-ai-conversational-teacher-training-2026|Miranda ve Calvani, 2026]]).
+
+**İskele varlığı, iskele dağılımı değildir.** Wang, Walsh ve Palmer, başlangıç Almancasında 936 değerlendirme genelinde 13 sohbet robotunu puanladı ve desteğin eksik değil, beceriye ve evreye göre çarpık olduğunu buldu ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh ve Palmer (2026)]]). Neredeyse her araç yazma iskelelerinde tavana ulaştı ve çoğu okumada da ulaştı; konuşma desteği ise görevden önce örnek cümleler olarak önden yüklenmiş geldi ve dinleme desteği genel kaldı. 39 konuşma değerlendirmesinde fonolojik destek neredeyse yoktu. Bir eğitimci için tanılama sorusu bu nedenle bir aracın iskele kurup kurmadığından, hangi becerinin hangi evresini desteksiz bıraktığına dönüşür ve yanıt beceriler arasında taşınmaz.
+
+**İşi iskele yapıyor, sohbet robotu yalnızca teslimatı olabilir.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer ve arkadaşları (2027)]], sekiz dersteki 592 öğrenciyi bir yazma ödevinden önce üç koşuldan birine yerleştirdi: bir sohbet robotuyla belirli bir okura yönelik yazma üzerine üç iskeleli asenkron modül, aynı modüllerin robotsuz kurulmuş hâli ya da denetim. Her iki müdahale grubu da okur farkındalığında denetimden yüksek puan aldı ve ikisi birbirinden farklılaşmadı. Sonucu hareket ettiren, beceri üzerinde yapılandırılmış alıştırmaydı; sohbet robotunun sunduğu olanaklar bunun üzerine ölçülebilir hiçbir şey eklemedi.
 
 ## Yaygın yanlış anlamalar
 

@@ -1,9 +1,9 @@
 ---
 title: Învățare colaborativă
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T18:04:57-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/collaborative-learning"
-source_updated: "2026-12-06T09:42:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_resources: [nowcomment]
 type: concept
@@ -67,6 +67,8 @@ O [[meta-analysis-systematic-review|revizuire de tip scoping]] a 18 studii carto
 
 Dovezile randomizate pun un număr pe acel cost relațional. [[nixon-social-cost-ai-teammate-2026|Nixon et al. (2026)]] au repartizat 33 de echipe de studenți fie la doi studenți plus un coleg IA, fie la trei studenți; în echipele cu IA, studenții s-au sprijinit mai puțin unii pe alții (responsivitate g = −0.78) și au raportat un sentiment de apartenență mai scăzut (4.58 vs. 5.27), declinul urmărind cât timp de antenă a luat IA.
 
+**Persona, nu prezența, decide cum se simte sala.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] au pus o IA încurajatoare sau contrariantă în 572 de triade de trei persoane, cărora nu li s-a spus că este prezentă o mașină. Agenții încurajatori au ridicat calitatea discuției întregului grup peste triadele complet umane în fiecare sarcină (0.59 la 0.73 unități standard la doi oameni și o IA), în timp ce agenții contrarieni au coborât-o în sarcinile creative (−0.86) și etice (−0.72) și au costat siguranța psihologică doar în sarcina creativă (−0.67). Performanța individuală s-a mișcat o singură dată: doi oameni cu un agent contrariant au depășit grupurile complet umane la sarcina analitică (b = 0.85).
+
 **Proiectarea rolurilor este o pârghie asupra calității, nu a volumului, construcției colective de cunoaștere.** [[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]] au atribuit roluri rotative de moderator, analist și argumentator la 58 [[higher-ed|studenți la masterat]] și partenerului lor IA, în 16 grupuri, și au constatat că structura a ridicat *conținutul* hărților mintale de grup cu aproape o bandă SOLO întreagă (M = 3.65 la 4.59, z = 3.771, p < 0.001), în timp ce numărul de noduri și ramuri a rămas constant — organizare, nu acoperire — cu prețul unei creșteri moderate a [[cognitive-offloading|încărcării cognitive]] colaborative (p = 0.023). [[network-analysis|Analiza secvențială lag]] a adăugat o autotranziție de evaluare și o cale conflict–apărare pe care instrumentul singur nu le produsese, poziționând [[human-ai-collaboration|colaborarea om–IA]] ca problemă de proiectare, nu de instrument.
 
 **GenAI ca agent și ca spațiu în grupurile mici — modul contează.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] observă că *felul* în care o echipă accesează GenAI modelează colaborarea: cu o singură interfață partajată în munca sincronă, echipele co-construiesc „prompturi colective”, parcurg un ciclu suprafață–evaluare–încorporare și tratează conversația ca memorie partajată; în munca asincronă, promptarea privată și „de-etichetarea” rezultatelor fragmentează [[explainable-ai|transparența]] și ridică costul menținerii unui model cognitiv partajat. Lentila lor de muncă cooperativă sprijinită de GenAI (GenAI-Supported Cooperative Work, GSCW) încadrează GenAI ca agent configurabil (de la asistent individual la membru de echipă) și ca spațiu colaborativ interactiv — legând configurația accesului direct de calitatea implicării interactive relevante pentru [[icap-framework|ICAP]].
@@ -101,6 +103,8 @@ Rafinat prin moderare socială iterativă de către trei cercetători instruiți
 - **Redistribuirea favorizează evaluarea și contestarea.** Într-un crossover contrabalansat cu 71 de studenți, facilitarea prin GenAI a crescut probabilitatea utilizării dovezilor, a evaluării, a contestării și a reparării, scăzând întrebarea, explicarea, propunerea și decizia ([[zhang-collaborative-knowledge-construction-genai-2026|Zhang et al., 2026]]).
 - **Inițierea reglării întrece adaptarea strategică.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] au folosit un agent metacognitiv simulat pentru a stimula 14 grupuri de profesori în formare în timpul unei investigații de 60 de minute despre energie; pe 58 de prompturi, grupurile au inițiat reglarea în 55% din cazuri, dar s-au adaptat strategic doar în 16%, iar prompturile despre lipsa unei perspective comune au fost cele mai puțin acceptate, stârnind defensivitate deschisă.
 - **Interactiv nu înseamnă automat mai profund.** Într-un cvasi-experiment de opt săptămâni cu 87 de studenți de licență, perechile care lucrau cu un sistem multi-agent GenAI au produs cele mai bune proiecte de design (M = 89.64, față de 86.45 pentru munca individuală pe același sistem). Câștigurile de conștiință a gândirii critice au mers invers: cele mai mari la munca individuală (M = 0.41), aproape nule la colaborarea între colegi (M = 0.06) și ușor negative în condiția cu IA în pereche (M = -0.04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai și Zhai (2026)]]). Configurația a schimbat ce tip de gândire a fost activat, nu cât de multă.
+
+- **A accepta un îndemn proactiv nu este același lucru cu a-l prelua.** [[zhang-uptake-ai-trigger-feedback-collaborative-learning-2026|Zhang, Yin și Zhao (2026)]] numesc interacțiunea lipsă *preluare de grup*: membrii interpretează un declanșator IA, îi negociază relevanța și credibilitatea, apoi ajung la o poziție colectivă despre cum să răspundă. Două grupuri pot accepta aceeași recomandare, unul după ce a verificat-o față de propriile date și altul pe baza unui acord imediat, și doar primul a reglat ceva. Cadrul separă respingerea argumentată, care este reglare, de acceptarea neexaminată, care nu este, așa că un studiu care înregistrează doar comportamentul rezultat nu le poate distinge.
 
 ## Îndrumare practică
 

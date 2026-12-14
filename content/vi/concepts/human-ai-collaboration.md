@@ -1,14 +1,14 @@
 ---
 title: "Hợp tác người–AI"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-12-10T23:51:42-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -109,6 +109,8 @@ Bằng chứng cho thấy hợp tác người–AI là một cách sắp xếp h
 - **Hợp tác ở thời điểm thiết kế, không chỉ ở thời điểm học:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan & Kang (2026)]] theo dõi một giáo viên khoa học trung học đồng thiết kế vai trò của một tác tử bên trong một mô phỏng chuyển động hành tinh cộng tác. Phán đoán của giáo viên về việc khi nào tác tử nên im lặng đã trở thành một động tác thiết kế, đó chính là sự hợp tác mà cách định khung thay thế bỏ sót. Bằng chứng là một hội thảo hai giờ với bảy giáo viên, không phải một thử nghiệm trong lớp học.
 
 **Đảo ngược vai trò có thể mang sang các bối cảnh nhập thân.** Một nghiên cứu người dùng với 21 người trẻ trưởng thành, trong đó 10 người có khuyết tật trí tuệ và phát triển, phát hiện những người tham gia đa dạng thần kinh đưa ra nhiều phản hồi sửa lỗi hơn và nhiều hướng dẫn về môi trường hơn cho một robot chạy bằng LLM so với những người tham gia thần kinh điển hình, coi nó như một đối tác có thể học thay vì một công cụ để ra lệnh ([[jin-neurodivergent-teachers-llm-robot-2026|Jin và cộng sự, 2026]]). Phát hiện này đến từ một ngôi nhà mô phỏng, nhưng nó mở rộng mô thức tác tử có thể dạy được ra ngoài trò chuyện trên màn hình.
+
+**Đồng học đặt bác sĩ lâm sàng thành một bên thứ ba trong trao đổi, không phải một người chuyển tiếp.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li và Ma (2026)]] cho sinh viên cam kết một chẩn đoán phân biệt trước khi truy vấn mô hình, rồi so sánh câu trả lời của nó với một bác sĩ lâm sàng có thể nói vì sao nó sai. Thứ tự đó mang theo tuyên bố thiết kế: con người quyết định trước, nên mô hình mở rộng một không gian tìm kiếm thay vì đóng nó lại. Các nhà giáo dục báo cáo rằng việc kiểm toán lỗi của mô hình trước mặt sinh viên khôi phục vị thế của họ, điều định khung lại sự kháng cự của giảng viên như một vấn đề vai trò chứ không phải một lỗ hổng đào tạo.
 
 ## Các kết nối
 

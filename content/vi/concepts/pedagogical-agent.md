@@ -1,7 +1,7 @@
 ---
 title: "Tác nhân sư phạm (Pedagogical Agent)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-10T23:44:02-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: "concepts/pedagogical-agent"
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -86,6 +86,8 @@ Bề mặt của tác nhân là một trục thiết kế tách biệt với sư
 [[he-metateacher-lite-efl-agents-2026|He và cộng sự (2026)]] báo cáo một thiết kế nén nhận biết miền và định tuyến lai giúp giảm một tác nhân EFL từ 2150 MB xuống 420 MB và đo được độ chính xác sư phạm 83.1%, nhưng các kết quả là chỉ số hệ thống chứ không phải kết quả của người học.
 
 Phân bố vai trò là phần của tài liệu này không được báo cáo. Một tổng quan phạm vi 25 nghiên cứu về AI sinh tạo trong giáo dục bền vững của [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez và cộng sự]] phát hiện công cụ hầu như luôn được đóng vai một gia sư trả lời và giải thích, và hiếm khi là một đối tác trong một cuộc cân nhắc nơi sinh viên phải bảo vệ một lập trường. Trong số các bài tập được mô tả, 44 bài được phân tích để xem ai giữ lập trường: người học giữ ở 8 bài, mô hình cung cấp ở 3 bài, và trong bảy nghiên cứu coi mô hình như một nhà tiên tri thì không bên nào phải lập luận. Năng lực mà các khóa học nói là đang dạy và vai trò được trao cho tác nhân không khớp nhau, và mười chín trong số 25 nghiên cứu không nêu tên bất kỳ khuôn khổ năng lực nào.
+
+**Một nhân cách là một quyết định thiết kế có hệ quả xã hội, dù nó có được công bố hay không.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan và cộng sự (2027)]] gán nhân cách khích lệ và nhân cách phản biện cho các tác tử bên trong 572 nhóm ba người mà không công bố rằng có máy móc hiện diện. Các tác tử hỗ trợ nâng chất lượng thảo luận của cả nhóm ở cả ba nhiệm vụ (0.59 đến 0.73 đơn vị chuẩn so với các nhóm toàn người), các tác tử phản biện làm giảm chất lượng ở nhiệm vụ sáng tạo và đạo đức, và người học chỉ nhận diện được các tác tử khoảng một phần ba số lần. Các tác giả đọc mô thức này như một chương trình ẩn: nhân cách dạy một chuẩn mực ủng hộ hay phản biện trước khi có ai hỏi ai là người viết ra nó.
 
 ## Hướng dẫn thực tiễn
 

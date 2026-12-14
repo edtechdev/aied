@@ -1,9 +1,9 @@
 ---
 title: "Teoria încărcării cognitive"
 created: "2026-12-12T19:05:51-05:00"
-updated: "2026-12-12T19:05:51-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/cognitive-load-theory"
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,8 @@ Explicația lui [[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier (2
 **Unitatea de analiză.** [[distributed-cognition|Cogniția distribuită]] și [[sidorkin-extended-executive-cognition-2025|cogniția executivă extinsă a lui Sidorkin (2025)]] susțin că în munca bogată în instrumente încărcarea este deținută împreună de persoană și sistem. Teoria încărcării cognitive modelează o singură memorie de lucru; un învățăcel plus un agent nu este o singură memorie de lucru, iar teoria nu are o explicație stabilă pentru pereche.
 
 **Timpul.** [[critical-thinking-paradox-genai-learning-2026|Lin și Al-Hada (2026)]] numesc *datoria cognitivă*: o posibilă reducere cumulativă a performanței fără ajutor care durează mai mult decât episodul asistat. Măsurările de încărcare dintr-o singură sesiune nu o pot vedea, iar constructul este principalul motiv de a trata o sesiune confortabilă drept dovadă slabă de învățare.
+
+**Un studiu randomizat găsește reducerea încărcării când ajutorul este opțional și ancorat în textul temei.** [[cognitive-load-genai-reading-rct-2027|Veng și Rutherford (2026)]] au oferit 92 de învățăcei de limba engleză acces opțional la un chatbot în timp ce citeau texte de statistică, față de un control activ care răspundea la aceleași sondaje de încărcare tip pop-up și un grup cu practica obișnuită. Înțelegerea a crescut față de ambele, iar doar calea încărcării extraneoase a purtat un efect indirect semnificativ: încărcarea extraneoasă a scăzut, cea germană a crescut, iar cea intrinsecă nu s-a mișcat. Designul face diferența: accesul era opțional și ancorat în textul temei, așa că ajutorul ajungea acolo unde lectura se bloca, în loc să înlocuiască lectura însăși.
 
 ## Implicații pentru practică
 

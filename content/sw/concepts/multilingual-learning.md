@@ -1,6 +1,6 @@
 ---
 connected_resources: [mglearn]
-updated: "2026-11-29T14:05:13-05:00"
+updated: "2026-12-14T00:10:00-05:00"
 title: Kujifunza kwa Lugha Nyingi
 created: "2026-10-13T04:41:00-04:00"
 type: concept
@@ -9,7 +9,7 @@ ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, g
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ Ubadilishaji wa lugha (translanguaging) ni fursa ambayo [[conversational-ai|chat
 Gharama ya lugha ya kuanza kutumia zana ni ya kupimika: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] waligundua wanafunzi wa Kiingereza walitumia muda mrefu zaidi kwenye mafunzo ya kujenga wakala yenye msaada kuliko wasemaji wa asili, huku kazi ya ubuni huru kuonyesha hakuna tofauti.
 
 Kiingereza kinatawala hata pale ambapo lugha nne zinatumika kila siku. Miongoni mwa wanafunzi 42 nchini Curaçao na Aruba, thuluthi mbili walitaja Kiingereza kama lugha yao pendwa ya AI, na ni vipindi vya GPT pekee vilivyoelekea Papiamentu wakati mazungumzo yalipoelekea mahali pa kitu ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
+
+**Lugha zisizosaidiwa ni ukuta wa kimuundo, si tatizo la ilani.** Katika mahojiano na walimu 30 wa K-12 kote Afrika Kusini, Taiwan na Marekani, wanane hawakuweza kupata matokeo yanayoweza kutumika ya Sepedi, Sesotho au Afrikaans, na mwalimu mmoja wa Taiwan hakupata hata mojawapo ya lugha mbili za ndani ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao na wenzake (2026)]]). Waandishi wanaita pengo kati ya repertoire ya kitamaduni ya chaguo-msingi ya mfano na mahitaji ya darasa **umbali wa kitamaduni** na kuupima kwa juhudi ambazo mwalimu hutumia na iwapo juhudi hizo hutoa matokeo yanayoweza kutumika. Hariri ndogo zinaonyesha umbali mdogo, kuuliza upya kwa kuendelea kunaonyesha umbali wa kati, na lugha zinazokosekana, maarifa yasiyowekwa kidijitali na vichujio vya maudhui vinaonyesha umbali mkubwa, ambao hakuna juhudi ya mwalimu inaufunga. Umbali unashikamana na kazi badala ya zana au utamaduni, hivyo mwalimu huyo huyo alikaa katika ngazi kadhaa.
 
 ## Upendeleo wa tathmini
 

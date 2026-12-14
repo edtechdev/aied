@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: "Giàn giáo (Scaffolding)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-10T22:57:49-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -11,7 +11,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: "concepts/scaffolding"
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -123,6 +123,10 @@ Giàn giáo GenAI theo bậc trong một lĩnh vực lâm sàng hiện có kết
 **Thứ tự giao là một biến số thiết kế, không phải chi tiết.** Hai hệ thống AI được điều phối cung cấp các giàn giáo khái niệm, thủ tục, chiến lược và siêu nhận thức giống hệt nhau cho 192 sinh viên; khác biệt duy nhất là siêu nhận thức đến trước hay sau, và chỉ nhánh siêu-nhận-thức-trước tạo ra lợi ích so với một tác tử chung ([[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek và cộng sự, 2027]]). Cường độ giàn giáo được giữ nguyên, nên hiệu ứng thuộc về trình tự: người học lập kế hoạch cách tiếp cận trước khi nhận nội dung xử lý nội dung đó khác với người nhận rồi mới phản tư. Trình tự thuộc cùng từ vựng thiết kế với việc giảm dần và tính tùy nghi.
 
 Một chẩn đoán hội thoại có thể làm hình thức theo quy tắc trở nên hữu hình: ETQ-AI trả lời phản đối của giáo viên bằng cách nêu bằng chứng phân tích tổng hợp mà mục hỏi dựa vào, đó là khác biệt giữa một giàn giáo biện hộ được và một khẳng định tự tin ([[etq-ai-conversational-teacher-training-2026|Miranda và Calvani, 2026]]).
+
+**Có giàn giáo không phải là giàn giáo được phân bố đúng.** Wang, Walsh và Palmer chấm 13 chatbot qua 936 lượt đánh giá trong tiếng Đức sơ cấp và thấy sự hỗ trợ lệch theo kỹ năng và theo giai đoạn chứ không phải thiếu ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh và Palmer (2026)]]). Gần như mọi công cụ đạt mức trần cho giàn giáo viết và phần lớn đạt mức trần cho đọc, trong khi hỗ trợ nói đến dồn lên phía trước dưới dạng câu ví dụ trước nhiệm vụ và hỗ trợ nghe vẫn chung chung. Hỗ trợ ngữ âm gần như vắng mặt trong 39 lượt đánh giá kỹ năng nói. Với một giảng viên, câu hỏi chẩn đoán vì thế chuyển từ việc một công cụ có làm giàn giáo hay không sang việc nó bỏ trống giai đoạn nào của kỹ năng nào, và câu trả lời không mang sang được các kỹ năng khác.
+
+**Giàn giáo có thể mới là thứ đang làm việc, còn chatbot chỉ là khâu giao hàng.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer và các cộng sự (2027)]] đưa 592 sinh viên trong tám khóa qua một trong ba điều kiện trước một bài tập viết: ba mô-đun bất đồng bộ có giàn giáo về viết cho một đối tượng độc giả cụ thể có chatbot, chính các mô-đun đó nhưng không có chatbot, hoặc nhóm đối chứng. Cả hai nhóm can thiệp đều đạt điểm cao hơn nhóm đối chứng về nhận thức đối tượng độc giả, và hai nhóm không khác nhau. Thứ làm thay đổi kết cục là việc luyện tập có cấu trúc trên kỹ năng đó; các tính năng của chatbot không thêm gì đo được lên trên nó.
 
 ## Những hiểu lầm phổ biến
 

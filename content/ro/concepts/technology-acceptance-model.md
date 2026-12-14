@@ -1,9 +1,9 @@
 ---
 title: Modele de adoptare a tehnologiei
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/technology-acceptance-model"
-source_updated: "2026-12-13T08:07:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-literacy]
@@ -138,6 +138,10 @@ Afirmația lucrării despre moderarea experienței este mai slabă decât naraț
 **Capacitatea cursantului poate intra ca un singur construct în amonte de convingeri.** Majoritatea extensiilor din partea cursantului adaugă o variabilă separată lângă constructele TAM. Un sondaj cu 528 de studenți din trei universități indoneziene a testat în schimb dacă patru dimensiuni ale alfabetizării în IA se comportă ca o singură capacitate reflectivă de ordin superior înaintea tuturor celor trei evaluări ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande et al. (2026)]]). Conștientizarea, abilitățile de utilizare, înțelegerea critică și conștientizarea etică încarcă între .860 și .884 pe un singur construct într-un PLS-SEM în două etape disjuncte. Această capacitate comună a fost cel mai puternic asociată cu ușurința în utilizare percepută (β = .777, f² = 1.519), apoi cu utilitatea (.406, f² = .182) și atitudinea (.276, f² = .062).
 
 În lanțul TAM, atitudinea a purtat calea directă spre intenție (.510, f² = .333), în timp ce utilitatea a păstrat doar o cale directă mică (.110, p = .028, f² = .013). Autorii citesc asta ca studenți care judecă un instrument drept util și totuși nu plănuiesc o utilizare de rutină cât timp regulile de evaluare și confidențialitatea rămân deschise. Calea ușurinței este și punctul slab al studiului: raportul heterotrait-monotrait dintre alfabetizare și ușurință a fost .880, ambele constructe au venit dintr-un singur instrument de autoevaluare într-o singură sesiune, iar doar lucrările longitudinale sau bazate pe performanță pot separa capacitatea de varianța comună a metodei. Lucrarea este un preprint, iar coeficienții săi sunt asocieri transversale, nu efecte.
+
+**Veriga mijlocie a lanțului depinde de ce sunt rugați studenții să judece.** Studiul Mahande de mai sus a găsit atitudinea purtând intenția, în timp ce utilitatea era aproape inertă. Un sondaj la nivel instituțional într-o universitate americană inversează acest lucru: pe 189 de studenți predați de nouă fellows în IA, utilitatea a prezis atitudinea suficient de puternic încât calea directă de la ușurința de utilizare la atitudine să nu fie semnificativă ([[tang-acceptance-genai-institution-wide-2026|Tang et al. (2026)]]). Ambele eșantioane se aflau în cursuri în care instructorii integrase IA, așa că diferența nu este un contrast de populație. Este un contrast în obiectul judecății: o capacitate generală față de o integrare specifică într-un curs, iar a doua face din valoare, nu din comoditate, convingerea decisivă. Eșantionul Tang a evaluat și ușurința cel mai sus și cu cea mai mică varianță, ceea ce aplatizează orice cale de acceptare odată ce un instrument este familiar.
+
+**Un chatbot de curs poate ridica fiecare măsură a intenției și totuși să rămână nefolosit.** [[course-chatbot-sport-science-seldom-used-2026|Ng, Wagstaff și Naval (2026)]] au urmărit 85 de studenți la știința sportului timp de șase săptămâni; 41 au ales un chatbot specific cursului, iar 44 au continuat ca de obicei. Toți cei 41 l-au încercat, 46 la sută l-au folosit o singură dată, iar mediana a fost de două sesiuni. În grupul cu chatbot, încrederea, expectanța de succes, valoarea atingerii, influența socială și relaționarea au crescut toate, dar după ajustarea pentru pre-test doar valoarea atingerii a diferit între grupuri, iar acea diferență nu a supraviețuit corecției pentru 15 rezultate. Intenția de a folosi IA nu s-a schimbat. Lanțul modelului, de la convingere la intenție la utilizare, descrie ce spun studenții, nu ce fac ei.
 
 ## Idei greșite frecvente
 

@@ -2,9 +2,9 @@
 connected_resources: [mglearn]
 title: Învățarea multilingvă
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/multilingual-learning"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 technology: [llm]
@@ -58,6 +58,8 @@ Translanguaging este o posibilitate pe care [[conversational-ai|chatboturile]] g
 Costul lingvistic al familiarizării cu instrumentul este măsurabil: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] au constatat că vorbitorii de engleză ca limbă străină au petrecut semnificativ mai mult timp pe un tutorial structurat de construire a unui agent decât vorbitorii nativi, în timp ce sarcina deschisă de design nu a arătat nicio diferență.
 
 Engleza domină chiar și acolo unde patru limbi sunt în uz zilnic. Dintre cei 42 de studenți din Curaçao și Aruba, două treimi au numit engleza drept limba preferată pentru IA, iar doar sesiunile cu GPT au înclinat spre papiamentu pe măsură ce conversația devenea locală ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
+
+**Limbile nesprijinite sunt un zid structural, nu o problemă de promptare.** În interviuri cu 30 de profesori K-12 din Africa de Sud, Taiwan și Statele Unite, opt nu au putut obține rezultate utilizabile în Sepedi, Sesotho sau Afrikaans, iar o profesoară din Taiwan nu a putut obține niciuna dintre două limbi locale ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). Autorii numesc decalajul dintre repertoriul cultural implicit al unui model și cerințele unei săli de clasă **distanță culturală** și îl gradează după efortul pe care îl depune un profesor și după dacă acel efort produce un rezultat utilizabil. Editările minore marchează o distanță mică, re-promptarea susținută o distanță medie, iar limbile lipsă, cunoașterea nedigitalizată și filtrele de conținut o distanță mare, pe care niciun efort de profesor nu o închide. Distanța se atașează de o sarcină, nu de un instrument sau de o cultură, așa că același profesor s-a aflat la mai multe niveluri.
 
 ## Părtinirea în evaluare
 

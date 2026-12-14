@@ -1,9 +1,9 @@
 ---
 title: "Colaborarea om–IA"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:19:49-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 confidence: medium
@@ -109,6 +109,8 @@ Unitatea colaborării este descrisă și ca o triadă, nu ca o diadă. În acel 
 - **Colaborare în timpul proiectării, nu doar în timpul învățării:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan & Kang (2026)]] urmăresc un profesor de științe din secundar care co-proiectează rolul unui agent într-o simulare colaborativă a mișcării planetelor. Judecata profesorului despre când ar trebui agentul să tacă a devenit o mișcare de design, ceea ce este parteneriatul pe care încadrarea prin înlocuire îl omite. Dovezile provin dintr-un singur atelier de două ore cu șapte profesori, nu dintr-un trial în clasă.
 
 **Inversarea rolurilor poate continua în medii întruchipate.** Un studiu cu utilizatori pe 21 de tineri adulți, dintre care 10 cu dizabilități intelectuale și de dezvoltare, a constatat că participanții neurodivergenți au oferit unui robot alimentat de un LLM mai mult feedback corectiv și mai multă îndrumare privind mediul decât participanții neurotipici, tratându-l ca pe un partener care poate învăța, nu ca pe un instrument de comandat ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Constatarea provine dintr-o locuință simulată, dar extinde tiparul agentului predabil dincolo de chatul pe ecran.
+
+**Co-învățarea face din clinician o a treia parte în schimb, nu un releu.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li și Ma (2026)]] i-au pus pe studenți să se angajeze la un diagnostic diferențial înainte ca modelul să fie interogat, apoi să îi compare răspunsul cu cel al unui clinician care putea spune de ce era greșit. Ordinea poartă pretenția de design: omul decide primul, așa că modelul lărgește un spațiu de căutare în loc să îl închidă. Educatorii au raportat că auditarea erorilor modelului în fața studenților le-a restaurat poziția, ceea ce reîncadrează rezistența corpului didactic ca problemă de rol, nu ca lacună de formare.
 
 ## Conexiuni
 

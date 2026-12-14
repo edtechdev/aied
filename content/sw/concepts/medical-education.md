@@ -10,7 +10,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [problem-based-learning, higher-ed, simulation, adaptive-learning, personalized-learning, game-based-learning, experiential-learning, situated-learning, distributed-cognition, teacher-role, assessment, feedback, ai-education, discipline-specific-aied, nursing-education, virtual-and-augmented-reality]
 connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-digital-pathology-residents-2026, giancotti-data-provenance-health-ai-curricula-2026, virtual-standardized-patients-osce-evaluation-2026, genai-medical-education-transformation-review-2026, ai-standardized-patient-scaffolding-medical-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, sun-llm-nursing-education-professional-identity-2026, ai-teammate-task-distribution-medical-training-2026, genai-simulate-patient-history-pbl-2026, fowlin-operationalizing-learning-principles-ai, residencyrl-clinical-rl-training-2026, medgame-llm-medical-education-gamification, hdr-brachytherapy-agentic-ai-simulation-2026, alrazeeni-transforming-nursing-education-ai-2026, jiang-ai-powered-simulation-nursing-education-2026, wang-safety-gap-productive-struggle-2026, gen-mentor-dental-radiography-2026, genai-scenario-based-healthcare-education-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, sophie-clinical-communication-ai-assessment-2026, sriram-ethical-ai-medical-education-bibliometric-2026, llm-grading-assistants-public-health-2026, xiang-ai-nursing-education-kas-framework-2026, agency-gap-ai-writing, federated-learning-at-risk-student-prediction-2026, rony-nursing-educators-ai-tpack-2025, bursic-ai-residency-education-curriculum-2026, alshahrani-health-sciences-ai-use-2026, ago-prompt-literacy-allied-health-2026, ai-multifactorial-virology-lab-teaching-2026, ma-ai-medical-education-lmic-2026, koirala-llm-creativity-knowledge-scoping-2026, almutairi-medical-students-ai-use-kuwait-2026, li-faculty-student-co-learning-ume-gme-2026, wan-ai-radiology-education-meta-analysis-2026]
-updated: "2026-12-12T18:30:07-05:00"
+updated: "2026-12-13T23:32:00-05:00"
 ---
 
 *Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa.*
@@ -100,6 +100,11 @@ HPE ni uwanja wenye hatari kubwa, unaotegemea uwezo ambapo faida za AI (mazoezi 
 Ushahidi wa Afrika Kusini mwa Jangwa la Sahara hufanya pengo hilo liwe halisi chini ya vikwazo vya nyenzo. Kwa kuchunguza wanafunzi 417 wa [[undergraduate-education|shahada ya kwanza]] katika programu sita za afya za msaidizi katika chuo kikuu kimoja cha umma cha Ghana, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] waligundua 76.3% (n = 318) hawakuwa wamepata mafunzo yoyote ya awali ya matumizi ya AI yenye uwajibikaji, na wanafunzi walitaja usajili wa malipo na muunganisho wa intaneti miongoni mwa vikwazo vya matumizi yao. Walichoomba kilikuwa mtaala badala ya marufuku: ujuzi wa AI na kujenga uwezo vilipata misimbo 185, zaidi ya robo tatu ya mikakati ya msaada iliyopendekezwa.
 
 Uchunguzi wa kitaasisi mmoja kwa wanafunzi 475 wa dawa wa Kuwait uligundua matumizi ya kitaaluma ya AI karibu yote (wanafunzi 418, 88%), yakizingatia maandalizi ya mitihani badala ya ufikiri wa kliniki ([[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]). Watumiaji wengi walitegemea AI kila wiki au kila siku, na theluthi moja waliripoti kutojua kanuni za taasisi. Faida inayojitathmini katika sampuli ya urahisi haiwezi kutenganisha msaada wa kusoma na kujifunza.
+
+**Mfano wa kujifunza pamoja unamweka mtaalam wa kufundisha ndani ya mazungumzo ya AI.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li na Ma (2026)]] walilinganisha wanafunzi 124 katika mzunguko wa magonjwa ya kuambukiza, 62 kwa kila kikundi, ambapo uingiliaji ulibadilisha vikao vya msingi wa matatizo na vikao ambavyo wanafunzi walijitolea dhana zao kabla ya kuuliza mfano unaosaidiwa na urejeshaji wa taarifa, kisha wakakagua matokeo yake pamoja na kitivo. Kikundi cha kujifunza pamoja kilipata 86.45 dhidi ya 75.23 kwenye OSCE ya vituo vinne iliyopimwa bila kujua kikundi, na kikafikia uaminifu huru wa kufikiri kwa homa ya asili isiyojulikana katika siku 11.4 dhidi ya 16.8. Waelimishaji katika mahojiano walieleza woga mdogo wa kidijitali; udhaifu wa ubuni ni kwamba vikundi vilikuwa vya mfululizo na vipengele vitatu havikuwahi kutenganishwa.
+
+**Katika radiolojia ushahidi uliochanganywa ni chanya na uhakika ni mdogo.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] walichanganya majaribio 23 ya nasibu yenye wanafunzi 1,233 na kugundua mafunzo yanayosaidiwa na AI mbele ya mafunzo yasiyo ya AI katika utendaji wa mtihani wa muda mfupi (g = 0.96, 95% CI 0.75–1.16; I² = 57.7%), huku majaribio 16 kati ya 23 yakiwa na hatari kubwa ya upendeleo, ushahidi wa athari za masudio madogo (Egger P = 0.03), na uhakika wa GRADE ukiwa mdogo. Matokeo yaliyochanganywa yalikuwa hasa mtihani wa maarifa ya maandishi, si ufasiri wa picha bila zana.
+
 ## Athari kwa waelimishaji wa vitengo vya afya
 
 - **Tumia AI kufanya kazi kanuni za kujifunza, sio kuchukua nafasi ya mwalimu.** [[fowlin-operationalizing-learning-principles-ai|Fowlin et al.]] wanadai AI inapaswa kufanya kazi kujifunza kwa uzoefu, hali, na fikra zilizogawanywa wakati mwalimu akibaki kuwa kati ya mahusiano na matokeo.

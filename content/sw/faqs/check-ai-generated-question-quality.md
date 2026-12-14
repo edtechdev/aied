@@ -1,7 +1,7 @@
 ---
 title: "Ninawezaje Kukagua Kama Maswali ya Jaribio Fupi na ya Mtihani Yaliyozalishwa na AI ni Bora Kwa Kweli?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:26:08-05:00"
+updated: "2026-12-14T00:16:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
@@ -65,6 +65,8 @@ Angalia chaguo na kanuni za upaaji wa alama pamoja. Je, vichocheo vya udanganyif
 Hatimaye, uliza kipengele kinamwacha nje nani. Mzigo wa kusoma, muktadha wa kitamaduni, michoro na mpangilio vinaweza kuweka mahitaji yasiyohusiana na matokeo. Kwa mwanafunzi wa lugha nyingi au mwenye ulemavu, kipengele kinachothawabisha kusoma kwa haraka kinapima kitu usichokikusudia, na [[differential-effects-across-learner-groups|utendaji wa vikundi vidogo]] ndipo hilo linapoonekana.
 
 Mfano wa pili unaweza kukusaidia kuona matatizo, na makubaliano kati ya mifano miwili si uhakiki huru wa usahihi. Wanashiriki data ya mafunzo na mielekeo ya kushindwa. Tatua kipengele, kisha mruhusu mtu mwenye sifa aangalie vile vitakavyohesabiwa.
+
+Vipimo sita vinavyohukumiwa kipengele kwa kipengele bado vinakosa kile seti inachofanya kwa ujumla. Hesabu aina za kazi katika kundi lote — kile kujibu kila kipengele kinamwomba mwanafunzi afanye — na linganisha mchanganyiko huo na kitengo kilichoandikwa na binadamu kwenye lengo lile lile. Dhidi ya matatizo 1,477 ya mtaala, mifano sita ilizalisha seti ambapo vipengele vya kukokotoa vilikuwa takriban 81% ya jumla pale seti ya binadamu ilikuwa 49%, kukokotoa na kujenga pamoja vilijumuisha takriban 96%, na kuchanganua na kuunganisha kila kimoja kilishuka chini ya 1% ([[tan-llm-homogenization-teaching-2026|Tan na wenzake, 2026]]). Kuomba utofauti kwa mfano hakurekebishi mchanganyiko: mbinu mbili za ilani za utofauti zilipunguza kukokotoa hadi 64%, bado juu sana ya kiwango cha binadamu, na ziliacha aina adimu pale zilipokuwa. Benki ya maswali iliyozalishwa inaweza kuwa sahihi, yenye funguo nzuri na iliyopatana vizuri, na bado ikawa imeondoa kimya kimya kazi nyingi za ufasiri kutoka kitengo.
 
 ## Usiruhusu lebo ya ugumu kuamua
 

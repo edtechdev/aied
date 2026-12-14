@@ -11,8 +11,8 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-08T03:20:00-05:00"
-updated: "2026-12-12T17:22:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
+updated: "2026-12-14T00:36:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ En ciddi risk, çevrim içi öğrenenlerin anlayışı oluşturan bilişsel işi
 - **Eşitlik ve dijital uçurum.** Güvenilir cihazlara, bağlantıya ve yüksek kaliteli YZ’ye erişim değişkendir; YZ ile çevrim içi öğrenme, [[equity-in-ai-education|eşitlik]] boşluklarını daraltmak yerine genişletebilir ([[digital-divide|dijital uçurum]]).
 - **Veri gizliliği ve güven.** Çevrim içi platformlar zengin öğrenci verisi toplar; YZ sistemleri şeffaflık ve gizlilik kaygıları yükseltir ([[privacy|gizlilik]]), özellikle iş ile çalışmayı dengeleyen yetişkinler için.
 - **Örgütsel hazır bulunuşluk.** KhanMigo’nun yok olması — öğrencilerin sohbet robotuyla gerçekten etkileşime girmemesi, kazanımlara ilişkin sınırlı kanıt — teknik yeteneğin [[governance|YZ yönetişimi]] ve örgütsel hazır bulunuşlukla eşleştirilmesi gerektiğini konusunda uyarır.
+
+**Uzaktan eğitim tavsiyesinin dayandığı etkileşim kuramları, her mesajı bir insanın yazdığını varsayar.** Moore'un öğrenen–içerik, öğrenen–öğretim elemanı ve öğrenen–öğrenen türleri ile bunlar üzerine kurulu işlemsel uzaklık ölçüsü, bir insanın başlattığı ve yazdığı alışverişler için tanımlanmıştır. Etken sistemler her iki varsayımı da kırar: bir ajan soruyu paylaşabilir, sonraki okumayı seçebilir ve öğrenenin aldığı yanıtı taslaklayabilir ([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray ve Bozkurt (2027)]]). Yazarlar Moore'un üç türünü korur ve arayüzü, alışverişleri düzenleyen ve bir kısmını yazabilen katman olarak bunların altına yerleştirir. Geliştirdikleri **girişim odağı** yapısı, bir alışverişin olması gerektiğine kimin karar verdiğini mesajı kimin yazdığından ayırır, çünkü ilki [[agency|öğrenen özerkliği]]ni, ikincisi diyaloğu ilgilendirir. Moore diyaloğu kişiler arası olarak tanımladığı için, iyi hitap edilmiş bir ajan mesajı diyalog olmadan yanıt verebilirlik sağlar ve yanıt verebilirlik anketleri bunu diyalog olarak okuyabilir.
 
 ### Öğrenci olmadan üretilebilen bir teslimde değerlendirme geçerliliği
 

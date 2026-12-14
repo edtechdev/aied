@@ -8,9 +8,9 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
-updated: "2026-12-10T23:51:13-05:00"
+updated: "2026-12-13T23:46:00-05:00"
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
@@ -108,12 +108,17 @@ Swali la kipimo cha muda sasa lina usanifu rasmi. [[cognitive-washout-ai-skill-d
 
 Pengo hilo halikomei kwenye tafiti zilizo juu. Mapitio ya tafiti 41 za ESL/EFL za uandishi wa kitaaluma unaosaidiwa na GenAI yalipata moja, ya Tekir, iliyotumia upimaji wa baadaye wa kuchelewa kuhakiki kama faida za tafakari zilidumu, na hakuna inayoonyesha faida zikibaki baada ya zana kuondolewa. Hakuna utafiti mwingine uliojumuishwa unaorudi kwa waandishi hao hao mara modeli inapotoweka, hivyo katika nyanja hii kipindi cha baada ya kuondolewa hakipimwi kwa hafifu bali hakipimwi kabisa ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo and Ithindi, 2026]]).
 
+**Kuondoa zana hubadilisha masharti badala ya kazi, hivyo upimaji upya wa kazi ile ile hupima uhuru na si uhamishaji.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] anapendekeza kupima kujifunza kunakopitia AI kwa uwezo wa mabaki: utendaji huru baada ya AI kuondolewa, ukilinganishwa na msingi na kuripotiwa katika mojawapo ya ngazi nne. Ni mbili za nje pekee, uhamishaji wa karibu na wa mbali, zilizo uhamishaji kwa maana kali, wakati mbili za kwanza hupima kuondolewa na kuchelewa. Uhasibu huo huo hubadilisha utegemezi kuwa kitu kinachopimika, kwa kuwa wanafunzi wawili wanaweza kuonyesha kushuka kule kule kutoka hali ya msaada hadi huru wakati mmoja alipata zaidi kwenye kipimo kisicho na msaada. Ni karatasi ya kinadharia isiyo na data, na mchango wake ni uwekaji hesabu badala ya ushahidi kwamba mpango wowote huzalisha uwezo wa mabaki.
+
 Uhamishaji kati ya lugha ndio aina nyembamba zaidi katika rekodi. Katika utafiti wa wiki kumi na tano wa [[english-education|EAP]] nchini Saudi Arabia, dai kwamba mikakati ya hoja ilihamia kwa Kiarabu lilitegemea sehemu 18 za kujiripoti kati ya tafakari 330 zilizowekwa msimbo, na hakuna kazi ya hoja iliyoendeshwa katika lugha ya kwanza kuihakiki; kumbukumbu zile zile zilizotoa ushahidi pia zilitoa maelekezo ya kutafakari. Uhamishaji unaojiripoti ni kauli kuhusu kile wanafunzi wanaamini walifanya, na hauwezi kutenganisha uhamishaji wa jumla na mwanafunzi anayejifunza kile tafakari inapaswa kuwa ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+**Msaada unaopandisha alama unaweza usistahimili kuondolewa kwake wenyewe.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] walichanganya majaribio 23 ya nasibu ya mafunzo ya radiolojia yanayosaidiwa na AI na kugundua faida kubwa kwenye utendaji wa mtihani wa muda mfupi (g = 0.96, 95% CI 0.75–1.16), lakini ni majaribio manne pekee yenye wanafunzi 252 yaliyotathmini ufasiri bila zana, na yale yalikuwa na tofauti kubwa mno kuweza kuchanganywa (I² = 89.5%; kipindi cha utabiri −0.60 hadi 3.07). Waandishi wanataja kudumu na uhamishaji bila msaada kama tokeo ambalo uwanja haujapima.
 
 ### Mahusiano na dhana zinazohusiana
 
 Uhamishaji wa kujifunza unaungana na [[metacognition|metaji]] (kujifuatilia mwenyewe ufahamu), Nadharia ya Mzigo wa Kiakili (mzigo wa faida dhidi ya wa nje), [[desirable-difficulties|changamoto zinazotamanika]] (mapambano yenye tija), [[scaffolding|ngazi za msaada]] (kupunguza msaada polepole), [[cognitive-offloading|Kutegemea Kupita Kiasi]] (utegemezi wa zana), na [[sociocultural-learning|kujifunza kwa mtazamo wa kitamaduni]] (AI ya matumizi ya jumla hufanya kazi nje ya ZPD kwa kukamilisha kazi kwa wanafunzi). Ni daraja kati ya utendaji unaosaidiwa na kujifunza halisi — tofauti kati ya [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] na swali kuu kwa ufanisi wa [[intelligent-tutoring|Mafunzo ya AI]].
 
+**Jaribio la pili bila AI linatoka kwenye utafiti wa darasani, si mapitio.** [[error-based-instruction-challenge-ai-stem-2026|Agastine na Badhri Narayanaa (2026)]] walipima uhamishaji uliocheleweshwa bila AI katika madarasa 12 ya fizikia yaliyogawiwa mapema: wanafunzi 459 kati ya 480 walikamilisha mtihani usio na AI, na hali ya kukosoa makosa ilibakiza faida ya kiwango cha darasa iliyodumu hata darasa moja likiondolewa. Ubuni haukuwa wa nasibu, hivyo kadirio linategemea marekebisho ya msingi na uundaji wa kiwango cha darasa, lakini ni mojawapo ya majaribio machache ya kuhakiki iwapo kazi ya kukosoa makosa inasafiri zaidi ya zana.
 ## Dhana Potofu za Kawaida
 
 **"Mapato katika kazi zinazosaidiwa na AI yanaonyesha kujifunza kunakohamishika."** Muundo kinyume ndio mkusanyiko unaoupata: **masudio yote matano** katika muhtasari ulioripotiwa hapa yanaonyesha **uhamishaji hasi au sufuri** pale AI ya matumizi ya jumla ndiyo uingiliaji, wanafunzi wa hisabati wa shule ya upili wenye alama za juu za mazoezi wakipata **takriban 17% chini** katika mitihani ya mwisho iliyofungwa, na utafiti wa uandishi wa insha ambapo **83% walishindwa kukumbuka nukuu zao wenyewe**. Utendaji wa papo hapo unaosaidiwa ni kipimo kisichohamishika zaidi kilichopo.

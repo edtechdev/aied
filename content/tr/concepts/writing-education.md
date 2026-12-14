@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: Yazma
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-12-12T17:15:29-05:00"
+updated: "2026-12-13T23:26:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -12,7 +12,7 @@ level: [higher ed]
 connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]
 confidence: high
 translation_of: concepts/writing-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -144,6 +144,7 @@ Yazmanın tek bir doğru cevabı olmadığı için, YZ yazma araçları cevabı 
 - **Yazma aşamalarını farklı ele alın.** Planlamada YZ katılımı, algılanan mülkiyeti taslak çıkarmaya kıyasla daha az azaltır ve YZ üretilmiş taslak çıkarma en büyük mülkiyet düşüşünü üretir. Böylece bir koç, planlamada soru sorabilir ve taslakları eleştirebilirken, taslak çıkarma aşamasında öğrenenin önce düz metni üretmesini şart koşabilir.
 - **Geri bildirimi önceliklendirilmiş ve yansıtıcı yapın.** Her tur korunacak bir güçlü yön, yüksek etkili bir sorun, yazarın yargısını gerektiren bir soru ve somut bir revizyon hedefi sunabilir — ve koç, öğrenenlerden bir öneriyle hemfikir olup olmadıklarını değerlendirmelerini istemelidir; itaattan çok değerlendirici yargı geliştirmelidir.
 - **Yazarlık sesini koruyun ve tek tipleşmeye karşı durun.** Koç, hataları, açıklık sorunlarını, retorik tercihleri ve üslup tercihlerini ayırt etmelidir — ve son ikisini otomatik olarak "düzeltmemelidir"; özellikle çok dilli yazarlar ve standart dışı retorik üsluplar için.
+- **Geri bildirimin yalnızca nasıl okunduğuna değil, ne istediğine bakın.** Üretilen yorumlar öğretmen yorumlarına kıyasla yalnızca ifade biçiminde değil, talep ettikleri revizyon türünde de daha tek düzedir. 61 deneyimli ELA öğretmeninden gelen 3.021 yorumla karşılaştırıldığında, altı model yorumların %73'ünde mekanik düzeltme istedi (insan yorumlarında %48) ve %56'sında doğrudan düzeltme kullandı (insanlarda %25). Fikirleri yorumlama, değerlendirme veya birbirine bağlama talepleri insan geri bildiriminde seyrekti, üretilmiş geri bildirimde daha da seyrekti. Çeşitlilik istek metinleri ve son eğitim, bu karışımı değiştirmeden sözcük dağarcığını ve uzunluğu değiştirdi ([[tan-llm-homogenization-teaching-2026|Tan ve ark., 2026]]). Dolayısıyla yorumlamayı bir modele dışsallaştıran bir yazma kursu, daha dar bir revizyon müfredatı seçmiş olur; çözüm, ödevin gerektirdiği revizyon türlerini belirtmek ve çıktının dağılımını bunlara karşı denetlemektir.
 - **Taslağın yarattığı düzenleme aşamasına bütçe ayırın.** 28 öğrencilik bir birinci yıl kompozisyonu projesinde ikinci öğrenci grubunun temel keşfi, model metnin sesi soyup attığıydı — bir öğrenci bunu "tatsız bir blok ya da metin listesi" olarak adlandırdı. Birkaçı YZ kullanımının ödevin alacağı süreyi azaltmaktan çok artırabileceğini belirtti ([[dumin-ai-research-projects-first-year-writing-2026|Dumin, 2026]]). Bu uzlaştırma aşamasını adlandırmak ve puanlamak, öğrencilerin gerçekte güçlük çektiği kısmı öğretir.
 - **Yalnızca aracı değil süreci öğretin.** YZ destekli çok kipli yazma etrafında planlama, tür çözümlemesi ve revizyonu kuran beş haftalık bir süreç–tür ünitesi, 32 öğrencili yedinci sınıf yarı deneyinde üç sonucun tamamını yükseltti (bilgilendirici metin r = 0,66; çok kipli r = 0,84; YZ destekli yazma r = 0,86) ([[gunay-ozden-process-genre-ai-writing-2026|Günay ve Özden, 2026]]).
 - **Planlama süresi, planlama emeği değildir.** 8–14 yaşlarındaki 19 çocuğun kohort karşılaştırmasında, fikir düğmesi olanlar yazma süresinin %49,9'unu planlamaya karşılık %39,8'ini, %47,5'ini çeviriye karşılık %59,8'ini harcamış, yine de revizyon her iki sürümde de %3'ün altında kalmıştır. Hikâyeleri sözcüksel çeşitlilik kazanmış (59,22'ye karşı 69,40) ama gönderimsel bağdaşıklığı yitirmiştir (51,67'ye karşı 24,50); bu, sınanmış bir etki değil betimleyici bir açıktır. Dolayısıyla planlama aşaması desteği maliyetsiz değildir: fikirleri sağlamak planı önden yükler ve yazarı onu yazıya geçirmekle bırakır; bu da yukarıdaki aşama temelli rehberliği sınırlar ([[han-ai-story-suggestions-childrens-writing-2026|Han ve ark., 2026]]).

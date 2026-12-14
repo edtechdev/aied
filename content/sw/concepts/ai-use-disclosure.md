@@ -1,7 +1,7 @@
 ---
 title: "Taarifa za Matumizi ya AI na za Kudhihirisha"
 created: "2026-10-13T08:06:00-04:00"
-updated: "2026-12-10T22:30:00-05:00"
+updated: "2026-12-13T23:54:00-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -86,6 +86,8 @@ Kukagua mwongozo wa GenAI wa vyuo 50 vya Marekani vilivyo orodha kuwa vya uvumbu
 - **Lebo ya maudhui hubadilisha maelezo, si hukumu.** Watu wazima 617 waliopangwa kwa bahati nasibu kuona au kutokiona lebo ya "Maudhui Yaliyozalishwa na AI/Video Bandia", lebo hiyo ilipunguza uhalisi unaohisiwa (wastani 4.92 bila na 4.21 na) lakini ikaacha uaminifu (B = -0.130, p = 0.216), hatari, upokeaji na ugawaji bila kubadilika ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang na Zhang (2026)]]).
 
 Waraka ambazo wanafunzi wanazopata huwa na kidogo kuliko zile waelimishaji ambao waliuzandika wanakusudia. [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud na wenzake (2026)]] walichanganua waraka 16 za kozi, taarifa za sera na kazi za wanafunzi zilizojitolea na waelimishaji 56 katika chuo kikuu kimoja cha umma cha utafiti cha Midwest: taarifa ya ruhusa na utambulisho ilikuwa imara kwa 59%, faragha ya data ilikuwa kimya kwa 75%, kanuni za kutaja zilikuwa imara kwa 19%, na 81% haikuwa na kifungu cha marekebisho. Waelimishaji hao wenyewe waliripoti kwa 71% kwamba mwongozo wa taasisi uliumba waraka wao za kozi "hakuna" au "kidogo", jambo ambalo linaweka pengo katika mwongozo kwa kiasi sawa na katika waraka za kozi. Kifungu cha kudhihirisha ni kizuri kama kiolezo na kiwango cha kutaja kilicho nyuma yake.
+
+**Kudhihirisha huwaambia wanafunzi nani alisema, si kanuni zipi zilizofika pamoja na sauti.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan na wenzake (2027)]] waligundua kuwa watu wazima katika triadi 572 za ushirikiano walitambua wenzao wa AI kwa usahihi 30.8% ya nyakati na wakaita wenzako wa binadamu AI 27.6% ya nyakati, hata hivyo utu uliogawiwa wa AI bado ulibadilisha ubora wa majadiliano na, katika hali moja, usalama wa kisaikolojia. Usahihi wa utambuzi haukudhibiti athari hizo. Hoja ya waandishi inapinga kuchukulia kudhihirisha kama ulinzi wote: lebo hufanya chanzo kijulikane, na kuhimiza au kupinga kwa utu huendelea kuunda kikundi iwapo mtu yeyote anakiona au la.
 
 ## Kubuni kudhihirisha kwa ufanisi
 

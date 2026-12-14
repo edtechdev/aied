@@ -1,7 +1,7 @@
 ---
 title: Otomatik Soru Üretimi
 created: "2026-10-14T21:40:00-04:00"
-updated: "2026-12-10T23:59:56-05:00"
+updated: "2026-12-13T23:38:00-05:00"
 type: concept
 connected_resources: [teacherserver]
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -85,10 +85,14 @@ Yinelemeli iyileştirmenin en büyük saha testi ters yöne işaret ediyor: 91 �
 - **Göreve bağımlılık:** üretim güvenilirliği madde türüne göre değişir. [[cong-confidence-asag-2026|Kısa cevaplı notlandırma]] ve [[self-referential-l2-writing-llm-assessment|analitik yazma değerlendirmesi]], açık uçlu ve yazma maddelerinin yapılandırılmış maddelerden daha güçlü üretilip notlandırılmasının zor olduğunu göstermektedir.
 - **Bilişsel kalite:** [[llm-educational-question-cognitive-depth|bilişsel derinlik değerlendirmesi]], üretilen maddelerin açıkça üst düzey çıktılar için tasarlanmadığı sürece daha düşük düzeyli düşünmeye yönelebileceğini göstermektedir.
 
+- **Madde türü çöküşü, bir insan referansına karşı ölçüldüğünde:** bugüne kadarki en güçlü kanıt, üretilen maddelerin doğruluğunu değil, *ne sorduklarının dağılımını* karşılaştırır. 1.477 Illustrative Mathematics problemi ve altı modelden eşleştirilmiş üretimler boyunca, hesaplama problemleri insan kümesinin yaklaşık %49'uydu ama doğrudan istek metniyle üretilen çıktının %81'iydi; hesaplama ile kurma birlikte üretilen maddelerin kabaca %96'sını oluştururken çözümleme ve bağlama ayrı ayrı %1'in altında kaldı ([[tan-llm-homogenization-teaching-2026|Tan ve ark., 2026]]). İki çeşitlilik istemi yöntemi ve insan gösterimleri üzerinde son eğitim, hesaplamayı yalnızca %64'e indirdi ve yetersiz temsil edilen türleri oldukları yerde bıraktı: üretim iş akışı, eğitim verisinin en yaygın rutinini yeniden üretir; bu nedenle madde türü bileşimi, çeşitlilik isteyen bir istek metninden varsayılmak yerine belirtilmeli ve denetlenmelidir.
+
 - **Madde yazma [[rubrics|rubrikleri]], hizalanmadan önce geçer.** Yirmi yedi GPT-4 ile üretilmiş kimya maddesi, 22 ikili madde yazma ölçütünün ortalamada %87,71’ini karşıladı; ancak yalnızca %33,33’ü uzman dilini azalttı ve %48,15’i seçenek uzunluklarını dengelemişti; yetkinlik düzeyi hizalanması ise Rasch ile ima edilen zorluğa karşı %25,93 tam anlaşmadır ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer vd. (2026)]]). Önemli kontrol ampirik zorluktur, kontrol listesi değil.
 - Gemini-2.5-flash, 315 Python veri bilimi Parsons problemi için 1.260 anlamsal çeldirici üretti ve 750’si (%59,52) her kapsama denetimini geçti: yarısından biraz fazlası derlendi, derlenenlerin %90,78’i de programın çıktısını değiştirdi ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 - **Bilişsel düzeyin otomatik etiketlenmesi üretilen maddelere aktarılmaz.** Küratörlüğü yapılmış bir madde bankası üzerinde eğitilmiş bir Bloom taksonomisi sınıflandırıcısı, YZ tarafından üretilen sorularda çöktü — dağılım içinde makro F1 0,88’den dağılım dışında 0,48 ve 0,20’ye düştü — çünkü üretilen maddeler ortalama çok daha fazla kelime içeriyordu (9,3’e karşı 18,2) ve küratörlüğü yapılmış korpusla yalnızca ortalama %10,5 Bloom tetikleyici fiili paylaşıyordu; daha yakın bir kümede bu oran %35,1’di; etiketlenmiş dağılım dışı veri üzerinde yeniden eğitim yaklaşık N > 1.000 etiketli örnek eşiğinde tek en büyük kazançtı ([[bloom-classifier-ai-assisted-questions-2026|Castanares vd., 2026]]).
+
+**Maddeden önce muhakemeyi yazmak, maddenin neyi ölçtüğünü değiştirir.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo ve Alves (2026)]], bir modele önce bir ayırıcı tanı bilişsel modeli yazdırıp soruyu ikinci sırada yazdırdı, sonra bu tür 50 maddeyi 50 yalnızca istek metniyle üretilmiş ve 50 insan maddesiyle, yedi körlenmiş uzmanın derecelendirmesiyle karşılaştırdı. Melez maddeler genel kalitede insan maddeleriyle eşleşti ve daha sık uygulamayı sınadıkları yargısına varıldı; ancak insan maddelerinde tek ve tartışmasız doğru cevap (0,81'e karşı 0,89) ve akla yatkın çeldiriciler (0,80'e karşı 0,87) daha sık bulundu ve üretilen 100 maddenin 66'sı inceleme ve revizyondan sağ çıktı.
 
 ## Uyarlamalı ve kişiselleştirilmiş öğrenmedeki rolü
 

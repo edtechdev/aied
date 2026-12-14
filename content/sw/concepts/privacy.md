@@ -1,7 +1,7 @@
 ---
 connected_resources: [splatworks]
 title: Faragha
-updated: "2026-12-10T23:29:08-05:00"
+updated: "2026-12-14T00:14:00-05:00"
 created: "2026-10-13T06:08:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -62,6 +62,7 @@ Kithibitishaji cha hatua mbili kilipandisha usahihi hadi 0.8893 pale majibu ya u
 - **Uhuru unapanua uso wa data.** Mfumo wa wakala wa kujaza fomu hudumisha hifadhi ya maarifa binafsi ya [[multimodal|namna nyingi]] katika huduma za kitaasisi, ikitathminiwa kwa sehemu 1,301 za kipekee zilizotolewa kutoka tovuti 44 za uajiri za makampuni, na waandishi wake wanataja usimamizi wa maarifa unaohifadhi faragha, udhibiti wa ufikiaji na uthibitisho wa binadamu kama mahitaji ya utekelezaji yasiyotatuliwa ([[large-language-models-teaching-learning-higher-ed|Li et al. (2026)]]).
 - **Uwekaji kodi wa [[sensor-and-gaze-analytics|EEG]] hufichua umakini.** Uwekaji kodi wa neva unapanua tatizo la faragha zaidi ya kumbukumbu za tabia: [[seeing-cognitive-representations-eeg-reconstruction|Su et al. (2026)]] waliunda upya kile wanafunzi walichokuwa wanakitazama kutoka EEG yao wakati wa mafunzo ya video, jambo linalofanya uwakilishi uliowekwa kodi kufichua kwa njia isiyo ya kawaida na kuacha utawala wa data nyeti ya neva bila kutatuliwa.
 - **Violezo vya mazungumzo huvujisha mazungumzo yenyewe.** Kuweka ukaguzi kwa majukwaa 42 ya mazungumzo ya AI, [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] waligundua 21 yakituma vichwa vya mazungumzo kwa vifuatiliaji vya wahusika wengine, na majukwaa saba ya elimu yalikuwa na wastani wa takriban maombi 367 ya vifuatiliaji kila moja, huku matano yakivujisha muktadha.
+- **Kudhihirisha kunajikusanya kati ya mizunguko.** Katika kipimo cha sanisi cha mazungumzo ya ushauri ya mizunguko sita, kinga ya ndani iliyohifadhi kile ambacho mizunguko ya awali ilifichua ilipunguza ujenzi upya kamili wa vitambulisho vya nusu na utambulisho wa wahusika wengine kutoka 0.835 hadi 0.390, wakati maana ya kumbukumbu ya kielimu ilibaki inayoweza kupatikana kwa 0.939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang na wenzake, 2026]]).
 
 - **Uwezo na mamlaka huanguka kando kando.** Mfumo wa Hypothesis and Theory wa ulinzi wa data ya mwanafunzi unatambua mawishano mawili yanayokanana: walimu ambao wanatambua tatizo la faragha lakini hawana mamlaka au njia iliyoidhinishwa ya kulitenda, na taasisi ambazo zinatoa huduma zilizolindwa huku walimu wakifichua habari zisizohitajika au kukubali hoja zisizo na ushahidi ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). Unachukua kila uamuzi wa kukusanya, kuwasilisha, kuchambua au kufichua data ya mwanafunzi kama kitengo cha uchanganuzi, huku uwezo uliothibitishwa na uwezeshaji wa taasisi vikipimwa kando kando.
 

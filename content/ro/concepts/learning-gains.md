@@ -1,9 +1,9 @@
 ---
 title: "Câștigurile de învățare"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-12T18:59:01-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/learning-gains"
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -73,6 +73,8 @@ O temă centrală în cercetarea despre câștigurile de învățare este că **
 
 - **Câștigurile pot veni din realocarea timpului profesorului, nu din [[automated-assessment|notarea automată cu IA]].** Într-un experiment randomizat în 178 de școli braziliene (~19.000 de elevi de clasa a XII-a), [[automated-essay-scoring|notarea eseurilor]] cu IA și cea umană au produs câștiguri identice la examen, însă în clasele cu IA au avut loc cu ~35% mai multe conversații individuale profesor–elev despre scriere, iar quartila inferioară nu a progresat în niciuna dintre condiții ([[ai-changing-teaching-workflows|Ler, 2026]]).
 - **În IA mediată de profesor, pregătirea a mișcat câștigurile, nu instrumentul.** În 19 clase braziliene de numeracy din școli publice, elevii predați de profesori instruiți au depășit grupul de control, însă adăugarea sistemului AIED-U la acea instruire nu a produs niciun câștig suplimentar de învățare, iar volumul de muncă al profesorului a fost asociat negativ cu câștigurile ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al. (2026)]]).
+
+- **Sprijinul raportat poate diverge de notele măsurate.** În două clase intacte de studenți la limba engleză de la o universitate vietnameză, [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]] nu a găsit nicio diferență măsurabilă la finalul cursului între o clasă care a folosit ChatGPT pentru feedback de scriere și o clasă predată tradițional, în timp ce jurnalele reflexive și interviurile descriau ajutor la gramatică, organizare, revizuire și evaluarea selectivă a sugestiilor, alături de rezultate generice și dependență habituală. Studiul are o singură clasă pe condiție, cu note din cursuri succesive, așa că asocierea este exploratorie — dar decalajul dintre ce raportează studenții și ce arată notele este problema de măsurare în miniatură.
 
 **Concluzie:** greutatea dovezilor susține **câștiguri de învățare modeste, condiționate și dependente de design** din IA — reale când IA este structurată să îndrume, nu să răspundă, când are garduri de siguranță și când este însoțită de măsuri ale rezultatului fără asistență, și absente sau negative când substitue efortul propriu al învățăcelului. De aceea câștigurile de învățare ca rezultat trebuie măsurate cu instrumente valide, rezistente la IA, și de aceea [[ai-ed-evaluation|evaluarea IA în educație]] împerechează afirmațiile despre eficacitate cu scrutarea [[research-methods-aied|metodologică]].
 

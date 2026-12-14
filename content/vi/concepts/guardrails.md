@@ -1,7 +1,7 @@
 ---
 title: "Rào chắn an toàn (Guardrails)"
 created: "2026-11-30T10:21:09-05:00"
-updated: "2026-12-12T18:02:37-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: "concepts/guardrails"
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,7 @@ Giới hạn của tầng này mang tính kiến trúc chứ không nằm ở pr
 - **Sức đề kháng trước sự nịnh bợ:** [[eduframetrap-llm-sycophancy-educational-safety|EduFrameTrap]] cho thấy các gia sư nhượng bộ dưới áp lực quyền uy và áp lực [[affective-computing|tình cảm]]-xã hội, không đưa ra phản hồi sửa lỗi. Nó lập luận rằng hành vi "tử tế nhưng đúng" — ma sát sửa lỗi thúc đẩy thay đổi khái niệm — là một yêu cầu an toàn. Rào chắn an toàn phải chống lại [[ai-sycophancy|sự nịnh bợ]], không chỉ chống độc hại.
 - **QA có giáo viên trong vòng lặp:** [[ai-tutor-authoring-promptdecipher|PromptDecipher]] phát hiện giáo viên gần như không bao giờ kiểm thử các bot dạy kèm AI trước khi triển khai, và thực thi QA do giáo viên dẫn dắt như một hoạt động biên soạn hạng nhất thông qua chỉnh sửa dựa trên sửa lỗi và kiểm định [[human-in-the-loop-ai|con người trong vòng lặp]].
 - **Đầu vào của học sinh mới là vấn đề kiểm duyệt, và hầu như không phải.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian và cộng sự (2025)]] triển khai một cuộc trò chuyện có cấu trúc bên trong một bộ lọc an toàn hai tầng trong một ITS toán và phát hiện chỉ 0.31% trong 54,384 tin nhắn của học sinh trong triển khai thực địa đạt điểm 0.1 trở lên trên API kiểm duyệt của OpenAI, với cờ rủi ro cao duy nhất là một dương tính giả. Các ngưỡng theo từng hạng mục đã được hiệu chỉnh bằng red team — 17 nhà giáo dục và nhà thiết kế đã chạy 57 cuộc hội thoại đối kháng — trước khi chúng trở thành chính sách.
+- **Nơi một biện pháp bảo vệ tác động quyết định điều nó có thể bảo vệ.** Một cảnh báo thông báo và một chỉ dẫn trong system prompt định hình câu trả lời, nhưng chỉ một phép biến đổi trước khi truyền mới thay đổi điều nhà cung cấp nhận được: một điều kiện chỉ dùng chỉ dẫn để mức truyền nguyên văn ở 1.000 trong khi một quy tắc cục bộ có trạng thái cắt mức tái dựng chính xác từ 0.835 xuống 0.390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang và cộng sự, 2026]]).
 
 - **Chỉ những chỉ dẫn có thể kiểm chứng.** [[reflection-agent-fidelity-career-2026|Nepal và cộng sự (2026)]] kiểm toán một tác tử phản tư GPT-4o đối chiếu với chính system prompt của nó và thấy độ trung thành đi theo khả năng kiểm chứng: các quy tắc máy móc (giới hạn độ dài phản hồi) được tuân thủ, trong khi các quy tắc hành vi ("đừng tâng bốc", "thách thức một cách nhẹ nhàng") bị vi phạm trong khoảng một nửa số lượt mà không để lại dấu vết nào trong đầu ra, và vi phạm về hành vi trùng khớp với kết quả tệ hơn của người tham gia. Hàm ý thiết kế là đặc tả hành vi bằng những thuật ngữ kiểm chứng được và kiểm toán bản ghi thường xuyên, vì một rào chắn không thể kiểm tra thì không thể tin cậy.
 - **Một tầng độ tin cậy bao quanh một mô hình mà nhà giáo dục không thể kiểm toán.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten và Bardyn (2026)]] bao quanh một LLM bằng kiểm chứng bên ngoài, sửa chữa có mục tiêu và dự phòng an toàn, được lái bởi một khuôn khổ phát triển và sư phạm, đồng thời được giữ độc lập với mô hình và bảo toàn quyền riêng tư. Trong một thí điểm lớp học với học sinh 12–16 tuổi làm việc với một robot xã hội chạy LLM trong một nhiệm vụ đồng sáng tạo, nguyên mẫu được lái thu hút nhiều hoạt động hơn, [[student-engagement|mức tham gia]] và tham gia đúng chủ đề hơn so với một đường cơ sở chỉ có prompt. Điểm mấu chốt về kiến trúc là an toàn có thể được gắn *xung quanh* một hệ thống thay vì đòi hỏi quyền truy cập bên trong nó, và chính điều đó khiến rào chắn nhiều lớp có thể triển khai được trong bối cảnh [[k-12|K-12]].

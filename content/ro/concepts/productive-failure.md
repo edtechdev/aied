@@ -1,9 +1,9 @@
 ---
 title: Eșecul productiv
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/productive-failure"
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [cognitive-offloading]
@@ -83,6 +83,8 @@ O temă majoră în [[research-methods-aied|cercetare]] este tensiunea dintre ut
 - **Erorile generate de IA ca provocări:** [[pedagogy-ai-mistakes|pedagogia greșelilor IA]] exploatează deliberat erorile și [[hallucination-risk|halucinațiile]] IA ca instrumente de [[teacher-role|predare]], aliniindu-se gândirii eșecului productiv prin tratarea rezultatului eronat ca pe o provocare cognitivă.
 
 Aceasta face din eșecul productiv o lentilă centrală pentru [[ai-ed-evaluation|evaluarea IA în educație]]: întrebarea nu este dacă IA ajută, ci dacă ajută într-un mod care **păstrează efortul prin care se construiește învățarea durabilă**.
+
+**Eroarea de studiat poate fi a modelului, nu a studentului.** [[error-based-instruction-challenge-ai-stem-2026|Agastine și Badhri Narayanaa (2026)]] au dat 480 de studenți din 12 clase de fizică prestabilite patru sesiuni în care comparau explicații de IA: un grup a lucrat cu explicații corecte, celălalt cu explicații care conțineau erori plantate, de găsit și corectat. Condiția de critică a erorilor a câștigat mai mult la alfabetizarea în IA și la înțelegerea conceptuală după ajustarea pentru bază, iar la un test de transfer întârziat fără IA, susținut de 459 de studenți, a păstrat un avantaj la nivel de clasă de aproximativ patru puncte și jumătate. A învăța studenții să auditeze raționamentul mașinii este o variantă a eșecului productiv care nu le cere să eșueze mai întâi.
 
 ## Implicații pentru instructori și designul instrucțional
 

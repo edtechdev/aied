@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: "Sinh câu hỏi tự động (Automated Question Generation)"
 created: "2026-11-30T10:18:40-05:00"
-updated: "2026-12-10T23:51:43-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: "concepts/automated-question-generation"
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, automated-essay-scoring, assessment, formative-assessment, adaptive-learning, personalized-learning, knowledge-tracing, student-modeling, rag, human-in-the-loop-ai, educational-measurement, item-response-theory, hallucination-risk, ai-ed-evaluation, benchmark, scaffolding, intelligent-tutoring, ai-education]
@@ -77,10 +77,14 @@ Thử nghiệm thực địa lớn nhất về tinh chỉnh lặp lại lại ch
 - **Phụ thuộc vào loại nhiệm vụ:** độ tin cậy của việc sinh thay đổi theo loại câu hỏi. [[cong-confidence-asag-2026|Chấm điểm trả lời ngắn]] và [[self-referential-l2-writing-llm-assessment|đánh giá viết phân tích]] cho thấy các câu hỏi trả lời mở và viết khó sinh và khó chấm một cách đáng tin cậy hơn các câu hỏi có cấu trúc.
 - **Chất lượng nhận thức:** [[llm-educational-question-cognitive-depth|đánh giá độ sâu nhận thức]] cho thấy các câu hỏi được sinh ra có thể nghiêng về tư duy bậc thấp trừ khi được thiết kế tường minh cho các mục tiêu bậc cao.
 
+- **Sự sụp đổ theo loại câu hỏi, đo so với một chuẩn tham chiếu của con người:** bằng chứng mạnh nhất cho tới nay so sánh *phân bố* những gì câu hỏi được sinh yêu cầu, chứ không phải tính đúng đắn của chúng. Trên 1,477 bài toán Illustrative Mathematics và các lần sinh tương ứng từ sáu mô hình, bài toán tính toán chiếm khoảng 49% bộ của con người nhưng chiếm 81% đầu ra được đặt prompt trực tiếp, và tính toán cộng kiến tạo chiếm khoảng 96% câu hỏi được sinh trong khi phân tích và kết nối mỗi loại xuống dưới 1% ([[tan-llm-homogenization-teaching-2026|Tan và cộng sự, 2026]]). Hai phương pháp đặt prompt về đa dạng và việc huấn luyện sau trên các minh chứng của con người chỉ giảm tính toán xuống 64% và để nguyên các loại ít được đại diện: đường ống sinh tái tạo thói quen phổ biến nhất của dữ liệu huấn luyện, nên thành phần loại câu hỏi phải được chỉ định và kiểm tra, không thể giả định từ một prompt yêu cầu sự đa dạng.
+
 - **[[rubrics|Tiêu chí]] viết câu hỏi được đáp ứng trước khi tính phù hợp được đáp ứng.** Hai mươi bảy câu hỏi hóa học do GPT-4 sinh đạt trung bình 87.71% trong 22 tiêu chí nhị phân về viết câu hỏi, nhưng chỉ 33.33% giảm bớt ngôn ngữ chuyên ngành và 48.15% cân bằng độ dài các phương án, và mức phù hợp với cấp năng lực chỉ đạt 25.93% đồng thuận chính xác so với độ khó do Rasch suy ra ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer và cộng sự (2026)]]). Phép kiểm tra quan trọng là độ khó thực nghiệm, không phải danh mục kiểm tra.
 
 - **Dán nhãn tự động mức độ nhận thức không chuyển giao sang các câu hỏi được sinh.** Một bộ phân loại thang Bloom được huấn luyện trên một ngân hàng câu hỏi được tuyển chọn đã sụp đổ trước các câu hỏi do AI sinh — macro F1 từ 0.88 trong phân phối xuống 0.48 và 0.20 ngoài phân phối — bởi các câu hỏi được sinh ra có trung bình nhiều từ hơn hẳn (18.2 so với 9.3) và chỉ chia sẻ trung vị 10.5% các động từ kích hoạt Bloom của chúng với kho ngữ liệu được tuyển chọn, so với 35.1% ở một tập gần hơn; huấn luyện lại trên dữ liệu ngoài phân phối có nhãn là mức tăng đơn lẻ lớn nhất, với ngưỡng khoảng N > 1,000 mẫu có nhãn ([[bloom-classifier-ai-assisted-questions-2026|Castanares và cộng sự, 2026]]).
 - Gemini-2.5-flash sinh 1,260 phương án nhiễu ngữ nghĩa cho 315 bài toán Parsons về khoa học dữ liệu bằng Python, và 750 (59.52%) vượt qua mọi phép kiểm tra bao gồm: chỉ hơn một nửa biên dịch được, trong khi 90.78% những phương án biên dịch được cũng làm thay đổi đầu ra của chương trình ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
+
+**Nêu lập luận trước khi viết câu hỏi làm thay đổi điều câu hỏi đo.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo và Alves (2026)]] cho một mô hình soạn trước một mô hình nhận thức chẩn đoán phân biệt rồi viết câu hỏi sau, sau đó so sánh 50 câu như vậy với 50 câu chỉ dùng prompt và 50 câu của con người được bảy chuyên gia đánh giá mù. Các câu lai khớp với câu của con người về chất lượng tổng thể và thường được đánh giá là kiểm tra ứng dụng hơn, nhưng câu của con người thường có một đáp án đúng không mơ hồ hơn (0.89 so với 0.81) và phương án nhiễu hợp lý hơn (0.87 so với 0.80), và 66 trong 100 câu được sinh vượt qua vòng duyệt và sửa.
 
 ## Vai trò trong học tập thích ứng và cá nhân hóa
 

@@ -1,6 +1,6 @@
 ---
 title: Vizuizi vya Usalama
-updated: "2026-12-12T18:25:49-05:00"
+updated: "2026-12-13T23:56:00-05:00"
 created: "2026-10-13T06:15:00-04:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,7 @@ Vikomo vya tabaka hili ni vya usanifu badala ya vya kiwango cha ilani: mfunzi an
 - **Uhakiki wa mwalimu-anayehusika:** [[ai-tutor-authoring-promptdecipher|PromptDecipher]] iligundua walimu karibu hawajawahi kupima roboti za ufundishaji wa AI kabla ya utekelezaji, na inalazimisha uhakiki unaoendeshwa na mwalimu kama shughuli ya kiwango cha kwanza ya kuandika kupitia uhariri unaotegemea marekebisho na [[human-in-the-loop-ai|binadamu-anayehusika]] wa uthibitisho.
 
 - **Michango ya wanafunzi ndio tatizo la udhibiti, na ni kidogo sana.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian et al. (2025)]] waliweka mazungumzo yenye muundo ndani ya chujio cha usalama cha tabaka mbili katika ITS ya hesabu na waligundua 0.31% tu ya ujumbe 54,384 wa wanafunzi katika utekelezaji wa uwanja ulipata 0.1 au zaidi kwenye API ya udhibiti ya OpenAI, na alama moja ya hatari kubwa ilikuwa tahadhari ya uongo. Vikizingiti vya kila kategoria vilikuwa vimepangwa kwa timu nyekundu — waelimishaji na wabunifu 17 waliendesha mazungumzo 57 ya uhasama — kabla ya kuwa sera.
+- **Mahali kinga inapofanya kazi huamua kile inachoweza kulinda.** Onyo hufahamisha na maagizo ya ilani ya mfumo huunda jibu, lakini ni mabadiliko kabla ya usambazaji pekee yanayobadilisha kile mtoa huduma anapokea: hali ya maagizo pekee iliacha usambazaji kamili kwa 1.000 wakati kanuni ya ndani yenye hali ilipunguza ujenzi upya kamili kutoka 0.835 hadi 0.390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang na wenzake, 2026]]).
 
 - **Maagizo yanayoweza kuthibitishwa tu.** [[reflection-agent-fidelity-career-2026|Nepal na wenzake (2026)]] wanakagua mwakala wa tafakari wa GPT-4o dhidi ya ilani yake ya mfumo na wagundua uaminifu ulifuatia uwezekano wa kukaguliwa: kanuni za mitambo (kizuizi cha urefu wa majibu) zilifuatwa, huku kanuni za tabia ("usipendelee", "pinga kwa upole") zikivunjwa katika nusu ya mizunguko yake bila alama yoyote katika matokeo, na ukiukaji wa tabia ulitokea pamoja na matokeo duni zaidi ya washiriki. Athari ya kubuni ni kubainisha tabia katika maneno yanayoweza kuthibitishwa na kukagua hati za mazungumzo mara kwa mara, kwa kuwa kizuizi cha usalama ambacho hakiwezi kukaguliwa hakiwezi kutegemewa.
 - **Safu ya kuaminika kuzunguka mfano ambao waelimishaji hawawezi kukagua.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten na Bardyn (2026)]] wanazunguka LLM na uthibitisho wa nje, ukarabati uliolengwa, na kurudi nyuma salama, wakiongozwa na mfumo wa maendeleo na kielimu na kukiweka bila kujali mfano na kuhifadhi faragha. Katika jaribio la darasa la watoto wenye umri 12–16 wakifanya kazi na roboti ya kijamii inayoendeshwa na LLM katika kazi ya kuunda pamoja, kigezo kilichoongozwa kilivuta shughuli zaidi, [[student-engagement|ushirikiano]] na ushiriki juu ya mada kuliko msingi wa ilani tu. Hatua ya usanifu ni kwamba usalama unaweza kuambatishwa *kuzunguka* mfumo badala ya kuhitaji ufikiaji wa ndani, ambayo ndiyo inayofanya vizuizi vya tabaka viweze kutekelezwa katika mipangilio ya [[k-12|K-12]].

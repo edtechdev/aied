@@ -1,7 +1,7 @@
 ---
 title: "Cum verific dacă întrebările de quiz și de examen generate de IA sunt cu adevărat bune?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-29T16:13:07-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
@@ -65,6 +65,8 @@ Privește opțiunile și regulile de punctare împreună. Distractorii sunt plau
 În fine, întreabă pe cine exclude itemul. Volumul de lectură, contextul cultural, elementele vizuale și formatarea pot impune cerințe fără legătură cu rezultatul. Pentru un student multilingv sau cu dizabilități, un item care recompensează cititul rapid măsoară ceva ce nu ai intenționat, iar [[differential-effects-across-learner-groups|performanța pe subgrupuri]] este locul unde asta se vede.
 
 Un al doilea model te poate ajuta să observi probleme, iar acordul între două modele nu este o verificare independentă a corectitudinii. Ele împart datele de antrenare și modurile de eșec. Rezolvă itemul, apoi pune o persoană calificată să se uite la cei care vor conta.
+
+Șase dimensiuni judecate item cu item ratează încă ceea ce face setul ca întreg. Numără tipurile de sarcini din lot — ce îi cere unui student să facă răspunsul la fiecare item — și compară acel amestec cu o unitate scrisă de oameni pe același obiectiv. Față de 1.477 de probleme curriculare, șase modele au produs seturi în care itemii de calcul erau circa 81% din total, unde setul uman avea 49%, calculul și construcția împreună făceau aproximativ 96%, iar analiza și conexiunea cădeau fiecare sub 1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). A cere modelului varietate nu repară amestecul: două metode de promptare pentru diversitate au adus calculul la 64%, încă mult peste rata umană, și au lăsat tipurile rare acolo unde erau. O bancă de întrebări generată poate fi exactă, cu barem corect și bine aliniată și totuși să fi șters în tăcere cea mai mare parte a muncii interpretative dintr-o unitate.
 
 ## Nu lăsa eticheta de dificultate să decidă
 

@@ -1,7 +1,7 @@
 ---
 title: Uhalali wa Tathmini
 created: "2026-10-13T06:20:00-04:00"
-updated: "2026-12-12T18:30:07-05:00"
+updated: "2026-12-13T23:30:00-05:00"
 type: concept
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
 translation_of: concepts/assessment-validity
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,7 @@ connected_resources: [vfwa]
 - **Uhalali wa vipengele vilivyozalishwa na AI:** [[assessing-quality-ai-generated-exams-field-2025|Kutathmini Mitihani Iliyozalishwa na AI]] inaonyesha kuwa maswali yaliyozalishwa na AI, yaliyothibitishwa kupitia [[item-response-theory|IRT]] ya Bayesian, yanapata ugumu na ubaguzi sawa na vipengele vya mitihani ya kiwango iliyoandikwa na wataalam (uwaminifu 0.79 dhidi ya 0.72) — ikitegemeza uhalali wa tathmini zilizobuniwa kwa AI zinazolingana na kozi zinapoungwa mkono na tathmini ya kisaikolojia.
 - **Ubora wa mitazamo si hoja ya uhalali.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] waliwapa wakufunzi saba kukadiria vipengele 257 vilivyozalishwa kwa uwazi, uwezekano wa chaguo la kuchanganya, umuhimu na ugumu; vipengele hivyo havikuwahi kutolewa kwa wanafunzi, kwa hivyo kinapima mtazamo wa mkufunzi badala ya kile maswali yanapima.
 - **Miundo ya jibu moja bora hukazana na maarifa ya kimuktadha.** Mfumo ule ule ulizalisha maarifa ya kutamka, yaliyoelezwa wazi kwa usafi, wakati vipengele vinavyolenga maarifa ya kimuktadha, ya taratibu au ya kukisia vilizalisha utata na chaguo zinazopishana ([[cassano-llm-mcq-video-transcripts-2026|Cassano et al., 2026]]).
+- **Upinganaji ni sharti la uhalali, si ulinzi wa nje.** Uchanganuzi wa dhana unadai kwamba hukumu inayopitia AI ni halali tu ikiwa mwanafunzi anaweza kuipinga: ushahidi wa kupinga wa mtu binafsi unaingia kwenye hoja ya uhalali kupitia utaratibu huo, na upatikanaji usio sawa wa huo unaingiza tofauti isiyohusiana na kipimo katika uamuzi wa matumizi ya alama, ambayo makubaliano ya hatua ya kuweka alama hayawezi kugundua ([[ragusa-explainability-contestability-automated-assessment-2026|Ragusa, Masi na Nico, 2026]]).
 - **Tathmini halisi:** [[authentic-assessment|tathmini halisi]] na [[ai-assessment-scale-reform|Kiwango cha Tathmini ya AI]] zinapendekeza maboresho ya kubuni tathmini yanayohifadhi uhalali.
 - **Ujasiri na upangaji:** [[automated-assessment|Mifumo yenye ufahamu wa ujasiri]] huboresha uhalali kwa kutia alama tathmini zisizo na uhakika.
 - **Ushahidi wa [[embodied-learning|ulinzi]] na multimodal:** tathmini ya hotuba peke yake inaweza kuchukua ufasaha wa mdomo kama maarifa ya dhana; [[multimodal-embodied-cognition-oral-explanations-2026|Morphew et al.]] wanaonyesha kuwa uchanganuzi wa ishara wa kompyuta-vision ulioungwa na uchanganuzi wa hotuba wa LLM huongeza uhalali wa dhana na [[equity-in-ai-education|usawa]] kwa kunasa uelewa unaoonyeshwa kwa ishara, si maneno tu — hivyo kupunguza upendeleo dhidi ya wanafunzi wanaoeleza uelewa bila mdomo.
@@ -185,6 +186,9 @@ Ulinganisho wa mwaka hadi mwaka unaweza kushindwa ukaguzi wake wa usawa kabla mt
 **Pembe yenye uonekano wa juu na uwajibikisho wa juu ina ubuni uliofanyiwa kazi.** Kozi ya shahada ya kwanza ya Indonesia iliunganisha jalada za mchakato, kumbukumbu za ukaguzi wa AI na utetezi wa mazungumzo wa dakika tano ili hakuna kitu kimoja kinachoweza kubeba hoja iliyokabidhiwa: rasimu zilionyesha jinsi dai lilivyobadilika, kumbukumbu zilirekodi kilichokaguliwa, na utetezi ulijaribu kile mwanafunzi angeweza kueleza bila msaada ([[huda-formative-assessment-cognitive-offloading-2026|Huda na Syafira, 2026]]). Msingi wa mwalimu ulikuwa miaka miwili ya insha zilizozidi kuwa nyororo na zisizo na kina, zenye marejeo ambayo hayakuwepo. Uhalali hapa si sifa ya aina ya kazi bali ya mnyororo wa ushahidi ambao kozi inahitaji.
 
 **Maandishi yaliyozalishwa na AI yanaweza kuwa magumu kusoma kuliko maandishi inayobadilisha, na hilo ni swali la uhalali.** Katika ulinganisho wa nasibu, wanafunzi 110 wa chuo kikuu walipima kifungu cha ChatGPT kuhusu ajali ya manowari ya Kursk kama mzito zaidi kuliko kipande kilichoandikwa na binadamu cha BBC kuhusu tukio lile lile: 3.20 dhidi ya 2.05 kwenye muunganisho wa vitu sita, huku 38.2% wakiripoti uchovu wa kiakili dhidi ya 10.9% ([[haguma-reader-burden-ai-text-2026|Haguma et al., 2026]]). Tofauti za kilugha zilisogea pande tofauti kwa rejista, hivyo hakuna fomula moja ya usomaji inayokamata athari hiyo. Mtihani uliokusanywa kutoka pato fasaha la mfano unaweza kupima uvumilivu wa kusoma badala ya kipimo anachokitaja.
+
+**Ubora wa kipengele si alama moja, na vipengele vilivyozalishwa hutengana kwa hilo.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo na Alves (2026)]] walipata vipengele vilivyozalishwa na AI vikilingana na vya binadamu katika ugumu na ubaguzi katika mtihani wa maandalizi wa vipengele 115, lakini dhaifu zaidi pale uhalali huamuliwa: vipengele vichache vilikuwa na jibu moja bora, vichache vilikuwa na chaguo za kuchanganya zinazowezekana, na uthabiti wa ndani ulishuka kutoka 0.782 kwa vipengele vya binadamu hadi 0.639 kwa mseto na 0.563 kwa vipengele vya ilani pekee. Waandishi wanakadiria kwamba mtihani wa vipengele 30 uliokusanywa kwa njia hiyo utashuka hadi 0.596 na 0.563.
+
 ## Ushahidi wa hivi karibuni
 
 Uandikaji unaohisiwa wa AI ulifanya kazi kama chanzo maalum kwa kipengele cha tofauti isiyohusiana na kipimo katika utafiti wa waweka alama wa 2026: ubora na shaka vilihusiana r = .33, na katika kizingiti cha uandikaji cha 4 waweka alama wa kitivo walizalisha tahadhari 41 za uongo kati ya 41 chanya (kiwango cha ugunduzi wa uongo 62.1%). Utafiti unadai kwamba hoja za uhalali kwa uandishi unaopimwa kwa rubriki lazima zifanye mfano wa uamuzi wa uandikaji wa mweka alama, si ukali au upole wake pekee. Ona [[qureshi-better-writing-greater-suspicion-ai-authorship-2026]].

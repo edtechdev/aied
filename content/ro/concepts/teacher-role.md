@@ -1,9 +1,9 @@
 ---
 title: Predarea
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-12T18:56:00-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/teacher-role"
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
@@ -117,6 +117,8 @@ Aceste roluri leagă munca didactică de [[distributed-cognition|cogniția distr
 Înlocuirea este respinsă de fiecare grup întrebat, iar ceea ce este văzut ca delegabil este îngust. În rândul a 20 de participanți proveniți din educatori, studenți și dezvoltatori educaționali, tehnologia a fost încadrată ca asistență, nu ca substituire: singura parte a rolului pe care participanții ar preda-o este transmiterea informației, în timp ce judecata, diagnoza și responsabilitatea erau descrise ca extinzându-se, nu ca micșorându-se ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Tensiunea din acea relatare este internă ei: aceiași participanți au descris rolul ca în creștere și ca mai greu de delimitat, ceea ce nu se potrivește nici cu povestea înlocuirii, nici cu una simplă a augmentării.
 
 Doi ani de urmărire a 74 de profesori de [[k-12|K-12]] într-o singură comunitate profesională de învățare centrată pe IA delimitează cât de departe merge schimbarea de rol: 67 nu integrase IA la primul interviu, iar până la al treilea interviu 39 o foloseau încă doar pentru a automatiza sarcini de rutină, față de 35 care lucrau la calitate înaltă. Ceea ce s-a erodat a fost judecata și relația din jurul ei. 82% au spus că rezultatul IA le-a anulat sau le-a contestat judecata profesională, iar 82% au descris elevi care întreabă mai întâi IA și profesorul care devine rezervă — o retrogradare raportată de voluntari dintr-o comunitate centrată pe IA, nu de un eșantion care opune rezistență ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+
+Ce poate genera un instrument devine ceea ce este materia în mod vizibil. Comparând material generat și material scris de oameni în două sarcini, [[tan-llm-homogenization-teaching-2026|Tan et al. (2026)]] constată că rezultatul generat se prăbușește pe rutina modală a corpusului său de instruire — probleme de calcul la matematică, comentarii doar cu corecturi la scriere — și rămâne acolo după promptarea pentru diversitate și instruirea ulterioară. Argumentul lor despre profesie decurge din această distribuție: pe măsură ce materialul generat umple curriculele, rutinele cele mai ușor de automatizat devin mai ușor de recunoscut ca predare, în timp ce judecata necesară pentru instruirea mai ambițioasă are mai puține ocazii de a fi exersată, ceea ce este un mecanism concret în spatele [[deskilling|deprofesionalizării]]. Reformulează și întrebarea despre adaptare de mai sus: munca didactică ce merită protejată nu este rutina pe care un model o reproduce bine, ci decizia de a te îndepărta de ea.
 
 - **Profesorii nu sosesc cu o singură poziție:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook și Han (2027)]] au intervievat 30 de profesori de la o universitate australiană și au constatat că orientările lor se împart aproximativ doi la unu spre folosiri ale IA generative centrate pe profesor în evaluare: protejarea ei împotriva utilizării abuzive, economisirea timpului de pregătire sau evitarea ei. Sfaturile de adoptare care presupun o singură poziție dispusă se adresează cam unei treimi din sală.
 

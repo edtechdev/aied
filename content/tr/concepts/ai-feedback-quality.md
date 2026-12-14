@@ -1,7 +1,7 @@
 ---
 title: YZ Geri Bildirim Kalitesi
 created: "2026-10-14T21:50:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:56:00-05:00"
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [correct-answer-trap]
@@ -12,7 +12,7 @@ technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, feedback, formative-assessment]
 confidence: high
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-12-13T08:06:30-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -112,6 +112,8 @@ Kontrollü bir karşılaştırma, geri bildirim bileşenini uyarlanabilir sistem
 - **Kararlı çıktı geçerli geri bildirim değildir:** 12 TEACH çerçevesi sınıf videosu üzerinde güvenilirlik ve doğruluk ayrılmıştır — sekiz LLM uç noktasından en kararlı olanı sertifikalı uzmanlara karşı en zayıflar arasında yer almıştır (tam anlaşma 0,31) ve her model sözlü ipuçlarını zımni pedagojik kanıta tercih etmiş, yönergelerin olmadığı yerlerde düşük puan vermiştir ([[melo-llm-classroom-observation-teach-2026|Melo et al., 2026]]).
 
 - **YZ öğretim yorumlarının dil bilimsel ve algısal kalitesi:** [[wang-chatgpt-comments-video-learning-scaffolding-2026|Wang, Du and Jin (2026)]], ChatGPT tarafından üretilen video içi iskeleleme yorumlarını öğretmen yorumlarına karşı sözcük türü kompozisyonu, 3-gram çeşitliliği, Zipf yasası uyumu, okunabilirlik, konu başılığı ilgililiği (TF-IDF ve BERTScore) ve öğrenci derecelendirmeleri üzerinden değerlendirir. Üretilen yorumlar *daha* karmaşık ve sıfatlarla zengin ancak *daha* az çeşitli ve daha az okunabilirdir; konu hizalama boyutunda (bilgi desteği için 0,747’ye karşı 0,607 BERTScore) ve algılanan zamanlama ve yardımcılık boyutunda insan yorumlarının gerisinde kalmıştır — bu, YZ geri bildirim kalitesinin dil bilgisel [[accessibility|erişilebilirlik]] ve [[affective-computing|affective]] uyuma göre yargılanması gerektiğinin kanıtıdır, yalnızca ilgiliğe göre değil. Analitik bataryaları, YZ tarafından üretilen öğretim içeriğini denetlemek için yeniden kullanılabilir bir [[learning-analytics|öğrenme analitiği]] boru hattı olarak sunulur.
+
+- **Geri bildirimin öğrenciden ne yapmasını istediği, düzeltmeye indirgeniyor:** yukarıdaki kalite boyutları bir yorumun ne kadar iyi yazıldığını ve ne kadar doğru olduğunu yargılar; ayrı bir soru, hangi tür revizyon işini talep ettiğidir. 448 kompozisyon üzerinde 61 deneyimli ELA öğretmeninin 3.021 satır içi yorumuna karşı altı model, yorumların %73'ünde mekanik düzeltme istedi (insanlarda %48), %56'sında doğrudan düzeltme (insanlarda %25) ve %73'ünde komut kullandı (insanlarda %47). Fikirleri yorumlama, değerlendirme veya birbirine bağlama talepleri insan geri bildiriminde seyrekti, model geri bildiriminde daha da seyrekti ([[tan-llm-homogenization-teaching-2026|Tan ve ark., 2026]]). Çeşitlilik istemleri ve son eğitim, yetersiz temsil edilen revizyon türlerini geri getirmeden sözcük dağarcığını ve yorum uzunluğunu değiştirdi; bu nedenle bir yorum kümesi okunabilirlik ve kabul edilebilirlik denetimlerinden geçerken öğrencilere öğretmenlerinin sunacağından çok daha dar bir iş yelpazesi sunabilir.
 
 - **Kalitenin ölçülmüş yordayıcıları olarak istek metni tasarımı ve model seçimi:** [[teacher-ai-literacy-prompt-feedback-quality-2026|Jacobsen et al. (2026)]], 153 hizmet öncesi öğretmenin ders planlama hedefleri için üretilen geri bildirim üzerinde hiyerarşik regresyonla YZ geri bildirim kalitesinin kaynaklarını ayrıştırır. Üç model altında dört sistematik olarak çeşitlendirilmiş istek metniyle üretilen 240 geri bildirim üzerinde, model tek başına dokuz kategorili kalite derecelendirmelerindeki varyansın %26,9’unu açıklamış; istek metni eklenince model %42,8’e yükselmiştir (ΔR² = %15,9); en güçlü model-istek metni bileşimleriyle tekrarlamada (345 geri bildirim) model %18,4’ü, istek metni ilave olarak %5,7’yi açıklamıştır. En büyük tek istek metni etkisi olumsuz olmuştur: alana özgü teknik terminolojiyi gündelik parafrazlerle değiştirmek geri bildirim kalitesini belirgin biçimde düşürmüştür (β = −0,412), oysa somut örnekler eklemek ve akıl yürütme zinciri talimatını kaldırmak ilk çalışmada anlamlı olmamıştır. Kalite bu nedenle “YZ’nin” sabit bir özelliği değildir — hangi modelin seçildiğine ve görevin nasıl ifade edildiğine bağlı olarak birlikte üretilir ve her ikisi de öğretilebilirdir.
 
