@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: "Pag-iisip na Disenyo (Design Thinking)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -13,7 +13,7 @@ connected_concepts: [ai-education, generative-ai, agentic-ai, higher-ed, student
 connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey]
 contributors: [editor]
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -50,7 +50,7 @@ Nasa interseksyon ng pagkamalikhain, kasanayan sa paggawa, at kritika ang pag-ii
 
 - **AI sa pedagogy ng disenyo at mga balangkas para sa tagapagturo.** Hinuhubog din nito kung paano bumubuo ang mga guro ng karanasang pang-edukasyon na sinusuportahan ng AI. Nag-aalok ang [[gaide-vibe-coding-k12-teachers|GAIDE]] ng balangkas na nakabatay sa pag-iisip na disenyo para sa mga guro sa K-12 na gumagawa ng AI-powered na kasangkapan sa pamamagitan ng [[vibe-coding|vibe coding]], na nagpapataas ng AI literacy ng mga guro at sumusuporta sa pagkatutong-sa-pamamagitan-ng-paggawa bilang [[educational-development|pagpapaunlad ng edukasyon]] at [[professional-training|propesyonal na pagsasanay]]. Inilalagay ng [[dot-framework-survey-2026|survey ng DOT Framework]] (n=72) ang pag-iisip na disenyo sa open-systems theory at natagpuan na madalas gamitin ng mga practitioner ang paulit-ulit na pag-prompt at pagbuo ng nilalaman ngunit kulang ang paggamit sa pagtatasa ng pangangailangan at mga feedback loop — isang agwat sa pagitan ng praktika at teorya na ginagawang operational ang AI bilang isang fallible co-intelligent collaborator sa ilalim ng pangangasiwa ng [[human-in-the-loop-ai|human-in-the-loop]]. Maging ang [[social-robot-study-companions|sama-samang paggawa ng open social robots]] kasama ng mga mag-aaral ay naglapat ng Double Diamond (isang baryante ng pag-iisip na disenyo), na muling nagdisenyo ng konstruksyon palibot ng accessibility upang maging lugar ng patuloy na pagkatuto ang pagpapakumpuni at ang mga prinsipyo ng [[open-source|open source]].
 
-**Nasusukat mismo ang mindset, at gumagalaw ito sa loob ng isang programa.** Pinatunayan ni [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] ang limang dimensyon ng mindset ng pag-iisip na disenyo sa 409 mag-aaral ng fashion film na gumagamit ng AIGC at natagpuan na mas mataas ang mga mag-aaral sa ikatlong taon sa lahat ng lima, na may abductive reasoning (0.865) at creative confidence (0.760) bilang pinakamalaking standardized na pagkakaiba — isang kinalabasan ng [[design-education|edukasyon sa disenyo]] na hindi napatutunayan ng pagbuo ng mga alternatibo nang nag-iisa.
+**Nasusukat mismo ang [[mindset|mindset]], at gumagalaw ito sa loob ng isang programa.** Pinatunayan ni [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] ang limang dimensyon ng mindset ng pag-iisip na disenyo sa 409 mag-aaral ng fashion film na gumagamit ng AIGC at natagpuan na mas mataas ang mga mag-aaral sa ikatlong taon sa lahat ng lima, na may abductive reasoning (0.865) at creative confidence (0.760) bilang pinakamalaking standardized na pagkakaiba — isang kinalabasan ng [[design-education|edukasyon sa disenyo]] na hindi napatutunayan ng pagbuo ng mga alternatibo nang nag-iisa.
 
 ## Praktikal na patnubay
 

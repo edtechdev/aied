@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: 스캐폴딩
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-10T19:15:26-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -11,7 +11,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -129,6 +129,10 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-i
 **전달 순서는 세부가 아니라 설계 변수입니다.** 두 개의 조율된 AI 시스템이 192명의 학생에게 동일한 개념적, 절차적, 전략적, 메타인지적 비계를 전달했습니다. 유일한 차이는 메타인지가 먼저 오느냐 나중에 오느냐였고, 메타인지 우선 조건만이 일반 에이전트 대비 이득을 산출했습니다([[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek et al., 2027]]). 비계 강도는 일정하게 유지되었으므로 그 효과는 순서에 속합니다. 내용을 받기 전에 접근법을 계획하는 학습자는 내용을 받은 뒤 성찰하는 학습자와 그 내용을 다르게 다룹니다. 순서 짓기는 점진적 철회와 조건부 조정과 같은 설계 어휘에 속합니다.
 
 대화형 진단은 규칙 기반 형태를 가시적으로 만들 수 있습니다. ETQ-AI는 교사의 이의에 그 문항이 기대는 메타분석 증거를 명명하며 답하고, 그것이 방어 가능한 비계와 자신만만한 단언 사이의 차이입니다([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
+
+**비계의 존재는 비계의 분배가 아닙니다.** Wang, Walsh와 Palmer는 초급 독일어에서 936건의 평가에 걸쳐 챗봇 13개를 채점하고, 지원이 결여된 것이 아니라 기술과 단계에 따라 치우쳐 있음을 발견했습니다([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh와 Palmer (2026)]]). 거의 모든 도구가 쓰기 비계에서 천장에 도달했고 대부분이 읽기에서도 그렇게 했지만, 말하기 지원은 과제 전 예문으로 앞쪽에 몰려 도착했고 듣기 지원은 일반적인 수준에 머물렀습니다. 음운 지원은 39건의 말하기 평가에서 거의 없었습니다. 따라서 교수자에게 진단적 질문은 도구가 비계를 짓는가에서 어떤 기술의 어느 단계를 지원하지 않고 남기는가로 바뀌며, 그 답은 기술을 가로질러 이전되지 않습니다.
+
+**비계가 일을 하고 챗봇은 전달만 할 수 있습니다.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer와 동료들 (2027)]]은 8개 강좌의 학생 592명을 쓰기 과제 전에 세 조건 중 하나에 배정했습니다. 특정 독자를 위한 쓰기에 관한 세 개의 비계화된 비동기 모듈을 챗봇과 함께 제공하거나, 같은 모듈을 챗봇 없이 제공하거나, 통제 집단으로 두었습니다. 두 개입 집단 모두 독자 인식에서 통제 집단보다 높은 점수를 받았고, 둘 사이에는 차이가 없었습니다. 결과를 움직인 것은 그 기술에 관한 구조화된 연습이었으며, 챗봇의 기능은 그 위에 측정 가능한 것을 더하지 못했습니다.
 
 ## 흔한 오해
 

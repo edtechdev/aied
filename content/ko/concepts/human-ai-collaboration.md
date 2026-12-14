@@ -1,14 +1,14 @@
 ---
 title: 인간-AI 협업
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-10T19:15:26-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -119,6 +119,8 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai
 - **책임 있는 위임으로서의 역량.** [[li-human-ai-professional-competence-2026|Li and Torrisi-Steele (2026)]]는 인간–AI 전문 역량(Human–AI Professional Competence)을 도입하고, 560명의 학습자와 240명의 교수진을 걸쳐 인지적 위임만으로는 그것을 예측하지 못하지만(β = −.041, p = .242) 인지적 소유와 경험적 판단은 그것을 예측한다고 발견합니다. 교수진 역시 위임 가능한 집행과 위임 불가능한 검증·판단을 구별합니다.
 
 **역할 반전은 체화된 환경으로 이어질 수 있습니다.** 지적 및 발달 장애(IDD)가 있는 10명을 포함한 젊은 성인 21명의 사용자 연구에서, 신경다양성(ND) 참가자들은 신경전형(NT) 참가자보다 LLM 기반 로봇에 더 많은 교정 피드백과 더 많은 환경 안내를 주었고, 명령할 도구가 아니라 배울 수 있는 파트너로 대했습니다([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). 이 발견은 모의 주거 환경에서 나왔지만, 가르칠 수 있는 에이전트 패턴을 화면 기반 채팅 너머로 확장합니다.
+
+**공동 학습은 임상의를 중계자가 아니라 교환의 제3자로 만듭니다.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li와 Ma (2026)]]는 학생들이 모형에 질의하기 전에 감별 진단을 확정하고, 그 답을 그것이 왜 틀렸는지 말할 수 있는 임상의의 답과 비교하게 했습니다. 그 순서가 설계 주장을 담고 있습니다. 인간이 먼저 결정하므로, 모형은 탐색 공간을 닫는 대신 넓힙니다. 교육자들은 학생들 앞에서 모형의 오류를 감사하는 것이 자신의 위상을 회복시켰다고 보고했으며, 이는 교수진의 저항을 훈련 격차가 아니라 역할 문제로 재구성합니다.
 
 ## 연결
 

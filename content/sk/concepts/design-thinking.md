@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [learners]
 level: [higher ed]
 confidence: low
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:58:27-05:00"
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Dizajnové myslenie sedí na priesečníku kreativity, remesla a kritiky — a �
 
 - **AI v dizajnovej pedagogike a rámcoch pedagógov.** Pretvára aj to, ako učitelia konštruujú učebné skúsenosti podporené AI. [[gaide-vibe-coding-k12-teachers|GAIDE]] ponúka rámec postavený na dizajnovom myslení pre učiteľov K-12, ktorí cez [[vibe-coding|vibe coding]] vytvárajú nástroje poháňané AI, čím zvyšuje AI gramotnosť učiteľov a podporuje učenie sa tvorbou ako [[educational-development|vzdelávací rozvoj]] a [[professional-training|profesijnú prípravu]]. [[dot-framework-survey-2026|Prieskum rámca DOT]] (n=72) zakladá dizajnové myslenie v teórii otvorených systémov a zistil, že praktizujúci často používajú iteratívne promptovanie a generovanie obsahu, ale málo využívajú hodnotenie potrieb a spätnoväzbové slučky — medzeru medzi praxou a teóriou, ktorá operacionalizuje AI ako omylného spolupracujúceho inteligenta pod dohľadom [[human-in-the-loop-ai|s človekom v slučke]]. Dokonca aj [[social-robot-study-companions|spolutvorba otvorených sociálnych robotov]] so študentmi použila Double Diamond (variant dizajnového myslenia) a prepracovala stavbu okolo prístupnosti tak, aby sa opraviteľnosť a princípy [[open-source|otvoreného zdroja]] stali miestami pokračujúceho učenia.
 
-**Samotné nastavenie mysle je merateľné a v rámci programu sa posúva.** [[design-thinking-aigc-fashion-film-2026|Liu a spol. (2026)]] validovali päť dimenzií nastavenia mysle dizajnového myslenia u 409 študentov módneho filmu používajúcich AIGC a zistili, že študenti tretieho ročníka boli vyššie vo všetkých piatich, pričom abduktívne uvažovanie (0,865) a kreatívne sebavedomie (0,760) mali najväčšie štandardizované rozdiely — výsledok [[design-education|dizajnového vzdelávania]], ktorý samotné generovanie alternatív nedokazuje.
+**Samotné [[mindset|nastavenie mysle]] je merateľné a v rámci programu sa posúva.** [[design-thinking-aigc-fashion-film-2026|Liu a spol. (2026)]] validovali päť dimenzií nastavenia mysle dizajnového myslenia u 409 študentov módneho filmu používajúcich AIGC a zistili, že študenti tretieho ročníka boli vyššie vo všetkých piatich, pričom abduktívne uvažovanie (0,865) a kreatívne sebavedomie (0,760) mali najväčšie štandardizované rozdiely — výsledok [[design-education|dizajnového vzdelávania]], ktorý samotné generovanie alternatív nedokazuje.
 
 ## Praktické usmernenie
 

@@ -11,7 +11,7 @@ connected_faqs: [ai-agents-support-students-instructors]
 connected_concepts: [learning-gains, pedagogical-safety, agentic-ai, ai-education, intelligent-tutoring, scaffolding, metacognition, feedback, collaborative-learning, llm, generative-ai, student-experience, knowledge-tracing, self-regulated-learning, human-in-the-loop-ai, cognitive-offloading, benchmark, ai-ed-evaluation, socratic-method, teacher-role, ai-avatars-and-synthetic-instructors]
 connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-pedagogical-agents-extended-reality-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, ai-student-engagement-online-learning-review-2025, ai-generated-interactive-fiction-education-2026, embodied-inquiry-ai-facilitator-physics-2026, niari-ai-pedagogical-mediator-collaborative-learning, adversarial-stress-testing-role-playing-agents, teaching-monster-pck-benchmark-2026, structrag-diagram-reasoning-ai-tutoring, chen-teacharena-language-agents-realistic-teaching-2026, mooc-to-maic, rethinking-scaffolding-llm-tutors, lecturaagents-multi-agent-teaching, robot-assisted-language-learning-meta-analysis-2026, measuring-llm-tutors-teach-vs-solve, golrang-propact-pair-programming-2026, conversational-ai-tutors-framework, instructional-agents-multi-agent-course-gen, stanford-evidence-base-ai-k12-2026, paratutor-parent-child-tutoring, agents-that-teach-incidental-learning, ai-tutor-authoring-promptdecipher, educasim-cs1-instructional-practice, conversational-ai-agents-umbrella-review-2026, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, kim-ai-productive-failure-adult-2026, preferred-scaffolding-ai-mathematical-modeling, llm-adaptive-programming-error-explanations-2026, liao-role-adaptive-ai-companion-book-talk-2026, ethics-training-agents-group-ethics-discussion-2026, teachers-configure-educational-chatbots-2026, agent-type-feedback-style-self-directed-learning-2026, anagnostopoulou-ai-companion-stem-self-efficacy-2026, kozachek-orchestrating-scaffolding-agents-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, koirala-llm-creativity-knowledge-scoping-2026, he-metateacher-lite-efl-agents-2026, gutierrez-genai-pedagogical-agent-esd-scoping-review-2026, aref-designed-to-fail-agent-usability-typology-2026, liu-genai-agents-education-systematic-review-2026, yan-tacit-regulation-ai-peer-personas-2027]
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:12:11-05:00"
-updated: "2026-12-10T21:24:34-05:00"
+updated: "2026-12-13T23:02:04-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -86,6 +86,8 @@ Powierzchnia agenta to odrębna oś projektowa od jego pedagogiki. [[ai-avatars-
 [[he-metateacher-lite-efl-agents-2026|He i in. (2026)]] raportują projekt kompresji świadomej domeny i routingu hybrydowego, który zmniejszył agenta EFL z 2150 MB do 420 MB i zmierzył 83.1% dokładności pedagogicznej, ale wyniki były metrykami systemowymi, a nie wynikami uczących się.
 
 Rozkład ról to ta część tej literatury, która pozostaje nieraportowana. Przegląd zakresu 25 badań generatywnej SI w edukacji na rzecz zrównoważonego rozwoju przeprowadzony przez [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierreza i współpracowników]] wykazał, że narzędzie obsadzano przytłaczająco w roli korepetytora, który odpowiada i wyjaśnia, a rzadko jako partnera w deliberacji, w której student musi bronić stanowiska. Spośród opisanych zadań 44 przeanalizowano pod kątem tego, kto zajmował stanowisko: uczeń w 8, model w 3, a w siedmiu badaniach, które traktowały model jako wyrocznię, żadna strona nie musiała argumentować. Kompetencja, której kursy deklarowały nauczanie, i rola nadana agentowi nie pasowały do siebie, a dziewiętnaście z 25 badań nie wymieniło żadnych ram kompetencji.
+
+**Persona jest decyzją projektową o skutkach społecznych, niezależnie od tego, czy się ją ogłasza.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan i in. (2027)]] przypisali agentom w 572 trzyosobowych grupach persony zachęcające i kontestujące, nie ujawniając, że obecna jest maszyna. Agenci wspierający podnieśli jakość dyskusji całej grupy we wszystkich trzech zadaniach (0,59 do 0,73 jednostki standardowej wobec grup wyłącznie ludzkich), agenci kontrariańscy obniżyli ją w zadaniach twórczych i etycznych, a uczący się wykryli agentów tylko w około jednej trzeciej przypadków. Autorzy czytają ten wzorzec jako ukryty program: persona uczy normy wsparcia lub sprzeciwu, zanim ktokolwiek zapyta, kto go napisał.
 
 ## Praktyczne wskazówki
 

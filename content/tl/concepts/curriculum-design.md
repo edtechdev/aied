@@ -1,7 +1,7 @@
 ---
 title: "Disenyo ng Kurikulum (Curriculum Design)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 type: concept
 connected_faqs: [incorporating-ai-literacy]
 foundations: [ai-literacy, curriculum-design, learning-design, teacher-role]
@@ -13,7 +13,7 @@ level: [higher ed]
 confidence: high
 connected_resources: [intelligent-textbooks, learning-commons]
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-11-30T08:22:50-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ai_assist:
@@ -43,6 +43,8 @@ connected_articles: [ai-assisted-se-curriculum-syllabus-analysis-2026, ai-modeli
 
 Tinutugunan ng disenyo ng kurikulum ang *ano* ng edukasyon sa antas ng programa, na katuwang ng [[learning-design|disenyo ng pagkatuto]] na tumutugon naman sa *paano* sa antas ng kurso. Sinasaliksik ng pananaliksik kung paano binabago ng AI ang mga kurikulum sa iba't ibang disiplina — mula sa software engineering hanggang arkitektura hanggang sa green education — at kung paano dinisenyo ng mga tagapagturo ang mga kurikulum na nag-e-embed ng AI literacy nang hindi isinasakripisyo ang mga pundasyon ng disiplina.
 
+Itinatala ng isang arkitektura para sa pagbuo ng kursong tinulungan ng AI kung aling mga desisyon ang nagmula sa guro, alin sa modelo, at anong ebidensya ang pinagbatayan ng bawat isa ([[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]). Ang premisa nito ay ang pinagmulan, hindi ang kalidad ng output, ang nauubos kapag hinawakan ng isang modelo ang mga kinalabasan, materyales at pagtatasa nang sunud-sunod. Iniulat ng papel ang disenyo at hayagang hindi sinusubok kung pinapabuti nito ang isang kurso.
+
 ## Mga pangunahing tema ng pananaliksik
 
 **Ang muling pagdidisenyo ng mga kurikulum para sa panahon ng AI** ang sentral na hamon. **[[reshaping-cs-education-genai|Lee et al.]]** ay nagbuo ng mga natuklasan mula sa mga pandaigdigang workshop sa muling paghubog ng [[cs-education|CS education]] sa antas undergraduate, na nangangatwiran na habang ini-awtomatiko ng GenAI ang programming sa antas ng implementasyon, kailangang lumipat ang mga kurikulum tungo sa disenyo ng sistema, abstraksiyon, at kritikal na pagtatasa — habang binabawasan ang diin sa mga detalyeng implementasyon sa mababang antas. **[[ase-26-agentic-software-engineering-curriculum|Gorsky]]** ay pormal na itinakda ang Agentic Software Engineering bilang isang natatanging disiplina na may 21-module na kurikulum na nakasentro sa "ebolusyon ng intensiyon" at sa disiplina sa praktika na kailangan upang pamahalaan ang [[agentic-ai|mga AI agent]]. Kapwa nauugnay ang dalawa sa [[ai-literacy|AI literacy]] at [[scaffolding|scaffolding]].
@@ -50,6 +52,8 @@ Tinutugunan ng disenyo ng kurikulum ang *ano* ng edukasyon sa antas ng programa,
 Sa pagsusuri sa pagbabago bilang sistemiko kaysa dagdag, [[rewriting-curriculum-genai-pedagogy-2026|Sabani et al. (2026)]] ay nagtriangulate ng isang [[meta-analysis-systematic-review|scoping review]], bibliometric mapping ng 209 rekord, 36 artikulo, at sampung panayam sa mga pinuno ng akademya tungo sa limang pagbabago — kabilang ang pagbibigay-daan ng transmisyon ng kaalaman sa pagpapaunlad ng kakayahan at ng lokal na eksperimentasyon sa pamamahala ng institusyon.
 
 **Ang pagmamapa at pagsusuri ng kurikulum** ay gumagamit ng AI upang maunawaan ang mga umiiral na kurikulum. **[[ai-assisted-se-curriculum-syllabus-analysis-2026|Geng et al.]]** ay nagsuri ng 23 syllabus mula sa mga kursong software engineering na tinutulungan ng AI, na tumukoy ng mga karaniwang tema — [[prompt-engineering|prompt engineering]], code review gamit ang AI, [[ethics|mga pagsasaalang-alang sa etika]] — at naghinuha ng patnubay sa disenyo na nagbibigay-diin sa pagbabalanse ng kahusayan sa kasangkapan at pundasyong kaalaman. **[[coursegraph-cs-course-comparison-2026|CourseGraph]]** ay naglalapat ng mga komputasyonal na pamamaraan upang ihambing ang mga istruktura ng kursong CS sa iba't ibang institusyon.
+
+**Ang saklaw ay maaaring katangian ng output ng kasangkapan kaysa ng syllabus lamang.** Sinusukat nina [[wu-curriculum-grounded-rag-programming-rct-2026|Wu at Lee, 2026]] ang pagkalat ng tugon, ang bahagi ng mga konstrukto sa isang tugon ng AI na hindi pa itinuturo ng kurso, at pinababa ito mula 38% tungo sa 7% ng mga inilahad na konstrukto sa pamamagitan ng paghihigpit sa retrieval at prompting sa mga materyales ng kurso. Kaya kasama sa disenyo ng kurikulum ang pagtatakda ng hangganang pinananatili ng isang katulong, hindi lamang ang pagkakasunod-sunod na sinusundan ng mga mag-aaral.
 
 Binabago ng pagtimbang kung ano ang iniuulat ng isang pagsusuri ng kurikulum: [[genai-curriculum-analytics-mapping-higher-ed-2026|Jayalath et al. (2026)]] ay hinayaan ang GPT-o3-mini na ipamahagi ang 100% sa pitong enterprise skill para sa bawat isa sa 48 pagtatasa, na umabot sa Krippendorff's alpha na 0.81 laban sa mga timbang ng eksperto, ngunit naging negatibo ang kasunduan para sa mga kasanayang hindi tahasang isinasaad ng mga deskripsiyon (-0.19).
 
@@ -59,7 +63,7 @@ Maaaring maging sariling yugto ang isang audit kaysa sa unang kalahati ng isang 
 
 **Ang modular na istruktura ay mas tumatagal kaysa sa kasalukuyang nilalaman.** Paulit-ulit na lumilitaw ang isang padron kung saan mas mabilis ang pag-usad ng larangan kaysa sa siklo ng pagsusuri: isang matatag na ubod ng [[ai-literacy|AI literacy]], kritikal na pagtatasa, pagtukoy ng bias at [[ethics|etika]], na ang nilalamang pang-espesyalidad at mga kasangkapan na available sa lokal ay ikinakabit bilang mga module at binabalikan tuwing anim hanggang labindalawang buwan ([[bursic-ai-residency-education-curriculum-2026|Bursic et al. (2026)]]). Ang postgraduate na [[medical-education|medical education]] ang isinasaad na kaso, ngunit umaakma ang prinsipyo: nangangako ang programa sa mga kakayahang nananatili kahit magpalit ang mga kasangkapan at isinasaayos ang pagpapalit ng antas na partikular sa kasangkapan.
 
-**Ang nilalamang etika ay nangangailangan ng balangkas sa pagharap, hindi lamang kamalayan.** Sa 584 undergraduate na walang kurikulum sa AI, itinaas ng kakayahan ang kamalayan sa etika (β = 0.644), na nagtaas naman ng pagkabalisa (β = 0.439); ang pagtukoy ng mga problema nang hindi nagtuturo kung paano ito pinamamahalaan ay ginagawang stressor ang kamalayan ([[mu-ai-competence-ethical-awareness-anxiety-2026|Mu et al. (2026)]]).
+**Ang nilalamang etika ay nangangailangan ng balangkas sa pagharap, hindi lamang kamalayan.** Sa 584 [[undergraduate-education|undergraduate]] na walang kurikulum sa AI, itinaas ng kakayahan ang kamalayan sa etika (β = 0.644), na nagtaas naman ng pagkabalisa (β = 0.439); ang pagtukoy ng mga problema nang hindi nagtuturo kung paano ito pinamamahalaan ay ginagawang stressor ang kamalayan ([[mu-ai-competence-ethical-awareness-anxiety-2026|Mu et al. (2026)]]).
 
 **Ang integrasyon ng AI literacy** ay nag-e-embed ng mga kakayahan sa AI sa iba't ibang disiplina. **[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]** ay nagbibigay ng balangkas ng AI literacy na may scaffolding na naaangkop sa lahat ng edad at yugto ng edukasyon, na tumutugon sa pangalawa at pangatlong antas ng [[digital-divide|digital divide]]. **[[tracing-genai-literacy-interaction-patterns|Chen et al. (2026)]]** ay sinusuri kung paano umuunlad ang AI literacy sa pamamagitan ng mga padron ng interaksyon. **[[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]** ay naggalugad ng mga kolaboratibong dulog sa pagbuo ng kurikulum ng AI literacy, na nauugnay sa [[collaborative-learning|kolaboratibong pagkatuto]].
 

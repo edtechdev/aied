@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 자동 문항 생성
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-10T20:34:00-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -76,11 +76,14 @@ AQG의 핵심 과제는 **품질 관리**입니다:
 반복 정제에 관한 가장 큰 현장 시험은 다른 방향을 가리킵니다. 대학 91개 학급에 걸쳐 생성–판정–수정 순환이 만든 문항은 2모수 문항반응모형에서 난이도와 변별력 모두 전문가 AP 통계학 문항에 필적했지만, AI 문항은 다소 더 쉬웠습니다([[assessing-quality-ai-generated-exams-field-2025|Isley 등(2025)]]). 시험 수준의 동등성은 — 한 강좌에서 그것이 없었던 것과 마찬가지로 — 파이프라인과 그것에 공급된 강사 자료의 속성입니다.
 
 - **실제 시험에서의 식별 가능성, 그리고 검토가 실제로 제거하는 것:** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt et al. (2026)]]는 AI 생성 객관식 30개와 국가 면허 시험 객관식 30개를 119명의 5학년 [[medical-education|의대생]]이 치르는 채점된 태블릿 기반 시험에 넣었으며, AI 문항은 ChatGPT-4o와 Gemini 1.5 Pro가 강의 자체 자료로 작성하고 전문가 패널이 82%를 수락하고 18.2%를 사용 불가로 제거했습니다. 학생들의 출처 추정은 두 종류의 문항 간에 차이가 없었고, 문항 난이도, 오답 분포, 인식된 교육과정 정렬성은 통계적으로 구별되지 않았습니다 — 이것은 품질 결과가 아닌 *식별(recognition)* 결과이며, 저자들이 이 워크플로의 이점을 문항 작성을 없애는 것이 아니라 초안 작성에서 검토로 교수자의 노력을 옮기는 것이라고 설명하는 이유입니다. 하나의 탐색적 차이만 살아남았습니다: Gemini 문항은 면허 시험 문항보다 어려웠고(p = 0.028), ChatGPT 문항은 그렇지 않았습니다(p = 0.984).
+- **문항 유형 붕괴, 인간 준거와 비교하여 측정:** 지금까지 가장 강력한 증거는 생성 문항이 무엇을 묻는지의 *분포*를 비교하는 것이지 그 정확성이 아닙니다. 1,477개의 Illustrative Mathematics 문제와 여섯 모형의 짝지은 생성물에 걸쳐, 계산 문제는 인간 세트의 약 49%였지만 직접 프롬프트한 산출물에서는 81%였고, 계산과 구성이 생성 문항의 약 96%를 차지한 반면 분석과 연결은 각각 1% 미만이었습니다([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). 두 가지 다양성 프롬프팅 방법과 인간 시범에 대한 사후 학습은 계산을 64%까지만 줄였고 과소대표된 유형은 그대로 두었습니다. 생성 파이프라인은 훈련 데이터의 최빈 루틴을 재생산하므로, 문항 유형 구성은 다양성을 요청하는 프롬프트에서 가정할 것이 아니라 명시하고 점검해야 합니다.
 - **과제 의존성:** 생성 신뢰성은 문항 유형에 따라 다릅니다. [[cong-confidence-asag-2026|단답형 채점]]과 [[self-referential-l2-writing-llm-assessment|분석적 글쓰기 평가]]는 개방형 응답과 글쓰기 문항이 구조화된 문항보다 생성하고 채점하기가 더 어렵다는 것을 보여줍니다.
 - **인지 품질:** [[llm-educational-question-cognitive-depth|인지 깊이 평가]]는 생성 문항이 고차원 결과를 위해 명시적으로 설계되지 않으면 저차원 사고로 치우칠 수 있다는 것을 보여줍니다.
 - **문항 작성 [[rubrics|루브릭]]은 정렬보다 먼저 통과한다.** GPT-4가 생성한 화학 문항 27개는 22개 이분법적 문항 작성 기준을 평균 87.71% 충족했지만, 전문 언어를 줄인 것은 33.33%에 그쳤고 선택지 길이를 균형 있게 맞춘 것은 48.15%였으며, 역량 수준 정렬은 Rasch가 시사하는 난이도와의 정확 일치에서 25.93%에 도달했습니다([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). 중요한 점검은 체크리스트가 아니라 경험적 난이도입니다.
 - **자동 인지 수준 레이블링이 생성 문항에는 전이되지 않는다.** 큐레이션된 문항 은행에서 훈련된 Bloom 분류법 분류기는 AI 생성 문항에서 무너졌습니다 — 분포 내 macro F1 0.88에서 분포 외 0.48과 0.20으로 — 이는 생성 문항이 평균적으로 훨씬 더 많은 단어(18.2 대 9.3)를 쓰고 큐레이션 코퍼스와 Bloom 트리거 동사의 중앙값 10.5%만 공유하기 때문입니다(더 가까운 세트는 35.1%). 레이블 붙은 분포 외 데이터로 재훈련하는 것이 N > 1,000개 정도의 레이블 표본 임계값에서 가장 큰 단일 향상이었습니다([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
 - Gemini-2.5-flash는 315개의 Python 데이터 과학 Parsons 문제에 대해 1,260개의 의미적 오답을 생성했고, 750개(59.52%)가 모든 포함 기준을 통과했습니다: 절반을 조금 넘는 수가 컴파일되었으며, 컴파일된 것 중 90.78%는 프로그램의 출력도 바꾸었습니다([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
+
+**문항을 작성하기 전에 추론을 진술하면 그 문항이 측정하는 것이 달라집니다.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo와 Alves (2026)]]는 모형이 먼저 감별 진단 인지 모형을 초안하고 그다음에 문항을 쓰게 한 뒤, 그런 문항 50개를 프롬프트만 사용한 50개, 그리고 눈가림된 전문가 일곱 명이 평정한 인간 문항 50개와 비교했습니다. 혼합형 문항은 전반적 품질에서 인간 문항과 비슷했고 적용을 시험한다는 판정을 더 자주 받았지만, 인간 문항은 하나의 명백히 옳은 답을 가진 경우(0.89 대 0.81)와 그럴듯한 오답지를 가진 경우(0.87 대 0.80)가 더 많았으며, 생성 문항 100개 중 66개가 검토와 수정을 통과했습니다.
 
 ## 적응형 및 개인화 학습에서의 역할
 

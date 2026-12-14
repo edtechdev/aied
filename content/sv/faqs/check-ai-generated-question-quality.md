@@ -1,7 +1,7 @@
 ---
 title: "Hur kontrollerar jag om AI-genererade quiz- och tentamensfrågor verkligen är bra?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-12-13T23:14:28-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
@@ -65,6 +65,8 @@ Granska alternativen och poängreglerna tillsammans. Är distraktorerna rimliga 
 Fråga slutligen vem frågan utesluter. Läsmängd, kulturell kontext, bilder och formatering kan ställa krav som inte hör till målet. För en flerspråkig student eller en student med funktionsnedsättning mäter en fråga som belönar snabb läsning något du inte avsåg, och [[differential-effects-across-learner-groups|delgruppers prestation]] är där det syns.
 
 En andra modell kan hjälpa dig att hitta problem, och samstämmighet mellan två modeller är inte oberoende verifiering av korrekthet. De delar träningsdata och felmönster. Lös frågan, och låt sedan en kvalificerad person titta på dem som ska räknas.
+
+Sex dimensioner bedömda fråga för fråga missar fortfarande vad uppsättningen gör som helhet. Räkna uppgiftstyperna över batchen — vad varje fråga kräver att en elev gör — och jämför mixen med en människoskriven enhet för samma mål. Mot 1 477 läroplansuppgifter producerade sex modeller uppsättningar där räkneuppgifter utgjorde omkring 81 % av totalen där den mänskliga uppsättningen hade 49 %, räkna och konstruera tillsammans ungefär 96 %, och analysera respektive koppla föll vardera under 1 % ([[tan-llm-homogenization-teaching-2026|Tan m.fl., 2026]]). Att be modellen om variation reparerar inte mixen: två metoder för mångfaldspromptning sänkte räkna till 64 %, fortfarande väl över den mänskliga andelen, och lämnade de sällsynta typerna där de var. En genererad frågebank kan vara korrekt, väl nycklad och väl linjerad och ändå i tysthet ha raderat det mesta av det tolkande arbetet från en enhet.
 
 ## Låt inte svårighetsgraderingen avgöra
 

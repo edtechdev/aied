@@ -1,7 +1,7 @@
 ---
 title: "Vad bör utbildare undvika att göra med AI?"
 created: "2026-11-10T23:05:00-05:00"
-updated: "2026-11-15T16:03:31-05:00"
+updated: "2026-12-13T23:14:32-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, should-we-use-ai-detectors, reducing-over-reliance, designing-educational-ai-software, ai-guidance-children-under-13, top-10-findings-ai-education-instructors, adopting-ai-options-and-issues]
 weight: 90
@@ -12,7 +12,7 @@ assessment: [assessment-validity, ai-detection, self-report-measures, feedback]
 ethics: [privacy, pedagogical-safety, equity-in-ai-education, accessibility, automation-bias]
 audience: [instructors, learners, parents and families, faculty developers, software developers, administrators, researchers]
 translation_of: faqs/what-not-to-do-ai-education
-source_updated: "2026-11-14T04:30:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:

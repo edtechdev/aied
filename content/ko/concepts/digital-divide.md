@@ -1,14 +1,14 @@
 ---
 title: 디지털 격차
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-12-10T20:54:25-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -93,6 +93,8 @@ AI는 기술이 지니는 형평성 함의에 새로운 층위를 더합니다. 
 ## 관련 개념들과의 연결
 
 디지털 격차는 [[equity-in-ai-education|형평성]] 연구의 핵심 관심사로, 구조적 장벽에 대응하는 중심 메커니즘으로 자리한 [[ai-literacy|AI 리터러시]]와, 또 알고리즘 편향이 소수 집단에 불균형적으로 영향을 미치는 까닭에 [[ethics|윤리]] 및 [[bias-mitigation|편향 완화]]과 밀접하게 연결됩니다. 이는 접근과 역량 격차가 드러나는 장소인 [[ai-education|교육에서의 인공지능]] 및 [[higher-ed|고등 교육]]와 이어지고, AI로 형성된 학습에 누가 의미 있게 참여할 수 있는지를 규정하는 [[student-experience|학생 경험]]와도 관련됩니다. 농촌과 원격 지역의 학교 교육은 그러한 격차가 겹쳐지는 장면 가운데 하나입니다. [[rural-education|농촌 교육]]을 참고하십시오.
+
+**오프라인 모형은 이제 정책적 염원만이 아니라 기술적 선택지입니다.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]]은 1.1B에서 7B에 이르는 개방 모형 여덟 개를 4비트 정밀도로 압축하여 MathDial-Bridge에서 오프라인 수학 튜터로 평가했고, 증강으로 풀이된 예시의 검색을 사용했습니다. 양자화된 모형은 네트워크 연결 없이 작동했고 검색 층이 그들의 교수 행동을 바꾸었지만, 평가는 학생이 아니라 시뮬레이션된 교수 대화에 대한 것입니다. 그 구분은 형평성 주장에 중요합니다. 하드웨어 장벽은 입증 가능하게 극복 가능한 반면, 연결이 없는 학생을 위한 학습 이득은 여전히 측정되지 않았습니다.
 
 ## 실천을 위한 함의
 

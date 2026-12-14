@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: Rusztowania (Scaffolding)
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T00:48:42-05:00"
-updated: "2026-12-10T21:42:00-05:00"
+updated: "2026-12-13T23:02:04-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -123,6 +123,10 @@ Rusztowanie GenAI w etapach w dziedzinie klinicznej ma obecnie wynik dotyczący 
 **Kolejność dostarczania jest zmienną projektową, a nie szczegółem.** Dwa orkiestrowane systemy SI dostarczyły identyczne rusztowania pojęciowe, proceduralne, strategiczne i metapoznawcze 192 studentom; jedyną różnicą było to, czy metapoznanie szło pierwsze, czy ostatnie, i tylko ramię z metapoznaniem na początku dało przyrosty wobec ogólnego agenta ([[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek i in., 2027]]). Intensywność rusztowania była stała, więc efekt należy do sekwencji: uczący się, który planuje podejście przed otrzymaniem treści, traktuje tę treść inaczej niż ten, kto ją otrzymuje i reflektuje później. Sekwencjonowanie należy do tego samego słownika projektowego co zanikanie i warunkowość.
 
 Konwersacyjna diagnostyka może uczynić formę kierowaną regułami widoczną: ETQ-AI odpowiada na zastrzeżenie nauczyciela, nazywając dowody metaanalityczne, na których opiera się pozycja, co jest różnicą między rusztowaniem możliwym do obrony a pewnym twierdzeniem ([[etq-ai-conversational-teacher-training-2026|Miranda i Calvani, 2026]]).
+
+**Obecność rusztowania to nie jego rozkład.** Wang, Walsh i Palmer ocenili 13 czatbotów w 936 ewaluacjach na poziomie początkującym niemieckiego i stwierdzili, że wsparcie było przechylone przez umiejętność i fazę, a nie nieobecne ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh i Palmer (2026)]]). Niemal każde narzędzie osiągnęło sufit dla rusztowań pisania, a większość dla czytania, podczas gdy wsparcie mówienia przychodziło z góry, jako zdania przykładowe przed zadaniem, a wsparcie słuchania pozostawało ogólne. Wsparcie fonologiczne było niemal nieobecne w 39 ewaluacjach mówienia. Dla prowadzącego pytanie diagnostyczne zmienia się więc z tego, czy narzędzie rusztuje, na to, którą fazę której umiejętności pozostawia bez wsparcia, a odpowiedź nie przenosi się między umiejętnościami.
+
+**Rusztowanie może wykonywać pracę, a czatbot tylko ją dostarczać.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer i współpracownicy (2027)]] przeprowadzili 592 studentów z ośmiu kursów przez jeden z trzech warunków przed zadaniem pisemnym: trzy rusztowane asynchroniczne moduły o pisaniu dla określonego odbiorcy z czatbotem, te same moduły zbudowane bez niego albo kontrolę. Obie grupy interwencyjne wypadły wyżej od kontroli w świadomości odbiorcy, a dwie nie różniły się od siebie. Wynik poruszyła ustrukturyzowana praktyka umiejętności; możliwości czatbota nie dodały nic mierzalnego.
 
 ## Typowe nieporozumienia
 

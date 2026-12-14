@@ -11,9 +11,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-13T23:11:11-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ Treťou je kapacita. V prieskume 412 akademických knihovníkov z 38 nigérijsk�
 
 Zakladajúce otázky mediálnej gramotnosti predpokladali tvorcu s úmyslom. Deepfakes, klonovanie hlasu a automatizovaní boti tento predpoklad lámu tromi spôsobmi: artefakt nemusí mať ľudského autora, publikum môže byť syntetické a zámerom môže byť optimalizácia na angažovanosť, a nie presviedčanie niekým konkrétnym.
 
+Štvrtý zlom je tichší: človek v zábere nemusí byť nicou voľbou. Prompty zbavené rodu stále vracali bieleho muža-profesora v obleku pri všeobecnej žiadosti o prednášku v jednom postgraduálnom mediálnom seminári a žiadosť o vedca robiaceho mediálny výskum vrátila ázijského muža. Pomenovanie témy to zhoršilo: s pridaným „o feminizme“ vedec zmizol a obrázok sa stal plagátom so sloganmi. Mediálna gramotnosť preto má vedľa pôvodu aj reprezentačný objekt, pretože neoznačený prompt sa napĺňa z trénovacej distribúcie a vymazanie prichádza ako vierohodný obrázok, a nie ako odmietnutie, čo radí čítanie týchto predvolených nastavení do [[ai-literacy|AI gramotnosti]] ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
 **Personalizovaný argument je súčasný model hrozby presviedčania.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi a spol. (2025)]] randomizovali 900 amerických dospelých do deseminútových online debat proti človeku alebo GPT-4, s šiestimi bežnými demografickými poľami alebo bez nich. Nepersonalizované GPT-4 bolo štatisticky nerozoznateľné od ľudského súpera, zatiaľ čo personalizované GPT-4 zvýšilo šancu na súhlas po debâte o 81,2 % a bolo presvedčivejšie v 64,4 % prípadov. Účastníci rozpoznali AI súpera zhruba v troch zo štyroch debát, a predsa sa posunuli ďalej vtedy, keď verili, že súper je AI, takže detekcia zdroja nefungovala ako inokulácia. Manipulácia bola v proze neviditeľná: štýlové ukazovatele sa medzi podmienkami málo líšili, čo umiestňuje výhodu skôr do toho, ktoré argumenty boli vybrané, ako do toho, ako boli napísané.
 
 Dôkazy z kurikula naznačujú, že školy to ešte nedobehli. Expertné rozhovory opisujú [[teacher-education|prípravu učiteľov]] ako zväzujúce obmedzenie, a nie odpor študentov, a argumentujú za rámovanie [[critical-pedagogy|kritickej pedagogiky]], ktoré pokladá hodnotenie za etickú a participatívnu prax namiesto tréningu nástrojov. Správa zadaná pre verejnoprávne médiá zistila, že ponuka pre mladých vo veku 14–19 rokov sa prikláňa k funkčným zručnostiam AI a odkláňa sa od kritického hodnotenia, a to aj napriek preskúmaniu viac než 40 rámcov a rozhovorom s 35 expertmi ([[ai-literacies-young-adults-2025|správa o AI gramotnostiach, 2025]]).
@@ -94,11 +96,11 @@ Inštruktori môžu pokladať výstup detektora za dôkaz, nie za verdikt. Je to
 
 Návrhári kurikula môžu ponechať tvorbu v kurze. Vytváranie médií urobilo kritiku konkrétnou v štúdiách tu prehľadávaných a generovanie s AI ju podporuje len vtedy, keď študenti skúmajú voľby, ktoré nástroj urobil za nich.
 
-Hodnotenie konštruktov ako výkonu a nie postoja posúva slabé miesto do popredia. V osemtyždňovom pilotnom experimente Code Craft s 28 thajskými vysokoškolákmi sa digitálna gramotnosť zvýšila z 1,51 na 2,82 na trojbodovej [[rubrics|rubrike]], ale riadenie informácií dosahovalo v priemere 1,92 a tvorbu informácií 2,05 oproti 2,36 za komunikovanie a spoluprácu s ostatnými ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij a Khlaisang, 2026]]). Najnižšie skóre pripadlo na produkčnú stranu konštruktu, kde kurz, ktorý sa zastaví pri hľadaní a hodnotení, nikdy nepríde.
+Hodnotenie konštruktov ako výkonu a nie postoja posúva slabé miesto do popredia. V osemtyždňovom pilotnom experimente Code Craft s 28 thajskými [[undergraduate-education|vysokoškolákmi]] sa digitálna gramotnosť zvýšila z 1,51 na 2,82 na trojbodovej [[rubrics|rubrike]], ale riadenie informácií dosahovalo v priemere 1,92 a tvorbu informácií 2,05 oproti 2,36 za komunikovanie a spoluprácu s ostatnými ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij a Khlaisang, 2026]]). Najnižšie skóre pripadlo na produkčnú stranu konštruktu, kde kurz, ktorý sa zastaví pri hľadaní a hodnotení, nikdy nepríde.
 
 Vodovia programov môžu dať knihovníka alebo mediálneho špecialistu do pracovného postupu. Najsilnejší inštrukčný výsledok tejto literatúry pochádza z dizajnu, v ktorom bola ľudská konzultácia zabudovaná, a nie ponúkaná dodatočne.
 
-Rozvojári pedagógov môžu zhodnotiť kapacitu personálu predtým, než oddelenie napíše sylabus. Nameraný deficit je v navrhovaní cieľov a hodnotení výsledkov, nie v používaní nástrojov.
+Rozvojári pedagógov môžu zhodnotiť kapacitu personálu predtým, než oddelenie napíše sylabus. Nameraný deficit je v navrhovaní cieľov a hodnotení výsledkov, nie v používaní nástrojov. Susedná vetva moci a odporu je rozvinutá na [[critical-ai-literacy|kritickej AI gramotnosti]].
 
 ## Obmedzenia dôkazov
 

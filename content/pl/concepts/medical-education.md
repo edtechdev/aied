@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [problem-based-learning, higher-ed, simulation, adaptive-learning, personalized-learning, game-based-learning, experiential-learning, situated-learning, distributed-cognition, teacher-role, assessment, feedback, ai-education, discipline-specific-aied, nursing-education, virtual-and-augmented-reality]
 connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-digital-pathology-residents-2026, giancotti-data-provenance-health-ai-curricula-2026, virtual-standardized-patients-osce-evaluation-2026, genai-medical-education-transformation-review-2026, ai-standardized-patient-scaffolding-medical-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, sun-llm-nursing-education-professional-identity-2026, ai-teammate-task-distribution-medical-training-2026, genai-simulate-patient-history-pbl-2026, fowlin-operationalizing-learning-principles-ai, residencyrl-clinical-rl-training-2026, medgame-llm-medical-education-gamification, hdr-brachytherapy-agentic-ai-simulation-2026, alrazeeni-transforming-nursing-education-ai-2026, jiang-ai-powered-simulation-nursing-education-2026, wang-safety-gap-productive-struggle-2026, gen-mentor-dental-radiography-2026, genai-scenario-based-healthcare-education-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, sophie-clinical-communication-ai-assessment-2026, sriram-ethical-ai-medical-education-bibliometric-2026, llm-grading-assistants-public-health-2026, xiang-ai-nursing-education-kas-framework-2026, agency-gap-ai-writing, federated-learning-at-risk-student-prediction-2026, rony-nursing-educators-ai-tpack-2025, bursic-ai-residency-education-curriculum-2026, alshahrani-health-sciences-ai-use-2026, ago-prompt-literacy-allied-health-2026, ai-multifactorial-virology-lab-teaching-2026, ma-ai-medical-education-lmic-2026, koirala-llm-creativity-knowledge-scoping-2026, almutairi-medical-students-ai-use-kuwait-2026, li-faculty-student-co-learning-ume-gme-2026, wan-ai-radiology-education-meta-analysis-2026]
 translation_of: concepts/medical-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T22:48:40-05:00"
-updated: "2026-12-12T19:13:16-05:00"
+updated: "2026-12-13T22:57:58-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -96,6 +96,10 @@ HPE to dziedzina o wysokiej stawce, oparta na kompetencjach, w której korzyści
 Dowody z Afryki Subsaharyjskiej czynią tę lukę konkretną w warunkach ograniczeń materialnych. Badając 417 [[undergraduate-education|studentów licencjackich]] z sześciu kierunków zawodów zdrowotnych na jednym ghańskim uniwersytecie publicznym, [[ago-prompt-literacy-allied-health-2026|Ago i in. (2026)]] stwierdzili, że 76.3% (n = 318) nie otrzymało wcześniej nauczania o odpowiedzialnym korzystaniu z SI, a studenci wskazywali płatne subskrypcje i łączność internetową wśród ograniczeń ich użycia. Prosili o program nauczania, a nie o zakaz: kompetencja w zakresie SI i budowanie zdolności zebrały 185 kodów, ponad trzy czwarte sugerowanych strategii wsparcia.
 
 Badanie ankietowe w jednej instytucji, obejmujące 475 kuwejckich studentów medycyny, wykazało niemal powszechne akademickie użycie SI (418 studentów, 88%), skoncentrowane na przygotowaniu do egzaminów, a nie na rozumowaniu klinicznym ([[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]). Większość użytkowników sięgała po nie co tydzień lub codziennie, a jedna trzecia zgłosiła, że nie zna zasad swojej instytucji. Samooceniana korzyść w próbie dogodnościowej nie pozwala oddzielić pomocy w nauce od uczenia się.
+
+**Model współuczenia się włącza uczącego klinicystę w rozmowę z SI.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li i Ma (2026)]] porównali 124 studentów na stażu z chorób zakaźnych, po 62 w grupie, gdzie interwencja zastąpiła sesje oparte na problemach sesjami, w których studenci najpierw zobowiązywali się do hipotez, zanim zapytali model z rozszerzonym wyszukiwaniem, a potem audytowali jego wynik z kadrą. Grupa współuczenia się zdobyła 86,45 wobec 75,23 w zaślepionym czterostacyjnym OSCE i osiągnęła niezależne powierzenie w rozumowaniu o gorączce o nieznanym pochodzeniu w 11,4 dnia wobec 16,8. Edukatorzy w wywiadach opisywali mniejszy lęk cyfrowy; słabością projektu jest to, że kohorty były sekwencyjne, a trzech komponentów nigdy nie rozdzielono.
+
+**W radiologii dowody łączne są pozytywne, a pewność niska.** [[wan-ai-radiology-education-meta-analysis-2026|Wan i in. (2026)]] połączyli 23 badania randomizowane z 1 233 uczącymi się i stwierdzili, że nauczanie wspierane przez SI wyprzedza nauczanie bez SI w krótkoterminowym wyniku testu (g = 0,96, 95% CI 0,75–1,16; I² = 57,7%), przy 16 z 23 badań o wysokim ryzyku obciążenia, dowodach efektów małych badań (Egger P = 0,03) i niskiej pewności GRADE. Połączony wynik był w większości pisemnym egzaminem wiedzy, a nie interpretacją obrazów bez narzędzia.
 
 ## Konsekwencje dla edukatorów w zawodach zdrowotnych
 

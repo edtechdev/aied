@@ -8,7 +8,7 @@ confidence: high
 connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027, falling-carrington-ai-mirror-physiotherapy-2026]
 translation_of: concepts/simulation
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -17,7 +17,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T01:26:37-05:00"
-updated: "2026-12-12T21:10:57-05:00"
+updated: "2026-12-13T22:56:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -87,6 +87,8 @@ updated: "2026-12-12T21:10:57-05:00"
 มีสามสิ่งที่ถูกเรียกว่าการจำลองในวรรณกรรมนี้ และมันสอนทักษะต่างกัน **ห้องปฏิบัติการเสมือน**จำลองเครื่องมือ ดังนั้นทุกค่าที่อ่านได้จึงถูกคำนวณ และทุกความล้มเหลวถูกออกแบบไว้ มันคือแบบจำลองของการทดลอง **ห้องปฏิบัติการทางไกล**ไม่ได้จำลองอะไรเลย เพราะเครื่องมือและการวัดเป็นของจริง มีเพียงห้องที่ขาดไป **ดิจิทัลทวิน**เก็บคู่เทียบเชิงคำนวณที่มีชีวิตของระบบกายภาพไว้ข้าง ๆ ดังนั้นผู้เรียนสามารถเปรียบเทียบสิ่งที่แบบจำลองทำนายกับสิ่งที่ชุดอุปกรณ์ทำจริง
 
 ความแตกต่างนี้สำคัญต่อสิ่งที่การศึกษาหนึ่งอ้างได้ การเปรียบเทียบที่เรียกห้องปฏิบัติการเสมือนว่า "การจำลอง" และห้องปฏิบัติการทางไกลว่า "ลงมือปฏิบัติ" กำลังทดสอบสองสิ่งพร้อมกัน และการศึกษาที่ตีพิมพ์ก็ทำเช่นนี้เป็นปกติ [[virtual-labs|ห้องปฏิบัติการเสมือนและทางไกล]]ครอบคลุมการจัดรูปแบบและหลักฐานเกี่ยวกับสิ่งเหล่านี้ ส่วนการจำลองครอบคลุมแบบจำลองที่แทนที่โลก
+
+**ความสมจริงแยกเป็นเนื้อหาและกระบวนการ และกระบวนการคือส่วนที่ตัวแทนมักล้มเหลว** ตัวแทนผู้ป่วยแบบข้อความที่สร้างสำหรับนักศึกษากายภาพบำบัดมีประวัติ อาการ และอารมณ์ที่เชื่อถือได้ แต่ยังคงร่วมมือและคาดเดาได้ ([[falling-carrington-ai-mirror-physiotherapy-2026|Falling และ Carrington (2026)]]) นักศึกษาเรียนรู้ที่จะถามคำถามที่ชัดเจนและเป็นเส้นตรงขึ้นเพราะนั่นคือสิ่งที่ระบบตอบ การสนทนาจึงยุบตัวลงเป็นการเก็บข้อมูล ความยากอยู่ที่ปฏิสัมพันธ์ ไม่ใช่ที่ผู้ป่วย: ตัวแทนเดียวกันถูกเรียกว่าคุยยากโดยนักศึกษาบางคนและน่าดึงดูดโดยคนอื่น ตัวแทนของพวกเขาที่อ้างอิงแบบจำลองสุขภาพของชาวเมารีเผยช่องว่างอีกชั้น เพราะนักศึกษาและแพทย์คลินิกผู้ชำนาญดึงบริบทเรื่องงาน whānau และที่อยู่อาศัยออกมา แล้ววางมันไว้ข้างภาพชีวการแพทย์แทนที่จะปล่อยให้มันปรับคำถามถัดไป
 
 ## สิ่งที่มอบหมายไม่ได้
 

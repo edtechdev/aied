@@ -1,7 +1,7 @@
 ---
 title: "Ano ang Nangungunang 10 Natuklasan sa Pananaliksik sa AI sa Edukasyon na Dapat Malaman ng mga Guro?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
@@ -16,7 +16,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "faqs/top-10-findings-ai-education-instructors"
-source_updated: "2026-11-14T18:10:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 

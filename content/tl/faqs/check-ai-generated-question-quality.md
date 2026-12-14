@@ -1,7 +1,7 @@
 ---
 title: "Paano Ko Masusuri Kung Talagang Mahusay ang mga Tanong sa Quiz at Pagsusulit na Ginawa ng AI?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -18,7 +18,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 translation_of: "faqs/check-ai-generated-question-quality"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -65,6 +65,8 @@ Tingnan ang mga opsyon at ang mga tuntunin sa pagmamarka nang magkasama. Kapani-
 Panghuli, itanong kung sino ang ibinubukod ng item. Ang kargada sa pagbasa, kontekstong kultural, mga biswal at formatting ay maaaring magpataw ng mga hinihiling na walang kaugnayan sa kinalabasan. Para sa isang multilingual o may kapansanang mag-aaral, ang item na nagbibigay gantimpala sa mabilis na pagbasa ay sumusukat ng isang bagay na hindi mo intensyon, at ang [[differential-effects-across-learner-groups|performance ng subgroup]] ang lugar kung saan lumilitaw iyon.
 
 Makatutulong ang isang pangalawang modelo upang makita mo ang mga problema, at ang pagkakasundo ng dalawang modelo ay hindi independiyenteng beripikasyon ng kawastuhan. Nagbabahagi sila ng training data at ng mga failure mode. Lutasin ang item, pagkatapos ay ipatingin sa isang kwalipikadong tao ang mga bibilangin.
+
+Anim na dimensyong hinuhusgahan bawat item ay nakakaligtaan pa rin sa ginagawa ng buong set. Bilangin ang mga uri ng gawain sa buong batch — kung ano ang hinihiling ng pagsagot sa bawat item na gawin ng mag-aaral — at ihambing ang halo sa isang yunit na gawa ng tao sa parehong layunin. Laban sa 1,477 problemang pangkurikulum, gumawa ang anim na modelo ng mga set kung saan ang compute items ay humigit-kumulang 81% ng kabuuan kung saan ang set ng tao ay may 49%, ang compute at construct na magkasama ay humigit-kumulang 96%, at ang analyze at connect ay bumaba sa ibaba 1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Hindi naaayos ng paghiling ng variety sa modelo ang halo: ibinaba ng dalawang pamamaraang diversity-prompting ang compute sa 64%, mataas pa rin sa rate ng tao, at iniwan ang mga bihirang uri kung saan sila naroon. Ang isang ginawang bank ng tanong ay maaaring tumpak, mahusay ang key at mahusay ang pagkakatugma, at tahimik pa ring naalis ang karamihan ng interpretibong gawain mula sa isang yunit.
 
 ## Huwag hayaang magpasya ang label ng kahirapan
 
@@ -120,6 +122,6 @@ Para sa mga mag-aaral na gumagawa ng sarili nilang mga tanong sa pagsasanay, ang
 
 ## Saan pumunta susunod
 
-Ang [[automated-question-generation|automated question generation]] ay ang pahina ng konsepto para sa mga pamamaraan ng generation at sa sinusukat na kalidad ng mga ito, at ang [[educational-measurement|pagsukat sa edukasyon]] ay sumasaklaw sa pagsusuri ng item, reliability at psychometrics na hinuhulaan lamang ng isang pilot. Pareho silang nasa ilalim ng [[assessment-validity|assessment validity]], na siyang pamantayang pinaglilingkuran ng buong siklo.
+Ang [[automated-question-generation|Automated question generation]] ay ang pahina ng konsepto para sa mga pamamaraan ng generation at sa sinusukat na kalidad ng mga ito, at ang [[educational-measurement|pagsukat pang-edukasyon]] ay sumasaklaw sa pagsusuri ng item, reliability at psychometrics na hinuhulaan lamang ng isang pilot. Pareho silang nasa ilalim ng [[assessment-validity|assessment validity]], na siyang pamantayang pinaglilingkuran ng buong siklo.
 
 Ang bahagi ng paghatol sa parehong problema ay kabilang sa [[ai-grading-fairness-reliability|AI grading]], dahil ang magandang item na minarkahan nang masama ay hindi mas mabuti kaysa sa masamang item na minarkahan nang mahusay. Para sa mas malawak na tanong kung ano ang dapat katawanin ng isang marka kapag kayang gumamit ng AI ang mga mag-aaral, tingnan ang [[redesign-assessment-ai-era|pag-redesign ng pagtatasa sa panahon ng AI]].

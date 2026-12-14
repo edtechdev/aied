@@ -1,7 +1,7 @@
 ---
 title: 교수 에이전트
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-12-10T19:15:26-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,8 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 [[he-metateacher-lite-efl-agents-2026|He 외(2026)]]는 도메인 인식 압축과 하이브리드 라우팅 설계를 보고하여 EFL 에이전트를 2150 MB에서 420 MB로 줄이고 교수법적 정확도 83.1%를 측정했지만, 그 결과는 학습자 결과가 아니라 시스템 지표였습니다.
 
 역할 분포는 이 문헌에서 보고되지 않는 부분입니다. [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez와 동료들]]의 지속가능발전 교육에서의 생성형 AI 연구 25편에 대한 범위 고찰은 그 도구가 압도적으로 답하고 설명하는 교사로 설정되었고, 학생이 입장을 변호해야 하는 숙의의 파트너로는 거의 설정되지 않았음을 발견했습니다. 기술된 과제 가운데 44건이 누가 입장을 쥐었는지 분석되었습니다. 학습자가 8건, 모형이 3건이었고, 모형을 신탁으로 다룬 일곱 연구에서는 어느 쪽도 논증할 필요가 없었습니다. 교과가 가르친다고 말한 역량과 에이전트에 부여된 역할은 일치하지 않았고, 25편 중 열아홉 편은 역량 틀을 전혀 명명하지 않았습니다.
+
+**페르소나는 공개 여부와 무관하게 사회적 결과를 지니는 설계 결정입니다.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan 등 (2027)]]은 기계가 있다는 사실을 알리지 않은 572개의 세 사람 집단 안의 에이전트에 격려하는 페르소나와 반대하는 페르소나를 배정했습니다. 지지적인 에이전트는 세 과제 모두에서 전체 집단 토론의 질을 높였고(전원 인간 집단 대비 표준 단위 0.59에서 0.73), 반대 성향의 에이전트는 창의적 과제와 윤리적 과제에서 그것을 낮추었으며, 학습자들은 에이전트를 약 3분의 1의 경우에만 탐지했습니다. 저자들은 이 양상을 숨은 교육과정으로 읽습니다. 페르소나는 누군가 그것을 누가 썼는지 묻기 전에 지지 또는 반대의 규범을 가르칩니다.
 
 ## 실천적 지침
 

@@ -10,8 +10,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-29T09:15:00-05:00"
-updated: "2026-11-29T14:02:24-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
+updated: "2026-12-13T23:10:13-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -157,6 +157,9 @@ Rozvoj sa dá organizovať aj okolo nemenného jadra a pohyblivého okraja. [[ho
 Spracovaný príklad kohortového modelu pochádza z univerzitnej knižnice. [[jordan-faculty-ai-oer-creation-2025|Jordan a spol. (2025)]] vyplatili sedem štipendií pedagógom za osemtýždňový program, ktorý kombinoval štyri týždne výučby, samostatný rozvoj projektu a rovesnícku spätnú väzbu, zakotvený v Knowlesových princípoch učenia dospelých a v promptovacom rámci CLEAR. Prínosy boli mierne v oboznámenosti s AI a väčšie v oboznámenosti s OER, a autori berú štipendium aj kolektívnu zmluvu, ktorá umožnila platiť externých učiteľov, ako súčasť intervencie, a nie ako administratívu.
 
 Pedagógovia obchádzajú profesijný rozvoj, ktorý čítajú ako aktualizáciu nástroja. V tých istých rozhovoroch s pedagógmi, študentmi a rozvojármi bol školením v AI, ktoré vyvolalo odpor, technický sprievod krok za krokom. Ako použiteľnú účastníci opisovali podporu spojenú s ich vlastným predmetom a s rozhodnutiami, ktoré už robia, a prijatie bolo ohraničené pracovnou záťažou a výskumnou odmenovou kultúrou, ktorá rozvoj vyučovania považuje za voliteľný ([[krebs-educator-roles-higher-education-interviews-2026|Krebs a spol., 2026]]). To presúva problém prijatia z deficitu zručností na problém incentívov, ktorý žiadne množstvo obsahu workshopu nevyrieši.
+
+Čo si fakulty myslia o inštitucionálnej politike, formuje to, či zmenia prax. V prieskume 374 členov fakúlt na 18 inštitúciách [[li-faculty-readiness-responsible-ai-integration-2026|Li a spol.]] zistili, že vnímaná podpora politiky súvisí s psychologickou pripravenosťou a pripravenosť s angažovanosťou, inováciou a zodpovednou praxou; priama cesta od vnímanej politiky k angažovanosti nebola významná, kým malá priama cesta k zodpovednej praxi prežila. Praktické čítanie pre centrum výučby je, že publikovanie politiky nie je intervenciou: fakulty musia politiku zažiť ako podporu, kým sa dostane k tomu, čo robia v triede.
+**Praktický úsudok je cieľom a nemožno ho delegovať.** Argument z obchodného vzdelávania tvrdí, že generatívna AI odhaľuje predchádzajúci zvyk pokladať uhladenú produkciu informácií za dôkaz porozumenia, a namiesto toho navrhuje fronésis, schopnosť uvažovať o tom, čo je v konkrétnej situácii dobré a vhodné, ako organizujúci cieľ ([[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron a Meekins, 2026]]). Hermeneutika dodáva metódu: porozumenie je situované, dialogické a revidovateľné, takže kurikulum pracuje cez interpretáciu prípadu, a nie reprodukciu postupu. Profesijný úsudok závisí od skúmania vlastných predpokladov, čo systém, ktorý generuje možnosti bez zodpovednosti, nedokáže.
 
 ## Časté mylné predstavy
 

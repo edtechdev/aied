@@ -1,7 +1,7 @@
 ---
 title: "Pagkakakilanlan ng Mag-aaral (Learner Identity)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 type: concept
 foundations: [agency, learner-identity]
 discipline: [stem education]
@@ -13,7 +13,7 @@ level: [adult learning]
 connected_concepts: [learners, agency, self-efficacy, motivation, self-determination-theory, student-experience, student-engagement, stem-education, situated-learning, critical-pedagogy, authentic-assessment, teacher-role, generative-ai, higher-ed, k-12]
 connected_articles: [ting-ai-learning-ownership-purpose-2026, guarded-adoption-genai-higher-education-2026, t2i-competence-paradox-2026, shame-guilt-ai-regulation-computing-education, lodge-adaptive-capabilities-genai-future-2026, elsayed-pedagogical-symbiosis-posthuman-learner, ai-pedagogical-accompaniment-amico, zhan-boud-du-authentic-assessment-scoping-review-2025, paternalistic-filter-llm-history-education, laidlaw-genai-identity-crisis-faculty-2026, teaching-the-teachers-genai-tpk-review-2026, genai-professionalization-metaphors-2026, synthetic-position-self-authorship-2026, vibe-coding-design-diversity-2026, kim-solo-game-development-autoethnography-2026, cheung-science-identity-ai-chatbots-systematic-review-2026]
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ai_assist:
@@ -55,6 +55,7 @@ Isang natatanging kondisyon ng pagiging may-akda, hindi lamang banta sa pagiging
 
 ## Ang pagkakakilanlan sa pananaliksik
 
+- **Espesipiko sa domain ang pagkakakilanlan sa agham — at ang kasangkapan mismo ay maaaring maging tagakilala.** Natuklasan ng isang sistemang pagsusuri ng 19 empirikal na pag-aaral ng AI chatbot sa [[science-education|edukasyong agham]] na karamihan sa mga disenyo ay nakatuon sa interes ng mga mag-aaral sa agham, samantalang idinadagdag ng pinong modelong science identity ng larangan ang disiplinaryong epistemikong afect, kakayahan sa mga praktika ng agham, at pagkilala bilang isang "science person" ng mga kapwa at ng mga chatbot. Walang sinuring pag-aaral ang nagsanay ng chatbot na kilalanin ang mga mag-aaral sa ganoong paraan, bagaman ang pagkilala ang bahaging gumagawa sa kasangkapan na kalahok sa pagbuo ng pagkakakilanlan kaysa pinagmumulan lamang ng nilalaman ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Malikhaing pagkakakilanlan:** inilalarawan ng **[[t2i-competence-paradox-2026|T2I competence paradox]]** kung paano maaaring pahinain ng kadalian ng paggamit ang pagkakakilanlang nakabatay sa gawang-kamay ng mga mag-aaral ng sining at disenyo.
 - **Maaaring humiwalay ang nararamdamang pagiging may-akda sa aktuwal na orihinalidad.** Mataas ang iskor na ibinigay ng mga mag-aaral ng disenyo na gumawa ng mga website gamit ang AI sa sarili nilang pagiging may-akda (67/100, kasiyahan 6.4/7, pinaghihinalaang kalidad 6.1/7), ngunit wala sa mga iskor na iyon ang tumutugma sa anumang masusukat: mas magkakatulad ang kanilang mga disenyo kaysa nang walang AI, at ang nararamdamang pagiging may-akda ay kaugnay ng sinukat na orihinalidad sa r ≤ +0.13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **Propesyonal na pagkakakilanlan:** maraming pag-aaral ang tumitingin sa epekto ng AI sa **propesyonal na pagkakakilanlan** — halimbawa, nangangatwiran sina **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]** na kailangan ng mga nagtapos ang *adaptibong kakayahan* ([[ai-literacy|AI literacy]], [[distributed-cognition|distributed cognition]], [[metacognition|metakognisyon]]) nang eksakto upang mapanatili nila ang mabubuhay na propesyonal na pagkakakilanlan sa isang hinaharap na isinama ang AI, kaysa matukoy — o maalis sa pagiging matukoy — ng kanilang mga kasangkapan. Maaaring mahati ang mga paghuhusga sa GenAI ayon sa temporal na konteksto kung paanong nahahati ayon sa pagiging may-akda: hinuhusgahan ng mga kinapanayam na hindi angkop ang paggamit ng AI sa pagkatuto ngunit lehitimo o inaasahan sa hinaharap na propesyonal na gawain — "Bilang mag-aaral, kailangan kong matuto; bilang propesyonal, kailangan kong makagawa" ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).

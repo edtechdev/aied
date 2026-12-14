@@ -1,7 +1,7 @@
 ---
 title: 온라인 교수와 학습
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-12-10T20:39:40-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -12,7 +12,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,8 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 - **형평성과 디지털 격차.** 신뢰할 수 있는 기기, 연결성, 고품질 AI에 대한 접근은 다릅니다; AI를 쓰는 온라인 학습은 [[equity-in-ai-education|형평성]] 격차를 좁히기보다 넓힐 수 있습니다([[digital-divide|디지털 격차]]).
 - **데이터 프라이버시와 신뢰.** 온라인 플랫폼은 풍부한 학습자 데이터를 수집합니다; AI 시스템은 투명성과 프라이버시 우려를 제기합니다([[privacy|프라이버시]]), 특히 일과 학습을 병행하는 성인에게.
 - **조직적 준비도.** KhanMigo의 몰락 — 학습자가 실제로 챗봇과 교류하지 않으며, 이득에 대한 증거는 제한적 — 은 기술적 역량이 [[governance|AI 거버넌스]]와 조직적 준비도에 맞춰져야 함을 경계합니다.
+
+**원격 교육 조언이 기대는 상호작용 이론은 모든 메시지를 사람이 쓴다고 가정합니다.** Moore의 학습자–내용, 학습자–교수자, 학습자–학습자 유형과 그 위에 세워진 교류 거리 측정은 인간이 시작하고 작성한 교환을 위해 정의된 것입니다. 에이전트형 체계는 두 가정을 모두 깨뜨립니다. 에이전트가 질문을 올리고, 다음 읽을거리를 고르며, 학습자가 받는 답을 초안할 수 있습니다([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray와 Bozkurt (2027)]]). 저자들은 Moore의 세 유형을 유지하고 그 아래에 교환을 배열하고 교환의 일부를 쓸 수도 있는 층위로 인터페이스를 둡니다. 그들의 구인인 **주도성의 소재**는 누가 교환이 일어나야 한다고 결정했는지와 누가 메시지를 작성했는지를 분리합니다. 첫째는 [[agency|학습자 자율성]]에, 둘째는 대화에 관계되기 때문입니다. Moore가 대화를 대인적 관계로 정의했으므로, 잘 겨냥된 에이전트 메시지는 대화 없이 응답성을 제공하고, 응답성 설문은 그것을 대화로 읽을 수 있습니다.
 
 ### 학습자 없이 산출물이 생산될 수 있을 때의 평가 타당성
 

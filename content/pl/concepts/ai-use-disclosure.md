@@ -11,7 +11,7 @@ institutions: [educational-policy-ai]
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
 connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026, yan-tacit-regulation-ai-peer-personas-2027]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: '2026-12-01T17:08:46-05:00'
-updated: "2026-12-10T21:45:04-05:00"
+updated: "2026-12-13T23:01:09-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -80,6 +80,8 @@ Badając wytyczne dotyczące GenAI w 50 amerykańskich uniwersytetach uznanych z
 - **Etykieta treści zmienia opis, nie werdykt.** Przy 617 dorosłych losowo przypisanych do zobaczenia lub niezobaczenia etykiety „AI-Generated Content/Synthetic Video”, etykieta obniżyła postrzeganą autentyczność (średnie 4,92 bez i 4,21 z), ale pozostawiła zaufanie (B = -0.130, p = 0.216), ryzyko, adopcję i udostępnianie bez zmian ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang i Zhang (2026)]]).
 
 Dokumenty, które studenci faktycznie otrzymują, niosą mniej, niż zamierzają prowadzący, którzy je napisali. [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud i in. (2026)]] zakodowali 16 sylabusów, oświadczeń polityki i zadań zgłoszonych przez 56 wykładowców jednego dużego publicznego uniwersytetu badawczego na Midwest: oświadczenie o pozwoleniu i uznaniu było solidne w 59%, prywatność danych milczała w 75%, zasady cytowania były solidne w 19%, a 81% nie miało klauzuli rewizji. Ci sami wykładowcy raportowali w 71%, że wytyczne instytucjonalne kształtowały ich materiały kursowe „wcale” lub „trochę”, co lokuje lukę w wytycznych w równym stopniu co w sylabusie. Klauzula ujawniania jest tyle warta, ile szablon i standard cytowania za nią.
+
+**Ujawnianie mówi uczącym się, kto mówił, a nie jakie normy przyszły z tym głosem.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan i in. (2027)]] stwierdzili, że dorośli w 572 triadach współpracy rozpoznali rówieśników SI poprawnie w 30,8% przypadków, a ludzkich kolegów nazwali SI w 27,6%, a mimo to przypisana SI persona wciąż zmieniała jakość dyskusji, a w jednym warunku także bezpieczeństwo psychologiczne. Trafność wykrycia nie moderowała tych efektów. Argument autorów biegnie przeciw traktowaniu ujawniania jako całego zabezpieczenia: etykieta czyni źródło poznawalnym, a zachęta lub sprzeciw persony dalej kształtują grupę, niezależnie od tego, czy ktoś to zauważy.
 
 ## Projektowanie skutecznego ujawniania
 

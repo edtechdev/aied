@@ -2,9 +2,9 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: "Pagpapaunlad ng Edukasyon (Educational Development)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 translation_of: "concepts/educational-development"
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ai_assist:
@@ -145,6 +145,9 @@ Maaaring magkasalungat na direksyon ang partisipasyon at substansya, at ang dahi
 Ang isang naisakatuparang halimbawa ng cohort model ay nagmula sa isang library ng unibersidad. Nagbayad sina [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] ng stipend sa pitong guro para sa isang walong-linggong programa na pinagsama ang apat na linggo ng instruksyon, independiyenteng pagpapaunlad ng proyekto, at peer feedback, na nakaugat sa adult learning principles ni Knowles at sa CLEAR prompt framework. Katamtaman ang pag-unlad sa AI familiarity at mas malaki sa OER familiarity, at itinuturing ng mga may-akda ang stipend at ang union agreement na nagbigay-daan sa pagbabayad sa mga adjunct bilang bahagi ng interbensyon sa halip na administrasyon.
 
 Iniiwasan ng mga guro ang propesyonal na pagpapaunlad na binabasa nila bilang update sa kasangkapan. Sa mismong mga panayam sa mga guro, mag-aaral, at educational developer, ang pagsasanay sa AI na nakatanggap ng pagtutol ay ang teknikal na walkthrough. Ang inilarawan ng mga kalahok bilang magagamit ay suportang nakatali sa sarili nilang asignatura at sa mga desisyong ginagawa na nila, at ang pagtanggap ay nalilimitahan ng workload at ng kultura ng gantimpala sa pananaliksik na itinuturing na opsyonal ang pagpapaunlad sa pagtuturo ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Inililipat nito ang problema sa pagtanggap mula sa kakulangan sa kasanayan tungo sa problema sa insentibo, na hindi kayang lutasin ng anumang dami ng nilalaman ng workshop.
+
+Hinuhubog ng pinaniniwalaan ng fakultad tungkol sa patakaran ng institusyon kung nagbabago sila ng praktika. Sa pagsarbey sa 374 fakultad sa 18 institusyon, natuklasan nina [[li-faculty-readiness-responsible-ai-integration-2026|Li at mga kasamahan]] na nauugnay ang pinaghihinalaang suporta ng patakaran sa sikolohikal na kahandaan, at ang kahandaan sa pakikibahagi, inobasyon at responsableng praktika; hindi makabuluhan ang direktang landas mula sa pinaghihinalaang patakaran tungo sa pakikibahagi, samantalang may nanatiling maliit na direktang landas tungo sa responsableng praktika. Ang praktikal na pagbasa para sa isang teaching center ay ang paglalathala ng patakaran ay hindi ang interbensyon: kailangang maranasan ng fakultad ang patakaran bilang suporta bago ito umabot sa ginagawa nila sa klase.
+**Ang praktikal na paghuhusga ang layunin, at hindi ito maipauubaya.** Ipinapangatuwiran ng isang argumentong pangnegosyo ang edukasyon na inilalantad ng generative AI ang dati nang gawi ng pagturing sa makinis na produksyon ng impormasyon bilang ebidensya ng pag-unawa, at iminumungkahi ang phronesis, ang kakayahang magnilay-nilay kung ano ang mabuti at angkop sa isang partikular na sitwasyon, bilang pang-ayos na layunin sa halip ([[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron at Meekins, 2026]]). Ang hermeneutika ang nagbibigay ng pamamaraan: situwado, diyalogiko at nare-rebisa ang pag-unawa, kaya dumadaan ang kurikulum sa interpretasyon ng isang kaso kaysa sa reproduksyon ng isang pamamaraan. Nakasalalay ang propesyonal na paghuhusga sa pagsusuri sa sariling mga preconception, na hindi kayang gawin ng isang sistemang naglilikha ng mga opsyon nang walang pananagutan.
 
 ## Mga karaniwang maling kuru-kuro
 

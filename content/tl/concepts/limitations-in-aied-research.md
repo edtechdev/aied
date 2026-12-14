@@ -1,7 +1,7 @@
 ---
 title: "Mga Limitasyon sa Pananaliksik sa AIEd (Limitations in AIEd Research)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [learning-theories]
@@ -14,7 +14,7 @@ connected_podcasts: [clapping-for-the-car]
 connected_videos: [reality-of-ai-in-ed-research]
 methods: [ai-ed-evaluation, benchmark, research-methods-aied]
 translation_of: "concepts/limitations-in-aied-research"
-source_updated: "2026-11-24T10:25:00-05:00"
+source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,7 @@ Detalyado ng literatura sa [[research-methods-aied|mga pamamaraan ng pananaliksi
 
 - **Maliliit na sampol.** Marami sa mga pag-aaral ng AIED ay underpowered — masyadong kaunti ang kalahok upang mapagkakatiwalaang matukoy ang makabuluhang epekto o upang suportahan ang matitinding claim na minsang hinuhugot mula sa mga ito.
 - **Maaaring gumawa ang data augmentation ng headline metric.** Sa isang automated essay scorer na ang training partition ay may gawa ng 83 mag-aaral, itinaas ng mga likhang level-1 na tugon — template, truncation, pag-alis ng keyword — ang Focus agreement nang +0.346 quadratic weighted kappa mula sa 0.028 baseline, kaya ang pinakamatibay na ordinal na senyales ay nakasalalay sa tekstong walang mag-aaral na sumulat ([[automated-essay-scoring-critical-thinking-physics-2026|Firdausi et al. (2026)]]).
+- **Ginagawang hindi mapaghihiwalay ang epekto at ang praktika ng mga panukat na panloob sa vendor.** Sa ebalwasyon ng Amira sa Northern Ireland, nakolekta sa loob ng tutoring platform ang lahat ng pitong panukat sa pagbasa, kaya hindi maihihiwalay ang pagbuti sa mga gawain ng Amira mula sa pagbuti sa pagbasa ([[afonso-reading-with-ai-northern-ireland-2026|Afonso at Alexander, 2026]]). Sinasabi ng mga may-akda na hindi masasabi ng pag-aaral kung mauulit ang padron sa mga malayang standardized assessment, at na ang bahagi ng pagtatamo ay maaaring pamilyaridad sa platform. Ang kinalabasang nililikha mismo ng interbensyon ay hindi malayang pagsubok sa interbensyon.
 - **Maaaring itago ng endpoint scores ang bagay na pinag-aaralan.** Sa isang PRISMA review ng 103 pag-aaral sa [[higher-ed|mas mataas na edukasyon]], 56% ang nag-ulat ng mga pakinabang na kondisyonal sa scaffolding o beripikasyon, at ang kawalan ng pagkakaiba sa marka ay madalas na kasama ng tunay na pagbabago sa proseso — mas maraming debugging, mas maraming siklo ng pagsusuri — kaya hindi masasabi ng marka lamang kung pinalakas o hinukay ng [[generative-ai|GenAI]] ang praktika ([[hawi-genai-higher-ed-uses-outcomes-risks-2026|Hawi and Samaha (2026)]]).
 
 - **Maaaring gumawa ang disenyo ng validasyon ng headline number.** Binanghay ng [[eeg-familiarity-automated-assessment-2026|Nanayakkara at Halloluwa (2026)]] ang labinlimang modelo sa EEG-based na familiarity at ipinakita na pinapahintulutan ng karaniwang stratified cross-validation ang temporal leakage at nag-uulat ng hanggang 0.9853 F1, samantalang ibinababa ng trial-independent Group K-Fold validation ang tuktok sa 0.6038 F1 — mas mataas pa rin sa chance, ngunit malayo sa binanggit na resulta.
@@ -78,7 +79,7 @@ Detalyado ng literatura sa [[research-methods-aied|mga pamamaraan ng pananaliksi
 
 Patuloy na nagbabago ang AI, at ang mga konklusyong hinuhugot mula sa isang partikular na modelo o sistema ay maaaring **mabilisang maging lipas**. Maaaring hindi ilarawan ng isang pag-aaral sa isang henerasyon ng [[llm|LLM]] ang susunod; nagbabago ang mga benchmark score, kalidad ng tutoring, at maging ang praktikal na kapakinabangan ng isang natuklasan habang gumagaling ang mga modelo. Dagdag pa rito, **mabagal ang proseso ng publikasyon** — mula sa disenyo ng pag-aaral hanggang sa peer-reviewed na publikasyon ay maaaring tumagal ng isang taon o higit pa — kaya ang isang nailathalang resulta ay maaaring naglalarawan na ng isang lipas na sistema. Dapat samakatuwid ituring ng mga reviewer at mambabasa ang mga natuklasan sa AIED bilang pansamantala at sensitibo sa petsa na mga claim kaysa sa matatag na katotohanan, at mas gusto ang bago, nakatuon sa replikasyon, at tahasang nagsasaad ng bersyon na gawain.
 
-Ginagawa ng [[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni at Fryer (2026)]] na konkretong halimbawa ang kahihinatnan para sa isang literatura: dahil naging available lamang sa publiko ang mga sistemang nakabatay sa [[rag|RAG]] noong Nobyembre 2023, nangangatwiran sila na ang mga natuklasan sa [[intelligent-tutoring|intelligent tutoring]] bago ang 2023 — na nakasalalay sa rule-based, keyword-matching o heuristic na NLP system na kaunti ang pagkakahawig sa tungkulin sa mga kasalukuyang malaking language model — ay dapat ituring na historikal na konteksto kaysa direktang maihahambing na ebidensya, at iniuulat nila na wala silang natagpuang nailathalang [[rct]] na sumusuri sa isang RAG-based AI [[conversational-ai|chatbot]] sa edukasyong undergraduate sa loob ng isang buong academic term. Ang implikasyon ay maaaring kailangang itanong muli ang mga pundasyong tanong tungkol sa epekto ng genAI sa pagkatuto laban sa bawat bagong henerasyon ng modelo kaysa resolbahin sa pamamagitan ng pagsasama-sama ng mas lumang mga resulta.
+Ginagawa ng [[thoeni-ai-chatbots-higher-education-expectations-evidence-2026|Thoeni at Fryer (2026)]] na konkretong halimbawa ang kahihinatnan para sa isang literatura: dahil naging available lamang sa publiko ang mga sistemang nakabatay sa [[rag|RAG]] noong Nobyembre 2023, nangangatwiran sila na ang mga natuklasan sa [[intelligent-tutoring|intelligent tutoring]] bago ang 2023 — na nakasalalay sa rule-based, keyword-matching o heuristic na NLP system na kaunti ang pagkakahawig sa tungkulin sa mga kasalukuyang malaking language model — ay dapat ituring na historikal na konteksto kaysa direktang maihahambing na ebidensya, at iniuulat nila na wala silang natagpuang nailathalang [[rct]] na sumusuri sa isang RAG-based AI [[conversational-ai|chatbot]] sa [[undergraduate-education|edukasyong undergraduate]] sa loob ng isang buong academic term. Ang implikasyon ay maaaring kailangang itanong muli ang mga pundasyong tanong tungkol sa epekto ng genAI sa pagkatuto laban sa bawat bagong henerasyon ng modelo kaysa resolbahin sa pamamagitan ng pagsasama-sama ng mas lumang mga resulta.
 
 ## Mga limitasyon sa pananaliksik at praktika
 
@@ -87,6 +88,7 @@ May ilang limitasyon na may kinalaman sa pagsasagawa at imprastruktura ng panana
 - **Kawalan ng reproducibility.** Madalas na hindi nag-uulat ng sapat na detalye (mga prompt, bersyon ng modelo, hyperparameter, datos, analysis code) ang mga pag-aaral upang makapag-reproduce o makapagberipika ang iba sa mga resulta — isang partikular na problema dahil napakasensitibo ng output ng LLM sa mga prompt at setting.
 - **Mga kasanayan sa FAIR na pananaliksik.** Ang bukas at naipapaulit na praktika — **F**indable, **A**ccessible, **I**nteroperable, **R**eusable na datos at code, pre-registration, at pinagsasaluhang benchmark — ay hindi pantay ang pagtanggap sa AIED. Pinapahirapan ng mahinang pagsunod sa mga prinsipyo ng FAIR ang muling paggamit, paghahambing, at pagpapatuloy sa mga pag-aaral.
 - **Mga pagmamay-aring kasangkapan at modelo.** Malaking bahagi ng pananaliksik ay umaasa sa sarado at pagmamay-aring [[ai-technologies|AI system]] na malabo ang panloob na pag-uugali, training data, at mga update ng modelo at maaaring magbago nang walang abiso. Nililimitahan nito ang reproducibility, ginagawang imposible ang eksaktong replikasyon, at maaaring maitali ang mga natuklasan sa roadmap ng isang vendor. Nagtatampok din ito ng mga tanong tungkol sa kalayaan ng ebalwasyon (tingnan ang [[ai-ed-evaluation|ebalwasyon ng AI sa edukasyon]]).
+- **Hindi aksyon ang katumpakan.** Natuklasan ng isang systematic evidence map ng 71 predictive at adaptive na pag-aaral ([[pedagogical-actionability-ai-education-evidence-map-2026|Harshvardhan et al., 2026]]) na 60.6% ang natapos sa prediksyon at 19.7% lamang ang umabot sa operasyonal na paggamit, kaya bihirang tukuyin ng isang iniulat na bilang ng katumpakan kung aling aktor ang kikilos dito o anong tugon ang sinusuportahan ng sistema.
 
 ## Mahina o limitadong paggamit ng teorya
 

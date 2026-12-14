@@ -12,10 +12,10 @@ ethics: [equity-in-ai-education, pedagogical-safety, trust-calibration]
 weight: 95
 audience: [instructors, instructional designers, administrators, policymakers, learners, researchers, parents and families]
 institutions: [governance]
-updated: "2026-11-29T16:11:21-05:00"
+updated: "2026-12-13T23:14:32-05:00"
 type: faq
 translation_of: faqs/addressing-common-misconceptions-ai-education
-source_updated: "2026-11-18T16:55:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:

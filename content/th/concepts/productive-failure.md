@@ -7,7 +7,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -22,7 +22,7 @@ connected_concepts: [pedagogical-patterns, constructivist, learning-theories, de
 connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026, error-based-instruction-challenge-ai-stem-2026]
 contributors: [editor]
 created: "2026-12-01T23:59:55-05:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T22:56:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -80,6 +80,8 @@ updated: "2026-12-13T09:30:00-05:00"
 - **ข้อผิดพลาดที่ AI สร้างขึ้นในฐานะสิ่งกระตุ้น:** [[pedagogy-ai-mistakes|การสอนผ่านข้อผิดพลาดของ AI]]ใช้ข้อผิดพลาดและ[[hallucination-risk|การสร้างข้อมูลเท็จ]]ของ AI เป็นเครื่องมือ[[teacher-role|สอน]]โดยเจตนา ซึ่งสอดคล้องกับแนวคิดความล้มเหลวอย่างเกิดผลที่ถือว่าผลลัพธ์ที่ผิดพลาดเป็นสิ่งกระตุ้นทางปริชาน
 
 สิ่งนี้ทำให้ความล้มเหลวอย่างเกิดผลเป็นเลนส์แกนกลางสำหรับ[[ai-ed-evaluation|การประเมิน AI ในการศึกษา]]: คำถามไม่ใช่ว่า AI ช่วยหรือไม่ แต่คือ AI ช่วยในลักษณะที่ **รักษาการดิ้นรนซึ่งการเรียนรู้ที่ยั่งยืนสร้างขึ้น** หรือไม่
+
+**ข้อผิดพลาดที่จะศึกษาเป็นของแบบจำลอง ไม่ใช่ของผู้เรียนก็ได้** [[error-based-instruction-challenge-ai-stem-2026|Agastine และ Badhri Narayanaa (2026)]] ให้ผู้เรียน 480 คนในห้องเรียนฟิสิกส์ที่กำหนดไว้ล่วงหน้า 12 ห้อง สี่เซสชันที่เปรียบเทียบคำอธิบายจากเอไอ: กลุ่มหนึ่งทำงานกับคำอธิบายที่ถูกต้อง อีกกลุ่มกับคำอธิบายที่ฝังข้อผิดพลาดไว้ให้ค้นหาและแก้ไข เงื่อนไขการวิจารณ์ข้อผิดพลาดได้เพิ่มขึ้นทั้งในความรอบรู้เอไอและความเข้าใจเชิงแนวคิดหลังปรับตามระดับฐาน และในการทดสอบการถ่ายโอนแบบไม่มีเอไอที่ทำแบบล่าช้าโดยนักเรียน 459 คน มันคงข้อได้เปรียบระดับห้องเรียนไว้ราวสี่จุดครึ่ง การสอนให้นักศึกษาตรวจการให้เหตุผลของเครื่องจักรเป็นรูปแบบหนึ่งของความล้มเหลวอย่างเกิดผลที่ไม่ต้องให้พวกเขาล้มเหลวก่อน
 
 ## นัยสำหรับผู้สอนและการออกแบบการสอน
 

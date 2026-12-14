@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, problem-based-learning, learning-by-teaching, sociocultural-learning, cognitive-offloading, feedback, ai-literacy, intelligent-tutoring, socratic-method, metacognition, adaptive-learning, learning-design, help-seeking, teacher-role, pedagogy, agentic-ai, productive-failure]
 connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-instructional-design-collaboratory-2026, ai-literacy-tool-design-programming-education-2026, ai-standardized-patient-scaffolding-medical-2026, ai-supported-experimental-design-chemistry-2026, assistance-dilemma-rl-tutoring-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, brcic-effortless-trap-productive-struggle-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, concept-catalyst-engineering-scaffolds, correct-answer-trap-ai-tutor, critical-thinking-genai-scaffolding, cruz-structured-ai-tutoring-computer-architecture-2026, englmeier-ai-scaffolding-self-paced-learning-2025, etq-ai-conversational-teacher-training-2026, genai-cognitive-scaffold-geometric-reasoning-2026, guided-ai-tutor-impasse-resolution-2026, guided-llm-scaffolding-independent-learning, kim-ai-productive-failure-adult-2026, kozachek-orchestrating-scaffolding-agents-2026, kumar-genai-computing-education-systematic-review-2026, making-ai-tutoring-productive-mastery-math-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, preferred-scaffolding-ai-mathematical-modeling, preservice-teacher-agency-genai-design-learning-2026, puech-pedagogical-steering-llm-productive-failure-2025, rethinking-scaffolding-llm-tutors, scaffolding-critical-engagement-genai-minority-students, scaffolding-systematic-reviews-2026, scan-framework-task-assignment-generative-ai-2025, stone-gpt5-kinematics-sensemaking-2026, structured-genai-training-physics-problem-solving-rct-2026, substitution-to-scaffolding-ai-harm-cycle-2026, vega-baudrit-genai-university-chemistry-education-review-2026, veriforge-narrative-drafting-scaffolding-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, yu-verification-without-criteria-2026, zhang-tutormoments-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, fan-human-first-scaffolding-diagnostic-2026, liu-xin-cai-genai-self-explanation-2026, saxena-scaffolding-questioning-mathematics-2026, wang-genai-chatbots-language-education-domain-comparison-2026, genai-chatbots-audience-awareness-writing-2027]
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-02T00:48:40-05:00"
-updated: "2026-12-10T21:35:25-05:00"
+updated: "2026-12-13T22:56:00-05:00"
 ---
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
 
@@ -122,6 +122,10 @@ updated: "2026-12-10T21:35:25-05:00"
 **ลำดับการนำส่งเป็นตัวแปรการออกแบบ ไม่ใช่รายละเอียด** ระบบเอไอที่กำกับสองระบบนำส่งนั่งร้านเชิงแนวคิด เชิงกระบวนการ เชิงกลยุทธ์ และเชิงอภิปัญญาแบบเดียวกันให้นักเรียน 192 คน ความต่างเดียวคืออภิปัญญามาก่อนหรือมาหลัง และมีเพียงกลุ่มที่อภิปัญญามาก่อนเท่านั้นที่ได้ผลเหนือกว่าเอเจนต์ทั่วไป ([[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek และคณะ, 2027]]) ความเข้มของนั่งร้านถูกตรึงไว้คงที่ ผลจึงเป็นของการจัดลำดับ: ผู้เรียนที่วางแผนวิธีก่อนได้รับเนื้อหาจะปฏิบัติกับเนื้อหานั้นต่างจากผู้ที่ได้รับแล้วจึงสะท้อนภายหลัง การจัดลำดับจึงอยู่ในคำศัพท์การออกแบบเดียวกับการถอนและการปรับตามเงื่อนไข
 
 การวินิจฉัยแบบสนทนาสามารถทำให้รูปแบบที่นำด้วยกฎมองเห็นได้: ETQ-AI ตอบข้อคัดค้านของครูโดยระบุหลักฐานการวิเคราะห์อภิมานที่ข้อรายการนั้นตั้งอยู่ ซึ่งคือความต่างระหว่างนั่งร้านที่ปกป้องได้กับการยืนยันที่มั่นใจ ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]])
+
+**การมีอยู่ของนั่งร้านไม่ใช่การกระจายของนั่งร้าน** Wang, Walsh และ Palmer ให้คะแนนแชตบอต 13 ตัวจากการประเมิน 936 ครั้งในภาษาเยอรมันระดับเริ่มต้น และพบว่าการสนับสนุนเอนเอียงตามทักษะและระยะมากกว่าที่จะขาดหาย ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh และ Palmer (2026)]]) เครื่องมือเกือบทุกตัวถึงเพดานสำหรับนั่งร้านการเขียน และส่วนใหญ่ถึงเพดานสำหรับการอ่าน ขณะที่การสนับสนุนการพูดมาแบบตุนไว้ข้างหน้าเป็นประโยคตัวอย่างก่อนกิจกรรม และการสนับสนุนการฟังยังคงเป็นแบบทั่วไป การสนับสนุนด้านเสียงแทบไม่มีอยู่ในการประเมินการพูด 39 ครั้ง คำถามวินิจฉัยของผู้สอนจึงเปลี่ยนจาก "เครื่องมือมีนั่งร้านหรือไม่" เป็น "มันปล่อยระยะใดของทักษะใดไว้โดยไม่ได้รับการสนับสนุน" และคำตอบไม่ได้ข้ามทักษะไปด้วยกัน
+
+**นั่งร้านอาจเป็นฝ่ายทำงาน และแชตบอตทำหน้าที่เพียงการส่งมอบ** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer และคณะ (2027)]] ให้ผู้เรียน 592 คนในแปดรายวิชาผ่านหนึ่งในสามเงื่อนไขก่อนงานเขียน: โมดูลแบบไม่ประสานเวลาสามโมดูลที่มีนั่งร้านเรื่องการเขียนให้เหมาะกับผู้อ่านเฉพาะกลุ่มพร้อมแชตบอต โมดูลเดียวกันที่สร้างโดยไม่มีแชตบอต หรือกลุ่มควบคุม กลุ่มทดลองทั้งสองได้คะแนนสูงกว่ากลุ่มควบคุมในด้านความตระหนักถึงผู้อ่าน และทั้งสองไม่ต่างจากกัน สิ่งที่ขยับผลลัพธ์คือการฝึกอย่างมีโครงสร้างในทักษะนั้น ส่วนความสามารถพิเศษของแชตบอตไม่ได้เพิ่มอะไรที่วัดได้บนนั้น
 
 ## ความเข้าใจผิดที่พบบ่อย
 

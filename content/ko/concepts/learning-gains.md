@@ -1,7 +1,7 @@
 ---
 title: 학습 성과
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-12T14:27:57-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -13,7 +13,7 @@ connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -77,6 +77,8 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 - **성과는 [[automated-assessment|AI 채점]]이 아니라 교사 시간의 재배치에서 올 수도 있습니다.** 브라질 학교 178개(졸업 예정 학생 약 19,000명)의 무작위 실험에서 AI와 인간의 [[automated-essay-scoring|에세이 채점]]은 동일한 시험 성과를 냈지만, AI 교실에서는 쓰기에 관한 교사와의 일대일 대화가 약 35% 더 많았고, 하위 사분위는 어느 조건에서도 향상되지 않았습니다([[ai-changing-teaching-workflows|Ler, 2026]]).
 - **교사가 매개하는 AI에서는 준비가 성과를 움직였고 도구는 그렇지 않았습니다.** 브라질 공립학교의 수리 문해 학급 19곳에서 훈련받은 교사가 가르친 학생들은 대조군을 앞질렀지만, 그 훈련에 AIED-U 체계를 더한 것은 추가적인 학습 성과를 낳지 않았으며, 교사의 업무량은 성과와 부적으로 연관되었습니다([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues 외(2026)]]).
+
+- **보고된 지원은 측정된 성적과 갈라질 수 있습니다.** 베트남의 한 대학에서 두 개의 기존 영문학 전공 반을 대상으로, [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]]은 쓰기 피드백에 ChatGPT를 사용한 반과 전통적으로 가르친 반 사이에 과정 말미의 측정 가능한 차이를 발견하지 못했지만, 성찰 일지와 면담은 문법, 조직, 수정, 제안의 선택적 평가에 도움이 되었다고 서술했으며, 동시에 일반적인 산출물과 습관적 의존도 언급했습니다. 이 연구는 조건당 한 반에 연속 강좌 성적을 사용하므로 그 연관은 탐색적이지만, 학생이 보고하는 것과 성적이 보여 주는 것 사이의 격차는 측정 문제의 축소판입니다.
 
 **요약:** 증거의 전체 무게는 AI로부터의 **미미하고, 조건적이며, 설계에 의존하는 학습 성과**를 뒷받침합니다. AI가 답하기보다 코치하도록 구조화되고, 가드레일이 적용되며, 보조 없는 결과 측정과 짝을 이룰 때는 진짜이며, 학습자 자신의 노력을 대신할 때는 없거나 부정적입니다. 이것이 학습 성과를 결과로 삼을 때 타당하고 AI에 강한 도구로 측정해야 하며, [[ai-ed-evaluation|교육 분야 AI 개입 평가]]가 효과 주장을 [[research-methods-aied|방법론적]] 검토와 짝짓는 이유입니다.
 

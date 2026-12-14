@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [learners]
 level: [higher ed]
 confidence: low
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T23:09:00-05:00"
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Designtänkande ligger i skärningspunkten mellan kreativitet, hantverk och krit
 
 - **AI i designpedagogik och utbildarramverk.** Det formar också hur lärare bygger AI-stött lärande. [[gaide-vibe-coding-k12-teachers|GAIDE]] erbjuder ett designtänkandebaserat ramverk för K-12-lärare som skapar AI-drivna verktyg genom [[vibe-coding|vibe coding]], höjer lärarnas AI-kompetens och stöder lärande genom skapande som [[educational-development|utveckling av undervisningen]] och [[professional-training]]. [[dot-framework-survey-2026|DOT Framework-enkäten]] (n=72) förankrar designtänkande i öppen systemteori och fann att praktiker ofta använder iterativ promptning och innehållsgenerering men underutnyttjar behovsanalys och återkopplingsloopar — en klyfta mellan praktik och teori som operationaliserar AI som en felbar samintelligent samarbetspartner under tillsyn enligt [[human-in-the-loop-ai]]. Till och med [[social-robot-study-companions|samskapande av öppna sociala robotar]] med elever tillämpade Double Diamond (en variant av designtänkande) och formade om bygget kring tillgänglighet så att reparerbarhet och [[open-source]]-principer blir platser för fortsatt lärande.
 
-**Själva tankesättet är mätbart, och det rör sig genom ett program.** [[design-thinking-aigc-fashion-film-2026|Liu m.fl. (2026)]] validerade fem dimensioner av designtänkandets tankesätt hos 409 modefilmstudenter som använde AIGC och fann att tredjeårsstudenterna låg högre på alla fem, med abduktivt resonemang (0,865) och kreativt självförtroende (0,760) som de största standardiserade skillnaderna — ett utfall av [[design-education|designutbildning]] som genererade alternativ ensamma inte utgör bevis för.
+**Själva [[mindset|tankesättet]] är mätbart, och det rör sig genom ett program.** [[design-thinking-aigc-fashion-film-2026|Liu m.fl. (2026)]] validerade fem dimensioner av designtänkandets tankesätt hos 409 modefilmstudenter som använde AIGC och fann att tredjeårsstudenterna låg högre på alla fem, med abduktivt resonemang (0,865) och kreativt självförtroende (0,760) som de största standardiserade skillnaderna — ett utfall av [[design-education|designutbildning]] som genererade alternativ ensamma inte utgör bevis för.
 
 ## Praktisk vägledning
 

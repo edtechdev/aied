@@ -1,7 +1,7 @@
 ---
 title: Przyrosty uczenia się (Learning Gains)
 translation_of: concepts/learning-gains
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 assessment: [assessment]
@@ -22,7 +22,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T21:47:15-05:00"
-updated: "2026-12-12T19:11:08-05:00"
+updated: "2026-12-13T23:03:13-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -77,6 +77,8 @@ W [[rct|RCT]], [[meta-analysis-systematic-review|metaanalizach]] i badaniach ter
 **Wniosek:** ciężar dowodów wspiera **umiarkowane, warunkowe i zależne od projektu przyrosty uczenia się** dzięki SI — realne, gdy SI jest ustrukturyzowana tak, by pełnić rolę coacha, a nie odpowiadać, osłonięta barierami ochronnymi i połączona z miarami wyników bez pomocy, a nieobecne lub ujemne, gdy zastępuje wysiłek samego uczącego się. Dlatego przyrosty uczenia się jako wynik trzeba mierzyć trafnymi, odpornymi na SI instrumentami i dlatego [[ai-ed-evaluation|ewaluacja SI w edukacji]] łączy twierdzenia o skuteczności z [[research-methods-aied|metodologiczną]] kontrolą.
 
 - **Tutoring SI może dorównać tutoringowi eksperckiemu w przyrostach na testach standaryzowanych.** W ewaluacji z 2 383 uczestnikami łączny tutoring SI był statystycznie równoważny tutoringowi eksperckiemu w przyrostach GRE (p = .015), przy czym oba wypadły powyżej grupy bez tutoringu; autorzy proponują koszt na punkt procentowy przyrostu jako jednostkę porównywania tutorów ([[studentbench-ai-human-tutoring-gre-2026|Northcutt i in., 2026]]).
+
+- **Zgłaszane wsparcie może rozjeżdżać się z mierzonymi ocenami.** W dwóch całych klasach filologii angielskiej na wietnamskim uniwersytecie [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]] nie znalazł mierzalnej różnicy na koniec kursu między klasą korzystającą z ChatGPT do informacji zwrotnej o pisaniu a klasą nauczaną tradycyjnie, podczas gdy dzienniki refleksyjne i wywiady opisywały pomoc z gramatyką, organizacją, rewizją i selektywną oceną sugestii, obok ogólnikowego wyniku i nawykowego polegania. Badanie obejmuje jedną klasę na warunek z ocenami z kolejnych kursów, więc związek jest eksploracyjny — ale luka między tym, co zgłaszają studenci, a tym, co pokazują oceny, jest problemem pomiaru w miniaturze.
 
 ## Mapa efektów SI na uczenie się i osiągnięcia w skali dziedziny
 

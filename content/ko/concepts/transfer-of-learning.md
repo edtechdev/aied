@@ -1,7 +1,7 @@
 ---
 title: 학습의 전이
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-12-10T20:45:15-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,7 +9,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -106,11 +106,17 @@ AI를 사용하는 학생들은 AI가 사용 가능한 작업에서 **즉각적�
 
 위의 연구들만의 문제가 아닙니다. GenAI 보조 학술 글쓰기에 관한 ESL/EFL 연구 41편을 검토한 결과, 성찰적 이득이 지속되는지를 지연 사후 시험으로 확인한 연구는 Tekir 하나였고, 도구를 철회한 뒤에도 이득이 남는다는 것을 입증한 연구는 없었습니다. 포함된 다른 어떤 연구도 모형이 사라진 뒤 같은 필자에게 돌아가지 않으므로, 이 영역에서 철회 이후 구간은 얇게 측정된 것이 아니라 측정되지 않은 것입니다([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo and Ithindi, 2026]]).
 
+**도구를 철회하면 과제가 아니라 조건이 바뀌므로, 같은 과제 재검사는 전이가 아니라 독립성을 측정합니다.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]]는 AI 매개 학습을 잔여 역량으로 채점할 것을 제안합니다. AI를 제거한 뒤의 독립적 수행을 기준선에 비추어, 네 수준 중 하나로 보고하는 것입니다. 엄격한 의미의 전이는 바깥쪽 두 수준인 근전이와 원전이뿐이며, 처음 두 수준은 철회와 지연을 시험합니다. 같은 회계는 의존을 측정 가능한 것으로 만듭니다. 두 학습자가 같은 보조–독립 하락을 보이면서도 한 명이 무보조 측정에서 훨씬 더 많은 것을 얻었을 수 있기 때문입니다. 이것은 자료가 없는 이론 논문이며, 그 기여는 어떤 프로그램이 잔여 역량을 낳는다는 증거가 아니라 회계 방식입니다.
+
 언어를 가로지르는 전이는 기록에서 가장 빈약한 형태입니다. 사우디아라비아에서 진행된 15주 [[english-education|EAP]] 연구에서, 논증 전략이 아랍어로 옮겨 갔다는 주장은 부호화된 성찰 330건 가운데 18건의 자기보고 구절에 기대고 있었고, 그것을 확인할 제1언어 논증 과제는 실행되지 않았습니다. 증거를 제공한 동일한 로그가 성찰하라는 지시도 제공했습니다. 자기보고 전이는 학습자가 자신이 무엇을 했다고 믿는지에 대한 진술이며, 일반화와 학생이 성찰이 무엇을 담아야 하는지를 배우는 것을 구별하지 못합니다([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+**점수를 높이는 보조는 그것이 제거된 뒤에도 살아남지 못할 수 있습니다.** [[wan-ai-radiology-education-meta-analysis-2026|Wan 등 (2026)]]은 AI 지원 영상의학 교육의 무작위 시험 23건을 통합하여 단기 시험 수행에서 큰 이득을 발견했지만(g = 0.96, 95% CI 0.75–1.16), 도구 없이 판독을 평가한 시험은 학습자 252명이 참여한 네 건뿐이었고 그것들은 통합하기에 너무 이질적이었습니다(I² = 89.5%; 예측 구간 −0.60에서 3.07). 저자들은 유지와 무보조 전이를 이 분야가 아직 측정하지 않은 결과라고 지목합니다.
 
 ### 관련 개념들과의 연결
 
 학습의 전이는 [[metacognition|메타인지]](이해의 자기 모니터링), 인지 부하 이론(본유 대 외재적 부하), [[desirable-difficulties|바람직한 어려움]](생산적 투쟁), [[scaffolding|스캐폴딩]](지원의 페이딩), [[cognitive-offloading|과잉 의존(Over-Reliance)]](도구 의존), 그리고 [[sociocultural-learning|사회문화적 학습]](범용 AI가 학생을 위해 작업을 완성함으로써 ZPD 바깥에서 작동함)에 연결됩니다. 이것은 지원된 수행과 진정한 학습 사이의 다리입니다 — [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]]과 [[intelligent-tutoring|AI 튜터링]] 효과성의 핵심 질문 사이의 구분입니다.
+
+**두 번째 AI 없는 시험은 검토가 아니라 교실 연구에서 나옵니다.** [[error-based-instruction-challenge-ai-stem-2026|Agastine과 Badhri Narayanaa (2026)]]는 미리 배정된 물리 교실 12곳에서 AI를 제거한 지연 전이를 측정했습니다. 학생 480명 중 459명이 AI 없는 시험을 완료했고, 오류 비평 조건은 어느 단일 교실을 제외해도 유지되는 교실 수준 우위를 보였습니다. 이 설계는 무작위가 아니므로 추정치는 기준선 조정과 교실 수준 모형화에 기대지만, 오류 비평 작업이 도구를 넘어 전이되는지를 시험한 몇 안 되는 시도 중 하나입니다.
 
 ## 흔한 오해
 

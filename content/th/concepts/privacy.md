@@ -11,7 +11,7 @@ institutions: [educational-policy-ai, governance, regulation]
 connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
 connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -20,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:59:55-05:00"
-updated: "2026-12-10T22:43:17-05:00"
+updated: "2026-12-13T22:56:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -58,6 +58,7 @@ GPT-4o-mini ที่ปรับแต่งเพิ่มทำ recall ได
 - **ความเป็นส่วนตัวถูกผัดผ่อนมากกว่าถูกตัดสิน** การสัมภาษณ์ผู้เชี่ยวชาญด้าน edtech สิบสองครั้งและการตรวจสอบนโยบายความเป็นส่วนตัวของแพลตฟอร์ม 48 แห่งแสดงว่าความเป็นส่วนตัวได้รับการยอมรับว่าสำคัญแล้วก็ถูกเลื่อนออกไปตลอดวงจรชีวิตผลิตภัณฑ์ โดยมอบความรับผิดชอบให้ผู้ให้บริการคลาวด์ เอกสารนโยบาย และโรงเรียนปลายน้ำ — รูปแบบที่ผลป้อนกลับด้านความเป็นส่วนตัวที่อ่อนแอทำให้มองไม่เห็น เพราะความเงียบดูเหมือนหลักฐานของความปลอดภัย ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]])
 - **ฐานหลักฐานด้านการคุมสอบบางเรื่องจริยธรรม** การทบทวนการศึกษา 80 ชิ้นพบว่า 35% ไม่เปิดเผยชุดข้อมูลของตน 40% ประเมินแบบจำลองเดียว 30% ไม่สามารถทำซ้ำได้ และเพียง 25% กล่าวถึงประเด็นจริยธรรม ผลบวกลวง — การตั้งค่าสถานะพฤติกรรมปกติ — ยังคงเป็นความเสี่ยงด้านความน่าเชื่อถือหลัก ([[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]])
 - **อินเทอร์เฟซแชตทำให้บทสนทนาเองรั่วไหล** จากการตรวจสอบแพลตฟอร์มแชตเอไอ 42 แห่ง [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] พบว่า 21 แห่งส่งชื่อบทสนทนาไปยังตัวติดตามของบุคคลที่สาม และแพลตฟอร์มการศึกษาเจ็ดแห่งมีคำขอตัวติดตามเฉลี่ยประมาณ 367 ครั้งต่อแห่ง โดยห้าแห่งรั่วไหลบริบท
+- **การเปิดเผยสะสมข้ามเทิร์น** ในเกณฑ์มาตรฐานสังเคราะห์ของการสนทนาให้คำปรึกษาหกเทิร์น มาตรการป้องกันภายในเครื่องที่เก็บสิ่งที่เทิร์นก่อนหน้าเปิดเผยไว้ลดการสร้างใหม่แบบตรงตัวของตัวระบุ quasi-identifier และอัตลักษณ์บุคคลที่สาม จาก 0.835 เหลือ 0.390 ขณะที่ความหมายของบันทึกทางการศึกษายังกู้คืนได้ที่ 0.939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang และคณะ, 2026]])
 
 - **ความสามารถและอำนาจล้มเหลวแยกจากกัน** กรอบสมมติฐานและทฤษฎีสำหรับการคุ้มครองข้อมูลผู้เรียนระบุความล้มเหลวที่ต่างกันสองแบบ: ครูที่ตระหนักถึงปัญหาความเป็นส่วนตัวแต่ขาดอำนาจหรือทางเลือกที่ได้รับอนุมัติเพื่อลงมือ และสถาบันที่ให้บริการที่มีการป้องกันแต่ครูกลับเปิดเผยข้อมูลที่ไม่จำเป็นหรือยอมรับการอนุมานที่ไม่มีการสนับสนุน ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]) กรอบนี้ถือการตัดสินใจแต่ละครั้งที่จะเก็บ ส่งต่อ อนุมาน หรือเปิดเผยข้อมูลผู้เรียนเป็นหน่วยวิเคราะห์ โดยวัดความสามารถที่แสดงให้เห็นและความสามารถเชิงสถาบันที่เปิดทางแยกจากกัน
 

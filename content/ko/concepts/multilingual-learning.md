@@ -2,14 +2,14 @@
 title: 다중언어 학습
 connected_resources: [mglearn]
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 도구 온보딩의 언어 비용은 측정 가능합니다: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari 등(2026)]]은 영어 학습자들이 비계가 제공된 에이전트 제작 튜토리얼에서 원어민 화자보다 유의미하게 더 오랜 시간을 들인 반면, 개방형 설계 과제에서는 차이가 없음을 발견했습니다.
 
 네 개 언어가 일상적으로 사용되는 곳에서도 영어가 지배적입니다. 퀴라소와 아루바의 학생 42명 중 3분의 2가 AI에 사용할 선호 언어로 영어를 꼽았고, 대화가 지역 주제로 옮겨갈 때 파피아멘투어 쪽으로 이동한 것은 GPT 세션뿐이었습니다([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush 등(2026)]]).
+
+**지원되지 않는 언어는 프롬프트 문제가 아니라 구조적 벽입니다.** 남아프리카, 대만, 미국에 걸친 K-12 교사 30명과의 면담에서, 여덟 명은 쓸 만한 세페디, 세소토, 아프리칸스어 산출물을 얻지 못했고, 대만의 한 교사는 두 지역 언어 중 어느 것도 전혀 얻지 못했습니다([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao 등 (2026)]]). 저자들은 모형의 기본 문화적 레퍼토리와 교실의 요구 사이의 격차를 **문화적 거리**라고 부르고, 교사가 들이는 노력과 그 노력이 쓸 만한 산출물을 낳는지로 등급을 매깁니다. 작은 수정은 낮은 거리를, 지속적인 재프롬프트는 중간 거리를, 그리고 결여된 언어, 디지털화되지 않은 지식, 콘텐츠 필터는 어떤 교사의 노력으로도 닫히지 않는 높은 거리를 표시합니다. 거리는 도구나 문화가 아니라 과제에 붙으므로, 같은 교사가 여러 수준에 놓였습니다.
 
 ## 평가 편향
 

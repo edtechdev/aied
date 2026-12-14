@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026, offline-llm-math-tutors-low-resource-2026]
 translation_of: concepts/digital-divide
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -18,7 +18,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T19:02:18-05:00"
-updated: "2026-12-10T22:16:11-05:00"
+updated: "2026-12-13T23:03:13-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -91,6 +91,8 @@ Ustrukturyzowane szkolne nauczanie o SI jest katalizatorem psychologicznym, ale 
 ## Powiązania z pokrewnymi koncepcjami
 
 Podział cyfrowy jest centralnym problemem badań nad [[equity-in-ai-education|równością]], ściśle związany z [[ai-literacy|kompetencjami w zakresie SI]] (sytuowanymi jako centralny mechanizm adresowania barier strukturalnych) oraz z [[ethics|etyką]] i [[bias-mitigation|ograniczaniem uprzedzeń]] (ponieważ stronniczość algorytmiczna nieproporcjonalnie dotyka grup zmarginalizowanych). Łączy się z [[ai-education|edukacją z SI]] i [[higher-ed|szkolnictwem wyższym]] jako miejscami, w których ujawniają się luki w dostępie i możliwościach, oraz odnosi się do [[student-experience|doświadczenia studenta]], ponieważ kształtuje, kto może znacząco uczestniczyć w uczeniu się kształtowanym przez SI. Szkoła wiejska i odległa to jedno z miejsc, w których te luki się kumulują; zob. [[rural-education|edukacja wiejska]].
+
+**Modele offline są dziś opcją techniczną, a nie tylko aspiracją polityki.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]] ocenił osiem otwartych modeli od 1,1 do 7 miliardów parametrów, skompresowanych do precyzji 4 bitów, jako offline korepetytorów matematyki na MathDial-Bridge, z wyszukiwaniem rozwiązanych przykładów jako rozszerzeniem. Skwantyzowane modele działały bez połączenia sieciowego, a warstwa wyszukiwania zmieniała ich zachowanie korepetycyjne, choć ewaluacja dotyczy symulowanego dialogu korepetycyjnego, a nie studentów. To rozróżnienie ma znaczenie dla twierdzeń o równości: bariera sprzętowa jest dowodnie pokonalna, podczas gdy korzyść w uczeniu się dla studentów bez łączności pozostaje niezmierzona.
 
 ## Implikacje dla praktyki
 

@@ -1,7 +1,7 @@
 ---
 title: "Mga Teorya at Balangkas (Theories and Frameworks)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, learning-theories, limitations-in-aied-research, philosophy-of-ai-in-education, research-methods-aied, technology-acceptance-model, theory-development-aied, tpack, universal-design-for-learning]
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026, gavrilas-kotsis-ai-frameworks-integrative-review-2026]
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ai_assist:
@@ -70,7 +70,7 @@ Ipinapaliwanag ng mga ito ang mga mekanismo: pinangalanan nila ang mga bahaging 
 - **[[tpack|TPACK]]** — ang kaalaman ng guro na nagsasama ng teknolohiya, pedagogy, at nilalaman; ang default na balangkas para sa mga pag-aaral ng AI na nakaharap sa guro.
 - **[[bloom-taxonomy|Bloom's Taxonomy]]** — ang ibinahaging bokabularyo para sa kognitibong pangangailangan ng mga gawain, ginagamit kapwa sa pag-code ng mga aytem at sa pagsasaayos ng mga ito; sa AI sa edukasyon, naging suliranin ito ng pagsukat kasinghalaga ng suliranin ng disenyo.
 - **[[technology-acceptance-model|Mga modelo ng adopsyon]]** — intensyon bilang punsyon ng pinaghihinalaang kapakinabangan at kadalian ng paggamit. Ginagamit nang napakalawak kung kaya't ang pag-asa ng larangan sa intensyon kaysa sa pag-uugali ay isang palagiang kritisismo. Ang [[theory-of-planned-behavior|teorya ng planadong pag-uugali]] ang kabilang kalahati ng pamilyang iyon: pinananatili nito ang panlipunang inaasahan na iniaalis ng mga modelo ng adopsyon, at ipinapaliwanag nito ang mga agwat ng intensyon at pag-uugali na hindi kayang ipaliwanag ng pinaghihinalaang kapakinabangan lamang.
-- **Expectation-confirmation model (ECM)** — kasiyahan bilang pagkumpirma ng mga naunang inaasahan, na ang kinalabasan ay pagpapatuloy kaysa unang adopsyon. Sa isang pilot na isang semestre sa sosyolohiyang pamamaraan na may 24 na undergraduate, 87% ang nagturing sa Copilot na mabuti o mahusay at 91% ang magrerekomenda nito, ngunit 57% lamang ang nagnanais na magpatuloy sa paggamit nito ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Ang agwat ang punto ng modelo: ang isang nasisiyahang gumagamit ay maaari pa ring tumangging bumalik, kaya kailangan ng magkahiwalay na sukat ang kasiyahan at ang pagpapatuloy.
+- **Expectation-confirmation model (ECM)** — kasiyahan bilang pagkumpirma ng mga naunang inaasahan, na ang kinalabasan ay pagpapatuloy kaysa unang adopsyon. Sa isang pilot na isang semestre sa sosyolohiyang pamamaraan na may 24 na [[undergraduate-education|undergraduate]], 87% ang nagturing sa Copilot na mabuti o mahusay at 91% ang magrerekomenda nito, ngunit 57% lamang ang nagnanais na magpatuloy sa paggamit nito ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Ang agwat ang punto ng modelo: ang isang nasisiyahang gumagamit ay maaari pa ring tumangging bumalik, kaya kailangan ng magkahiwalay na sukat ang kasiyahan at ang pagpapatuloy.
 - **[[icap-framework|ICAP]]** — iniaantas ang pakikibahagi bilang passive, active, constructive, interactive; kapaki-pakinabang sa pagtatanong kung anong modo ang aktuwal na iniaalok ng isang [[student-ai-interaction|interaksyon ng mag-aaral at AI]].
 - **[[samr-model|SAMR]]** — mula substitution tungo sa redefinition. Sikat bilang kuwento ng maturity, mahina bilang instrumento ng pagsukat.
 - **[[universal-design-for-learning|Pangkalahatang disenyo para sa pagkatuto]]**, **[[inclusive-learning|inklusibong pagkatuto]]**, at **[[accessibility|accessibility]]** — mga balangkas ng disenyo kung sino ang pinaglilingkuran, at ang mga pinakamadalas banggitin sa gawaing may kapansanan at [[equity-in-ai-education|katarungan]].
@@ -122,6 +122,8 @@ Dalawang kalapit na pahina ang sadyang tungkol sa ibang bagay. Ang [[philosophy-
 Hindi ebidensya ang mga balangkas. Karaniwang hiram ang mga ito mula sa mga kontekstong bago ang LLM at ikinokonteksto ng sinumang gumagamit, maaari silang magsilbing branding, at inaanyayahan ng mga modelo ng yugto ang adopsyong parang checklist na nag-uulat ng paggalaw sa mga antas kaysa pagkatuto. Ang mga pahayag na nakabatay sa isang balangkas ay dapat basahin kasabay ng [[limitations-in-aied-research|magkatuwid na limitasyon ng larangan]], ng [[assessment-validity|validity]] ng anumang sumukat ng kinalabasan, at ng mga kilalang hangganan ng [[self-report-measures|self-report]].
 
 Gayunpaman, maaaring maging mapagpasyahan ang pagkakatugma ng mekanismo at teorya: natuklasan ng isang tematikong sintesis ng 55 pag-aaral ng [[game-based-learning|pagkatutong batay sa laro]] na sinusuportahan ng AI na ang pagiging mabisa ay nakadepende sa kung naisagawa ng mekanismong AI ang pedagogy na dapat nitong pagsilbihan kaysa sa sopistikasyon ng algorithm ([[ai-game-based-learning-systematic-review-2026|Kaşarcı and Yurt (2026)]]).
+
+Isinasala ng isang kritikal na integratibong pagsusuri kung paano sinasipsip ng mga balangkas pang-edukasyon ang AI sa limang modo: aplikasyon, kontekstwal na spesipikasyon, ekstensyon ng konstrukto, relasyonal na muling pag-aayos at AI-espesipikong sintesis ([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas at Kotsis]]). Lalong numinipis ang suporta habang lumalaki ang pahayag. Nakasalalay ang unang dalawa sa mga demonstrasyon at muling paglalahad, ang ekstensyon sa pagbuo ng iskala at pinagkasunduan ng eksperto, at ang huling dalawa sa argumento lamang.
 
 ## Mga Karaniwang Maling Kuru-kuro
 

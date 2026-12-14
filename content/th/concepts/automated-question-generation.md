@@ -1,7 +1,7 @@
 ---
 title: การสร้างคำถามอัตโนมัติ (Automated Question Generation)
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: '*คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*'
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -19,7 +19,7 @@ connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, 
 connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026, pugh-cognitive-model-mcq-clinical-reasoning-2026, tan-llm-homogenization-teaching-2026]
 contributors: [editor]
 created: "2026-12-01T18:09:33-05:00"
-updated: "2026-12-10T23:05:13-05:00"
+updated: "2026-12-13T22:56:00-05:00"
 ---
 
 *คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา*
@@ -81,10 +81,14 @@ updated: "2026-12-10T23:05:13-05:00"
 - **การขึ้นกับงาน:** ความน่าเชื่อถือของการสร้างแปรผันตามชนิดข้อสอบ [[cong-confidence-asag-2026|การให้คะแนนคำตอบสั้น]]และ[[self-referential-l2-writing-llm-assessment|การประเมินการเขียนเชิงวิเคราะห์]]แสดงว่าข้อสอบแบบตอบเปิดและข้อเขียนนั้นสร้างและให้คะแนนได้น่าเชื่อถือยากกว่าข้อสอบแบบมีโครงสร้าง
 - **คุณภาพทางปัญญา:** [[llm-educational-question-cognitive-depth|การประเมินความลึกทางปัญญา]]แสดงว่าข้อสอบที่สร้างขึ้นอาจเอนไปทางการคิดระดับล่าง เว้นแต่จะถูกออกแบบมาเพื่อผลลัพธ์ระดับสูงอย่างชัดเจน
 
+- **การยุบตัวของชนิดข้อสอบ วัดเทียบกับจุดอ้างอิงของมนุษย์:** หลักฐานที่แข็งที่สุดจนถึงตอนนี้เปรียบเทียบ*การกระจาย*ของสิ่งที่ข้อสอบที่สร้างขึ้นถาม ไม่ใช่ความถูกต้องของมัน ข้ามโจทย์คณิตศาสตร์ Illustrative Mathematics 1,477 ข้อและการสร้างที่จับคู่จากหกโมเดล โจทย์คำนวณคิดเป็นราว 49% ของชุดของมนุษย์ แต่เป็น 81% ของผลลัพธ์ที่พรอมป์ตโดยตรง และคำนวณบวกสร้างคิดเป็นราว 96% ของข้อสอบที่สร้างขึ้น ขณะที่วิเคราะห์และเชื่อมโยงแต่ละชนิดต่ำกว่า 1% ([[tan-llm-homogenization-teaching-2026|Tan และคณะ, 2026]]) วิธีการพรอมป์ตเพื่อความหลากหลายสองวิธีและการฝึกหลังการฝึกบนตัวอย่างของมนุษย์ลดคำนวณลงเหลือเพียง 64% และทิ้งชนิดที่ได้รับการเป็นตัวแทนน้อยไว้ที่เดิม: ไปป์ไลน์การสร้างผลิตซ้ำกิจวัตรฐานนิยมของข้อมูลฝึกของมัน องค์ประกอบของชนิดข้อสอบจึงต้องถูกระบุและตรวจสอบ ไม่ใช่สันนิษฐานจากพรอมป์ตที่ขอความหลากหลาย
+
 - **[[rubrics|เกณฑ์การเขียนข้อสอบ]]ผ่านก่อนความสอดคล้องกับหลักสูตรจะผ่าน.** ข้อสอบเคมีที่สร้างโดย GPT-4 จำนวนยี่สิบเจ็ดข้อผ่านเกณฑ์การเขียนข้อสอบแบบทวิภาค 22 ข้อ เฉลี่ย 87.71% แต่มีเพียง 33.33% ที่ลดภาษาทางเทคนิคเฉพาะทาง และ 48.15% ที่ปรับความยาวตัวเลือกให้สมดุล และความสอดคล้องกับระดับสมรรถนะทำความเห็นตรงกันแบบตรงตัวได้ 25.93% เทียบกับความยากที่ IRT ของ Rasch บอกเป็นนัย ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]) การตรวจสอบที่สำคัญคือความยากเชิงประจักษ์ ไม่ใช่รายการตรวจสอบ
 
 - **การติดป้ายระดับปัญญาโดยอัตโนมัติไม่ถ่ายโอนไปยังข้อสอบที่สร้างขึ้น.** ตัวจำแนกอนุกรมวิธาน Bloom ที่ฝึกบนคลังข้อสอบที่คัดสรรล้มเหลวบนคำถามที่สร้างโดยเอไอ — macro F1 จาก 0.88 ในการกระจายในชุดฝึกเหลือ 0.48 และ 0.20 นอกชุด — เพราะข้อสอบที่สร้างขึ้นมีจำนวนคำมากกว่ามากโดยเฉลี่ย (18.2 เทียบกับ 9.3) และใช้คำกริยาที่กระตุ้น Bloom ร่วมกับคลังที่คัดสรรเพียงค่ามัธยฐาน 10.5% เทียบกับ 35.1% สำหรับชุดที่ใกล้กว่า การฝึกใหม่บนข้อมูลนอกการกระจายที่ติดป้ายแล้วเป็นการเพิ่มขึ้นครั้งใหญ่ที่สุดครั้งเดียว ที่เกณฑ์ราว N > 1,000 ตัวอย่างที่ติดป้าย ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]])
 - Gemini-2.5-flash สร้างตัวลวงเชิงความหมาย 1,260 ตัวสำหรับโจทย์ Parsons ด้านวิทยาการข้อมูลภาษา Python 315 ข้อ และ 750 ตัว (59.52%) ผ่านการตรวจสอบการรับเข้าทุกข้อ: เพียงกว่าครึ่งคอมไพล์ผ่าน และ 90.78% ของตัวที่คอมไพล์ผ่านยังเปลี่ยนเอาต์พุตของโปรแกรมด้วย ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]])
+
+**การระบุเหตุผลก่อนเขียนข้อสอบเปลี่ยนสิ่งที่ข้อสอบวัด** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo และ Alves (2026)]] ให้แบบจำลองร่างแบบจำลองการรู้คิดของการวินิจฉัยแยกโรคก่อน แล้วเขียนคำถามทีหลัง จากนั้นเปรียบเทียบข้อสอบ 50 ข้อเช่นนั้นกับข้อที่พรอมป์ตเท่านั้น 50 ข้อและข้อของมนุษย์ 50 ข้อที่ผู้เชี่ยวชาญเจ็ดคนประเมินแบบปกปิด ข้อแบบผสมจับคู่กับข้อของมนุษย์ได้ในคุณภาพโดยรวมและถูกตัดสินว่าทดสอบการประยุกต์บ่อยกว่า แต่ข้อของมนุษย์มีคำตอบที่ถูกต้องชัดเจนเพียงหนึ่งข้อบ่อยกว่า (0.89 เทียบกับ 0.81) และมีตัวลวงที่น่าเชื่อถือบ่อยกว่า (0.87 เทียบกับ 0.80) และใน 100 ข้อที่สร้างขึ้น มี 66 ข้อรอดการตรวจทานและการแก้ไข
 
 ## บทบาทในการเรียนรู้แบบปรับเหมาะและเฉพาะบุคคล
 

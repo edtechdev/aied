@@ -2,7 +2,7 @@
 title: Kritika AI vo vzdelávaní
 type: concept
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T22:58:27-05:00"
 research_method: [literature review]
 confidence: high
 foundations: [ai-education, philosophy-of-ai-in-education, theories-and-frameworks]
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ Druhá skupina útočí na slovník, nie na stroj. Wang a Jin čítajú politick
 
 Tretia skupina presúva pozornosť z nástroja na okolitú infraštruktúru. Watson, Morgner a Brezovec generatívnu AI zaobchádzajú ako infraštruktúru sprostredkujúcu zmysel a jej mechanizmus nazývajú *sémantickou transdukcí*: preformátovaním vzdelávacieho dopytu — promptu, zadania, [[rubrics|rubriky]], skúškovej otázky, žánra alebo politiky — do komunikačne presvedčivej podoby ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner, Brezovec, 2026]]). Pretože transdukcia je selektívna, môže zahŕňať alebo vylúčať. Tri miesta sa opakujú: rozdiely v prístupe a schopnostiach; nesprávne rozpoznanie prostredníctvom šablón toho, ako by mal znieť dobrá odpoveď alebo dobrý študent; a normatívny drift v tom, čo sa považuje za pedagogiku. Vylúčenie je častejšie kliešťami než zákazom — inštitúcie zvyšujú očakávania o tempe, vylepšovaní a idiomatickoj plynulosti a zároveň zväzujú režimy autenticity.
 
+Kritika má aj materiálny cieľ, ktorý vyššie uvedený zoznam vynecháva. Keď sa 22 mladých ľudí v troch lokalitách v Spojenom kráľovstve pýtali, o čo ide v ich učebných priestoroch, vymenovali energiu a dáta, ktoré systémy spotrebúvajú, neoprávnené používanie tvorivej práce pri trénovaní a stratu pracovných miest a tvorivých budúcností. Všetky tri považovali za vzdelávacie náklady, a nie za [[sustainability|externality]], a žiadali „transparentnosť, plné porozumenie tomu, čo používajú". Počítali aj prácu, ktorú nástroje pridávajú: čas strávený zisťovaním, odkiaľ výstup pochádza, a ako promptovať to, čo chceli, oproti prísľubu efektívnosti. Cieľom sú vstupy systémov, nielen ich pedagogika ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer a spol., 2026]]).
+
 ## Čo je projektové zdôvodnenie, podľa dôkazov
 
 Empirickým náprotivkom týchto koncepčných kritík je systematický prehľad 170 prác o agentívnej AI vo vzdelávaní, kódovaných z názvov a abstraktov v 23 dimenziách ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman et al., 2026]]). Jeho zistenia na kritickej strane opisujú oblasť, ktorá vychádza z technickej kapacity, nie z dokumentovanej potreby. Takmer polovica prác odôvodňuje vývoj využitím schopností AI (49,4%) alebo zvýšením zapojenia (47,6%), kým spravodlivosť sa objavuje len v 9,4%. Teória väčšinou chýba: 90,0% sa neopiera o žiadnu teóriu učenia.
@@ -96,7 +98,7 @@ Vyplývajú z vyššie uvedených argumentov, nie od kritikov, ktorí väčšino
 - **Je prevažne neempirická.** Kritika môže byť presvedčivá a stále môže mýliť v tom, ako sa učitelia a žiaci skutočne správajú.
 - **Riskuje symetrickú chybu.** Považovať každé používanie AI za falošné vedomie je rovnako hrubé ako považovať každé prijatie za pokrok.
 - **Je napísaná prevažne v globálnom severe.** Infraštrukturálna a transdukčná kritika je čiastkovou výnimkou a jej dôkazná základňa je nerovnomerná.
-- **Nepovie praktikom, čo robiť v pondelok.** Jej hodnota je v otázkach, ktoré robí kladuteľnými, nie v kontrolnom zozname.
+- **Neposkytuje program.** Čo z nej pre prax vyplýva, je úsudok, ktorý robíte voči vlastnému prostrediu, nie kroky, ktoré kritici predpisujú, ani kontrolný zoznam, ktorý by schválili.
 
 ## Bežné falošné predstavy
 

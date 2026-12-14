@@ -10,8 +10,8 @@ level: [higher ed, k 12]
 confidence: high
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: "concepts/educational-development"
-source_updated: "2026-11-29T09:15:00-05:00"
-updated: "2026-11-29T14:00:44-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
+updated: "2026-12-13T22:57:38-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -156,6 +156,9 @@ Deltagande och substans kan röra sig i motsatta riktningar, och skälet är str
 Ett genomarbetat exempel på kohortmodellen kommer från ett universitetsbibliotek. [[jordan-faculty-ai-oer-creation-2025|Jordan m.fl. (2025)]] betalade sju stipendier för ett åtta veckor långt program som kombinerade fyra veckors undervisning, självständigt projektarbete och kamratåterkoppling, förankrat i Knowles principer för vuxnas lärande och CLEAR-promptramverket. Vinsterna var måttliga i AI-bekantskap och större i OER-bekantskap, och författarna behandlar stipendiet och det fackliga avtal som gjorde att adjunkter kunde betalas som en del av insatsen snarare än som administration.
 
 Lärare går runt fortbildning som de läser som en verktygsuppdatering. I samma intervjuer med lärare, elever och utvecklare av undervisningen var det den tekniska genomgången som väckte motstånd. Det deltagarna beskrev som användbart var stöd knutet till det egna ämnet och till beslut de redan fattar, och upptaget begränsades av arbetsbelastning och av en forskningsbelönande kultur som behandlar utveckling av undervisningen som frivillig ([[krebs-educator-roles-higher-education-interviews-2026|Krebs m.fl., 2026]]). Det flyttar upptagsproblemet från ett kompetensunderskott till ett incitamentsproblem, som ingen mängd workshopinnehåll åtgärdar.
+
+Vad lärare tror om den institutionella policyn formar om de ändrar praktik. I en enkät bland 374 lärare vid 18 institutioner fann [[li-faculty-readiness-responsible-ai-integration-2026|Li och kollegor]] att upplevt policystöd hängde samman med psykologisk beredskap, och beredskapen med engagemang, innovation och ansvarsfull praktik; den direkta vägen från upplevd policy till engagemang var inte signifikant, medan en liten direkt väg till ansvarsfull praktik bestod. Den praktiska läsningen för ett pedagogiskt utvecklingscentrum är att publiceringen av en policy inte är interventionen: lärare måste uppleva policyn som stöd innan den når fram till vad de gör i klassrummet.
+**Praktisk omdömesförmåga är målet, och den kan inte delegeras.** Ett argument från företagsekonomi hävdar att generativ AI blottlägger en redan befintlig vana att behandla polerad informationsproduktion som bevis på förståelse, och föreslår i stället fronesis, förmågan att överväga vad som är gott och passande i en given situation, som det organiserande målet ([[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron och Meekins, 2026]]). Hermeneutiken levererar metoden: förståelse är situerad, dialogisk och reviderbar, så läroplanen arbetar genom tolkning av ett fall snarare än reproduktion av en procedur. Professionellt omdöme förutsätter att man granskar sina egna förförståelser, vilket ett system som genererar alternativ utan ansvarsskyldighet inte kan.
 
 ## Vanliga missuppfattningar
 

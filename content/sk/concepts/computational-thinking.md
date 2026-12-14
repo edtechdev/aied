@@ -7,9 +7,9 @@ technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
 discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:58:27-05:00"
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,8 @@ Tento konštrukt cestuje aj za hranice fyziky. [[muniz-samayoa-genai-erosion-cri
 Nové metaanalytické dôkazy tento obraz zostrujú. [[astor-computational-thinking-meta-review-2026|Meta-prehľad 128 systematických prehľadov o CT]] zisťuje, že sa odbor zhoduje na jednotnej definícii CT ako uvažovania s abstraktnými modelmi, ktoré na riešenie problémov používajú výpočtové kroky a algoritmy — presne ten druh myslenia budujúceho modely (a nie konzumujúceho odpovede), ktorý produkčne orientované učenie vyžaduje. [[tsingidou-ct-robotics-kindergarten-2026|Výskum CT a robotiky v materskej škole]] ukazuje, že aj študenti raného detstva sa stávajú producentmi cez hravé stavanie s robotmi, s využitím učenia založeného na problémoch, [[storytelling-in-education|rozprávania príbehov]] a podporného lešenia — vývojový prvý krok k videniu technológie ako niečoho, čo človek konštruuje, a nielen obsluhuje. A [[solving-vs-evaluating-genai-solutions|výskum hodnotenia a kritiky]] ukazuje, že CT možno precvičovať posudzovaním a ladením chybných riešení AI — producentský postoj k výstupu AI, ktorý odoláva pasívnej konzumácii.
 
 Praktický dôsledok je, že výučba CT by mala byť navrhnutá tak, aby študenti *vytvárali veci s AI* — autorsky tvorili modely, budovali agentov, konštruovali artefakty a kritizovali výstup AI — namiesto prijímania hotových riešení. To prehlbuje CT a buduje [[ai-literacy|AI gramotnosť]] ako participatívnu a tvorivú, a nielen konceptuálnu. Učitelia zasa potrebujú podporu, aby prešli od používania nástrojov AI k navrhovaniu vzdelávacích činností obohatených o AI (pozri [[teacher-role|rola učiteľa]] a [[professional-training|profesijná príprava]]).
+
+Rozlíšenie CT 1.0 / CT 2.0 je dizajnová kontrola pre takéto kurzy. Rámcovanie Tedreho a spol. z roku 2021 zachováva pravidlové jadro — abstrakciu, dekompozíciu, algoritmy — a pridáva dátové praktiky: čistenie a označovanie dát a potom trénovanie modelu na nejaký účel. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya a spol. (2026)]] postavili päťtýždňový modul pre prípravu učiteľov pokrývajúci obe polovice v desiatich aktivitách — Scratch a Zoombinis, robot Finch, AI for Oceans od Code.org, Teachable Machine, etické debriefingy — a výrazne zvýšil dôveru 39 budúcich učiteľov základných škôl vo vyučovanie AI, pričom ich presvedčenie, že vyučovanie mení výsledky študentov, zostalo nezmenené. Ukazuje sa, že vytvoriť model a naučiť niekoho iného vytvoriť ho sú oddelené kompetencie a modul môže dodať prvú bez toho, aby sa dotkol druhej.
 
 Opätovné použitie modelov iných patrí k producentskému postoju: implementácia publikovaného modelu AI — výber, inštalácia, spustenie a validácia — sa dá učiť ako naučiteľná, štruktúrovaná zručnosť s náhradnou cestou pre každé očakávané zlyhanie, a traja bakalári [[chemistry-education|chémie]] bez programátorského zázemia reprodukovali a rozšírili model predikcie enzým–substrát za štyri mesiace ([[praise-non-programmer-ai-model-implementation-2026|Achterweust a spol. (2026)]]).
 

@@ -1,7 +1,7 @@
 ---
 title: "Edukasyon sa Statistics at Data Science (Statistics and Data Science Education)"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T22:55:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
@@ -12,7 +12,7 @@ confidence: medium
 connected_concepts: [math-education, cs-education, stem-education, discipline-specific-aied, assessment-validity, automated-question-generation, personalized-learning, inquiry-based-learning, situated-learning, intelligent-tutoring, explainable-ai]
 connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-tutor-statistical-programming-adoption-2026, student-llm-use-ai-question-difficulty-data-science-2026, tactile-statistical-graphs-accessibility, guided-llm-scaffolding-independent-learning, lund-socially-accountable-data-science-xai-2026]
 translation_of: "concepts/statistics-and-data-science-education"
-source_updated: "2026-11-30T06:37:31-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ai_assist:
@@ -59,11 +59,13 @@ Itinatanong ng ikalawang sangay kung ano ang nangyayari sa datos mismo. Ang sint
 
 ## Pag-scaffold sa mga kasangkapan ng disiplina
 
-Ang pinakamalinaw na positibong resulta ay tungkol sa mga kagamitang binuo para sa tiyak na kurso at tiyak na wika. Isang sadyang binuong [[intelligent-tutoring|AI tutor]] na nakabalot sa isang hosted API, may system prompt na maggabay sa halip na sumagot, ang inilagay sa isang kursong R programming na tumagal ng isang semestre para sa mga undergraduate sa psychology ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): ginamit ito ng 76% hanggang 84% ng mga mag-aaral sa mga linggong mahalaga sa eksamen. [[self-report-measures|Iniulat nila sa sarili]] ang paggamit ng 53% ng kanilang oras sa kasangkapan sa pag-aaral dito laban sa 8% para sa mga hindi na-vet na kagamitang [[generative-ai|generative AI]], bumaba ang paggamit sa 50% hanggang 58% nang hindi na mabilang sa eksamen ang lingguhang nilalaman, at muling tumaas sa 64% sa linggo bago ang [[oral-assessment|oral examination]]. Ang pag-adopt na sumusunod nang ganoon kahigpit sa kalendaryo ng pagtatasa ay paalala na ang paggamit ng kasangkapan ay penomenon ng pag-uugali sa pag-aaral, hindi lamang senyales ng kalidad.
+Ang pinakamalinaw na positibong resulta ay tungkol sa mga kagamitang binuo para sa tiyak na kurso at tiyak na wika. Isang sadyang binuong [[intelligent-tutoring|AI tutor]] na nakabalot sa isang hosted API, may system prompt na maggabay sa halip na sumagot, ang inilagay sa isang kursong R programming na tumagal ng isang semestre para sa mga [[undergraduate-education|undergraduate]] sa psychology ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): ginamit ito ng 76% hanggang 84% ng mga mag-aaral sa mga linggong mahalaga sa eksamen. [[self-report-measures|Iniulat nila sa sarili]] ang paggamit ng 53% ng kanilang oras sa kasangkapan sa pag-aaral dito laban sa 8% para sa mga hindi na-vet na kagamitang [[generative-ai|generative AI]], bumaba ang paggamit sa 50% hanggang 58% nang hindi na mabilang sa eksamen ang lingguhang nilalaman, at muling tumaas sa 64% sa linggo bago ang [[oral-assessment|oral examination]]. Ang pag-adopt na sumusunod nang ganoon kahigpit sa kalendaryo ng pagtatasa ay paalala na ang paggamit ng kasangkapan ay penomenon ng pag-uugali sa pag-aaral, hindi lamang senyales ng kalidad.
 
 Mahalaga ang kalidad ng scaffolding nang hiwalay sa access. Natuklasan ng isang eksperimental na paghahambing ng ginabayang laban sa walang-restriksyong [[llm|LLM]] access na ang hayagang pagsasanay sa scaffolding na nakatuon sa pangangatwiran — sunud-sunod na hint, beripikasyon — ay nagdulot ng mas mabuting malayang pagganap at mas mabuting kalibrasyon ng [[self-assessment|self-assessment]] kaysa sa walang-pagsusuring pag-asa, na naglalagay ng gawaing pang-edukasyon sa istrukturadong interaksyon sa halip na sa modelo. Ganoon din ang ginagawa ng sangay ng accessibility para sa artifact: isang tinatayang 1,500-linya na JavaScript pipeline ang humahango ng tactile design parameter mula sa sukat ng plate, nag-aalok ng limang modular chart builder, at lumilikha ng print-ready STL sa wala pang 250 millisecond na may isahang-pass na [[assistive-technology|Braille]] at Ingles na label. Opsyonal nitong ginagamit ang isang [[multimodal|multimodal]] na modelo upang kunin ang spec ng tsart mula sa inupload na larawan, na may sapilitang pagsusuri ng [[teacher-role|guro]] bago i-print. Isinama ang henerasyon sa pagsusuri ng tao sa parehong disenyo.
 
 - **Inilipat ng apat-na-yugtong AI feedback ang kritikal na pag-iisip.** Sa isang undergraduate na kursong analytics, isang istrukturadong siklo ng elicitation, inquiry, reframing at consolidation ang nagdulot ng 5.64-puntong adjusted na kalamangan sa mga komento ng guro, na hindi gumalaw ang pormal na deduksyon ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**Ang oral na eksamen ang format na hindi kayang isagot ng chatbot para sa iyo.** Isang two-model na conversational examiner na nakaangkla sa mga PDF ng kurso ang tumakbo sa isang bachelor statistics course, at labing-isa sa labinsiyam na mag-aaral ang gumamit nito para sa formative practice sa linggo bago ang eksamen ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al. (2026)]]). Ang anim na bumalik pa para sa isang no-stakes na summative session ay may average na 42.57 sa 46 sa eksamen ng kurso laban sa 39.2 ng labintatlo na hindi, samantalang halos hindi sumubaybay ang summative grades na itinalaga ng bot sa mga grade sa eksamen. Magkasalungat ang direksyon ng dalawang arm: bilang practice, sulit iiskedyul ang diyalogo; bilang grade, hindi pa ito pagsukat. Ang pagkakaibang iyon ang argumento mismo ng disiplina para panatilihin ang oral na eksamen kung saan ang konstrukto ay pangangatwiran sa ilalim ng pagtatanong.
 
 ## Ano ang hindi pa napatutunayan ng ebidensya
 

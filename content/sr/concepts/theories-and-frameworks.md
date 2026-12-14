@@ -1,7 +1,7 @@
 ---
 title: "Теорије и оквири"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-11-30T15:47:39-05:00"
+updated: "2026-12-13T23:06:12-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [bloom-taxonomy, item-response-theory, learning-sciences, learning-theories, limitations-in-aied-research, philosophy-of-ai-in-education, research-methods-aied, technology-acceptance-model, theory-development-aied, tpack, universal-design-for-learning]
 connected_articles: [genai-chatbots-language-learning-affordances-review-2026, ai-game-based-learning-systematic-review-2026, rismanchian-ai-education-four-decades-aixed-2026, educating-minds-generative-ai-2026, activity-theory-teacher-pd-ai-agent-design-2026, activity-theory-teachers-adoption-ai-sem-2026, generativism-learning-theory, learning-with-machines-toward-a-theory-of-epistemic-co-agency, absent-cognitive-baseline-2026, yan-agentivism-learning-theory-ai-2026, ai-literacy-instrument-development-systematic-review-2026, mishra-control-vs-agency-history-2025, wells-genai-research-assistant-sociology-2026, gavrilas-kotsis-ai-frameworks-integrative-review-2026]
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."
 contributors: [editor]
 ai_assist:
@@ -70,7 +70,7 @@ ai_assist:
 - **[[tpack|TPACK]]** — знање наставника које спаја технологију, педагогију и садржај; подразумевани оквир за студије о AI усмерене на наставнике.
 - **[[bloom-taxonomy|Bloom-ова таксономија]]** — заједнички речник за когнитивну захтевност задатака, коришћен и за кодирање ставки и за њихово поређање; у AI у образовању постала је подједнако проблем мерења колико и проблем дизајна.
 - **[[technology-acceptance-model|Модели прихватања]]** — намера као функција опажене корисности и лакоће употребе. Користе се довољно широко да је ослањање области на намеру уместо на понашање трајна критика. [[theory-of-planned-behavior|Теорија планираног понашања]] је друга половина те породице: чува социјално очекивање које модели прихватања испуштају и објашњава јазове између намере и понашања које опажена корисност сама не може.
-- **Модел потврде очекивања (ECM)** — задовољство као потврда претходних очекивања, с наставком употребе, а не почетним прихватањем, као исходом. У једносеместралном пилоту из социолошких метода с 24 бруцоша, 87% је оценило Copilot као добар или одличан и 91% би га препоручило, али је само 57% намеравало да настави да га користи ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Јаз је поента модела: задовољан корисник ипак може да одустане од повратка, па задовољство и наставак захтевају одвојена мерења.
+- **Модел потврде очекивања (ECM)** — задовољство као потврда претходних очекивања, с наставком употребе, а не почетним прихватањем, као исходом. У једносеместралном пилоту из социолошких метода с 24 [[undergraduate-education|бруцоша]], 87% је оценило Copilot као добар или одличан и 91% би га препоручило, али је само 57% намеравало да настави да га користи ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Јаз је поента модела: задовољан корисник ипак може да одустане од повратка, па задовољство и наставак захтевају одвојена мерења.
 - **[[icap-framework|ICAP]]** — рангира ангажованост као пасивну, активну, конструктивну, интерактивну; користан за питање који мод [[student-ai-interaction|интеракција с AI]] заиста омогућава.
 - **[[samr-model|SAMR]]** — од супституције до редефиниције. Популаран као прича о зрелости, слаб као мерни инструмент.
 - **[[universal-design-for-learning|Универзални дизајн за учење]]**, **[[inclusive-learning|инклузивно учење]]** и **[[accessibility|приступачност]]** — дизајнерски оквири за то ко је обухваћен услугом, и они који се најчешће позивају у раду о инвалидности и [[equity-in-ai-education|правичности]].
@@ -122,6 +122,8 @@ ai_assist:
 Оквири нису доказ. Обично су позајмљени из контекста пре великих језичких модела и локализовани од стране онога ко их примењује, могу да функционишу као брендирање, а фазни модели позивају на прихватање по принципу штиклирања које извештава о кретању кроз нивое, а не о учењу. Тврдње које почивају на оквиру треба читати заједно с [[limitations-in-aied-research|пресечним ограничењима области]], [[assessment-validity|ваљаношћу]] онога што је мерило исход и познатим границама [[self-report-measures|самопријаве]].
 
 Усклађеност механизма и теорије ипак може бити одлучујућа: тематска синтеза 55 студија [[game-based-learning|учења заснованог на игри]] подржаних AI показала је да је ефикасност зависила од тога да ли AI механизам остварује педагогију којој је намењен, а не од алгоритмичке софистицираности ([[ai-game-based-learning-systematic-review-2026|Kaşarcı и Yurt (2026)]]).
+
+Критички интегративни преглед разврстава како образовни оквири упијају AI у пет модова: примена, контекстуална спецификација, проширење конструкта, релацијско преконфигурисање и синтеза специфична за AI ([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas и Kotsis]]). Подршка се проређује како тврдња расте. Прва два почивају на демонстрацијама и редефиницијама, проширење на развоју скала и консензусу експерата, а последња два само на аргументу.
 
 ## Уобичајене заблуде
 

@@ -1,7 +1,7 @@
 ---
 title: Nauczanie i uczenie się online (Online Teaching and Learning)
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: '*Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*'
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 created: "2026-12-01T23:12:11-05:00"
-updated: "2026-12-10T21:48:54-05:00"
+updated: "2026-12-13T23:03:13-05:00"
 ---
 
 *Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka.*
@@ -95,6 +95,8 @@ Uczenie się online jest szczególnie podatne: medium już dystansuje uczących 
 - **Równość i podział cyfrowy.** Dostęp do niezawodnych urządzeń, łączności i wysokiej jakości SI jest zróżnicowany; uczenie się online z SI może poszerzać, a nie zawężać luki w [[equity-in-ai-education|równości]] ([[digital-divide|podział cyfrowy]]).
 - **Prywatność danych i zaufanie.** Platformy online gromadzą bogate dane o uczących się; systemy SI budzą obawy o przejrzystość i prywatność ([[privacy|prywatność]]), zwłaszcza u dorosłych godzących pracę ze studiami.
 - **Gotowość organizacyjna.** Upadek KhanMigo — uczący się nie angażowali się realnie w czatbota, a dowody na korzyści były ograniczone — ostrzega, że możliwości techniczne muszą być dopasowane do [[governance|zarządzania]] i gotowości organizacyjnej.
+
+**Teorie interakcji, na których opiera się porada dotycząca kształcenia na odległość, zakładają, że każdą wiadomość pisze człowiek.** Typy Moore'a — uczeń–treść, uczeń–nauczyciel i uczeń–uczeń — oraz zbudowana na nich miara dystansu transakcyjnego zostały zdefiniowane dla wymian, które człowiek zainicjował i skomponował. Systemy agentowe łamią oba założenia: agent może zadać pytanie, wybrać następną lekturę i naszkicować odpowiedź, którą uczeń otrzymuje ([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray i Bozkurt (2027)]]). Autorzy zachowują trzy typy Moore'a i umieszczają pod nimi interfejs jako warstwę, która porządkuje wymiany i może część z nich napisać. Ich konstrukt, **umiejscowienie inicjatywy**, rozdziela to, kto zdecydował, że wymiana powinna się odbyć, od tego, kto napisał wiadomość, bo pierwsze dotyczy [[agency|autonomii uczącego się]], a drugie dialogu. Ponieważ Moore zdefiniował dialog jako interpersonalny, dobrze zaadresowana wiadomość agenta daje responsywność bez dialogu, a ankiety responsywności mogą ją odczytać jako dialog.
 
 ### Trafność oceniania, gdy pracę można wytworzyć bez uczącego się
 

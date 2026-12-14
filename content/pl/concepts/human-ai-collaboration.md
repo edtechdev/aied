@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-12-10T21:41:10-05:00"
+updated: "2026-12-13T23:01:34-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
 ai_assist:
@@ -111,6 +111,8 @@ Jednostka współpracy bywa też opisywana jako triada, a nie diada. W tym ujęc
 - **Współpraca na etapie projektowania, nie tylko uczenia się:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan i Kang (2026)]] śledzą jednego nauczyciela przedmiotów przyrodniczych ze szkoły średniej, który współprojektuje rolę agenta w symulacji ruchu planet w trybie współpracy. Osąd nauczyciela o tym, kiedy agent powinien milczeć, stał się decyzją projektową, a to właśnie partnerstwo, którego ujęcie zastępowania nie obejmuje. Dowodem jest jeden dwugodzinny warsztat z siedmioma nauczycielami, a nie badanie w klasie.
 
 **Odwrócenie ról może przenosić się do środowisk ucieleśnionych.** Badanie użytkowników z 21 młodymi dorosłymi, w tym 10 osobami z niepełnosprawnością intelektualną i rozwojową (IDD), wykazało, że uczestnicy neurodywergentni (ND) udzielali napędzanemu przez LLM robotowi więcej korygującej informacji zwrotnej i więcej wskazówek dotyczących otoczenia niż uczestnicy neurotypowi (NT), traktując go jako partnera, który może się uczyć, a nie narzędzie do rozkazywania ([[jin-neurodivergent-teachers-llm-robot-2026|Jin i wsp., 2026]]). Ustalenie pochodzi z inscenizowanego domu, ale rozciąga wzorzec nauczalnego agenta poza czat oparty na ekranie.
+
+**Współuczenie się czyni klinicystę trzecią stroną wymiany, a nie przekaźnikiem.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li i Ma (2026)]] kazali studentom zobowiązać się do diagnozy różnicowej, zanim zapytano model, a potem porównać jego odpowiedź z klinicystą, który potrafił powiedzieć, dlaczego była błędna. Kolejność niesie twierdzenie projektowe: człowiek decyduje pierwszy, więc model poszerza przestrzeń poszukiwań, zamiast ją zamykać. Edukatorzy relacjonowali, że audytowanie błędów modelu na oczach studentów przywróciło ich pozycję, co przeformułowuje opór kadry jako problem roli, a nie lukę szkoleniową.
 
 ## Powiązania
 

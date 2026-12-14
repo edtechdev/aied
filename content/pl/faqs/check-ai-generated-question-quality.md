@@ -1,7 +1,7 @@
 ---
 title: "Jak sprawdzić, czy wygenerowane przez AI pytania quizowe i egzaminacyjne są rzeczywiście dobre?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:44:00-05:00"
+updated: "2026-12-13T23:03:29-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Tłumaczenie automatyczne tej strony z języka angielskiego, jeszcze nie sprawdzone przez rodzimego użytkownika języka."
 contributors: [editor]
@@ -65,6 +65,8 @@ Popatrz na opcje i zasady punktowania razem. Czy dystraktory są prawdopodobne i
 Na koniec zapytaj, kogo zadanie wyklucza. Obciążenie czytaniem, kontekst kulturowy, grafika i formatowanie mogą narzucać wymagania niezwiązane z efektem. Dla studenta wielojęzycznego lub z niepełnosprawnością zadanie nagradzające szybkie czytanie mierzy coś, czego nie zamierzałeś, a [[differential-effects-across-learner-groups|wyniki podgrup]] to miejsce, gdzie to wychodzi.
 
 Drugi model może pomóc zauważyć problemy, a zgodność dwóch modeli nie jest niezależną weryfikacją poprawności. Dzielą dane treningowe i tryby awarii. Rozwiąż zadanie, a potem pozwól wykwalifikowanej osobie spojrzeć na te, które będą się liczyć.
+
+Sześć wymiarów ocenianych zadanie po zadaniu nadal pomija to, co zestaw robi jako całość. Policz typy zadań w całej partii — o co odpowiadanie na każde zadanie prosi studenta — i porównaj tę mieszankę z napisaną przez człowieka jednostką o tym samym celu. Wobec 1 477 zadań z programu sześć modeli wytworzyło zestawy, w których zadania obliczeniowe stanowiły około 81% całości, gdy zbiór ludzki miał 49%, obliczanie i konstruowanie razem dawały około 96%, a analizowanie i łączenie spadały poniżej 1% każde ([[tan-llm-homogenization-teaching-2026|Tan i in., 2026]]). Proszenie modelu o różnorodność nie naprawia tej mieszanki: dwie metody promptowania różnorodności zbiły obliczanie do 64%, wciąż znacznie powyżej poziomu ludzkiego, i pozostawiły rzadkie typy tam, gdzie były. Wygenerowany bank pytań może być trafny, dobrze uzgodniony z kluczem i dobrze dopasowany, a mimo to po cichu usunąć większość pracy interpretacyjnej z jednostki.
 
 ## Nie pozwól, by etykieta trudności decydowała
 

@@ -11,9 +11,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-13T23:01:36-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare."
 contributors: [editor]
 ai_assist:
@@ -66,7 +66,9 @@ Den tredje är kapacitet. I en enkät med 412 akademiska bibliotekarier vid 38 n
 
 ## Hur AI komplicerar mediekunnigheten
 
-Mediekunnighetens grundfrågor antog en skapare med ett syfte. Deepfakes, röstkloning och automatiserade botar bryter det antagandet på tre sätt: artefakten kan sakna en mänsklig författare, publiken kan vara syntetisk, och avsikten kan vara optimering för engagemang snarare än övertalning av någon.
+Mediekunnighetens grundfrågor antog en skapare med ett syfte. Deepfakes, röstkloning och automatiserade botar bryter det antagandet på tre sätt: artefakten kan sakna en mänsklig författare, publiken kan vara syntetisk och avsikten kan vara optimering för engagemang snarare än övertalning från någon.
+
+Ett fjärde brott är tystare: personen i bilden kan vara ingens val. Prompts som rensats på kön returnerade fortfarande en vit manlig professor i kostym för en generisk föreläsningsförfrågan i ett medieseminarium på avancerad nivå, och en förfrågan om en forskare som bedriver medieforskning returnerade en asiatisk man. Att namnge ämnet gjorde det värre: med "om feminism" tillagt försvann forskaren och bilden blev en affisch med slagord. Mediekunnigheten har därför ett representationellt objekt vid sidan av proveniens, eftersom en omarkerad prompt fylls från träningsfördelningen och utradering anländer som en trovärdig bild snarare än som en vägran, vilket placerar läsningen av dessa defaults inom [[ai-literacy|AI-kompetens]] ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
 
 **Personligt anpassade argument är den aktuella hotmodellen för övertalning.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi m.fl. (2025)]] randomiserade 900 amerikanska vuxna till tio minuters onlinedebatter mot en människa eller GPT-4, med eller utan sex vanliga demografiska fält. Oanpassad GPT-4 var statistiskt oförskiljbar från en mänsklig motståndare, medan personligt anpassad GPT-4 höjde oddsen för samstämmighet efter debatten med 81,2% och var mer övertygande i 64,4% av fallen. Deltagarna identifierade en AI-motståndare i ungefär tre av fyra debatter men försköts längre när de trodde att motståndaren var AI, så källidentifiering fungerade inte som skydd. Manipulationen var osynlig i själva texten: stilmått skilde sig mellan villkoren, vilket lokaliserar fördelen till vilka argument som valdes snarare än hur de skrevs.
 
@@ -94,7 +96,7 @@ Lärare kan behandla en detektors utdata som evidens snarare än som en dom. Det
 
 Läroplansutformare kan behålla produktionen i kursen. Att göra medier var det som gjorde kritiken konkret i de studier som granskas här, och generering med AI stöder den bara när eleverna granskar de val verktyget gjorde åt dem.
 
-Att poängsätta konstrukten som prestation snarare än attityd får den svaga punkten att synas. I en veckolång Code Craft-prövning med 28 thailändska grundstuderande steg den digitala kunnigheten från 1,51 till 2,82 på en trepoängig [[rubrics|bedömningsmatris]], men hantera information låg i snitt på 1,92 och skapa information på 2,05 mot 2,36 för att kommunicera och arbeta med andra ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij och Khlaisang, 2026]]). De lägsta resultaten låg på konstruktens producerande sida, där en kurs som stannar vid sökning och utvärdering aldrig kommer fram.
+Att poängsätta konstrukten som prestation snarare än attityd får den svaga punkten att synas. I en veckolång Code Craft-prövning med 28 thailändska [[undergraduate-education|grundstuderande]] steg den digitala kunnigheten från 1,51 till 2,82 på en trepoängig [[rubrics|bedömningsmatris]], men hantera information låg i snitt på 1,92 och skapa information på 2,05 mot 2,36 för att kommunicera och arbeta med andra ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij och Khlaisang, 2026]]). De lägsta resultaten låg på konstruktens producerande sida, där en kurs som stannar vid sökning och utvärdering aldrig kommer fram.
 
 Programansvariga kan placera en bibliotekarie eller mediespecialist inne i arbetsflödet. Det starkaste undervisningsresultatet i denna litteratur kommer från en design där mänsklig konsultation var inbyggd snarare än erbjuden i efterhand.
 
@@ -102,7 +104,7 @@ Kompetensutvecklare kan bedöma personalens kapacitet innan en institution skriv
 
 ## Evidensens begränsningar
 
-De flesta studier här är små, [[self-report-measures|självrapporterade]] eller både och: 236 elever i en enkät, 36 barn i en intervention, 412 bibliotekarier som skattar sig själva. Bibliometrisk synlighet är inte praktik, och de scientometriska författarna säger det explicit. Ingen studie i korpusen utvärderar en kombinerad läroplan för informations- och mediekunnighet, och de detektor- och faktagranskningsverktyg som praktiklitteraturen rekommenderar är i stort sett omätta i dessa källor. Påståendet att AI-driven verifiering förbättrar utfallen bör behandlas som en designhypotes tills någon prövar den mot en kontroll.
+De flesta studier här är små, [[self-report-measures|självrapporterade]] eller både och: 236 elever i en enkät, 36 barn i en intervention, 412 bibliotekarier som skattar sig själva. Bibliometrisk synlighet är inte praktik, och de scientometriska författarna säger det explicit. Ingen studie i korpusen utvärderar en kombinerad läroplan för informations- och mediekunnighet, och de detektor- och faktagranskningsverktyg som praktiklitteraturen rekommenderar är i stort sett omätta i dessa källor. Påståendet att AI-driven verifiering förbättrar utfallen bör behandlas som en designhypotes tills någon prövar den mot en kontroll. Den angränsande strängen om makt och motstånd utvecklas på sidan om [[critical-ai-literacy|kritisk AI-kompetens]].
 
 ## Vanliga missuppfattningar
 

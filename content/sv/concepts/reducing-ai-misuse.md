@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T22:57:16-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 Begreppet vilar på evidensen att AI-missbruk aktivt skadar varaktigt lärande, det prestations- och lärandegap som dokumenteras i [[ai-misuse-learning-harm]], samtidigt som det blåser upp den omedelbara prestationen. Insatserna riktar sig därför mot mekanismerna bakom skadan: svarskopiering, [[cognitive-offloading|kognitiv avlastning]], urholkad motivation och förskjutet lärande. De utesluter inte varandra; ett robust angreppssätt kombinerar ett strukturellt golv med bildande kapacitetsbyggande.
 
-Mekanismen genom vilken missbruk formas har nu en uppmätt kedja bakom sig. [[guo-overreliance-genai-feedback-2026|Guo och Dong (2026)]] enkätade 600 studenter på grundnivå och fann att upplevd kognitiv belastning förutsade kognitiv avlastning med β = 0,844 i gruppen med låg övervakning och β = 0,840 i den höga. Avlastningen förutsade sedan överlitan på AI-återkoppling med β = 0,396 respektive 0,506, med indirekta effekter på 0,335 [0,069, 0,611] och 0,426 [0,149, 0,648]. Belastningen förutsade också överlitan direkt (β = 0,560 och 0,419), så avlastningen är en partiell mediator, och det antecedent som en strukturell hävstång kan angripa är belastningen i sig.
+Mekanismen genom vilken missbruk formas har nu en uppmätt kedja bakom sig. [[guo-overreliance-genai-feedback-2026|Guo och Dong (2026)]] enkätade 600 [[undergraduate-education|studenter på grundnivå]] och fann att upplevd kognitiv belastning förutsade kognitiv avlastning med β = 0,844 i gruppen med låg övervakning och β = 0,840 i den höga. Avlastningen förutsade sedan överlitan på AI-återkoppling med β = 0,396 respektive 0,506, med indirekta effekter på 0,335 [0,069, 0,611] och 0,426 [0,149, 0,648]. Belastningen förutsade också överlitan direkt (β = 0,560 och 0,419), så avlastningen är en partiell mediator, och det antecedent som en strukturell hävstång kan angripa är belastningen i sig.
 
 ## Varför strukturella hävstänger betyder mest
 
