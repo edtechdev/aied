@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: Scaffolding (Gerüstbildung)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-13T21:00:05-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -11,7 +11,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -136,6 +136,10 @@ Eine [[longitudinal-research|longitudinale]] randomisierte Studie (Preprint) wie
 **Die Lieferreihenfolge ist eine Designvariable, kein Detail.** Zwei orchestrierte KI-Systeme lieferten 192 Studierenden identische konzeptuelle, prozedurale, strategische und metakognitive Scaffolds; der einzige Unterschied war, ob die Metakognition zuerst oder zuletzt kam, und nur der metakognitiv-zuerst-Arm erzeugte Zugewinne gegenüber einem generischen Agenten ([[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek et al., 2027]]). Die Scaffold-Intensität blieb konstant, sodass der Effekt zur Sequenz gehört: Eine lernende Person, die einen Ansatz plant, bevor sie Inhalte erhält, behandelt diese Inhalte anders als eine, die sie erhält und danach reflektiert. Sequenzierung gehört in dasselbe Designvokabular wie Ausblenden und Kontingenz.
 
 Eine dialogische Diagnose kann die regelgeleitete Form sichtbar machen: ETQ-AI beantwortet den Einwand einer Lehrkraft, indem es die metaanalytische Evidenz benennt, auf der das Item beruht — das ist der Unterschied zwischen einem verteidigungsfähigen Scaffold und einer selbstsicheren Behauptung ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
+
+**Scaffold-Präsenz ist nicht Scaffold-Verteilung.** Wang, Walsh und Palmer bewerteten 13 Chatbots über 936 Evaluationen im Anfänger-Deutsch und fanden Unterstützung, die nach Fertigkeit und Phase verzerrt war, statt zu fehlen ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh und Palmer (2026)]]). Nahezu jedes Werkzeug erreichte die Obergrenze bei Schreib-Scaffolds und die meisten bei Lese-Scaffolds, während Sprechunterstützung vor der Aufgabe als Beispielsätze vorweggenommen wurde und Hörunterstützung generisch blieb. Phonologische Unterstützung fehlte in den 39 Sprech-Evaluationen nahezu völlig. Für eine Lehrkraft verschiebt sich die diagnostische Frage damit von der, ob ein Werkzeug scaffoldet, zu der, welche Phase welcher Fertigkeit es unversorgt lässt, und die Antwort trägt nicht über Fertigkeiten hinweg.
+
+**Möglicherweise tut das Scaffold die Arbeit und der Chatbot nur die Auslieferung.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer und Kolleginnen und Kollegen (2027)]] führten 592 Studierende aus acht Kursen vor einer Schreibaufgabe durch eine von drei Bedingungen: drei gescaffoldete asynchrone Module zum Schreiben für ein bestimmtes Publikum mit einem Chatbot, dieselben Module ohne ihn, oder eine Kontrollgruppe. Beide Interventionsgruppen schnitten bei der Publikumsbewusstheit besser ab als die Kontrollgruppe, und die beiden unterschieden sich nicht voneinander. Was das Ergebnis bewegte, war strukturierte Übung der Fertigkeit; die Angebote des Chatbots fügten dem nichts Messbares hinzu.
 
 ## Verbreitete Fehlvorstellungen
 

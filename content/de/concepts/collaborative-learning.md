@@ -1,7 +1,7 @@
 ---
 title: Kollaboratives Lernen
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-13T21:20:30-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-12-06T09:42:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,8 @@ Ein [[meta-analysis-systematic-review|Scoping-Review]] von 18 Studien kartiert d
 
 Randomisierte Evidenz beziffert diese relationalen Kosten. [[nixon-social-cost-ai-teammate-2026|Nixon et al. (2026)]] teilten 33 Studierendenteams entweder zwei Studierenden plus einem KI-Teammitglied oder drei Studierenden zu; in den KI-Teams bauten die Studierenden weniger aufeinander auf (Responsivität g = −0,78) und berichteten ein geringeres Zugehörigkeitsgefühl (4,58 vs. 5,27), wobei der Rückgang dem Umfang an Redezeit folgte, die die KI einnahm.
 
+**Die Persona, nicht die Anwesenheit, entscheidet darüber, wie sich der Raum anfühlt.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] setzten eine ermutigende oder widersprechende KI in 572 Dreiertandems, denen nicht gesagt wurde, dass eine Maschine anwesend war. Ermutigende Agenten hoben die Qualität der Gruppendiskussion über rein menschliche Triaden in jeder Aufgabe (0,59 bis 0,73 Standardeinheiten bei zwei Menschen und einer KI), während widersprechende Agenten sie in der kreativen (−0,86) und der ethischen (−0,72) Aufgabe senkten und allein in der kreativen Aufgabe psychologische Sicherheit kosteten (−0,67). Die individuelle Leistung bewegte sich einmal: Zwei Menschen mit einem widersprechenden Agenten übertrafen rein menschliche Gruppen in der analytischen Aufgabe (b = 0,85).
+
 **Rollendesign ist ein Hebel auf die Qualität, nicht das Volumen, kollaborativer Wissenskonstruktion.** [[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]] wiesen 58 [[higher-ed|Doktorierenden]] und ihrem KI-Partner in 16 Gruppen rotierende Moderations-, Analysten- und Argumentierer-Rollen zu und fanden, dass die Struktur den *Inhalt* der Gruppen-Mindmaps fast ein volles SOLO-Band anhob (M = 3,65 auf 4,59, z = 3,771, p < 0,001), während Knoten- und Zweigzahlen flach blieben — Organisation statt Abdeckung — auf Kosten eines moderaten Anstiegs kollaborativer [[cognitive-offloading|kognitiver Last]] (p = 0,023). [[network-analysis|Lag-sequenzielle Analyse]] fügte eine Evaluations-Selbsttransition und einen Konflikt-zu-Verteidigen-Pfad hinzu, die das Werkzeug allein nicht erzeugt hatte, und positioniert [[human-ai-collaboration|Mensch-KI-Kollaboration]] als Designproblem statt als Werkzeugproblem.
 
 **GenAI als Agent und Raum in Kleingruppen — der Modus zählt.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] beobachten, dass *wie* ein Team auf GenAI zugreift, Kollaboration prägt: mit einer einzigen geteilten Oberfläche in synchroner Arbeit ko-konstruieren Teams „kollektive Prompts“, laufen einen Oberfläche-evaluieren-einbetten-Zyklus und behandeln den Chat als geteiltes Gedächtnis; in asynchroner Arbeit fragmentieren privates Prompting und „De-Labeling“ der Ausgabe [[explainable-ai|Transparenz]] und erhöhen die Kosten, ein geteiltes kognitives Modell aufrechtzuerhalten. Ihre Linse der GenAI-Supported Cooperative Work (GSCW) rahmt GenAI als konfigurierbaren Agenten (individueller Assistent bis Teammitglied) und als interaktiven kollaborativen Raum — und verbindet Zugangskonfiguration direkt mit der [[icap-framework|ICAP]]-relevanten Qualität interaktiven Engagements.
@@ -109,6 +111,8 @@ Kollaboratives Lernen besetzt die Spitze des [[icap-framework|ICAP-Frameworks]] 
 - **Die Umverteilung begünstigt Bewertung und Hinterfragen.** In einem ausbalancierten Crossover mit 71 Studierenden erhöhte die GenAI-Facilitierung die Wahrscheinlichkeit von Belegnutzung, Bewertung, Hinterfragen und Reparatur, während sie Fragen, Erklären, Vorschlagen und Entscheiden senkte ([[zhang-collaborative-knowledge-construction-genai-2026|Zhang et al., 2026]]).
 - **Die Initiierung von Regulation überholt die strategische Anpassung.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] setzten einen simulierten metakognitiven Agenten ein, um 14 Gruppen angehender Lehrkräfte während einer 60-minütigen Untersuchung zum Thema Energie anzuleiten; über 58 Prompts hinweg initiierten die Gruppen nach 55 % eine Regulation, adaptierten aber nur in 16 % strategisch, und Prompts zum Fehlen einer geteilten Perspektive wurden am wenigsten angenommen und lösten offene Abwehr aus.
 - **Interaktiv ist nicht automatisch tiefer.** In einem achtwöchigen Quasi-Experiment mit 87 Studierenden im Grundstudium erzielten Paare, die mit einem generativen Multi-Agenten-System arbeiteten, die besten Designprojekte (M = 89,64 gegenüber 86,45 bei Einzelarbeit am selben System). Die Zugewinne im Bewusstsein für kritisches Denken liefen gegenläufig: am größten in Einzelarbeit (M = 0,41), nahezu unverändert in der Peer-Kollaboration (M = 0,06) und leicht negativ in der Bedingung mit KI-Partner (M = −0,04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai und Zhai (2026)]]). Die Konfiguration veränderte, welche Art von Denken aktiviert wurde, nicht wie viel davon.
+
+- **Eine proaktive Aufforderung anzunehmen ist nicht dasselbe, sie aufzugreifen.** [[zhang-uptake-ai-trigger-feedback-collaborative-learning-2026|Zhang, Yin und Zhao (2026)]] benennen die fehlende Interaktion als *Gruppen-Uptake*: Mitglieder interpretieren einen KI-Trigger, verhandeln seine Relevanz und Glaubwürdigkeit und gelangen dann zu einer kollektiven Position, wie darauf zu reagieren ist. Zwei Gruppen können dieselbe Empfehlung annehmen, die eine nach Prüfung gegen ihre eigenen Daten, die andere durch sofortige Zustimmung, und nur die erste hat etwas reguliert. Das Rahmenwerk trennt begründete Zurückweisung, die Regulation ist, von ungeprüfter Zustimmung, die es nicht ist, sodass eine Studie, die nur das resultierende Verhalten erfasst, beide nicht unterscheiden kann.
 
 ## Praktische Anleitung
 

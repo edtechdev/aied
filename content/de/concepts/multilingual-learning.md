@@ -2,14 +2,14 @@
 connected_resources: [mglearn]
 title: Mehrsprachiges Lernen
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-13T20:54:02-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ Translanguaging ist ein Angebot, das generative [[conversational-ai|Chatbots]] h
 Die sprachlichen Kosten des Tool-Onboardings sind messbar: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] stellten fest, dass Englischlernende für ein Scaffolding-gestütztes Tutorial zum Erstellen von Agenten deutlich länger brauchten als Muttersprachlerinnen und Muttersprachler, während die offene Designaufgabe keinen Unterschied zeigte.
 
 Englisch dominiert selbst dort, wo vier Sprachen täglich in Gebrauch sind. Unter 42 Studierenden in Curaçao und Aruba nannten zwei Drittel Englisch als ihre bevorzugte Sprache für KI, und nur die GPT-Sitzungen verlagerten sich in Richtung Papiamentu, sobald das Gespräch lokale Themen berührte ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
+
+**Nicht unterstützte Sprachen sind eine strukturelle Wand, kein Prompting-Problem.** In Interviews mit 30 K-12-Lehrkräften in Südafrika, Taiwan und den Vereinigten Staaten konnten acht keine brauchbare Ausgabe in Sepedi, Sesotho oder Afrikaans erhalten, und eine taiwanische Lehrkraft bekam keine der beiden lokalen Sprachen überhaupt ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). Die Autorinnen und Autoren nennen die Kluft zwischen dem Standard-Kulturrepertoire eines Modells und den Anforderungen eines Klassenzimmers **kulturelle Distanz** und stufen sie danach ein, wie viel Aufwand eine Lehrkraft betreibt und ob dieser Aufwand eine brauchbare Ausgabe liefert. Geringfügige Änderungen markieren geringe Distanz, anhaltendes Umformulieren der Prompts mittlere Distanz, und fehlende Sprachen, nicht digitalisiertes Wissen sowie Inhaltsfilter hohe Distanz, die kein Aufwand von Lehrkräften schließt. Distanz haftet an einer Aufgabe statt an einem Werkzeug oder einer Kultur, sodass dieselbe Lehrkraft auf mehreren Stufen lag.
 
 ## Bias im Assessment
 

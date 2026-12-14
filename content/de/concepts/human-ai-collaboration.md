@@ -1,14 +1,14 @@
 ---
 title: Mensch-KI-Zusammenarbeit
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-13T21:30:20-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -125,6 +125,8 @@ Die Einheit der Zusammenarbeit wird auch als Triade statt als Dyade beschrieben.
 - **Zusammenarbeit in der Designphase, nicht nur beim Lernen:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan & Kang (2026)]] begleiten eine Lehrkraft der Sekundarstufe im Fach Naturwissenschaften dabei, die Rolle eines Agenten in einer kollaborativen Planetensimulation mitzugestalten. Das Urteil der Lehrkraft darüber, wann der Agent still bleiben sollte, wurde zu einer Designentscheidung – genau die Partnerschaft, die die Ersetzungsrahmung auslässt. Die Evidenz ist ein zweistündiger Workshop mit sieben Lehrkräften, keine Klassenraumstudie.
 
 **Rollenumkehr kann in verkörperte Settings reichen.** Eine Nutzerstudie mit 21 jungen Erwachsenen, darunter 10 mit IDD, fand, dass ND-Teilnehmende einem LLM-gestützten Roboter mehr korrigierendes Feedback und mehr Orientierung zur Umgebung gaben als NT-Teilnehmende und ihn als Partnerin behandelten, die lernen kann, statt als Werkzeug, das Befehle ausführt ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Der Befund stammt aus einem nachgebauten Zuhause, erweitert aber das Muster des belehrbaren Agenten über bildschirmbasiertes Chatten hinaus.
+
+**Co-Learning macht die Klinikerin oder den Kliniker zur dritten Partei im Austausch, nicht zum Relais.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li und Ma (2026)]] ließen Studierende sich auf eine Differenzialdiagnose festlegen, bevor das Modell befragt wurde, und dann dessen Antwort mit einer Klinikerin oder einem Kliniker vergleichen, die oder der erklären konnte, warum sie falsch war. Die Reihenfolge trägt die Designbehauptung: Der Mensch entscheidet zuerst, sodass das Modell einen Suchraum erweitert statt ihn zu schließen. Die Lehrenden berichteten, dass das Prüfen von Modellfehlern vor Studierenden ihren Stand wiederherstellte, was den Widerstand der Fakultät als Rollenproblem statt als Trainingslücke neu rahmt.
 
 ## Verbindungen
 

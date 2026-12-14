@@ -1,7 +1,7 @@
 ---
 title: Produktives Scheitern
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:09:45-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -86,6 +86,8 @@ Ein Hauptthema in der [[research-methods-aied|Forschung]] der Wissensbasis ist d
 - **KI-erzeugte Fehler als Provokationen:** die [[pedagogy-ai-mistakes|Pädagogik der KI-Fehler]] nutzt absichtlich KI-Fehler und [[hallucination-risk|Halluzinationen]] als [[teacher-role|Unterrichts]]werkzeuge, was mit produktiver-Scheitern-Denkweise übereinstimmt, indem fehlerbehaftete Ausgabe als kognitive Provokation behandelt wird.
 
 Das macht produktives Scheitern zu einer zentralen Linse für die [[ai-ed-evaluation|Evaluation von KI in der Bildung]]: die Frage ist nicht, ob KI hilft, sondern ob sie auf eine Weise hilft, die **das Ringen bewahrt, durch das dauerhaftes Lernen aufgebaut wird**.
+
+**Der Irrtum, den es zu untersuchen gilt, kann der des Modells sein, nicht der des Studierenden.** [[error-based-instruction-challenge-ai-stem-2026|Agastine und Badhri Narayanaa (2026)]] ließen 480 Studierende in 12 vorab zugewiesenen Physik-Klassen in vier Sitzungen KI-Erklärungen vergleichen: Eine Gruppe arbeitete mit akkuraten Erklärungen, die andere mit Erklärungen, die eingepflanzte Fehler enthielten, die es zu finden und zu korrigieren galt. Die Bedingung der Fehlerkritik gewann nach Baseline-Anpassung mehr bei KI-Kompetenz und konzeptuellem Verständnis, und in einem verzögerten KI-freien Transfertest, den 459 Studierende ablegten, hielt sie einen Vorteil auf Klassenebene von etwa viereinhalb Punkten. Studierende darin zu schulen, die Schlussfolgerungen der Maschine zu prüfen, ist eine Variante produktiven Scheiterns, die nicht verlangt, dass sie zuerst scheitern.
 
 ## Implikationen für Lehrende und Unterrichtsdesign
 

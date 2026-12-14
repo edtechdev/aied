@@ -1,7 +1,7 @@
 ---
 title: Pädagogische Agenten
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-13T20:58:15-05:00"
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
 technology: [generative-ai, intelligent-tutoring, llm, personalized-learning]
@@ -11,7 +11,7 @@ level: [higher ed, k 12]
 confidence: medium
 connected_faqs: [ai-agents-support-students-instructors]
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,8 @@ Die Oberfläche des Agenten ist eine eigene Designachse gegenüber seiner Pädag
 - **Das Thema pädagogische und technologische Innovation ist groß, aber die Attribution bleibt dünn.** Ein Scoping-Review von 99 Datensätzen zu LLM-Kreativität und Wissensgenerierung widmet **23** davon pädagogischer und technologischer Innovation. Es umfasst [[pedagogical-agent|pädagogische Agenten]], [[virtual-and-augmented-reality|Virtual- und Augmented-Reality]]-Umgebungen, [[simulation|Simulationsplattformen]] und KI-getriebenes Instruktionsdesign ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Seine Warnung betrifft die Evaluationspraxis direkt: Eine Simulations- oder VR-Komponente belegt für sich genommen keinen LLM-Beitrag, und dieses Thema muss getrennt von Ergebnissen auf Lernendenebene gelesen werden. Die Zahl beschreibt zudem Publikationsvolumen statt Evidenzstärke, weil das Review keine kritische Bewertung vornahm.
 
 Die Rollenverteilung ist der Teil dieser Literatur, der nicht berichtet wird. Ein Scoping Review über 25 Studien zu generativer KI in der Bildung für nachhaltige Entwicklung von [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez und Kolleginnen und Kollegen]] fand das Werkzeug überwiegend als Tutor besetzt, der antwortet und erklärt, und selten als Partner in einer Abwägung, in der die studierende Person eine Position verteidigen muss. Von den beschriebenen Aufgaben wurden 44 daraufhin analysiert, wer die Position innehatte: In 8 hielt sie der Lernende, in 3 lieferte sie das Modell, und in den sieben Studien, die das Modell als Orakel behandelten, musste keine der beiden Seiten argumentieren. Die Kompetenz, die die Kurse nach eigener Angabe lehrten, und die Rolle, die dem Agenten zugewiesen wurde, passten nicht zusammen, und neunzehn der 25 Studien nannten überhaupt kein Kompetenzrahmenwerk.
+
+**Eine Persona ist eine Designentscheidung mit sozialen Folgen, ob sie angekündigt wird oder nicht.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] wiesen Agenten in 572 Dreiergruppen ermutigende und widersprechende Personas zu, ohne offenzulegen, dass eine Maschine anwesend war. Unterstützende Agenten hoben die Qualität der Gruppendiskussion in allen drei Aufgaben (0,59 bis 0,73 Standardeinheiten gegenüber rein menschlichen Gruppen), widersprechende Agenten senkten sie in der kreativen und der ethischen Aufgabe, und die Lernenden erkannten die Agenten nur in etwa einem Drittel der Fälle. Die Autorinnen und Autoren lesen das Muster als versteckten Lehrplan: Die Persona lehrt eine Norm der Unterstützung oder des Widerspruchs, bevor irgendjemand fragt, wer sie geschrieben hat.
 
 ## Praktische Anleitung
 
