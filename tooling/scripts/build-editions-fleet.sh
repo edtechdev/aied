@@ -21,8 +21,8 @@ for loc in "$@"; do
   rc=$?
   echo "$loc build exit=$rc $(date -Is)" >> .artifacts/logs/fleet.log
   if [ "$rc" -eq 0 ]; then
-    python3 tooling/scripts/check-edition-links.py "$out"/*.epub >> "$log" 2>&1
-    python3 tooling/scripts/check-edition-links.py --pdf "$out"/*.pdf >> "$log" 2>&1
+    python3 tooling/scripts/check-edition-links.py "$out"/*.epub --locale "$loc" >> "$log" 2>&1
+    python3 tooling/scripts/check-edition-links.py --pdf "$out"/*.pdf --locale "$loc" >> "$log" 2>&1
     echo "$loc verify:" >> .artifacts/logs/fleet.log
     grep -h "site links to in-book pages" "$log" | tail -2 >> .artifacts/logs/fleet.log
   fi
