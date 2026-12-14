@@ -1,11 +1,11 @@
 ---
 title: "Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency"
 created: "2026-12-10T09:10:07-05:00"
-updated: "2026-12-10T09:10:07-05:00"
+updated: "2026-12-14T04:40:00-05:00"
 type: article
 authors: ["Borchers, C.", "Yan, Z.", "Peng, C.", "Lawrence, L.", "Aleven, V."]
-published: "2026"
-venue: "arXiv preprint (cs.CY)"
+published: "2027"
+venue: "LAK27: 17th International Learning Analytics and Knowledge Conference"
 source_url: "https://arxiv.org/abs/2612.14109"
 sources: ['raw/papers/borchers-family-learning-analytics-homework-2026.md']
 confidence: medium
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-12-10"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-14"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
@@ -74,4 +78,4 @@ The paper's contribution is to treat actionability as role-specific. A signal's 
 
 ## Citation
 
-Borchers, C., Yan, Z., Peng, C., Lawrence, L., & Aleven, V. (2026). [*Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency*](https://arxiv.org/abs/2612.14109). arXiv preprint.
+Borchers, C., Yan, Z., Peng, C., Lawrence, L., & Aleven, V. (2027). [*Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency*](https://arxiv.org/abs/2612.14109). In *Proceedings of the 17th International Conference on Learning Analytics and Knowledge (LAK 2027)*. arXiv:2612.14109.
