@@ -1,7 +1,7 @@
 ---
 title: "Ebalwasyon ng AI sa Edukasyon (AI Ed Evaluation)"
 created: "2026-12-14T07:04:08-05:00"
-updated: "2026-12-14T07:04:08-05:00"
+updated: "2026-12-14T14:48:59-05:00"
 type: concept
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -14,7 +14,7 @@ methods: [benchmark]
 connected_concepts: [interpreting-and-applying-aied-research, ai-assisted-educational-research, assessment-validity, educational-measurement, psychometrically-aware-ai, benchmark, automated-assessment, learning-analytics, research-methods-aied, learning-gains, formative-assessment, summative-assessment, authentic-assessment, human-in-the-loop-ai, trust-calibration, hallucination-risk, intelligent-tutoring, agentic-ai]
 connected_articles: [tutor-case-bench-challenging-behaviors-2026, vira-bench-pedagogical-contingency-tutoring-videos-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, assessment-latent-structure-human-llm-2026, assessing-quality-ai-generated-exams-field-2025, nspa-neuro-symbolic-pedagogical-alignment-2026, yasir-llm-tutoring-agents-2026, drawedumath-vlm-struggling-students-2026, cdpk-pedagogy-benchmark-llms, melo-llm-classroom-observation-teach-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, ground-truth-reliability-aied, calibrating-trustworthiness-llm-education-2026, teachbench-llm-teaching-evaluation, machines-misread-pedagogical-quality, cong-confidence-asag-2026, cotal-formative-assessment-scoring-2026, llm-cognitive-diagnosis-handwritten-math, tutoring-effectiveness-index, jeon-isd-agent-bench-2026, tool-invariant-framework-agentic-ai, valid-student-simulation-llm-2026, llm-difficulty-calibration-programming-exams-2026, socratic-tests-conversational-assessment, responsible-assessment-ai-era-stanford-2026, authentic-products-authenticated-processes-2026, genai-educational-outcomes-meta-analysis, zhang-tutormoments-2026, elbench-education-llm-benchmark-2026, ai-grading-handwritten-physics-2026, distilling-self-explaining-lm-learning-analytics-2026, burneo-can-edtech-close-learning-gaps-2026, xiong-ai-educational-measurement-review-2026, ai-tutoring-micro-rct-gcse-science-2026, proiqa-math-item-quality-assessment-2026, durable-skills-measurement-ai-teammates-2026, pivot-generative-video-tutors-stem-2026, studentbench-ai-human-tutoring-gre-2026, synthetic-educational-data-structural-fidelity-2026, bloom-classifier-ai-assisted-questions-2026, llm-judge-evaluation-educational-ai-2026, sriram-ethical-ai-medical-education-bibliometric-2026, misconcept-dialogue-llm-math-tutoring-2026, campos-teacher-facing-genai-district-achievement-2026]
 translation_of: "concepts/ai-ed-evaluation"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-14T09:05:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,7 @@ Ang dekadang arko ng larangan ay balangkas mismo: binabakas nina [[xiong-ai-educ
 - **Ang sensitibidad sa prompt ay unang-antas na katangian ng isang LLM grader.** Nagmarka sina [[llm-graders-computer-science-exams-2026|Habibullah et al. (2026)]] ng pagsusulit sa [[cs-education|computer vision]] ng 570 mag-aaral sa 171 konpigurasyon at ng pagsusulit sa [[machine-learning|machine learning]] ng 1,038 mag-aaral sa 162: isang maikling "strict grader" na preamble ang nagtulak sa 14 sa 17 open-weights na modelo palabas ng naka-grade na banda, samantalang muling ginawa ng replikasyon ang kahinaan ngunit hindi ang direksyon nito, na pinabuti ang pitong modelong labis na nagmarka sa neutral na prompt. Ang katumpakan ng isang prompt ay hindi ebidensya ng magagamit na grader, at ang signed bias ay katabi ng figure ng mean-absolute-error; dinala ng LoRA fine-tuning sa pinagsamang dual-graded na halimbawa ang limang maliit na modelo sa antas ng tao at halos pinawi ang sensitibidad sa persona.
 
 - **Ang ratable na ebidensya ay isang baryabol ng disenyo, hindi katangian ng gawain.** Hinayaan nina [[durable-skills-measurement-ai-teammates-2026|Globerson et al. (2026)]] ang isang Executive LLM na humawak ng rubrik at patnubayan ang pag-uusap tungo sa tinatasang kasanayan, na nag-angat ng ratable na ebidensya sa 92.4% para sa pamamahala ng proyekto at 85% para sa paglutas ng alitan, samantalang walang binago ang pagsabi sa mga kalahok na bigyang-pansin ang kasanayan.
+- **Ang timing ng pagbili ng isang institusyon bilang istratehiya ng identipikasyon.** Tinataya nina [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] kung ano ang ginagawa ng pagbili ng AI ng distrito sa pagtatamo gamit ang isang staggered difference-in-differences sa mga cohort ng adoption sa 36 na estado, at sinusuri ang taya laban sa 500 placebo reassignment sa loob ng estado. Nakasalalay ang mga pag-aangkin tungkol sa mekanismo sa isang sarbey ng prinsipal at mga rekord ng plataporma, hindi sa reduced form — ito ang paraan ng pagtasa sa isang desisyon sa antas ng sistema kaysa sa isang kasangkapan.
 
 ## Bakit mahirap ang ebalwasyon sa AI sa edukasyon
 

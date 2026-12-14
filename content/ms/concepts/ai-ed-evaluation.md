@@ -1,9 +1,9 @@
 ---
 title: Penilaian AIEd
 created: "2026-12-14T07:04:08-05:00"
-updated: "2026-12-14T07:04:08-05:00"
+updated: "2026-12-14T14:45:00-05:00"
 translation_of: "concepts/ai-ed-evaluation"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-14T09:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 foundations: [agentic-ai, teacher-role]
@@ -61,6 +61,7 @@ Lengkok sedekad bidang ini sendiri merupakan satu rangka: [[xiong-ai-educational
 - **Kepekaan prompt ialah sifat tertib pertama bagi penggred LLM.** [[llm-graders-computer-science-exams-2026|Habibullah et al. (2026)]] menggred peperiksaan [[cs-education|penglihatan komputer]] seramai 570 pelajar merentas 171 konfigurasi dan peperiksaan [[machine-learning|pembelajaran mesin]] seramai 1,038 pelajar merentas 162: mukadimah "penggred tegas" yang pendek memacu 14 daripada 17 model pemberat terbuka keluar daripada jalur gred, manakala replikasi itu menghasilkan semula kerentanan tetapi bukan arahnya, memperbaiki tujuh model yang prompt neutralnya terlebih menanda. Ketepatan satu prompt bukan bukti penggred yang boleh digunakan, dan bias bertanda wajar diletakkan bersebelahan angka ralat mutlak min; penalaan halus LoRA pada contoh yang digred dua kali secara terkumpul membawa lima model kecil ke pariti manusia dan hampir menghapuskan kepekaan persona.
 
 - **Bukti yang boleh dinilai ialah pemboleh ubah reka bentuk, bukan sifat tugasan.** [[durable-skills-measurement-ai-teammates-2026|Globerson et al. (2026)]] membenarkan LLM Eksekutif memegang rubrik dan mengarahkan perbualan ke arah kemahiran yang ditaksir, meningkatkan bukti yang boleh dinilai kepada 92.4% bagi pengurusan projek dan 85% bagi penyelesaian konflik, manakala memberitahu peserta supaya menumpukan pada kemahiran itu tidak mengubah apa-apa.
+- **Masa pembelian institusi sebagai strategi pengenalpastian.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] menganggarkan kesan perolehan AI daerah terhadap pencapaian dengan perbezaan-dalam-perbezaan berperingkat merentas kohort penggunaan di 36 negeri, sambil menyemak anggaran itu terhadap 500 penugasan semula plasebo dalam negeri. Dakwaan mekanisme bersandar pada tinjauan pengetua dan rekod platform, bukan pada bentuk terkurang (reduced form), iaitu cara keputusan peringkat sistem dinilai dan bukannya sesuatu alat.
 
 ## Mengapa penilaian sukar dalam AIEd
 

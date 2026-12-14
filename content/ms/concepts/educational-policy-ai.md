@@ -1,9 +1,9 @@
 ---
 title: Dasar AI Pendidikan
 created: "2026-12-14T06:19:35-05:00"
-updated: "2026-12-14T06:19:35-05:00"
+updated: "2026-12-14T14:50:00-05:00"
 translation_of: "concepts/educational-policy-ai"
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-14T09:55:04-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
@@ -134,6 +134,8 @@ Dasar dan tadbir urus berkait rapat tetapi berbeza, dan mengasingkan keduanya pe
 - **Keduanya saling bergantung.** Dasar tanpa tadbir urus tidak dikuatkuasakan — peraturan bertulis yang tiada siapa miliki, pantau atau kemas kini. Tadbir urus tanpa dasar kekurangan arah — struktur yang mentadbir tiada apa-apa yang khusus. Penyelidikan berulang kali menunjukkan keduanya mesti dibina bersama: dasar yang hanya *mengelaskan* penggunaan AI tanpa tadbir urus untuk menyatakan bukti, perlindungan dan proses semakan kekal lemah dalam amalan ([[credential-cognitive-stewardship-ai-assessment|audit penjagaan kognitif]]), dan tadbir urus yang sekadar memantau tanpa dasar yang jelas berisiko pengawasan tanpa [[bias-mitigation|keadilan]] (lihat [[governance|tadbir urus AI]]).
 
 **Perolehan menetapkan persekitaran data sebelum sebarang pedagogi diputuskan.** [[pandey-davies-he-governance-administrative-ai-2026|Pandey dan Davies (2026)]] memperlakukan kebergantungan platform sebagai risiko tadbir urus dan bukannya baris kos, kerana kontrak menentukan [[privacy|kedaulatan data]], hak audit dan terma keluar. Mereka berhujah ini sebagai proposisi konseptual daripada tinjauan interpretif, bukan daripada bukti institusi.
+
+**Perolehan juga merupakan tuas dasar yang boleh diukur, bukan hanya risiko tadbir urus.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] memperlakukan pembelian daerah itu sendiri sebagai rawatan: kontrak seluruh daerah yang disahkan dengan enam platform berorientasikan guru, dipautkan kepada pencapaian sekolah merentas 36 negeri, meningkatkan pencapaian sebanyak 0.066 sisihan piawai dua tahun kemudian dan 0.136 di sekolah menengah. Kos lesen tahunan median ialah \$3.8 seorang murid, dan daerah yang menggunakannya kira-kira suku lebih cenderung melaporkan latihan AI.
 
 Kepimpinan AI kanan adalah jarang berbanding cita-cita strategik. Satu tinjauan skop 19 sumber mendapati hanya 7% institusi telah mencipta peranan kepimpinan AI kanan walaupun 49% memperlakukan AI sebagai keutamaan strategik, dengan kebanyakan kajian yang disertakan bersifat konseptual atau keratan lintang, jadi tiada kesan kausal tadbir urus antisipatif dapat ditetapkan ([[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi (2026)]]).
 

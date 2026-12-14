@@ -1,9 +1,9 @@
 ---
 title: "Adakah Penggunaan AI Benar-benar Membantu Pelajar Saya Belajar?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-13T22:25:53-05:00"
+updated: "2026-12-14T14:53:07-05:00"
 translation_of: "faqs/does-ai-help-students-learn"
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-14T09:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
@@ -51,6 +51,8 @@ Tuliskan keupayaan itu sebelum aktiviti dirancang. "Menghasilkan laporan yang ke
 Bukti menyokong dua dakwaan sekali gus, dan memegang kedua-duanya ialah disiplin yang diperlukan. Satu sintesis Bank Dunia, [[burneo-can-edtech-close-learning-gaps-2026|Can EdTech Close Learning Gaps?]], menggabungkan 14 kajian rawak merentas sepuluh ekonomi dan menganggarkan kesan pembelajaran purata yang positif sebanyak 0.125 sisihan piawai bagi teknologi pendidikan adaptif dan yang diperkuatkan AI. Ia juga menggabungkan [[adaptive-learning|sistem adaptif]] terdahulu dengan alat [[generative-ai|AI generatif]], mendapati tiada kelebihan yang terbukti secara statistik bagi alat generatif yang lebih baharu, dan mengakui ketidakpastian yang besar dalam perbandingan itu. Hasilnya menyokong potensi intervensi ini, bukan dakwaan bahawa mana-mana [[conversational-ai|chatbot]] akan meningkatkan pembelajaran. Purata yang positif, dengan kata lain, serasi dengan variasi yang besar dan dengan ketiadaan kelebihan yang terbukti bagi perkara yang sebenarnya sedang anda pertimbangkan.
 
 Kajian yang lebih berguna ialah kajian yang mengubah reka bentuk dalam satu eksperimen yang sama. [[genai-feedback-design-multisite-experiment|Satu kajian rawak multisitus]] dengan 1,176 pelajar sarjana muda tahun pertama membandingkan [[peer-assessment|maklum balas rakan]], maklum balas AI langsung, [[self-assessment|penilaian kendiri]] diikuti maklum balas AI, dan urutan hibrid penilaian kendiri, maklum balas rakan dan kritikan AI. Keadaan reflektif dan hibrid menghasilkan [[transfer-of-learning|pemindahan tertunda tanpa AI]] yang lebih kukuh daripada maklum balas AI langsung: pelajar menunjukkan prestasi yang lebih baik dalam tugasan argumentasi saintifik yang baharu, bukan hanya pada esei yang sedang mereka pinda. Keadaan itu juga menuntut lebih banyak kerja penilaian dan mungkin lebih banyak masa, jadi kajian tersebut menyokong reka bentuk maklum balas yang lengkap dan bukan satu komponen di dalamnya.
+
+**Pembelian daerah ialah objek yang berbeza daripada log masuk pelajar, dan bukti nasional memisahkan keduanya.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] menjejaki 353 daerah yang membeli platform AI generatif untuk guru dan mendapati pencapaian 0.066 sisihan piawai lebih tinggi dua tahun kemudian, meningkat kepada 0.136 di sekolah menengah rendah. Saluran yang dilaporkan ialah pembezaan bahan dan bukannya masa yang dibebaskan, dan kos lesen median ialah \$3.8 seorang murid. Dibaca bersebelahan dengan keputusan berorientasikan pelajar di atas, perpecahan itu ialah tentang siapa yang disasarkan oleh alat itu: pembelian yang mengubah apa yang guru sediakan boleh menaikkan pencapaian yang diukur walaupun akses pelajar kepada tutor tanpa kekangan menurunkannya.
 
 ## Semak sama ada keuntungan itu kekal apabila alat itu diambil semula
 

@@ -1,9 +1,9 @@
 ---
 title: Jurang Digital
 created: "2026-12-14T07:47:19-05:00"
-updated: "2026-12-14T07:47:19-05:00"
+updated: "2026-12-14T14:49:00-05:00"
 translation_of: "concepts/digital-divide"
-source_updated: "2026-12-13T11:40:00-05:00"
+source_updated: "2026-12-14T09:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
@@ -69,6 +69,8 @@ Satu aliran literatur yang lama menjejaki bagaimana konsep itu sendiri beralih d
 
 Pengajaran AI sekolah yang berstruktur ialah pemangkin psikologi tetapi bukan penyama kognitif: merentas 752 pelajar menengah rendah Hong Kong, [[curriculum-design|kurikulum]] selama setahun menyempitkan jurang keyakinan dan motivasi namun membiarkan perbezaan literasi AI objektif antara pelajar beragensi tinggi dan beragensi rendah tidak berubah ([[school-ai-education-readiness-gaps-agency-2026|Liang et al. (2026)]]).
 **Jurang itu juga beroperasi pada peringkat institusi.** [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] menunjukkan bahawa dalam sistem pendidikan tinggi Nigeria, kapasiti integrasi AI tertumpu pada institusi yang lebih lama di wilayah Barat Daya dan berganda melalui ikatan rangkaian yang saling mengukuhkan (kerjasama antarabangsa × perkongsian industri, r = 0.74) — bermakna "golongan berkekurangan" institusi (biasanya universiti negeri yang lebih baharu) berhadapan halangan struktur untuk memasuki rangkaian yang sebenarnya akan membantu mereka menyusul. Ketidaksamaan digital justeru dihasilkan semula bukan sahaja merentas pelajar individu tetapi merentas struktur [[governance|institusi]] yang membentuk siapa yang boleh menyertai ekonomi pengetahuan yang diubah oleh AI.
+
+**Jurang itu sebahagiannya telah beralih daripada akses kepada kapasiti institusi.** [[campos-singleton-ai-diffusion-gaps-k12-2026|Campos dan Singleton (2026)]] meninjau 1,254 pengetua di Amerika Syarikat dan mendapati penggunaan AI oleh guru hampir menyeluruh pada 90% menjelang 2025, dengan sokongan yang ketinggalan: 58% melaporkan tiada dasar AI bertulis dan 76% tiada lesen bagi tutoran AI. Skor integrasi berada 0.07–0.11 sisihan piawai lebih rendah bagi setiap sisihan piawai kekurangan sekolah, dan 0.23–0.44 lebih rendah di sekolah piagam dan swasta.
 
 **Jurang itu juga mempunyai geografi, dan bimbingan ialah mekanismenya.** [[arc-hubs-k12-ai-robotics-rural-2026|Jacobson et al. (2026)]] mendokumentasikan asimetri pemulihan dalam penyertaan FIRST LEGO League Indiana: penyertaan bandar dan luar bandar kedua-duanya menurun pada musim jauh 2020, tetapi hanya penyertaan bandar pulih, dan penyertaan luar bandar kekal hampir pada tahap pasca-2020 sepanjang 2025–2026. Mekanisme yang mereka namakan ialah akses kepada bimbingan teknikal — orang yang mempunyai pengetahuan pengaturcaraan dan [[educational-robotics|robotik]] yang cukup untuk memulakan dan mengekalkan sesuatu pasukan — yang mungkin tiada di sekolah luar bandar walaupun pelajar dan guru berminat, menjadikannya prasyarat bagi laluan robotik dan AI dan bukannya ciri laluan itu. Respons mereka ialah merekayasa penyebaran bimbingan itu: hab utama kolej melatih mahasiswa dan menganjurkan bengkel, program sekolah yang matang menjadi hab sekunder yang membimbing sekolah berhampiran, dan simulasi Markov spatial bagi 1,925 sekolah awam Indiana mengunjurkan 992 program selepas 40 tahun di bawah andaian sederhana berbanding 161 tanpa ARC, termasuk 341 program luar bandar berbanding 60. Dibaca bersama hasil rangkaian institusi di atas, coraknya ialah jurang berterusan melalui *struktur siapa yang boleh membekalkan kepakaran di mana*, dan membekalkannya secara sengaja — dan bukannya mengandaikan kedekatan dengan universiti — ialah tuas dasar.
 

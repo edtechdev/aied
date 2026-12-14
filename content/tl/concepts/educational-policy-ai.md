@@ -1,7 +1,7 @@
 ---
 title: "Patakaran sa AI sa Edukasyon (Educational AI Policy)"
 created: "2026-12-14T06:19:35-05:00"
-updated: "2026-12-14T06:19:35-05:00"
+updated: "2026-12-14T14:48:59-05:00"
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 type: concept
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 translation_of: "concepts/educational-policy-ai"
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-14T09:55:04-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -134,6 +134,8 @@ Malapit na magkaugnay ngunit magkaiba ang patakaran at pamamahala, at mahalaga a
 - **Magkakaugnay sila.** Ang patakarang walang pamamahala ay hindi maipapatupad — isang nakasulat na tuntuning walang may-ari, walang nagmomonitor at walang nag-a-update. Ang pamamahalang walang patakaran ay walang direksyon — mga estrukturang walang partikular na pinapangasiwaan. Paulit-ulit na ipinapakita ng pananaliksik na kailangang buuin ang dalawa nang magkasama: ang patakarang *nag-uuri* lamang ng paggamit ng AI nang walang pamamahalang nagsasaad ng ebidensya, safeguard at proseso ng rebisyon ay nananatiling mahina sa praktika ([[credential-cognitive-stewardship-ai-assessment|ang cognitive-stewardship audit]]), at ang pamamahalang nagmomonitor lamang nang walang malinaw na patakaran ay may panganib na surveillance na walang [[bias-mitigation|katarungan]] (tingnan ang [[governance|pamamahala ng AI]]).
 
 **Itinatakda ng procurement ang kapaligiran ng datos bago pa mapagpasyahan ang anumang pedagohiya.** Tinatrato nina [[pandey-davies-he-governance-administrative-ai-2026|Pandey at Davies (2026)]] ang pagdepende sa plataporma bilang panganib sa pamamahala kaysa linya ng gastos, dahil ang kontrata ang nagpapasya sa [[privacy|soberanya ng datos]], mga karapatan sa audit at mga termino sa paglabas. Ipinapangatuwiran nila ito bilang konseptwal na proposisyon mula sa isang interpretibong review, hindi mula sa ebidensyang institusyonal.
+
+**Ang procurement ay isa ring nasusukat na leber ng patakaran, hindi lamang panganib sa pamamahala.** Itinuturing nina [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] na ang pagbili ng distrito mismo ang treatment: itinaas ng mga beripikadong kontrata sa buong distrito sa anim na platapormang nakaharap sa guro, na iniugnay sa pagtatamo ng paaralan sa 36 na estado, ang pagtatamo nang 0.066 standard deviations dalawang taon ang lumipas at 0.136 sa mga middle school. Ang median na taunang halaga ng lisensya ay \$3.8 kada mag-aaral, at ang mga distritong nag-adopt ay humigit-kumulang isang-kapat na mas malamang na mag-ulat ng pagsasanay sa AI.
 
 Bihira ang senior na pamumuno sa AI kaugnay ng estratehikong ambisyon. Natuklasan ng isang scoping review ng 19 pinagmulan na 7% lamang ng mga institusyon ang gumawa ng senior na papel sa pamumuno sa AI kahit tinatrato ng 49% ang AI bilang estratehikong priyoridad, at karamihan sa mga kasamang pag-aaral ay konseptwal o cross-sectional, kaya walang kausal na epekto ng anticipatory governance ang maitatag ([[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi (2026)]]).
 

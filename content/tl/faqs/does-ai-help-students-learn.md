@@ -1,7 +1,7 @@
 ---
 title: "Talaga Bang Nakakatulong ang Paggamit ng AI sa Pagkatuto ng Aking mga Mag-aaral?"
 created: "2026-11-30T15:47:39-05:00"
-updated: "2026-12-13T22:55:00-05:00"
+updated: "2026-12-14T14:54:05-05:00"
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
 connected_podcasts: [the-performance-gap]
@@ -24,7 +24,7 @@ ai_assist:
     date: "2026-12-01"
     agent: hermes-agent
 translation_of: "faqs/does-ai-help-students-learn"
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-14T09:05:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 
@@ -55,6 +55,8 @@ Isulat ang kakayahan bago ang gawain. Ang "gumawa ng makinis na ulat" ay ibang k
 Sinusuportahan ng ebidensya ang dalawang claim nang sabay, at ang paghawak sa dalawa ang kailangang disiplina. Isang sintesis ng World Bank, [[burneo-can-edtech-close-learning-gaps-2026|Can EdTech Close Learning Gaps?]], ang nagsama ng 14 na randomized na pag-aaral sa sampung ekonomiya at nagtantya ng positibong average na epekto sa pagkatuto na 0.125 standard deviations para sa adaptive at AI-enabled na teknolohiyang pang-edukasyon. Pinagsama rin nito ang naunang [[adaptive-learning|adaptive system]] sa mga [[generative-ai|generative AI]] na kasangkapan, walang napatunayang makabuluhang bentahe na nakita para sa mas bagong generative tools, at inamin ang malaking kawalan ng katiyakan sa paghahambing na iyon. Sinusuportahan ng resulta ang potensyal ng mga interbensyong ito, at hindi ang claim na anumang [[conversational-ai|chatbot]] ay magpapabuti ng pagkatuto. Ang positibong average, sa madaling salita, ay tugma sa napakalawak na baryasyon at sa walang napatunayang kalamangan para sa bagay na talagang isinasaalang-alang mo.
 
 Ang mas kapaki-pakinabang na mga pag-aaral ay ang mga nagbabago ng disenyo sa loob ng isang eksperimento. [[genai-feedback-design-multisite-experiment|Isang multisite na randomized na pag-aaral]] sa 1,176 na first-year undergraduate ang naghambing ng [[peer-assessment|peer feedback]], direktang AI feedback, [[self-assessment|self-evaluation]] na sinusundan ng AI feedback, at hybrid na pagkakasunod-sunod ng self-evaluation, peer feedback at AI critique. Nagbunga ang reflective at hybrid na kondisyon ng mas malakas na [[transfer-of-learning|delayed AI-free transfer]] kaysa sa direktang AI feedback: mas mahusay ang mga mag-aaral sa bagong gawaing scientific argumentation, at hindi lamang sa sanaysay na nirebisahan nila. Humingi rin ang mga kondisyong iyon ng mas maraming gawaing ebalwatibo at malamang mas maraming oras, kaya sinusuportahan ng pag-aaral ang kumpletong disenyo ng feedback at hindi ang isang bahagi nito.
+
+**Ang pagbili ng distrito ay ibang bagay kaysa sa pag-login ng mag-aaral, at pinaghihiwalay ito ng pambansang ebidensya.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] sinubaybayan ang 353 distrito na bumili ng mga platapormang generative AI na para sa guro at natuklasang mas mataas ang natamo ng 0.066 standard deviations makalipas ang dalawang taon, umakyat sa 0.136 sa mga middle school. Ang iniulat na channel ay pagkakaiba-iba ng mga materyales kaysa sa naipagpalayang oras, at ang median na gastos sa lisensya ay \$3.8 bawat mag-aaral. Basahin kasama ng mga resultang para sa mag-aaral sa itaas, ang hati ay tungkol sa kung sino ang pinagkikilosan ng tool: ang mga pagbili na nagbabago sa inihahanda ng guro ay maaaring magtaas ng nasusukat na natamo kahit na ang access ng mag-aaral sa isang walang-haritang tutor ay nagbababa nito.
 
 ## Suriin kung nananatili ang pakinabang kapag inalis ang kasangkapan
 
