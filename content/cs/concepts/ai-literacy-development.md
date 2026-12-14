@@ -1,7 +1,7 @@
 ---
 title: "Rozvíjení gramotnosti v oblasti AI"
 created: "2026-12-14T03:52:24-05:00"
-updated: "2026-12-14T03:52:24-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
@@ -156,9 +156,9 @@ Zpracovaný příklad takového sekvenování pochází z výtvarné výchovy na
 
 - **Autoři programů:** plánujte mód, nikoli téma. Intervence, které mění chování, dávají studujícím něco konstruovat nebo zpochybnit — předpovědět, zda prompt bude fungovat, srovnat dva výstupy, revidovat slabou odpověď —, nikoli něco slyšet. Dvouhodinová dílna takto postavená změnila, jak studující regulovali používání AI o dva dny později; přednáška se stejným obsahem srovnatelný důkaz nemá.
 
-— **Pracovníci rozvoje vysokoškolské výuky:** postavte školení před přístup, nikoli po incidentu. Přístup podmíněný krátkým modulem, který lze dokončit bez používání nástrojů, produkuje gramotnost před použitím, nikoli nápravu po zneužití.
+- **Pracovníci rozvoje vysokoškolské výuky:** postavte školení před přístup, nikoli po incidentu. Přístup podmíněný krátkým modulem, který lze dokončit bez používání nástrojů, produkuje gramotnost před použitím, nikoli nápravu po zneužití.
 
-— **Vedoucí kurikula:** kupujte čas, nikoli dokumenty. Národní rámec je prohlášení záměru; rozvrh je rozhodnutí, které se dostane do třídy, a to je to, které škola musí učinit.
+- **Vedoucí kurikula:** kupujte čas, nikoli dokumenty. Národní rámec je prohlášení záměru; rozvrh je rozhodnutí, které se dostane do třídy, a to je to, které škola musí učinit.
 
 - **Vedoucí oborů:** zasaďte práci do výuky, kterou studující už musí absolvovat. Oborově zabudované a trvalé návrhy ukazují pohyb napříč úrovněmi; samostatné dílny ukazují krátkodobé zisky, jejichž trvalost není testována. Vrstvená posloupnost — operační plynulost první, hodnoticí gramotnost druhá, adaptivní schopnost poslední — také říká, co přestat učit, když je málo času, protože nejlevnější vrstva je ta, která nejrychleji ztrácí hodnotu.
 

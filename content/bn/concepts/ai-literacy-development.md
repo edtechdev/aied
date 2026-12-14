@@ -1,7 +1,7 @@
 ---
 title: "এআই সাক্ষরতার বিকাশ"
 created: "2026-12-11T09:40:00-05:00"
-updated: "2026-12-12T21:35:00-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -12,7 +12,7 @@ contributors: [editor]
 connected_concepts: [ai-literacy, critical-ai-literacy, teacher-ai-competency, teacher-education, educational-development, curriculum-design, icap-framework, active-learning, project-based-learning, scaffolding, motivation, self-regulated-learning, metacognition, early-childhood-elementary-ai-education, primary-education, k-12, higher-ed, digital-divide, equity-in-ai-education, professional-training]
 connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, burriss-multimodal-composition-critical-ai-literacy-2026, ai-intuition-ai-literacy-k12-2026, early-childhood-ai-holistic-competencies-review-2026, liang-ai-learning-motivation-sdt-2026, yu-designing-ai-literacy-self-determination-2026, ai-literacy-correlates-affective-behavioral-cognitive-2025, faculty-ai-well-being-social-supports-2026, ai-literacy-determinants-university-students-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, hu-psychological-predictors-continued-chatgpt-use-2026, mu-ai-competence-ethical-awareness-anxiety-2026, ai-play-framework-early-childhood-2026, vahedian-children-attitudes-ai-chatbot-2026, konca-preschool-genai-storytelling-ai-literacy-2026, ai-literacy-course-satisfaction-pbl-scale-2026, liu-ai-literacy-interventions-meta-analysis-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, clerc-ai-literacy-workshop-llm-regulation-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, ai-literacy-heptagon-2026, hingle-collaborative-ai-literacy-2025, ethics-education-meta-analysis-moral-outcomes-2026, metacognitive-ai-literacy-beyond-skills-gap-2026, ai-literacy-continuum-higher-education, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, sager-middle-school-girls-genai-cybersecurity-2026, ai-literacies-young-adults-2025, making-ai-work-for-students-ofs-2026, ago-prompt-literacy-allied-health-2026, powell-chatbot-enhanced-oer-composition-2026, jordan-faculty-ai-oer-creation-2025, ke-three-tier-ai-literacy-architecture-2026, ma-ai-medical-education-lmic-2026, ukraine-ai-literacy-secondary-framework-2026, science-integrated-ai-literacy-curriculum-dbr-2026, guo-ai-literacy-developmental-paces-2026, zhang-ai-literacy-continuum-agentic-2026, niri-steam-ai-literacy-review-2026, ai-integration-instructional-design-collaboratory-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, fagerlund-competency-agency-purposes-ai-education-2026, charles-teacher-readiness-by-design-ai-rich-2026, dumancic-tool-to-method-ai-literacy-history-2026, brunnstrom-ai-interaction-literacy-srl-2026, cerioli-human-centered-ai-literacy-schools-2026, lindsay-ai-power-up-ai-literacy-resource-2025, miller-creative-agency-genai-visual-arts-2026, mills-genai-misconceptions-middle-school-2026, conversational-ai-agents-umbrella-review-2026, demir-akar-ai-media-literacy-children-2026, ai-literacy-assessment-misalignment, dohn-boundary-object-classifying-genai-learning-activities-2026, contextual-sycophancy-ai-literacy]
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -154,9 +154,9 @@ ai_assist:
 
 - **কর্মসূচি-নকশাকার:** বিষয় নয়, পদ্ধতির পরিকল্পনা করুন। যে হস্তক্ষেপ আচরণ বদলায় তা শিক্ষার্থীদের নির্মাণ বা চ্যালেঞ্জ করার কিছু দেয় — একটি প্রম্পট কাজ করবে কি না পূর্বাভাস, দুটি আউটপুট তুলনা, একটি দুর্বল উত্তর সংশোধন — শোনার কিছু নয়। এভাবে গড়া দুই ঘণ্টার কর্মশালা দুই দিন পরে শিক্ষার্থীরা কীভাবে এআই ব্যবহার নিয়ন্ত্রণ করে তা বদলেছে; একই বিষয়ের বক্তৃতার তুলনীয় প্রমাণ নেই।
 
-— **অনুষদ-উন্নয়নকর্মী:** প্রশিক্ষণকে অ্যাক্সেসের আগে রাখুন, ঘটনার পরে নয়। একটি ছোট মডিউলের শর্তে অ্যাক্সেস, যা সরঞ্জাম ব্যবহার না করেই সম্পন্ন করা যায়, ব্যবহারের আগেই সাক্ষরতা তৈরি করে, অপব্যবহারের পরে প্রতিকার নয়।
+- **অনুষদ-উন্নয়নকর্মী:** প্রশিক্ষণকে অ্যাক্সেসের আগে রাখুন, ঘটনার পরে নয়। একটি ছোট মডিউলের শর্তে অ্যাক্সেস, যা সরঞ্জাম ব্যবহার না করেই সম্পন্ন করা যায়, ব্যবহারের আগেই সাক্ষরতা তৈরি করে, অপব্যবহারের পরে প্রতিকার নয়।
 
-— **পাঠ্যক্রম-নেতা:** সময় কিনুন, দস্তাবেজ নয়। একটি জাতীয় কাঠামো অভিপ্রায়ের বিবৃতি; সময়সূচিই সেই সিদ্ধান্ত যা শ্রেণিকক্ষে পৌঁছায়, এবং সেটিই একটি বিদ্যালয়কে নিতে হয়।
+- **পাঠ্যক্রম-নেতা:** সময় কিনুন, দস্তাবেজ নয়। একটি জাতীয় কাঠামো অভিপ্রায়ের বিবৃতি; সময়সূচিই সেই সিদ্ধান্ত যা শ্রেণিকক্ষে পৌঁছায়, এবং সেটিই একটি বিদ্যালয়কে নিতে হয়।
 
 - **শাস্ত্র-নেতা:** কাজটিকে এমন কোর্সকাজে গেঁথে দিন যা শিক্ষার্থীকে ইতিমধ্যে করতে হয়। শাস্ত্রে-অন্তর্ভুক্ত ও টেকসই নকশা স্তর জুড়ে গতি দেখায়; স্বতন্ত্র কর্মশালা স্বল্পমেয়াদি লাভ দেখায় যার টেকসইতা অপরীক্ষিত। স্তরবিন্যস্ত ক্রম — আগে কর্মক্ষম সাবলীলতা, পরে মূল্যায়নমূলক সাক্ষরতা, শেষে অভিযোজিত সামর্থ্য — এও বলে দেয় সময় কম হলে কী শেখানো বন্ধ করবেন, কারণ সবচেয়ে সস্তা স্তরটিই সবচেয়ে দ্রুত অবমূল্যায়িত হয়।
 

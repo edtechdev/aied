@@ -1,14 +1,14 @@
 ---
 title: "Ukuzaji wa Ujuzi wa AI"
 created: "2026-12-12T19:50:00-05:00"
-updated: "2026-12-12T19:50:00-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
 level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -156,9 +156,9 @@ Mfano uliofanyiwa kazi wa mpangilio huo unatoka kwenye sanaa za kuona za [[secon
 
 - **Wabunifu wa programu:** panga kwa hali, si kwa mada. Uingiliaji unaobadilisha tabia huwapa wanafunzi kitu cha kujenga au kupinga — kutabiri kama ombi litafanya kazi, kulinganisha matokeo mawili, kurekebisha jibu dhaifu — badala ya kitu cha kusikia. Warsha ya saa mbili iliyojengwa hivyo ilibadilisha jinsi wanafunzi walivyodhibiti matumizi ya AI siku mbili baadaye; mhadhiri kuhusu maudhui hayo hayo hauna ushahidi unaolingana.
 
-— **Wakufunza wahadhiri:** weka mafunzo kabla ya ufikiaji, si baada ya tukio. Ufikiaji unaotegemea moduli fupi, inayoweza kukamilishwa bila kutumia zana, huzalisha ujuzi kabla ya matumizi badala ya urekebishaji baada ya matumizi mabaya.
+- **Wakufunza wahadhiri:** weka mafunzo kabla ya ufikiaji, si baada ya tukio. Ufikiaji unaotegemea moduli fupi, inayoweza kukamilishwa bila kutumia zana, huzalisha ujuzi kabla ya matumizi badala ya urekebishaji baada ya matumizi mabaya.
 
-— **Viongozi wa mtaala:** nunua muda, si hati. Mfumo wa kitaifa ni taarifa ya nia; ratiba ni uamuzi unaofika darasani, na ndio ambao shule inapaswa kuufanya.
+- **Viongozi wa mtaala:** nunua muda, si hati. Mfumo wa kitaifa ni taarifa ya nia; ratiba ni uamuzi unaofika darasani, na ndio ambao shule inapaswa kuufanya.
 
 - **Viongozi wa taaluma:** jumuisha kazi katika kozi ambazo mwanafunzi anapaswa kuzifanya tayari. Miundo iliyojumuishwa katika taaluma na inayoendelea inaonyesha mwendo katika ngazi; warsha za peke yao zinaonyesha faida za muda mfupi ambazo uendelevu wake haujajaribiwa. Mpangilio wa ngazi — ufasaha wa kiutendaji kwanza, ujuzi wa tathmini pili, uwezo wa kurekebisha mwisho — pia unakuambia nini cha kuacha kufundisha wakati muda ni mfupi, kwa kuwa ngazi ya bei ndogo zaidi ndiyo inayoshuka thamani haraka zaidi.
 

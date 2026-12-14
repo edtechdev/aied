@@ -1,7 +1,7 @@
 ---
 title: "Razvoj pismenosti u području umjetne inteligencije"
 created: "2026-12-14T03:52:48-05:00"
-updated: "2026-12-14T03:52:48-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -156,9 +156,9 @@ Razrađen primjer tog slijeda dolazi iz [[secondary-education|srednjoškolske]] 
 
 - **Oblikovatelji programa:** planirajte način, a ne temu. Intervencije koje mijenjaju ponašanje daju učenicima nešto za konstruirati ili osporiti — predvidjeti hoće li poticaj uspjeti, usporediti dva rezultata, revidirati slab odgovor — a ne nešto za slušanje. Tako izgrađena radionica od dva sata promijenila je kako su studenti regulirali upotrebu umjetne inteligencije dva dana kasnije; predavanje o istom sadržaju nema usporedivih dokaza.
 
-— **Razvojni savjetnici za nastavu:** stavite obuku prije pristupa, a ne poslije incidenta. Pristup uvjetovan kratkim modulom, koji se može završiti bez upotrebe alata, proizvodi pismenost prije upotrebe, a ne sanaciju nakon zloupotrebe.
+- **Razvojni savjetnici za nastavu:** stavite obuku prije pristupa, a ne poslije incidenta. Pristup uvjetovan kratkim modulom, koji se može završiti bez upotrebe alata, proizvodi pismenost prije upotrebe, a ne sanaciju nakon zloupotrebe.
 
-— **Voditelji kurikuluma:** kupujte vrijeme, a ne dokumente. Nacionalni okvir izjava je namjere; raspored sati odluka je koja stiže u razred i ono što škola mora donijeti.
+- **Voditelji kurikuluma:** kupujte vrijeme, a ne dokumente. Nacionalni okvir izjava je namjere; raspored sati odluka je koja stiže u razred i ono što škola mora donijeti.
 
 - **Voditelji disciplina:** ugradite rad u kolegijski zadatak koji student već mora obaviti. Nacrti ugrađeni u disciplinu i trajni pokazuju kretanje kroz razine; samostalne radionice pokazuju kratkoročne dobitke čija trajnost nije testirana. Razvrstano napredovanje — prvo operativna tečnost, zatim evaluacijska pismenost, na kraju prilagodljiva sposobnost — također govori što prestati poučavati kad je vremena malo, jer najjeftinija razina najbrže gubi vrijednost.
 

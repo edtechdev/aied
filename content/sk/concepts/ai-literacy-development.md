@@ -1,7 +1,7 @@
 ---
 title: "Rozvoj AI gramotnosti"
 created: "2026-12-14T04:25:12-05:00"
-updated: "2026-12-14T04:25:12-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: concepts/ai-literacy-development
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "Automatický strojový preklad tejto anglickej stránky, ktorý ešte nebol skontrolovaný rodeným hovorcom."
 contributors: [editor]
 ai_assist:
@@ -156,9 +156,9 @@ Vypracovaný príklad takejto sekvencie pochádza z výtvarnej výchovy na [[sec
 
 - **Návrhári programov:** plánujte režim, nie tému. Intervencie, ktoré menia správanie, dávajú študentom niečo konštruovať alebo spochybňovať — predpovedať, či prompt bude fungovať, porovnať dva výstupy, revidovať slabú odpoveď — a nie niečo počuť. Dvojhodinová dielňa postavená takto zmenila, ako študenti regulovali používanie AI o dva dni neskôr; prednáška s tým istým obsahom nemá porovnateľný dôkaz.
 
-— **Rozvojoví pracovníci pre fakulty:** dajte školenie pred prístup, nie po incidente. Prístup podmienený krátkym modulom, ktorý sa dá absolvovať bez používania nástrojov, produkuje gramotnosť pred používaním, a nie nápravu po zneužití.
+- **Rozvojoví pracovníci pre fakulty:** dajte školenie pred prístup, nie po incidente. Prístup podmienený krátkym modulom, ktorý sa dá absolvovať bez používania nástrojov, produkuje gramotnosť pred používaním, a nie nápravu po zneužití.
 
-— **Vedúci kurikula:** kupujte čas, nie dokumenty. Národný rámec je vyhlásenie zámeru; rozvrh je rozhodnutie, ktoré sa dostane do triedy, a je to rozhodnutie, ktoré škola musí urobiť.
+- **Vedúci kurikula:** kupujte čas, nie dokumenty. Národný rámec je vyhlásenie zámeru; rozvrh je rozhodnutie, ktoré sa dostane do triedy, a je to rozhodnutie, ktoré škola musí urobiť.
 
 - **Vedúci disciplín:** zakotvite prácu v kurzoch, ktoré študent už musí absolvovať. Dizajny zakotvené v disciplíne a trvalé ukazujú pohyb naprieč úrovňami; samostatné dielne ukazujú krátkodobé prírastky, ktorých trvácnosť je neotestovaná. Vrstvené sekvenovanie — najprv operatívna plynulosť, potom hodnotiaca gramotnosť, nakoniec adaptívna spôsobilosť — vám tiež povie, čo prestať učiť, keď je málo času, keďže najlacnejšia vrstva je tou, ktorá sa znehodnocuje najrýchlejšie.
 

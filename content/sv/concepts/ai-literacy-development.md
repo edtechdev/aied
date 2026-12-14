@@ -1,7 +1,7 @@
 ---
 title: Utveckling av AI-kompetens
 created: "2026-12-14T04:30:00-05:00"
-updated: "2026-12-14T04:30:00-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "*Automatisk maskinöversättning av denna engelska sida, ännu inte granskad av en modersmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -155,9 +155,9 @@ Ett arbetat exempel på den sekvenseringen kommer från [[secondary-education|me
 - **Lärare och kursdesigners:** sätt mekanismen före riskerna. Elever som tror att verktyget slår upp saker har inget att fästa en varning om hallucinationer vid, och fokusgrupper med 11- till 13-åringar fann att påhitt nästan aldrig nämndes ens när eleverna tillfrågades om begränsningar. En kort enhet om förutsägelse av nästa token först gör varje senare försiktighetsråd verksamt.
 - **Programdesigners:** planera för läget, inte för ämnet. Insatser som förändrar beteende ger eleverna något att konstruera eller bestrida — förutsäga om en prompt kommer att fungera, jämföra två utdata, revidera ett svagt svar — i stället för något att lyssna på. En workshop på två timmar byggd så förändrade hur eleverna reglerade AI-användning två dagar senare; en föreläsning med samma innehåll har ingen jämförbar evidens.
 
-— **Kompetensutvecklare:** sätt utbildningen före tillgången, inte efter incidenten. Tillgång som är villkorad av en kort modul, genomförbar utan att använda verktygen, ger kompetens före användning i stället för åtgärd efter missbruk.
+- **Kompetensutvecklare:** sätt utbildningen före tillgången, inte efter incidenten. Tillgång som är villkorad av en kort modul, genomförbar utan att använda verktygen, ger kompetens före användning i stället för åtgärd efter missbruk.
 
-— **Läroplansledare:** köp tid, inte dokument. Ett nationellt ramverk är en avsiktsförklaring; schemat är det beslut som når ett klassrum, och det är det en skola måste fatta.
+- **Läroplansledare:** köp tid, inte dokument. Ett nationellt ramverk är en avsiktsförklaring; schemat är det beslut som når ett klassrum, och det är det en skola måste fatta.
 
 - **Ämnesansvariga:** bädda in arbetet i kursarbete som eleven redan måste göra. Ämnesinbäddade och uthålliga designer visar rörelse mellan nivåer; fristående workshops visar kortsiktiga vinster vars varaktighet är oprövad. En skiktad sekvensering — operativt flyt först, utvärderande kompetens sedan, adaptiv förmåga sist — berättar också vad du ska sluta undervisa i när tiden är knapp, eftersom det billigaste skiktet är det som värdeminskas snabbast.
 

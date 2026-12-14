@@ -1,7 +1,7 @@
 ---
 title: "Sviluppo dell'alfabetizzazione sull'IA"
 created: "2026-12-12T19:43:53-05:00"
-updated: "2026-12-12T19:43:53-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -156,9 +156,9 @@ Un esempio svolto di quella sequenza viene dalle arti visive della [[secondary-e
 
 - **Progettisti di programmi:** progettate per la modalità, non per l'argomento. Gli interventi che cambiano il comportamento danno agli apprendenti qualcosa da costruire o contestare — prevedere se un prompt funzionerà, confrontare due output, rivedere una risposta debole — anziché qualcosa da ascoltare. Un workshop di due ore costruito così ha cambiato come gli studenti regolavano l'uso dell'IA due giorni dopo; una lezione sullo stesso contenuto non ha evidenza comparabile.
 
-— **Formatori del corpo docente:** mettete la formazione prima dell'accesso, non dopo l'incidente. Un accesso subordinato a un breve modulo, completabile senza usare gli strumenti, produce alfabetizzazione prima dell'uso anziché riparazione dopo l'uso improprio.
+- **Formatori del corpo docente:** mettete la formazione prima dell'accesso, non dopo l'incidente. Un accesso subordinato a un breve modulo, completabile senza usare gli strumenti, produce alfabetizzazione prima dell'uso anziché riparazione dopo l'uso improprio.
 
-— **Responsabili dei curricoli:** comprate tempo, non documenti. Un framework nazionale è una dichiarazione d'intenti; l'orario è la decisione che arriva in aula, ed è quella che una scuola deve prendere.
+- **Responsabili dei curricoli:** comprate tempo, non documenti. Un framework nazionale è una dichiarazione d'intenti; l'orario è la decisione che arriva in aula, ed è quella che una scuola deve prendere.
 
 - **Responsabili delle discipline:** incorporate il lavoro nei corsi che uno studente deve già fare. I progetti incorporati nella disciplina e sostenuti mostrano movimento tra i livelli; i workshop autonomi mostrano guadagni di breve periodo la cui durabilità non è verificata. Una sequenza a strati — prima la fluidità operativa, poi l'alfabetizzazione valutativa, infine la capacità adattiva — dice anche che cosa smettere di insegnare quando il tempo è poco, dato che lo strato più economico è quello che si svaluta più in fretta.
 

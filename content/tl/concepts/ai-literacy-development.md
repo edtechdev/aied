@@ -1,7 +1,7 @@
 ---
 title: "Pagpapaunlad ng literasiya sa AI (AI Literacy Development)"
 created: "2026-12-14T04:31:00-05:00"
-updated: "2026-12-14T04:31:00-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -16,7 +16,7 @@ ai_assist:
 connected_concepts: [ai-literacy, critical-ai-literacy, teacher-ai-competency, teacher-education, educational-development, curriculum-design, icap-framework, active-learning, project-based-learning, scaffolding, motivation, self-regulated-learning, metacognition, early-childhood-elementary-ai-education, primary-education, k-12, higher-ed, digital-divide, equity-in-ai-education, professional-training]
 connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, burriss-multimodal-composition-critical-ai-literacy-2026, ai-intuition-ai-literacy-k12-2026, early-childhood-ai-holistic-competencies-review-2026, liang-ai-learning-motivation-sdt-2026, yu-designing-ai-literacy-self-determination-2026, ai-literacy-correlates-affective-behavioral-cognitive-2025, faculty-ai-well-being-social-supports-2026, ai-literacy-determinants-university-students-2026, cuenca-rodriguez-genai-use-caution-trajectories-2026, hu-psychological-predictors-continued-chatgpt-use-2026, mu-ai-competence-ethical-awareness-anxiety-2026, ai-play-framework-early-childhood-2026, vahedian-children-attitudes-ai-chatbot-2026, konca-preschool-genai-storytelling-ai-literacy-2026, ai-literacy-course-satisfaction-pbl-scale-2026, liu-ai-literacy-interventions-meta-analysis-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, clerc-ai-literacy-workshop-llm-regulation-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, ai-literacy-heptagon-2026, hingle-collaborative-ai-literacy-2025, ethics-education-meta-analysis-moral-outcomes-2026, metacognitive-ai-literacy-beyond-skills-gap-2026, ai-literacy-continuum-higher-education, dierickx-taxonomy-llm-tasks-critical-ai-literacy-journalism-2026, sager-middle-school-girls-genai-cybersecurity-2026, ai-literacies-young-adults-2025, making-ai-work-for-students-ofs-2026, ago-prompt-literacy-allied-health-2026, powell-chatbot-enhanced-oer-composition-2026, jordan-faculty-ai-oer-creation-2025, ke-three-tier-ai-literacy-architecture-2026, ma-ai-medical-education-lmic-2026, ukraine-ai-literacy-secondary-framework-2026, science-integrated-ai-literacy-curriculum-dbr-2026, guo-ai-literacy-developmental-paces-2026, zhang-ai-literacy-continuum-agentic-2026, niri-steam-ai-literacy-review-2026, ai-integration-instructional-design-collaboratory-2026, pinto-ai-initial-teacher-training-mathematics-review-2026, fagerlund-competency-agency-purposes-ai-education-2026, charles-teacher-readiness-by-design-ai-rich-2026, dumancic-tool-to-method-ai-literacy-history-2026, brunnstrom-ai-interaction-literacy-srl-2026, cerioli-human-centered-ai-literacy-schools-2026, lindsay-ai-power-up-ai-literacy-resource-2025, miller-creative-agency-genai-visual-arts-2026, mills-genai-misconceptions-middle-school-2026, conversational-ai-agents-umbrella-review-2026, demir-akar-ai-media-literacy-children-2026, ai-literacy-assessment-misalignment, dohn-boundary-object-classifying-genai-learning-activities-2026, contextual-sycophancy-ai-literacy]
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 contributors: [editor]
 ---
@@ -156,9 +156,9 @@ Isang halimbawa ng nasabing sekwensya ang nagmumula sa visual arts sa [[secondar
 
 - **Mga taga-disenyo ng programa:** planuhin ang mode, hindi ang paksa. Ang mga interbensyong nagbabago ng pag-uugali ay nagbibigay sa mga mag-aaral ng isang bagay na bubuuin o pagtatalunan, tulad ng paghula kung gagana ang isang prompt, paghahambing ng dalawang output at pagwawasto ng mahinang sagot, kaysa isang bagay na pakikinggan. Binago ng dalawang oras na workshop na binuo sa ganoong paraan ang paraan ng pag-regulate ng mga mag-aaral sa paggamit ng AI makalipas ang dalawang araw; walang maihahambing na ebidensya ang lektura sa parehong nilalaman.
 
-— **Mga faculty developer:** ilagay ang pagsasanay bago ang access, hindi pagkatapos ng insidente. Ang access na nakondisyon sa isang maikling module, na kayang kumpletuhin nang hindi ginagamit ang mga kasangkapan, ay nagbubunga ng literasiya bago ang paggamit kaysa remediation pagkatapos ng maling paggamit.
+- **Mga faculty developer:** ilagay ang pagsasanay bago ang access, hindi pagkatapos ng insidente. Ang access na nakondisyon sa isang maikling module, na kayang kumpletuhin nang hindi ginagamit ang mga kasangkapan, ay nagbubunga ng literasiya bago ang paggamit kaysa remediation pagkatapos ng maling paggamit.
 
-— **Mga pinuno ng kurikulum:** bilhin ang oras, hindi ang mga dokumento. Ang isang pambansang balangkas ay pahayag ng layunin; ang timetable ang desisyong umaabot sa silid-aralan, at iyon ang kailangang gawin ng isang paaralan.
+- **Mga pinuno ng kurikulum:** bilhin ang oras, hindi ang mga dokumento. Ang isang pambansang balangkas ay pahayag ng layunin; ang timetable ang desisyong umaabot sa silid-aralan, at iyon ang kailangang gawin ng isang paaralan.
 
 - **Mga pinuno ng disiplina:** i-embed ang gawain sa coursework na kailangan nang gawin ng isang mag-aaral. Ang disiplina-embed at tuloy-tuloy na disenyo ay nagpapakita ng pag-usad sa mga antas; ang mga standalone na workshop ay nagpapakita ng panandaliang pagtaas na hindi pa nasusubok ang tibay. Ang isang tiered na sekwensya, operational fluency muna, evaluative literacy sa pangalawa, adaptive capability sa huli, ay nagsasabi rin kung ano ang ititigil na ituro kapag maikli ang oras, dahil ang pinakamurang tier ang pinakamabilis na bumababa ang halaga.
 

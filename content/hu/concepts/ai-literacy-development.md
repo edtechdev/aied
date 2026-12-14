@@ -1,7 +1,7 @@
 ---
 title: "MI-írástudás fejlesztése"
 created: "2026-12-14T03:51:12-05:00"
-updated: "2026-12-14T03:51:12-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: concepts/ai-literacy-development
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -155,9 +155,9 @@ A sorrendezés kidolgozott példája a [[secondary-education|középiskolai]] vi
 
 - **Programtervezők:** a módra tervezzenek, ne a témára. A viselkedést megváltoztató beavatkozások valamit adnak a tanulóknak, amit megépíthetnek vagy vitathatnak — megjósolni, hogy működik-e egy prompt, összehasonlítani két kimenetet, átírni egy gyenge választ —, nem valamit, amit hallanak. Egy így felépített kétórás műhely megváltoztatta, hogyan szabályozták a diákok az MI-használatot két nappal később; egy ugyanilyen tartalmú előadásnak nincs hasonlítható bizonyítéka.
 
-— **Oktatásfejlesztők:** a képzést a hozzáférés elé tegyék, ne az incidens utánra. A rövid modulhoz kötött hozzáférés, amely az eszközök használata nélkül is teljesíthető, írástudást ad a használat előtt, nem a visszaélés utáni korrekciót.
+- **Oktatásfejlesztők:** a képzést a hozzáférés elé tegyék, ne az incidens utánra. A rövid modulhoz kötött hozzáférés, amely az eszközök használata nélkül is teljesíthető, írástudást ad a használat előtt, nem a visszaélés utáni korrekciót.
 
-— **Tantervvezetők:** időt vegyenek, ne dokumentumokat. Egy nemzeti keretrendszer szándéknyilatkozat; az órarend a döntés, amely elér egy osztálytermet, és azt az iskolának kell meghoznia.
+- **Tantervvezetők:** időt vegyenek, ne dokumentumokat. Egy nemzeti keretrendszer szándéknyilatkozat; az órarend a döntés, amely elér egy osztálytermet, és azt az iskolának kell meghoznia.
 
 - **Tudományágvezetők:** ágyazzák a munkát olyan kurzusmunkába, amelyet a diáknak már el kell végeznie. A tudományágba ágyazott és tartós tervek szintek közötti mozgást mutatnak; az önálló műhelyek rövid távú nyereséget mutatnak, amelynek tartóssága tesztelétlen. A rétegzett sorrendezés — először operatív folyékonyság, másodszor értékelő írástudás, végül adaptív képesség — azt is megmondja, mit hagyjanak abba tanítani, amikor kevés az idő, mivel a legolcsóbb réteg amortizálódik a leggyorsabban.
 

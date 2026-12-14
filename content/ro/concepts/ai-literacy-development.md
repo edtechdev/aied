@@ -1,9 +1,9 @@
 ---
 title: "Dezvoltarea alfabetizării în IA"
 created: "2026-12-12T19:05:25-05:00"
-updated: "2026-12-12T19:05:25-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -156,9 +156,9 @@ Un exemplu rezolvat al acelei secvențieri vine din artele vizuale din [[seconda
 
 - **Proiectanți de program:** planificați pentru mod, nu pentru subiect. Intervențiile care schimbă comportamentul le dau învățăceilor ceva de construit sau de contestat — să prezică dacă un prompt va funcționa, să compare două rezultate, să revizuiască un răspuns slab —, nu ceva de ascultat. Un atelier de două ore construit astfel a schimbat modul în care studenții și-au reglat utilizarea IA două zile mai târziu; o prelegere pe același conținut nu are dovezi comparabile.
 
-— **Formatori de cadre didactice:** puneți formarea înaintea accesului, nu după incident. Accesul condiționat de un modul scurt, care poate fi parcurs fără a folosi instrumentele, produce alfabetizare înainte de utilizare, nu remediere după utilizarea abuzivă.
+- **Formatori de cadre didactice:** puneți formarea înaintea accesului, nu după incident. Accesul condiționat de un modul scurt, care poate fi parcurs fără a folosi instrumentele, produce alfabetizare înainte de utilizare, nu remediere după utilizarea abuzivă.
 
-— **Lideri curriculari:** cumpărați timp, nu documente. Un cadru național este o declarație de intenție; orarul este decizia care ajunge într-o clasă și este cea pe care o școală trebuie să o ia.
+- **Lideri curriculari:** cumpărați timp, nu documente. Un cadru național este o declarație de intenție; orarul este decizia care ajunge într-o clasă și este cea pe care o școală trebuie să o ia.
 
 - **Responsabili de disciplină:** înrădăcinați munca în cursuri pe care studentul trebuie oricum să le facă. Designurile înrădăcinate în disciplină și susținute arată mișcare între niveluri; atelierele de sine stătătoare arată câștiguri pe termen scurt a căror durabilitate nu este testată. O secvențiere pe niveluri — fluență operațională mai întâi, alfabetizare evaluativă al doilea, capacitate adaptativă la final — vă spune și ce să nu mai predați când timpul este scurt, pentru că nivelul cel mai ieftin este cel care se depreciază cel mai repede.
 

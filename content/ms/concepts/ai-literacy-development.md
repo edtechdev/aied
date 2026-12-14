@@ -1,7 +1,7 @@
 ---
 title: Pembangunan Literasi AI
 created: "2026-12-14T04:25:39-05:00"
-updated: "2026-12-14T04:25:39-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -155,9 +155,9 @@ Satu contoh yang diselesaikan bagi urutan itu datang daripada seni visual [[seco
 
 - **Pereka bentuk program:** rancang untuk mod, bukan topik. Intervensi yang mengubah tingkah laku memberikan pelajar sesuatu untuk dibina atau dipertikaikan — meramalkan sama ada sesuatu prompt akan berkesan, membandingkan dua output, menyemak semula jawapan yang lemah — dan bukannya sesuatu untuk didengar. Bengkel dua jam yang dibina dengan cara itu mengubah cara pelajar mengawal selia penggunaan AI dua hari kemudian; kuliah tentang kandungan yang sama tiada bukti yang setanding.
 
-— **Pembangun fakulti:** letakkan latihan sebelum akses, bukan selepas insiden. Akses yang bersyarat kepada modul pendek, yang boleh diselesaikan tanpa menggunakan alat itu, menghasilkan literasi sebelum penggunaan dan bukannya pemulihan selepas salah guna.
+- **Pembangun fakulti:** letakkan latihan sebelum akses, bukan selepas insiden. Akses yang bersyarat kepada modul pendek, yang boleh diselesaikan tanpa menggunakan alat itu, menghasilkan literasi sebelum penggunaan dan bukannya pemulihan selepas salah guna.
 
-— **Pemimpin kurikulum:** beli masa, bukan dokumen. Rangka kerja nasional ialah pernyataan niat; jadual waktu ialah keputusan yang sampai ke bilik darjah, dan itulah keputusan yang mesti dibuat oleh sesuatu sekolah.
+- **Pemimpin kurikulum:** beli masa, bukan dokumen. Rangka kerja nasional ialah pernyataan niat; jadual waktu ialah keputusan yang sampai ke bilik darjah, dan itulah keputusan yang mesti dibuat oleh sesuatu sekolah.
 
 - **Ketua disiplin:** tanamkan kerja itu dalam kerja kursus yang memang mesti dilakukan pelajar. Reka bentuk yang tertanam dalam disiplin dan berterusan menunjukkan pergerakan merentas aras; bengkel berdiri sendiri menunjukkan keuntungan jangka pendek yang ketahanannya belum diuji. Urutan beraras — kefasihan operasional dahulu, literasi evaluatif kedua, keupayaan adaptif terakhir — juga memberitahu anda apa yang perlu dihentikan pengajarannya apabila masa terhad, kerana aras yang paling murah ialah aras yang paling cepat susut nilainya.
 

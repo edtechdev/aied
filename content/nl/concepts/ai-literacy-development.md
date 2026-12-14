@@ -1,7 +1,7 @@
 ---
 title: Ontwikkeling van AI-geletterdheid
 created: "2026-12-14T04:35:00-05:00"
-updated: "2026-12-14T04:35:00-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -9,7 +9,7 @@ level: [k 12, higher ed]
 audience: [instructors, curriculum designers, faculty developers, researchers]
 confidence: medium
 translation_of: "concepts/ai-literacy-development"
-source_updated: "2026-12-12T04:07:28-05:00"
+source_updated: "2026-12-14T05:05:00-05:00"
 translation_note: "*Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*"
 contributors: [editor]
 ai_assist:
@@ -156,9 +156,9 @@ Een uitgewerkt voorbeeld van die sequentiëring komt uit de beeldende kunst in h
 
 - **Programmaontwerpers:** plan voor de modus, niet voor het onderwerp. Interventies die gedrag veranderen geven lerenden iets om te construeren of te betwisten — voorspellen of een prompt werkt, twee outputs vergelijken, een zwak antwoord herzien — in plaats van iets om te horen. Een workshop van twee uur die zo is opgebouwd veranderde twee dagen later hoe studenten AI-gebruik reguleerden; een hoorcollege over dezelfde inhoud heeft geen vergelijkbaar bewijs.
 
-— **Docentontwikkelaars:** zet de training vóór de toegang, niet na het incident. Toegang afhankelijk van een korte module, af te ronden zonder de tools te gebruiken, levert geletterdheid vóór gebruik in plaats van remediëring na misbruik.
+- **Docentontwikkelaars:** zet de training vóór de toegang, niet na het incident. Toegang afhankelijk van een korte module, af te ronden zonder de tools te gebruiken, levert geletterdheid vóór gebruik in plaats van remediëring na misbruik.
 
-— **Curriculumleiders:** koop tijd, geen documenten. Een nationaal kader is een intentieverklaring; het rooster is de beslissing die een klaslokaal bereikt, en die moet een school zelf nemen.
+- **Curriculumleiders:** koop tijd, geen documenten. Een nationaal kader is een intentieverklaring; het rooster is de beslissing die een klaslokaal bereikt, en die moet een school zelf nemen.
 
 - **Vakleiders:** veranker het werk in cursuswerk dat een student toch al moet doen. In de discipline ingebedde en aanhoudende ontwerpen laten beweging tussen niveaus zien; losse workshops laten kortetermijnwinst zien waarvan de duurzaamheid ongetoetst is. Een getrapte sequentiëring — operationele vloeiendheid eerst, evaluatieve geletterdheid tweede, adaptieve capaciteit laatst — vertelt u ook wat u moet stoppen met onderwijzen wanneer de tijd kort is, omdat de goedkoopste laag het snelst in waarde daalt.
 

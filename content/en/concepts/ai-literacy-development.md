@@ -1,7 +1,7 @@
 ---
 title: AI Literacy Development
 created: "2026-12-11T09:40:00-05:00"
-updated: "2026-12-12T04:07:28-05:00"
+updated: "2026-12-14T05:05:00-05:00"
 source_updated: "2026-12-11T09:40:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
@@ -151,9 +151,9 @@ A worked example of that sequencing comes from [[secondary-education|middle scho
 
 - **Programme designers:** plan for the mode, not the topic. Interventions that change behavior give learners something to construct or contest — predicting whether a prompt will work, comparing two outputs, revising a weak answer — rather than something to hear. A workshop of two hours built that way changed how students regulated AI use two days later; a lecture on the same content has no comparable evidence.
 
-— **Faculty developers:** put the training before the access, not after the incident. Access contingent on a short module, completable without using the tools, produces literacy before use rather than remediation after misuse.
+- **Faculty developers:** put the training before the access, not after the incident. Access contingent on a short module, completable without using the tools, produces literacy before use rather than remediation after misuse.
 
-— **Curriculum leaders:** buy time, not documents. A national framework is a statement of intent; the timetable is the decision that reaches a classroom, and it is the one a school has to make.
+- **Curriculum leaders:** buy time, not documents. A national framework is a statement of intent; the timetable is the decision that reaches a classroom, and it is the one a school has to make.
 
 - **Discipline leads:** embed the work in coursework a student already has to do. Discipline-embedded and sustained designs show movement across levels; standalone workshops show short-term gains whose durability is untested. A tiered sequencing — operational fluency first, evaluative literacy second, adaptive capability last — also tells you what to stop teaching when time is short, since the cheapest tier is the one that depreciates fastest.
 
