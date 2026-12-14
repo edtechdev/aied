@@ -7,9 +7,9 @@ technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
 discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:49:30-05:00"
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,8 @@ Et sentralt mål for CT i AI-tiden er å flytte elever og undervisere forbi *pas
 Det nye metaanalytiske belegget skjerper bildet. [[astor-computational-thinking-meta-review-2026|En metagjennomgang av 128 systematiske CT-gjennomganger]] finner at feltet konvergerer mot en enhetlig definisjon av CT som resonnering med abstrakte modeller som bruker beregningstrinn og algoritmer til å løse problemer — nettopp den typen modellbygging (snarere enn svarkonsum) som produksjonsorientert læring krever. [[tsingidou-ct-robotics-kindergarten-2026|Forskning på CT og robotikk i barnehagen]] viser at selv de yngste elevene blir produsenter gjennom lekbasert bygging med roboter, med problembasert læring, [[storytelling-in-education|fortelling]] og stillas — et utviklingsmessig første steg mot å se teknologi som noe man konstruerer, ikke bare betjener. Og [[solving-vs-evaluating-genai-solutions|forskning på vurdering og kritikk]] demonstrerer at CT kan utøves gjennom å bedømme og feilsøke feilaktige AI-løsninger — en produsentholdning til AI-resultater som motvirker fellen med passivt konsum.
 
 Det praktiske poenget er at CT-undervisning bør designes slik at elevene *lager ting med AI* — forfatter modeller, bygger agenter, konstruerer artefakter og kritiserer AI-resultater — i stedet for å motta ferdige løsninger. Dette fordyper CT og bygger samtidig [[ai-literacy|AI-kompetanse]] som deltakende og kreativ snarere enn bare begrepsmessig. Lærere trenger på sin side støtte til å bevege seg fra å bruke AI-verktøy til å designe AI-forsterkede læringsaktiviteter (se [[teacher-role|undervisning]] og [[professional-training]]).
+
+Skillet mellom CT 1.0 og CT 2.0 fungerer som en designkontroll for slike kurs. Tedre og kollegers rammeverk fra 2021 beholder den regelbaserte kjernen — abstraksjon, dekomponering, algoritmer — og legger til datadrevne praksiser: å rense og merke data, og deretter trene en modell for et formål. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] bygde en fem uker lang modul i lærerutdanningen som dekket begge halvdeler gjennom ti aktiviteter — Scratch og Zoombinis, en Finch-robot, Code.orgs AI for Oceans, Teachable Machine, etikkdebrifinger — og den økte 39 grunnskolelærerstudenters tillit til å undervise i AI kraftig, mens troen deres på at undervisning endrer elevenes utbytte forble uendret. Å produsere en modell og å lære noen andre å produsere en viser seg å være to separate kompetanser, og en modul kan levere den første uten å berøre den andre.
 
 Å gjenbruke andres modeller hører også til produsentholdningen: å implementere en publisert AI-modell — velge den ut, installere, kjøre og validere den — kan undervises som en lærbar, strukturert ferdighet med en reservevei for hver forventet feil, og tre bachelorstudenter i [[chemistry-education|kjemi]] uten programmeringsbakgrunn reproduserte og utvidet en enzym–substrat-prediksjonsmodell i løpet av fire måneder ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 

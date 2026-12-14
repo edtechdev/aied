@@ -1,7 +1,7 @@
 ---
 title: "Læringsmiljøer som systemer"
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T22:49:30-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: "concepts/learning-environments-as-systems"
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -73,6 +73,8 @@ Holdningen er et bricolage, og det er verdt å være eksplisitt om hvilken tradi
 **Aktør-nettverksteori.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] behandler ikke-menneskelige artefakter som konstitutive nettverksdeltakere snarere enn som verktøy brukt av mennesker, og modellerer kreativitet som en emergent effekt av sosiotekniske nettverk — et triadisk samspill av stabilisering, destabilisering og restabilisering som spores gjennom problematization, interessement, enrollment og mobilization. Dens bidrag her er insisteringen på at en AI-agent er en aktør i nettverket, ikke et instrument for ett, og at dens effekter dukker opp gjennom nettverkets restabilisering snarere enn gjennom dens egenskaper.
 
 **Konnektivisme.** Konnektivisme er tradisjonen som mest direkte berettiger til å behandle et læringsmiljø som et nettverk av noder og koblinger snarere enn som en beholder for individuelle sinn.
+
+Et læringsrom blir produsert, ikke gitt, og produksjonen skjærer på tvers av nivåene. Ved å lese 16 økter med 22 unge mennesker gjennom Lefebvres triade plasserer Dyer og kolleger en modells treningsstandarder og dens antakelser om funksjonshemming i det tenkte rommet, en lærendes ønske om å se seg selv i bildet i det levde rommet, og hans klikk på «gjenskap» i den romlige praksisen. Ekskludering oppstår i kollisjonen mellom de tre, så ingenting på kurs- eller institusjonsnivå endres før et spesialbygd bildeverktøy sletter barnet som ba om seg selv og vennen sin. Representasjonsstandarder er en egenskap ved miljøet, som kan testes i [[learning-design|læringsdesign]] snarere enn bare gjennom [[bias-mitigation|skjevhetsrevisjon]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 ## Å bruke holdningen i forskning
 

@@ -9,9 +9,9 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 connected_resources: [learncard]
 level: [adult learning]
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-13T22:44:54-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ A tanulói identitás azt érinti, hogy ki az, akinek a tanuló önmagát érti,
 
 A jegyek viszony is, nem csupán szimbólum: a diákok úgy tanulnak rá látni önmagukat, és ezért az a reform, amely a jegyzőkönyv megőrzését célozza, ugyanazt a viszonyt is megőrzi ([[nieminen-grading-assessment-reform-2026|Nieminen és mtsai. (2026)]]).
 
+Az identitás az intézmény oldaláról is fenyegethető anélkül, hogy bármilyen kérdés merülne fel arról, ki írta a munkát. Egy brit egyetemen folytatott tizenöt interjús vizsgálatban a résztvevők a [[educational-policy-ai|homályos MI-szabályokat]] magának a diplomának a leértékelődéseként írták le: egy papír, amely kiváló jegyet tanúsít, semmit sem mond arról, hogy a birtokosa elvégezte-e a munkát. A szerzők a veszteséget inkább az identitásként olvassák, amelyet a képesítésnek adnia kellett volna, mint eljárási panaszként. A diploma leértékelődését hét alkalommal kódolták. Ez a fenyegetés az elismerésen keresztül fut, nem a szerzőségen: a tanuló erőfeszítése érintetlen, miközben az intézményi felhatalmazás, amelyre igényt tarthatna, elvékonyodik, ami más kudarc, mint a fenti kompetenciaparadoxon ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde és mtsai., 2026]]).
+
 ## Miért számít az identitás az MI-oktatásban
 
 Az identitás motivációs és fejlődési konstruktum, amely különbözik a kapcsolódó képességektől és hiedelmektől (bár kapcsolódik hozzájuk). Ahol a [[self-efficacy|önhatékonyság]] a *meg tudom-e ezt tenni?* kérdésre irányul, ott az identitás a *ki vagyok én — és kivé válok?* kérdésre. Részvételen, elismerésen és szerzőségen keresztül épül — azon, hogy az ember visszatükröződni látja magát egy területen, és ezt az önképet megerősítve kapja. Az MI átalakítja azokat a feltételeket, amelyek között az identitás formálódik, mert megváltoztatja, *ki végzi a munkát*, *mi számít saját hozzájárulásnak*, és *hogy a tanuló szerzőjeként érzi-e elismerve magát a tanulásának*. Ez az identitást elsőrendű tervezési kérdéssé teszi, nem pedig mellékes „puha" tényezővé.
@@ -58,6 +60,7 @@ Nem csupán a szerzőség fenyegetése, hanem külön szerzőségi feltétel: am
 ## Az identitás a tudásbázis kutatásaiban
 
 - **Kreatív identitás:** **[[t2i-competence-paradox-2026|a T2I kompetenciaparadoxon]]** azt ragadja meg, hogyan áshatja alá a használat könnyűsége a művészeti és tervezőhallgatók kézműves identitását.
+- **A tudományos identitás területspecifikus — és maga az eszköz is lehet elismerő.** MI-chatbotok 19 empirikus vizsgálatát áttekintő rendszertanulmány a [[science-education|természettudományos oktatásban]] azt találta, hogy a legtöbb terv a diákok tudomány iránti érdeklődését célozta, miközben a terület finomított tudományosidentitás-modellje hozzáadja a szakterületi episztemikus affektust, a tudományos gyakorlatokban való kompetenciát és a társak és chatbotok általi „tudományos emberként” való elismerést. Az áttekintett tanulmányok egyike sem tanított be chatbotot arra, hogy így ismerje el a diákokat, holott az elismerés az az összetevő, amely az eszközt az identitásformálás résztvevőjévé teszi, nem csupán tartalomforrássá ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Az észlelt szerzőség elválhat a tényleges eredetiségtől.** Az MI-vel weboldalakat építő tervezőhallgatók magasra értékelték szerzőségüket (67/100, elégedettség 6,4/7, észlelt minőség 6,1/7), ezek az értékelések azonban semmilyen mérhető dologgal nem jártak együtt: terveik homogénebbek voltak, mint MI nélkül, és az észlelt szerzőség r ≤ +0,13 szinten korrelált a mért eredetiséggel ([[vibe-coding-design-diversity-2026|Boussioux és mtsai., 2026]]).
 - **Szakmai identitás:** több tanulmány kezeli az MI **szakmai identitásra** gyakorolt hatását — például **[[lodge-adaptive-capabilities-genai-future-2026|Lodge és mtsai. (2026)]]** amellett érvelnek, hogy a végzetteknek *adaptív képességekre* ([[ai-literacy|MI-írástudás]], [[distributed-cognition]], [[metacognition]]) van szükségük éppen ahhoz, hogy életképes szakmai identitást tudjanak fenntartani egy MI-vel integrált jövőben, ahelyett hogy eszközeik határoznák meg — vagy írnák ki — őket. A GenAI-ról alkotott ítéletek időbeli kontextus szerint is megoszlanak, nem csak szerzőség szerint: az interjúalanyok az MI használatát a tanuláshoz nem megfelelőnek, a jövőbeli szakmai munkában viszont jogosnak vagy elvártnak ítélték — „Diákként tanulnom kell, szakemberként termelnem kell" ([[sun-governing-genai-policy-cross-national-2026|Sun és mtsai. (2026)]]).
 - **Poszthumán és hibrid identitás:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** a **poszthumán tanulót** elméletiesíti, akinek a kogníciója valóban hibrid, és [[biology-education|biológiai]] és mesterséges rendszerek között oszlik el — ez magának az identitásformálódásnak az újrakeretezése a kognitív MI korában.

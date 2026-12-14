@@ -1,7 +1,7 @@
 ---
 title: "Zablude o umjetnoj inteligenciji"
 created: "2026-11-12T04:05:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -12,7 +12,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Zablude o umjetnoj inteligenciji važne su jer su kognitivni prethodnik štetnih
 
 ## Što su zablude o umjetnoj inteligenciji
 
-Zabluda ovdje nije puko neznanje o tome kako model funkcionira — to je aktivno držano, često samopojačavajuće uvjerenje koje proizvodi sustavne pogreške u tome kako studenti komuniciraju s AI-jem. Izravno su analogne predmetnim zabludama proučavanim u [[learning-sciences|znanosti o učenju]]: stabilne, uvjerljive i otporne na ispravljanje dok se s njima ne suoči. Njihovo ispravljanje središnji je cilj obrazovanja za [[ai-literacy|pismenost u području umjetne inteligencije]] i [[trust-calibration]].
+Zabluda ovdje nije puko neznanje o tome kako model funkcionira — to je aktivno držano, često samopojačavajuće uvjerenje koje proizvodi sustavne pogreške u tome kako studenti komuniciraju s AI-jem. Izravno su analogne predmetnim zabludama proučavanim u [[learning-sciences|znanosti o učenju]]: stabilne, uvjerljive i otporne na ispravljanje dok se s njima ne suoči. Njihovo ispravljanje središnji je cilj obrazovanja za [[ai-literacy|pismenost u području umjetne inteligencije]] i [[trust-calibration]]. U učionicama računarstva poprimaju konkretne oblike: od 145 studenata računarstva, 56,6 % imalo je pogrešno uvjerenje o tome zašto dovršavanje koda zakaže, a 29 je vjerovalo da alat dohvaća spremljeni kod drugih korisnika ([[misconceptions-cs-mental-models-code-completion-2026|Nabid i sur., 2026.]]).
 
 ## Uobičajene zablude u akademskom kontekstu
 
@@ -69,6 +69,8 @@ Zabluda ovdje nije puko neznanje o tome kako model funkcionira — to je aktivno
 - **Iluzija prijateljstva i sigurnosti (djeca)** — uvjerenje da je naizgled prijateljski AI inherentno siguran i manje sklon špijuniranju. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] anketirali su 71 dijete u dobi od 10 do 16 godina (*M*dob = 12,90) i proveli šest fokus-grupa (n = 36) oko društvenog robota Blossom s [[open-source|otvorenim kodom]], nalazeći da temeljno znanje o AI-ju pouzdano raste s dobi (*M* = 4,41 od 6; β = 0,17), dok stavovi o sigurnosti ostaju ambivalentni (važnost *M* = 2,51, trenutna sigurnost *M* = 2,77 na ljestvici 1–4), uhvaćeni u uvjerenju 12–13-godišnjaka da „možda ako su dobri prijatelji, ne špijunira toliko“, uz uvjerenje da se AI-jevo znanje može izbrisati pritiskom na gumb, da hakiranje vodi do otmice i da „wifi zrači u mozak“.
 
 Siva zona integriteta ima strukturu, a ne samo dvije krajnosti. Intervjui s 20 studenata, zajedno s njihovim chat zapisima i dokumentima kolegija, otkrili su pet odvojenih mjesta na kojima živi AI politika — od namjere nastavnika preko formalne politike i vlastite politike studenta do stvarne prakse — plus 23 različite racionalizacije u šest kolegija ([[student-rationalization-ai-writing|Kim et al., 2026]]). Racionalizacije su bile ad hoc i post hoc, sastavljene da objasne upotrebu koja se već dogodila, a ne da je vode. Stroga zabrana nije spriječila upotrebu koliko je pojačala moralni sukob kod studenata koji su je htjeli poštovati, što metu ispravljanja stavlja u mjesto politike, a ne u formulaciju pravila.
+
+Učenik može istodobno precijeniti i podcijeniti isti stroj. U fokus-grupama s deset australskih učenika u dobi od 11 do 13 godina, [[mills-genai-misconceptions-middle-school-2026|Mills i Morrison]] zabilježili su generativnu umjetnu inteligenciju opisanu i kao sveznajući trezor i kao web-pretragu koja vraća najpovjerljiviji izvor. Isti su učenici držali i suprotno uvjerenje da alat može biti samo onoliko pametan koliko i njegov korisnik, a gotovo nitko nije naveo izmišljanje kao ograničenje kad je izravno pitan. Postojeći prikazi inventara zabluda uglavnom dolaze iz visokog obrazovanja. Srednjoškolska verzija dodaje model stroja kao pretraživača, na koji upozorenje o halucinacijama nema za što prihvatiti.
 
 ## Institucionalni i javni mitovi o AI-ju
 
@@ -95,6 +97,8 @@ Pedagoške zablude nastavnika zrcalna su slika toga: nisu nerazumijevanja AI-ja,
 ## Ispravljanje zabluda
 
 Ispravljanje nije jednokratno otkrivanje nego trajni proces [[ai-literacy|AI pismenosti]] koji razvija [[metacognition]] i [[self-regulated-learning]]: pomaže studentima (i odraslima oko njih) pratiti svoje oslanjanje, kalibrirati kada vjerovati a kada preispitati model te vidjeti cijenu zaobilaženja vlastitog [[cognitive-offloading|kognitivnog rada]]. Budući da su zablude otporne, najbolje se rješavaju izravnim suočavanjem s dokazima — uključujući nalaz da studenti često *ne opažaju* štetu za učenje od zlouporabe AI-ja.
+
+Suočavanje nije premještanje. Šezdesetominutna radionica čiji je tehnički dio prošao kroz pretreniranje, fino podešavanje i učenje s pojačanjem ostavila je uvjerenje o pretraživanju tamo gdje ga je našla: 35 % ispitanika i dalje je tvrdilo da ChatGPT pretražuje internet, nasuprot 36 % prije, a 53 % od 36 njih složilo se tijekom sesije da je model treniran na internetskom materijalu bez ljudskog sudjelovanja. Ometajuća tvrdnja bila je upravo ona koju je taj dio trebao ukloniti, što je argument za mjerenje konkretnog uvjerenja prije i poslije poučavanja, umjesto zaključivanja da je točno objašnjenje prihvaćeno ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault i sur., 2025.]]).
 
 **Tekst opovrgavanja temeljna je tehnika ispravljanja.** Budući da se zablude aktivno drže i otporne su, najizravnija dokazno utemeljena strategija jest [[refutation-text|tekst opovrgavanja]] — poučni tekst koji navodi zabludu, izričito je opovrgava i predstavlja točnu koncepciju. To je ista obitelj tehnika koja se koristi za ispravljanje predmetnih zabluda proučavanih u [[learning-theories|znanosti o učenju]], ovdje primijenjena na uvjerenja studenata o samom AI-ju. Stranica koncepta [[refutation-text]] u bazi znanja sintetizira kako se to odvija u [[ai-education|AI-ju u obrazovanju]] na tri komplementarna načina:
 

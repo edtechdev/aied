@@ -1,9 +1,9 @@
 ---
 title: Teori dan Rangka Kerja
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
@@ -70,7 +70,7 @@ Teori-teori ini menjelaskan mekanisme: ia menamakan bahagian yang melakukan kerj
 - **[[tpack|TPACK]]** — pengetahuan guru yang menggabungkan teknologi, pedagogi dan kandungan; rangka kerja lalai bagi kajian AI yang berorientasikan guru.
 - **[[bloom-taxonomy|Taksonomi Bloom]]** — perbendaharaan kata bersama untuk permintaan kognitif sesuatu tugasan, digunakan untuk mengekod item dan untuk menyusunnya; dalam AI dalam pendidikan ia telah menjadi masalah pengukuran sebanyak masalah reka bentuk.
 - **[[technology-acceptance-model|Model penggunaan]]** — niat sebagai fungsi kegunaan dan kemudahan penggunaan yang dirasakan. Digunakan cukup luas sehingga kebergantungan bidang ini pada niat dan bukannya tingkah laku menjadi kritik yang berterusan. [[theory-of-planned-behavior|Teori tingkah laku terancang]] ialah separuh lagi keluarga itu: ia mengekalkan jangkaan sosial yang digugurkan oleh model penggunaan, dan ia menjelaskan jurang niat–tingkah laku yang tidak dapat dijelaskan oleh kegunaan yang dirasakan semata-mata.
-- **Model pengesahan jangkaan (ECM)** — kepuasan sebagai pengesahan jangkaan terdahulu, dengan penerusan dan bukan penggunaan awal sebagai hasil. Dalam satu perintis kaedah sosiologi selama satu semester dengan 24 mahasiswa, 87% menilai Copilot baik atau cemerlang dan 91% akan mengesyorkannya, tetapi hanya 57% berniat untuk terus menggunakannya ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Jurang itu ialah inti model tersebut: pengguna yang berpuas hati masih boleh memilih untuk tidak kembali, jadi kepuasan dan penerusan memerlukan ukuran yang berasingan.
+- **Model pengesahan jangkaan (ECM)** — kepuasan sebagai pengesahan jangkaan terdahulu, dengan penerusan dan bukan penggunaan awal sebagai hasil. Dalam satu perintis kaedah sosiologi selama satu semester dengan 24 [[undergraduate-education|mahasiswa]], 87% menilai Copilot baik atau cemerlang dan 91% akan mengesyorkannya, tetapi hanya 57% berniat untuk terus menggunakannya ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Jurang itu ialah inti model tersebut: pengguna yang berpuas hati masih boleh memilih untuk tidak kembali, jadi kepuasan dan penerusan memerlukan ukuran yang berasingan.
 - **[[icap-framework|ICAP]]** — menyusun penglibatan sebagai pasif, aktif, konstruktif, interaktif; berguna untuk menanyakan mod apakah yang sebenarnya ditawarkan oleh [[student-ai-interaction|interaksi pelajar-AI]].
 - **[[samr-model|SAMR]]** — penggantian hingga takrifan semula. Popular sebagai kisah kematangan, lemah sebagai instrumen pengukuran.
 - **[[universal-design-for-learning|Reka bentuk universal untuk pembelajaran]]**, **[[inclusive-learning|pembelajaran inklusif]]** dan **[[accessibility|kebolehcapaian]]** — kerangka reka bentuk untuk siapa yang dilayan, dan yang paling kerap disebut dalam kerja kecacatan dan [[equity-in-ai-education|ekuiti]].
@@ -122,6 +122,8 @@ Dua halaman berjiran sengaja membincangkan sesuatu yang lain. [[philosophy-of-ai
 Rangka kerja bukan bukti. Ia biasanya dipinjam daripada konteks pra-LLM dan disetempatkan oleh sesiapa yang menerapkannya, ia boleh berfungsi sebagai penjenamaan, dan model peringkat mengundang penggunaan kotak semak yang melaporkan pergerakan melalui tahap dan bukan pembelajaran. Dakwaan yang bersandar pada rangka kerja harus dibaca bersama [[limitations-in-aied-research|batasan merentas bidang ini]], [[assessment-validity|kesahan]] apa pun yang mengukur hasil itu, dan had [[self-report-measures|laporan sendiri]] yang diketahui.
 
 Penjajaran mekanisme-dengan-teori tetap boleh menentukan: satu sintesis tematik terhadap 55 kajian [[game-based-learning|pembelajaran berasaskan permainan]] yang disokong AI mendapati keberkesanan bergantung pada sama ada mekanisme AI melaksanakan pedagogi yang sepatutnya dilayaninya dan bukan pada kecanggihan algoritma ([[ai-game-based-learning-systematic-review-2026|Kaşarcı dan Yurt (2026)]]).
+
+Satu tinjauan integratif kritis menyusun cara kerangka pendidikan menyerap AI kepada lima mod: aplikasi, spesifikasi kontekstual, lanjutan konstruk, konfigurasi semula relasional dan sintesis khusus AI [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas dan Kotsis]]. Sokongan menipis apabila dakwaan itu membesar. Dua yang pertama bersandar pada demonstrasi dan takrifan semula, lanjutan pada pembangunan skala dan konsensus pakar, dan dua yang terakhir pada hujah semata-mata.
 
 ## Salah faham lazim
 

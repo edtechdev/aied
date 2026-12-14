@@ -7,9 +7,9 @@ technology: [generative-ai]
 connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-13T22:28:46-05:00"
 translation_of: "concepts/tpack"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -100,9 +100,13 @@ A TPACK a bizonyítékbázis tanári oldalát szervező keretrendszer. Megmagyar
 **A mediáció nagyrészt a használat könnyűségén keresztül halad.** [[ai-literacy-tpack-preservice-2026|Zhao (2026)]] hat közvetett utat tesztelt az [[ai-literacy|MI-írástudás]] és a TPACK felől a mély tanulás felé 423 tanárjelöltnél: a TPACK az [[technology-acceptance-model|észlelt használatkönnyűségen]] keresztül volt a legnagyobb (0,212), az MI-írástudás a hasznosságon keresztül a legkisebb (0,033), tehát az integrációs tudás inkább a [[usability-research|használhatóságon]] keresztül hatott, mint a hasznon.
 **Az összetevők nem egyenlő súllyal esnek latba az MI esetében.** 988 tanárjelölt körében a TCK (β = 0,67) és a TPK (β = 0,41) jósolta meg az integrált AI-TPACK-et, míg a TK önmagában nem (β = −0,10, p = 0,066), és az integrált TPACK a GenAI-hoz való attitűdöt jósolta (β = 0,75) ([[khalil-tpack-preservice-genai-attitudes-2026|Khalil és mtsai., 2026]]).
 
+**Elfojtás, nem egyszerű mediáció.** 469 kínai tanárjelölt körében a TPACK növelte az észlelt használatkönnyűséget (β = 0,44), miközben az észlelt hasznossághoz vezető feltételes útja negatív volt (β = −0,26) egy pozitív kétváltozós korrelációval (r = 0,34) szemben ([[guo-tpack-tam-preservice-teachers-genai-2026|Guo és mtsai. (2026)]]).
+
 **Végrehajtás, nem felülvizsgálat, erőforráskorlátok között.** Egy szomáliföldi egyetem oktatói olyan használatot írtak le, amelyet az intézményi támogatás, a hiányzó szabályozás és egy havi 20 dolláros előfizetés formált, amelyet saját zsebükből fizettek — olyan kontextus, amelyet a TPACK befogad anélkül, hogy a komponensein változtatna ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 - **Az önhatékonyság nem kompetencia.** Egy 29 tanárképzési hallgató GenAI-írástudás-képzéséről szóló, tervezésalapú vizsgálat azt találta, hogy egyetlen műhelymunka növelte az MI-kompetenciához kapcsolódó önhatékonyságot, de a pedagógiai vagy értékelési kompetenciát nem, és a TPACK-rubrika szerint értékelt óravázlatok a kreatív GenAI-alkalmazás terén érték el a legalacsonyabb pontszámot (M = 1,64) ([[genai-literacy-training-teacher-education-dbr-2026|Le és mtsai., 2026]]).
+
+- **A TPACK megnevezi, mi változik, amikor a tervezés MI-támogatottá válik.** Harmincnégy általános iskolai tanárjelölt tervezte meg ugyanazt az 5E-órát hagyományosan, majd generatív MI-vel egy integrált matematika- és természettudomány-módszertani kurzuson, és Cho (2026) a reflexióikat a TPACK, a technológiaelfogadási modell és a tevékenységelmélet felől olvasta ([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). A résztvevők a tartalomátadóból a tanulási facilitátorba való elmozdulást írták le, miközben ragaszkodtak ahhoz, hogy annak megítélése, hiteles-e egy tantervi kapcsolat, vagy megfelelő-e egy differenciált változat, továbbra is az ő dolguk maradt — a pedagógiai és tartalmi komponensek döntötték el, mit ér a technológiai kimenet. A tanulmány tapasztalatot jelent, nem a tervek minőségét.
 
 ## Tervezési következmények
 

@@ -1,7 +1,7 @@
 ---
 title: Kritike umjetne inteligencije u obrazovanju
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ Drugi klaster napada vokabular, a ne strojarje. Wang i Jin čitaju političke do
 
 Treći klaster pomiće pozornost s alata na infrastrukturu koja ga okružuje. Watson, Morgner i Brezovec generativnu umjetnu inteligenciju tretiraju kao infrastrukturu koja posreduje značenje, a njezin mehanizam nazivaju *semantičkom transdukcijom*: ponovnim oblikovanjem obrazovnog zahtjeva — poticaja, brifinga, [[rubrics|rubrike]], ispitnog pitanja, žanra ili politike — u komunikativno uvjerljiv oblik ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner i Brezovec (2026.)]]). Budući da je transdukcija selektivna, može uključivati ili isključivati. Tri se mjesta ponavljaju: jazovi u pristupu i sposobnostima, neprepoznavanje na temelju predložaka o tome kako zvuči dobar odgovor ili dobar učenik, te normativni pomak u tome što se smatra pedagogijom. Isključivanje je često kliješta, a ne zabrana — ustanove istovremeno podižu očekivanja o tempu, uglađenosti i idiomatskoj tečnosti dok istodobno oštre režime autentičnosti.
 
+Kritika ima materijalnu metu koju gornji popis izostavlja. Na pitanje što je bilo na kocki u njihovim prostorima učenja, 22 mlade osobe na tri lokacije u Ujedinjenom Kraljevstvu navele su energiju i podatke koje sustavi troše, neovlaštenu upotrebu kreativnih radova u treniranju te gubitak radnih mjesta i kreativnih budućnosti. Sve troje tretirale su kao obrazovne troškove, a ne kao [[sustainability|eksternalije]], tražeći „transparentnost, potpuno razumijevanje onoga što koriste“. Uračunale su i rad koji alati dodaju: vrijeme utrošeno na utvrđivanje odakle rezultat dolazi i kako oblikovati poticaj za željeno, nasuprot obećanju učinkovitosti. Mete su inputi sustavâ, a ne samo njihova pedagogija ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer i sur. (2026.)]]).
+
 ## Što dokazi govore o logici dizajna
 
 Empirijski pandan tim konceptualnim kritikama je sustavni pregled 170 radova o agentnoj AI u obrazovanju, kodiranih iz naslova i sažetaka po 23 dimenzije ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman i sur. (2026.)]]). Nalazi s kritičke strane opisuju polje koje gradi na tehničkoj sposobnosti, a ne na dokumentiranoj potrebi. Gotovo polovica radova opravdava razvoj iskorištavanjem AI sposobnosti (49,4 %) ili povećanjem angažmana (47,6 %), dok se jednakost pojavljuje u samo 9,4 %. Teorija uglavnom izostaje: 90,0 % ne uključuje nikakvu teoriju učenja.
@@ -96,7 +98,7 @@ Ove slijede iz gornjih argumenata, a ne iz kritika, koje se uglavnom suzdržavaj
 - **Uglavnom nisu empirijske.** Kritika može biti jasna i uvjerljiva, a ipak pogrešna o tome kako se nastavnici i učenici doista ponašaju.
 - **Rizikuju simetričnu pogrešku.** Tretirati svaku upotrebu umjetne inteligencije kao lažnu svijest jednako je grubo koliko i tretirati svako usvajanje kao napredak.
 - **Uglavnom su pisane u Globalnom sjeveru.** Infrastrukturna i transdukcijska kritika djelomična je iznimka, a njezina dokazna osnova nejednolika.
-- **Ne govore praktičarima što da čine u ponedjeljak.** Njihova je vrijednost u pitanjima koja postaju moguće postaviti, a ne u kontrolnom popisu.
+- **Ne nude program.** Ono što slijedi za praksu jest prosudba koju donosite prema vlastitom okruženju, a ne koraci koje kritičari propisuju ni kontrolni popis koji bi odobrili.
 
 ## Uobičajene zablude
 

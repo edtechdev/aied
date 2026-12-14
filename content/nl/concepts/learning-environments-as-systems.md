@@ -1,7 +1,7 @@
 ---
 title: Leeromgevingen als systemen
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T22:50:00-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,8 @@ De houding is een bricolage, en het is de moeite waard expliciet te maken uit we
 **Activiteitstheorie.** [[activity-theory-aied|Activiteitstheorie]] (CHAT) analyseert leren en werk als instrumentgemedieerde, objectgerichte, collectieve activiteitssystemen die bestaan uit subject, object, instrumenten, gemeenschap, regels en arbeidsverdeling. Haar kenmerkende bijdrage is dat **tegenstellingen binnen het activiteitssysteem de drijvende kracht van ontwikkeling zijn**, geen gebreken die moeten worden geëlimineerd — wat haar tot een diagnostisch instrument maakt om te vinden waar een AI-instrument de arbeidsverdeling heeft verschuiven zonder dat iemand die verschuiving heeft overeengekomen.
 
 **Actor-netwerktheorie.** [[trikonet-trivalence-co-creativity-2026|TriKoNet]] behandelt niet-menselijke artefacten als constitutieve netwerkdeelnemers in plaats van als instrumenten die door mensen worden gebruikt, en modelleert creativiteit als een emergent effect van sociotechnische netwerken — een driewisselwerking van stabilisatie, destabilisatie en herstabilisatie, gespoord via problematisering, interessement, werving en mobilisatie. Haar bijdrage hier is het standpunt dat een AI-agent een actor in het netwerk is, geen instrument van een actor, en dat de effecten ervan verschijnen via de herstabilisatie van het netwerk in plaats van via de kenmerken ervan.
+
+Een leerruimte wordt geproduceerd, niet gegeven, en haar productie snijdt dwars door de niveaus. Door 16 sessies met 22 jongeren te lezen via Lefebvre's triade plaatsen Dyer en collega's de trainingsstandaarden van een model en zijn aannames over handicap in de *conceived space*, de wens van een leerling om zichzelf in het beeld te zien in de *lived space*, en zijn klikken op "recreate" in de ruimtelijke praktijk. Uitsluiting verschijnt in de botsing van de drie, dus niets op cursus- of instellingsniveau verandert voordat een speciaal gebouwde beeldtool het kind uitwist dat om zichzelf en zijn vriend vroeg. Representationele standaarden zijn een eigenschap van de omgeving, toetsbaar in [[learning-design|leerontwerp]] in plaats van alleen via een [[bias-mitigation|bias-audit]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
 
 **Connectivisme.** Connectivisme is de traditie die het rechtstreeksst in staat stelt een leeromgeving als een netwerk van knooppunten en verbindingen te behandelen in plaats van als een container voor individuele geesten.
 

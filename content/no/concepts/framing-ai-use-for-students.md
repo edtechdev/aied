@@ -11,8 +11,8 @@ confidence: high
 institutions: [educational-policy-ai, governance]
 assessment: [academic-integrity]
 translation_of: "concepts/framing-ai-use-for-students"
-source_updated: "2026-11-18T16:50:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T22:49:30-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ Den mest direkte innrammingsspaken i kunnskapsbasen er å oppgi *begrunnelsen* f
 
 ### Gjør uro og usikkerhet om til evaluerende kompetanse
 
+Studentene behandler presedens som regelen. På tvers av sju intervjuer og 331 fritekstkommentarer ved ett universitet ble den bindende regelen beskrevet som avdelingens og den enkelte lærers, med [[educational-policy-ai|universitetets veiledning]] som bakgrunn, og forfatterne beskriver deltakernes grep om innholdet som overfladisk: mange skummet det eller antok, og flere blandet regler for generativ AI sammen med generelle integritetsregler. Det operative spørsmålet ble «er dette tillatt her», besvart ut fra hva en sensor allerede hadde akseptert, og studentene ba om cases fremfor prosa — «de trenger eksempler bare for at studentene skal vite det. OK. Hva er rettferdig og hva er det ikke?» [[worked-examples|Gjennomarbeidede eksempler]] per oppgave bærer derfor rammen ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
+
 En [[mixed-methods-research|mixed methods]]-studie av akademisk [[writing-education|skriving]] fant at [[anxiety-and-stress|AI-uro]] ikke bare er en barriere: elever som var urolige for nøyaktighet og plagiering, var *mer* tilbøyelige til å verifisere, kryssjekke og revidere AI-resultat i stedet for å ta det for pålydende. Studien rammer inn [[ai-literacy|AI-kompetanse]] mindre som aksept og mer som **regulatorisk kompetanse** - evnen til å stille spørsmål ved resultat, revidere selektivt og opprettholde ansvar for forfatterskapet.([[ai-anxiety-strategic-regulation-writing-2026|Kim, 2026]]) Å ramme inn AI-bruk for elever betyr å kanalisere produktiv uro mot evaluering, ikke å undertrykke den.
 
 ### Bruk målrettede budskap for å forme bestemte atferder
@@ -77,6 +79,10 @@ En [[mixed-methods-research|mixed methods]]-studie av akademisk [[writing-educat
 Små, godt utformede budskap kan flytte atferd. Et **inokulasjonsbudskap** om at ChatGPT kan ta feil, økte elevenes intensjon om å verifisere AI-levert informasjon og deres faktiske verifiseringsatferd.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) På samme måte økte bare det å advare elevene om at AI kan ta feil, [[help-seeking]] i et [[intelligent-tutoring|intelligent veiledningssystem]] - en innramming av *kalibrert forsiktighet* snarere enn blanket mistillit.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) Dette peker mot et generelt prinsipp: ramm inn verktøyets grenser ærlig, og elevene kalibrerer atferden sin deretter i stedet for å stole for mye på det eller avvise det.
 
 ### Sikre oppslutning og opptak, ikke bare tilgang
+
+En påminnelse på to setninger er nok til å endre hva studentene spør om, og endringen varer utover emnet. I et semesterlangt randomisert forsøk med 1 024 førstårsstudenter i programmering hevet det å bare lese at GenAI skulle fungere som veileder snarere enn svarkilde — uten øving, tilbakemelding eller oppfølgingsøkt — læringsorientert prompting med 8 prosentpoeng umiddelbart og med 6 ved eksamen seks uker senere. Gevinsten lå nøyaktig i de komponentene budskapet navngir: guardrails steg 21,7 poeng og veiledningsprotokollen 22,3, mens de fire andre komponentene knapt beveget seg ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
+
+Studien avgrenser også påstanden. Å undervise eksplisitt i de seks komponentene ga 39 til 51 poeng, og ingen av de fire betingelsene skilte seg på eksamensresultat, så et innrammingsbudskap er et varig gulv for hvordan studenter spør verktøyet, snarere enn en vei til måloppnåelse. Det den endrer, er standardfortolkningen — verktøyet som svarkilde eller som veileder — og det er derfor den minste versjonen av budskapet fortsatt virker.
 
 Innramming ligger oppstrøms for opptak. Felt eksperimenter med AI-veiledning fant at den bindende begrensningen ikke var kapasitet, men *engasjement*: til tross for avsatt økt, brukte nesten halvparten av elevene aldri plattformen, og brukerne brukte i gjennomsnitt bare 2-5 minutter i uken - helt til en billig intervensjon med menneskelig støtte (en kort onboarding på stedet) forbedret opptaket.([[access-not-enough-ai-tutoring-2026|Robinson, 2026]]) Å få elever til å slutte seg til verdien og formålet med et verktøy er en forutsetning for enhver læringsgevinst; innramming innebærer å selge den verdien, ikke bare å fjerne tilgangsbarrierer.
 
@@ -98,6 +104,7 @@ Innrammingen påvirker også hvordan kompetansen verdsettes nedstrøms: blant ru
 - **Bruk ærlige, målrettede budskap** (for eksempel inokulasjon og advarsler om feilbarlighet) som bygger kalibrert forsiktighet snarere enn blanket tillit eller mistillit.
 - **Sekvensier verktøyet etter læringsfasen.** Ekspertkonsensusrapporten med 30 eksperter har som sin sentrale praktiske påstand en rekkefølge: tilegne seg ideer først uten GenAI, deretter bruke det til å styrke og konsolidere det som er lært, og til slutt prioritere egen tenkning når ideene skal anvendes i nye kontekster ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Rådet deres til elever er mer direkte: kortsiktige ytelsesgevinster går utenom læringen som trengs for langsiktig suksess.
 - **Selg formålet.** Knytt AI-bruk til varig læring og elevenes [[agency|elevhandlekraft]], og par budskapene med den støtten som gjør intensjon om til faktisk opptak.
+- **Gjør rekkefølgen selv til rammen.** Å plassere autorisasjon som trinn 1 i en 16-trinns guide rammer inn AI-bruk som noe en student ber om tillatelse til før hen begynner, snarere enn en [[ai-use-disclosure|deklarasjon]] gitt ved innlevering, og å pare hver mulighet med sin risiko i ett dokument med seks seksjoner hindrer at hver av listene blir selve budskapet. Sekvensen ble revidert ut fra elevforvirring snarere enn skrevet én gang: minuttnotater som rapporterte usikkerhet om hvor mye kontroll av resultat som var påkrevd, produserte trinnene for verifisering og etiske hensyn, og 22 konferansedeltakere som ba om noe raskt å konsultere midt i oppgaven, produserte en infografikk som kondenserte trinnene 1–8 og 9–16 ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
 
 ## Vanlige misoppfatninger
 

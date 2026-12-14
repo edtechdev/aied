@@ -11,8 +11,8 @@ confidence: high
 institutions: [educational-policy-ai, governance]
 assessment: [academic-integrity]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-18T16:50:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ Budući da samo poznavanje pravila ne mijenja ponašanje, učinkovito uokvirivan
 
 Najizravnija poluga uokvirivanja u bazi znanja jest navođenje *razloga* za granicu, zadatak po zadatak, sastavljeno kao da se govori učenicima („vi ćete…“, „mi ćemo…“). [[mccorkle-aligned-genai-course-policy-2025|McCorkleov (2025)]] prikaz dizajna dokumentira mehanizam: nakon što su razgovori na konzultacijama otkrili da učenici koji su pročitali zabranu nisu vjerovali da se ona na njih odnosi, obnovila je politiku tako da je svaka dopuštena ili nedopuštena upotreba generativne umjetne inteligencije obrazložena konkretnom [[assessment|procjenom]] koju štiti - primjerice, pomoć generativne umjetne inteligencije pri ishodima učenja nije dopuštena jer „procjenjujem tvoju sposobnost sastavljanja ishoda učenja koji su specifični, mjerljivi i na primjerenoj razini“ - i taj je razlog prenijela i u syllabus i kao pravovremene podsjetnike unutar uputa za zadatke. Uokvirivanje putem obrazloženja jednako je potez [[equity-in-ai-education|ravnopravnosti]] koliko i uvjeravanja: pretpostavlja manje zajedničkog predznanja o autorstvu, izvornosti i pripisivanju, i pretvara politiku u dijalog, a ne u presudu ([[academic-integrity|akademska čestitost]]).
 
+Učenici presedan uzimaju kao pravilo. Kroz sedam intervjua i 331 slobodni komentar na jednom sveučilištu obvezujuće je pravilo opisano kao pravilo odjela i pojedinog nastavnika, s [[educational-policy-ai|sveučilišnim smjernicama]] u pozadini, a autori razumijevanje njihova sadržaja kod sudionika opisuju kao površno: mnogi su ga preletjeli ili pretpostavili, a nekoliko ih je poistovjetilo pravila generativne umjetne inteligencije s općim pravilima čestitosti. Operativno je pitanje postalo „je li to ovdje dopušteno“, na koje se odgovaralo prema onome što je ocjenjivač već prihvatio, a učenici su tražili primjere umjesto proze — „trebaju im primjeri da učenici znaju. Dobro. Kao što je pošteno, a što nije?“ [[worked-examples|Riješeni primjeri]] po zadatku stoga nose okvir ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands i sur., 2026.]]).
+
 ### Preokrenite anksioznost i nesigurnost u procjenjivačku kompetenciju
 
 [[mixed-methods-research|Mješovito]] istraživanje akademskog [[writing-education|pisanja]] pokazalo je da [[anxiety-and-stress|anksioznost zbog umjetne inteligencije]] nije samo prepreka: učenici koji su brinuli o točnosti i plagiranju bili su *više* skloni provjeravati, unakrsno provjeravati i revidirati rezultate umjetne inteligencije umjesto da ih nekritički prihvate. Studija [[ai-literacy|pismenost o umjetnoj inteligenciji]] uokviruje manje kao prihvaćanje, a više kao **regulatornu kompetenciju** - sposobnost preispitivanja rezultata, selektivnog revidiranja i zadržavanja odgovornosti za autorstvo.([[ai-anxiety-strategic-regulation-writing-2026|Kim, 2026]]) Uokvirivanje upotrebe umjetne inteligencije za učenike znači usmjeravati produktivnu anksioznost prema procjeni, a ne je potiskivati.
@@ -75,6 +77,10 @@ Najizravnija poluga uokvirivanja u bazi znanja jest navođenje *razloga* za gran
 ### Upotrijebite ciljane poruke za oblikovanje određenih ponašanja
 
 Male, dobro osmišljene poruke mogu promijeniti ponašanje. **Poruka inokulacije** o pogrešivosti ChatGPT-a povećala je namjere učenika da provjere informacije koje pruža umjetna inteligencija i njihovo stvarno ponašanje pri provjeri.([[chatgpt-inoculation-training-verification-2026|Vu, 2026]]) Isto tako, samo upozoravanje učenika na pogrešivost umjetne inteligencije povećalo je [[help-seeking|traženje pomoći]] u sustavu [[intelligent-tutoring|inteligentnog podučavanja]] - okvir *kalibriranog opreza* umjesto općeg nepovjerenja.([[ai-fallibility-warning-help-seeking|Nagashima, 2026]]) To upućuje na opće načelo: iskreno uokvirite granice alata i učenici će kalibrirati svoje ponašanje umjesto da mu previše vjeruju ili ga odbacuju.
+
+Dovoljan je podsjetnik od dvije rečenice da promijeni što učenici pitaju, a promjena nadživljava kolegij. U semestralnom randomiziranom pokusu s 1.024 studenta prve godine programiranja samo čitanje da generativna umjetna inteligencija treba djelovati kao tutor, a ne kao izvor odgovora — bez vježbe, povratne informacije ili pojačavajuće sesije — podiglo je poticanje usmjereno na učenje za 8 postotnih bodova odmah i za 6 na ispitu na kraju semestra šest tjedana kasnije. Dobitak je bio točno u komponentama koje poruka imenuje: zaštitne ograde porasle su 21,7 boda, a tutorski protokol 22,3, dok su se ostale četiri komponente jedva pomaknule ([[xiao-brief-instruction-prompting-skills-2026|Xiao i sur., 2026.]]).
+
+Studija ujedno omeđuje tvrdnju. Izričito poučavanje šest komponenti dalo je 39 do 51 bod, a nijedan se od četiriju uvjeta nije razlikovao u rezultatima završnog ispita, pa je poruka uokvirivanja trajna podnica za to kako učenici pitaju alat, a ne put do postignuća. Ono što mijenja jest zadano tumačenje — alat kao izvor odgovora ili kao tutor — zbog čega i najmanja verzija poruke djeluje.
 
 ### Osigurajte prihvaćanje i stvarnu upotrebu, a ne samo pristup
 
@@ -98,6 +104,7 @@ Okvir također određuje cijenu kredencijala nakon toga: s približno 1.750 amer
 - **Upotrijebite iskrene, ciljane poruke** (npr. inokulaciju i upozorenja o pogrešivosti) koje grade kalibrirani oprez umjesto općeg povjerenja ili nepovjerenja.
 - **Poredajte alat prema fazi učenja.** Središnja praktična tvrdnja izvješća konsenzusa 30 stručnjaka jest redoslijed: prvo usvojiti ideje bez generativne umjetne inteligencije, zatim je upotrijebiti za jačanje i konsolidaciju naučenog, a onda dati prednost vlastitom mišljenju pri primjeni tih ideja u novim kontekstima ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene i Nixon i sur., 2026]]). Njegov savjet učenicima je izravniji: kratkoročni dobici u izvedbi zaobilaze učenje potrebno za dugoročni uspjeh.
 - **Prodajte svrhu.** Povežite upotrebu umjetne inteligencije s trajnim učenjem i [[agency|djelotvornošću]] učenika te uz poruke pružite podršku koja namjeru pretvara u stvarnu upotrebu.
+- **Neka sam redoslijed bude okvir.** Smještanje odobrenja u 1. korak vodiča od 16 koraka uokviruje upotrebu umjetne inteligencije kao nešto za što učenik traži dopuštenje prije početka, a ne kao [[ai-use-disclosure|otkrivanje]] pri predaji, a uparivanje svake prilike s njezinim rizikom unutar jednog dokumenta od šest odjeljaka sprječava da bilo koji popis postane poruka. Slijed je revidiran iz zbrke učenika, a ne napisan jednom: minut-papiri koji su izvješćivali o nesigurnosti koliko je provjere rezultata potrebno proizveli su korake provjere i etičkih razmatranja, a 22 sudionika konferencije koji su tražili nešto brzo za konzultacije tijekom zadatka proizveli su infografiku koja sažima korake 1–8 i 9–16 ([[khan-student-guide-responsible-genai-2026|Khan i sur., 2026.]]).
 
 ## Uobičajene zablude
 

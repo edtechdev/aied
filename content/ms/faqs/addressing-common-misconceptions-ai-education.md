@@ -1,9 +1,9 @@
 ---
 title: "Bagaimanakah Kita Boleh Menangani Salah Tanggapan Biasa tentang AI dalam Pendidikan?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "faqs/addressing-common-misconceptions-ai-education"
-source_updated: "2026-11-18T16:55:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: faq
 connected_faqs: [takeaways, top-10-findings-ai-education-instructors, reduce-ai-cheating, should-we-use-ai-detectors, writing-instruction-ai-best-practices, what-not-to-do-ai-education]

@@ -12,9 +12,9 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 connected_resources: [meet2learn]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:37:49-05:00"
 translation_of: "concepts/interpreting-and-applying-aied-research"
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -115,6 +115,7 @@ Közérthető fordítások, hogy átfuthasson egy tanulmányt vagy egy szállít
 - **Az automatizált pontozást megoldottnak tekintik.** Az emberi értékelőkkel való magas egyezés megbízhatóság, nem minőség. Egy pontozási tanulmányban az emberi értékelők nagyjából r = 0,88 szinten egyeztek a többszereplős konszenzussal, így az r = 0,85 körüli automatizált pontszámok már a feladat saját mérési plafonján voltak ([[know-when-to-trust-ai-scoring-reliability-2026|Mikor bízzunk az MI-pontozásban]]).
 - **A hivatkozásjegyzék nehéz terhet cipel.** Harminc, ellenőrizhetően hamisított bibliográfiai információt tartalmazó hivatkozási tételt igazoltak 14 [[cs-education|számítástechnika-oktatási]] cikkben, mind 2025-ből és 2026-ból ([[citation-errors-hallucinations-computing-education-2026|Denny és mtsai., 2026]]). Ha egy állítás hivatkozáson nyugszik, ellenőrizze a hivatkozást.
 - **Senki nem mérte azt a viselkedést, amelytől a szabályzata függ.** 493 deduplikált rekord és 14 kiemelt tanulmány áttekintésében egyetlen tanulmány sem mérte, hogy az ellenőrzés sikerült-e *és* mit tett utána a tanuló vele, egy független kimenetminőségi standardhoz mérve ([[verification-quality-reliance-calibration-genai-2026|ellenőrzés és támaszkodás-kalibráció]]). A kurzus-szabályzatok pontosan ettől a viselkedéstől függnek.
+- **Az állítás arról szól, hol van a figyelem, nem arról, mi működik.** Az a megállapítás, hogy a [[language-learning|nyelvtanulás]] az MI-oktatás leggyorsabban növekvő területe, egyetlen index 5 821 absztraktjának topikmodelljéből származik, csak angolul, 2016 és 2025 között, tíz témába sorolva. Kérdezzen rá mindegyikre és arra, hogyan rendelték hozzá a címkéket, mert egy téma mérete azokat az absztraktokat számolja, amelyek használják a szókincsét. Ahol minden absztrakt a legnagyobb valószínűségű témájába kerül, egy csökkenő részesedés újraosztályozást is jelenthet, nem kevesebb munkát, tehát a trendvonal írást ír le, nem tanulást ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Ha eszközt épít vagy vásárol
 

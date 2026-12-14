@@ -10,8 +10,8 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: "concepts/educational-development"
-source_updated: "2026-11-29T09:15:00-05:00"
-updated: "2026-11-29T13:17:40-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
+updated: "2026-12-13T22:28:46-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -155,6 +155,9 @@ A részvétel és a tartalom ellentétes irányba mozdulhat, és ennek oka szerk
 A kohorszmodell kidolgozott példája egy egyetemi könyvtárból érkezik. [[jordan-faculty-ai-oer-creation-2025|Jordan és mtsai. (2025)]] hét oktatónak fizettek ösztöndíjat egy nyolchetes programért, amely négy hét oktatást, önálló projektfejlesztést és társvisszajelzést kombinált, Knowles felnőttanulási elveire és a CLEAR promptkeretrendszerre építve. A nyereség szerény volt az MI-ismerősségben és nagyobb az OER-ismerősségben, és a szerzők az ösztöndíjat és azt a szakszervezeti megállapodást, amely lehetővé tette az óraadók fizetését, a beavatkozás részének tekintik, nem adminisztrációnak.
 
 Az oktatók megkerülik azt a szakmai fejlődést, amelyet eszközfrissítésként olvasnak. Ugyanazokban az oktatókkal, diákokkal és oktatásfejlesztőkkel készült interjúkban az ellenállást kiváltó MI-képzés a technikai bemutató volt. Amit a résztvevők használhatónak írtak le, az a saját szaktárgyukhoz és a már meghozott döntéseikhez kötött támogatás volt, a felvételt pedig a munkaterhelés és egy olyan kutatási jutalmazási kultúra korlátozta, amely a tanítás fejlesztését opcionálisnak tekinti ([[krebs-educator-roles-higher-education-interviews-2026|Krebs és mtsai., 2026]]). Ez a felvétel problémáját a készséghiánytól az ösztönzők problémájához mozdítja, amit semmilyen mennyiségű műhelytartalom nem javít meg.
+
+Az, hogy az oktatók mit hisznek az intézményi szabályzatról, alakítja, hogy megváltoztatják-e a gyakorlatukat. 18 intézmény 374 oktatójának felmérésében [[li-faculty-readiness-responsible-ai-integration-2026|Li és mtsai]] az észlelt szabályzati támogatást a pszichológiai készenléthez kapcsolták, a készenlétet pedig az elköteleződéshez, az innovációhoz és a felelős gyakorlathoz; az észlelt szabályzattól az elköteleződéshez vezető közvetlen út nem volt szignifikáns, míg a felelős gyakorlathoz vezető kis közvetlen út megmaradt. Egy oktatási központ gyakorlati olvasata az, hogy a szabályzat közzététele nem a beavatkozás: az oktatóknak támogatásként kell megélniük a szabályzatot, mielőtt az eléri azt, amit az órán tesznek.
+**A gyakorlati ítélőképesség a cél, és nem delegálható.** Egy üzleti képzési érv szerint a generatív MI egy már korábban is meglévő szokást tesz láthatóvá: a csiszolt információtermelést a megértés bizonyítékaként kezelni, és helyette a phronesist, azt a képességet, hogy egy adott helyzetben arról tanakodjunk, mi jó és mi illő, teszi szervező céllá ([[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron és Meekins, 2026]]). A hermeneutika adja a módszert: a megértés szituált, dialogikus és felülvizsgálható, ezért a tanterv egy eset értelmezésén keresztül dolgozik, nem egy eljárás reprodukálásán. A szakmai ítélőképesség a saját előfeltevések vizsgálatán múlik, amit egy felelősség nélkül opciókat generáló rendszer nem tud megtenni.
 
 ## Gyakori tévhitek
 

@@ -11,9 +11,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ Treća je kapacitet. U anketi na 412 akademskih knjižničara iz 38 nigerijskih 
 
 Utemeljiteljska pitanja medijske pismenosti pretpostavljala su stvaratelja s namjerom. Deepfakeovi, kloniranje glasa i automatizirani botovi ruše tu pretpostavku na tri načina: artefakt možda nema ljudskog autora, publika može biti sintetička, a namjera može biti optimizacija za angažman, a ne uvjeravanje bilo koga.
 
+Četvrti je prijelom tiši: osoba u kadru možda nije ničiji izbor. Poticaji lišeni roda i dalje su vraćali bijelog muškog profesora u odijelu na generički zahtjev za predavanje na jednom poslijediplomskom seminaru medijske pismenosti, a zahtjev za znanstvenikom koji se bavi medijskim istraživanjima vratio je muškarca azijskog podrijetla. Imenovanje teme pogoršalo je stvar: kad je dodano „o feminizmu“, znanstvenik je nestao, a slika je postala plakat sa sloganima. Medijska pismenost stoga uz provenijenciju ima i reprezentacijski objekt, jer se neoznačeni poticaj popunjava iz distribucije na kojoj je model treniran, a izbris dolazi kao uvjerljiva slika, a ne kao odbijanje, što čitanje tih zadanih postavki smješta unutar [[ai-literacy|pismenosti o umjetnoj inteligenciji]] ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu (2026.)]]).
+
 **Personalizirani argument trenutačan je model prijetnje uvjeravanjem.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi i sur. (2025.)]] randomizirali su 900 odraslih Amerikanaca u desetominutne internetske debate protiv čovjeka ili GPT-4, sa ili bez šest uobičajenih demografskih polja. Nepersonalizirani GPT-4 statistički se nije razlikovao od ljudske protivnice, dok je personalizirani GPT-4 povećao vjerojatnost slaganja nakon rasprave za 81,2 % i bio uvjerljiviji u 64,4 % slučajeva. Sudionici su prepoznali protivnika umjetne inteligencije u otprilike tri od četiri debate, ali su se još više pomaknuli kada su vjerovali da je protivnik umjetna inteligencija, pa prepoznavanje izvora nije djelovalo kao cjepivo. Manipulacija je bila nevidljiva u prozi: mjere stila slabo su se razlikovale među uvjetima, što premješta prednost na to koji su argumenti odabrani, a ne na to kako su napisani.
 
 Kurikularni dokazi upućuju na to da škole nisu sustigle. Stručni intervjui opisuju [[teacher-education|obuku nastavnika]] kao ograničavajući čimbenik, a ne otpor studenata, i zagovaraju uokvirivanje kroz [[critical-pedagogy|kritičku pedagogiju]] koje vrednovanje tretira kao etičku i participativnu praksu, a ne kao obuku za alate. Naručeno izvješće za javne medijske servise utvrdilo je da se ponuda za mlade od 14 do 19 godina naginje funkcionalnim UI vještinama i odmiče od kritičkog vrednovanja, unatoč pregledu više od 40 okvira i intervjuima s 35 stručnjaka ([[ai-literacies-young-adults-2025|izvješće o UI pismenostima, 2025.]]).
@@ -94,7 +96,7 @@ Nastavnici mogu tretirati izlaz detektora kao dokaz, a ne kao presudu. To je vje
 
 Oblikovatelji kurikuluma mogu zadržati produkciju u kolegiju. Stvaranje medija ono je čime su studije u ovom korpusu učinile kritiku konkretnom, a generiranje uz umjetnu inteligenciju podupire je samo ako studenti ispitaju izbore koje je alat umjesto njih napravio.
 
-Vrednovanje konstrukta kao izvedbe, a ne kao stava, iznosi slabu točku u vidljivo stanje. U osmotjednom ispitivanju Code Crafta s 28 tajlandskih studenata digitalna pismenost porasla je s 1,51 na 2,82 na trostupanjskoj [[rubrics|rubrici]], ali upravljanje informacijama prosječno je bilo 1,92, a stvaranje informacija 2,05, nasuprot 2,36 za komuniciranje i rad s drugima ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij i Khlaisang, 2026.]]). Najniži rezultati nalazili su se na strani stvaranja konstrukta, kamo kolegij koji staje kod pretraživanja i vrednovanja nikada ne stiže.
+Vrednovanje konstrukta kao izvedbe, a ne kao stava, iznosi slabu točku u vidljivo stanje. U osmotjednom ispitivanju Code Crafta s 28 tajlandskih [[undergraduate-education|studenata preddiplomskog studija]] digitalna pismenost porasla je s 1,51 na 2,82 na trostupanjskoj [[rubrics|rubrici]], ali upravljanje informacijama prosječno je bilo 1,92, a stvaranje informacija 2,05, nasuprot 2,36 za komuniciranje i rad s drugima ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij i Khlaisang, 2026.]]). Najniži rezultati nalazili su se na strani stvaranja konstrukta, kamo kolegij koji staje kod pretraživanja i vrednovanja nikada ne stiže.
 
 Voditelji programa mogu smjestiti knjižničara ili medijskog stručnjaka unutar tijeka rada. Najjači nastavni rezultat ove literature dolazi od dizajna u kojemu je ljudska konzultacija ugrađena, a ne ponuđena naknadno.
 
@@ -102,7 +104,7 @@ Stručnjaci za razvoj nastave mogu procijeniti kapacitet osoblja prije nego što
 
 ## Ograničenja dokaza
 
-Većina je studija ovdje mala, [[self-report-measures|samoprijavljena]] ili oboje: 236 studenata u jednoj anketi, 36 djece u jednoj intervenciji, 412 knjižničara koji ocjenjuju sebe. Bibliometrijska vidljivost nije praksa, a scientometrijski autori to izričito kažu. Nijedna studija u korpusu ne vrednuje kombinirani kurikulum informacijske i medijske pismenosti, a alati za detekciju i provjeru činjenica koje literatura o praksi preporučuje u ovim su izvorima uglavnom nemjereni. Tvrdnju da provjera potpomognuta umjetnom inteligencijom poboljšava ishode treba tretirati kao dizajnersku hipotezu dok je netko ne testira u odnosu na kontrolu.
+Većina je studija ovdje mala, [[self-report-measures|samoprijavljena]] ili oboje: 236 studenata u jednoj anketi, 36 djece u jednoj intervenciji, 412 knjižničara koji ocjenjuju sebe. Bibliometrijska vidljivost nije praksa, a scientometrijski autori to izričito kažu. Nijedna studija u korpusu ne vrednuje kombinirani kurikulum informacijske i medijske pismenosti, a alati za detekciju i provjeru činjenica koje literatura o praksi preporučuje u ovim su izvorima uglavnom nemjereni. Tvrdnju da provjera potpomognuta umjetnom inteligencijom poboljšava ishode treba tretirati kao dizajnersku hipotezu dok je netko ne testira u odnosu na kontrolu. Susjedna nit o moći i otporu razvijena je na stranici [[critical-ai-literacy|kritička pismenost o umjetnoj inteligenciji]].
 
 ## Uobičajene zablude
 

@@ -1,7 +1,7 @@
 ---
 title: "Kako provjeriti jesu li pitanja za kvizove i ispite koja generira AI doista dobra?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:16:18-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
@@ -65,6 +65,8 @@ Pogledajte zajedno opcije i pravila bodovanja. Jesu li ometači uvjerljivi i raz
 Naposljetku, pitajte koga čestica isključuje. Opterećenje čitanjem, kulturni kontekst, vizualni elementi i oblikovanje mogu nametnuti zahtjeve nepovezane s ishodom. Za višejezičnog studenta ili studenta s invaliditetom čestica koja nagrađuje brzo čitanje mjeri nešto što niste namjeravali, a [[differential-effects-across-learner-groups|izvedba podskupina]] mjesto je na kojem se to pokazuje.
 
 Drugi model može vam pomoći uočiti probleme, a suglasnost dvaju modela nije neovisna provjera točnosti. Dijele podatke za treniranje i načine neuspjeha. Riješite česticu, a zatim neka kvalificirana osoba pogleda one koje će se brojati.
+
+Šest dimenzija prosuđenih česticu po česticu ipak propušta ono što skup čini kao cjelina. Prebrojite vrste zadataka u seriji — što odgovaranje na svaku česticu traži od studenta — i usporedite taj omjer s jedinicom koju je napisao čovjek na istom cilju. Prema 1.477 kurikularnih zadataka, šest modela proizvelo je serije u kojima su računski zadatci činili oko 81 % ukupnog broja, dok ih je ljudski skup imao 49 %, računanje i konstruiranje zajedno činili su otprilike 96 %, a analiza i povezivanje pali su ispod 1 % svaki ([[tan-llm-homogenization-teaching-2026|Tan i sur., 2026.]]). Traženje raznolikosti od modela ne popravlja omjer: dvije metode poticanja na raznolikost spustile su računanje na 64 %, još znatno iznad ljudske stope, a rijetke su vrste ostale gdje su bile. Generirana banka pitanja može biti točna, dobro ključena i dobro usklađena, a ipak tiho izbrisati većinu interpretativnog rada iz jedinice.
 
 ## Ne dopustite da oznaka težine odluči
 

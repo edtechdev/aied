@@ -7,9 +7,9 @@ technology: [adaptive-learning, generative-ai, llm, prompt-engineering]
 discipline: [cs education, stem education]
 level: [k 12]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:44:40-05:00"
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -76,6 +76,8 @@ A CT központi célja az MI korszakában, hogy a diákokat és az oktatókat az 
 Az új meta-analitikus bizonyítékok élesítik ezt a képet. [[astor-computational-thinking-meta-review-2026|128 CT-rendszertanulmány meta-áttekintése]] szerint a terület egy egységes CT-definíció felé konvergál: a CT érvelés absztrakt modellekkel, amelyek komputációs lépéseket és algoritmusokat használnak problémák megoldására — pontosan az a modellépítő (nem válaszfogyasztó) gondolkodás, amelyet a termelésorientált tanulás megkövetel. [[tsingidou-ct-robotics-kindergarten-2026|A CT és az óvodai robotika kutatása]] megmutatja, hogy még a kisgyermekkori tanulók is termelőkké válnak a robotokkal való játékos építésen keresztül, problémaalapú tanulást, [[storytelling-in-education|történetmesélést]] és vázolást használva — fejlődéslélektani első lépés afelé, hogy a technológiát valami építendőnek lássák, ne csupán kezelendőnek. [[solving-vs-evaluating-genai-solutions|Az értékelési és bírálati kutatás]] pedig bemutatja, hogy a CT hibás MI-megoldások megítélésén és hibakeresésén keresztül is gyakorolható — termelői álláspont az MI-kimenettel szemben, amely ellenáll a passzív fogyasztás csapdájának.
 
 A gyakorlati következtetés az, hogy a CT-oktatást úgy kell megtervezni, hogy a tanulók *dolgokat alkossanak MI-vel* — modelleket szerzősködjenek, ágenseket építsenek, artefaktumokat konstruáljanak és MI-kimenetet bíráljanak —, ahelyett hogy kész megoldásokat kapnának. Ez egyszerre mélyíti a CT-t és építi az [[ai-literacy|MI-írástudást]] részvételiként és alkotóként, nem csupán fogalmiként. A tanároknak viszont támogatásra van szükségük ahhoz, hogy az MI-eszközök használatától az MI-vel gazdagított tanulási tevékenységek tervezése felé mozduljanak (lásd [[teacher-role|tanítás]] és [[professional-training|szakmai felkészülés]]).
+
+A CT 1.0 / CT 2.0 megkülönböztetés tervezési ellenőrzőpont az ilyen kurzusokhoz. Tedre és mtsai 2021-es keretezése megtartja a szabályalapú magot — absztrakció, felbontás, algoritmusok —, és hozzáadja az adatvezérelt gyakorlatokat: adatok tisztítása és címkézése, majd egy modell betanítása egy célra. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya és mtsai. (2026)]] egy öthetes tanárképzési modult építettek, amely mindkét felet lefedi tíz tevékenységen át — Scratch és Zoombinis, egy Finch robot, a Code.org AI for Oceans programja, Teachable Machine, etikai megbeszélések —, és ez 39 tanárjelölt általános iskolai hallgató MI-tanítási magabiztosságát élesen növelte, miközben azt a hitüket, hogy a tanítás megváltoztatja a tanulói eredményeket, laposon hagyta. Egy modell előállítása és annak megtanítása, hogy más állítson elő egyet, külön kompetenciáknak bizonyulnak, és egy modul az elsőt nyújthatja anélkül, hogy a másodikhoz hozzányúlna.
 
 Mások modelljeinek újrahasznosítása a termelői állásponthoz tartozik: egy publikált MI-modell megvalósítása — kiválasztása, telepítése, futtatása és validálása — tanulható, strukturált készségként tanítható, minden előre látható hiba esetére tartalék útvonallal, és három programozási háttér nélküli BSc [[chemistry-education|kémia]] szakos hallgató négy hónapon belül reprodukált és továbbfejlesztett egy enzim–szubsztrát predikciós modellt ([[praise-non-programmer-ai-model-implementation-2026|Achterweust és mtsai. (2026)]]).
 

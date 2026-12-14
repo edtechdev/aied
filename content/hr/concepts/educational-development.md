@@ -10,8 +10,8 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-29T09:15:00-05:00"
-updated: "2026-11-29T13:17:40-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -159,6 +159,9 @@ Edukatori zaobilaze profesionalni razvoj koji čitaju kao nadogradnju alata. U i
 **Okruženje mijenja oblik razvoja, ne potrebu za njim.** U medicinskom obrazovanju UI rezidencija razvoj nastavnika i zajedničko učenje tretira kao mehanizam, a ne kao dodatak ([[bursic-ai-residency-education-curriculum-2026|Bursic i sur.]]). Pregled 86 izvora o ranom djetinjstvu razvoj edukatora navodi kao jednu od svoje četiri teme ([[early-childhood-ai-holistic-competencies-review-2026|taj pregled]]). Obnova CTE-a poseže za razvojem nastavnika kada promjena kurikuluma razotkrije prazninu u sposobnosti ([[wang-legacy-curriculum-ai-cte-renewal-2026|Wang]]). A među 146 nastavnika sudjelovanje u profesionalnom razvoju posredovalo je vezu između motivacije i namjeravane upotrebe generativne umjetne inteligencije ([[yuan-teacher-need-satisfaction-genai-2026|Yuan i sur.]]).
 
 Razrađeni primjer modela kohorte dolazi iz sveučilišne knjižnice. [[jordan-faculty-ai-oer-creation-2025|Jordan i sur. (2025.)]] isplatili su stipendije sedmorici nastavnika za osam tjedana programa koji je spojio četiri tjedna nastave, samostalni razvoj projekta i vršnjačke povratne informacije, utemeljen na Knowlesovim načelima obrazovanja odraslih i okviru upita CLEAR. Dobitci su bili skromni u upoznatosti s umjetnom inteligencijom, a veći u upoznatosti s OER-om, a autori stipendiju i sindikalni sporazum koji je omogućio plaćanje honorarnima tretiraju kao dio intervencije, a ne kao administraciju.
+
+Ono što nastavnici vjeruju o institucionalnoj politici oblikuje to hoće li promijeniti praksu. Anketirajući 374 nastavnika na 18 institucija, [[li-faculty-readiness-responsible-ai-integration-2026|Li i suradnici]] utvrdili su da je percipirana potpora politike povezana s psihološkom spremnošću, a spremnost s angažmanom, inovacijom i odgovornom praksom; izravni put od percipirane politike do angažmana nije bio značajan, dok je mali izravni put do odgovorne prakse ostao. Praktično čitanje za centar za poučavanje jest da objavljivanje politike nije intervencija: nastavnici moraju doživjeti politiku kao potporu prije nego što dođe do onoga što čine u razredu.
+**Praktična prosudba cilj je i ne može se delegirati.** Argument iz poslovnog obrazovanja tvrdi da generativna umjetna inteligencija razotkriva postojeću naviku tretiranja uglađene proizvodnje informacija kao dokaza razumijevanja, i predlaže phronesis, sposobnost promišljanja o tome što je dobro i primjereno u određenoj situaciji, kao organizacijski cilj umjesto toga ([[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron i Meekins, 2026.]]). Hermeneutika daje metodu: razumijevanje je situirano, dijaloško i podložno reviziji, pa kurikulum radi kroz interpretaciju slučaja, a ne reprodukciju postupka. Profesionalna prosudba ovisi o ispitivanju vlastitih predrasuda, što sustav koji generira opcije bez odgovornosti ne može.
 
 ## Uobičajene zablude
 

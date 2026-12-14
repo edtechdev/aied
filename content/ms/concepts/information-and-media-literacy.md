@@ -1,9 +1,9 @@
 ---
 title: "Literasi Maklumat dan Media"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-30T08:20:44-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 foundations: [information-and-media-literacy, ai-literacy, critical-thinking]
@@ -92,14 +92,14 @@ Pengajar boleh menganggap output pengesan sebagai bukti dan bukan keputusan mukt
 
 Pereka bentuk kurikulum boleh mengekalkan penghasilan dalam kursus. Membuat media ialah apa yang menjadikan kritik konkrit dalam kajian yang disemak di sini, dan penjanaan dengan AI hanya menyokongnya apabila pelajar meneliti pilihan yang dibuat oleh alat itu untuk mereka.
 
-Menilai konstruk sebagai prestasi dan bukan sikap meletakkan titik lemah di dalam pandangan. Dalam percubaan Code Craft lapan minggu dengan 28 mahasiswa Thailand, literasi digital meningkat daripada 1.51 kepada 2.82 pada [[rubrics|rubrik]] tiga mata, tetapi pengurusan maklumat purata 1.92 dan penciptaan maklumat 2.05 berbanding 2.36 bagi komunikasi dan bekerja dengan orang lain ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij dan Khlaisang, 2026]]). Skor terendah terletak di sebelah penghasilan konstruk itu, tempat kursus yang berhenti pada carian dan penilaian tidak pernah sampai.
+Menilai konstruk sebagai prestasi dan bukan sikap meletakkan titik lemah di dalam pandangan. Dalam percubaan Code Craft lapan minggu dengan 28 [[undergraduate-education|mahasiswa]] Thailand, literasi digital meningkat daripada 1.51 kepada 2.82 pada [[rubrics|rubrik]] tiga mata, tetapi pengurusan maklumat purata 1.92 dan penciptaan maklumat 2.05 berbanding 2.36 bagi komunikasi dan bekerja dengan orang lain ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij dan Khlaisang, 2026]]). Skor terendah terletak di sebelah penghasilan konstruk itu, tempat kursus yang berhenti pada carian dan penilaian tidak pernah sampai.
 
 Pemimpin program boleh meletakkan pustakawan atau pakar media di dalam aliran kerja. Hasil pengajaran paling kukuh dalam literatur ini datang daripada reka bentuk yang membina konsultasi manusia ke dalamnya dan bukan menawarkannya selepas itu.
 
 Pembangun fakulti boleh menilai kapasiti kakitangan sebelum jabatan menulis sukatan pelajarannya. Kekurangan yang diukur terletak pada mereka bentuk objektif dan menilai hasil, bukan pada menggunakan alat.
 
 ## Di mana bukti masih tipis
-Kebanyakan kajian di sini kecil, [[self-report-measures|lapor diri]] atau kedua-duanya: 236 pelajar dalam satu tinjauan, 36 kanak-kanak dalam satu intervensi, 412 pustakawan menilai diri sendiri. Keterlihatan bibliometrik bukan amalan, dan penulis scientometrik itu sendiri menyatakannya secara eksplisit. Tiada kajian yang disemak di sini menilai kurikulum literasi maklumat dan media gabungan, dan alat pengesan serta penyemak fakta yang disyorkan oleh literatur amalan sebahagian besarnya tidak diukur dalam sumber-sumber ini. Dakwaan bahawa pengesahan yang dikuasakan AI menambah baik hasil harus dianggap sebagai hipotesis reka bentuk sehingga seseorang mengujinya terhadap kawalan.
+Kebanyakan kajian di sini kecil, [[self-report-measures|lapor diri]] atau kedua-duanya: 236 pelajar dalam satu tinjauan, 36 kanak-kanak dalam satu intervensi, 412 pustakawan menilai diri sendiri. Keterlihatan bibliometrik bukan amalan, dan penulis scientometrik itu sendiri menyatakannya secara eksplisit. Tiada kajian yang disemak di sini menilai kurikulum literasi maklumat dan media gabungan, dan alat pengesan serta penyemak fakta yang disyorkan oleh literatur amalan sebahagian besarnya tidak diukur dalam sumber-sumber ini. Dakwaan bahawa pengesahan yang dikuasakan AI menambah baik hasil harus dianggap sebagai hipotesis reka bentuk sehingga seseorang mengujinya terhadap kawalan. Untaian kuasa-dan-penentangan yang bersebelahan dibangunkan dalam [[critical-ai-literacy|literasi AI kritis]].
 
 ## Salah tanggapan lazim
 

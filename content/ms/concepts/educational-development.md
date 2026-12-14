@@ -2,9 +2,9 @@
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 title: Pembangunan Pendidikan
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "concepts/educational-development"
-source_updated: "2026-12-02T13:30:00-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai]
 connected_podcasts: [orchestrators-not-sages]
@@ -147,6 +147,8 @@ Satu contoh kerja bagi model kohort datang dari sebuah perpustakaan universiti. 
 Pendidik mengelakkan pembangunan profesional yang mereka baca sebagai kemas kini alat. Dalam temu bual yang sama dengan pendidik, pelajar dan pembangun pendidikan, latihan AI yang menarik penentangan ialah jalan tunjuk teknikal. Apa yang digambarkan peserta sebagai boleh digunakan ialah sokongan yang terikat kepada subjek mereka sendiri dan kepada keputusan yang sudah mereka buat, dan pengambilannya terbatas oleh beban kerja dan oleh budaya ganjaran penyelidikan yang menganggap pembangunan pengajaran sebagai pilihan ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Itu memindahkan masalah penerimaan daripada kekurangan kemahiran kepada masalah insentif, yang tidak dapat diperbaiki oleh mana-mana kandungan bengkel.
 
 Apa yang dipercayai pensyarah tentang dasar institusi membentuk sama ada mereka mengubah amalan. Meninjau 374 pensyarah di 18 institusi, [[li-faculty-readiness-responsible-ai-integration-2026|Li dan rakan-rakan]] mendapati sokongan dasar yang dilihat berkaitan dengan kesediaan psikologi, dan kesediaan dengan penglibatan, inovasi dan amalan bertanggungjawab; laluan langsung daripada dasar yang dilihat kepada penglibatan tidak signifikan, manakala laluan langsung kecil kepada amalan bertanggungjawab kekal. Bacaan praktikal bagi pusat pengajaran ialah menerbitkan dasar bukanlah intervensi: pensyarah perlu mengalami dasar itu sebagai sokongan sebelum ia sampai kepada apa yang mereka lakukan di kelas.
+**Pertimbangan praktikal ialah matlamatnya, dan ia tidak boleh diwakilkan.** Satu hujah pendidikan perniagaan menegaskan bahawa AI generatif mendedahkan tabiat sedia ada yang menganggap penghasilan maklumat yang kemas sebagai bukti pemahaman, dan mencadangkan *phronesis*, keupayaan untuk menimbang secara teliti apa yang baik dan wajar dalam situasi tertentu, sebagai matlamat penganjur ([[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron dan Meekins, 2026]]). Hermeneutik membekalkan kaedahnya: pemahaman bersifat bersituasi, dialogik dan boleh disemak semula, jadi kurikulum bekerja melalui tafsiran sesuatu kes dan bukan pengeluaran semula prosedur. Pertimbangan profesional bergantung pada pemeriksaan prasangka sendiri, yang tidak dapat dilakukan oleh sistem yang menjana pilihan tanpa akauntabiliti.
+
 ## Salah faham lazim
 
 **"Bengkel kemahiran ialah intervensi yang diperlukan oleh pembangunan pendidikan."** Kesediaan ialah masalah penjajaran sosioteknikal, bukan kekurangan individu, itulah sebabnya "bengkel AI" tersendiri tidak memenuhi keperluan yang disasarkannya. Satu program yang menangani soalan itu secara langsung ialah **institut musim panas enam minggu** yang membawa sepuluh pensyarah dari Pendidikan, Sains Kesihatan, Perniagaan dan program lain melalui kerja pada tahap identiti. Tempoh dan kohort bukan sampingan kepada reka bentuk itu; itulah yang membezakannya daripada lawatan ciri.

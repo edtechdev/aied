@@ -1,9 +1,9 @@
 ---
 title: "प्रभावीपणे अभ्यासण्यासाठी आणि शिकण्यासाठी मी AI कसा वापरावा?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-13T22:38:07-05:00"
 translation_of: "faqs/study-with-ai"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-11T18:35:00-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: faq
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]

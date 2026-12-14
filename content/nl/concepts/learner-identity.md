@@ -9,9 +9,9 @@ confidence: high
 connected_faqs: [how-ai-impacts-students]
 connected_resources: [learncard]
 level: [adult learning]
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-13T23:10:00-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -45,6 +45,8 @@ De identiteit van de lerende gaat over wie een lerende denkt te zijn, en wie die
 
 Cijfers zijn ook een relatie, niet alleen een symbool: studenten leren zichzelf via cijfers zien, dus hervorming die het transcript intact laat, laat die relatie ook intact ([[nieminen-grading-assessment-reform-2026|Nieminen et al. (2026)]]).
 
+Identiteit kan ook van de kant van de instelling worden bedreigd, zonder enige vraag over wie het werk schreef. In een studie met vijftien interviews aan één Britse universiteit beschreven deelnemers [[educational-policy-ai|vage AI-regels]] als een devaluatie van de graad zelf: een papiertje dat een hoog cijfer certificeert zegt niets over de vraag of de houder het werk deed. De auteurs lezen het verlies als de identiteit die het diploma geacht werd te verlenen in plaats van als een procedurele klacht. Devaluatie van de graad werd 7 keer gecodeerd. Deze dreiging loopt via erkenning in plaats van auteurschap: de inspanning van de lerende is intact terwijl de institutionele grond om er aanspraak op te maken dunner wordt, wat een ander falen is dan de competentieparadox hierboven ([[blommerde-efficiency-erosion-academic-identity-flourishing-2026|Blommerde et al., 2026]]).
+
 ## Waarom identiteit ertoe doet voor AI in het onderwijs
 
 Identiteit is een motivationeel en ontwikkelingsconstruct dat verschilt van (maar samenhangt met) verwante bekwaamheden en overtuigingen. Waar [[self-efficacy|zelfeffectiviteit]] gaat over *kan ik dit?*, gaat identiteit over *wie ben ik — en wie word ik?* Ze wordt opgebouwd door deelname, erkenning en auteurschap — door jezelf weerspiegeld te zien in een domein en die zelfopvatting bevestigd te krijgen. AI hervormt de voorwaarden waaronder identiteit vorm krijgt, omdat ze verandert *wie het werk doet*, *wat als iemands eigen bijdrage telt*, en *of een lerende zich erkend voelt als de auteur van het eigen leren*. Dat maakt identiteit een ontwerpkwestie van de eerste orde in plaats van een bijkomende "zachte" factor.
@@ -58,6 +60,7 @@ Een afzonderlijke auteurschapsvoorwaarde, niet alleen een bedreiging van auteurs
 ## Identiteit in het onderzoek van de kennisbank
 
 - **Creatieve identiteit:** **[[t2i-competence-paradox-2026|de T2I-competentieparadox]]** vat samen hoe gebruiksgemak de op vakmanschap gebaseerde identiteit van kunst- en ontwerpstudenten kan ondermijnen.
+- **Wetenschapsidentiteit is domeinspecifiek — en de tool zelf kan een erkenner zijn.** Een systematische review van 19 empirische studies naar AI-chatbots in [[science-education|wetenschapsonderwijs]] vond dat de meeste ontwerpen zich richtten op de interesse van studenten in wetenschap, terwijl het verfijnde model van wetenschapsidentiteit van het veld disciplinaire epistemische affectie, bekwaamheid in wetenschappelijke praktijken en erkenning als een 'wetenschapspersoon' door medestudenten en chatbots toevoegt. Geen enkele beoordeelde studie trainde een chatbot om studenten zo te erkennen, hoewel erkenning juist de component is die de tool tot deelnemer aan identiteitsvorming maakt in plaats van alleen tot bron van inhoud ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Ervaren auteurschap kan losraken van werkelijke originaliteit.** Ontwerpstudenten die met AI websites bouwden, beoordeelden hun auteurschap hoog (67/100, tevredenheid 6.4/7, ervaren kwaliteit 6.1/7), maar die beoordelingen volgden niets meetbaars: hun ontwerpen waren homogener dan zonder AI, en ervaren auteurschap correleerde met gemeten originaliteit op r ≤ +0.13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **Professionele identiteit:** meerdere studies behandelen de impact van AI op **professionele identiteit** — bijvoorbeeld **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]**, die betogen dat afgestudeerden *adaptieve capaciteiten* nodig hebben ([[ai-literacy|AI-geletterdheid]], [[distributed-cognition|gedistribueerde cognitie]], [[metacognition|metacognitie]]) juist om een levensvatbare professionele identiteit te behouden in een AI-geïntegreerde toekomst, in plaats van door hun tools te worden gedefinieerd — of weggedefinieerd. Oordelen over GenAI kunnen ook uiteenvallen naar tijdscontext, niet alleen naar auteurschap: geïnterviewden vonden AI-gebruik ongepast voor leren maar legitiem of verwacht in toekomstig professioneel werk — "Als student moet ik leren, als professional moet ik produceren" ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 - **Posthumane en hybride identiteit:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** theoretiseert de **posthumane lerende**, wiens cognitie werkelijk hybride is en verdeeld over [[biology-education|biologische]] en kunstmatige systemen — een herkadering van identiteitsvorming zelf in het tijdperk van cognitieve AI.

@@ -2,7 +2,7 @@
 connected_resources: [vibes-diy]
 title: Pemikiran Reka Bentuk
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T22:05:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 type: concept
 foundations: [ai-education]
 technology: [generative-ai]
@@ -12,7 +12,7 @@ confidence: low
 connected_concepts: [ai-education, generative-ai, agentic-ai, higher-ed, student-experience, scaffolding, feedback, socratic-method, creativity, agency, human-ai-collaboration, teacher-role, ai-literacy, equity-in-ai-education, educational-development, human-in-the-loop-ai, ai-ed-evaluation, k-12, professional-training, academic-integrity, open-source, arts-and-media-education]
 connected_articles: [design-thinking-aigc-fashion-film-2026, genai-architecture-education, genai-architectural-design-studios, social-robot-study-companions, gaide-vibe-coding-k12-teachers, dot-framework-survey-2026, ai-agents-constructive-conflict-design-education-2026, genai-usage-design-students-survey]
 translation_of: "concepts/design-thinking"
-source_updated: "2026-12-02T22:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -48,7 +48,7 @@ Pemikiran reka bentuk terletak di persilangan kreativiti, kemahiran dan kritik �
 
 - **AI dalam pedagogi reka bentuk dan kerangka pendidik.** Ia juga membentuk cara guru membina pengalaman pembelajaran berbantukan AI. [[gaide-vibe-coding-k12-teachers|GAIDE]] menawarkan kerangka berasaskan Pemikiran Reka Bentuk untuk guru K-12 yang mencipta alat berkuasa AI melalui [[vibe-coding|vibe coding]], meningkatkan literasi AI guru dan menyokong pembelajaran melalui penciptaan sebagai [[educational-development|pembangunan pendidikan]] dan [[professional-training|latihan profesional]]. [[dot-framework-survey-2026|Tinjauan Rangka Kerja DOT]] (n=72) membumikan pemikiran reka bentuk dalam teori sistem terbuka dan mendapati pengamal kerap menggunakan kejuruteraan prompt dan penjanaan kandungan secara berulang tetapi kurang menggunakan penilaian keperluan dan gelung maklum balas — jurang amalan berbanding teori yang mengoperasikan AI sebagai rakan usaha sama sepintar yang boleh tersilap di bawah pengawasan [[human-in-the-loop-ai|manusia dalam gelung]]. Malah [[social-robot-study-companions|penciptaan bersama robot sosial terbuka]] dengan pelajar menggunakan Double Diamond (satu varian pemikiran reka bentuk), merangka semula pembinaan di sekitar kebolehcapaian supaya kebolehan membaiki dan prinsip [[open-source|sumber terbuka]] menjadi tapak pembelajaran berterusan.
 
-**Minda itu sendiri boleh diukur, dan ia berubah merentasi sesuatu program.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] mengesahkan lima dimensi minda pemikiran reka bentuk dalam 409 pelajar filem fesyen yang menggunakan AIGC dan mendapati pelajar tahun ketiga lebih tinggi pada kelima-limanya, dengan penaakulan abduktif (0.865) dan keyakinan kreatif (0.760) sebagai perbezaan piawai terbesar — satu hasil [[design-education|pendidikan reka bentuk]] yang tidak dibuktikan oleh penjanaan alternatif semata-mata.
+**[[mindset|Minda]] itu sendiri boleh diukur, dan ia berubah merentasi sesuatu program.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] mengesahkan lima dimensi minda pemikiran reka bentuk dalam 409 pelajar filem fesyen yang menggunakan AIGC dan mendapati pelajar tahun ketiga lebih tinggi pada kelima-limanya, dengan penaakulan abduktif (0.865) dan keyakinan kreatif (0.760) sebagai perbezaan piawai terbesar — satu hasil [[design-education|pendidikan reka bentuk]] yang tidak dibuktikan oleh penjanaan alternatif semata-mata.
 
 ## Panduan praktikal
 

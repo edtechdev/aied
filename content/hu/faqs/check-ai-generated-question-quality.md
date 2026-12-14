@@ -1,7 +1,7 @@
 ---
 title: "Hogyan ellenőrizzem, hogy az MI-vel generált kvíz- és vizsgakérdések valóban jók-e?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-29T15:58:21-05:00"
+updated: "2026-12-13T22:42:55-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
@@ -65,6 +65,8 @@ Nézze az opciókat és a pontozási szabályokat együtt. Valószínűek-e és 
 Végül kérdezze meg, kit zár ki az item. Az olvasási terhelés, a kulturális kontextus, a vizuális elemek és a formázás a kimenethez nem kapcsolódó követelményeket róhat. Egy többnyelvű vagy fogyatékossággal élő diák esetében egy item, amely a gyors olvasást jutalmazza, valami olyasmit mér, amit nem szándékolt, és a [[differential-effects-across-learner-groups|alcsoportok teljesítménye]] az, ahol ez megmutatkozik.
 
 Egy második modell segíthet észrevenni a problémákat, és két modell egyetértése nem a helyesség független ellenőrzése. Ugyanazt a tanítóadatot és ugyanazokat a hibaüzemmódokat osztják. Oldja meg az itemet, majd nézesse meg a számító itemeket egy képzett személlyel.
+
+Hat dimenzió itemenként megítélve még mindig kihagyja, mit tesz a készlet egészként. Számolja meg a feladattípusokat a kötegben — hogy mit kér a diákoktól az egyes itemek megválaszolása —, és hasonlítsa össze ezt a keveréket egy ugyanahhoz a célhoz írt, ember alkotta egységgel. 1 477 tantervi feladathoz képest hat modell olyan készleteket állított elő, amelyekben a számítási itemek a teljes mennyiség mintegy 81%-át adták, ahol az emberi készletben 49% volt, a számítás és az építés együtt nagyjából 96%-ot tett ki, az elemzés és az összekapcsolás pedig egyenként 1% alá esett ([[tan-llm-homogenization-teaching-2026|Tan és mtsai., 2026]]). A változatosság kérése nem javítja meg a keveréket: két változatosságra ösztönző módszer a számítást 64%-ra vitte le, ami még mindig jóval az emberi arány felett van, a ritka típusokat pedig ott hagyta, ahol voltak. Egy generált kérdésbank lehet pontos, jól kulcsolt és jól illeszkedő, és mégis csendesen törölhette az egység értelmező munkájának nagy részét.
 
 ## Ne engedje, hogy a nehézségi címke döntsön
 

@@ -1,7 +1,7 @@
 ---
 title: "Misvattingen over AI"
 created: "2026-11-12T04:06:21-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T23:20:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -12,7 +12,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Misvattingen over AI doen ertoe omdat ze de cognitieve voorloper zijn van de sch
 
 ## Wat AI-misvattingen zijn
 
-Een misvatting is hier niet louter onwetendheid over hoe een model werkt — het is een actief aangehouden, vaak zelfversterkende overtuiging die systematische fouten veroorzaakt in de manier waarop studenten met AI omgaan. Ze zijn direct vergelijkbaar met de domeinmisvattingen die in de [[learning-sciences|leerwetenschap]] worden bestudeerd: stabiel, plausibel en bestand tegen correctie tot ze direct worden geconfronteerd. Het corrigeren ervan is een kerndoel van [[ai-literacy|AI-geletterdheid]]- en [[trust-calibration]]-onderwijs.
+Een misvatting is hier niet louter onwetendheid over hoe een model werkt — het is een actief aangehouden, vaak zelfversterkende overtuiging die systematische fouten veroorzaakt in de manier waarop studenten met AI omgaan. Ze zijn direct vergelijkbaar met de domeinmisvattingen die in de [[learning-sciences|leerwetenschap]] worden bestudeerd: stabiel, plausibel en bestand tegen correctie tot ze direct worden geconfronteerd. Het corrigeren ervan is een kerndoel van [[ai-literacy|AI-geletterdheid]]- en [[trust-calibration]]-onderwijs. In klaslokalen van de informatica nemen ze concrete vormen aan: van 145 CS-studenten hield 56,6% een onjuiste overtuiging over waarom code-aanvulling faalt, en 29 meenden dat de tool de opgeslagen code van andere gebruikers ophaalt ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Veelvoorkomende misvattingen in academische contexten
 
@@ -69,6 +69,8 @@ Een misvatting is hier niet louter onwetendheid over hoe een model werkt — het
 - **De vriendelijkheid-veiligheidsillusie (kinderen)** — geloven dat een vriendelijk lijkende AI inherent veilig is en minder geneigd te bespioneren. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] ondervroegen 71 kinderen van 10–16 jaar (*M*age = 12,90) en hielden zes focusgroepen (n = 36) rond de [[open-source|open-source]] sociale robot Blossom; ze vonden dat fundamentele AI-kennis betrouwbaar toenam met de leeftijd (*M* = 4,41 van 6; β = 0,17), terwijl veiligheidsattitudes ambivalent bleven (belang *M* = 2,51, huidige veiligheid *M* = 2,77 op een schaal van 1–4), samengevat in de overtuiging van een 12–13-jarige dat "misschien, als ze goede vrienden zijn, hij niet zo veel bespioneert" — naast de overtuiging dat de kennis van AI met één knopdruk kan worden gewist, dat hacken tot ontvoering leidt en dat "de wifi het brein in straalt."
 
 De grijze zone van integriteit heeft een structuur, niet alleen twee uitersten. Interviews met 20 studenten, samen met hun chatlogs en cursusdocumenten, vonden vijf afzonderlijke plaatsen waar AI-beleid leeft, van de intentie van docenten via formeel beleid en het eigen beleid van studenten tot de feitelijke praktijk, plus 23 verschillende rationalisaties in zes klassen ([[student-rationalization-ai-writing|Kim et al., 2026]]). De rationalisaties waren ad hoc en post hoc, samengesteld om gebruik te verklaren dat al had plaatsgevonden in plaats van het te sturen. Een strikt verbod voorkwam gebruik niet zozeer, maar versterkte het morele conflict bij studenten die wilden voldoen, wat het correctiedoel bij het beleid legt in plaats van bij de formulering van de regel.
+
+Een student kan dezelfde machine tegelijk overschatten en onderschatten. In focusgroepen met tien Australische leerlingen van 11 tot 13 jaar beschreven deelnemers generatieve AI als een alwetende kluis en als een webzoekopdracht die de meest vertrouwde bron teruggeeft. Dezelfde leerlingen hielden ook de tegenovergestelde overtuiging dat de tool alleen zo slim kan zijn als zijn gebruiker, en bijna niemand noemde verzinselarij toen direct naar de beperkingen werd gevraagd ([[mills-genai-misconceptions-middle-school-2026|Mills en Morrison]]). Bestaande beschrijvingen van misvattingen over AI missen dat tweezijdige patroon, omdat ze één opvatting per student veronderstellen.
 
 ## Institutionele en publieke AI-mythes
 
@@ -95,6 +97,8 @@ Pedagogische misvattingen van docenten zijn hiervan het spiegelbeeld: geen misve
 ## Misvattingen corrigeren
 
 Correctie is geen eenmalige onthulling maar een doorlopend [[ai-literacy|AI-geletterdheid]]-proces dat [[metacognition|metacognitie]] en [[self-regulated-learning|zelfregulerend leren]] ontwikkelt: studenten (en de volwassenen om hen heen) helpen hun afhankelijkheid te monitoren, te kalibreren wanneer ze een model moeten vertrouwen en wanneer ze het moeten bevragen, en de kosten te zien van het omzeilen van hun eigen [[cognitive-offloading|cognitieve werk]]. Omdat misvattingen weerbarstig zijn, kunnen ze het best worden aangepakt door directe confrontatie met bewijs — inclusief de bevinding dat studenten de leerschade van AI-misbruik vaak *niet waarnemen*.
+
+Confrontatie is geen vervanging. Een workshop van zestig minuten waarvan het technische deel pre-training, fine-tuning en reinforcement learning doorliep, liet de retrievale overtuiging waar hij die vond: 35% van de respondenten zei nog steeds dat ChatGPT het internet doorzoekt, tegen 36% vooraf, en 53% van 36 was tijdens de sessie akkoord gegaan met de stelling dat het model op internetmateriaal is getraind zonder menselijke betrokkenheid. De afleider was precies degene die het segment moest wegnemen, wat het argument is om de specifieke overtuiging aan beide kanten van het onderwijs te meten in plaats van af te leiden dat een juiste uitleg is aangekomen ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 **Weerleggingstekst is een kerntechniek voor correctie.** Omdat misvattingen actief worden aangehouden en weerbarstig zijn, is de meest directe evidence-based strategie de [[refutation-text|weerleggingstekst]] — een instructietekst die de misvatting formuleert, haar expliciet weerlegt en de juiste opvatting presenteert. Dit is dezelfde familie van technieken die wordt gebruikt om de domeinmisvattingen uit de [[learning-theories|leerwetenschap]] te corrigeren, hier toegepast op de overtuigingen van studenten over AI zelf. De [[refutation-text]]-pagina van de kennisbasis synthetiseert hoe dit in [[ai-education|AI in het onderwijs]] uitpakt op drie complementaire manieren:
 

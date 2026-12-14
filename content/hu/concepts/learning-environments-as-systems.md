@@ -1,7 +1,7 @@
 ---
 title: "Tanulási környezetek mint rendszerek"
 created: "2026-11-23T11:20:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T22:35:01-05:00"
 type: concept
 foundations: [ai-education, learning-design]
 pedagogy: [learning-theories, activity-theory-aied, sociocultural-learning, distributed-cognition]
@@ -11,7 +11,7 @@ institutions: [governance, educational-policy-ai, change-management, institution
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/learning-environments-as-systems
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-11-30T07:47:13-05:00"
 translation_note: "*Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*"
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Az álláspont egy bricolázs, és érdemes kifejezetté tenni, hogy melyik hagy
 
 **Aktor-hálózat elmélet.** A [[trikonet-trivalence-co-creativity-2026|TriKoNet]] az emberen kívüli artefaktumokat nem ember által használt eszközként, hanem a hálózat alkotó résztvevőjeként kezeli, és a kreativitást a szociotechnikai hálózatok emergens hatásaként modellezi — stabilizálódás, destabilizálódás és újrasztabilizálódás triadikus kölcsönhatásaként, amelyet problematizáláson, interessementen, bevonáson és mobilizáláson keresztül követnek. Hozzájárulása itt az a határozottság, hogy az MI-ügynök aktora a hálózatnak, nem pedig annak eszköze, és hogy hatásai a hálózat újrasztabilizálódásán keresztül jelennek meg, nem pedig annak jegyein.
 
+A tanulási tér termelt, nem adott, és termelése átvág a szinteken. 22 fiatal felnőttel folytatott 16 ülést Lefebvre triádján keresztül olvasva Dyer és mtsai. a modell tanítási alapértékeit és a fogyatékosságra vonatkozó feltevéseit a megtervezett térbe teszik, a tanuló vágyát, hogy lássa magát a képen, a megélt térbe, a „újragenerálás” kattintását pedig a térbeli gyakorlatba. A kirekesztés a három ütközésében jelenik meg, így semmi sem változik kurzus- vagy intézményszinten, mielőtt egy célra épített képeszköz kitörli azt a gyereket, aki magát és a barátját kérte. A reprezentációs alapértékek a környezet tulajdonsága, amely a [[learning-design|tanulástervezésben]] tesztelhető, nem csupán [[bias-mitigation|torzításaudittal]] ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer és mtsai., 2026]]).
+
 **Konnektivizmus.** A konnektivizmus az a hagyomány, amely a legközvetlenebbül jogosítja fel arra, hogy a tanulási környezetet csomópontokból és kapcsolatokból álló hálózatként kezeljük, ne pedig az egyéni elmék tárolójaként.
 
 ## Az álláspont használata a kutatásban
@@ -100,7 +102,7 @@ A tervezési szintű használat az, hogy a megváltoztatott szinten kívüli szi
 
 [[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner és Brezovec (2026)]] szerint a generatív MI nem annyira izolált kimeneteken, mint inkább **jelentést közvetítő infrastruktúrán** keresztül számít: szemantikai transzdukcióval újraformázza a promptokat, a [[rubrics|rubrikákat]], a visszajelzést és a tudományágbeli műfajokat kommunikatívan hihető formákká, és megváltoztatja, ki ismerhető el legitim résztvevőként. Ez rendszer-állítás a környezetről, nem pedig az eszközről, és összeköti az álláspontot az [[equity-in-ai-education|esélyegyenlőséggel]] — a befogadás és a kirekesztés nem az egyéni képesség tulajdonságai, hanem szelektív kommunikációs folyamatokká válnak.
 
-## Kapcsolat más fogalmakkal
+## Határok a szomszédos fogalmakkal
 
 [[ai-education|Az MI az oktatásban]] az átfogó fogalom, és ez az álláspont annak egyik elemzési lencséje. Az álláspont a kurzusszinten a [[learning-design|tanulástervezéshez]] és a [[curriculum-design|tantervtervezéshez]] áll legközelebb, a [[research-methods-aied|kutatási módszerekhez]] és az [[ai-ed-evaluation|értékeléshez]] pedig, amelyek eldöntik, melyik szintet méri egy tanulmány. Az intézményszintet a [[governance|irányítás]], a [[educational-policy-ai|szabályzat]] és az [[institutional-ai-infrastructure|intézményi infrastruktúra]] birtokolja; a [[change-management|változásmenedzsment]] az a gyakorlat, amellyel egy intézményt egyik stabil állapotból a másikba mozgatnak.
 

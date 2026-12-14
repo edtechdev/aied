@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T22:49:30-05:00"
 translation_note: "*Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare.*"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 Begrepet hviler på evidensen for at AI-misbruk aktivt skader varig læring, det såkalte prestasjons- og læringsgapet som er dokumentert i [[ai-misuse-learning-harm]], samtidig som det blåser opp den umiddelbare prestasjonen. Intervensjoner retter seg derfor mot mekanismene bak denne skaden: kopiering av svar, [[cognitive-offloading|kognitiv avlasting]], erosjon av motivasjon og fortrengning av læring. De utelukker ikke hverandre; en robust tilnærming kombinerer et strukturelt gulv med dannende kapasitetsbygging.
 
-Mekanismen som misbruk dannes gjennom, har nå en målt kjede bak seg. [[guo-overreliance-genai-feedback-2026|Guo og Dong (2026)]] undersøkte 600 studenter og fant at opplevd kognitiv belastning forutsa kognitiv avlasting med β = 0,844 i gruppen med lav overvåking og β = 0,840 i den høye. Avlastingen forutsa deretter overavhengighet av AI-tilbakemelding med β = 0,396 respektive 0,506, med indirekte effekter på 0,335 [0,069, 0,611] og 0,426 [0,149, 0,648]. Belastning forutsa også overavhengighet direkte (β = 0,560 og 0,419), så avlasting er en delvis mediator, og den forutgående faktoren et strukturelt virkemiddel kan angripe, er belastningen selv.
+Mekanismen som misbruk dannes gjennom, har nå en målt kjede bak seg. [[guo-overreliance-genai-feedback-2026|Guo og Dong (2026)]] undersøkte 600 [[undergraduate-education|bachelorstudenter]] og fant at opplevd kognitiv belastning forutsa kognitiv avlasting med β = 0,844 i gruppen med lav overvåking og β = 0,840 i den høye. Avlastingen forutsa deretter overavhengighet av AI-tilbakemelding med β = 0,396 respektive 0,506, med indirekte effekter på 0,335 [0,069, 0,611] og 0,426 [0,149, 0,648]. Belastning forutsa også overavhengighet direkte (β = 0,560 og 0,419), så avlasting er en delvis mediator, og den forutgående faktoren et strukturelt virkemiddel kan angripe, er belastningen selv.
 
 ## Hvorfor strukturelle virkemidler betyr mest
 

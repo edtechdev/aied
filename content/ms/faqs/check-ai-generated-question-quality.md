@@ -1,9 +1,9 @@
 ---
 title: "Bagaimanakah Saya Menyemak Sama Ada Soalan Kuiz dan Peperiksaan yang Dijana AI Benar-benar Baik?"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "faqs/check-ai-generated-question-quality"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
@@ -65,6 +65,8 @@ Lihat pilihan jawapan dan peraturan pemarkahan bersama-sama. Adakah pengganggu i
 Akhir sekali, tanyakan siapa yang dikecualikan oleh item itu. Beban bacaan, konteks budaya, visual dan pemformatan boleh mengenakan tuntutan yang tidak berkaitan dengan hasil pembelajaran. Bagi pelajar berbilang bahasa atau pelajar kurang upaya, item yang memberi ganjaran kepada bacaan pantas sedang mengukur sesuatu yang tidak anda niatkan, dan [[differential-effects-across-learner-groups|prestasi subkumpulan]] ialah tempat perkara itu muncul.
 
 Model kedua boleh membantu anda mengesan masalah, dan persetujuan antara dua model bukan pengesahan kebenaran yang bebas. Kedua-duanya berkongsi data latihan dan mod kegagalan. Selesaikan item itu, kemudian minta orang yang berkelayakan melihat item yang akan dikira.
+
+Enam dimensi yang dinilai item demi item masih terlepas apa yang dilakukan oleh set itu secara keseluruhan. Kira jenis tugasan merentas kelompok itu — apa yang dituntut daripada pelajar untuk menjawab setiap item — dan bandingkan campuran itu dengan unit yang dikarang manusia bagi objektif yang sama. Berbanding 1,477 masalah kurikulum, enam model menghasilkan set yang mana item pengiraan merupakan kira-kira 81% daripada jumlah sedangkan set manusia mempunyai 49%, pengiraan dan pembinaan bersama-sama membentuk kira-kira 96%, dan analisis serta perkaitan masing-masing jatuh di bawah 1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Meminta kepelbagaian daripada model tidak membaiki campuran itu: dua kaedah pemberian prompt kepelbagaian menurunkan pengiraan kepada 64%, masih jauh lebih tinggi daripada kadar manusia, dan membiarkan jenis jarang di tempatnya. Bank soalan yang dijana boleh tepat, berkunci dengan baik dan sejajar dengan baik, dan masih diam-diam telah memadamkan sebahagian besar kerja tafsiran daripada sesuatu unit.
 
 ## Jangan biarkan label kesukaran membuat keputusan
 

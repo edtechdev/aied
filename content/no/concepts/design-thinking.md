@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [learners]
 level: [higher ed]
 confidence: low
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:49:30-05:00"
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Automatisk maskinoversettelse av denne engelske siden, ennå ikke korrekturlest av en morsmålstalare."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Designtenkning ligger i skjæringspunktet mellom kreativitet, håndverk og kriti
 
 - **AI i designpedagogikk og underviserrammeverk.** Det former også hvordan lærere bygger AI-støttede læringserfaringer. [[gaide-vibe-coding-k12-teachers|GAIDE]] tilbyr et designtenkningsbasert rammeverk for K-12-lærere som lager AI-drevne verktøy gjennom [[vibe-coding|vibe-koding]], noe som hever lærernes AI-kompetanse og støtter læring gjennom å skape, som [[educational-development|utdanningsutvikling]] og [[professional-training]]. [[dot-framework-survey-2026|DOT Framework-undersøkelsen]] (n=72) forankrer designtenkning i åpen systemteori og fant at utøvere ofte bruker iterativ prompting og innholdsgenerering, men underbruker behovsvurdering og tilbakemeldingssløyfer — et gap mellom praksis og teori som operasjonaliserer AI som en feilbarlig medintelligent samarbeidspartner under tilsyn av [[human-in-the-loop-ai]]. Selv [[social-robot-study-companions|samskaping av åpne sosiale roboter]] med studenter anvendte Double Diamond (en variant av designtenkning), og redesignet byggingen rundt tilgjengelighet slik at reparerbarhet og [[open-source]]-prinsipper blir steder for fortsatt læring.
 
-**Selve tankesettet er målbart, og det endrer seg gjennom et program.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] validerte fem dimensjoner av designtenkningstankesettet hos 409 motestudenter som brukte AIGC, og fant at tredjeårsstudenter skåret høyere på alle fem, med abduktiv resonnering (0.865) og kreativ selvtillit (0.760) som de største standardiserte forskjellene — et utbytte av [[design-education|designutdanning]] som genererte alternativer alene ikke beviser.
+**Selve [[mindset|tankesettet]] er målbart, og det endrer seg gjennom et program.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] validerte fem dimensjoner av designtenkningstankesettet hos 409 motestudenter som brukte AIGC, og fant at tredjeårsstudenter skåret høyere på alle fem, med abduktiv resonnering (0.865) og kreativ selvtillit (0.760) som de største standardiserte forskjellene — et utbytte av [[design-education|designutdanning]] som genererte alternativer alene ikke beviser.
 
 ## Praktisk veiledning
 

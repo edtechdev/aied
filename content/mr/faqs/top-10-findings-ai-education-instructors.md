@@ -1,9 +1,9 @@
 ---
 title: "शिक्षणातील AI संशोधनातील कोणते 10 प्रमुख निष्कर्ष शिक्षकांनी जाणून घ्यायला हवेत?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-13T22:38:07-05:00"
 translation_of: "faqs/top-10-findings-ai-education-instructors"
-source_updated: "2026-11-14T18:10:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "हे पान इंग्रजी पानाचे यांत्रिक भाषांतर आहे आणि मातृभाषिक वाचकांनी अद्याप तपासलेले नाही."
 type: faq
 connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]

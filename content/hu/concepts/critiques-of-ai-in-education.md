@@ -1,7 +1,7 @@
 ---
 title: Az oktatás MI-kritikái
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T22:30:10-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ Egy második csoport nem a gépre, hanem a szókészletre támad. Wang és Jin a
 
 Egy harmadik csoport a figyelmet az eszközről annak körüli infrastruktúrára helyezi át. Watson, Morgner és Brezovec a generatív MI-t jelentés-közvetítő infrastruktúraként kezeli, és mechanizmusát *szemantikus transzdukciónak* nevezi: egy oktatási igény — egy prompt, egy megbízás, a [[rubrics|rubrika]], egy vizsgakérdés, egy műfaj vagy egy politika — kommunikatívan hihető formába való átformálása ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner és Brezovec (2026)]]). Mivel a transzdukció szelektív, befogadhat vagy kizárhat. Három hely tér vissza: a hozzáférési és képességi szakadékok, a félreismerés azon sablonokon keresztül, amelyek meghatározzák, hogyan hangzik egy jó válasz vagy egy jó tanuló, és a normatív elcsúszás abban, hogy mit jelent a pedagógia. A kizárás gyakran tilalom helyett kettős nyomás: az intézmények egyszerre emelik a tempóra, a kidolgozottságra és az idiomatikus folyékonyságra vonatkozó elvárásokat, miközben szigorítják az autentikusság rendszereit.
 
+A kritikának van egy anyagi célpontja, amelyet a fenti lista kihagy. Arra a kérdésre, mi forgott kockán a tanulási tereikben, 22 fiatal három brit helyszínen a rendszerek által fogyasztott energiát és adatot, a kreatív munka engedély nélküli felhasználását a tanításban, valamint a munkahelyek és a kreatív jövők elvesztését nevezte meg. Mindhármat oktatási költségként kezelték, nem [[sustainability|külső költségként]], és „átláthatóságot, annak teljes megértését kérték, mit használnak”. Az eszközök által hozzáadott munkát is beszámították: az arra fordított időt, hogy kiderítsék, honnan jön egy kimenet, és hogyan kell promptolni azt, amit akarnak, szemben a hatékonyság ígéretével. A célpontok a rendszerek bemenetei, nem csupán a pedagógiájuk ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer és mtsai., 2026]]).
+
 ## Mit mond a bizonyíték a tervezési logikáról
 
 E kritikák empirikus megfelelője egy szisztematikus áttekintés 170, az oktatásban használt ágens MI-ről szóló tanulmányról, amelyeket címek és absztraktok alapján 23 dimenzió mentén kódoltak ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman és mtsai. (2026)]]). Kritikai oldali megállapításai egy olyan mezőt írnak le, amely technikai képességekre, nem pedig dokumentált szükségletre épít. A tanulmányok csaknem fele az MI-képességek kiaknázásával (49,4%) vagy az elköteleződés fokozásával (47,6%) indokolja a fejlesztést, míg a méltányosság csak 9,4%-ban jelenik meg. Az elmélet nagyrészt hiányzik: 90,0% egyetlen tanuláselméletet sem alkalmaz.
@@ -96,7 +98,7 @@ Ezek a fenti érvekből következnek, nem a kritikusokból, akik többnyire tart
 - **Többségük nem empirikus.** Egy kritika meggyőző lehet, mégis tévedhet arról, hogyan viselkednek valójában a tanárok és a diákok.
 - **Szimmetrikus hibára hajlamosak.** Az összes MI-használat hamis tudatként való kezelése ugyanolyan primitív, mint az összes elfogadás fejlődésként való kezelése.
 - **Nagyrészt a globális Északon íródnak.** Az infrastruktúra- és transzdukciókritika a részleges kivétel, és annak bizonyítéktára egyenetlen.
-- **Nem mondják meg a gyakorlóknak, mit csináljanak hétfőn.** Értékük nem egy ellenőrzőlistában, hanem abban rejlik, hogy milyen kérdéseket tesznek kérdhetővé.
+- **Nem programot adnak.** Ami a gyakorlatra következik, az a saját környezetükre hozott ítélet, nem a kritikusok által előírt lépések, és nem egy ellenőrzőlista, amelyet ők magukévá tennének.
 
 ## Gyakori tévhitek
 

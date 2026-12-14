@@ -1,14 +1,14 @@
 ---
 title: Sejarah AI dalam Pendidikan
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 type: concept
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -58,7 +58,7 @@ Kemunculan [[generative-ai|AI generatif]] — keluarga luas yang merangkumi [[ll
 
 **Satu jenis keupayaan baharu.** Sistem AIED terdahulu memodelkan kognisi dan menyampaikan pengajaran berstruktur (tradisi Anderson). LLM melaksanakan penjanaan terbuka — menghasilkan esei, penjelasan, kod dan dialog — yang mengutamakan agensi dan kreativiti pelajar (tradisi Papert) dengan cara yang tidak dapat dilakukan oleh ITS terdahulu. Inilah sebabnya detik semasa menghidupkan semula ketegangan kawalan-berbanding-agensi dengan begitu tajam: alat yang sama boleh digunakan sebagai tutor pintar generasi seterusnya (mengawal hasil) atau sebagai penulis bersama yang kreatif dan rakan berfikir (memperkuatkan agensi).
 
-**Pembalikan persamaan akses.** Dari segi sejarah, tutorial peribadi jarang dan mahal; GenAI menjadikan sokongan satu-dengan-satu yang adaptif hampir percuma dan universal — mengurangkan secara dramatik halangan kebolehcapaian dan kos yang membentuk AIED terdahulu. Tetapi ia juga memperkenalkan risiko baharu: [[bias-mitigation|bias algoritma]], [[hallucination-risk|halusinasi]], pengawasan, pengumpulan data dan pengurangan kemahiran pendidik.
+**Pembalikan persamaan akses.** Dari segi sejarah, tutorial peribadi jarang dan mahal; GenAI menjadikan sokongan satu-dengan-satu yang adaptif hampir percuma dan universal — mengurangkan secara dramatik halangan kebolehcapaian dan kos yang membentuk AIED terdahulu. Tetapi ia juga memperkenalkan risiko baharu: [[bias-mitigation|bias algoritma]], [[hallucination-risk|halusinasi]], pengawasan, pengumpulan data dan [[deskilling|pengurangan kemahiran]] pendidik.
 
 **Kebimbangan yang diperbaharui tentang literasi AI dan penyalahgunaan.** Era AI generatif menjadikan [[ai-literacy|literasi AI]] mendesak dan membingkaikan semula perdebatan [[academic-integrity|integriti akademik]] (pengesanan berbanding dialog), sambil menghidupkan semula kebimbangan lama tentang automasi, penyeragaman dan kebergantungan epistemik. Ini ialah ungkapan moden bagi ketegangan asal bidang ini.
 

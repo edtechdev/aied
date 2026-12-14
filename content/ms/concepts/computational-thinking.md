@@ -1,9 +1,9 @@
 ---
 title: Pemikiran Komputasional
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "concepts/computational-thinking"
-source_updated: "2026-11-23T11:40:00-05:00"
+source_updated: "2026-12-12T14:20:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 foundations: [ai-literacy]
@@ -73,6 +73,8 @@ Matlamat utama CT dalam era AI ialah menggerakkan pelajar dan pengajar melampaui
 Bukti meta-analitik baharu mempertajam gambaran ini. [[astor-computational-thinking-meta-review-2026|Satu tinjauan meta terhadap 128 semakan sistematik CT]] mendapati bidang ini menumpu pada definisi bersatu CT sebagai penaakulan dengan model abstrak yang menggunakan langkah pengiraan dan algoritma untuk menyelesaikan masalah — tepat jenis pemikiran pembinaan model (dan bukan penggunaan jawapan) yang dituntut oleh pembelajaran berorientasikan penghasilan. [[tsingidou-ct-robotics-kindergarten-2026|Penyelidikan robotik CT-tadika]] menunjukkan bahawa pelajar pendidikan awal kanak-kanak pun menjadi penghasil melalui pembinaan berasaskan permainan dengan robot, menggunakan pembelajaran berasaskan masalah, [[storytelling-in-education|penceritaan]] dan perancah — langkah pertama dari segi perkembangan ke arah melihat teknologi sebagai sesuatu yang dibina, dan bukan sekadar dikendalikan. Dan [[solving-vs-evaluating-genai-solutions|penyelidikan penilaian-dan-kritikan]] menunjukkan bahawa CT boleh dilatih melalui penghakiman dan penyahpepijatan penyelesaian AI yang cacat — satu pendirian penghasil terhadap output AI yang menentang perangkap penggunaan pasif.
 
 Kesimpulan praktikalnya ialah pengajaran CT harus direka supaya pelajar *menghasilkan sesuatu dengan AI* — mengarang model, membina ejen, membina artifak dan mengkritik output AI — dan bukan menerima penyelesaian siap. Ini kedua-duanya memperdalam CT dan membina [[ai-literacy|literasi AI]] sebagai penyertaan dan kreatif dan bukan sekadar konsep. Guru pula memerlukan sokongan untuk beralih daripada menggunakan alat AI kepada mereka bentuk aktiviti pembelajaran diperkaya AI (lihat [[teacher-role|peranan guru]] dan [[professional-training|latihan profesional]]).
+
+**Perbezaan CT 1.0 / CT 2.0 ialah semakan reka bentuk untuk kursus sedemikian.** Pembingkaian Tedre dan rakan-rakan pada 2021 mengekalkan teras berasaskan peraturan — pengabstrakan, penguraian, algoritma — dan menambah amalan dipacu data: membersihkan dan melabel data, kemudian melatih model untuk sesuatu tujuan. [[kaya-preservice-elementary-ai-teaching-efficacy-2026|Kaya et al. (2026)]] membina modul pendidikan guru lima minggu yang merangkumi kedua-dua bahagian merentas sepuluh aktiviti — Scratch dan Zoombinis, robot Finch, AI for Oceans oleh Code.org, Teachable Machine, sesi soal jawab etika — dan ia meningkatkan secara mendadak keyakinan 39 guru prasiswazah sekolah rendah dalam mengajar AI sambil membiarkan kepercayaan mereka bahawa pengajaran mengubah hasil pelajar tidak berubah. Menghasilkan model dan mengajar orang lain menghasilkannya ternyata kompetensi yang berasingan, dan sesuatu modul boleh membekalkan yang pertama tanpa menyentuh yang kedua.
 
 Menggunakan semula model orang lain tergolong dalam pendirian penghasil: melaksanakan model AI yang diterbitkan — memilih, memasang, menjalankan dan mengesahkannya — boleh diajar sebagai kemahiran berstruktur yang boleh dipelajari dengan laluan sandaran bagi setiap kegagalan yang dijangka, dan tiga pelajar BSc [[chemistry-education|kimia]] tanpa latar belakang pengaturcaraan menghasilkan semula dan melanjutkan model ramalan enzim-substrat dalam tempoh empat bulan ([[praise-non-programmer-ai-model-implementation-2026|Achterweust et al. (2026)]]).
 

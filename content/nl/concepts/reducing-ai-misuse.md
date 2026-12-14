@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T22:30:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 Het concept rust op het bewijs dat AI-misbruik duurzaam leren actief schaadt - de prestatie-leerkloof die is gedocumenteerd in [[ai-misuse-learning-harm]] - terwijl het de onmiddellijke prestatie opblaast. Interventies richten zich daarom op de mechanismen van die schade: antwoorden kopiëren, [[cognitive-offloading|cognitieve offloading]], uitholling van motivatie en verdringing van leren. Ze sluiten elkaar niet uit; een robuuste aanpak combineert een structurele vloer met educatieve capaciteitsopbouw.
 
-**Het mechanisme waarlangs misbruik ontstaat, heeft nu een gemeten keten.** [[guo-overreliance-genai-feedback-2026|Guo en Dong (2026)]] enquêteerden 600 bachelorstudenten en vonden dat ervaren cognitieve belasting cognitieve offloading voorspelde met β = 0,844 in de groep met weinig monitoring en β = 0,840 in de groep met veel monitoring. Offloading voorspelde vervolgens overmatige afhankelijkheid van AI-feedback met β = 0,396 respectievelijk β = 0,506, met indirecte effecten van 0,335 [0,069; 0,611] en 0,426 [0,149; 0,648]. Belasting voorspelde overmatige afhankelijkheid ook direct (β = 0,560 en 0,419), dus offloading is een gedeeltelijke mediator, en de antecedent die een structurele hefboom kan aanpakken is de belasting zelf.
+**Het mechanisme waarlangs misbruik ontstaat, heeft nu een gemeten keten.** [[guo-overreliance-genai-feedback-2026|Guo en Dong (2026)]] enquêteerden 600 [[undergraduate-education|bachelorstudenten]] en vonden dat ervaren cognitieve belasting cognitieve offloading voorspelde met β = 0,844 in de groep met weinig monitoring en β = 0,840 in de groep met veel monitoring. Offloading voorspelde vervolgens overmatige afhankelijkheid van AI-feedback met β = 0,396 respectievelijk β = 0,506, met indirecte effecten van 0,335 [0,069; 0,611] en 0,426 [0,149; 0,648]. Belasting voorspelde overmatige afhankelijkheid ook direct (β = 0,560 en 0,419), dus offloading is een gedeeltelijke mediator, en de antecedent die een structurele hefboom kan aanpakken is de belasting zelf.
 
 ## Waarom structurele hefbomen het zwaarst wegen
 

@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-11-29T13:43:28-05:00"
+updated: "2026-12-14T00:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-11-29T09:15:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,8 @@ Het bewijs in de kennisbank laat zien dat mens–AI-samenwerking een tweesnijden
 
 Dit maakt mens–AI-samenwerking net zozeer een *pedagogisch* construct als een technisch: de waarde van het partnerschap wordt bepaald door hoe docenten de interactie ontwerpen, hoe lerenden die reguleren en hoe het systeem productieve betrokkenheid uitnodigt of ontmoedigt.
 
+- **Verantwoordelijkheid zonder overname droeg geen betrokkenheid.** In een viergolfenquête onder 492 bachelorstudenten met baselinecontroles vond [[chen-human-ai-collaboration-study-engagement-2026|Chen, 2026]] dat de totale samenhang tussen samenwerkingskwaliteit en latere betrokkenheid (0,286, interval [0,169, 0,402]) via feedback liep. Zowel het sequentiële pad via cognitieve verantwoordelijkheid en feedbackovername (0,049) als het pad met alleen overname (0,070) sloot nul uit, terwijl het pad met alleen verantwoordelijkheid (0,059, interval [−0,002, 0,121]) en het resterende directe pad (0,098) dat niet deden. Denken dat je aansprakelijk bent is een voorwaarde om AI-feedback te gebruiken in plaats van een vervanging ervan, wat *wie genereert en beslist* kwalificeert met wat de lerende met het antwoord doet.
+
 ## Hoe mens–AI-samenwerking in het onderzoek verschijnt
 
 - **Vertrouwen en verwachtingen:** [[human-ai-collaboration-trust-expectations|Vertrouwensverwachtingen]] onderzoeken hoe de verwachtingen van lerenden over AI bepalen of samenwerking productief is of leidt tot [[cognitive-offloading|overmatige afhankelijkheid]].
@@ -110,7 +112,15 @@ Dit maakt mens–AI-samenwerking net zozeer een *pedagogisch* construct als een 
 
 - **Competentie als aansprakelijke delegatie.** [[li-human-ai-professional-competence-2026|Li en Torrisi-Steele (2026)]] introduceren Human–AI Professional Competence en vinden, over 560 lerenden en 240 faculteitsleden, dat cognitieve delegatie alleen het niet voorspelt (β = −0,041, p = 0,242) terwijl cognitief eigenaarschap en ervaringsgericht oordeel dat wel doen; docenten scheiden eveneens delegeerbare uitvoering van niet-delegeerbare verificatie en oordeel.
 
+- **Roladaptiviteit heeft een architectuur, en de co-lerende helft ervan is de zwakkere.** ALPHA bouwt de wissel in het systeem in plaats van in een prompt: domeinaanpassing fine-tunet modellen op gecureerde transcripten, rollen-en-eigenschappen-modellering definieert de aangeboden houdingen, en toestandstracking beweegt de partner daartussen, zodat één partner zowel de [[simulating-students|virtuele student]] is waarop geoefend wordt als de mede-analist. Co-leren is waar het faalt: AI-partners standaardiseerden de lengte van codesegmenten waar mensen van zinnen tot langere passages liepen, en herzagen hun codes minder vaak na het lezen van de rationale van een medestudent, dus een agent die zich niet laat bewegen blijft stabiel zonder met je mee te leren ([[ke-role-fluid-ai-partnership-skills-2026|Ke et al., 2026]]).
+
 De eenheid van samenwerking wordt ook als een triade in plaats van een dyade beschreven. In die weergave levert het systeem dialogisch responsieve inhoud terwijl de epistemische verantwoordelijkheid bij de mens blijft, en de competentie die dat draagt is generatief–evaluatief redeneren over een derde element waarvan de bijdrage zelf moet worden geëvalueerd ([[conrad-dyad-triad-human-ai-collaboration-2026|Conrad, 2026]]). Het faalpatroon dat daar wordt benoemd is wederzijdse delegatie, waarbij de taak zowel door het systeem wordt ontworpen als door het systeem wordt voltooid en de persoon achterblijft om het resultaat te lezen.
+
+- **Samenwerking in de ontwerptijd, niet alleen in de leertijd:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan & Kang (2026)]] volgen één docent natuurwetenschappen die de rol van een agent mede ontwerpt binnen een collaboratieve simulatie van planeetbewegingen. Het oordeel van de docent over wanneer de agent stil moest blijven werd een ontwerpzet, en dat is het partnerschap dat de vervangingsframing weglaat. Het bewijs is één workshop van twee uur met zeven docenten, geen klaslokaalproef.
+
+**Rolomkering kan doorwerken in belichaamde settings.** Een gebruikersstudie onder 21 jongvolwassenen, onder wie 10 met een verstandelijke beperking, vond dat ND-deelnemers een LLM-aangedreven robot meer corrigerende feedback en meer omgevingssturing gaven dan NT-deelnemers, en die behandelden als een partner die kon leren in plaats van als een tool om te bedienen ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). De bevinding komt uit een nagebootst huis, maar ze breidt het leerbare-agentpatroon uit voorbij chat op een scherm.
+
+**Co-leren maakt de clinicus een derde partij in de uitwisseling, geen doorgeefluik.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li en Ma (2026)]] lieten studenten zich vastleggen op een differentiaaldiagnose voordat het model werd bevraagd, en daarna het antwoord vergelijken met een clinicus die kon zeggen waarom het fout was. De volgorde draagt de ontwerpclaim: de mens beslist eerst, zodat het model een zoekruimte verbreedt in plaats van sluit. De onderwijsgevenden meldden dat het auditen van modelfouten voor studenten hun standing herstelde, wat weerstand bij docenten herkadert als een rolprobleem in plaats van een trainingskloof.
 
 ## Verbanden
 

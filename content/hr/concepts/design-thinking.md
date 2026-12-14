@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [learners]
 level: [higher ed]
 confidence: low
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -50,7 +50,7 @@ Dizajnersko razmišljanje nalazi se na sjecištu kreativnosti, umijeća i kritik
 - **Dizajnersko razmišljanje kao studentska vještina koja se razvija.** [[genai-usage-design-students-survey|Upotreba GenAI-a kod studenata dizajna]] na Politecnico di Milano pokazala je vrlo čestu upotrebu koncentriranu u ranim fazama bogatima osmišljavanjem ideja — no visoko usvajanje nije smanjilo percipirano vlasništvo nad projektom ni kreativnost, što izravno informira rasprave o [[ai-literacy|pismenosti o umjetnoj inteligenciji]] i [[academic-integrity|akademskoj čestitosti]] o autorstvu i transparentnosti procesa.
 - **UI u dizajnerskoj pedagogiji i okvirima za edukatore.** Ona oblikuje i to kako nastavnici grade iskustva učenja potpomognuta umjetnom inteligencijom. [[gaide-vibe-coding-k12-teachers|GAIDE]] nudi okvir utemeljen na dizajnerskom razmišljanju za nastavnike K-12 koji stvaraju alate potpomognute umjetnom inteligencijom kroz [[vibe-coding|vibe coding]], podižući nastavničku pismenost o umjetnoj inteligenciji i podupirući učenje stvaranjem kao [[educational-development|obrazovni razvoj]] i [[professional-training|profesionalnu obuku]]. [[dot-framework-survey-2026|Istraživanje okvira DOT]] (n=72) smješta dizajnersko razmišljanje u teoriju otvorenih sustava i utvrđuje da praktičari često rabe iterativno pisanje upita i generiranje sadržaja, ali nedovoljno rabe procjenu potreba i povratne petlje — jaz između prakse i teorije koji umjetnu inteligenciju operacionalizira kao pogrešivog suinteligentnog suradnika pod nadzorom [[human-in-the-loop-ai|čovjeka u petlji]]. Čak je i [[social-robot-study-companions|sustvaranje otvorenih društvenih robota]] sa studentima primijenilo Dvostruki dijamant (varijantu dizajnerskog razmišljanja), redizajnirajući izgradnju oko pristupačnosti tako da popravljivost i načela [[open-source|otvorenog koda]] postaju mjesta trajnog učenja.
 
-**Sam mentalni sklop mjerljiv je i mijenja se kroz program.** [[design-thinking-aigc-fashion-film-2026|Liu i sur. (2026.)]] validirali su pet dimenzija mentalnog sklopa dizajnerskog razmišljanja kod 409 studenata modnog filma koji rabe AIGC i utvrdili da su studenti treće godine viši na svih pet, pri čemu su abduktivno rezoniranje (0,865) i kreativno samopouzdanje (0,760) najveće standardizirane razlike — ishod [[design-education|dizajnerskog obrazovanja]] koji samo generiranje alternativa ne dokazuje.
+**Sam [[mindset|mentalni sklop]] mjerljiv je i mijenja se kroz program.** [[design-thinking-aigc-fashion-film-2026|Liu i sur. (2026.)]] validirali su pet dimenzija mentalnog sklopa dizajnerskog razmišljanja kod 409 studenata modnog filma koji rabe AIGC i utvrdili da su studenti treće godine viši na svih pet, pri čemu su abduktivno rezoniranje (0,865) i kreativno samopouzdanje (0,760) najveće standardizirane razlike — ishod [[design-education|dizajnerskog obrazovanja]] koji samo generiranje alternativa ne dokazuje.
 
 ## Praktične smjernice
 

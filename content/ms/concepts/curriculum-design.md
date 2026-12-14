@@ -1,9 +1,9 @@
 ---
 title: Reka Bentuk Kurikulum
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "concepts/curriculum-design"
-source_updated: "2026-12-02T08:02:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 connected_faqs: [incorporating-ai-literacy]
@@ -42,6 +42,8 @@ ai_assist:
 
 Reka bentuk kurikulum menangani *apa* pendidikan pada peringkat program, melengkapi [[learning-design|reka bentuk pembelajaran]] yang menangani *bagaimana* pada peringkat kursus. Penyelidikan ini meneroka bagaimana AI membentuk semula kurikulum merentas disiplin — daripada kejuruteraan perisian hingga seni bina hingga pendidikan hijau — dan bagaimana pendidik mereka bentuk kurikulum yang membenamkan literasi AI tanpa mengorbankan asas disiplin.
 
+Satu seni bina bagi pembangunan kursus berbantukan AI merekodkan keputusan mana yang datang daripada pengajar, keputusan mana daripada model, dan bukti apa yang menyandarkan setiap satunya ([[dombrovskis-ed-ai-how-course-development-2026|Dombrovskis]]). Premisnya ialah provenans, dan bukannya kualiti output, yang terhakis apabila sesuatu model menyentuh hasil pembelajaran, bahan dan pentaksiran secara berturutan. Kertas itu melaporkan reka bentuknya dan secara eksplisit tidak menguji sama ada ia menambah baik sesuatu kursus.
+
 ## Tema penyelidikan utama
 
 **Mereka bentuk semula kurikulum untuk era AI** ialah cabaran utama. **[[reshaping-cs-education-genai|Lee et al.]]** mensintesis penemuan daripada bengkel antarabangsa tentang membentuk semula [[cs-education|pendidikan sains komputer]] peringkat sarjana muda, berhujah bahawa apabila GenAI mengautomasikan pengaturcaraan pada tahap pelaksanaan, kurikulum mesti beralih ke arah reka bentuk sistem, abstraksi dan penilaian kritis — sambil mengurangkan penekanan pada butiran pelaksanaan peringkat rendah. **[[ase-26-agentic-software-engineering-curriculum|Gorsky]]** memformalkan Kejuruteraan Perisian Agen sebagai disiplin tersendiri dengan kurikulum 21 modul yang berfokus pada "evolusi niat" dan disiplin pengamal yang diperlukan untuk mengurus [[agentic-ai|agen AI]]. Kedua-duanya berkait dengan [[ai-literacy|literasi AI]] dan [[scaffolding|perancah]].
@@ -60,7 +62,7 @@ Audit boleh menjadi peringkat tersendiri dan bukannya separuh hadapan reka bentu
 
 **Struktur modular lebih tahan lama daripada kandungan semasa.** Satu corak berulang muncul apabila bidang bergerak lebih pantas daripada kitaran semakan: teras stabil [[ai-literacy|literasi AI]], penilaian kritis, pengesanan bias dan [[ethics|etika]], dengan kandungan alat khusus dan yang tersedia secara tempatan dilampirkan sebagai modul dan ditinjau semula setiap enam hingga dua belas bulan ([[bursic-ai-residency-education-curriculum-2026|Bursic et al. (2026)]]). [[medical-education|Pendidikan perubatan]] pascasiswazah ialah kes yang dinyatakan, tetapi prinsipnya umum: program komited kepada kompetensi yang bertahan melepasi pertukaran alat dan menjadualkan lapisan khusus alat untuk diganti.
 
-**Kandungan etika memerlukan rangka kerja daya tindak, bukan sekadar kesedaran.** Dalam kalangan 584 mahasiswa sarjana tanpa kurikulum AI, kompetensi meningkatkan kesedaran etika (β = 0.644), yang meningkatkan kebimbangan (β = 0.439); menamakan masalah tanpa mengajar cara ia ditadbir menjadikan kesedaran sebagai tekanan ([[mu-ai-competence-ethical-awareness-anxiety-2026|Mu et al. (2026)]]).
+**Kandungan etika memerlukan rangka kerja daya tindak, bukan sekadar kesedaran.** Dalam kalangan 584 [[undergraduate-education|mahasiswa sarjana]] tanpa kurikulum AI, kompetensi meningkatkan kesedaran etika (β = 0.644), yang meningkatkan kebimbangan (β = 0.439); menamakan masalah tanpa mengajar cara ia ditadbir menjadikan kesedaran sebagai tekanan ([[mu-ai-competence-ethical-awareness-anxiety-2026|Mu et al. (2026)]]).
 
 **Integrasi literasi AI** membenamkan kompetensi AI merentas disiplin. **[[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]** menyediakan rangka kerja literasi AI berperancah yang boleh digunakan merentas semua usia dan peringkat pendidikan, menangani [[digital-divide|jurang digital]] tahap kedua dan ketiga. **[[tracing-genai-literacy-interaction-patterns|Chen et al. (2026)]]** mengkaji bagaimana literasi AI berkembang melalui corak interaksi. **[[hingle-collaborative-ai-literacy-2025|Hingle et al., 2025]]** meneroka pendekatan kolaboratif terhadap pembangunan kurikulum literasi AI, berkait dengan [[collaborative-learning|pembelajaran kolaboratif]].
 

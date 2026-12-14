@@ -1,9 +1,9 @@
 ---
 title: Mengurangkan Penyalahgunaan AI
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "concepts/reducing-ai-misuse"
-source_updated: "2026-11-20T07:49:27-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 connected_faqs: [reduce-ai-cheating, should-we-use-ai-detectors, designing-ai-into-learning, addressing-common-misconceptions-ai-education, course-ai-policy, reducing-over-reliance]
 connected_podcasts: [design-dont-detect]
@@ -40,7 +40,7 @@ connected_articles: [ivory-psychology-assessment-integrity-2026, tuo-armada-mult
 
 Konsep ini bertunjang pada bukti bahawa penyalahgunaan AI secara aktif memudaratkan pembelajaran tahan lama — jurang prestasi–pembelajaran yang didokumenkan dalam [[ai-misuse-learning-harm|penyalahgunaan AI]] — walaupun ia mengembungkan prestasi segera. Intervensi oleh itu menyasarkan mekanisme mudarat itu: penyalinan jawapan, [[cognitive-offloading|pemindahan kognitif]], hakisan motivasi dan penggantian pembelajaran. Ia tidak saling eksklusif; pendekatan yang teguh menggabungkan lantai struktur dengan pembinaan kapasiti edukatif.
 
-Mekanisme pembentukan penyalahgunaan kini mempunyai rangkaian yang diukur. [[guo-overreliance-genai-feedback-2026|Guo dan Dong (2026)]] meninjau 600 pelajar prasiswazah dan mendapati beban kognitif yang dirasakan meramalkan pemindahan kognitif pada β = 0.844 dalam kumpulan pemantauan rendah dan β = 0.840 dalam kumpulan pemantauan tinggi. Pemindahan kemudian meramalkan kebergantungan berlebihan pada maklum balas AI pada β = 0.396 dan β = 0.506 masing-masing, dengan kesan tidak langsung 0.335 [0.069, 0.611] dan 0.426 [0.149, 0.648]. Beban juga meramalkan kebergantungan berlebihan secara langsung (β = 0.560 dan 0.419), jadi pemindahan ialah pengantara separa, dan anteseden yang boleh diserang oleh tuas struktur ialah beban itu sendiri.
+Mekanisme pembentukan penyalahgunaan kini mempunyai rangkaian yang diukur. [[guo-overreliance-genai-feedback-2026|Guo dan Dong (2026)]] meninjau 600 [[undergraduate-education|pelajar prasiswazah]] dan mendapati beban kognitif yang dirasakan meramalkan pemindahan kognitif pada β = 0.844 dalam kumpulan pemantauan rendah dan β = 0.840 dalam kumpulan pemantauan tinggi. Pemindahan kemudian meramalkan kebergantungan berlebihan pada maklum balas AI pada β = 0.396 dan β = 0.506 masing-masing, dengan kesan tidak langsung 0.335 [0.069, 0.611] dan 0.426 [0.149, 0.648]. Beban juga meramalkan kebergantungan berlebihan secara langsung (β = 0.560 dan 0.419), jadi pemindahan ialah pengantara separa, dan anteseden yang boleh diserang oleh tuas struktur ialah beban itu sendiri.
 
 ## Mengapa tuas struktur paling penting
 

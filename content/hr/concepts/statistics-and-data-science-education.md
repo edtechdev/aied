@@ -1,7 +1,7 @@
 ---
 title: "Obrazovanje u statistici i znanosti o podacima"
 created: "2026-10-27T04:00:14-04:00"
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, scaffolding]
@@ -10,7 +10,7 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 translation_of: concepts/statistics-and-data-science-education
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -63,11 +63,13 @@ Druga nit pita što se događa sa samim podacima. Generiranje sintetičkih podat
 
 ## Pružanje potpore alatima discipline
 
-Najjasniji pozitivni rezultati odnose se na alate izgrađene za određeni kolegij i određeni jezik. Namjenski [[intelligent-tutoring|AI tutor]] omotan oko hostanog API-ja, sa sistemskim poticajem da vodi, a ne da odgovara, postavljen je u jednosemestralni kolegij programiranja u R-u za studente preddiplomskog studija psihologije ([[ai-tutor-statistical-programming-adoption-2026|Préau i sur., 2026.]]): 76 % do 84 % studenata upotrebljavalo ga je u tjednima relevantnima za ispit, sami su [[self-report-measures|izvijestili]] da provode 53 % vremena sa svojim alatima za učenje uz njega, nasuprot 8 % za neprovjerene alate [[generative-ai|generativne umjetne inteligencije]], upotreba je pala na 50 % do 58 % kada se tjedni sadržaj prestao računati za ispit, a vratila se na 64 % u tjednu prije [[oral-assessment|usmenog ispita]]. Praćenje usvajanja tako blizu kalendaru procjene podsjetnik je da je prihvaćanje alata fenomen studijskog ponašanja, a ne samo pokazatelj kvalitete.
+Najjasniji pozitivni rezultati odnose se na alate izgrađene za određeni kolegij i određeni jezik. Namjenski [[intelligent-tutoring|AI tutor]] omotan oko hostanog API-ja, sa sistemskim poticajem da vodi, a ne da odgovara, postavljen je u jednosemestralni kolegij programiranja u R-u za [[undergraduate-education|studente preddiplomskog studija]] psihologije ([[ai-tutor-statistical-programming-adoption-2026|Préau i sur., 2026.]]): 76 % do 84 % studenata upotrebljavalo ga je u tjednima relevantnima za ispit, sami su [[self-report-measures|izvijestili]] da provode 53 % vremena sa svojim alatima za učenje uz njega, nasuprot 8 % za neprovjerene alate [[generative-ai|generativne umjetne inteligencije]], upotreba je pala na 50 % do 58 % kada se tjedni sadržaj prestao računati za ispit, a vratila se na 64 % u tjednu prije [[oral-assessment|usmenog ispita]]. Praćenje usvajanja tako blizu kalendaru procjene podsjetnik je da je prihvaćanje alata fenomen studijskog ponašanja, a ne samo pokazatelj kvalitete.
 
 Kvaliteta potpore važna je neovisno o pristupu. Eksperimentalna usporedba vođenog i neograničenog pristupa [[llm|LLM-u]] pokazala je da je izričita obuka u potpori usmjerenoj na rasuđivanje — postupni naputci, provjera — dala bolju samostalnu izvedbu i bolju kalibraciju [[self-assessment|samoprocjene]] od nekritičkog oslanjanja, što smješta obrazovni rad u strukturiranu interakciju, a ne u model. Nit o pristupačnosti čini sličan potez za artefakt: tijek rada u JavaScriptu od otprilike 1.500 redaka izvodi taktilne parametre oblikovanja iz dimenzija ploče, nudi pet modularnih graditelja grafikona i proizvodi STL spreman za tisak u manje od 250 milisekundi, s jednostrukim [[assistive-technology|Brailleovim]] i engleskim označavanjem. Po potrebi upotrebljava [[multimodal|multimodalni]] model za izdvajanje specifikacija grafikona iz učitane slike, uz obvezni [[teacher-role|pregled nastavnika]] prije tiska. Generiranje je u oba nacrta upareno s ljudskom provjerom.
 
 - **Četverofazna povratna informacija umjetne inteligencije pomaknula je kritičko razmišljanje.** U preddiplomskom kolegiju analitike strukturirani ciklus izazivanja, propitivanja, preokviravanja i konsolidacije dao je 5,64 boda prilagođene prednosti pred komentarima nastavnika, dok je formalna dedukcija ostala nepromijenjena ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin i sur. (2026.)]]).
+
+**Usmeni ispit format je koji chatbot ne može polagati umjesto vas.** Dvomodelni konverzacijski ispitivač utemeljen na PDF-ovima kolegija radio je u preddiplomskom kolegiju statistike, a jedanaest od devetnaest studenata upotrebljavalo ga je za formativno vježbanje u tjednu prije ispita ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji i sur. (2026.)]]). Šestero koji su se vratili i na sumativnu sesiju bez posljedica prosječno su na ispitu kolegija imali 42,57 od 46, nasuprot 39,2 kod trinaestero koji nisu, dok su se njihove sumativne ocjene koje je dodijelio bot jedva podudarale s ispitnim ocjenama. Dva kraka pokazuju u suprotnim smjerovima: kao vježbu, dijalog vrijedi zakazati; kao ocjenu, još nije mjerenje. Ta je razlika vlastiti argument discipline za zadržavanje usmenog ispita tamo gdje je konstrukt rasuđivanje pod propitivanjem.
 
 ## Što dokazi još ne utvrđuju
 
@@ -76,6 +78,7 @@ Kvaliteta potpore važna je neovisno o pristupu. Eksperimentalna usporedba vođe
 - **Usvajanje nije učenje.** Dokazi o R tutoru jesu upotreba, samoprocjena i predviđanje, od 49 ispitanika u predtestu i 34 u posttestu na jednom kolegiju jednog sveučilišta.
 - **Većina je potpora s jednoga mjesta i nije replicirana**, a okvir kurikuluma odgovorne znanosti o podacima autori opisuju kao konceptualan i neprovjeren.
 - **Nijedna studija ne ispituje prijenos na rad sa stvarnim podacima**, a to je ishod koji disciplina doista želi: može li student koji je učio na generiranom materijalu istraživati stvarne podatke.
+- **Na razini škole raspodjela se uloga preokreće.** U dvanaest studija probranih iz 490 zapisa, osam je kodiralo umjetnu inteligenciju kao predmet koji su učenici trebali razumjeti, tri kao alat i jedna kao kontekst za vjerojatnost, a nijedna nije usporedila učenje s umjetnom inteligencijom i bez nje. Poučavani ciklus također je stao rano: analiza podataka pojavila se u svih 11 studija koje su opisale aktivnosti učenja, a interpretacija rezultata u deset, ali prikupljanje ili razmatranje podataka u osam, a oblikovanje istraživačkih pitanja u samo dvije. Jedina veličina učinka, d = 0,21 kod 94 uparenih učenika, došla je iz procjene koncepata [[machine-learning|strojnog učenja]] koja nije obuhvaćala interpretaciju podataka ([[putri-ai-k12-statistics-education-review-2026|Putri (2026.)]]).
 
 ## Implikacije za umjetnu inteligenciju u obrazovanju
 

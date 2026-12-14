@@ -6,9 +6,9 @@ foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ Dolazak [[generative-ai|generativne umjetne inteligencije]] — široke obitelji
 
 **Nova vrsta sposobnosti.** Raniji AIED sustavi modelirali su kogniciju i pružali strukturirano poučavanje (Andersonova tradicija). LLM-ovi izvode otvoreno generiranje — proizvode eseje, objašnjenja, kod i dijalog — što u prvi plan stavlja učeničku djelotvornost i kreativnost (Papertova tradicija) na način na koji raniji ITS nije mogao. Zato trenutni trenutak tako oštro ponovno raspiruje napetost između kontrole i djelotvornosti: isti se alat može uvesti kao inteligentni tutor nove generacije (kontrola ishoda) ili kao kreativni supisac i misaoni partner (pojačavanje djelotvornosti).
 
-**Preokret jednadžbe pristupa.** Povijesno je personalizirano poučavanje bilo rijetko i skupo; GenAI je adaptivnu podršku jedan na jedan učinio gotovo besplatnom i univerzalnom — dramatično snizivši prepreke pristupačnosti i troška koje su oblikovale raniji AIED. No uveo je i nove rizike: [[bias-mitigation|algoritamsku pristranost]], [[hallucination-risk|halucinacije]], nadzor, prikupljanje podataka i gubitak vještina kod edukatora.
+**Preokret jednadžbe pristupa.** Povijesno je personalizirano poučavanje bilo rijetko i skupo; GenAI je adaptivnu podršku jedan na jedan učinio gotovo besplatnom i univerzalnom — dramatično snizivši prepreke pristupačnosti i troška koje su oblikovale raniji AIED. No uveo je i nove rizike: [[bias-mitigation|algoritamsku pristranost]], [[hallucination-risk|halucinacije]], nadzor, prikupljanje podataka i [[deskilling|gubitak vještina]] kod edukatora.
 
 **Obnovljena zabrinutost za pismenost o umjetnoj inteligenciji i zloupotrebu.** Doba generativne umjetne inteligencije učinilo je [[ai-literacy|pismenost o umjetnoj inteligenciji]] hitnom i preoblikovalo rasprave o [[academic-integrity|akademskoj čestitosti]] (otkrivanje nasuprot dijalogu), oživjevši pritom dugotrajne zabrinutosti zbog automatizacije, standardizacije i epistemičke ovisnosti. To su suvremeni izrazi izvornih napetosti područja.
 

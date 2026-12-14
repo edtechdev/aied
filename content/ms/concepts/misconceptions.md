@@ -1,9 +1,9 @@
 ---
 title: "Salah Faham tentang AI"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T22:25:53-05:00"
 translation_of: "concepts/misconceptions"
-source_updated: "2026-12-02T12:30:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
@@ -45,7 +45,7 @@ Salah faham tentang AI penting kerana ia ialah pelopor kognitif kepada tingkah l
 
 ## Apa itu salah faham AI
 
-Salah faham di sini bukan sekadar kejahilan tentang cara model berfungsi — ia ialah kepercayaan yang dipegang secara aktif dan sering mengukuhkan dirinya sendiri yang menghasilkan kesilapan sistematik dalam cara pelajar berinteraksi dengan AI. Ia secara langsung serupa dengan salah faham domain yang dikaji dalam [[learning-sciences|sains pembelajaran]]: stabil, munasabah, dan tahan pembetulan sehingga dihadapi. Membetulkannya ialah matlamat teras pendidikan [[ai-literacy|literasi AI]] dan [[trust-calibration|kalibrasi kepercayaan]].
+Salah faham di sini bukan sekadar kejahilan tentang cara model berfungsi — ia ialah kepercayaan yang dipegang secara aktif dan sering mengukuhkan dirinya sendiri yang menghasilkan kesilapan sistematik dalam cara pelajar berinteraksi dengan AI. Ia secara langsung serupa dengan salah faham domain yang dikaji dalam [[learning-sciences|sains pembelajaran]]: stabil, munasabah, dan tahan pembetulan sehingga dihadapi. Membetulkannya ialah matlamat teras pendidikan [[ai-literacy|literasi AI]] dan [[trust-calibration|kalibrasi kepercayaan]]. Dalam bilik darjah pengkomputeran, ia mengambil bentuk konkrit: daripada 145 pelajar sains komputer, 56.6% memegang kepercayaan yang salah tentang mengapa pelengkapan kod gagal, dan 29 percaya alat itu mengambil semula kod tersimpan pengguna lain ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Salah faham lazim dalam konteks akademik
 

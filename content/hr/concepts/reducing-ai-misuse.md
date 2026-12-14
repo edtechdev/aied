@@ -9,8 +9,8 @@ technology: [generative-ai, prompt-engineering]
 assessment: [assessment, academic-integrity]
 confidence: high
 translation_of: concepts/reducing-ai-misuse
-source_updated: "2026-11-20T07:49:27-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 translation_note: "*Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik.*"
 contributors: [editor]
 ai_assist:
@@ -49,7 +49,7 @@ connected_podcasts: [design-dont-detect]
 
 Koncept počiva na dokazima da zloupotreba umjetne inteligencije aktivno šteti trajnom učenju (jaz između uspjeha i učenja dokumentiran u [[ai-misuse-learning-harm|zloupotrebi umjetne inteligencije i šteti za učenje]]), iako istodobno napuhuje neposredni uspjeh. Intervencije stoga ciljaju mehanizme te štete: prepisivanje odgovora, [[cognitive-offloading|kognitivno rasterećenje]], eroziju motivacije i potiskivanje učenja. One se međusobno ne isključuju; robusna kombinacija spaja strukturni pod s obrazovnom izgradnjom sposobnosti.
 
-Mehanizam kojim zloupotreba nastaje sada ima iza sebe izmjereni lanac. [[guo-overreliance-genai-feedback-2026|Guo i Dong (2026.)]] anketirali su 600 studenata preddiplomskog studija i utvrdili da percipirano kognitivno opterećenje predviđa kognitivno rasterećenje s β = 0,844 u skupini s niskim praćenjem i β = 0,840 u skupini s visokim. Rasterećenje je zatim predviđalo pretjerano oslanjanje na povratne informacije umjetne inteligencije s β = 0,396 odnosno 0,506, uz neizravne učinke od 0,335 [0,069; 0,611] i 0,426 [0,149; 0,648]. Opterećenje je i izravno predviđalo pretjerano oslanjanje (β = 0,560 i 0,419), pa je rasterećenje djelomični posrednik, a prethodnik na koji strukturna poluga može djelovati jest samo opterećenje.
+Mehanizam kojim zloupotreba nastaje sada ima iza sebe izmjereni lanac. [[guo-overreliance-genai-feedback-2026|Guo i Dong (2026.)]] anketirali su 600 [[undergraduate-education|studenata preddiplomskog studija]] i utvrdili da percipirano kognitivno opterećenje predviđa kognitivno rasterećenje s β = 0,844 u skupini s niskim praćenjem i β = 0,840 u skupini s visokim. Rasterećenje je zatim predviđalo pretjerano oslanjanje na povratne informacije umjetne inteligencije s β = 0,396 odnosno 0,506, uz neizravne učinke od 0,335 [0,069; 0,611] i 0,426 [0,149; 0,648]. Opterećenje je i izravno predviđalo pretjerano oslanjanje (β = 0,560 i 0,419), pa je rasterećenje djelomični posrednik, a prethodnik na koji strukturna poluga može djelovati jest samo opterećenje.
 
 ## Zašto su strukturne poluge najvažnije
 

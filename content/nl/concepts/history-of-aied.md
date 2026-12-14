@@ -6,9 +6,9 @@ foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:30:00-05:00"
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ De komst van [[generative-ai|generatieve AI]] — een brede familie die [[llm|gr
 
 **Een nieuw soort vermogen.** Eerdere AIED-systemen modelleerden cognitie en leverden gestructureerde instructie (de Anderson-traditie). LLM's doen aan open-eindegeneratie — ze produceren essays, uitleg, code en dialoog — wat de agency en creativiteit van de lerende (de Papert-traditie) op manieren voor het voetlicht brengt die eerdere ITS niet konden. Daarom wakkert het huidige moment de spanning tussen controle en agency zo scherp opnieuw aan: dezelfde tool kan worden ingezet als een volgende generatie intelligente tutor (die uitkomsten controleert) of als een creatieve medeschrijver en denkpartner (die agency versterkt).
 
-**Een omkering van de toegankelijkheidsvergelijking.** Historisch was gepersonaliseerde tutoring schaars en duur; GenAI maakte adaptieve een-op-eenondersteuning bijna gratis en universeel — wat de toegankelijkheids- en kostenbarrières die eerdere AIED vormden drastisch verlaagde. Maar het introduceerde ook nieuwe risico's: [[bias-mitigation|algorithmische vooringenomenheid]], [[hallucination-risk|hallucinatie]], surveillance, dataverzameling en deskundigheidsverlies bij onderwijsprofessionals.
+**Een omkering van de toegankelijkheidsvergelijking.** Historisch was gepersonaliseerde tutoring schaars en duur; GenAI maakte adaptieve een-op-eenondersteuning bijna gratis en universeel — wat de toegankelijkheids- en kostenbarrières die eerdere AIED vormden drastisch verlaagde. Maar het introduceerde ook nieuwe risico's: [[bias-mitigation|algorithmische vooringenomenheid]], [[hallucination-risk|hallucinatie]], surveillance, dataverzameling en [[deskilling|deskundigheidsverlies]] bij onderwijsprofessionals.
 
 **Hernieuwde zorg over AI-geletterdheid en misbruik.** Het generatieve-AI-tijdperk maakte [[ai-literacy|AI-geletterdheid]] urgent en herkaderde de debatten over [[academic-integrity|academische integriteit]] (detectie tegenover dialoog), terwijl het lang bestaande zorgen over automatisering, standaardisering en epistemische afhankelijkheid nieuw leven inblies. Dit zijn de moderne uitdrukkingen van de oorspronkelijke spanningen van het vakgebied.
 

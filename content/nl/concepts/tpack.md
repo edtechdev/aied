@@ -7,9 +7,9 @@ technology: [generative-ai]
 connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
-updated: "2026-11-29T16:05:23-05:00"
+updated: "2026-12-13T23:05:00-05:00"
 translation_of: "concepts/tpack"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -100,9 +100,13 @@ TPACK is het organiserende kader voor de docentkant van de bewijsbasis. Het verk
 **De mediatie loopt grotendeels via gebruiksgemak.** [[ai-literacy-tpack-preservice-2026|Zhao (2026)]] toetste zes indirecte paden van [[ai-literacy|AI-geletterdheid]] en TPACK naar diep leren bij 423 aanstaande docenten: TPACK via [[technology-acceptance-model|waargenomen gebruiksgemak]] was het grootst (0,212) en AI-geletterdheid via nut het kleinst (0,033), dus integratiekennis werkte via [[usability-research|gebruiksgemak]] in plaats van nut.
 **De componenten wegen in het AI-geval niet even zwaar.** Onder 988 aanstaande docenten voorspelden TCK (β = 0,67) en TPK (β = 0,41) geïntegreerde AI-TPACK, terwijl TK alleen dat niet deed (β = −0,10, p = 0,066), en geïntegreerde TPACK voorspelde de houding tegenover GenAI (β = 0,75) ([[khalil-tpack-preservice-genai-attitudes-2026|Khalil et al., 2026]]).
 
+**Onderdrukking, geen eenvoudige mediatie.** Onder 469 Chinese aanstaande docenten verhoogde TPACK het ervaren gebruiksgemak (β = 0,44), terwijl het conditionele pad naar ervaren bruikbaarheid negatief was (β = −0,26) tegen een positieve bivariate correlatie (r = 0,34) ([[guo-tpack-tam-preservice-teachers-genai-2026|Guo et al. (2026)]]).
+
 **Uitvoering, geen herziening, onder beperkte middelen.** Docenten aan een universiteit in Somaliland beschreven gebruik dat gevormd werd door institutionele ondersteuning, ontbrekend beleid en een abonnement van \$20 per maand dat zij zelf betaalden — een context die TPACK opvangt zonder zijn componenten te veranderen ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 - **Zelfeffectiviteit is geen competentie.** Een ontwerpgericht onderzoek naar GenAI-geletterdheidstraining voor 29 studenten aan een lerarenopleiding vond dat één workshop de zelfeffectiviteit rond AI-competentie verhoogde, maar niet de pedagogische of beoordelingscompetentie, waarbij lesplannen volgens het TPACK-rubric het laagst scoorden op creatieve GenAI-toepassing (M = 1,64) ([[genai-literacy-training-teacher-education-dbr-2026|Le et al., 2026]]).
+
+- **TPACK benoemt wat verandert wanneer plannen AI-ondersteund wordt.** Vierendertig aanstaande basisschooldocenten planden dezelfde 5E-les eerst traditioneel en daarna met generatieve AI in een geïntegreerde methodencursus wiskunde en wetenschappen, en Cho (2026) las hun reflecties door TPACK, het Technology Acceptance Model en de Activiteitstheorie ([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). Deelnemers beschreven de overgang van inhoudsleverancier naar leerfacilitator, terwijl zij erop stonden dat het beoordelen of een cross-curriculaire koppeling authentiek was, of een gedifferentieerde variant passend, bij hen bleef — de pedagogische en inhoudelijke componenten bepaalden wat de technologische output waard was. De studie rapporteert ervaring, geen kwaliteit van het lesplan.
 
 ## Ontwerpimplicaties
 

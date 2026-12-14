@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [learners]
 level: [higher ed]
 confidence: low
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:30:00-05:00"
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Design thinking bevindt zich op het snijvlak van creativiteit, vakmanschap en kr
 
 - **AI in ontwerppedagogiek en kaders voor onderwijsprofessionals.** Het bepaalt ook hoe docenten AI-ondersteunde leerervaringen opbouwen. [[gaide-vibe-coding-k12-teachers|GAIDE]] biedt een op design thinking gebaseerd kader voor k-12-docenten die met [[vibe-coding|vibe coding]] AI-gedreven tools maken; het verhoogt hun AI-geletterdheid en ondersteunt leren-door-te-creëren als [[educational-development|educatieve ontwikkeling]] en [[professional-training]]. [[dot-framework-survey-2026|De DOT Framework-enquête]] (n=72) verankert design thinking in de open-systementheorie en vond dat praktijkmensen vaak iteratief prompten en content genereren, maar behoefteanalyse en feedbacklussen onderbenutten — een kloof tussen praktijk en theorie die AI operationaliseert als een feilbare, mede-intelligente samenwerkingspartner onder toezicht van [[human-in-the-loop-ai]]. Zelfs [[social-robot-study-companions|het samen met studenten cocreëren van open sociale robots]] paste de Double Diamond toe (een variant van design thinking) en herontwierp de bouw rond toegankelijkheid, zodat repareerbaarheid en [[open-source]]principes plekken van blijvend leren worden.
 
-**Het denkpatroon zelf is meetbaar, en het verschuift over een opleiding.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] valideerde vijf dimensies van een design thinking-mindset bij 409 modefilmstudenten die AIGC gebruikten en vond derdejaarsstudenten hoger op alle vijf, met abductief redeneren (0,865) en creatief vertrouwen (0,760) als grootste gestandaardiseerde verschillen — een uitkomst van [[design-education|ontwerpopleidingen]] die het genereren van alternatieven alleen niet aantoont.
+**Het [[mindset|denkpatroon]] zelf is meetbaar, en het verschuift over een opleiding.** [[design-thinking-aigc-fashion-film-2026|Liu et al. (2026)]] valideerde vijf dimensies van een design thinking-mindset bij 409 modefilmstudenten die AIGC gebruikten en vond derdejaarsstudenten hoger op alle vijf, met abductief redeneren (0,865) en creatief vertrouwen (0,760) als grootste gestandaardiseerde verschillen — een uitkomst van [[design-education|ontwerpopleidingen]] die het genereren van alternatieven alleen niet aantoont.
 
 ## Praktische richtlijnen
 

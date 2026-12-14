@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [learners]
 level: [higher ed]
 confidence: low
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:27:12-05:00"
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő."
 contributors: [editor]
 ai_assist:
@@ -50,7 +50,7 @@ A tervezési gondolkodás a kreativitás, a szakmai mesterség és a kritika met
 - **A tervezési gondolkodás mint fejlesztendő tanulói készség.** A [[genai-usage-design-students-survey|tervezőhallgatók GenAI-használatáról]] szóló felmérés a Politecnico di Milanón igen gyakori használatról számolt be, amely a korai, ötletelésben gazdag szakaszokra összpontosul — a magas elfogadottság mégsem csökkentette az észlelt projekt-tulajdonérzetet vagy a kreativitást, ami közvetlenül informálja az [[ai-literacy|MI-írástudás]] és az [[academic-integrity|akadémiai integritás]] szerzőségről és folyamat-átláthatóságról szóló vitáit.
 - **MI a tervezéspedagógiában és a nevelői keretrendszerekben.** A tervezési gondolkodás azt is alakítja, hogyan építenek a tanárok MI-támogatott tanulási élményeket. A [[gaide-vibe-coding-k12-teachers|GAIDE]] tervezési gondolkodáson alapuló keretrendszert kínál K-12-es tanároknak [[vibe-coding|vibe coding]] útján épített MI-eszközök létrehozásához, emelve a tanárok MI-írástudását és támogatva az alkotás általi tanulást mint [[educational-development|oktatásfejlesztést]] és [[professional-training|szakmai felkészülést]]. A [[dot-framework-survey-2026|DOT-keretrendszer felmérése]] (n=72) a nyílt rendszerek elméletére alapozza a tervezési gondolkodást, és azt találta, hogy a gyakorló szakemberek gyakran használnak iteratív promptolást és tartalomgenerálást, de alulhasználják a szükségletfelmérést és a visszacsatolási hurkokat — ez a gyakorlat és az elmélet közötti szakadék az MI-t esendő, társintelligens együttműködőként operacionalizálja [[human-in-the-loop-ai|emberi felügyelet]] mellett. Még a [[social-robot-study-companions|diákokkal közösen alkotott, építhető nyílt szociális robotok]] is a Double Diamondt (a tervezési gondolkodás egy változatát) alkalmazták, és az építést a hozzáférhetőség köré tervezték újra úgy, hogy a javíthatóság és a [[open-source|nyílt forráskód]] elvei a folyamatos tanulás helyszíneivé váljanak.
 
-**A szemlélet maga mérhető, és mozog egy képzés során.** [[design-thinking-aigc-fashion-film-2026|Liu és mtsai. (2026)]] a tervezési gondolkodás öt szemléletdimenzióját validálták 409 AIGC-t használó divatfilmes hallgatónál, és azt találták, hogy a harmadéves hallgatók mind az öt dimenzióban magasabb pontszámot értek el, a legnagyobb standardizált különbséggel az abduktív érvelésnél (0,865) és a kreatív magabiztosságnál (0,760) — ez olyan [[design-education|tervezőoktatási]] eredmény, amelyet a generált alternatívák önmagukban nem bizonyítanak.
+**A [[mindset|szemlélet]] maga mérhető, és mozog egy képzés során.** [[design-thinking-aigc-fashion-film-2026|Liu és mtsai. (2026)]] a tervezési gondolkodás öt szemléletdimenzióját validálták 409 AIGC-t használó divatfilmes hallgatónál, és azt találták, hogy a harmadéves hallgatók mind az öt dimenzióban magasabb pontszámot értek el, a legnagyobb standardizált különbséggel az abduktív érvelésnél (0,865) és a kreatív magabiztosságnál (0,760) — ez olyan [[design-education|tervezőoktatási]] eredmény, amelyet a generált alternatívák önmagukban nem bizonyítanak.
 
 ## Gyakorlati útmutatás
 

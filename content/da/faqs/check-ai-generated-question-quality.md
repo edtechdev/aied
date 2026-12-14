@@ -1,7 +1,7 @@
 ---
 title: "Hvordan tjekker jeg, om AI-genererede quiz- og eksamensspørgsmål faktisk er gode?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:56:42-05:00"
+updated: "2026-12-13T22:30:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
@@ -65,6 +65,8 @@ Se på svarmulighederne og scoringsreglerne sammen. Er distraktorerne plausible 
 Spørg til sidst, hvem opgaven udelukker. Læsebyrde, kulturel kontekst, visuelle elementer og formatering kan pålægge krav uden forbindelse til læringsmålet. For en flersproget studerende eller en studerende med handicap måler en opgave, der belønner hurtig læsning, noget, du ikke havde til hensigt, og [[differential-effects-across-learner-groups|undergruppepræstation]] er der, hvor det viser sig.
 
 En anden model kan hjælpe med at finde problemer, og enighed mellem to modeller er ikke uafhængig verifikation af korrekthed. De deler træningsdata og fejlmønstre. Løs opgaven, og lad så en kvalificeret person se på dem, der skal tælle.
+
+Seks dimensioner vurderet opgave for opgave overser stadig, hvad sættet gør som helhed. Tæl opgavetyperne på tværs af batchen — hvad besvarelsen af hver opgave kræver, at en studerende gør — og sammenlign den blanding med et menneskeskrevet forløb om samme læringsmål. Mod 1.477 opgaver fra et curriculum producerede seks modeller sæt, hvor beregningsopgaver (compute) udgjorde omkring 81 % af totalen, hvor det menneskeskrevne sæt havde 49 %, beregne og konstruere tilsammen udgjorde cirka 96 %, og analysere og forbinde hver faldt under 1 % ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). At bede modellen om variation reparerer ikke blandingen: to metoder til diversitetsprompting bragte compute ned på 64 %, stadig langt over den menneskelige rate, og lod de sjældne typer blive, hvor de var. En genereret opgavebank kan være korrekt, velnøglet og velalignet og alligevel stille have slettet det meste af det fortolkende arbejde fra et forløb.
 
 ## Lad ikke sværhedsgraden afgøre
 

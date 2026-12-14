@@ -7,9 +7,9 @@ technology: [generative-ai]
 connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-13T22:25:43-05:00"
 translation_of: "concepts/tpack"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "Automatski strojni prijevod ove engleske stranice, koji još nije pregledao izvorni govornik."
 contributors: [editor]
 ai_assist:
@@ -100,9 +100,12 @@ TPACK je organizacijski okvir za nastavničku stranu dokazne osnove ove baze zna
 **Posredovanje uglavnom ide kroz lakoću upotrebe.** [[ai-literacy-tpack-preservice-2026|Zhao (2026.)]] testirao je šest neizravnih putova od [[ai-literacy|pismenosti o umjetnoj inteligenciji]] i TPACK-a do dubinskog učenja kod 423 buduća nastavnika: TPACK kroz [[technology-acceptance-model|percipiranu lakoću upotrebe]] bio je najveći (0,212), a pismenost o umjetnoj inteligenciji kroz korisnost najmanji (0,033), pa je integracijsko znanje djelovalo kroz [[usability-research|upotrebljivost]], a ne kroz korisnost.
 **Komponente u UI slučaju nemaju jednaku težinu.** Među 988 budućih nastavnika TCK (β = 0,67) i TPK (β = 0,41) predviđali su integrirani AI-TPACK, dok samo TK nije (β = −0,10, p = 0,066), a integrirani TPACK predviđao je stav prema generativnoj umjetnoj inteligenciji (β = 0,75) ([[khalil-tpack-preservice-genai-attitudes-2026|Khalil i sur., 2026.]]).
 
+**Supresija, a ne jednostavno posredovanje.** Među 469 kineskih budućih nastavnika TPACK je podigao percipiranu lakoću upotrebe (β = 0,44), dok je njegov uvjetni put do percipirane korisnosti bio negativan (β = −0,26) nasuprot pozitivnoj bivarijatnoj korelaciji (r = 0,34) ([[guo-tpack-tam-preservice-teachers-genai-2026|Guo i sur. (2026.)]]).
+
 **Provedba, a ne revizija, pod ograničenim resursima.** Predavači na sveučilištu u Somalilandu opisali su upotrebu oblikovanu institucionalnom potporom, odsutnošću politike i pretplatom od 20 dolara mjesečno koju su sami plaćali — kontekst koji TPACK prihvaća bez mijenjanja svojih sastavnica ([[negash-genai-lecturers-somaliland-2026|Negash (2026.)]]).
 
 - **Samoučinkovitost nije kompetencija.** Studija obuke za pismenost u generativnoj umjetnoj inteligenciji, temeljena na dizajnu i provedena s 29 studenata nastavničkih studija, utvrdila je da je jedna radionica podigla samoučinkovitost u UI kompetenciji, ali ne i kompetenciju procjenjivanja ni pedagošku kompetenciju. Nastavni planovi ocjenjivani rubrikom TPACK-a pritom su najslabije prošli na kreativnoj primjeni generativne umjetne inteligencije (M = 1,64) ([[genai-literacy-training-teacher-education-dbr-2026|Le i sur., 2026.]]).
+- **TPACK imenuje što se mijenja kad planiranje postane potpomognuto umjetnom inteligencijom.** Trideset i četvero budućih razrednih nastavnika isplaniralo je istu lekciju po modelu 5E najprije tradicionalno, a zatim uz generativnu umjetnu inteligenciju u integriranom kolegiju metodičkog poučavanja matematike i prirodnih znanosti, a Cho (2026.) njihove je refleksije čitao kroz TPACK, model prihvaćanja tehnologije i teoriju aktivnosti ([[cho-beyond-content-delivery-lesson-planning-2026|Cho (2026.)]]). Sudionici su opisivali prelazak s prenositelja sadržaja na posrednika učenja, inzistirajući pritom da prosudba je li međupredmetna veza autentična ili je diferencirana varijanta primjerena ostaje njihova — pedagoška i sadržajna sastavnica odlučivale su koliko tehnološki rezultat vrijedi. Studija izvješćuje o iskustvu, a ne o kvaliteti planova.
 
 ## Implikacije za dizajn
 
