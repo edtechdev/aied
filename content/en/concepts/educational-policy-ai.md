@@ -1,7 +1,7 @@
 ---
 title: Educational AI Policy
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-14T09:05:00-05:00"
+updated: "2026-12-14T09:55:04-05:00"
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 type: concept
@@ -138,7 +138,7 @@ Policy and governance are closely related but distinct, and keeping them apart m
 
 **Procurement sets the data environment before any pedagogy is decided.** [[pandey-davies-he-governance-administrative-ai-2026|Pandey and Davies (2026)]] treat platform dependency as a governance risk rather than a cost line, since the contract decides [[privacy|data sovereignty]], audit rights and exit terms. They argue this as a conceptual proposition from an interpretive review, not from institutional evidence.
 
-**Procurement is also a measurable policy lever, not only a governance risk.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] treat the district purchase itself as the treatment: verified district-wide contracts with six teacher-facing platforms, linked to school achievement across 36 states, raised achievement by 0.066 standard deviations two years later and 0.136 in middle schools. The median annual license cost $3.8 per pupil, and adopting districts were roughly a quarter more likely to report AI training.
+**Procurement is also a measurable policy lever, not only a governance risk.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] treat the district purchase itself as the treatment: verified district-wide contracts with six teacher-facing platforms, linked to school achievement across 36 states, raised achievement by 0.066 standard deviations two years later and 0.136 in middle schools. The median annual license cost \$3.8 per pupil, and adopting districts were roughly a quarter more likely to report AI training.
 
 
 Senior AI leadership is rare relative to strategic ambition. A scoping review of 19 sources found only 7% of institutions had created senior AI leadership roles though 49% treated AI as a strategic priority, with most included studies conceptual or cross-sectional, so no causal effect of anticipatory governance could be established ([[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi (2026)]]).

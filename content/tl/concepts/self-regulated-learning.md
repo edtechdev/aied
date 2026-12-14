@@ -18,6 +18,7 @@ connected_articles: [futterer-srl-genai-support-rct-2026, zhang-ai-self-regulate
 translation_of: "concepts/self-regulated-learning"
 source_updated: "2026-12-14T05:01:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

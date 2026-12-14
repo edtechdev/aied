@@ -17,6 +17,7 @@ connected_articles: [hardie-genai-nursing-scoping-review-2026, zhang-nursing-gen
 translation_of: "concepts/nursing-education"
 source_updated: "2026-11-14T08:32:58-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

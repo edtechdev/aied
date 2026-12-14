@@ -15,6 +15,7 @@ connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-
 translation_of: "concepts/ai-use-disclosure"
 source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

@@ -17,6 +17,7 @@ connected_articles: [adarkwah-genai-unesco-policy-2026, agarwal-ethical-values-n
 connected_notebooks:
   - title: "Ethics"
     url: https://notebooklm.link.google/7YQF3FxFIQMa
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

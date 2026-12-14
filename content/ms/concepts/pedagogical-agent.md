@@ -13,6 +13,7 @@ discipline: [stem education]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

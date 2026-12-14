@@ -15,6 +15,7 @@ connected_articles: [elkington-human-centred-assessment-value-2026, burriss-mult
 translation_of: "concepts/multimodal"
 source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

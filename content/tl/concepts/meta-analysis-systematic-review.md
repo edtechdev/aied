@@ -8,6 +8,7 @@ connected_faqs: [reporting-interpreting-aied-research]
 research_method: [literature review]
 page_kind: [evaluation]
 confidence: high
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation

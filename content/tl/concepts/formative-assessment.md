@@ -15,6 +15,7 @@ connected_articles: [llm-multi-agent-conversation-assessment-2025, causal-modeli
 translation_of: "concepts/formative-assessment"
 source_updated: "2026-12-04T12:18:03-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
+contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
