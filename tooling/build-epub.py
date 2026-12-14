@@ -489,6 +489,11 @@ def rewrite_root_relative_links(txt):
         label, href = m.group(1), m.group(2)
         if href.startswith('//'):
             return m.group(0)
+        # An absolute link to this same site is the same link: normalize the
+        # host away, so a page that writes the full URL still lands in the book.
+        href = re.sub(r'^https?://(?:www\.)?edtechdev\.github\.io(?=/aied/)', '', href)
+        if not href.startswith('/'):
+            return m.group(0)
         path, _, frag = href.partition('#')
         seg = [s for s in path.split('/') if s]
         if seg and seg[0] == 'aied':
