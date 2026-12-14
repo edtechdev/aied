@@ -1,7 +1,7 @@
 ---
 title: Incrementi di apprendimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-12T19:44:19-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 type: concept
@@ -13,7 +13,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, d
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,7 @@ Attraverso gli [[rct|RCT]], le [[meta-analysis-systematic-review|meta-analisi]] 
 **Conclusione:** il peso dell'evidenza supporta **incrementi di apprendimento modesti, condizionati e dipendenti dal progetto** derivanti dall'IA — reali quando l'IA è strutturata per fare da allenatore anziché da fonte di risposte, quando è dotata di barriere di sicurezza ed è abbinata a misure di esito non assistite, e assenti o negativi quando sostituisce lo sforzo proprio di chi apprende. Questo è il motivo per cui gli incrementi di apprendimento, in quanto esito, devono essere misurati con strumenti validi e resistenti all'IA e per cui [[ai-ed-evaluation|valutazione dell'IA in educazione]] abbina le affermazioni di efficacia a un esame [[research-methods-aied|metodologico]].
 
 - **Nell'IA mediata dall'insegnante, la preparazione ha spostato gli incrementi e lo strumento no.** In 19 classi di matematica di scuole pubbliche brasiliane, gli studenti delle classi tenute da docenti formati hanno superato il gruppo di controllo, ma l'aggiunta del sistema AIED-U a quella formazione non ha prodotto alcun ulteriore incremento di apprendimento, e il carico di lavoro dei docenti era associato negativamente agli incrementi ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al. (2026)]]).
+- **Il supporto dichiarato può divergere dai voti misurati.** In due classi integre di laurea magistrale in inglese di un'università vietnamita, [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]] non ha trovato alcuna differenza misurabile a fine corso tra una classe che usava ChatGPT per il feedback sulla scrittura e una classe insegnata tradizionalmente, mentre i diari riflessivi e le interviste descrivevano un aiuto con grammatica, organizzazione, revisione e valutazione selettiva dei suggerimenti, insieme a output generico e affidamento abituale. Lo studio ha una classe per condizione e voti di corsi successivi, quindi l'associazione è esplorativa — ma il divario tra ciò che gli studenti riportano e ciò che i voti mostrano è il problema di misurazione in miniatura.
 - **Il tutoring con IA può eguagliare il tutoring umano esperto negli incrementi ai test standardizzati.** In una valutazione con 2.383 partecipanti, il tutoring con IA aggregato era statisticamente equivalente al tutoring umano esperto negli incrementi di apprendimento al GRE (p = 0,015), con entrambi al di sopra di un controllo senza tutoring; gli autori propongono il costo per punto percentuale di incremento come unità di confronto tra tutor ([[studentbench-ai-human-tutoring-gre-2026|Northcutt et al., 2026]]).
 
 ## Una mappa a livello di campo degli effetti dell'IA su apprendimento e rendimento

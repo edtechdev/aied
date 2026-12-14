@@ -1,7 +1,7 @@
 ---
 title: "Educação médica e em profissões de saúde"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-13T02:37:50-05:00"
+updated: "2026-12-13T21:23:00-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,10 @@ A HPE é um domínio de alto impacto e baseado em competências, onde os benefí
 A evidência da África Subsaariana torna essa lacuna concreta sob restrição material. Em um levantamento com 417 [[undergraduate-education|estudantes de graduação]] de seis programas de profissões de saúde afins em uma universidade pública de Gana, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] constataram que 76,3% (n = 318) não haviam recebido ensino prévio sobre uso responsável de IA, e os estudantes nomearam assinaturas pagas e conectividade à internet entre as restrições ao seu uso. O que pediram foi currículo, e não proibição: letramento em IA e capacitação receberam 185 códigos, mais de três quartos das estratégias de apoio sugeridas.
 
 Um levantamento de uma única instituição com 475 estudantes de medicina kuwaitianos constatou uso acadêmico quase universal da IA (418 estudantes, 88%), concentrado na preparação para provas em vez do raciocínio clínico ([[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]). A maioria dos usuários recorria a ela semanal ou diariamente, e um terço relatou não conhecer as regras da instituição. O benefício autorrelatado em uma amostra de conveniência não consegue separar apoio ao estudo de aprendizagem.
+
+**Um modelo de coaprendizagem coloca o clínico docente dentro da conversa com a IA.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li e Ma (2026)]] compararam 124 estudantes em um rodízio de doenças infecciosas, 62 por braço, em que a intervenção substituiu sessões baseadas em problemas por sessões nas quais os estudantes se comprometiam com hipóteses antes de consultar um modelo com recuperação aumentada e então auditavam sua saída com docentes. O braço de coaprendizagem marcou 86,45 contra 75,23 em um OSCE cego de quatro estações e alcançou confiança para atuação independente no raciocínio de febre de origem desconhecida em 11,4 dias contra 16,8. Educadores entrevistados descreveram menos ansiedade digital; a fraqueza do desenho é que as coortes foram sequenciais e os três componentes nunca foram separados.
+
+**Na radiologia, a evidência agrupada é positiva e a certeza baixa.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] agruparam 23 ensaios randomizados com 1.233 aprendizes e constataram que a instrução apoiada por IA superou a instrução sem IA no desempenho em testes de curto prazo (g = 0,96, IC 95% 0,75–1,16; I² = 57,7%), com 16 dos 23 ensaios em alto risco de viés, evidência de efeitos de pequenos estudos (Egger P = 0,03) e certeza GRADE baixa. O desfecho agrupado era sobretudo um exame escrito de conhecimento, não a interpretação de imagens sem a ferramenta.
 
 ## Implicações para educadores de profissões de saúde
 

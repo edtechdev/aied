@@ -1,7 +1,7 @@
 ---
 title: نقل التعلّم
 created: "2026-10-12T18:36:00-04:00"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -24,7 +24,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-12-10T23:30:00-05:00"
+updated: "2026-12-13T21:31:00-05:00"
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026, wan-ai-radiology-education-meta-analysis-2026, error-based-instruction-challenge-ai-stem-2026]
 ---
@@ -111,11 +111,17 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 
 وليست الفجوة محصورة في الدراسات أعلاه. وجدت مراجعة لـ41 دراسة في اللغة الإنجليزية كلغة ثانية أو أجنبية (ESL/EFL) عن الكتابة الأكاديمية بمساعدة الذكاء الاصطناعي التوليدي دراسة واحدة، هي تِكير، استخدمت اختبارًا بعديًا مؤجلًا للتحقق من بقاء المكاسب التأملية، ولم تجد أي دراسة تُبرهن على بقاء المكاسب بعد سحب الأداة. ولا تعود أي دراسة أخرى مشمولة إلى الكتّاب أنفسهم بعد غياب النموذج، فالفاصل بعد السحب في هذا المجال ليس قليل القياس بل غير مقيس ([[indongo-ithindi-srl-genai-academic-writing-review-2026|إندونغو وإيثيندي، 2026]]).
 
+**سحب الأداة يغيّر الشروط لا المهمة، فالاختبار نفسه بعد السحب يقيس الاستقلال لا النقل.** يقترح [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] تقييم التعلّم بوساطة الذكاء الاصطناعي بالكفاءة المتبقية: الأداء المستقل بعد إزالة الذكاء الاصطناعي، منسوبًا إلى خط أساس ومبلَّغًا عنه في واحد من أربعة مستويات. والمستويان الخارجيان وحدهما، النقل القريب والبعيد، هما نقل بالمعنى الدقيق، بينما يختبر الأولان السحب والتأجيل. وهذا الحساب نفسه يحوّل الاعتماد إلى شيء قابل للقياس، لأن متعلّمَين قد يُظهران الهبوط نفسه من المساعَد إلى المستقل بينما كسب أحدهما في المقياس غير المساعَد أكثر بكثير. وهي ورقة نظرية بلا بيانات، ومساهمتها في مسك الدفاتر لا في دليل على أن أي برنامج يُنتج كفاءة متبقية.
+
 النقل عبر اللغات هو أرقّ صورة في السجل. في دراسة [[english-education|للإنجليزية لأغراض أكاديمية]] استمرت خمسة عشر أسبوعًا في السعودية، قام الادعاء بأن استراتيجيات الحجاج انتقلت إلى العربية على 18 مقطعًا مبلَّغًا عنه ذاتيًا من 330 تأملًا مُرمَّزًا، ولم تُنفَّذ أي مهمة حجاجية باللغة الأولى للتحقق منه؛ والسجلات نفسها التي قدّمت الدليل قدّمت أيضًا تعليمة التأمل. والنقل المبلَّغ عنه ذاتيًا قولٌ عمّا يعتقد المتعلّمون أنهم فعلوه، ولا يستطيع الفصل بين التعميم وبين أن يتعلّم الطالب ما ينبغي أن يحتويه التأمل ([[ahmed-ai-supported-argumentation-saudi-english-2026|أحمد وزملاؤه، 2026]]).
+
+**قد لا تصمد المساعدة التي ترفع الدرجة بعد إزالتها.** جمع [[wan-ai-radiology-education-meta-analysis-2026|Wan وآخرون (2026)]] 23 تجربة عشوائية للتدريس في الأشعة المدعوم بالذكاء الاصطناعي، فوجدوا مكسبًا كبيرًا في أداء الاختبار قصير المدى (g = 0.96، فاصل ثقة 95% من 0.75 إلى 1.16)، لكن أربع تجارب فقط ضمّت 252 متعلمًا قيّمت التفسير دون الأداة، وكانت متفاوتة أكثر من أن تُجمَّع (I² = 89.5%؛ فاصل تنبؤ من −0.60 إلى 3.07). ويسمّي المؤلفون الاستبقاء والنقل دون مساعدة النتيجة التي لم يقسها المجال.
 
 ### الروابط بمفاهيم ذات صلة
 
 يرتبط نقل التعلّم بـ [[metacognition|ما وراء المعرفة]] (المراقبة الذاتية للفهم)، ونظرية الحِمل المعرفي (الحِمل المثمر مقابل المشوّق)، و[[desirable-difficulties|الصعوبات المرغوبة]] (الكفاح المُنتج)، و[[scaffolding|السقالة]] (تلاشي الدعم)، و[[cognitive-offloading|الاعتماد المفرط]] (التبعية للأداة)، و[[sociocultural-learning|التعلُّم الاجتماعي-الثقافي]] (الذكاء الاصطناعي العام يعمل خارج منطقة النمو القريب بإنجاز العمل عن الطلاب). وهو الجسر بين الأداء المساعد والتعلّم الحقيقي — التمييز بين [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] والسؤال المركزي لفعالية [[intelligent-tutoring|التدريس بالذكاء الاصطناعي]].
+
+**الاختبار الثاني الخالي من الذكاء الاصطناعي يأتي من دراسة صفية لا من مراجعة.** قاس [[error-based-instruction-challenge-ai-stem-2026|Agastine وBadhri Narayanaa (2026)]] النقل المؤجّل مع إزالة الذكاء الاصطناعي عبر 12 صفًا فيزيائيًا مُخصَّصًا مسبقًا: فأكمل 459 من 480 طالبًا الاختبار الخالي من الذكاء الاصطناعي، واحتفظ شرط نقد الأخطاء بميزة على مستوى الصف صمدت عند استبعاد أي صف واحد. والتصميم غير عشوائي، فالتقدير يتوكّأ على تعديل خط الأساس والنمذجة على مستوى الصف، لكنه من المحاولات القليلة لاختبار هل ينتقل عمل نقد الأخطاء إلى ما بعد الأداة.
 
 ## المفاهيم الخاطئة الشائعة
 

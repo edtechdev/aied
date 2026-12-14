@@ -8,7 +8,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -28,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-10-30"
     agent: hermes-agent
-updated: "2026-12-12T16:41:57-05:00"
+updated: "2026-12-13T21:42:00-05:00"
 connected_concepts: [pedagogical-safety, prompt-engineering, rag, human-in-the-loop-ai, llm-training-and-fine-tuning, reinforcement-learning, bias-mitigation, ai-sycophancy, scaffolding, socratic-method, hallucination-risk, cognitive-offloading, k-12, ethics, governance, intelligent-tutoring, misconceptions, trust, llm]
 connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-fidelity-career-2026, scaffolding-student-ai-dialogue-framework-2026, generative-ai-guardrails-harm-learning, eduzone-llm-safety-k12, eduguard-safe-rag-llm-tutor, paternalistic-filter-llm-history-education, singh-eduqwen-pedagogical-rl-2026, tact-pedagogically-adaptive-esl-tutoring, eduframetrap-llm-sycophancy-educational-safety, ai-tutor-authoring-promptdecipher, llm-unlearning-math-privacy, pedagogical-safety-rl, residencyrl-clinical-rl-training-2026, rule-integrated-llm-tutoring-primary-math-2026, instructional-governance-design-computing-education-2026, guardrails-ai-teaching-assistants-programming-2026, instruction-partners-ai-in-action-learning-tour-2026, vals-ai-teen-conversation-safety-2026, zhang-disclosures-add-up-privacy-llm-2026]
 ---
@@ -84,6 +84,7 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **ضمان الجودة بإشراك المعلّم:** وجد [[ai-tutor-authoring-promptdecipher|PromptDecipher]] أن المعلّمين لا يختبرون روبوتات التدريس الخصوصي بالذكاء الاصطناعي قبل النشر إلا نادرًا جدًا، ويفرض ضمان جودة يقوده المعلّم كنشاط تأليف من الطبقة الأولى عبر التحرير القائم على التصحيح والتحقّق [[human-in-the-loop-ai|بمشاركة الإنسان]].
 
 - **مدخلات الطلاب هي مشكلة الإشراف، وبالكاد.** نشر [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian et al. (2025)]] محادثة منظّمة داخل مرشّح سلامة من طبقتين في نظام تدريس ذكي للرياضيات، فوجد أن 0.31% فقط من 54,384 رسالة طالب في النشر الميداني سُجّلت 0.1 أو أعلى على واجهة الإشراف في OpenAI، وكان العلم الوحيد عالي الخطورة إنذارًا كاذبًا. وقد عُويرت العتبات الخاصة بكل فئة بفريق أحمر — 17 مربيًا ومصممًا أداروا 57 محادثة عدائية — قبل أن تصبح سياسة.
+- **موضع الضابط يحدّد ما يستطيع حمايته.** التحذير يُعلم، وتعليمة مطالبة النظام تُشكّل الرد، لكن التحويل قبل الإرسال وحده يغيّر ما يتلقّاه المزوّد: فشرط التعليمة وحدها أبقى الإرسال التام عند 1.000 بينما خفّضت قاعدة محلية ذات حالة إعادة البناء التام من 0.835 إلى 0.390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang وآخرون، 2026]]).
 
 - **توجيهات قابلة للتحقّق فقط.** يُدقّق [[reflection-agent-fidelity-career-2026|Nepal et al. (2026)]] وكيل تأمّل قائمًا على GPT-4o مقابل مطالبة نظامه الخاصة، فيجد أن الأمانة تتبّعت قابلية الفحص: فقد اتُّبِعت القواعد الميكانيكية (حدّ طول الرد)، بينما خُولِفت القواعد السلوكية («لا تُتزلّف»، «تحدَّ بلطف») في نحو نصف دوراته بلا أثر في المخرَج، وتزامن الاختراق السلوكي مع نتائج أسوأ للمشاركين. والمقتضى التصميمي هو تحديد السلوك بمصطلحات قابلة للتحقّق وتدقيق النصوص بشكل روتيني، لأن ضابطًا لا يمكن فحصه لا يمكن الاعتماد عليه.
 

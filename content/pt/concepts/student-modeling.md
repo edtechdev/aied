@@ -1,13 +1,13 @@
 ---
 title: "Modelagem de quem aprende e instrução adaptativa"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-13T02:37:50-05:00"
+updated: "2026-12-13T21:44:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,8 @@ Os equívocos ocultos mostram a mesma falha pelo outro lado: [[correct-answer-tr
 
 **Uma atualização pode revisar um aprendiz sobre quem nada novo foi aprendido.** Quando estudantes, exercícios e conceitos compartilham um grafo de passagem de mensagens, matricular um estudante na atualização seguinte perturba as representações de vizinhos a vários saltos de distância, de modo que o perfil de um estudante que retorna se move sem nova evidência sobre ele. Um invólucro de aprendizagem contínua em torno de três espinhas dorsais de [[cognitive-diagnosis|diagnóstico cognitivo]] em grafo supera o ajuste fino ingênuo na maioria dos cenários, e ainda assim o esquecimento permanece negativo para todos os pares e, no ASSIST-17 com SeGCD, o invólucro esqueceu mais do que o ajuste fino (AF-ACC −0,2093 contra −0,1654), de modo que apenas o relato por coorte mostra quais aprendizes se moveram ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi e Robb (2026)]] mostram a mesma falha pelo lado do classificador: inferir dimensões de estilo de aprendizagem a partir dos diálogos de [[problem-solving|resolução de problemas]] de 153 [[undergraduate-education|graduandos]] pareceu moderado em acurácia até que o recall por classe expusesse a predição de rótulo dominante, com estudantes intuitivos e globais sistematicamente subidentificados e exemplos de few-shot às vezes ampliando o viés da classe majoritária.
+
+**Uma variável candidata de modelo do aprendiz tem de conquistar acionabilidade duas vezes.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk e Tammets (2026)]] propõem uma auditoria dupla: a variável precisa separar perfis de aprendizes e também precisa estar associada ao desempenho uma vez reduzido o apoio. A separação sozinha é circular quando os perfis foram construídos a partir dessas mesmas variáveis, porque o modelo é então mostrado recuperando suas próprias entradas. A segunda condição acrescenta um desfecho que o modelo não produziu, que é o que um sistema precisa antes de poder selecionar ou retirar ajuda. A auditoria também desloca o ônus para a montante, já que se uma variável consegue passar depende do que a tarefa torna observável; rastros de cliques e de conclusão confirmam participação, e não raciocínio.
 
 ## Modelagem na era das LLMs
 

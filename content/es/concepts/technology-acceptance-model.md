@@ -1,7 +1,7 @@
 ---
 title: Modelos de adopción tecnológica
 created: "2026-09-28T20:10:39-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -37,7 +37,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-13T08:07:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -153,6 +153,10 @@ La afirmación de moderación por experiencia es más débil que la narrativa: v
 **La capacidad del estudiante puede entrar como un solo constructo aguas arriba de las creencias.** La mayoría de las extensiones del lado del estudiante añaden una variable aparte junto a los constructos del TAM. Una encuesta de 528 estudiantes en tres universidades indonesias probó en cambio si cuatro dimensiones de la alfabetización en IA se comportan como una única capacidad reflexiva de orden superior por delante de las tres evaluaciones ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande et al. (2026)]]). La conciencia, las habilidades de uso, la comprensión crítica y la conciencia ética cargan entre .860 y .884 sobre un solo constructo en un PLS-SEM de dos etapas disjuntas. Esa capacidad compartida se asoció con más fuerza a la facilidad de uso percibida (β = .777, f² = 1.519), luego a la utilidad (.406, f² = .182) y a la actitud (.276, f² = .062).
 
 Dentro de la cadena del TAM, la actitud cargó la vía directa a la intención (.510, f² = .333), mientras que la utilidad conservó solo una vía directa pequeña (.110, p = .028, f² = .013). Los autores lo leen como estudiantes que juzgan útil una herramienta y aun así no planean un uso rutinario mientras las reglas de evaluación y la privacidad siguen abiertas. La vía de la facilidad es también el punto débil del estudio: su razón heterorrasgo-monorrasgo entre alfabetización y facilidad fue de .880, ambos constructos provinieron de un único instrumento de autoinforme en una sola sesión, y solo trabajos longitudinales o basados en desempeño pueden separar la capacidad de la varianza compartida por el método. El artículo es una preimpresión y sus coeficientes son asociaciones transversales, no efectos.
+
+**El eslabón intermedio de la cadena depende de qué se pide juzgar al estudiantado.** El estudio de Mahande citado arriba encontró que la actitud cargaba la intención mientras la utilidad era casi inerte. Una encuesta a escala institucional en una universidad estadounidense invierte esa relación: en 189 estudiantes enseñados por nueve fellows de IA, la utilidad predijo la actitud con suficiente fuerza como para que la vía directa de la facilidad de uso a la actitud no fuera significativa ([[tang-acceptance-genai-institution-wide-2026|Tang et al. (2026)]]). Ambas muestras estaban en cursos donde el profesorado había integrado la IA, así que la diferencia no es un contraste de población. Es un contraste en el objeto del juicio: una capacidad general frente a una integración concreta en un curso, y la segunda hace del valor, y no de la conveniencia, la creencia decisiva. La muestra de Tang además valoró la facilidad como lo más alto y con la menor varianza, lo que aplana todas las vías de aceptación una vez que una herramienta resulta familiar.
+
+**Un chatbot de curso puede elevar todas las medidas de intención y aun así quedar sin usar.** [[course-chatbot-sport-science-seldom-used-2026|Ng, Wagstaff y Naval (2026)]] siguieron durante seis semanas a 85 estudiantes de ciencias del deporte; 41 eligieron un chatbot específico del curso y 44 continuaron como siempre. Los 41 lo probaron, el 46 por ciento lo usó una sola vez y la mediana fue de dos sesiones. Dentro del grupo del chatbot subieron la confianza, la expectativa de éxito, el valor de logro, la influencia social y la afiliación, pero tras el ajuste por el pretest solo el valor de logro difirió entre grupos, y esa diferencia no sobrevivió a la corrección de 15 resultados. La intención de usar IA no cambió. La cadena del modelo, de la creencia a la intención y al uso, describe lo que el estudiantado dice y no lo que hace.
 
 ## Concepciones erróneas comunes
 

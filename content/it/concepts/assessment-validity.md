@@ -1,7 +1,7 @@
 ---
 title: Validità della valutazione
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-12T19:37:36-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
 translation_of: concepts/assessment-validity
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -69,6 +69,7 @@ connected_resources: [vfwa]
 - **La qualità percepita non è un argomento di validità.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] hanno fatto valutare a sette docenti 257 item generati su chiarezza, plausibilità dei distrattori, rilevanza e difficoltà; gli item non sono mai stati somministrati agli studenti, quindi la misura riguarda la percezione dei docenti anziché ciò che le domande valutano.
 - **Un panel di esperti simulato è una chiave di punteggio più debole.** ChatGPT ha redatto item di concordanza di script che hanno superato la revisione degli esperti, ma la sua chiave a 15 esperti virtuali aveva una consistenza interna più bassa (alfa 0,27 e 0,43 contro 0,55 e 0,59) e non riusciva a separare specialisti e specializzandi dove il panel umano ci riusciva ([[keskin-chatgpt-script-concordance-anesthesiology-2026|Keskin et al. (2026)]]).
 - **I formati a risposta singola migliore faticano con la conoscenza situazionale.** Lo stesso framework generava con pulizia la conoscenza dichiarativa ed esplicitamente affermata, mentre gli item che puntavano a conoscenza contestuale, procedurale o inferenziale producevano ambiguità e opzioni sovrapposte ([[cassano-llm-mcq-video-transcripts-2026|Cassano et al., 2026]]).
+- **La contestabilità è un requisito di validità, non una salvaguardia esterna.** Un'analisi concettuale sostiene che un giudizio mediato dall'IA è valido solo se uno studente può contestarlo: l'evidenza di confutazione individuale entra nell'argomento di validità attraverso quella procedura, e un accesso diseguale a essa introduce varianza irrilevante rispetto al costrutto nell'inferenza di uso del punteggio, che la concordanza a livello di correzione non può rilevare ([[ragusa-explainability-contestability-automated-assessment-2026|Ragusa, Masi e Nico, 2026]]).
 - **Valutazione autentica:** [[authentic-assessment|valutazione autentica]] e [[ai-assessment-scale-reform|la Scala di Valutazione dell'IA]] propongono riprogettazioni della valutazione che preservano la validità.
 - **Fiducia e calibrazione:** i [[automated-assessment|sistemi consapevoli della confidenza]] migliorano la validità segnalando le valutazioni incerte.
 - **Evidenza [[embodied-learning|incorporata]] e multimodale:** una valutazione solo orale può scambiare la scioltezza verbale per conoscenza concettuale; [[multimodal-embodied-cognition-oral-explanations-2026|Morphew et al.]] mostrano che l'analisi dei gesti tramite visione artificiale accoppiata all'analisi del parlato LLM aumenta la validità di costrutto e l'[[equity-in-ai-education|equità]] catturando la comprensione espressa attraverso il gesto, non solo le parole — riducendo il bias contro i discenti che esprimono la comprensione in modo non verbale.
@@ -194,6 +195,8 @@ Un confronto anno su anno può fallire il proprio controllo di equivalenza prima
 **L'angolo ad alta visibilità e alta responsabilità ha un progetto già realizzato.** Un corso universitario indonesiano ha combinato portfolio di processo, registri di audit dell'IA e difese orali di cinque minuti così che nessun singolo artefatto potesse portare un'argomentazione delegata: le bozze mostravano come un'affermazione cambiava, i registri annotavano cosa era stato verificato, e le difese testavano cosa lo studente sapesse spiegare senza aiuto ([[huda-formative-assessment-cognitive-offloading-2026|Huda e Syafira, 2026]]). La baseline del docente erano due anni di saggi diventati più fluenti e più superficiali, con riferimenti che non esistevano. La validità qui non è una proprietà del tipo di compito ma della catena probatoria che il corso richiede.
 
 **Il testo generato dall'IA può essere più faticoso da leggere del testo che sostituisce, e questa è una questione di validità.** In un confronto randomizzato, 110 studenti universitari hanno valutato un passaggio di ChatGPT sul disastro del sottomarino Kursk come più gravoso di un pezzo della BBC scritto da un umano sullo stesso evento: 3,20 contro 2,05 su un composito di sei item, con il 38,2% che riportava stanchezza mentale contro il 10,9% ([[haguma-reader-burden-ai-text-2026|Haguma et al., 2026]]). Le differenze linguistiche andavano in direzioni diverse per registro, quindi nessuna singola formula di leggibilità cattura l'effetto. Un test assemblato da output fluente di un modello può misurare la resistenza alla lettura anziché il costrutto che dichiara.
+
+**La qualità degli item non è un punteggio unico, e gli item generati si dividono lungo di essa.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo e Alves (2026)]] hanno trovato item generati dall'IA comparabili a quelli umani per difficoltà e discriminazione in un esame preparatorio di 115 item, ma più deboli dove si decide la validità: meno item avevano un'unica risposta migliore, meno avevano distrattori plausibili, e la consistenza interna scendeva da 0,782 per gli item umani a 0,639 per quelli ibridi e 0,563 per quelli solo da prompt. Gli autori stimano che un test di 30 item assemblato allo stesso modo scenderebbe a 0,596 e 0,563.
 
 ## Evidenza recente
 

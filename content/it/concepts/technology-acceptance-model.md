@@ -1,7 +1,7 @@
 ---
 title: "Modelli di adozione della tecnologia"
 created: "2026-10-14T22:58:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-13T08:07:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -146,6 +146,10 @@ L'affermazione dell'articolo sulla moderazione dell'esperienza è più debole de
 **La capacità dello studente può entrare come un unico costrutto a monte delle credenze.** La maggior parte delle estensioni lato studente aggiunge una variabile separata accanto ai costrutti del TAM. Un'indagine su 528 studenti in tre università indonesiane ha invece verificato se quattro dimensioni dell'alfabetizzazione all'IA si comportano come un'unica capacità riflessiva di ordine superiore prima di tutte e tre le valutazioni ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande et al. (2026)]]). Consapevolezza, competenze d'uso, comprensione critica e consapevolezza etica saturano tra .860 e .884 su un unico costrutto in un PLS-SEM a due stadi disgiunti. Tale capacità condivisa era associata più fortemente alla facilità d'uso percepita (β = .777, f² = 1.519), poi all'utilità (.406, f² = .182) e all'atteggiamento (.276, f² = .062).
 
 Dentro la catena TAM, l'atteggiamento portava il percorso diretto verso l'intenzione (.510, f² = .333) mentre l'utilità conservava solo un piccolo percorso diretto (.110, p = .028, f² = .013). Gli autori lo leggono come studenti che giudicano utile uno strumento e comunque non pianificano un uso abituale finché le regole di valutazione e la privacy restano aperte. Il percorso della facilità è anche il punto debole dello studio: il suo rapporto eterotratto-monotratto tra alfabetizzazione e facilità era .880, entrambi i costrutti provenivano da un unico strumento di autovalutazione in un'unica sessione, e solo lavori longitudinali o basati sulla prestazione possono separare la capacità dalla varianza condivisa del metodo. L'articolo è un preprint e i suoi coefficienti sono associazioni trasversali, non effetti.
+
+**Il collegamento intermedio della catena dipende da ciò che si chiede agli studenti di giudicare.** Lo studio di Mahande sopra ha trovato l'atteggiamento portare l'intenzione mentre l'utilità era quasi inerte. Un'indagine a livello di istituzione in un'università statunitense inverte il quadro: su 189 studenti seguiti da nove AI fellow, l'utilità prediceva l'atteggiamento con forza sufficiente perché il percorso diretto dalla facilità d'uso all'atteggiamento non fosse significativo ([[tang-acceptance-genai-institution-wide-2026|Tang et al. (2026)]]). Entrambi i campioni erano in corsi in cui i docenti avevano integrato l'IA, quindi la differenza non è un contrasto di popolazione. È un contrasto nell'oggetto del giudizio: una capacità generale contro un'integrazione specifica di un corso, e la seconda rende il valore, anziché la comodità, la credenza decisiva. Il campione di Tang valutava anche la facilità al livello più alto e con la varianza minore, il che appiattisce ogni percorso di accettazione una volta che uno strumento è familiare.
+
+**Un chatbot di corso può alzare ogni misura di intenzione e restare inutilizzato.** [[course-chatbot-sport-science-seldom-used-2026|Ng, Wagstaff e Naval (2026)]] hanno seguito 85 studenti di scienze motorie per sei settimane; 41 hanno scelto un chatbot specifico del corso e 44 hanno continuato come al solito. Tutti i 41 l'hanno provato, il 46 per cento l'ha usato una volta sola, e la mediana era di due sessioni. Nel gruppo del chatbot la fiducia, l'aspettativa di successo, il valore di riuscita, l'influenza sociale e la relazionalità sono tutti aumentati, ma dopo l'aggiustamento per il pre-test solo il valore di riuscita differiva tra i gruppi, e quella differenza non sopravviveva alla correzione su 15 esiti. L'intenzione di usare l'IA non è cambiata. La catena del modello, dalla credenza all'intenzione all'uso, descrive ciò che gli studenti dicono anziché ciò che fanno.
 
 ## Idee sbagliate comuni
 

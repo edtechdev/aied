@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: "Andaime (Scaffolding)"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-10T20:08:00-05:00"
+updated: "2026-12-13T22:02:00-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -11,7 +11,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -134,6 +134,9 @@ O scaffold mais portátil também é o mais fácil de aplicar em excesso: [[work
 
 Um diagnóstico conversacional pode tornar visível a forma guiada por regras: o ETQ-AI responde à objeção de um professor nomeando a evidência meta-analítica em que o item se apoia, que é a diferença entre um andaime defensável e uma afirmação confiante ([[etq-ai-conversational-teacher-training-2026|Miranda e Calvani, 2026]]).
 
+**A presença do andaime não é a distribuição do andaime.** Wang, Walsh e Palmer pontuaram 13 chatbots em 936 avaliações em alemão para iniciantes e constataram que o apoio estava desigualmente distribuído por habilidade e fase, e não ausente ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh e Palmer (2026)]]). Quase todas as ferramentas chegaram ao teto nos andaimes de escrita e a maioria chegou no de leitura, enquanto o apoio à fala chegou adiantado, como frases-exemplo antes da tarefa, e o apoio à escuta permaneceu genérico. O apoio fonológico estava quase ausente das 39 avaliações de fala. Para um instrutor, a pergunta diagnóstica muda, portanto, de se uma ferramenta andaimeia para qual fase de qual habilidade ela deixa sem apoio, e a resposta não se transfere entre habilidades.
+
+**O andaime pode estar fazendo o trabalho, e o chatbot apenas a entrega.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer e colegas (2027)]] conduziram 592 estudantes de oito cursos por uma de três condições antes de uma tarefa de escrita: três módulos assíncronos com andaimes sobre escrever para um público específico com um chatbot, os mesmos módulos construídos sem ele, ou controle. Os dois grupos de intervenção pontuaram acima do controle em consciência de público, e os dois não diferiram entre si. O que moveu o desfecho foi a prática estruturada da habilidade; as funcionalidades do chatbot não acrescentaram nada mensurável por cima dela.
 ## Ideias equivocadas comuns
 
 - **"O scaffolding é um nível constante de apoio."** A anotação especialista de **207 consultas** mostrou que a necessidade de scaffolding era **fortemente dependente da fase, subindo de cerca de 16,1% dos enunciados do estudante no início** do encontro. Um único nível de scaffold fica mal alocado nas duas pontas da mesma consulta.

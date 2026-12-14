@@ -1,14 +1,14 @@
 ---
 title: "Collaboration humain-IA"
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-10T17:51:00-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -118,6 +118,8 @@ L'unité de collaboration est aussi décrite comme une triade plutôt qu'une dya
 - **La collaboration au moment de la conception, et pas seulement au moment de l'apprentissage :** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan et Kang (2026)]] suivent un enseignant de sciences du secondaire qui co-conçoit le rôle d'un agent dans une simulation collaborative du mouvement des planètes. Le jugement de l'enseignant sur le moment où l'agent devait rester silencieux est devenu un geste de conception, soit précisément le partenariat que le cadrage du remplacement laisse de côté. La preuve est un atelier de deux heures avec sept enseignants, et non un essai en classe.
 
 **La rotation des rôles peut se transporter dans des contextes incarnés.** Une étude auprès de 21 jeunes adultes, dont 10 avec une déficience intellectuelle et développementale, a constaté que les participants neurodivergents adressaient à un robot propulsé par un grand modèle de langue plus de rétroaction corrective et plus d'indications sur l'environnement que les participants neurotypiques, le traitant comme un partenaire susceptible d'apprendre plutôt que comme un outil à commander ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et coll., 2026]]). Le résultat provient d'un domicile simulé, mais il étend le schéma de l'agent enseignable au-delà du dialogue à l'écran.
+
+**La co-apprentissage fait du clinicien un tiers dans l'échange, et non un relais.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li et Ma (2026)]] demandaient aux étudiants de s'engager sur un diagnostic différentiel avant d'interroger le modèle, puis de comparer sa réponse à celle d'un clinicien qui pouvait dire pourquoi elle était fausse. L'ordre porte la thèse de conception : l'humain décide d'abord, si bien que le modèle élargit un espace de recherche au lieu de le fermer. Les éducateurs rapportaient qu'auditer les erreurs du modèle devant les étudiants restaurait leur autorité, ce qui relit la résistance des enseignants comme un problème de rôle plutôt que comme un manque de formation.
 
 ## Connexions
 

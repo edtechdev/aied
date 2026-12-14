@@ -1,13 +1,13 @@
 ---
 title: نمذجة المتعلّم والتعليم التكيّفي
 created: "2026-10-12T15:40:00-04:00"
-updated: "2026-12-12T16:38:34-05:00"
+updated: "2026-12-13T21:38:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard وGoudarzi وRobb (2026)]] يُظهران الإخفاق نفسه من جهة المصنِّف: فاستنتاج أبعاد أسلوب التعلّم من حوارات [[problem-solving|حلّ المشكلات]] لدى 153 [[undergraduate-education|طالبًا جامعيًا]] بدا متوسطًا في الدقة حتى كشف الاستدعاء لكل صنف تنبؤًا بالصنف السائد، مع تعرّف منهجي ناقص على المتعلّمين الحدسيين والشاملين، ومضاعفة أمثلة قليلة لتحيّز الصنف الأغلبي أحيانًا.
 
 **قد يُحدِّث التحديث متعلّمًا لم يُتعلَّم عنه شيء جديد.** حين يتشارك الطلاب والتمارين والمفاهيم رسمَ رسائل واحدًا، فإن تسجيل طالب عند التحديث التالي يُشوّش تضمينات جيرانه على بعد عدة قفزات، فيتحرّك ملف الطالب العائد دون دليل جديد عنه. ويفوق غلاف تعلّم مستمر حول ثلاثة أعمدة [[cognitive-diagnosis|تشخيص معرفي]] بيانية الضبط الدقيق الساذج في معظم الإعدادات، ومع ذلك يبقى النسيان سالبًا لكل زوج، وفي ASSIST-17 مع SeGCD نسي الغلاف أكثر من الضبط الدقيق (AF-ACC −0.2093 مقابل −0.1654)، فلا يُظهر إلا الإبلاغ بحسب المجموعة أي المتعلّمين تحرّك ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
+
+**على المتغيّر المرشّح في نموذج المتعلّم أن يستحقّ القابلية للتنفيذ مرتين.** يقترح [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk وTammets (2026)]] تدقيقًا مزدوجًا: على المتغيّر أن يفصل ملفات المتعلّمين، وعليه أيضًا أن يرتبط بالأداء متى انخفض الدعم. فالفصل وحده دائري حين تكون الملفات قد بُنيت من المتغيّرات نفسها، لأن النموذج حينها يُظهر أنه يستعيد مدخلاته. ويضيف الشرط الثاني نتيجةً لم يُنتجها النموذج، وهو ما يحتاجه النظام قبل أن يختار المساعدة أو يسحبها. وينقل التدقيق العبء أيضًا إلى المنبع، لأن قدرة المتغيّر على الاجتياز تعتمد على ما تجعله المهمة قابلًا للملاحظة؛ فآثار النقر والإنجاز تؤكد المشاركة لا الاستدلال.
 
 ## النمذجة في عصر النماذج اللغوية الكبيرة
 

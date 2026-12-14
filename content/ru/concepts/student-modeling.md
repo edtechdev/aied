@@ -6,7 +6,7 @@ connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026, martinez-martinez-valuable-resources-feature-selection-2026, sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026]
-updated: "2026-12-12T18:35:08-05:00"
+updated: "2026-12-13T21:13:37-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -107,6 +107,8 @@ updated: "2026-12-12T18:35:08-05:00"
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi и Robb (2026)]] показывают тот же провал со стороны классификатора: вывод измерений стиля обучения из диалогов [[problem-solving|решения задач]] 153 [[undergraduate-education|студентов бакалавриата]] выглядел умеренно точным, пока полнота по каждому классу (recall) не обнажила предсказание доминирующей метки, причём учащиеся интуитивного и глобального типов систематически недоидентифицировались, а примеры в режиме few-shot иногда усиливали смещение класса большинства.
 
 **Обновление может пересмотреть учащегося, о котором не узнали ничего нового.** Когда студенты, задания и понятия делят один граф передачи сообщений, зачисление одного студента при следующем обновлении возмущает вложения соседей на несколько шагов в стороне, поэтому профиль вернувшегося студента сдвигается без новых свидетельств об этом студенте. Обёртка непрерывного обучения вокруг трёх графовых магистралей [[cognitive-diagnosis|когнитивной диагностики]] превосходит наивное дообучение в большинстве настроек, однако забывание остаётся отрицательным для каждой пары, а на ASSIST-17 с SeGCD обёртка забыла больше, чем дообучение (AF-ACC −0,2093 против −0,1654), так что только отчётность по когортам показывает, какие учащиеся сдвинулись ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
+
+**Переменная-кандидат для модели учащегося должна дважды заслужить действенность.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk and Tammets (2026)]] предлагают двойной аудит: переменная должна разделять профили учащихся и при этом быть связанной с результативностью, когда поддержка снимается. Одного разделения мало, поскольку оно круговым образом подтверждает себя, когда профили построены из тех же переменных: модель тогда демонстрирует восстановление собственных входов. Второе условие добавляет исход, который модель не производила, а это именно то, что нужно системе, прежде чем она сможет выбирать или снимать помощь. Аудит также переносит бремя выше по потоку: то, пройдёт ли переменная проверку, зависит от того, что делает наблюдаемым задание; следы кликов и завершений подтверждают участие, а не рассуждение.
 
 ## Моделирование в эпоху LLM
 

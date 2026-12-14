@@ -1,7 +1,7 @@
 ---
 title: Educación médica y en profesiones de la salud
 created: "2026-09-28T19:11:07-04:00"
-updated: "2026-12-12T07:00:00-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -34,7 +34,7 @@ ai_assist:
 connected_concepts: [problem-based-learning, higher-ed, simulation, adaptive-learning, personalized-learning, game-based-learning, experiential-learning, situated-learning, distributed-cognition, teacher-role, assessment, feedback, ai-education, discipline-specific-aied, nursing-education, virtual-and-augmented-reality]
 connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-digital-pathology-residents-2026, giancotti-data-provenance-health-ai-curricula-2026, virtual-standardized-patients-osce-evaluation-2026, genai-medical-education-transformation-review-2026, ai-standardized-patient-scaffolding-medical-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, sun-llm-nursing-education-professional-identity-2026, ai-teammate-task-distribution-medical-training-2026, genai-simulate-patient-history-pbl-2026, fowlin-operationalizing-learning-principles-ai, residencyrl-clinical-rl-training-2026, medgame-llm-medical-education-gamification, hdr-brachytherapy-agentic-ai-simulation-2026, alrazeeni-transforming-nursing-education-ai-2026, jiang-ai-powered-simulation-nursing-education-2026, wang-safety-gap-productive-struggle-2026, gen-mentor-dental-radiography-2026, genai-scenario-based-healthcare-education-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, sophie-clinical-communication-ai-assessment-2026, sriram-ethical-ai-medical-education-bibliometric-2026, llm-grading-assistants-public-health-2026, xiang-ai-nursing-education-kas-framework-2026, agency-gap-ai-writing, federated-learning-at-risk-student-prediction-2026, rony-nursing-educators-ai-tpack-2025, bursic-ai-residency-education-curriculum-2026, alshahrani-health-sciences-ai-use-2026, ago-prompt-literacy-allied-health-2026, ai-multifactorial-virology-lab-teaching-2026, ma-ai-medical-education-lmic-2026, koirala-llm-creativity-knowledge-scoping-2026, almutairi-medical-students-ai-use-kuwait-2026, li-faculty-student-co-learning-ume-gme-2026, wan-ai-radiology-education-meta-analysis-2026]
 translation_of: concepts/medical-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -111,6 +111,10 @@ La HPE es un ámbito de alto riesgo y basado en competencias donde los beneficio
 Los datos del África subsahariana hacen concreto ese vacío bajo restricciones materiales. Al encuestar a 417 [[undergraduate-education|estudiantes de grado]] de seis programas de profesiones afines a la salud en una universidad pública de Ghana, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] encontraron que el 76,3% (n = 318) no había recibido antes enseñanza sobre uso responsable de la IA, y el estudiantado señaló las suscripciones de pago y la conectividad a internet entre las restricciones a su uso. Lo que pedían era currículo y no prohibición: la alfabetización en IA y el desarrollo de capacidades reunieron 185 códigos, más de tres cuartas partes de las estrategias de apoyo sugeridas.
 
 Una encuesta de una sola institución a 475 estudiantes de medicina kuwaitíes encontró un uso académico de la IA casi universal (418 estudiantes, 88%), concentrado en la preparación de exámenes y no en el razonamiento clínico ([[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]). La mayoría de quienes la usaban recurrían a ella semanalmente o a diario, y un tercio declaró no conocer las normas de la institución. El beneficio autoinformado en una muestra de conveniencia no permite separar la ayuda de estudio del aprendizaje.
+
+**Un modelo de coaprendizaje sitúa al clínico docente dentro de la conversación con la IA.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li y Ma (2026)]] compararon 124 estudiantes en una rotación de enfermedades infecciosas, 62 por grupo, donde la intervención sustituyó las sesiones basadas en problemas por sesiones en las que el estudiantado se comprometía con hipótesis antes de consultar un modelo con recuperación aumentada y después auditaba su salida con el profesorado. El grupo de coaprendizaje obtuvo 86,45 frente a 75,23 en una ECOE ciega de cuatro estaciones y alcanzó la confianza para actuar con autonomía en el razonamiento sobre fiebre de origen desconocido en 11,4 días frente a 16,8. El profesorado entrevistado describió menos ansiedad digital; la debilidad del diseño es que las cohortes fueron secuenciales y los tres componentes nunca se separaron.
+
+**En radiología la evidencia agrupada es positiva y la certeza baja.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] agruparon 23 ensayos aleatorizados con 1.233 estudiantes y encontraron que la instrucción apoyada por IA superaba a la instrucción sin IA en el desempeño en pruebas a corto plazo (g = 0,96, IC del 95% 0,75–1,16; I² = 57,7%), con 16 de los 23 ensayos en alto riesgo de sesgo, evidencia de efectos de estudios pequeños (Egger P = 0,03) y certeza GRADE baja. El resultado agrupado era en su mayoría un examen escrito de conocimientos, no la interpretación de imágenes sin la herramienta.
 
 ## Implicaciones para el profesorado de profesiones de la salud
 

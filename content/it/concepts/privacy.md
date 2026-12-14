@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: "Privacy"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T20:21:36-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: "concepts/privacy"
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,7 @@ La privacy è la precondizione per un'IA affidabile nell'educazione. Poiché i s
 - **La base di evidenze sul proctoring è debole sul piano etico.** Una revisione di 80 studi ha rilevato che il 35% non dichiarava il proprio dataset, il 40% valutava un singolo modello, il 30% non era riproducibile e solo il 25% affrontava questioni etiche; i falsi positivi — segnalare comportamenti normali — restano un rischio centrale per l'affidabilità ([[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]]).
 
 - **Le interfacce di chat fanno trapelare la conversazione stessa.** Verificando 42 piattaforme di chat con IA, [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] hanno trovato che 21 inviavano i titoli delle conversazioni a tracker di terze parti, e le sette piattaforme educative totalizzavano in media circa 367 richieste a tracker ciascuna, con cinque che facevano trapelare il contesto.
+- **La divulgazione si accumula tra i turni.** In un benchmark sintetico di conversazioni di consulenza di sei turni, una salvaguardia locale che tratteneva ciò che i turni precedenti avevano rivelato riduceva la ricostruzione esatta di quasi-identificatori e identità di terzi da 0,835 a 0,390, mentre il significato di un registro educativo restava recuperabile a 0,939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Competenze e autorità falliscono separatamente.** Un framework di Hypothesis and Theory per la protezione dei dati degli studenti individua due fallimenti contrastanti: insegnanti che riconoscono un problema di privacy ma mancano dell'autorità o di un'alternativa approvata per agire, e istituzioni che offrono servizi tutelati mentre gli insegnanti divulgano informazioni non necessarie o accettano inferenze non supportate ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). Esso tratta ciascuna decisione di raccogliere, trasmettere, inferire o divulgare dati degli studenti come unità di analisi, con competenza dimostrata e abilitazione istituzionale misurate separatamente.
 

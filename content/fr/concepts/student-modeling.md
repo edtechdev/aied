@@ -1,13 +1,13 @@
 ---
 title: "La modélisation de l'apprenant et l'enseignement adaptatif"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-12T16:23:01-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ Les idées fausses cachées révèlent le même échec par l'autre versant : [[c
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi et Robb (2026)]] montrent le même échec du côté du classificateur : inférer des dimensions de style d'apprentissage à partir des dialogues de résolution de [[problem-solving|problèmes]] de 153 [[undergraduate-education|étudiants de premier cycle]] paraissait modérément exact jusqu'à ce que le rappel par classe révèle une prédiction de l'étiquette dominante, les apprenants de type Intuitif et Global étant systématiquement sous-identifiés et les exemples few-shot amplifiant parfois le biais de la classe majoritaire.
 
 **Une mise à jour peut réviser un apprenant sur lequel rien de nouveau n'a été appris.** Lorsque les étudiants, les exercices et les concepts partagent un même graphe à passage de messages, l'inscription d'un étudiant au rafraîchissement suivant perturbe les plongements de voisins situés plusieurs sauts plus loin, si bien que le profil d'un étudiant qui revient change sans nouvelle preuve le concernant. Une enveloppe d'apprentissage continu autour de trois modèles de base de [[cognitive-diagnosis|diagnostic cognitif]] sur graphe bat l'ajustement fin naïf dans la plupart des configurations, et pourtant l'oubli reste négatif pour chaque paire et, sur ASSIST-17 avec SeGCD, l'enveloppe oubliait plus que l'ajustement fin (AF-ACC −0,2093 contre −0,1654), si bien que seule une restitution par cohorte montre quels apprenants ont bougé ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et coll., 2026]]).
+
+**Une variable candidate d'un modèle d'apprenant doit mériter deux fois son caractère actionnable.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk et Tammets (2026)]] proposent un double audit : la variable doit séparer des profils d'apprenants, et elle doit aussi être associée à la performance une fois le soutien réduit. La séparation seule est circulaire lorsque les profils ont été construits à partir de ces mêmes variables, car le modèle se voit alors récupérer ses propres entrées. La seconde condition ajoute un résultat que le modèle n'a pas produit, ce dont un système a besoin avant de pouvoir sélectionner ou retirer de l'aide. L'audit déplace aussi la charge en amont, puisque la possibilité qu'une variable le passe dépend de ce que la tâche rend observable ; les traces de clics et d'achèvement confirment la participation plutôt que le raisonnement.
 
 ## La modélisation à l'ère des LLM
 

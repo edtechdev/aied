@@ -1,7 +1,7 @@
 ---
 title: Creatività
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T18:18:38-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 translation_of: concepts/creativity
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ La creatività abbraccia l'estremo del pensiero divergente dello spettro cogniti
 
 - **L'omogeneizzazione è una proprietà del dispiegamento, non dell'assistenza IA in quanto tale.** In un esperimento di scrittura con 247 partecipanti, l'assistenza con un solo modello e con due modelli alzavano entrambe la qualità dei saggi (Δ = 0,332 e 0,234 rispetto al controllo), eppure solo la condizione a due modelli riportava la diversità delle idee tra partecipanti alla baseline ([[multi-agent-llm-social-learning|Kumar et al. (2026)]]). Gli output convergenti di cui questa pagina avverte sono prodotti da *un* modello usato da tutti, quindi la leva di progettazione è il numero e la distinzione degli assistenti anziché la presenza dell'IA.
 
+- **Più variazione non è più repertorio.** La correzione sul dispiegamento sopra alza la diversità di ciò che viene prodotto; non amplia di per sé la gamma di lavoro che si chiede a un apprendente di svolgere. [[tan-llm-homogenization-teaching-2026|Tan et al. (2026)]] hanno confrontato sei modelli con problemi di matematica e feedback sui saggi scritti da umani e trovato che due metodi di prompting per la diversità riducevano la somiglianza lessicale dei modelli di frontiera del 33,6% e la somiglianza di embedding del 28,0%, eppure gli output restavano più omogenei del 66,2% rispetto al materiale umano, e mascherare le caratteristiche superficiali toglieva dal 25 al 51% di quel guadagno. In matematica, i problemi di calcolo scendevano dall'81% al 64% degli item generati contro il 49% umano, mentre i compiti di analisi, connessione e creazione restavano sotto le loro quote originali. Un secondo assistente può ripristinare la diversità della formulazione senza ripristinare la diversità di ciò che si invita gli studenti a tentare, quindi un audit della creatività deve leggere i compiti, non solo i punteggi di somiglianza.
+
 - **I conteggi dei temi descrivono il volume delle pubblicazioni, non la forza dell'evidenza.** I cinque temi della revisione sono la creatività scientifica e il supporto alla ricerca (39), la creatività nell'educazione (23), l'innovazione pedagogica e tecnologica (23), le sfide etiche ed epistemologiche (12) e la collaborazione uomo–IA (2). Non è stata eseguita alcuna valutazione critica, quindi quelle frequenze non possono essere ponderate per la qualità metodologica ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]).
 
 - **Proteggere l'autonomia creativa:** mantenere il processo generativo dello studente nel ciclo — routine di bozza-prima, richiedere sintesi originale, e usare l'IA per sfidare anziché sostituire — preserva il lavoro creativo che produce apprendimento durevole.
@@ -90,6 +92,8 @@ Un sondaggio nazionale complica quel quadro: tra 5.764 studenti universitari cin
 **I docenti possono leggere la creatività in modo diverso a seconda del contesto.** In uno studio su due paesi, [[zhang-teachers-judge-creativity-genai-2026|Zhang et al. (2026)]] hanno chiesto a 654 docenti di istruzione superiore in Cina e negli Stati Uniti di giudicare la creatività di elaborati studenteschi realizzati con il supporto della GenAI. Novità, risoluzione, estetica e affetto formavano un nucleo valutativo condiviso, ma i due campioni ponderavano diversamente gli indizi — i docenti cinesi davano più peso alla diversità e alla trasferibilità, quelli statunitensi all'ispirazione e all'affetto — una differenza che gli autori leggono come associata al contesto piuttosto che un effetto culturale netto. Il punto pratico: giudicare la creatività dell'elaborato non è la stessa cosa che attribuire la creatività allo studente, e le due divergono quando l'elaborato è realizzato con l'IA.
 
 Il comportamento creativo riferito può aumentare senza che nessuno giudichi i prodotti. In [[ochoa-guevara-didactic-orchestration-creative-thinking-2026|uno studio di sei settimane su 551 studenti]] in cui gli strumenti di IA erano integrati in una sequenza di pianificazione per fasi, il pensiero creativo auto-riferito è passato da 3,45 a 3,69 su una scala a cinque punti in tutte e tre le dimensioni, con l'aumento maggiore nella generazione di idee, e sono state raccolte anche interviste e osservazioni delle lezioni. Non c'era un gruppo di confronto né una valutazione indipendente di ciò che gli studenti producevano, quindi il disegno può mostrare che gli studenti credevano di essere più creativi senza mostrare che il loro lavoro lo fosse.
+
+**Un prodotto giudicato può guadagnare novità mentre la sua sostenibilità resta piatta.** In un corso di narrazione digitale di 20 settimane, 60 studenti di educazione hanno lavorato in team di cinque persone, metà con una catena di strumenti generativi e metà con software di progettazione convenzionale, e tre valutatori esperti hanno assegnato ai progetti finiti del braccio con IA punteggi più alti su tutte e quattro le dimensioni della rubrica ([[wei-genai-collaborative-problem-solving-story-creation-2025|Wei et al. (2025)]]). Il divario maggiore era l'esperienza utente e il minore la sostenibilità, il che si adatta a un flusso di lavoro che rende economica l'iterazione visiva senza cambiare se una storia regge attraverso formati diversi. Il contrasto con il risultato sull'omogeneizzazione sopra è istruttivo, poiché questi valutatori confrontavano due bracci dentro un unico corso, quindi il risultato riguarda il vantaggio di un flusso di lavoro anziché la diversità in un campo. Le dimensioni dell'effetto stampate in quella tabella sono internamente incoerenti e non vanno citate.
 
 ## Creatività tra i domini
 

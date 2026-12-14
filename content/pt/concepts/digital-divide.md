@@ -1,14 +1,14 @@
 ---
 title: Divisão digital
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-12-10T21:25:54-05:00"
+updated: "2026-12-13T22:05:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -101,6 +101,7 @@ A instrução escolar estruturada em IA é um catalisador psicológico, mas não
 
 A divisão digital é uma preocupação central da pesquisa em [[equity-in-ai-education|equidade na educação com IA]], estreitamente ligada ao [[ai-literacy|letramento em IA]] (posicionado como um mecanismo central para abordar barreiras estruturais), e à [[ethics|ética]] e à [[bias-mitigation|mitigação de viés]] (já que o viés algorítmico afeta desproporcionalmente grupos marginalizados). Ela se conecta a [[ai-education|IA na educação]] e ao [[higher-ed|ensino superior]] como os contextos em que as lacunas de acesso e de capacidade se manifestam, e se relaciona com a [[student-experience|experiência do estudante]] à medida que molda quem pode participar significativamente da aprendizagem moldada pela IA. A escolarização rural e remota é um contexto em que essas lacunas se acumulam; veja [[rural-education|educação rural]].
 
+**Modelos offline são uma opção técnica agora, não apenas uma aspiração de política.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]] avaliou oito modelos abertos de 1,1 a 7 bilhões de parâmetros, comprimidos para precisão de 4 bits, como tutores de matemática offline no MathDial-Bridge, com recuperação de exemplos resolvidos como aumento. Os modelos quantizados rodaram sem conexão de rede e a camada de recuperação mudou seu comportamento tutorial, embora a avaliação seja sobre diálogo tutorial simulado, e não sobre estudantes. Essa distinção importa para afirmações de equidade: a barreira de hardware é demonstravelmente superável, enquanto o benefício de aprendizagem para estudantes sem conectividade permanece sem medição.
 ## O que isso significa na prática
 
 **Para instrutores**

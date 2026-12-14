@@ -1,7 +1,7 @@
 ---
 title: "Gains d'apprentissage"
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 type: concept
@@ -37,7 +37,7 @@ ai_assist:
     agent: hermes-agent
 contributors: [editor]
 translation_of: concepts/learning-gains
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ---
 
@@ -89,6 +89,8 @@ Le point de départ peut lui aussi être gonflé. Sur 39 questions de prétest d
 
 - **Les gains peuvent venir d'une réaffectation du temps des enseignants, et non de la [[automated-assessment|notation par l'IA]].** Dans une expérience randomisée menée sur 178 écoles brésiliennes (environ 19 000 élèves de terminale), la [[automated-essay-scoring|notation de dissertations]] par l'IA et par des humains a produit des gains identiques à l'examen, mais les classes assistées par l'IA ont vu environ 35% de conversations individuelles supplémentaires entre enseignants et élèves au sujet de l'écriture, et le quartile inférieur ne s'est amélioré dans aucune des deux conditions ([[ai-changing-teaching-workflows|Ler, 2026]]).
 - **Dans une IA médiée par l'enseignant, c'est la préparation qui a fait bouger les gains, et non l'outil.** Dans 19 classes brésiliennes de numératie d'écoles publiques, les élèves enseignés par des enseignants formés ont surpassé le groupe témoin, mais l'ajout du système AIED-U à cette formation n'a produit aucun gain d'apprentissage supplémentaire, et la charge de travail des enseignants était négativement associée aux gains ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al. (2026)]]).
+
+- **Le soutien déclaré peut diverger des notes mesurées.** Dans deux classes intactes de licence d'anglais d'une université vietnamienne, [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]] n'a trouvé aucune différence mesurable en fin de cours entre une classe utilisant ChatGPT pour la rétroaction d'écriture et une classe enseignée de façon traditionnelle, tandis que des journaux réflexifs et des entretiens décrivaient une aide sur la grammaire, l'organisation, la révision et l'évaluation sélective des suggestions, à côté de productions génériques et d'une dépendance habituelle. L'étude porte sur une classe par condition avec des notes de cours successifs, si bien que l'association est exploratoire — mais l'écart entre ce que les étudiants déclarent et ce que montrent les notes est le problème de mesure en miniature.
 
 **Conclusion :** le poids des données probantes soutient des **gains d'apprentissage modestes, conditionnels et dépendants de la conception** issus de l'IA — réels lorsque l'IA est structurée pour accompagner plutôt que pour répondre, dotée de garde-fous, et associée à des mesures de résultat sans assistance ; absents ou négatifs lorsqu'elle se substitue à l'effort propre de l'apprenant. C'est pourquoi les gains d'apprentissage, en tant que résultat, doivent être mesurés avec des instruments valides et résistants à l'IA, et pourquoi l'[[ai-ed-evaluation|évaluation d'une intervention d'IA en éducation]] associe les affirmations d'efficacité à un examen [[research-methods-aied|méthodologique]].
 

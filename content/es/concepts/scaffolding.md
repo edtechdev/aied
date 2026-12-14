@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: Andamiaje
 created: "2026-09-25T03:07:36-04:00"
-updated: "2026-12-10T17:53:10-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -46,7 +46,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Traducción automática de la página en inglés, todavía sin revisar por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -149,6 +149,10 @@ El andamiaje escalonado con IA generativa en un dominio clínico tiene por ahora
 - **La comparación es el andamiaje.** Saxena (2026) pidió a cuatro docentes de matemáticas en ejercicio que diseñaran preguntas de orden superior para una tarea de álgebra sin ayuda y después generaran y revisaran preguntas con ChatGPT ([[saxena-scaffolding-questioning-mathematics-2026|Saxena, 2026]]). Leído a través del aprendizaje cognitivo (*cognitive apprenticeship*), el modelo estableció subtipos que los conjuntos de los docentes no tenían —preguntas de transferencia y comparación estructural—, mientras que el ciclo de revisión, trazado desde un prompt genérico hasta uno específico de grado y luego uno específico de estrategia, fue donde se afinó su intención instruccional. La objeción de los docentes de que el modelo no sabía nada de sus estudiantes concretos marca el límite de lo que este andamiaje puede aportar.
 
 Un diagnóstico conversacional puede hacer visible la forma guiada por reglas: ETQ-AI responde a la objeción de un docente nombrando la evidencia metaanalítica en la que se apoya el ítem, que es la diferencia entre un andamiaje defendible y una afirmación segura de sí misma ([[etq-ai-conversational-teacher-training-2026|Miranda y Calvani, 2026]]).
+
+**La presencia de andamiaje no es la distribución del andamiaje.** Wang, Walsh y Palmer puntuaron 13 chatbots en 936 evaluaciones de alemán para principiantes y encontraron que el apoyo estaba sesgado por habilidad y por fase, no ausente ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh y Palmer (2026)]]). Casi todas las herramientas llegaron al techo en andamiajes de escritura y la mayoría lo hizo en lectura, mientras que el apoyo a la expresión oral llegó cargado al principio como frases de ejemplo antes de la tarea y el apoyo a la escucha se mantuvo genérico. El apoyo fonológico estuvo casi ausente de las 39 evaluaciones de expresión oral. Para el profesorado, la pregunta diagnóstica cambia por tanto de si una herramienta andamia a en qué fase de qué habilidad la deja sin apoyo, y la respuesta no se traslada entre habilidades.
+
+**Puede que el andamiaje haga el trabajo y el chatbot solo lo entregue.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer y colegas (2027)]] llevaron a 592 estudiantes de ocho cursos por una de tres condiciones antes de una tarea de escritura: tres módulos asíncronos con andamiaje sobre cómo escribir para un público concreto con un chatbot, los mismos módulos construidos sin él, o control. Ambos grupos de intervención puntuaron por encima del control en conciencia del público, y los dos no difirieron entre sí. Lo que movió el resultado fue la práctica estructurada de la habilidad; las prestaciones del chatbot no añadieron nada medible por encima de ella.
 
 ## Concepciones erróneas
 

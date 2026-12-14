@@ -10,7 +10,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
 connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
 connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026]
 
-updated: "2026-12-10T22:19:45-05:00"
+updated: "2026-12-13T21:13:37-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -68,6 +68,7 @@ updated: "2026-12-10T22:19:45-05:00"
 - **Приватность откладывается, а не решается.** Двенадцать интервью с профессионалами в сфере образовательных технологий и аудит 48 политик приватности платформ показывают, что приватность признаётся важной, а затем откладывается на протяжении жизненного цикла продукта, при этом ответственность делегируется облачным провайдерам, политическим документам и школам на нижнем уровне цепочки — паттерн, который слабая обратная связь по приватности сохраняет невидимой, поскольку молчание выглядит как доказательство безопасности ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 - **Доказательная база по прокторингу бедна в вопросах этики.** Обзор 80 исследований обнаружил, что 35% не раскрывали свой набор данных, 40% оценивали единственную модель, 30% не поддавались воспроизведению и лишь 25% затрагивали этические вопросы; ложные срабатывания — маркировка нормального поведения — остаются ключевым риском для надёжности ([[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]]).
 - **Чат-интерфейсы утекают сам разговор.** При аудите 42 платформ ИИ-чата [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] обнаружили, что 21 из них отправляла названия разговоров сторонним трекерам, а семь образовательных платформ в среднем делали около 367 запросов к трекерам каждая, причём пять утекали контекст.
+- **Раскрытие накапливается от реплики к реплике.** В синтетическом бенчмарке шестиходовых консультационных разговоров локальная защитная мера, сохранявшая то, что раскрыли предыдущие ходы, снизила точное восстановление квазиидентификаторов и идентичностей третьих лиц с 0,835 до 0,390, тогда как смысл образовательной записи оставался восстановимым на уровне 0,939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Компетентность и авторитет отказывают по отдельности.** Основанная на гипотезе и теории рамка защиты данных учащегося называет два контрастных провала: преподаватели, которые видят проблему приватности, но не имеют ни полномочий, ни одобренной альтернативы, чтобы действовать, и учреждения, которые предоставляют защищённые сервисы, пока преподаватели раскрывают излишнюю информацию или принимают необоснованные выводы ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). Она рассматривает каждое решение собирать, передавать, выводить или раскрывать данные учащегося как единицу анализа, причём продемонстрированная компетентность и институциональное обеспечение измеряются отдельно.
 

@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Privacidad
 created: "2026-09-28T19:11:03-04:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -13,7 +13,7 @@ institutions: [educational-policy-ai, governance, regulation]
 connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
 connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -83,6 +83,8 @@ La privacidad es la condición previa para una IA fiable en la educación. Dado 
 - **La base de evidencia sobre supervisión es escasa en ética.** Una revisión de 80 estudios encontró que el 35% no revelaba su conjunto de datos, el 40% evaluaba un único modelo, el 30% no podía reproducirse y solo el 25% abordaba cuestiones éticas; los falsos positivos, es decir, señalar como sospechoso un comportamiento normal, siguen siendo un riesgo de fiabilidad central ([[automated-online-exam-proctoring-decade-review-2026|Malhotra y Chhabra (2026)]]).
 
 - **Las interfaces de chat filtran la conversación misma.** Al auditar 42 plataformas de chat con IA, [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] encontraron 21 que enviaban los títulos de las conversaciones a rastreadores de terceros, y las siete plataformas educativas promediaban unas 367 solicitudes de rastreadores cada una, con cinco filtrando contexto.
+
+- **La divulgación se acumula a lo largo de los turnos.** En una prueba comparativa sintética de conversaciones de asesoramiento de seis turnos, una salvaguarda local que retenía lo que los turnos anteriores habían revelado redujo la reconstrucción exacta de cuasiidentificadores e identidades de terceros de 0,835 a 0,390, mientras que el significado de un registro educativo siguió siendo recuperable en 0,939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **La competencia y la autoridad fallan por separado.** Un marco teórico (Hypothesis and Theory) sobre la protección de los datos de quien aprende nombra dos fallos contrastantes: docentes que reconocen un problema de privacidad pero carecen de la autoridad o de una alternativa aprobada para actuar, e instituciones que ofrecen servicios salvaguardados mientras el profesorado divulga información innecesaria o acepta inferencias no respaldadas ([[kaziya-learner-data-privacy-governance-2026|Kaziya y Lungu (2026)]]). Trata cada decisión de recoger, transmitir, inferir o divulgar datos del estudiantado como unidad de análisis, con la competencia demostrada y la habilitación institucional medidas por separado.
 

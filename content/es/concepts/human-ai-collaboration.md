@@ -1,7 +1,7 @@
 ---
 title: Colaboración humano-IA
 created: "2026-09-28T18:15:22-04:00"
-updated: "2026-12-10T17:53:10-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
@@ -35,7 +35,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -131,6 +131,8 @@ La unidad de colaboración también se describe como una tríada y no como una d
 - **La competencia como delegación responsable.** [[li-human-ai-professional-competence-2026|Li y Torrisi-Steele (2026)]] presentan la Competencia Profesional Humano-IA y, con 560 personas aprendientes y 240 miembros del profesorado, encuentran que la delegación cognitiva por sí sola no la predice (β = −0,041, p = 0,242), mientras que la propiedad cognitiva y el juicio experiencial sí; el profesorado separa asimismo la ejecución delegable de la verificación y el juicio no delegables.
 
 **La inversión de roles puede trasladarse a entornos corporizados.** Un estudio con 21 adultos jóvenes, 10 de ellos con discapacidad intelectual y del desarrollo, encontró que los participantes neurodivergentes daban más retroalimentación correctiva y más orientación ambiental a un robot impulsado por LLM que los participantes neurotípicos ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Lo trataban como un compañero que podía aprender en lugar de una herramienta que se dirige. El hallazgo proviene de un hogar simulado, pero amplía el patrón del agente enseñable más allá del chat en pantalla.
+
+**El coaprendizaje convierte al clínico en un tercero del intercambio, no en un repetidor.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li y Ma (2026)]] hicieron que el estudiantado se comprometiera con un diagnóstico diferencial antes de consultar al modelo y luego compararan su respuesta con la de un clínico que podía explicar por qué era errónea. El orden lleva la afirmación de diseño: la persona decide primero, de modo que el modelo amplía un espacio de búsqueda en lugar de cerrarlo. El profesorado informó que auditar los errores del modelo delante del estudiantado le devolvió su posición, lo que reencuadra la resistencia docente como un problema de rol y no como una carencia de formación.
 
 ## Conexiones
 

@@ -1,14 +1,14 @@
 ---
 title: Divario digitale
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-12-10T21:06:14-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: "concepts/digital-divide"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -106,6 +106,8 @@ L'istruzione strutturata sull'IA a scuola è un catalizzatore psicologico ma non
 ## Collegamenti con i concetti correlati
 
 Il divario digitale è una questione centrale della ricerca su [[equity-in-ai-education|equità]], strettamente legata all'[[ai-literacy|alfabetizzazione sull'IA]] (posizionata come meccanismo centrale per affrontare le barriere strutturali), all'[[ethics|etica]] e alla [[bias-mitigation|mitigazione del bias]] (poiché il bias algoritmico colpisce in modo sproporzionato i gruppi emarginati). Si collega all'[[ai-education|IA nell'educazione]] e all'[[higher-ed|istruzione superiore]] come contesti in cui si manifestano i divari di accesso e capacità, e si rapporta alla [[student-experience|esperienza dello studente]] in quanto determina chi può partecipare in modo significativo all'apprendimento modellato dall'IA. L'istruzione rurale e remota è uno dei contesti in cui quei divari si sommano; vedi [[rural-education|istruzione rurale]].
+
+**I modelli offline sono ora un'opzione tecnica, non solo un'aspirazione di politica.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]] ha valutato otto modelli aperti da 1,1 a 7 miliardi di parametri, compressi a precisione a 4 bit, come tutor di matematica offline su MathDial-Bridge, con il recupero di esempi svolti come aumento delle capacità. I modelli quantizzati funzionavano senza connessione di rete e lo strato di recupero cambiava il loro comportamento tutoriale, sebbene la valutazione avvenga su dialoghi tutoriali simulati anziché su studenti. Questa distinzione conta per le affermazioni sull'equità: la barriera hardware è dimostrabilmente superabile, mentre il beneficio di apprendimento per gli studenti senza connettività resta non misurato.
 
 ## Implicazioni per la pratica
 

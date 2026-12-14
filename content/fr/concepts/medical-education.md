@@ -1,7 +1,7 @@
 ---
 title: "Formation aux professions médicales et de santé"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,10 @@ La formation aux professions de santé est un domaine à fort enjeu et fondé su
 Les données probantes d'Afrique subsaharienne rendent cet écart concret sous contrainte matérielle. En interrogeant 417 [[undergraduate-education|étudiants de premier cycle]] répartis sur six programmes de santé connexes d'une université publique ghanéenne, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] ont constaté que 76,3 % (n = 318) n'avaient reçu aucun enseignement préalable sur un usage responsable de l'IA, et que les étudiants nommaient les abonnements payants et la connectivité Internet parmi les contraintes pesant sur leur usage. Ce qu'ils demandaient, c'était un curriculum plutôt qu'une interdiction : la littératie en IA et le renforcement des capacités recueillaient 185 codes, plus des trois quarts des stratégies de soutien suggérées.
 
 Une enquête menée dans un seul établissement auprès de 475 étudiants en médecine koweïtiens a constaté un usage académique quasi universel de l'IA (418 étudiants, 88 %), concentré sur la préparation aux examens plutôt que sur le raisonnement clinique [[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]. La plupart des utilisateurs y recouraient chaque semaine ou chaque jour, et un tiers déclarait ne pas connaître les règles de son établissement. Le bénéfice autodéclaré dans un échantillon de convenance ne permet pas de distinguer une aide à l'étude d'un apprentissage.
+
+**Un modèle de co-apprentissage place le clinicien enseignant à l'intérieur de la conversation avec l'IA.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li et Ma (2026)]] ont comparé 124 étudiants en stage de maladies infectieuses, 62 par bras, où l'intervention remplaçait les séances d'apprentissage par problèmes par des séances où les étudiants s'engageaient sur des hypothèses avant d'interroger un modèle augmenté par récupération, puis auditaient sa production avec des enseignants. Le bras co-apprentissage obtenait 86.45 contre 75.23 à un ECOS à quatre stations en aveugle et atteignait la confiance indépendante pour le raisonnement sur une fièvre d'origine indéterminée en 11,4 jours contre 16,8. Les éducateurs interrogés décrivaient moins d'anxiété numérique ; la faiblesse du plan est que les cohortes étaient successives et que les trois composantes n'ont jamais été séparées.
+
+**En radiologie, les preuves regroupées sont positives et la certitude faible.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] ont regroupé 23 essais randomisés portant sur 1 233 apprenants et constaté que l'enseignement assisté par l'IA devançait l'enseignement sans IA sur la performance aux tests à court terme (g = 0.96, IC à 95 % 0.75–1.16 ; I² = 57.7 %), 16 des 23 essais présentant un risque de biais élevé, des signes d'effet de petite étude (Egger P = 0.03) et une certitude GRADE faible. Le résultat regroupé portait surtout sur un examen écrit de connaissances, et non sur l'interprétation d'images sans l'outil.
 
 - **La préparation des infirmiers n'est pas un résultat en soins infirmiers.** Dans le thème de la créativité en formation de cette revue (**23** enregistrements), la distinction interne la plus nette sépare ce qu'un système d'IA peut produire de ce que les apprenants savent faire ensuite sans aide. Les entrées de [[nursing-education|formation en soins infirmiers]] que les auteurs isolent mesurent des associations entre construits — sentiment d'efficacité personnelle en compétence IA, attitudes, [[mindset|état d'esprit]] d'innovation — qui n'évaluent pas l'effet de l'usage d'un LLM ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Lu aux côtés de l'écart de données probantes propre à la discipline, le test pratique reste le même : une performance assistée doit survivre à une tâche non assistée avant de compter comme apprentissage.
 

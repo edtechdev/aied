@@ -9,7 +9,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-13T08:07:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -33,7 +33,7 @@ ai_assist:
     role: translation
     date: "2026-12-13"
     agent: hermes-agent
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:22:00-05:00"
 connected_concepts: [business-education, generative-ai, ai-literacy, student-experience, higher-ed, critical-thinking, ethics, trust, cognitive-offloading, self-determination-theory, research-methods-aied, student-modeling, framing-ai-use-for-students]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-acceptance-tam-physics-2026, dai-genai-frenemy-teaching-autonomy-2026, akbaba-nursing-ai-experiences-tam-2026, saihi-ahmed-genai-adoption-personas-higher-ed-2026, tian-genai-learning-adoption-pathways-2026, lee-wu-gender-motivation-genai-achievement-2026, alrahmi-org-drivers-ai-adoption-he-2026, tam-critical-use-genai-engineering-2026, socio-cognitive-genai-adoption-engineering-2026, ai-anxiety-strategic-regulation-writing-2026, genai-reliance-types-scale, llm-reliance-types-undergrad, acceptance-ai-english-tools-2026, genai-chatgpt-adoption-ethics-students-2026, mathematics-teachers-chatbot-motivation-2026, pre-service-science-teachers-ai-perceptions-2026, chen-preservice-teachers-chatgpt-lpa-2026, teo-ai-adoption-tertiary-meta-analysis-2026, determinants-chatgpt-use-higher-education-2026, jacome-vasconez-chatgpt-adoption-xai-2026, xai-teachers-trust-edtech-recommendations-2026, age-tiered-ai-literacy-guidebooks-2026, risk-perception-genai-perceived-benefits-2026, capability-decision-model-teacher-readiness-2026, teachers-ai-belief-profiles-talis-2024-2026, genai-learning-procrastination-planned-behavior-2026, kim-overtrust-ai-literacy-2026, isbulan-ai-self-efficacy-acceptance-literacy-2026, chu-design-students-ai-agent-tam-ttf-2026, zhang-ai-enhanced-systems-adoption-ann-nca-2026, pinedo-genai-adoption-marketing-students-2026, stalboerger-faculty-perceptions-2026, reding-discussion-boards-tam-ai-analytics-2026, ai-conversational-interfaces-information-seeking-2026, emadeldeen-ai-intention-business-tam-2026, liu-genai-learning-satisfaction-chain-mediation-2026, rosli-genz-ai-adoption-self-efficacy-trust-2026, de-la-cruz-ai-adoption-supported-learning-2026, lu-genai-acceptance-disciplinary-contexts-2026, mahande-multidimensional-ai-literacy-tam-2026, tang-acceptance-genai-institution-wide-2026, course-chatbot-sport-science-seldom-used-2026]
 ---
@@ -150,6 +150,10 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, high-school-genai-ac
 **يمكن أن تدخل قدرة المتعلّم بوصفها بنية واحدة في موضع سابق للمعتقدات.** تضيف معظم التوسّعات الخاصة بالمتعلّم متغيّرًا منفصلًا إلى جانب بنى TAM. أما مسحٌ شمل 528 طالبًا في ثلاث جامعات إندونيسية فقد اختبر بدلًا من ذلك ما إذا كانت أبعاد محو الأمية في الذكاء الاصطناعي الأربعة تتصرف كقدرة انعكاسية واحدة من رتبة أعلى قبل التقييمات الثلاثة جميعًا ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande et al. (2026)]]). تُحمّل الوعيُ ومهاراتُ الاستخدام والفهمُ النقدي والوعيُ الأخلاقي بين .860 و .884 على بنية واحدة في نموذج PLS-SEM من مرحلتين منفصلتين. وكانت هذه القدرة المشتركة مرتبطة ارتباطًا أقوى بسهولة الاستخدام المدرَكة (β = .777, f² = 1.519)، ثم بالمنفعة (.406, f² = .182) والاتجاه (.276, f² = .062).
 
 داخل سلسلة TAM حمل الاتجاهُ المسار المباشر إلى النية (.510, f² = .333) بينما احتفظت المنفعة بمسار مباشر صغير فقط (.110, p = .028, f² = .013). ويقرأ المؤلفون ذلك بأن الطلاب يحكمون على أداة بأنها مفيدة ومع ذلك لا يخططون لاستخدام روتيني ما دامت قواعد التقييم والخصوصية مفتوحة. ومسار السهولة هو أيضًا نقطة ضعف الدراسة: فقد بلغت نسبة الصفة الخارجية إلى الصفة الأحادية فيها بين محو الأمية والسهولة .880، وجاءت البنية من أداة تقرير ذاتي واحدة في جلسة واحدة، ولا يمكن إلا للعمل الطولي أو القائم على الأداء أن يفصل القدرة عن تباين الطريقة المشترك. والورقة مسوّدة غير محكّمة، ومعاملاتها ارتباطات مقطعية لا آثار.
+
+**الرابط الأوسط في السلسلة يعتمد على ما يُطلب من الطلاب الحكم عليه.** وجدت دراسة Mahande أعلاه أن الاتجاه يحمل النية بينما تكاد المنفعة تكون خاملة. أما مسح على مستوى مؤسسة واحدة في جامعة أمريكية فيعكس ذلك: فعبر 189 طالبًا يدرّسهم تسعة من زملاء الذكاء الاصطناعي، تنبّأت المنفعة بالاتجاه تنبّؤًا قويًا بما يكفي لأن يصير المسار المباشر من سهولة الاستخدام إلى الاتجاه غير دالّ ([[tang-acceptance-genai-institution-wide-2026|Tang وآخرون (2026)]]). وقد كان الطلاب في العيّنتين داخل مقرّرات أدخل فيها المدرّسون الذكاء الاصطناعي، فالفرق ليس تباينًا بين جماعتين. إنه تباين في موضوع الحكم: قدرة عامة مقابل إدماج محدّد في مقرّر، والثاني يجعل القيمة لا الملاءمة المعتقدَ الحاسم. كما قيّم أفراد عيّنة Tang السهولة أعلى وبأقل تباين، وهو ما يُسطّح كل مسار قبول متى صارت الأداة مألوفة.
+
+**روبوت محادثة لمقرّر قد يرفع كل مقاييس النية ويبقى دون استخدام.** تابع [[course-chatbot-sport-science-seldom-used-2026|Ng وWagstaff وNaval (2026)]] 85 طالبًا في علوم الرياضة ستة أسابيع؛ فاختار 41 منهم روبوت محادثة خاصًا بالمقرّر واستمر 44 كالمعتاد. جرّبه الأحد والأربعون جميعًا، واستخدمه 46 بالمئة مرة واحدة، وكان الوسيط جلستين. وارتفعت داخل مجموعة الروبوت الثقة وتوقّع النجاح وقيمة الإنجاز والتأثير الاجتماعي والارتباط، لكن بعد التعديل حسب الاختبار القبلي لم تختلف بين المجموعتين إلا قيمة الإنجاز، ولم يصمد ذلك الفرق بعد التصحيح عبر 15 نتيجة. ولم تتغيّر النية في استخدام الذكاء الاصطناعي. فسلسلة النموذج، من المعتقد إلى النية إلى الاستخدام، تصف ما يقوله الطلاب لا ما يفعلونه.
 
 ## المفاهيم الخاطئة الشائعة
 

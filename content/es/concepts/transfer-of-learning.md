@@ -1,7 +1,7 @@
 ---
 title: "Transferencia del aprendizaje"
 created: "2026-09-28T20:20:21-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026, wan-ai-radiology-education-meta-analysis-2026, error-based-instruction-challenge-ai-stem-2026]
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -108,11 +108,17 @@ La cuestión de la escala temporal tiene ahora una formalización. [[cognitive-w
 
 La brecha tampoco se limita a los estudios anteriores. Una revisión de 41 estudios ESL/EFL sobre escritura académica asistida por IA generativa encontró uno, Tekir, que usó pruebas posteriores diferidas para comprobar si las ganancias reflexivas persistían, y ninguno que demuestre ganancias que sobrevivan a la retirada de la herramienta. Ningún otro de los estudios incluidos vuelve a los mismos escritores una vez que el modelo desaparece, así que en este dominio el intervalo posterior a la retirada no está medido de forma escasa, sino sin medir ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo y Ithindi, 2026]]).
 
+**Retirar la herramienta cambia las condiciones y no la tarea, así que una nueva prueba de la misma tarea mide independencia y no transferencia.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] propone puntuar el aprendizaje mediado por IA mediante la competencia residual: el desempeño independiente una vez retirada la IA, referido a una línea base y reportado en uno de cuatro niveles. Solo los dos extremos, la transferencia cercana y la lejana, son transferencia en sentido estricto, mientras que los dos primeros prueban la retirada y el retraso. Esa misma contabilidad convierte la dependencia en algo medible, ya que dos personas pueden mostrar la misma caída de asistido a independiente mientras una ganó mucho más en la medida sin ayuda. Es un artículo teórico sin datos, y su aportación es la contabilidad, no la evidencia de que algún programa produzca competencia residual.
+
 La transferencia entre lenguas es la forma más débil del registro. En un estudio de [[english-education|EAP]] de quince semanas en Arabia Saudí, la afirmación de que las estrategias argumentativas pasaban al árabe se apoyaba en 18 segmentos autodeclarados de 330 reflexiones codificadas, y no se ejecutó ninguna tarea de argumentación en la primera lengua para comprobarlo; los mismos registros que aportaron la evidencia también aportaron la instrucción de reflexionar. La transferencia autodeclarada es una afirmación sobre lo que quien aprende cree que hizo, y no puede separar la generalización de un estudiante que aprende qué debe contener una reflexión ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+**La ayuda que eleva la puntuación puede no sobrevivir a su propia retirada.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] agruparon 23 ensayos aleatorizados de instrucción en radiología apoyada por IA y encontraron una ganancia grande en el desempeño en pruebas a corto plazo (g = 0,96, IC del 95% 0,75–1,16), pero solo cuatro ensayos con 252 estudiantes evaluaron la interpretación sin la herramienta, y eran demasiado heterogéneos para agruparlos (I² = 89,5%; intervalo de predicción −0,60 a 3,07). Los autores nombran la retención y la transferencia sin ayuda como el resultado que el campo no ha medido.
 
 ### Conexiones con conceptos relacionados
 
 La transferencia del aprendizaje conecta con la [[metacognition|metacognición]] (automonitorización de la comprensión), la teoría de la carga cognitiva (carga pertinente frente a extrínseca), las [[desirable-difficulties|dificultades deseables]] (esfuerzo productivo), el [[scaffolding|andamiaje]] (retirada progresiva del apoyo), la [[cognitive-offloading|dependencia excesiva]] (dependencia de la herramienta) y el [[sociocultural-learning|aprendizaje sociocultural]] (la IA de propósito general opera fuera de la ZDP al completar el trabajo por el estudiantado). Es el puente entre el desempeño asistido y el aprendizaje genuino: la distinción que representa [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] y la pregunta central para la eficacia de la [[intelligent-tutoring|tutoría con IA]].
+
+**La segunda prueba sin IA procede de un estudio de aula, no de una revisión.** [[error-based-instruction-challenge-ai-stem-2026|Agastine y Badhri Narayanaa (2026)]] midieron la transferencia diferida con la IA retirada en 12 aulas de física preasignadas: 459 de 480 estudiantes completaron la prueba sin IA, y la condición de crítica de errores conservó una ventaja a nivel de aula que se mantenía al excluir cualquier aula individual. El diseño no es aleatorizado, así que la estimación se apoya en el ajuste por línea base y en el modelado a nivel de aula, pero es uno de los pocos intentos de comprobar si el trabajo de crítica de errores viaja más allá de la herramienta.
 
 ## Concepciones erróneas
 

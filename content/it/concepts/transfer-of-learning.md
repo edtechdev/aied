@@ -1,7 +1,7 @@
 ---
 title: Transfer dell'apprendimento
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T20:39:56-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,7 +9,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: "concepts/transfer-of-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -112,11 +112,17 @@ Il problema della scala temporale ha ora una formalizzazione. [[cognitive-washou
 
 Né il divario è confinato agli studi sopra. Una revisione di 41 studi ESL/EFL sulla scrittura accademica assistita dalla GenAI ne ha trovato uno, Tekir, che usava post-test differiti per verificare se i guadagni riflessivi persistessero, e nessuno che dimostri guadagni sopravvissuti alla rimozione dello strumento. Nessun altro studio incluso torna dagli stessi scrittori una volta che il modello è sparito, quindi in questo dominio l'intervallo post-rimozione non è misurato in modo esile ma non misurato affatto ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo e Ithindi, 2026]]).
 
+**Ritirare lo strumento cambia le condizioni anziché il compito, quindi un retest sullo stesso compito misura l'indipendenza e non il transfer.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] propone di valutare l'apprendimento mediato dall'IA tramite la competenza residua: la prestazione indipendente dopo la rimozione dell'IA, riferita a una baseline e riportata su uno di quattro livelli. Solo i due esterni, transfer vicino e lontano, sono transfer in senso stretto, mentre i primi due verificano il ritiro e il ritardo. La stessa contabilità rende la dipendenza qualcosa di misurabile, poiché due apprendenti possono mostrare lo stesso calo da assistito a indipendente mentre uno ha guadagnato molto di più sulla misura non assistita. È un articolo teorico senza dati, e il suo contributo è la contabilità anziché l'evidenza che un programma produca competenza residua.
+
 Il transfer tra lingue è la forma più esile nel registro. In uno studio di quindici settimane sull'[[english-education|EAP]] in Arabia Saudita, l'affermazione che le strategie argomentative passassero all'arabo poggiava su 18 segmenti auto-riportati su 330 riflessioni codificate, e nessun compito di argomentazione è stato svolto in prima lingua per verificarla; gli stessi log che fornivano l'evidenza fornivano anche l'istruzione a riflettere. Il transfer auto-riportato è un'affermazione su ciò che i discenti credono di aver fatto, e non può separare la generalizzazione dall'apprendimento da parte di uno studente di cosa dovrebbe contenere una riflessione ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+**Un'assistenza che alza il punteggio può non sopravvivere alla propria rimozione.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] hanno aggregato 23 trial randomizzati sull'istruzione radiologica supportata dall'IA e trovato un guadagno ampio nella prestazione ai test a breve termine (g = 0,96, IC al 95% 0,75–1,16), ma solo quattro trial con 252 apprendenti valutavano l'interpretazione senza lo strumento, ed erano troppo eterogenei per essere aggregati (I² = 89,5%; intervallo di predizione da −0,60 a 3,07). Gli autori nominano la ritenzione e il transfer non assistito come l'esito che il campo non ha misurato.
 
 ### Collegamenti ai concetti correlati
 
 Il transfer dell'apprendimento si collega alla [[metacognition|metacognizione]] (auto-monitoraggio della comprensione), alla Teoria del Carico Cognitivo (carico pertinente vs. estraneo), alle [[desirable-difficulties|difficoltà desiderabili]] (lotta produttiva), allo [[scaffolding|scaffolding]] (dissolvenza del supporto), al [[cognitive-offloading|sovra-affidamento]] (dipendenza dallo strumento), e all'[[sociocultural-learning|apprendimento socioculturale]] (l'IA di uso generale opera al di fuori della ZPD completando il lavoro al posto degli studenti). È il ponte tra performance assistita e apprendimento genuino — la distinzione tra [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] e la questione centrale per l'efficacia del [[intelligent-tutoring|tutoring con IA]].
+
+**Il secondo test senza IA viene da uno studio in classe, non da una revisione.** [[error-based-instruction-challenge-ai-stem-2026|Agastine e Badhri Narayanaa (2026)]] hanno misurato il transfer differito con l'IA rimossa in 12 classi di fisica preassegnate: 459 studenti su 480 hanno completato il test senza IA, e la condizione di critica dell'errore conservava un vantaggio a livello di classe che reggeva escludendo qualsiasi singola classe. Il disegno non è randomizzato, quindi la stima poggia sull'aggiustamento per la baseline e sulla modellazione a livello di classe, ma è uno dei pochi tentativi di verificare se il lavoro di critica dell'errore viaggia oltre lo strumento.
 
 ## Idee sbagliate comuni
 

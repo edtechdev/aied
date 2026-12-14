@@ -1,7 +1,7 @@
 ---
 title: Fracaso productivo
 created: "2026-09-28T20:10:47-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
 connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026, error-based-instruction-challenge-ai-stem-2026]
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -84,6 +84,8 @@ Un tema central en la [[research-methods-aied|investigación]] es la tensión en
 - **Errores generados por IA como provocaciones:** la [[pedagogy-ai-mistakes|pedagogía de los errores de la IA]] aprovecha deliberadamente los errores y las [[hallucination-risk|alucinaciones]] de la IA como herramientas de [[teacher-role|enseñanza]], en línea con el pensamiento del fracaso productivo al tratar la salida errónea como una provocación cognitiva.
 
 Esto convierte el fracaso productivo en una lente central para [[ai-ed-evaluation|evaluar la IA en educación]]: la pregunta no es si la IA ayuda, sino si ayuda de una manera que **preserva el esfuerzo mediante el cual se construye un aprendizaje duradero**.
+
+**El error que se estudia puede ser el del modelo y no el del estudiantado.** [[error-based-instruction-challenge-ai-stem-2026|Agastine y Badhri Narayanaa (2026)]] dieron a 480 estudiantes de 12 aulas de física preasignadas cuatro sesiones para comparar explicaciones de IA: un grupo trabajó con explicaciones correctas y el otro con explicaciones que contenían errores plantados para encontrar y corregir. La condición de crítica de errores ganó más en alfabetización en IA y comprensión conceptual tras el ajuste por línea base, y en una prueba diferida de transferencia sin IA realizada por 459 estudiantes mantuvo una ventaja a nivel de aula de unos cuatro puntos y medio. Enseñar al estudiantado a auditar el razonamiento de la máquina es una variante del fracaso productivo que no exige que fracase primero.
 
 ## Implicaciones para el profesorado y el diseño instruccional
 

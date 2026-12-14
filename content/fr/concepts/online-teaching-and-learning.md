@@ -1,7 +1,7 @@
 ---
 title: Enseignement et apprentissage en ligne
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -12,7 +12,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -102,6 +102,8 @@ L'apprentissage en ligne est particulièrement vulnérable : le médium éloigne
 - **Équité et fracture numérique.** L'accès à des appareils fiables, à la connectivité et à une IA de qualité varie ; l'apprentissage en ligne avec l'IA peut creuser plutôt que réduire les écarts d'[[equity-in-ai-education|l'équité]] ([[digital-divide|la fracture numérique]]).
 - **Confidentialité des données et confiance.** Les plateformes en ligne collectent des données riches sur les apprenants ; les systèmes d'IA soulèvent des questions de transparence et de confidentialité ([[privacy|la vie privée]]), en particulier pour les adultes qui concilient travail et études.
 - **Maturité organisationnelle.** La disparition de KhanMigo — des apprenants qui ne s'engageaient pas réellement avec le chatbot, avec des preuves de gains limitées — avertit que la capacité technique doit s'accompagner de [[governance|la gouvernance de l'IA]] et de maturité organisationnelle.
+
+**Les théories de l'interaction sur lesquelles repose le conseil en formation à distance supposent qu'une personne rédige chaque message.** Les types de Moore — apprenant–contenu, apprenant–enseignant et apprenant–apprenant — et la mesure de distance transactionnelle construite sur eux ont été définis pour des échanges qu'un humain initiait et composait. Les systèmes agentiques brisent ces deux hypothèses : un agent peut poser la question, choisir la lecture suivante et rédiger la réponse que reçoit l'apprenant ([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray et Bozkurt (2027)]]). Les auteurs conservent les trois types de Moore et placent l'interface en dessous d'eux comme la couche qui organise les échanges et peut en écrire une partie. Leur construit, le **lieu de l'initiative**, sépare qui a décidé qu'un échange devait avoir lieu de qui a rédigé le message, car le premier engage l'[[agency|autonomie de l'apprenant]] et le second le dialogue. Parce que Moore a défini le dialogue comme interpersonnel, un message d'agent bien adressé produit de la réactivité sans dialogue, et les enquêtes de réactivité peuvent le lire comme du dialogue.
 
 ### Validité de l'évaluation lorsqu'un travail peut être produit sans l'apprenant
 

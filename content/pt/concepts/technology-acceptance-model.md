@@ -1,7 +1,7 @@
 ---
 title: Modelos de adoção de tecnologia
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:18:00-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-13T08:07:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -144,6 +144,9 @@ A alegação de moderação pela experiência é mais fraca que a narrativa do a
 
 Dentro da cadeia do TAM, a atitude carregou o caminho direto para a intenção (.510, f² = .333), enquanto a utilidade manteve apenas um pequeno caminho direto (.110, p = .028, f² = .013). Os autores leem isso como estudantes que julgam uma ferramenta útil e ainda assim não planejam uso rotineiro enquanto as regras de avaliação e a privacidade permanecem em aberto. O caminho da facilidade é também o ponto fraco do estudo: sua razão heterotraço-monotraço entre alfabetização e facilidade foi de .880, ambos os construtos vieram de um único instrumento de autorrelato em uma única sessão, e apenas trabalhos longitudinais ou baseados em desempenho podem separar capacidade de variância compartilhada do método. O artigo é um preprint, e seus coeficientes são associações transversais, não efeitos.
 
+**O elo do meio da cadeia depende do que se pede aos estudantes que julguem.** O estudo de Mahande acima encontrou a atitude carregando a intenção enquanto a utilidade era quase inerte. Uma pesquisa institucional em uma universidade dos Estados Unidos inverte isso: entre 189 estudantes ensinados por nove fellows de IA, a utilidade previu a atitude com força suficiente para que o caminho direto da facilidade de uso para a atitude não fosse significativo ([[tang-acceptance-genai-institution-wide-2026|Tang et al. (2026)]]). As duas amostras estavam em cursos nos quais os instrutores incorporaram a IA, de modo que a diferença não é um contraste de população. É um contraste no objeto do juízo: uma capacidade geral contra uma integração específica de curso, e a segunda faz do valor, e não da conveniência, a crença decisiva. A amostra de Tang também avaliou a facilidade como o item mais alto e com a menor variância, o que achata todos os caminhos de aceitação uma vez que a ferramenta se torna familiar.
+
+**Um chatbot de curso pode elevar todas as medidas de intenção e ainda assim ficar sem uso.** [[course-chatbot-sport-science-seldom-used-2026|Ng, Wagstaff e Naval (2026)]] acompanharam 85 estudantes de ciências do esporte por seis semanas; 41 escolheram um chatbot específico do curso e 44 continuaram como de costume. Todos os 41 o experimentaram, 46% o usaram uma vez, e a mediana foi de duas sessões. Dentro do grupo do chatbot, confiança, expectativa de sucesso, valor de realização, influência social e pertencimento subiram, mas após o ajuste pelo pré-teste apenas o valor de realização diferiu entre os grupos, e essa diferença não sobreviveu à correção de 15 desfechos. A intenção de usar IA não mudou. A cadeia do modelo, crença para intenção para uso, descreve o que os estudantes dizem, e não o que fazem.
 ## Ideias equivocadas comuns
 
 **A família da intenção tem um segundo membro.** A [[theory-of-planned-behavior|Teoria do Comportamento Planejado]] mantém o que o TAM descarta: a expectativa das pessoas que importam e o controle sentido pela própria pessoa sobre agir ou não. Os estudos aqui muitas vezes fundem as duas, e a fusão merece ser nomeada, porque as alavancas diferem — uma ferramenta que parece útil pode continuar sem uso se os estudantes esperarem desaprovação dos colegas ou duvidarem de que conseguem cumpri-la sem penalidade.

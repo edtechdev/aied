@@ -1,7 +1,7 @@
 ---
 title: "Transferência da aprendizagem"
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-12-10T21:25:54-05:00"
+updated: "2026-12-13T21:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,7 +9,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -111,12 +111,17 @@ A questão da escala temporal agora tem uma formalização. [[cognitive-washout-
 
 A lacuna tampouco se limita aos estudos acima. Uma revisão de 41 estudos de ESL/EFL sobre escrita acadêmica assistida por IA generativa encontrou apenas um, Tekir, que usou pós-teste retardado para verificar se os ganhos reflexivos persistiam, e nenhum que demonstre ganhos sobrevivendo à retirada da ferramenta. Nenhum outro estudo incluído retorna aos mesmos escritores depois que o modelo desaparece, de modo que, neste domínio, o intervalo pós-retirada não é medido de forma escassa, mas simplesmente não é medido ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo e Ithindi, 2026]]).
 
+**Retirar a ferramenta muda as condições, e não a tarefa, de modo que um reteste na mesma tarefa mede independência, e não transferência.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] propõe pontuar a aprendizagem mediada por IA pela competência residual: o desempenho independente depois de a IA ser removida, referenciado a uma linha de base e relatado em um de quatro níveis. Apenas os dois externos, transferência próxima e distante, são transferência no sentido estrito, enquanto os dois primeiros testam retirada e atraso. A mesma contabilidade transforma a dependência em algo mensurável, já que dois aprendizes podem mostrar a mesma queda do assistido para o independente enquanto um ganhou muito mais na medida sem assistência. É um artigo teórico sem dados, e sua contribuição é a contabilidade, e não a evidência de que algum programa produza competência residual.
+
 A transferência entre línguas é a forma mais tênue no registro. Em um estudo de quinze semanas de [[english-education|inglês para fins acadêmicos (EAP)]] na Arábia Saudita, a alegação de que estratégias de argumentação passaram para o árabe baseou-se em 18 segmentos autorrelatados de 330 reflexões codificadas, e nenhuma tarefa de argumentação foi executada na primeira língua para verificá-la; os mesmos registros que forneceram a evidência também forneceram a instrução para refletir. A transferência autorrelatada é uma afirmação sobre o que quem aprende acredita ter feito, e não consegue separar generalização de um estudante aprendendo o que uma reflexão deveria conter ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+**Uma assistência que eleva a nota pode não sobreviver à própria remoção.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] agruparam 23 ensaios randomizados de instrução em radiologia apoiada por IA e encontraram um ganho grande no desempenho em testes de curto prazo (g = 0,96, IC 95% 0,75–1,16), mas apenas quatro ensaios com 252 aprendizes avaliaram a interpretação sem a ferramenta, e esses eram heterogêneos demais para agrupar (I² = 89,5%; intervalo de predição −0,60 a 3,07). Os autores nomeiam a retenção e a transferência sem auxílio como o desfecho que o campo não mediu.
 
 ### Conexões com conceitos relacionados
 
 A transferência da aprendizagem se conecta à [[metacognition|metacognição]] (automonitoramento da compreensão), à Teoria da Carga Cognitiva (carga germânica vs. externa), às [[desirable-difficulties|dificuldades desejáveis]] (luta produtiva), aos [[scaffolding|andaimes]] (apoio que desvanece), à [[cognitive-offloading|dependência excessiva]] (dependência da ferramenta) e à [[sociocultural-learning|aprendizagem sociocultural]] (a IA de uso geral opera fora da ZPD ao completar o trabalho pelos estudantes). Ela é a ponte entre o desempenho assistido e a aprendizagem genuína — a distinção entre [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] e a questão central para a eficácia da [[intelligent-tutoring|tutoria por IA]].
 
+**O segundo teste sem IA vem de um estudo de sala de aula, e não de uma revisão.** [[error-based-instruction-challenge-ai-stem-2026|Agastine e Badhri Narayanaa (2026)]] mediram a transferência atrasada com a IA removida em 12 salas de aula de física previamente designadas: 459 de 480 estudantes completaram o teste sem IA, e a condição de crítica de erro manteve uma vantagem no nível da sala de aula que se sustentou quando qualquer sala isolada foi excluída. O desenho não é randomizado, de modo que a estimativa se apoia no ajuste pela linha de base e na modelagem no nível da sala, mas é uma das poucas tentativas de testar se o trabalho de crítica de erro viaja para além da ferramenta.
 ## Ideias equivocadas comuns
 
 **"Ganhos em tarefas assistidas por IA demonstram aprendizagem transferível."** O padrão oposto é o que a evidência encontra: **todos os cinco estudos** da síntese apresentada aqui mostram **transferência negativa ou nula** quando a IA de uso geral é a intervenção — estudantes do ensino médio com notas de prática mais altas pontuando **cerca de 17% pior** em provas finais sem consulta, e um estudo de escrita de redações em que **83% não conseguiram recordar as próprias citações**. O desempenho assistido imediato é a medida menos transferível disponível.

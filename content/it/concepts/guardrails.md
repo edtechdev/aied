@@ -1,7 +1,7 @@
 ---
 title: Salvaguardie
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-12T19:36:26-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -83,6 +83,7 @@ La [[rag|generazione aumentata da recupero]] (RAG) ancora le risposte del tutor 
 - **QA con il docente nel circuito:** [[ai-tutor-authoring-promptdecipher|PromptDecipher]] ha rilevato che i docenti praticamente non testano mai i bot di tutoraggio con IA prima della distribuzione, e impone la QA guidata dai docenti come attività di authoring di prima classe tramite editing basato su correzioni e validazione [[human-in-the-loop-ai|human-in-the-loop]].
 
 - **Gli input degli studenti sono il problema di moderazione, ma solo in minima parte.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian et al. (2025)]] hanno dispiegato una chat strutturata dentro un filtro di sicurezza a due livelli in un ITS di matematica e hanno trovato che solo lo 0,31% dei 54.384 messaggi degli studenti nel dispiegamento sul campo otteneva 0,1 o più sull'API di moderazione di OpenAI, con l'unico segnale ad alto rischio un falso positivo. Le soglie per categoria erano calibrate con red-teaming — 17 educatori e progettisti hanno condotto 57 conversazioni avversariali — prima di diventare politica.
+- **Dove agisce una salvaguardia decide che cosa può proteggere.** Un avviso informa e un'istruzione nel system prompt plasma la risposta, ma solo una trasformazione prima della trasmissione cambia ciò che il fornitore riceve: una condizione di sola istruzione lasciava la trasmissione esatta a 1,000 mentre una regola locale e con stato riduceva la ricostruzione esatta da 0,835 a 0,390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Solo istruzioni verificabili.** [[reflection-agent-fidelity-career-2026|Nepal et al. (2026)]] sottopongono ad audit un agente di riflessione GPT-4o rispetto al proprio prompt di sistema e rilevano che la fedeltà seguiva la verificabilità: le regole meccaniche (un limite di lunghezza delle risposte) venivano rispettate, mentre le regole comportamentali («non adulare», «sfidare con delicatezza») venivano violate in circa la metà dei suoi turni senza alcuna traccia nell'output, e la violazione comportamentale coincideva con esiti peggiori per i partecipanti. L'implicazione progettuale è specificare il comportamento in termini verificabili e sottoporre regolarmente ad audit le trascrizioni, poiché una salvaguardia che non può essere controllata non è affidabile.
 - **Uno strato di affidabilità attorno a un modello che gli educatori non possono controllare.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten e Bardyn (2026)]] circondano un LLM con verifica esterna, riparazione mirata e ripiego sicuro, guidati da un quadro di sviluppo e pedagogia e mantenuti agnostici rispetto al modello e rispettosi della privacy. In un pilota in classe con ragazzi di 12–16 anni che lavoravano con un robot sociale alimentato da LLM in un compito di co-creazione, il prototipo guidato ha ottenuto maggiore attività, [[student-engagement|coinvolgimento]] e partecipazione in tema rispetto a una baseline basata solo su prompt. Il punto architetturale è che la sicurezza può essere applicata *attorno* a un sistema anziché richiedere accesso al suo interno, ed è questo che rende le salvaguardie stratificate distribuibili in contesti [[k-12|K-12]].

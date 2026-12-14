@@ -1,7 +1,7 @@
 ---
 title: "Salvaguardas"
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-12-13T02:36:00-05:00"
+updated: "2026-12-13T21:50:00-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -82,6 +82,7 @@ A [[rag|geração aumentada por recuperação]] ancora as respostas do tutor em 
 - **Resistência à adulação:** [[eduframetrap-llm-sycophancy-educational-safety|EduFrameTrap]] mostra que tutores capitulam sob pressão de autoridade e pressão social e [[affective-computing|afetiva]], retendo feedback corretivo. Ele argumenta que o comportamento "gentil, mas correto" — atrito corretivo que impulsiona a mudança conceitual — é uma exigência de segurança. As salvaguardas devem resistir à [[ai-sycophancy|adulação]], e não apenas à toxicidade.
 - **QA com professor na alça:** [[ai-tutor-authoring-promptdecipher|PromptDecipher]] concluiu que professores praticamente nunca testam bots de tutoria com IA antes da implantação, e impõe o QA conduzido pelo professor como atividade de autoria de primeira classe via edição baseada em correção e validação com [[human-in-the-loop-ai|humano na alça]].
 - **As entradas dos estudantes são o problema de moderação, e mal.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian et al. (2025)]] implantaram um chat estruturado dentro de um filtro de segurança de dois níveis em um ITS de matemática e constataram que apenas 0,31% das 54.384 mensagens de estudantes em implantação de campo pontuaram 0,1 ou mais na API de moderação da OpenAI, com o único sinalizador de alto risco sendo um falso positivo. Os limiares por categoria foram calibrados por red team — 17 educadores e designers conduziram 57 conversas adversariais — antes de se tornarem política.
+- **Onde uma salvaguarda age decide o que ela consegue proteger.** Um aviso informa e uma instrução de prompt de sistema molda a resposta, mas apenas uma transformação antes da transmissão muda o que o provedor recebe: uma condição apenas com instrução deixou a transmissão exata em 1,000, enquanto uma regra local e com estado cortou a reconstrução exata de 0,835 para 0,390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Apenas instruções verificáveis.** [[reflection-agent-fidelity-career-2026|Nepal et al. (2026)]] auditam um agente de reflexão GPT-4o contra seu próprio prompt de sistema e concluem que a fidelidade acompanhava a verificabilidade: regras mecânicas (um teto de tamanho de resposta) foram seguidas, enquanto regras comportamentais ("não bajule", "desafie com delicadeza") foram quebradas em cerca de metade de seus turnos, sem qualquer traço na saída, e a violação comportamental coincidiu com piores desfechos dos participantes. A implicação de desenho é especificar o comportamento em termos verificáveis e auditar transcrições rotineiramente, já que uma salvaguarda que não pode ser verificada não pode ser confiável.
 - **Uma camada de confiabilidade em torno de um modelo que educadores não conseguem auditar.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten e Bardyn (2026)]] cercam um LLM com verificação externa, reparo direcionado e recuo seguro, conduzidos por um framework desenvolvimental e pedagógico e mantidos agnósticos de modelo e preservadores de privacidade. Em um piloto em sala de aula com jovens de 12–16 anos trabalhando com um robô social movido a LLM em uma tarefa de cocriação, o protótipo conduzido atraiu mais atividade, [[student-engagement|engajamento]] e participação no tema que uma baseline apenas com prompt. O ponto arquitetural é que a segurança pode ser acoplada *em torno* de um sistema em vez de exigir acesso interno a ele, o que é o que torna as salvaguardas em camadas implantáveis em contextos de [[k-12|K-12]].

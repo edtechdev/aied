@@ -1,7 +1,7 @@
 ---
 title: Enseñanza y aprendizaje en línea
 created: "2026-09-28T18:18:41-04:00"
-updated: "2026-12-08T03:20:00-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -14,7 +14,7 @@ connected_faqs: [asynchronous-online-courses-ai]
 connected_concepts: [pedagogical-patterns, assessment-validity, agentic-ai, community-of-inquiry, pedagogy, learning-design, active-learning, collaborative-learning, scaffolding, self-regulated-learning, cognitive-offloading, academic-integrity, ai-misuse-learning-harm, ai-literacy, intelligent-tutoring, personalized-learning, adaptive-learning, student-engagement, digital-divide, governance, teacher-role, human-in-the-loop-ai, authentic-assessment, guardrails, ai-detection]
 connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidelines-dis2026, ai-agents-complete-lms-assessment-validity-2026, ai-training-science-teacher-tpack-distance-2026, asynchronous-oral-assessment-2026, brcic-effortless-trap-productive-struggle-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, conversational-ai-tutors-framework, decreasing-digital-distraction-college-online-learning-2026, dyer-social-presence-literacy-ai-2026, elevate-genai-virtual-tutors, genai-marketing-education-roles-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learnmate2-llm-adaptive-learning, llm-facilitation-timing-online-discussions, lock-integrating-ai-online-learning-higher-ed-2025, mejia-domenzain-ml-findings-teachers-blended-2026, metacognitively-discordant-completion-genai-2026, mooc-to-maic, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, packard-thinking-partner-framework-adult-learners-2026, personalized-ai-generated-videos-preference-2026, reconceptualizing-community-inquiry-generative-ai, roe-assessment-twins-2026, song-genai-learning-partner-srl-over-time-2026, zhang-ml-student-progress-programming-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, riyana-generative-ai-online-learning-meta-analysis-2026, shen-psychological-barriers-ai-online-learning-2026, oncu-agentic-ai-distance-education-interaction-2027]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -111,6 +111,8 @@ El aprendizaje en línea es especialmente vulnerable: el medio ya distancia al e
 - **Equidad y brecha digital.** El acceso a dispositivos fiables, conectividad y una IA de alta calidad varía; el aprendizaje en línea con IA puede ampliar en lugar de reducir las brechas de [[equity-in-ai-education|equidad en la educación con IA]] ([[digital-divide|brecha digital]]).
 - **Privacidad de los datos y confianza.** Las plataformas en línea recogen abundantes datos del estudiantado; los sistemas de IA plantean problemas de transparencia y privacidad ([[privacy|privacidad]]), sobre todo para personas adultas que compaginan trabajo y estudio.
 - **Preparación organizativa.** El fin de KhanMigo —con el estudiantado sin implicarse realmente con el chatbot y con evidencia limitada de mejoras— advierte de que la capacidad técnica debe ir acompañada de [[governance|gobernanza]] y preparación organizativa.
+
+**Las teorías de la interacción en las que se apoya el consejo sobre educación a distancia suponen que una persona escribe cada mensaje.** Los tipos de Moore —aprendiz–contenido, aprendiz–docente y aprendiz–aprendiz— y la medida de distancia transaccional construida sobre ellos se definieron para intercambios que una persona iniciaba y componía. Los sistemas agénticos rompen ambos supuestos: un agente puede publicar la pregunta, elegir la siguiente lectura y redactar la respuesta que recibe quien aprende ([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray y Bozkurt (2027)]]). Los autores conservan los tres tipos de Moore y sitúan la interfaz por debajo de ellos como la capa que organiza los intercambios y puede escribir parte de ellos. Su constructo, el **locus de la iniciativa**, separa quién decidió que un intercambio debía ocurrir de quién redactó el mensaje, porque el primero atañe a la [[agency|autonomía de quien aprende]] y el segundo al diálogo. Dado que Moore definió el diálogo como interpersonal, un mensaje de agente bien dirigido ofrece capacidad de respuesta sin diálogo, y las encuestas de capacidad de respuesta pueden leerlo como diálogo.
 
 ### La validez de la evaluación cuando una entrega puede producirse sin quien aprende
 

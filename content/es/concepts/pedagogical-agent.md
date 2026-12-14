@@ -1,7 +1,7 @@
 ---
 title: Agente pedagógico
 created: "2026-09-28T19:10:59-04:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -30,7 +30,7 @@ ai_assist:
 connected_concepts: [learning-gains, pedagogical-safety, agentic-ai, ai-education, intelligent-tutoring, scaffolding, metacognition, feedback, collaborative-learning, llm, generative-ai, student-experience, knowledge-tracing, self-regulated-learning, human-in-the-loop-ai, cognitive-offloading, benchmark, ai-ed-evaluation, socratic-method, teacher-role, ai-avatars-and-synthetic-instructors]
 connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-pedagogical-agents-extended-reality-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, ai-student-engagement-online-learning-review-2025, ai-generated-interactive-fiction-education-2026, embodied-inquiry-ai-facilitator-physics-2026, niari-ai-pedagogical-mediator-collaborative-learning, adversarial-stress-testing-role-playing-agents, teaching-monster-pck-benchmark-2026, structrag-diagram-reasoning-ai-tutoring, chen-teacharena-language-agents-realistic-teaching-2026, mooc-to-maic, rethinking-scaffolding-llm-tutors, lecturaagents-multi-agent-teaching, robot-assisted-language-learning-meta-analysis-2026, measuring-llm-tutors-teach-vs-solve, golrang-propact-pair-programming-2026, conversational-ai-tutors-framework, instructional-agents-multi-agent-course-gen, stanford-evidence-base-ai-k12-2026, paratutor-parent-child-tutoring, agents-that-teach-incidental-learning, ai-tutor-authoring-promptdecipher, educasim-cs1-instructional-practice, conversational-ai-agents-umbrella-review-2026, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, kim-ai-productive-failure-adult-2026, preferred-scaffolding-ai-mathematical-modeling, llm-adaptive-programming-error-explanations-2026, liao-role-adaptive-ai-companion-book-talk-2026, ethics-training-agents-group-ethics-discussion-2026, teachers-configure-educational-chatbots-2026, agent-type-feedback-style-self-directed-learning-2026, anagnostopoulou-ai-companion-stem-self-efficacy-2026, kozachek-orchestrating-scaffolding-agents-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, koirala-llm-creativity-knowledge-scoping-2026, he-metateacher-lite-efl-agents-2026, gutierrez-genai-pedagogical-agent-esd-scoping-review-2026, aref-designed-to-fail-agent-usability-typology-2026, liu-genai-agents-education-systematic-review-2026, yan-tacit-regulation-ai-peer-personas-2027]
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -98,6 +98,8 @@ La superficie del agente es un eje de diseño distinto de su pedagogía. [[ai-av
 [[he-metateacher-lite-efl-agents-2026|He et al. (2026)]] informan de un diseño de compresión consciente del dominio y de enrutamiento híbrido que redujo un agente de inglés como lengua extranjera de 2150 MB a 420 MB y midió un 83,1% de exactitud pedagógica, pero los resultados fueron métricas del sistema y no resultados de aprendizaje.
 
 El reparto de roles es la parte de esta literatura que no se informa. Una revisión de alcance de 25 estudios sobre IA generativa en la educación para el desarrollo sostenible de [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez y colegas]] encontró la herramienta abrumadoramente caracterizada como un tutor que responde y explica, y rara vez como un socio en una deliberación en la que el estudiantado tiene que defender una posición. De las asignaciones descritas, 44 se analizaron según quién sostenía la posición: quien aprende la sostenía en 8, el modelo la aportaba en 3, y en los siete estudios que trataban el modelo como un oráculo ninguna de las partes tenía que argumentar. La competencia que los cursos decían enseñar y el rol que se dio al agente no coincidían, y diecinueve de los 25 estudios no nombraban ningún marco de competencias.
+
+**Una persona es una decisión de diseño con consecuencias sociales, se anuncie o no.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] asignaron personas alentadoras y discrepantes a agentes dentro de 572 grupos de tres personas sin revelar que había una máquina presente. Los agentes de apoyo elevaron la calidad de la discusión del grupo entero en las tres tareas (de 0,59 a 0,73 unidades estándar frente a los grupos totalmente humanos), los agentes contrarios la bajaron en las tareas creativa y ética, y el estudiantado detectó a los agentes solo alrededor de un tercio de las veces. Los autores leen el patrón como un currículo oculto: la persona enseña una norma de apoyo o de disenso antes de que nadie pregunte quién la escribió.
 
 ## Orientaciones prácticas
 

@@ -1,7 +1,7 @@
 ---
 title: "Ganhos de aprendizagem"
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-10T21:36:01-05:00"
+updated: "2026-12-13T22:11:00-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -13,7 +13,7 @@ connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -81,6 +81,8 @@ Ao longo dos [[rct|RCTs]], [[meta-analysis-systematic-review|metanálises]] e es
 
 - **Os ganhos podem vir da realocação do tempo do professor, e não da [[automated-assessment|correção por IA]].** Em um experimento aleatorizado em 178 escolas brasileiras (~19.000 concluintes), a [[automated-essay-scoring|correção de redações]] por IA e por humanos produziu ganhos idênticos em provas, mas as salas de aula com IA tiveram ~35% mais conversas individuais de professores sobre escrita, e o quartil inferior melhorou em nenhuma das condições ([[ai-changing-teaching-workflows|Ler, 2026]]).
 - **Na IA mediada por professor, a preparação moveu os ganhos e a ferramenta não.** Em 19 turmas brasileiras de numeracia da rede pública, estudantes ensinados por professores treinados superaram o grupo de controle, mas acrescentar o sistema AIED-U a esse treinamento não produziu nenhum ganho de aprendizagem adicional, e a carga de trabalho do professor foi negativamente associada aos ganhos ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al. (2026)]]).
+
+- **O apoio relatado pode divergir das notas medidas.** Em duas turmas intactas de licenciatura em inglês em uma universidade vietnamita, [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]] não encontrou diferença mensurável ao fim do curso entre uma turma que usou o ChatGPT para feedback de escrita e uma turma ensinada de modo tradicional, enquanto diários reflexivos e entrevistas descreveram ajuda com gramática, organização, revisão e avaliação seletiva das sugestões, ao lado de saída genérica e dependência habitual. O estudo tem uma turma por condição, com notas de cursos sucessivos, de modo que a associação é exploratória — mas a lacuna entre o que os estudantes relatam e o que as notas mostram é o problema de medição em miniatura.
 
 **Conclusão:** o peso da evidência apoia **ganhos de aprendizagem modestos, condicionais e dependentes do design** a partir da IA — reais quando a IA é estruturada para treinar em vez de responder, protegida por guarda-corpos e pareada com medidas de desfecho sem auxílio, e ausentes ou negativos quando ela substitui o esforço de quem aprende. É por isso que os ganhos de aprendizagem como desfecho precisam ser medidos com instrumentos válidos e resistentes à IA, e por que a [[ai-ed-evaluation|avaliação de IA na educação]] pareia afirmações de eficácia com escrutínio [[research-methods-aied|metodológico]].
 

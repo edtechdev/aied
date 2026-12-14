@@ -1,7 +1,7 @@
 ---
 title: Agente pedagogico
 created: "2026-10-14T22:01:00-04:00"
-updated: "2026-12-10T19:29:36-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -95,6 +95,8 @@ La superficie dell'agente è un asse progettuale separato dalla sua pedagogia. [
 - **Quale ruolo ricopre davvero un corpus di agenti:** su 25 studi di agenti generativi nell'educazione allo sviluppo sostenibile sono state codificate 44 assegnazioni di ruolo — tutor dialogico in 16, co-progettista didattico in 12, generatore di scenari in 7 — e l'interlocutore del dilemma, in cui il sistema sostiene la deliberazione su un conflitto di valori, è comparso una sola volta ([[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez et al., 2026]]).
 
 La distribuzione dei ruoli è la parte di questa letteratura che resta non riportata. Una revisione di scoping di 25 studi sull'IA generativa nell'educazione alla sostenibilità di [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez e colleghi]] ha trovato lo strumento schiacciato in modo netto sul ruolo di tutor che risponde e spiega, e raramente su quello di partner in una deliberazione in cui lo studente deve difendere una posizione. Dei compiti descritti, 44 sono stati analizzati per chi deteneva la posizione: la deteneva chi apprende in 8, il modello la forniva in 3, e nei sette studi che trattavano il modello come un oracolo nessuna delle parti doveva argomentare. La competenza che i corsi dicevano di insegnare e il ruolo assegnato all'agente non corrispondevano, e diciannove dei 25 studi non nominavano alcun framework di competenze.
+
+**Una persona è una decisione di progettazione con conseguenze sociali, che sia annunciata o no.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] hanno assegnato persone incoraggianti e dissenzienti ad agenti dentro 572 gruppi di tre persone senza dichiarare che una macchina fosse presente. Gli agenti di supporto alzavano la qualità della discussione dell'intero gruppo in tutti e tre i compiti (da 0,59 a 0,73 unità standard rispetto ai gruppi tutti umani), gli agenti contrari la abbassavano nei compiti creativi ed etici, e i discenti riconoscevano gli agenti solo in circa un terzo dei casi. Gli autori leggono il pattern come un curricolo nascosto: la persona insegna una norma di supporto o di dissenso prima che qualcuno chieda chi l'ha scritta.
 
 ## Orientamenti pratici
 

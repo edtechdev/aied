@@ -1,7 +1,7 @@
 ---
 title: Fallimento produttivo
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -88,6 +88,8 @@ Un tema centrale nella [[research-methods-aied|ricerca]] è la tensione tra l'ut
 - **Gli errori generati dall'IA come provocazioni:** la [[pedagogy-ai-mistakes|pedagogia degli errori dell'IA]] sfrutta deliberatamente gli errori dell'IA e le [[hallucination-risk|allucinazioni]] come strumenti di [[teacher-role|insegnamento]], allineandosi al pensiero del fallimento produttivo nel trattare l'output erroneo come una provocazione cognitiva.
 
 Questo rende il fallimento produttivo una lente centrale per [[ai-ed-evaluation|valutare l'IA nell'istruzione]]: la domanda non è se l'IA aiuti, ma se aiuti in un modo che **preserva la lotta attraverso cui si costruisce l'apprendimento duraturo**.
+
+**L'errore da studiare può essere del modello, non dello studente.** [[error-based-instruction-challenge-ai-stem-2026|Agastine e Badhri Narayanaa (2026)]] hanno dato a 480 studenti in 12 classi di fisica preassegnate quattro sessioni che confrontavano spiegazioni dell'IA: un gruppo lavorava con spiegazioni accurate, l'altro con spiegazioni contenenti errori inseriti da trovare e correggere. La condizione di critica dell'errore guadagnava di più in alfabetizzazione all'IA e comprensione concettuale dopo l'aggiustamento per la baseline, e in un test differito di transfer senza IA sostenuto da 459 studenti conservava un vantaggio a livello di classe di circa quattro punti e mezzo. Insegnare agli studenti a verificare il ragionamento della macchina è una variante del fallimento produttivo che non richiede che falliscano per primi.
 
 ## Implicazioni per docenti e progettazione didattica
 
