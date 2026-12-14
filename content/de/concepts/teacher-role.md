@@ -1,7 +1,7 @@
 ---
 title: Lehre
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-13T23:55:22-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -134,6 +134,8 @@ Diese Rollen verbinden Lehrkräftearbeit mit [[distributed-cognition|verteilter 
 Ersatz wird von jeder befragten Gruppe abgelehnt, und was als delegierbar gilt, ist eng. Über 20 Teilnehmende aus Lehrenden, Studierenden und Hochschuldidaktikerinnen und -didaktikern hinweg wurde Technologie als Unterstützung statt als Ersatz gerahmt: Der einzige Teil der Rolle, den die Teilnehmenden abgeben würden, ist die Informationsvermittlung, während Urteil, Diagnose und Rechenschaftspflicht als sich ausweitend statt schrumpfend beschrieben wurden ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Die Spannung dieser Darstellung liegt in ihr selbst: Dieselben Teilnehmenden beschrieben die Rolle als wachsend und als schwerer abgrenzbar, was weder zur Ersatzgeschichte noch zu einer einfachen Ergänzungsgeschichte passt.
 
 Zwei Jahre der Begleitung von 74 [[k-12|Mittelstufenlehrkräften]] in einer KI-fokussierten professionellen Lerngemeinschaft begrenzen, wie weit der Rollenwandel reicht: 67 hatten zum ersten Interview noch keine KI integriert, und beim dritten nutzten 39 sie weiterhin nur zur Automatisierung von Routineaufgaben, gegenüber 35, die auf hohem Niveau arbeiteten. Was erodierte, waren das Urteil und die Beziehung um es herum. 82% gaben an, KI-Ausgaben hätten ihr professionelles Urteil überschrieben oder infrage gestellt, und 82% beschrieben, dass Lernende zuerst die KI fragten und die Lehrkraft zur Reserve wurde — eine Herabstufung, die Freiwillige in einer KI-fokussierten Gemeinschaft berichten und keine widerstrebende Stichprobe ([[chiu-k12-sdt-longitudinal-2026|Chiu (2026)]]).
+
+Was ein Werkzeug generieren kann, wird zu dem, was das Fach sichtbar ist. Beim Vergleich generierter und von Menschen verfasster Materialien über zwei Aufgaben hinweg finden [[tan-llm-homogenization-teaching-2026|Tan et al. (2026)]], dass generierte Ausgaben auf die modale Routine ihres Trainingskorpus kollabieren — Rechenaufgaben in der Mathematik, ausschließlich korrigierende Kommentare im Schreiben — und dort bleiben, auch nach Vielfalts-Prompting und Nachtraining. Ihr Argument über den Beruf folgt aus dieser Verteilung: Während generiertes Material die Curricula füllt, werden die Routinen, die am leichtesten zu automatisieren sind, stärker als Lehren erkennbar, während das Urteil, das für anspruchsvolleren Unterricht nötig ist, weniger Gelegenheiten hat, geübt zu werden, was einen konkreten Mechanismus hinter [[deskilling|Deskilling]] darstellt. Es rahmt auch die Anpassungsfrage oben neu: Die Lehrarbeit, die es zu schützen gilt, ist nicht die Routine, die ein Modell gut reproduziert, sondern die Entscheidung, von ihr abzuweichen.
 
 - **Lehrkräfte kommen nicht mit einer einzigen Haltung:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook und Han (2027)]] interviewten 30 Lehrkräfte an einer australischen Universität und fanden, dass sich ihre Orientierungen etwa zwei zu eins in Richtung lehrkraftfokussierter Nutzungen von GenAI in der Prüfung aufteilten: sie gegen Missbrauch absichern, Vorbereitungszeit sparen oder sie vermeiden. Übernahmeratschläge, die eine einzige bereitwillige Haltung voraussetzen, adressieren etwa ein Drittel des Raums.
 
