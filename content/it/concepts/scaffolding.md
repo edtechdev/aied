@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: "Scaffolding (impalcatura)"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T19:21:47-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -11,7 +11,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -131,6 +131,10 @@ Uno studio randomizzato [[longitudinal-research|longitudinale]] (preprint) ha as
 **L'ordine di consegna è una variabile progettuale, non un dettaglio.** Due sistemi di IA orchestrati hanno consegnato scaffold concettuali, procedurali, strategici e metacognitivi identici a 192 studenti; l'unica differenza era se la metacognizione venisse prima o dopo, e solo il braccio con la metacognizione per prima ha prodotto guadagni rispetto a un agente generico ([[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek et al., 2027]]). L'intensità dello scaffold è stata tenuta costante, quindi l'effetto appartiene alla sequenza: chi apprende che pianifica un approccio prima di ricevere i contenuti tratta quei contenuti diversamente da chi li riceve e riflette dopo. La sequenziazione appartiene allo stesso vocabolario progettuale dell'attenuazione e della contingenza.
 
 Una diagnostica conversazionale può rendere visibile la forma guidata da regole: ETQ-AI risponde all'obiezione di un insegnante nominando l'evidenza meta-analitica su cui poggia l'item, che è la differenza tra uno scaffold difendibile e un'asserzione sicura di sé ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
+
+**La presenza di scaffold non è la distribuzione di scaffold.** Wang, Walsh e Palmer hanno valutato 13 chatbot su 936 valutazioni in tedesco per principianti e hanno trovato un supporto sbilanciato per competenza e fase anziché mancante ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh e Palmer (2026)]]). Quasi ogni strumento raggiungeva il tetto per gli scaffold di scrittura e la maggior parte lo faceva per la lettura, mentre il supporto al parlato arrivava anticipato come frasi d'esempio prima del compito e il supporto all'ascolto restava generico. Il supporto fonologico era quasi assente dalle 39 valutazioni del parlato. Per un docente la domanda diagnostica cambia quindi da «se uno strumento offra scaffold» a «quale fase di quale competenza lascia senza supporto», e la risposta non si trasferisce tra competenze.
+
+**Lo scaffold può fare il lavoro, e il chatbot solo l'erogazione.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer e colleghi (2027)]] hanno fatto passare 592 studenti di otto corsi attraverso una di tre condizioni prima di un compito di scrittura: tre moduli asincroni con scaffold sulla scrittura per un pubblico specifico con un chatbot, gli stessi moduli costruiti senza, oppure controllo. Entrambi i gruppi di intervento ottenevano punteggi più alti del controllo sulla consapevolezza del pubblico, e i due non differivano tra loro. Ciò che ha mosso l'esito è stata la pratica strutturata sulla competenza; le possibilità offerte dal chatbot non hanno aggiunto nulla di misurabile al di sopra.
 
 ## Idee sbagliate comuni
 

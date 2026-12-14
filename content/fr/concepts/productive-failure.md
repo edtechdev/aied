@@ -1,7 +1,7 @@
 ---
 title: Échec productif
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -89,6 +89,7 @@ Un thème majeur de la [[research-methods-aied|recherche]] est la tension entre 
 
 Cela fait de l'échec productif une lentille centrale pour l'[[ai-ed-evaluation|évaluation de l'IA dans l'éducation]] : la question n'est pas de savoir si l'IA aide, mais si elle aide d'une manière qui **préserve la lutte par laquelle s'édifie l'apprentissage durable**.
 
+**L'erreur à étudier peut être celle du modèle, et non celle de l'étudiant.** [[error-based-instruction-challenge-ai-stem-2026|Agastine et Badhri Narayanaa (2026)]] ont donné à 480 étudiants de 12 classes de physique préconstituées quatre séances comparant des explications d'IA : un groupe travaillait avec des explications exactes, l'autre avec des explications contenant des erreurs implantées à repérer et à corriger. La condition de critique d'erreurs gagnait davantage en littératie de l'IA et en compréhension conceptuelle après ajustement sur la base de départ, et sur un test de transfert différé sans IA passé par 459 étudiants, elle conservait un avantage au niveau de la classe d'environ quatre points et demi. Apprendre aux étudiants à auditer le raisonnement de la machine est une variante de l'échec productif qui ne les oblige pas à échouer d'abord.
 ## Implications pour les enseignants et la conception pédagogique
 
 - **Conditionnez l'usage d'un outil à la première tentative.** Griffin et James proposent d'appliquer l'ordre tentative-avant-enseignement à l'intérieur d'une seule [[assessment|tâche d'évaluation]] : l'étudiant rédige d'abord à partir de ses connaissances non assistées, puis choisit un outil, puis juge quelles recommandations mettre en œuvre, puis confirme l'appropriation. Faire de ce brouillon un jalon daté transforme l'ordonnancement en quelque chose qu'un enseignant peut inspecter plutôt qu'en une disposition à espérer. Les auteurs placent aussi les exemplaires et les corrigés types dans la même liste que les chatbots, en soutenant que diffuser l'un ou l'autre avant que les étudiants s'attaquent à la tâche supprime la lutte de rédaction ([[griffin-silver-platter-productive-struggle-2025|Griffin et James, 2025]]).

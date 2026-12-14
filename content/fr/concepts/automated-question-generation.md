@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: "Génération automatisée de questions"
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -85,10 +85,14 @@ Le plus vaste test de terrain de l'affinage itératif pointe en sens inverse : s
 - **La reconnaissabilité dans un examen réel, et ce que la revue retire effectivement :** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt et al. (2026)]] ont placé 30 QCM générés par IA et 30 QCM de l'examen national d'agrément dans un examen noté sur tablette passé par 119 étudiants en [[medical-education|médecine]] de cinquième année, les items d'IA ayant été rédigés à partir des supports du cours par ChatGPT-4o et Gemini 1.5 Pro via un panel d'experts qui en a accepté 82% et en a éliminé 18.2% comme inutilisables. L'attribution de source par les étudiants ne différait pas entre les deux types d'items, et la difficulté des items, la distribution des distracteurs et l'alignement perçu sur le programme étaient statistiquement indistinguables — un résultat de *reconnaissance* plutôt qu'un résultat de qualité, et la raison pour laquelle les auteurs décrivent le bénéfice du flux de travail comme un déplacement de l'effort des éducateurs, de la rédaction vers la revue, plutôt que sa suppression. Une différence exploratoire a subsisté : les items de Gemini étaient plus difficiles que les items de l'examen d'agrément (p = 0.028), alors que ceux de ChatGPT ne l'étaient pas (p = 0.984).
 - **La dépendance à la tâche :** la fiabilité de la génération varie selon le type d'item. La [[cong-confidence-asag-2026|notation des réponses courtes]] et l'[[self-referential-l2-writing-llm-assessment|évaluation analytique de l'écriture]] montrent que les items à réponse ouverte et les items d'écriture sont plus difficiles à générer et à noter de façon fiable que les items structurés.
 - **La qualité cognitive :** l'[[llm-educational-question-cognitive-depth|évaluation de la profondeur cognitive]] montre que les items générés peuvent pencher vers les niveaux inférieurs de la pensée à moins d'être explicitement conçus pour des objectifs de niveau supérieur.
+
+- **L'effondrement des types d'items, mesuré contre une référence humaine :** la preuve la plus forte à ce jour compare la *distribution* de ce que les items générés demandent, non leur exactitude. Sur 1 477 problèmes d'Illustrative Mathematics et des générations appariées de six modèles, les problèmes de calcul représentaient environ 49 % de l'ensemble humain mais 81 % des productions directement invitées, et calcul plus construction comptaient pour environ 96 % des items générés, tandis que l'analyse et la connexion tombaient chacune sous 1 % ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Deux méthodes d'invite à la diversité et un post-entraînement sur des démonstrations humaines n'ont ramené le calcul qu'à 64 % et ont laissé les types sous-représentés là où ils étaient : le pipeline de génération reproduit la routine modale de ses données d'entraînement, si bien que la composition en types d'items doit être spécifiée et vérifiée, et non supposée à partir d'une invite qui demande de la variété.
 - **Les [[rubrics|grilles de rédaction d'items]] passent avant l'alignement.** Vingt-sept items de chimie générés par GPT-4 satisfaisaient en moyenne 87.71% de 22 critères binaires de rédaction d'items, mais seulement 33.33% réduisaient le langage spécialisé et 48.15% équilibraient la longueur des options, et l'alignement sur le niveau de compétence atteignait 25.93% d'accord exact avec la difficulté impliquée par le modèle de Rasch ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). Le contrôle qui compte est la difficulté empirique, non la liste de vérification.
 - **L'étiquetage automatique du niveau cognitif ne se transpose pas aux items générés.** Un classificateur de la taxonomie de Bloom entraîné sur une banque d'items curatée s'effondrait sur les questions générées par IA — macro F1 de 0.88 en distribution à 0.48 et 0.20 hors distribution — parce que les items générés comptent en moyenne bien plus de mots (18.2 contre 9.3) et ne partagent que 10.5% en médiane de leurs verbes déclencheurs de Bloom avec le corpus curaté, contre 35.1% pour un ensemble plus proche ; le réentraînement sur des données hors distribution étiquetées constituait le gain individuel le plus important, avec un seuil d'environ N > 1.000 échantillons étiquetés ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
 
 - Gemini-2.5-flash a généré 1 260 distracteurs sémantiques pour 315 problèmes de Parsons en science des données avec Python, et 750 (59.52%) ont passé tous les contrôles d'inclusion : un peu plus de la moitié compilaient, tandis que 90.78% de ceux qui compilaient modifiaient aussi la sortie du programme ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
+
+**Énoncer le raisonnement avant de rédiger l'item change ce que l'item mesure.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo et Alves (2026)]] ont fait rédiger à un modèle d'abord un modèle cognitif de diagnostic différentiel, puis la question, avant de comparer 50 de ces items à 50 items issus de la seule invite et à 50 items humains, notés par sept experts en aveugle. Les items hybrides égalaient les items humains sur la qualité globale et étaient plus souvent jugés comme testant l'application, mais les items humains comportaient plus souvent une réponse sans ambiguïté correcte (0.89 contre 0.81) et des distracteurs plausibles (0.87 contre 0.80), et 66 des 100 items générés ont survécu à la revue et à la révision.
 
 ## Rôle dans l'apprentissage adaptatif et personnalisé
 

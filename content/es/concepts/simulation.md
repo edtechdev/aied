@@ -8,7 +8,7 @@ confidence: high
 connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027, falling-carrington-ai-mirror-physiotherapy-2026]
 created: "2026-09-28T18:23:55-04:00"
-updated: "2026-12-12T07:00:00-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -35,7 +35,7 @@ ai_assist:
     date: "2026-12-12"
     agent: hermes-agent
 translation_of: concepts/simulation
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -107,6 +107,8 @@ El aprendizaje basado en simulación incluye hoy pacientes, estudiantes e interl
 Tres cosas reciben el nombre de simulación en esta literatura, y enseñan habilidades distintas. Un **laboratorio virtual** simula el aparato, de modo que cada lectura se calcula y cada fallo está diseñado; es un modelo de un experimento. Un **laboratorio remoto** no simula nada, porque el equipo y la medición son reales y solo falta el aula. Un **gemelo digital** mantiene junto a un sistema físico una contraparte computacional viva, de modo que quien aprende puede comparar lo que el modelo predijo con lo que hizo el banco.
 
 La distinción importa para lo que un estudio puede afirmar. Una comparación que llama «simulación» a un laboratorio virtual y «práctica real» a un laboratorio remoto está poniendo a prueba dos cosas distintas a la vez, y los estudios publicados lo hacen de forma habitual. [[virtual-labs|Laboratorios virtuales y remotos]] cubre las modalidades y la evidencia sobre ellas; la simulación cubre el modelo que reemplaza al mundo.
+
+**La fidelidad se divide en contenido y proceso, y el proceso es la parte en la que un agente suele fallar.** Un agente paciente basado en texto, construido para estudiantes de fisioterapia, tenía historias, síntomas y emoción creíbles, pero se mantenía cooperativo y predecible ([[falling-carrington-ai-mirror-physiotherapy-2026|Falling y Carrington (2026)]]). El estudiantado aprendió a hacer preguntas más claras, más explícitas y más lineales porque eso era lo que el sistema respondía, así que la conversación se redujo a recoger información. La dificultad estaba en la interacción y no en el paciente: al mismo agente algunos estudiantes lo describieron como difícil de conversar y otros como atractivo. Su agente, anclado en modelos maoríes de salud, expuso una brecha adicional, ya que el estudiantado y el personal clínico experimentado indagaban el contexto sobre el trabajo, la whānau y la vivienda y luego lo dejaban junto al cuadro biomédico en lugar de dejar que reformulara la pregunta siguiente.
 
 ## Qué no se puede delegar
 

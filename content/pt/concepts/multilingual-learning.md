@@ -2,14 +2,14 @@
 connected_resources: [mglearn]
 title: "Aprendizagem multilíngue"
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-11-29T13:58:54-05:00"
+updated: "2026-12-13T22:14:00-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ A translinguagem é um affordance que os [[conversational-ai|chatbots]] generati
 O custo linguístico da introdução às ferramentas é mensurável: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] constataram que estudantes aprendizes de inglês passaram significativamente mais tempo em um tutorial andaimentado de construção de agentes do que falantes nativos, enquanto a tarefa de design aberta não mostrou diferença.
 
 O inglês domina mesmo onde quatro línguas estão em uso diário. Entre 42 estudantes em Curaçao e Aruba, dois terços nomearam o inglês como sua língua preferida para a IA, e apenas as sessões com o GPT se deslocaram para o papiamento à medida que a conversa se tornava local ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
+
+**Línguas sem suporte são uma parede estrutural, não um problema de prompt.** Em entrevistas com 30 professores da educação básica na África do Sul, Taiwan e Estados Unidos, oito não conseguiram obter saída utilizável em sepedi, sesoto ou africâner, e um professor taiwanês não conseguiu obter nenhuma de duas línguas locais ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). Os autores chamam de **distância cultural** a lacuna entre o repertório cultural padrão de um modelo e as exigências de uma sala de aula, e a graduam pelo esforço que um professor despende e por se esse esforço produz uma saída utilizável. Edições pequenas marcam distância baixa, re-prompting sustentado marca distância média, e línguas ausentes, conhecimento não digitalizado e filtros de conteúdo marcam distância alta, que nenhum esforço docente fecha. A distância se liga a uma tarefa, e não a uma ferramenta ou a uma cultura, de modo que o mesmo professor se situava em vários níveis.
 
 ## Viés na avaliação
 

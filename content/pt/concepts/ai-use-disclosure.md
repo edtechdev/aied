@@ -1,7 +1,7 @@
 ---
 title: Uso de IA e declarações de divulgação
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-12-10T20:00:59-05:00"
+updated: "2026-12-13T21:47:00-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,8 @@ Ao mapear as orientações sobre GenAI das 50 universidades dos EUA mais bem ran
 - **Um rótulo de conteúdo muda a descrição, não o veredicto.** Com 617 adultos designados aleatoriamente para ver ou não um rótulo de "Conteúdo Gerado por IA/Vídeo Sintético", o rótulo reduziu a autenticidade percebida (médias de 4,92 sem e 4,21 com), mas deixou a confiança (B = -0,130, p = 0,216), o risco, a adoção e o compartilhamento inalterados ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang e Zhang (2026)]]).
 
 Os documentos que os estudantes realmente recebem carregam menos do que os professores que os escreveram pretendem. [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud et al. (2026)]] codificaram 16 ementas, declarações de política e tarefas cedidas voluntariamente por 56 professores de uma grande universidade pública de pesquisa do Meio-Oeste: uma declaração de permissão e reconhecimento era robusta em 59%, a privacidade de dados era silente em 75%, as regras de citação eram robustas em 19%, e 81% não tinham cláusula de revisão. Os mesmos professores relataram em 71% que as diretrizes institucionais moldaram seus materiais de curso “nada” ou “um pouco”, o que localiza a lacuna tanto na orientação quanto na ementa. Uma cláusula de divulgação só é tão boa quanto o modelo e o padrão de citação por trás dela.
+
+**A divulgação diz a quem aprende quem falou, não quais normas chegaram com a voz.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] constataram que adultos em 572 tríades colaborativas identificaram colegas de IA corretamente em 30,8% das vezes e chamaram colegas humanos de IA em 27,6% das vezes, e ainda assim a persona atribuída à IA continuou mudando a qualidade da discussão e, em uma condição, a segurança psicológica. A acurácia de detecção não moderou esses efeitos. O argumento dos autores vai contra tratar a divulgação como a salvaguarda inteira: um rótulo torna a fonte conhecível, e o encorajamento ou a dissidência da persona continua moldando o grupo, percebido ou não.
 
 ## Como desenhar uma divulgação eficaz
 

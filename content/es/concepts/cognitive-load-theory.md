@@ -1,8 +1,8 @@
 ---
 title: "Teoría de la carga cognitiva"
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-12T07:00:00-05:00"
-source_updated: "2026-12-12T04:12:46-05:00"
+updated: "2026-12-13T21:13:45-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -103,6 +103,8 @@ La explicación de [[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier
 **Unidad de análisis.** La [[distributed-cognition|cognición distribuida]] y la [[sidorkin-extended-executive-cognition-2025|cognición ejecutiva extendida de Sidorkin (2025)]] sostienen que, en el trabajo rico en herramientas, la carga la sostienen conjuntamente la persona y el sistema. La teoría de la carga cognitiva modela una memoria de trabajo; quien aprende más un agente no es una memoria de trabajo, y la teoría no tiene una explicación asentada de la pareja.
 
 **Tiempo.** [[critical-thinking-paradox-genai-learning-2026|Lin y Al-Hada (2026)]] nombran la *deuda cognitiva*: una posible reducción acumulativa del desempeño sin ayuda que sobrevive al episodio asistido. Las medidas de carga de una sola sesión no pueden verla, y ese constructo es la razón principal para tratar una sesión cómoda como evidencia débil de aprendizaje.
+
+**Un ensayo aleatorizado encuentra la reducción de carga cuando la ayuda es opcional y está anclada al texto asignado.** [[cognitive-load-genai-reading-rct-2027|Veng y Rutherford (2026)]] dieron a 92 estudiantes de inglés acceso opcional a un chatbot mientras leían textos de estadística, frente a un control activo que respondía a las mismas encuestas emergentes de carga y a un grupo de práctica habitual. La comprensión subió por encima de ambos, y solo la vía de la carga extrínseca mostró un efecto indirecto significativo: la carga extrínseca bajó, la pertinente subió y la intrínseca no se movió. La diferencia está en el diseño: el acceso era opcional y estaba anclado al texto asignado, de modo que la ayuda llegaba donde la lectura se atascaba en lugar de sustituir la lectura misma.
 
 ## Implicaciones para la práctica
 

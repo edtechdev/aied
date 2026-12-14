@@ -1,7 +1,7 @@
 ---
 title: "Agente pedagógico"
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-12-10T20:40:00-05:00"
+updated: "2026-12-13T21:56:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -95,6 +95,8 @@ A superfície do agente é um eixo de desenho separado de sua pedagogia. [[ai-av
 [[he-metateacher-lite-efl-agents-2026|He et al. (2026)]] relatam um desenho de compressão ciente do domínio e de roteamento híbrido que reduziu um agente de EFL de 2150 MB para 420 MB e mediu 83,1% de precisão pedagógica, mas os resultados foram métricas de sistema, e não resultados de aprendizagem.
 
 A distribuição de papéis é a parte desta literatura que não é relatada. Uma revisão de escopo de 25 estudos de IA generativa na educação para a sustentabilidade, de [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez e colegas]], constatou que a ferramenta é esmagadoramente moldada como um tutor que responde e explica, e raramente como parceira em uma deliberação em que o estudante tem de defender uma posição. Das tarefas descritas, 44 foram analisadas quanto a quem detinha a posição: quem aprendia a detinha em 8, o modelo a fornecia em 3, e nos sete estudos que tratavam o modelo como oráculo nenhuma das partes precisava argumentar. A competência que os cursos diziam ensinar e o papel dado ao agente não coincidiam, e dezenove dos 25 estudos não nomeavam nenhum framework de competência.
+
+**Uma persona é uma decisão de desenho com consequências sociais, anunciada ou não.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] atribuíram personas encorajadoras e dissidentes a agentes dentro de 572 grupos de três pessoas sem revelar que uma máquina estava presente. Agentes apoiadores elevaram a qualidade da discussão de todo o grupo nas três tarefas (0,59 a 0,73 unidades padrão contra grupos totalmente humanos), agentes contrários a reduziram nas tarefas criativa e ética, e os aprendizes detectaram os agentes apenas cerca de um terço das vezes. Os autores leem o padrão como um currículo oculto: a persona ensina uma norma de apoio ou de dissidência antes que alguém pergunte quem a escreveu.
 
 ## Orientação prática
 

@@ -2,7 +2,7 @@
 
 title: "La fracture numérique"
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 connected_resources: [public-ai-libraries]
@@ -10,7 +10,7 @@ foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ L'enseignement scolaire structuré de l'IA est un catalyseur psychologique mais 
 ## Connexions aux concepts associés
 
 La fracture numérique est une préoccupation centrale de la recherche sur l'[[equity-in-ai-education|équité en IA]], étroitement liée à l'[[ai-literacy|littératie en IA]] (positionnée comme un mécanisme central pour traiter les barrières structurelles), à l'[[ethics|éthique]] et à l'[[bias-mitigation|atténuation des biais]] (puisque le biais algorithmique affecte de manière disproportionnée les groupes marginalisés). Elle se rattache à l'[[ai-education|IA en éducation]] et à l'[[higher-ed|enseignement supérieur]] comme cadres où se manifestent les écarts d'accès et de capacité, et se rapporte à l'[[student-experience|expérience étudiante]] en ce qu'elle détermine qui peut participer de manière significative à un apprentissage façonné par l'IA. La scolarisation rurale et éloignée est un contexte où ces écarts se cumulent ; voir l'[[rural-education|éducation rurale]].
+
+**Des modèles hors ligne sont désormais une option technique, et non seulement une aspiration politique.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]] a évalué huit modèles ouverts de 1,1 à 7 milliards de paramètres, compressés en précision 4 bits, comme tuteurs de mathématiques hors ligne sur MathDial-Bridge, avec la récupération d'exemples résolus comme augmentation. Les modèles quantifiés fonctionnaient sans connexion réseau et la couche de récupération modifiait leur comportement tutoral, bien que l'évaluation porte sur un dialogue tutoral simulé plutôt que sur des étudiants. Cette distinction compte pour les affirmations d'équité : la barrière matérielle est démontrablement franchissable, tandis que le bénéfice d'apprentissage pour les étudiants sans connectivité reste non mesuré.
 
 ## Implications pour la pratique
 

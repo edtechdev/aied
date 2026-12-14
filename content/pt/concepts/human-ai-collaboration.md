@@ -1,14 +1,14 @@
 ---
 title: Colaboração humano-IA
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-10T20:24:00-05:00"
+updated: "2026-12-13T21:53:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -124,6 +124,8 @@ A unidade da colaboração também é descrita como uma tríade, e não como uma
 - **Colaboração no momento do desenho, e não apenas no da aprendizagem:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan & Kang (2026)]] acompanham um professor de ciências do ensino médio codesenhando o papel de um agente dentro de uma simulação colaborativa de movimento planetário. O julgamento do professor sobre quando o agente deveria ficar quieto tornou-se um movimento de desenho, que é a parceria que o enquadramento de substituição deixa de fora. A evidência é uma única oficina de duas horas com sete professores, e não um ensaio em sala de aula.
 
 **A inversão de papéis pode atravessar para contextos corporificados.** Um estudo de usuários com 21 adultos jovens, incluindo 10 com deficiência intelectual e de desenvolvimento, constatou que participantes neurodivergentes deram mais feedback corretivo e mais orientação ambiental a um robô movido por LLM do que participantes neurotípicos, tratando-o como um parceiro que poderia aprender, e não como uma ferramenta a comandar ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). O achado vem de uma casa simulada, mas estende o padrão do agente ensinável para além do chat em tela.
+
+**A coaprendizagem faz do clínico uma terceira parte no intercâmbio, não um relay.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li e Ma (2026)]] fizeram os estudantes se comprometerem com um diagnóstico diferencial antes de o modelo ser consultado, e então comparar sua resposta com a de um clínico que podia dizer por que ela estava errada. A ordenação carrega a afirmação de desenho: o humano decide primeiro, de modo que o modelo amplia um espaço de busca em vez de fechá-lo. Os educadores relataram que auditar erros do modelo diante dos estudantes restaurou sua posição, o que reenquadra a resistência docente como um problema de papel, e não como uma lacuna de formação.
 
 ## Conexões
 

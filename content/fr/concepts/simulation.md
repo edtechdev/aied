@@ -2,7 +2,7 @@
 connected_resources: [openmaic, primer]
 title: "Simulation"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
@@ -11,7 +11,7 @@ connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, rein
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027, falling-carrington-ai-mirror-physiotherapy-2026]
 contributors: [editor]
 translation_of: concepts/simulation
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -83,6 +83,8 @@ L'apprentissage par simulation comprend désormais des patients, des étudiants 
 Trois choses sont appelées simulation dans cette littérature, et elles enseignent des compétences différentes. Un **laboratoire virtuel** simule l'appareillage : chaque lecture est calculée et chaque défaillance est conçue ; c'est un modèle d'expérience. Un **laboratoire distant** ne simule rien, car l'équipement et la mesure sont réels et seule la salle manque. Un **jumeau numérique** maintient à côté d'un système physique une contrepartie computationnelle vivante, si bien qu'un étudiant peut comparer ce que le modèle prévoyait à ce que le banc a fait.
 
 La distinction compte pour ce qu'une étude peut affirmer. Une comparaison qui appelle « simulation » un laboratoire virtuel et « pratique réelle » un laboratoire distant teste deux choses à la fois, et les études publiées le font couramment. [[virtual-labs|Laboratoires virtuels et distants]] couvre les arrangements et les preuves correspondantes ; la simulation couvre le modèle qui remplace le monde.
+
+**La fidélité se scinde en contenu et en processus, et le processus est la partie où un agent échoue habituellement.** Un agent-patient textuel conçu pour des étudiants en kinésithérapie avait des antécédents, des symptômes et une émotion crédibles, mais restait coopératif et prévisible ([[falling-carrington-ai-mirror-physiotherapy-2026|Falling et Carrington (2026)]]). Les étudiants ont appris à poser des questions plus claires, plus explicites et plus linéaires parce que c'est ce à quoi le système répondait, si bien que la conversation se réduisait à une collecte d'informations. La difficulté résidait dans l'interaction plutôt que dans le patient : le même agent était jugé difficile à qui parler par certains étudiants et engageant par d'autres. Leur agent ancré dans les modèles maoris de santé a révélé un écart supplémentaire, puisque les étudiants et les cliniciens expérimentés obtenaient un contexte sur le travail, la whānau et le logement, puis le laissaient à côté du tableau biomédical au lieu de le laisser remodeler la question suivante.
 
 ## Ce qui ne peut pas être délégué
 

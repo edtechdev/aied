@@ -1,7 +1,7 @@
 ---
 title: Teoria da carga cognitiva
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-13T02:20:00-05:00"
+updated: "2026-12-13T21:12:50-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, researchers]
 level: [higher ed, secondary]
 confidence: high
 translation_of: concepts/cognitive-load-theory
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -100,6 +100,7 @@ A explicação de [[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier 
 
 **Tempo.** [[critical-thinking-paradox-genai-learning-2026|Lin e Al-Hada (2026)]] nomeiam a *dívida cognitiva*: uma possível redução cumulativa do desempenho sem ajuda que sobrevive ao episódio assistido. Medidas de carga de sessão única não conseguem vê-la, e o construto é o principal motivo para tratar uma sessão confortável como evidência fraca de aprendizagem.
 
+**Um ensaio randomizado encontra a redução de carga quando a ajuda é opcional e ancorada no texto atribuído.** [[cognitive-load-genai-reading-rct-2027|Veng e Rutherford (2026)]] deram a 92 aprendizes de inglês acesso opcional a um chatbot enquanto liam textos de estatística, contra um controle ativo que respondia às mesmas pesquisas pop-up de carga e um grupo de prática usual. A compreensão subiu acima dos dois, e apenas a via da carga extrínseca carregou um efeito indireto significativo: a carga extrínseca caiu, a pertinente subiu e a intrínseca não se moveu. O desenho é a diferença: o acesso era opcional e ancorado ao texto atribuído, de modo que a ajuda chegou onde a leitura travava, em vez de substituir a própria leitura.
 ## Implicações para a prática
 
 - **Escreva o orçamento de carga antes de escolher a ferramenta.** Nomeie qual processamento a tarefa deve construir e então decida o que a ferramenta pode fazer. Se a tarefa é construir um argumento, uma ferramenta que produz um retirou a tarefa.

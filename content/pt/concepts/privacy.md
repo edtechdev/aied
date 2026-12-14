@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Privacidade
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T21:08:53-05:00"
+updated: "2026-12-13T22:21:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,7 @@ A privacidade é a pré-condição para uma IA confiável na educação. Como os
 - **A privacidade é adiada em vez de decidida.** Doze entrevistas com profissionais de edtech e uma auditoria de 48 políticas de privacidade de plataformas mostram a privacidade reconhecida como importante e então postergada ao longo do ciclo de vida do produto, com a responsabilidade delegada a provedores de nuvem, documentos de política e escolas a jusante — um padrão que o feedback fraco de privacidade mantém invisível, já que o silêncio parece prova de segurança ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 - **A base de evidências da supervisão é fina em ética.** Uma revisão de 80 estudos descobriu que 35% não divulgaram seu conjunto de dados, 40% avaliaram um único modelo, 30% não puderam ser reproduzidos e apenas 25% abordaram questões éticas; falsos positivos — sinalizar comportamento normal — permanecem um risco central de confiabilidade ([[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]]).
 - **As interfaces de chat vazam a própria conversa.** Ao auditar 42 plataformas de chat com IA, [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] encontraram 21 enviando títulos de conversa a rastreadores de terceiros, e as sete plataformas educacionais somaram em média cerca de 367 solicitações de rastreadores cada, com cinco vazando contexto.
+- **A divulgação se acumula ao longo dos turnos.** Em um benchmark sintético de conversas de aconselhamento de seis turnos, uma salvaguarda local que retinha o que turnos anteriores revelaram cortou a reconstrução exata de quase-identificadores e de identidades de terceiros de 0,835 para 0,390, enquanto o significado de um registro educacional permaneceu recuperável em 0,939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Competência e autoridade falham separadamente.** Um framework de Hipótese e Teoria para a proteção de dados do aprendiz nomeia duas falhas contrastantes: professores que reconhecem um problema de privacidade, mas carecem de autoridade ou de uma alternativa aprovada para agir sobre ele, e instituições que fornecem serviços salvaguardados enquanto professores divulgam informações desnecessárias ou aceitam inferências sem apoio ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). Ele trata cada decisão de coletar, transmitir, inferir ou divulgar dados do aprendiz como a unidade de análise, com a competência demonstrada e a habilitação institucional medidas separadamente.
 

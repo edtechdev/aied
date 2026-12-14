@@ -1,7 +1,7 @@
 ---
 title: "Teoria del carico cognitivo"
 created: "2026-12-12T19:42:00-05:00"
-updated: "2026-12-12T19:42:00-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, researchers]
 level: [higher ed, secondary]
 confidence: high
 translation_of: "concepts/cognitive-load-theory"
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,8 @@ La trattazione di [[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier 
 **Unità di analisi.** La [[distributed-cognition|cognizione distribuita]] e la [[sidorkin-extended-executive-cognition-2025|cognizione esecutiva estesa di Sidorkin (2025)]] sostengono che nel lavoro ricco di strumenti il carico è tenuto congiuntamente da persona e sistema. La teoria del carico cognitivo modella una memoria di lavoro; un apprendente più un agente non sono una memoria di lavoro, e la teoria non ha una trattazione consolidata della coppia.
 
 **Tempo.** [[critical-thinking-paradox-genai-learning-2026|Lin e Al-Hada (2026)]] nominano il *debito cognitivo*: una possibile riduzione cumulativa della performance non assistita che sopravvive all'episodio assistito. Le misure del carico su una singola sessione non possono vederlo, e il costrutto è la ragione principale per trattare una sessione comoda come una prova debole di apprendimento.
+
+**Uno studio randomizzato trova la riduzione del carico quando l'aiuto è facoltativo e ancorato al testo assegnato.** [[cognitive-load-genai-reading-rct-2027|Veng e Rutherford (2026)]] hanno dato a 92 apprendenti di inglese l'accesso facoltativo a un chatbot mentre leggevano testi di statistica, contro un controllo attivo che rispondeva agli stessi sondaggi pop-up sul carico e un gruppo business-as-usual. La comprensione è salita rispetto a entrambi, e solo il percorso del carico estraneo portava un effetto indiretto significativo: il carico estraneo è calato, il carico pertinente è salito e il carico intrinseco non si è mosso. Il disegno è la differenza: l'accesso era facoltativo e ancorato al testo assegnato, quindi l'aiuto arrivava dove la lettura si bloccava anziché sostituire la lettura stessa.
 
 ## Implicazioni per la pratica
 

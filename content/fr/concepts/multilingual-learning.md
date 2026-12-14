@@ -2,14 +2,14 @@
 title: "Apprentissage multilingue"
 connected_resources: [mglearn]
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ Le translanguaging est une affordance que les [[conversational-ai|agents convers
 Le coût linguistique de l'entrée en formation aux outils est mesurable : [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] ont constaté que les apprenants de l'anglais passaient significativement plus de temps sur un tutoriel guidé de construction d'agents que les locuteurs natifs, tandis que la tâche de conception ouverte ne montrait aucune différence.
 
 L'anglais domine même là où quatre langues sont d'usage quotidien. Parmi 42 étudiants de Curaçao et d'Aruba, deux tiers ont désigné l'anglais comme leur langue préférée pour l'IA, et seules les sessions GPT basculaient vers le papiamentu lorsque la conversation devenait locale ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
+
+**Les langues non prises en charge sont un mur structurel, et non un problème d'invite.** Dans des entretiens avec 30 enseignants du primaire et du secondaire en Afrique du Sud, à Taïwan et aux États-Unis, huit ne parvenaient pas à obtenir une production utilisable en sepedi, sesotho ou afrikaans, et un enseignant taïwanais n'obtenait aucune des deux langues locales ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). Les auteurs nomment **distance culturelle** l'écart entre le répertoire culturel par défaut d'un modèle et les exigences d'une classe, et le gradent selon l'effort dépensé par l'enseignant et selon que cet effort produit une sortie utilisable. Des modifications mineures marquent une faible distance, une réinvitation soutenue une distance moyenne, et les langues absentes, les savoirs non numérisés et les filtres de contenu une distance élevée, que nul effort d'enseignant ne comble. La distance s'attache à une tâche plutôt qu'à un outil ou à une culture, si bien que le même enseignant se situait à plusieurs niveaux.
 
 ## Biais d'évaluation
 

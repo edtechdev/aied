@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Generazione automatizzata di domande
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T19:40:35-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -85,9 +85,13 @@ Il più ampio test sul campo del raffinamento iterativo punta nella direzione op
 - **Dipendenza dal compito:** l'affidabilità della generazione varia per tipo di item. La [[cong-confidence-asag-2026|correzione delle risposte brevi]] e la [[self-referential-l2-writing-llm-assessment|valutazione analitica della scrittura]] mostrano che gli item a risposta aperta e di scrittura sono più difficili da generare e correggere in modo affidabile degli item strutturati.
 - **Qualità cognitiva:** la [[llm-educational-question-cognitive-depth|valutazione della profondità cognitiva]] mostra che gli item generati possono pendere verso il pensiero di ordine inferiore a meno che non siano esplicitamente progettati per esiti di ordine superiore.
 
+- **Il collasso dei tipi di item, misurato contro un riferimento umano:** l'evidenza più forte finora confronta la *distribuzione* di ciò che gli item generati chiedono, non la loro correttezza. Su 1.477 problemi Illustrative Mathematics e generazioni appaiate da sei modelli, i problemi di calcolo erano circa il 49% dell'insieme umano ma l'81% dell'output generato direttamente, e calcolo più costruzione costituivano circa il 96% degli item generati mentre analizzare e connettere scendevano ciascuno sotto l'1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Due metodi di prompting per la diversità e il post-training su dimostrazioni umane riducevano il calcolo solo al 64% e lasciavano i tipi sottorappresentati dove erano: la pipeline di generazione riproduce la routine modale dei suoi dati di addestramento, quindi la composizione dei tipi di item va specificata e verificata, non presunta da un prompt che chiede varietà.
+
 - **Le [[rubrics|rubriche]] per la stesura degli item passano prima dell'allineamento.** Venti-sette item di chimica generati da GPT-4 soddisfacevano in media l'87,71% di 22 criteri binari di stesura degli item, ma solo il 33,33% riduceva il linguaggio specialistico e il 48,15% bilanciava la lunghezza delle opzioni, e l'allineamento a livello di competenza raggiungeva il 25,93% di concordanza esatta rispetto alla difficoltà implicita nel modello di Rasch ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). Il controllo che conta è la difficoltà empirica, non la checklist.
 - **L'auto-etichettatura del livello cognitivo non si trasferisce agli item generati.** Un classificatore della [[bloom-taxonomy|tassonomia di Bloom]] addestrato su una banca di item curata collassava sulle domande generate dall'IA — macro F1 da 0,88 in distribuzione a 0,48 e 0,20 fuori — perché gli item generati hanno in media molte più parole (18,2 versus 9,3) e condividono solo il 10,5% mediano dei loro verbi trigger di Bloom con il corpus curato, contro il 35,1% per un insieme più vicino; il riaddestramento su dati etichettati out-of-distribution era il singolo guadagno maggiore, a una soglia di circa N > 1.000 campioni etichettati ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
 - Gemini-2.5-flash ha generato 1.260 distrattori semantici per 315 problemi Parsons di data science in Python, e 750 (59,52%) hanno superato ogni controllo di inclusione: poco più della metà compilava, mentre il 90,78% di quelli che compilavano cambiava anche l'output del programma ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
+
+**Enunciare il ragionamento prima di scrivere l'item cambia ciò che l'item misura.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo e Alves (2026)]] hanno fatto redigere a un modello prima un modello cognitivo di diagnosi differenziale e poi la domanda, quindi hanno confrontato 50 item così costruiti con 50 solo da prompt e 50 umani, valutati da sette esperti in cieco. Gli item ibridi eguagliavano quelli umani nella qualità complessiva ed erano più spesso giudicati come misuranti l'applicazione, ma gli item umani avevano più spesso un'unica risposta inequivocabilmente corretta (0,89 contro 0,81) e distrattori plausibili (0,87 contro 0,80), e 66 dei 100 item generati sopravvivevano alla revisione e alla riscrittura.
 
 ## Ruolo nell'apprendimento adattivo e personalizzato
 

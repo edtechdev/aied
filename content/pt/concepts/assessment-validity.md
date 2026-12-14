@@ -1,7 +1,7 @@
 ---
 title: Validade da avaliação
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-13T02:24:00-05:00"
+updated: "2026-12-13T21:15:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
@@ -11,7 +11,7 @@ ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
 translation_of: concepts/assessment-validity
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,7 @@ connected_resources: [vfwa]
 - **A qualidade percebida não é um argumento de validade.** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] pediram a sete instrutores que avaliassem 257 itens gerados quanto a clareza, plausibilidade dos distratores, relevância e dificuldade; os itens nunca foram aplicados a estudantes, de modo que a medida capta a percepção do instrutor, e não o que as questões avaliam.
 - **Um painel de especialistas simulado é uma chave de correção mais fraca.** O ChatGPT redigiu itens de concordância de script que sobreviveram à revisão de especialistas, mas sua chave de 15 especialistas virtuais teve menor consistência interna (alfa 0,27 e 0,43 contra 0,55 e 0,59) e não conseguiu separar especialistas de residentes onde o painel humano conseguiu ([[keskin-chatgpt-script-concordance-anesthesiology-2026|Keskin et al. (2026)]]).
 - **Formatos de melhor resposta única tensionam o conhecimento situacional.** O mesmo framework gerou com limpeza conhecimento declarativo e explicitamente enunciado, enquanto itens voltados a conhecimento contextual, procedural ou inferencial produziram ambiguidade e opções sobrepostas ([[cassano-llm-mcq-video-transcripts-2026|Cassano et al., 2026]]).
+- **A contestabilidade é um requisito de validade, não uma salvaguarda externa.** Uma análise conceitual argumenta que um juízo mediado por IA só é válido se o estudante puder contestá-lo: a evidência de refutação individual entra no argumento de validade por meio desse procedimento, e o acesso desigual a ela introduz variância irrelevante ao construto na inferência de uso da nota, que a concordância na etapa de correção não consegue detectar ([[ragusa-explainability-contestability-automated-assessment-2026|Ragusa, Masi & Nico, 2026]]).
 - **Avaliação autêntica:** [[authentic-assessment|avaliação autêntica]] e [[ai-assessment-scale-reform|a Escala de Avaliação de IA]] propõem redesenhos de avaliação que preservam a validade.
 - **Confiança e calibração:** os [[automated-assessment|sistemas com consciência da confiança]] melhoram a validade sinalizando avaliações incertas.
 - **Evidência [[embodied-learning|corporificada]] e multimodal:** uma avaliação apenas por fala pode confundir fluência verbal com conhecimento conceitual; [[multimodal-embodied-cognition-oral-explanations-2026|Morphew et al.]] mostram que a análise de gestos por visão computacional, acoplada à análise de fala por LLM, aumenta a validade de construto e a [[equity-in-ai-education|equidade]] ao capturar a compreensão expressa pelo gesto, e não apenas pelas palavras — reduzindo o viés contra estudantes que expressam compreensão de forma não verbal.
@@ -188,6 +189,8 @@ Uma comparação ano a ano pode falhar em sua verificação de equivalência ant
 **O canto de alta visibilidade e alta responsabilidade tem um desenho testado.** Um curso de graduação indonésio combinou portfólios de processo, registros de auditoria de IA e defesas orais de cinco minutos para que nenhum artefato isolado pudesse carregar um argumento delegado: os rascunhos mostravam como uma afirmação mudou, os registros documentavam o que foi verificado, e as defesas testavam o que o estudante conseguia explicar sem ajuda ([[huda-formative-assessment-cognitive-offloading-2026|Huda e Syafira, 2026]]). A linha de base do instrutor eram dois anos de redações que se tornavam mais fluentes e mais rasas, com referências que não existiam. A validade aqui não é uma propriedade do tipo de tarefa, mas da cadeia evidencial que o curso exige.
 
 **O texto gerado por IA pode ser mais difícil de ler do que o texto que substitui, e isso é uma questão de validade.** Numa comparação randomizada, 110 estudantes universitários avaliaram uma passagem do ChatGPT sobre o desastre do submarino Kursk como mais onerosa do que um trecho da BBC escrito por humanos sobre o mesmo evento: 3,20 contra 2,05 num composto de seis itens, com 38,2% relatando cansaço mental contra 10,9% ([[haguma-reader-burden-ai-text-2026|Haguma et al., 2026]]). As diferenças linguísticas se moveram em direções distintas conforme o registro, de modo que nenhuma fórmula única de legibilidade captura o efeito. Um teste montado a partir de saída fluente de modelo pode medir resistência à leitura em vez do construto que nomeia.
+
+**A qualidade do item não é uma nota única, e os itens gerados se dividem ao longo dela.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo e Alves (2026)]] constataram que itens gerados por IA eram comparáveis aos humanos em dificuldade e discriminação num exame preparatório de 115 itens, mas mais fracos onde a validade é decidida: menos deles tinham uma única melhor resposta, menos tinham distratores plausíveis, e a consistência interna caiu de 0,782 nos itens humanos para 0,639 nos híbridos e 0,563 nos itens apenas de prompt. Os autores projetam que um teste de 30 itens montado do mesmo modo cairia para 0,596 e 0,563.
 
 ## Evidência recente
 

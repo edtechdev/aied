@@ -1,7 +1,7 @@
 ---
 title: Modelado del estudiantado e instrucción adaptativa
 created: "2026-09-28T18:15:36-04:00"
-updated: "2026-12-12T16:24:26-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026, martinez-martinez-valuable-resources-feature-selection-2026, sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026]
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ Las concepciones erróneas ocultas muestran el mismo fallo desde el otro lado: [
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi y Robb (2026)]] muestran el mismo fallo desde el lado del clasificador: inferir dimensiones de estilo de aprendizaje a partir de los diálogos de [[problem-solving|resolución de problemas]] de 153 [[undergraduate-education|estudiantes de grado]] parecía moderado en exactitud hasta que el recuerdo por clase reveló una predicción dominada por la etiqueta mayoritaria, con quienes aprenden de forma intuitiva y global sistemáticamente infrarrepresentados y con ejemplos de pocas muestras que a veces amplificaban el sesgo de la clase mayoritaria.
 
 **Una actualización puede revisar a un estudiante sobre el que no se aprendió nada nuevo.** Cuando estudiantes, ejercicios y conceptos comparten un mismo grafo de paso de mensajes, matricular a un estudiante en el siguiente refresco perturba las incrustaciones de vecinos a varios saltos de distancia, de modo que el perfil de un estudiante que regresa se mueve sin nueva evidencia sobre él. Un envoltorio de aprendizaje continuo sobre tres bases de [[cognitive-diagnosis|diagnóstico cognitivo]] basadas en grafos supera al ajuste fino ingenuo en la mayoría de los ajustes, pero el olvido sigue siendo negativo en todos los pares y en ASSIST-17 con SeGCD el envoltorio olvidó más que el ajuste fino (AF-ACC -0,2093 frente a -0,1654), así que solo el informe por cohorte muestra qué estudiantes se movieron ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
+
+**Una variable candidata de un modelo del estudiantado tiene que ganarse la accionabilidad dos veces.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk y Tammets (2026)]] proponen una doble auditoría: la variable debe separar perfiles de estudiantes y también debe estar asociada al desempeño una vez reducido el apoyo. La separación por sí sola es circular cuando los perfiles se construyeron con esas mismas variables, porque entonces se muestra que el modelo recupera sus propias entradas. La segunda condición añade un resultado que el modelo no produjo, que es lo que un sistema necesita antes de poder seleccionar o retirar la ayuda. La auditoría además desplaza la carga aguas arriba, ya que que una variable pueda superarla depende de lo que la tarea hace observable; los registros de clics y de finalización confirman la participación y no el razonamiento.
 
 ## El modelado en la era de los LLM
 

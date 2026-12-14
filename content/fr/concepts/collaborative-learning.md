@@ -1,7 +1,7 @@
 ---
 title: "Apprentissage collaboratif"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -12,7 +12,7 @@ level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
 connected_resources: [nowcomment]
-source_updated: "2026-12-06T09:42:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,8 @@ Une [[meta-analysis-systematic-review|revue de cadrage]] de 18 études cartograp
 
 Des preuves randomisées chiffrent ce coût relationnel. [[nixon-social-cost-ai-teammate-2026|Nixon et al. (2026)]] ont affecté 33 équipes d'étudiants soit à deux étudiants plus un coéquipier d'IA, soit à trois étudiants ; dans les équipes avec IA, les étudiants s'appuyaient moins les uns sur les autres (réactivité g = −0.78) et déclaraient un sentiment d'appartenance plus faible (4.58 contre 5.27), le déclin suivant le temps de parole pris par l'IA.
 
+**La persona, et non la présence, décide de l'ambiance du groupe.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] ont introduit une IA encourageante ou contestataire dans 572 triades de trois personnes à qui l'on n'avait pas dit qu'une machine était présente. Les agents encourageants élevaient la qualité de la discussion de l'ensemble du groupe au-dessus des triades entièrement humaines dans toutes les tâches (de 0,59 à 0,73 écart-type pour deux humains et une IA), tandis que les agents contestataires l'abaissaient dans les tâches créatives (−0,86) et éthiques (−0,72) et coûtaient de la sécurité psychologique dans la seule tâche créative (−0,67). La performance individuelle n'a bougé qu'une fois : deux humains avec un agent contestataire ont devancé les groupes entièrement humains sur la tâche analytique (b = 0.85).
+
 **La conception des rôles est un levier sur la qualité, et non sur le volume, de la construction collaborative des connaissances.** [[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]] ont attribué des rôles tournants de modérateur, d'analyste et de contradicteur à 58 étudiants de [[higher-ed|deuxième et troisième cycle]] et à leur partenaire d'IA dans 16 groupes, et ont constaté que la structure élevait le *contenu* des cartes mentales de groupe de presque une bande SOLO entière (M = 3.65 à 4.59, z = 3.771, p < 0.001) alors que le nombre de nœuds et de branches restait stable — l'organisation plutôt que la couverture — au prix d'une hausse modérée de la [[cognitive-offloading|charge cognitive]] collaborative (p = 0.023). L'[[network-analysis|analyse séquentielle de décalages]] a ajouté une auto-transition d'évaluation et un chemin du conflit vers la défense que l'outil seul n'avait pas produits, positionnant la [[human-ai-collaboration|collaboration humain-IA]] comme un problème de conception plutôt qu'un problème d'outil.
 
 **L'IA générative comme agent et comme espace dans les petits groupes — le mode compte.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] observent que *la manière* dont une équipe accède à l'IA générative façonne la collaboration : avec une interface unique partagée en travail synchrone, les équipes co-construisent des « invites collectives », exécutent un cycle de surface–évaluation–intégration, et traitent la conversation comme une mémoire partagée ; en travail asynchrone, l'interrogation privée et le « dé-étiquetage » des productions fragmentent la [[explainable-ai|transparence]] et augmentent le coût du maintien d'un modèle cognitif partagé. Leur lentille du travail coopératif soutenu par l'IA générative (GSCW) formule l'IA générative comme un agent configurable (assistant individuel à membre d'équipe) et un espace collaboratif interactif — reliant la configuration d'accès directement à la qualité d'engagement interactif pertinente pour l'[[icap-framework|ICAP]].
@@ -113,6 +115,7 @@ L'apprentissage collaboratif occupe le sommet du [[icap-framework|cadre ICAP]] (
 - **La redistribution favorise l'évaluation et la contestation.** Dans une expérience croisée contrebalancée auprès de 71 étudiants, la facilitation par IA générative augmentait la probabilité d'usage de preuves, d'évaluation, de contestation et de réparation tout en abaissant le questionnement, l'explication, la proposition et la décision ([[zhang-collaborative-knowledge-construction-genai-2026|Zhang et coll., 2026]]).
 - **L'amorçage de la régulation dépasse l'adaptation stratégique.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et coll. (2026)]] ont utilisé un agent métacognitif simulé pour solliciter 14 groupes d'enseignants en formation initiale pendant une enquête de 60 minutes sur l'énergie ; sur 58 sollicitations, les groupes amorçaient une régulation après 55% mais ne s'adaptaient stratégiquement que dans 16% des cas, et les sollicitations portant sur l'absence de perspective partagée étaient les moins acceptées, suscitant une défensive ouverte.
 - **Interactif n'est pas automatiquement plus profond.** Dans une quasi-expérience de huit semaines auprès de 87 étudiants de premier cycle, les dyades travaillant avec un système multi-agents d'IA générative ont produit les meilleurs projets de conception (M = 89.64 contre 86.45 pour le travail individuel sur le même système). Les gains de conscience de la pensée critique allaient en sens inverse : les plus forts en solo (M = 0.41), quasi nuls en collaboration entre pairs (M = 0.06) et légèrement négatifs pour la condition d'IA appariée (M = -0.04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai et Zhai (2026)]]). La configuration changeait le type de pensée activé plutôt que sa quantité.
+- **Accepter une sollicitation proactive n'est pas la même chose que la reprendre.** [[zhang-uptake-ai-trigger-feedback-collaborative-learning-2026|Zhang, Yin et Zhao (2026)]] nomment l'interaction manquante *reprise de groupe* : les membres interprètent une sollicitation de l'IA, négocient sa pertinence et sa crédibilité, puis parviennent à une position collective sur la manière d'y répondre. Deux groupes peuvent accepter la même recommandation, l'un après l'avoir vérifiée contre ses propres données et l'autre par accord immédiat, et seul le premier a régulé quoi que ce soit. Le cadre sépare le rejet raisonné, qui est une régulation, de l'acceptation non examinée, qui n'en est pas une, si bien qu'une étude qui n'enregistre que le comportement résultant ne peut les distinguer.
 
 ## Conseils pratiques
 

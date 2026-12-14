@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: Simulazione
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-12T19:36:26-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -108,6 +108,8 @@ L'apprendimento basato sulla simulazione include ora pazienti, studenti e partne
 Tre cose vengono chiamate simulazione in questa letteratura, e insegnano competenze diverse. Un **laboratorio virtuale** simula l'apparato, quindi ogni lettura è calcolata e ogni guasto è progettato; è un modello di un esperimento. Un **laboratorio remoto** non simula nulla, perché l'attrezzatura e la misura sono reali e manca solo la stanza. Un **gemello digitale** tiene accanto a un sistema fisico una controparte computazionale viva, così uno studente può confrontare ciò che il modello ha previsto con ciò che il banco ha fatto.
 
 La distinzione conta per ciò che uno studio può affermare. Un confronto che chiama «simulazione» un laboratorio virtuale e «pratico» un laboratorio remoto sta testando due cose diverse insieme, e gli studi pubblicati lo fanno abitualmente. I [[virtual-labs|laboratori virtuali e remoti]] coprono le sistemazioni e l'evidenza su di esse; la simulazione riguarda il modello che sostituisce il mondo.
+
+**La fedeltà si divide in contenuto e processo, e il processo è la parte in cui un agente di solito fallisce.** Un agente paziente basato su testo, costruito per studenti di fisioterapia, aveva anamnesi, sintomi ed emozioni credibili, ma restava cooperativo e prevedibile ([[falling-carrington-ai-mirror-physiotherapy-2026|Falling e Carrington (2026)]]). Gli studenti imparavano a fare domande più chiare, più esplicite e più lineari perché era ciò a cui il sistema rispondeva, così la conversazione collassava nella raccolta di informazioni. La difficoltà stava nell'interazione anziché nel paziente: lo stesso agente era definito difficile da conversare da alcuni studenti e coinvolgente da altri. Il loro agente fondato sui modelli di salute māori esponeva un ulteriore divario, poiché studenti e clinici esperti elicitavano contesto su lavoro, whānau e abitazione, poi lo lasciavano accanto al quadro biomedico anziché permettergli di rimodellare la domanda successiva.
 
 ## Che cosa non può essere delegato
 

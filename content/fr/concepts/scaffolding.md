@@ -1,7 +1,7 @@
 ---
 title: "L'étayage"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-10T17:48:53-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -11,7 +11,7 @@ assessment: [feedback]
 confidence: high
 connected_resources: [onmicro-ai]
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -139,6 +139,9 @@ Un diagnostic conversationnel peut rendre visible la forme guidée par règles :
 
 L'étayage le plus portable est aussi le plus facile à sur-appliquer : les [[worked-examples|exemples travaillés]] portent la structure qu'un novice ne peut pas encore construire, et n'ajoutent que de la matière à traiter une fois que l'apprenant peut la construire.
 
+**La présence d'étayage n'est pas sa distribution.** Wang, Walsh et Palmer ont noté 13 chatbots sur 936 évaluations en allemand débutant et constaté un soutien biaisé par compétence et par phase plutôt que manquant ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh et Palmer (2026)]]). Presque tous les outils atteignaient le plafond pour les étayages d'écriture et la plupart pour la lecture, tandis que le soutien à l'oral arrivait d'emblée sous forme de phrases d'exemple avant la tâche et que le soutien à l'écoute restait générique. Le soutien phonologique était presque absent des 39 évaluations d'oral. Pour un enseignant, la question diagnostique change donc : non pas si un outil étaye, mais quelle phase de quelle compétence il laisse sans soutien, et la réponse ne se transpose pas d'une compétence à l'autre.
+
+**L'étayage peut faire le travail, et le chatbot seulement la livraison.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer et collègues (2027)]] ont fait passer 592 étudiants de huit cours par l'une de trois conditions avant un devoir d'écriture : trois modules asynchrones étayés sur l'écriture pour un public spécifique avec un chatbot, les mêmes modules sans lui, ou le contrôle. Les deux groupes d'intervention obtenaient de meilleurs résultats que le contrôle sur la conscience du public, et les deux ne différaient pas entre eux. Ce qui a fait bouger le résultat est la pratique structurée de la compétence ; les affordances du chatbot n'ont rien ajouté de mesurable par-dessus.
 ## Idées fausses courantes
 
 - **« L'étayage est un niveau de soutien constant. »** L'annotation par des experts de **207 consultations** a montré que le besoin d'étayage était **fortement dépendant de la phase, passant d'environ 16,1% des énoncés étudiants tôt** dans l'entretien. Un niveau d'étayage unique est mal alloué aux deux extrémités de la même consultation.

@@ -1,7 +1,7 @@
 ---
 title: Didattica e apprendimento online
 created: "2026-10-14T22:40:00-04:00"
-updated: "2026-12-10T20:39:56-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -12,7 +12,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: "concepts/online-teaching-and-learning"
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -102,6 +102,8 @@ L'apprendimento online è particolarmente vulnerabile: il mezzo allontana già i
 - **Equità e divario digitale.** L'accesso a dispositivi affidabili, connettività e IA di qualità varia; l'apprendimento online con l'IA può ampliare anziché ridurre i divari di [[equity-in-ai-education|equità nell'educazione con l'IA]] ([[digital-divide|divario digitale]]).
 - **Privacy dei dati e fiducia.** Le piattaforme online raccolgono dati ricchi sui discenti; i sistemi di IA sollevano preoccupazioni di trasparenza e privacy ([[privacy|privacy]]), specialmente per gli adulti che conciliano lavoro e studio.
 - **Prontezza organizzativa.** Il declino di KhanMigo — discenti che non si impegnavano effettivamente con il chatbot, con evidenze limitate di guadagni — avverte che la capacità tecnica deve essere accompagnata da [[governance|governance]] e prontezza organizzativa.
+
+**Le teorie dell'interazione su cui poggia la consulenza per l'istruzione a distanza presuppongono che una persona scriva ogni messaggio.** I tipi di Moore — discente–contenuto, discente–docente e discente–discente — e la misura della distanza transazionale costruita su di essi erano definiti per scambi che un umano avviava e componeva. I sistemi agentici infrangono entrambi gli assunti: un agente può pubblicare la domanda, scegliere la lettura successiva e redigere la risposta che un discente riceve ([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray e Bozkurt (2027)]]). Gli autori mantengono i tre tipi di Moore e collocano l'interfaccia sotto di essi come lo strato che organizza gli scambi e può scriverne una parte. Il loro costrutto, il **locus dell'iniziativa**, separa chi ha deciso che uno scambio dovesse avvenire da chi ha scritto il messaggio, perché il primo riguarda l'[[agency|autonomia del discente]] e il secondo il dialogo. Poiché Moore definiva il dialogo come interpersonale, un messaggio di un agente ben indirizzato dà responsività senza dialogo, e i sondaggi sulla responsività possono leggerlo come dialogo.
 
 ### Validità della valutazione quando una consegna può essere prodotta senza il discente
 

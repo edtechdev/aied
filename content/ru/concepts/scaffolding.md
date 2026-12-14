@@ -10,7 +10,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Автоматический перевод данной английской страницы, не проверенный носителем языка."
 contributors: [editor]
 ai_assist:
@@ -29,7 +29,7 @@ ai_assist:
 connected_concepts: [pedagogical-patterns, problem-based-learning, learning-by-teaching, sociocultural-learning, cognitive-offloading, feedback, ai-literacy, intelligent-tutoring, socratic-method, metacognition, adaptive-learning, learning-design, help-seeking, teacher-role, pedagogy, agentic-ai, productive-failure]
 connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-instructional-design-collaboratory-2026, ai-literacy-tool-design-programming-education-2026, ai-standardized-patient-scaffolding-medical-2026, ai-supported-experimental-design-chemistry-2026, assistance-dilemma-rl-tutoring-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, brcic-effortless-trap-productive-struggle-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, concept-catalyst-engineering-scaffolds, correct-answer-trap-ai-tutor, critical-thinking-genai-scaffolding, cruz-structured-ai-tutoring-computer-architecture-2026, englmeier-ai-scaffolding-self-paced-learning-2025, etq-ai-conversational-teacher-training-2026, genai-cognitive-scaffold-geometric-reasoning-2026, guided-ai-tutor-impasse-resolution-2026, guided-llm-scaffolding-independent-learning, kim-ai-productive-failure-adult-2026, kozachek-orchestrating-scaffolding-agents-2026, kumar-genai-computing-education-systematic-review-2026, making-ai-tutoring-productive-mastery-math-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, preferred-scaffolding-ai-mathematical-modeling, preservice-teacher-agency-genai-design-learning-2026, puech-pedagogical-steering-llm-productive-failure-2025, rethinking-scaffolding-llm-tutors, scaffolding-critical-engagement-genai-minority-students, scaffolding-systematic-reviews-2026, scan-framework-task-assignment-generative-ai-2025, stone-gpt5-kinematics-sensemaking-2026, structured-genai-training-physics-problem-solving-rct-2026, substitution-to-scaffolding-ai-harm-cycle-2026, vega-baudrit-genai-university-chemistry-education-review-2026, veriforge-narrative-drafting-scaffolding-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, yu-verification-without-criteria-2026, zhang-tutormoments-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, fan-human-first-scaffolding-diagnostic-2026, liu-xin-cai-genai-self-explanation-2026, saxena-scaffolding-questioning-mathematics-2026, wang-genai-chatbots-language-education-domain-comparison-2026, genai-chatbots-audience-awareness-writing-2027]
 
-updated: "2026-12-10T21:50:13-05:00"
+updated: "2026-12-13T21:13:37-05:00"
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*
@@ -129,6 +129,10 @@ updated: "2026-12-10T21:50:13-05:00"
 **Порядок подачи — переменная проектирования, а не деталь.** Две оркестрированные системы ИИ подавали одинаковые концептуальные, процедурные, стратегические и метакогнитивные скаффолды 192 студентам; единственное различие состояло в том, шла ли метакогниция первой или последней, и только плечо с метакогницией в начале дало прирост по сравнению с общим агентом ([[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek и др., 2027]]). Интенсивность скаффолдинга держалась постоянной, поэтому эффект принадлежит последовательности: учащийся, который планирует подход до получения содержания, обращается с этим содержанием иначе, чем тот, кто получает его, а рефлексирует после. Последовательность принадлежит тому же проектному словарю, что и затухание, и контингентность.
 
 Разговорная диагностика может сделать форму «по правилам» видимой: ETQ-AI отвечает на возражение преподавателя, называя метааналитические доказательства, на которых держится задание, — а это и есть разница между защитимым скаффолдом и уверенным утверждением ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
+
+**Наличие скаффолда — не то же самое, что его распределение.** Wang, Walsh и Palmer оценили 13 чат-ботов по 936 оценкам на начальном немецком и обнаружили, что поддержка смещена по навыку и фазе, а не отсутствует ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh and Palmer (2026)]]). Почти каждый инструмент достиг потолка по письменным скаффолдам, и большинство — по чтению, тогда как поддержка говорения приходила фронтально загруженной в виде примеров предложений до задания, а поддержка аудирования оставалась общей. Фонологическая поддержка почти отсутствовала в 39 оценках говорения. Для преподавателя диагностический вопрос поэтому меняется: не «скаффолдит ли инструмент», а какую фазу какого навыка он оставляет без поддержки, — и ответ не переносится с навыка на навык.
+
+**Скаффолд может выполнять работу, а чат-бот — только доставлять её.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer и коллеги (2027)]] провели 592 студентов через восемь курсов по одному из трёх условий перед письменным заданием: три скаффолдированных асинхронных модуля о письме для конкретной аудитории с чат-ботом, те же модули без него или контроль. Обе группы вмешательства набрали больше контроля по осведомлённости об аудитории, и между собой они не различались. Исход изменила структурированная практика навыка; возможности чат-бота не добавили к этому ничего измеримого.
 
 ## Распространённые заблуждения
 

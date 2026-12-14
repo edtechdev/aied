@@ -1,7 +1,7 @@
 ---
 title: "Déclarations d'utilisation et de divulgation de l'IA"
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-12-08T16:28:35-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,8 @@ En passant en revue les recommandations sur l'IA générative des 50 université
 - **Une étiquette de contenu change la description, pas le verdict.** Avec 617 adultes assignés au hasard à voir ou non une étiquette « Contenu généré par IA / Vidéo synthétique », l'étiquette abaissait l'authenticité perçue (moyennes de 4.92 sans et 4.21 avec) mais laissait la confiance (B = -0.130, p = 0.216), le risque, l'adoption et le partage inchangés ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang et Zhang (2026)]]).
 
 Les documents que les étudiants reçoivent réellement contiennent moins que ce que les enseignants qui les ont rédigés croient y avoir mis. [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud et al. (2026)]] ont codé 16 syllabi, déclarations de politique et travaux confiés volontairement par 56 enseignants d'une grande université publique du Midwest : une mention de permission et de reconnaissance était solide dans 59 % des cas, la protection des données restait silencieuse dans 75 % des cas, les règles de citation étaient solides dans 19 %, et 81 % ne comportaient aucune clause de révision. Les mêmes enseignants déclaraient à 71 % que les directives institutionnelles n'avaient façonné leurs documents de cours « pas du tout » ou « un peu », ce qui situe l'écart dans les directives autant que dans le syllabi. Une clause de divulgation ne vaut que par le gabarit et la norme de citation qui la soutiennent.
+
+**La divulgation indique aux apprenants qui a parlé, non quelles normes sont arrivées avec la voix.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] ont constaté que des adultes répartis en 572 triades collaboratives identifiaient correctement leurs pairs IA dans 30,8 % des cas et prenaient des coéquipiers humains pour l'IA dans 27,6 % des cas, et pourtant la persona assignée à l'IA modifiait encore la qualité de la discussion et, dans une condition, la sécurité psychologique. La précision de la détection ne modérait pas ces effets. L'argument des auteurs va à l'encontre du traitement de la divulgation comme l'ensemble de la sauvegarde : une étiquette rend la source connaissable, et l'encouragement ou la contradiction de la persona continue de façonner le groupe, que quelqu'un le remarque ou non.
 
 ## Concevoir une divulgation efficace
 

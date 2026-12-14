@@ -1,7 +1,7 @@
 ---
 title: "Théorie de la charge cognitive"
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, researchers]
 level: [higher ed, secondary]
 confidence: high
 translation_of: concepts/cognitive-load-theory
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 connected_concepts: [cognitive-offloading, cognitive-surrender, worked-examples, scaffolding, desirable-difficulties, prior-knowledge, metacognition, self-regulated-learning, distributed-cognition, learning-design]
 connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027]
@@ -103,6 +103,8 @@ Le compte rendu d'[[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier 
 **Unité d'analyse.** [[distributed-cognition|La cognition distribuée]] et [[sidorkin-extended-executive-cognition-2025|la cognition exécutive étendue de Sidorkin (2025)]] soutiennent que, dans un travail riche en outils, la charge est portée conjointement par la personne et le système. La théorie de la charge cognitive modélise une mémoire de travail ; un apprenant plus un agent n'est pas une mémoire de travail, et la théorie n'a pas de compte rendu stabilisé du couple.
 
 **Temps.** [[critical-thinking-paradox-genai-learning-2026|Lin et Al-Hada (2026)]] nomment la *dette cognitive* : une réduction cumulative possible de la performance non assistée qui survit à l'épisode assisté. Des mesures de charge en une seule séance ne peuvent pas la voir, et c'est la principale raison de traiter une séance confortable comme une preuve faible d'apprentissage.
+
+**Un essai randomisé retrouve la réduction de charge lorsque l'aide est facultative et ancrée sur le texte assigné.** [[cognitive-load-genai-reading-rct-2027|Veng et Rutherford (2026)]] ont donné à 92 apprenants d'anglais un accès facultatif à un chatbot pendant la lecture de textes de statistique, contre un groupe témoin actif qui répondait aux mêmes enquêtes de charge en fenêtre surgissante et un groupe en pratique habituelle. La compréhension a progressé par rapport aux deux, et seule la voie de la charge extrinsèque portait un effet indirect significatif : la charge extrinsèque baissait, la charge pertinente montait, et la charge intrinsèque ne bougeait pas. C'est la conception qui fait la différence : l'accès était facultatif et ancré sur le texte assigné, si bien que l'aide arrivait là où la lecture se bloquait plutôt qu'en se substituant à la lecture elle-même.
 
 ## Implications pour la pratique
 

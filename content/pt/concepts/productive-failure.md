@@ -1,7 +1,7 @@
 ---
 title: Falência produtiva
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:59:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -85,6 +85,7 @@ Um tema importante na [[research-methods-aied|pesquisa]] da base de conhecimento
 
 Isso torna a falência produtiva uma lente central para [[ai-ed-evaluation|avaliar a IA na educação]]: a questão não é se a IA ajuda, mas se ela ajuda de uma forma que **preserva a luta pela qual a aprendizagem durável é construída**.
 
+**O erro a estudar pode ser o do modelo, não o do estudante.** [[error-based-instruction-challenge-ai-stem-2026|Agastine e Badhri Narayanaa (2026)]] deram a 480 estudantes em 12 salas de aula de física previamente designadas quatro sessões comparando explicações de IA: um grupo trabalhou com explicações corretas, o outro com explicações contendo erros plantados a encontrar e corrigir. A condição de crítica de erro ganhou mais em letramento em IA e compreensão conceitual após ajuste pela linha de base, e em um teste atrasado de transferência sem IA respondido por 459 estudantes manteve uma vantagem no nível da sala de aula de cerca de quatro pontos e meio. Ensinar estudantes a auditar o raciocínio da máquina é uma variante da falência produtiva que não exige que eles falhem primeiro.
 ## Implicações para instrutores e desenho instrucional
 
 - **Condicione o uso de ferramentas à primeira tentativa.** Griffin e James propõem aplicar a ordem tentar-antes-da-instrução dentro de uma única [[assessment|tarefa de avaliação]]: o estudante redige a partir do conhecimento sem auxílio, depois escolhe uma ferramenta, depois julga quais recomendações implementar, depois confirma a autoria. Fazer do rascunho um ponto de controle datado transforma a ordenação em algo que um instrutor pode inspecionar, em vez de uma disposição a se esperar. Os autores também colocam exemplares e respostas-modelo na mesma lista que os chatbots, argumentando que liberar qualquer um deles antes de os estudantes tentarem a tarefa remove o rascunho ([[griffin-silver-platter-productive-struggle-2025|Griffin e James, 2025]]).

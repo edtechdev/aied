@@ -2,14 +2,14 @@
 connected_resources: [mglearn]
 title: Aprendizaje multilingüe
 created: "2026-09-28T19:10:33-04:00"
-updated: "2026-11-29T13:00:49-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ El translenguaje es una posibilidad que los [[conversational-ai|chatbots]] gener
 El coste lingüístico de incorporarse a una herramienta es medible: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] encontraron que quienes aprendían inglés tardaban significativamente más que los hablantes nativos en un tutorial andamiado de creación de agentes, mientras que la tarea de diseño abierta no mostró diferencias.
 
 El inglés domina incluso allí donde se usan a diario cuatro lenguas. Entre 42 estudiantes de Curazao y Aruba, dos tercios nombraron el inglés como su lengua preferida para la IA, y solo las sesiones con GPT se desplazaron hacia el papiamento a medida que la conversación se volvía local ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
+
+**Las lenguas sin apoyo son un muro estructural, no un problema de prompts.** En entrevistas con 30 docentes de K-12 de Sudáfrica, Taiwán y Estados Unidos, ocho no consiguieron una salida utilizable en sepedi, sesoto o afrikáans, y una docente taiwanesa no pudo obtener ninguna de dos lenguas locales ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). Los autores llaman **distancia cultural** a la brecha entre el repertorio cultural por defecto de un modelo y las exigencias de un aula, y la gradúan por el esfuerzo que invierte el profesorado y por si ese esfuerzo produce una salida utilizable. Las ediciones menores marcan distancia baja, la reformulación sostenida marca distancia media, y las lenguas ausentes, el conocimiento no digitalizado y los filtros de contenido marcan distancia alta, que ningún esfuerzo docente cierra. La distancia se adhiere a una tarea y no a una herramienta o a una cultura, así que el mismo docente se situaba en varios niveles.
 
 ## Sesgo en la evaluación
 

@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Generación automática de preguntas
 created: "2026-09-28T18:15:33-04:00"
-updated: "2026-12-04T12:18:03-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, automated-essay-scoring, assessment, formative-assessment, adaptive-learning, personalized-learning, knowledge-tracing, student-modeling, rag, human-in-the-loop-ai, educational-measurement, item-response-theory, hallucination-risk, ai-ed-evaluation, benchmark, scaffolding, intelligent-tutoring, ai-education]
-connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026, pugh-cognitive-model-mcq-clinical-reasoning-2026]
+connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026, pugh-cognitive-model-mcq-clinical-reasoning-2026, tan-llm-homogenization-teaching-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
@@ -33,7 +33,7 @@ ai_assist:
     date: "2026-12-05"
     agent: hermes-agent
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -93,10 +93,14 @@ La mayor prueba de campo del refinamiento iterativo apunta en la dirección cont
 - **Dependencia de la tarea:** la fiabilidad de la generación varía según el tipo de ítem. [[cong-confidence-asag-2026|La calificación de respuesta corta]] y [[self-referential-l2-writing-llm-assessment|la evaluación analítica de la escritura]] muestran que los ítems de respuesta abierta y de escritura son más difíciles de generar y calificar de forma fiable que los ítems estructurados.
 - **Calidad cognitiva:** [[llm-educational-question-cognitive-depth|la evaluación de la profundidad cognitiva]] muestra que los ítems generados pueden inclinarse hacia el pensamiento de orden inferior salvo que se diseñen explícitamente para resultados de orden superior.
 
+- **Colapso del tipo de ítem, medido contra una referencia humana:** la evidencia más sólida hasta ahora compara la *distribución* de lo que preguntan los ítems generados, no su corrección. A lo largo de 1.477 problemas de Illustrative Mathematics y generaciones emparejadas de seis modelos, los problemas de cálculo eran alrededor del 49% del conjunto humano pero el 81% de la salida generada directamente con prompts, y cálculo más construcción sumaban aproximadamente el 96% de los ítems generados mientras que análisis y conexión quedaban por debajo del 1% cada uno ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Dos métodos de prompts para la diversidad y el posentrenamiento con demostraciones humanas redujeron el cálculo solo hasta el 64% y dejaron los tipos infrarrepresentados donde estaban: la canalización de generación reproduce la rutina modal de sus datos de entrenamiento, así que la composición de tipos de ítem ha de especificarse y comprobarse, no suponerse a partir de un prompt que pide variedad.
+
 - **Las [[rubrics|rúbricas]] de redacción de ítems se aprueban antes que la alineación.** Veintisiete ítems de química generados por GPT-4 cumplieron de media el 87,71% de 22 criterios binarios de redacción de ítems, pero solo el 33,33% redujo el lenguaje especializado y el 48,15% equilibró la longitud de las opciones, y la alineación con el nivel de competencia alcanzó un 25,93% de concordancia exacta con la dificultad implícita de Rasch ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). La comprobación que importa es la dificultad empírica, no la lista de verificación.
 - Gemini-2.5-flash generó 1.260 distractores semánticos para 315 problemas de Parsons de ciencia de datos en Python, y 750 (59,52%) superaron todas las comprobaciones de inclusión: algo más de la mitad de ellos compilaba, y el 90,78% de los que compilaban también cambiaban la salida del programa ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
 - **El etiquetado automático del nivel cognitivo no se transfiere a los ítems generados.** Un clasificador de la taxonomía de Bloom entrenado con un banco de ítems curado se derrumbó ante las preguntas generadas por IA —la F1 macro pasó de 0,88 dentro de la distribución a 0,48 y 0,20 fuera de ella— porque los ítems generados promedian muchas más palabras (18,2 frente a 9,3) y comparten solo una mediana del 10,5% de sus verbos desencadenantes de Bloom con el corpus curado, frente al 35,1% de un conjunto más cercano; reentrenar con datos etiquetados fuera de la distribución fue la mayor ganancia individual, con un umbral de aproximadamente N > 1.000 muestras etiquetadas ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
+
+**Enunciar el razonamiento antes de escribir el ítem cambia lo que el ítem mide.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo y Alves (2026)]] hicieron que un modelo redactara primero un modelo cognitivo de diagnóstico diferencial y escribiera después la pregunta, y luego compararon 50 ítems así con 50 de solo prompt y 50 humanos, valorados por siete personas expertas ciegas. Los ítems híbridos igualaron a los humanos en calidad global y se juzgaron más a menudo como prueba de aplicación, pero los humanos tenían más a menudo una única respuesta inequívocamente correcta (0,89 frente a 0,81) y distractores plausibles (0,87 frente a 0,80), y 66 de los 100 ítems generados sobrevivieron a la revisión y la corrección.
 
 ## Papel en el aprendizaje adaptativo y personalizado
 

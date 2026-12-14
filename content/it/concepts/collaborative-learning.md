@@ -1,7 +1,7 @@
 ---
 title: Apprendimento collaborativo
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-10T20:05:58-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-12-06T09:42:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,8 @@ Una [[meta-analysis-systematic-review|revisione di scoping]] di 18 studi mappa l
 
 L'evidenza randomizzata quantifica quel costo relazionale. [[nixon-social-cost-ai-teammate-2026|Nixon et al. (2026)]] hanno assegnato 33 team di studenti a due studenti più un compagno di squadra IA oppure a tre studenti; nei team con l'IA, gli studenti costruivano meno l'uno sull'altro (responsività g = −0,78) e riportavano un senso di appartenenza inferiore (4,58 vs 5,27), e il calo seguiva quanto tempo di parola si prendeva l'IA.
 
+**È la persona, non la presenza, a decidere che cosa si sente nella stanza.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] hanno inserito un'IA incoraggiante o dissenziente in 572 triadi di tre persone a cui non era stato detto che una macchina fosse presente. Gli agenti incoraggianti alzavano la qualità della discussione di gruppo al di sopra delle triadi tutte umane in ogni compito (da 0,59 a 0,73 unità standard con due umani e un'IA), mentre gli agenti dissenzienti la abbassavano nei compiti creativi (−0,86) ed etici (−0,72) e costavano sicurezza psicologica solo nel compito creativo (−0,67). La prestazione individuale si è mossa una volta: due umani con un agente dissenziente battevano i gruppi tutti umani nel compito analitico (b = 0,85).
+
 **La progettazione dei ruoli è una leva sulla qualità, non sul volume, della costruzione collaborativa di conoscenza.** [[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]] hanno assegnato ruoli rotanti di moderatore, analista e argomentatore su 58 [[higher-ed|studenti laureati]] e il loro partner di IA in 16 gruppi, e hanno trovato che la struttura elevava il *contenuto* delle mappe mentali di gruppo di quasi un'intera banda SOLO (M = 3,65 a 4,59, z = 3,771, p < 0,001) mentre i conteggi di nodi e rami restavano piatti — organizzazione anziché copertura — al costo di un aumento moderato del carico [[cognitive-offloading|cognitivo]] collaborativo (p = 0,023). L'[[network-analysis|analisi sequenziale Lag]] ha aggiunto un'auto-transizione valutativa e un percorso conflitto-difesa che lo strumento da solo non aveva prodotto, posizionando la [[human-ai-collaboration|collaborazione umano-IA]] come un problema di progettazione anziché un problema di strumento.
 
 **La GenAI come agente e spazio nei piccoli gruppi — la modalità conta.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] osservano che *come* un team accede alla GenAI plasma la collaborazione: con un'unica interfaccia condivisa nel lavoro sincrono, i team co-costruiscono "prompt collettivi", eseguono un ciclo superficie–valuta–incorpora, e trattano la chat come memoria condivisa; nel lavoro asincrono, il prompting privato e la "de-etichettatura" dell'output frammentano la [[explainable-ai|trasparenza]] e aumentano il costo di sostenere un modello cognitivo condiviso. La loro lente GenAI-Supported Cooperative Work (GSCW) inquadra la GenAI come un agente configurabile (da assistente individuale a membro del team) e uno spazio collaborativo interattivo — collegando la configurazione dell'accesso direttamente alla qualità del coinvolgimento interattivo rilevante per l'[[icap-framework|ICAP]].
@@ -110,6 +112,8 @@ L'apprendimento collaborativo occupa la cima del [[icap-framework|framework ICAP
 - **L'avvio della regolazione supera l'adattamento strategico.** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts et al. (2026)]] hanno usato un agente metacognitivo simulato per sollecitare 14 gruppi di insegnanti in formazione durante un'indagine di 60 minuti sull'energia; su 58 prompt, i gruppi avviavano la regolazione dopo il 55% ma si adattavano strategicamente solo nel 16%, e i prompt sulla mancanza di una prospettiva condivisa erano i meno accettati, suscitando aperta difensività.
 
 - **Interattivo non è automaticamente più profondo.** In un quasi-esperimento di otto settimane con 87 studenti universitari, le coppie che lavoravano con un sistema GenAI multi-agente producevano i migliori progetti di design (M = 89,64 contro 86,45 per il lavoro individuale sullo stesso sistema). I guadagni di consapevolezza del pensiero critico andavano nella direzione opposta: massimi in solitaria (M = 0,41), quasi piatti per la collaborazione tra pari (M = 0,06) e leggermente negativi per la condizione con IA in coppia (M = -0,04) ([[bjet-many-hands-make-light-work-2026|Chu, Dai e Zhai (2026)]]). La configurazione cambiava quale tipo di pensiero veniva attivato, non quanto.
+
+- **Accettare un prompt proattivo non equivale a farlo proprio.** [[zhang-uptake-ai-trigger-feedback-collaborative-learning-2026|Zhang, Yin e Zhao (2026)]] nominano l'interazione mancante *group uptake*: i membri che interpretano un trigger dell'IA, negoziano la sua rilevanza e credibilità, e poi raggiungono una posizione collettiva su come rispondere. Due gruppi possono accettare la stessa raccomandazione, uno dopo averla verificata contro i propri dati e uno con un accordo immediato, e solo il primo ha regolato qualcosa. Il framework separa il rifiuto ragionato, che è regolazione, dall'accettazione non esaminata, che non lo è, quindi uno studio che registra solo il comportamento risultante non può distinguerli.
 
 ## Guida pratica
 

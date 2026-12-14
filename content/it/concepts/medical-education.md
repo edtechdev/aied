@@ -1,7 +1,7 @@
 ---
 title: Educazione medica e delle professioni sanitarie
 created: "2026-10-14T22:45:00-04:00"
-updated: "2026-12-12T19:37:17-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -116,6 +116,10 @@ L'HPE è un dominio ad alto rischio e basato sulle competenze, dove i benefici d
 Le evidenze dell'Africa subsahariana rendono concreto quel divario sotto vincoli materiali. Interrogando 417 [[undergraduate-education|studenti dei corsi triennali]] di sei programmi delle professioni sanitarie affine in un'università pubblica ghanese, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] hanno rilevato che il 76,3% (n = 318) non aveva ricevuto alcun insegnamento pregresso sull'uso responsabile dell'IA, e gli studenti indicavano gli abbonamenti a pagamento e la connettività internet tra i vincoli al loro uso. Ciò che chiedevano era un curricolo piuttosto che un divieto: l'alfabetizzazione sull'IA e la costruzione di capacità raccoglievano 185 codici, più di tre quarti delle strategie di supporto suggerite.
 
 Un'indagine su una singola istituzione, condotta su 475 studenti di medicina kuwaitiani, ha rilevato un uso accademico dell'IA quasi universale (418 studenti, 88%), concentrato sulla preparazione agli esami anziché sul ragionamento clinico [[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]. La maggior parte degli utenti vi ricorreva ogni settimana o ogni giorno, e un terzo ha dichiarato di non conoscere le regole della propria istituzione. Il beneficio auto-riferito in un campione di convenienza non può separare l'ausilio allo studio dall'apprendimento.
+
+**Un modello di co-apprendimento mette il clinico docente dentro la conversazione con l'IA.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li e Ma (2026)]] hanno confrontato 124 studenti in un tirocinio di malattie infettive, 62 per braccio, dove l'intervento sostituiva le sessioni basate su problemi con sessioni in cui gli studenti si impegnavano su ipotesi prima di interrogare un modello con recupero aumentato e poi ne verificavano l'output con la faculty. Il braccio di co-apprendimento ha ottenuto 86,45 contro 75,23 in un OSCE cieco a quattro stazioni e ha raggiunto l'affidamento indipendente nel ragionamento sulla febbre di origine sconosciuta in 11,4 giorni contro 16,8. Gli educatori intervistati descrivevano meno ansia digitale; il punto debole del disegno è che le coorti erano sequenziali e le tre componenti non sono mai state separate.
+
+**In radiologia l'evidenza aggregata è positiva e la certezza bassa.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] hanno aggregato 23 trial randomizzati con 1.233 apprendenti e trovato che l'istruzione supportata dall'IA superava quella senza IA nella prestazione ai test a breve termine (g = 0,96, IC al 95% 0,75–1,16; I² = 57,7%), con 16 dei 23 trial ad alto rischio di bias, evidenza di effetti dei piccoli studi (Egger P = 0,03) e certezza GRADE bassa. L'esito aggregato era in gran parte un esame scritto di conoscenze, non l'interpretazione di immagini senza lo strumento.
 
 ## Implicazioni per gli educatori delle professioni sanitarie
 

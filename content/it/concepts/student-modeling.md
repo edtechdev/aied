@@ -1,13 +1,13 @@
 ---
 title: "Modellamento dello studente e istruzione adattiva"
 created: "2026-10-14T21:55:00-04:00"
-updated: "2026-12-12T19:36:26-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ I fraintendimenti nascosti mostrano lo stesso fallimento dal lato opposto: [[cor
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi e Robb (2026)]] mostrano lo stesso fallimento dal lato del classificatore: inferire le dimensioni dello stile di apprendimento dai dialoghi di [[problem-solving|risoluzione di problemi]] di 153 [[undergraduate-education|studenti universitari]] appariva moderato quanto ad accuratezza finché la recall per classe non ha messo in luce una predizione dominata dall'etichetta maggioritaria, con i discenti Intuitivi e Globali sistematicamente sotto-identificati e gli esempi few-shot che talvolta amplificavano il bias della classe maggioritaria.
 
 **Un aggiornamento può rivedere un discente su cui non si è appreso nulla di nuovo.** Quando studenti, esercizi e concetti condividono un unico grafo a passaggio di messaggi, iscrivere uno studente al refresh successivo perturba gli embedding dei vicini a diversi salti di distanza, quindi il profilo di uno studente che torna si muove senza nuova evidenza su di lui. Un wrapper di apprendimento continuo attorno a tre backbone di [[cognitive-diagnosis|diagnosi cognitiva]] a grafo batte il fine-tuning ingenuo nella maggior parte delle configurazioni, eppure il dimenticare resta negativo per ogni coppia e su ASSIST-17 con SeGCD il wrapper dimenticava più del fine-tuning (AF-ACC −0,2093 contro −0,1654), quindi solo un reporting per coorte mostra quali studenti si sono mossi ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
+
+**Una possibile variabile di un modello dello studente deve guadagnarsi l'azionabilità due volte.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk e Tammets (2026)]] propongono un doppio audit: la variabile deve separare i profili dei discenti e deve anche essere associata alla prestazione una volta ridotto il supporto. La separazione da sola è circolare quando i profili sono costruiti dalle stesse variabili, perché il modello viene allora mostrato nel recuperare i propri input. La seconda condizione aggiunge un esito che il modello non ha prodotto, che è ciò di cui un sistema ha bisogno prima di poter selezionare o ritirare l'aiuto. L'audit sposta anche l'onere a monte, poiché se una variabile possa superarlo dipende da ciò che il compito rende osservabile; le tracce di clic e di completamento confermano la partecipazione anziché il ragionamento.
 
 ## Il modellamento nell'era degli LLM
 

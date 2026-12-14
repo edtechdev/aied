@@ -11,8 +11,8 @@ confidence: high
 connected_concepts: [cognitive-offloading, cognitive-surrender, worked-examples, scaffolding, desirable-difficulties, prior-knowledge, metacognition, self-regulated-learning, distributed-cognition, learning-design]
 connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027]
 translation_of: concepts/cognitive-load-theory
-source_updated: "2026-12-12T04:12:46-05:00"
-updated: "2026-12-12T16:35:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
+updated: "2026-12-13T21:12:23-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,8 @@ ai_assist:
 **وحدة التحليل.** ترى [[distributed-cognition|الإدراك الموزّع]] و[[sidorkin-extended-executive-cognition-2025|الإدراك التنفيذي الممتد عند Sidorkin (2025)]] أن الحمل في العمل الغني بالأدوات يحمله الشخص والنظام معًا. ونظرية الحمل المعرفي تنمذج ذاكرة عاملة واحدة؛ والمتعلّم زائد وكيل ليسا ذاكرة عاملة واحدة، وليس للنظرية طرح مستقر عن الزوج.
 
 **الزمن.** يسمّي [[critical-thinking-paradox-genai-learning-2026|Lin وAl-Hada (2026)]] *الدَّين المعرفي*: انخفاض تراكمي محتمل في الأداء غير المدعوم يتجاوز الحلقة المدعومة. ومقاييس الحمل في جلسة واحدة لا تستطيع رؤيته، وهذا البناء هو السبب الرئيس لمعاملة جلسة مريحة كدليل ضعيف على التعلّم.
+
+**تجربة عشوائية تجد انخفاض الحمل حين تكون المساعدة اختيارية ومرتبطة بالنص المقرَّر.** أتاح [[cognitive-load-genai-reading-rct-2027|Veng وRutherford (2026)]] لـ92 متعلمًا للغة الإنجليزية وصولًا اختياريًا إلى روبوت محادثة أثناء قراءة نصوص إحصائية، مقابل ضابطة نشطة أجابت استبيانات الحمل المنبثقة نفسها ومجموعة تعمل كالمعتاد. فارتفع الفهم فوق كلتيهما، ولم يحمل مسار الحمل الخارجي وحده أثرًا غير مباشر دالًّا: فالحمل الخارجي هبط، والحمل المفيد ارتفع، والحمل الداخلي لم يتحرك. والفرق في التصميم: كان الوصول اختياريًا ومرتبطًا بالنص المقرَّر، فجاءت المساعدة حيث تعثّرت القراءة بدل أن تحلّ محلّها.
 
 ## إرشادات عملية
 

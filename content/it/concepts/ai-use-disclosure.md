@@ -1,7 +1,7 @@
 ---
 title: Dichiarazioni sull'uso e la divulgazione dell'IA
 created: "2026-10-14T21:59:00-04:00"
-updated: "2026-12-10T19:39:11-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: "concepts/ai-use-disclosure"
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -89,6 +89,8 @@ Passando in rassegna le linee guida GenAI delle 50 università statunitensi clas
 - **Un'etichetta sul contenuto cambia la descrizione, non il verdetto.** Con 617 adulti assegnati casualmente a vedere o non vedere un'etichetta "Contenuto generato dall'IA/Video sintetico", l'etichetta abbassava l'autenticità percepita (medie di 4,92 senza e 4,21 con) ma lasciava invariati fiducia (B = -0,130, p = 0,216), rischio, adozione e condivisione ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang e Zhang (2026)]]).
 
 I documenti che gli studenti ricevono davvero contengono meno di quanto intendessero gli insegnanti che li hanno scritti. [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud et al. (2026)]] hanno codificato 16 syllabi, dichiarazioni di politica e compiti forniti volontariamente da 56 docenti di un grande ateneo pubblico del Midwest statunitense: l'indicazione di permesso e riconoscimento era solida nel 59%, la privacy dei dati era silente nel 75%, le norme di citazione erano solide nel 19% e l'81% non prevedeva alcuna clausola di revisione. Gli stessi docenti riportavano che le linee guida istituzionali avevano plasmato i materiali didattici "per nulla" o "poco" nel 71% dei casi, il che colloca il divario tanto nelle linee guida quanto nel syllabus. Una clausola di divulgazione vale quanto il modello e lo standard di citazione su cui poggia.
+
+**La divulgazione dice ai discenti chi ha parlato, non quali norme siano arrivate con quella voce.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] hanno trovato che gli adulti in 572 triadi collaborative identificavano correttamente i pari di IA nel 30,8% dei casi e chiamavano IA i compagni umani nel 27,6%, eppure la persona assegnata all'IA cambiava comunque la qualità della discussione e, in una condizione, la sicurezza psicologica. L'accuratezza del riconoscimento non moderava quegli effetti. L'argomento degli autori va contro il trattare la divulgazione come l'intera salvaguardia: un'etichetta rende nota la fonte, e l'incoraggiamento o il dissenso della persona continua a plasmare il gruppo a prescindere dal fatto che qualcuno se ne accorga.
 
 ## Progettare una divulgazione efficace
 

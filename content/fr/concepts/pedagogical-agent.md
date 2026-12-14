@@ -1,7 +1,7 @@
 ---
 title: "Agent pédagogique"
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -97,6 +97,8 @@ La surface de l'agent est un axe de conception distinct de sa pédagogie. [[ai-a
 - **Le thème de l'innovation pédagogique et technologique est vaste mais pauvre en attribution.** Une revue de cadrage de 99 enregistrements sur la créativité et la génération de connaissances par LLM en consacre **23** à l'innovation pédagogique et technologique. Elle couvre les [[pedagogical-agent|agents pédagogiques]], les environnements de [[virtual-and-augmented-reality|réalité augmentée et virtuelle]], les [[simulation|plateformes de simulation]] et la conception pédagogique pilotée par l'IA ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala et al. (2026)]]). Sa mise en garde touche directement la pratique évaluative : un composant de simulation ou de réalité virtuelle ne démontre pas en soi une contribution du LLM, et ce thème doit être lu séparément des résultats au niveau des apprenants. Le décompte décrit d'ailleurs le volume de publications plutôt que la force des preuves, car la revue n'a réalisé aucune appréciation critique.
 
 La répartition des rôles est la partie de cette littérature qui n'est pas rapportée. Une revue de cadrage de 25 études sur l'IA générative en éducation au développement durable par [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez et collègues]] constate que l'outil est massivement présenté comme un tuteur qui répond et explique, et rarement comme un partenaire d'une délibération où l'étudiant doit défendre une position. Parmi les devoirs décrits, 44 ont été analysés du point de vue de qui détenait la position : l'apprenant la détenait dans 8, le modèle la fournissait dans 3, et dans les sept études qui traitaient le modèle comme un oracle, aucune des parties n'avait à argumenter. La compétence que les cours disaient enseigner et le rôle attribué à l'agent ne concordaient pas, et dix-neuf des 25 études ne nommaient aucun cadre de compétences.
+
+**Une persona est une décision de conception aux conséquences sociales, qu'elle soit annoncée ou non.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] ont assigné des personas encourageantes et contestataires à des agents au sein de 572 groupes de trois personnes sans révéler qu'une machine était présente. Les agents soutenants élevaient la qualité de la discussion de tout le groupe dans les trois tâches (de 0,59 à 0,73 écart-type contre les groupes entièrement humains), les agents contrarieux l'abaissaient dans les tâches créatives et éthiques, et les apprenants ne détectaient les agents qu'environ un tiers du temps. Les auteurs lisent ce schéma comme un programme caché : la persona enseigne une norme de soutien ou de dissensus avant que quiconque demande qui l'a écrite.
 
 ## Orientations pratiques
 

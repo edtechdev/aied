@@ -1,7 +1,7 @@
 ---
 title: "La vie privée"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-08T16:37:24-05:00"
+updated: "2026-12-13T21:12:07-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 connected_resources: [splatworks]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -82,6 +82,7 @@ Un vérificateur en deux étapes a porté la précision à 0.8893 là où les fa
 - **La base de données probantes sur la surveillance est mince en matière d'éthique.** Une revue de 80 études a montré que 35% ne divulguaient pas leur jeu de données, 40% évaluaient un seul modèle, 30% ne pouvaient être reproduites et que seulement 25% traitaient de questions éthiques ; les faux positifs — signaler un comportement normal — demeurent un risque de fiabilité central ([[automated-online-exam-proctoring-decade-review-2026|Malhotra et Chhabra (2026)]]).
 
 - **Les interfaces de chat divulguent la conversation elle-même.** En auditant 42 plateformes de chat par IA, [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et coll. (2026)]] ont constaté que 21 envoyaient les titres des conversations à des traceurs tiers, et que les sept plateformes éducatives recevaient en moyenne environ 367 requêtes de traceurs chacune, cinq divulguant du contexte.
+- **La divulgation s'accumule d'un tour à l'autre.** Dans un banc d'essai synthétique de conversations de conseil en six tours, une sauvegarde locale qui retenait ce que les tours précédents avaient révélé ramenait la reconstruction exacte de quasi-identifiants et d'identités de tiers de 0.835 à 0.390, tandis que le sens d'un dossier éducatif restait récupérable à 0.939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **La compétence et l'autorité échouent séparément.** Un cadre de type Hypothesis and Theory sur la protection des données des apprenants nomme deux défaillances contrastées : des enseignants qui reconnaissent un problème de vie privée mais manquent de l'autorité ou d'une alternative approuvée pour agir, et des institutions qui fournissent des services protégés alors que les enseignants divulguent des informations inutiles ou acceptent des inférences non étayées ([[kaziya-learner-data-privacy-governance-2026|Kaziya et Lungu (2026)]]). Il traite chaque décision de collecter, transmettre, inférer ou divulguer des données d'apprenant comme l'unité d'analyse, la compétence démontrée et l'habilitation institutionnelle étant mesurées séparément.
 

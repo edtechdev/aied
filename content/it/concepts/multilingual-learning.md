@@ -1,7 +1,7 @@
 ---
 title: Apprendimento multilingue
 created: "2026-10-14T22:40:00-04:00"
-updated: "2026-11-29T13:23:43-05:00"
+updated: "2026-12-13T21:13:15-05:00"
 connected_resources: [mglearn]
 type: concept
 technology: [llm]
@@ -9,7 +9,7 @@ ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, g
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ Il translanguaging è una possibilità che i [[conversational-ai|chatbot]] gener
 Il costo linguistico dell'onboarding agli strumenti è misurabile: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] hanno rilevato che gli apprendenti di inglese impiegavano significativamente più tempo rispetto ai madrelingua in un tutorial supportato sulla costruzione di agenti, mentre il compito di progettazione aperto non mostrava differenze.
 
 L'inglese domina anche dove quattro lingue sono in uso quotidiano. Tra 42 studenti a Curaçao e Aruba, due terzi indicavano l'inglese come lingua preferita per l'IA, e solo le sessioni con GPT si spostavano verso il papiamento man mano che la conversazione diventava locale ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al., 2026]]).
+
+**Le lingue non supportate sono un muro strutturale, non un problema di prompting.** In interviste con 30 insegnanti K-12 tra Sudafrica, Taiwan e Stati Uniti, otto non riuscivano a ottenere output utilizzabili in sepedi, sesotho o afrikaans, e un'insegnante taiwanese non riusciva a ottenere nessuna delle due lingue locali ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). Gli autori chiamano **distanza culturale** il divario tra il repertorio culturale predefinito di un modello e le richieste di un'aula, e la graduano in base allo sforzo che un insegnante spende e al fatto che quello sforzo produca un output utilizzabile. Modifiche minori indicano distanza bassa, un re-prompting prolungato indica distanza media, e lingue mancanti, conoscenza non digitalizzata e filtri sui contenuti indicano distanza alta, che nessuno sforzo dell'insegnante chiude. La distanza si attacca a un compito anziché a uno strumento o a una cultura, quindi lo stesso insegnante si collocava su più livelli.
 
 ## Bias nella valutazione
 

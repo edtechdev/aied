@@ -1,7 +1,7 @@
 ---
 title: Declaraciones de uso y divulgación de la IA
 created: "2026-09-28T18:15:33-04:00"
-updated: "2026-12-07T17:59:55-05:00"
+updated: "2026-12-13T21:13:45-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -13,7 +13,7 @@ institutions: [educational-policy-ai]
 connected_concepts: [academic-integrity, ethics, trust, trust-calibration, governance, educational-policy-ai, assessment, authentic-assessment, ai-literacy, self-regulated-learning, help-seeking, equity-in-ai-education, generative-ai, higher-ed, ai-misuse-learning-harm, ai-detection, parents-and-families, social-norms-ai-use]
 connected_articles: [liu-genai-truthful-declaration-tpb-deterrence-2026, wu-lam-genai-writing-assessment-professors-2026, kirsanov-beyond-detection-ai-online-assessments-2026, chang-should-i-tell-my-teacher-ai-disclosure-2026, vetter-hidden-cost-disclosure-genai-2026, gonsalves-student-non-compliance-ai-declarations-2025, teichmann-detecting-undetectable-misconduct-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, student-perspectives-ai-writing-grading-2026, qian-governing-genai-higher-ed-policy-2026, gutowski-hurley-genai-policy-legal-education-2025, ai-written-admissions-essays-penalized-2026, obhdp-ai-disclosure-erodes-trust-2025, authorial-warrant-ai-supported-scholarship-2026, fu-ai-label-authenticity-trust-generated-videos-2026, benmessaoud-genai-course-materials-faculty-2026, ai-declarations-education-scoping-2026, yan-tacit-regulation-ai-peer-personas-2027]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ai_assist:
@@ -91,6 +91,8 @@ Al examinar las orientaciones sobre IA generativa de las 50 universidades estado
 - **Una etiqueta de contenido cambia la descripción, no el veredicto.** Con 617 personas adultas asignadas al azar a ver o no ver una etiqueta de "AI-Generated Content/Synthetic Video", la etiqueta redujo la autenticidad percibida (medias de 4,92 sin ella y 4,21 con ella), pero dejó sin cambios la confianza (B = -0,130, p = 0,216), el riesgo, la adopción y el hecho de compartir ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang y Zhang (2026)]]).
 
 Los documentos que el estudiantado recibe realmente contienen menos de lo que pretenden quienes los redactan. [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud et al. (2026)]] codificaron 16 programas, declaraciones de política y tareas aportados por 56 docentes de una gran universidad pública de investigación del Medio Oeste: una declaración de permiso y reconocimiento era sólida en el 59%, la privacidad de los datos estaba silenciada en el 75%, las normas de citación eran sólidas en el 19% y el 81% no tenía cláusula de revisión. Los mismos docentes declararon en un 71% que las directrices institucionales influían en sus materiales de curso «nada» o «un poco», lo que sitúa la brecha tanto en la orientación como en el programa. Una cláusula de divulgación vale lo que valen la plantilla y el estándar de citación que la respaldan.
+
+**La divulgación dice al estudiantado quién habló, no qué normas llegaron con la voz.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] encontraron que las personas adultas de 572 tríadas colaborativas identificaron correctamente a sus pares de IA el 30,8% de las veces y llamaron IA a sus compañeros humanos el 27,6% de las veces, pero la persona asignada a la IA seguía cambiando la calidad de la discusión y, en una condición, la seguridad psicológica. La exactitud de la detección no moderó esos efectos. El argumento de los autores va contra tratar la divulgación como la salvaguarda entera: una etiqueta hace cognoscible la fuente, y el ánimo o la discrepancia de la persona siguen dando forma al grupo tanto si alguien lo nota como si no.
 
 ## Diseñar una divulgación eficaz
 

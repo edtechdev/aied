@@ -1,7 +1,7 @@
 ---
 title: الفشل المنتج
 created: "2026-10-12T16:20:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:49:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي."
 contributors: [editor]
 ai_assist:
@@ -88,6 +88,8 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 - **لم يكلّف الحجب إحباطًا ولا دافعية — بل تفضيلًا فحسب.** وجدت تجربة [[rct|عشوائية مضبوطة]] بثلاثة أذرع أن مدرّسًا خاصًا يحجب التلميحات ساوى ChatGPT غير المقيَّد في خفض الإحباط وكان الذراع الوحيد الذي رفع الدافعية الداخلية، ومع ذلك قيّم الطلاب أداة إعطاء الجواب أسهل (p = .003) وأنفع (p = .004) ([[bassner-performance-learning-dissociation-ai-programming-2026|Bassner et al. (2026)]]).
 
 وهذا يجعل الفشل المنتج عدسةً محورية لـ[[ai-ed-evaluation|تقييم الذكاء الاصطناعي في التعليم]]: فالسؤال ليس عمّا إذا كان الذكاء الاصطناعي ينفع، بل عمّا إذا كان ينفع بطريقة **تحفظ الكفاح الذي يُبنى عنده التعلّم المتين**.
+
+**قد يكون الخطأ موضوع الدراسة خطأ النموذج لا خطأ الطالب.** أعطى [[error-based-instruction-challenge-ai-stem-2026|Agastine وBadhri Narayanaa (2026)]] 480 طالبًا في 12 صفًا فيزيائيًا مُخصَّصًا مسبقًا أربع جلسات تقارن شروح الذكاء الاصطناعي: عملت مجموعة بشروح دقيقة، وعملت الأخرى بشروح تحمل أخطاء مزروعة يجب العثور عليها وتصحيحها. فكسب شرط نقد الأخطاء أكثر في محو أمية الذكاء الاصطناعي والفهم المفاهيمي بعد تعديل خط الأساس، وفي اختبار نقل مؤجَّل خالٍ من الذكاء الاصطناعي أدّاه 459 طالبًا احتفظ بميزة على مستوى الصف مقدارها نحو أربع نقاط ونصف. فتعليم الطلاب تدقيق استدلال الآلة تنويعةٌ من الفشل المنتج لا تشترط أن يفشلوا هم أولًا.
 
 ## انعكاسات على المعلّمين والتصميم التعليمي
 
