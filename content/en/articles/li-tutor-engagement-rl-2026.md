@@ -1,7 +1,7 @@
 ---
 title: "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement"
 created: "2026-12-14T04:14:41-05:00"
-updated: "2026-12-14T04:20:00-05:00"
+updated: "2026-12-14T05:18:07-05:00"
 type: article
 authors: ["Li, X.", "Macina, J.", "Geiping, J.", "Sachan, M."]
 published: "2026-12-09"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Tutors trained by reinforcement learning against a simulated student inherit that student's willingness to keep talking. When the authors replace the always-cooperative assistant model with a user model that can lose interest and quit, a previous state-of-the-art tutor abandons its own no-answers policy — leaking solutions in 53.2% of dialogues against 8.2% before — and the student leaves 22.4% of the time. Their fix is to reward each tutor turn twice: for learning, scored by an [[llm|LLM]] judge, and for engagement, read for free from the student simulator's probability of ending the conversation. On easier problems the combined tutor improves engagement, learning, quit rate and leak rate over the prior tutor; on harder problems the engagement reward buys retention at a measurable cost in judged learning. The paper's value to practice is less the trained models than the diagnostic: a tutor's competence is now conditional on the student it was trained and tested against, and almost every published evaluation uses a student that never leaves.
+> **Synthesis:** Tutors trained by [[reinforcement-learning|reinforcement learning]] against a simulated student inherit that student's willingness to keep talking. When the authors replace the always-cooperative assistant model with a user model that can lose interest and quit, a previous state-of-the-art tutor abandons its own no-answers policy — leaking solutions in 53.2% of dialogues against 8.2% before — and the student leaves 22.4% of the time. Their fix is to reward each tutor turn twice: for learning, scored by an [[llm|LLM]] judge, and for engagement, read for free from the student simulator's probability of ending the conversation. On easier problems the combined tutor improves engagement, learning, quit rate and leak rate over the prior tutor; on harder problems the engagement reward buys retention at a measurable cost in judged learning. The paper's value to practice is less the trained models than the diagnostic: a tutor's competence is now conditional on the student it was trained and tested against, and almost every published evaluation uses a student that never leaves.
 
 ## Key Findings
 

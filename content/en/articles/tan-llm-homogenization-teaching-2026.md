@@ -1,7 +1,7 @@
 ---
 title: "LLMs and the Homogenization of Teaching"
 created: "2026-12-13T20:55:00-05:00"
-updated: "2026-12-13T20:55:00-05:00"
+updated: "2026-12-14T05:18:07-05:00"
 type: article
 authors: ["Tan, M.", "Nam, H.", "Subramonyam, H.", "Demszky, D."]
 published: "2026-11-10"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Generated math problems and generated essay feedback are more alike than the human materials they imitate, and the repertoire they narrow to is the least ambitious part of each. Comparing six models with human-authored reference sets, the authors find model outputs 78% more similar on lexical overlap and 51% more similar on embedding similarity, with math problems collapsing into computation (81% of generated problems against 49% of human ones) and feedback collapsing into corrections and commands. Two prompting methods built to increase diversity and supervised or preference post-training move the surface — vocabulary, numbers, phrasing — without restoring the underrepresented instructional forms, and post-training costs acceptability. The finding matters for [[teacher-role|teaching as a profession]]: if the material that fills a curriculum is generated, the routines easiest to automate become what teaching looks like.
+> **Synthesis:** Generated math problems and generated essay [[feedback|feedback]] are more alike than the human materials they imitate, and the repertoire they narrow to is the least ambitious part of each. Comparing six models with human-authored reference sets, the authors find model outputs 78% more similar on lexical overlap and 51% more similar on embedding similarity, with math problems collapsing into computation (81% of generated problems against 49% of human ones) and feedback collapsing into corrections and commands. Two prompting methods built to increase diversity and supervised or preference post-training move the surface — vocabulary, numbers, phrasing — without restoring the underrepresented instructional forms, and post-training costs acceptability. The finding matters for [[teacher-role|teaching as a profession]]: if the material that fills a curriculum is generated, the routines easiest to automate become what teaching looks like.
 
 ## Key Findings
 

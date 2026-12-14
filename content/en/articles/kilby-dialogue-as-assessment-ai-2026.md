@@ -1,7 +1,7 @@
 ---
 title: "Beyond the written product: The importance of dialogue as assessment in the age of AI"
 created: "2026-12-14T04:58:00-05:00"
-updated: "2026-12-14T05:01:00-05:00"
+updated: "2026-12-14T05:18:07-05:00"
 type: article
 authors: [Kilby, B.]
 published: "2026"
@@ -27,7 +27,7 @@ level: [higher ed]
 audience: [instructors, researchers, assessment designers]
 ---
 
-> **Synthesis:** Kilby (2026) argues that once a competent essay can be generated in seconds, the written product can no longer serve as default evidence that a student understands what the text appears to say. His response is not to ban writing but to move evaluative authority: knowledge is achieved in social practice (Rorty), understanding becomes visible in application to a matter that can answer back (Gadamer), and utterances are addressed and answerable (Bakhtin), so assessment should recognize accountable dialogue. Four goods name what that requires — visibility of reasons, uptake and response, revision under challenge, and application to cases. Writing keeps its place as initiator, scaffold, and record, but no longer as a surrogate for understanding.
+> **Synthesis:** Kilby (2026) argues that once a competent essay can be generated in seconds, the written product can no longer serve as default evidence that a student understands what the text appears to say. His response is not to ban writing but to move evaluative authority: knowledge is achieved in social practice (Rorty), understanding becomes visible in application to a matter that can answer back (Gadamer), and utterances are addressed and answerable (Bakhtin), so [[assessment|assessment]] should recognize accountable dialogue. Four goods name what that requires — visibility of reasons, uptake and response, revision under challenge, and application to cases. Writing keeps its place as initiator, scaffold, and record, but no longer as a surrogate for understanding.
 
 *Conceptual argument: this is a philosophical paper with no dataset, no participants, and no measured outcomes. Every empirical result below belongs to the study that produced it, and the four goods are the author's proposal, not a tested instrument.*
 
