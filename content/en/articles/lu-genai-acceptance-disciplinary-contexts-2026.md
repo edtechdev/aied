@@ -1,7 +1,7 @@
 ---
 title: "Generative AI Acceptance for Learning-Material Design Across Three Disciplinary-Institutional Contexts: Symmetric, Configurational and Predictive Evidence"
 created: "2026-12-12T17:56:09-05:00"
-updated: "2026-12-12T17:57:09-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 authors: ["Dang-Nhac Lu", "Nhat-Quang Le", "Gia-Bao Lu", "Tuan-Ha Vu"]
 venue: "Education Sciences"
@@ -27,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** A technology acceptance model estimated on one pooled university sample can report that a construct does not matter when it matters a great deal in some parts of that sample. Surveying 605 students and staff at six Vietnamese universities and grouping them into communication, engineering and economics, the authors find that perceived usefulness and perceived risk both look null when pooled, then diverge sharply by field: usefulness has no effect in communication and a substantial one in economics, while risk predicts intention only among engineering respondents. Using three analytical frames on the same respondents, they argue the acceptance mechanism is not one mechanism but three, and that [[differential-effects-across-learner-groups|averaging across disciplines]] describes no actual group. Their second finding runs against [[technology-acceptance-model|TAM]]'s dual-factor expectation: perceived risk correlates positively with intention in every field, which they read as salience — concern grows with exposure — rather than as deterrence.
+> **Synthesis:** Lu and colleagues (2026) surveyed 605 students and staff at six Vietnamese universities and grouped them into communication, engineering and economics. A technology acceptance model estimated on the pooled sample can report that a construct does not matter when it matters a great deal in some parts of that sample: perceived usefulness and perceived risk both look null when pooled, then diverge sharply by field — usefulness has no effect in communication and a substantial one in economics, while risk predicts intention only among engineering respondents. Using three analytical frames on the same respondents, they argue the acceptance mechanism is not one mechanism but three, and that [[differential-effects-across-learner-groups|averaging across disciplines]] describes no actual group. Their second finding runs against [[technology-acceptance-model|TAM]]'s dual-factor expectation: perceived risk correlates positively with intention in every field, which they read as salience — concern grows with exposure — rather than as deterrence.
 
 ## Key Findings
 

@@ -1,5 +1,6 @@
 ---
 title: "Tacit Regulation in Human–AI Collaborative Learning: How AI Peer Personas Shape Collaboration, Performance, and Safety"
+source_url: "https://doi.org/10.1016/j.compedu.2026.105813)."
 created: "2026-12-13T09:55:00-05:00"
 updated: "2026-12-13T09:55:00-05:00"
 type: article
@@ -92,4 +93,4 @@ For [[learning-gains|learning]], the ceiling is the measurement: a ten-minute ch
 
 ## Citation
 
-Yan, L., Han, X., Zhang, Y., Greiff, S., Molenaar, I., Martinez-Maldonado, R., Fan, Y., Zhao, L., Li, X., Jin, Y., & Gašević, D. (2027). Tacit regulation in human–AI collaborative learning: How AI peer personas shape collaboration, performance, and safety. *Computers & Education, 259*, 105813. https://doi.org/10.1016/j.compedu.2026.105813
+Yan, L., Han, X., Zhang, Y., Greiff, S., Molenaar, I., Martinez-Maldonado, R., Fan, Y., Zhao, L., Li, X., Jin, Y., & Gašević, D. (2027). [*Tacit regulation in human–AI collaborative learning: How AI peer personas shape collaboration, performance, and safety*](https://doi.org/10.1016/j.compedu.2026.105813). *Computers & Education, 259*, 105813.

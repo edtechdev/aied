@@ -1,7 +1,8 @@
 ---
 title: "How Creative Is AI Writing? Generative and Collaborative AI in Japanese Fiction"
+source_url: "https://doi.org/10.1177/09732586261463934"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-11T15:40:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/creative-ai-writing-japanese-fiction-2026.md']
@@ -59,10 +60,9 @@ The account of algorithm aversion is the paper's cleanest move. Version D carrie
 
 ## Limitations
 
-The sample is 58 people, nearly all native Japanese speakers, recruited for literary expertise rather than sampled to represent readers. They ranked 25 stories in one sitting of up to two and a half hours, each judgment resting on 300 to 500 syllables. The authors concede that some human endings came from early in their source narratives and may have read as incoherent out of context, a confound working against Version A. A member of the research team wrote some stories and edited Version D, so the hand that produced the condition also helped set the standard it was judged against. The model is identified only as ChatGPT-4, with no build, date or generation logs. Originality is asserted in the abstract and conclusion but never measured.
-
-The reported numbers do not fully reconcile. The prose gives means of 139.6, 134.6 and 130.7 where the table gives 139.9, 134.7 and 130.4; the likelihood ratio test is p = .017 in one place and p = .022, with a marginal .066, in another; and the modeling section describes a per-respondent range of 106 to 169 though the table's ceiling of 175 falls below its own observed maximum of 211 and below what the scoring scale allows. Native and non-native shares do not sum to 100, three age bands are given only as "12% and 13%", and the 62% figure for engagement has no stated base. The stories are described both as produced for this research and as extracted from published novels, and the rewritten dialogue in Version D is "nearly all", without a count.
+- The sample is 58 people, nearly all native Japanese speakers, recruited for literary expertise rather than sampled to represent readers. They ranked 25 stories in one sitting of up to two and a half hours, each judgment resting on 300 to 500 syllables. The authors concede that some human endings came from early in their source narratives and may have read as incoherent out of context, a confound working against Version A. A member of the research team wrote some stories and edited Version D, so the hand that produced the condition also helped set the standard it was judged against. The model is identified only as ChatGPT-4, with no build, date or generation logs. Originality is asserted in the abstract and conclusion but never measured.
+- The reported numbers do not fully reconcile. The prose gives means of 139.6, 134.6 and 130.7 where the table gives 139.9, 134.7 and 130.4; the likelihood ratio test is p = .017 in one place and p = .022, with a marginal .066, in another; and the modeling section describes a per-respondent range of 106 to 169 though the table's ceiling of 175 falls below its own observed maximum of 211 and below what the scoring scale allows. Native and non-native shares do not sum to 100, three age bands are given only as "12% and 13%", and the 62% figure for engagement has no stated base. The stories are described both as produced for this research and as extracted from published novels, and the rewritten dialogue in Version D is "nearly all", without a count.
 
 ## Citation
 
-Asano, Y., & Bastos, M. (2026). *How Creative Is AI Writing? Generative and Collaborative AI in Japanese Fiction*. Journal of Creative Communications, 1–18. https://doi.org/10.1177/09732586261463934
+Asano, Y., & Bastos, M. (2026). [*How Creative Is AI Writing? Generative and Collaborative AI in Japanese Fiction*](https://doi.org/10.1177/09732586261463934). Journal of Creative Communications, 1–18.

@@ -1,7 +1,8 @@
 ---
 title: "Large language models for formative feedback in writing instruction: a systematic review of classroom interventions, feedback quality, and student outcomes"
+source_url: "https://doi.org/10.3389/feduc.2026.1834085"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-11T15:40:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/llm-formative-feedback-writing-review-2026.md']
@@ -59,8 +60,13 @@ Read against the wider literature on [[writing-education|writing education]], th
 
 ## Limitations
 
-The thirty-four studies vary enough in design, duration, sample size, and outcome measure that pooling was impossible, and the authors say so plainly. Most sit in university-level EFL and ESL writing courses, so the transfer to secondary or primary classrooms rests on three secondary studies and one elementary study. Many interventions were short or single-cycle, which leaves long-term effects on writing development, autonomy, and over-reliance unobserved. Randomized trials are close to absent, and roughly one-third of studies used fewer than forty participants, so observed gains may reflect maturation, practice, or instructor enthusiasm as much as the model. Several outcomes are self-report, and only three studies examined feedback quality directly, so the review's central comparison rests on a thin base. The protocol was not registered in PROSPERO, and the search drew on three databases, which likely narrows the range of classrooms represented. The authors describe their conclusions as indicative rather than definitive, and that reading is fair.
+- The thirty-four studies vary enough in design, duration, sample size, and outcome measure that pooling was impossible, and the authors say so plainly. Most sit in university-level EFL and ESL writing courses, so the transfer to secondary or primary classrooms rests on three secondary studies and one elementary study.
+- Many interventions were short or single-cycle, which leaves long-term effects on writing development, autonomy, and over-reliance unobserved.
+- Randomized trials are close to absent, and roughly one-third of studies used fewer than forty participants, so observed gains may reflect maturation, practice, or instructor enthusiasm as much as the model.
+- Several outcomes are self-report, and only three studies examined feedback quality directly, so the review's central comparison rests on a thin base.
+- The protocol was not registered in PROSPERO, and the search drew on three databases, which likely narrows the range of classrooms represented.
+- The authors describe their conclusions as indicative rather than definitive, and that reading is fair.
 
 ## Citation
 
-Jiao, Y., & Wang, Q. (2026). *Large language models for formative feedback in writing instruction: a systematic review of classroom interventions, feedback quality, and student outcomes*. Frontiers in Education, 11:1834085. https://doi.org/10.3389/feduc.2026.1834085
+Jiao, Y., & Wang, Q. (2026). [*Large language models for formative feedback in writing instruction: a systematic review of classroom interventions, feedback quality, and student outcomes*](https://doi.org/10.3389/feduc.2026.1834085). Frontiers in Education, 11:1834085.

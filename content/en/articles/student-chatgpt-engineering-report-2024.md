@@ -1,7 +1,8 @@
 ---
 title: "Student Use of ChatGPT to Write an Engineering Report"
+source_url: "https://peer.asee.org/student-use-of-chatgpt-to-write-an-engineering-report"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-11T15:00:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/student-chatgpt-engineering-report-2024.md']
@@ -25,10 +26,11 @@ ai_assist:
 
 ## Key Findings
 
-1. **Disclosed AI use came with cleaner reports rather than longer ones.** Thirty-one Spring 2024 reports ran to 140 pages and 75,582 words, against 169 pages and 88,389 words for twenty-eight reports in Spring 2022, with fewer late submissions, fewer incomplete reports, and fewer spelling or grammar problems.
-2. **The most visible trace was vocabulary.** "Comprehensive" rose from 2 uses to 76, "crucial" from 18 to 93, "align" from 2 to 75, and "delve" from 3 to 34, while plainer words fell: "large" from 175 to 34, "important" from 104 to 47.
-3. **The tool was weakest where a claim had to be checked against the world.** References drew the only below-neutral rating, 2.65 on a five-point scale, while every narrative section scored at or above 3.96; the instructors reproduce a fabricated citation to a journal volume not yet published and an incorrect equation that reached a submitted report.
-4. **Its strongest contribution was tutoring on an unfamiliar method.** Life-cycle assessment, which the instructor had explained only briefly, drew the highest section rating, 4.28, and 4.10 for learning about it; students said it clarified concepts the textbook left unclear.
+
+1. **Disclosed AI use came with cleaner reports rather than longer ones.** The Spring 2024 reports were shorter than the pre-ChatGPT set but had fewer late submissions, fewer incomplete reports, and fewer spelling or grammar problems.
+2. **The most visible trace was vocabulary.** "Comprehensive," "crucial," "align" and "delve" rose sharply in use while plainer words such as "large" and "important" fell.
+3. **The tool was weakest where a claim had to be checked against the world.** References drew the only below-neutral rating, while every narrative section scored above neutral; the instructors reproduce a fabricated citation to a journal volume not yet published and an incorrect equation that reached a submitted report.
+4. **Its strongest contribution was tutoring on an unfamiliar method.** Life-cycle assessment, which the instructor had explained only briefly, drew the highest section rating, and students said it clarified concepts the textbook left unclear.
 5. **Students wanted rules, not prohibition.** More than 60% had used AI on a graded report before the assignment, and respondents overwhelmingly opposed a ban, asking for instruction in acceptable and forbidden use.
 
 ## Study Design & Method
@@ -63,8 +65,13 @@ Two cautions follow from the same evidence. Students rated conclusions lowest am
 
 ## Limitations
 
-Manteufel and Karimi concede that they cannot quantify ChatGPT's contribution, that the comparison rests on their reading rather than scored reports, and that other changes to the course could explain the same improvements. Beyond that, this is a single-course case, not a controlled study: two cohorts at one institution, no control section, no blind rating, and no rubric scores for either semester, so nothing separates the tool's effect from cohort or assignment effects. The cohorts also differ in size and team structure, which changes how work could be divided. Word frequencies are raw counts across corpora of different length, with no per-thousand rate. The survey drew 64 respondents from a class the paper elsewhere puts at 59, and item counts fall below either number, so the percentages describe those who answered. Last, "improvement" is an instructor judgment, and the word list is a heuristic that will decay.
+- Manteufel and Karimi concede that they cannot quantify ChatGPT's contribution, that the comparison rests on their reading rather than scored reports, and that other changes to the course could explain the same improvements.
+- Beyond that, this is a single-course case, not a controlled study: two cohorts at one institution, no control section, no blind rating, and no rubric scores for either semester, so nothing separates the tool's effect from cohort or assignment effects.
+- The cohorts also differ in size and team structure, which changes how work could be divided.
+- Word frequencies are raw counts across corpora of different length, with no per-thousand rate.
+- The survey drew 64 respondents from a class the paper elsewhere puts at 59, and item counts fall below either number, so the percentages describe those who answered.
+- Last, "improvement" is an instructor judgment, and the word list is a heuristic that will decay.
 
 ## Citation
 
-Manteufel, R. D., & Karimi, A. (2024). Student Use of ChatGPT to Write an Engineering Report. ASEE Annual Conference 2024, Paper ID #43596.
+Manteufel, R. D., & Karimi, A. (2024). [*Student Use of ChatGPT to Write an Engineering Report*](https://peer.asee.org/student-use-of-chatgpt-to-write-an-engineering-report). ASEE Annual Conference 2024, Paper ID #43596.

@@ -1,7 +1,8 @@
 ---
 title: "Between Prompt and Regulation: Conceptualising Uptake of AI-Generated Trigger Feedback in Collaborative Learning"
+source_url: "https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/proceedings/WS06_04_CRC.pdf"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-13T08:55:10-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 sources: ['raw/papers/zhang-uptake-ai-trigger-feedback-collaborative-learning-2026.md']
 confidence: medium
@@ -26,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Proactive AI now interrupts groups mid-task with claims about their work, and research has mostly measured what learners do afterward rather than how they decided. Zhang, Yin and Zhao name that missing interaction *group uptake*: the exchange in which members interpret an AI-generated trigger prompt, negotiate its relevance and credibility, and work toward a collective position on responding, held analytically apart from the position reached and the behavior that follows. They then draw an operational boundary against [[self-regulated-learning|socially shared regulation of learning]], requiring an identifiable shared learning object, a regulatory function aimed at it, and contributions that build the regulation jointly before an uptake exchange can also count as regulation. A table of constructed exchanges shows why the line matters: a group that appraises the prompt's basis and stops has engaged in uptake without [[metacognition|shared monitoring]], while a group that checks its own claims against agreed criteria and declines the suggested addition has regulated together and still rejected the advice. The paper's contribution is a coding scheme, four access arrangements, and three propositions; it reports no data, and its criteria have not yet been applied to recorded collaboration.
+> **Synthesis:** Proactive AI now interrupts groups mid-task with claims about their work, but research has mostly measured what learners do afterward rather than how they decided — a gap Zhang, Yin and Zhao name *group uptake*: the exchange in which members interpret an AI-generated trigger prompt, negotiate its relevance and credibility, and work toward a collective position on responding, held analytically apart from the position reached and the behavior that follows. They then draw an operational boundary against [[self-regulated-learning|socially shared regulation of learning]], requiring an identifiable shared learning object, a regulatory function aimed at it, and contributions that build the regulation jointly before an uptake exchange can also count as regulation. A table of constructed exchanges shows why the line matters: a group that appraises the prompt's basis and stops has engaged in uptake without [[metacognition|shared monitoring]], while a group that checks its own claims against agreed criteria and declines the suggested addition has regulated together and still rejected the advice. The paper's contribution is a coding scheme, four access arrangements, and three propositions; it reports no data, and its criteria have not yet been applied to recorded collaboration.
 
 ## Key Findings
 
@@ -74,4 +75,4 @@ Group dynamics decide whose reading prevails. Status, interpersonal trust, the s
 
 ## Citation
 
-Zhang, W., Yin, L., & Zhao, Y. (2026). *Between Prompt and Regulation: Conceptualising Uptake of AI-Generated Trigger Feedback in Collaborative Learning*. In Y. Song et al. (Eds.), *Proceedings of the 34th International Conference on Computers in Education*. Asia-Pacific Society for Computers in Education. No DOI printed.
+Zhang, W., Yin, L., & Zhao, Y. (2026). [*Between Prompt and Regulation: Conceptualising Uptake of AI-Generated Trigger Feedback in Collaborative Learning*](https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/proceedings/WS06_04_CRC.pdf). In Y. Song et al. (Eds.), *Proceedings of the 34th International Conference on Computers in Education*. Asia-Pacific Society for Computers in Education.

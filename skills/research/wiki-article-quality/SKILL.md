@@ -150,7 +150,7 @@ If the raw record has no title, use the first `[..](https://…)` text in `## Ci
 
 Every `content/en/articles/<slug>.md` body follows this order:
 
-1. `> **Synthesis:**` blockquote (the summary a reader sees first)
+1. `> **Synthesis:**` blockquote (the summary a reader sees first), **opening sentence names the authors** — "Beauchamp, Walkington, and Pruitt-Britton watched...", "Tan and colleagues find..." — and carrying only a few numbers
 2. `## Key Findings` — contiguous numbered list, 5-7 items
 3. 3-4 `##` prose sections
 4. `## What this means for practice`
@@ -241,6 +241,43 @@ At the foot of every article page the **Metadata table** (`src/components/Metada
 
 Labels come from one place: the generator emits `FACET_FIELDS` (field + label) and `FACET_DISPLAY_ORDER` into `src/data/facetVocab.ts`, and each facet's label IS its registry section heading. The sidebar, the search filters and the Metadata table all read them, so adding a facet means editing `FACET_SECTIONS` in `tooling/scripts/gen-concept-artifacts.py`, never the .astro files.
 
+
+## 18. Opening sentence, source link and numeric load — the style gate (2026-12-14)
+
+A batch of articles ingested over four days in December 2026 shipped the following defects, none of
+which any shape gate saw:
+
+- **The synthesis did not name the authors.** It opened "In an asynchronous statistics course..." or
+  "Producing a claim and establishing why it should be believed...". Every article is supposed to
+  open by saying who did the work.
+- **The citation printed the DOI as bare text** after the venue, or omitted the link entirely,
+  leaving the reader nothing to click (`... *BMC Medical Education*. https://doi.org/...`).
+- **The Key Findings and the narrative were number dumps.** One review listed model counts, accuracy
+  ranges and dataset shares for a page and a half; another's seven Key Findings carried over 70
+  numeric tokens. A reader cannot act on it.
+- **Limitations were written as prose paragraphs** rather than the required 2-6 bullets (29 pages in
+  one batch; the section audit only reports this as a cleanup item, so it passed silent).
+
+**Fix pattern.** Rewrite the synthesis to open with the authors' names and state the finding in
+words; keep at most a handful of numbers. Rewrite Key Findings as 5-7 claims of 25-35 words with at
+most one or two numbers each; move the full statistics to the prose section that reports the
+comparison, or cut them (the raw source keeps everything). Wrap the citation title in
+`[*Title*](url)` and drop any trailing duplicate DOI. Convert prose Limitations to bullets.
+
+**Gate.** `python3 tooling/scripts/check-article-style.py --changed` (also in `run-gates.py`) fails:
+- synthesis first sentence names none of the citation's authors;
+- citation contains a URL but does not hyperlink the title;
+- body numeric token density > 8 per 100 words (warns > 6; corpus median is ~3);
+- Key Findings average > 4.0 numbers per item (warns > 2.5; median 2.0);
+- synthesis > 8 numbers (warns > 4).
+
+Numeric budget: synthesis ~3 numbers; Key Findings 1-2 per item; body ~3 per 100 words. Where numbers
+belong: prose section that reports the comparison and Limitations, never synthesis, Key Findings,
+or a practice bullet. See `practitioner-summary-writing`.
+
+This is also why the ingest cron must load `practitioner-summary-writing` and
+`wiki-article-page-skeleton` alongside `wiki-article-quality`: the first two carry the prose rules
+(author opening, numeric budget, audience labels) that the shape skill only references.
 
 ## Trimming an over-budget page (procedure that works)
 

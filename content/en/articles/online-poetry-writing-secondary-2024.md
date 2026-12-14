@@ -1,7 +1,8 @@
 ---
 title: "Online poetry writing at school – comparing lower secondary students’ experiences between individual and collaborative poetry writing"
+source_url: "https://doi.org/10.3389/feduc.2024.1380790"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-11T15:40:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/online-poetry-writing-secondary-2024.md']
@@ -64,10 +65,9 @@ It also sharpens a caution for [[creativity]] research. Collaborative brainstorm
 
 ## Limitations
 
-No control group and no pre-measure of poem quality, so the study cannot attribute the shift in ratings to collaboration rather than to three lessons about poetry. Attitudinal outcomes are self-report, and the poems were coded for features but never rated for quality, leaving the central trade-off unresolved. The comparison is also unequal in time: group poems were revised in a third lesson and solo poems were not.
-
-The arithmetic does not fully close. Ninety-seven students cannot fill 40 groups of three, and 70 group poems across 40 groups does not match the reported mean of 2.18 per group. Paired tests report df = 86 for a sample of 97, leaving ten students unexplained. Feature counts exceed the poems containing them — 143 assonances in 49% of 156 poems, 101 in 32% of 70 — so the n's appear to count tokens, and one table reports means of 0.9 and 0.7 on a scale that starts at 1. Beyond the reporting: two schools in one city, one week, and volunteer teachers already fluent with digital tools.
+- No control group and no pre-measure of poem quality, so the study cannot attribute the shift in ratings to collaboration rather than to three lessons about poetry. Attitudinal outcomes are self-report, and the poems were coded for features but never rated for quality, leaving the central trade-off unresolved. The comparison is also unequal in time: group poems were revised in a third lesson and solo poems were not.
+- The arithmetic does not fully close. Ninety-seven students cannot fill 40 groups of three, and 70 group poems across 40 groups does not match the reported mean of 2.18 per group. Paired tests report df = 86 for a sample of 97, leaving ten students unexplained. Feature counts exceed the poems containing them — 143 assonances in 49% of 156 poems, 101 in 32% of 70 — so the n's appear to count tokens, and one table reports means of 0.9 and 0.7 on a scale that starts at 1. Beyond the reporting: two schools in one city, one week, and volunteer teachers already fluent with digital tools.
 
 ## Citation
 
-Kangasharju, A. I., Ilomäki, L., & Toom, A. (2024). *Online poetry writing at school – comparing lower secondary students’ experiences between individual and collaborative poetry writing*. Frontiers in Education, 9, Article 1380790. https://doi.org/10.3389/feduc.2024.1380790
+Kangasharju, A. I., Ilomäki, L., & Toom, A. (2024). [*Online poetry writing at school – comparing lower secondary students’ experiences between individual and collaborative poetry writing*](https://doi.org/10.3389/feduc.2024.1380790). Frontiers in Education, 9, Article 1380790.

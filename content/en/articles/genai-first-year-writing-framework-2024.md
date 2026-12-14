@@ -1,7 +1,8 @@
 ---
 title: "Generative AI in first-year writing: An early analysis of affordances, limitations, and a framework for the future"
+source_url: "https://doi.org/10.1016/j.compcom.2024.102827"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-11T15:40:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/genai-first-year-writing-framework-2024.md']
@@ -19,7 +20,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Three writing faculty at a large public university describe a year of teaching first-year composition with generative AI, beginning before ChatGPT existed and continuing through the semester that made it unavoidable. They built assignments around three narrow tools, one per stage of the writing process, and paired every engagement with student reflection. Students found the tools useful for invention, source finding, counterarguments, and sentence-level revision, then mostly stopped using them once the requirement lifted. The authors read that reluctance as judgment rather than resistance, and formalize their approach as a four-step praxis: define, evaluate, explore, reflect.
+> **Synthesis:** Cummings, Monroe and Watkins describe a year of teaching first-year composition with generative AI at a large public university, beginning before ChatGPT existed and continuing through the semester that made it unavoidable. They built assignments around three narrow tools, one per stage of the writing process, and paired every engagement with student reflection. Students found the tools useful for invention, source finding, counterarguments, and sentence-level revision, then mostly stopped using them once the requirement lifted. The authors read that reluctance as judgment rather than resistance, and formalize their approach as a four-step praxis: define, evaluate, explore, reflect.
 
 ## Key Findings
 
@@ -61,8 +62,13 @@ For [[writing-education|writing education]], the paper's contribution is a seque
 
 ## Limitations
 
-The design cannot support causal claims. There is no comparison section, no pre-measure, and no rated outcome; adoption is reported as instructor observation across one teacher's sections, with no enrollment figure, section count, or response rate. The reflections are self-report written for a grade, and the paper's own account of transfer concedes that transfer could not be measured. Platform churn is a further constraint: all three tools have since changed their interfaces or underlying models, so the tool-level findings describe a moment rather than a product. The paper also contradicts itself on chronology. The background dates ChatGPT's arrival to November 2023, while a later section correctly places the release in November 2022, a discrepancy that matters because the pilot's whole claim to precedence rests on that timeline. The reference list compounds the problem, citing Bruffee as 1993 in one entry and 1995 in the text, and listing the same Watkins source twice under different publisher names.
+- The design cannot support causal claims. There is no comparison section, no pre-measure, and no rated outcome; adoption is reported as instructor observation across one teacher's sections, with no enrollment figure, section count, or response rate.
+- The reflections are self-report written for a grade, and the paper's own account of transfer concedes that transfer could not be measured.
+- Platform churn is a further constraint: all three tools have since changed their interfaces or underlying models, so the tool-level findings describe a moment rather than a product.
+- The paper also contradicts itself on chronology.
+- The background dates ChatGPT's arrival to November 2023, while a later section correctly places the release in November 2022, a discrepancy that matters because the pilot's whole claim to precedence rests on that timeline.
+- The reference list compounds the problem, citing Bruffee as 1993 in one entry and 1995 in the text, and listing the same Watkins source twice under different publisher names.
 
 ## Citation
 
-Cummings, R. E., Monroe, S. M., & Watkins, M. (2024). *Generative AI in first-year writing: An early analysis of affordances, limitations, and a framework for the future*. Computers and Composition, 71, 102827. https://doi.org/10.1016/j.compcom.2024.102827
+Cummings, R. E., Monroe, S. M., & Watkins, M. (2024). [*Generative AI in first-year writing: An early analysis of affordances, limitations, and a framework for the future*](https://doi.org/10.1016/j.compcom.2024.102827). Computers and Composition, 71, 102827.

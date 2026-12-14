@@ -1,7 +1,7 @@
 ---
 title: "AI-induced Deskilling in Medicine: A Mixed-Method Review and Research Agenda for Healthcare and Beyond"
 created: "2026-12-11T12:51:54-05:00"
-updated: "2026-12-11T12:51:54-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 doi: "10.1007/s10462-025-11352-1"
 published: "2025"
@@ -73,11 +73,9 @@ One ordering matters. Diminished confidence and autonomy appear as consequences 
 
 ## Limitations
 
-The competency framework is the authors' stated weak point: PACES was designed to assess students in controlled settings and may not capture the complexity of real clinical work. They adopted it as the closest measurable proxy and call for empirical work the review does not supply.
-
-The design cannot establish prevalence. With no primary data and 22 heterogeneous sources, the 17 concerns record what authors worried about, not incidence, and the counts are not effect sizes. The narrative layer selects on relevance rather than quality, so it can map a discourse but not weigh it.
-
-Two limits the authors name run through the argument. Erosion and upskilling inhibition remain conflated, with no defined metrics for either, so the typology is conceptual rather than operational. Publication bias toward successful implementations compounds this, and a review is outstripped by a technology that moves faster than the publication cycle it depends on.
+- The competency framework is the authors' stated weak point: PACES was designed to assess students in controlled settings and may not capture the complexity of real clinical work. They adopted it as the closest measurable proxy and call for empirical work the review does not supply.
+- The design cannot establish prevalence. With no primary data and 22 heterogeneous sources, the 17 concerns record what authors worried about, not incidence, and the counts are not effect sizes. The narrative layer selects on relevance rather than quality, so it can map a discourse but not weigh it.
+- Two limits the authors name run through the argument. Erosion and upskilling inhibition remain conflated, with no defined metrics for either, so the typology is conceptual rather than operational. Publication bias toward successful implementations compounds this, and a review is outstripped by a technology that moves faster than the publication cycle it depends on.
 
 ## Citation
 

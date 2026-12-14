@@ -63,6 +63,7 @@ from wiki_config import load_config, path  # noqa: E402
 SCOPABLE = {
     'check_list_formatting.py': 'slugs',
     'audit-article-sections.py': 'changed',
+    'check-article-style.py': 'changed',
     'check-citation-attribution.py': 'changed',
     'check-ai-disclosure.py': 'changed',
     'check-evidence-context.py': 'changed',

@@ -2,7 +2,7 @@
 title: "Multidimensional AI Literacy and Students' Acceptance of AI-Enabled Learning Technologies: A Higher-Order Extension of the Technology Acceptance Model"
 doi: "10.21203/rs.3.rs-11407016/v1"
 created: "2026-12-13T07:52:43-05:00"
-updated: "2026-12-13T07:52:43-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 sources: ['raw/papers/mahande-multidimensional-ai-literacy-tam-2026.md']
 confidence: medium
@@ -25,16 +25,17 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** A cross-sectional survey of 528 students at three Indonesian universities asked whether four AI-literacy competencies — awareness, usage skills, critical understanding and ethics awareness — behave as one higher-order learner capability inside the [[technology-acceptance-model|Technology Acceptance Model]]. They do: the four dimensions load on a single reflective construct, and that construct is most strongly associated with perceived ease of use, then perceived usefulness, then attitude. Inside the TAM sequence, attitude rather than usefulness carries the direct association with intention. The authors are explicit that these are associations from one self-reported survey, and the paper is a Research Square preprint that has not been peer reviewed.
+> **Synthesis:** Mahande and colleagues (2026) surveyed 528 students at three Indonesian universities to ask whether four AI-literacy competencies — awareness, usage skills, critical understanding and ethics awareness — behave as one higher-order learner capability inside the [[technology-acceptance-model|Technology Acceptance Model]]. They do: the four dimensions load on a single reflective construct, and that construct is most strongly associated with perceived ease of use, then perceived usefulness, then attitude. Inside the TAM sequence, attitude rather than usefulness carries the direct association with intention. The authors are explicit that these are associations from one self-reported survey, and the paper is a Research Square preprint that has not been peer reviewed.
 
 ## Key Findings
 
-1. The analysis rests on 528 students at three Indonesian universities — 210 at University A in South Sulawesi (39.8%), 242 at University B in East Kalimantan (45.8%) and 76 at University C in Yogyakarta (14.4%), 172 men and 356 women — after 570 collected responses lost 42 that had straight-lined all 32 items.
-2. Respondents were experienced users rather than novices: 69.9% had used AI for at least a year, and generative AI or chatbots were the most common category (85.0%), ahead of translation tools (43.9%), image and video generators (40.7%) and writing assistants (31.4%).
-3. The four dimensions held together as one higher-order capability, with awareness, critical understanding, usage skills and ethics awareness loading .884, .874, .874 and .860 on a single reflective construct — a narrow band that the authors read as shared variance, not as the dimensions being interchangeable.
+
+1. The analysis rests on 528 students at three Indonesian universities, after 42 straight-lined responses were dropped.
+2. Respondents were experienced users rather than novices: most had used AI for at least a year, and generative AI or chatbots were the most common category ahead of translation tools, image generators, and writing assistants.
+3. The four dimensions held together as one higher-order capability, with awareness, critical understanding, usage skills and ethics awareness loading in a narrow band on a single reflective construct.
 4. [[ai-literacy|AI literacy]] was most strongly associated with perceived ease of use, then with perceived usefulness, and only modestly with attitude once ease and usefulness were in the model.
-5. Within the TAM sequence, attitude had the largest direct association with behavioral intention; the direct usefulness-to-intention path was statistically detectable but trivial in effect size, and the ease-to-intention path was a supplementary estimate added outside the eight stated hypotheses.
-6. Students rated their own ethics awareness highest among the literacy dimensions (mean 4.01) and their intention to use AI lowest (mean 3.48), which the authors read as calibrated rather than deficient acceptance.
+5. Within the TAM sequence, attitude had the largest direct association with behavioral intention; the direct usefulness-to-intention path was statistically detectable but trivial in effect size.
+6. Students rated their own ethics awareness highest among the literacy dimensions and their intention to use AI lowest, which the authors read as calibrated rather than deficient acceptance.
 
 ## How the higher-order capability was specified and estimated
 

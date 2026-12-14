@@ -1,7 +1,7 @@
 ---
 title: "Reduction in Cognitive Load Mediates the Effect of Help From a GenAI Chatbot: Evidence From a Randomized Trial"
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-13T10:55:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 sources: ["raw/papers/cognitive-load-genai-reading-rct-2027.md"]
 confidence: medium
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 ---
-> **Synthesis:** In an asynchronous statistics course for English language learners, giving students optional on-demand access to a GenAI chatbot while they read raised end-of-course comprehension scores, and that gain ran through lower extraneous [[cognitive-load-theory|cognitive load]] rather than through easier texts, lighter vocabulary demands, or the act of monitoring one's own effort.
+> **Synthesis:** Veng and Rutherford (2027) gave students in an asynchronous statistics course for English language learners optional on-demand access to a GenAI chatbot while they read. End-of-course comprehension scores rose, and that gain ran through lower extraneous [[cognitive-load-theory|cognitive load]] rather than through easier texts, lighter vocabulary demands, or the act of monitoring one's own effort.
 
 ## Key Findings
 

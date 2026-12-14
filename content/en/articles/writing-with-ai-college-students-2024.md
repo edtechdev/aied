@@ -1,7 +1,8 @@
 ---
 title: "Writing with AI: What College Students Learned from Utilizing ChatGPT for a Writing Assignment"
+source_url: "https://doi.org/10.3390/educsci14090976"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-11T15:40:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/writing-with-ai-college-students-2024.md']
@@ -24,11 +25,12 @@ ai_assist:
 
 ## Key Findings
 
-1. **Iteration was optional and uneven.** Fifty-five percent of students (n = 26) reported a single round of prompting, while 45% (n = 21) reported more than one round and at least two generated versions.
-2. **Prompts ranged from a bare request to a detailed brief.** A basic request was the whole of the initial prompt for 32% of students (n = 15). Most supplied more context: 70% (n = 33) fed in resume information, 38% (n = 18) set a length, and 26% (n = 12) named what to highlight. Another 17% (n = 8) asked for emotion.
-3. **Praise clustered on what the tool could transpose.** Students credited template generation (66%, n = 31), personal touches drawn from the resume (68%, n = 32), connection to the topic (60%, n = 28), and sentence quality (47%, n = 22).
-4. **The weaknesses concerned the person behind the application.** Students cited a missing personal voice (51%, n = 24) and a weak case for fit with the position (47%, n = 22). General and repetitive language drew 45% (n = 21), while a robotic tone and absent critical thinking each drew 28% (n = 13).
-5. **Students planned to do the personal work themselves.** Adding personal stories was the leading fix (77%, n = 36), followed by connecting the letter to the posting (53%, n = 25) and adding feelings and thoughts (45%, n = 21). All but one sentiment score landed above zero.
+
+1. **Iteration was optional and uneven.** About half the students reported a single round of prompting, and the rest reported more than one round and at least two generated versions.
+2. **Prompts ranged from a bare request to a detailed brief.** A basic request was the whole of the initial prompt for about a third; most supplied resume information, a length, or what to highlight, and some asked for emotion.
+3. **Praise clustered on what the tool could transpose.** Students credited template generation, personal touches drawn from the resume, connection to the topic, and sentence quality.
+4. **The weaknesses concerned the person behind the application.** Students cited a missing personal voice and a weak case for fit with the position, along with general and repetitive language, robotic tone, and absent critical thinking.
+5. **Students planned to do the personal work themselves.** Adding personal stories was the leading fix, followed by connecting the letter to the posting and adding feelings and thoughts.
 
 ## Study Design & Method
 
@@ -60,8 +62,13 @@ Application letters make an awkward test case for [[writing-education|writing ed
 
 ## Limitations
 
-The authors name two limits: the one-group post-treatment-only design cannot show change or its causes, and convenience sampling at a single university restricts generalization. Others follow from the method. All data are self-report, collected once, and the survey was a required part of a graded assignment, so students wrote for their instructor. No writing was rated, and the paired drafts were never compared. The paper also contradicts itself on prompting: the abstract and conclusion say students went through multiple rounds, while the results report that 55% (n = 26) prompted once, and the revision analysis rests on 21 students. Elsewhere the tool count fails to close: 46 students used ChatGPT, and the version breakdown reports 41, 2, and 2. The remaining weaknesses survive only as a range, 11% to 15% (n = 5 to 7), and the base for the demographic percentages is never stated. Prompt examples come from students' recollections rather than logs.
+- The authors name two limits: the one-group post-treatment-only design cannot show change or its causes, and convenience sampling at a single university restricts generalization. Others follow from the method. All data are self-report, collected once, and the survey was a required part of a graded assignment, so students wrote for their instructor.
+- No writing was rated, and the paired drafts were never compared.
+- The paper also contradicts itself on prompting: the abstract and conclusion say students went through multiple rounds, while the results report that 55% (n = 26) prompted once, and the revision analysis rests on 21 students.
+- Elsewhere the tool count fails to close: 46 students used ChatGPT, and the version breakdown reports 41, 2, and 2.
+- The remaining weaknesses survive only as a range, 11% to 15% (n = 5 to 7), and the base for the demographic percentages is never stated.
+- Prompt examples come from students' recollections rather than logs.
 
 ## Citation
 
-Wang, C., Aguilar, S. J., Bankard, J. S., Bui, E., & Nye, B. (2024). *Writing with AI: What College Students Learned from Utilizing ChatGPT for a Writing Assignment*. Education Sciences, 14(9), 976. https://doi.org/10.3390/educsci14090976
+Wang, C., Aguilar, S. J., Bankard, J. S., Bui, E., & Nye, B. (2024). [*Writing with AI: What College Students Learned from Utilizing ChatGPT for a Writing Assignment*](https://doi.org/10.3390/educsci14090976). Education Sciences, 14(9), 976.

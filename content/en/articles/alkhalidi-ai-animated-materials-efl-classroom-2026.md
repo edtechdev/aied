@@ -39,7 +39,7 @@ ai_assist:
 3. **The materials were endorsed as a supplement, not a replacement.** Comparison with traditional textbooks received the lowest rating in the study and the widest spread, and replacing traditional teaching methods also trailed the items about supporting learning. Students were positive about the tool without being willing to let the textbook go.
 4. **Willingness to communicate was the strongest motivational rating; confidence and anxiety reduction the weakest.** Willingness to communicate and communication with classmates topped the engagement section, while confidence and [[anxiety-and-stress|anxiety]] reduction came last with the largest spread in that section.
 5. **Speaking and vocabulary were perceived as the best-supported skills, reading and writing the least.** Speaking and vocabulary tied at the top, listening followed, and writing and reading conventions tied at the bottom. This is a ranking of perceived support across skills, not a measured difference between them.
-6. **The instrument carries no reported reliability.** The authors state that expert review supported content validity but that statistical evidence of internal consistency was unavailable, and they name this as a methodological limitation themselves. Every scale mean on the page therefore rests on measurement quality that was never estimated.
+6. **The instrument carries no reported reliability.** The authors state that expert review supported content validity but that statistical evidence of internal consistency was unavailable, and they name this as a methodological limitation themselves. Every scale mean therefore rests on measurement quality that was never estimated.
 
 ## What the study measured, and what it did not
 

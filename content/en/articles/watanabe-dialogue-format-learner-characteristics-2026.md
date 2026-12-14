@@ -1,7 +1,8 @@
 ---
 title: "Interaction Effects Between Learner Characteristics and Dialogue Format in LLM- and TTS-Generated Dialogue-Based Lessons"
+source_url: "https://doi.org/10.3390/educsci16122119"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-11T16:20:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/watanabe-dialogue-format-learner-characteristics-2026.md']
@@ -53,7 +54,7 @@ Self-reported understanding may be inflated among more motivated learners, which
 
 ## Connection to the broader knowledge base
 
-This sits in the personalization argument the wiki tracks: personalization is the most advertised affordance of AI in education and the least theoretically grounded, with reviews finding adaptive designs usually proceed without saying what they adapt to or why. The paper answers that complaint in miniature by naming a candidate and refusing to overclaim it. It also connects to [[prior-knowledge|prior knowledge]] in dialogue research, where learners who already knew more benefited from tutee errors in a way weaker peers did not. For secondary schooling, the practical contribution is a workflow cheap enough to make several versions of one lesson.
+This sits in the personalization argument: personalization is the most advertised affordance of AI in education and the least theoretically grounded, with reviews finding adaptive designs usually proceed without saying what they adapt to or why. The paper answers that complaint in miniature by naming a candidate and refusing to overclaim it. It also connects to [[prior-knowledge|prior knowledge]] in dialogue research, where learners who already knew more benefited from tutee errors in a way weaker peers did not. For secondary schooling, the practical contribution is a workflow cheap enough to make several versions of one lesson.
 
 ## What this means for practice
 
@@ -64,10 +65,13 @@ This sits in the personalization argument the wiki tracks: personalization is th
 
 ## Limitations
 
-The measures are brief and self-reported, so component-level motivation could not be analyzed and no item asked students to demonstrate anything. The study ran for one day in one school with one grade and one subject, and class membership was not recorded, so classroom variation was absorbed into participant intercepts; where conditions differed by classroom, uncertainty around those differences may be understated. Most participants had also seen a dialogue-format synthetic-speech lesson four to six months earlier, and if that habituation varied with the characteristics under study, the interaction estimates carry it.
-
-The design cannot separate its variables: format, content, viewing time and order were one-to-one, counterbalancing was impossible, and "format" bundles speaker roles with turn count and utterance length. The authors are direct that this blocks causal claims. Free-response comments came from a self-selected fifth of students, and the reported coding agreement of 0.95 compares a human coder with a language model, not two humans, so it is not interrater reliability.
+- The measures are brief and self-reported, so component-level motivation could not be analyzed and no item asked students to demonstrate anything.
+- The study ran for one day in one school with one grade and one subject, and class membership was not recorded, so classroom variation was absorbed into participant intercepts; where conditions differed by classroom, uncertainty around those differences may be understated.
+- Most participants had also seen a dialogue-format synthetic-speech lesson four to six months earlier, and if that habituation varied with the characteristics under study, the interaction estimates carry it.
+- The design cannot separate its variables: format, content, viewing time and order were one-to-one, counterbalancing was impossible, and "format" bundles speaker roles with turn count and utterance length.
+- The authors are direct that this blocks causal claims.
+- Free-response comments came from a self-selected fifth of students, and the reported coding agreement of 0.95 compares a human coder with a language model, not two humans, so it is not interrater reliability.
 
 ## Citation
 
-Watanabe, F., Kumoi, G., Suko, T., Ishida, T., Kuma, Y., Kobayashi, M., & Hirasawa, S. (2026). *Interaction Effects Between Learner Characteristics and Dialogue Format in LLM- and TTS-Generated Dialogue-Based Lessons*. *Education Sciences*, 16, 2119. https://doi.org/10.3390/educsci16122119
+Watanabe, F., Kumoi, G., Suko, T., Ishida, T., Kuma, Y., Kobayashi, M., & Hirasawa, S. (2026). [*Interaction Effects Between Learner Characteristics and Dialogue Format in LLM- and TTS-Generated Dialogue-Based Lessons*](https://doi.org/10.3390/educsci16122119). *Education Sciences*, 16, 2119.

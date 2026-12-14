@@ -1,7 +1,7 @@
 ---
 title: "Do you have AI dependency? The roles of academic self-efficacy, academic stress, and performance expectations on problematic AI usage behavior"
 created: "2026-12-11T12:51:54-05:00"
-updated: "2026-12-11T12:51:54-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 doi: "10.1186/s41239-024-00467-0"
 published: "2024"
@@ -65,7 +65,10 @@ The result gives a motivational origin story to two constructs usually discussed
 
 ## Limitations
 
-The design is cross-sectional, so the ordering the model imposes — confidence, then stress, then expectations, then dependency — cannot be confirmed as causal; a longitudinal design is the authors' own recommendation. Participants were university students in Seoul recruited through an online panel and screened for ChatGPT experience, limiting generalization to other countries, systems, and students who avoid the tool. All measures are self-report, and the consequences analysis rests on a single open-ended question, making the ranking of harms a record of what students believe rather than a measurement of what happened to their abilities. Finally, the authors note that they treated reliance on AI as one phenomenon, without separating permitted assistance under course rules from contract cheating, so the study cannot say whether the same motivational chain drives both.
+- The design is cross-sectional, so the ordering the model imposes — confidence, then stress, then expectations, then dependency — cannot be confirmed as causal; a longitudinal design is the authors' own recommendation.
+- Participants were university students in Seoul recruited through an online panel and screened for ChatGPT experience, limiting generalization to other countries, systems, and students who avoid the tool.
+- All measures are self-report, and the consequences analysis rests on a single open-ended question, making the ranking of harms a record of what students believe rather than a measurement of what happened to their abilities.
+- The authors note that they treated reliance on AI as one phenomenon, without separating permitted assistance under course rules from contract cheating, so the study cannot say whether the same motivational chain drives both.
 
 ## Citation
 

@@ -1,7 +1,8 @@
 ---
 title: "Does Generative Artificial Intelligence Undermine Human Cognitive Functioning? A Systematic Review"
+source_url: "https://doi.org/10.20944/preprints202612.0623.v1"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-11T16:20:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/georgiou-tenizi-genai-cognitive-functioning-review-2026.md']
@@ -56,23 +57,21 @@ What the distinction lacks is a direct measure. In most studies dependence is in
 
 ## Connection to the broader knowledge base
 
-This page sits inside the deskilling argument rather than settling it. It is consistent with work on [[assessment]] that separates assisted from unaided performance, and with cognitive-load accounts predicting that removing a demand helps only when the removed demand was not the thing being learned. It also supplies a counterweight to the meta-analytic reviews of GenAI and learning outcomes: those measure performance with the tool present, find benefits, and cannot speak to what remains when it is withdrawn. Read together, assisted gains and unaided losses look less like a contradiction than a predictable consequence of where the practice happens.
+This review sits inside the deskilling argument rather than settling it. It is consistent with work on [[assessment]] that separates assisted from unaided performance, and with cognitive-load accounts predicting that removing a demand helps only when the removed demand was not the thing being learned. It also supplies a counterweight to the meta-analytic reviews of GenAI and learning outcomes: those measure performance with the tool present, find benefits, and cannot speak to what remains when it is withdrawn. Read together, assisted gains and unaided losses look less like a contradiction than a predictable consequence of where the practice happens.
 
 ## What this means for practice
 
-- **Instructors.** require a first attempt before the tool is opened. The self-generation-first finding is the cheapest intervention in the corpus.
+- **Instructors.** require a first attempt before the tool is opened. The self-generation-first finding is the cheapest intervention among these studies.
 - **Assessment designers.** grade unaided performance separately from assisted work, and state which one a task measures. A single grade covering both cannot distinguish learning from production.
 - **Students.** treat fluency as a prompt to check rather than a signal to stop. The studies reporting losses describe the same smooth completion that the favorable ones describe.
 - **Administrators.** write policy around workflow rather than around permitted tools. Rules specifying generate, inspect, revise, and disclose are enforceable in a way that lists of banned products are not.
 
 ## Limitations
 
-First, this is an unrefereed preprint; no reviewer has checked its screening decisions, its classifications, or its arithmetic.
-
-Nor can the design support claims about magnitude. With descriptive synthesis there is no pooled effect, no way to weight a 47-person study against a 976-person one, and no quality appraisal to separate strong designs from weak. The authors concede that the frequency of favorable findings says nothing about effect size, and that applies to their own conclusions.
-
-The corpus is mostly students and young adults measured cross-sectionally or briefly, which cannot establish sustained decline; the review allows that poor performance may reflect insufficient learning, weak transfer, or temporary disengagement rather than deterioration of an established ability. Self-report captures perceived difficulty, not demonstrated change. Restricting the search to English-language journal articles in three databases will have missed other languages and conference work, and a November 2026 cutoff dates quickly. Sorting findings as favorable or unfavorable also involves judgment, and with two coders and no agreement statistic the counts are approximate.
+- This is an unrefereed preprint; no reviewer has checked its screening decisions, its classifications, or its arithmetic.
+- Nor can the design support claims about magnitude. With descriptive synthesis there is no pooled effect, no way to weight a 47-person study against a 976-person one, and no quality appraisal to separate strong designs from weak. The authors concede that the frequency of favorable findings says nothing about effect size, and that applies to their own conclusions.
+- The evidence is mostly students and young adults measured cross-sectionally or briefly, which cannot establish sustained decline; the review allows that poor performance may reflect insufficient learning, weak transfer, or temporary disengagement rather than deterioration of an established ability. Self-report captures perceived difficulty, not demonstrated change. Restricting the search to English-language journal articles in three databases will have missed other languages and conference work, and a November 2026 cutoff dates quickly. Sorting findings as favorable or unfavorable also involves judgment, and with two coders and no agreement statistic the counts are approximate.
 
 ## Citation
 
-Georgiou, G. P., & Tenizi, M. (2026). *Does Generative Artificial Intelligence Undermine Human Cognitive Functioning? A Systematic Review*. *Preprints* (not peer-reviewed). https://doi.org/10.20944/preprints202612.0623.v1
+Georgiou, G. P., & Tenizi, M. (2026). [*Does Generative Artificial Intelligence Undermine Human Cognitive Functioning? A Systematic Review*](https://doi.org/10.20944/preprints202612.0623.v1). *Preprints* (not peer-reviewed).

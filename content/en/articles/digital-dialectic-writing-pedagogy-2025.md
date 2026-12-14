@@ -1,7 +1,8 @@
 ---
 title: "Playing the digital dialectic game: Writing pedagogy with generative AI"
+source_url: "https://doi.org/10.1016/j.compcom.2025.102915"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-11T15:40:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/digital-dialectic-writing-pedagogy-2025.md']
@@ -61,10 +62,9 @@ For [[writing-education|writing education]], the contribution is a map of where 
 
 ## Limitations
 
-Twenty-four self-selected respondents from two listservs and a snowball chain cannot support a field-wide portrait, and the author says so. No institution type, course level, or student population was recorded, so the counts cannot be split by context. The data are thin: a mean of 59.6 words per response, one answer of two words, no student work, no observation, no follow-up. The coding was one analyst's, with no second rater and no reliability figure, and because the categories overlap, the counts exceed 24 and cannot be summed into a respondent profile. Nothing measured learning, so epiphany, transfer, and democratization are readings of teacher language rather than outcomes. The study also predates the models now in use, sitting in the months when ChatGPT and GPT-4 were new.
-
-Two defects matter for anyone following the trail. The November 2022 release is called ChatGPT-3 in the introduction, a name no OpenAI product carried. And Phaedrus is cited to a Loeb volume that does not contain it, which is small in itself but sits in the theoretical section the whole argument leans on.
+- Twenty-four self-selected respondents from two listservs and a snowball chain cannot support a field-wide portrait, and the author says so. No institution type, course level, or student population was recorded, so the counts cannot be split by context. The data are thin: a mean of 59.6 words per response, one answer of two words, no student work, no observation, no follow-up. The coding was one analyst's, with no second rater and no reliability figure, and because the categories overlap, the counts exceed 24 and cannot be summed into a respondent profile. Nothing measured learning, so epiphany, transfer, and democratization are readings of teacher language rather than outcomes. The study also predates the models now in use, sitting in the months when ChatGPT and GPT-4 were new.
+- Two defects matter for anyone following the trail. The November 2022 release is called ChatGPT-3 in the introduction, a name no OpenAI product carried. And Phaedrus is cited to a Loeb volume that does not contain it, which is small in itself but sits in the theoretical section the whole argument leans on.
 
 ## Citation
 
-Colby, R. S. (2025). *Playing the digital dialectic game: Writing pedagogy with generative AI*. Computers and Composition, 75, 102915. https://doi.org/10.1016/j.compcom.2025.102915
+Colby, R. S. (2025). [*Playing the digital dialectic game: Writing pedagogy with generative AI*](https://doi.org/10.1016/j.compcom.2025.102915). Computers and Composition, 75, 102915.

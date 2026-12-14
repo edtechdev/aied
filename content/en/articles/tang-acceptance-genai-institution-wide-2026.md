@@ -2,7 +2,7 @@
 title: "Modeling Students' Acceptance of Generative Artificial Intelligence in Higher Education: Evidence From an Institution-Wide Initiative"
 doi: "10.1002/fer3.70060"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-13T08:55:10-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 authors: ["Hengtao Tang", "Sicheng Wang", "Gareth Rees-White", "Yanfeng Xu", "Oz Ince", "Michael Stoeltzner", "Allison Byxbe", "Shan Qiao", "Omar Roy", "Gloria Washington"]
 venue: "Future in Educational Research"
@@ -31,7 +31,7 @@ connected_concepts: [technology-acceptance-model, student-experience, institutio
 connected_articles: [teo-ai-adoption-tertiary-meta-analysis-2026, lu-genai-acceptance-disciplinary-contexts-2026, alrahmi-org-drivers-ai-adoption-he-2026, akbaba-nursing-ai-experiences-tam-2026]
 ---
 
-> **Synthesis:** A [[technology-acceptance-model|technology acceptance]] study set inside a coordinated institutional program rather than a single course. Ten authors at the University of South Carolina report on 189 students taught by nine faculty fellows in a "Teaching with AI" fellowship, surveyed in fall 2024 after the fellows had integrated [[generative-ai|generative AI]] into their courses. The structural model reproduces the canonical acceptance chain with one instructive break: perceived usefulness strongly predicts both attitude and intention, perceived ease of use predicts usefulness and intention, and the direct path from ease of use to attitude is not statistically significant. The authors read that break as evidence that easy is now the baseline and that students form [[student-experience|evaluations]] of these tools on the value they add to learning, not on how little effort they demand. Because the design is cross-sectional, single-institution, and self-reported, it establishes the shape of the relationships among students in this program without showing that the fellowship caused them.
+> **Synthesis:** Tang and colleagues (2026) set a [[technology-acceptance-model|technology acceptance]] study inside a coordinated institutional program rather than a single course. Ten authors at the University of South Carolina report on 189 students taught by nine faculty fellows in a "Teaching with AI" fellowship, surveyed in fall 2024 after the fellows had integrated [[generative-ai|generative AI]] into their courses. The structural model reproduces the canonical acceptance chain with one instructive break: perceived usefulness strongly predicts both attitude and intention, perceived ease of use predicts usefulness and intention, and the direct path from ease of use to attitude is not statistically significant. The authors read that break as evidence that easy is now the baseline and that students form [[student-experience|evaluations]] of these tools on the value they add to learning, not on how little effort they demand. Because the design is cross-sectional, single-institution, and self-reported, it establishes the shape of the relationships among students in this program without showing that the fellowship caused them.
 
 ## Key Findings
 

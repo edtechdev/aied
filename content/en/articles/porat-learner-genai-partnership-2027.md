@@ -1,5 +1,6 @@
 ---
 title: "The partnership model of learner-GenAI collaboration: Mapping competencies and interaction dynamics in higher education"
+source_url: "https://doi.org/10.1016/j.iheduc.2026.101120"
 created: "2026-12-11T16:20:00-05:00"
 updated: "2026-12-11T16:20:00-05:00"
 type: article
@@ -23,12 +24,13 @@ ai_assist:
 
 ## Key Findings
 
-1. **Students said they led most of their work with generative AI, and the coding puts that at two thirds.** Of 602 statements about interaction, 397 (66%) described learner-led partnerships, where the student set the task and used the model to consult, draft or revise; 148 were labeled AI-led and 57 (9.5%) collaborative. The three sum to the total, but the AI-led share does not: 148 is reported as 21%, while 148 of 602 is nearer a quarter.
-2. **Prompt writing was the competency students named most, and image prompting more than text.** Prompting drew 49 of 135 skill statements (36%), split into 33 for visual tools (24%) and 16 for text (12%). Technical familiarity followed at 17 (13%), then contextual thinking at 15 (11%) — the skill of supplying the assignment before asking.
-3. **The hardest part, students said, was preparatory: saying what you mean before you ask.** Mental verbalisation — turning a mental image into words — drew 11 statements (8%) and decomposition of a complex problem 9 (7%). With contextual thinking, those three account for 35 of the 135 statements; the quotations are unglamorous: "you need to develop the ability to explain in words the image in your mind".
-4. **Critical evaluation was asserted more often than it was described.** [[critical-thinking|Critical thinking]] drew 15 statements (11%), the same count as contextual thinking, and only 5 concerned images; creative and reproduction skills drew 4 and 3 (3% each). Students gave principles — "never accept the first output blindly" — rather than accounts of how a claim was checked.
-5. **Politeness was the commonest way students related to the software, and nothing in the software asked for it.** Courtesy accounted for 28 statements (reported as 49%), companionship 26 (46%) and role-play 3 (5%). The paper counts 54 such statements, but its sub-counts add to 57 and the percentages fit 57.
-6. **The authors concede that students may not know how much the model steered.** They cite evidence that learners underestimate AI's influence on task direction, allowing that "some learner-led interactions may involve greater reliance on AI than students explicitly recognize". The 66% records how students described the division of labor, not how it divided.
+
+1. **Students said they led most of their work with generative AI, and the coding puts that at two thirds.** Of 602 statements about interaction, about two thirds described learner-led partnerships, where the student set the task and used the model to consult, draft or revise; most of the rest were labeled AI-led, with a smaller collaborative share. The paper's own AI-led share does not match its count.
+2. **Prompt writing was the competency students named most, and image prompting more than text.** Prompting drew the largest share of skill statements, split with visual tools ahead of text. Technical familiarity followed, then contextual thinking — the skill of supplying the assignment before asking.
+3. **The hardest part, students said, was preparatory: saying what you mean before you ask.** Mental verbalisation and decomposition of a complex problem, with contextual thinking, account for about a quarter of the skill statements; the quotations are unglamorous: "you need to develop the ability to explain in words the image in your mind".
+4. **Critical evaluation was asserted more often than it was described.** [[critical-thinking|Critical thinking]] drew the same count as contextual thinking and only a few concerned images; creative and reproduction skills drew few statements. Students gave principles — "never accept the first output blindly" — rather than accounts of how a claim was checked.
+5. **Politeness was the commonest way students related to the software, and nothing in the software asked for it.** Courtesy and companionship accounted for nearly all such statements, with role-play rare; the paper's sub-counts do not add up to its total.
+6. **The authors concede that students may not know how much the model steered.** They cite evidence that learners underestimate AI's influence on task direction. The two-thirds share records how students described the division of labor, not how it divided.
 
 ## Study Design & Method
 
@@ -74,4 +76,4 @@ The paper extends Zhu et al.'s three collaboration types — human-led, AI-led, 
 
 ## Citation
 
-Porat, E., Kasperski, R., Avdiel, O., & Blau, I. (2027). *The partnership model of learner-GenAI collaboration: Mapping competencies and interaction dynamics in higher education*. *The Internet and Higher Education*, 72, 101120. https://doi.org/10.1016/j.iheduc.2026.101120
+Porat, E., Kasperski, R., Avdiel, O., & Blau, I. (2027). [*The partnership model of learner-GenAI collaboration: Mapping competencies and interaction dynamics in higher education*](https://doi.org/10.1016/j.iheduc.2026.101120). *The Internet and Higher Education*, 72, 101120.

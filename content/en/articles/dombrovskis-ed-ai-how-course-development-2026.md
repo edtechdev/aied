@@ -1,7 +1,8 @@
 ---
 title: "The ED–AI–HOW Architecture for Guided Course-Development with Generative AI"
+source_url: "https://doi.org/10.3390/educsci16122048"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-11T16:20:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/dombrovskis-ed-ai-how-course-development-2026.md']
@@ -53,7 +54,7 @@ The costs are acknowledged rather than measured. Making dependencies visible inc
 
 ## Connection to the broader knowledge base
 
-The page belongs with the wiki's work on [[assessment|assessment]] design under generative AI, where the recurring problem is that AI makes it cheap to produce artifacts whose alignment with outcomes nobody checked. Its assessment patterns — students judging a provisional AI solution and defending what they keep or change — sit close to arguments that [[assessment-validity|validity]] depends on what the task actually requires students to do, not on how polished the submission looks. It also speaks to the teacher-education literature on AI-supported design, which finds that structured interaction with a model does not by itself produce critical engagement with its suggestions; ED–AI–HOW is an attempt to build the missing criteria into the workflow rather than assume them.
+It belongs with work on [[assessment|assessment]] design under generative AI, where the recurring problem is that AI makes it cheap to produce artifacts whose alignment with outcomes nobody checked. Its assessment patterns — students judging a provisional AI solution and defending what they keep or change — sit close to arguments that [[assessment-validity|validity]] depends on what the task actually requires students to do, not on how polished the submission looks. It also speaks to the teacher-education literature on AI-supported design, which finds that structured interaction with a model does not by itself produce critical engagement with its suggestions; ED–AI–HOW is an attempt to build the missing criteria into the workflow rather than assume them.
 
 ## What this means for practice
 
@@ -65,10 +66,9 @@ The page belongs with the wiki's work on [[assessment|assessment]] design under 
 
 ## Limitations
 
-The paper is a non-empirical design account and says so repeatedly. No educators were observed, no course was compared against a conventional template, and no outcome — coherence, efficiency, decision quality — was measured. The worked example is one management course at one institution, produced by the toolkit's designer, so artifact and account share a source and were not independently examined. The ten assessment patterns and the SD–AI–HOW extension are design propositions with no validation behind them.
-
-The implementation is thinner than the architecture. The spreadsheet cannot track dependencies automatically, has no version control or model connection, so substantive dependencies still depend on the educator remembering to look. Transfer across disciplines, levels and assessment traditions is untested, and the author concedes that the architecture cannot compensate for weak design judgment, inaccurate output, or a model that plausibly redirects the educator's reasoning. Finally, the criteria offered for judging whether the structure was implemented as intended are explicitly not quality evidence, but they read like an evaluation instrument, and nothing prevents them being used as one.
+- The paper is a non-empirical design account and says so repeatedly. No educators were observed, no course was compared against a conventional template, and no outcome — coherence, efficiency, decision quality — was measured. The worked example is one management course at one institution, produced by the toolkit's designer, so artifact and account share a source and were not independently examined. The ten assessment patterns and the SD–AI–HOW extension are design propositions with no validation behind them.
+- The implementation is thinner than the architecture. The spreadsheet cannot track dependencies automatically, has no version control or model connection, so substantive dependencies still depend on the educator remembering to look. Transfer across disciplines, levels and assessment traditions is untested, and the author concedes that the architecture cannot compensate for weak design judgment, inaccurate output, or a model that plausibly redirects the educator's reasoning. Finally, the criteria offered for judging whether the structure was implemented as intended are explicitly not quality evidence, but they read like an evaluation instrument, and nothing prevents them being used as one.
 
 ## Citation
 
-Dombrovskis, V. (2026). *The ED–AI–HOW Architecture for Guided Course-Development with Generative AI*. *Education Sciences*, 16, 2048. https://doi.org/10.3390/educsci16122048
+Dombrovskis, V. (2026). [*The ED–AI–HOW Architecture for Guided Course-Development with Generative AI*](https://doi.org/10.3390/educsci16122048). *Education Sciences*, 16, 2048.

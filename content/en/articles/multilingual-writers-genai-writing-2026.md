@@ -1,7 +1,8 @@
 ---
 title: "“Article laundry” or “tutor in pocket?”: Multilingual writers’ generative AI-assisted writing in professional settings"
+source_url: "https://doi.org/10.1016/j.compcom.2026.102983"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-11T15:40:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/multilingual-writers-genai-writing-2026.md']
@@ -60,8 +61,13 @@ Workplace writing is where [[writing-education|writing education]]'s assessment 
 
 ## Limitations
 
-One participant, one employer, one 85-minute interview. The account of the internship is retrospective, and Cara says her understanding changed as her AI literacy grew, which makes the interview a later interpretation rather than a record. No supervisor or coworker was interviewed, and none of the 36 pages of writing was rated or textually analyzed; the codes describe how she used the tools, not what the documents contained. The author coded alone, and member checking reduces the risk of misreading without removing it. The timeline is also loose: the parent project ran from fall 2023 to spring 2024, while the internship it examines ended in May 2023, leaving the gap between events and their telling unstated. The paper never names the ChatGPT version in use, so the capabilities described belong to an unnamed 2023 build, and its reading of the recording statutes is the participant's and author's inference rather than legal analysis.
+- One participant, one employer, one 85-minute interview.
+- The account of the internship is retrospective, and Cara says her understanding changed as her AI literacy grew, which makes the interview a later interpretation rather than a record.
+- No supervisor or coworker was interviewed, and none of the 36 pages of writing was rated or textually analyzed; the codes describe how she used the tools, not what the documents contained.
+- The author coded alone, and member checking reduces the risk of misreading without removing it.
+- The timeline is also loose: the parent project ran from fall 2023 to spring 2024, while the internship it examines ended in May 2023, leaving the gap between events and their telling unstated.
+- The paper never names the ChatGPT version in use, so the capabilities described belong to an unnamed 2023 build, and its reading of the recording statutes is the participant's and author's inference rather than legal analysis.
 
 ## Citation
 
-Zhang-Wu, Q. (2026). *“Article laundry” or “tutor in pocket?”: Multilingual writers’ generative AI-assisted writing in professional settings*. Computers and Composition, 80, 102983. https://doi.org/10.1016/j.compcom.2026.102983
+Zhang-Wu, Q. (2026). [*“Article laundry” or “tutor in pocket?”: Multilingual writers’ generative AI-assisted writing in professional settings*](https://doi.org/10.1016/j.compcom.2026.102983). Computers and Composition, 80, 102983.

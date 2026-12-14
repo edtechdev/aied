@@ -1,5 +1,6 @@
 ---
 title: "Beyond AI literacy: A curriculum architecture for developing AI-augmented disciplinary judgement in management education"
+source_url: "https://doi.org/10.1016/j.ijme.2026.101606"
 created: "2026-12-11T16:20:00-05:00"
 updated: "2026-12-11T16:20:00-05:00"
 type: article
@@ -36,7 +37,7 @@ The paper is conceptual, and says so. It follows published guidance for conceptu
 
 The derivation rests on 54 sources in three bodies, closed in May 2026: 21 peer-reviewed articles from 2016 to 2025, from a pool of twelve marketing and business journals with Management Science admitted for algorithmic-bias evidence; 27 industry and professional-body documents published from 2024; and six regulatory and standards instruments, from the European Union AI Act to ISO/IEC 42001. Later sources position the argument but did not enter the derivation. The unit of analysis was the capability statement — a passage naming something a marketer must understand, do or judge because AI mediates a task — classified as knowledge, skill or evaluative capacity.
 
-A cluster was promoted only when it appeared in at least one peer-reviewed and one industry or regulatory source, or in at least three peer-reviewed sources. Extraction and classification were done by one coder, with three credibility checks substituting for agreement between coders: a scholarly anchor check, an industry or regulatory anchor check, and a precedent-fit check against a practitioner-interview study outside the corpus. Seventeen of 21 clusters passed all three. Marketing is an illustration — "neither a case study nor a validation".
+A cluster was promoted only when it appeared in at least one peer-reviewed and one industry or regulatory source, or in at least three peer-reviewed sources. Extraction and classification were done by one coder, with three credibility checks substituting for agreement between coders: a scholarly anchor check, an industry or regulatory anchor check, and a precedent-fit check against a practitioner-interview study outside the reviewed literature. Seventeen of 21 clusters passed all three. Marketing is an illustration — "neither a case study nor a validation".
 
 ## Beyond literacy is a claim about the standard, not a replacement for literacy
 
@@ -73,4 +74,4 @@ The paper belongs to the [[assessment-validity|assessment validity]] argument th
 
 ## Citation
 
-Thai, N. T. (2027). *Beyond AI literacy: A curriculum architecture for developing AI-augmented disciplinary judgement in management education*. *The International Journal of Management Education*, 25, 101606. https://doi.org/10.1016/j.ijme.2026.101606
+Thai, N. T. (2027). [*Beyond AI literacy: A curriculum architecture for developing AI-augmented disciplinary judgement in management education*](https://doi.org/10.1016/j.ijme.2026.101606). *The International Journal of Management Education*, 25, 101606.

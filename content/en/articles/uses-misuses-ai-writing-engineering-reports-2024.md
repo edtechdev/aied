@@ -1,7 +1,8 @@
 ---
 title: "Uses and Misuses of AI-assisted writing in Engineering Reports"
+source_url: "https://peer.asee.org/uses-and-misuses-of-ai-assisted-writing-in-engineering-reports"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-11T15:00:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/uses-misuses-ai-writing-engineering-reports-2024.md']
@@ -51,7 +52,7 @@ Where the tool failed, the assignment kept its grip: wrong calculations, unrelia
 
 ## Connection to the broader knowledge base
 
-The wiki's [[engineering-education]] pages are built mostly from studies that arrive with instruments — attitude surveys, scored rubrics, pre/post designs — so this paper is useful as an outlier: an account of the reports stacked on the desk. Its central problem, that a grade no longer evidences authorship, sits alongside [[assessment]] and [[academic-integrity]], where detection is usually framed as a question of tooling; here the tooling is absent and text comparison cannot stand in for it. [[writing-education]] pages already separate surface delegation from deep delegation and treat the deep kind as the damaging one. This case runs the other way — students kept the data work and handed over the prose — which puts the loss on the grade as evidence rather than on the writer's skill. [[generative-ai]] policy debates gain a documented case of permitted use that improved mechanics while loosening the link between document and understanding.
+Research on [[engineering-education]] is built mostly from studies that arrive with instruments — attitude surveys, scored rubrics, pre/post designs — so this paper is useful as an outlier: an account of the reports stacked on the desk. Its central problem, that a grade no longer evidences authorship, sits alongside [[assessment]] and [[academic-integrity]], where detection is usually framed as a question of tooling; here the tooling is absent and text comparison cannot stand in for it. [[writing-education]] pages already separate surface delegation from deep delegation and treat the deep kind as the damaging one. This case runs the other way — students kept the data work and handed over the prose — which puts the loss on the grade as evidence rather than on the writer's skill. [[generative-ai]] policy debates gain a documented case of permitted use that improved mechanics while loosening the link between document and understanding.
 
 ## What this means for practice
 
@@ -63,8 +64,12 @@ The wiki's [[engineering-education]] pages are built mostly from studies that ar
 
 ## Limitations
 
-The authors concede that the level of assistance cannot be confirmed in any individual report, that their work is observation rather than analysis, and that they have never prosecuted an AI-related dishonesty case. Beyond that: one course, one semester, one institution, no control section and no report count, so nothing separates the tool's effect from cohort or assignment effects. Their judgment that prose was above average rests on faculty memory, not scored work. The 3% similarity figure describes reports that predate ChatGPT. Finally, the lexical tell depends on instructors knowing how their students talk, which does not scale to a large lecture section.
+- The authors concede that the level of assistance cannot be confirmed in any individual report, that their work is observation rather than analysis, and that they have never prosecuted an AI-related dishonesty case.
+- Beyond that: one course, one semester, one institution, no control section and no report count, so nothing separates the tool's effect from cohort or assignment effects.
+- Their judgment that prose was above average rests on faculty memory, not scored work.
+- The 3% similarity figure describes reports that predate ChatGPT.
+- The lexical tell depends on instructors knowing how their students talk, which does not scale to a large lecture section.
 
 ## Citation
 
-Manteufel, R. D., Hood, R. L., Crom, A. D., & Karimi, A. (2024). Uses and Misuses of AI-assisted writing in Engineering Reports. Proceedings of the 2024 ASEE Gulf-Southwest Annual Conference, Paper ID #44730.
+Manteufel, R. D., Hood, R. L., Crom, A. D., & Karimi, A. (2024). [*Uses and Misuses of AI-assisted writing in Engineering Reports*](https://peer.asee.org/uses-and-misuses-of-ai-assisted-writing-in-engineering-reports). Proceedings of the 2024 ASEE Gulf-Southwest Annual Conference, Paper ID #44730.

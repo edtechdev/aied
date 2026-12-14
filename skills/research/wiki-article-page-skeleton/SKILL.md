@@ -31,6 +31,17 @@ coefficients. Each of those shipped and had to be rewritten:
   `## Citation` line. A page titled "Note-taking beat an LLM on reading comprehension" when the paper
   is "Effects of LLM use and note-taking on reading comprehension and memory" breaks the one link
   between the page and the thing it summarizes.
+- **The synthesis opens by naming the authors.** Its first sentence says who did the study —
+  `Beauchamp, Walkington, and Pruitt-Britton watched...`, `Cervera (2026) asks...`,
+  `Tan and colleagues find...`. A page that opens "In an asynchronous statistics course..." has no
+  attribution in the one paragraph most readers read. `check-article-style.py --changed` fails it.
+- **A summary is not a table flattened into prose.** Synthesis ~3 numbers; each Key Findings item
+  1-2 numbers (average under 2.5); body ~3 numbers per 100 words. `check-article-style.py` warns
+  above 4 synthesis numbers / 2.5 per finding / 6 per 100 words and fails above 8 / 4.0 / 8.
+  Coefficients and test statistics live in the prose section and Limitations.
+- **The citation must hyperlink the title.** A bare DOI or URL after the venue is not a link; wrap
+  the title in `[*Title*](url)`. A citation containing a URL the title does not wrap fails
+  `check-article-style.py`.
 - **`## Key Findings` is the first H2 after the synthesis blockquote.** Always. Body sections go
   after it. A findings list buried at the bottom, above the citation, is invisible to a reader
   scanning for the answer.
@@ -96,9 +107,11 @@ Frontmatter, then the `> **Synthesis:**` blockquote, then these headings with th
 cd <WIKI>
 python3 tooling/scripts/validate-facets.py
 python3 tooling/scripts/audit-article-sections.py --changed
+python3 tooling/scripts/check-article-style.py --changed
 python3 tooling/scripts/verify-number-grounding.py --changed
 python3 tooling/scripts/check-concept-first-mentions.py --changed
 python3 tooling/scripts/check-citation-attribution.py --changed
+python3 tooling/scripts/check-summary-plain-language.py --changed
 python3 tooling/scripts/check-us-english.py <page> <every concept page you wove into>
 python3 tooling/scripts/check-concept-prose.py --changed
 python3 tooling/scripts/check-concept-screen.py --changed

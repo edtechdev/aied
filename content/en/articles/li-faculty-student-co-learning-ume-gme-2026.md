@@ -2,7 +2,8 @@
 title: "Navigating the UME-GME Transition: A Mixed-Methods Evaluation of an AI-Empowered Faculty-Student Co-Learning Model in Infectious Disease Education"
 type: article
 created: "2026-12-13T10:20:00-05:00"
-updated: "2026-12-13T10:20:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
+source_url: "https://doi.org/10.1186/s12909-026-11011-1"
 sources: ['raw/papers/li-faculty-student-co-learning-ume-gme-2026.md']
 confidence: medium
 evidence_context: educational
@@ -24,7 +25,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 ---
-> **Synthesis:** In a retrospective comparison at one Chinese teaching hospital, students and residents who worked infectious-disease cases with faculty and a retrieval-augmented AI decision support tool outscored a matched traditional cohort on a blinded examination, reached independent entrustment sooner, and described a reversal of the faculty anxiety that usually greets new technology.
+> **Synthesis:** Li, Li and Ma (2026) report a retrospective comparison at one Chinese teaching hospital: students and residents who worked infectious-disease cases with faculty and a retrieval-augmented AI decision support tool outscored a matched traditional cohort on a blinded examination, reached independent entrustment sooner, and described a reversal of the faculty anxiety that usually greets new technology.
 
 ## Key Findings
 
@@ -43,23 +44,23 @@ The gap is not technical. Work on AI in [[medical-education]] concentrates on st
 
 ## Design: replacing problem-based sessions with a joint audit
 
-Retrospective, mixed-methods cohort comparison at a tertiary center affiliated with Central South University, January 2024 to March 2026. Of 145 records screened, 21 were dropped for incomplete OSCE or missing entrustment milestones, leaving 124 in two cohorts of 62. Baseline characteristics matched: age 23.1 ± 0.8 vs. 22.9 ± 0.9 (t = 1.31, p = 0.19), GPA 3.52 ± 0.31 vs. 3.49 ± 0.35 (t = 0.51, p = 0.61), gender 28/34 vs. 30/32 (χ² = 0.13, p = 0.72), high digital-literacy familiarity 58 (93.5%) vs. 56 (90.3%).
+Retrospective, mixed-methods cohort comparison at a tertiary center affiliated with Central South University, January 2024 to March 2026. Of 145 records screened, 21 were dropped for incomplete OSCE or missing entrustment milestones, leaving 124 in two cohorts of 62; baseline characteristics matched.
 
-Instructional time was matched so extra hours could not explain the result: co-learning replaced problem-based sessions outright, same contact hours, same 8 cases, 4 sessions of 2 hours, groups of 3–4. The platform ran GPT-4o (snapshot gpt-4o-2024-05-13, temperature 0.7) behind a [[rag|retrieval-augmented]] layer built on 2023 Hunan antimicrobial guidelines and local pathogen data. Students took a history from a virtual patient, committed to hypotheses with no AI present, queried the tool, then compared its output with faculty and hunted for [[hallucination-risk|hallucinated]] content — human judgment first, a deliberate [[human-ai-collaboration]] protocol.
+Instructional time was matched so extra hours could not explain the result: co-learning replaced problem-based sessions outright, same contact hours, same 8 cases, 4 sessions of 2 hours, groups of 3–4. The platform ran GPT-4o behind a [[rag|retrieval-augmented]] layer built on 2023 Hunan antimicrobial guidelines and local pathogen data. Students took a history from a virtual patient, committed to hypotheses with no AI present, queried the tool, then compared its output with faculty and hunted for [[hallucination-risk|hallucinated]] content — human judgment first, a deliberate [[human-ai-collaboration]] protocol.
 
-Three activities anchored the rotation, made observable by a modified Delphi among regional directors: managing fever of unknown origin, donning and doffing protective equipment, and statutory reporting. Assessment was a 4-station OSCE, 15 minutes per station, scored blind by two examiners. Rubrics carried a content validity index of 0.92, set with 10 senior specialists, and measured clinical reasoning rather than tool skill — the [[assessment-validity]] choice that stopped tool proficiency from favoring the cohort using the tool.
+Three activities anchored the rotation, made observable by a modified Delphi among regional directors: managing fever of unknown origin, donning and doffing protective equipment, and statutory reporting. Assessment was a 4-station OSCE scored blind by two examiners. Rubrics carried a content validity index of 0.92, set with 10 senior specialists, and measured clinical reasoning rather than tool skill — the [[assessment-validity]] choice that stopped tool proficiency from favoring the cohort using the tool.
 
 ## Results: the gain sits in diagnostic thinking
 
-The co-learning cohort outscored the traditional one on the total examination, 86.45 ± 5.12 against 75.23 ± 6.08 (t = 8.13, p < 0.001, Cohen's d = 1.46), and the sub-station pattern says more than the total. History taking separated them least, 21.40 ± 1.82 vs. 19.25 ± 2.14 (t = 6.02, p < 0.01, d = 1.08), and treatment planning moved moderately, 21.10 ± 1.95 vs. 19.46 ± 2.20 (t = 4.39, p < 0.01, d = 0.79). The separation was widest where reasoning is generated: hypothesis generation at 22.15 ± 1.54 vs. 18.40 ± 2.31 (t = 10.63, p < 0.001, d = 1.91) and differential justification at 21.80 ± 1.66 vs. 18.12 ± 2.45 (t = 9.81, p < 0.001, d = 1.75).
+The co-learning cohort outscored the traditional one on the total examination and on all four stations. History taking separated them least and treatment planning moved moderately; the separation was widest where reasoning is generated — hypothesis generation and differential justification.
 
 The authors explain that ordering with [[automation-bias]] and premature closure: a broad differential offered after students commit widens the search space while it can still be used; handing the tool over first invites acceptance of whatever it returns.
 
 ## Entrustment speed and the feedback question
 
-Entrustment, tracked against the threshold for independent execution (Ottawa Scale Level 4), moved the same way for all three. For fever of unknown origin, mean time to attainment was 11.4 ± 2.2 days against 16.8 ± 3.5 (t = −10.21, p < 0.001), with survival curves diverging sharply (log-rank χ² = 24.38, p < 0.001). Protective equipment reached median attainment in 3.5 days (IQR 2.0–4.5) against 5.2 (IQR 4.0–6.5; χ² = 12.14, p < 0.01), and reporting in 4.1 ± 0.8 against 6.3 ± 1.4 days (t = −10.74, p < 0.001).
+Entrustment, tracked against the threshold for independent execution (Ottawa Scale Level 4), moved the same way for all three activities: students reached independence sooner for fever-of-unknown-origin reasoning, protective routines, and statutory reporting, with survival curves diverging sharply.
 
-Faculty delivered a median of 3.0 formative feedback episodes (IQR 2.0–4.0) to the co-learning cohort against 6.0 (IQR 5.0–8.0; Z = −4.56, p < 0.01). The authors read the drop as the platform absorbing lower-order [[cognitive-load-theory|cognitive load]] and freeing faculty for higher-order coaching. It is equally consistent with less attention per student, and faster entrustment beside half the feedback fits both readings.
+Faculty delivered fewer formative feedback episodes to the co-learning cohort than to the traditional one. The authors read the drop as the platform absorbing lower-order [[cognitive-load-theory|cognitive load]] and freeing faculty for higher-order coaching. It is equally consistent with less attention per student, and faster entrustment beside half the feedback fits both readings.
 
 ## What the interviews add
 
@@ -85,4 +86,4 @@ That is [[critical-ai-literacy]] in practice: appraisal learned as a social rout
 
 ## Citation
 
-Li, M., Li, N., & Ma, J. (2026). Navigating the UME-GME transition: A mixed-methods evaluation of an AI-empowered faculty-student co-learning model in infectious disease education. *BMC Medical Education*. [https://doi.org/10.1186/s12909-026-11011-1](https://doi.org/10.1186/s12909-026-11011-1)
+Li, M., Li, N., & Ma, J. (2026). [*Navigating the UME-GME Transition: A Mixed-Methods Evaluation of an AI-Empowered Faculty-Student Co-Learning Model in Infectious Disease Education*](https://doi.org/10.1186/s12909-026-11011-1). *BMC Medical Education*.

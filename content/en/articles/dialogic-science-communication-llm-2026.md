@@ -1,7 +1,8 @@
 ---
 title: "Scaling Dialogic Science Communication Training With Large Language Models"
+source_url: "https://doi.org/10.1177/10755470261482040"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-11T15:40:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/dialogic-science-communication-llm-2026.md']
@@ -19,15 +20,16 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Yacobson, Baram-Tsabari, and Amir (2026) built DiaLogic, a GPT-4o voice agent that plays a curious layperson, and put 37 Israeli science students through two five-to-eight-minute conversations with AI feedback in between. Expert raters scored the transcripts against Prodigy, a 15-feature framework for productive dialogue. Overall performance rose from 0.20 to 0.30 on a −1 to 1 scale, with significant gains in content, rapport, and listening but none in integrity and humility. The same simulator praised students in 90.5% of conversations and absorbed their jargon in a quarter of them, which is where the training stopped.
+> **Synthesis:** Yacobson, Baram-Tsabari, and Amir (2026) built DiaLogic, a GPT-4o voice agent that plays a curious layperson, and put 37 Israeli science students through two short conversations with AI feedback in between. Expert raters scored the transcripts against Prodigy, a 15-feature framework for productive dialogue. Overall performance rose slightly on a −1 to 1 scale, with significant gains in content, rapport, and listening but none in integrity and humility. The same simulator praised students in most conversations and absorbed their jargon in a quarter of them, which is where the training stopped.
 
 ## Key Findings
 
-1. **Three of four dimensions improved; one did not.** Expert-rated overall performance rose by a tenth of a point on a three-point scale, a gain the paper calls small but consistent. Content rose from 0.42 to 0.49, interpersonal rapport from 0.18 to 0.33, and perspective-taking and listening from 0.09 to 0.25, each by a margin the paper reports as significant. Integrity and humility went from 0.11 to 0.13, the only dimension that did not move.
-2. **Students named the changes raters measured, without being taught the framework.** Twenty-seven of 37 reported improvement (75% as printed); six were mixed, three saw none. Asked what they altered, 16 (43%) named content moves such as concision, nine (24%) rapport moves such as empathy, and nine (24%) listening moves such as open questions; none named integrity.
-3. **Confidence and feedback were the perceived benefits.** Twenty (54%) said explaining their research aloud clarified the message and raised confidence, 16 (43%) called the feedback concrete and actionable, seven (19%) valued practicing without judgment, and six (16%) said the dialogue advanced their thinking.
-4. **Two of three complaints appeared in the transcripts.** Seven (19%) found the layperson unconvincing, and raters found expert-level comprehension of jargon in 18 of 74 transcripts (24%). Five (14%) found the praise excessive; the simulator opened two or more utterances with unqualified praise in 67 of 74 (90.5%). Ten (27%) missed nonverbal cues, which transcripts cannot show.
-5. **The rating was reliable but not blind.** Two evaluators independently coded 36 transcripts (49% of 74) at 87% agreement (Cohen's κ = 0.70); the first author, who wrote the simulator prompt, coded the rest.
+
+1. **Three of four dimensions improved; one did not.** Expert-rated overall performance rose slightly; content, interpersonal rapport, and perspective-taking and listening each improved significantly, while integrity and humility did not move.
+2. **Students named the changes raters measured, without being taught the framework.** Most reported improvement, naming content moves, rapport moves, and listening moves; none named integrity.
+3. **Confidence and feedback were the perceived benefits.** Many said explaining their research aloud clarified the message and raised confidence, called the feedback concrete and actionable, or valued practicing without judgment.
+4. **Two of three complaints appeared in the transcripts.** Some found the layperson unconvincing, and raters found expert-level comprehension of jargon in a substantial share of transcripts; others found the praise excessive, and the simulator often opened with unqualified praise.
+5. **The rating was reliable but not blind.** Two evaluators coded half the transcripts at good agreement; the first author, who wrote the simulator prompt, coded the rest.
 
 ## Study Design & Method
 
@@ -61,12 +63,10 @@ This is rehearsal infrastructure for [[speaking-and-presentation]], where practi
 
 ## Limitations
 
-The authors call this a proof of concept: no control group, no randomization, a convenience sample of 37, a single session measuring immediate change, and 30 participants practicing for course credit. One model was tested, GPT-4o, known for sycophancy. One scenario was tested, the easy one: an interested, responsive layperson. Transfer, durability, and the two languages went uncompared.
-
-Three constraints come from outside. The first author wrote the prompt, analyzed the questionnaires, and coded most transcripts; nothing was independent of the designer. Reliability covered half the corpus; the rest was single-coded. The thematic analysis rests on four open items read by one analyst, no second coder.
-
-The reporting has gaps. The self-report split sums to 36 of 37, and the share reporting a change does not match the 75% printed twice. The abstract counts 37 "students" though one was a postdoctoral fellow. Table 1's p-values fall implausibly fast for its statistics: W = 35.5 carries p = .015 and W = 36.0 carries p < .001, half a rank apart but more than an order of magnitude apart, hard to reconcile within one sample of 37. The direction survives; read the numbers as approximate.
+- The authors call this a proof of concept: no control group, no randomization, a convenience sample of 37, a single session measuring immediate change, and 30 participants practicing for course credit. One model was tested, GPT-4o, known for sycophancy. One scenario was tested, the easy one: an interested, responsive layperson. Transfer, durability, and the two languages went uncompared.
+- Three constraints come from outside. The first author wrote the prompt, analyzed the questionnaires, and coded most transcripts; nothing was independent of the designer. Reliability covered half the sample; the rest was single-coded. The thematic analysis rests on four open items read by one analyst, no second coder.
+- The reporting has gaps. The self-report split sums to 36 of 37, and the share reporting a change does not match the 75% printed twice. The abstract counts 37 "students" though one was a postdoctoral fellow. Table 1's p-values fall implausibly fast for its statistics: W = 35.5 carries p = .015 and W = 36.0 carries p < .001, half a rank apart but more than an order of magnitude apart, hard to reconcile within one sample of 37. The direction survives; read the numbers as approximate.
 
 ## Citation
 
-Yacobson, E., Baram-Tsabari, A., & Amir, O. (2026). *Scaling Dialogic Science Communication Training With Large Language Models*. Science Communication, 1–21. https://doi.org/10.1177/10755470261482040
+Yacobson, E., Baram-Tsabari, A., & Amir, O. (2026). [*Scaling Dialogic Science Communication Training With Large Language Models*](https://doi.org/10.1177/10755470261482040). Science Communication, 1–21.

@@ -30,7 +30,15 @@ Ganguly, A., Garika, S. S., & Johri, A. (2026). [*Uncovering Students' Mental Mo
 2. **Year in parentheses** after the author list: `(2026).`
 3. **Title italicized AND hyperlinked.** The title is wrapped in `[*…*](url)` — italics inside the link. The hyperlink goes on the **title only**, never on the authors, year, or venue.
 4. **Hyperlink ONLY the title.** No other text in the citation is a link. One hyperlink per citation.
-5. **Never fabricate a DOI/URL.** If there is no public source link, leave the title unlinked (still italicized). Pull the real URL from the article's `sources:` raw file (`raw/papers/<slug>.md`, its `source_url:` field) or the existing citation.
+5. **Never fabricate a DOI/URL — but do not leave a real one as bare text either.** A citation whose
+   source URL sits at the end as plain text (`... *Journal*. https://doi.org/10.x/y`) is the
+   "missing source link" defect: the reader has nothing to click and the title is not the link.
+   Pull the real URL from the article's `sources:` raw file (`raw/papers/<slug>.md`, its `source_url:`
+   field), the page's `source_url:` / `doi:` frontmatter, the publisher page, or the DOI; wrap the
+   title in `[*Title*](url)` and drop the trailing duplicate. Only when the source genuinely has no
+   public link (rare — an internal report or unpublished paper) leave the title unlinked and say the
+   venue. `check-article-style.py --changed` fails an unlinked URL; `check-citation-attribution.py`
+   fails a citation with no author attribution.
 6. **Venue after the link.** Keep a real venue if one exists (journal, conference, "arXiv preprint"). Do NOT append a redundant `arXiv:2607.28210.` / `(arXiv:xxxx)` / `arXiv:xxxx [cs.CY; cs.AI]` after the link — the URL already identifies arXiv. Strip it, but keep real venues like "EDM 2026", "Accepted at CSCW 2026".
 
 ## Common mistakes (all wrong)

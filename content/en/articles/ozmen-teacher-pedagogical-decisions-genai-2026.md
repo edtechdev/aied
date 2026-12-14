@@ -1,7 +1,8 @@
 ---
 title: "Who makes pedagogical decisions? Teachers' perspectives on generative AI–supported instructional design: a Q methodology study"
+source_url: "https://doi.org/10.3389/fpsyg.2026.2057601"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-11T16:20:00-05:00"
+updated: "2026-12-14T18:05:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/ozmen-teacher-pedagogical-decisions-genai-2026.md']
@@ -65,12 +66,10 @@ The study sits where [[agency|teacher agency]] meets the offloading literature, 
 
 ## Limitations
 
-Q methodology cannot establish prevalence. Fourteen sorts defining a factor says nothing about how many teachers hold that view; the paper calls its generalization substantive rather than statistical. The forced distribution is the second constraint: a statement's position is relative to the other 41 and to the quota at each rank, so a high placement means "most like my view among these statements" rather than strong agreement, and a different statement set could produce a different array.
-
-The P-set was 42 teachers from one region, all with prior GenAI experience and recruited through the author's network, and 37 taught lower secondary. Upper-secondary, vocational and early-years teachers were absent, and subject balance was achieved by design rather than sampling.
-
-The findings describe expressed viewpoints, not observed decisions, and the paper collected nothing about workload or institutional expectations, which plausibly shape how authority is exercised. The statements are author-written and expert-filtered; 11 were dropped at expert review, and a viewpoint carried mainly by those statements would be invisible here. The factor labels, and the assignment of one cross-loading sort to its larger factor, are interpretive judgments, though removing that sort changed little.
+- Q methodology cannot establish prevalence. Fourteen sorts defining a factor says nothing about how many teachers hold that view; the paper calls its generalization substantive rather than statistical. The forced distribution is the second constraint: a statement's position is relative to the other 41 and to the quota at each rank, so a high placement means "most like my view among these statements" rather than strong agreement, and a different statement set could produce a different array.
+- The P-set was 42 teachers from one region, all with prior GenAI experience and recruited through the author's network, and 37 taught lower secondary. Upper-secondary, vocational and early-years teachers were absent, and subject balance was achieved by design rather than sampling.
+- The findings describe expressed viewpoints, not observed decisions, and the paper collected nothing about workload or institutional expectations, which plausibly shape how authority is exercised. The statements are author-written and expert-filtered; 11 were dropped at expert review, and a viewpoint carried mainly by those statements would be invisible here. The factor labels, and the assignment of one cross-loading sort to its larger factor, are interpretive judgments, though removing that sort changed little.
 
 ## Citation
 
-Özmen, E. (2026). *Who makes pedagogical decisions? Teachers' perspectives on generative AI–supported instructional design: a Q methodology study*. *Frontiers in Psychology*, 17, 2057601. https://doi.org/10.3389/fpsyg.2026.2057601
+Özmen, E. (2026). [*Who makes pedagogical decisions? Teachers' perspectives on generative AI–supported instructional design: a Q methodology study*](https://doi.org/10.3389/fpsyg.2026.2057601). *Frontiers in Psychology*, 17, 2057601.
