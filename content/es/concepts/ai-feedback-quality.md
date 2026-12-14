@@ -1,7 +1,7 @@
 ---
 title: Calidad de la retroalimentación de la IA
 created: "2026-09-28T21:02:41-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:45:57-05:00"
 connected_resources: [my-essay-feedback]
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [correct-answer-trap]
@@ -47,7 +47,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-12-13T08:06:30-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
 ---
@@ -126,6 +126,8 @@ Una comparación controlada aísla el componente de retroalimentación del siste
 - **Una salida estable no es retroalimentación válida:** en 12 vídeos de aula del marco TEACH, la fiabilidad y la exactitud se separaron: el más estable de ocho puntos de acceso de LLM estuvo entre los más débiles frente a expertos certificados (concordancia exacta 0,31), y todos los modelos privilegiaron las señales verbales sobre la evidencia pedagógica implícita, puntuando bajo donde no había directrices ([[melo-llm-classroom-observation-teach-2026|Melo et al., 2026]]).
 
 - **Calidad lingüística y perceptiva de los comentarios instruccionales de IA:** [[wang-chatgpt-comments-video-learning-scaffolding-2026|Wang, Du y Jin (2026)]] evalúan los comentarios de andamiaje en vídeo generados por ChatGPT frente a los comentarios docentes en composición por categoría gramatical, diversidad de 3-gramas, conformidad con la ley de Zipf, legibilidad, relevancia temática (TF-IDF y BERTScore) y valoraciones de los estudiantes. Los comentarios generados fueron *más* complejos y ricos en adjetivos pero *menos* variados y menos legibles, y quedaron por detrás de los comentarios humanos en alineación temática (0,607 frente a 0,747 de BERTScore para el apoyo al conocimiento) y en momento percibido y utilidad, evidencia de que la calidad de la retroalimentación de IA debe juzgarse por su adecuación lingüística a la [[accessibility|accesibilidad]] y por su ajuste [[affective-computing|afectivo]], no solo por la relevancia. Su batería analítica se ofrece como una canalización reutilizable de [[learning-analytics|analítica del aprendizaje]] para auditar contenido instruccional generado por IA.
+
+- **Lo que la retroalimentación pide al estudiante se reduce a la corrección:** las dimensiones de calidad anteriores juzgan qué tan bien está escrito un comentario y qué tan exacto es; una pregunta distinta es qué tipo de trabajo de revisión solicita. Frente a 3.021 comentarios en línea de 61 docentes de artes del lenguaje inglés (ELA) con experiencia sobre 448 ensayos, seis modelos pidieron correcciones mecánicas en el 73% de los comentarios frente al 48% de los humanos, usaron correcciones directas en el 56% frente al 25% y órdenes en el 73% frente al 47%. Las peticiones de interpretar, evaluar o conectar ideas eran raras en la retroalimentación humana y más raras aún en la de los modelos ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Las indicaciones de diversidad y el postentrenamiento movieron el vocabulario y la longitud de los comentarios sin recuperar los tipos de revisión infrarrepresentados, así que un conjunto de comentarios puede superar las comprobaciones de legibilidad y aceptabilidad mientras ofrece al estudiantado un abanico de trabajo mucho más estrecho del que ofrecería su docente.
 
 - **El diseño de la indicación y la elección del modelo como predictores medidos de la calidad:** [[teacher-ai-literacy-prompt-feedback-quality-2026|Jacobsen et al. (2026)]] descomponen las fuentes de la calidad de la retroalimentación de IA con una regresión jerárquica sobre la retroalimentación generada para los objetivos de planificación de clases de 153 docentes en formación. En 240 retroalimentaciones de tres modelos bajo cuatro indicaciones variadas sistemáticamente, el modelo por sí solo explicó el 26,9% de la varianza en las valoraciones de calidad de nueve categorías y añadir la indicación elevó el modelo al 42,8% (ΔR² = 15,9%); en una replicación con las combinaciones de modelo e indicación más fuertes (345 retroalimentaciones) el modelo explicó el 18,4% y la indicación un 5,7% adicional. El mayor efecto único de una indicación fue negativo: sustituir la terminología técnica específica del dominio por paráfrasis cotidianas bajó significativamente la calidad de la retroalimentación (β = −0,412), mientras que añadir ejemplos concretos y eliminar la instrucción de cadena de pensamiento no fueron significativos en el primer estudio. La calidad no es, por tanto, una propiedad fija de "la IA": la producen conjuntamente el modelo elegido y la forma en que se formula la tarea, y ambas cosas son enseñables.
 

@@ -1,7 +1,7 @@
 ---
 title: 教授と教師の役割
 created: "2026-10-10T22:55:24-04:00"
-updated: "2026-12-12T14:25:37-05:00"
+updated: "2026-12-13T23:46:10-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 
 confidence: high
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: concepts/teacher-role
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -129,6 +129,8 @@ connected_podcasts: [teacher-role-curator-of-learning]
 置き換えは、尋ねられたどの集団からも拒まれ、委譲可能とみなされる範囲は狭いものです。教育者、学生、教育開発者から抽出された20名の参加者では、技術は置換ではなく支援として枠づけられました。参加者が手放すとした役割の部分は情報の伝達だけで、判断、診断、説明責任は縮小するのではなく拡大すると語られています（[[krebs-educator-roles-higher-education-interviews-2026|Krebs 他 (2026)]]）。その説明の緊張は内的なものです。同じ参加者が、役割は拡大しており境界を定めるのが難しくなっていると述べており、これは置き換えの物語にも単純な増強の物語にも当てはまりません。
 
 AI に焦点を当てた一つの専門的な学習コミュニティで74人の[[k-12|中学校]]の教師を2年間追跡したことは、役割の転換がどこまで及ぶかに上限を与えます。67人は最初のインタビューの時点で AI を統合しておらず、3回目の時点でも39人は日常的な作業の自動化にしか使っていない一方、35人は高い質で作業していました。侵食されたのは判断と、その周囲の関係でした。82% が、AI の出力が自分の専門的な判断を覆した、あるいはそれに疑問を突きつけたと述べ、82% が、学生がまず AI に尋ね、教師が後備に回ることを描写しました——これは、抵抗する標本ではなく、AI に焦点を当てたコミュニティの自発的な参加者によって報告された降格です（[[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]）。
+
+道具が生成できるものが、その教科が目に見える形で何であるかになります。2つの課題にわたって生成された素材と人間が書いた素材を比較した[[tan-llm-homogenization-teaching-2026|Tan et al. (2026)]]は、生成された出力が訓練コーパスの最頻の手続き——数学では計算問題、ライティングでは訂正だけのコメント——へと収束し、多様性プロンプトと事後訓練の後もそこにとどまることを見出しています。職業についての彼らの論は、その分布から導かれます。生成された素材がカリキュラムを満たしていくにつれて、自動化しやすい手続きほど教えることとして認識されやすくなり、より野心的な指導に必要な判断は行使される機会を減らしていきます——これは[[deskilling|技能喪失]]の背後にある一つの具体的な機序です。それはまた、先の適応の問いを枠づけ直します。守る価値のある教員の仕事は、モデルがよく再現する手続きではなく、そこから離れるという決定なのです。
 
 - **教師は一つの立場でやってくるわけではない。** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook and Han（2027）]]は、オーストラリアの一大学の教師30名にインタビューし、評価におけるGenAIの利用についての志向が、教師中心の利用——不正利用への備え、準備時間の節約、回避——へとおよそ2対1に分かれることを見出した。単一の意欲的な立場を前提とする導入の助言は、教室のおよそ3分の1にしか届かない。
 

@@ -1,9 +1,9 @@
 ---
 title: 認知負荷理論
 created: "2026-12-12T12:24:47-05:00"
-updated: "2026-12-12T12:24:47-05:00"
+updated: "2026-12-13T23:28:46-05:00"
 translation_of: "concepts/cognitive-load-theory"
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [cognitive-offloading]
@@ -99,6 +99,8 @@ Sweller 從 1980 年代發展出的論述，把學習視為在狹窄瓶頸下於
 **分析單位。** [[distributed-cognition|分散認知]]與[[sidorkin-extended-executive-cognition-2025|Sidorkin（2025）的延伸執行認知]]主張，在工具豐富的工作中，負荷是由人與系統共同承擔的。認知負荷理論模型的是單一工作記憶；一位學習者加上一個代理，不是一個工作記憶，而理論對這一對沒有定論。
 
 **時間。** [[critical-thinking-paradox-genai-learning-2026|Lin 與 Al-Hada（2026）]]命名了*認知債*：一種可能在受輔助的片段結束之後仍持續存在的、無輔助表現的累積性下降。單次課程的負荷測量看不見它，而這個構念正是我們應把一次舒適的課程視為學習薄弱證據的主要理由。
+
+**一項隨機試驗發現，當協助是自選的、且錨定於指定文本時，負荷會降低。** [[cognitive-load-genai-reading-rct-2027|Veng 與 Rutherford（2026）]]讓 92 位英語學習者在閱讀統計文本時可自選使用聊天機器人，並以兩種對照相比：回答同樣彈出式負荷問卷的主動對照組，以及照常上課組。理解程度高於兩者，而只有外在負荷路徑承載了顯著的間接效果：外在負荷下降、增生負荷上升，內在負荷則沒有移動。差別在於設計：使用是自選的，並錨定於指定文本，因此協助出現在閱讀卡住之處，而不是取代閱讀本身。
 
 ## 對實務的意涵
 

@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: "L'écriture"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-13T23:46:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -13,7 +13,7 @@ connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]
 connected_videos: [does-ai-make-you-a-better-writer]
 confidence: high
 translation_of: concepts/writing-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -153,6 +153,7 @@ Parce que l'écriture n'a pas de réponse unique correcte, les outils d'écritur
 - **Traiter différemment les étapes de l'écriture.** L'implication de l'IA à la planification réduit moins le sentiment d'appropriation qu'à la rédaction, et la rédaction produite par l'IA cause la plus forte baisse d'appropriation. Un coach peut donc poser des questions et critiquer des plans à l'étape de planification, tout en exigeant que l'apprenant produise d'abord sa prose à l'étape de rédaction.
 - **Rendre la rétroaction priorisée et réflexive.** Chaque tour peut proposer un point fort à préserver, un problème à fort impact, une question exigeant le jugement de l'auteur, et un objectif de révision concret — et le coach devrait demander aux apprenants d'évaluer s'ils sont d'accord avec une suggestion, développant ainsi le jugement évaluatif plutôt que l'obéissance.
 - **Préserver la voix auctoriale et se garder de l'homogénéisation.** Le coach devrait distinguer les erreurs, les problèmes de clarté, les choix rhétoriques et les préférences de style — et ne pas « corriger » automatiquement ces dernières, en particulier pour les auteurs multilingues et les styles rhétoriques non standards.
+- **Vérifier ce que la rétroaction demande, pas seulement comment elle se lit.** Les commentaires générés sont plus uniformes que ceux des enseignants quant au type de révision demandé, et pas seulement dans leur formulation. Sur 3 021 commentaires de 61 enseignants d'ELA expérimentés, six modèles ont demandé des corrections mécaniques dans 73 % des commentaires contre 48 % des humains et utilisé des corrections directes dans 56 % contre 25 %. Les demandes d'interpréter, d'évaluer ou de relier des idées étaient rares dans la rétroaction humaine et plus rares dans la rétroaction générée. L'invite à la diversité et le post-entraînement ont changé le vocabulaire et la longueur sans changer ce dosage ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Un cours d'écriture qui externalise le commentaire à un modèle choisit donc un curriculum de révision plus étroit, et le correctif consiste à spécifier les types de révision dont le devoir a besoin et à vérifier la distribution de la production contre eux.
 - **Budgétiser l'étape d'édition que le brouillon crée.** Dans un projet de composition de première année mené auprès de 28 étudiants, la découverte centrale de la seconde cohorte a été que le texte du modèle retire sa voix — un étudiant l'a qualifié de « bloc fade ou liste de texte ». Plusieurs ont noté que l'usage de l'IA pouvait accroître plutôt que réduire le temps qu'un devoir demande ([[dumin-ai-research-projects-first-year-writing-2026|Dumin, 2026]]). Nommer et noter cette étape de réconciliation enseigne la partie avec laquelle les étudiants luttent réellement.
 - **Enseigner le processus, pas seulement l'outil.** Une unité processus-genre de cinq semaines qui articulait planification, analyse de genre et révision autour d'une écriture multimodale assistée par l'IA a fait progresser les trois résultats dans une quasi-expérience menée auprès de 32 élèves de septième année (texte informatif r = 0.66 ; multimodal r = 0.84 ; écriture assistée par l'IA r = 0.86) ([[gunay-ozden-process-genre-ai-writing-2026|Günay et Özden, 2026]]).
 - **Le temps de planification n'est pas le travail de planification.** Dans une comparaison de cohortes portant sur 19 enfants âgés de 8 à 14 ans, ceux qui disposaient d'un bouton d'idées passaient 49,9 % de leur temps d'écriture à planifier contre 39,8 %, et 47,5 % à traduire contre 59,8 %, la révision restant toutefois sous 3 % dans les deux versions. Leurs récits ont gagné en diversité lexicale (69,40 contre 59,22) tout en perdant en cohésion référentielle (24,50 contre 51,67), un écart descriptif plutôt qu'un effet testé. Le soutien à l'étape de planification n'est donc pas sans coût : fournir des idées fait porter le travail sur le plan en amont et laisse l'auteur le transcrire, ce qui borne les recommandations fondées sur les étapes formulées plus haut ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).

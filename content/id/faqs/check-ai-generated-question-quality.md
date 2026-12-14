@@ -1,7 +1,7 @@
 ---
 title: "Bagaimana Saya Memeriksa Apakah Soal Kuis dan Ujian yang Dihasilkan AI Benar-Benar Baik?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:56:14-05:00"
+updated: "2026-12-13T23:47:27-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
@@ -65,6 +65,8 @@ Lihatlah pilihan jawaban dan aturan penilaian secara bersamaan. Apakah pengecohn
 Terakhir, tanyakan siapa yang dikecualikan oleh butir itu. Beban membaca, konteks budaya, visual, dan format dapat menimbulkan tuntutan yang tidak berkaitan dengan capaian. Bagi siswa multibahasa atau penyandang disabilitas, butir yang memberi ganjaran atas kecepatan membaca sedang mengukur sesuatu yang tidak Anda maksudkan, dan [[differential-effects-across-learner-groups|kinerja subkelompok]] adalah tempat hal itu terlihat.
 
 Model kedua dapat membantu Anda melihat masalah, dan kesepakatan antara dua model bukan verifikasi independen atas kebenaran. Keduanya berbagi data pelatihan dan mode kegagalan. Selesaikan butirnya, lalu mintalah orang yang berkualifikasi melihat butir yang akan dihitung.
+
+Enam dimensi yang dinilai butir demi butir tetap melewatkan apa yang dilakukan satu set secara keseluruhan. Hitung jenis tugas di seluruh kumpulan — apa yang harus dilakukan siswa untuk menjawab setiap butir — dan bandingkan campuran itu dengan unit yang ditulis manusia pada tujuan yang sama. Terhadap 1.477 soal kurikulum, enam model menghasilkan set yang butir komputasinya sekitar 81% dari total sementara set manusia 49%, komputasi dan konstruksi bersama-sama mencakup kira-kira 96%, dan analisis serta koneksi masing-masing turun di bawah 1% ([[tan-llm-homogenization-teaching-2026|Tan dkk., 2026]]). Meminta variasi kepada model tidak memperbaiki campuran itu: dua metode prompting keragaman menurunkan komputasi menjadi 64%, masih jauh di atas tingkat manusia, dan membiarkan jenis yang jarang di tempatnya. Sebuah bank soal yang dihasilkan bisa akurat, berkunci baik, dan selaras dengan baik, namun diam-diam telah menghapus sebagian besar kerja interpretatif dari sebuah unit.
 
 ## Jangan biarkan label kesulitan memutuskan
 

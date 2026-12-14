@@ -1,9 +1,9 @@
 ---
 title: 學習成效
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-12T12:26:18-05:00"
+updated: "2026-12-13T23:33:23-05:00"
 translation_of: "concepts/learning-gains"
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -72,6 +72,7 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 - **成效可能來自重新分配教師時間，而不是來自[[automated-assessment|AI 評分]]。** 在一項涵蓋 178 所巴西學校（約 19,000 名高三生）的隨機實驗中，AI 與人類的[[automated-essay-scoring|作文評分]]產生相同的考試成效，但 AI 組的課堂多了約 35% 關於寫作的一對一師生對話，而最低四分位組在兩種條件下都沒有改善（[[ai-changing-teaching-workflows|Ler，2026]]）。
 - **在教師中介的 AI 中，改變成效的是備課，而不是工具本身。** 在 19 個巴西公立學校的數學素養班級中，由受過訓練的教師任教的學生優於對照組，但在這項訓練之上再加裝 AIED-U 系統並未帶來進一步的學習成效，而教師工作量與成效呈負向關聯（[[rodrigues-aied-unplugged-numeracy-2026|Rodrigues 等人（2026）]]）。
+- **回報的支持，可能與測得的成績分歧。** 在越南一所大學的兩個完整英語主修班級中，[[chatgpt-writing-feedback-english-majors-2027|Dinh（2027）]]發現，使用 ChatGPT 提供寫作回饋的班級與傳統授課的班級，在期末沒有可測量的差異；而反思日誌與訪談描述了在文法、組織、修改與選擇性評估建議上的幫助，同時也提到泛泛的產出與習慣性依賴。這項研究每個條件只有一個班級，並使用接續課程的成績，因此這項關聯是探索性的——但學生所回報的與成績所顯示的之間的落差，正是測量問題的縮影。
 
 **重點摘要：** 證據的整體重量支持 AI 帶來**幅度不大、有條件、且取決於設計的學習成效**——當 AI 被設計成教練而非答案提供者、設有護欄，並搭配無輔助的結果指標時，成效是真實的；當它取代學習者自身的努力時，成效則不存在或為負。這就是為什麼學習成效作為一種結果，必須以有效、且能抵抗 AI 干擾的工具來測量，也是為什麼[[ai-ed-evaluation|AI 教育評鑑]]會把效能宣稱與[[research-methods-aied|方法論]]的嚴格檢視配在一起。
 

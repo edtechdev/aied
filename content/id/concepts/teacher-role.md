@@ -10,8 +10,8 @@ audience: [instructors, faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: "concepts/teacher-role"
-source_updated: "2026-12-10T19:20:01-05:00"
-updated: "2026-12-12T19:59:25-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
+updated: "2026-12-13T23:47:27-05:00"
 translation_note: "*Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*"
 contributors: [editor]
 ai_assist:
@@ -130,6 +130,8 @@ Peran-peran ini menghubungkan kerja guru dengan [[distributed-cognition|kognisi 
 Penggantian ditolak oleh setiap kelompok yang ditanya, dan apa yang dipandang dapat didelegasikan bersifat sempit. Di antara 20 peserta yang terdiri atas pendidik, siswa, dan pengembang pendidikan, teknologi dibingkai sebagai bantuan alih-alih substitusi: satu-satunya bagian dari peran yang akan diserahkan peserta adalah transmisi informasi, sementara pertimbangan, diagnosis, dan akuntabilitas digambarkan sebagai meluas alih-alih menyusut ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Ketegangan dalam kisah itu bersifat internal: peserta yang sama menggambarkan peran itu sebagai tumbuh dan makin sulit dibatasi, yang tidak cocok dengan kisah penggantian maupun kisah augmentasi sederhana.
 
 Dua tahun pelacakan terhadap 74 [[k-12|guru sekolah menengah]] di satu komunitas pembelajaran profesional yang berfokus pada AI membatasi seberapa jauh pergeseran peran itu berjalan: 67 belum mengintegrasikan AI pada wawancara pertama, dan pada wawancara ketiga 39 masih menggunakannya hanya untuk mengotomatiskan tugas rutin, berbanding 35 yang bekerja pada kualitas tinggi. Yang tergerus adalah pertimbangan dan relasi di sekitarnya. 82% mengatakan keluaran AI mengesampingkan atau mempertanyakan pertimbangan profesional mereka, dan 82% menggambarkan siswa bertanya kepada AI lebih dulu dan guru menjadi cadangan — demosi yang dilaporkan oleh sukarelawan di komunitas yang berfokus pada AI, bukan oleh sampel yang menolak ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+
+Apa yang dapat dihasilkan sebuah alat menjadi apa yang tampak sebagai mata pelajarannya. Membandingkan materi yang dihasilkan dan yang ditulis manusia pada dua tugas, [[tan-llm-homogenization-teaching-2026|Tan dkk. (2026)]] menemukan bahwa keluaran yang dihasilkan runtuh ke rutinitas modal korpus pelatihannya — soal komputasi dalam matematika, komentar yang hanya mengoreksi dalam menulis — dan tetap di sana setelah prompting keragaman dan pasca-pelatihan. Argumen mereka tentang profesi mengikuti distribusi itu: ketika materi yang dihasilkan memenuhi kurikulum, rutinitas yang paling mudah diotomasi menjadi lebih dikenal sebagai pengajaran, sementara pertimbangan yang dibutuhkan untuk pengajaran yang lebih ambisius mendapat lebih sedikit kesempatan untuk dilatih, yang merupakan salah satu mekanisme konkret di balik [[deskilling|penurunan keterampilan]]. Ini juga membingkai ulang pertanyaan adaptasi di atas: kerja guru yang layak dilindungi bukanlah rutinitas yang direproduksi baik oleh model, melainkan keputusan untuk menyimpang darinya.
 
 - **Guru tidak datang dengan satu sikap:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook dan Han (2027)]] mewawancarai 30 guru di satu universitas Australia dan menemukan orientasi mereka terbelah kira-kira dua banding satu ke arah penggunaan GenAI yang berfokus pada guru dalam penilaian: mengamankannya dari penyalahgunaan, menghemat waktu persiapan, atau menghindarinya. Nasihat adopsi yang mengasumsikan satu sikap yang bersedia menyasar sekitar sepertiga ruangan.
 

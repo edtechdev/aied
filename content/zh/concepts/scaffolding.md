@@ -1,7 +1,7 @@
 ---
 title: 脚手架
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-09T13:50:00-05:00"
+updated: "2026-12-13T23:31:17-05:00"
 connected_resources: [onmicro-ai]
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
@@ -11,7 +11,7 @@ technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -134,6 +134,10 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-i
 **交付顺序是设计变量，而非细节。** 两个编排式 AI 系统向 192 名学生交付了相同的概念性、程序性、策略性与元认知脚手架；唯一的差别是元认知排在最先还是最后，而只有元认知优先的一组相对通用智能体产生了增益（[[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek 等人，2027]]）。脚手架的强度保持不变，因此效应归属于顺序：先规划方法再接收内容的学习者，与先接收内容再事后反思的学习者，对同一内容的处理并不相同。排序应当与渐隐和按需触发同属一套设计语汇。
 
 一项对话式诊断可以让规则引导的形态变得可见：ETQ-AI 在回应教师的反对时会点明该题目所依据的元分析证据，这正是可辩护的脚手架与自信的断言之间的差别（[[etq-ai-conversational-teacher-training-2026|Miranda 与 Calvani，2026]]）。
+
+**脚手架的存在不等于脚手架的分布。** Wang、Walsh 与 Palmer 在初级德语中评分了 13 个聊天机器人、共 936 次评价，发现支持是按技能与阶段偏斜的，而不是缺失的（[[wang-genai-chatbots-language-education-domain-comparison-2026|Wang、Walsh 与 Palmer（2026）]]）。几乎每一个工具在写作脚手架上达到上限，多数在阅读上也如此，而口语支持以示例句的形式前置到任务之前，听力支持则始终笼统。在 39 次口语评价中，语音支持几乎缺席。因此对教师而言，诊断问题从"工具是否提供脚手架"变成了"它把哪项技能的哪个阶段留在了无支持状态"，而答案并不跨技能通用。
+
+**脚手架可能在做这项工作，而聊天机器人只负责投递。** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer 及其同事（2027）]]让八门课程中的 592 名学生在写作作业之前进入三种条件之一：三个关于为特定受众写作的、有脚手架的异步模块加一个聊天机器人；同样的模块但不含聊天机器人；或对照。两个干预组在受众意识上都高于对照，而两者彼此之间没有差异。推动结局的是针对该技能的结构化练习；聊天机器人的可供性没有在其上增加任何可测的东西。
 
 - **比较本身就是脚手架。** Saxena（2026）让四位在职数学教师先独立为一个代数任务设计高阶问题，再用 ChatGPT 生成并修改问题（[[saxena-scaffolding-questioning-mathematics-2026|Saxena（2026）]]）。以认知学徒制解读，AI 那一组示范了教师题组中缺少的子类型——迁移性问题与结构性比较——而修改循环（从笼统提示，到指定年级，再到指定策略）正是他们的教学意图变得清晰之处。教师指出模型对其具体学生一无所知，这标出了此类脚手架所能提供的边界。
 

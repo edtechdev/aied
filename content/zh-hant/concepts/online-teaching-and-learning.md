@@ -1,9 +1,9 @@
 ---
 title: 線上教學與學習
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-13T23:33:58-05:00"
 translation_of: "concepts/online-teaching-and-learning"
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -93,6 +93,8 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 - **公平與數位落差。** 可靠裝置、連線與高品質 AI 的取用各不相同；搭配 AI 的線上學習可能擴大而非縮小[[equity-in-ai-education|公平]]落差（[[digital-divide|數位落差]]）。
 - **資料隱私與信任。** 線上平台蒐集豐富的學習者資料；AI 系統引發透明與隱私顧慮（[[privacy|隱私]]），對於兼顧工作與學習的成人尤然。
 - **組織準備度。** KhanMigo 的退場——學習者實際上並未與聊天機器人互動，且效益證據有限——告誡我們：技術能力必須搭配[[governance|治理]]與組織準備度。
+
+**遠距教育建議所依據的互動理論，都假設每一則訊息都是人寫的。** Moore 的學習者–內容、學習者–教師與學習者–學習者三種類型，以及建立在其上的互動距離測量，都是為人所發起與撰寫的交流而定義的。代理式系統打破了這兩個假設：代理可以張貼問題、選擇下一篇讀物，並起草學習者收到的回覆（[[oncu-agentic-ai-distance-education-interaction-2027|Öncü、Yardım Eray 與 Bozkurt（2027）]]）。作者保留 Moore 的三種類型，並把介面置於其下，作為安排交流、且可能撰寫其中一部分的層次。他們提出的構念——**主動性的所在**——把「誰決定這場交流該發生」與「誰撰寫了訊息」區分開來，因為前者關乎[[agency|學習者自主]]，後者關乎對話。由於 Moore 把對話定義為人際的，一則措辭得當的代理訊息帶來的是回應性而沒有對話，而回應性問卷可能把它讀成對話。
 
 ### 當提交作品可以在學習者缺席之下被產出時的評量效度
 

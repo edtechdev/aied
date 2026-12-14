@@ -1,9 +1,9 @@
 ---
 title: 學習者建模與適性教學
 created: "2026-12-09T04:51:19-05:00"
-updated: "2026-12-12T12:22:40-05:00"
+updated: "2026-12-13T23:30:43-05:00"
 translation_of: "concepts/student-modeling"
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -98,6 +98,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard、Goudarzi 與 Robb（2026）]] 從分類器那一側顯示同樣的失敗：從 153 位[[undergraduate-education|大學部學生]]的[[problem-solving|問題解決]]對話推論學習風格向度，準確率看似中等，直到逐類別召回率暴露了對主導標籤的預測，直覺型與全域型學習者被系統性低估，而少樣本示例有時還放大了多數類偏誤。
 
 **一次更新可能改動一個並未取得新證據的學習者。** 當學生、練習與概念共用同一個訊息傳遞圖時，在下次更新時登錄一名學生，會擾動相隔數跳之鄰居的嵌入，於是返校學生的剖面會在沒有關於該學生的新證據下移動。架在三種圖[[cognitive-diagnosis|認知診斷]]骨幹上的持續學習外殼，在多數設定下勝過樸素微調，然而每一對設定的遺忘仍為負值，且在 ASSIST-17 搭配 SeGCD 時，外殼遺忘得比微調更多（AF-ACC −0.2093，對照 −0.1654），因此只有逐世代報告才能看出哪些學習者移動了（[[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu 等人，2026]]）。
+
+**一個候選的學習者模型變項，必須在可操作性上贏得兩次。** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk 與 Tammets（2026）]]提出雙重稽核：這個變項必須能區分學習者剖面，而且在支持撤除之後，還必須與表現有關聯。若剖面本身就是用同一批變項建構的，單靠區分便是循環論證，因為那等於展示模型能還原自己的輸入。第二個條件加入了一項模型並未產出的成果，而這正是系統在選擇或撤除協助之前所需要的。這項稽核也把負擔往上游推，因為一個變項能否通過，取決於任務讓什麼變得可觀察；點擊與完成紀錄確認的是參與，而不是推理。
 
 ## LLM 時代的建模
 

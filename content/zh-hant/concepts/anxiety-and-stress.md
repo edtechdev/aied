@@ -1,9 +1,9 @@
 ---
 title: 焦慮與壓力
 created: "2026-12-09T04:44:03-05:00"
-updated: "2026-12-09T14:05:00-05:00"
+updated: "2026-12-13T23:47:51-05:00"
 translation_of: "concepts/anxiety-and-stress"
-source_updated: "2026-12-09T14:05:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:

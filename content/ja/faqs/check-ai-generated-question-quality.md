@@ -1,7 +1,7 @@
 ---
 title: "AIが生成した小テストや試験問題が実際に良いかどうかは、どうやって確認すればよいですか？"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:43:36-05:00"
+updated: "2026-12-13T23:46:10-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -65,6 +65,8 @@ ai_assist:
 最後に、その項目が誰を排除しているかを問うてください。読解の負荷、文化的な文脈、図、書式は、到達目標と無関係な要求を課すことがあります。多言語の学生や障害のある学生にとって、速く読むことに報いる項目は、意図しなかった何かを測っており、それが現れるのは[[differential-effects-across-learner-groups|下位群のパフォーマンス]]です。
 
 2つ目のモデルは問題を見つける助けになりますが、2つのモデルの一致は正しさの独立した検証ではありません。彼らは訓練データと失敗の仕方を共有しています。問題を自分で解き、そのうえで点数になるものには資格ある人に目を通してもらってください。
+
+6つの次元を項目ごとに検討しても、集合全体として何をしているかは見えません。バッチ全体の課題タイプ——各項目に答えることが学生に何を求めるか——を数え、同じ到達目標に対する人間が作成した単元とその構成を比べてください。1,477問のカリキュラム問題に対して、6つのモデルが生成した集合では、計算問題が全体の約81%を占め、人間の集合では49%でした。計算と作図を合わせると約96%になり、分析と関連づけはそれぞれ1%を下回りました（[[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]）。モデルに多様性を求めるだけではこの構成は修復されません。2つの多様性プロンプト法は計算を64%まで下げたものの、人間の割合をはるかに上回ったままで、希少なタイプはそのままでした。生成された問題バンクは、正確で、解答キーが正しく、整合していても、単元から解釈的な作業の大半を静かに削除していることがあります。
 
 ## 難易度ラベルに決めさせない
 

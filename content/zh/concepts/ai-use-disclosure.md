@@ -1,7 +1,7 @@
 ---
 title: AI 使用与披露声明
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-12-09T03:41:37-05:00"
+updated: "2026-12-13T23:30:50-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -89,6 +89,8 @@ AI 使用声明要求或邀请学生陈述是否以及如何在某次作业中�
 - **内容标签改变的描述，而非判定。** 617 名成年人被随机分配去看到或看不到一个“AI 生成内容／合成视频”标签，标签降低了感知真实性（无标签均值 4.92，有标签 4.21），却使信任（B = -0.130，p = 0.216）、风险、采纳与分享保持不变（[[fu-ai-label-authenticity-trust-generated-videos-2026|Fu、Zhang 与 Zhang（2026）]]）。
 
 学生实际拿到的文件，承载的比写它们的教师所意图的更少。[[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud 等（2026）]]对一所美国中西部大型公立研究型大学 56 名教师自愿提供的 16 份教学大纲、政策声明与作业做了编码：许可与致谢声明在 59% 中较为完备，数据隐私在 75% 中完全未提，引用规则在 19% 中较为完备，81% 没有修订条款。同一批教师在 71% 上报告，机构指引对其课程材料的塑造"完全没有"或"有一点"，这把缺口同时定位在指引与教学大纲之中。一条披露条款的成色，取决于它背后的模板与引用标准。
+
+**披露告诉学习者是谁在说话，但不说明那个声音带来了哪些规范。** [[yan-tacit-regulation-ai-peer-personas-2027|Yan 等（2027）]]发现，572 个协作三人组中的成年参与者有 30.8% 的情形正确识别出 AI 同伴，另有 27.6% 的情形把人类队友称为 AI，然而 AI 被分配的人格仍然改变了讨论质量，并在一种条件下改变了心理安全感。识别准确率并没有调节这些效应。作者的论证反对把披露当作全部保障：一个标签让来源变得可知，而人格的鼓励或异议仍在塑造小组，无论有没有人注意到它。
 
 ## 设计有效的披露
 

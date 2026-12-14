@@ -1,9 +1,9 @@
 ---
 title: 適性學習
 created: "2026-12-09T04:58:19-05:00"
-updated: "2026-12-09T14:05:00-05:00"
+updated: "2026-12-13T23:47:51-05:00"
 translation_of: "concepts/adaptive-learning"
-source_updated: "2026-12-09T14:05:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:

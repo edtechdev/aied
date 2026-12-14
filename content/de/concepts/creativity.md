@@ -1,7 +1,7 @@
 ---
 title: Kreativität
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-13T23:47:00-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 translation_of: concepts/creativity
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,7 @@ Kreativität erstreckt sich über das divergent denkende Ende des kognitiven Spe
 
 - **Homogenisierung ist eine Eigenschaft des Einsatzes, nicht der KI-Assistenz als solcher.** In einem Schreibexperiment mit 247 Teilnehmenden hoben sowohl Ein-Modell- als auch Zwei-Modell-Assistenz die Aufsatzqualität (Δ = 0,332 und 0,234 gegenüber der Kontrolle), doch nur die Zwei-Modell-Bedingung stellte die Vielfalt der Ideen zwischen den Teilnehmenden auf das Ausgangsniveau zurück ([[multi-agent-llm-social-learning|Kumar et al. (2026)]]). Die fraglichen konvergenten Ausgaben entstehen durch *ein* Modell, das alle nutzen, sodass der Designhebel die Zahl und Verschiedenheit der Assistenten ist, nicht die Anwesenheit von KI.
 
+- **Mehr Variation ist nicht mehr Repertoire.** Der oben beschriebene Hebel beim Einsatz erhöht die Vielfalt des Produzierten; für sich genommen erweitert er nicht die Bandbreite der Arbeit, die einer lernenden Person abverlangt wird. [[tan-llm-homogenization-teaching-2026|Tan et al. (2026)]] verglichen sechs Modelle mit von Menschen verfassten Mathematikaufgaben und Aufsatzfeedback und fanden, dass zwei Verfahren des Diversity-Promptings die lexikalische Ähnlichkeit von Frontier-Modellen um 33,6 % und die Einbettungsähnlichkeit um 28,0 % senkten, doch die Ausgaben blieben 66,2 % homogener als menschliches Material, und das Maskieren von Oberflächenmerkmalen nahm 25–51 % dieses Gewinns wieder weg. In Mathematik fielen Rechenaufgaben von 81 % auf 64 % der generierten Items gegenüber 49 % beim Menschen, während Aufgaben zum Analysieren, Verknüpfen und Erschaffen unter ihren ursprünglichen Anteilen blieben. Ein zweiter Assistent kann die Vielfalt der Formulierungen wiederherstellen, ohne die Vielfalt dessen wiederherzustellen, wozu Lernende eingeladen werden; ein Kreativitäts-Audit muss deshalb die Aufgaben lesen, nicht nur die Ähnlichkeitswerte.
 - **Die kreative Handlungsfähigkeit schützen:** Den generativen Prozess der lernenden Person im Kreis halten — Routinen „zuerst entwerfen“, originale Synthese verlangen und KI nutzen, um herauszufordern statt zu ersetzen — bewahrt die kreative Arbeit, die dauerhaftes Lernen hervorbringt.
 - **Reibung ist kein kreativer Zugewinn.** Konträre KI-Personas trieben Herausforderungs- und Reflexionsdiskurse in 38,2% der Gruppen an, erzeugten aber keine messbare Verbesserung der kreativen Leistung; reichere Interaktionsmuster sind also kein Beleg für Kreativität ([[jin-emergent-learner-agency-implicit-hai-2026|Jin et al. (2026)]]).
 - **Eine Feldkarte für K–12: Generative KI *verstärkt* Kreativität meist und *misst* sie selten.** Ein PRISMA-gestützter [[meta-analysis-systematic-review|Scoping Review]] von 45 Studien (2017–2025) sortiert die K–12-Literatur in vier Nutzungen — Kreativitäts[[assessment|assessment]] (4 Studien), Mensch-KI-Ko-Kreativität (3), Wahrnehmungen der [[stakeholders|Akteure]] (14) und Kreativitätsverstärkung (34) — und zeigt, wie eng das Feld noch ist: sprachbasiertes Erzählen und Schreiben verdrängt fast alles andere, wobei [[music-education|Musik]], [[embodied-learning|verkörperte]] und räumliche Arbeiten sowie auf [[equity-in-ai-education|Gerechtigkeit]] zielende Studien fast fehlen. Zweckgebundene [[scaffolding|Scaffolds]], die die Autorschaft bewahrten (Spracheingabe, Storyboards, divergente „viele Optionen“-Prompts), übertrafen Plattformen von der Stange, und [[llm|LLM]]-Modelle erzielten bei divergentem Denken Werte nahe menschlichen Raterinnen und Ratern; die eigene Sorge der Autoren ist dennoch dieselbe Homogenisierung, die diese Literatur verfolgt — schrumpfende sprachliche Vielfalt, Stilkonvergenz, KI-kontaminierte Trainingsdaten und [[metacognition|metakognitive]] Trägheit beim Ko-Schreiben —, was sie mit Runcos Begriff „künstliche Kreativität“ benennen: Ausgabe, die kreativ aussieht ohne die menschliche Erfahrung dahinter. Übermäßige Abhängigkeit trat über Wahrnehmungs-, Ko-Kreativitäts- und [[curriculum-design|Curriculum]]-Studien hinweg durchweg als Risiko auf ([[genai-creativity-k12-scoping-review-2026|Rahimi et al., 2026]]).

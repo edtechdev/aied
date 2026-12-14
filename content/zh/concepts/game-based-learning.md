@@ -1,13 +1,13 @@
 ---
 title: 游戏化学习
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-09T12:50:00-05:00"
+updated: "2026-12-13T23:48:47-05:00"
 type: concept
 pedagogy: [active-learning, game-based-learning, motivation, student-engagement]
 technology: [educational-robotics]
 confidence: high
 translation_of: concepts/game-based-learning
-source_updated: "2026-12-09T12:50:00-05:00"
+source_updated: "2026-12-09T12:45:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:

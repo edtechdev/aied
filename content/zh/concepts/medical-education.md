@@ -1,7 +1,7 @@
 ---
 title: 医学与卫生专业教育
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-12T12:21:19-05:00"
+updated: "2026-12-13T23:26:51-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -105,6 +105,10 @@ HPE 是一个高风险、以能力为基础的领域，AI 的好处（可扩展�
 撒哈拉以南非洲的证据使这一缺口在物质受限的条件下变得具体。在一所加纳公立大学六个联合健康专业中调查 417 名[[undergraduate-education|本科生]]时，[[ago-prompt-literacy-allied-health-2026|Ago 等（2026）]]发现 76.3%（n = 318）此前未接受过关于负责任使用 AI 的任何教学，而学生把付费订阅与网络连通性列为使用上的限制之一。他们要求的是课程而非禁令：AI 素养与能力建设获得 185 个编码，占所建议支持策略的四分之三以上。
 
 一项对 475 名科威特医学生的单校调查发现，AI 的学术使用近乎普遍（418 名学生，88%），且集中于备考而非临床推理（[[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]）。大多数使用者每周或每天依赖它，三分之一报告不了解本机构的规则。方便样本中的自报收益无法区分学习辅助与学习本身。
+
+**共同学习模式把教学临床医生放进 AI 对话之中。** [[li-faculty-student-co-learning-ume-gme-2026|Li、Li 与 Ma（2026）]]比较了一门传染病轮转中的 124 名学生，每组 62 人：干预组用这样的环节取代基于问题的讨论——学生先对假设作出承诺，再查询一个检索增强模型，然后与教师一起审查其输出。共同学习组在盲评的四站 OSCE 上得分 86.45 对 75.23，并在不明原因发热的推理上于 11.4 天内达到独立委托水平，对照组为 16.8 天。访谈中的教育者描述数字焦虑有所减轻；该设计的弱点是两个队列是先后进行的，而三个组成部分从未被分开检验。
+
+**在放射学中，合并证据为正，但确定性低。** [[wan-ai-radiology-education-meta-analysis-2026|Wan 等（2026）]]合并了 23 项随机试验、1,233 名学习者，发现 AI 支持的教学在短期测验表现上优于无 AI 教学（g = 0.96，95% CI 0.75–1.16；I² = 57.7%），其中 23 项试验有 16 项存在高偏倚风险，有小样本效应的证据（Egger P = 0.03），GRADE 确定性为低。合并的结局主要是一份书面知识考试，而不是脱离工具进行的影像判读。
 
 ## 对卫生专业教育者的启示
 

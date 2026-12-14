@@ -1,7 +1,7 @@
 ---
 title: "Como sei se as questões de quiz e de prova geradas por IA são realmente boas?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-29T16:05:24-05:00"
+updated: "2026-12-13T23:46:10-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
@@ -65,6 +65,8 @@ Olhe as opções e as regras de pontuação juntas. Os distratores são plausív
 Por fim, pergunte quem o item exclui. Carga de leitura, contexto cultural, imagens e formatação podem impor exigências sem relação com o resultado. Para um estudante multilíngue ou com deficiência, um item que premia leitura rápida está medindo algo que você não pretendia, e é em [[differential-effects-across-learner-groups|desempenho por subgrupo]] que isso aparece.
 
 Um segundo modelo pode ajudar a identificar problemas, e concordância entre dois modelos não é verificação independente de correção. Eles compartilham dados de treinamento e modos de falha. Resolva o item e depois peça a uma pessoa qualificada que olhe os que vão contar.
+
+Seis dimensões julgadas item a item ainda perdem o que o conjunto faz como um todo. Conte os tipos de tarefa ao longo do lote — o que responder a cada item pede a um estudante — e compare essa mistura com uma unidade escrita por humanos sobre o mesmo objetivo. Contra 1.477 problemas de currículo, seis modelos produziram conjuntos nos quais itens de calcular eram cerca de 81% do total, onde o conjunto humano tinha 49%, calcular e construir juntos somavam aproximadamente 96%, e analisar e conectar ficavam cada um abaixo de 1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Pedir variedade ao modelo não repara a mistura: dois métodos de prompting para diversidade baixaram o cálculo para 64%, ainda bem acima da taxa humana, e deixaram os tipos raros onde estavam. Um banco de questões gerado pode ser preciso, bem chaveado e bem alinhado e ainda assim ter apagado silenciosamente a maior parte do trabalho interpretativo de uma unidade.
 
 ## Não deixe o rótulo de dificuldade decidir
 

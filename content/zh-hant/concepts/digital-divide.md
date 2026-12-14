@@ -1,9 +1,9 @@
 ---
 title: 數位落差
 created: "2026-12-09T04:58:19-05:00"
-updated: "2026-12-09T04:58:19-05:00"
+updated: "2026-12-13T23:32:24-05:00"
 translation_of: "concepts/digital-divide"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,8 @@ AI 為技術的公平意涵增添了新的層次。演算法偏誤可能不成�
 ## 與相關概念的連結
 
 數位落差是[[equity-in-ai-education|公平]]研究的核心關切，與[[ai-literacy|AI 素養]]（被定位為處理結構性障礙的核心機制）密切相關，也與[[ethics|倫理]]和[[bias-mitigation|偏誤緩解]]相關（因為演算法偏誤不成比例地影響邊緣化群體）。它連結到[[ai-education|教育中的 AI]]與[[higher-ed|高等教育]]，因為那是取用與能力差距顯現的場域，並與[[student-experience|學生經驗]]相關，因為它形塑誰能有意義地參與 AI 形塑的學習。鄉村與偏遠學校是這些差距疊加的一種場域；見[[rural-education|鄉村教育]]。
+
+**離線模型現在是一項技術選項，而不只是政策願景。** [[offline-llm-math-tutors-low-resource-2026|Cervera（2026）]]在 MathDial-Bridge 上評估八個開放模型（11 億至 70 億參數、壓縮至 4 位元精度）作為離線數學家教，並以已解範例的檢索作為增強。這些量化模型能在沒有網路連線的情況下運行，而檢索層改變了它們的教學行為，不過評估對象是模擬的教學對話，而不是學生。這項區別對公平性主張很重要：硬體障礙顯然可以被克服，而對沒有連線的學生而言，學習效益仍未被測量。
 
 ## 對實務的意涵
 

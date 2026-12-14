@@ -1,7 +1,7 @@
 ---
 title: "Insegnamento"
 created: "2026-10-14T22:34:00-04:00"
-updated: "2026-12-12T19:43:46-05:00"
+updated: "2026-12-13T23:47:27-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -134,6 +134,8 @@ Lavori recenti espandono la metafora dell'orchestrazione in concettualizzazioni 
 La sostituzione è rifiutata da ogni gruppo interrogato, e ciò che viene considerato delegabile è ristretto. Su 20 partecipanti tratti da educatori, studenti e sviluppatori educativi, la tecnologia è stata inquadrata come assistenza anziché sostituzione: l'unica parte del ruolo che i partecipanti cederebbero è la trasmissione di informazioni, mentre il giudizio, la diagnosi e la responsabilità erano descritti come in espansione anziché in contrazione ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). La tensione in quel resoconto è interna ad esso: gli stessi partecipanti descrivevano il ruolo come in crescita e come più difficile da delimitare, il che non si addice né alla storia della sostituzione né a una semplice storia di potenziamento.
 
 Due anni di monitoraggio di 74 docenti di [[k-12|scuola media]] in una comunità di apprendimento professionale focalizzata sull'IA delimitano fin dove arriva lo spostamento del ruolo: 67 non avevano integrato l'IA alla prima intervista, e alla terza 39 la usavano ancora solo per automatizzare compiti routinari contro 35 che lavoravano ad alta qualità. Ciò che si è eroso è stato il giudizio e la relazione che lo circonda. L'82% ha dichiarato che l'output dell'IA ha sovrascritto o messo in discussione il proprio giudizio professionale, e l'82% ha descritto studenti che chiedono prima all'IA e il docente che diventa la riserva — una retrocessione riportata da volontari in una comunità focalizzata sull'IA, non da un campione che resiste ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+
+Ciò che uno strumento può generare diventa ciò che la disciplina appare essere. Confrontando materiale generato e scritto da umani su due compiti, [[tan-llm-homogenization-teaching-2026|Tan et al. (2026)]] trovano che l'output generato collassa sulla routine modale del suo corpus di addestramento — problemi di calcolo in matematica, commenti di sola correzione nella scrittura — e resta lì dopo il prompting per la diversità e il post-addestramento. Il loro argomento sulla professione segue da quella distribuzione: man mano che il materiale generato riempie i curricoli, le routine più facili da automatizzare diventano più riconoscibili come insegnamento, mentre il giudizio necessario per un insegnamento più ambizioso ha meno occasioni di essere esercitato, il che è un meccanismo concreto dietro la [[deskilling|dequalificazione]]. Riformula anche la questione dell'adattamento sopra: il lavoro docente che vale la pena proteggere non è la routine che un modello riproduce bene, ma la decisione di allontanarsene.
 
 - **I docenti non arrivano con una sola posizione:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook e Han (2027)]] hanno intervistato 30 docenti di un'università australiana e hanno trovato che i loro orientamenti si dividevano all'incirca due a uno verso usi della GenAI nella valutazione centrati sul docente: metterla al sicuro dall'abuso, risparmiare tempo di preparazione o evitarla. Un consiglio di adozione che presuppone un'unica posizione disponibile si rivolge a circa un terzo della platea.
 

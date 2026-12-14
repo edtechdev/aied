@@ -2,9 +2,9 @@
 connected_resources: [mglearn]
 title: 多語言學習
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T03:55:14-05:00"
+updated: "2026-12-13T23:33:32-05:00"
 translation_of: "concepts/multilingual-learning"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -57,6 +57,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 工具入門的語言成本是可測量的：[[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari 等人（2026）]] 發現，英語學習者在有鷹架輔助的代理建置教學上花的時間顯著多於母語者，而在開放式設計任務上則沒有差異。
 
 即使在四種語言日常並用的地方，英語仍占主導。在古拉索與阿魯巴的 42 名學生中，三分之二表示英語是他們使用 AI 時偏好的語言，而只有在 GPT 的場次中，當對話轉向在地內容時，才轉向帕皮阿門托語（[[bush-quadrilingual-code-switching-conversational-ai-2026|Bush 等人（2026）]]）。
+
+**缺乏支援的語言是一道結構性的牆，而不是提示的問題。** 在對南非、台灣與美國 30 位 K-12 教師的訪談中，有八位無法取得可用的塞佩迪語、塞索托語或南非荷蘭語輸出，而一位台灣教師則完全無法取得兩種本地語言中的任何一種（[[xiao-k12-teachers-genai-cultural-distance-2026|Xiao 等人（2026）]]）。作者把模型預設的文化儲備與教室需求之間的落差稱為**文化距離**，並依教師投入的努力、以及該努力能否產出可用結果來分級。小幅修改代表低距離，持續重新提示代表中距離，而缺乏語言、未數位化的知識與內容過濾則代表高距離，任何教師的努力都無法跨越。距離附著在任務上，而不是工具或文化上，因此同一位教師會落在好幾個層級。
 
 ## 評量偏誤
 

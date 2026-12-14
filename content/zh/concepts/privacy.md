@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: 隐私
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-13T23:25:56-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 - **监考的伦理证据基础薄弱。**一项对 80 项研究的综述发现，35% 未披露其数据集，40% 只评价单一模型，30% 无法复现，只有 25% 处理了伦理问题；误报 —— 标记正常行为 —— 仍是一项核心可靠性风险（[[automated-online-exam-proctoring-decade-review-2026|Malhotra 与 Chhabra（2026）]]）。
 
 - **聊天界面泄露对话本身。** 在审计 42 个 AI 聊天平台之后，[[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos 等（2026）]]发现 21 个平台把对话标题发送给第三方追踪器，七个教育平台平均每个约有 367 次追踪器请求，其中五个泄露了上下文。
+
+- **披露会跨轮次累积。** 在一项针对六轮咨询对话的合成基准中，一个保留了先前轮次所泄露信息的本地防护，把对准标识符与第三方身份的精确重建率从 0.835 降到 0.390，而教育记录的含义仍保持 0.939 的可恢复度（[[zhang-disclosures-add-up-privacy-llm-2026|Zhang 等，2026]]）。
 
 - **胜任力与权限各自失效。**一项关于学习者数据保护的“假设与理论”框架指出两类对比鲜明的失效：教师意识到隐私问题，却缺乏行动的权限或经批准的可替代方案；而机构提供了受保护的服务，教师却披露了不必要的信息，或接受了缺乏支持的推断（[[kaziya-learner-data-privacy-governance-2026|Kaziya 与 Lungu（2026）]]）。该框架把每一次收集、传输、推断或披露学习者数据的决定作为分析单元，将已展现的胜任力与机构层面的使能分别度量。
 

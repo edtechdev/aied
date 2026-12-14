@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: "Scrittura"
 created: "2026-10-14T21:58:00-04:00"
-updated: "2026-12-12T19:46:54-05:00"
+updated: "2026-12-13T23:47:27-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -12,7 +12,7 @@ level: [higher ed]
 connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]
 confidence: high
 translation_of: "concepts/writing-education"
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
 ai_assist:
@@ -149,6 +149,7 @@ Poiché la scrittura non ha una singola risposta corretta, gli strumenti di scri
 - **Trattare le fasi di scrittura in modo diverso.** Il coinvolgimento dell'IA in fase di pianificazione riduce la proprietà percepita meno che in fase di stesura, e la stesura generata dall'IA produce la maggiore diminuzione di proprietà. Quindi un coach può porre domande e criticare le scalette in pianificazione richiedendo al contempo che il discente produca prima la prosa in fase di stesura.
 - **Rendere il feedback prioritario e riflessivo.** Ogni round può offrire un punto di forza da preservare, un problema ad alto impatto, una domanda che richiede il giudizio dello scrittore e un obiettivo concreto di revisione — e il coach dovrebbe chiedere ai discenti di valutare se concordano con un suggerimento, sviluppando giudizio valutativo piuttosto che obbedienza.
 - **Preservare la voce autoriale e guardarsi dall'omogeneizzazione.** Il coach dovrebbe distinguere errori, problemi di chiarezza, scelte retoriche e preferenze di stile — e non "correggere" automaticamente queste ultime, specialmente per gli scrittori multilingui e gli stili retorici non standard.
+- **Controlla che cosa chiede il feedback, non solo come suona.** I commenti generati sono più uniformi di quelli degli insegnanti nel tipo di revisione che richiedono, non solo nella formulazione. Su 3.021 commenti di 61 insegnanti ELA esperti, sei modelli chiedevano correzioni meccaniche nel 73% dei commenti contro il 48% di quelli umani e usavano correzioni dirette nel 56% contro il 25%. Le richieste di interpretare, valutare o connettere le idee erano rare nel feedback umano e più rare in quello generato. Il prompting per la diversità e il post-addestramento hanno cambiato vocabolario e lunghezza senza cambiare quella miscela ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Un corso di scrittura che esternalizza i commenti a un modello sceglie quindi un curricolo di revisione più ristretto, e la correzione è specificare i tipi di revisione che il compito richiede e verificare la distribuzione dell'output rispetto a essi.
 - **Prevedere nel budget la fase di editing che la bozza crea.** In un progetto di composizione del primo anno con 28 studenti, la scoperta centrale della seconda coorte è stata che il testo del modello toglie voce — uno studente lo ha definito «un blocco anonimo o un elenco di testo». Diversi hanno notato che l'uso dell'IA può aumentare anziché ridurre il tempo richiesto da un compito ([[dumin-ai-research-projects-first-year-writing-2026|Dumin, 2026]]). Nominalizzare e valutare quella fase di riconciliazione insegna la parte con cui gli studenti lottano davvero.
 - **Insegnare il processo, non solo lo strumento.** Un'unità di cinque settimane su processo e genere, che ha costruito pianificazione, analisi del genere e revisione attorno alla scrittura multimodale supportata dall'IA, ha alzato tutti e tre gli esiti in un quasi-esperimento di 32 studenti di classe 7ª (testo informativo r = 0,66; multimodale r = 0,84; scrittura assistita dall'IA r = 0,86) ([[gunay-ozden-process-genre-ai-writing-2026|Günay e Özden, 2026]]).
 - **Il tempo di pianificazione non è lavoro di pianificazione.** In un confronto tra coorti di 19 bambini di 8–14 anni, quelli con un pulsante delle idee spendevano il 49,9% del tempo di scrittura a pianificare contro il 39,8%, e il 47,5% a tradurre contro il 59,8%, eppure la revisione restava sotto il 3% in entrambe le versioni. Le loro storie guadagnavano diversità lessicale (69,40 contro 59,22) perdendo coesione referenziale (24,50 contro 51,67), un divario descrittivo anziché un effetto testato. Il supporto nella fase di pianificazione non è quindi senza costi: fornire le idee precarica il piano e lascia chi scrive a trascriverlo, il che delimita la guida basata sulle fasi sopra descritta ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).

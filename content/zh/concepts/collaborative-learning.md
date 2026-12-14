@@ -1,7 +1,7 @@
 ---
 title: 协作学习
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-13T23:28:24-05:00"
 connected_resources: [nowcomment]
 type: concept
 foundations: [ai-education]
@@ -12,7 +12,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-12-06T09:42:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -75,6 +75,8 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborati
 
 随机证据给了这项关系性代价一个数字。[[nixon-social-cost-ai-teammate-2026|Nixon 等人（2026）]]把 33 个学生团队分配为“两名学生加一名 AI 队友”或“三名学生”；在 AI 团队中，学生相互接续得更少（回应性 g = −0.78），报告的归属感也更低（4.58 对 5.27），而这一下降与 AI 占用了多少发言时间同步。
 
+**决定房间感受的是人格，而不是在场。** [[yan-tacit-regulation-ai-peer-personas-2027|Yan 等（2027）]]把一位鼓励型或异议型的 AI 放进 572 个三人小组，且未告知其中有一台机器在场。鼓励型智能体在每项任务上都把整组讨论质量提升到全人类三人组之上（两名人类加一名 AI 时为 0.59 到 0.73 个标准差单位），而异议型智能体在创造性任务（−0.86）与伦理性任务（−0.72）中降低了它，并且只在创造性任务中付出了心理安全感（−0.67）。个体表现只移动过一次：两名人类加一位异议型智能体在分析性任务上胜过全人类小组（b = 0.85）。
+
 **角色设计是协作知识建构的*质量*（而非数量）的杠杆。****[[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng 等（2026）]]**在 16 个小组的 58 名[[higher-ed|研究生]]与其 AI 伙伴之间轮换担任主持人、分析者与辩者角色，发现该结构把小组思维导图的*内容*提升了近一个完整 SOLO 层级（M = 3.65 到 4.59，z = 3.771，p < 0.001），而节点与分支数量保持平坦 —— 是组织而非覆盖 —— 代价是协作[[cognitive-offloading|认知负荷]]的温和上升（p = 0.023）。[[network-analysis|滞后序列分析]]增加了一个评价自我转移和一条冲突–辩护路径，这是工具单独所不能产生的，把[[human-ai-collaboration|人机协作]]定位为一个设计问题，而非工具问题。
 
 **GenAI 作为小组中的智能体与空间 —— 模式重要。****[[xu-genai-collaborative-space-2026|Xu 等（2026）]]**观察到，一个团队*如何*接触 GenAI 塑造了协作：在同步工作中使用单一共享界面时，团队共建“集体提示”，运行一个表层–评价–嵌入循环，并把聊天记录当作共享记忆；在异步工作中，私下提示与输出的“去标签化”使[[explainable-ai|透明度]]碎片化，并提高了维持一个共享认知模型的成本。他们的 GenAI 支持协同工作（GSCW）透镜把 GenAI 框定为一个可配置的智能体（从个人助手到团队成员）与一个交互式的协作空间 —— 把接触配置直接连接到与[[icap-framework|ICAP]]相关的互动参与质量。
@@ -109,6 +111,8 @@ connected_articles: [nixon-social-cost-ai-teammate-2026, lin-ai-peer-collaborati
 - **调节的启动跑赢策略性适应。** [[roberts-triggers-regulation-agent-supported-collaborative-learning-2026|Roberts 等人（2026）]]用一个模拟的元认知智能体，在一场 60 分钟的能量主题探究中提示 14 个职前教师小组；在 58 次提示中，小组在 55% 的情况下启动了调节，却只有 16% 做了策略性适应，而关于"缺乏共同视角"的提示最不被接受，引发了公开的防御。
 
 - **互动式并不自动更深。** 在一项为期八周、有 87 名本科生参与的准实验中，使用 GenAI 多智能体系统的二人组产出了最好的设计项目（M = 89.64，而在同一系统上独自工作为 86.45）。批判性思维意识的增益却方向相反：独自工作最大（M = 0.41），同伴协作为近乎持平（M = 0.06），配对的 AI 条件则略为负值（M = -0.04）（[[bjet-many-hands-make-light-work-2026|Chu、Dai 与 Zhai（2026）]]）。配置改变的是哪种思维被激活，而不是被激活了多少。
+
+- **接受一条主动提示，与真正采纳它是两回事。** [[zhang-uptake-ai-trigger-feedback-collaborative-learning-2026|Zhang、Yin 与 Zhao（2026）]]把缺失的那一互动命名为*小组采纳*：成员解读一条 AI 触发，协商它的相关性与可信度，然后对如何回应达成集体立场。两个小组可以接受同一条建议，一个是在对照自己的数据核查之后，另一个是立即同意，而只有前者真正调节了什么。该框架把有理由的拒绝（属于调节）与未经审视的接受（不属于调节）区分开来，因此只记录最终行为的研究无法把它们分辨开。
 
 ## 实践指引
 

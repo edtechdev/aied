@@ -1,7 +1,7 @@
 ---
 title: 评估效度
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-12T12:21:31-05:00"
+updated: "2026-12-13T23:26:34-05:00"
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
 connected_videos: [authentic-assessment-ai, demystifying-ai-grading]
@@ -12,7 +12,7 @@ ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
 translation_of: concepts/assessment-validity
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,7 @@ connected_articles: [le-cognitive-offloading-competence-assessment-2026, ai-agen
 - **感知质量不是效度论证。** [[cassano-llm-mcq-video-transcripts-2026|Cassano 等人（2026）]]让七名教师就清晰度、干扰项合理性、相关性与难度对 257 道生成题目评分；这些题目从未施测于学生，因此它测量的是教师的感知，而不是题目实际测量的东西。
 - **模拟的专家小组是一个更弱的评分密钥。** ChatGPT 起草了通过专家评审的脚本一致性题目，但其 15 位虚拟专家给出的密钥内部一致性更低（alpha 0.27 与 0.43，对照 0.55 与 0.59），并且在人类小组能区分专科医师与住院医师之处未能作出区分（[[keskin-chatgpt-script-concordance-anesthesiology-2026|Keskin 等人（2026）]]）。
 - **最佳单选题格式难以应对情境性知识。** 同一框架能干净地生成陈述性的、被明确陈述的知识，而针对语境性、程序性或推理性知识的题目则产生歧义与相互重叠的选项（[[cassano-llm-mcq-video-transcripts-2026|Cassano 等人，2026]]）。
+- **可争议性是一项效度要求，而不是外部保障。** 一项概念分析认为，一次由人工智能中介的判断只有在学生能够对之提出异议时才是有效的：个别的反驳证据正是通过这一程序进入效度论证的，而能否平等地获得这一程序，会在分数使用这一推断环节引入与构念无关的变异，这是评分阶段的一致性无法检测到的（[[ragusa-explainability-contestability-automated-assessment-2026|Ragusa、Masi 与 Nico，2026]]）。
 - **真实性评估：** [[authentic-assessment|真实性评估]]与[[ai-assessment-scale-reform|人工智能评估量表]]提出了保全效度的评估重新设计方案。
 - **置信度与校准：** [[automated-assessment|置信度感知系统]]通过标记不确定的评估来改进效度。
 - **[[embodied-learning|具身]]与多模态证据：** 仅语音的评估可能把语言流畅误认为概念知识；[[multimodal-embodied-cognition-oral-explanations-2026|Morphew 等人]]表明，计算机视觉手势分析与大语言模型语音分析相结合，通过捕捉以手势表达的理解（而不只是言辞）提高了构念效度与[[equity-in-ai-education|公平性]] — 减少了对以非语言方式表达理解的学习者的偏差。
@@ -187,6 +188,8 @@ Winstone、Gravett 与 Elkington 把 GenAI 评估问题框定为 Rittel 与 Webb
 **高可见度、高责任的那一角有一个经过实践的设计。** 一门印度尼西亚的本科课程把过程档案袋、AI 审计日志与五分钟口头答辩结合起来，使任何单件制品都无法承载一个被委托的论证：草稿显示一项主张如何改变，日志记录了什么被核查，答辩检验学生能无辅助地解释什么（[[huda-formative-assessment-cognitive-offloading-2026|Huda 与 Syafira，2026]]）。教师的基线是两年的论文，它们越来越流利却越来越浅，参考文献并不存在。在这里，效度不是任务类型的属性，而是课程所要求的证据链的属性。
 
 **AI 生成的文本可能比它所取代的文本更难读，而那是一个效度问题。** 在一项随机比较中，110 名大学生把一篇关于库尔斯克号潜艇灾难的 ChatGPT 文章评为比同一事件的一篇人类撰写的 BBC 文章更有负担：在一个六条目合成量表上为 3.20 对 2.05，38.2% 报告精神疲劳，对照 10.9%（[[haguma-reader-burden-ai-text-2026|Haguma 等人，2026]]）。语言差异按语域朝不同方向移动，因此没有任何单一的易读性公式能捕捉这一效应。一份由流利的模型输出拼装而成的测验，可能测量的是阅读耐力，而不是它所命名的构念。
+
+**题目质量不是一个分数，而生成的题目会在它上面分化。** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh、Guo 与 Alves（2026）]]在一份 115 题的预备考试中发现，人工智能生成的题目在难度与区分度上与人类题目相当，却在效度被决定的地方更弱：带有单一最佳答案的更少，干扰项合理的更少，内部一致性从人类题目的 0.782 降到混合题目的 0.639 与纯提示题目的 0.563。作者预计，按同样方式拼装的一份 30 题测验会降到 0.596 与 0.563。
 
 ## 近期证据
 

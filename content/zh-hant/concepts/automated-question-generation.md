@@ -1,9 +1,9 @@
 ---
 title: 自動出題
 created: "2026-12-09T04:35:19-05:00"
-updated: "2026-12-09T04:35:19-05:00"
+updated: "2026-12-13T23:27:46-05:00"
 translation_of: "concepts/automated-question-generation"
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -75,10 +75,14 @@ connected_articles: [genai-medical-education-transformation-review-2026, assessi
 - **任務依賴性：** 生成的可靠性因題型而異。[[cong-confidence-asag-2026|簡答題評分]]與[[self-referential-l2-writing-llm-assessment|分析式寫作評量]]顯示，開放式回應與寫作題目比結構化題型更難可靠地生成與評分。
 - **認知品質：** [[llm-educational-question-cognitive-depth|認知深度評估]]顯示，除非明確以高層次成果為設計目標，生成的題目可能偏向低層次思考。
 
+- **題型坍縮，以人類參照來衡量：** 目前最強的證據比較的是生成題目「要求什麼」的分布，而不是它們正確與否。在 1,477 道 Illustrative Mathematics 題目與六個模型的配對生成內容中，計算題約占人類題組的 49%，卻占直接提示輸出的 81%；計算加上建構約占生成題目的 96%，而分析與連結各自都低於 1%（[[tan-llm-homogenization-teaching-2026|Tan 等人，2026]]）。兩種多樣性提示方法與以人類示範進行的後訓練，只把計算題降到 64%，並未移動代表性不足的題型：生成流程會複製其訓練資料中的眾數慣例，因此題型組成必須被指定並檢核，而不能從一個要求多樣性的提示去假定。
+
 - **命題[[rubrics|評分規準]]先於對齊通過。** 二十七道 GPT-4 生成的化學題目平均通過 22 項二元命題準則中的 87.71%，但只有 33.33% 減少了專門術語、48.15% 平衡了選項長度，而能力層級對齊在對照 Rasch 隱含難度時，僅達到 25.93% 的完全一致（[[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer 等人（2026）]]）。真正要緊的檢驗是實證難度，而不是檢核表。
 
 - **自動標註認知層級無法移轉到生成題目。** 一個在策展題庫上訓練的布魯姆分類法分類器，在 AI 生成題目上崩潰——分布內的 macro F1 從 0.88 掉到分布外的 0.48 與 0.20——因為生成題目平均字數多得多（18.2 對 9.3），且與策展語料僅共享中位數 10.5% 的布魯姆觸發動詞，對照之下更接近的一組為 35.1%；在標註過的分布外資料上重新訓練是最大的單一增益，門檻約為 N > 1,000 個標註樣本（[[bloom-classifier-ai-assisted-questions-2026|Castanares 等人，2026]]）。
 - Gemini-2.5-flash 為 315 道 Python 資料科學 Parsons 問題生成了 1,260 個語意誘答項，其中 750 個（59.52%）通過每一項納入檢核：剛過半數能編譯，而在能編譯者當中，有 90.78% 也改變了程式的輸出（[[zou-semantic-distractors-parsons-problems-2026|Zou，2026]]）。
+
+**先陳述推理、再寫題目，會改變題目所測量的東西。** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh、Guo 與 Alves（2026）]]讓模型先起草一份鑑別診斷的認知模型、再寫題目，然後由七位盲評專家評定 50 道這類題目、50 道僅用提示生成的題目與 50 道人寫題目。混合題目在整體品質上與人類題目相當，且更常被判定為測量應用，但人類題目更常有單一的明確正確答案（0.89 對 0.81）與可信的誘答項（0.87 對 0.80）；100 道生成的題目中有 66 道通過審閱與修訂。
 
 ## 在適性與個人化學習中的角色
 

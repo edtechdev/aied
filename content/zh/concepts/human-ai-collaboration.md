@@ -1,14 +1,14 @@
 ---
 title: 人机协作
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-09T14:05:00-05:00"
+updated: "2026-12-13T23:26:09-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-12-09T14:05:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -126,6 +126,8 @@ connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai
 - **协作发生在设计时，而不只在学习时：** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan 与 Kang（2026）]]跟踪一位中学科学教师，在一个协作式行星运动模拟中共同设计一个智能体的角色。这位教师关于智能体何时应当保持沉默的判断成了一次设计动作，而这正是替代式框架所遗漏的那种伙伴关系。证据来自一次两小时的工作坊、七位教师，而非课堂试验。
 
 **角色反转可以延伸到具身情境。** 一项针对 21 名年轻成年人（其中 10 人有智力与发展障碍）的用户研究发现，神经多样性参与者比神经典型参与者给一个由大语言模型驱动的机器人更多纠正性反馈与更多环境指引，把它当作一个可以学习的伙伴，而不是一个可以命令的工具（[[jin-neurodivergent-teachers-llm-robot-2026|Jin 等（2026）]]）。该发现来自一个模拟家居环境，但它把可教智能体的模式延伸到了屏幕对话之外。
+
+**共同学习使临床医生成为交流中的第三方，而不是中转站。** [[li-faculty-student-co-learning-ume-gme-2026|Li、Li 与 Ma（2026）]]让学生在查询模型之前先对一项鉴别诊断作出承诺，再将其答案与一位能说明它为何出错的临床医生相比较。这个顺序承载着设计主张：人先作决定，模型于是拓宽搜索空间，而不是关闭它。教育者报告说，在学生面前审查模型错误恢复了他们的地位，这把教师的抵触重新框定为角色问题，而非培训缺口。
 
 ## 关联
 

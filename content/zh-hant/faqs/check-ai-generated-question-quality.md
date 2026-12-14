@@ -1,9 +1,9 @@
 ---
 title: "我要怎麼檢查 AI 生成的小考與考試題目到底好不好？"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-02T21:30:00-05:00"
+updated: "2026-12-13T23:34:37-05:00"
 translation_of: "faqs/check-ai-generated-question-quality"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
@@ -65,6 +65,8 @@ ai_assist:
 最後，問這道題把誰排除在外。閱讀負荷、文化脈絡、視覺元素與版面格式，都可能加諸與成果無關的要求。對多語或身心障礙學生而言，一道獎勵快速閱讀的題目，測到的是你並未意圖測量的東西，而[[differential-effects-across-learner-groups|分組表現]]正是這件事顯現的地方。
 
 第二個模型可以幫你找出問題，但兩個模型意見一致，並不構成對正確性的獨立驗證。它們共享訓練資料與失效模式。自己先解過題目，然後請合格的人檢視那些真的要計分的題目。
+
+**即使逐題檢視六個面向，仍會漏掉整批題目作為一個整體所做的事。** 清點整批題目的任務類型——回答每一道題要求學生做什麼——並把這個組成與同一目標下的人寫單元相比。對照 1,477 道課程題目，六個模型產出的題組中，計算題約占總數的 81%，而人類題組為 49%；計算與建構合計約占 96%，而分析與連結各自都低於 1%（[[tan-llm-homogenization-teaching-2026|Tan 等人，2026]]）。要求模型提供多樣性並不能修補這個組成：兩種多樣性提示方法把計算題降到 64%，仍遠高於人類的比例，也讓稀有題型停在原處。一個生成的題庫可以準確、答案正確、對齊良好，卻仍悄悄刪掉了單元中大部分的詮釋性工作。
 
 ## 別讓難度標籤替你做決定
 

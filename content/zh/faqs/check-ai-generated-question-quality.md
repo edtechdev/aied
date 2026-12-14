@@ -1,7 +1,7 @@
 ---
 title: "我该怎么检查 AI 生成的测验题和考题究竟好不好？"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-29T16:14:54-05:00"
+updated: "2026-12-13T23:32:36-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
@@ -65,6 +65,8 @@ ai_assist:
 最后问：这道题把谁排除在外。阅读负荷、文化背景、图形与排版都可能施加与结果无关的要求。对一个多语或残障学生来说，一道奖励快速阅读的题，测的是你没打算测的东西，而[[differential-effects-across-learner-groups|子群表现]]正是它显现的地方。
 
 第二个模型可以帮你发现问题，而两个模型之间的一致并不是对正确性的独立验证。它们共享训练数据与失效模式。先自己做题，再让一位合格的人去看那些会被计分的题。
+
+逐题按六个维度审完，仍然看不到整套题作为一个整体做了什么。数一数整批题的题型——答每一道题要求学生做什么——再把这一构成与同一目标下一份人工编写的单元作比较。对照 1,477 道课程题目，六个模型产出的题集中计算类约占 81%，而人类题集为 49%；计算与建构合计约占 96%，而分析与连接各低于 1%（[[tan-llm-homogenization-teaching-2026|Tan 等，2026]]）。要求模型提供多样性并不能修复这一构成：两种多样性提示方法把计算类降到 64%，仍远高于人类水平，而稀有类型依旧留在原处。一份生成的题库可以准确、答案键可靠、对齐良好，却仍然可能悄悄删掉一个单元里大部分的解释性工作。
 
 ## 不要让难度标签替你做决定
 
