@@ -1,7 +1,7 @@
 ---
 title: "Wie prüfe ich, ob KI-generierte Quiz- und Prüfungsfragen wirklich gut sind?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-29T15:38:39-05:00"
+updated: "2026-12-13T23:55:22-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
@@ -65,6 +65,8 @@ Betrachten Sie die Optionen und die Bewertungsregeln zusammen. Sind die Distrakt
 Fragen Sie schließlich, wen das Item ausschließt. Leselast, kultureller Kontext, Visualisierungen und Formatierung können Anforderungen stellen, die nichts mit dem Lernziel zu tun haben. Für eine mehrsprachige oder behinderte studierende Person misst ein Item, das schnelles Lesen belohnt, etwas, das Sie nicht beabsichtigt haben, und [[differential-effects-across-learner-groups|die Leistung in Teilgruppen]] ist der Ort, an dem das sichtbar wird.
 
 Ein zweites Modell kann Ihnen helfen, Probleme zu finden, und Übereinstimmung zwischen zwei Modellen ist keine unabhängige Verifikation der Richtigkeit. Sie teilen Trainingsdaten und Fehlermodi. Lösen Sie das Item, und lassen Sie dann eine qualifizierte Person diejenigen ansehen, die zählen werden.
+
+Sechs Dimensionen, Item für Item beurteilt, verfehlen dennoch, was das Set als Ganzes tut. Zählen Sie die Aufgabentypen über den ganzen Satz hinweg — was die Beantwortung jedes Items von einer studierenden Person verlangt — und vergleichen Sie diese Mischung mit einer von Menschen verfassten Einheit zum selben Lernziel. Über 1.477 Aufgaben aus dem Curriculum hinweg erzeugten sechs Modelle Sets, in denen Rechenaufgaben etwa 81% des Ganzen ausmachten, wo das menschliche Set 49% hatte, Rechnen und Konstruieren zusammen rund 96% ergaben und Analysieren und Verknüpfen jeweils unter 1% blieben ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Das Modell um Vielfalt zu bitten repariert die Mischung nicht: Zwei Verfahren des Vielfalts-Promptings brachten Rechnen auf 64%, noch deutlich über der menschlichen Rate, und ließen die seltenen Typen, wo sie waren. Eine generierte Fragenbank kann korrekt, gut verschlüsselt und gut ausgerichtet sein und dennoch still den größten Teil der interpretativen Arbeit aus einer Einheit gelöscht haben.
 
 ## Lassen Sie nicht das Schwierigkeitslabel entscheiden
 

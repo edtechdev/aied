@@ -1,7 +1,7 @@
 ---
 title: Qualität von KI-Feedback
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:55:22-05:00"
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 type: concept
 foundations: [ai-literacy]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, feedback, formative-assessment]
 confidence: high
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-12-13T08:06:30-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -112,6 +112,8 @@ Ein kontrollierter Vergleich isoliert die Feedback-Komponente vom adaptiven Syst
 - **Stabile Ausgabe ist kein valides Feedback:** über 12 Unterrichtsvideos des TEACH-Frameworks hinweg fielen Reliabilität und Genauigkeit auseinander — der stabilste von acht LLM-Endpunkten gehörte im Vergleich mit zertifizierten Fachexpertinnen und -experten zu den schwächsten (exakte Übereinstimmung 0,31), und jedes Modell bevorzugte verbale Hinweise gegenüber impliziten pädagogischen Belegen und schnitt dort schlecht ab, wo Direktiven fehlten ([[melo-llm-classroom-observation-teach-2026|Melo et al., 2026]]).
 
 - **Linguistische und perzeptive Qualität von KI-Instruktionskommentaren:** [[wang-chatgpt-comments-video-learning-scaffolding-2026|Wang, Du und Jin (2026)]] vergleichen ChatGPT-generierte In-Video-Scaffolding-Kommentare mit Kommentaren von Lehrenden hinsichtlich Wortartenzusammensetzung, 3-Gramm-Diversität, Konformität mit dem Zipf'schen Gesetz, Lesbarkeit, thematischer Relevanz (TF-IDF und BERTScore) und Bewertungen durch Lernende. Die generierten Kommentare waren *komplexer* und adjektivreicher, aber *weniger* abwechslungsreich und weniger lesbar und lagen bei der thematischen Passung (0,607 vs. 0,747 BERTScore für Wissensunterstützung) sowie beim wahrgenommenen Timing und der wahrgenommenen Hilfreichkeit hinter den menschlichen Kommentaren zurück — ein Beleg dafür, dass die Qualität von KI-Feedback anhand der linguistischen [[accessibility|Zugänglichkeit]] und der [[affective-computing|affektiven]] Passung beurteilt werden muss, nicht allein anhand der Relevanz. Ihr Bündel an Analyseverfahren wird als wiederverwendbare [[learning-analytics|Learning-Analytics]]-Pipeline zur Prüfung KI-generierter Instruktionsinhalte angeboten.
+
+- **Was das Feedback von der lernenden Person verlangt, kollabiert zur Korrektur:** Die Qualitätsdimensionen oben beurteilen, wie gut ein Kommentar geschrieben ist und wie genau er ist; eine separate Frage ist, welche Art von Überarbeitungsarbeit er verlangt. Über 3.021 Inline-Kommentare von 61 erfahrenen ELA-Lehrkräften zu 448 Aufsätzen hinweg verlangten sechs Modelle in 73 % der Kommentare mechanische Korrekturen gegenüber 48 % bei den menschlichen, nutzten direkte Korrekturen in 56 % gegenüber 25 % und Anweisungen in 73 % gegenüber 47 %. Bitten, Ideen zu interpretieren, zu bewerten oder zu verknüpfen, waren in menschlichem Feedback selten und in Modell-Feedback noch seltener ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Vielfalts-Prompting und Nachtraining verschoben Wortschatz und Kommentarlänge, ohne die unterrepräsentierten Überarbeitungstypen zurückzubringen, sodass ein Kommentarset Lesbarkeits- und Akzeptabilitätsprüfungen bestehen kann und dennoch eine viel engere Spanne von Arbeit anbietet, als ihre Lehrkraft es täte.
 
 - **Prompt-Design und Modellwahl als gemessene Prädiktoren der Qualität:** [[teacher-ai-literacy-prompt-feedback-quality-2026|Jacobsen et al. (2026)]] zerlegen die Quellen der KI-Feedbackqualität mittels hierarchischer Regression anhand von Feedback, das für die Unterrichtsplanungsziele von 153 angehenden Lehrkräften generiert wurde. Über 240 Feedbacks von drei Modellen unter vier systematisch variierten Prompts hinweg erklärte das Modell allein 26,9 % der Varianz in Qualitätsbewertungen mit neun Kategorien, und die Hinzunahme des Prompts hob das Regressionsmodell auf 42,8 % (ΔR² = 15,9 %); in einer Replikation mit den stärksten Modell-Prompt-Kombinationen (345 Feedbacks) erklärte das Modell 18,4 % und der Prompt weitere 5,7 %. Der größte einzelne Prompt-Effekt war negativ: Der Ersatz domänenspezifischer Fachterminologie durch alltagssprachliche Umschreibungen senkte die Feedbackqualität signifikant (β = −0,412), während das Hinzufügen konkreter Beispiele und das Entfernen der Chain-of-Thought-Anweisung in der ersten Studie nicht signifikant waren. Qualität ist daher keine feste Eigenschaft „der KI“ — sie wird gemeinsam dadurch hervorgebracht, welches Modell gewählt und wie die Aufgabe formuliert wird, und beides ist lehrbar.
 
