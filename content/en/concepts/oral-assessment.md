@@ -1,7 +1,7 @@
 ---
 title: Oral Assessment
 created: "2026-09-23T08:35:38-04:00"
-updated: "2026-12-11T18:05:00-05:00"
+updated: "2026-12-14T05:45:00-05:00"
 connected_faqs: [redesign-assessment-ai-era, ai-feedback-at-scale]
 type: concept
 connected_resources: [code-viva]
@@ -28,8 +28,12 @@ ai_assist:
     role: revision
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment, authentic-assessment, assessment-validity, academic-integrity, automated-assessment, ai-detection, speech-and-voice-technologies, multimodal, anxiety-and-stress, feedback, higher-ed, speaking-and-presentation]
-connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026]
+connected_articles: [ai-second-language-listening-speaking-assessment-2025, corbin-ai-glasses-wearable-ai-assessment-2026, fenton-oral-exams-ai-authentic-assessment-2025, asynchronous-oral-assessment-2026, ai-supported-oral-assessment-tvet-2026, aivaluate-anxiety-assessment-2026, code-review-genai-cs1, multimodal-embodied-cognition-oral-explanations-2026, socratic-tests-conversational-assessment, tool-invariant-framework-agentic-ai, ai-standardized-patient-scaffolding-medical-2026, pgr-students-genai-uses-qualitative-2026, computing-assessment-genai-workshop-report-2026, assessment-feedback-trilemma-model-2026, onodipe-enhance-not-replace-ai-classroom-2026, deng-certification-consultation-university-teaching-2026, webb-davies-voice-first-written-assessment-2026, challen-conversational-assessment-chat-exams-2026, kilby-dialogue-as-assessment-ai-2026]
 ---
 
 > **Oral assessment** — assessment in which a learner must explain, defend or demonstrate understanding in speech, live or recorded: the viva voce, the oral exam, the oral defense, the code-review interview, the clinical consultation. Because the exchange is real-time and the questions need not be known in advance, the format resists the substitution of generated text for understanding in a way that take-home [[authentic-assessment|authentic tasks]] cannot. It also carries a distinctive validity problem: orals measure fluency and confidence alongside knowledge, so what they certify depends heavily on how they are designed, who is asking, and how the learner's speech is treated as evidence.
@@ -58,6 +62,8 @@ The recommendations are where the format's validity is decided. Luzyanin cites t
 The honest version of the integrity claim is narrower than it is often stated. Orals make substitution harder to hide; the evidence does not show that they reduce AI use. In [[code-review-genai-cs1|the CS1 oral code-review study]], weekly fifteen-minute interviews carried seventy per cent of each assignment's grade, and pasted-to-total characters still rose from 61.0 per cent to 68.1 per cent (p < 0.0001) across three semesters, while exam scores moved by a statistically insignificant two per cent. Ninety per cent of students said the reviews motivated them to understand their code better and sixty-five per cent that they helped avoid over-reliance on AI, but the measured behavior did not follow. Oral assessment changed what could be hidden, not what students did.
 
 The bounded version of that safeguard appears in Webb-Davies, Ratner and Bassett's assessment model, where a viva is triggered only when the assessor cannot reconstruct a plausible link between an observed reasoning baseline and the final submission. The authors are explicit that this is not a routine oral: it asks how a position developed or why evidence was chosen, and a confirmed account carries no penalty. The design keeps oral assessment rare enough to scale while conceding that the judgment itself cannot be automated ([[webb-davies-voice-first-written-assessment-2026|Webb-Davies et al., 2026]]).
+
+**Answerability gives a live performance something to be scored on.** Kilby's four goods — visibility of reasons, uptake of an objection, revision under challenge, and application to a case that can resist — turn "sounds like they understand" into criteria, and he sets answerability above articulacy on purpose ([[kilby-dialogue-as-assessment-ai-2026|Kilby, 2026]]). He does not claim the format is less biased than the written one it displaces; he argues that it makes reasoning observable where the artifact no longer does.
 
 ## The design space the evidence actually covers
 

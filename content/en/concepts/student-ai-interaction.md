@@ -1,7 +1,7 @@
 ---
 title: Student-AI Interaction
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-12-09T12:30:00-05:00"
+updated: "2026-12-14T05:45:00-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -19,13 +19,17 @@ ai_assist:
     role: revision
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
 technology: [generative-ai, intelligent-tutoring, learning-analytics, llm, prompt-engineering]
 audience: [learners]
 level: [higher ed]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [learners, human-ai-collaboration, student-experience, prompt-engineering, learning-analytics, cognitive-offloading, intelligent-tutoring, metacognition, agency, generative-ai, llm, ai-literacy]
-connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026]
+connected_articles: [ai-chatbots-emotional-support-human-connection-2025, yan-cognitive-outsourcing-genai-assessments-2026, zou-is-this-a-trap-student-teachers-genai-2026, tutortrace-learner-behavioral-states-2026, student-ai-inquiry-types-cs2-2026, student-llm-interaction-taxonomy-review-2026, teacher-authored-prompts-student-ai-dialogue, constructing-epistemic-ai-literacy-student-ai-co-programming, dura-llm-cs2, li-dbagent-llm-educational-agent-cs-2026, isaza-chatgpt-engineering-prompting-2026, breideband-community-builder-cobi-2026, oppenheimer-llms-collaborative-learning-partners-2026, vahedian-children-attitudes-ai-chatbot-2026, student-reception-genai-analogies-computing-2026, naim-bypass-offload-scaffold-llm-learning-2026, ai-tutor-modality-randomized-field-experiment-2026, context-prompts-physics-assignments-2026, three-pathways-student-ai-interaction-2026, porcaro-ai-grading-benchmark-2026, shen-ai-skill-formation-2026, cs-students-llm-conceptualizations-prompting-2026, burke-ai-proliferation-college-students-replication-2026, richter-generative-ai-appropriation-comparative-2026, sacerdote-panel-survey-ai-higher-ed-2026, huang-ai-discrepancy-profiles-engagement-2026, jabali-palestinian-chatgpt-critical-thinking-2026]
 ---
 
 > **Student-AI interaction** — the patterns, processes, and cognitive work in how learners engage with [[generative-ai|generative AI]] systems during learning and [[problem-solving|problem solving]]. [[research-methods-aied|Research]] here characterizes what students ask of AI, how prompts and dialogues evolve, and how interaction quality relates to [[learning-gains|learning outcomes]], [[cognitive-offloading|cognitive offloading]], and [[agency|agency]].
@@ -105,6 +109,8 @@ Practice theory reframes those practices as appropriation. In episodic interview
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang and Guo (2026)]] document what open-ended dialogue with generative AI adds in peer review: students who interrogated the model rather than accepting its first suggestion produced feedback peers rated higher, and reported more task enjoyment and less [[anxiety-and-stress|anxiety]].
 
 The anxiety dialogue relieves can be social rather than technical: across 596 Egyptian EFL students and eight interviews, learners described asking the tool repeatedly because "there is no pressure, and no one is judging" ([[alshammari-interactive-ai-efl-tam-2026|Alshammari and Abdelaty (2026)]]).
+
+**Where the phone is the only gateway, the workflow becomes the pedagogy.** Palestinian university students described coursework beginning on a phone and asked ChatGPT to explain after class, summarize lectures and structure writing, with no instructor having explained appropriate use ([[jabali-palestinian-chatgpt-critical-thinking-2026|Jabali & Alawneh, 2026]]). Depth of engagement separated reflective from instrumental use inside one population: some students followed up and asked why, others accepted the response and submitted it.
 
 ## Discipline and Cognitive Engagement in Student-AI Chat
 
