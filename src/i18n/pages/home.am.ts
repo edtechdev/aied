@@ -18,6 +18,8 @@ export interface HomeStrings {
   groups: Array<{ id: string; heading: string; html: string }>;
   statsHeading: string;
   statsIntro: string;
+  /** One line under the starting-points heading, linking the takeaways FAQ. */
+  takeawaysHtml: string;
   toc: Array<{ text: string; slug: string; depth: number }>;
   /** Home page concept map: node labels are looked up by concept slug. */
   conceptMap: {
@@ -92,6 +94,8 @@ const am: HomeStrings = {
       'research-methods-aied': 'ምርምር',
     },
   },
+  takeawaysHtml:
+    `ፈጣኑ መንገድ፦ <a href="/aied/faqs/takeaways/">ከምርምሩ ዋና ዋና ማጠቃለያዎች</a> — በሚና መሰረት በተለየ መንገድ ምን ማድረግ እንዳለብዎ።`,
   toc: [
     { text: 'በጣቢያው ውስጥ ማሰስ', slug: 'navigating-the-site', depth: 2 },
     { text: 'ከእውቀት መሠረቱ ጋር ይወያዩ', slug: 'chat-with-the-knowledge-base', depth: 2 },

@@ -18,6 +18,8 @@ export interface HomeStrings {
   groups: Array<{ id: string; heading: string; html: string }>;
   statsHeading: string;
   statsIntro: string;
+  /** One line under the starting-points heading, linking the takeaways FAQ. */
+  takeawaysHtml: string;
   toc: Array<{ text: string; slug: string; depth: number }>;
   /** Home page concept map: node labels are looked up by concept slug. */
   conceptMap: {
@@ -92,6 +94,8 @@ const ha: HomeStrings = {
       'research-methods-aied': 'Bincike',
     },
   },
+  takeawaysHtml:
+    `Hanya mafi sauri: <a href="/aied/faqs/takeaways/">manyan darussa daga bincike</a> — abin da za a yi dabam, gwargwadon rawar da kake.`,
   toc: [
     { text: 'Yadda ake kewayawa cikin shafin', slug: 'navigating-the-site', depth: 2 },
     { text: 'Tattauna da rijiyar ilimi', slug: 'chat-with-the-knowledge-base', depth: 2 },

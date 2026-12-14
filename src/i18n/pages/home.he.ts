@@ -70,6 +70,8 @@ const he: HomeStrings = {
       'research-methods-aied': 'מחקר',
     },
   },
+  takeawaysHtml:
+    `הדרך המהירה ביותר: <a href="/aied/faqs/takeaways/">המסקנות המרכזיות מהמחקר</a> — מה לעשות אחרת, לפי תפקיד.`,
   toc: [
     { text: 'ניווט באתר', slug: 'navigating-the-site', depth: 2 },
     { text: 'שיחה עם מאגר הידע', slug: 'chat-with-the-knowledge-base', depth: 2 },

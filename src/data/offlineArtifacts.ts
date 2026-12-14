@@ -478,11 +478,11 @@ export const offlineArtifacts: Record<string, Record<string, OfflineArtifact>> =
   "ms": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ms.epub",
-      "bytes": 3777210
+      "bytes": 3776612
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.ms.pdf",
-      "bytes": 10083901
+      "bytes": 10083520
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.ms.txt",
@@ -496,19 +496,19 @@ export const offlineArtifacts: Record<string, Record<string, OfflineArtifact>> =
   "tl": {
     "epub": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.tl.epub",
-      "bytes": 4021846
+      "bytes": 4023217
     },
     "pdf": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/aied.tl.pdf",
-      "bytes": 10784231
+      "bytes": 10786244
     },
     "llms": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.tl.txt",
-      "bytes": 70748
+      "bytes": 70816
     },
     "llmsConcepts": {
       "url": "https://github.com/edtechdev/aied/releases/download/offline-latest/llms.tl-concepts.txt",
-      "bytes": 6626823
+      "bytes": 6626740
     }
   }
 };

@@ -6,7 +6,6 @@ import ConceptMap from '../ConceptMap.astro';
 import TypeButtons from '../TypeButtons.astro';
 import LocaleIndex from '../LocaleIndex.astro';
 import KnowledgeBaseStats from '../KnowledgeBaseStats.astro';
-import StartHereBlock from '../StartHereBlock.astro';
 import TranslationNotice from '../TranslationNotice.astro';
 import FeedsBlock from '../FeedsBlock.astro';
 import { strings } from '../../i18n';
@@ -48,9 +47,9 @@ const L = (html: string) => localizeArtifactLinks(localizeHtml(html, locale), lo
   <h2 id="starting-points">{s.startingHeading}</h2>
   <p class="intro-paragraph" set:html={s.startingIntro} />
 
-  {/* The single thing to read first sits at the head of the starting points, where a
-      reader looking for a way in lands, rather than pushing the concept map down. */}
-  <StartHereBlock locale={locale} />
+  {/* One line, one link: the takeaways page is the way in. A panel of three
+      links and an article count was more chrome than the page needed. */}
+  <p class="takeaways-lead" set:html={L(s.takeawaysHtml)} />
 
   {s.groups.map((g) => (
     <>
@@ -87,5 +86,17 @@ const L = (html: string) => localizeArtifactLinks(localizeHtml(html, locale), lo
   }
   .intro-paragraph :global(a) {
     font-weight: 500;
+  }
+  .takeaways-lead {
+    margin: 0 0 1.5rem;
+    padding: 0.85rem 1.15rem;
+    border-left: 4px solid var(--primary, #6b4fbb);
+    background: var(--card-background-color, rgba(127, 127, 127, 0.08));
+    border-radius: 6px;
+    font-size: 1.02rem;
+    line-height: 1.6;
+  }
+  .takeaways-lead :global(a) {
+    font-weight: 600;
   }
 </style>
