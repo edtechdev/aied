@@ -1,6 +1,6 @@
 ---
 title: "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement"
-created: "2026-12-14T04:20:00-05:00"
+created: "2026-12-14T04:14:41-05:00"
 updated: "2026-12-14T04:20:00-05:00"
 type: article
 authors: ["Li, X.", "Macina, J.", "Geiping, J.", "Sachan, M."]
