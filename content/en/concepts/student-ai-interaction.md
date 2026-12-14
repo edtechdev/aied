@@ -1,7 +1,7 @@
 ---
 title: Student-AI Interaction
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-12-14T05:45:00-05:00"
+updated: "2026-12-14T05:01:00-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]

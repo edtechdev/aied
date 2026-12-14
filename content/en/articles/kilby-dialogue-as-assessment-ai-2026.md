@@ -1,7 +1,7 @@
 ---
 title: "Beyond the written product: The importance of dialogue as assessment in the age of AI"
-created: "2026-12-14T05:20:00-05:00"
-updated: "2026-12-14T05:45:00-05:00"
+created: "2026-12-14T04:58:00-05:00"
+updated: "2026-12-14T05:01:00-05:00"
 type: article
 authors: [Kilby, B.]
 published: "2026"

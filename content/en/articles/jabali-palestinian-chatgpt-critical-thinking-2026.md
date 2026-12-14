@@ -1,7 +1,7 @@
 ---
 title: "“Everything Starts on My Phone”: Palestinian University Students’ Experiences of ChatGPT Use and Critical Thinking"
-created: "2026-12-14T05:20:00-05:00"
-updated: "2026-12-14T05:45:00-05:00"
+created: "2026-12-14T04:58:00-05:00"
+updated: "2026-12-14T05:01:00-05:00"
 type: article
 authors: ["Jabali, O.", "Alawneh, Y."]
 published: "2026"

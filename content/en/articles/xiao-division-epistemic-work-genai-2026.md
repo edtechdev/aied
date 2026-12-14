@@ -1,7 +1,7 @@
 ---
 title: "The division of epistemic work in learning ecologies with Generative AI"
-created: "2026-12-14T05:20:00-05:00"
-updated: "2026-12-14T05:45:00-05:00"
+created: "2026-12-14T04:58:00-05:00"
+updated: "2026-12-14T05:01:00-05:00"
 type: article
 authors: ["Xiao, J.", "Dai, Y.", "Feng, Y.", "Xu, F.", "Li, H."]
 published: "2026-11-20"
