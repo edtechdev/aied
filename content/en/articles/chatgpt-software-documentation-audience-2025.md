@@ -17,6 +17,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Bala, Sahling, Haase and Mendling (2025) asked ChatGPT-4 to rewrite three open-source documentation sets for two audiences, managers and developers, then had 25 practitioners rate the results. The manager versions were judged much better for managers and worse for technical readers, which is what the prompts asked for. The developer versions were judged about equal to the original for technical readers, not worse, so only one of the two audiences was demonstrably served. The readability metrics do not separate the two adapted versions at all, and the four significance tests reported all involve the manager version.

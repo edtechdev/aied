@@ -24,6 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Zhang and colleagues show that a student asking an [[llm]] for advising help can disclose a disability in one turn, a financial worry in the next and a named adviser in a third, while a privacy safeguard that examines each message on its own never sees the composite. Building a synthetic [[benchmark]] of six-turn [[conversational-ai|advising conversations]], they compare a turn-local rule with a conversation-persistent one under identical field labels, thresholds and transformation rules: exact reconstruction of quasi-identifiers and third-party identities falls by more than half once the safeguard retains disclosure state, and the two rules match exactly before the cumulative trigger fires. What survives is the meaning: categorical reconstruction of educational-record and sensitive-attribute content stays high, and a detector-based version of the same persistent rule lets some first disclosures cross the simulated provider boundary verbatim. Auditing 18 universities' public guidance, the authors find static non-disclosure warnings but no accepted coding of cumulative disclosure or pre-transmission protection, which places the burden on [[guardrails]] that act before transmission rather than on student caution, and turns [[privacy]] in [[higher-ed]] support services into a question of where in the information flow a control sits.

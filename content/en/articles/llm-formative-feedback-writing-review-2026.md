@@ -18,6 +18,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Jiao and Wang (2026) review classroom studies of large language models delivering formative [[feedback|feedback]] on student writing, spanning short controlled trials and semester-long courses across many national settings. The review separates what the machines do well from what teachers still do better. Models are fast, tireless, and reliable on grammar, wording, and structural repair, and they sustain iterative revision in ways overstretched instructors cannot. Teachers remain stronger on argument, context, and dialogue. The authors read the pattern as a case for hybrid arrangements in which teacher mediation surrounds machine suggestions instead of being replaced by them, and they flag feedback literacy and over-reliance as unresolved design problems.

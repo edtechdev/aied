@@ -20,6 +20,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Manteufel, Hood, Crom and Karimi (2024) describe what happened when a mechanical engineering course at the University of Texas at San Antonio allowed ChatGPT on a sustainable-energy report in Spring 2023. Instructors judged the prose better: sentences ran longer and paragraphs held together better than in earlier, AI-free semesters. The giveaway was style rather than content, since students produced phrases they would never say aloud. None of it was measured: no blind scoring, no authorship detector at the university, no case ever brought. That is the paper's real finding: the submitted report can improve while the evidence that a student wrote it disappears.

@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Tedre and colleagues argue that [[k-12]] AI literacy has been organized around the wrong unit. Concept lists, prompting practice, isolated mechanism demonstrations and app-building projects each teach something real, but none guarantees that a learner can trace how data becomes a model becomes an output. The paper proposes workflow orientation and names its central property line-of-sight: the extent to which an environment lets a learner connect system behavior back to data, intermediate transformations and human decisions. Three tools are analyzed as cases — an image classifier builder, a social media simulator and a browser-based language model trainer. The synthesis is qualitative and the comparisons conceptual: the paper states that whether workflow designs improve learning has not been tested.
 

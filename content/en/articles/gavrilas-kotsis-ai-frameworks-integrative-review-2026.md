@@ -18,6 +18,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Gavrilas and Kotsis reviewed how educational frameworks absorb artificial intelligence, sorting 120 framework entries drawn from 123 publications into five modes: application, contextual specification, construct extension, relational reconfiguration, and AI-specific synthesis. Each mode makes a different kind of claim, and the review's argument is that each therefore owes a different kind of evidence. It then appraises 31 evidence records in full text and finds that the strongest support attaches to particular tutors, tasks and assessment conditions rather than to the frameworks invoked to explain them. The authors are explicit that their coding scheme is interpretive, was applied by one person, and was not independently duplicated.
 

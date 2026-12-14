@@ -21,6 +21,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Ngwu, a thoracic surgeon in Saudi Arabia, writing alone, argues that AI override belongs in the surgical curriculum: the ability to notice that an overlay, prompt, or alert is unreliable and to pause, verify, escalate, or reject it. The paper has no participants of its own. It argues from an 87-student simulator trial, a 111-student misinformation experiment, colonoscopy studies with mixed results, and aviation research, then proposes a simulation station two trained raters could score. Its claim is that [[trust-calibration]] of this kind must be taught, because knowing a tool well does not produce it.

@@ -18,6 +18,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Yacobson, Baram-Tsabari, and Amir (2026) built DiaLogic, a GPT-4o voice agent that plays a curious layperson, and put 37 Israeli science students through two short conversations with AI feedback in between. Expert raters scored the transcripts against Prodigy, a 15-feature framework for productive dialogue. Overall performance rose slightly on a −1 to 1 scale, with significant gains in content, rapport, and listening but none in integrity and humility. The same simulator praised students in most conversations and absorbed their jargon in a quarter of them, which is where the training stopped.

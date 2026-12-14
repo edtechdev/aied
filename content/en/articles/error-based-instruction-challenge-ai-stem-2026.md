@@ -24,6 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Agastine and Badhri Narayanaa (2026) compared twelve intact classrooms, never randomly assigned, that taught undergraduates to find, repair, and defend against the errors in AI-written physics explanations. The error-based classes showed stronger [[critical-ai-literacy|critical AI literacy]], stronger physics understanding, and better problem solving on a later test taken with the AI switched off; comparison classes studied accurate AI-written [[worked-examples|worked examples]] on the same topics. Because classes were not randomly assigned and students entered with different baselines, the authors present their estimates as adjusted differences rather than causal effects.
 

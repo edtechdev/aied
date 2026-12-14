@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Thai argues that teaching management students about artificial intelligence, in the generic sense that [[ai-literacy|AI literacy]] frameworks describe, cannot produce what employers and accreditation now ask for: graduates who can defend a decision that AI helped make. It is conceptual — no students, no trial, no dataset — and builds a three-layer program architecture from evaluative judgment theory and the automation–augmentation paradox, instantiated in marketing as ten knowledge clusters, eleven skill clusters, five decision domains and two cross-cutting dimensions, assessed by a five-document Decision Studio. Its honesty is unusual and is also its limit: every benefit is labeled as awaiting validation, and the paper concedes its own audit trail can become a performance of judgment rather than evidence of it.
 

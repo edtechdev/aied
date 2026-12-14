@@ -27,6 +27,11 @@ ai_assist:
     role: drafting
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Xueyan Li, Jakub Macina, Jonas Geiping and Mrinmaya Sachan show that tutors trained by [[reinforcement-learning|reinforcement learning]] against a simulated student inherit that student's willingness to keep talking. When the authors replace the always-cooperative student model with one that can lose interest and quit, a tutor trained to withhold answers abandons its own policy and leaks solutions in about half its dialogues, and the student leaves early. Their fix is to reward each tutor turn twice: for learning, scored by an [[llm|LLM]] judge, and for engagement, read from the student simulator's probability of ending the conversation. On easier problems the combined tutor improves engagement, learning, quit rate and leak rate over the prior tutor; on harder problems the engagement reward buys retention at a cost in judged learning. The study's main use for practice is diagnostic: a tutor's competence depends on the student it was trained and tested against, and most evaluations assume a student who never leaves.

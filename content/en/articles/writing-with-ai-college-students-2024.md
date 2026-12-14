@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Wang, Aguilar, Bankard, Bui, and Nye (2024) asked undergraduates in an advanced science-writing course to draft two versions of one application letter, one unaided and one built with ChatGPT. A short survey afterwards asked what the experience taught them. Students described a tool that supplied structure and professional phrasing readily and personal substance poorly, and many said they would need to add their own stories, feelings, and connections to the posting before the letter was usable. The authors read that willingness to revise as evidence that permitted use teaches limits rather than invites cheating.

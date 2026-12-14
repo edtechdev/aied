@@ -22,6 +22,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Tian and Zhang (2025) surveyed 580 Chinese university students in one cross-sectional wave to test whether the link between AI dependence and weaker [[critical-thinking]] runs through cognitive fatigue, and whether information literacy changes that link's strength. Dependence predicted more fatigue, fatigue predicted weaker thinking, and the mediation was partial. Literacy flattened the fatigue path, so students relying on AI just as heavily but checking it more skillfully tired more slowly — evidence that [[cognitive-offloading]] is a family of habits with different costs, not a single act.

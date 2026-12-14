@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Chen and Yang surveyed 668 Chinese college students who had completed at least one entrepreneurship course and tested a chain in which AI literacy is modeled as raising the perceived effectiveness of that education, which raises creativity, which raises resilience. Every link was positive and is reported as statistically significant, but most of the association between AI literacy and resilience was direct rather than carried by the two mediators, and the education-effectiveness leg was the weakest. All four constructs were self-reported at a single sitting, so the sequence is a hypothesis laid over correlations, and the resilience measure borrows items written about paid employment.
 

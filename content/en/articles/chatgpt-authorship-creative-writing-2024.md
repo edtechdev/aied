@@ -20,6 +20,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Formosa, Bankins, Matulionyte, and Ghasemi (2025) asked whether readers treat a novelist as the author of a story that ChatGPT helped write, and whether the answer depends on how much help arrived or on who supplied it. In a preregistered vignette experiment, 602 online participants each read one of six versions of a scenario: a novelist commissioned to write a fifty-page story, with a helper, ChatGPT or an uncredited human assistant, writing all, half, or one page. The amount of help moved every judgment about the novelist; the identity of the helper moved only the helper's own credit, and the felt duty to disclose.

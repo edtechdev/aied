@@ -18,6 +18,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Georgiou and Tenizi asked whether [[generative-ai]] use damages human thinking, and answered by splitting 23 empirical studies covering 8,530 participants into two piles: studies that measured performance on a task, and questionnaires in which people described their own minds. The piles disagree in a patterned way. Measured performance split, with losses concentrated among participants who accepted generated answers and stopped there, and gains among those who kept responsibility for judging the output. Self-report leaned negative, describing less perceived [[critical-thinking]], weaker memory, and reduced autonomy. The authors' conclusion is deliberately narrow: nothing in the evidence shows GenAI consistently undermines cognition, and nothing shows it is harmless. What varies is the arrangement of the work.
 

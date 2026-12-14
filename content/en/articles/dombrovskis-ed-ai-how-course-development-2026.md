@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Valērijs Dombrovskis argues that the risk of using generative AI repeatedly in [[curriculum-design|course development]] is not bad output but lost provenance: once outcomes, materials, assessment and learner-facing messages have each been drafted with a model, it becomes hard to say which pedagogical premises the educator actually chose and which the model supplied. His response is a spreadsheet toolkit built on four design requirements, plus an ED–AI–HOW architecture separating the Educator Decision, the bounded AI function and the prompt or procedure that constrains and reviews it. A worked example from a management course shows the logic in operation. The paper states plainly that no effectiveness testing was done; its claim is traceability, not learning.
 

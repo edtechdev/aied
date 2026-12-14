@@ -18,6 +18,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Cummings, Monroe and Watkins describe a year of teaching first-year composition with generative AI at a large public university, beginning before ChatGPT existed and continuing through the semester that made it unavoidable. They built assignments around three narrow tools, one per stage of the writing process, and paired every engagement with student reflection. Students found the tools useful for invention, source finding, counterarguments, and sentence-level revision, then mostly stopped using them once the requirement lifted. The authors read that reluctance as judgment rather than resistance, and formalize their approach as a four-step praxis: define, evaluate, explore, reflect.

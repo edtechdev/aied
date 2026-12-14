@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Özmen asked 42 Turkish primary and lower-secondary teachers, all of whom had used [[generative-ai|generative AI]] for teaching, to rank 42 statements about who should make pedagogical decisions when AI helps design instruction. Every teacher sorted into the same forced shape, and a three-factor solution retained 41 of the 42 sorts. The factors are Selective and Reasoned Human–AI Partnership (14 sorts), AI-First Pragmatic Task Delegation (13) and Teacher-Centered Pedagogical Authority (14). All three rejected the idea that evaluating an AI-generated design takes less professional thought than building one, and two of the three put letting AI have the final say at the very bottom. The remaining differences concern where authority sits in the process, not whether teachers keep it.
 

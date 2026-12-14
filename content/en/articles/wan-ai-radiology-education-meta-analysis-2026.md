@@ -24,6 +24,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Wan and colleagues (2026) review controlled studies of adding AI to radiology teaching and find that it raises short-term test scores, but the trials are small, mostly Chinese and mostly at risk of bias, and almost none test whether learners can interpret images without the tool.
 

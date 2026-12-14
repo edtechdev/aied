@@ -23,6 +23,11 @@ ai_assist:
     role: drafting
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Christopher Campos and John Singleton fielded an original national survey of 1,254 U.S. principals between December 2025 and February 2026 to measure how far [[k-12|K-12 schools]] have built the complements that turn [[generative-ai|generative AI]] use into supported practice: written policy, teacher training, guidance for student use, leadership engagement, and AI-enabled tools. Adoption is close to universal while those complements lag. The authors document two diffusion gaps: schools serving more disadvantaged students score lower on their integration index, and charter and private schools score lower than traditional public schools. The evidence is cross-sectional and principal-reported, so it cannot show that disadvantage causes weaker integration or that integration would change student learning.

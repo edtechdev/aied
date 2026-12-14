@@ -18,6 +18,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Liao (2026) followed 32 third- to fifth-graders in suburban Taiwan through a semester of handwritten Chinese diaries — four weeks without AI support, twelve with a GPT-3.5 companion that read photographed entries and offered at most three suggestions. The AI weeks produced more than twice as many entries as the baseline weeks, and mean entry length and idea units rose; curiosity, immersion, and meaningfulness rose, while long-term interest development did not. The diary stayed handwritten throughout: the model talked, the child wrote, and nothing it produced entered an entry except through the student's own hand.

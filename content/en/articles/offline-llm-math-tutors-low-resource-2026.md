@@ -23,6 +23,11 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Cervera (2026) asks whether small open models, compressed to 4-bit precision and run without a network, can tutor arithmetic well enough to matter for the students that cloud-dependent tools never reach, and finds that retrieval with solved examples helps only some of them — a property of how a model was built rather than of how many parameters it carries.
 

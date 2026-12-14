@@ -23,6 +23,11 @@ ai_assist:
     role: drafting
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Christopher Campos, Eric Chyn, Ryan Lee and John Singleton give the first nationwide estimate of what happens to student achievement when a school district buys [[generative-ai|generative AI]] for its teachers rather than for its students. They link newly collected procurement records to school-level test scores in 36 states, estimate a staggered difference-in-differences on adoption timing, and add an original principal survey plus records from one [[edtech-platform|teacher-facing platform]] to explain the result. Achievement rises by 0.066 standard deviations two years after adoption, and by 0.136 in middle schools, in both math and English language arts. What the design cannot establish is which teacher practice produced the gain: it estimates the effect of a district purchase, and the mechanism evidence stays descriptive.

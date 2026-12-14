@@ -27,6 +27,11 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 verified: [citation, numbers]
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Öncü, Yardım Eray and Bozkurt (2027) observe that the interaction theories shaping [[online-teaching-and-learning|distance education]] assume a person writes every message and the interface merely carries the exchange. [[agentic-ai|Agentic systems]] break both assumptions. An agent can post a question to a forum, choose the next reading, draft [[feedback|feedback]] and hand its output to another agent before any learner sees the result. It is a theory-adaptation study, not an empirical one: it reads Moore's three types and transactional distance, Hillman et al.'s learner–interface interaction, Holmberg's guided didactic conversation and Anderson's interaction equivalency theorem through method theories about delegated machine action, hybrid human–AI regulation and answerability, then records the question each theory now faces. The result is the Interface-Orchestrated Interaction framework, which keeps Moore's three types and places the interface beneath them as the layer that arranges exchanges and may write part of them. Its central construct, the locus of initiative, separates who starts an exchange, which bears on learner autonomy, from who writes its wording, which bears on dialogue. Because Moore defined dialogue as interpersonal, the authors expect agent-written messages inside preset boundaries to supply responsiveness without dialogue — Holmberg's simulated conversation, now produced per learner at the moment of study. No data are reported, and the illustrative designs are offered as buildable sketches rather than evaluated interventions.

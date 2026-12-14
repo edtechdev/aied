@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Cavanaugh (2026) reports a single undergraduate technical and professional communication course in which AI use was governed by assignment design rather than by policy: students wrote a human draft before any AI exposure, then an unedited AI draft of the same task, then a structured comparison. Across an external press release (50 reflections) and an internal leadership memo (28), students credited AI with structure and polish while keeping persuasion, voice, and accountability for themselves. Preference moved with genre: a fifth preferred the AI press release, none preferred the AI memo.

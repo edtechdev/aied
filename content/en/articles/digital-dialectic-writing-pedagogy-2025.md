@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 
 > **Synthesis:** Rebekah Shultz Colby asked 24 writing teachers in rhetoric, writing studies, and technical communication how they teach with [[generative-ai|generative AI]], and read their answers through game studies and rhetorical code studies. Teachers framed the tool ethically first, having students test its biases and limits before composing with it, then used it across invention, drafting, revision, and editing as a dialectic of request, critique, and refinement. Colby calls this critical play: an aleatory game whose next response is never the same, and in which the human keeps rhetorical responsibility. Speed and surprise are the benefits she reports; thin prose and eroded judgment are the risks.

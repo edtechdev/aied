@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
+
 ---
 > **Synthesis:** Almutairi surveyed 475 undergraduate [[medical-education|medical students]] at Kuwait University in mid-2026 and found AI use close to universal: 88% had used at least one AI tool for study in the previous six months, and most of those used one weekly or more. Use clustered around comprehension and examinations rather than clinical work. Students credited AI mainly with saving time, while over-dependence outranked wrong answers as their leading worry. The paper calls AI a supplement rather than a replacement, yet its own results show roughly half the cohort unconcerned by each risk and about a third unaware of any institutional policy.
 
