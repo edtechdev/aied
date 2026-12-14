@@ -1,7 +1,7 @@
 ---
 title: Pendidikan Statistik dan Sains Data
-created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-13T22:25:53-05:00"
+created: "2026-12-02T17:30:03-05:00"
+updated: "2026-12-14T07:47:19-05:00"
 translation_of: "concepts/statistics-and-data-science-education"
 source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
@@ -9,7 +9,7 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: translation
-    date: "2026-12-02"
+    date: "2026-12-13"
     agent: hermes-agent
 type: concept
 foundations: [ai-education]
@@ -21,7 +21,6 @@ confidence: medium
 connected_concepts: [math-education, cs-education, stem-education, discipline-specific-aied, assessment-validity, automated-question-generation, personalized-learning, inquiry-based-learning, situated-learning, intelligent-tutoring, explainable-ai]
 connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-tutor-statistical-programming-adoption-2026, student-llm-use-ai-question-difficulty-data-science-2026, tactile-statistical-graphs-accessibility, guided-llm-scaffolding-independent-learning, lund-socially-accountable-data-science-xai-2026]
 ---
-
 *Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli.*
 
 > **Pendidikan statistik dan [[science-education|pendidikan sains data]]** — mengajar pelajar menaakul tentang data: membingkaikan soalan, merancang kajian, mengumpul dan memeriksa data, menganalisisnya, dan menyampaikan apa yang akan dan tidak akan disokong oleh bukti. Dalam [[ai-education|AI dalam pendidikan]] ia berkongsi fokus [[math-education|pendidikan matematik]] terhadap penaakulan dengan jawapan betul dan salah, tetapi pedagogi tandatangan bidang ini bergantung pada **bahan**: set data, carta, kod. Itulah sebabnya soalan AI yang tersendiri di sini jarang-jarang "bolehkah model menjelaskan sesuatu konsep" dan lebih kerap "bolehkah ia menghasilkan atau memperancah artifak yang menjadi asas pelajaran itu". Artifak-artifak itu ialah set data sintetik dengan struktur yang boleh diketahui, carta taktil yang boleh dibaca oleh pelajar buta, soalan latihan yang kesukaran yang dinyatakannya jujur, tutor R yang menahan jawapan. Kerana artifak itu kini boleh dijana, risiko utama disiplin ini ialah artifak yang dijana membawa dakwaan yang tiada sesiapa sahkan.
@@ -37,7 +36,7 @@ connected_articles: [arthur-dagflow-agentic-synthetic-data-statistics-2026, ai-t
 
 Pendidikan statistik dan sains data merangkumi kitaran penyiasatan sebagai objek yang boleh diajar — saranan Guidelines for Assessment and Instruction in Statistics Education (GAISE) dan kerangka Problem, Plan, Data, Analysis, Conclusion (PPDAC) ialah dua peta standard bidang ini. Pedagoginya berbeza daripada [[math-education|pendidikan matematik]] dengan cara yang penting untuk reka bentuk AI: pengajaran matematik menilai penaakulan menuju jawapan yang telah ditentukan, manakala pengajaran statistik menilai penaakulan melalui satu **penyiasatan**, di mana data, reka bentuk dan had inferens itu sendiri merupakan kandungannya. Atas sebab itu statistik dianggap sebagai disiplin berasingan dan bukannya cabang matematik. Statistik terletak bersebelahan matematik dalam [[curriculum-design|kurikulum]] dan bertunjang padanya, tetapi alat yang dibina untuk menyemak sesuatu terbitan menjawab soalan yang berbeza daripada alat yang dibina untuk menjana set data yang hubungannya mesti ditemui oleh pelajar.
 
-Artikel-artikel di sini berkongsi satu corak yang berpunca daripada sifat disiplin ini yang berpusat pada artifak. AI muncul sebagai penghasil atau pemerancah bahan pelajaran dan bukannya sebagai penjelas konsepnya: tutor yang dibina khas untuk R, saluran paip yang menjana carta taktil, penjana set data sintetik, audit soalan latihan yang dijana secara automatik. Bentuk itu menjadikan soalan evidentiary lebih tajam berbanding dalam kebanyakan disiplin, kerana apabila artifak itu dijana, setiap dakwaan yang tertanam di dalamnya — tahap kesukaran, tanda pekali, taburan — telah diputuskan oleh sesuatu selain pengajar.
+Artikel-artikel di sini berkongsi satu corak yang berpunca daripada sifat disiplin ini yang berpusat pada artifak. AI muncul sebagai penghasil atau pemerancah bahan pelajaran dan bukannya sebagai penjelas konsepnya: tutor yang dibina khas untuk R, saluran paip yang menjana carta taktil, penjana set data sintetik, audit soalan latihan yang dijana secara automatik. Bentuk itu menjadikan soalan bukti lebih tajam berbanding dalam kebanyakan disiplin, kerana apabila artifak itu dijana, setiap dakwaan yang tertanam di dalamnya — tahap kesukaran, tanda pekali, taburan — telah diputuskan oleh sesuatu selain pengajar.
 
 ## Mengapa statistik berasingan daripada pendidikan matematik
 
@@ -51,7 +50,7 @@ Sempadan itu tidak bersih di tepinya. Pengaturcaraan statistik terletak di dalam
 
 ## Artifak yang dijana dan persoalan kesahan
 
-Bukti paling tajam dalam untaian ini ialah satu audit kesahan konstruk terhadap [[retrieval-spacing-interleaving|latihan capaian semula]] yang dijana LLM dalam tiga kursus sains data ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]). Merentas kajian 10 minggu, label Mudah, Sederhana dan Sukar model itu mengikut tahap Bloom yang dijananya bersama soalan-soalan itu hampir dengan sempurna, dan pada dasarnya tidak berkaitan dengan cara pelajar sebenarnya berprestasi padanya. Label itu menggambarkan pemformatan soalan, bukan kesukaran, yang menjadikan [[assessment-validity|kesahan]] kebimbangan yang beroperasi: metadata item yang dijana perlu dikalibrasi terhadap data respons pelajar sebelum pengajar mempercayainya, dan struktur korelasional yang membuatnya *kelihatan* koheren dijana oleh model yang sama dalam langkah yang sama. Kajian yang sama mendapati pelajar menggunakan [[llm|LLM]] secara meluas untuk nyahpepijat dan soalan konsep serta melaporkan kepuasan yang tinggi, sementara manfaat pembelajaran mendalam yang dirasakan mereka menurun sepanjang semester — kepuasan dan pembelajaran bergerak berasingan dalam bilik darjah yang sama.
+Bukti paling tajam dalam untaian ini ialah satu audit kesahan konstruk terhadap [[retrieval-spacing-interleaving|latihan capaian semula]] yang dijana LLM dalam tiga kursus sains data ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]). Merentas kajian 10 minggu, label Mudah, Sederhana dan Sukar model itu mengikut tahap Bloom yang dijananya bersama soalan-soalan itu hampir dengan sempurna, dan pada dasarnya tidak berkaitan dengan cara pelajar sebenarnya berprestasi padanya. Label itu menggambarkan pemformatan soalan, bukan kesukaran, yang menjadikan [[assessment-validity|kesahan]] kebimbangan yang utama: metadata item yang dijana perlu dikalibrasi terhadap data respons pelajar sebelum pengajar mempercayainya, dan struktur korelasional yang membuatnya *kelihatan* koheren dijana oleh model yang sama dalam langkah yang sama. Kajian yang sama mendapati pelajar menggunakan [[llm|LLM]] secara meluas untuk nyahpepijat dan soalan konsep serta melaporkan kepuasan yang tinggi, sementara manfaat pembelajaran mendalam yang dirasakan mereka menurun sepanjang semester — kepuasan dan pembelajaran bergerak berasingan dalam bilik darjah yang sama.
 
 Zou, Oliveira dan Chee menambah penapis automatik dan bukannya label: daripada 1,260 pengecoh yang ditulis LLM untuk 315 masalah Parsons sains data, 750 (59.52%) lulus setiap semakan, dan 90.78% daripada yang dapat dikompil itu juga mengubah output program ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]). Empat contoh yang tervalidasi menaikkan kebolehkompilan sebanyak 10.91% secara relatif, tetapi keuntungan itu mencapai penyasaran semantik hanya bagi pengecoh berasaskan logik; penggantian berasaskan kaedah tergelincir, jadi semakan itu memerlukan jenis ralat sebagai parameter.
 
