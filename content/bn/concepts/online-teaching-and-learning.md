@@ -1,7 +1,7 @@
 ---
 title: "অনলাইন শিক্ষাদান ও শিখনে এআই"
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-12-10T20:44:08-05:00"
+updated: "2026-12-13T21:37:31-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -14,7 +14,7 @@ connected_faqs: [asynchronous-online-courses-ai]
 connected_concepts: [pedagogical-patterns, assessment-validity, agentic-ai, community-of-inquiry, pedagogy, learning-design, active-learning, collaborative-learning, scaffolding, self-regulated-learning, cognitive-offloading, academic-integrity, ai-misuse-learning-harm, ai-literacy, intelligent-tutoring, personalized-learning, adaptive-learning, student-engagement, digital-divide, governance, teacher-role, human-in-the-loop-ai, authentic-assessment, guardrails, ai-detection]
 connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidelines-dis2026, ai-agents-complete-lms-assessment-validity-2026, ai-training-science-teacher-tpack-distance-2026, asynchronous-oral-assessment-2026, brcic-effortless-trap-productive-struggle-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, conversational-ai-tutors-framework, decreasing-digital-distraction-college-online-learning-2026, dyer-social-presence-literacy-ai-2026, elevate-genai-virtual-tutors, genai-marketing-education-roles-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learnmate2-llm-adaptive-learning, llm-facilitation-timing-online-discussions, lock-integrating-ai-online-learning-higher-ed-2025, mejia-domenzain-ml-findings-teachers-blended-2026, metacognitively-discordant-completion-genai-2026, mooc-to-maic, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, packard-thinking-partner-framework-adult-learners-2026, personalized-ai-generated-videos-preference-2026, reconceptualizing-community-inquiry-generative-ai, roe-assessment-twins-2026, song-genai-learning-partner-srl-over-time-2026, zhang-ml-student-progress-programming-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, riyana-generative-ai-online-learning-meta-analysis-2026, shen-psychological-barriers-ai-online-learning-2026, oncu-agentic-ai-distance-education-interaction-2027]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -93,6 +93,8 @@ ai_assist:
 - **সমতা ও ডিজিটাল বিভাজন।** নির্ভরযোগ্য ডিভাইস, সংযোগ ও উচ্চ-মানের এআই-এর অ্যাক্সেস ভিন্ন; এআই-সহ অনলাইন শিখন [[equity-in-ai-education|সমতা]]র ফাঁক কমানোর বদলে বাড়াতে পারে ([[digital-divide|ডিজিটাল বিভাজন]])।
 - **ডেটা গোপনীয়তা ও বিশ্বাস।** অনলাইন প্ল্যাটফর্ম সমৃদ্ধ শিক্ষার্থী ডেটা সংগ্রহ করে; এআই সরঞ্জাম স্বচ্ছতা ও গোপনীয়তা উদ্বেগ তোলে ([[privacy|গোপনীয়তা]]), বিশেষ করে কাজ ও পড়ার ভারসাম্য রাখা প্রাপ্তবয়স্কদের জন্য।
 - **সাংগঠনিক প্রস্তুতি।** KhanMigo-র অবসান — শিক্ষার্থীরা আসলে চ্যাটবটের সাথে engaged হননি, লাভের প্রমাণ সীমিত — সতর্ক করে যে প্রযুক্তিগত সামর্থ্যের সাথে [[governance|শাসন]] ও সাংগঠনিক প্রস্তুতির মিল থাকতে হবে।
+
+**দূরশিক্ষার পরামর্শ যে মিথস্ক্রিয়া-তত্ত্বের উপর দাঁড়িয়ে, সেগুলো ধরে নেয় প্রতিটি বার্তা একজন মানুষ লেখে।** মুরের শিক্ষার্থী–বিষয়বস্তু, শিক্ষার্থী–প্রশিক্ষক ও শিক্ষার্থী–শিক্ষার্থী ধরন, এবং তাদের উপর দাঁড়ানো লেনদেনমূলক-দূরত্বের পরিমাপ, এমন বিনিময়ের জন্য সংজ্ঞায়িত হয়েছিল যা একজন মানুষ শুরু ও রচনা করে। এজেন্টিক ব্যবস্থা দুটি অনুমানই ভাঙে: একটি এজেন্ট প্রশ্ন পোস্ট করতে, পরের পাঠ বাছাই করতে এবং শিক্ষার্থী যে উত্তর পায় তা খসড়া করতে পারে ([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray ও Bozkurt (2027)]])। লেখকেরা মুরের তিনটি ধরন রেখে দেন এবং তাদের নিচে ইন্টারফেস বসান এমন স্তর হিসেবে যা বিনিময় সাজায় এবং তার কিছু অংশ লিখতেও পারে। তাদের গঠন, **উদ্যোগের লোকাস**, আলাদা করে কে ঠিক করেছে একটি বিনিময় ঘটবে তা থেকে কে বার্তাটি লিখেছে, কারণ প্রথমটি [[agency|শিক্ষার্থী স্বায়ত্তশাসন]]-কে ছোঁয় আর দ্বিতীয়টি সংলাপকে। যেহেতু মুর সংলাপকে আন্তঃব্যক্তিক হিসেবে সংজ্ঞায়িত করেছিলেন, একটি সুসম্বোধিত এজেন্ট-বার্তা সংলাপ ছাড়াই সাড়াদায়িত্ব দেয়, এবং সাড়াদায়িত্ব-জরিপ তা সংলাপ হিসেবে পড়তে পারে।
 
 ### মূল্যায়ন বৈধতা যখন কোনো জমা দেওয়া কাজ শিক্ষার্থী ছাড়াই তৈরি হতে পারে
 

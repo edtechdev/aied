@@ -7,9 +7,9 @@ pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, me
 technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T22:10:00-05:00"
 translation_of: "concepts/productive-failure"
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ Tema utama dalam [[research-methods-aied|penelitian]] basis pengetahuan ini adal
 - **Galat yang dihasilkan AI sebagai provokasi:** [[pedagogy-ai-mistakes|pedagogi kekeliruan AI]] sengaja memanfaatkan galat AI dan [[hallucination-risk|halusinasi]] sebagai alat [[teacher-role|pengajaran]], sejalan dengan pemikiran kegagalan produktif dengan memperlakukan keluaran yang salah sebagai provokasi kognitif.
 
 Hal ini menjadikan kegagalan produktif sebagai lensa sentral untuk [[ai-ed-evaluation|mengevaluasi AI dalam pendidikan]]: pertanyaannya bukan apakah AI membantu, melainkan apakah ia membantu dengan cara yang **memelihara pergulatan yang melaluinya pembelajaran tahan lama dibangun**.
+
+**Galat yang dipelajari dapat berupa galat model, bukan galat siswa.** [[error-based-instruction-challenge-ai-stem-2026|Agastine dan Badhri Narayanaa (2026)]] memberi 480 siswa di 12 kelas fisika yang telah ditetapkan sebelumnya empat sesi membandingkan penjelasan AI: satu kelompok bekerja dengan penjelasan yang akurat, kelompok lain dengan penjelasan yang memuat galat yang ditanam untuk ditemukan dan dikoreksi. Kondisi kritik-galat memperoleh lebih banyak pada literasi AI dan pemahaman konseptual setelah penyesuaian garis dasar, dan pada tes transfer tanpa AI yang tertunda yang diambil 459 siswa, kondisi itu mempertahankan keunggulan tingkat kelas sekitar empat setengah poin. Mengajari siswa mengaudit penalaran mesin adalah varian kegagalan produktif yang tidak menuntut mereka gagal lebih dulu.
 
 ## Implikasi bagi instruktur dan desain instruksional
 

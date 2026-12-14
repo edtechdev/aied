@@ -1,7 +1,7 @@
 ---
 title: "জ্ঞানগত ভার তত্ত্ব"
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-12T21:20:00-05:00"
+updated: "2026-12-13T21:32:12-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -13,7 +13,7 @@ contributors: [editor]
 connected_concepts: [cognitive-offloading, cognitive-surrender, worked-examples, scaffolding, desirable-difficulties, prior-knowledge, metacognition, self-regulated-learning, distributed-cognition, learning-design]
 connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027]
 translation_of: "concepts/cognitive-load-theory"
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -98,6 +98,8 @@ ai_assist:
 **বিশ্লেষণের একক।** [[distributed-cognition|বিতরণকৃত জ্ঞান]] এবং [[sidorkin-extended-executive-cognition-2025|Sidorkin-এর (2025) প্রসারিত নির্বাহী জ্ঞান]] যুক্তি দেয় যে সরঞ্জাম-সমৃদ্ধ কাজে ভার ব্যক্তি ও ব্যবস্থা যৌথভাবে ধারণ করে। জ্ঞানগত ভার তত্ত্ব একটি কার্যকারী স্মৃতির মডেল করে; একজন শিক্ষার্থী ও একটি এজেন্ট মিলে একটি কার্যকারী স্মৃতি নয়, এবং তত্ত্বের কাছে জোড়টির কোনো স্থির বর্ণনা নেই।
 
 **সময়।** [[critical-thinking-paradox-genai-learning-2026|Lin ও Al-Hada (2026)]] *জ্ঞানগত ঋণ*-এর নাম দেন: সহায়তাহীন কর্মদক্ষতার সম্ভাব্য ক্রমপুঞ্জিত হ্রাস যা সহায়তাপ্রাপ্ত পর্বের চেয়ে বেশি টিকে থাকে। একক-অধিবেশনের ভার-পরিমাপ তা দেখতে পারে না, এবং এই গঠনই একটি আরামদায়ক অধিবেশনকে শিখনের দুর্বল প্রমাণ হিসেবে গণ্য করার প্রধান কারণ।
+
+**সহায়তা ঐচ্ছিক ও নির্ধারিত পাঠ্যে নোঙর করা থাকলে একটি এলোমেলো পরীক্ষা ভার-হ্রাস খুঁজে পায়।** [[cognitive-load-genai-reading-rct-2027|Veng ও Rutherford (2026)]] 92 জন ইংরেজি-ভাষা শিক্ষার্থীকে পরিসংখ্যান-পাঠ্য পড়ার সময় একটি চ্যাটবটে ঐচ্ছিক প্রবেশাধিকার দিয়েছেন, একই পপ-আপ ভার-জরিপের উত্তর দেওয়া একটি সক্রিয় নিয়ন্ত্রণ এবং একটি যথারীতি-ব্যবসা দলের বিপরীতে। বোঝাপড়া দুটোরই উপরে উঠেছে, এবং কেবল অতিরিক্ত-ভার পথটিই তাৎপর্যপূর্ণ পরোক্ষ প্রভাব বহন করেছে: অতিরিক্ত ভার কমেছে, জার্মেন ভার বেড়েছে, আর অন্তর্নিহিত ভার নড়েনি। নকশাই পার্থক্য: প্রবেশাধিকার ঐচ্ছিক ছিল এবং নির্ধারিত পাঠ্যে নোঙর করা ছিল, তাই সহায়তা সেখানে পৌঁছেছে যেখানে পাঠ আটকে গেছে, পাঠটিকে নিজেই প্রতিস্থাপন করে নয়।
 
 ## চর্চার জন্য তাৎপর্য
 

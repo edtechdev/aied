@@ -10,9 +10,9 @@ level: [higher ed, secondary]
 confidence: high
 connected_concepts: [cognitive-offloading, cognitive-surrender, worked-examples, scaffolding, desirable-difficulties, prior-knowledge, metacognition, self-regulated-learning, distributed-cognition, learning-design]
 connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027]
-updated: "2026-12-12T20:10:00-05:00"
+updated: "2026-12-13T21:47:00-05:00"
 translation_of: "concepts/cognitive-load-theory"
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -98,6 +98,8 @@ Aturan rancangan yang mengikutinya sempit dan dapat diuji. Hapus beban ekstrinsi
 **Unit analisis.** [[distributed-cognition|Kognisi terdistribusi]] dan [[sidorkin-extended-executive-cognition-2025|kognisi eksekutif diperluas Sidorkin (2025)]] berargumen bahwa dalam kerja yang kaya alat, beban dipegang bersama oleh orang dan sistem. Teori beban kognitif memodelkan satu memori kerja; seorang pembelajar ditambah agen bukanlah satu memori kerja, dan teori ini tidak memiliki uraian yang mapan tentang pasangan itu.
 
 **Waktu.** [[critical-thinking-paradox-genai-learning-2026|Lin dan Al-Hada (2026)]] menamai *utang kognitif*: kemungkinan penurunan kumulatif kinerja tanpa bantuan yang bertahan lebih lama daripada episode berbantuan. Ukuran beban satu sesi tidak dapat melihatnya, dan konstruk itulah alasan utama memperlakukan sesi yang nyaman sebagai bukti pembelajaran yang lemah.
+
+**Sebuah uji acak menemukan penurunan beban ketika bantuan bersifat opsional dan berjangkar pada teks yang ditugaskan.** [[cognitive-load-genai-reading-rct-2027|Veng dan Rutherford (2026)]] memberi 92 pembelajar bahasa Inggris akses opsional ke chatbot saat membaca teks statistika, dibandingkan kontrol aktif yang menjawab survei beban pop-up yang sama dan kelompok yang berjalan seperti biasa. Pemahaman naik di atas keduanya, dan hanya jalur beban ekstrinsik yang membawa efek tidak langsung yang signifikan: beban ekstrinsik turun, beban germane naik, dan beban intrinsik tidak bergerak. Desainnya yang menjadi pembeda: aksesnya opsional dan berjangkar pada teks yang ditugaskan, sehingga bantuan datang di tempat bacaan itu tersendat alih-alih menggantikan bacaan itu sendiri.
 
 ## Implikasi untuk Praktik
 

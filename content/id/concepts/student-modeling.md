@@ -5,9 +5,9 @@ type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
-updated: "2026-12-12T19:56:48-05:00"
+updated: "2026-12-13T21:58:00-05:00"
 translation_of: "concepts/student-modeling"
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ Miskonsepsi tersembunyi menunjukkan kegagalan yang sama dari sisi lain: [[correc
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi dan Robb (2026)]] menunjukkan kegagalan yang sama dari sisi pengklasifikasi: menyimpulkan dimensi gaya belajar dari dialog [[problem-solving|pemecahan masalah]] 153 [[undergraduate-education|mahasiswa sarjana]] tampak sedang pada akurasi hingga recall per kelas menyingkap prediksi label dominan, dengan siswa Intuitive dan Global secara sistematis kurang teridentifikasi dan contoh few-shot kadang memperkuat bias kelas mayoritas.
 
 **Sebuah pembaruan dapat merevisi pembelajar yang tidak ada hal baru dipelajari tentangnya.** Ketika siswa, latihan, dan konsep berbagi satu graf message-passing, mendaftarkan satu siswa pada penyegaran berikutnya mengganggu embedding tetangga beberapa hop jauhnya, sehingga profil siswa yang kembali bergeser tanpa bukti baru tentang siswa itu. Pembungkus continual-learning di sekitar tiga tulang punggung [[cognitive-diagnosis|diagnosis kognitif]] berbasis graf mengalahkan penyetelan halus naif di sebagian besar pengaturan, tetapi lupa tetap negatif untuk setiap pasangan dan pada ASSIST-17 dengan SeGCD pembungkus itu lebih banyak lupa daripada penyetelan halus (AF-ACC −0,2093 berbanding −0,1654), sehingga hanya pelaporan per kohort yang menunjukkan pembelajar mana yang bergeser ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
+
+**Variabel model pembelajar yang diusulkan harus membuktikan kebergunaannya dua kali.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk dan Tammets (2026)]] mengusulkan audit ganda: variabel itu harus memisahkan profil pembelajar, dan ia juga harus berasosiasi dengan kinerja ketika dukungan dikurangi. Pemisahan saja bersifat sirkular ketika profilnya dibangun dari variabel yang sama, karena model lalu sekadar ditunjukkan mampu memulihkan masukannya sendiri. Syarat kedua menambahkan hasil yang tidak dihasilkan model, dan itulah yang dibutuhkan sistem sebelum ia boleh memilih atau menarik bantuan. Audit itu juga memindahkan bebannya ke hulu, karena apakah suatu variabel dapat lulus bergantung pada apa yang dibuat teramati oleh tugas; jejak klik dan penyelesaian mengonfirmasi partisipasi, bukan penalaran.
 
 ## Pemodelan era LLM
 

@@ -7,9 +7,9 @@ technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
-updated: "2026-11-29T13:17:40-05:00"
+updated: "2026-12-13T22:21:00-05:00"
 translation_of: "concepts/multilingual-learning"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,8 @@ Translanguaging adalah kemampuan baru [[conversational-ai|chatbot]] generatif ya
 Biaya bahasa dari onboarding alat terukur: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] menemukan pelajar bahasa Inggris menghabiskan waktu jauh lebih lama pada tutorial pembangunan agen berancah daripada penutur asli, sementara tugas desain terbuka tidak menunjukkan perbedaan.
 
 Bahasa Inggris mendominasi bahkan di tempat empat bahasa dipakai sehari-hari. Di antara 42 siswa di Curaçao dan Aruba, dua pertiga menyebut bahasa Inggris sebagai bahasa pilihan mereka untuk AI, dan hanya sesi GPT yang bergeser ke Papiamentu saat percakapan menjadi lokal ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
+
+**Bahasa yang tidak didukung adalah dinding struktural, bukan masalah prompting.** Dalam wawancara dengan 30 guru K-12 di Afrika Selatan, Taiwan, dan Amerika Serikat, delapan guru tidak dapat memperoleh keluaran Sepedi, Sesotho, atau Afrikaans yang dapat digunakan, dan seorang guru Taiwan tidak dapat memperoleh salah satu dari dua bahasa lokal sama sekali ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). Para penulis menyebut celah antara repertoar budaya bawaan model dan tuntutan kelas sebagai **jarak kultural** dan menilainya berdasarkan usaha yang dikeluarkan guru serta apakah usaha itu menghasilkan keluaran yang dapat digunakan. Suntingan kecil menandai jarak rendah, prompting ulang yang berkepanjangan menandai jarak menengah, dan bahasa yang hilang, pengetahuan yang belum terdigitalisasi, serta filter konten menandai jarak tinggi, yang tidak dapat ditutup oleh usaha guru mana pun. Jarak itu melekat pada tugas alih-alih pada alat atau budaya, sehingga guru yang sama berada pada beberapa tingkat sekaligus.
 
 ## Bias penilaian
 

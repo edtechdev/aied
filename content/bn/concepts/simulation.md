@@ -2,7 +2,7 @@
 connected_resources: [openmaic, primer]
 title: "সিমুলেশন"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-12T20:50:57-05:00"
+updated: "2026-12-13T21:33:55-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027, falling-carrington-ai-mirror-physiotherapy-2026]
 translation_of: concepts/simulation
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -90,6 +90,8 @@ ai_assist:
 এই সাহিত্যে তিনটি জিনিসকে সিমুলেশন বলা হয়, এবং তারা ভিন্ন দক্ষতা শেখায়। একটি **ভার্চুয়াল ল্যাবরেটরি** যন্ত্রপাতি সিমুলেট করে, তাই প্রতিটি পাঠ গণনা করা হয় ও প্রতিটি ব্যর্থতা নকশাকৃত; এটি একটি পরীক্ষার মডেল। একটি **দূরবর্তী ল্যাবরেটরি** কিছুই সিমুলেট করে না, কারণ সরঞ্জাম ও পরিমাপ বাস্তব এবং কেবল ঘরটিই অনুপস্থিত। একটি **ডিজিটাল টুইন** একটি ভৌত ব্যবস্থার জীবন্ত গণনামূলক প্রতিরূপ তার পাশে রাখে, তাই শিক্ষার্থী মডেল যা পূর্বানুমান করেছে তার সঙ্গে রিগ আসলে কী করেছে তা তুলনা করতে পারে।
 
 এই পার্থক্য গুরুত্বপূর্ণ একটি গবেষণা কী দাবি করতে পারে তার জন্য। যে তুলনা একটি ভার্চুয়াল ল্যাবরেটরিকে "সিমুলেশন" ও একটি দূরবর্তী ল্যাবরেটরিকে "হাতে-কলমে" বলে, তা একসঙ্গে দুটি ভিন্ন জিনিস পরীক্ষা করছে, এবং প্রকাশিত গবেষণাগুলো নিয়মিতই তা করে। [[virtual-labs|ভার্চুয়াল ও দূরবর্তী ল্যাব]] বিন্যাসগুলো এবং সেগুলোর প্রমাণ কভার করে; সিমুলেশন কভার করে জগৎকে প্রতিস্থাপনকারী মডেলকে।
+
+**নিষ্ঠা বিষয়বস্তু ও প্রক্রিয়ায় ভাগ হয়, আর প্রক্রিয়াই সাধারণত একটি এজেন্ট ব্যর্থ হয় যে অংশে।** ফিজিওথেরাপি শিক্ষার্থীদের জন্য গড়া একটি পাঠ্য-ভিত্তিক রোগী-এজেন্টের ইতিহাস, উপসর্গ ও আবেগ বিশ্বাসযোগ্য ছিল, কিন্তু সে সহযোগিতাপূর্ণ ও পূর্বানুমেয় থেকেছে ([[falling-carrington-ai-mirror-physiotherapy-2026|Falling ও Carrington (2026)]])। শিক্ষার্থীরা আরও স্পষ্ট, আরও মৌখিক, আরও রৈখিক প্রশ্ন করতে শিখেছে কারণ সিস্টেম সেটারই উত্তর দিয়েছে, তাই কথোপকথন তথ্য-সংগ্রহে নেমে গেছে। কাঠিন্য রোগীর বদলে মিথস্ক্রিয়ায় ছিল: একই এজেন্টকে কিছু শিক্ষার্থী কথা বলতে কঠিন বলেছেন আর অন্যরা আকর্ষণীয়। মাওরি স্বাস্থ্য-মডেলে ভিত্তিক তাদের এজেন্ট আরেকটি ফাঁক উন্মোচন করেছে, কারণ শিক্ষার্থীরা ও অভিজ্ঞ চিকিৎসকেরা কাজ, whānau ও আবাসন নিয়ে প্রসঙ্গ বের করেছেন, তারপর পরের প্রশ্নটি পুনর্গঠিত হতে দেওয়ার বদলে জীব-চিকিৎসা চিত্রের পাশে তা রেখে দিয়েছেন।
 
 ## কী অর্পণ করা যায় না
 

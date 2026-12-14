@@ -1,7 +1,7 @@
 ---
 title: "شکست مولد (Productive Failure)"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:30:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: "concepts/productive-failure"
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
 contributors: [editor]
 ai_assist:
@@ -83,6 +83,8 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 - **خطاهای تولیدشده با AI به‌مثابه تحریک:** [[pedagogy-ai-mistakes|پداگوژی اشتباهات AI]] عامدانه از خطاها و [[hallucination-risk|توهم‌های]] AI به‌عنوان ابزار [[teacher-role|تدریس]] بهره می‌گیرد و با منطق شکست مولد همسو می‌شود، زیرا خروجی خطاآمیز را تحریکی شناختی می‌شمارد.
 
 این امر شکست مولد را به لنزی مرکزی برای [[ai-ed-evaluation|ارزیابی AI در آموزش]] بدل می‌کند: پرسش این نیست که آیا AI کمک می‌کند، بلکه این است که آیا به‌گونه‌ای کمک می‌کند که **تقلا را حفظ کند، همان تقلایی که یادگیری پایدار بر آن بنا می‌شود**.
+
+**خطایی که باید مطالعه شود می‌تواند خطای مدل باشد و نه دانشجو.** [[error-based-instruction-challenge-ai-stem-2026|Agastine و Badhri Narayanaa (2026)]] به ۴۸۰ دانشجو در ۱۲ کلاس فیزیک از پیش تعیین‌شده چهار جلسه دادند که توضیح‌های AI را مقایسه می‌کرد: یک گروه با توضیح‌های درست کار کرد و گروه دیگر با توضیح‌هایی که خطاهای کاشته‌شده داشتند تا بیابند و تصحیح کنند. شرط نقد خطا پس از تعدیل خط پایه در سواد AI و فهم مفهومی بیشتر بهره برد، و در آزمون تأخیری انتقال بدون AI که ۴۵۹ دانشجو دادند مزیتی در سطح کلاس حدود چهار و نیم نمره حفظ کرد. آموزش دادن به دانشجویان برای ممیزی استدلال ماشین گونه‌ای از شکست مولد است که لازم ندارد آنان نخست شکست بخورند.
 
 ## پیامدها برای مدرسان و طراحی آموزشی
 

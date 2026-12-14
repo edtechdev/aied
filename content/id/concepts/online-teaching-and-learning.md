@@ -10,9 +10,9 @@ level: [higher ed]
 confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
-updated: "2026-12-10T20:05:02-05:00"
+updated: "2026-12-13T22:23:00-05:00"
 translation_of: "concepts/online-teaching-and-learning"
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -94,6 +94,8 @@ Pembelajaran daring sangat rentan: mediumnya sudah menjauhkan pembelajar dari ak
 - **Keadilan dan kesenjangan digital.** Akses ke perangkat yang andal, konektivitas, dan AI berkualitas tinggi bervariasi; pembelajaran daring dengan AI dapat melebarkan alih-alih mempersempit celah [[equity-in-ai-education|keadilan]] ([[digital-divide|kesenjangan digital]]).
 - **Privasi data dan kepercayaan.** Platform daring mengumpulkan data pembelajar yang kaya; sistem AI memunculkan kekhawatiran transparansi dan privasi ([[privacy|privasi]]), terutama bagi orang dewasa yang menyeimbangkan kerja dan studi.
 - **Kesiapan organisasi.** Runtuhnya KhanMigo — pembelajar yang sebenarnya tidak terlibat dengan chatbot itu, dengan bukti perolehan yang terbatas — memperingatkan bahwa kapabilitas teknis harus dipasangkan dengan [[governance|tata kelola]] dan kesiapan organisasi.
+
+**Teori interaksi yang menjadi landasan saran pendidikan jarak jauh mengasumsikan bahwa setiap pesan ditulis oleh manusia.** Tipe pembelajar–konten, pembelajar–instruktur, dan pembelajar–pembelajar Moore, serta ukuran jarak transaksional yang dibangun di atasnya, didefinisikan untuk pertukaran yang diprakarsai dan disusun manusia. Sistem agentik mematahkan kedua asumsi itu: agen dapat memposting pertanyaan, memilih bacaan berikutnya, dan menyusun draf balasan yang diterima pembelajar ([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray dan Bozkurt (2027)]]). Para penulis mempertahankan ketiga tipe Moore dan menempatkan antarmuka di bawahnya sebagai lapisan yang mengatur pertukaran dan dapat menulis sebagiannya. Konstruk mereka, **lokus inisiatif**, memisahkan siapa yang memutuskan bahwa suatu pertukaran harus terjadi dari siapa yang menulis pesannya, karena yang pertama menyangkut [[agency|otonomi pembelajar]] dan yang kedua menyangkut dialog. Karena Moore mendefinisikan dialog sebagai antarpribadi, pesan agen yang dialamatkan dengan baik memberi daya tanggap tanpa dialog, dan survei daya tanggap dapat membacanya sebagai dialog.
 
 ### Validitas penilaian ketika suatu penyerahan dapat dihasilkan tanpa pembelajar
 

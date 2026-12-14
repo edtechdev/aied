@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: "স্বয়ংক্রিয় প্রশ্ন-উৎপাদন"
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-10T20:30:51-05:00"
+updated: "2026-12-13T21:37:51-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -12,7 +12,7 @@ methods: [ai-ed-evaluation]
 connected_concepts: [llm, generative-ai, educational-nlp, automated-assessment, automated-essay-scoring, assessment, formative-assessment, adaptive-learning, personalized-learning, knowledge-tracing, student-modeling, rag, human-in-the-loop-ai, educational-measurement, item-response-theory, hallucination-risk, ai-ed-evaluation, benchmark, scaffolding, intelligent-tutoring, ai-education]
 connected_articles: [genai-medical-education-transformation-review-2026, assessing-quality-ai-generated-exams-field-2025, generate-then-validate-question-gen, kt4eqg-personalized-question-generation, llm-question-generation-deaf-hard-of-hearing-2026, llm-educational-question-cognitive-depth, slidesqaqa-pedagogical-question-generation, code-gen, nsmq-riddles-science-math-benchmark, taklif-ai-interest-based-personalized-assignments, llm-difficulty-calibration-programming-exams-2026, self-referential-l2-writing-llm-assessment, cross-dataset-bloom-question-classification, llm-chatbots-cs-multiple-choice, socratic-tests-conversational-assessment, llm-turing-test-italian-legal-exams-2026, razavi-powers-item-difficulty-llm-2026, proiqa-math-item-quality-assessment-2026, colearn-agentic-tutor-co-learning-loop-2026, automated-constructive-assessment-hdr-llm-2026, student-llm-use-ai-question-difficulty-data-science-2026, bloom-classifier-ai-assisted-questions-2026, vogt-ai-mcq-recognition-medical-assessment-2026, rodemer-ai-generated-mcq-chemistry-assessment-2026, islam-human-vs-ai-sba-dental-2026, cassano-llm-mcq-video-transcripts-2026, pugh-cognitive-model-mcq-clinical-reasoning-2026, tan-llm-homogenization-teaching-2026]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -80,10 +80,14 @@ AQG-তে প্রধান চ্যালেঞ্জ হলো **গুণ�
 - **কাজ-নির্ভরতা:** উৎপাদনের নির্ভরযোগ্যতা আইটেম ধরনভেদে পরিবর্তিত হয়। [[cong-confidence-asag-2026|সংক্ষিপ্ত-উত্তর মূল্যায়ন]] এবং [[self-referential-l2-writing-llm-assessment|বিশ্লেষণাত্মক লেখার মূল্যায়ন]] দেখায় যে খোলা-প্রতিক্রিয়া ও লেখার আইটেম কাঠামোবদ্ধ আইটেমের চেয়ে উৎপন্ন ও মূল্যায়ন করা কঠিন।
 - **জ্ঞানমূলক গুণমান:** [[llm-educational-question-cognitive-depth|জ্ঞান-গভীরতা মূল্যায়ন]] দেখায় যে উৎপন্ন আইটেম উচ্চ-স্তরের ফলাফলের জন্য স্পষ্টভাবে ডিজাইন না করা হলে নিম্ন-স্তরের চিন্তার দিকে ঝুঁকে যেতে পারে।
 
+- **আইটেম-ধরনের পতন, একটি মানব-রেফারেন্সের বিপরীতে মাপা:** এ পর্যন্ত সবচেয়ে শক্তিশালী প্রমাণ তুলনা করে উৎপন্ন আইটেম *কী জিজ্ঞাসা করে* তার বণ্টন, তাদের সঠিকতা নয়। 1,477টি Illustrative Mathematics সমস্যা এবং ছয়টি মডেলের মিলিত উৎপাদন জুড়ে, গণনা-সমস্যা মানব-সেটের প্রায় 49% ছিল কিন্তু সরাসরি প্রম্পট করা আউটপুটের 81%, এবং গণনা ও গঠন মিলিয়ে উৎপন্ন আইটেমের প্রায় 96% গঠন করেছে, অথচ বিশ্লেষণ ও সংযোগ প্রত্যেকটি 1%-এর নিচে নেমেছে ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]])। দুটি বৈচিত্র্য-প্রম্পটিং পদ্ধতি এবং মানব-প্রদর্শনের উপর পোস্ট-ট্রেনিং গণনা কেবল 64%-এ নামিয়েছে এবং কম-প্রতিনিধিত্বমূলক ধরনগুলো যেখানে ছিল সেখানেই রেখেছে: উৎপাদন-পাইপলাইন তার প্রশিক্ষণ-তথ্যের প্রধান রুটিন পুনরুৎপাদন করে, তাই আইটেম-ধরনের সংমিশ্রণ নির্দিষ্ট করে বলতে ও যাচাই করতে হয়, বৈচিত্র্য চাওয়া একটি প্রম্পট থেকে ধরে নেওয়া যায় না।
+
 - **আইটেম-লেখার [[rubrics|রুব্রিক]] পর্ব সামঞ্জস্যের আগে আসে।** সাতাশটি GPT-4-উৎপন্ন রসায়ন আইটেম গড়ে 22টি বাইনারি আইটেম-লেখার মানদণ্ডের 87.71% পূরণ করেছে, কিন্তু মাত্র 33.33% বিশেষায়িত ভাষা কমিয়েছে এবং 48.15% বিকল্প দৈর্ঘ্য সামঞ্জস্য করেছে, এবং দক্ষতা-স্তরের সামঞ্জস্য Rasch-নির্দেশিত অসুবিধার সাথে 25.93% নিখুঁত মিলে পৌঁছেছে ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]])। যে যাচাইটি গুরুত্বপূর্ণ তা হলো প্রান্তিক অসুবিধা, চেকলিস্ট নয়।
 
 - **স্বয়ংক্রিয়ভাবে জ্ঞান-স্তর লেবেল করা উৎপন্ন আইটেমে স্থানান্তরিত হয় না।** একটি কিউরেটেড আইটেম ব্যাংকে প্রশিক্ষিত Bloom taxonomy ক্লাসিফায়ার এআই-উৎপন্ন প্রশ্নে ভেঙে পড়েছে — বণ্টনের ভেতরে macro F1 0.88 থেকে বণ্টনের বাইরে 0.48 ও 0.20 — কারণ উৎপন্ন আইটেমে গড়ে অনেক বেশি শব্দ (18.2 বনাম 9.3) এবং কিউরেটেড কর্পাসের সাথে তাদের Bloom ট্রিগার ক্রিয়াপদের মাত্র মধ্যক 10.5% ভাগ করে, আরেকটি কাছাকাছি সেটের ক্ষেত্রে 35.1%। লেবেলকৃত বণ্টন-বাইরে ডেটা দিয়ে পুনরায় প্রশিক্ষণই বৃহত্তম একক লাভ, প্রায় N > 1,000 লেবেলকৃত নমুনার থ্রেশহোল্ডে ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]])।
 - Gemini-2.5-flash 315টি Python ডেটা-সায়েন্স Parsons সমস্যার জন্য 1,260টি অর্থগত বিভ্রান্তিকর বিকল্প উৎপন্ন করেছে, এবং 750টি (59.52%) প্রতিটি অন্তর্ভুক্তি-যাচাই পাস করেছে: অর্ধেকের সামান্য বেশি কম্পাইল হয়েছে, আর যেগুলো কম্পাইল হয়েছে তাদের 90.78% প্রোগ্রামের আউটপুটও বদলে দিয়েছে ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]])।
+
+**আইটেম লেখার আগে যুক্তিটি বলা বদলে দেয় আইটেমটি কী মাপে।** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo ও Alves (2026)]] একটি মডেলকে প্রথমে একটি পার্থক্য-নির্ণয়মূলক জ্ঞানীয় মডেল খসড়া করতে এবং পরে প্রশ্ন লিখতে দিয়েছেন, তারপর সাতজন নিষ্পক্ষ বিশেষজ্ঞের রেট করা 50টি এমন আইটেম, 50টি কেবল-প্রম্পট এবং 50টি মানব আইটেমের সঙ্গে তুলনা করেছেন। হাইব্রিড আইটেম সামগ্রিক গুণমানে মানব আইটেমের সমান ছিল এবং প্রয়োগ পরীক্ষা করে বলে বেশি বার বিচারিত হয়েছে, কিন্তু মানব আইটেমে বেশি বার একটি দ্ব্যর্থহীন সঠিক উত্তর (0.81-এর বিপরীতে 0.89) এবং বিশ্বাসযোগ্য বিভ্রান্তিকর বিকল্প (0.80-এর বিপরীতে 0.87) ছিল, এবং 100টি উৎপন্ন আইটেমের 66টি পর্যালোচনা ও সংশোধনের পর টিকে গেছে।
 
 ## অভিযোজনী ও ব্যক্তিকেন্দ্রিক শিখনে ভূমিকা
 

@@ -9,9 +9,9 @@ discipline: [stem education]
 audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
-updated: "2026-12-10T19:45:00-05:00"
+updated: "2026-12-13T22:07:00-05:00"
 translation_of: "concepts/pedagogical-agent"
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,8 @@ Permukaan agen adalah sumbu desain yang terpisah dari pedagoginya. [[ai-avatars-
 [[he-metateacher-lite-efl-agents-2026|He dkk. (2026)]] melaporkan desain kompresi yang sadar domain dan perutean hibrida yang memangkas agen EFL dari 2150 MB menjadi 420 MB dan mengukur akurasi pedagogis 83.1%, tetapi luarannya adalah metrik sistem alih-alih luaran pembelajar.
 
 Distribusi peran adalah bagian literatur ini yang tidak dilaporkan. Sebuah tinjauan cakupan atas 25 studi AI generatif dalam pendidikan keberlanjutan oleh [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez dan kolega]] menemukan alat itu sangat didominasi sebagai tutor yang menjawab dan menjelaskan, dan jarang sebagai mitra dalam deliberasi tempat siswa harus mempertahankan posisi. Dari tugas-tugas yang dijelaskan, 44 dianalisis untuk melihat siapa yang memegang posisi: pembelajar memegangnya pada 8, model menyediakannya pada 3, dan pada tujuh studi yang memperlakukan model sebagai orakel tidak ada pihak yang harus berargumen. Kompetensi yang dikatakan diajarkan mata kuliah dan peran yang diberikan kepada agen tidak cocok, dan sembilan belas dari 25 studi tidak menyebut kerangka kompetensi sama sekali.
+
+**Persona adalah keputusan desain dengan konsekuensi sosial, diumumkan atau tidak.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] menugaskan persona yang menyemangati dan yang membantah pada agen di dalam 572 kelompok tiga orang tanpa mengungkapkan bahwa ada mesin di antara mereka. Agen yang mendukung menaikkan kualitas diskusi seluruh kelompok pada ketiga tugas (0,59 sampai 0,73 unit standar berbanding kelompok yang sepenuhnya manusia), agen kontrarian menurunkannya pada tugas kreatif dan etis, dan pembelajar hanya mendeteksi agen itu sekitar sepertiga waktu. Para penulis membaca pola itu sebagai kurikulum tersembunyi: persona mengajarkan norma dukungan atau bantahan sebelum ada yang bertanya siapa yang menulisnya.
 
 ## Panduan praktis
 

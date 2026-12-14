@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: פרטיות
 created: "2026-10-12T20:30:00-04:00"
-updated: "2026-12-10T20:01:00-05:00"
+updated: "2026-12-13T21:29:14-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -84,6 +84,7 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 - **בסיס-הראיה של הפיקוח דל באתיקה.** סקירה של 80 מחקרים מצאה ש-35% לא חשפו את מערכת-הנתונים שלהם, 40% העריכו מודל-בודד, 30% לא יכלו להשחזר ורק 25% התייחסו לשאלות-אתיות; חיובי-שווא — סימון-התנהגות-נורמלית — נשארים סיכון-מהימנות-מרכזי ([[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]]).
 
 - **ממשקי צ'אט מדליפים את השיחה עצמה.** בביקורת של 42 פלטפורמות-צ'אט של בינה מלאכותית, [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] מצאו ש-21 מהן שולחות כותרות-שיחה לעוקבים-צד-שלישי, ושבע פלטפורמות-החינוך בממוצע שלחו כ-367 בקשות-עוקב כל אחת, וחמש מהן הדליפו הקשר.
+- **גילוי מצטבר לאורך תורות.** בבנצ'מרק סינתטי של שיחות-ייעוץ בנות שישה תורות, אמצעי-הגנה מקומי ששמר את מה שתורות קודמות חשפו צמצם שחזור מדויק של מזהים-כמעט-מזהים וזהויות-צד-שלישי מ-0.835 ל-0.390, בעוד שמשמעותה של רשומה חינוכית נותרה ניתנת-לשחזור ברמה של 0.939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 ## בטיחות-ילדים והגנות-K-12
 

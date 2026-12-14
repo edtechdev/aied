@@ -2,7 +2,7 @@
 connected_resources: [onmicro-ai]
 title: "স্ক্যাফোল্ডিং"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-10T19:13:58-05:00"
+updated: "2026-12-13T21:36:11-05:00"
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -13,7 +13,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, problem-based-learning, learning-by-teaching, sociocultural-learning, cognitive-offloading, feedback, ai-literacy, intelligent-tutoring, socratic-method, metacognition, adaptive-learning, learning-design, help-seeking, teacher-role, pedagogy, agentic-ai, productive-failure]
 connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-instructional-design-collaboratory-2026, ai-literacy-tool-design-programming-education-2026, ai-standardized-patient-scaffolding-medical-2026, ai-supported-experimental-design-chemistry-2026, assistance-dilemma-rl-tutoring-2026, bondurant-shaughnessy-ai-pedagogies-practice-2026, brcic-effortless-trap-productive-struggle-2026, chen-automated-scoring-interpreting-self-regulated-learning-2026, concept-catalyst-engineering-scaffolds, correct-answer-trap-ai-tutor, critical-thinking-genai-scaffolding, cruz-structured-ai-tutoring-computer-architecture-2026, englmeier-ai-scaffolding-self-paced-learning-2025, etq-ai-conversational-teacher-training-2026, genai-cognitive-scaffold-geometric-reasoning-2026, guided-ai-tutor-impasse-resolution-2026, guided-llm-scaffolding-independent-learning, kim-ai-productive-failure-adult-2026, kozachek-orchestrating-scaffolding-agents-2026, kumar-genai-computing-education-systematic-review-2026, making-ai-tutoring-productive-mastery-math-2026, niu-genai-children-creative-thinking-cognitive-development-review-2026, preferred-scaffolding-ai-mathematical-modeling, preservice-teacher-agency-genai-design-learning-2026, puech-pedagogical-steering-llm-productive-failure-2025, rethinking-scaffolding-llm-tutors, scaffolding-critical-engagement-genai-minority-students, scaffolding-systematic-reviews-2026, scan-framework-task-assignment-generative-ai-2025, stone-gpt5-kinematics-sensemaking-2026, structured-genai-training-physics-problem-solving-rct-2026, substitution-to-scaffolding-ai-harm-cycle-2026, vega-baudrit-genai-university-chemistry-education-review-2026, veriforge-narrative-drafting-scaffolding-2026, wang-chatgpt-comments-video-learning-scaffolding-2026, yu-verification-without-criteria-2026, zhang-tutormoments-2026, zhu-adaptive-teaching-assistance-genai-big-data-2026, fan-human-first-scaffolding-diagnostic-2026, liu-xin-cai-genai-self-explanation-2026, saxena-scaffolding-questioning-mathematics-2026, wang-genai-chatbots-language-education-domain-comparison-2026, genai-chatbots-audience-awareness-writing-2027]
 translation_of: concepts/scaffolding
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -125,6 +125,10 @@ ai_assist:
 **প্রদানের ক্রম একটি নকশা-চলক, খুঁটিনাটি নয়।** দুইটি সমন্বিত এআই ব্যবস্থা 192 জন শিক্ষার্থীকে অভিন্ন ধারণাগত, পদ্ধতিগত, কৌশলগত ও মেটাজ্ঞানমূলক স্ক্যাফোল্ড দিয়েছে; পার্থক্য কেবল এই যে মেটাজ্ঞান আগে এসেছে না পরে, এবং কেবল মেটাজ্ঞান-প্রথম শাখাই একটি সাধারণ এজেন্টের চেয়ে লাভ তৈরি করেছে ([[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek et al., 2027]])। স্ক্যাফোল্ডের তীব্রতা স্থির রাখা হয়েছিল, তাই প্রভাবটি ক্রমেরই: যে শিক্ষার্থী বিষয়বস্তু পাওয়ার আগে একটি পদ্ধতি পরিকল্পনা করে সে সেই বিষয়বস্তুকে অন্যভাবে দেখে, যে আগে পেয়ে পরে প্রতিফলন করে তার চেয়ে। ক্রম নির্ধারণ ফেডিং ও আকস্মিকতার মতোই একই নকশা-শব্দভান্ডারে পড়া উচিত।
 
 একটি কথোপকথনমূলক রোগনির্ণয় নিয়ম-নির্দেশিত রূপটিকে দৃশ্যমান করতে পারে: ETQ-AI একজন শিক্ষকের আপত্তির উত্তর দেয় আইটেমটি যে মেটা-বিশ্লেষণাত্মক প্রমাণে দাঁড়িয়ে আছে তার নাম বলে, যা একটি সমর্থনযোগ্য স্ক্যাফোল্ড ও একটি আত্মবিশ্বাসী দাবির মধ্যে পার্থক্য ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]])।
+
+**স্ক্যাফোল্ডের উপস্থিতি স্ক্যাফোল্ডের বণ্টন নয়।** Wang, Walsh ও Palmer প্রাথমিক জার্মান ভাষায় 936টি মূল্যায়ন জুড়ে 13টি চ্যাটবট স্কোর করেছেন এবং দেখেছেন সহায়তা অনুপস্থিত নয়, বরং দক্ষতা ও পর্যায় অনুসারে বাঁকা ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh ও Palmer (2026)]])। প্রায় প্রতিটি সরঞ্জাম লেখা-স্ক্যাফোল্ডে সর্বোচ্চ সীমায় পৌঁছেছে এবং বেশিরভাগ পড়ায় পৌঁছেছে, অথচ কথা বলার সহায়তা কাজের আগে উদাহরণ-বাক্য হিসেবে সামনে-ভারাক্রান্ত হয়ে এসেছে এবং শোনার সহায়তা সাধারণ থেকে গেছে। 39টি কথা বলার মূল্যায়নে ধ্বনিতাত্ত্বিক সহায়তা প্রায় অনুপস্থিত ছিল। তাই শিক্ষকের জন্য রোগনির্ণয়-প্রশ্নটি বদলে যায় — সরঞ্জাম স্ক্যাফোল্ড দেয় কি না, তা থেকে কোন দক্ষতার কোন পর্যায়ে তা অসহায়িত থাকে, এবং উত্তরটি দক্ষতা জুড়ে বহন করে না।
+
+**কাজটি স্ক্যাফোল্ড করছে, চ্যাটবট কেবল পৌঁছাচ্ছে, এমনও হতে পারে।** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer ও সহকর্মীরা (2027)]] আটটি কোর্সের 592 শিক্ষার্থীকে একটি লেখার কাজের আগে তিনটি শর্তের একটির মধ্য দিয়ে নিয়েছেন: একটি নির্দিষ্ট পাঠক-গোষ্ঠীর জন্য লেখা নিয়ে তিনটি স্ক্যাফোল্ডকৃত অ্যাসিঙ্ক্রোনাস মডিউল চ্যাটবটসহ, একই মডিউল তা ছাড়া গড়া, অথবা নিয়ন্ত্রণ। হস্তক্ষেপের দুই দলই পাঠক-সচেতনতায় নিয়ন্ত্রণের চেয়ে বেশি স্কোর করেছে, এবং দুটি দল একে অপরের থেকে আলাদা ছিল না। ফলাফল বদলে দিয়েছে দক্ষতার উপর কাঠামোবদ্ধ অনুশীলন; চ্যাটবটের সক্ষমতাগুলো তার উপরে মাপযোগ্য কিছু যোগ করেনি।
 
 ## সাধারণ ভুল ধারণা
 

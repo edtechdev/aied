@@ -1,7 +1,7 @@
 ---
 title: "ডিজিটাল বিভাজন"
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-12-10T20:54:41-05:00"
+updated: "2026-12-13T21:36:24-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [differential-effects-across-learner-groups, remote-proctoring, equity-in-ai-education, ai-literacy, ethics, bias-mitigation, ai-education, higher-ed, student-experience, parents-and-families, rural-education]
 connected_articles: [aaai2026-prompting-literacy-k12, adeniranye-ai-integration-nigerian-higher-education-2026, ai-divide-ses-personality-primary-education-2026, ai-science-chemistry-education-systematic-review-2025, amol-ai-egovernance-digital-inclusion-2026, arc-hubs-k12-ai-robotics-rural-2026, beyond-the-algorithm-academic-developers-digital-mediators-2026, bilingual-llm-lecture-companion-srl-2026, caee-digital-twins-stem-education-systematic-review-2026, llmersion-local-first-language-learning-2026, lodge-loble-cognitive-offloading-2026, mechanical-compliance-human-flourishing-ai-literacy-2026, multilingual-adaptive-learning-nigeria-2026, oecd-digital-education-outlook-2026, prompt-privilege-equitable-ai-access-2026, raut-ai-rural-education-india-2026, rodrigues-aied-unplugged-numeracy-2026, school-ai-education-readiness-gaps-agency-2026, sec-ai-literacy-narrative-review-2026, structural-silence-underrepresented-language-ai-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, unesco-ai-guidelines-chemical-education-2026, watanabe-genai-education-gap-europe-2026, ma-ai-medical-education-lmic-2026, kreutz-media-repertoires-2026, offline-llm-math-tutors-low-resource-2026]
 translation_of: concepts/digital-divide
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -94,6 +94,8 @@ ai_assist:
 ## সম্পর্কিত ধারণার সঙ্গে সংযোগ
 
 ডিজিটাল বিভাজন [[equity-in-ai-education|ন্যায়বিচার]] গবেষণার একটি মূল উদ্বেগ, যা [[ai-literacy|এআই সাক্ষরতা]]-র সাথে ঘনিষ্ঠভাবে যুক্ত (যা কাঠামোগত বাধা মোকাবেলার একটি কেন্দ্রীয় প্রক্রিয়া হিসেবে অবস্থান করে), এবং [[ethics|নীতিশাস্ত্র]] ও [[bias-mitigation|পক্ষপাত প্রশমন]]-এর সাথেও যুক্ত (যেহেতু অ্যালগরিদমিক পক্ষপাত প্রান্তিক গোষ্ঠীদের উপর অসমভাবে প্রভাব ফেলে)। এটি [[ai-education|এআই শিক্ষা]] ও [[higher-ed|উচ্চশিক্ষা]]-র সাথে সংযুক্ত, যেগুলো এমন পরিবেশ যেখানে প্রবেশাধিকার ও সামর্থ্যের ব্যবধান প্রকাশ পায়, এবং [[student-experience|শিক্ষার্থীর অভিজ্ঞতা]]-র সাথে সম্পর্কিত, কারণ এটি নির্ধারণ করে কে এআই-আকৃতির শিক্ষণে অর্থবহভাবে অংশ নিতে পারে। গ্রামীণ ও প্রত্যন্ত অঞ্চলের বিদ্যালয় এমন একটি প্রেক্ষাপট যেখানে এই ফাঁকগুলি জটিল হয়ে ওঠে; দেখুন [[rural-education|গ্রামীণ শিক্ষা]]।
+
+**অফলাইন মডেল এখন একটি কারিগরি বিকল্প, কেবল নীতি-আকাঙ্ক্ষা নয়।** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]] 1.1 থেকে 7 বিলিয়ন প্যারামিটারের আটটি মুক্ত মডেল, 4-বিট নির্ভুলতায় সংকুচিত, MathDial-Bridge-এ অফলাইন গণিত-টিউটর হিসেবে মূল্যায়ন করেছেন, সংযোজন হিসেবে সমাধান-করা উদাহরণের রিট্রিভালসহ। কোয়ান্টাইজড মডেলগুলো নেটওয়ার্ক সংযোগ ছাড়াই চলেছে এবং রিট্রিভাল স্তর তাদের টিউটরিং-আচরণ বদলেছে, যদিও মূল্যায়নটি শিক্ষার্থীদের বদলে সিমুলেটেড টিউটরিং-সংলাপে। সেই পার্থক্যটি সমতা-দাবির জন্য গুরুত্বপূর্ণ: হার্ডওয়্যার-বাধা স্পষ্টভাবে অতিক্রমণীয়, অথচ সংযোগহীন শিক্ষার্থীদের জন্য শিখন-সুবিধা এখনও অমাপা।
 
 ## ব্যবহারিক দিক
 

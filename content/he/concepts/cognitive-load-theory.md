@@ -11,8 +11,8 @@ confidence: high
 connected_concepts: [cognitive-offloading, cognitive-surrender, worked-examples, scaffolding, desirable-difficulties, prior-knowledge, metacognition, self-regulated-learning, distributed-cognition, learning-design]
 connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027]
 translation_of: concepts/cognitive-load-theory
-source_updated: "2026-12-12T04:12:46-05:00"
-updated: "2026-12-12T20:34:26-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
+updated: "2026-12-13T21:29:14-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,8 @@ ai_assist:
 **יחידת הניתוח.** [[distributed-cognition|קוגניציה מבוזרת]] ו[[sidorkin-extended-executive-cognition-2025|הקוגניציה הניהולית המורחבת של Sidorkin (2025)]] טוענות שבעבודה עתירת כלים העומס נישא במשותף בידי האדם והמערכת. תורת העומס הקוגניטיבי מדגמת זיכרון עבודה אחד; לומד יחד עם סוכן אינו זיכרון עבודה אחד, ולתיאוריה אין תיאור מוסכם של הצמד.
 
 **זמן.** [[critical-thinking-paradox-genai-learning-2026|Lin ו-Al-Hada (2026)]] מכנים *חוב קוגניטיבי*: ירידה מצטברת אפשרית בביצוע ללא סיוע שנמשכת מעבר לאפיזודה הנתמכת. מדדי עומס של מפגש בודד אינם יכולים לראות אותה, וזה הקונסטרוקט המרכזי שבגללו יש להתייחס למפגש נוח כראיה חלשה ללמידה.
+
+**ניסוי אקראי מוצא את הפחתת העומס כשהעזרה אופציונלית ומעוגנת לטקסט הנדרש.** [[cognitive-load-genai-reading-rct-2027|Veng and Rutherford (2026)]] נתנו ל-92 לומדי אנגלית גישה אופציונלית לצ'אטבוט בזמן קריאת טקסטים בסטטיסטיקה, לעומת בקרה פעילה שענתה על אותם סקרי-עומס קופצים וקבוצת עסקים-כרגיל. ההבנה עלתה מעל שתיהן, ורק מסלול העומס החיצוני נשא אפקט עקיף מובהק: העומס החיצוני ירד, העומס התפקודי עלה, והעומס הפנימי לא זז. העיצוב הוא ההבדל: הגישה הייתה אופציונלית ומעוגנת לטקסט הנדרש, כך שהעזרה הגיעה היכן שהקריאה נתקעה במקום להחליף את הקריאה עצמה.
 
 ## השלכות לפרקטיקה
 

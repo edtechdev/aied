@@ -1,7 +1,7 @@
 ---
 title: "উৎপাদনশীল ব্যর্থতা"
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:35:41-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, constructivist, learning-theories, desirable-difficulties, problem-based-learning, case-based-learning, inquiry-based-learning, metacognition, cognitive-offloading, scaffolding, feedback, prior-knowledge, transfer-of-learning, socratic-method, critical-thinking, human-ai-collaboration, hallucination-risk, ai-ed-evaluation, learning-gains, student-engagement]
 connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-steering-llm-productive-failure-2025, rhaimi-productivemath-2025, wang-safety-gap-productive-struggle-2026, lukesova-clue-before-correction-2026, pedagogy-ai-mistakes, bassner-performance-learning-dissociation-ai-programming-2026, shen-ai-skill-formation-2026, cao-one-layer-two-layer-ai-feedback-2026, error-based-instruction-challenge-ai-stem-2026]
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -81,6 +81,8 @@ PF কাঠামো সম্পর্কিত নকশার মাধ্�
 - **এআই-উৎপাদিত ত্রুটি উস্কানি হিসেবে:** [[pedagogy-ai-mistakes|এআই ভুলের শিক্ষণ-কৌশল]] ইচ্ছাকৃতভাবে এআই-এর ত্রুটি ও [[hallucination-risk|হ্যালুসিনেশন]]-কে [[teacher-role|শিক্ষণ]] হাতিয়ার হিসেবে কাজে লাগায়, যা ভুল আউটপুটকে জ্ঞানগত উস্কানি হিসেবে বিবেচনা করে উৎপাদনশীল-ব্যর্থতা চিন্তার সঙ্গে সামঞ্জস্যপূর্ণ।
 
 এটি উৎপাদনশীল ব্যর্থতাকে [[ai-ed-evaluation|শিক্ষায় এআই মূল্যায়ন]]-এর একটি কেন্দ্রীয় দৃষ্টিভঙ্গি করে তোলে: প্রশ্ন হলো এআই সাহায্য করে কি না, বরং এটি এমনভাবে সাহায্য করে কি না যা **দীর্ঘস্থায়ী শিখন গড়ে তোলার সংগ্রামকে বজায় রাখে**।
+
+**যে ত্রুটি অধ্যয়ন করা যায় তা মডেলের, শিক্ষার্থীর নয়।** [[error-based-instruction-challenge-ai-stem-2026|Agastine ও Badhri Narayanaa (2026)]] 12টি পূর্বনির্ধারিত পদার্থবিজ্ঞান শ্রেণিকক্ষের 480 শিক্ষার্থীকে এআই-ব্যাখ্যা তুলনা করার চারটি সেশন দিয়েছেন: একটি দল নির্ভুল ব্যাখ্যা নিয়ে কাজ করেছে, অন্যটি খুঁজে বের করতে ও সংশোধন করতে হবে এমন লাগানো ত্রুটিসহ ব্যাখ্যা নিয়ে। ত্রুটি-সমালোচনা শর্ত ভিত্তিরেখা-সমন্বয়ের পর এআই-সাক্ষরতা ও ধারণাগত বোঝাপড়ায় বেশি লাভ করেছে, এবং 459 শিক্ষার্থীর নেওয়া একটি বিলম্বিত এআই-মুক্ত স্থানান্তর পরীক্ষায় প্রায় সাড়ে চার পয়েন্টের একটি শ্রেণিকক্ষ-স্তরের সুবিধা ধরে রেখেছে। শিক্ষার্থীদের মেশিনের যুক্তি নিরীক্ষা করতে শেখানো উৎপাদনশীল ব্যর্থতার একটি রূপভেদ যা তাদের আগে ব্যর্থ হওয়া দাবি করে না।
 
 ## প্রশিক্ষক ও শিক্ষণ-নকশার জন্য তাৎপর্য
 

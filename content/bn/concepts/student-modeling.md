@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষার্থী মডেলিং ও অভিযোজিত শিক্ষণ"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-12T20:51:15-05:00"
+updated: "2026-12-13T21:34:11-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
@@ -9,7 +9,7 @@ confidence: high
 connected_concepts: [learners, virtual-labs, explainable-ai, learning-analytics, knowledge-tracing, knowledge-graph, adaptive-learning, intelligent-tutoring, personalized-learning, formative-assessment, k-12, affective-tutoring, llm, higher-ed, ai-education, simulating-students, cognitive-diagnosis, feedback, recommender-systems-and-learning-paths, student-support-and-success, sensor-and-gaze-analytics]
 connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal-modeling-competency-assessment-2026, turano-ai-tutoring-not-a-monolith-2026, learning-context-framework-context-aware-ai-education-2026, yasir-llm-tutoring-agents-2026, haiml-human-centered-ai-metacognitive-model-2026, at-risk-students-ml-prediction, correct-answer-trap-misconceptions, cross-subject-validity-delayed-start, edumirror-educational-social-dynamics, kar-mathbuddy-affective-math-tutoring-2025, multimodal-knowledge-graph-educational-reasoning, xie-hillm-cd-2026, inside-llm-student-simulator-reasoning-2026, trace-course-grade-prediction-2026, sc2r-counterfactual-recourse-educational-2026, graph-its-adaptive-algorithms-2026, distilling-self-explaining-lm-learning-analytics-2026, studentsim-llm-student-simulators, predicting-attrition-competitive-programming, pradeesh-outcome-knowledge-tracing-affinity-2026, an-goel-self-directed-modeling-2026, reddig-maclellan-personalized-feedback-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, process-grounded-language-cognitive-diagnosis-2026, exrec-exercise-recommendation-knowledge-tracing-2025, colearn-agentic-tutor-co-learning-loop-2026, ai-game-based-learning-systematic-review-2026, learning-style-inference-bias-student-ai-dialogues-2026, martinez-martinez-valuable-resources-feature-selection-2026, sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026]
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -97,6 +97,8 @@ ai_assist:
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi and Robb (2026)]] ক্লাসিফায়ারের দিক থেকে একই ব্যর্থতা দেখিয়েছেন: 153 জন [[undergraduate-education|স্নাতক]]ের [[problem-solving|সমস্যা-সমাধান]] কথোপকথন থেকে শিক্ষণ-শৈলীর মাত্রা অনুমান করার নির্ভুলতা মাঝারি দেখাচ্ছিল, কিন্তু প্রতি-শ্রেণি recall প্রকাশ করেছে প্রভাবশালী-লেবেল ভবিষ্যদ্বাণী, যার ফলে Intuitive ও Global শিক্ষার্থীরা ক্রমাগত কম শনাক্ত হয়েছে এবং few-shot উদাহরণ কখনো সংখ্যাগরিষ্ঠ-শ্রেণির পক্ষপাত আরও বাড়িয়েছে।
 
 **একটি হালনাগাদ এমন শিক্ষার্থীকে সংশোধন করতে পারে যার সম্পর্কে নতুন কিছু শেখা হয়নি।** যখন শিক্ষার্থী, অনুশীলন ও ধারণা একটি message-passing গ্রাফ ভাগ করে, পরবর্তী রিফ্রেশে একজন শিক্ষার্থী ভর্তি করলে কয়েক হপ দূরের প্রতিবেশীদের এম্বেডিং বিঘ্নিত হয়, ফলে ফিরে আসা শিক্ষার্থীর প্রোফাইল তার সম্পর্কে নতুন প্রমাণ ছাড়াই সরে যায়। তিনটি গ্রাফ [[cognitive-diagnosis|জ্ঞানগত-রোগনির্ণয়]] backbone-এর চারপাশে একটি ধারাবাহিক-শিখন মোড়ক অধিকাংশ ক্ষেত্রেই সাধারণ fine-tuning-কে ছাড়িয়ে যায়, তবুও বিস্মৃতি প্রতিটি জোড়ায় ঋণাত্মক থাকে এবং ASSIST-17-এ SeGCD-সহ মোড়কটি fine-tuning-এর চেয়ে বেশি ভুলে যায় (AF-ACC −0.2093 বনাম −0.1654), তাই কেবল প্রতি-কোহোর্ট রিপোর্টিং দেখায় কোন শিক্ষার্থীরা সরে গেছে ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]])।
+
+**একটি সম্ভাব্য শিক্ষার্থী-মডেল চলককে কার্যকারিতা দুইবার অর্জন করতে হয়।** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk ও Tammets (2026)]] একটি দ্বৈত নিরীক্ষার প্রস্তাব দেন: চলকটিকে শিক্ষার্থী-প্রোফাইল আলাদা করতে হবে, এবং সহায়তা কমানোর পর তা কর্মদক্ষতার সঙ্গে সম্পর্কিতও হতে হবে। কেবল বিচ্ছিন্নতা চক্রাকার যখন প্রোফাইলগুলো ওই একই চলক দিয়ে গড়া হয়েছিল, কারণ তখন মডেলটি নিজের ইনপুট ফিরে পাচ্ছে বলেই দেখানো হয়। দ্বিতীয় শর্ত এমন একটি ফলাফল যোগ করে যা মডেল উৎপাদন করেনি, এবং একটি ব্যবস্থার সহায়তা বাছাই বা প্রত্যাহার করার আগে ঠিক সেটাই দরকার। নিরীক্ষাটি বোঝাও উজানে সরিয়ে দেয়, কারণ একটি চলক পাস করতে পারবে কি না তা নির্ভর করে কাজটি কী পর্যবেক্ষণযোগ্য করে তার উপর; ক্লিক ও সম্পন্নতা-চিহ্ন যুক্তির বদলে অংশগ্রহণ নিশ্চিত করে।
 
 ## এলএলএম-যুগের মডেলিং
 

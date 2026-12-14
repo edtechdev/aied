@@ -9,9 +9,9 @@ pedagogy: [metacognition, sociocultural-learning, socratic-method]
 technology: [intelligent-tutoring]
 assessment: [feedback]
 confidence: high
-updated: "2026-12-10T19:10:00-05:00"
+updated: "2026-12-13T22:12:00-05:00"
 translation_of: "concepts/scaffolding"
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -127,6 +127,10 @@ Perancah yang paling mudah dipindahkan juga yang paling mudah diterapkan berlebi
 **Urutan penyampaian adalah variabel desain, bukan detail.** Dua sistem AI terorkestrasi menyampaikan perancah konseptual, prosedural, strategis, dan metakognitif yang identik kepada 192 siswa; satu-satunya perbedaan adalah apakah metakognisi datang lebih dulu atau terakhir, dan hanya lengan metakognisi-dulu yang menghasilkan keuntungan dibandingkan agen generik ([[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek et al., 2027]]). Intensitas perancah dipertahankan konstan, sehingga efeknya milik urutan: pembelajar yang merencanakan pendekatan sebelum menerima konten memperlakukan konten itu berbeda dari pembelajar yang menerimanya lalu merenung. Pengurutan termasuk dalam kosakata desain yang sama dengan pemudaran dan kontingensi.
 
 Diagnostik percakapan dapat membuat bentuk terpandu aturan itu terlihat: ETQ-AI menjawab keberatan guru dengan menamai bukti meta-analitik yang mendasari butir itu, yang merupakan perbedaan antara perancah yang dapat dipertahankan dan pernyataan yang penuh keyakinan ([[etq-ai-conversational-teacher-training-2026|Miranda dan Calvani, 2026]]).
+
+**Kehadiran perancah bukan distribusi perancah.** Wang, Walsh dan Palmer menilai 13 chatbot di 936 evaluasi dalam bahasa Jerman tingkat pemula dan menemukan dukungan yang miring menurut keterampilan dan fase alih-alih hilang ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh dan Palmer (2026)]]). Nyaris setiap alat mencapai batas atas untuk perancah menulis dan sebagian besar mencapainya untuk membaca, sementara dukungan berbicara datang lebih dulu sebagai kalimat contoh sebelum tugas dan dukungan menyimak tetap generik. Dukungan fonologis nyaris tidak ada dalam 39 evaluasi berbicara. Bagi instruktur, pertanyaan diagnostiknya karena itu berubah dari apakah suatu alat memberi perancah menjadi fase keterampilan mana yang dibiarkannya tanpa dukungan, dan jawabannya tidak berlaku lintas keterampilan.
+
+**Perancahnya mungkin yang mengerjakan pekerjaan, dan chatbot hanya menyampaikannya.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer dan rekan-rekannya (2027)]] menjalankan 592 mahasiswa di delapan mata kuliah melalui salah satu dari tiga kondisi sebelum tugas menulis: tiga modul asinkron berperancah tentang menulis untuk audiens tertentu dengan chatbot, modul yang sama tanpanya, atau kontrol. Kedua kelompok intervensi memperoleh skor lebih tinggi daripada kontrol pada kesadaran audiens, dan keduanya tidak berbeda satu sama lain. Yang menggerakkan hasilnya adalah latihan terstruktur pada keterampilan itu; kemampuan chatbot tidak menambahkan apa pun yang terukur di atasnya.
 
 ## Miskonsepsi Umum
 
