@@ -1,7 +1,7 @@
 ---
 title: "Agwat sa Digital (Digital Divide)"
 created: "2026-12-14T07:47:19-05:00"
-updated: "2026-12-14T07:47:19-05:00"
+updated: "2026-12-14T14:48:59-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
@@ -17,7 +17,7 @@ ai_assist:
     date: "2026-12-13"
     agent: hermes-agent
 translation_of: "concepts/digital-divide"
-source_updated: "2026-12-13T11:40:00-05:00"
+source_updated: "2026-12-14T09:05:00-05:00"
 translation_note: "Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita."
 ---
 *Awtomatikong salin ng makina ito ng pahinang Ingles at hindi pa nasusuri ng katutubong tagapagsalita.*
@@ -68,6 +68,9 @@ Sinusubaybayan ng matagal nang hibla ng literatura kung paano lumipat ang konsep
 
 Ang naka-istrukturang AI instruction sa paaralan ay sikolohikal na katalista ngunit hindi kognitibong equalizer: sa 752 junior-secondary na mag-aaral sa Hong Kong, pinakipot ng isang taon na [[curriculum-design|kurikulum]] ang mga agwat sa kumpiyansa at motibasyon ngunit iniwang buo ang obhetibong pagkakaiba sa AI literacy ng mga mag-aaral na may mataas at mababang agency ([[school-ai-education-readiness-gaps-agency-2026|Liang et al. (2026)]]).
 **Gumagana rin ang hati sa antas institusyonal.** Ipinapakita ng [[adeniranye-ai-integration-nigerian-higher-education-2026|Adeniranye et al. (2026)]] na sa sistema ng higher education ng Nigeria, ang kakayahan sa AI integration ay nagkukumpol sa mas lumang mga institusyon sa rehiyon ng South-West at lumalala sa pamamagitan ng magkatulong na pagpapalakas ng network ties (international collaborations × industry partnerships, r = 0.74) — ibig sabihin, nahaharap ang mga institusyonal na "have-not" (karaniwang mas bagong state university) sa estruktural na hadlang sa pagpasok sa mismong mga network na tutulong sa kanilang makahabol. Kaya ang digital inequality ay naipapasa hindi lamang sa mga indibidwal na mag-aaral kundi sa mga [[governance|institusyonal]] na istrukturang humuhubog kung sino ang kayang makilahok sa isang knowledge economy na binago ng AI.
+
+**Bahagyang lumipat ang hati mula sa access tungo sa kapasidad ng institusyon.** Sinarbey nina [[campos-singleton-ai-diffusion-gaps-k12-2026|Campos at Singleton (2026)]] ang 1,254 prinsipal sa U.S. at natuklasang halos pangkalahatan na ang paggamit ng AI ng mga guro, sa 90% pagsapit ng 2025, habang nahuhuli ang suporta: 58% ang nag-ulat na walang nakasulat na patakaran sa AI at 76% ang walang lisensya para sa AI tutoring. Ang mga iskor sa integration ay 0.07–0.11 standard deviations na mas mababa kada standard deviation ng kawalan ng kalamangan ng paaralan, at 0.23–0.44 na mas mababa sa mga charter at pribadong paaralan.
+
 
 **May heograpiya rin ang hati, at mentorship ang mekanismo nito.** Itinatala nina [[arc-hubs-k12-ai-robotics-rural-2026|Jacobson et al. (2026)]] ang asimetriya sa pagbangon ng partisipasyon sa Indiana FIRST LEGO League: bumaba ang partisipasyon sa urban at rural sa 2020 remote season, ngunit ang urban lamang ang nakabawi, at nanatiling malapit sa antas nito pagkatapos ng 2020 ang partisipasyon sa rural hanggang 2025–2026. Ang mekanismong pinangalanan nila ay access sa teknikal na mentorship — mga taong may sapat na kaalaman sa programming at [[educational-robotics|robotics]] upang magsimula at magpanatili ng isang team — na maaaring kulang sa mga rural na paaralan kahit interesado ang mga mag-aaral at guro, na ginagawa itong paunang kondisyon para sa landas ng robotics at AI kaysa katangian nito. Ang tugon nila ay i-engineer ang pagkalat ng mentorship na iyon: nagsasanay ang mga college primary hub ng mga undergraduate at nagho-host ng workshop, nagiging secondary hub ang mga mature na school program na nagme-mentor sa mga kalapit na paaralan, at ang spatial Markov simulation ng 1,925 pampublikong paaralan ng Indiana ay nagtataya ng 992 programa pagkalipas ng 40 taon sa katamtamang pagpapalagay laban sa 161 na walang ARC, kabilang ang 341 rural na programa laban sa 60. Kung babasahin kasama ng resulta ng institusyonal na network sa itaas, ang pattern ay ang pagpapatuloy ng mga hati sa pamamagitan ng *istruktura ng kung sino ang kayang magbigay ng kadalubhasaan saan*, at ang sadyang pagbibigay nito — kaysa sa pagpapalagay ng pagiging malapit sa isang unibersidad — ang leber ng patakaran.
 

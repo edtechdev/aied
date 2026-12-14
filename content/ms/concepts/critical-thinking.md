@@ -1,9 +1,9 @@
 ---
 title: "Pemikiran Kritis"
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-13T22:25:53-05:00"
+updated: "2026-12-14T14:48:00-05:00"
 translation_of: "concepts/critical-thinking"
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-14T05:01:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 foundations: [ai-education, ai-literacy, cognitive-offloading]
@@ -131,6 +131,8 @@ Korelasi sifar tertib dalam literatur itu tidak signifikan (r = 0.156, 95% CI [â
 **Laluan ketiga berjalan melalui penglibatan, dan hanya bagi sesetengah bentuk literasi.** Kisah dua laluan di atas mengandaikan penggunaan AI bertindak ke atas pemikiran kritis melalui kebergantungan dan motivasi. Ma (2026) menambah laluan melalui [[student-engagement|penglibatan]] dan menunjukkan bahawa ia bersifat terpilih. Dalam tinjauan 72 pelajar reka bentuk selepas kursus lapan minggu, skor komposit [[ai-literacy|literasi AI]] mencapai pemikiran kritis sebahagiannya melalui penglibatan, dengan laluan tidak langsung 0.113 berbanding laluan langsung 0.285. Pada peringkat dimensi, hanya *kesedaran* berjalan sepenuhnya melalui penglibatan; *penilaian* memegang laluan langsung tanpa laluan tidak langsung yang signifikan, dan *penggunaan* tidak menggerakkan mana-mana hasil. Data itu lapor diri daripada satu kursus kecil, yang mengecualikan anggapan bahawa laluan itu telah terbukti, tetapi polanya memang menunjukkan bahawa laluan itu bergantung pada bentuk literasi yang diajar oleh sesuatu kursus ([[ma-ai-literacy-critical-thinking-design-education-2026|Ma, 2026]]).
 
 **Pemikiran kritis juga boleh bertindak lebih awal, pada laluan menuju kebergantungan dan bukan pada akibatnya.** Dalam tinjauan 1,178 pelajar universiti China, pemikiran kritis konteks AI yang dilaporkan sendiri melemahkan perkaitan antara tekanan akademik dan motivasi untuk memindahkan kerja kognitif ([[li-academic-stress-ai-dependence-2026|Li dan Xu, 2026]]). Perkaitan tidak langsung bersyarat dengan kebergantungan AI menurun daripada 0.138 pada skor pemikiran kritis rendah kepada 0.046 pada skor tinggi. Ukuran itu menangkap kecenderungan yang dilaporkan untuk menyoal maklumat AI dan merenung penaakulan, bukan pengesahan yang diperhatikan, dan reka bentuk keratan lintang membiarkan urutan itu tidak diuji.
+
+**Profil persepsi yang rata bukan profil pemikiran.** Dalam kalangan 320 pelajar universiti Palestin, sokongan yang dirasakan terhadap pemikiran kritis purata 3.93 daripada 5 dan berbeza hanya sebanyak 0.04 merentas dimensi: logik 3.95, analitik 3.93, inferens 3.92, penilaian 3.91 ([[jabali-palestinian-chatgpt-critical-thinking-2026|Jabali & Alawneh, 2026]]). Instrumen 32 item yang memulangkan profil itu mengukur kepercayaan tentang alat itu, dan temu bual menunjukkan bahawa pengesahan bermaksud keselarasan dengan soalan dan bukannya semakan terhadap sesuatu sumber.
 
 ## Salah faham lazim
 

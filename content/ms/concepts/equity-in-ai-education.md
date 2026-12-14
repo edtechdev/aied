@@ -1,9 +1,9 @@
 ---
 title: Ekuiti
 created: "2026-12-14T06:10:55-05:00"
-updated: "2026-12-14T06:10:55-05:00"
+updated: "2026-12-14T14:51:00-05:00"
 translation_of: "concepts/equity-in-ai-education"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-14T09:05:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 foundations: [ai-literacy, teacher-role]
@@ -46,6 +46,7 @@ Ekuiti dalam [[ai-education|pendidikan AI]] menangani tiga kebimbangan yang bert
 - **Jurang digital:** [[digital-divide|Akses yang tidak sama]] kepada alat pembelajaran berkuasa AI merentas garis sosioekonomi, wilayah dan negara ialah halangan asasi. Bukti mendokumenkan bagaimana manfaat [[generative-ai|AI generatif]] diagihkan secara tidak sekata merentas negara dan institusi.
 - **Kualiti alat ialah sebahagian daripada jurang itu, bukan sekadar akses kepada alat:** [[canonigo-teacher-mediation-generative-ai-mathematics-2026|Canonigo (2026)]] menyerahkan 50 prompt matematik tiga kali setiap satu kepada peringkat percuma dan premium model yang sama dan mendapati peringkat percuma tidak tepat dalam 49 daripada 150 responsnya (**32.7%**) berbanding 18 daripada 150 (**12%**) bagi peringkat premium (χ2(1) = 17.5, p < 0.001); guru di sekolah yang lebih kekurangan sumber antara dua sekolah dalam kajian itu menyebut model percuma itu "hampir tidak berguna untuk matematik." Penulis membaca ini sebagai jurang algoritma yang melanjutkan [[digital-divide|jurang digital]] melangkaui akses peranti kepada kualiti alat itu sendiri, sehingga sekolah yang mempunyai "akses AI" mungkin masih memberikan pelajar tutor yang jauh kurang boleh dipercayai, dengan kaveat mereka sendiri bahawa perbandingan itu bersifat eksploratori dan prompt tidak dirawakkan, menjadikan saiz jurang itu indikatif dan bukan muktamad. Kajian yang sama menunjukkan arah jurang itu tidak ditetapkan oleh alat: apabila guru mewajibkan pelajar membandingkan output AI dengan kerja mereka sendiri dan memprompt model terlebih dahulu supaya menahan penyelesaian, output itu menjadi artifak untuk dikritik, manakala kelas tanpa pengantaraan melihat pelajar merujuk algoritma dahulu dan guru menjadi pengesah ("Saya bukan lagi oracle; saya editor").
 - **Akses tidak mencukupi:** [[access-not-enough-ai-tutoring-2026|Menyediakan alat AI tanpa menangani halangan struktural]] tidak menutup jurang — akses mesti dipasangkan dengan kemahiran, sokongan dan keadaan yang membolehkan penggunaan sebenar.
+- **Akses yang sama bukan integrasi yang sama.** [[campos-singleton-ai-diffusion-gaps-k12-2026|Campos dan Singleton (2026)]] mendapati penggunaan AI oleh guru pada 90% sekolah di Amerika Syarikat manakala indeks dasar, latihan, panduan dan perkakasan menurun 0.07–0.11 sisihan piawai bagi setiap sisihan piawai kekurangan sekolah. Bahagian pencapaian menunjukkan arah yang bertentangan: dalam kajian perolehan, keuntungan tidak berbeza secara signifikan mengikut bahagian kemiskinan atau pencapaian asas ([[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]]).
 
 Sokongan yang dibezakan bukanlah bukti manfaat yang saksama: satu tinjauan tutoran AI dalam [[math-education|matematik]] mendapati dakwaan inklusiviti tidak disokong kerana kajian jarang menguji sama ada keuntungan diagihkan secara konsisten merentas keupayaan, jantina, sosioekonomi, linguistik, ketidakupayaan dan kumpulan geografi, sehingga tidak dapat dipastikan bahawa sistem ini mengurangkan jurang pencapaian ([[intelligent-tutoring-mathematics-education-review-2026|Ogunsakin et al. (2026)]]).
 

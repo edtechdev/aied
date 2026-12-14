@@ -1,9 +1,9 @@
 ---
 title: Literasi AI
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-13T22:25:53-05:00"
+updated: "2026-12-14T14:46:00-05:00"
 translation_of: "concepts/ai-literacy"
-source_updated: "2026-12-13T08:09:00-05:00"
+source_updated: "2026-12-14T05:01:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 foundations: [ai-education, ai-literacy, educational-development]
@@ -147,6 +147,8 @@ Ujian pengetahuan boleh disemak terhadap tugasan yang berasingan. Dalam kalangan
 Persoalan [[educational-measurement|pengukuran]] yang lebih luas ialah apa yang diliputi oleh sesuatu skor. Satu [[ai-literacy-instrument-development-systematic-review-2026|tinjauan merentas populasi]] mendapati bahawa 37 daripada 47 instrumen menggunakan laporan kendiri. Dalam [[yang-collaborative-ai-literacy-measures-review-2026|tinjauan Yang dan rakan-rakan]] terhadap 17 kajian [[higher-ed|pendidikan tinggi]], hanya satu instrumen mengukur [[human-ai-collaboration|kerjasama manusia–AI]] sebagai konstruk di samping literasi AI. Jika kerjasama ialah matlamatnya, minta pelajar menunjukkan di mana mereka memberikan alat itu sesuatu peranan, menyemak sesuatu sumbangan, dan mengubah pelan. Tinjauan itu mencadangkan keupayaan ini untuk pentaksiran. Penskoraannya masih memerlukan pengesahan.
 
 - **Ukuran artifak berkod rubrik menunjukkan elemen-elemen itu tidak beragregat.** [[huang-ai-literacy-preservice-academic-performance-2026|Huang et al. (2026)]] mengekod kertas penggal daripada 98 guru praperkhidmatan dalam satu kursus 16 minggu bagi enam elemen literasi AI, kemudian meregresikan skor peperiksaan akhir ke atasnya. Aplikasi ialah satu-satunya elemen dengan kesan utama (pekali 0.03, p = 0.024), model yang dikekalkan menjelaskan 36 peratus varians, dan dua daripada tiga interaksi tiga hala adalah negatif, jadi seorang pelajar boleh menunjukkan lebih banyak kompetensi berkod dan mendapat skor lebih rendah. Pengekodan itu merekodkan bukti dalam kertas penggal dan bukannya kompetensi, dan ujian elemen itu tidak diselaraskan merentas 98 pelajar, jadi tanda interaksi itu ialah hipotesis dan bukannya hasil kurikulum.
+
+**Gerakan yang tertinggal daripada latihan ialah perbandingan luaran.** Bertanya kepada sesuatu model mengapa jawapan itu demikian, atau sama ada penjelasan lain wujud, mengekalkan pelajar di dalam ruang jawapan model itu; membandingkan respons dengan kuliah, buku teks atau sumber kedua itulah yang menjadikan soal siasat itu bermakna ([[jabali-palestinian-chatgpt-critical-thinking-2026|Jabali & Alawneh, 2026]]). Teknik prompt tidak mengajar gerakan itu, dan ketepatan fakta di sebelah model tidak membekalkannya.
 
 ## Apa yang literasi beli, dan apa kosnya
 

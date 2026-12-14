@@ -1,9 +1,9 @@
 ---
 title: Pemindahan Kognitif
 created: "2026-12-02T21:30:00-05:00"
-updated: "2026-12-12T22:56:41-05:00"
+updated: "2026-12-14T14:47:00-05:00"
 translation_of: "concepts/cognitive-offloading"
-source_updated: "2026-12-12T18:55:00-05:00"
+source_updated: "2026-12-14T05:01:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
@@ -305,6 +305,8 @@ Bukti aras profil mempertajam perbezaan itu: di kalangan 530 mahasiswa sarjana m
 Perbezaan yang mengekalkan persoalan itu boleh dijawab bersifat aras tugasan, dan [[le-cognitive-offloading-competence-assessment-2026|Le (2026)]] menyatakannya sebagai tiga pertimbangan berasingan yang cenderung digabungkan oleh amalan pentaksiran: sama ada produk itu boleh diterima, apa yang diberikan oleh tugasan itu kepada pelajar sebagai peluang untuk berlatih, dan apa yang boleh disimpulkan tentang kompetensi pelajar. Output yang fasih tidak menyelesaikan mana-mana yang lain. Kerana kertas itu ialah sintesis konseptual tanpa data peserta, sumbangannya ialah alat bantu keputusan yang dicadangkannya — cara mengagihkan apa yang dilakukan oleh alat dan apa yang mesti dilakukan oleh pelajar — dan bukan bukti bahawa mana-mana pengagihan berkesan.
 
 Kebergantungan juga mempunyai proses, bukan hanya aras. Dalam temu bual dengan 15 pelajar universiti Norway, [[traberg-help-becomes-habit-genai-reliance-2026|Traberg dan rakan-rakan (2026)]] mendapati bantuan situasional menjadi berulang tanpa keputusan untuk bergantung pada alat itu: geseran mencetuskan penggunaan, kegunaan yang terkumpul menurunkan pertimbangan, dan latihan berbantukan AI mengubah kos yang dirasakan untuk kerja bebas. Peserta mereka menetapkan sempadan mereka sendiri dan menggambarkan melindungi diri yang berfikir, yang bermaksud sesuatu kursus boleh menyokong gerakan yang sama dengan mengawal bila alat itu boleh dicapai dan bukan dengan meminta pengawalan diri.
+
+**Ciri yang memanjangkan giliran mesin mengagihkan semula kerja tanpa mengukur apa yang pelajar kekalkan.** Bahagian mesin daripada masa interaksi berkod ialah 49.1% tanpa paparan penaakulan mahupun carian web, 60.8% dengan carian sahaja, 65.8% dengan paparan penaakulan sahaja dan 86.7% dengan kedua-duanya ([[xiao-division-epistemic-work-genai-2026|Xiao et al., 2026]]). Semakan ialah tindakan pelajar pertama selepas sesuatu jawapan dalam 69.8% kitaran yang layak tanpa ciri dan 55.1% dengan paparan penaakulan, pada anggaran yang penulis sendiri gambarkan sebagai tidak tepat.
 
 ## Apa yang masih belum diukur
 
