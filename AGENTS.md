@@ -17,6 +17,19 @@
    "the knowledge base". `tooling/scripts/check-self-reference.py` enforces it.
 6. **`created` cannot postdate the commit that added the page.** The journal sorts on it.
    `tooling/scripts/check-created-dates.py` enforces it; use the adding commit's time when unsure.
+7. **The synthesis opens by naming the authors.** Its first sentence names who did the study —
+   `Beauchamp, Walkington, and Pruitt-Britton watched...`, `Cervera (2026) asks...`,
+   `Tan and colleagues find...` — not "the authors", not an impersonal finding alone.
+   `tooling/scripts/check-article-style.py --changed` enforces it.
+8. **The citation hyperlinks the title to the source.** No bare DOI or URL printed after the venue;
+   wrap the title: `[*Title*](url)`. If the source has no public landing page, say so in the venue
+   line instead of leaving a loose link. `check-article-style.py` fails an unlinked URL.
+9. **No number dumps.** A synthesis carries about three numbers at most, each Key Findings item one
+   or two that decide the claim (average under 2.5), and body prose about three numbers per 100
+   words. Coefficients, test statistics, p-values and confidence intervals belong in the prose
+   section that reports the comparison and in Limitations — never the synthesis, Key Findings or a
+   practice bullet. `check-article-style.py` warns above those and fails above 8 synthesis numbers,
+   4.0 per finding, and 8 per 100 words. The full detail stays in `raw/papers/<slug>.md`.
 
 ## AI in Education Knowledge Base
 
