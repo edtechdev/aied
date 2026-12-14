@@ -1,7 +1,7 @@
 ---
 title: "How Do I Check Whether AI-Generated Quiz and Exam Questions Are Actually Good?"
 created: "2026-10-30T11:34:03-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-13T21:05:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-05"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-13"
     agent: hermes-agent
 ---
 
@@ -65,6 +69,8 @@ Look at the options and the scoring rules together. Are the distractors plausibl
 Finally, ask who the item excludes. Reading load, cultural context, visuals and formatting can impose demands unrelated to the outcome. For a multilingual or disabled student, an item that rewards fast reading is measuring something you did not intend, and [[differential-effects-across-learner-groups|subgroup performance]] is where that shows up.
 
 A second model can help you spot problems, and agreement between two models is not independent verification of correctness. They share training data and failure modes. Solve the item, then have a qualified person look at the ones that will count.
+
+Six dimensions judged item by item still miss what the set does as a whole. Count the task types across the batch — what answering each item asks a student to do — and compare that mix with a human-authored unit on the same objective. Against 1,477 curriculum problems, six models produced sets in which compute items were about 81% of the total where the human set had 49%, compute and construct together made up roughly 96%, and analyze and connect each fell below 1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Asking the model for variety does not repair the mix: two diversity-prompting methods brought compute down to 64%, still well above the human rate, and left the rare types where they were. A generated question bank can be accurate, well keyed and well aligned, and still have quietly deleted most of the interpretive work from a unit.
 
 ## Do not let the difficulty label decide
 
