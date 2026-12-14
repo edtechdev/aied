@@ -1,9 +1,9 @@
 ---
 title: "Ilimin Fasaha, Koyarwa da Abun Ciki (TPACK)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T21:55:25-05:00"
 translation_of: "concepts/tpack"
-source_updated: "2026-11-30T14:12:33-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
@@ -102,6 +102,8 @@ TPACK shi ne tsarin tsarawa na bangaren malami na tushen shaida. Yana bayyana da
 **Aiwatarwa, ba sake dubawa ba, a ƙarƙashin ƙuntatawar albarkatu.** Malaman jamiʼa a wata jamiʼar Somaliland sun bayyana amfani da aka siffanta ta tallafin cibiya, rashin manufofi da biyan kuɗin wata-wata na \$20 da suka biya da kansu — mahallin da TPACK ke ɗauka ba tare da canza sassansa ba ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 - **Jin iyawar kai ba ƙwarewa ba ne.** Wani bincike na tushen ƙira kan horon ilimin GenAI ga ɗaliban horar da malamai 29 ya gano wani bita ɗaya ya ɗaga jin iyawar kai kan ƙwarewar AI amma ba ƙwarewar koyarwa ko kimantawa ba, inda shirye-shiryen darasi na maʼaunin TPACK suka fi ƙaranci a amfani da GenAI mai ƙirƙira (M = 1.64) ([[genai-literacy-training-teacher-education-dbr-2026|Le et al., 2026]]).
+
+- **TPACK yana ambaton abin da ke canzawa saʼad da tsarawa ya zama mai taimakon AI.** Malamai 34 na firamare kafin aiki sun tsara darasin 5E ɗaya a alʼada sannan da AI mai ƙirƙira a cikin kwas ɗin hanyoyin lissafi da kimiyya haɗe, kuma Cho (2026) ya karanta tunaninsu ta hanyar TPACK, Samfurin Karɓar Fasaha da kaʼidar aiki ([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). Mahalarta sun bayyana ƙaura daga mai isar da abun ciki zuwa mai sauƙaƙe koyo yayin da suka dage cewa hukuncin ko haɗin darussa na gaske ne, ko wani bambancin da ya dace, nasu ne — ɓangarorin koyarwa da abun ciki ne ke yanke hukuncin abin da fitowar fasaha ta cancanci. Binciken yana ba da rahoton ƙwarewa, ba ingancin shiri ba.
 
 ## Abin da ya shafi ƙira
 

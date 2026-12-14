@@ -11,8 +11,8 @@ confidence: high
 institutions: [educational-policy-ai, governance]
 assessment: [academic-integrity]
 translation_of: concepts/framing-ai-use-for-students
-source_updated: "2026-11-18T16:50:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-13T21:53:09-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ Protože povědomí o pravidlech samo chování nemění, účinné rámcování
 
 Nejpřímější rámcovací pákou ve znalostní bázi je dodat *důvod* pro hranici úkol po úkolu, formulovaný jako řeč ke studentům („budete…", „budeme…"). Designový případ [[mccorkle-aligned-genai-course-policy-2025|McCorkle (2025)]] dokumentuje mechanismus: poté co rozhovory v konzultačních hodinách ukázaly, že studenti, kteří zákaz četli, nevěřili, že se na ně vztahuje, přestavěla politiku tak, aby každé povolené i nepovolené použití generativní AI bylo odůvodněno konkrétním [[assessment|hodnocením]], které chrání (například pomoc generativní AI s výukovými cíli je nepovolená, protože „hodnotím vaši schopnost sestavit výukové cíle, které jsou specifické, měřitelné a na odpovídající úrovni"), a toto odůvodnění předala jak v sylabu, tak jako včasné připomínky přímo v zadáních úkolů. Rámcování odůvodněním je tah směrem k [[equity-in-ai-education|rovnosti]] stejně jako k přesvědčování: předpokládá méně sdílených znalostí o autorství, originalitě a citování a mění politiku v dialog, nikoli ve verdikt ([[academic-integrity|akademická integrita]]).
 
+Studenti berou precedens jako pravidlo. Napříč sedmi rozhovory a 331 volnými komentáři na jedné univerzitě byla závazná pravidla popisována jako pravidla katedry a jednotlivého učitele, s [[educational-policy-ai|univerzitním vedením]] jako pozadím, a autoři popisují, jak povrchně účastníci jejich obsah znají: mnozí je jen prolistovali nebo něco předpokládali a několik jich slilo pravidla pro generativní AI s obecnými pravidly integrity. Operativní otázkou se stalo „je to tady povolené“, odpovídané podle toho, co už hodnotitel přijal, a studenti žádali případy místo prózy — „potřebují příklady, aby studenti prostě věděli. Jako co je fér a co ne?“ [[worked-examples|Řešené příklady]] pro každé zadání proto nesou rámec ([[hands-ai-or-nay-student-benefits-limitations-2026|Hands et al., 2026]]).
+
 ### Přerámovat úzkost a nejistotu na hodnotící kompetenci
 
 [[mixed-methods-research|Smíšený]] výzkum akademického [[writing-education|psaní]] zjistil, že [[anxiety-and-stress|úzkost]] z AI není jen překážkou: studenti, kteří se obávali přesnosti a plagiátorství, byli *více* ochotni výstup AI ověřovat, křížově kontrolovat a revidovat, místo aby jej nekriticky přijali. Studie rámcuje [[ai-literacy|gramotnost v oblasti AI]] méně jako přijetí a více jako **regulační kompetenci**, tedy schopnost zpochybňovat výstupy, selektivně revidovat a nést odpovědnost za autorství.[[ai-anxiety-strategic-regulation-writing-2026|Kim (2026)]] Rámcovat používání AI pro studenty znamená směrovat produktivní úzkost k hodnocení, ne ji potlačovat.
@@ -75,6 +77,10 @@ Nejpřímější rámcovací pákou ve znalostní bázi je dodat *důvod* pro hr
 ### Používat cílené zprávy k ovlivnění konkrétního chování
 
 Malé, dobře navržené zprávy mohou změnit chování. **Inokulační zpráva** o omylnosti ChatGPT zvýšila záměry studentů ověřovat informace poskytnuté AI i jejich skutečné ověřovací chování.[[chatgpt-inoculation-training-verification-2026|Vu (2026)]] Stejně tak pouhé varování před omylností AI zvýšilo [[help-seeking|hledání pomoci]] v systému [[intelligent-tutoring|inteligentní výuky]], tedy rámec *kalibrované opatrnosti*, nikoli plošné nedůvěry.[[ai-fallibility-warning-help-seeking|Nagashima (2026)]] Z toho plyne obecný princip: rámcujte limity nástroje poctivě a studenti podle toho kalibrují své chování, místo aby mu buď příliš důvěřovali, nebo jej odmítali.
+
+Dvě věty připomenutí stačí ke změně toho, na co se studenti ptají, a změna přežije kurz. V semestrálním randomizovaném pokusu s 1 024 studenty prvního ročníku programování zvýšilo pouhé přečtení toho, že generativní AI má působit jako tutor, nikoli jako zdroj odpovědí — bez procvičování, zpětné vazby nebo posilovacího sezení — učení orientované promptování okamžitě o 8 procentních bodů a o 6 u zkoušky na konci semestru o šest týdnů později. Zisk sedl přesně na složky, které zpráva jmenuje: zábrany vzrostly o 21,7 bodu a tutorský protokol o 22,3, zatímco ostatní čtyři složky se téměř nepohnuly ([[xiao-brief-instruction-prompting-skills-2026|Xiao et al., 2026]]).
+
+Studie toto tvrzení také ohraničuje. Explicitní výuka šesti složek přinesla zisk 39 až 51 bodů a žádná ze čtyř podmínek se nelišila ve skóre závěrečné zkoušky, takže rámcovací zpráva je trvalou podlahou pro to, jak studenti nástroj dotazují, nikoli cestou k výkonu. Mění výchozí pojetí — nástroj jako zdroj odpovědí, nebo jako tutor — a proto funguje i ta nejmenší verze zprávy.
 
 ### Zajistit přijetí a využívání, ne jen přístup
 
@@ -98,6 +104,7 @@ Rámec také ovlivňuje cenu kredenciálu na konci: při vzorku zhruba 1 750 ame
 - **Používejte poctivé, cílené zprávy** (např. inokulace a varování před omylností), které budují kalibrovanou opatrnost, nikoli plošnou důvěru či nedůvěru.
 - **Seřaďte nástroj podle fáze učení.** Ústřední praktické tvrzení konsenzuální zprávy 30 odborníků je pořadí: nejprve si osvojit myšlenky bez generativní AI, poté ji použít k posílení a upevnění naučeného a nakonec upřednostnit vlastní myšlení při aplikaci těchto myšlenek v nových kontextech ([[genai-support-threaten-learning-k20-expert-consensus-2026|Kendeou, Greene & Nixon et al., 2026]]). Její rada pro studenty je přímočařejší: krátkodobé zlepšení výkonu zkracuje cestu k učení potřebnému pro dlouhodobý úspěch.
 - **Prodejte smysl.** Spojte používání AI s trvalým učením a [[agency|agenturností]] studenta a sdělení doplňte podporou, která převádí záměr na skutečné využívání.
+- **Udělejte z pořadí samo rámec.** Umístění povolení do kroku 1 šestnáctikrokového průvodce rámcuje používání AI jako něco, o co student žádá před začátkem, nikoli jako [[ai-use-disclosure|deklaraci]] podanou při odevzdání, a spárování každé příležitosti s jejím rizikem v jednom šestisekčním dokumentu brání tomu, aby se jedna z těch listin stala poselstvím. Pořadí bylo revidováno na základě zmatení studujících, nikoli napsáno jednou: minutové práce hlásící nejistotu o tom, kolik ověřování výstupu je nutné, vedly ke krokům ověřování a etických úvah a 22 účastníků konference žádajících něco rychlého ke konzultaci během úkolu vedlo k infografice zhutňující kroky 1–8 a 9–16 ([[khan-student-guide-responsible-genai-2026|Khan et al., 2026]]).
 
 ## Časté mylné představy
 

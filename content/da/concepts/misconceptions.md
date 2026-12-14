@@ -1,7 +1,7 @@
 ---
 title: "Misopfattelser om AI"
 created: "2026-11-12T04:06:17-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T22:18:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition]
@@ -12,7 +12,7 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "*Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*"
 contributors: [editor]
 ai_assist:
@@ -52,7 +52,7 @@ Misopfattelser om AI betyder noget, fordi de er den kognitive forløber for de s
 
 ## Hvad misopfattelser om AI er
 
-En misopfattelse her er ikke blot uvidenhed om, hvordan en model fungerer — det er en aktivt fastholdt, ofte selvforstærkende overbevisning, som producerer systematiske fejl i måden, studerende interagerer med AI på. De er direkte analoge til de domænemisopfattelser, der studeres i [[learning-sciences|læringsvidenskab]]: stabile, plausible og modstandsdygtige over for korrektion, indtil de konfronteres. At rette dem er et kerneformål med [[ai-literacy|AI-kompetence]]- og [[trust-calibration]]-undervisning.
+En misopfattelse her er ikke blot uvidenhed om, hvordan en model fungerer — det er en aktivt fastholdt, ofte selvforstærkende overbevisning, som producerer systematiske fejl i måden, studerende interagerer med AI på. De er direkte analoge til de domænemisopfattelser, der studeres i [[learning-sciences|læringsvidenskab]]: stabile, plausible og modstandsdygtige over for korrektion, indtil de konfronteres. At rette dem er et kerneformål med [[ai-literacy|AI-kompetence]]- og [[trust-calibration]]-undervisning. I programmeringsklasseværelser tager de konkrete former: af 145 datalogistuderende havde 56,6 % en forkert overbevisning om, hvorfor kodefuldførelse fejler, og 29 troede, at værktøjet henter andre brugeres gemte kode ([[misconceptions-cs-mental-models-code-completion-2026|Nabid m.fl., 2026]]).
 
 ## Almindelige misopfattelser i akademiske sammenhænge
 
@@ -68,6 +68,8 @@ En misopfattelse her er ikke blot uvidenhed om, hvordan en model fungerer — de
 - **Venskabs-sikkerhedsillusionen (børn)** — at tro, at en AI, der virker venlig, i sig selv er sikker og mindre tilbøjelig til at spionere. [[children-ai-safety-misconceptions-2026|Leisten et al. (2026)]] undersøgte 71 børn i alderen 10–16 år (*M*alder = 12,90) og gennemførte seks fokusgrupper (n = 36) omkring den [[open-source]]-sociale robot Blossom og fandt, at grundlæggende AI-viden steg pålideligt med alderen (*M* = 4,41 af 6; β = 0,17), mens sikkerhedsholdninger forblev ambivalente (vigtighed *M* = 2,51, nuværende sikkerhed *M* = 2,77 på en skala fra 1–4), indfanget i en 12–13-årigs tro på, at "måske hvis de er gode venner, spionerer han ikke så meget" — sammen med troen på, at AI's viden kan slettes med et tryk på en knap, at hacking fører til kidnapning, og at "wifi stråler ind i hjernen".
 
 Integritetens gråzone har en struktur, ikke bare to yderpunkter. Interview med 20 studerende, sammen med deres chatlogger og kursusdokumenter, fandt fem separate steder, hvor AI-politik lever: fra fakultetets intention over formel politik og studerendes egen politik til faktisk praksis — plus 23 forskellige rationaliseringer i seks klasser ([[student-rationalization-ai-writing|Kim et al., 2026]]). Rationaliseringerne var ad hoc og post hoc, samlet for at forklare brug, der allerede var sket, snarere end for at styre den. Et strengt forbud forhindrede ikke brugen så meget som det forstærkede den moralske konflikt hos studerende, der gerne ville overholde reglerne, hvilket placerer korrektionsmålet i politikstedet snarere end i selve regelformuleringen.
+
+En studerende kan over- og undervurdere den samme maskine på én gang. I fokusgrupper med ti australske studerende i alderen 11 til 13 år registrerede [[mills-genai-misconceptions-middle-school-2026|Mills og Morrison]] generativ AI beskrevet både som et altvidende hvælv og som en websøgning, der returnerer den mest godtroende kilde. De samme studerende havde også den modsatte overbevisning, at værktøjet kun kan være så klogt som sin bruger, og næsten ingen nævnte fabrikation, da de blev spurgt direkte om begrænsninger. Eksisterende kortlægninger af misopfattelser stammer hovedsageligt fra videregående uddannelse. Mellemskoleversionen tilføjer en model af maskinen som et opslagsværk, og en advarsel om hallucination har intet at hæfte sig på.
 
 ## Institutionelle og offentlige AI-myter
 
@@ -94,6 +96,8 @@ Lærernes pædagogiske misopfattelser er spejlbilledet af dette: ikke misforstå
 ## At rette misopfattelser
 
 Korrektion er ikke en engangsoplysning, men en vedvarende [[ai-literacy|AI-kompetence]]-proces, der udvikler [[metacognition]] og [[self-regulated-learning]]: at hjælpe studerende (og de voksne omkring dem) med at overvåge deres afhængighed, kalibrere hvornår de skal stole på, og hvornår de skal betvivle en model, og se prisen for at omgå deres eget [[cognitive-offloading|kognitive arbejde]]. Fordi misopfattelser er modstandsdygtige, håndteres de bedst gennem direkte konfrontation med evidens — herunder fundet, at studerende ofte *ikke oplever* læringsskaden ved AI-misbrug.
+
+Konfrontation er ikke fortrængning. En tres minutters workshop, hvis tekniske del gennemgik prætræning, finjustering og forstærkningslæring, efterlod overbevisningen om opslag, hvor den fandt den: 35 % af respondenterne sagde stadig, at ChatGPT søger på internettet, mod 36 % før, og 53 % af 36 havde under sessionen tilsluttet sig, at modellen er trænet på internetmateriale uden menneskelig indblanding. Distraktoren var den, segmentet var bygget til at fjerne, hvilket er argumentet for at måle den specifikke overbevisning på begge sider af undervisningen frem for at slutte, at en korrekt forklaring landede ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault m.fl., 2025]]).
 
 **Refutationstekst er en kerneteknik til korrektion.** Fordi misopfattelser fastholdes aktivt og er modstandsdygtige, er den mest direkte evidensbaserede strategi [[refutation-text|refutationsteksten]] — en undervisningstekst, der formulerer misopfattelsen, eksplicit tilbageviser den og præsenterer den korrekte forestilling. Det er samme familie af teknik, som bruges til at rette de domænemisopfattelser, der studeres i [[learning-theories|læringsvidenskab]], her anvendt på studerendes overbevisninger om AI selv. Vidensbasens begrebside om [[refutation-text]] syntetiserer, hvordan dette udspiller sig i [[ai-education|AI]] på tre komplementære måder:
 

@@ -1,9 +1,9 @@
 ---
 title: "Ikon Kai na Ɗalibi (Learner Agency)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T22:00:20-05:00"
 translation_of: "concepts/agency"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
@@ -84,6 +84,8 @@ Bayanin da ya dace yana faɗaɗa SRL maimakon maye gurbinsa: [[de-barba-srl-gena
 
 - **Ikon iko tsakanin malami da ɗalibi ba wasa ba ne na sifili — amma rarraba daidai ya dogara da mataki.** Nazarin hira na saurin saduwa (speed-dating) kan malamai 17 da ɗalibai 13 da suka yi matsayi kan ƙirar sarrafawa 34 na haɗaka ya gano ƙungiyoyin biyu sun fi son ƙarfin ikon malami a lokacin shiri da farawa, sannan ƙarin shigar ɗalibi a hankali yayin da haɗin gwiwa ke buɗewa — kuma babu wata ƙungiya da ta taɓa son cikakken ikon ɗalibi. Zaɓukan sun yi daidai da juna: malamai suna son ƙarin iko kan lokacin haɗawa yayin da ɗalibai ke son nuna shirin kai; ɗalibai sun amince da zaɓin abokin aiki na malami yayin da malamai ke son muryar ɗalibi kan abokan aiki. Sakamakon tsari: a raba ikon kai ga kowane matakin yanke shawara da mataki, tare da shawarwarin ɗalibai masu iyaka, masu tsari da malamai ke tabbatarwa ta [[learning-analytics|nazarin koyo]] maimakon maye gurbin sassauci. ([[yang-balancing-teacher-student-agency-2026|Yang et al., 2026]])
 
+- **Ikon iko kan shigar iyali yanke shawara ce ta ikon kai, ba saitin sirri kawai ba.** A cikin bita na ƙira da ɗaliban makarantar tsakiya 16 da masu kula 10, ɗalibai suna son su yanke shawarar lokacin da za a kunna shigar mai kula, yayin da masu kula suka bambanta kan ko sanarwa ya kamata su kasance na atomatik; marubutan suna tsara aikin ƙira a matsayin rabuwa tsakanin ganuwa da shiga tsakani ([[borchers-family-learning-analytics-homework-2026|Borchers et al., 2026]]).
+
 - **Samun zaɓi ba shine ikon kai a aikace ba:** [[learner-agency-ai-simulation-2026|Su, Nair and Nagashima (2026)]] sun raba ɗaliban [[higher-ed|jamiʼa]] 69 cikin tsari 2 × 2 da ke haɗa sarrafa siga na [[simulation|kwaikwayo]] na flocking da samun [[conversational-ai|wakilin tattaunawa]] na zaɓi. Ba su sami wani ingantaccen tasiri na kowane ɗayan damar kan [[learning-gains|ribar koyo]] ba da zarar an sarrafa [[prior-knowledge|ilimin da ya gabata]] (sarrafa siga F(1, 50) = 0.04, p = .849; wakili F(1, 50) = 2.68, p = .108). Ribar ta bi *yadda* aka yi amfani da sarrafawa: lokacin slider a cikin darasin da ya fi rikitarwa a fahimi ya annabta ƙarin riba (β = .11, p = .007) yayin da wannan ɗabiʼar a cikin darasin mafi sauƙi ta annabta ƙasa (β = −.04, p = .047). Shiga da wakilin zaɓi ya kasance daga tambaya 0 zuwa 32 ga kowane ɗalibi ba tare da alaƙa da sakamako ba. Marubutan suna karanta wannan a matsayin ikon kai da ake *aiwatarwa maimakon bayarwa*: tambayar tsari ita ce menene ke taimaka wa ɗalibi ya yanke shawarar abin da ya cancanci canzawa kuma ya lura da sakamakon.
 
 - **Miƙa ilimi a farkon aikin bincike:** [[ai-mediated-research-agency-formation-2026|Han and Liu (2026)]] suna ɗaukar dogaro da AI tsakanin masu bincike na digiri na uku da bayan digiri a matsayin *miƙa ilimi* — miƙa tsara matsala, zaɓin hanya, da ikon fassara ga tsarin mai hankali — kuma sun gano yana da alaƙa mara kyau da [[self-efficacy|aminci da kai na bincike]] da ʼyancin bincike, tare da goyon bayan mai kula da shi yana rage asarar. Yana faɗaɗa muhawarar ikon kai daga ʼyancin ɗalibi zuwa samuwar mai bincike da kansa.
@@ -162,6 +164,12 @@ Tsarin da ke da kusanci shine **ikon kai na ilimi na dangantaka** ([[du-yuan-epi
 - **Miƙa ikon kai a matsayin hanya, ba haɗari kaɗai ba.** [[yan-agentivism-learning-theory-ai-2026|Yan and Gašević (2026)]] suna ɗaukar miƙa aikin fahimi ga AI a matsayin ɓangare na yadda koyo ke faruwa, ba barazana gare shi kaɗai ba: a bayaninsu aikin da aka taimaka yana zama iyawa mai dorewa ne kawai saʼad da ɗalibi ya riƙe alhakin tsara matsala, kafa maʼauni, da bayar da hujjar amsoshi, rarraba aikin da suke kira ikon kai da aka miƙa. Wannan yana mai da rarraba kanta sigar tsari, tunda kayan aiki ɗaya na iya kiyaye ko wargaza ikon kai na ɗalibi dangane da wane alhaki yake ɗauka.
 
 **Faɗuwar maki na iya zama hawan hukunci.** Chen da Leung sun koyar da manhajar AI kan alʼamuran zamantakewa da kimiyya na makonni goma ga ɗaliban aji goma 45 kuma sun auna karkata ga alʼamuran zamantakewa da kimiyya kafin da bayan: dukkan fannoni huɗu sun faɗi, hangen nesa na muhalli ya fi faɗuwa, daga 5.53 zuwa 4.94 ([[chen-leung-ai-ssi-intellectual-humility-2026|Chen and Leung, 2026]]). Hirarraki da ɗalibai shida sun nuna cewa motsin ba barin aiki ba ne. Bayanansu sun sauya daga hukunci na cikakke zuwa na sharadi, masu auna shaida, wanda marubutan suka karanta a matsayin tawaliʼu na ilimi maimakon asarar ikon kai. Maʼaunan rahoton kai suna yin rijista da kwarin gwiwa, ba tunanin da ke bayansa ba.
+
+## Sabbin shaidu
+
+Wani bincike na inganci na 2026 kan malamai 30 na EFL na China ya ƙara lissafin matakin lamari: an riƙe ikon kai lokacin da malamai suka kiyaye ikon kimantawa da yanke shawara yayin da suke ba da aikin samarwa, kuma ya lalace lokacin da suka karɓi fitowar da ba za su iya ba da hujjar dalilinta ba. Yawan amfani bai tsinkayi tsarin ba; masu amfani da yau da kullum sun bayyana hanyoyin biyu. Binciken yana bambanta yanke shawara da AI ke taimakawa (malami zai iya bayyana zaɓin) daga yanke shawara da AI ke jagoranta (dalilin yana bin fitowar samfurin), wanda ke kaifin bayanin ikon kai a matsayin iko maimakon ʼyanci. Duba [[zu-teacher-autonomy-human-ai-efl-2026]].
+
+Wani code na haɗin gwiwa kan bayanan ɗalibai 19 na manyan makarantu game da aiki da AI mai ƙirƙira ya gano hulɗar da ɗalibi ke jagoranta ta fi yawa: 397 daga cikin maganganu 602 sun bayyana ɗalibin yana tsara aikin kuma yana tuntubar samfurin, a kan 148 inda samfurin ya jagoranta da 57 lamuran haɗin gwiwa ([[porat-learner-genai-partnership-2027|Porat et al.]]). Wane tsarin ya bayyana ya bi buƙatun aikin fiye da ɗalibin, don haka jagoranci kan aikin ya motsa tare da aikin maimakon tare da mutum.
 
 ## Kuskuren fahimta na gama gari
 

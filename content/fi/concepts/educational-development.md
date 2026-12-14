@@ -10,8 +10,8 @@ confidence: high
 institutions: [educational-policy-ai]
 connected_resources: [education-agent-skills, fpds-apps-and-resources, luddy-ai-teaching-gallery]
 translation_of: concepts/educational-development
-source_updated: "2026-11-29T09:15:00-05:00"
-updated: "2026-11-29T13:06:16-05:00"
+source_updated: "2026-12-04T09:35:09-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -157,6 +157,9 @@ Osallistuminen ja sisältö voivat liikkua vastakkaisiin suuntiin, ja syy on rak
 Kohorttimallista on käytännön esimerkki yliopistokirjastosta. [[jordan-faculty-ai-oer-creation-2025|Jordan et al. (2025)]] maksoivat seitsemälle opettajalle stipendin kahdeksanviikkoisesta ohjelmasta, joka yhdisti neljä viikkoa opetusta, itsenäistä projektityötä ja vertaispalautetta ja nojasi Knowlesin aikuisoppimisen periaatteisiin ja CLEAR-kehoteviitekehykseen. Hyödyt olivat vaatimattomia tekoälyn tuntemuksessa ja suurempia OER-tuntemuksessa, ja tekijät kohtelevat stipendiä ja ammattiliiton sopimusta, joka mahdollisti tuntiopettajien palkitsemisen, osana interventiota eikä hallintona.
 
 Opettajat kiertävät ammatillisen kehittämisen, jonka he lukevat työkalupäivitykseksi. Samoissa opettajien, opiskelijoiden ja koulutuksen kehittäjien haastatteluissa vastustusta herättänyt tekoälykoulutus oli tekninen läpikäynti. Käyttökelpoisena osallistujat kuvasivat tuen, joka sidottiin heidän omaan oppiaineeseensa ja päätöksiin, joita he jo tekevät, ja käyttöönottoa rajasi työkuorma sekä tutkimuspalkitsemisen kulttuuri, joka pitää opetuksen kehittämistä valinnaisena ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). Tämä siirtää käyttöönoton ongelman osaamispuutteesta kannustinongelmaksi, jota mikään määrä työpajasisältöä ei korjaa.
+
+Se, mitä tiedekunta uskoo institutionaalisesta politiikasta, muovaa sitä, muuttavatko he käytäntöään. Kyselytutkimuksessa 374 tiedekunnan jäsenelle 18 instituutiossa [[li-faculty-readiness-responsible-ai-integration-2026|Li ja kollegat]] havaitsivat koetun politiikkatuen olevan yhteydessä psykologiseen valmiuteen ja valmiuden sitoutumiseen, innovointiin ja vastuulliseen käytäntöön; suora polku koetusta politiikasta sitoutumiseen ei ollut merkitsevä, kun taas pieni suora polku vastuulliseen käytäntöön säilyi. Käytännön tulkinta opetuskeskukselle on, että politiikan julkaiseminen ei ole interventio: tiedekunnan on koettava politiikka tukena ennen kuin se ulottuu siihen, mitä he tekevät luokassa.
+**Käytännöllinen harkinta on tavoite, eikä sitä voi delegoida.** Liiketalouskoulutuksen argumentti esittää, että generatiivinen tekoäly paljastaa jo olemassa olleen tavan pitää hiottua tiedontuotantoa ymmärryksen näyttönä, ja ehdottaa sen sijaan järjestäväksi tavoitteeksi fronesis-kykyä eli kykyä pohtia, mikä on hyvää ja sopivaa tietyssä tilanteessa ([[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron ja Meekins, 2026]]). Hermeneutiikka tarjoaa menetelmän: ymmärtäminen on situationaalista, dialogista ja revisioitavaa, joten opetussuunnitelma etenee tapauksen tulkinnan eikä menettelyn toistamisen kautta. Ammatillinen harkinta edellyttää omien ennakkokäsitysten tarkastelua, mihin järjestelmä, joka tuottaa vaihtoehtoja ilman vastuuvelvollisuutta, ei pysty.
 
 ## Yleiset väärinkäsitykset
 

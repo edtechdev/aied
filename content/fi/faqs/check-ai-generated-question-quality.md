@@ -1,7 +1,7 @@
 ---
 title: "Miten tarkistan, ovatko tekoälyn tuottamat tietovisailujen ja tenttien kysymykset todella hyviä?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T16:16:13-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
@@ -65,6 +65,8 @@ Katso vaihtoehdot ja pisteytyssäännöt yhdessä. Ovatko harhauttajat uskottavi
 Kysy lopuksi, ketä tehtävä sulkee ulkopuolelle. Lukukuorma, kulttuurinen konteksti, kuvitus ja muotoilu voivat asettaa vaatimuksia, jotka eivät liity tavoitteeseen. Monikieliselle tai vammaiselle opiskelijalle tehtävä, joka palkitsee nopeasta lukemisesta, mittaa jotain, mitä et tarkoittanut, ja [[differential-effects-across-learner-groups|alaryhmien suoriutuminen]] on se, missä se näkyy.
 
 Toinen malli voi auttaa havaitsemaan ongelmia, eikä kahden mallin yksimielisyys ole riippumaton varmistus oikeellisuudesta. Ne jakavat koulutusdatan ja epäonnistumistavat. Ratkaise tehtävä itse ja anna sitten pätevän henkilön katsoa ne, jotka lasketaan.
+
+Kuusi ulottuvuutta tehtävä kerrallaan jättää silti huomaamatta sen, mitä joukko tekee kokonaisuutena. Laske tehtävätyypit erän yli — mitä jokainen tehtävä vaatii opiskelijaa tekemään — ja vertaa tuota jakaumaa ihmisen laatimaan yksikköön samasta tavoitteesta. 1 477 opetussuunnitelmatehtävää vastaan kuusi mallia tuottivat joukkoja, joissa laskentatehtävät olivat noin 81 % kokonaismäärästä, kun ihmisten joukossa osuus oli 49 %, laskenta ja rakentaminen yhdessä noin 96 %, ja analysointi ja yhdistäminen kumpikin alle 1 % ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Moninaisuuden pyytäminen mallilta ei korjaa jakaumaa: kaksi moninaisuuskehotemenetelmää laskivat laskennan 64 %:iin, yhä selvästi ihmisten osuuden yläpuolelle, ja jättivät harvinaiset tyypit sijoilleen. Tuotettu kysymyspankki voi olla tarkka, hyvin avaimistettu ja hyvin linjattu ja silti poistaa hiljaa suurimman osan yksikön tulkitsevasta työstä.
 
 ## Älä anna vaikeustasomerkinnän päättää
 

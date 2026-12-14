@@ -1,9 +1,9 @@
 ---
 title: "ፅንሰ-ሐሳቦችና ማዕቀፎች (Theories and Frameworks)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T21:54:48-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
@@ -122,6 +122,8 @@ connected_articles: [genai-chatbots-language-learning-affordances-review-2026, a
 ማዕቀፎች ማስረጃ አይደሉም። ብዙውን ጊዜ ከLLM-በፊት ከነበሩ አውዶች የተወሰዱና በሚተገብራቸው ሰው የአካባቢው የተስተካከሉ ናቸው፣ እንደ ብራንዲንግም ሊያገለግሉ ይችላሉ፣ የደረጃ ሞዴሎችም መማርን ሳይሆን በደረጃዎች ውስጥ መንቀሳቀስን የሚዘግብ የሳጥን-ምልክት ተቀባይነት ይጋብዛሉ። በማዕቀፍ ላይ የተመሠረቱ አባባሎች ከ[[limitations-in-aied-research|የመስኩ ሁለገብ ገደቦች]]፣ ውጤቱን ከለካው ነገር [[assessment-validity|ትክክለኛነት]] እና ከ[[self-report-measures|የራስ-ሪፖርት]] ከሚታወቁ ገደቦች ጋር ተያይዘው መነበብ አለባቸው።
 
 ከዘዴ ወደ ፅንሰ-ሐሳብ መጣጣም ግን ወሳኝ ሊሆን ይችላል፦ 55 በAI የተደገፉ [[game-based-learning|በጨዋታ ላይ የተመሠረቱ መማር]] ጥናቶችን ያካተተ ቲማቲክ ውህደት ውጤታማነት የተመሠረተው AI ዘዴ ሊያገለግልበት በተባለው የማስተማር ዘዴ ላይ በመተግበሩ እንጂ በአልጎሪዝም ምርቃት ላይ እንዳልሆነ አግኝቷል ([[ai-game-based-learning-systematic-review-2026|Kaşarcı and Yurt (2026)]])።
+
+አንድ ወሳኝ ውህደታዊ ግምገማ የትምህርት ማዕቀፎች AIን የሚዋሃዱበትን መንገድ በአምስት ሁነታዎች ደርድሯል፦ ተግባራዊነት፣ የዐውድ ዝርዝር መግለጽ፣ የግንባታ ማራዘም፣ የግንኙነት እንደገና ማዋቀር እና ለAI ልዩ የሆነ ውህደት ([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas እና Kotsis]])። አባባሉ ሲያድግ ድጋፉ ይቀጥናል። የመጀመሪያዎቹ ሁለቱ በማሳያዎችና በእንደገና ትርጓሜዎች ላይ፣ ማራዘም በመጠን ልማትና በባለሙያ ስምምነት ላይ፣ የመጨረሻዎቹ ሁለቱ ደግሞ በክርክር ብቻ ላይ ይመሠረታሉ።
 
 ## የተለመዱ የተሳሳቱ አመለካከቶች
 

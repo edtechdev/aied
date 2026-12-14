@@ -6,9 +6,9 @@ foundations: [agency, ai-education, human-ai-collaboration, philosophy-of-ai-in-
 pedagogy: [learning-theories]
 ethics: [ethics]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T21:53:09-05:00"
 translation_of: "concepts/philosophy-of-ai-in-education"
-source_updated: "2026-11-22T12:10:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:

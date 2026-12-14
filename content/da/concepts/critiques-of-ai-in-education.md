@@ -1,7 +1,7 @@
 ---
 title: "Kritik af AI i uddannelse"
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T22:30:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ En anden klynge angriber ordforrådet snarere end maskineriet. Wang og Jin læse
 
 En tredje klynge flytter opmærksomheden fra værktøjet til infrastrukturen omkring det. Watson, Morgner og Brezovec behandler generativ AI som en meningsformidlende infrastruktur og kalder dens mekanisme *semantisk transduktion*: omformningen af en uddannelsesmæssig forespørgsel — en prompt, en briefing, [[rubrics|en rubrik]], en eksamensopgave, en genre eller en politik — til en kommunikativt plausibel form ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner og Brezovec, 2026]]). Fordi transduktion er selektiv, kan den inddrage eller udelukke. Tre steder gentager sig: adgangs- og evneklufter, fejlgenkendelse gennem skabeloner for, hvordan et godt svar eller en god studerende lyder, og normativ drift i, hvad der accepteres som pædagogik. Udelukkelsen er ofte en tang snarere end et forbud — institutioner hæver forventningerne til tempo, polering og idiomatisk flydendhed, mens de samtidig skærper autenticitetsregimerne.
 
+Kritikken har et materielt mål, som listen ovenfor udelader. Adspurgt om, hvad der stod på spil i deres læringsrum, nævnte 22 unge på tværs af tre britiske lokaliteter den energi og de data, systemerne forbruger, den uautoriserede brug af kreativt arbejde i træningen og tabet af jobs og kreative fremtider. De behandlede alle tre som uddannelsesomkostninger snarere end som [[sustainability|eksternaliteter]] og bad om "gennemsigtighed, fuld forståelse af, hvad de bruger." De talte også det arbejde med, som værktøjerne tilføjer: tid brugt på at fastslå, hvor et output kom fra, og hvordan man prompter efter det ønskede, sat op mod løftet om effektivitet. Målene er systemernes input, ikke kun deres pædagogik ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer m.fl., 2026]]).
+
 ## Hvad evidensen siger om designrationalet
 
 Den empiriske modpart til disse begrebsmæssige kritikker er et systematisk review af 170 artikler om agentisk AI i uddannelse, kodet ud fra titler og abstracts på tværs af 23 dimensioner ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman m.fl., 2026]]). Dets fund på kritiksiden beskriver et felt, der bygger på teknisk formåen snarere end på dokumenteret behov. Næsten halvdelen af artiklerne begrunder udvikling med at udnytte AI-kapaciteter (49,4 %) eller med at øge engagement (47,6 %), mens lighed kun optræder i 9,4 %. Teori mangler i vid udstrækning: 90,0 % inddrager ingen læringsteori.
@@ -96,7 +98,7 @@ Disse følger af argumenterne ovenfor, ikke af kritikerne, som for det meste afs
 - **De er for det meste ikke-empiriske.** En kritik kan være overbevisende og stadig tage fejl i, hvordan lærere og studerende faktisk opfører sig.
 - **De risikerer en symmetrisk fejl.** At behandle al AI-brug som falsk bevidsthed er lige så groft som at behandle al adoption som fremskridt.
 - **De er i høj grad skrevet i det globale Nord.** Infrastruktur- og transduktionskritikken er den delvise undtagelse, og dens evidensgrundlag er ujævnt.
-- **De fortæller ikke praktikere, hvad de skal gøre på mandag.** Deres værdi ligger i de spørgsmål, de gør mulige at stille, ikke i en tjekliste.
+- **De leverer ikke et program.** Det, der følger for praksis, er dømmekraft, du udøver mod din egen kontekst, ikke trin som kritikerne foreskriver, eller en tjekliste, de ville tilslutte sig.
 
 ## Almindelige misopfattelser
 

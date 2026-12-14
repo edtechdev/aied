@@ -1,9 +1,9 @@
 ---
 title: "Kuskuren fahimta game da AI (Misconceptions about AI)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T21:54:07-05:00"
 translation_of: "concepts/misconceptions"
-source_updated: "2026-12-02T12:30:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: concept
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
@@ -45,7 +45,7 @@ Kuskuren fahimta game da AI suna da muhimmanci domin su ne tushen fahimi na hala
 
 ## Menene kuskuren fahimta game da AI
 
-Kuskuren fahimta a nan ba jahilcin yadda samfuri ke aiki kawai ba ne — imani ne da ake riƙe da shi a raye, wanda sau da yawa yake ƙarfafa kansa, kuma yake haifar da kurakurai na tsari a yadda ɗalibai suke muʼamala da AI. Suna daidai da kuskuren fahimta na fanni da ake nazari a [[learning-sciences|ilimin koyo]]: masu tsayawa, masu yiwuwa, kuma masu juriya ga gyara har sai an fuskance su. Gyara su babban manufa ne na ilimin [[ai-literacy|ilimin AI]] da ilimin [[trust-calibration|daidaita amincewa]].
+Kuskuren fahimta a nan ba jahilcin yadda samfuri ke aiki kawai ba ne — imani ne da ake riƙe da shi a raye, wanda sau da yawa yake ƙarfafa kansa, kuma yake haifar da kurakurai na tsari a yadda ɗalibai suke muʼamala da AI. Suna daidai da kuskuren fahimta na fanni da ake nazari a [[learning-sciences|ilimin koyo]]: masu tsayawa, masu yiwuwa, kuma masu juriya ga gyara har sai an fuskance su. Gyara su babban manufa ne na ilimin [[ai-literacy|ilimin AI]] da ilimin [[trust-calibration|daidaita amincewa]]. A cikin azuzuwan ilimin kwamfuta suna ɗaukar siffofi na zahiri: daga cikin ɗaliban kimiyyar kwamfuta 145, kashi 56.6% na da imani mara kyau game da dalilin da ya sa cikar code (code completion) ke gazawa, kuma 29 sun gaskata kayan aikin yana ɗebo code ɗin da sauran masu amfani suka adana ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Kuskuren fahimta na gama gari a yanayin ilimi
 

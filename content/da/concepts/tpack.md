@@ -7,9 +7,9 @@ technology: [generative-ai]
 connected_faqs: [faculty-development-ai]
 audience: [faculty developers, instructors]
 confidence: high
-updated: "2026-11-29T12:54:10-05:00"
+updated: "2026-12-13T22:08:00-05:00"
 translation_of: "concepts/tpack"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-09T13:50:00-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -100,9 +100,13 @@ TPACK er den organiserende ramme for lærersiden af vidensbasens evidensbase. De
 **Mediationen løber for det meste gennem brugervenlighed.** [[ai-literacy-tpack-preservice-2026|Zhao (2026)]] testede seks indirekte veje fra [[ai-literacy|AI-kompetence]] og TPACK til dybdelæring hos 423 lærerstuderende: TPACK gennem [[technology-acceptance-model|opfattet brugervenlighed]] var størst (0,212) og AI-kompetence gennem anvendelighed mindst (0,033), så integrationsviden virkede gennem [[usability-research|brugbarhed]] snarere end nytte.
 **Komponenterne vejer ikke lige tungt i AI-tilfældet.** Blandt 988 lærerstuderende forudsagde TCK (β = 0,67) og TPK (β = 0,41) integreret AI-TPACK, mens TK alene ikke gjorde (β = −0,10, p = 0,066), og integreret TPACK forudsagde holdning til GenAI (β = 0,75) ([[khalil-tpack-preservice-genai-attitudes-2026|Khalil m.fl., 2026]]).
 
+**Undertrykkelse, ikke simpel mediation.** Blandt 469 kinesiske lærerstuderende hævede TPACK opfattet brugervenlighed (β = 0,44), mens dens betingede vej til opfattet anvendelighed var negativ (β = −0,26) mod en positiv bivariat korrelation (r = 0,34) ([[guo-tpack-tam-preservice-teachers-genai-2026|Guo m.fl. (2026)]]).
+
 **Iverksættelse, ikke revision, under knappe ressourcer.** Undervisere på et universitet i Somaliland beskrev en brug formet af institutionel støtte, en fraværende politik og et månedligt abonnement på \$20, som de selv betalte — en kontekst, som TPACK rummer uden at ændre sine komponenter ([[negash-genai-lecturers-somaliland-2026|Negash (2026)]]).
 
 - **Self-efficacy er ikke kompetence.** Et designbaseret studie af GenAI-kompetencetræning for 29 lærerstuderende fandt, at en enkelt workshop hævede self-efficacy for AI-kompetence, men ikke pædagogisk eller vurderingsmæssig kompetence, og at lektionsplaner vurderet med TPACK-rubrikken scorede lavest på kreativ anvendelse af GenAI (M = 1,64) ([[genai-literacy-training-teacher-education-dbr-2026|Le m.fl., 2026]]).
+
+- **TPACK navngiver, hvad der ændrer sig, når planlægning bliver AI-assisteret.** Fireogtredive lærerstuderende i folkeskolen planlagde den samme 5E-lektion traditionelt og derefter med generativ AI i et integreret metodekursus i matematik og naturfag, og Cho (2026) læste deres refleksioner gennem TPACK, Technology Acceptance Model og aktivitetsteori ([[cho-beyond-content-delivery-lesson-planning-2026|Cho, 2026]]). Deltagerne beskrev en bevægelse fra indholdsformidler til læringsfacilitator, mens de fastholdt, at vurderingen af, om en tværfaglig kobling var autentisk, eller en differentieret variant passende, fortsat var deres — de pædagogiske og indholdsmæssige komponenter afgjorde, hvad det teknologiske output var værd. Studiet rapporterer erfaring, ikke planlægningskvalitet.
 
 ## Designimplikationer
 

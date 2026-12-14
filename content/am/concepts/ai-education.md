@@ -1,9 +1,9 @@
 ---
 title: "በትምህርት ውስጥ AI (AI in Education)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T21:58:00-05:00"
 translation_of: "concepts/ai-education"
-source_updated: "2026-11-28T16:10:00-05:00"
+source_updated: "2026-12-11T21:48:23-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
@@ -31,7 +31,7 @@ ai_assist:
 
 *ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።*
 
-> **በትምህርት ውስጥ AI (AIED)** — ሰው ሠራሽ አስተውሎትን በማስተማርና በመማር ላይ የሚተገብር፣ ንድፉን፣ አጠቃቀሙን፣ ግምገማውንና ውጤቶቹን የሚያጠና ሰፊው ሁለገብ መስክ። እንደ የመስኩ ጃንጥላ ፅንሰ-ሐሳብ፣ በትምህርት ውስጥ AI **AI ለትምህርትን** (AIን ማስተማርንና ግምገማን ለማሻሻል መጠቀም) እና **ስለ AI ትምህርትን** (የAI ክህሎትንና ተቺ ግንዛቤን ማዳበር) ያካትታል። በማስተማሪያ ቴክኖሎጂ፣ በ[[learning-sciences|የመማር ሳይንሶች]] — ተማሪው መለወጡን እንጂ መሣሪያው መሥራቱን ብቻ የሚጠይቀው ልምዳዊ የምርምር መስክ — በኮምፒውተር ሳይንስ፣ በ[[educational-policy-ai|የትምህርት ፖሊሲ]]፣ በ[[ethics|ምግባር]] እና በ[[equity-in-ai-education|ፍትሐዊነት]] መገናኛ ላይ ይገኛል። ወደ መስኩ መግቢያና በውስጡ ወደሚገኙ ሁሉም ፅንሰ-ሐሳቦች የሚወስድ ካርታ ነው።
+> **በትምህርት ውስጥ AI (AIED)** — ሰው ሠራሽ አስተውሎትን በማስተማርና በመማር ላይ የሚተገብር፣ ንድፉን፣ አጠቃቀሙን፣ ግምገማውንና ውጤቶቹን የሚያጠና ሰፊው ሁለገብ መስክ። እንደ የመስኩ ጃንጥላ ፅንሰ-ሐሳብ፣ በትምህርት ውስጥ AI **AI ለትምህርትን** (AIን ማስተማርንና ግምገማን ለማሻሻል መጠቀም) እና **ስለ AI ትምህርትን** (የ[[ai-literacy-development|AI ክህሎትን ማዳበር]]ና ተቺ ግንዛቤን) ያካትታል። በማስተማሪያ ቴክኖሎጂ፣ በ[[learning-sciences|የመማር ሳይንሶች]] — ተማሪው መለወጡን እንጂ መሣሪያው መሥራቱን ብቻ የሚጠይቀው ልምዳዊ የምርምር መስክ — በኮምፒውተር ሳይንስ፣ በ[[educational-policy-ai|የትምህርት ፖሊሲ]]፣ በ[[ethics|ምግባር]] እና በ[[equity-in-ai-education|ፍትሐዊነት]] መገናኛ ላይ ይገኛል። ወደ መስኩ መግቢያና በውስጡ ወደሚገኙ ሁሉም ፅንሰ-ሐሳቦች የሚወስድ ካርታ ነው።
 
 ## ለማሰብ የሚያገለግሉ ጥያቄዎች
 
@@ -53,11 +53,11 @@ ai_assist:
 የመስኩ የፅንሰ-ሐሳብ ሽፋን ተያያዥ ፅንሰ-ሐሳቦችን ወደሚታወቁ ክፍሎች በሚያሰባስቡ በርካታ **የጃንጥላ ገጾች** ላይ የተመሠረተ ነው። እነዚህ መስኩን ለመዳሰስ ጥሩ መነሻዎች ናቸው፦
 
 - **በትምህርት ውስጥ AI** — የመስኩ አጠቃላይ እይታና ወደ ሁሉም ሽፋን የሚወስድ ካርታ።
-- **[[ai-literacy|የAI ክህሎት]]** — AIን መረዳት፣ መጠቀምና በተቺነት መገምገም የሚያስችለው ጃንጥላ፤ [[prompt-engineering|prompt ምህንድስና]]፣ [[critical-thinking|ተቺ አስተሳሰብ]]፣ [[ethics|የAI ምግባር]] እና [[reducing-ai-misuse|ኃላፊነት የሚሰማው አጠቃቀም]]ን ያካትታል። ከሱ ጎን ለጎን፣ [[human-ai-collaboration|የሰው–AI ትብብር]]ና [[agentic-ai|ተዋንያን AI]] ሰዎችና AI አብረው እንዴት እንደሚሠሩ ይቀርጻሉ።
+- **[[ai-literacy|የAI ክህሎት]]** — AIን መረዳት፣ መጠቀምና በተቺነት መገምገም የሚያስችለው ጃንጥላ፤ [[prompt-engineering|prompt ምህንድስና]]፣ [[critical-thinking|ተቺ አስተሳሰብ]]፣ [[ethics|የAI ምግባር]] እና [[reducing-ai-misuse|ኃላፊነት የሚሰማው አጠቃቀም]]ን ያካትታል። ከሱ ጎን ለጎን፣ [[human-ai-collaboration|የሰው–AI ትብብር]]ና [[agentic-ai|ተዋንያን AI]] ሰዎችና AI አብረው እንዴት እንደሚሠሩ ይቀርጻሉ። የሥልጣንና የመቋቋም ክርሱ ደግሞ [[critical-ai-literacy|ሂሳዊ የAI ክህሎት]] ነው።
 - **[[pedagogy|የማስተማር ዘዴዎችና የማስተማሪያ ስልቶች]]** — ማስተማር እንዴት እንደሚከሰት የሚያሳየው ጃንጥላ፦ AI በውስጣቸው የሚሠራባቸው የማስተማር ዘዴዎችና ስልቶች ([[active-learning|ንቁ መማር]]፣ [[collaborative-learning|በትብብር መማር]]፣ [[project-based-learning|በፕሮጀክት ላይ የተመሠረተ]]፣ [[problem-based-learning|በችግር ላይ የተመሠረተ]]፣ [[experiential-learning|ልምዳዊ መማር]]፣ [[game-based-learning|በጨዋታ ላይ የተመሠረተ]]፣ [[socratic-method|የሶቅራት ዘዴ]]፣ [[scaffolding|ድጋፍ ማዕቀፍ]] እና ሌሎችም)፣ እንዲሁም [[online-teaching-and-learning|የመስመር ላይ ማስተማርና መማር]] የሚባለውን ልዩ ዐውድ ያካትታል።
 - **[[learning-theories|የመማር ፅንሰ-ሐሳቦች]]** — መማር እንዴት እንደሚከሰት የሚያሳየው ጃንጥላ፦ የAI ንድፍና ግምገማን የሚቀርጹ የንድፈ ሐሳብ ማዕቀፎች ([[behaviorism|ባህርያዊነት]]፣ [[cognitive-psychology|የግንዛቤ ሳይኮሎጂ]]፣ [[constructivist|ኮንስትራክቲቪዝም]]፣ [[sociocultural-learning|ማህበራዊ-ባህላዊ]]፣ የግንዛቤ፣ [[motivation|ተነሳሽነት]])።
 - **[[ai-technologies|ቴክኖሎጂዎች]]** — የቴክኒካዊ ንብርብሩ ጃንጥላ፦ AI ሥርዓቶች ([[llm|LLMዎች]]፣ [[generative-ai|አመንጪ AI]]፣ [[multimodal|ሁለገብ]]፣ [[educational-robotics|ሮቦቲክስ]]) እና AIEDን የሚያንቀሳቅሱ ቴክኒኮች ([[rag|RAG]]፣ [[prompt-engineering|prompt ምህንድስና]]፣ [[reinforcement-learning|የማጠናከሪያ መማር]]፣ [[llm-training-and-fine-tuning|ሞዴል ሥልጠና]]፣ [[agentic-ai|ተዋንያን አደረጃጀት]])። የተማሪ ሞዴሊንግ ቤተሰብ — [[knowledge-tracing|የእውቀት መከታተል]]፣ [[cognitive-diagnosis|የግንዛቤ ምርመራ]]፣ [[simulating-students|ተማሪዎችን ማስመሰል]] እና እነሱን የሚጠቀሙባቸው ሥርዓቶች ([[intelligent-tutoring|ብልህ ማስተማር]]፣ [[adaptive-learning|ተላላፊ መማር]]፣ [[personalized-learning|ግላዊነት የተስተካከለ ትምህርት]]) — በዚህ ቴክኒካዊ ክፍል ውስጥ በ[[student-modeling|የተማሪ ሞዴሊንግና ተላላፊ ማስተማር]] ጃንጥላ ስር ተሰብስቧል።
-- **[[discipline-specific-aied|በትምህርት ዘርፎች ውስጥ AI]]** — AI በትምህርት ዘርፎች መካከል እንዴት እንደሚተገበር የሚያሳየው ጃንጥላ፤ በአራት ስብስቦች ተከፍሏል። [[humanities-education|ሰብአዊና ሥነ-ጥበብ]] ታሪክን፣ ፍልስፍናን፣ ሥነ-ጽሑፍንና ቋንቋዎችን ይሸፍናል፤ [[arts-and-media-education|ሥነ-ጥበብና መገናኛ ብዙኃን]]ና [[music-education|ሙዚቃ]] ከጎኑ ይገኛሉ። [[social-sciences-education|ማህበራዊ ሳይንሶች]] የዜግነት ትምህርትን፣ ቢዝነስና ኢኮኖሚክስን እና የአካባቢ ጥናቶችን ይሸፍናል። [[stem-education|STEM]] ሒሳብን፣ ፊዚክስን፣ ኬሚስትሪን፣ ባዮሎጂን፣ ኮምፒውቲንግንና ምህንድስናን ይሸፍናል። [[professions-education|ሙያዎች]] እውቅና ያላቸውን ፕሮግራሞች ይሸፍናል — [[medical-education|የሕክምናና ጤና ሙያዎች]]፣ [[nursing-education|ነርሲንግ]]፣ [[legal-education|የሕግ ትምህርት]]፣ [[teacher-education|የመምህራን ትምህርት]]፣ [[design-education|የንድፍ ትምህርት]] እና [[libraries|የቤተ-መጽሐፍት ሥራ]] — ግምገማ የምስክር ወረቀቱ ፍርድ የእጩ እንደሆነ ማሳየት የሚጠበቅበት። ስብስቦቹ በትምህርት ዘርፎች ብቻ ሳይሆን በትምህርት ደረጃዎችም ይተገበራሉ።
+- **[[discipline-specific-aied|በትምህርት ዘርፎች ውስጥ AI]]** — AI በትምህርት ዘርፎች መካከል እንዴት እንደሚተገበር የሚያሳየው ጃንጥላ፤ በአራት ስብስቦች ተከፍሏል። [[humanities-education|ሰብአዊና ሥነ-ጥበብ]] ታሪክን፣ ፍልስፍናን፣ ሥነ-ጽሑፍንና ቋንቋዎችን ይሸፍናል፤ [[arts-and-media-education|ሥነ-ጥበብና መገናኛ ብዙኃን]]ና [[music-education|ሙዚቃ]] ከጎኑ ይገኛሉ። [[social-sciences-education|ማህበራዊ ሳይንሶች]] የዜግነት ትምህርትን፣ ቢዝነስና ኢኮኖሚክስን እና የአካባቢ ጥናቶችን ይሸፍናል። [[stem-education|STEM]] ሒሳብን፣ ፊዚክስን፣ ኬሚስትሪን፣ ባዮሎጂን፣ ኮምፒውቲንግንና ምህንድስናን ይሸፍናል። [[professions-education|ሙያዎች]] እውቅና ያላቸውን ፕሮግራሞች ይሸፍናል — [[medical-education|የሕክምናና ጤና ሙያዎች]]፣ [[nursing-education|ነርሲንግ]]፣ [[legal-education|የሕግ ትምህርት]]፣ [[teacher-education|የመምህራን ትምህርት]]፣ [[design-education|የንድፍ ትምህርት]] እና [[libraries|የቤተ-መጽሐፍት ሥራ]] — ግምገማ የምስክር ወረቀቱ ፍርድ የእጩ እንደሆነ ማሳየት የሚጠበቅበት። ስብስቦቹ በትምህርት ዘርፎች ብቻ ሳይሆን በትምህርት ደረጃዎችም ይተገበራሉ። ከነሱ ጎን የ[[writing-education|ጽሕፈትና መግባባት]] ስብስብ ይገኛል — [[composition|ድርሰት]]፣ [[creative-writing|ፈጣሪ ጽሕፈት]]፣ [[technical-and-professional-writing|ቴክኒካዊና ሙያዊ ጽሕፈት]] እና [[speaking-and-presentation|ንግግርና አቀራረብ]] — ምክንያቱም እነዚህ ዘውጎች በአንድ ስብስብ ውስጥ ሳይሆን በሁሉም ፕሮግራም ውስጥ ይገመገማሉ።
 - **[[assessment|ግምገማ]]** (ከ[[formative-assessment|ምርመራ]]፣ [[summative-assessment|የመደምደሚያ]]፣ [[authentic-assessment|ትክክለኛ]]፣ [[oral-assessment|የቃል]] እና [[automated-assessment|ራስ-ሰር]] ክፍሎች ጋር) — AI ተማሪዎችን እንዴት እንደሚገመግምና የግምገማ ትክክለኛነትንና ታማኝነትን እንዴት እንደሚቀይር የሚያሳየው ጃንጥላ።
 - **[[feedback|ግብረመልስ]]** — ግብረመልስ እንዴት እንደሚፈጠር፣ እንዴት እንደሚደርስና እንዴት እንደሚጠቀሙበት የሚያሳየው ጃንጥላ፦ የግብረመልስ ዑደቱ፣ [[ai-feedback-quality|የግብረመልስ ጥራት]]፣ [[feedback-literacy|የግብረመልስ ክህሎት]] እና የግምገማ ዐውዶቹ ([[formative-assessment|ምርመራ]]፣ [[peer-assessment|የእኩዮች]]፣ [[automated-assessment|ራስ-ሰር]])።
 - **[[stakeholders|በAI ትምህርት ውስጥ ባለድርሻ አካላት]]** — ተዋናዮቹ እነማን እንደሆኑ የሚያሳየው ጃንጥላ፦ ተማሪዎች፣ [[teacher-role|አስተማሪዎች]]፣ [[learning-design|የመማር ነድፊዎች]]፣ [[administrator|አስተዳዳሪዎች]] እና [[educational-policy-ai|ፖሊሲ አውጪዎች]]።
@@ -109,7 +109,9 @@ AI ማስተማርንና መማርን እንዴት እንደሚደግፍ የመ�
 
 ## ደረጃዎችና ዐውዶች
 
-ተመሳሳዩ የAI መሣሪያ በጣም የተለያዩ ሁኔታዎችን ያገኛል፣ የትምህርት ደረጃውም ከማስተማር ዘዴው የተለየ ሆኖ ይቀመጣል፣ ስለዚህ ግኝቶች በደረጃዎች መካከል ዝም ብለው አይተላለፉም፦ [[k-12|የK-12 ትምህርት ቤቶች]]፣ አሁን ወደ [[early-childhood-elementary-ai-education|የልጅነት ዘመን]]፣ [[primary-education|የመጀመሪያ ደረጃ ትምህርት]]ና [[secondary-education|የሁለተኛ ደረጃ ትምህርት]] የሚከፈለው፤ [[higher-ed|ከፍተኛ ትምህርት]]፣ ወደ [[undergraduate-education|የመጀመሪያ ዲግሪ]]ና [[graduate-education|የድህረ ምረቃ]] ጥናት የሚከፈለው፤ እና ከእነዚህ መሰላሎች ውጭ ያሉት ሁኔታዎች፣ [[adult-learning|የጎልማሳ ትምህርት]]፣ [[vocational-education|የሙያ ትምህርትና ሥልጠና]]፣ [[special-education|ልዩ ትምህርት]] እና [[teacher-education|የመምህራን ትምህርት]]። [[education-levels|የትምህርት ደረጃዎች]] እነሱን ያመሳክራል። በደረጃዎች የሚቀያየሩ ከዘርፍ ጋር ቅርብ የሆኑ ፅንሰ-ሐሳቦች [[universal-design-for-learning|ለመማር ዩኒቨርሳል ንድፍ]]፣ [[neurodiversity|የነርቭ ብዝሃነት]]፣ [[multilingual-learning|ብዙ ቋንቋ መማር]] እና [[social-emotional-learning|ማህበራዊ-ስሜታዊ መማር]] ያካትታሉ።
+ተመሳሳዩ የAI መሣሪያ በጣም የተለያዩ ሁኔታዎችን ያገኛል፣ የትምህርት ደረጃውም ከማስተማር ዘዴው የተለየ ሆኖ ይቀመጣል፣ ስለዚህ ግኝቶች በደረጃዎች መካከል ዝም ብለው አይተላለፉም፦ [[k-12|የK-12 ትምህርት ቤቶች]]፣ አሁን ወደ [[early-childhood-elementary-ai-education|የልጅነት ዘመን]]፣ [[primary-education|የመጀመሪያ ደረጃ ትምህርት]]ና [[secondary-education|የሁለተኛ ደረጃ ትምህርት]] የሚከፈለው፤ [[higher-ed|ከፍተኛ ትምህርት]]፣ ወደ [[undergraduate-education|የመጀመሪያ ዲግሪ]]ና [[graduate-education|የድህረ ምረቃ]] ጥናት የሚከፈለው፤ እና ከእነዚህ መሰላሎች ውጭ ያሉት ሁኔታዎች፣ [[adult-learning|የጎልማሳ ትምህርት]]፣ [[vocational-education|የሙያ ትምህርትና ሥልጠና]]፣ [[special-education|ልዩ ትምህርት]] እና [[teacher-education|የመምህራን ትምህርት]]። [[education-levels|የትምህርት ደረጃዎች]] እነሱን ያመሳክራል።
+
+[[rural-education|የገጠር ትምህርት]] በእነዚህ ደረጃዎች የሚቋረጥ፣ የራሱ የመዳረሻ፣ የሠራተኛ አቅርቦትና የማህበረሰብ ገደቦች ያሉት ዐውድ ነው። በደረጃዎች የሚቀያየሩ ከዘርፍ ጋር ቅርብ የሆኑ ፅንሰ-ሐሳቦች [[universal-design-for-learning|ለመማር ዩኒቨርሳል ንድፍ]]፣ [[neurodiversity|የነርቭ ብዝሃነት]]፣ [[multilingual-learning|ብዙ ቋንቋ መማር]] እና [[social-emotional-learning|ማህበራዊ-ስሜታዊ መማር]] ያካትታሉ።
 
 ## አንድ መሣሪያ፣ ተቃራኒ የንድፍ ምርጫዎች
 
@@ -153,7 +155,7 @@ AI ይሠራ እንደሆነ የምናውቅበት መንገድ የራሱ ክፍ
 
 ፍትሐዊነት፣ ተደራሽነትና ኃላፊነት በትምህርት ውስጥ AI ማዕከላዊ ናቸው፦
 
-- **ፍትሐዊነትና ተደራሽነት፦** [[equity-in-ai-education|ፍትሐዊነት]]፣ [[differential-effects-across-learner-groups|በተማሪ ቡድኖች መካከል ያሉ ልዩነታዊ ውጤቶች]] (አንድ ግኝት ለማን ይይዛል የሚለው ጥያቄ)፣ [[digital-divide|ዲጂታል ክፍተት]]፣ [[bias-mitigation|የአድልዎ ቅነሳ]]፣ [[culturally-relevant-pedagogy|ባህላዊነትን የሚመለከት የማስተማር ዘዴ]]፣ [[multilingual-learning|ብዙ ቋንቋ መማር]]፣ [[inclusive-learning|አካታች መማር]]፣ [[accessibility|ተደራሽነት]]፣ [[assistive-technology|አጋዥ ቴክኖሎጂ]]፣ [[neurodiversity|የነርቭ ብዝሃነት]]፣ [[universal-design-for-learning|ለመማር ዩኒቨርሳል ንድፍ]] እና [[global-south|የደቡብ ዓለም]] ጥናቶች።
+- **ፍትሐዊነትና ተደራሽነት፦** [[equity-in-ai-education|ፍትሐዊነት]]፣ [[differential-effects-across-learner-groups|በተማሪ ቡድኖች መካከል ያሉ ልዩነታዊ ውጤቶች]] (አንድ ግኝት ለማን ይይዛል የሚለው ጥያቄ)፣ [[digital-divide|ዲጂታል ክፍተት]]፣ [[bias-mitigation|የአድልዎ ቅነሳ]]፣ [[culturally-relevant-pedagogy|ባህላዊነትን የሚመለከት የማስተማር ዘዴ]]፣ [[multilingual-learning|ብዙ ቋንቋ መማር]]፣ [[inclusive-learning|አካታች መማር]]፣ [[accessibility|ተደራሽነት]]፣ [[assistive-technology|አጋዥ ቴክኖሎጂ]]፣ [[neurodiversity|የነርቭ ብዝሃነት]]፣ [[universal-design-for-learning|ለመማር ዩኒቨርሳል ንድፍ]] እና [[global-south|የደቡብ ዓለም]] ጥናቶች። [[rural-education|የገጠር ትምህርት]] ተያያዥ ዐውድ ነው።
 - **ምግባርና ኃላፊነት፦** [[ethics|የAI ምግባር]]፣ [[ai-misuse-learning-harm|የAI አላግባብ አጠቃቀምና የመማር ጉዳት]]፣ [[legal-issues-and-risks|ሕጋዊ ጉዳዮችና አደጋዎች]]፣ [[ai-use-disclosure|የAI አጠቃቀም መግለጽ]]፣ [[guardrails|አጃቢ መስመሮች]]፣ [[privacy|ግላዊነት]]፣ [[hallucination-risk|የምናባዊ መረጃ አደጋ]]፣ [[ai-sycophancy|የAI አድናቆራዊ ተገዢነት]]፣ [[trust|እምነት]]፣ [[trust-calibration|የእምነት ማስተካከያ]]፣ [[automation-bias|የአውቶሜሽን አድልዎ]]፣ [[reducing-ai-misuse|የAI አላግባብ አጠቃቀምን መቀነስ]]፣ [[framing-ai-use-for-students|የAI አጠቃቀም ለተማሪዎች እንዴት እንደሚቀረጽ]]፣ [[pedagogical-safety|የማስተማር ዘዴ ደህንነት]]፣ [[sustainability|ዘላቂነት]] እና [[cognitive-offloading|የግንዛቤ ጭነት ማስተላለፍ]]።
 
 የመስኩን የምግባር ሥነ-ጽሑፍ [[meta-analysis-systematic-review|ሥርዓታዊ ግምገማ]] ([[agarwal-ethical-values-norms-aied-2026|አጋርዋል እና ሌሎች 2026]]፣ 25 ጽሑፎች) የAIED ምግባርን ወደ ስድስት ዋና የምግባር እሴቶች ያሰባስባል — አድልዎ-አልባነት፣ የውሂብ አስተዳደር፣ የሰው ቁጥጥር፣ በጎ ፈቃድ፣ መብራራት የመቻል እና የትምህርታዊ ተገቢነት — እና የምግባር ደንቦቹን በባለድርሻ×እሴት ማትሪክስ ላይ ያስቀምጣል። የመጨረሻ ተጠቃሚዎች በምግባር ሥነ-ጽሑፉ ውስጥ በአብዛኛው ተገብሮ መሆናቸውን (የተማሪዎች ድምጽ በመሠረቱ የለም) ያገኛል፣ ምግባርን በAIED ንድፍ ውስጥ እንዲዋሃድና ለAIED ምግባር ትምህርታዊ (የማስተማር ዘዴን የሚመለከት) ገጽታ የበለጠ ትኩረት እንዲሰጥ ይጠራል።

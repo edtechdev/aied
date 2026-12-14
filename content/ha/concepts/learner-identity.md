@@ -1,9 +1,9 @@
 ---
 title: "Asalin Ɗalibi (Learner Identity)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T21:54:07-05:00"
 translation_of: "concepts/learner-identity"
-source_updated: "2026-11-30T08:22:14-05:00"
+source_updated: "2026-12-06T09:17:55-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: concept
 foundations: [agency, learner-identity]
@@ -56,6 +56,7 @@ Wani yanayi na dabam na mallakar marubuci, ba barazana ga mallakar marubuci kawa
 ## Asalin ɗalibi a cikin bincike
 
 - **Asalin ƙirƙira:** **[[t2i-competence-paradox-2026|sabanin ƙwarewar T2I]]** yana kama yadda sauƙin amfani zai iya lalata asalin da ya dogara kan aikin hannu na ɗaliban fasaha da ƙira.
+- **Asalin kimiyya ya danganta da fanni — kuma kayan aikin da kansa zai iya zama mai gane.** Bita na tsari na nazari 19 kan gwaji na chatbot ɗin AI a [[science-education|ilimin kimiyya]] ya gano cewa yawancin ƙira sun yi niyya ga shaʼawar ɗalibai ga kimiyya, yayin da ingantaccen samfurin asalin kimiyya na fannin ya ƙara tasirin fahimi na fanni, ƙwarewa a ayyukan kimiyya, da karɓuwa a matsayin \"mutumin kimiyya\" daga takwarorinsu da chatbots. Babu wani binciken da aka yi bita da ya horar da chatbot don gane ɗalibai haka, ko da yake karɓuwa ita ce ɓangaren da ke sa kayan aikin ya zama ɗan takara a cikin samuwar asali maimakon tushen abun ciki kawai ([[cheung-science-identity-ai-chatbots-systematic-review-2026|Cheung, 2026]]).
 - **Mallakar marubucin da ake ji na iya rabuwa da ainihin sabon abu.** Ɗaliban ƙira da ke gina yanar gizo da AI sun ƙididdige mallakar marubucinsu da babban maki (67/100, gamsuwa 6.4/7, ingancin da ake ji 6.1/7), amma waɗannan maki ba su bi wani abu da za a auna ba: ƙirarsu ta fi kamanceceniya fiye da idan ba AI ba, kuma mallakar marubucin da ake ji yana da alaƙa da sabon abu da aka auna a r ≤ +0.13 ([[vibe-coding-design-diversity-2026|Boussioux et al., 2026]]).
 - **Asalin sanaʼa:** bincike da yawa suna ɗaukar tasirin AI kan **asalin sanaʼa** — alal misali, **[[lodge-adaptive-capabilities-genai-future-2026|Lodge et al. (2026)]]** suna jayayya cewa waɗanda suka kammala karatu suna buƙatar *iyawar daidaitawa* ([[ai-literacy|ilimin AI]], [[distributed-cognition|tunanin da aka rarraba]], [[metacognition|tunanin kai]]) domin su iya riƙe asalin sanaʼa mai inganci a nan gaba da AI ya haɗa, maimakon a siffanta su da kayan aikinsu — ko a fitar da su da su. Hukuncin GenAI na iya rabuwa bisa yanayin lokaci kamar yadda yake rabuwa bisa mallakar marubuci: waɗanda aka yi hira da su sun ga amfani da AI bai dace ba ga koyo amma ya halatta ko ana tsammaninsa a aikin sanaʼa na gaba — "A matsayina na ɗalibi dole in koya, a matsayina na ƙwararre dole in samar" ([[sun-governing-genai-policy-cross-national-2026|Sun et al. (2026)]]).
 - **Asalin bayan ɗan adam da na haɗaka:** **[[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]]** suna kawo kaʼidar **ɗalibin bayan ɗan adam**, wanda tunaninsa na haɗaka da gaske kuma an rarraba shi kan tsarin [[biology-education|nazarin halittu]] da na wucin gadi — sake fasalin samuwar asali kansa a zamanin AI na tunani.

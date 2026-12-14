@@ -12,9 +12,9 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 connected_resources: [meet2learn]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_of: "concepts/interpreting-and-applying-aied-research"
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -115,6 +115,8 @@ Selkokieliset käännökset, jotta voit silmäillä tutkimusta tai toimittajan s
 - **Automaattista pisteytystä pidetään ratkaistuna.** Korkea yksimielisyys ihmisarvioijien kanssa on reliabiliteettia, ei laatua. Eräässä pisteytystutkimuksessa ihmisarvioijat olivat yksimielisiä moniarvioijakonsensuksen kanssa noin r = 0.88, joten automaattiset pisteet lähellä r = 0.85 olivat jo tehtävän omalla mittauskatollaan ([[know-when-to-trust-ai-scoring-reliability-2026|Milloin tekoälypisteytykseen voi luottaa]]).
 - **Lähdeluettelo tekee raskaan työn.** Kolmekymmentä lähdemerkintää, jotka sisälsivät todennettavasti keksittyjä bibliografisia tietoja, vahvistettiin 14 [[cs-education|tietojenkäsittelykoulutuksen]] artikkelissa, kaikki vuosilta 2025 ja 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]]). Jos väite nojaa viittaukseen, tarkista viittaus.
 - **Kukaan ei mitannut sitä käyttäytymistä, josta käytäntösi riippuu.** 493 deduplikoidun tietueen ja 14 prioriteettitutkimuksen läpi mikään tutkimus ei mitannut, onnistuiko verifiointi *ja* mitä oppija sen jälkeen teki sillä, arvioituna riippumatonta tuotoksen laatustandardia vasten ([[verification-quality-reliance-calibration-genai-2026|verifioinnin ja nojautumisen kalibrointi]]). Kurssikäytännöt riippuvat juuri tuosta käyttäytymisestä.
+
+- **Väite koskee sitä, mihin huomio osuu, ei sitä mikä toimii.** Havainto siitä, että [[language-learning|kieltenoppiminen]] on tekoälyn koulutuskäytön nopeimmin kasvava alue, tulee aihemallista, joka perustuu 5 821 tiivistelmään yhdessä indeksissä, vain englanniksi, 2016–2025, lajiteltuna kymmeneen teemaan. Kysy jokaisen teeman kohdalla ja sitä, miten nimet annettiin, koska teeman koko laskee tiivistelmiä, jotka käyttävät sen sanastoa. Kun kukin tiivistelmä sijoitetaan todennäköisimpään aiheeseensa, laskeva osuus voi tarkoittaa uudelleenluokittelua eikä vähempää työtä, joten trendiviiva kuvaa kirjoittamista eikä oppimista ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Jos rakennat tai ostat työkalun
 

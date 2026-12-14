@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-13T21:53:09-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -74,7 +74,7 @@ Tyto teorie vysvětlují mechanismy: pojmenovávají části, které odvádějí
 - **[[bloom-taxonomy|Bloomova taxonomie]]** — společná slovní zásoba pro kognitivní náročnost údkolů, používaná ke kódování i k jejich řazení; v AI ve vzdělávání se z ní stal stejně měřicí problém jako designový.
 - **[[technology-acceptance-model|Modely přijetí]]** — záměr jako funkce vnímané užitečnosti a snadnosti použití. Používají se natolik široce, že spoléhání oboru na záměr místo chování je trvalou kritikou. [[theory-of-planned-behavior|teorie plánovaného chování]] je druhá polovina této rodiny: zachovává sociální očekávání, které modely přijetí vypouštějí, a vysvětluje mezery mezi záměrem a chováním, které vnímaná užitečnost sama vysvětlit nedokáže.
 - **[[icap-framework|ICAP]]** — řadí zapojení jako pasivní, aktivní, konstruktivní, interaktivní; užitečný pro otázku, jaký mód [[student-ai-interaction|interakce s AI]] vlastně umožňuje.
-- **Model potvrzování očekávání (ECM)** — spokojenost jako potvrzení předchozích očekávání, s výslednou proměnnou v pokračování užívání, nikoli v počátečním přijetí. V jednosemestrálním pilotu sociologických metod se 24 vysokoškoláky hodnotilo Copilota dobrým nebo vynikajícím u 87 % a 91 % by ho doporučilo, ale pouze 57 % mělo v plánu ho nadále používat ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Právě v té mezeře model spočívá: spokojený uživatel se může rozhodnout se vrátit nechtít, takže spokojenost a pokračování užívání je třeba měřit odděleně.
+- **Model potvrzování očekávání (ECM)** — spokojenost jako potvrzení předchozích očekávání, s výslednou proměnnou v pokračování užívání, nikoli v počátečním přijetí. V jednosemestrálním pilotu sociologických metod se 24 [[undergraduate-education|vysokoškoláky]] hodnotilo Copilota dobrým nebo vynikajícím u 87 % a 91 % by ho doporučilo, ale pouze 57 % mělo v plánu ho nadále používat ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Právě v té mezeře model spočívá: spokojený uživatel se může rozhodnout se vrátit nechtít, takže spokojenost a pokračování užívání je třeba měřit odděleně.
 - **[[samr-model|SAMR]]** — od substituce k redefinici. Oblíbený jako příběh zralosti, slabý jako měřicí nástroj.
 - **[[universal-design-for-learning|Univerzální design učení]]**, **[[inclusive-learning|inkluzivní učení]]** a **[[accessibility|přístupnost]]** — designové rámce pro to, komu se dostává podpory, a ty nejčastěji zmiňované v práci o postižení a [[equity-in-ai-education|rovnosti]].
 - **[[learning-design|Návrh výuky]]**, **[[curriculum-design|návrh kurikula]]** a **[[design-thinking|designové myšlení]]** — jak se úkoly, sekvence a programy strukturují dřív, než se zvolí jakýkoli nástroj.
@@ -125,6 +125,8 @@ Dvě sousední stránky jsou záměrně o něčem jiném. [[philosophy-of-ai-in-
 Rámce nejsou důkazy. Obvykle se vypůjčují z kontextů před LLM a lokalizují je ti, kdo je aplikují, mohou fungovat jako branding a stupňové modely zvou k přijetí zaškrtáváním políček, které hlásí pohyb po úrovních, nikoli učení. Tvrzení opírající se o rámec je třeba číst spolu s [[limitations-in-aied-research|průřezovými omezeními oboru]], s [[assessment-validity|validitou]] toho, co výsledek měřilo, a se známými limity [[self-report-measures|sebeposouzení]].
 
 Sladění mechanismu s teorií však může být rozhodující: tematická syntéza 55 studií [[game-based-learning|učení založeného na hrách]] podporovaného AI zjistila, že účinnost závisela na tom, zda mechanismus AI naplňoval pedagogiku, které měl sloužit, nikoli na algoritmické sofistikovanosti ([[ai-game-based-learning-systematic-review-2026|Kaşarcı a Yurt (2026)]]).
+
+Kritický integrativní přehled třídí, jak si vzdělávací rámce AI osvojují, do pěti módů: aplikace, kontextová specifikace, rozšíření konstruktu, relační rekonfigurace a syntéza specifická pro AI ([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas a Kotsis]]). Opora slábne, jak tvrzení roste. První dva módy stojí na demonstracích a redefinicích, rozšíření na vývoji škál a odborném konsensu a poslední dva jen na argumentu.
 
 ## Časté mylné představy
 

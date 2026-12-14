@@ -6,9 +6,9 @@ foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist, learning-theories]
 technology: [generative-ai, intelligent-tutoring]
 confidence: high
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_of: "concepts/history-of-aied"
-source_updated: "2026-11-17T11:05:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -63,7 +63,7 @@ Alan historia ei ole lineaarinen kehityskulku vaan sarja ehdollisia päätöksi�
 
 **Uudenlainen kyvykkyys.** Aikaisemmat AIED-järjestelmät mallinsivat kognitiota ja välittivät jäsenneltyä opetusta (Andersonin perinne). LLM:t suorittavat avointa generointia — tuottavat esseitä, selityksiä, koodia ja dialogia — mikä nostaa esiin oppijan toimijuuden ja luovuuden (Papertin perinne) tavoilla, joihin aikaisemmat ITS eivät pystyneet. Siksi nykyhetki sytyttää kontrolli-vs.-toimijuus-jännitteen niin terävästi: sama työkalu voidaan ottaa käyttöön seuraavan sukupolven älykkäänä tutorina (lopputuloksia kontrolloiden) tai luovana kanssakirjoittajana ja ajattelukumppanina (toimijuutta vahvistaen).
 
-**Pääsykysymyksen kääntyminen.** Historiallisesti yksilöllinen tutorointi oli niukkaa ja kallista; GenAI teki adaptiivisesta yhden vastaan yhden tuesta lähes ilmaista ja yleismaailmallista — laskien dramaattisesti niitä saavutettavuuden ja kustannusten esteitä, jotka muovasivat aikaisempaa AIED:tä. Mutta se toi myös uusia riskejä: [[bias-mitigation|algoritmisen vinouman]], [[hallucination-risk|hallusinaation]], valvonnan, datankeruun ja kouluttajien ammattitaidon heikkenemisen.
+**Pääsykysymyksen kääntyminen.** Historiallisesti yksilöllinen tutorointi oli niukkaa ja kallista; GenAI teki adaptiivisesta yhden vastaan yhden tuesta lähes ilmaista ja yleismaailmallista — laskien dramaattisesti niitä saavutettavuuden ja kustannusten esteitä, jotka muovasivat aikaisempaa AIED:tä. Mutta se toi myös uusia riskejä: [[bias-mitigation|algoritmisen vinouman]], [[hallucination-risk|hallusinaation]], valvonnan, datankeruun ja kouluttajien [[deskilling|ammattitaidon heikkenemisen]].
 
 **Uudistunut huoli tekoälylukutaidosta ja väärinkäytöstä.** Generatiivisen tekoälyn aikakausi teki [[ai-literacy|tekoälylukutaidosta]] kiireellistä ja kehysti [[academic-integrity|akateemisen rehellisyyden]] keskustelut uudelleen (havaitseminen vs. dialogi) samalla kun se herätti henkiin pitkäaikaiset huolet automaatiosta, standardoinnista ja episteemisestä riippuvuudesta. Nämä ovat alan alkuperäisten jännitteiden nykymuotoja.
 

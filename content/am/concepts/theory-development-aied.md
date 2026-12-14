@@ -1,9 +1,9 @@
 ---
 title: "በትምህርት ውስጥ AI ፅንሰ-ሐሳብ ማዳበር (Theory Development in AI in Education)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T21:55:15-05:00"
 translation_of: "concepts/theory-development-aied"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T17:25:00-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: concept
 foundations: [ai-education, limitations-in-aied-research]
@@ -70,7 +70,7 @@ connected_articles: [ranieri-biagini-ai-higher-education-taxonomy-review-2026, y
 
 ## የተረጋገጠ ፅንሰ-ሐሳብን ማሳደግ
 
-ሌላ ሥራ አዲስ አርአያዎችን ከመመሥረት ይልቅ ያለውን ፅንሰ-ሐሳብ ወደ AI አውድ ያራዝማል፦ [[critical-thinking-paradox-genai-learning-2026|ክሪቲካል-ቲንኪንግ ፓራዶክስ]] ሥራ [[cognitive-offloading|የግንዛቤ ጭነት ፅንሰ-ሐሳብ]]ን ከጭነት-ቅናሽ ማስተማር ጋር ወደ ሦስት-ደረጃ ማዕቀፍ ያዋህዳል፤ [[dollinger-equitable-assessment-ai-2026|ፍትሃዊ ግምገማ]] በGenAI መስተጓጎል ሥር [[assessment|ግምገማ]]ን እንደገና ያስተምራል። [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] የ[[community-of-inquiry|የመጠየቅ ማህበረሰብ]] ማዕቀፍን ራሱን እንደገና ይቀርጻሉ፦ GenAIን እንደ መሣሪያ፣ እንደ ውይይታዊ አጋር ወይም እንደ ግምታዊ «አራተኛ መገኘት» ከማዕቀፍ ይልቅ፣ የግንዛቤ፣ ማህበራዊና [[teacher-role|ማስተማር]] መገኘቶች እንዴት እንደሚተገበሩ፣ እንደሚረጋገጡና እንደሚተዳደሩ የሚያደራጅ *ዕውቀታዊ ሁኔታ* አድርገው ያስቀምጡታል — የCoI መገኘቶችን የሰው–GenAI ጥምረቶች ማህበረ-ቴክኒካዊ ስኬቶች አድርገው እንደገና ይቀርጻሉ፣ እና የGenAI ተሳትፎና የመጠየቅ ጥራት በሰው ተጠያቂነት በሁኔታ ላይ የተመሠረተ ግንኙነት ያላቸውበትን በውቅር ላይ የተመሠረተ ሂዩሪስቲክ ያቀርባሉ። ከዚህ ውስጥ ብዙው ፅንሰ-ሐሳባዊ-ማዕቀፍ ሥራ ነው ([[drummond-genai-business-schools-framework-2026|የቢዝነስ-ትምህርት ቤት ማዕቀፎች]]፣ [[valid-student-simulation-llm-2026|ትክክለኛ ማስመሰል]]) ፅንሰ-ሐሳብን ለተግባር የሚተረጉመው።
+ሌላ ሥራ አዲስ አርአያዎችን ከመመሥረት ይልቅ ያለውን ፅንሰ-ሐሳብ ወደ AI አውድ ያራዝማል፦ [[critical-thinking-paradox-genai-learning-2026|ክሪቲካል-ቲንኪንግ ፓራዶክስ]] ሥራ [[cognitive-load-theory|የግንዛቤ ጭነት ፅንሰ-ሐሳብ]]ን ከጭነት-ቅናሽ ማስተማር ጋር ወደ ሦስት-ደረጃ ማዕቀፍ ያዋህዳል፤ [[dollinger-equitable-assessment-ai-2026|ፍትሃዊ ግምገማ]] በGenAI መስተጓጎል ሥር [[assessment|ግምገማ]]ን እንደገና ያስተምራል። [[reconceptualizing-community-inquiry-generative-ai|Ba, Gašević, Lim & Anderson (2026)]] የ[[community-of-inquiry|የመጠየቅ ማህበረሰብ]] ማዕቀፍን ራሱን እንደገና ይቀርጻሉ፦ GenAIን እንደ መሣሪያ፣ እንደ ውይይታዊ አጋር ወይም እንደ ግምታዊ «አራተኛ መገኘት» ከማዕቀፍ ይልቅ፣ የግንዛቤ፣ ማህበራዊና [[teacher-role|ማስተማር]] መገኘቶች እንዴት እንደሚተገበሩ፣ እንደሚረጋገጡና እንደሚተዳደሩ የሚያደራጅ *ዕውቀታዊ ሁኔታ* አድርገው ያስቀምጡታል — የCoI መገኘቶችን የሰው–GenAI ጥምረቶች ማህበረ-ቴክኒካዊ ስኬቶች አድርገው እንደገና ይቀርጻሉ፣ እና የGenAI ተሳትፎና የመጠየቅ ጥራት በሰው ተጠያቂነት በሁኔታ ላይ የተመሠረተ ግንኙነት ያላቸውበትን በውቅር ላይ የተመሠረተ ሂዩሪስቲክ ያቀርባሉ። ከዚህ ውስጥ ብዙው ፅንሰ-ሐሳባዊ-ማዕቀፍ ሥራ ነው ([[drummond-genai-business-schools-framework-2026|የቢዝነስ-ትምህርት ቤት ማዕቀፎች]]፣ [[valid-student-simulation-llm-2026|ትክክለኛ ማስመሰል]]) ፅንሰ-ሐሳብን ለተግባር የሚተረጉመው።
 
 [[metacognitive-ownership-human-ai-regulation-2026|Lin እና Chang (2026)]] [[self-regulated-learning|ራስን የሚቆጣጠር መማር]]ንና የሰው–AI ደንብን ያራዝማሉ፤ የAI ምን እንደሚያደርግ ብቻ ሳይሆን ተማሪው ምን እንደሚቆጣጠር — መስፈርቶች፣ [[evaluative-judgment|የግምገማ ፍርዶች]]ና የቁጥጥር ስልጣን መስጠት — በመሰየም።
 

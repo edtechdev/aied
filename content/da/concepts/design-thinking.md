@@ -8,9 +8,9 @@ technology: [generative-ai]
 audience: [learners]
 level: [higher ed]
 confidence: low
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T23:03:00-05:00"
 translation_of: "concepts/design-thinking"
-source_updated: "2026-11-16T22:52:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Designtænkning ligger i skæringspunktet mellem kreativitet, håndværk og krit
 
 - **AI i designpædagogik og underviserrammer.** Det former også, hvordan undervisere bygger AI-understøttede læringsoplevelser. [[gaide-vibe-coding-k12-teachers|GAIDE]] tilbyder en designtænkningsbaseret ramme for K-12-lærere, der skaber AI-drevne værktøjer gennem [[vibe-coding|vibe coding]], hvilket hæver lærernes AI-kompetence og understøtter læring-gennem-skabelse som [[educational-development|uddannelsesudvikling]] og [[professional-training|professionel træning]]. [[dot-framework-survey-2026|DOT Framework-undersøgelsen]] (n=72) forankrer designtænkning i åbne systemers teori og fandt, at praktikere ofte bruger iterativ prompting og indholdsgenerering, men underbruger behovsanalyse og feedbacksløjfer — et gab mellem praksis og teori, der operationaliserer AI som en fejlbarlig medintelligent samarbejdspartner under [[human-in-the-loop-ai|menneskelig overvågning]]. Selv [[social-robot-study-companions|samskabelsen af åbne sociale robotter]] med studerende anvendte Double Diamond (en variant af designtænkning) og redesignede opbygningen omkring tilgængelighed, så reparationsevne og [[open-source|open source]]-principper bliver steder for fortsat læring.
 
-**Selve mindsetet er målbart, og det flytter sig gennem et program.** [[design-thinking-aigc-fashion-film-2026|Liu m.fl. (2026)]] validerede fem dimensioner af designtænkningsmindset hos 409 AIGC-brugende modedesignfilmstuderende og fandt, at tredjeårsstuderende scorede højere på alle fem, med abduktiv ræsonnering (0,865) og kreativ selvtillid (0,760) som de største standardiserede forskelle — et [[design-education|designuddannelses]]-udfald, som genererede alternativer alene ikke dokumenterer.
+**Selve [[mindset|mindsetet]] er målbart, og det flytter sig gennem et program.** [[design-thinking-aigc-fashion-film-2026|Liu m.fl. (2026)]] validerede fem dimensioner af designtænkningsmindset hos 409 AIGC-brugende modedesignfilmstuderende og fandt, at tredjeårsstuderende scorede højere på alle fem, med abduktiv ræsonnering (0,865) og kreativ selvtillid (0,760) som de største standardiserede forskelle — et [[design-education|designuddannelses]]-udfald, som genererede alternativer alene ikke dokumenterer.
 
 ## Praktisk vejledning
 

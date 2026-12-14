@@ -12,9 +12,9 @@ page_kind: [evaluation, framework]
 confidence: high
 connected_faqs: [reporting-interpreting-aied-research, research-gaps-aied, how-can-ai-assist-with-educational-research]
 connected_resources: [meet2learn]
-updated: "2026-11-23T17:44:00-05:00"
+updated: "2026-12-13T21:53:09-05:00"
 translation_of: "concepts/interpreting-and-applying-aied-research"
-source_updated: "2026-11-19T14:06:00-05:00"
+source_updated: "2026-11-30T07:52:09-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -115,6 +115,7 @@ Běžné překlady, abyste mohli prolistovat studii nebo stránku prodejce bez m
 - **Automatické skórování se považuje za vyřešené.** Vysoká shoda s lidskými hodnotiteli je reliabilita, ne kvalita. V jedné studii skórování se lidští hodnotitelé shodli s konsensem více hodnotitelů na zhruba r = 0,88, takže automatická skóre kolem r = 0,85 už byla na vlastním měřicím stropu úlohy ([[know-when-to-trust-ai-scoring-reliability-2026|Kdy věřit AI skórování]]).
 - **Seznam literatury nese příliš velkou váhu.** Třicet položek s ověřitelně zfalšovanými bibliografickými údaji bylo potvrzeno ve 14 článcích z [[cs-education|informatického vzdělávání]], všechny z let 2025 a 2026 ([[citation-errors-hallucinations-computing-education-2026|Denny et al., 2026]]). Pokud tvrzení stojí na citaci, zkontrolujte citaci.
 - **Nikdo neměřil chování, na kterém závisí vaše politika.** Napříč 493 deduplikovanými záznamy a 14 prioritními studiemi žádná studie neměřila, zda ověření uspělo *a* co studující potom s jeho výsledkem udělal, posuzováno proti nezávislému standardu kvality výstupu ([[verification-quality-reliance-calibration-genai-2026|kalibrace ověřování a spoléhání]]). Politiky kurzů závisí právě na tomto chování.
+- **Tvrzení se týká toho, kde leží pozornost, nikoli toho, co funguje.** Zjištění, že [[language-learning|učení jazyků]] je nejrychleji rostoucí oblastí AI ve vzdělávání, pochází z tematického modelu 5 821 abstraktů v jednom indexu, pouze v angličtině, z let 2016–2025, roztříděných do deseti témat. Ptejte se na každé z nich a na to, jak byly přiřazeny názvy, protože velikost tématu počítá abstrakty, které používají jeho slovník. Když každý abstrakt míří k tématu s nejvyšší pravděpodobností, klesající podíl může znamenat překlasifikování, nikoli méně práce, takže trendová linie popisuje psaní, nikoli učení ([[askarnia-aied-topic-modeling-2026|Askarnia, 2026]]).
 
 ## Pokud nástroj vyvíjíte nebo kupujete
 

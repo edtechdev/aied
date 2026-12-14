@@ -1,7 +1,7 @@
 ---
 title: Kritika AI ve vzdělávání
 created: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-29T02:40:00-05:00"
+updated: "2026-12-13T21:53:09-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -13,7 +13,7 @@ ethics: [equity-in-ai-education, digital-divide, trust]
 methods: [meta-analysis-systematic-review, research-methods-aied]
 institutions: [institutional-ai-infrastructure, educational-policy-ai, governance]
 translation_of: concepts/critiques-of-ai-in-education
-source_updated: "2026-11-26T03:25:00-05:00"
+source_updated: "2026-12-02T10:20:00-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -60,6 +60,8 @@ Druhý okruh napadá spíše slovní zásobu než mechaniku. Wang a Jin čtou po
 
 Třetí okruh přesouvá pozornost od nástroje k infrastruktuře kolem něj. Watson, Morgner a Brezovec se k generativní AI staví jako k infrastruktuře zprostředkovávající význam a její mechanismus nazývají *sémantickou transdukcí*: přeformátování vzdělávacího požadavku — promptu, zadání, [[rubrics|rubriky]], zkouškové otázky, žánru či politiky — do komunikačně hodnověrné podoby ([[watson-generative-ai-meaning-mediating-infrastructure-2026|Watson, Morgner a Brezovec (2026)]]). Protože je transdukce selektivní, může zahrnovat i vylučovat. Tři místa se opakují: nerovnosti v přístupu a schopnostech, nesprávné rozpoznání skrze šablony toho, jak zní dobrá odpověď nebo dobrý student, a normativní posun v tom, čím se pokládá pedagogika. Vyloučení je častěji klestí než zákazem — instituce zvyšují očekávání ohledně tempa, vybroušenosti a idiomatické plynulosti a zároveň utahují režimy autenticity.
 
+Kritika má hmotný cíl, který výše uvedený seznam vynechává. Když se 22 mladých lidí ze tří britských pracovišť ptali, co je v jejich učebních prostorech v sázce, jmenovali energii a data, které systémy spotřebovávají, neoprávněné použití tvůrčí práce při trénování a ztrátu pracovních míst a tvůrčích budoucností. Všechny tři pokládali za vzdělávací náklady, nikoli za [[sustainability|externality]], a žádali „transparentnost, plné porozumění tomu, co používají“. Počítali i práci, kterou nástroje přidávají: čas strávený zjišťováním, odkud výstup pochází, a tím, jak promptovat to, co chtěli, proti slibu efektivity. Cílem jsou vstupy systémů, nikoli jen jejich pedagogika ([[dyer-young-people-generative-ai-learning-spaces-2026|Dyer et al., 2026]]).
+
 ## Co o logice návrhu říkají důkazy
 
 Empirickým protějškem těchto koncepčních kritik je systematický přehled 170 článků o agentní AI ve vzdělávání, kódovaných podle názvů a abstraktů ve 23 dimenzích ([[raman-agentic-ai-design-logic-evidence-theory-2026|Raman a kol. (2026)]]). Jeho kritická zjištění popisují obor, který staví na technických možnostech, nikoli na doložené potřebě. Téměř polovina článků odůvodňuje vývoj využitím možností AI (49,4 %) nebo zvýšením zapojení (47,6 %), zatímco rovnost se objevuje jen v 9,4 %. Teorie většinou chybí: 90,0 % se neopírá o žádnou teorii učení.
@@ -96,7 +98,7 @@ Tyto závěry plynou z výše uvedených argumentů, nikoli od kritiků, kteří
 - **Jsou většinou neempirické.** Kritika může být pádná a přesto se mýlit v tom, jak se učitelé a studenti skutečně chovají.
 - **Riskují symetrickou chybu.** Považovat veškeré používání AI za falešné vědomí je stejně hrubé jako považovat veškeré přijetí za pokrok.
 - **Psány jsou z velké části v globálním Severu.** Částečnou výjimkou je kritika infrastruktury a transdukce a její důkazní základna je nerovnoměrná.
-- **Neříkají praktikům, co mají dělat v pondělí.** Jejich hodnota spočívá v otázkách, které umožňují klást, nikoli v kontrolním seznamu.
+- **Nedodávají program.** Co z nich plyne pro praxi, je úsudek, který si uděláte proti vlastnímu prostředí, nikoli kroky, které by kritici předepisovali, nebo kontrolní seznam, který by schválili.
 
 ## Časté mylné představy
 

@@ -11,9 +11,9 @@ audience: [librarians, instructors, learners, curriculum designers]
 level: [higher ed, k 12, adult learning]
 page_kind: [synthesis]
 confidence: high
-updated: "2026-11-29T02:00:00-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_of: "concepts/information-and-media-literacy"
-source_updated: "2026-11-25T21:00:12-05:00"
+source_updated: "2026-12-08T05:40:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -68,6 +68,8 @@ Kolmas on kapasiteetti. Kyselyssä 412 akateemisesta kirjastonhoitajasta 38 nige
 
 Medialukutaidon perustavat kysymykset olettivat tekijän, jolla oli tarkoitus. Deepfaket, äänen kloonaus ja automatisoidut botit rikkovat tuon oletuksen kolmella tavalla: artefaktilla ei ehkä ole inhimillistä tekijää, yleisö voi olla synteettinen, ja tarkoitus voi olla sitouttamisen optimointi eikä kenenkään suostuttelu.
 
+Neljäs murros on hiljaisempi: kuvassa oleva henkilö ei ehkä ole kenenkään valinta. Sukupuolesta riisutut kehotteet palauttivat silti valkoisen miesprofessorin puvussa, kun pyydettiin yleistä luentoa eräässä jatko-opiskelijoiden mediaseminaarissa, ja pyyntö mediasta tutkivasta tutkijasta palautti aasialaismiehen. Aiheen nimeäminen pahensi sitä: kun lisättiin "feminismistä", tutkija katosi ja kuvasta tuli iskulausejuliste. Medialukutaidolla on siis representaation kohde provenienssin rinnalla, koska merkitsemätön kehote täytetään koulutusjakaumasta ja poisto saapuu uskottavana kuvana kieltäytymisen sijaan — mikä sijoittaa noiden oletusasetusten lukemisen [[ai-literacy|tekoälylukutaidon]] sisään ([[hu-gender-bias-ai-media-literacy-postgraduate-2026|Hu, 2026]]).
+
 **Personoitu väittely on nykyinen suostuttelun uhkamalli.** [[salvi-conversational-persuasiveness-gpt4-2025|Salvi et al. (2025)]] satunnaisti 900 yhdysvaltalaista aikuista kymmenminuutisiin verkkoväittelyihin ihmistä tai GPT-4:ttä vastaan, joko kuuden tavanomaisen demografisen kentän kanssa tai ilman. Personoimaton GPT-4 ei tilastollisesti erottunut ihmisvastustajasta, kun taas personoitu GPT-4 nosti todennäköisyyttä päästä väittelyn jälkeen yhteisymmärrykseen 81,2 % ja oli vakuuttavampi 64,4 % ajasta. Osallistujat tunnistivat tekoälyvastustajan noin kolmeno neljästä väittelystä, mutta siirtyivät silti pidemmälle, kun he uskoivat vastustajan olevan tekoäly, joten alkuperän havaitseminen ei toiminut rokotteena. Manipulaatio jäi näkymättömäksi tekstissä: tyylimittaukset erosivat vähän toisistaan, mikä sijoittaa edun siihen, mitä argumentteja valittiin, ei siihen, miten ne kirjoitettiin.
 
 Opetussuunnitelmanäyttö viittaa siihen, etteivät koulut ole pysyneet mukana. Asiantuntijahaastattelut kuvaavat [[teacher-education|opettajankoulutuksen]] sitovana rajoitteena opiskelijoiden vastustuksen sijaan ja argumentoivat [[critical-pedagogy|kriittisen pedagogiikan]] kehyksen puolesta, joka kohtelee arviointia eettisenä ja osallistavana käytäntönä työkalukoulutuksen sijaan. Julkisen palvelun medialle tehty tilaustyö havaitsi 14–19-vuotiaille suunnatun tarjonnan kallistuvan toiminnallisiin tekoälytaitoihin ja pois kriittisestä arvioinnista, vaikka siinä tarkasteltiin yli 40 viitekehystä ja haastateltiin 35 asiantuntijaa ([[ai-literacies-young-adults-2025|tekoälylukutaitojen raportti, 2025]]).
@@ -94,7 +96,7 @@ Yhdessä luettuina nämä kaksi puolta ehdottavat sääntöä: tekoäly voi kant
 
 **Pidä tuottaminen osana kurssia.** Median tekeminen on se, mikä teki kritiikistä konkreettista tässä kirjallisuudessa; tekoälyllä tuottaminen tukee sitä vain, jos opiskelijat tarkastelevat valintoja, jotka työkalu teki heidän puolestaan.
 
-**Konstruktin arviointi suoriutumisena, ei asenteena, tuo heikon kohdan esiin.** Kahdeksan viikon Code Craft -kokeilussa nousi 28 thaimaalaisen korkeakouluopiskelijan digitaalinen lukutaito 1,51:sta 2,82:een kolminasteisella [[rubrics|rubriikilla]], mutta tiedon hallinta oli keskiarvoltaan 1,92 ja tiedon luominen 2,05, kun taas viestiminen ja yhteistyö olivat 2,36 ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij ja Khlaisang, 2026]]). Alhaisimmat pisteet osuivat konstruktin tuottavalle puolelle, jonne kurssi, joka pysähtyy hakuun ja arviointiin, ei koskaan pääse.
+**Konstruktin arviointi suoriutumisena, ei asenteena, tuo heikon kohdan esiin.** Kahdeksan viikon Code Craft -kokeilussa nousi 28 thaimaalaisen [[undergraduate-education|korkeakouluopiskelijan]] digitaalinen lukutaito 1,51:sta 2,82:een kolminasteisella [[rubrics|rubriikilla]], mutta tiedon hallinta oli keskiarvoltaan 1,92 ja tiedon luominen 2,05, kun taas viestiminen ja yhteistyö olivat 2,36 ([[koraneekij-codecraft-computational-thinking-2026|Koraneekij ja Khlaisang, 2026]]). Alhaisimmat pisteet osuivat konstruktin tuottavalle puolelle, jonne kurssi, joka pysähtyy hakuun ja arviointiin, ei koskaan pääse.
 
 **Sijoita kirjastonhoitaja tai media-asiantuntija työnkulkuun.** Tämän kirjallisuuden vahvin opetuksellinen tulos tulee suunnittelusta, jossa inhimillinen konsultaatio rakennettiin osaksi työtä eikä tarjottu jälkikäteen.
 
@@ -102,7 +104,7 @@ Yhdessä luettuina nämä kaksi puolta ehdottavat sääntöä: tekoäly voi kant
 
 ## Näytön rajoitukset
 
-Useimmat tämän sivun tutkimukset ovat pieniä, [[self-report-measures|itsearvioituja]] tai molempia: 236 opiskelijaa yhdessä kyselyssä, 36 lasta yhdessä interventiossa, 412 kirjastonhoitajaa arvioimassa itseään. Bibliometrinen näkyvyys ei ole käytäntöä, ja scientometrian kirjoittajat sanovat sen suoraan. Mikään korpuksen tutkimus ei arvioi yhdistettyä informaatio- ja medialukutaidon opetussuunnitelmaa, ja käytäntökirjallisuuden suosittelemat tunnistin- ja faktantarkistustyökalut ovat näissä lähteissä suurelta osin mittaamattomia. Väitettä, että tekoälyvoimainen varmentaminen parantaa tuloksia, tulisi pitää suunnitteluhypoteesina, kunnes joku testaa sitä kontrollia vastaan.
+Useimmat tämän sivun tutkimukset ovat pieniä, [[self-report-measures|itsearvioituja]] tai molempia: 236 opiskelijaa yhdessä kyselyssä, 36 lasta yhdessä interventiossa, 412 kirjastonhoitajaa arvioimassa itseään. Bibliometrinen näkyvyys ei ole käytäntöä, ja scientometrian kirjoittajat sanovat sen suoraan. Mikään korpuksen tutkimus ei arvioi yhdistettyä informaatio- ja medialukutaidon opetussuunnitelmaa, ja käytäntökirjallisuuden suosittelemat tunnistin- ja faktantarkistustyökalut ovat näissä lähteissä suurelta osin mittaamattomia. Väitettä, että tekoälyvoimainen varmentaminen parantaa tuloksia, tulisi pitää suunnitteluhypoteesina, kunnes joku testaa sitä kontrollia vastaan. Viereinen valta- ja vastarintasäie kehitetään sivulla [[critical-ai-literacy|kriittinen tekoälylukutaito]].
 
 ## Yleiset väärinkäsitykset
 

@@ -7,9 +7,9 @@ pedagogy: [learning-theories]
 assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
-updated: "2026-11-29T02:20:00-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-11-28T16:25:00-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -73,7 +73,7 @@ Nämä selittävät mekanismeja: ne nimeävät osat, jotka tekevät työn, ja en
 - **[[tpack|TPACK]]** — opettajan tietämys, joka yhdistää teknologian, pedagogiikan ja sisällön; opettajiin kohdistuvien tekoälytutkimusten oletusviitekehys.
 - **[[bloom-taxonomy|Bloomin taksonomia]]** — yhteinen sanasto tehtävien kognitiiviselle kuormalle, jota käytetään sekä kohteiden koodaamiseen että niiden järjestämiseen; tekoälyssä koulutuksessa siitä on tullut yhtä paljon mittaamisongelma kuin suunnittelukysymys.
 - **[[technology-acceptance-model|Omaksumismallit]]** — aikomus koetun hyödyllisyyden ja helppokäyttöisyyden funktiona. Käytetty niin laajasti, että alan nojautuminen aikomukseen käyttäytymisen sijaan on pysyvä kritiikin kohde. [[theory-of-planned-behavior|Suunnitellun käyttäytymisen teoria]] on tuon perheen toinen puoli: se säilyttää sen sosiaalisen odotuksen, jonka omaksumismallit pudottavat, ja selittää aikomuksen ja käyttäytymisen väliset kuilut, joita koettu hyödyllisyys yksin ei pysty selittämään.
-- **Odotus-vahvistusmalli (ECM)** — tyytyväisyys aiempien odotusten vahvistumisena, ja tuloksena jatkuvuus pikemminkin kuin alkuun omaksuminen. Yhden lukukauden sosiologian menetelmiin liittyvässä pilotissa, johon osallistui 24 perusopiskelijaa, 87 % arvioi Copilotin hyväksi tai erinomaiseksi ja 91 % suosittelisi sitä, mutta vain 57 % aioi jatkaa sen käyttöä ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Tuo ero on mallin pointti: tyytyväinen käyttäjä voi silti kieltäytyä palaamasta, joten tyytyväisyys ja jatkuvuus tarvitsevat erilliset mittarit.
+- **Odotus-vahvistusmalli (ECM)** — tyytyväisyys aiempien odotusten vahvistumisena, ja tuloksena jatkuvuus pikemminkin kuin alkuun omaksuminen. Yhden lukukauden sosiologian menetelmiin liittyvässä pilotissa, johon osallistui 24 [[undergraduate-education|perusopiskelijaa]], 87 % arvioi Copilotin hyväksi tai erinomaiseksi ja 91 % suosittelisi sitä, mutta vain 57 % aioi jatkaa sen käyttöä ([[wells-genai-research-assistant-sociology-2026|Wells, 2026]]). Tuo ero on mallin pointti: tyytyväinen käyttäjä voi silti kieltäytyä palaamasta, joten tyytyväisyys ja jatkuvuus tarvitsevat erilliset mittarit.
 - **[[icap-framework|ICAP]]** — asettaa sitoutumisen järjestykseen passiivinen, aktiivinen, konstruktiivinen, interaktiivinen; hyödyllinen kysyttäessä, mitä tilaa [[student-ai-interaction|tekoälyvuorovaikutus]] todella tarjoaa.
 - **[[samr-model|SAMR]]** — korvaamisesta uudelleenmäärittelyyn. Suosittu kypsyystarinana, heikko mittausinstrumenttina.
 - **[[universal-design-for-learning|Kaikille sopiva oppimissuunnittelu]]**, **[[inclusive-learning|inklusiivinen oppiminen]]** ja **[[accessibility|saavutettavuus]]** — suunnittelukehykset sille, ketä palvellaan, ja ne, joihin vammaisuus- ja [[equity-in-ai-education|tasa-arvo]]työssä useimmin vedotaan.
@@ -125,6 +125,8 @@ Kaksi naapurisivua käsittelevät tarkoituksellisesti jotain muuta. [[philosophy
 Viitekehykset eivät ole näyttöä. Ne on yleensä lainattu LLM-aikaa edeltävistä konteksteista, ja niiden soveltaja lokalisoi ne; ne voivat toimia brändäyksenä, ja vaihemallit houkuttelevat valintaruutuomaksumiseen, joka raportoi liikettä tasojen läpi oppimisen sijaan. Viitekehykseen nojaavia väitteitä tulisi lukea rinnakkain [[limitations-in-aied-research|alan läpikäyvien rajoitusten]], tuloksen mitanneen instrumentin [[assessment-validity|validiteetin]] ja [[self-report-measures|itsearvioinnin]] tunnettujen rajojen kanssa.
 
 Mekanismin ja teorian linjaus voi silti olla ratkaisevaa: temaattinen synteesi 55 tekoälytuetusta [[game-based-learning|pelipohjaisen oppimisen]] tutkimuksesta havaitsi, että tehokkuus riippui siitä, toteuttiko tekoälymekanismi sen pedagogiikan, jota sen oli tarkoitus palvella, eikä algoritmisesta hienostuneisuudesta ([[ai-game-based-learning-systematic-review-2026|Kaşarcı ja Yurt (2026)]]).
+
+Kriittinen integratiivinen katsaus lajittelee sen, miten koulutukselliset viitekehykset omaksuvat tekoälyn, viiteen tapaan: soveltaminen, kontekstuaalinen täsmentäminen, konstruktin laajentaminen, relationaalinen uudelleenkonfigurointi ja tekoälykohtainen synteesi [[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas ja Kotsis]]. Tuki ohenee väitteen kasvaessa. Kaksi ensimmäistä nojaavat esittelyihin ja uudelleenmäärittelyihin, laajentaminen asteikon kehittämiseen ja asiantuntijakonsensukseen, ja kaksi viimeistä pelkkään argumenttiin.
 
 ## Yleiset väärinkäsitykset
 

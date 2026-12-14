@@ -1,9 +1,9 @@
 ---
 title: "Yaya Zan Bincika Ko Tambayoyin Jarrabawa da AI Suka Ƙirƙira Suna Da Inganci Haƙiƙa?"
 created: "2026-12-04T15:50:00-05:00"
-updated: "2026-12-04T15:50:00-05:00"
+updated: "2026-12-13T22:00:41-05:00"
 translation_of: "faqs/check-ai-generated-question-quality"
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
@@ -64,6 +64,8 @@ Duba zaɓuɓɓukan da kaʼidojin bayar da maki tare. Shin zaɓuɓɓukan ruɗani 
 A ƙarshe, ka tambaya waɗanda tambayar ke wariya. Adadin karatu, mahallin alʼada, hotuna da tsari na iya sanya buƙatu da ba su da alaƙa da sakamakon. Ga ɗalibi mai harsuna da yawa ko naƙasa, tambayar da ke ba da lada ga saurin karatu tana auna wani abu da ba ka nufa ba, kuma [[differential-effects-across-learner-groups|aikin rukuni]] ne inda hakan ke bayyana.
 
 Model na biyu zai iya taimaka maka ka gano matsaloli, kuma yarjejeniya tsakanin model biyu ba tabbaci mai zaman kansa ba ne na daidaito. Suna raba bayanan horo da hanyoyin kasawa. Warware tambayar, sannan ka sa mutum mai cancanta ya duba waɗanda za a ƙidaya.
+
+Abubuwa shida da aka yi hukunci kan kowane abu ɗaya-ɗaya har yanzu suna rasa abin da saitin ke yi gaba ɗaya. Kididdige nauʼoʼin aiki a cikin jerin — abin da amsa kowace tambaya ke buƙatar ɗalibi ya yi — kuma ka kwatanta wannan gaurayar da wani sashe da ɗan adam ya rubuta kan wannan manufa. A kan matsalolin manhaja 1,477, samfura shida sun samar da saiti inda tambayoyin lissafi (compute) suka kasance kusan 81% na jimillar inda saitin ɗan adam ke da 49%, lissafi da gini tare suka kasance kusan 96%, kuma nazari da haɗawa kowanne ya faɗi ƙasa da 1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Neman bambancin raʼayi daga samfurin ba ya gyara gaurayar: hanyoyi biyu na kira ga bambancin raʼayi sun saukar da lissafi zuwa 64%, har yanzu fiye da ƙimar ɗan adam, kuma sun bar nauʼoʼin da ba su da yawa a inda suke. Rumbun tambayoyin da aka ƙirƙira zai iya zama daidai, mai kyau maɓalli kuma mai kyau daidaitawa, kuma har yanzu ya shafe yawancin aikin fassara daga wani sashe a hankali.
 
 ## Kada ka bar lakabin wahala ya yanke hukunci
 

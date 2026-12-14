@@ -1,7 +1,7 @@
 ---
 title: "Kaʼidoji da Tsare-tsare (Theories and Frameworks)"
 created: "2026-12-04T14:55:00-05:00"
-updated: "2026-12-04T14:55:00-05:00"
+updated: "2026-12-13T21:55:25-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory]
 methods: [research-methods-aied]
 confidence: high
 translation_of: "concepts/theories-and-frameworks"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-11T16:40:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 contributors: [editor]
 ai_assist:
@@ -122,6 +122,8 @@ Shafuka biyu maƙwabta suna magana ne da gangan kan wani abu dabam. [[philosophy
 Tsare-tsare ba shaida ba ne. Yawanci an aro su daga mahallin kafin LLM kuma wanda ya yi amfani da su yana daidaita su, suna iya aiki a matsayin alama, kuma samfuran matakai suna gayyatar karɓuwar yin alama a akwatin da ke ba da rahoton motsi ta matakai maimakon koyo. Iƙirin da ya dogara kan tsari ya kamata a karanta shi tare da [[limitations-in-aied-research|iyakokin fannin da suka ratsa koʼina]], [[assessment-validity|ingancin]] duk abin da ya auna sakamakon, da kuma sanannun iyakokin [[self-report-measures|rahoton kai]].
 
 Duk da haka, daidaituwar hanya da kaʼida na iya zama mai yanke hukunci: wani haɗin jigo na bincike 55 na [[game-based-learning|koyo bisa wasa]] mai tallafin AI ya gano cewa tasiri ya dogara ne kan ko hanyar AI ta aiwatar da hanyar koyarwa da aka nufa ta yi hidima maimakon kan ƙwarewar algorithm ([[ai-game-based-learning-systematic-review-2026|Kaşarcı and Yurt (2026)]]).
+
+Wani bita mai suka da haɗakarwa yana rarraba yadda tsare-tsaren ilimi suke shigar da AI cikin hanyoyi biyar: amfani, ƙayyadaddun mahalli, faɗaɗa raʼayi, sake tsara dangantaka, da haɗakarwa ta musamman ta AI ([[gavrilas-kotsis-ai-frameworks-integrative-review-2026|Gavrilas da Kotsis]]). Taimako yana siririya yayin da daʼawa ke girma. Na farko biyun sun dogara ne kan nuni da sake siffantawa, faɗaɗawa kan haɓaka maʼauni da yarjejeniyar ƙwararru, yayin da na ƙarshen biyun kan hujja kaɗai.
 
 ## Kuskuren fahimta na gama gari
 

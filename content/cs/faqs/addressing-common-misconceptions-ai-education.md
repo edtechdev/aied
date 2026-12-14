@@ -12,10 +12,10 @@ ethics: [equity-in-ai-education, pedagogical-safety, trust-calibration]
 weight: 95
 audience: [instructors, instructional designers, administrators, policymakers, learners, researchers, parents and families]
 institutions: [governance]
-updated: "2026-11-19T19:35:52-05:00"
+updated: "2026-12-13T21:53:09-05:00"
 type: faq
 translation_of: faqs/addressing-common-misconceptions-ai-education
-source_updated: "2026-11-18T16:55:00-05:00"
+source_updated: "2026-12-11T20:45:19-05:00"
 translation_note: "Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ O zbytku této stránky rozhoduje pět přesvědčení. Každé bere skutečný 
 
 V terénním experimentu s téměř 1 000 studenty středoškolské [[math-education|matematiky]] neomezený přístup ke generativní AI zlepšil výkon během asistovaného procvičování a snížil pozdější výkon u zkoušky bez pomoci. Verze s ochrannými mantinely, která dávala nápovědy místo úplných odpovědí, pozorovanou [[ai-misuse-learning-harm|škodu na učení]] odstranila ([[generative-ai-guardrails-harm-learning|Generativní AI bez ochranných mantinelů může škodit učení]]). Oba výsledky jsou skutečné a stojí na různých měřítcích: jen jedno z nich je měřítko, které potvrzuje výpis známek. Studie vám dává směr a žádnou velikost účinku pro váš kurz.
 
-Studenti dělají stejnou inferenci o své vlastní práci a odpověď je stejná: produkt ukazuje, co student a nástroj vytvořili společně. Čtyři otázky položené se zavřeným oknem chatu vám řeknou, co se stalo. Dokážou vysvětlit uvažování? Vyřešit podobný problém? Najít slabiny ve vygenerované odpovědi? Přenést myšlenku do nového kontextu? Pokud jsou poctivé odpovědi ne, díváte se na asistovaný výkon pod jménem učení. Zařaďte jednu z těch čtyř do [[assessment|hodnocení]] a řekněte to v kritériích.
+Studenti dělají stejnou inferenci o své vlastní práci a odpověď je stejná: produkt ukazuje, co student a nástroj vytvořili společně. Čtyři otázky položené se zavřeným oknem chatu vám řeknou, co se stalo. Dokážou vysvětlit uvažování? Vyřešit podobný problém? Najít slabiny ve vygenerované odpovědi? Přenést myšlenku do nového kontextu? Pokud jsou poctivé odpovědi ne, díváte se na asistovaný výkon pod jménem učení. Zařaďte jednu z těch čtyř do [[assessment|hodnocení]] a řekněte to v [[rubrics|kritériích]].
 
 ### „Studentům se zpětná vazba líbí, takže funguje.“
 
@@ -284,7 +284,7 @@ Výsledek 94 % nezachycených prací pochází z odevzdaných prací vložených
 
 ### „Dodavatel nám ukázal benchmark a šťastnou případovou studii.“
 
-Zeptejte se, co benchmark měřil a zda se nějaký student se zavřeným nástrojem něco naučil. Skóre v tutorské [[rubrics|rubrice]] a učební zisk ve třídě jsou různá tvrzení a pilot bez srovnávací podmínky vám neřekne, které z nich máte. Stejná skepse platí pro váš vlastní dashboard.
+Zeptejte se, co benchmark měřil a zda se nějaký student se zavřeným nástrojem něco naučil. Skóre v tutorské rubrice a učební zisk ve třídě jsou různá tvrzení a pilot bez srovnávací podmínky vám neřekne, které z nich máte. Stejná skepse platí pro váš vlastní dashboard.
 
 ### „Učitelé prostě potřebují víc školení.“
 

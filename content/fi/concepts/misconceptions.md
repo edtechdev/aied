@@ -11,8 +11,8 @@ audience: [learners, instructors]
 confidence: high
 connected_faqs: [addressing-common-misconceptions-ai-education]
 translation_of: concepts/misconceptions
-source_updated: "2026-11-21T15:40:00-05:00"
-updated: "2026-11-23T17:44:00-05:00"
+source_updated: "2026-12-07T09:50:00-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -53,7 +53,7 @@ Tekoälyä koskevat väärinkäsitykset ovat tärkeitä, koska ne ovat kognitiiv
 
 ## Mitä tekoälyä koskevat väärinkäsitykset ovat
 
-Väärinkäsitys ei tässä ole pelkkää tietämättömyyttä siitä, miten malli toimii – se on aktiivisesti pidetty, usein itseään vahvistava uskomus, joka tuottaa systemaattisia virheitä siinä, miten opiskelijat toimivat tekoälyn kanssa. Ne ovat suoraan rinnastettavissa alakohtaisiin väärinkäsityksiin, joita tutkitaan [[learning-sciences|oppimistieteessä]]: pysyviä, uskottavia ja korjausta vastustavia, kunnes ne kohdataan suoraan. Toisin kuin puuttuva tieto, ne eivät korjaannu pelkällä lisätiedolla, koska ne ovat jo järjestäneet sen, miten uusi tieto tulkitaan. Niiden korjaaminen on [[ai-literacy|tekoälylukutaito]]- ja [[trust-calibration]]-kasvatuksen keskeinen tavoite.
+Väärinkäsitys ei tässä ole pelkkää tietämättömyyttä siitä, miten malli toimii – se on aktiivisesti pidetty, usein itseään vahvistava uskomus, joka tuottaa systemaattisia virheitä siinä, miten opiskelijat toimivat tekoälyn kanssa. Ne ovat suoraan rinnastettavissa alakohtaisiin väärinkäsityksiin, joita tutkitaan [[learning-sciences|oppimistieteessä]]: pysyviä, uskottavia ja korjausta vastustavia, kunnes ne kohdataan suoraan. Toisin kuin puuttuva tieto, ne eivät korjaannu pelkällä lisätiedolla, koska ne ovat jo järjestäneet sen, miten uusi tieto tulkitaan. Niiden korjaaminen on [[ai-literacy|tekoälylukutaito]]- ja [[trust-calibration]]-kasvatuksen keskeinen tavoite. Tietojenkäsittelyn luokkahuoneissa ne saavat konkreettisia muotoja: 145 tietojenkäsittelyn opiskelijasta 56,6 % piti väärää uskomusta siitä, miksi koodin täydennys epäonnistuu, ja 29 uskoi työkalun hakevan muiden käyttäjien tallentamaa koodia ([[misconceptions-cs-mental-models-code-completion-2026|Nabid et al., 2026]]).
 
 ## Yleisiä väärinkäsityksiä akateemisissa yhteyksissä
 
@@ -69,6 +69,8 @@ Väärinkäsitys ei tässä ole pelkkää tietämättömyyttä siitä, miten mal
 - **Ystävällisyys-turvallisuusilluusio (lapset)** – uskomus, että ystävälliseltä vaikuttava tekoäly on luonnostaan turvallinen ja vakoilee epätodennäköisemmin. [[children-ai-safety-misconceptions-2026|Leisten ym. (2026)]] kartoittivat 71 lasta iältään 10–16 (*M*age = 12,90) ja järjestivät kuusi fokusryhmää (n = 36) [[open-source|avointa lähdekoodia]] olevan Blossom-sosiaalisen robotin ympärillä; he havaitsivat, että perustiedot tekoälystä kasvoivat luotettavasti iän myötä (*M* = 4,41 kuudesta; β = 0,17), kun taas turvallisuusasenteet pysyivät ambivalentteina (tärkeys *M* = 2,51, nykyinen turvallisuus *M* = 2,77 asteikolla 1–4), kiteytyen 12–13-vuotiaan uskomukseen, että "ehkä jos he ovat hyviä ystäviä, hän ei vakoile niin paljon" – sekä uskomukseen, että tekoälyn tiedot voi poistaa napin painalluksella, että hakkerointi johtaa sieppaukseen ja että "wifi säteilee aivoihin".
 
 Rehellisyyden harmaalla alueella on rakenne, ei vain kahta ääripäätä. Haastattelut 20 opiskelijan kanssa yhdessä heidän chat-lokiensa ja kurssidokumenttiensa kanssa löysivät viisi erillistä kohtaa, joissa tekoälypolitiikka elää – tiedekunnan aikomuksesta virallisen politiikan ja opiskelijan oman politiikan kautta todelliseen käytäntöön – sekä 23 erillistä rationalisointia kuudessa luokassa ([[student-rationalization-ai-writing|Kim ym., 2026]]). Rationalisoinnit olivat ad hoc -luonteisia ja jälkikäteisiä, koottuja selittämään jo tapahtunutta käyttöä sen sijaan, että ne olisivat ohjanneet sitä. Tiukka kielto ei niinkään estänyt käyttöä kuin voimisti moraalista ristiriitaa opiskelijoissa, jotka halusivat noudattaa sitä – mikä siirtää korjauksen kohteen politiikkaan eikä säännön muotoiluun. Toisin sanoen opiskelijat eivät ensisijaisesti tarvitse tarkempaa sääntöä vaan enemmän tukea sen tulkitsemiseen omassa tilanteessaan.
+
+Opiskelija voi samanaikaisesti yli- ja aliarvioida samaa konetta. Kymmenen australialaisen 11–13-vuotiaan opiskelijan fokusryhmissä [[mills-genai-misconceptions-middle-school-2026|Mills ja Morrison]] tallensivat generatiivista tekoälyä kuvattavan sekä kaikkitietävänä holvina että verkkohakuna, joka palauttaa luotettavimman lähteen. Samat opiskelijat pitivät myös päinvastaista uskomusta, että työkalu voi olla vain yhtä älykäs kuin sen käyttäjä, eikä juuri kukaan nimennyt keksittyä sisältöä, kun heiltä kysyttiin suoraan rajoista. Olemassa olevat kuvaukset väärinkäsitysvarastoista on koottu pääosin korkeakoulutuksesta. Keskikouluversio lisää koneeseen hakumallin, johon hallusinaatiovarotuksella ei ole tarttumapintaa.
 
 ## Instituutioiden ja yleisön tekoälymyytit
 
@@ -95,6 +97,8 @@ Opettajien pedagogiset väärinkäsitykset ovat tämän peilikuva: ei väärinym
 ## Väärinkäsitysten korjaaminen
 
 Korjaaminen ei ole kertaluonteinen paljastus vaan jatkuva [[ai-literacy|tekoälylukutaito]]-prosessi, joka kehittää [[metacognition|metakognitiota]] ja [[self-regulated-learning|itsesäädeltyä oppimista]]: auttaa opiskelijoita (ja heidän ympärillään olevia aikuisia) seuraamaan riippuvuuttaan, kalibroimaan milloin malliin luottaa ja milloin sitä kyseenalaistaa, ja näkemään oman [[cognitive-offloading|kognitiivisen työn]] ohittamisen hinnan. Korjauksen mittari on siten käyttäytymisen muutos, ei se, osaako oppija toistaa oikean väitteen. Koska väärinkäsitykset vastustavat korjausta, ne on parasta kohdata suoralla näytön kohtaamisella – mukaan lukien havainto, että opiskelijat usein *eivät havaitse* tekoälyn väärinkäytön oppimishaitaa. Tämä tekee korjauksesta vaikeampaa kuin tavallisen tietovajeen täyttäminen: ensin on tehtävä näkyväksi haitta, jota oppija ei itse tunnista.
+
+Kohtaaminen ei ole syrjäyttämistä. Kuudenkymmenen minuutin työpaja, jonka tekninen osuus kävi läpi esikoulutuksen, hienosäädön ja vahvistusoppimisen, jätti hakemususkomuksen silleen: 35 % vastaajista sanoi yhä, että ChatGPT hakee internetistä, kun ennen osuutta osuus oli 36 %, ja 53 % 36:sta oli istunnon aikana hyväksynyt, että malli on koulutettu internetaineistolla ilman ihmisen osallistumista. Harhauttaja oli juuri se, jonka osuus oli rakennettu poistamaan — mikä on argumentti tietyn uskomuksen mittaamisen puolesta opetuksen molemmin puolin sen sijaan, että pääteltäisiin oikean selityksen menneen perille ([[archambault-chatgpt-workshop-ai-literacy-2025|Archambault et al., 2025]]).
 
 **Kumoamisteksti on keskeinen korjaustekniikka.** Koska väärinkäsitykset ovat aktiivisesti pidettyjä ja vastustavia, suorin näyttöön perustuva strategia on [[refutation-text|kumoamisteksti]] – opetusteksti, joka esittää väärinkäsityksen, kumoaa sen eksplisiittisesti ja esittää oikean käsityksen. Tämä on samaa tekniikkaperhettä, jota käytetään [[learning-theories|oppimistieteessä]] tutkittujen alakohtaisten väärinkäsitysten korjaamiseen, sovellettuna tässä opiskelijoiden uskomuksiin tekoälystä itsestään. Rakenne on siis lainattu alueilta, joilla väärinkäsitysten korjaamista on tutkittu vuosikymmeniä. Tietopohjan [[refutation-text]]-käsitesivu tiivistää, miten tämä toteutuu [[ai-education|tekoälyssä koulutuksessa]] kolmella toisiaan täydentävällä tavalla:
 

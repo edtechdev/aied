@@ -8,9 +8,9 @@ assessment: [assessment-validity]
 discipline: [statistics and data science education]
 confidence: medium
 created: "2026-10-27T03:54:40-04:00"
-updated: "2026-11-29T13:06:16-05:00"
+updated: "2026-12-13T21:52:18-05:00"
 translation_of: "concepts/statistics-and-data-science-education"
-source_updated: "2026-11-29T08:30:00-05:00"
+source_updated: "2026-12-04T10:35:49-05:00"
 translation_note: "Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja."
 contributors: [editor]
 ai_assist:
@@ -63,11 +63,13 @@ Toinen juonne kysyy, mitä itse datalle tapahtuu. Synteettisen datan tuottaminen
 
 ## Oppiaineen työkalujen tukeminen
 
-Selkeimmät myönteiset tulokset koskevat työkaluja, jotka on rakennettu tiettyä kurssia ja tiettyä kieltä varten. Erityisesti rakennettu [[intelligent-tutoring|tekoälytuutori]], kääritty isännöidyn API:n ympärille ja järjestelmäkehotteella ohjattu ohjaamaan vastaamisen sijaan, otettiin käyttöön lukukauden mittaisella R-ohjelmoinnin kurssilla psykologian kandidaateille ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76%–84% oppijoista käytti sitä tentin kannalta relevanteilla viikoilla, he [[self-report-measures|raportoivat]] käyttävänsä 53% opiskelutyökaluajastaan sen parissa 8%:a vastaan validoimattomille [[generative-ai|generatiivisen tekoälyn]] työkaluille, käyttö putosi 50%–58%:iin, kun viikoittainen sisältö lakkasi vaikuttamasta tenttiin, ja palautui 64%:iin viikolla ennen [[oral-assessment|suullista kuulustelua]]. Käytön seuraaminen näin tiiviisti arviointikalenteria muistuttaa, että työkalun omaksuminen on opiskelukäyttäytymisen ilmiö eikä pelkästään laatusignaali.
+Selkeimmät myönteiset tulokset koskevat työkaluja, jotka on rakennettu tiettyä kurssia ja tiettyä kieltä varten. Erityisesti rakennettu [[intelligent-tutoring|tekoälytuutori]], kääritty isännöidyn API:n ympärille ja järjestelmäkehotteella ohjattu ohjaamaan vastaamisen sijaan, otettiin käyttöön lukukauden mittaisella R-ohjelmoinnin kurssilla psykologian [[undergraduate-education|kandidaattiopiskelijoille]] ([[ai-tutor-statistical-programming-adoption-2026|Préau et al., 2026]]): 76%–84% oppijoista käytti sitä tentin kannalta relevanteilla viikoilla, he [[self-report-measures|raportoivat]] käyttävänsä 53% opiskelutyökaluajastaan sen parissa 8%:a vastaan validoimattomille [[generative-ai|generatiivisen tekoälyn]] työkaluille, käyttö putosi 50%–58%:iin, kun viikoittainen sisältö lakkasi vaikuttamasta tenttiin, ja palautui 64%:iin viikolla ennen [[oral-assessment|suullista kuulustelua]]. Käytön seuraaminen näin tiiviisti arviointikalenteria muistuttaa, että työkalun omaksuminen on opiskelukäyttäytymisen ilmiö eikä pelkästään laatusignaali.
 
 Tuen laatu on merkityksellistä pääsystä riippumatta. Kokeellinen vertailu ohjatun ja rajoittamattoman [[llm|LLM]]-pääsyn välillä havaitsi, että eksplisiittinen koulutus päättelyyn keskittyvässä tukemisessa — vaiheittaiset vihjeet, varmistaminen — tuotti parempaa itsenäistä suoriutumista ja parempaa [[self-assessment|itsearvioinnin]] kalibrointia kuin kritiikitön tukeutuminen, mikä sijoittaa kasvatuksellisen työn jäsenneltyyn vuorovaikutukseen eikä mallin. Saavutettavuusjuonne tekee vastaavan liikkeen artefaktille: noin 1 500 rivin JavaScript-putki johtaa tuntoaistisuunnittelun parametrit levyn mitoista, tarjoaa viisi modulaarista kaavionrakentajaa ja tuottaa tulostusvalmiin STL:n alle 250 millisekunnissa yhden ajon [[assistive-technology|pistekirjoitus]]- ja englanninkielisellä merkinnällä. Valinnaisesti se käyttää [[multimodal|multimodaalista]] mallia kaavion spesifikaatioiden poimimiseen ladatusta kuvasta, ja pakollinen [[teacher-role|opettajan tarkistus]] tehdään ennen tulostusta. Tuottaminen on yhdistetty ihmistarkistukseen molemmissa suunnitelmissa.
 
 - **Nelinvaiheinen tekoälypalaute liikutti kriittistä ajattelua.** Kandidaattitason analytiikkakurssilla jäsennelty sykli — esiintuonti, tiedustelu, uudelleenkehystäminen ja konsolidointi — tuotti 5,64 pisteen mukautetun edun opettajan kommentteihin verrattuna, kun taas muodollinen deduktio pysyi ennallaan ([[structured-genai-feedback-critical-thinking-data-science-2026|Yin et al. (2026)]]).
+
+**Suullinen tentti on muoto, jota chatbot ei voi suorittaa puolestasi.** Kaksimallinen keskusteleva kuulustelija, joka nojasi kurssin PDF-aineistoihin, toimi tilastotieteen kandidaattikurssilla, ja yksitoista yhdeksästätoista opiskelijasta käytti sitä formatiiviseen harjoitteluun tenttiä edeltävällä viikolla ([[shingjergji-automatic-conversational-assessment-2026|Shingjergji et al. (2026)]]). Ne kuusi, jotka palasivat myös panoksettomaan summatiiviseen istuntoon, saivat kurssitentistä keskimäärin 42,57 pistettä 46:sta, kun kolmetoista muuta sai 39,2, kun taas heidän botin antamansa summatiiviset arvosanat tuskin seurasivat tenttiarvosanoja lainkaan. Kaksi haaraa osoittavat vastakkaisiin suuntiin: harjoitteluna dialogi kannattaa aikatauluttaa; arvosanana se ei ole vielä mittaus. Tämä erottelu on oppiaineen oma argumentti suullisen kuulustelun säilyttämisen puolesta silloin, kun konstrukti on päättelyä kuulustelun alaisena.
 
 ## Mitä näyttö ei vielä vahvista
 
@@ -76,6 +78,7 @@ Tuen laatu on merkityksellistä pääsystä riippumatta. Kokeellinen vertailu oh
 - **Omaksuminen ei ole oppimista.** R-tuutorin näyttö on käyttöä, itsearviointia ja ennustetta 49 esitestin ja 34 jälkitestin vastaajalta yhdellä kurssilla yhdessä yliopistossa.
 - **Useimmat tuet ovat yksisivustoisia ja toistamattomia**, ja vastuullisen datatieteen opetussuunnitelmakehys kuvataan sen kirjoittajien toimesta käsitteelliseksi ja testaamattomaksi.
 - **Mikään tutkimus ei testaa siirtoa aitoon datakäytäntöön**, joka on se tulos, josta ala todella välittää: pystyykö tuotetulla materiaalilla oppinut oppija tutkimaan aitoa dataa.
+- **Koulutasolla roolijakauma kääntyy.** Kahdestatoista 490 tietueesta seulotusta tutkimuksesta kahdeksan koodasi tekoälyn aiheeksi, jonka opiskelijoiden oli määrä ymmärtää, kolme työkaluksi ja yksi todennäköisyyden kontekstiksi, eikä yksikään verrannut oppimista tekoälyn kanssa ja ilman. Opetettu sykli myös pysähtyi varhain: datan analysointi esiintyi kaikissa 11 tutkimuksessa, jotka kuvasivat oppimisaktiviteetteja, ja tulosten tulkinta kymmenessä, mutta datan kerääminen tai huomioon ottaminen kahdeksassa ja tutkimuskysymysten muotoilu vain kahdessa. Ainoa vaikutuskoko, d = 0,21 94 paritetun opiskelijan yli, tuli [[machine-learning|koneoppimisen käsitteiden]] arvioinnista, joka ei kattanut datan tulkintaa ([[putri-ai-k12-statistics-education-review-2026|Putri, 2026]]).
 
 ## Vaikutukset tekoälykoulutukseen
 
