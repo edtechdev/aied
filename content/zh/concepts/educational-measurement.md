@@ -1,7 +1,7 @@
 ---
 title: 教育测量
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-13T23:31:39-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -78,6 +78,7 @@ connected_articles: [acceptance-ai-english-tools-2026, age-tiered-ai-literacy-gu
 AI 素养是工具覆盖最丰富的构念。存在两大族：**基于表现的测试**（客观、较少受自陈偏见影响）与**自陈量表**（主观、捕捉感知到的能力）。第二族的取舍是[[self-report-measures|自我报告测量]]的主题：自陈能廉价地触及态度与感知，但它无法承载关于能力或行为的主张，而在自陈与表现测量并行比较时存在 40% 的高估差距。
 
 - **基于表现（客观）的测量。** 旗舰是[[jin-glat-genai-literacy-assessment|GLAT（生成式 AI 素养测评）]]，一个建立在 25 个概念蓝图之上、横跨四个维度（理解与领会、使用与应用、评估与创造、[[ethics|伦理]]）的 20 道选择题工具，在 355 名学生上用 CTT + 2PL IRT 验证（RMSEA = 0.03，CFI = 0.97，α = 0.80，ω = 0.81）。关键的是，GLAT 分数预测了 AI 辅助任务表现，而自陈不能——这是"**基于表现的测量优于自陈**"就 AI 素养而言的证据。[[ai-literacy-assessment-misalignment|Zhang (2026)]]中的相关工作量化了自陈与基于表现的 AI 素养之间的差距（教师高估约 40%），而[[tracing-genai-literacy-interaction-patterns|Chen and Jia (2026)]]追踪真实的学生—AI 互动模式，而非依赖所报告的用量。
+- **群体精度，而非个体分类。** GenAIT 的 18 个题目在 7,432 名爱沙尼亚高中生上拟合了一个三参数 IRT 模型，但条件信度在第五百分位降到 .55。其分数还与自报的 LLM 使用呈负相关：一般使用为 −.16，学校使用为 −.19（[[puppart-genait-ai-literacy-test-high-school-2026|Puppart、Laak 与 Aru，2026]]）。
 - **测量教师做了什么，而不只是他们知道什么。** 一项 486 名教师的验证产出了一个六维工具，用于测量教师对生成式 AI 的教育性使用——管理、材料制作、测评、赋能、多样性、动机——确认了使用是多维的，尽管自陈无法承载关于课堂实践的主张（[[questionnaire-teachers-genai-uses-validation-2026|Pérez-Montesdeoca 等（2026）]]）。
 - **自陈量表。** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]]把 AI 素养操作化为三个领域（AI 概念；应用与技术技能；AI 数字公民）与四个分层级别；[[ai-literacy-heptagon-2026|AI 素养七边形]]构建七个维度（技术、应用、[[critical-thinking|批判性思维]]、伦理、社会影响、整合、法律／[[regulation|监管]]）与四个对齐 Bloom 的熟练层级。[[genai-skill-bypass-literacy|Oliveira et al. (2026)]]为学生与教职工描绘了不同的 AI 素养路径，而[[panciroli-ai-literacy-episodes-situated-learning|Panciroli (2023)]]把素养评估锚定在[[situated-learning|情境学习]]片段上。面向更年幼学习者的工具开发也在推进：[[ai-literacy-self-assessment-questionnaire-primary-2025|Thianwan 与 Srikoon（2025）]]的 AI 素养[[self-assessment|自评]]问卷（AIL-SAQ）是一个面向四至六年级学生的 15 项自陈量表，围绕"学习关于 AI 的知识、学习 AI 如何运作、学习与 AI 共同生活"组织，在 335 名学生上用探索性因素分析、又在另外 579 名上用验证性因素分析验证，总体 Cronbach's alpha 为 .934。
 - **[[discipline-specific-aied|领域特定的]] AI 素养。** [[teacher-education-ai-literacy-sdt-2026|Chiu (2026)]]在一个[[self-determination-theory|自我决定理论]]框架内开发[[teacher-role|教师]]AI 素养测量（382 名教师，经因素验证）；[[conceptualizing-preservice-teachers-ai-readiness-2026|Reyes-Rojas (2026)]]通过智能[[tpack|技术教学内容知识（TPACK）]]测量职前[[teacher-ai-competency|教师 AI 准备度]]；[[ai-literacy-career-adaptability-business-2026|Testa (2026)]]在[[business-education|商业教育]]中评估学生 AI 准备度与[[career-development-and-readiness|职业适应力]]；而[[llm-critical-thinking-teamwork-review|Martínez-Peláez (2025)]]综述了面向 LLM 支持的批判性思维与团队合作结果的工具。延伸到教育者测量，Teachers' AI Literacy Scale（TAILS）把 ED-AI 框架的六个维度操作化，以专门测量[[teacher-education|语言教师教育]]中的 AI 素养（经因素分析验证），填补了那些只针对学生或普通用户的评估所留下的空白。

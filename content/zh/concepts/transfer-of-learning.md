@@ -1,7 +1,7 @@
 ---
 title: 学习迁移
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-13T23:29:41-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,7 +9,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -111,11 +111,17 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 
 这一缺口也不限于上述研究。一项对 41 项生成式人工智能辅助学术写作的 ESL/EFL 研究的综述发现，其中只有 Tekir 一项使用了延迟后测来检验反思性增益是否持续，而没有任何一项证明增益在工具撤除后仍然存续。其余被纳入的研究都没有在模型消失之后再回到同一批写作者，因此在这一领域，撤回之后的间隔不是测量得单薄，而是根本没有被测量（[[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo 与 Ithindi，2026]]）。
 
+**撤除工具改变的是条件，而不是任务，因此同一任务的再测测量的是独立性，而不是迁移。** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji（2026）]]提出以残余能力来给 AI 中介的学习评分：在 AI 被移除之后的独立表现，以基线为参照，并按四个层级之一报告。只有最外面的两个层级——近迁移与远迁移——才是严格意义上的迁移，而前两个层级检验的是撤除与延迟。同一套记账把依赖变成了可测量的东西，因为两个学习者可以表现出相同的从辅助到独立的下滑，而其中一个在无辅助测量上收获远大得多。这是一篇没有数据的理论文章，其贡献在于这套记账，而不是任何项目能产生残余能力的证据。
+
 跨语言的迁移是记录中最薄的一种形式。在沙特阿拉伯一项为期十五周的 [[english-education|EAP]] 研究中，“论证策略迁移到了阿拉伯语”这一主张所依据的，是 330 段编码反思中的 18 段自陈片段，而且并未在母语中运行任何论证任务来检验它；提供证据的那些日志，同时也提供了要求反思的指令。自陈迁移是关于学习者认为自己做了什么的一个陈述，它无法把真正的泛化，与一个学生学会了反思该包含什么区分开来（[[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed 等（2026）]]）。
+
+**提升了分数的帮助，可能无法经受自身的撤除。** [[wan-ai-radiology-education-meta-analysis-2026|Wan 等（2026）]]合并了 23 项 AI 支持的放射学教学随机试验，发现在短期测验表现上有大幅增益（g = 0.96，95% CI 0.75–1.16），但只有四项试验、252 名学习者评估了脱离工具进行的判读，而这些结果异质性太大，无法合并（I² = 89.5%；预测区间 −0.60 到 3.07）。作者把保持与无辅助迁移点名为该领域尚未测量的结局。
 
 ### 与相关概念的关联
 
 学习迁移与 [[metacognition|元认知]]（对理解的自我监控）、认知负荷理论（相关负荷 vs. 外在负荷）、[[desirable-difficulties|可取的困难]]（有效挣扎）、[[scaffolding|脚手架]]（渐隐支持）、[[cognitive-offloading|过度依赖]]（工具依赖）以及 [[sociocultural-learning|社会文化学习]]（通用 AI 通过替学生完成工作而运作在 ZPD 之外）相连。它是辅助表现与真实学习之间的桥梁——[[stanford-evidence-base-ai-k12-2026|Walker (2026)]] 与 [[intelligent-tutoring|AI 辅导]]有效性的核心问题之别。
+
+**第二次无 AI 测验来自一项课堂研究，而不是一篇综述。** [[error-based-instruction-challenge-ai-stem-2026|Agastine 与 Badhri Narayanaa（2026）]]在 12 个预先分配的物理课堂中测量了撤除 AI 后的延迟迁移：480 名学生中有 459 人完成了无 AI 测验，而错误批判条件保持了课堂层面的优势，且在排除任何一个课堂时依然成立。该设计并非随机化，因此估计依赖基线调整与课堂层面的建模，但它是检验错误批判工作能否越过工具的少数尝试之一。
 
 ## 常见误解
 

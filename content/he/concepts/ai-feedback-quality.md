@@ -1,7 +1,7 @@
 ---
 title: איכות המשוב של בינה מלאכותית
 created: "2026-10-12T21:29:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:46:00-05:00"
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop]
@@ -12,7 +12,7 @@ assessment: [ai-feedback-quality, automated-assessment, feedback, formative-asse
 confidence: high
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-12-13T08:06:30-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -304,6 +304,8 @@ connected_resources: [my-essay-feedback]
   על רלוונטיות בלבד. סוללת הניתוח שלהם מוצעת כצינורית
   [[learning-analytics|אנליטיקת למידה]] לשימוש-חוזר לביקורת תכנים הוראה
   המיוצרים-על-ידי-בינה-מלאכותית.
+
+- **מה שהמשוב מבקש מהסטודנט לעשות קורס לתיקון:** ממדי האיכות שלמעלה שופטים כמה טוב נכתבה הערה וכמה היא מדויקת; שאלה נפרדת היא איזה סוג של עבודת עריכה היא מבקשת. מול 3,021 הערות משוב בתוך הטקסט מ-61 מורי ELA מנוסים על 448 חיבורים, שישה מודלים ביקשו תיקונים מכניים ב-73% מההערות לעומת 48% בהערות אנושיות, השתמשו בתיקונים ישירים ב-56% לעומת 25% ובהוראות ב-73% לעומת 47%. בקשות לפרש, להעריך או לחבר רעיונות היו נדירות במשוב אנושי ונדירות עוד יותר במשוב מודלים ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). הנחיית גיוון ואימון-לאחר-אימון הזיזו אוצר מילים ואורך הערה בלי להחזיר את סוגי העריכה המיוצגים-חסר, כך שמערך הערות יכול לעבור בדיקות קריאות וקבילות ועדיין להציע לסטודנטים טווח עבודה צר בהרבה מזה שמורם היה מציע.
 
 - **עיצוב הנחיה ובחירת-מודל כגורמי-חיזוי נמדדים של איכות:**
   [[teacher-ai-literacy-prompt-feedback-quality-2026|יעקב סן ושות' (2026)]] מפרקים

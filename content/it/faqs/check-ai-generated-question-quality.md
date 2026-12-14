@@ -1,7 +1,7 @@
 ---
 title: "Come faccio a capire se le domande di quiz ed esami generate dall'IA sono davvero buone?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-22T12:30:00-05:00"
+updated: "2026-12-13T23:47:27-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
 contributors: [editor]
@@ -69,6 +69,8 @@ Guarda insieme le opzioni e le regole di punteggio. I distrattori sono plausibil
 Infine, chiedi chi esclude l'item. Il carico di lettura, il contesto culturale, le immagini e la formattazione possono imporre richieste non legate all'esito. Per uno studente multilingue o con disabilità, un item che premia la lettura veloce misura qualcosa che non volevi misurare, e [[differential-effects-across-learner-groups|la prestazione dei sottogruppi]] è dove questo emerge.
 
 Un secondo modello può aiutarti a individuare problemi, e l'accordo tra due modelli non è una verifica indipendente della correttezza. Condividono dati di addestramento e modi di fallire. Risolvi l'item, poi fai guardare quelli che conteranno a una persona qualificata.
+
+Sei dimensioni valutate item per item mancano comunque ciò che l'insieme fa nel suo complesso. Conta i tipi di compito sull'intero lotto — che cosa rispondere a ogni item chiede a uno studente di fare — e confronta quella miscela con un'unità scritta da umani sullo stesso obiettivo. Su 1.477 problemi curricolari, sei modelli hanno prodotto insiemi in cui gli item di calcolo erano circa l'81% del totale dove l'insieme umano ne aveva il 49%, calcolo e costruzione insieme costituivano circa il 96%, e analizzare e connettere scendevano ciascuno sotto l'1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Chiedere varietà al modello non ripara la miscela: due metodi di prompting per la diversità hanno portato il calcolo al 64%, ancora ben sopra il tasso umano, e hanno lasciato i tipi rari dove erano. Un archivio di domande generato può essere accurato, con chiavi corrette e ben allineato, e aver comunque eliminato in silenzio gran parte del lavoro interpretativo da un'unità.
 
 ## Non lasciare che a decidere sia l'etichetta di difficoltà
 

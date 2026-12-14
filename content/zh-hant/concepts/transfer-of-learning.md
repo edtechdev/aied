@@ -1,9 +1,9 @@
 ---
 title: 學習遷移
 created: "2026-12-09T04:13:18-05:00"
-updated: "2026-12-09T04:13:18-05:00"
+updated: "2026-12-13T23:29:40-05:00"
 translation_of: "concepts/transfer-of-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -103,11 +103,17 @@ connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cog
 
 這個缺口也不限於上述研究。一項涵蓋 41 篇 ESL/EFL 生成式 AI 輔助學術寫作研究的回顧，只找到一篇（Tekir）使用延遲後測來檢查反思性增益是否持續，沒有任何一篇證明增益能在工具撤除後存續。沒有其他納入的研究在模型消失後再回到同一批寫作者，因此在這個領域，撤除後的間隔不是測量稀少，而是完全未被測量（[[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo 與 Ithindi，2026]]）。
 
+**撤除工具改變的是條件而不是任務，因此同一任務的再測量的是獨立性，而不是遷移。** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji（2026）]]主張以殘餘能力來評分 AI 中介的學習：AI 移除後的獨立表現，以基線為參照，並依四個層級之一報告。只有外側的兩層——近遷移與遠遷移——才是嚴格意義上的遷移，而前兩層檢驗的是撤除與延遲。同一套記帳方式也把依賴變成可測量的東西，因為兩位學習者可能在受輔助到獨立的落差上相同，其中一位卻在無輔助測量上獲益更多。這是一篇沒有資料的理論論文，其貢獻在於這套記帳方式，而不是證明任何方案能產生殘餘能力。
+
 跨語言的遷移是紀錄中最薄弱的一種。在沙烏地阿拉伯一項為期十五週的[[english-education|EAP]]研究中，論證策略遷移到阿拉伯文的說法，建立在 330 段編碼反思中的 18 段自我陳述之上，而且並未以第一語言執行任何論證任務來檢核；提供證據的同一批紀錄，也同時提供了「要反思」的指示。自我陳述的遷移是關於學習者相信自己做了什麼的陳述，它無法區分通則化，與「學生只是學會了一篇反思該長什麼樣」（[[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed 等人，2026]]）。
+
+**提升分數的協助，未必能在自身移除後留存。** [[wan-ai-radiology-education-meta-analysis-2026|Wan 等人（2026）]]統合 23 項 AI 輔助放射學教學的隨機試驗，發現短期測驗表現上有大幅增益（g = 0.96，95% CI 0.75–1.16），但只有四項試驗、252 位學習者評估了不使用工具時的判讀，而它們異質到無法統合（I² = 89.5%；預測區間 −0.60 到 3.07）。作者指出，保留與無輔助遷移是這個領域尚未測量的成果。
 
 ### 與相關概念的連結
 
 學習遷移連結到[[metacognition|後設認知]]（對理解的自我監控）、認知負荷理論（生成性與外在負荷）、[[desirable-difficulties|合意困難]]（有生產力的掙扎）、[[scaffolding|鷹架]]（逐步撤除的支持）、[[cognitive-offloading|過度依賴]]（工具依賴）與[[sociocultural-learning|社會文化學習]]（通用型 AI 替學生完成工作，因而運作於 ZPD 之外）。它是介於有協助表現與真正學習之間的橋樑——[[stanford-evidence-base-ai-k12-2026|Walker 等人（2026）]]所做的區分，也是[[intelligent-tutoring|AI 家教]]成效的核心問題。
+
+**第二項無 AI 測驗來自課堂研究，而不是回顧。** [[error-based-instruction-challenge-ai-stem-2026|Agastine 與 Badhri Narayanaa（2026）]]在 12 個預先分派的物理課堂中，測量移除 AI 後的延遲遷移：480 位學生中有 459 位完成了無 AI 測驗，而錯誤評析條件保留了班級層級的優勢，且該優勢在排除任一單一班級時依然成立。這項設計並非隨機化，因此估計依賴基線調整與班級層級建模，但它是少數嘗試檢驗錯誤評析工作能否越過工具的設計之一。
 
 ## 常見誤解
 

@@ -1,7 +1,7 @@
 ---
 title: 教师角色
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-12T12:22:04-05:00"
+updated: "2026-12-13T23:28:41-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -130,6 +130,8 @@ connected_podcasts: [teacher-role-curator-of-learning]
 被问到的每一组都拒绝替代，而可委派的部分被认为很窄。在来自教育者、学生与教育发展人员的 20 名参与者中，技术被框定为协助而非取代：参与者唯一愿意交出的角色部分是信息传递，而判断、诊断与问责被描述为在扩张而非收缩（[[krebs-educator-roles-higher-education-interviews-2026|Krebs 等（2026）]]）。这一说法内部的张力是自生的：同一批参与者既把角色描述为在扩张，又把它描述为更难划定边界——这既不符合替代叙事，也不符合简单的增强叙事。
 
 在同一个以人工智能为重点的专业学习共同体中追踪 74 名[[k-12|中学]]教师两年，为角色转变的幅度划定了界限：67 人在第一次访谈时尚未整合人工智能，到第三次访谈时仍有 39 人只用它自动化常规任务，而 35 人已在高质量水平上工作。被侵蚀的是判断，以及围绕判断的关系。82% 的人表示人工智能的输出压过或质疑了他们的专业判断，82% 的人描述学生先问人工智能、教师变成后备——这种降级是由一个以人工智能为重点的共同体中的志愿者报告的，而不是由持抵抗态度的样本报告的（[[chiu-k12-sdt-longitudinal-2026|Chiu（2026）]]）。
+
+一个工具能生成什么，就成了这门学科表面上是什么。[[tan-llm-homogenization-teaching-2026|Tan 等（2026）]]比较了两项任务中生成材料与人类撰写的材料，发现生成输出坍缩到其训练语料的众数例行做法上——数学中的计算题、写作中只做改正的评语——并且在多样性提示与后训练之后仍停留原处。他们关于这一职业的论证就由这一分布推出：随着生成材料填满课程，最容易自动化的那些例行做法变得更像教学，而更有抱负的教学所需的判断则更少有被演练的机会，这是[[deskilling|技能退化]]背后的一个具体机制。它也重新框定了上面的适应问题：值得保护的教师工作不是模型能很好复制的那套例行做法，而是偏离它的那个决定。
 
 - **教师并非带着同一种立场而来：** [[ellis-university-teacher-orientations-genai-2027|Ellis、Cook 与 Han（2027）]]访谈了澳大利亚一所大学的 30 位教师，发现其取向大致以二比一的比例偏向以教师为中心的 GenAI 评估用途：防止其被误用、节省备课时间，或者干脆回避它。假定教师持单一意愿立场的采纳建议，只覆盖了在场约三分之一的人。
 

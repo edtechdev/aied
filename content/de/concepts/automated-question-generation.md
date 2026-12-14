@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Automatische Aufgabengenerierung
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-13T23:47:00-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -83,6 +83,8 @@ Der größte Feldtest iterativer Verfeinerung zeigt in die andere Richtung: Übe
 - **Erkennbarkeit in einer realen Prüfung und was die Überprüfung tatsächlich aussortiert:** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt et al. (2026)]] nahmen 30 KI-generierte MCQs und 30 MCQs aus der nationalen Zulassungsprüfung (National Licensing Exam) in eine benotete, tablet-basierte Prüfung auf, die von 119 [[medical-education|Medizinstudierenden]] im fünften Studienjahr absolviert wurde; die KI-Items wurden von ChatGPT-4o und Gemini 1.5 Pro aus den kursinternen Materialien entworfen und durchliefen ein Expertengremium, das 82% von ihnen akzeptierte und 18,2% als unbrauchbar ausschied. Die Quellenzuordnung der Studierenden unterschied sich zwischen den beiden Item-Arten nicht, und Itemschwierigkeit, Distraktorverteilung und wahrgenommene curriculare Passung waren statistisch nicht unterscheidbar — ein Ergebnis zur *Wiedererkennung*, nicht zur Qualität, und der Grund, warum die Autoren den Nutzen des Workflows darin sehen, den Aufwand der Lehrenden vom Entwerfen zum Überprüfen zu verlagern, statt ihn zu beseitigen. Ein explorativer Unterschied blieb bestehen: Gemini-Items waren schwerer als die Items der Zulassungsprüfung (p = 0,028), ChatGPT-Items dagegen nicht (p = 0,984).
 - **Aufgabenabhängigkeit:** Die Zuverlässigkeit der Generierung variiert je nach Aufgabentyp. [[cong-confidence-asag-2026|Bewertung von Kurzantworten]] und [[self-referential-l2-writing-llm-assessment|analytische Bewertung von Schreibtexten]] zeigen, dass Aufgaben mit offenen Antworten und Schreibaufgaben schwieriger zuverlässig zu generieren und zu bewerten sind als strukturierte Aufgaben.
 - **Kognitive Qualität:** Die [[llm-educational-question-cognitive-depth|Bewertung der kognitiven Tiefe]] zeigt, dass generierte Items tendenziell zu Denkprozessen niedrigerer Ordnung neigen, sofern sie nicht explizit auf Lernergebnisse höherer Ordnung ausgerichtet sind.
+
+- **Item-Typ-Kollaps, gemessen an einer menschlichen Referenz:** Die stärkste bisherige Evidenz vergleicht die *Verteilung* dessen, wonach generierte Items fragen, nicht deren Korrektheit. Über 1.477 Aufgaben aus Illustrative Mathematics und passende Generierungen von sechs Modellen hinweg machten Rechenaufgaben etwa 49 % des menschlichen Sets aus, aber 81 % der direkt geprompteten Ausgabe, und Rechnen plus Konstruieren ergaben zusammen rund 96 % der generierten Items, während Analysieren und Verknüpfen jeweils unter 1 % blieben ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Zwei Verfahren des Diversity-Promptings und Nachtraining an menschlichen Demonstrationen senkten Rechnen nur auf 64 % und ließen die unterrepräsentierten Typen, wo sie waren: Die Generierungspipeline reproduziert die modale Routine ihrer Trainingsdaten, weshalb die Zusammensetzung der Item-Typen festgelegt und geprüft werden muss und nicht aus einem Prompt, der Vielfalt verlangt, angenommen werden darf.
 
 - **[[rubrics|Kriterienraster]] für die Item-Erstellung werden erfüllt, bevor die Ausrichtung auf die Kompetenzstufen gelingt.** Siebenundzwanzig von GPT-4 generierte Chemie-Items erfüllten im Durchschnitt 87,71 % von 22 binären Kriterien zur Item-Erstellung, doch nur 33,33 % reduzierten die Fachsprache und 48,15 % hielten die Antwortoptionen in ihrer Länge ausgewogen, und bei der Ausrichtung auf die Kompetenzstufen wurden lediglich 25,93 % exakte Übereinstimmung mit der aus dem Rasch-Modell abgeleiteten Schwierigkeit erreicht ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). Entscheidend ist die empirische Schwierigkeit, nicht die Checkliste.
 

@@ -1,9 +1,9 @@
 ---
 title: 護欄
 created: "2026-12-09T04:28:17-05:00"
-updated: "2026-12-12T16:21:45-05:00"
+updated: "2026-12-13T23:31:28-05:00"
 translation_of: "concepts/guardrails"
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **抵抗逢迎：** [[eduframetrap-llm-sycophancy-educational-safety|EduFrameTrap]]顯示導師會在權威與社會—[[affective-computing|情感]]壓力下讓步，扣住矯正性回饋。它主張「溫和但正確」的行為——驅動概念改變的矯正性摩擦——是一項安全要求。護欄必須抵抗[[ai-sycophancy|逢迎]]，而不只是毒性。
 - **教師在迴路中的品質保證：** [[ai-tutor-authoring-promptdecipher|PromptDecipher]]發現教師在部署前幾乎從不測試 AI 輔導機器人，因此把由教師主導的品質保證當成第一等的編寫活動來強制執行，做法是以修正為基礎的編輯，以及[[human-in-the-loop-ai|人在迴路中]]的驗證。
 - **學生的輸入是審核的問題所在，但僅止於勉強。** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian 等人（2025）]]在一套數學 ITS 的兩層安全過濾器內部署結構化聊天，發現現場部署的 54,384 則學生訊息中，只有 0.31% 在 OpenAI 審核 API 上得分達 0.1 或更高，而唯一被標為高風險的那一則是個誤報。各類別的門檻在上路成為政策之前，都經過紅隊校準——17 位教育者與設計者執行了 57 場對抗式對話。
+
+- **防護措施在哪裡作用，決定它能保護什麼。** 警告是在告知，系統提示指示是在形塑回覆，但只有傳輸前的轉換才改變供應商實際收到的內容：僅有指示的條件讓完全傳輸維持在 1.000，而一個本地、具狀態的規則把完全重建從 0.835 降到 0.390（[[zhang-disclosures-add-up-privacy-llm-2026|Zhang 等人，2026]]）。
 
 - **只寫可驗證的指示。** [[reflection-agent-fidelity-career-2026|Nepal 等人（2026）]]拿一個 GPT-4o 反思代理與它自己的系統提示對照稽核，發現忠實度與可查核性同步：機械性規則（回覆長度上限）被遵守，而行為性規則（「不要奉承」、「溫和地挑戰」）在它約一半的回合中被違反，且輸出裡沒有任何痕跡，行為違反又與較差的參與者結果同時出現。設計上的意涵是：用可驗證的措辭指定行為，並例行稽核對話紀錄，因為無法查核的護欄就無法依賴。
 - **在教育者無法稽核的模型外面，加一層可靠性層。** [[scaffolding-student-ai-dialogue-framework-2026|Muss、Leisten 與 Bardyn（2026）]]以外部驗證、針對性修補與安全回退把一個 LLM 包起來，並由一套發展與教學框架引導，同時保持模型無關與隱私保護。在一項與 12–16 歲學生共同創作、使用 LLM 驅動社交機器人的教室先導研究中，受引導的原型比僅用提示的基線吸引更多活動、[[student-engagement|投入]]與切題參與。架構上的要點是：安全可以附掛在系統*周圍*，而不需要取得系統內部的存取權——這正是分層護欄能在 [[k-12|K-12]] 情境中部署的原因。

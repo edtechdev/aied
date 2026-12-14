@@ -1,7 +1,7 @@
 ---
 title: AI 反馈质量
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:30:00-05:00"
 connected_faqs: [ai-save-instructor-time, ai-feedback-at-scale, checking-whether-educational-ai-works]
 connected_podcasts: [correct-answer-trap]
 connected_videos: [ai-in-the-feedback-loop]
@@ -11,7 +11,7 @@ technology: [generative-ai]
 assessment: [ai-feedback-quality, automated-assessment, feedback, formative-assessment]
 confidence: high
 translation_of: concepts/ai-feedback-quality
-source_updated: "2026-12-13T08:06:30-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,7 @@ AI 反馈质量不只是关于正确性。有效的反馈必须及时、具体�
 - AI 与教师的一致性在同一项写作任务内部依具体问题而定：在词汇选择上 F1 达 0.824，而在来源使用与证据上仅为 0.579——后者需要把某个来源与一项主张相权衡（[[automated-scoring-learning-diagnosis-mechanism-2026|Yao 与 Fan（2026）]]）。
 - **稳定的输出不等于有效的反馈。** 在 12 段 TEACH 框架的课堂视频中，信度与准确性分道扬镳——八个 LLM 端点中最稳定的那个，在面对持证专家时属于最弱之列（完全一致 0.31），且每个模型都偏重言语线索而非隐性的教学法证据，在缺少指令性言语的地方打分很低（[[melo-llm-classroom-observation-teach-2026|Melo et al.（2026）]]）。
 - **AI 教学评论的语言与感知质量：** [[wang-chatgpt-comments-video-learning-scaffolding-2026|Wang、Du 与 Jin（2026）]] 从词性构成、3-gram 多样性、Zipf 定律符合度、可读性、主题相关性（TF-IDF 与 BERTScore）以及学习者评分等维度，把 ChatGPT 生成的视频内支架评论与教师评论作对比。生成的评论*更*复杂、形容词更丰富，却*更*缺乏变化且更难读，在主题对齐上落后于人类评论（知识支持上 BERTScore 为 0.607 对 0.747），在被感知的时机与有用性上也落后——这表明 AI 反馈质量必须依据语言 [[accessibility|可及性]]可及性与 [[affective-computing|情感]]契合来评判，而不只是相关性。他们提出把这套分析组合作为一份可复用的 [[learning-analytics|学习分析]] 管线，用于审计 AI 生成的教学内容。
+- **反馈要求学生做什么，会坍缩为改正：** 上述质量维度判断的是一条评语写得如何、是否准确；另一个问题是它要求哪种修订工作。对照 61 名经验丰富的英语语言艺术教师对 448 篇作文给出的 3,021 条行内评语，六个模型在 73% 的评语中要求机械性修正，人类为 48%；使用直接改写的比例为 56% 对 25%，使用命令的比例为 73% 对 47%。要求解释、评价或连接观点的评语在人类反馈中本就少见，在模型反馈中更少见（[[tan-llm-homogenization-teaching-2026|Tan 等，2026]]）。多样性提示与后训练改变了词汇与评语长度，却没有恢复那些代表性不足的修订类型，因此一套评语可以通过可读性与可接受性检查，却向学生提供比其教师窄得多的工作范围。
 - **提示设计与模型选择作为质量的可测预测因子：** [[teacher-ai-literacy-prompt-feedback-quality-2026|Jacobsen et al.（2026）]] 用层级回归分解 AI 反馈质量的来源，数据来自为 153 位职前教师的备课目标生成的反馈。在四个系统变化的提示下、由三个模型生成的 240 条反馈中，仅模型一项就解释了九类质量评分中 26.9% 的方差，加入提示后把模型提升到 42.8%（ΔR² = 15.9%）；在一次使用最强模型—提示组合的复制中（345 条反馈），模型解释 18.4%，提示再解释 5.7%。最大的单一提示效应是负向的：把领域特定的技术术语替换为日常化转述，显著降低了反馈质量（β = −0.412），而在第一项研究中，加入具体示例与移除思维链指令并不显著。因此质量并不是"那个 AI"的固定属性——它由选择了哪个模型与任务如何被表述共同产出，而两者都是可教的。
 
 风格是一个有代价的质量维度：使用同一个模型时，指令式反馈在"优先处理关键特征"与具体性上得分更高，而[[socratic-method|苏格拉底式]]反馈提升了理解监控——且指令式反馈伴随更高的认知负荷（[[agent-type-feedback-style-self-directed-learning-2026|Han et al.（2026）]]）。

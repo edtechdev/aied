@@ -1,9 +1,9 @@
 ---
 title: 教育測量
 created: "2026-12-09T03:26:58-05:00"
-updated: "2026-12-09T03:26:58-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/educational-measurement"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -71,6 +71,7 @@ connected_articles: [acceptance-ai-english-tools-2026, age-tiered-ai-literacy-gu
 AI 素養是工具覆蓋最豐富的構念。存在兩大類：**表現本位測驗**（客觀、較不易受自我報告偏誤影響）與**自我報告量表**（主觀，捕捉知覺到的能力）。第二類的取捨正是[[self-report-measures|自我報告測量]]的主題：自我報告能便宜地觸及態度與知覺，但無法承載關於能力或行為的主張，而當平行的自我報告與表現測量相比時，存在 40% 的高估落差。
 
 - **表現本位（客觀）測量。** 旗艦是[[jin-glat-genai-literacy-assessment|GLAT（生成式 AI 素養評量測驗）]]，這是一份 20 題的多選題工具，建立在涵蓋四個向度（知道與理解、使用與應用、評估與創造、[[ethics|倫理]]）的 25 個概念藍圖上，並以 CTT + 2PL IRT 在 355 名學生上驗證（RMSEA = 0.03、CFI = 0.97、α = 0.80、ω = 0.81）。關鍵在於，GLAT 分數能預測 AI 輔助的任務表現，而自我報告不能——這是**表現本位測量優於自我報告**在 AI 素養上的證據。[[ai-literacy-assessment-misalignment|Zhang 等人，2026]] 的相關研究量化了自我報告與表現本位 AI 素養之間的落差（教師高估約 40%），而[[tracing-genai-literacy-interaction-patterns|Chen 等人（2026）]]追蹤實際的學生–AI 互動模式，而不依賴回報的使用情形。
+- **群體精確度，不等於個別分類。** GenAIT 的 18 個題項在 7,432 位愛沙尼亞高中學生上符合三參數 IRT 模型，但條件信度在第五百分位降到 .55。其分數也與自陳的 LLM 使用呈負相關：一般使用為 −.16，學校使用為 −.19（[[puppart-genait-ai-literacy-test-high-school-2026|Puppart、Laak 與 Aru，2026]]）。
 - **測量教師做什麼，而不只是知道什麼。** 一項 486 位教師的驗證產出了一份六向度工具，用於教師在教育上使用生成式 AI——管理、素材製作、評量、賦能、多元與動機——確認使用是多向度的，儘管自我報告無法承載關於課堂實務的主張（[[questionnaire-teachers-genai-uses-validation-2026|Pérez-Montesdeoca 等人（2026）]]）。
 - **自我報告量表。** [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|SAIL]] 在三個領域（AI 概念；應用與技術技能；AI 數位公民）與四個鷹架層級上操作化 AI 素養；[[ai-literacy-heptagon-2026|AI 素養七邊形]]則以四個對齊 Bloom 的精熟層級建構七個向度（技術、應用、[[critical-thinking|批判性思考]]、倫理、社會影響、整合、法律／[[regulation|法規]]）。[[genai-skill-bypass-literacy|Oliveira 等人（2026）]]描繪學生與教職員分歧的 AI 素養路徑，而[[panciroli-ai-literacy-episodes-situated-learning|Panciroli 等人，2023]]把素養評量扎根於[[situated-learning|情境學習]]的單元。面向年幼學習者的工具開發也在推進：AI 素養[[self-assessment|自我評估]]問卷（AIL-SAQ）由[[ai-literacy-self-assessment-questionnaire-primary-2025|Thianwan 與 Srikoon（2025）]]發展，是一份 15 題的自我報告量表，適用於 4 至 6 年級學生，圍繞「認識 AI」「認識 AI 如何運作」與「為與 AI 共存而學習」組織。該量表以 335 名學生進行探索性因素分析、另以 579 名學生進行驗證性因素分析，整體 Cronbach's alpha 為 .934。
 - **[[discipline-specific-aied|領域特定]]的 AI 素養。** [[teacher-education-ai-literacy-sdt-2026|Chiu 等人（2026）]]發展[[teacher-role|教師]]的 AI 素養測量，立基於[[self-determination-theory|自我決定理論]]架構（382 位教師，經因素驗證）；[[conceptualizing-preservice-teachers-ai-readiness-2026|Reyes-Rojas 等人（2026）]]測量職前教師的[[teacher-ai-competency|教師 AI 準備度]]，取徑為智慧型 [[tpack|TPACK]]；[[ai-literacy-career-adaptability-business-2026|Testa 等人（2026）]]評量學生的 AI 準備度與[[career-development-and-readiness|職涯適應力]]，場域為[[business-education|商業教育]]；[[llm-critical-thinking-teamwork-review|Martínez-Peláez 等人（2025）]]回顧用於 LLM 支持的批判性思考與團隊合作成果的工具。延伸到教育者測量，教師 AI 素養量表（TAILS）把 ED-AI 架構的六個向度操作化，專門測量[[teacher-education|語言教師教育]]中的 AI 素養（經因素分析驗證），填補了以學生或一般使用者為對象的評量所留下的缺口。

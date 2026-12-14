@@ -1,7 +1,7 @@
 ---
 title: 数字鸿沟
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-13T23:31:39-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
 type: concept
@@ -9,7 +9,7 @@ foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -102,6 +102,8 @@ AI 为技术的公平意涵增添了新的层面。算法偏见可能对来自�
 ## 与相关概念的联系
 
 数字鸿沟是[[equity-in-ai-education|公平性]]研究的核心关切，与[[ai-literacy|AI 素养]]（被定位为应对结构性壁垒的核心机制）以及[[ethics|伦理]]和[[bias-mitigation|偏见缓解]]（因为算法偏见对边缘化群体影响不成比例）紧密相关。它连接到[[ai-education|AI 教育]]和[[higher-ed|高等教育]]——获取与能力差距显现的场所——并与[[student-experience|学生体验]]相关，因为它塑造了谁能切实参与被 AI 塑造的学习。农村与偏远地区的学校教育正是这些差距叠加的一种情境；参见[[rural-education|乡村教育]]。
+
+**离线模型如今是一项技术选项，而不只是政策愿望。** [[offline-llm-math-tutors-low-resource-2026|Cervera（2026）]]评测了从 11 亿到 70 亿参数的八个开放模型，把它们压缩到 4 位精度，在 MathDial-Bridge 上作为离线数学导师，并以检索已解示例作为增强。量化后的模型在无网络连接的情况下运行，而检索层改变了它们的辅导行为，不过评测针对的是模拟的辅导对话，而不是学生。这一区别对公平性主张很重要：硬件壁垒显然可以被跨越，而缺乏网络连接的学生所获得的学习收益仍未被测量。
 
 ## 这对实践意味着什么
 

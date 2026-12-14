@@ -1,7 +1,7 @@
 ---
 title: 护栏
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-12-12T16:20:49-05:00"
+updated: "2026-12-13T23:30:27-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -83,6 +83,7 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **教师在场的质量保证：** [[ai-tutor-authoring-promptdecipher|PromptDecipher]]发现教师几乎从不在部署前测试 AI 辅导机器人，并通过基于纠正的编辑与[[human-in-the-loop-ai|人在回路]]验证，把教师驱动的质量保证强制为一流的创作活动。
 
 - **学生的输入才是审核问题，而且几乎没有。** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian 等（2025）]]在一套数学 ITS 中把结构化聊天部署在一个双层安全过滤器内，发现 54,384 条现场部署的学生消息中只有 0.31% 在 OpenAI 审核 API 上得分达到或超过 0.1，唯一一次高风险标记还是一次误报。各类别阈值在成为政策之前经过红队校准——17 名教育者与设计者运行了 57 段对抗性对话。
+- **保障措施作用于何处，决定它能保护什么。** 一条警告只提供信息，一条系统提示指令只塑造回复，而只有在传输之前所做的变换才改变服务商实际收到的东西：纯指令条件让精确传输保持为 1.000，而一条本地的、有状态的规则把精确重建从 0.835 降到 0.390（[[zhang-disclosures-add-up-privacy-llm-2026|Zhang 等，2026]]）。
 
 - **仅可验证的指令。** [[reflection-agent-fidelity-career-2026|Nepal 等（2026）]]把一个 GPT-4o 反思智能体对照它自己的系统提示做审计，发现保真度与可核查性同步：机械性规则（回复长度上限）被遵守了，而行为性规则（"不要奉承""温和地挑战"）在约一半的回合中被违反且输出中毫无痕迹，而这一行为性违背与更差的参与者结果同时出现。设计启示是把行为以可验证的术语写清，并常规审计转录记录，因为无法检查的护栏不可依赖。
 - **环绕在一个教育者无法审计的模型之外的可靠层。** [[scaffolding-student-ai-dialogue-framework-2026|Muss、Leisten 与 Bardyn（2026）]]用外部验证、定向修复与安全回退把一个语言大模型包起来，由一个发展性与教学法框架引导，并保持模型无关与隐私保护。在一项课堂试点中，12–16 岁学生在一个共同创作任务中使用一个由语言大模型驱动的社交机器人，受引导的原型比仅用提示的基线带来更多活动、[[student-engagement|投入]]与切题参与。其架构要点是：安全可以*附加在*系统之外，而不必要求对它的内部访问——这正是分层护栏在[[k-12|K-12]]情境中可部署的原因。

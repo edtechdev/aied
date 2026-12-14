@@ -2,7 +2,7 @@
 connected_resources: [master-instructional-design]
 title: 职场学习
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-09T14:05:00-05:00"
+updated: "2026-12-13T23:48:47-05:00"
 type: concept
 foundations: [ai-literacy, educational-development]
 technology: [generative-ai, llm, simulation]
@@ -11,7 +11,7 @@ audience: [instructors, administrators, learners]
 level: [adult learning, higher ed]
 confidence: high
 translation_of: concepts/professional-training
-source_updated: "2026-12-09T14:05:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:

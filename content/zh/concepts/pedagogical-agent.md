@@ -1,7 +1,7 @@
 ---
 title: 教学智能体
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-13T23:30:50-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -94,6 +94,8 @@ connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-p
 - **教学与技术创新的主题体量大，但归因薄弱。** 一项对 99 条 LLM 创造力与知识生成记录的概览性综述，把其中 **23** 条归于教学与技术创新。它涵盖[[pedagogical-agent|教学智能体]]、[[virtual-and-augmented-reality|虚拟现实与增强现实]]环境、[[simulation|模拟平台]]与 AI 驱动的教学设计（[[koirala-llm-creativity-knowledge-scoping-2026|Koirala 等人（2026）]]）。其告诫直接关系到评估实践：一个模拟或 VR 组件本身并不证明 LLM 的贡献，这一主题必须与学习者层面的结果分开解读。该计数描述的也是发表体量而非证据强度，因为该综述未做批判性评估。
 
 角色分布是这批文献中未被报告的那一部分。[[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez 及其同事]]对可持续发展教育中生成式 AI 的 25 项研究做了一项概览性综述，发现该工具压倒性地被设定为一个作答并解释的辅导者，而很少成为一场审议中的伙伴——在那样的审议里，学生必须为自己的立场辩护。在所描述的作业中，有 44 项被分析了"谁持有立场"：学习者持有立场的有 8 项，模型提供立场的有 3 项，而在把模型当作神谕的七项研究中，双方都不必论证。课程声称自己在教的能力与智能体被赋予的角色并不匹配，而 25 项研究中有 19 项根本没有点名任何能力框架。
+
+**人格是一项带有社会后果的设计决定，无论它是否被公开。** [[yan-tacit-regulation-ai-peer-personas-2027|Yan 等（2027）]]在 572 个三人小组中给智能体分配了鼓励型与异议型人格，且未披露其中有一台机器在场。支持型智能体在全部三项任务上都提升了整组讨论质量（相对全人类小组为 0.59 到 0.73 个标准差单位），异议型智能体在创造性与伦理性任务中降低了它，而学习者只有约三分之一的情形识破了智能体。作者把这一模式读作一种隐性课程：人格先教会了支持或异议的规范，然后才有人问它是谁写的。
 ## 实践指引
 
 为学习者的能动性而设计，而不是为模型的便利而设计。优先采用辅导专用的保障措施——[[scaffolding|脚手架]]、提示、[[socratic-method|苏格拉底式提问]]、[[misconceptions|迷思]]定向——而非原始答案生成，因为解题与教学是分岔的。按用户角色（家长对孩子、同伴对同伴）分配支持，而不是通过一个单一的通用界面，并把协作视为支架化的有效目标。不要假定学生会采纳支架；要在真实情境中评估采纳度。把[[human-in-the-loop-ai|人工监督]]建入创作流程——正如[[ai-tutor-authoring-promptdecipher|PromptDecipher]]所做的那样，它把教师对机器人回应的质检作为一等公民的活动——并在质量可保之处选用更便宜的后端。分开报告教学与解题分数，并与用户一起验证生成的内容，而非假定生成即有用。

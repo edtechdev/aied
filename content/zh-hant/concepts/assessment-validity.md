@@ -1,9 +1,9 @@
 ---
 title: 評量效度
 created: "2026-12-09T03:26:58-05:00"
-updated: "2026-12-12T12:22:22-05:00"
+updated: "2026-12-13T23:27:00-05:00"
 translation_of: "concepts/assessment-validity"
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,7 @@ connected_articles: [le-cognitive-offloading-competence-assessment-2026, ai-agen
 - **模擬的專家小組是較弱的評分依據。** ChatGPT 起草的腳本一致性題目通過了專家審閱，但它的 15 位虛擬專家評分依據內部一致性較低（alpha 0.27 與 0.43，對照 0.55 與 0.59），且無法像人類小組那樣區分專科醫師與住院醫師（[[keskin-chatgpt-script-concordance-anesthesiology-2026|Keskin 等（2026）]]）。
 
 - **單一最佳答案格式在情境知識上吃緊。** 同一套框架能乾淨地生成陳述性、明確表述的知識，但針對脈絡性、程序性或推論性知識的題目，則產生歧義與重疊的選項（[[cassano-llm-mcq-video-transcripts-2026|Cassano 等，2026]]）。
+- **可爭議性是一項效度要求，而不是外部的保障機制。** 一篇概念分析主張，AI 中介的判斷只有在學生能對它提出爭議時才稱得上有效：個別的反駁證據是透過那套程序進入效度論證的，而取得反駁機會的不平等，會在分數使用推論上引入構念無關變異，這是評分階段的同意度無法偵測的（[[ragusa-explainability-contestability-automated-assessment-2026|Ragusa、Masi 與 Nico，2026]]）。
 - **真實評量：** [[authentic-assessment|真實評量]]與[[ai-assessment-scale-reform|AI 評量量表]]提出了保住效度的評量重新設計。
 - **信心與校準：** [[automated-assessment|具信心意識的系統]]透過標記不確定的評量來提升效度。
 - **[[embodied-learning|具身]]與多模態證據：** 純口語的評量可能把語言流暢誤認為概念知識；[[multimodal-embodied-cognition-oral-explanations-2026|Morphew 等]]顯示，把電腦視覺的手勢分析與 LLM 的語音分析結合，能提升構念效度與[[equity-in-ai-education|公平性]]，因為它捕捉到透過手勢、而不只是透過言語表達的理解——減少對以非口語方式表達理解的學習者之偏誤。
@@ -184,6 +185,8 @@ Winstone、Gravett 與 Elkington 把生成式 AI 的評量問題，框定為 Rit
 **高可見度、高責任的角落，有一套已完成的設計。** 一門印尼的大學部課程結合歷程作品集、AI 稽核日誌與五分鐘口試答辯，使任何單一產物都無法承載被委派的論證：草稿顯示主張如何改變，日誌記錄查核了什麼，答辯則檢驗學生在無輔助下能解釋什麼（[[huda-formative-assessment-cognitive-offloading-2026|Huda 與 Syafira，2026]]）。授課教師的基線是兩年來日益流暢卻日益淺薄、參考文獻根本不存在的論文。這裡的效度不是任務類型的屬性，而是課程所要求的證據鏈的屬性。
 
 **AI 生成的文本可能比它所取代的文本更難讀，而這是一個效度問題。** 在一項隨機比較中，110 位大學生評定一篇由 ChatGPT 撰寫、關於庫斯克號潛艦災難的文章，負擔高於 BBC 就同一事件撰寫的人類文章：在六題組合量表上為 3.20 對 2.05，並有 38.2% 通報心智疲勞，對照 10.9%（[[haguma-reader-burden-ai-text-2026|Haguma 等，2026]]）。語言差異依語域朝不同方向移動，因此沒有單一的易讀性公式能捕捉這個效果。一份由流暢模型輸出拼成的測驗，可能測的是閱讀耐力，而不是它點名的那個構念。
+
+**題目品質不是單一分數，而生成題目會沿著它分裂。** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh、Guo 與 Alves（2026）]]發現，在一份 115 題的準備考試中，AI 生成的題目在難度與鑑別度上與人類題目相當，但在決定效度的地方較弱：較少題目具有單一最佳答案，較少題目有可信的誘答項，而內部一致性從人類題目的 0.782 降到混合題目的 0.639、僅用提示生成的 0.563。作者推估，以同樣方式拼成的一份 30 題測驗，會降到 0.596 與 0.563。
 
 
 ## 近期證據

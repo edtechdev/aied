@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: 自动题目生成
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-13T23:27:59-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/automated-question-generation
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -83,10 +83,13 @@ AQG 的核心挑战是**质量控制**：
 - **真实考试中的可辨识性，以及审阅究竟去掉了什么：** [[vogt-ai-mcq-recognition-medical-assessment-2026|Vogt 等（2026）]]把 30 道 AI 生成的选择题与 30 道国家执业医师考试选择题放进一场由 119 名五年级 [[medical-education|医学生]]参加的评分平板考试中，AI 题目由 ChatGPT-4o 与 Gemini 1.5 Pro 依据课程自身材料起草，再经一个接受了其中 82%、剔除了 18.2% 为不可用的专家评审组审定。学生对两类题目的来源归因没有差异，题目难度、干扰项分布与感知到的课程对齐在统计上不可区分——这是一个*可辨识性*结果而非质量结果，也是作者把该工作流的益处描述为把教育者的精力从起草转移到审阅、而非消除它的原因。一项探索性差异得以保留：Gemini 题目难于执业考试题目（p = 0.028），而 ChatGPT 题目不然（p = 0.984）。
 - **任务依赖性：** 生成的可靠性因题型而异。[[cong-confidence-asag-2026|简答题评分]]与 [[self-referential-l2-writing-llm-assessment|分析性写作评估]]显示，开放回答与写作类题目比结构化题目更难可靠地生成与评分。
 - **认知质量：** [[llm-educational-question-cognitive-depth|认知深度评估]]显示，除非明确为高阶结果设计，生成的题目可能偏向低阶思维。
+- **以人类参照来测量的题型坍缩：** 迄今最强的证据比较的是生成题目要求学生做什么的*分布*，而不是它们的正确性。在 1,477 道 Illustrative Mathematics 题目与六个模型的匹配生成之间，计算类题目约占人类集合的 49%，却占直接提示输出的 81%；计算与建构合计约占生成题目的 96%，而分析与连接各低于 1%（[[tan-llm-homogenization-teaching-2026|Tan 等，2026]]）。两种多样性提示方法与在人类示范上的后训练只把计算类降到 64%，并把代表性不足的类型留在原处：生成流水线复制其训练数据的众数例行做法，因此题型构成必须被明确规定并检查，而不能指望一句要求多样性的提示。
 
 - **题目写作[[rubrics|评分量表]]先通过，对齐却未必。** 27 道由 GPT-4 生成的化学题目平均满足 22 项二元题目写作标准中的 87.71%，但只有 33.33% 减少了专门化用语、48.15% 平衡了选项长度，而与 Rasch 隐含难度相比，能力层级对齐的完全一致率只有 25.93%（[[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer 等（2026）]]）。真正重要的检查是实证难度，而不是那张清单。
 - **自动标注认知层级无法迁移到生成题目。** 一个在精选题库上训练的 Bloom 分类器，在 AI 生成的题目上崩溃——宏 F1 从分布内的 0.88 跌到分布外的 0.48 与 0.20——因为生成题目平均词数远多（18.2 对 9.3），且与精选语料共享的 Bloom 触发动词中位数只有 10.5%，而一组更接近的集合为 35.1%；在带标签的分布外数据上重训练是最大的单项增益，所需阈值约为 N > 1,000 个标注样本（[[bloom-classifier-ai-assisted-questions-2026|Castanares 等，2026]]）。
 - Gemini-2.5-flash 为 315 道 Python 数据科学 Parsons 题生成了 1,260 个语义干扰项，其中 750 个（59.52%）通过了每一项纳入检查：略多于一半能够编译，而在能够编译的干扰项中，90.78% 也改变了程序的输出（[[zou-semantic-distractors-parsons-problems-2026|Zou，2026]]）。
+
+**先说明推理，再写题目，会改变题目所测量的东西。** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh、Guo 与 Alves（2026）]]让一个模型先起草一份鉴别诊断的认知模型、再写题目，然后把 50 道这样的题目与 50 道纯提示题目和 50 道人类题目交给七名盲评专家评分。混合题目在总体质量上与人类题目相当，且更常被评为考查应用，但人类题目更常只有一个无歧义的正确答案（0.89 对 0.81）和合理的干扰项（0.87 对 0.80），而 100 道生成题目中有 66 道通过了审阅与修订。
 
 ## 在自适应与个性化学习中的作用
 

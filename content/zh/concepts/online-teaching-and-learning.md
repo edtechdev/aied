@@ -1,7 +1,7 @@
 ---
 title: 在线教学与学习
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-12-09T17:00:00-05:00"
+updated: "2026-12-13T23:32:20-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -12,7 +12,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -102,6 +102,8 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 - **公平与数字鸿沟。** 可靠设备、连接与高质量 AI 的获得情况参差不齐；带 AI 的在线学习可能扩大而非缩小 [[equity-in-ai-education|公平性]] 差距（[[digital-divide|数字鸿沟]]）。
 - **数据隐私与信任。** 在线平台收集丰富的学习者数据；AI 系统引发透明度与隐私关切（[[privacy|隐私]]），对兼顾工作与学习的成人尤甚。
 - **组织准备度。** KhanMigo 的失败——学习者实际上并未与该聊天机器人互动，收益证据有限——告诫人们，技术能力必须与 [[governance|AI 治理]] 和组织准备度相匹配。
+
+**远程教育建议所依据的互动理论，都假定每条消息都由人写出。** 摩尔（Moore）的学习者—内容、学习者—教师与学习者—学习者三类互动，以及建立在其上的交互距离测量，都是为人类发起并撰写的信息交换而定义的。智能体系统打破了这两个假定：智能体可以发布问题、选择下一份阅读材料、起草学习者收到的回复（[[oncu-agentic-ai-distance-education-interaction-2027|Öncü、Yardım Eray 与 Bozkurt（2027）]]）。作者保留摩尔的三类互动，并把界面置于其下，作为安排交换、并可能撰写其中一部分的层级。他们提出的构念**主动性的所在**，把"谁决定一次交换应当发生"与"谁撰写了这条消息"分开，因为前者关系到[[agency|学习者自主性]]，后者关系到对话。由于摩尔把对话定义为人际的，一条措辞得体的智能体消息带来了回应性却没有对话，而回应性调查可能把它读成对话。
 
 ### 当提交物可以脱离学习者被产出时的评估效度
 

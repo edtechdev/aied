@@ -2,7 +2,7 @@
 connected_resources: [matt-pocock-skills]
 title: 自我导向学习（Self-Directed Learning）
 created: "2026-08-20T06:35:00-04:00"
-updated: "2026-12-09T14:05:00-05:00"
+updated: "2026-12-13T23:48:47-05:00"
 type: concept
 foundations: [agency]
 pedagogy: [lifelong-learning, motivation, self-efficacy, self-regulated-learning]
@@ -10,7 +10,7 @@ technology: [generative-ai]
 level: [higher ed, adult learning]
 confidence: high
 translation_of: concepts/self-directed-learning
-source_updated: "2026-12-09T14:05:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:

@@ -1,13 +1,13 @@
 ---
 title: 学习者建模与自适应教学
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-12T12:19:58-05:00"
+updated: "2026-12-13T23:30:27-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard、Goudarzi 与 Robb（2026）]] 从分类器一侧展示了同样的失效：从 153 名[[undergraduate-education|本科生]]的[[problem-solving|问题解决]]对话推断学习风格维度，在准确率上看似中等，直到按类别的召回率暴露出对主导标签的预测，其中 Intuitive 与 Global 学习者被系统性地识别不足，而少样本示例有时会放大多数类的偏差。
 
 **一次更新可能改写一个并未获得新证据的学习者。** 当学生、练习与概念共享同一个消息传递图时，在下次刷新时录入一名学生，会扰动相隔数跳的邻居的嵌入，于是一个返校学生的画像会在没有关于该学生的新证据的情况下发生移动。围绕三个图[[cognitive-diagnosis|认知诊断]]骨干模型的持续学习包装器在多数设定下胜过朴素微调，但遗忘在每一对上都仍为负值，且在 ASSIST-17 上配合 SeGCD 时，该包装器的遗忘比微调更多（AF-ACC −0.2093 对 −0.1654），因此只有按队列报告才能显示哪些学习者发生了移动（[[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu 等，2026]]）。
+
+**一个候选的学习者模型变量必须两次赢得可行动性。** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk 与 Tammets（2026）]]提出一种双重审计：变量必须区分学习者画像，而且必须在支持减少之后仍与表现相关。如果画像本就是由这些变量构建的，那么仅靠区分就是循环论证，因为此时只是证明模型能复原自己的输入。第二个条件加入了一个并非由模型产出的结局，而这正是系统在可以选择或撤回帮助之前所需要的。这一审计也把负担上移到任务：一个变量能否通过，取决于任务使什么变得可观察；点击与完成痕迹确认的是参与，而不是推理。
 
 ## LLM 时代的建模
 

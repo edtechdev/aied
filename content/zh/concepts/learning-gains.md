@@ -1,7 +1,7 @@
 ---
 title: 学习收益
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-12T12:23:08-05:00"
+updated: "2026-12-13T23:32:03-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -13,7 +13,7 @@ connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -85,6 +85,8 @@ connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-l
 
 - **收益可以来自重配教师时间，而非来自[[automated-assessment|AI 评分]]。**在一项横跨 178 所巴西学校（约 19,000 名高三学生）的随机实验中，AI 与人工[[automated-essay-scoring|作文评分]]产生相同的考试收益，但 AI 课堂多了约 35% 关于写作的一对一师生对话，且最底四分位在两种条件下都没有改善（[[ai-changing-teaching-workflows|Ler，2026]]）。
 - **在教师中介的 AI 中，移动收益的是备课，而不是工具本身。**在巴西 19 个公立学校的算术课堂中，由受过培训的教师授课的学生优于对照组，但在该培训之上加入 AIED-U 系统并未带来进一步的学习收益，且教师工作量与收益呈负相关（[[rodrigues-aied-unplugged-numeracy-2026|Rodrigues 等（2026）]]）。
+
+- **报告中的支持可能与实测成绩分道扬镳。** 在越南一所大学两个完整的英语专业班级中，[[chatgpt-writing-feedback-english-majors-2027|Dinh（2027）]]发现，使用 ChatGPT 获取写作反馈的班级与常规授课班级在课程结束时没有可测的差异，而反思日志与访谈则描述了在语法、组织、修订以及对建议作选择性评价方面的帮助，同时也提到了笼统的输出与习惯性依赖。该研究每班一个条件、使用先后课程的成绩，因此这一关联是探索性的——但学生所报告的内容与成绩所显示的内容之间的落差，正是这一测量问题的缩影。
 
 **要点：**证据的分量支持来自 AI 的**适度、有条件、依设计而定的学习收益**——当 AI 被结构化为教练而非答案、带护栏、并与无辅助结果测量配对时是真实的，而当它替代学习者自身努力时则缺席或为负。这就是为何学习收益作为结果必须用有效的、抗 AI 的工具测量，以及为何[[ai-ed-evaluation|人工智能教育评价]]把效力主张与[[research-methods-aied|方法性]]审视配对。
 

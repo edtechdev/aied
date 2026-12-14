@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: Escrita
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-13T02:39:53-05:00"
+updated: "2026-12-13T23:46:10-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -12,7 +12,7 @@ level: [higher ed]
 connected_faqs: [writing-instruction-ai-best-practices, developing-ai-tutor]
 confidence: high
 translation_of: concepts/writing-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês; ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -145,6 +145,7 @@ Como a escrita não tem uma única resposta correta, as ferramentas de escrita c
 - **Trate os estágios da escrita de formas diferentes.** O envolvimento da IA no planejamento reduz menos a propriedade percebida que no rascunho, e o rascunho gerado por IA produz a maior redução de propriedade. Assim, um coach pode fazer perguntas e criticar esboços no planejamento, exigindo que quem aprende produza a prosa primeiro no rascunho.
 - **Torne o feedback priorizado e reflexivo.** Cada rodada pode oferecer uma força a preservar, um problema de alto impacto, uma pergunta que exija o juízo de quem escreve, e um objetivo concreto de revisão —, e o coach deveria pedir a quem aprende que avalie se concorda com uma sugestão, desenvolvendo juízo avaliativo em vez de obediência.
 - **Preserve a voz autoral e proteja-se contra a homogeneização.** O coach deveria distinguir erros, problemas de clareza, escolhas retóricas e preferências de estilo — e não "corrigir" automaticamente estas últimas, especialmente para escritores multilíngues e estilos retóricos não padrão.
+- **Verifique o que o feedback pede, não apenas como ele soa.** Comentários gerados são mais uniformes que comentários de professores no tipo de revisão que solicitam, não apenas na formulação. Contra 3.021 comentários de 61 professores experientes de ELA, seis modelos pediram correções mecânicas em 73% dos comentários contra 48% dos humanos e usaram correções diretas em 56% contra 25%. Pedidos para interpretar, avaliar ou conectar ideias eram raros no feedback humano e mais raros no feedback gerado. O prompting para diversidade e o pós-treinamento mudaram o vocabulário e o comprimento sem mudar essa mistura ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Um curso de escrita que terceiriza os comentários a um modelo está, portanto, escolhendo um currículo de revisão mais estreito, e a correção é especificar os tipos de revisão que a tarefa exige e verificar a distribuição da saída contra eles.
 - **Planeje a etapa de edição que o rascunho cria.** Em um projeto de composição de primeiro ano com 28 estudantes, a descoberta central da segunda turma foi que o texto do modelo remove a voz — um estudante o chamou de "um bloco ou lista de texto sem graça" —, e vários notaram que o uso de IA poderia aumentar, em vez de reduzir, o tempo que uma tarefa leva ([[dumin-ai-research-projects-first-year-writing-2026|Dumin, 2026]]). Nomear e avaliar essa etapa de reconciliação ensina a parte com que os estudantes de fato lutam.
 - **Ensine o processo, não apenas a ferramenta.** Uma unidade de processo–gênero de cinco semanas que construiu planejamento, análise de gênero e revisão em torno da escrita multimodal apoiada por IA elevou os três resultados em um quase-experimento com 32 estudantes do sétimo ano (texto informativo r = 0,66; multimodal r = 0,84; escrita assistida por IA r = 0,86) ([[gunay-ozden-process-genre-ai-writing-2026|Günay e Özden, 2026]]).
 - **Tempo de planejamento não é trabalho de planejamento.** Em uma comparação de coorte com 19 crianças de 8 a 14 anos, as que tinham um botão de ideias passaram 49,9% do tempo de escrita planejando contra 39,8%, e 47,5% traduzindo contra 59,8%, mas a revisão ficou abaixo de 3% nas duas versões. Suas histórias ganharam diversidade lexical (69,40 contra 59,22) enquanto perdiam coesão referencial (24,50 contra 51,67), uma lacuna descritiva, e não um efeito testado. O apoio na etapa de planejamento não é, portanto, sem custo: fornecer ideias antecipa o plano e deixa quem escreve transcrevendo-o, o que limita a orientação baseada em etapas acima ([[han-ai-story-suggestions-childrens-writing-2026|Han et al., 2026]]).

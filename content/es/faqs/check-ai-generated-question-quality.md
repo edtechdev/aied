@@ -1,7 +1,7 @@
 ---
 title: "¿Cómo compruebo si las preguntas de cuestionario y examen generadas por IA son realmente buenas?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-23T14:15:00-05:00"
+updated: "2026-12-13T23:45:57-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Esta es una traducción automática de la página en inglés y todavía no ha sido revisada por una persona hablante nativa."
 contributors: [editor]
@@ -73,6 +73,8 @@ Mire las opciones y las reglas de puntuación juntas. ¿Son los distractores pla
 Por último, pregunte a quién excluye el ítem. La carga de lectura, el contexto cultural, los elementos visuales y el formato pueden imponer exigencias ajenas al resultado. Para un estudiante multilingüe o con discapacidad, un ítem que premia la lectura rápida está midiendo algo que usted no pretendía, y el [[differential-effects-across-learner-groups|rendimiento por subgrupos]] es donde eso aparece.
 
 Un segundo modelo puede ayudarle a detectar problemas, y la coincidencia entre dos modelos no es una verificación independiente de la corrección. Comparten datos de entrenamiento y modos de fallo. Resuelva el ítem y después haga que una persona cualificada revise los que vayan a contar.
+
+Seis dimensiones juzgadas ítem por ítem todavía pasan por alto lo que el conjunto hace como totalidad. Cuente los tipos de tarea en el lote —qué exige responder cada ítem al estudiantado— y compare esa mezcla con una unidad de autoría humana sobre el mismo objetivo. Frente a 1.477 problemas curriculares, seis modelos produjeron conjuntos en los que los ítems de cálculo eran cerca del 81% del total donde el conjunto humano tenía el 49%, cálculo y construcción juntos sumaban aproximadamente el 96%, y análisis y conexión quedaban cada uno por debajo del 1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Pedir variedad al modelo no repara la mezcla: dos métodos de indicaciones de diversidad bajaron el cálculo al 64%, aún muy por encima de la tasa humana, y dejaron los tipos raros donde estaban. Un banco de preguntas generado puede ser exacto, tener claves correctas y estar bien alineado y, aun así, haber eliminado en silencio la mayor parte del trabajo interpretativo de una unidad.
 
 ## No deje que la etiqueta de dificultad decida
 

@@ -1,8 +1,8 @@
 ---
 title: 认知负荷理论
 created: "2026-12-12T12:25:00-05:00"
-updated: "2026-12-12T12:25:00-05:00"
-source_updated: "2026-12-12T04:12:46-05:00"
+updated: "2026-12-13T23:28:58-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -99,6 +99,8 @@ Sweller 自 1980 年代发展出的解释，把学习视为在一个狭窄瓶颈
 **分析单位。** [[distributed-cognition|分布式认知]] 与 [[sidorkin-extended-executive-cognition-2025|Sidorkin（2025）的延展执行认知]] 论证，在工具丰富的工作中，负荷由人与系统共同承担。认知负荷理论建模的是一个工作记忆；一个学习者加上一个智能体不是一个工作记忆，而该理论对这对组合没有定论。
 
 **时间。** [[critical-thinking-paradox-genai-learning-2026|Lin 与 Al-Hada（2026）]] 命名了 *认知债务*：一种可能累积的、在无辅助表现上的下降，其持续时间超过被辅助的那一段。单次会话的负荷测量看不到它，而这一构念正是把一次舒适的会话视为学习弱证据的主要理由。
+
+**一项随机试验在帮助是可选的、且锚定于指定文本时，发现了负荷的下降。** [[cognitive-load-genai-reading-rct-2027|Veng 与 Rutherford（2026）]]让 92 名英语学习者在阅读统计学文本时可以可选地使用一个聊天机器人，并对照一组回答同样弹出式负荷调查的主动对照组和一个一切照常组。理解分数高于两者，且只有外在负荷路径带有显著的间接效应：外在负荷下降，关联负荷上升，内在负荷没有移动。差别在设计中：访问是可选的，并锚定于指定的文本，因此帮助出现在阅读卡住的地方，而不是取代阅读本身。
 
 ## 实践启示
 

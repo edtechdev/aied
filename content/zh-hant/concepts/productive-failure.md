@@ -1,9 +1,9 @@
 ---
 title: 生產性失敗
 created: "2026-12-09T04:13:18-05:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:32:00-05:00"
 translation_of: "concepts/productive-failure"
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
 foundations: [cognitive-offloading]
@@ -79,6 +79,8 @@ PF 架構已透過相關設計延伸，包括**替代性失敗**、**解法多�
 - **AI 生成的錯誤作為挑釁：** [[pedagogy-ai-mistakes|AI 錯誤的教學法]]刻意把 AI 錯誤與[[hallucination-risk|幻覺]]當作[[teacher-role|教學]]工具，把錯誤輸出視為認知上的挑釁，與生產性失敗的思路一致。
 
 這使生產性失敗成為[[ai-ed-evaluation|評估教育中的 AI]]的核心透鏡：問題不在於 AI 是否有幫助，而在於它的幫助方式是否**保留了那藉以建構持久學習的掙扎**。
+
+**可供研究的錯誤可以是模型的，而不是學生的。** [[error-based-instruction-challenge-ai-stem-2026|Agastine 與 Badhri Narayanaa（2026）]]在 12 個預先分派的物理課堂中，讓 480 位學生進行四節比較 AI 解釋的課程：一組使用正確的解釋，另一組使用植入錯誤、需要找出並改正的解釋。錯誤評析組在基線調整後，於 AI 素養與概念理解上增益更多；而在 459 位學生參與的延遲無 AI 遷移測驗中，該組仍保有約四點五分的班級層級優勢。教學生稽核機器的推理，是生產性失敗的一種變體，而且不需要他們先失敗。
 
 ## 對教師與教學設計的意涵
 

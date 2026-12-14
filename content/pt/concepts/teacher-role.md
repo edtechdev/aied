@@ -1,7 +1,7 @@
 ---
 title: Docência
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-13T02:37:17-05:00"
+updated: "2026-12-13T23:46:10-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -11,7 +11,7 @@ level: [k 12, higher ed]
 connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-time, faculty-ai-competencies, faculty-development-ai, asynchronous-online-courses-ai, making-simulated-students-behave-like-learners]
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Esta é uma tradução automática da página em inglês e ainda não foi revisada por uma pessoa falante nativa."
 contributors: [editor]
 ai_assist:
@@ -121,6 +121,8 @@ Trabalho recente expande a metáfora da orquestração em conceituações de pap
 A substituição é rejeitada por todos os grupos consultados, e o que é visto como delegável é estreito. Entre 20 participantes oriundos de educadores, estudantes e desenvolvedores educacionais, a tecnologia foi enquadrada como assistência, e não como substituição: a única parte do papel que os participantes entregariam é a transmissão de informação, enquanto julgamento, diagnóstico e responsabilização foram descritos como em expansão, e não em retração ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). A tensão desse relato é interna a ele: os mesmos participantes descreveram o papel como crescente e como mais difícil de delimitar, o que não se encaixa nem na história da substituição nem numa história simples de ampliação.
 
 Dois anos de acompanhamento de 74 professores de [[k-12|ensino fundamental II]] em uma comunidade de aprendizagem profissional focada em IA delimitam até onde vai a mudança de papel: 67 não tinham integrado a IA na primeira entrevista, e, na terceira entrevista, 39 ainda a usavam apenas para automatizar tarefas rotineiras, contra 35 trabalhando com alta qualidade. O que se erodiu foi o julgamento e a relação em torno dele. 82% disseram que a produção da IA se sobrepunha a seu julgamento profissional ou o questionava, e 82% descreveram estudantes perguntando primeiro à IA e o professor virando retaguarda — um rebaixamento relatado por voluntários de uma comunidade focada em IA, e não por uma amostra resistente ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+
+O que uma ferramenta consegue gerar passa a ser o que a disciplina visivelmente é. Comparando material gerado e material escrito por humanos em duas tarefas, [[tan-llm-homogenization-teaching-2026|Tan et al. (2026)]] constatam que a saída gerada colapsa sobre a rotina modal de seu corpus de treinamento — problemas de cálculo em matemática, comentários apenas corretivos em redação — e permanece ali depois do prompting para diversidade e do pós-treinamento. O argumento dos autores sobre a profissão decorre dessa distribuição: à medida que o material gerado preenche os currículos, as rotinas mais fáceis de automatizar tornam-se mais reconhecíveis como ensino, enquanto o julgamento necessário para um ensino mais ambicioso tem menos ocasiões de ser exercido, o que é um mecanismo concreto por trás da [[deskilling|perda de habilidades]]. Isso também reenquadra a questão da adaptação acima: o trabalho docente que vale proteger não é a rotina que um modelo reproduz bem, mas a decisão de se afastar dela.
 
 - **Liderança de colegas, não apenas orquestração da atividade de sala de aula.** Um estudo de desenvolvimento de escala de 2026 define a liderança docente universitária em IA como influência profissional sobre como estudantes, colegas, equipes acadêmicas e instituições entendem, adotam e governam a IA, e valida quatro domínios: direção estratégica, orientação da prática acadêmica, capacitação e governança responsável ([[xie-teacher-ai-leadership-scale-2026|Xie, Phumpatrakom e Lu, 2026]]). A escala de 30 itens ajustou um modelo de quatro fatores correlacionados em uma amostra confirmatória separada e mostrou invariância estrita de gênero, mas todos os itens são autorrelatos de prática percebida e nenhum critério externo foi administrado. A distinção importa para o papel: um professor pode orquestrar bem a IA em uma sala de aula e ainda ter pouca influência sobre a prática de avaliação dos colegas ou sobre as regras institucionais de divulgação.
 

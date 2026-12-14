@@ -1,7 +1,7 @@
 ---
 title: "L'enseignement"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-12T09:30:00-05:00"
+updated: "2026-12-13T23:46:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 connected_podcasts: [teacher-role-curator-of-learning]
 connected_videos: [redefining-educator-roles]
 translation_of: concepts/teacher-role
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif."
 contributors: [editor]
 ai_assist:
@@ -133,6 +133,8 @@ Ces rôles relient le travail enseignant à la [[distributed-cognition|cognition
 Le remplacement est rejeté par tous les groupes interrogés, et ce qui est jugé délégable est étroit. Sur 20 participants issus des enseignants, des étudiants et des développeurs pédagogiques, la technologie était cadrée comme une assistance plutôt qu'une substitution : la seule part du rôle que les participants céderaient est la transmission d'informations, tandis que le jugement, le diagnostic et la responsabilité étaient décrits comme s'élargissant plutôt que se rétrécissant ([[krebs-educator-roles-higher-education-interviews-2026|Krebs et al., 2026]]). La tension de ce récit lui est interne : les mêmes participants décrivaient le rôle comme croissant et comme plus difficile à délimiter, ce qui ne correspond ni au récit du remplacement ni à celui d'une simple augmentation.
 
 Deux ans de suivi de 74 enseignants de [[k-12|collège]] dans une communauté d'apprentissage professionnel centrée sur l'IA bornent la portée du glissement de rôle : 67 n'avaient pas intégré l'IA au premier entretien, et au troisième, 39 ne l'utilisaient encore que pour automatiser des tâches routinières, contre 35 travaillant à haute qualité. Ce qui s'est érodé, c'est le jugement et la relation qui l'entoure. 82% déclaraient que les productions de l'IA supplantaient ou remettaient en question leur jugement professionnel, et 82% décrivaient des étudiants interrogeant d'abord l'IA et l'enseignant devenant la solution de repli — une rétrogradation rapportée par des volontaires d'une communauté centrée sur l'IA plutôt que par un échantillon réticent ([[chiu-k12-sdt-longitudinal-2026|Chiu (2026)]]).
+
+Ce qu'un outil peut générer devient ce que la discipline donne visiblement à voir. En comparant des productions générées et des productions humaines sur deux tâches, [[tan-llm-homogenization-teaching-2026|Tan et al. (2026)]] constatent que la production générée s'effondre sur la routine modale de son corpus d'entraînement — des problèmes de calcul en mathématiques, des commentaires purement correctifs en écriture — et y reste après l'invite à la diversité et le post-entraînement. Leur argument sur la profession découle de cette distribution : à mesure que les productions générées remplissent les curricula, les routines les plus faciles à automatiser deviennent plus reconnaissables comme de l'enseignement, tandis que le jugement requis pour un enseignement plus ambitieux a moins d'occasions de s'exercer, ce qui constitue un mécanisme concret de la [[deskilling|déqualification]]. Cela recadre aussi la question de l'adaptation évoquée plus haut : le travail enseignant qui vaut la peine d'être protégé n'est pas la routine qu'un modèle reproduit bien, mais la décision de s'en écarter.
 
 - **Les enseignants n'arrivent pas avec une seule posture :** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook et Han (2027)]] ont interrogé 30 enseignants d'une université australienne et ont constaté que leurs orientations se répartissaient à peu près deux contre un en faveur d'usages de l'IA générative centrés sur l'enseignant dans l'évaluation : la sécuriser contre les usages abusifs, gagner du temps de préparation, ou l'éviter. Un conseil d'adoption qui suppose une seule posture consentante ne s'adresse qu'à environ un tiers de l'auditoire.
 

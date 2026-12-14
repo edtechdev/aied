@@ -1,7 +1,7 @@
 ---
 title: 学生—人工智能交互
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-12-09T14:05:00-05:00"
+updated: "2026-12-13T23:48:47-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [student-ai-interaction]
@@ -10,7 +10,7 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 translation_of: concepts/student-ai-interaction
-source_updated: "2026-12-09T14:05:00-05:00"
+source_updated: "2026-12-09T12:30:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:

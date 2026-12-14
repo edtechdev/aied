@@ -1,7 +1,7 @@
 ---
 title: 生产性失败
 created: "2026-08-23T08:25:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:31:17-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -84,6 +84,8 @@ PF 框架已通过若干相关设计得到扩展，包括**替代性失败（vic
 - **AI 生成的错误作为挑衅：**[[pedagogy-ai-mistakes|AI 错误的教学法]]刻意把 AI 错误与[[hallucination-risk|幻觉]]用作[[teacher-role|教学]]工具，把错误输出当作认知挑衅，与生产性失败的思路一致。
 
 这使生产性失败成为[[ai-ed-evaluation|评价教育中的 AI]]的一个核心透镜：问题不是 AI 是否有帮助，而是它的帮助方式是否**保全了持久学习赖以建立的那段挣扎**。
+
+**需要研究的错误可以是模型的，而不是学生的。** [[error-based-instruction-challenge-ai-stem-2026|Agastine 与 Badhri Narayanaa（2026）]]让 12 个预先分配的物理课堂中的 480 名学生进行了四次比较 AI 解释的会话：一组使用准确的解释，另一组使用含有植入错误、需要找出并改正的解释。在基线调整之后，错误批判条件在 AI 素养与概念理解上收获更多；在 459 名学生参加的延迟无 AI 迁移测验上，它保持了约四点五分的课堂层面优势。教学生审计机器的推理，是生产性失败的一种变体，而不要求他们先自己失败。
 
 ## 对教师与教学设计的意义
 

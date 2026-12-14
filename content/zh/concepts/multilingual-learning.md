@@ -2,14 +2,14 @@
 connected_resources: [mglearn]
 title: 多语言学习
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-11-29T14:08:50-05:00"
+updated: "2026-12-13T23:32:03-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: concepts/multilingual-learning
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -70,6 +70,8 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 工具上手过程中的语言成本是可以测量的：[[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari 等（2026）]]发现，英语学习者在有脚手架的智能体搭建教程上花费的时间显著长于母语者，而开放式的设计任务则没有差异。
 
 即便四种语言在日常中并用，英语仍占主导。在库拉索和阿鲁巴的 42 名学生中，三分之二把英语列为使用 AI 的首选语言，只有 GPT 会话在谈话转向本地时才朝帕皮阿门托语切换（[[bush-quadrilingual-code-switching-conversational-ai-2026|Bush 等（2026）]]）。
+
+**不受支持的语言是一堵结构性高墙，而不是提示词问题。** 在对南非、台湾与美国 30 名 K-12 教师的访谈中，有八人无法得到可用的塞佩迪语、塞索托语或南非荷兰语输出，一位台湾教师则两种本地语言都无法获得（[[xiao-k12-teachers-genai-cultural-distance-2026|Xiao 等（2026）]]）。作者把模型默认文化储备与课堂需求之间的缺口称为**文化距离**，并以教师所投入的努力、以及这一努力是否产出可用结果来分级。小幅编辑标记低距离，持续重新提示标记中等距离，而语言缺失、知识未被数字化与内容过滤标记高距离——任何教师努力都无法弥合。距离附着于任务，而不是附着于工具或文化，因此同一位教师会同时处在多个层级上。
 
 ## 评价偏见
 

@@ -2,9 +2,9 @@
 connected_resources: [onmicro-ai]
 title: 鷹架
 created: "2026-12-09T03:55:14-05:00"
-updated: "2026-12-09T13:50:00-05:00"
+updated: "2026-12-13T23:32:13-05:00"
 translation_of: "concepts/scaffolding"
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 contributors: [editor]
 ai_assist:
@@ -122,6 +122,10 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, ai-integration-i
 對話式診斷可以讓規則引導的形式變得可見：ETQ-AI 回應教師的質疑時，會指名該題目所依據的統合分析證據，這正是可辯護的鷹架與自信斷言之間的差別（[[etq-ai-conversational-teacher-training-2026|Miranda & Calvani，2026]]）。
 
 - **比較本身就是鷹架。** Saxena（2026）讓四位在職數學教師先獨立為一個代數任務設計高階問題，再用 ChatGPT 生成並修改問題（[[saxena-scaffolding-questioning-mathematics-2026|Saxena（2026）]]）。以認知學徒制解讀，AI 那一組示範了教師題組中缺少的子類型——遷移性問題與結構性比較——而修改循環（從籠統提示，到指定年級，再到指定策略）正是他們的教學意圖變得清晰之處。教師指出模型對其具體學生一無所知，這標出了此類鷹架所能提供的邊界。
+
+**鷹架的存在不等於鷹架的分布。** Wang、Walsh 與 Palmer 在初級德語課程中，以 936 次評分評估 13 個聊天機器人，發現支持是依技能與階段而偏斜，而不是缺漏（[[wang-genai-chatbots-language-education-domain-comparison-2026|Wang、Walsh 與 Palmer（2026）]]）。幾乎每一項工具在寫作鷹架上都達到天花板，多數在閱讀上也如此；而口說支持以例句的形式前置於任務之前，聽力支持則維持通用。在 39 次口說評分中，語音支持幾乎完全缺席。因此對教師而言，診斷問題從「工具有沒有提供鷹架」變成「它把哪一項技能的哪一個階段留在無支持狀態」，而答案不會跨技能通用。
+
+**做工作的可能是鷹架，聊天機器人只負責遞送。** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer 及其同僚（2027）]]讓八門課程的 592 位學生在寫作作業前進入三種條件之一：三組針對特定讀者寫作的同步式鷹架模組並搭配聊天機器人、同樣的模組但不搭配聊天機器人，以及對照組。兩個介入組在讀者意識上都高於對照組，而兩者彼此沒有差異。推動結果的是針對該技能的結構化練習；聊天機器人的功能在其上並未增加任何可測量的東西。
 
 ## 常見誤解
 

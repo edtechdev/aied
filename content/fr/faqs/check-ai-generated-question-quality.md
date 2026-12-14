@@ -1,7 +1,7 @@
 ---
 title: "Comment vérifier si des questions de quiz et d'examen générées par l'IA sont réellement bonnes ?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-23T14:30:00-05:00"
+updated: "2026-12-13T23:46:00-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Traduction automatique de la page anglaise, non encore relue par une personne de langue maternelle."
 contributors: [editor]
@@ -68,6 +68,8 @@ Examinez ensemble les options et les règles de notation. Les distracteurs sont-
 Enfin, demandez qui l'item exclut. La charge de lecture, le contexte culturel, les visuels et la mise en forme peuvent imposer des exigences sans rapport avec le résultat. Pour un étudiant multilingue ou en situation de handicap, un item qui récompense la lecture rapide mesure quelque chose que vous ne visiez pas, et c'est dans [[differential-effects-across-learner-groups|la performance par sous-groupe]] que cela apparaît.
 
 Un second modèle peut vous aider à repérer des problèmes, et l'accord entre deux modèles n'est pas une vérification indépendante de l'exactitude. Ils partagent des données d'entraînement et des modes de défaillance. Résolvez l'item, puis faites regarder par une personne qualifiée ceux qui compteront.
+
+Six dimensions jugées item par item manquent encore ce que fait l'ensemble pris comme tout. Comptez les types de tâches sur l'ensemble du lot — ce que répondre à chaque item demande à un étudiant de faire — et comparez ce dosage à une unité rédigée par un humain sur le même objectif. Contre 1 477 problèmes de curriculum, six modèles ont produit des ensembles où les items de calcul représentaient environ 81 % du total là où l'ensemble humain en comptait 49 %, calcul et construction réunis formaient environ 96 %, et analyse et connexion tombaient chacune sous 1 % ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Demander de la variété au modèle ne répare pas le dosage : deux méthodes d'invite à la diversité n'ont ramené le calcul qu'à 64 %, toujours bien au-dessus du taux humain, et ont laissé les types rares là où ils étaient. Une banque de questions générée peut être exacte, bien corrigée et bien alignée, et avoir néanmoins supprimé en silence la majeure partie du travail interprétatif d'une unité.
 
 ## Ne laissez pas l'étiquette de difficulté décider
 

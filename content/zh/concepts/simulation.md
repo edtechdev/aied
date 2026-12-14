@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: 模拟
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-12T12:25:14-05:00"
+updated: "2026-12-13T23:30:27-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "本页是英文页面的机器翻译，尚未经母语者审校。"
 contributors: [editor]
 ai_assist:
@@ -111,6 +111,8 @@ connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernande
 这一文献里有三样东西都叫作模拟，而它们教的是不同的技能。**虚拟实验室**模拟的是仪器，因此每一个读数都是算出来的，每一次失败都是设计好的；它是一个实验的模型。**远程实验室**什么都不模拟，因为设备与测量都是真的，缺的只是那间屋子。**数字孪生**把一个物理系统的实时计算对应物留在它旁边，于是学生可以拿模型的预测与装置实际做了什么相比较。
 
 这一区分关系到一项研究能宣称什么。一个把虚拟实验室叫作“模拟”、把远程实验室叫作“动手”的比较，是在同时检验两样不同的东西，而已发表的研究经常这样做。[[virtual-labs|虚拟与远程实验室]] 覆盖这些安排以及关于它们的证据；模拟覆盖的则是模型取代世界。
+
+**保真度分为内容与过程，而过程通常是智能体失败的那一半。** 一个为物理治疗学生构建的文本式患者智能体拥有可信的病史、症状与情绪，却始终保持配合且可预测（[[falling-carrington-ai-mirror-physiotherapy-2026|Falling 与 Carrington（2026）]]）。学生学会了提出更清晰、更明确、更线性的问题，因为系统回答的正是这类问题，于是对话坍缩为信息收集。困难位于互动之中而不是患者身上：同一个智能体被一些学生称为难以交谈，却被另一些学生称为引人投入。他们那个扎根于毛利健康模型的智能体暴露了更深一层的缺口，因为学生与经验丰富的临床医生会引出关于工作、whānau（家族）与住房的情境信息，然后把它放在生物医学图景旁边，而没有让它重塑下一个问题。
 
 ## 无法委派的部分
 
