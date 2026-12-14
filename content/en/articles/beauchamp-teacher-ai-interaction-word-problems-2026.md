@@ -1,7 +1,7 @@
 ---
 title: "Mathematics Teacher Interaction Styles with Generative Artificial Intelligence: Personalization in Word-Problem Design"
 created: "2026-12-14T04:58:00-05:00"
-updated: "2026-12-14T05:01:00-05:00"
+updated: "2026-12-14T05:12:10-05:00"
 type: article
 authors: ["Beauchamp, T.", "Walkington, C.", "Pruitt-Britton, T."]
 published: "2026"
@@ -33,12 +33,12 @@ audience: [researchers, instructors]
 
 ## Key Findings
 
-1. Seven seventh-grade teachers across five districts completed two 120-minute ChatGPT-4.0 sessions, posing an average of 20.3 problems each (SD = 8.1) for 144 personalized problems, later delivered to 534 students through ASSISTments.
+1. Seven seventh-grade teachers across five districts completed two 120-minute ChatGPT-4.0 sessions, posing an average of 20.3 problems each for 144 personalized problems, later delivered to 534 students through ASSISTments.
 2. Thematic analysis of prompt logs and think-alouds sorted them into three styles: Teacher-Dominated Rigid (Teachers D and E), AI-Dominated Passive Prompt (F and G), and Human-AI Partnership Collaborative Personalization (A and C).
 3. Control did not track ratings: Teacher D's intercepts sat near the mean (0.007 interestingness, 0.063 closeness) while Teacher E's were substantially negative (−0.203 and −0.191), though both tightly constrained the model.
 4. Delegation was equally uninformative: Teacher G, fastest at 2.73 prompts and 2.19 minutes per problem, had strongly negative intercepts (−0.200 and −0.182); Teacher F, slowest at 6.62 prompts and 4.42 minutes, had slightly positive ones (0.104 and 0.034).
 5. The two collaborative teachers held the highest interestingness intercepts — Teacher A at 0.173, also the highest closeness (0.167), and Teacher C at 0.021 and −0.059.
-6. Students' 1–5 ratings averaged 2.51 (SD = 1.26) over 53 rated problems, and teacher intercepts spanned roughly −0.2 to 0.2, about plus or minus one-sixth of a standard deviation.
+6. Students' 1–5 ratings averaged 2.51 over 53 rated problems, and teacher intercepts spanned roughly −0.2 to 0.2, about plus or minus one-sixth of a standard deviation.
 7. The styles differed in what teachers did to the prompt: rigid teachers pre-specified names, brands, prices, and wording (Teacher D gave 21.2% of moves to readability and 15.15% to inserting names), while collaborative teachers alternated soliciting and evaluating.
 
 ## How the three styles differ in what the teacher does to the prompt
@@ -51,7 +51,7 @@ Collaboration keeps the judgment and lends out the generation. Teacher A added h
 
 ## What the student ratings actually measured
 
-The outcome is narrower than the framing implies. Students answered two items — "how interesting did you find this last problem?" and "how closely did this problem match things you are interested in?" — on a 1–5 scale, after roughly one-third of the problems, for 53 of the 144 problems. Those items measure perceived interestingness and closeness of fit; they do not measure learning, and the authors say performance data were too complex to model.
+The outcome is narrower than the framing implies. Students answered two items — "how interesting did you find this last problem?" and "how closely did this problem match things you are interested in?" — on a 1–5 scale, after roughly one-third of the problems, for 53 of the 144 problems. Those 53 ratings averaged 2.51 (SD = 1.26), and the per-teacher problem counts varied widely around the mean of 20.3 (SD = 8.1). Those items measure perceived interestingness and closeness of fit; they do not measure learning, and the authors say performance data were too complex to model.
 
 What they support is a teacher-level signal. Mixed-effects models used curriculum unit as a fixed effect and teacher identifier as a random intercept, so each number says whether one teacher's problems landed above or below the mean for that unit; the intercepts ran about −0.2 to 0.2, one-sixth of a standard deviation, which the authors call exploratory.
 

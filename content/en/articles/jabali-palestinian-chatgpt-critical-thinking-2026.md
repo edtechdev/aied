@@ -1,7 +1,7 @@
 ---
 title: "“Everything Starts on My Phone”: Palestinian University Students’ Experiences of ChatGPT Use and Critical Thinking"
 created: "2026-12-14T04:58:00-05:00"
-updated: "2026-12-14T05:01:00-05:00"
+updated: "2026-12-14T05:12:10-05:00"
 type: article
 authors: ["Jabali, O.", "Alawneh, Y."]
 published: "2026"
@@ -35,8 +35,8 @@ discipline: [humanities education, science education]
 1. **Perceived support was high on every dimension.** Logical thinking scored 3.95 of 5, analytical thinking 3.93, inferential thinking 3.92 and evaluative thinking 3.91, with an overall mean of 3.93. The narrow spread suggests students see the tool as broadly useful rather than stronger at one kind of thinking.
 2. **The phone is the learning environment, not an accessory.** Students described coursework beginning on a phone, with the device functioning as the gateway to study rather than an optional supplement; the paper's title quotation, "Everything starts on my phone," makes the same point.
 3. **Use centers on clarification and production.** Students mainly asked ChatGPT to explain concepts after class, summarize lectures and structure writing. Engagement ranged from follow-up questioning to accepting a response and submitting it.
-4. **Two group differences reached significance, and both were small.** Female students reported higher perceived inferential support than male students (4.04 against 3.85, p = .001), and humanities students reported higher perceived evaluative support than scientific students (3.95 against 3.80, p = .023).
-5. **Academic year made no difference in the survey.** No dimension differed across the four year levels (overall F = 0.548, p = .650), even though interviews showed senior students describing more checking and first-year students describing more acceptance.
+4. **Two group differences reached significance, and both were small.** Female students reported higher perceived inferential support than male students (4.04 against 3.85), and humanities students reported higher perceived evaluative support than scientific students (3.95 against 3.80).
+5. **Academic year made no difference in the survey.** No dimension differed across the four year levels, even though interviews showed senior students describing more checking and first-year students describing more acceptance.
 6. **Verification was a coherence check, not a source check.** Students asked why an answer was so, whether another explanation existed, or whether it fit the question. The accounts describe comparing responses with lecture material far more than tracing a claim to its origin.
 7. **Students named the risks and the missing guidance.** They worried about accuracy, overreliance and ethics, and reported that no instructor had explained appropriate use. One said that AI helps but "I'm afraid I'm not learning to think on my own."
 
@@ -58,7 +58,7 @@ This is where [[ai-literacy]] earns its place in the curriculum. Prompt techniqu
 
 The survey instrument was built for this study: 32 items, 8 per dimension, on a five-point Likert scale, asking whether AI helps the student analyze, evaluate, infer and reason rather than measuring whether the student can. That design produces the flat profile the authors report, and the authors say so directly. A mean of 3.93 describes acceptance and perceived usefulness. It cannot separate a student who asks a follow-up question and revises a draft from one who pastes a response, and the small standard deviations do not resolve the ambiguity.
 
-The group differences illustrate the same limit. Female students' higher inferential score and humanities students' higher evaluative score are read by the authors as differences in interaction style, supported by interviews in which those students more often described questioning outputs and comparing arguments. They are not evidence of a cognitive difference, and the near-identical overall means suggest the survey is measuring a shared attitude toward the tool more than a shared practice. The absence of any year-level difference is the clearest case: interviews found first-year students accepting answers that senior students checked, so the null result is better explained by what a [[self-report-measures|self-report]] instrument can detect than by genuine equivalence.
+The group differences illustrate the same limit. Female students' higher inferential score (4.04 against 3.85, p = .001) and humanities students' higher evaluative score (3.95 against 3.80, p = .023) are read by the authors as differences in interaction style, supported by interviews in which those students more often described questioning outputs and comparing arguments. They are not evidence of a cognitive difference, and the near-identical overall means suggest the survey is measuring a shared attitude toward the tool more than a shared practice. The absence of any year-level difference is the clearest case: interviews found first-year students accepting answers that senior students checked, so the null result is better explained by what a [[self-report-measures|self-report]] instrument can detect than by genuine equivalence.
 
 The honest summary is that the study establishes a context and a perception, not an effect. Students in a constrained system have adopted a powerful tool on their own terms, they believe it helps them think, and their own accounts show that the belief is sometimes earned and sometimes not.
 
