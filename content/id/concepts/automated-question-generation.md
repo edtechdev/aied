@@ -8,9 +8,9 @@ assessment: [assessment, automated-assessment, automated-question-generation, ed
 page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
-updated: "2026-12-10T19:49:41-05:00"
+updated: "2026-12-13T21:44:00-05:00"
 translation_of: "concepts/automated-question-generation"
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -80,9 +80,13 @@ Uji lapangan terbesar atas penyempurnaan iteratif menunjuk arah sebaliknya: di 9
 - **Ketergantungan pada tugas:** keandalan generasi bervariasi menurut tipe butir. [[cong-confidence-asag-2026|Penilaian jawaban singkat]] dan [[self-referential-l2-writing-llm-assessment|penilaian tulisan analitis]] menunjukkan bahwa butir respons terbuka dan tulisan lebih sulit dihasilkan dan dinilai secara andal daripada butir terstruktur.
 - **Kualitas kognitif:** [[llm-educational-question-cognitive-depth|evaluasi kedalaman kognitif]] menunjukkan butir yang dihasilkan dapat condong ke pemikiran tingkat rendah kecuali dirancang secara eksplisit untuk hasil tingkat tinggi.
 
+- **Runtuhnya ragam tipe butir, diukur terhadap rujukan manusia:** bukti terkuat sejauh ini membandingkan *distribusi* apa yang ditanyakan butir yang dihasilkan, bukan kebenarannya. Di antara 1.477 soal Illustrative Mathematics dan generasi yang cocok dari enam model, soal komputasi sekitar 49% dari kumpulan manusia tetapi 81% dari keluaran yang langsung diminta dengan prompt, dan komputasi ditambah konstruk mencakup kira-kira 96% butir yang dihasilkan sementara analisis dan koneksi masing-masing turun di bawah 1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Dua metode prompting keragaman dan pelatihan lanjutan pada demonstrasi manusia hanya menurunkan komputasi menjadi 64% dan membiarkan tipe yang kurang terwakili di tempatnya: pipeline generasi mereproduksi rutinitas modal dari data pelatihannya, sehingga komposisi tipe butir harus ditentukan dan diperiksa, bukan diasumsikan dari prompt yang meminta keragaman.
+
 - **Rubrik penulisan butir [[rubrics|lulus]] sebelum keselarasan.** Dua puluh tujuh butir kimia hasil GPT-4 memenuhi 87.71% dari 22 kriteria penulisan butir biner secara rata-rata, tetapi hanya 33.33% yang mengurangi bahasa spesialisasi dan 48.15% yang menyeimbangkan panjang opsi, dan keselarasan tingkat kompetensi mencapai kesepakatan eksak 25.93% terhadap kesulitan tersirat Rasch ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). Pemeriksaan yang penting adalah kesulitan empiris, bukan daftar periksa.
 - **Pelabelan otomatis tingkat kognitif tidak beralih ke butir yang dihasilkan.** Pengklasifikasi taksonomi Bloom yang dilatih pada bank butir terkurasi runtuh pada soal yang dihasilkan AI — F1 makro dari 0.88 dalam distribusi menjadi 0.48 dan 0.20 di luarnya — karena butir yang dihasilkan rata-rata jauh lebih banyak kata (18.2 versus 9.3) dan hanya berbagi median 10.5% kata kerja pemicu Bloom dengan korpus terkurasi, berbanding 35.1% untuk kumpulan yang lebih dekat; pelatihan ulang pada data berlabel di luar distribusi merupakan keuntungan tunggal terbesar, pada ambang sekitar N > 1,000 sampel berlabel ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
 - Gemini-2.5-flash menghasilkan 1.260 distraktor semantik untuk 315 soal Parsons data-science Python, dan 750 (59,52%) lolos setiap pemeriksaan penyertaan: sedikit lebih dari setengahnya berhasil dikompilasi, sementara 90,78% dari yang berhasil dikompilasi juga mengubah keluaran program ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
+
+**Menyatakan penalaran sebelum menulis butir mengubah apa yang diukur butir itu.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo dan Alves (2026)]] meminta model menyusun model kognitif diagnosis diferensial lebih dulu dan menulis soalnya kemudian, lalu membandingkan 50 butir semacam itu dengan 50 butir yang hanya dari prompt dan 50 butir manusia yang dinilai tujuh ahli tersamar. Butir hibrida setara dengan butir manusia pada kualitas keseluruhan dan lebih sering dinilai menguji penerapan, tetapi butir manusia lebih sering memiliki satu jawaban yang tak ambigu benar (0.89 berbanding 0.81) dan distraktor yang masuk akal (0.87 berbanding 0.80), dan 66 dari 100 butir yang dihasilkan bertahan melewati tinjauan dan revisi.
 
 ## Peran dalam pembelajaran adaptif dan personal
 

@@ -6,9 +6,9 @@ confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
-updated: "2026-12-10T19:30:00-05:00"
+updated: "2026-12-13T22:05:00-05:00"
 translation_of: "concepts/human-ai-collaboration"
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -116,6 +116,8 @@ Unit kolaborasi juga digambarkan sebagai triad alih-alih diad. Dalam uraian itu 
 - **Kolaborasi pada waktu desain, bukan hanya pada waktu belajar:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan & Kang (2026)]] mengikuti satu guru sains sekolah menengah yang mendesain bersama peran agen di dalam simulasi gerak planet kolaboratif. Pertimbangan guru tentang kapan agen harus tetap diam menjadi langkah desain, yang merupakan kemitraan yang ditinggalkan oleh pembingkaian penggantian. Buktinya adalah satu lokakarya dua jam dengan tujuh guru, bukan uji kelas.
 
 **Pembalikan peran dapat berlanjut ke seting berwujud.** Sebuah studi pengguna atas 21 orang dewasa muda, termasuk 10 dengan IDD, menemukan bahwa peserta ND memberikan umpan balik korektif dan panduan lingkungan yang lebih banyak kepada robot bertenaga LLM daripada peserta NT, memperlakukannya sebagai mitra yang dapat belajar alih-alih alat untuk diperintah ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). Temuan itu berasal dari rumah tiruan, tetapi memperluas pola agen-yang-dapat-diajar melampaui obrolan berbasis layar.
+
+**Pembelajaran bersama menjadikan klinisi pihak ketiga dalam pertukaran itu, bukan perantara.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li dan Ma (2026)]] meminta mahasiswa menetapkan diagnosis diferensial sebelum model ditanyai, lalu membandingkan jawabannya dengan klinisi yang dapat menjelaskan mengapa jawaban itu salah. Urutan itu membawa klaim desainnya: manusia memutuskan lebih dulu, sehingga model memperluas ruang pencarian alih-alih menutupnya. Para pendidik melaporkan bahwa mengaudit kesalahan model di depan mahasiswa memulihkan kedudukan mereka, yang membingkai ulang resistensi fakultas sebagai masalah peran alih-alih kesenjangan pelatihan.
 
 ## Koneksi
 

@@ -6,9 +6,9 @@ type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
-updated: "2026-12-10T20:21:31-05:00"
+updated: "2026-12-13T22:15:00-05:00"
 translation_of: "concepts/digital-divide"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -101,6 +101,8 @@ Pengajaran AI terstruktur di sekolah adalah katalis psikologis tetapi bukan peme
 ## Koneksi ke konsep terkait
 
 Kesenjangan digital adalah kekhawatiran inti penelitian [[equity-in-ai-education|keadilan]], terkait erat dengan [[ai-literacy|literasi AI]] (yang diposisikan sebagai mekanisme sentral untuk menangani hambatan struktural), serta dengan [[ethics|etika]] dan [[bias-mitigation|mitigasi bias]] (karena bias algoritmik berdampak tidak proporsional pada kelompok marginal). Ini terhubung dengan [[ai-education|AI dalam pendidikan]] dan [[higher-ed|pendidikan tinggi]] sebagai latar tempat jurang akses dan kapabilitas terwujud, dan berkaitan dengan [[student-experience|pengalaman siswa]] karena membentuk siapa yang dapat berpartisipasi secara bermakna dalam pembelajaran yang dibentuk AI. Persekolahan pedesaan dan terpencil adalah salah satu latar tempat kesenjangan itu saling bertumpuk; lihat [[rural-education|pendidikan pedesaan]].
+
+**Model luring kini menjadi opsi teknis, bukan hanya aspirasi kebijakan.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]] mengevaluasi delapan model terbuka berukuran 1,1 hingga 7 miliar parameter, dikompresi ke presisi 4-bit, sebagai tutor matematika luring pada MathDial-Bridge, dengan pengambilan contoh yang telah dipecahkan sebagai augmentasi. Model terkuantisasi itu berjalan tanpa koneksi jaringan dan lapisan pengambilan mengubah perilaku tutorialnya, meskipun evaluasinya dilakukan pada dialog tutorial tersimulasi alih-alih pada siswa. Pembedaan itu penting bagi klaim keadilan: hambatan perangkat keras terbukti dapat diatasi, sementara manfaat belajar bagi siswa tanpa konektivitas tetap belum terukur.
 
 ## Apa artinya bagi praktik
 

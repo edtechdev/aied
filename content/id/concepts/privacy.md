@@ -9,9 +9,9 @@ ethics: [equity-in-ai-education, ethics]
 level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
-updated: "2026-12-10T19:54:35-05:00"
+updated: "2026-12-13T22:25:00-05:00"
 translation_of: "concepts/privacy"
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -73,6 +73,7 @@ Privasi adalah prasyarat bagi AI yang tepercaya dalam pendidikan. Karena sistem 
 - **Basis bukti proctoring tipis soal etika.** Tinjauan atas 80 studi menemukan 35% tidak mengungkapkan kumpulan datanya, 40% mengevaluasi satu model, 30% tidak dapat direproduksi, dan hanya 25% membahas isu etis; positif palsu — menandai perilaku normal — tetap menjadi risiko keandalan inti ([[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]]).
 
 - **Antarmuka chat membocorkan percakapannya sendiri.** Dalam audit atas 42 platform chat AI, [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] menemukan 21 mengirim judul percakapan ke pelacak pihak ketiga, dan tujuh platform pendidikan rata-rata menerima sekitar 367 permintaan pelacak masing-masing, dengan lima membocorkan konteks.
+- **Pengungkapan terakumulasi lintas giliran.** Dalam tolok ukur sintetis atas percakapan konsultasi enam giliran, pengaman lokal yang mempertahankan apa yang terungkap pada giliran sebelumnya memangkas rekonstruksi eksak atas kuasi-pengenal dan identitas pihak ketiga dari 0,835 menjadi 0,390 sementara makna sebuah catatan pendidikan tetap dapat dipulihkan pada 0,939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Kompetensi dan otoritas gagal secara terpisah.** Sebuah kerangka *Hypothesis and Theory* untuk perlindungan data siswa menyebut dua kegagalan yang kontras: guru yang mengenali masalah privasi tetapi tidak memiliki otoritas atau alternatif yang disetujui untuk menindaklanjutinya, dan institusi yang menyediakan layanan berpengaman sementara guru mengungkapkan informasi yang tidak perlu atau menerima inferensi yang tidak didukung ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). Kerangka itu memperlakukan setiap keputusan untuk mengumpulkan, mengirimkan, menyimpulkan, atau mengungkapkan data siswa sebagai unit analisis, dengan kompetensi yang terdemonstrasikan dan pemberdayaan institusional diukur secara terpisah.
 

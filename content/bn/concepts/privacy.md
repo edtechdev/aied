@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: "গোপনীয়তা"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-10T20:30:51-05:00"
+updated: "2026-12-13T21:28:56-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -13,7 +13,7 @@ institutions: [educational-policy-ai, governance, regulation]
 connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
 connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: tencent/hy4-flash:free
@@ -56,6 +56,8 @@ Fine-tuned GPT-4o-mini \$0.92 per 1M tokens খরচে 0.9589 recall অর্
 - **গোপনীয়তা সিদ্ধান্ত নেওয়ার বদলে পিছিয়ে দেওয়া হয়।** edtech পেশাদারদের সাথে Twelve interviews এবং 48 platform privacy policies-এর একটি অডিট দেখায় যে গোপনীয়তা গুরুত্বপূর্ণ হিসেবে স্বীকৃত হলেও পণ্য-জীবনচক্র জুড়ে পিছিয়ে দেওয়া হয়, দায়িত্ব ক্লাউড প্রদানকারী, নীতি-নথি ও পরবর্তী বিদ্যালয়ের উপর অর্পণ করা হয় — একটি প্যাটার্ন যা দুর্বল গোপনীয়তা-প্রতিক্রিয়া অদৃশ্য রাখে, কারণ নীরবতা নিরাপত্তার প্রমাণ হিসেবে দেখা হয় ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]])।
 - **প্রক্টরিং-সংক্রান্ত প্রমাণ-ভিত্তি নীতিতে দুর্বল।** 80টি গবেষণার একটি পর্যালোচনায় দেখা গেছে 35% তাদের ডেটাসেট প্রকাশ করেনি, 40% একটি মাত্র মডেল মূল্যায়ন করেছে, 30% পুনরুত্পাদনযোগ্য ছিল না এবং মাত্র 25% নৈতিক বিষয়গুলো সম্বোধন করেছে; মিথ্যা ইতিবাচক — স্বাভাবিক আচরণকে চিহ্নিত করা — এখনো একটি মূল নির্ভরযোগ্যতা-ঝুঁকি ([[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]])।
 - **চ্যাট ইন্টারফেস নিজ কথোপকথনই ফাঁস করে।** 42 AI chat platforms-এর অডিটে [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] পেয়েছেন যে 21টি কথোপকথনের শিরোনাম তৃতীয় পক্ষের ট্র্যাকারে পাঠিয়েছে, এবং সাতটি শিক্ষা প্ল্যাটফর্ম গড়ে প্রায় 367 tracker requests করেছে, যার মধ্যে পাঁচটি প্রসঙ্গ ফাঁস করেছে।
+
+- **প্রকাশ পরবর্তী পালাগুলো জুড়ে সঞ্চিত হয়।** ছয়-পালার পরামর্শমূলক কথোপকথনের একটি কৃত্রিম বেঞ্চমার্কে, আগের পালাগুলো যা প্রকাশ করেছিল তা ধরে রাখা একটি স্থানীয় সুরক্ষা-ব্যবস্থা আধা-শনাক্তকারী ও তৃতীয় পক্ষের পরিচয়ের সঠিক পুনর্গঠন 0.835 থেকে 0.390-এ নামিয়েছে, অথচ একটি শিক্ষামূলক রেকর্ডের অর্থ 0.939-এ পুনরুদ্ধারযোগ্য থেকেছে ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]])।
 
 - **দক্ষতা ও কর্তৃত্ব আলাদাভাবে ব্যর্থ হয়।** শিক্ষার্থী-তথ্য-সুরক্ষার জন্য একটি Hypothesis and Theory কাঠামো দুটি বিপরীত ব্যর্থতার নাম দেয়: শিক্ষকেরা গোপনীয়তা-সমস্যা চিনতে পারেন কিন্তু তা মোকাবেলার কর্তৃত্ব বা অনুমোদিত বিকল্প তাদের থাকে না, এবং প্রতিষ্ঠানগুলো সুরক্ষিত পরিষেবা দেয় কিন্তু শিক্ষকেরা অপ্রয়োজনীয় তথ্য প্রকাশ করেন বা অসমর্থিত অনুমান গ্রহণ করেন ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]])। এটি শিক্ষার্থী-তথ্য সংগ্রহ, প্রেরণ, অনুমান বা প্রকাশের প্রতিটি সিদ্ধান্তকে বিশ্লেষণের একক হিসেবে গণ্য করে, যেখানে প্রদর্শিত দক্ষতা ও প্রাতিষ্ঠানিক সক্ষমতা আলাদাভাবে পরিমাপ করা হয়।
 

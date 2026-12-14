@@ -6,9 +6,9 @@ type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
-updated: "2026-12-12T19:56:28-05:00"
+updated: "2026-12-13T21:56:00-05:00"
 translation_of: "concepts/simulation"
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,8 @@ Simulasi pembelajaran kini mencakup pasien, siswa, dan mitra role-play sintetis,
 Tiga hal disebut simulasi dalam literatur ini, dan ketiganya mengajarkan keterampilan yang berbeda. Sebuah **laboratorium virtual** menyimulasikan peralatannya, sehingga setiap bacaan dihitung dan setiap kegagalan dirancang; ia adalah model suatu eksperimen. Sebuah **laboratorium jarak jauh** tidak menyimulasikan apa pun, karena peralatan dan pengukurannya nyata dan hanya ruangannya yang hilang. Sebuah **digital twin** menyimpan padanan komputasional yang hidup dari sistem fisik di sampingnya, sehingga siswa dapat membandingkan apa yang diprediksi model dengan apa yang dilakukan rig.
 
 Perbedaannya penting bagi apa yang dapat diklaim sebuah studi. Perbandingan yang menyebut laboratorium virtual "simulasi" dan laboratorium jarak jauh "langsung" menguji dua hal berbeda sekaligus, dan studi terbitan melakukan ini secara rutin. [[virtual-labs|Laboratorium virtual dan jarak jauh]] mencakup penataan dan buktinya; simulasi mencakup model yang menggantikan dunia.
+
+**Kesetiaan terbelah menjadi isi dan proses, dan proses adalah bagian yang biasanya gagal dipegang agen.** Agen pasien berbasis teks yang dibangun untuk mahasiswa fisioterapi memiliki riwayat, gejala, dan emosi yang meyakinkan, tetapi tetap kooperatif dan dapat diprediksi ([[falling-carrington-ai-mirror-physiotherapy-2026|Falling dan Carrington (2026)]]). Mahasiswa belajar mengajukan pertanyaan yang lebih jelas, lebih eksplisit, dan lebih linear karena itulah yang dijawab sistem, sehingga percakapan menyusut menjadi pengumpulan informasi. Kesulitannya terletak pada interaksi alih-alih pada pasiennya: agen yang sama disebut sulit diajak bicara oleh sebagian mahasiswa dan menarik oleh yang lain. Agen mereka yang berlandaskan model kesehatan Māori memunculkan celah lebih lanjut, karena mahasiswa dan klinisi berpengalaman menggali konteks tentang pekerjaan, whānau, dan perumahan, lalu meninggalkannya di samping gambaran biomedis alih-alih membiarkannya membentuk ulang pertanyaan berikutnya.
 
 ## Apa yang tidak dapat didelegasikan
 

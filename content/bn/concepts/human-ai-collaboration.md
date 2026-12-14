@@ -1,7 +1,7 @@
 ---
 title: "মানব-এআই সহযোগিতা"
 created: "2026-05-29T10:44:35-04:00"
-updated: "2026-12-10T19:13:58-05:00"
+updated: "2026-12-13T21:35:11-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
@@ -10,7 +10,7 @@ pedagogy: [student-ai-interaction]
 connected_concepts: [pedagogical-partnerships, community-of-inquiry, student-ai-interaction, generative-ai, ai-literacy, llm, scaffolding, intelligent-tutoring, teacher-role, higher-ed, k-12, cognitive-offloading, student-experience, metacognition, self-regulated-learning, creativity, chemistry-education, biology-education, human-in-the-loop-ai, agentic-ai, productive-failure]
 connected_articles: [ai-emotional-alerts-teachers-mathematics-classroom-2026, ai-integration-instructional-design-collaboratory-2026, ai-overreliance-complex-adaptive-system-2026, ai-standardized-patient-scaffolding-medical-2026, bjet-many-hands-make-light-work-2026, bounded-reliance-ai-writing-feedback-2026, choi-teacher-ai-interaction-lesson-design-2026, conversational-ai-agents-umbrella-review-2026, dang-human-ai-collaboration-competency-2026, ethics-training-agents-group-ethics-discussion-2026, generative-ai-mediational-agent-sociocultural-2026, haiml-human-centered-ai-metacognitive-model-2026, hao-human-ai-collaborative-problem-solving-cognition, hong-authorship-legitimation-deficit-human-ai-co-creation-2026, human-ai-collaboration-academic-writing-2026, humburg-scistory-ai-supported-inquiry-science-learning-games-2025, iqbal-human-genai-support-essay-revision-2026, kuhail-great-debaters-ai-facilitators-2026, liao-role-adaptive-ai-companion-book-talk-2026, lu-ai-mediated-feedback-feedbackwriter-rct-2026, niari-ai-pedagogical-mediator-collaborative-learning, nixon-social-cost-ai-teammate-2026, ojeda-ramirez-community-based-ai-learning, oppenheimer-llms-collaborative-learning-partners-2026, principal-trait-analysis-human-ai-skills-2026, reichert-human-centered-llm-chatbot-design-teachers-2026, robinson-lesson-study-dialogic-engagement-ai-2026, scan-framework-task-assignment-generative-ai-2025, spritz-ai-disciplinary-mediation-student-teams-2026, student-mental-models-genai, substitution-to-scaffolding-ai-harm-cycle-2026, sun-student-genai-entanglement-literacy-demands-2026, talebzadeh-ai-group-activity-roles-2026, tang-chatbots-learning-design-2026, teacher-ai-collaboration-work-engagement-2026, think-first-chatgpt-later-2026, tuo-armada-multi-agent-debate-overreliance-2026, wang-agentic-translation-education-2026, wang-genai-novice-learner-learning-by-teaching-2026, wang-teacher-ai-co-design-review-2026, wang-tutor-copilot-human-ai-live-tutoring-rct-2024, xu-genai-collaborative-space-2026, zhu-ai-pair-programming-secondary-2026, li-human-ai-professional-competence-2026, koirala-llm-creativity-knowledge-scoping-2026, chen-human-ai-collaboration-study-engagement-2026, jin-neurodivergent-teachers-llm-robot-2026, li-faculty-student-co-learning-ume-gme-2026]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -113,6 +113,8 @@ ai_assist:
 - **শিখনের সময়ে নয়, নকশার সময়েও সহযোগিতা:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan ও Kang (2026)]] একটি সহযোগিতামূলক গ্রহ-গতির সিমুলেশনে এক মাধ্যমিক বিজ্ঞান শিক্ষককে একটি এজেন্টের ভূমিকা সহ-নকশা করতে অনুসরণ করেন। এজেন্টের কখন চুপ থাকা উচিত সে সম্পর্কে শিক্ষকের বিচারই একটি নকশা-পদক্ষেপে পরিণত হয়েছে, যা প্রতিস্থাপন-বিন্যাসে বাদ পড়ে যায়। প্রমাণটি সাতজন শিক্ষকের সঙ্গে একটি দুই-ঘণ্টার কর্মশালা, শ্রেণিকক্ষ-পরীক্ষা নয়।
 
 **ভূমিকা-পরিবর্তন দেহনির্ভর পরিবেশেও বহন করা যায়।** 21 জন তরুণ প্রাপ্তবয়স্কের (10 জন IDD-সহ) একটি ব্যবহারকারী-গবেষণায় দেখা গেছে ND অংশগ্রহণকারীরা NT অংশগ্রহণকারীদের চেয়ে একটি LLM-চালিত রোবটকে বেশি সংশোধনমূলক প্রতিক্রিয়া ও বেশি পরিবেশগত নির্দেশনা দিয়েছেন, এটিকে আদেশ দেওয়ার সরঞ্জাম নয়, বরং শিখতে পারে এমন অংশীদার হিসেবে দেখেছেন ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]])। ফলাফলটি একটি অনুকরণীয় বাড়ি থেকে, কিন্তু এটি শেখানোযোগ্য-এজেন্ট ধরনটিকে পর্দা-ভিত্তিক চ্যাটের বাইরে প্রসারিত করে।
+
+**সহ-শিখন চিকিৎসককে বিনিময়ের তৃতীয় পক্ষ করে, রিলে নয়।** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li ও Ma (2026)]] শিক্ষার্থীদের মডেলকে জিজ্ঞাসা করার আগে একটি পার্থক্য-নির্ণয়ে অঙ্গীকার করিয়েছেন, তারপর তার উত্তর এমন একজন চিকিৎসকের সঙ্গে মিলিয়েছেন যিনি বলতে পারেন কেন তা ভুল। ক্রমটিই নকশা-দাবিটি বহন করে: মানুষ আগে সিদ্ধান্ত নেয়, তাই মডেল একটি অনুসন্ধান-স্থান বন্ধ করার বদলে প্রশস্ত করে। শিক্ষকেরা জানিয়েছেন শিক্ষার্থীদের সামনে মডেল-ত্রুটি নিরীক্ষা তাদের অবস্থান ফিরিয়ে দিয়েছে, যা অনুষদের প্রতিরোধকে প্রশিক্ষণ-ঘাটতির বদলে ভূমিকা-সমস্যা হিসেবে পুনর্কাঠামোবদ্ধ করে।
 
 ## সংযোগ
 

@@ -1,7 +1,7 @@
 ---
 title: כישלון פרודוקטיבי
 created: "2026-10-12T19:30:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:29:14-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -88,6 +88,8 @@ connected_articles: [kim-ai-productive-failure-adult-2026, puech-pedagogical-ste
 - **שגיאות שנוצרו על ידי AI כהתגרות:** [[pedagogy-ai-mistakes|פדגוגיית טעויות ה-AI]] מנצלת ביודעין שגיאות AI ו[[hallucination-risk|הזיות]] ככלי [[teacher-role|הוראה]], ומיישרת קו עם החשיבה על כישלון פרודוקטיבי בטיפול בפלט שגוי כהתגרות קוגניטיבית.
 
 הדבר הופך את הכישלון הפרודוקטיבי לעדשה מרכזית ל[[ai-ed-evaluation|הערכת AI בחינוך]]: השאלה אינה האם AI מסייע, אלא האם הוא מסייע באופן **שומר על המאבק שדרכו נבנית למידה עמידה**.
+
+**הטעות שנחקרת יכולה להיות של המודל, לא של הסטודנט.** [[error-based-instruction-challenge-ai-stem-2026|Agastine and Badhri Narayanaa (2026)]] נתנו ל-480 סטודנטים ב-12 כיתות פיזיקה שהוקצו מראש ארבעה מפגשים שהשוו הסברים של AI: קבוצה אחת עבדה עם הסברים מדויקים, והשנייה עם הסברים שכללו שגיאות שתולות לאיתור ותיקון. תנאי ביקורת-השגיאות הרוויח יותר באוריינות AI ובהבנה מושגית לאחר התאמת קו-בסיס, ובמבחן העברה מושהה ללא AI שנערך ל-459 סטודנטים הוא שמר יתרון ברמת-הכיתה של כארבע וחצי נקודות. לימוד סטודנטים לבקר את ההיגיון של המכונה הוא וריאנט של כישלון פרודוקטיבי שאינו דורש מהם להיכשל תחילה.
 
 ## השלכות למורים ולעיצוב הוראה
 

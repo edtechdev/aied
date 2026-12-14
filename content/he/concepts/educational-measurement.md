@@ -1,7 +1,7 @@
 ---
 title: מדידה חינוכית
 created: "2026-10-12T19:05:00-04:00"
-updated: "2026-12-10T20:19:10-05:00"
+updated: "2026-12-13T21:29:14-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [educational-nlp, knowledge-tracing, learning-analytics]
@@ -9,7 +9,7 @@ assessment: [assessment-validity, item-response-theory, psychometrically-aware-a
 connected_faqs: [ai-literacy-evidence, evaluating-ai-interventions-methods]
 confidence: medium
 translation_of: concepts/educational-measurement
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -88,6 +88,7 @@ connected_articles: [acceptance-ai-english-tools-2026, age-tiered-ai-literacy-gu
 אוריינות AI היא הבנייה עם הכיסוי העשיר ביותר של מכשירים במאגר הידע. קיימות שתי משפחות רחבות: **מבחני ביצועים** (אובייקטיביים, פחות חשופים להטיית דיווח-עצמי) ו**סקלות דיווח-עצמי** (סובייקטיביות, תופסות מיומנות נתפסת). הדילמות של המשפחה השנייה הן נושאו של [[self-report-measures|מידות דיווח-עצמי]]: דיווח-עצמי מגיע לתפיסות ולגישות בזול, אך אינו יכול לשאת טענה על מיומנות או התנהגות, ומאגר הידע מתעד פער של הערכה מופרזת של 40% כשמשווים דיווח-עצמי מול מדדי ביצועים מקבילים.
 
 - **מדדי ביצוע (אובייקטיביים).** הדגל הוא [[jin-glat-genai-literacy-assessment|GLAT (Generative AI Literacy Assessment Test)]], מכשיר אמריקאי בן 20 פריטים שנבנה על תכנית-בסיס של 25 מושגים לאורך ארבעה ממדים (Know & Understand, Use & Apply, Evaluate & Create, [[ethics|אתיקה]]) ואושר באמצעות CTT + 2PL IRT על 355 סטודנטים (RMSEA = 0.03, CFI = 0.97, α = 0.80, ω = 0.81). באופן קריטי, ציוני GLAT חזו ביצועים במשימות בסיוע בינה מלאכותית במקום שדיווח-עצמי לא הצליח — ראיה ש**מדידה מבוססת ביצועים עולה על דיווח-עצמי** עבור אוריינות AI. עבודה קשורה ב[[ai-literacy-assessment-misalignment|Zhang (2026)]] מכמתת את הפער בין אוריינות AI שדווחה על עצמה לבין מבוססת ביצועים (מורים מעריכים יתר בכ-~40%), ו[[tracing-genai-literacy-interaction-patterns|Chen and Jia (2026)]] עוקבת אחר דפוסי אינטראקציה אמיתיים של סטודנטים עם בינה מלאכותית במקום לסמוך על שימוש מדווח.
+- **דיוק קבוצתי בלי סיווג פרטני.** 18 הפריטים של GenAIT התאימו למודל IRT תלת-פרמטרי על 7,432 תלמידי תיכון באסטוניה, אך המהימנות המותנית ירדה ל-.55 באחוזון החמישי. ציוניו גם התאמו באופן שלילי לשימוש מדווח ב-LLM, −.16 לשימוש כללי ו-−.19 לשימוש בבית הספר ([[puppart-genait-ai-literacy-test-high-school-2026|Puppart, Laak & Aru, 2026]]).
 
 - **מדידת מה שמורים עושים, לא רק מה שהם יודעים.** אימות של 486 מורים הניב מכשיר שיש-ממדי לשימושים החינוכיים של מורים ב-GenAI — ניהול, יצירת חומרים, הערכה, העצמה, גיוון ומוטיבציה — ואשר כי השימוש רב-ממדי, אם כי דיווחים עצמיים אינם יכולים לשאת טענה על פרקטיקת כיתה ([[questionnaire-teachers-genai-uses-validation-2026|Pérez-Montesdeoca et al. (2026)]]).
 

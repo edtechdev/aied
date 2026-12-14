@@ -6,8 +6,8 @@ connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-updated: "2026-12-12T20:40:00-05:00"
-source_updated: "2026-12-12T11:40:00-05:00"
+updated: "2026-12-13T21:29:14-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "תרגום אוטומטי של העמוד באנגלית, שטרם נבדק בידי דובר/ת שפת אם."
 contributors: [editor]
 ai_assist:
@@ -107,6 +107,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 **עדכון יכול לשנות לומד שלא נלמד עליו דבר חדש.** כשסטודנטים, תרגילים ומושגים חולקים גרף העברת-מסרים אחד, רישום של סטודנט אחד ברענון הבא מפריע להטמעות של שכנים במרחק כמה קפיצות, כך שהפרופיל של סטודנט חוזר זז בלי ראיה חדשה על אותו סטודנט. עטיפת למידה מתמשכת סביב שלושה עמודי גב של [[cognitive-diagnosis|אבחון קוגניטיבי]] גוברת על כיוונון עדין נאיבי ברוב התצורות, אך השכחה נשארת שלילית בכל זוג, ועל ASSIST-17 עם SeGCD העטיפה שכחה יותר מהכיוונון העדין (AF-ACC −0.2093 לעומת −0.1654), ולכן רק דיווח לפי קבוצה מראה אילו לומדים זזו ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi ו-Robb (2026)]] מראים את אותו כשל מן הצד של המסווג: הסקת ממדי סגנון למידה מדיאלוגי [[problem-solving|פתרון בעיות]] של 153 [[undergraduate-education|סטודנטים לתואר ראשון]] נראתה מתונה בדיוק עד שהחזר לפי מחלקה חשף חיזוי של תווית דומיננטית, כאשר לומדים אינטואיטיביים וגלובליים זוהו בחסר באופן שיטתי ודוגמאות מעטות (few-shot) הגבירו לעתים את הטיית מחלקת הרוב.
+
+**משתנה מועמד למידול לומד חייב להרוויח פעולתיות פעמיים.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk and Tammets (2026)]] מציעים ביקורת כפולה: המשתנה חייב להפריד פרופילי לומדים, וגם להיות קשור לביצוע לאחר צמצום התמיכה. הפרדה לבדה היא מעגלית כשהפרופילים נבנו מאותם משתנים, משום שאז מראים שהמודל משחזר את הקלטים של עצמו. התנאי השני מוסיף תוצאה שהמודל לא הפיק, וזה מה שמערכת צריכה לפני שהיא רשאית לבחור או להסיר עזרה. הביקורת גם מעבירה את הנטל במעלה הזרם, משום שאם משתנה יכול לעבור תלוי במה שהמשימה הופכת לנצפה; עקיבות קליק והשלמה מאשרות השתתפות ולא הנמקה.
 
 ## מידול בעידן ה-LLM
 

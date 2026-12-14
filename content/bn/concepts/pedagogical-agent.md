@@ -1,7 +1,7 @@
 ---
 title: "শিক্ষণ-এজেন্ট"
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-12-10T19:13:58-05:00"
+updated: "2026-12-13T21:35:24-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -13,7 +13,7 @@ confidence: medium
 connected_concepts: [learning-gains, pedagogical-safety, agentic-ai, ai-education, intelligent-tutoring, scaffolding, metacognition, feedback, collaborative-learning, llm, generative-ai, student-experience, knowledge-tracing, self-regulated-learning, human-in-the-loop-ai, cognitive-offloading, benchmark, ai-ed-evaluation, socratic-method, teacher-role, ai-avatars-and-synthetic-instructors]
 connected_articles: [wang-teacher-student-centered-agents-physics-2026, aclime-pedagogical-agents-extended-reality-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, ai-student-engagement-online-learning-review-2025, ai-generated-interactive-fiction-education-2026, embodied-inquiry-ai-facilitator-physics-2026, niari-ai-pedagogical-mediator-collaborative-learning, adversarial-stress-testing-role-playing-agents, teaching-monster-pck-benchmark-2026, structrag-diagram-reasoning-ai-tutoring, chen-teacharena-language-agents-realistic-teaching-2026, mooc-to-maic, rethinking-scaffolding-llm-tutors, lecturaagents-multi-agent-teaching, robot-assisted-language-learning-meta-analysis-2026, measuring-llm-tutors-teach-vs-solve, golrang-propact-pair-programming-2026, conversational-ai-tutors-framework, instructional-agents-multi-agent-course-gen, stanford-evidence-base-ai-k12-2026, paratutor-parent-child-tutoring, agents-that-teach-incidental-learning, ai-tutor-authoring-promptdecipher, educasim-cs1-instructional-practice, conversational-ai-agents-umbrella-review-2026, conversational-agents-novice-programmers-scoping-2025, ba-ai-agents-cscl-review-2026, kim-ai-productive-failure-adult-2026, preferred-scaffolding-ai-mathematical-modeling, llm-adaptive-programming-error-explanations-2026, liao-role-adaptive-ai-companion-book-talk-2026, ethics-training-agents-group-ethics-discussion-2026, teachers-configure-educational-chatbots-2026, agent-type-feedback-style-self-directed-learning-2026, anagnostopoulou-ai-companion-stem-self-efficacy-2026, kozachek-orchestrating-scaffolding-agents-2026, roberts-triggers-regulation-agent-supported-collaborative-learning-2026, koirala-llm-creativity-knowledge-scoping-2026, he-metateacher-lite-efl-agents-2026, gutierrez-genai-pedagogical-agent-esd-scoping-review-2026, aref-designed-to-fail-agent-usability-typology-2026, liu-genai-agents-education-systematic-review-2026, yan-tacit-regulation-ai-peer-personas-2027]
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -89,6 +89,8 @@ ai_assist:
 [[he-metateacher-lite-efl-agents-2026|He et al. (2026)]] একটি ডোমেইন-সচেতন সংকোচন ও হাইব্রিড-রাউটিং নকশার প্রতিবেদন দেন, যা একটি EFL এজেন্টকে 2150 MB থেকে 420 MB-তে নামিয়েছে এবং 83.1% শিক্ষাগত নির্ভুলতা মেপেছে, কিন্তু ফলাফলগুলো ছিল সিস্টেম-মেট্রিক, শিক্ষার্থীর শিখন-ফলাফল নয়।
 
 ভূমিকা-বণ্টনই এই সাহিত্যের যে অংশ রিপোর্ট হয় না। [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez ও সহকর্মীদের]] টেকসইতা শিক্ষায় উৎপাদক এআই-এর 25টি গবেষণার স্কোপিং পর্যালোচনায় দেখা যায় সরঞ্জামটিকে অপ্রতিরোধ্যভাবে এমন টিউটর হিসেবে ঢালা হয়েছে যা উত্তর দেয় ও ব্যাখ্যা করে, আর বিরলভাবে এমন বিচার-আলোচনার অংশীদার হিসেবে যেখানে শিক্ষার্থীকে একটি অবস্থান সমর্থন করতে হয়। বর্ণিত অ্যাসাইনমেন্টগুলোর মধ্যে 44টি বিশ্লেষণ করা হয়েছে কে অবস্থানটি ধরে রেখেছে তা দেখতে: শিক্ষার্থী 8টিতে ধরে রেখেছে, মডেল 3টিতে জোগান দিয়েছে, এবং যে সাতটি গবেষণায় মডেলকে ওরাকল হিসেবে দেখা হয়েছে সেখানে কোনো পক্ষকেই যুক্তি দিতে হয়নি। কোর্সগুলো যে দক্ষতা শেখানোর কথা বলেছে এবং এজেন্টকে যে ভূমিকা দেওয়া হয়েছে তা মেলেনি, এবং 25টির মধ্যে উনিশটি গবেষণা কোনো দক্ষতা-কাঠামোর নামই দেয়নি।
+
+**একটি পার্সোনা সামাজিক পরিণতিসহ একটি নকশা-সিদ্ধান্ত, ঘোষণা করা হোক বা না হোক।** [[yan-tacit-regulation-ai-peer-personas-2027|Yan প্রমুখ (2027)]] 572টি তিন-ব্যক্তির দলে এজেন্টদের উৎসাহদায়ক ও ভিন্নমতাবলম্বী পার্সোনা দিয়েছেন, একটি মেশিন উপস্থিত আছে তা প্রকাশ না করেই। সহায়ক এজেন্ট তিনটি কাজেই সমগ্র-দলের আলোচনার গুণমান বাড়িয়েছে (সব-মানব দলের বিপরীতে 0.59 থেকে 0.73 স্ট্যান্ডার্ড একক), বিপরীতমুখী এজেন্ট সৃজনশীল ও নৈতিক কাজে তা কমিয়েছে, এবং শিক্ষার্থীরা এজেন্টদের ধরতে পেরেছে কেবল প্রায় এক-তৃতীয়াংশ সময়ে। লেখকেরা এই ধরনটিকে একটি লুকানো পাঠ্যক্রম হিসেবে পড়েন: কে লিখেছে তা কেউ জিজ্ঞাসা করার আগেই পার্সোনা সমর্থন বা ভিন্নমতের একটি নিয়ম শেখায়।
 
 ## ব্যবহারিক নির্দেশনা
 

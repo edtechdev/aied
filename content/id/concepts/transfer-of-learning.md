@@ -7,9 +7,9 @@ pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learn
 technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
-updated: "2026-12-10T20:05:02-05:00"
+updated: "2026-12-13T21:50:00-05:00"
 translation_of: "concepts/transfer-of-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -112,11 +112,17 @@ Pertanyaan skala waktu kini memiliki formalisasi. [[cognitive-washout-ai-skill-d
 
 Celah itu juga tidak terbatas pada studi-studi di atas. Tinjauan atas 41 studi ESL/EFL tentang penulisan akademik berbantuan GenAI menemukan satu, Tekir, yang memakai pos-tes tertunda untuk memeriksa apakah keuntungan reflektif bertahan, dan tidak ada yang menunjukkan keuntungan yang bertahan setelah alatnya ditarik. Tidak ada studi lain yang disertakan yang kembali kepada penulis yang sama setelah modelnya hilang, sehingga dalam domain ini interval pasca-penarikan bukan diukur secara tipis melainkan tidak diukur ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo dan Ithindi, 2026]]).
 
+**Menarik alat mengubah kondisinya, bukan tugasnya, sehingga tes ulang pada tugas yang sama mengukur kemandirian dan bukan transfer.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] mengusulkan penilaian pembelajaran yang dimediasi AI melalui kompetensi residual: kinerja mandiri setelah AI diambil, dirujuk ke garis dasar dan dilaporkan pada salah satu dari empat tingkat. Hanya dua tingkat terluar, transfer dekat dan jauh, yang merupakan transfer dalam arti ketat, sementara dua tingkat pertama menguji penarikan dan penundaan. Pembukuan yang sama menjadikan ketergantungan sesuatu yang terukur, karena dua pembelajar dapat menunjukkan penurunan dari berbantuan ke mandiri yang sama sementara salah satunya memperoleh jauh lebih banyak pada ukuran tanpa bantuan. Ini makalah teoretis tanpa data, dan kontribusinya adalah pembukuan itu alih-alih bukti bahwa suatu program menghasilkan kompetensi residual.
+
 Transfer lintas bahasa adalah bentuk paling tipis dalam catatan. Dalam studi [[english-education|EAP]] lima belas pekan di Arab Saudi, klaim bahwa strategi argumentasi terbawa ke bahasa Arab bertumpu pada 18 segmen yang dilaporkan sendiri dari 330 refleksi terkode, dan tidak ada tugas argumentasi yang dijalankan dalam bahasa pertama untuk memeriksanya; log yang sama yang memasok buktinya juga memasok instruksi untuk merefleksikan. Transfer yang dilaporkan sendiri adalah pernyataan tentang apa yang diyakini pembelajar telah mereka lakukan, dan ia tidak dapat memisahkan generalisasi dari seorang siswa yang mempelajari apa yang seharusnya dimuat sebuah refleksi ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed dkk., 2026]]).
+
+**Bantuan yang menaikkan skor mungkin tidak bertahan setelah bantuannya diambil.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] menggabungkan 23 uji acak pengajaran radiologi berbantuan AI dan menemukan keuntungan besar pada kinerja tes jangka pendek (g = 0,96, 95% CI 0,75–1,16), tetapi hanya empat uji dengan 252 pembelajar yang menilai interpretasi tanpa alat itu, dan itu pun terlalu heterogen untuk digabungkan (I² = 89,5%; interval prediksi −0,60 hingga 3,07). Para penulis menyebut retensi dan transfer tanpa bantuan sebagai hasil yang belum diukur oleh bidang ini.
 
 ### Koneksi ke konsep terkait
 
 Transfer belajar terhubung ke [[metacognition|metakognisi]] (pemantauan diri atas pemahaman), Teori Beban Kognitif (beban germane vs extraneous), [[desirable-difficulties|kesulitan yang diinginkan]] (perjuangan produktif), [[scaffolding|perancah]] (dukungan yang memudar), [[cognitive-offloading|Ketergantungan Berlebih]] (ketergantungan pada alat), dan [[sociocultural-learning|pembelajaran sosiokultural]] (AI serbaguna beroperasi di luar ZPD dengan menyelesaikan pekerjaan untuk siswa). Ia adalah jembatan antara kinerja terbantu dan pembelajaran sejati — pembeda antara [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] dan pertanyaan sentral bagi efektivitas [[intelligent-tutoring|Tutoring AI]].
+
+**Tes tanpa AI yang kedua datang dari studi kelas, bukan tinjauan.** [[error-based-instruction-challenge-ai-stem-2026|Agastine dan Badhri Narayanaa (2026)]] mengukur transfer tertunda dengan AI diambil di 12 kelas fisika yang telah ditetapkan sebelumnya: 459 dari 480 siswa menyelesaikan tes tanpa AI, dan kondisi kritik-kesalahan mempertahankan keunggulan tingkat kelas yang tetap bertahan ketika kelas mana pun dikeluarkan. Desainnya non-acak, sehingga estimasinya bersandar pada penyesuaian garis dasar dan pemodelan tingkat kelas, tetapi ini salah satu dari sedikit upaya menguji apakah kerja kritik-kesalahan melangkah melewati alat itu.
 
 ## Miskonsepsi Umum
 

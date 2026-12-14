@@ -1,7 +1,7 @@
 ---
 title: "শিখন লাভ"
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-12T20:52:00-05:00"
+updated: "2026-12-13T21:37:06-05:00"
 type: concept
 assessment: [assessment]
 audience: [learners]
@@ -15,7 +15,7 @@ methods: [ai-ed-evaluation]
 connected_concepts: [rct, meta-analysis-systematic-review, formative-assessment, summative-assessment, cognitive-offloading, math-education, human-in-the-loop-ai, affective-tutoring, theory-development-aied, self-report-measures, research-methods-aied, social-emotional-learning, student-support-and-success]
 connected_articles: [absent-cognitive-baseline-2026, ai-assisted-collaborative-learning-model-dbr, ai-changing-teaching-workflows, ai-education-effects-second-order-meta-analysis-2026, ai-enhanced-pbl-chatgpt-scaffolding-2026, ai-feedback-critical-thinking-writing-2026, ai-literacy-assessment-misalignment, ai-supported-instruction-stem-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, burneo-can-edtech-close-learning-gaps-2026, ccct-cooperative-learning-technique, chatgpt-hints-human-tutor-learning-gains-2024, chen-genai-programming-understanding-2026, computational-thinking-aica-2026, contractor-learning-impact-generative-ai-2026, epistemological-audit-genai-meta-analyses-2026, gardella-copilot-fast-forgettable-2026, genai-can-harm-teaching-rct-2026, genai-educational-outcomes-meta-analysis, genai-meta-analysis-programming-learning, genai-performance-vs-learning, generative-ai-guardrails-harm-learning, generative-ai-reduced-study-time-math, gpt4-feedback-student-activation-2026, jost-llm-programming-education-learning-outcomes, kestin-ai-tutoring-outperforms-active-learning-rct-2025, learner-ai-interaction-patterns-oop, liu-ai-literacy-interventions-meta-analysis-2026, making-ai-tutoring-productive-mastery-math-2026, mujib-ai-ibl-creative-math-2026, oecd-digital-education-outlook-2026, one-click-away-khanmigo-two-year-school-experiment-2026, oneill-presumed-effective-meta-analysis-2026, oppenheimer-llms-collaborative-learning-partners-2026, pedagogy-ai-mistakes, rachatasumrit-example-problem-ratio-2026, robot-assisted-language-learning-meta-analysis-2026, rodrigues-aied-unplugged-numeracy-2026, scaffolding-srl-feedback-genai-human-peers, smith-online-pretests-generative-ai-physics-2026, stanford-evidence-base-ai-k12-2026, stromberg-generative-ai-learning-penalty-secondary-2026, studentbench-ai-human-tutoring-gre-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, weidlich-chatgpt-effect-search-cause-2025, young-people-learning-generative-ai-rapid-review-2026, zhao-genai-higher-order-thinking-meta-2026, ma-ai-cal-rct-rural-china-2026, polanco-dewitte-curriculum-tailoring-premium-2025, chatgpt-writing-feedback-english-majors-2027]
 translation_of: concepts/learning-gains
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -71,6 +71,8 @@ ai_assist:
 
 - **লাভ শিক্ষক-সময় পুনর্বণ্টন থেকে আসতে পারে, [[automated-assessment|স্বয়ংক্রিয় মূল্যায়ন]] থেকে নয়।** 178টি ব্রাজিলীয় স্কুলে (~19,000 দ্বাদশ শ্রেণির শিক্ষার্থী) একটি এলোমেলো পরীক্ষায়, এআই ও মানব [[automated-essay-scoring|রচনা মূল্যায়ন]] অভিন্ন পরীক্ষা-লাভ তৈরি করেছে, কিন্তু এআই শ্রেণিকক্ষে লেখা নিয়ে শিক্ষকের সঙ্গে এক-এক আলোচনা ~35% বেশি হয়েছে, এবং নিম্নতম চতুর্থাংশ কোনো শর্তেই উন্নতি করেনি ([[ai-changing-teaching-workflows|Ler, 2026]])।
 - **শিক্ষক-মধ্যস্থ এআই-এ, প্রস্তুতিই লাভ বদলেছে, সরঞ্জাম নয়।** 19টি ব্রাজিলীয় সরকারি-স্কুল সংখ্যাজ্ঞান শ্রেণিতে, প্রশিক্ষিত শিক্ষকদের দ্বারা পড়ানো শিক্ষার্থীরা নিয়ন্ত্রণ গোষ্ঠীর চেয়ে ভালো করেছে, কিন্তু সেই প্রশিক্ষণে AIED-U সিস্টেম যোগ করলে আর কোনো শিখন লাভ হয়নি, এবং শিক্ষকের কাজের চাপ লাভের সঙ্গে নেতিবাচকভাবে সম্পর্কিত ছিল ([[rodrigues-aied-unplugged-numeracy-2026|রদ্রিগেস প্রমুখ (2026)]])।
+
+- **প্রতিবেদিত সহায়তা মাপা গ্রেড থেকে আলাদা হতে পারে।** ভিয়েতনামের একটি বিশ্ববিদ্যালয়ের ইংরেজি-বিষয়ের দুটি অখণ্ড শ্রেণিতে [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]] লেখার প্রতিক্রিয়ার জন্য ChatGPT ব্যবহার করা একটি শ্রেণি ও প্রচলিতভাবে পড়ানো একটি শ্রেণির মধ্যে কোর্স-শেষে কোনো মাপযোগ্য পার্থক্য পাননি, অথচ প্রতিফলনমূলক জার্নাল ও সাক্ষাৎকারে ব্যাকরণ, সংগঠন, পুনর্লিখন এবং সুপারিশের নির্বাচনী মূল্যায়নে সহায়তার কথা বলা হয়েছে, সাথে সাধারণ আউটপুট ও অভ্যাসগত নির্ভরতার কথাও। গবেষণাটি প্রতি শর্তে একটি শ্রেণি এবং ধারাবাহিক কোর্স-গ্রেড নিয়ে, তাই সম্পর্কটি অন্বেষণমূলক — কিন্তু শিক্ষার্থীরা যা বলেন আর গ্রেড যা দেখায় তার ফাঁকটিই পরিমাপ-সমস্যাটি ক্ষুদ্র পরিসরে।
 
 **সারকথা:** প্রমাণের ভার এআই থেকে **পরিমিত, শর্তসাপেক্ষ এবং নকশা-নির্ভর শিখন লাভের** পক্ষে — প্রকৃত যখন এআই উত্তর দেওয়ার বদলে পথনির্দেশ করার জন্য কাঠামোবদ্ধ, গার্ডরেলযুক্ত, এবং সহায়তাহীন ফলাফল-পরিমাপকের সঙ্গে যুক্ত; আর অনুপস্থিত বা নেতিবাচক যখন এটি শিক্ষার্থীর নিজের প্রচেষ্টার বিকল্প হয়ে দাঁড়ায়। এ কারণেই ফলাফল হিসেবে শিখন লাভ বৈধ, এআই-প্রতিরোধী যন্ত্র দিয়ে পরিমাপ করা আবশ্যক এবং এ কারণেই [[ai-ed-evaluation|এআই শিক্ষা মূল্যায়ন]] কার্যকারিতার দাবির সঙ্গে [[research-methods-aied|পদ্ধতিগত]] পরীক্ষা-নিরীক্ষা যুক্ত করে।
 

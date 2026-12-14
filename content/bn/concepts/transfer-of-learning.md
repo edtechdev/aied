@@ -1,7 +1,7 @@
 ---
 title: "শিখনের স্থানান্তর"
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-12-10T20:44:08-05:00"
+updated: "2026-12-13T21:32:47-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026, wan-ai-radiology-education-meta-analysis-2026, error-based-instruction-challenge-ai-stem-2026]
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -107,11 +107,17 @@ ai_assist:
 
 এই ফাঁক কেবল উপরের গবেষণাগুলোতেই সীমাবদ্ধ নয়। GenAI-সমর্থিত একাডেমিক লেখার 41টি ESL/EFL গবেষণার একটি পর্যালোচনায় একটি — Tekir — বিলম্বিত উত্তর-পরীক্ষা ব্যবহার করে দেখেছে প্রতিফলনমূলক লাভ টিকে থাকল কি না, এবং কোনোটিই দেখায়নি যে টুল প্রত্যাহারের পরেও লাভ টেকে। অন্তর্ভুক্ত অন্য কোনো গবেষণা মডেল চলে যাওয়ার পর একই লেখকদের কাছে ফিরে যায়নি, তাই এই ক্ষেত্রে প্রত্যাহার-পরবর্তী ব্যবধান কম মাপা নয়, বরং অমাপা ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo and Ithindi, 2026]])।
 
+**টুল প্রত্যাহার কাজটি নয়, শর্তগুলো বদলায়, তাই একই কাজের পুনঃপরীক্ষা স্বাধীনতা মাপে, স্থানান্তর নয়।** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] এআই-মধ্যস্থ শিখনকে অবশিষ্ট সক্ষমতা দিয়ে স্কোর করার প্রস্তাব দেন: এআই সরানোর পর স্বাধীন কর্মদক্ষতা, একটি ভিত্তিরেখার সাপেক্ষে এবং চারটি স্তরের একটিতে প্রতিবেদিত। কেবল বাইরের দুটি, নিকট ও দূর স্থানান্তর, কঠোর অর্থে স্থানান্তর, অথচ প্রথম দুটি প্রত্যাহার ও বিলম্ব পরীক্ষা করে। একই হিসাব নির্ভরতাকে মাপাযোগ্য কিছুতে পরিণত করে, কারণ দুই শিক্ষার্থী একই সাহায্যকৃত-থেকে-স্বাধীন পতন দেখাতে পারে অথচ একজন অসহায়িত মাপকে অনেক বেশি অর্জন করেছে। এটি তথ্যহীন একটি তাত্ত্বিক নিবন্ধ, এবং এর অবদান হলো হিসাবরক্ষণ, কোনো কর্মসূচি অবশিষ্ট সক্ষমতা উৎপাদন করে এমন প্রমাণ নয়।
+
 ভাষা-পার-স্থানান্তরই রেকর্ডে সবচেয়ে পাতলা রূপ। সৌদি আরবে পনেরো-সপ্তাহের একটি [[english-education|EAP]] গবেষণায় আরবিতে যুক্তি-কৌশল বহন করার দাবিটি 330টি কোডকৃত প্রতিফলনের মধ্যে 18টি স্ব-প্রতিবেদিত অংশের উপর দাঁড়িয়ে ছিল, আর তা যাচাই করার জন্য প্রথম ভাষায় কোনো যুক্তি-কাজ চালানো হয়নি; যে লগগুলো প্রমাণ জুগিয়েছে সেগুলোই প্রতিফলনের নির্দেশনাও দিয়েছে। স্ব-প্রতিবেদিত স্থানান্তর শিক্ষার্থীরা কী করেছেন বলে মনে করেন তার একটি বিবৃতি, এবং তা সাধারণীকরণকে শিক্ষার্থী প্রতিফলনে কী থাকা উচিত তা শেখা থেকে আলাদা করতে পারে না ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]])।
+
+**স্কোর বাড়ানো সহায়তা নিজের অপসারণে টিকে নাও পারে।** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] এআই-সমর্থিত রেডিওলজি শিক্ষাদানের 23টি এলোমেলো পরীক্ষা পুল করে স্বল্পমেয়াদি পরীক্ষা-কর্মদক্ষতায় একটি বড় লাভ পেয়েছেন (g = 0.96, 95% CI 0.75–1.16), কিন্তু কেবল চারটি পরীক্ষা, 252 জন শিক্ষার্থী নিয়ে, সরঞ্জাম ছাড়া ব্যাখ্যা মূল্যায়ন করেছে, এবং সেগুলো পুল করার জন্য অতিরিক্ত ভিন্নজাতীয় ছিল (I² = 89.5%; পূর্বানুমান-ব্যবধান −0.60 থেকে 3.07)। লেখকেরা ধারণ ও সহায়তাহীন স্থানান্তরকে সেই ফলাফল হিসেবে নাম দেন যা ক্ষেত্রটি মাপেনি।
 
 ### সম্পর্কিত ধারণার সাথে সংযোগ
 
 শিখনের স্থানান্তর [[metacognition|অধিজ্ঞান]] (বোঝাপড়ার আত্ম-পর্যবেক্ষণ), কগনিটিভ লোড থিওরি (উপযোগী বনাম অপ্রয়োজনীয় বোঝা), [[desirable-difficulties|কাঙ্ক্ষিত কঠিনতা]] (উৎপাদনশীল সংগ্রাম), [[scaffolding|স্ক্যাফোল্ডিং]] (সাহায্য কমানো), [[cognitive-offloading|অতি-নির্ভরতা]] (টুল নির্ভরতা), এবং [[sociocultural-learning|সামাজিক-সাংস্কৃতিক শিখন]] (সাধারণ-উদ্দেশ্য এআই শিক্ষার্থীদের হয়ে কাজ করে জেডপিডির বাইরে কাজ করে)-র সাথে সংযুক্ত। এটি সাহায্যকৃত কর্মক্ষমতা ও প্রকৃত শিখনের মধ্যে সেতু — [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]]-এর মধ্যে পার্থক্য এবং [[intelligent-tutoring|এআই টিউটরিং]] কার্যকারিতার কেন্দ্রীয় প্রশ্ন।
+
+**দ্বিতীয় এআই-মুক্ত পরীক্ষাটি এসেছে একটি শ্রেণিকক্ষ-গবেষণা থেকে, পর্যালোচনা থেকে নয়।** [[error-based-instruction-challenge-ai-stem-2026|Agastine ও Badhri Narayanaa (2026)]] 12টি পূর্বনির্ধারিত পদার্থবিজ্ঞান শ্রেণিকক্ষ জুড়ে এআই সরিয়ে বিলম্বিত স্থানান্তর মেপেছেন: 480 শিক্ষার্থীর 459 জন এআই-মুক্ত পরীক্ষা সম্পন্ন করেছেন, এবং ত্রুটি-সমালোচনা শর্ত একটি শ্রেণিকক্ষ-স্তরের সুবিধা ধরে রেখেছে যা কোনো একক শ্রেণিকক্ষ বাদ দিলেও টিকে গেছে। নকশাটি অ-এলোমেলো, তাই অনুমানটি ভিত্তিরেখা-সমন্বয় ও শ্রেণিকক্ষ-স্তরের মডেলিংয়ের উপর হেলে থাকে, তবুও ত্রুটি-সমালোচনার কাজ টুল ছাড়িয়ে যায় কি না তা পরীক্ষা করার অল্প কয়েকটি প্রচেষ্টার একটি এটি।
 
 ## সাধারণ ভুল ধারণা
 

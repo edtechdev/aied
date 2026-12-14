@@ -8,9 +8,9 @@ audience: [learners]
 level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:36:00-05:00"
 translation_of: "concepts/technology-acceptance-model"
-source_updated: "2026-12-13T08:07:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -140,6 +140,10 @@ Klaim moderasi pengalaman dalam makalah itu lebih lemah daripada narasinya — b
 **Kapabilitas pembelajar dapat masuk sebagai satu konstruk di hulu keyakinan.** Sebagian besar perluasan di sisi pembelajar menambahkan variabel terpisah di samping konstruk TAM. Survei atas 528 mahasiswa di tiga universitas Indonesia justru menguji apakah empat dimensi literasi AI berperilaku sebagai satu kapabilitas reflektif tataran lebih tinggi di depan ketiga evaluasi ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande dkk. (2026)]]). Kesadaran, keterampilan penggunaan, pemahaman kritis, dan kesadaran etis memuat antara .860 dan .884 pada satu konstruk dalam PLS-SEM dua tahap terpisah. Kapabilitas bersama itu paling kuat berasosiasi dengan persepsi kemudahan penggunaan (β = .777, f² = 1.519), lalu kegunaan (.406, f² = .182) dan sikap (.276, f² = .062).
 
 Di dalam rantai TAM, sikap membawa jalur langsung ke niat (.510, f² = .333) sementara kegunaan hanya menyisakan jalur langsung kecil (.110, p = .028, f² = .013). Penulis membacanya sebagai mahasiswa yang menilai suatu alat berguna namun tetap tidak merencanakan penggunaan rutin selama aturan penilaian dan privasi masih terbuka. Jalur kemudahan juga menjadi titik lemah studi ini: rasio heterotrait-monotrait antara literasi dan kemudahan adalah .880, kedua konstruk berasal dari satu instrumen laporan diri dalam satu sesi, dan hanya kerja longitudinal atau berbasis kinerja yang dapat memisahkan kapabilitas dari varians metode bersama. Makalah ini adalah pracetak, dan koefisiennya adalah asosiasi lintas-seksi, bukan efek.
+
+**Mata rantai tengah bergantung pada apa yang diminta dinilai siswa.** Studi Mahande di atas menemukan sikap membawa niat sementara kegunaan nyaris tidak berpengaruh. Survei seluruh institusi di satu universitas Amerika Serikat membalikkannya: di antara 189 mahasiswa yang diajar sembilan AI fellow, kegunaan memprediksi sikap cukup kuat sehingga jalur langsung dari kemudahan penggunaan ke sikap tidak signifikan ([[tang-acceptance-genai-institution-wide-2026|Tang dkk. (2026)]]). Kedua sampel berada dalam mata kuliah di mana instruktur telah membangun AI ke dalamnya, sehingga perbedaannya bukan kontras populasi. Itu kontras dalam objek penilaian: kapabilitas umum berbanding integrasi mata kuliah yang spesifik, dan yang kedua menjadikan nilai alih-alih kenyamanan sebagai keyakinan penentu. Sampel Tang juga menilai kemudahan paling tinggi dan dengan varians paling kecil, yang mendatarkan setiap jalur penerimaan begitu suatu alat sudah dikenal.
+
+**Chatbot mata kuliah dapat menaikkan setiap ukuran niat dan tetap tidak dipakai.** [[course-chatbot-sport-science-seldom-used-2026|Ng, Wagstaff dan Naval (2026)]] mengikuti 85 mahasiswa ilmu olahraga selama enam pekan; 41 memilih chatbot khusus mata kuliah dan 44 melanjutkan seperti biasa. Keempat puluh satu mahasiswa itu mencobanya, 46 persen menggunakannya sekali, dan mediannya dua sesi. Di dalam kelompok chatbot, kepercayaan diri, harapan akan keberhasilan, nilai pencapaian, pengaruh sosial, dan rasa keterhubungan semuanya naik, tetapi setelah penyesuaian prates hanya nilai pencapaian yang berbeda antar kelompok, dan perbedaan itu tidak bertahan setelah koreksi atas 15 hasil. Niat menggunakan AI tidak berubah. Rantai model itu, dari keyakinan ke niat lalu ke penggunaan, menggambarkan apa yang dikatakan siswa alih-alih apa yang mereka lakukan.
 
 ## Miskonsepsi Umum
 

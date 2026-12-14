@@ -9,9 +9,9 @@ connected_faqs: [reporting-interpreting-aied-research, ai-guidance-children-unde
 level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
-updated: "2026-12-10T20:15:00-05:00"
+updated: "2026-12-13T22:00:00-05:00"
 translation_of: "concepts/ai-use-disclosure"
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -86,6 +86,8 @@ Meninjau panduan GenAI dari 50 universitas Amerika yang diperingkat paling inova
 - **Label konten mengubah deskripsi, bukan putusannya.** Dengan 617 orang dewasa yang dirandomisasi untuk melihat atau tidak melihat label "AI-Generated Content/Synthetic Video", label itu menurunkan persepsi keaslian (rata-rata 4.92 tanpa label dan 4.21 dengan label) tetapi membiarkan kepercayaan (B = -0.130, p = 0.216), risiko, adopsi, dan pembagian tidak berubah ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang dan Zhang (2026)]]).
 
 Dokumen yang sebenarnya diterima siswa membawa lebih sedikit daripada yang dimaksudkan instruktur yang menulisnya. [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud et al. (2026)]] mengode 16 silabus, pernyataan kebijakan, dan tugas yang disumbangkan 56 instruktur di satu universitas riset negeri besar di Midwest: pernyataan izin dan pengakuan kuat pada 59%, privasi data diam pada 75%, aturan sitasi kuat pada 19%, dan 81% tidak memiliki klausa revisi. Para instruktur yang sama melaporkan bahwa 71% panduan institusional membentuk materi mata kuliah mereka "tidak sama sekali" atau "sedikit", yang menempatkan celah itu pada panduan maupun silabus. Klausa pengungkapan hanya sebaik templat dan standar sitasi di baliknya.
+
+**Pengungkapan memberi tahu pembelajar siapa yang berbicara, bukan norma apa yang datang bersama suara itu.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] menemukan bahwa orang dewasa dalam 572 triad kolaboratif mengidentifikasi sejawat AI dengan benar 30,8% dari waktu dan menyebut rekan manusia sebagai AI 27,6% dari waktu, namun persona yang ditugaskan pada AI tetap mengubah kualitas diskusi dan, pada satu kondisi, rasa aman psikologis. Akurasi deteksi tidak memoderasi efek-efek itu. Argumen penulisnya berlawanan dengan memperlakukan pengungkapan sebagai seluruh pengaman: label membuat sumbernya dapat diketahui, dan dorongan atau bantahan dari persona tetap membentuk kelompok itu entah ada yang menyadarinya atau tidak.
 
 ## Merancang pengungkapan yang efektif
 

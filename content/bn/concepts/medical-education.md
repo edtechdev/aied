@@ -1,7 +1,7 @@
 ---
 title: "চিকিৎসা ও স্বাস্থ্য পেশা শিক্ষা"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-12T20:53:37-05:00"
+updated: "2026-12-13T21:30:03-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -13,7 +13,7 @@ confidence: high
 connected_concepts: [problem-based-learning, higher-ed, simulation, adaptive-learning, personalized-learning, game-based-learning, experiential-learning, situated-learning, distributed-cognition, teacher-role, assessment, feedback, ai-education, discipline-specific-aied, nursing-education, virtual-and-augmented-reality]
 connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-digital-pathology-residents-2026, giancotti-data-provenance-health-ai-curricula-2026, virtual-standardized-patients-osce-evaluation-2026, genai-medical-education-transformation-review-2026, ai-standardized-patient-scaffolding-medical-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, sun-llm-nursing-education-professional-identity-2026, ai-teammate-task-distribution-medical-training-2026, genai-simulate-patient-history-pbl-2026, fowlin-operationalizing-learning-principles-ai, residencyrl-clinical-rl-training-2026, medgame-llm-medical-education-gamification, hdr-brachytherapy-agentic-ai-simulation-2026, alrazeeni-transforming-nursing-education-ai-2026, jiang-ai-powered-simulation-nursing-education-2026, wang-safety-gap-productive-struggle-2026, gen-mentor-dental-radiography-2026, genai-scenario-based-healthcare-education-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, sophie-clinical-communication-ai-assessment-2026, sriram-ethical-ai-medical-education-bibliometric-2026, llm-grading-assistants-public-health-2026, xiang-ai-nursing-education-kas-framework-2026, agency-gap-ai-writing, federated-learning-at-risk-student-prediction-2026, rony-nursing-educators-ai-tpack-2025, bursic-ai-residency-education-curriculum-2026, alshahrani-health-sciences-ai-use-2026, ago-prompt-literacy-allied-health-2026, ai-multifactorial-virology-lab-teaching-2026, ma-ai-medical-education-lmic-2026, koirala-llm-creativity-knowledge-scoping-2026, almutairi-medical-students-ai-use-kuwait-2026, li-faculty-student-co-learning-ume-gme-2026, wan-ai-radiology-education-meta-analysis-2026]
 translation_of: concepts/medical-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "ইংরেজি পাতার এই স্বয়ংক্রিয় অনুবাদ, এখনও মাতৃভাষিক বক্তার দ্বারা পর্যালোচনা করা হয়নি।"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
@@ -94,6 +94,10 @@ HPE একটি উচ্চ-ঝুঁকিপূর্ণ, দক্ষতা
 উপ-সাহারান আফ্রিকান প্রমাণ বস্তুগত সীমাবদ্ধতার অধীনে সেই ফাঁককে মূর্ত করে। একটি ঘানার সরকারি বিশ্ববিদ্যালয়ে ছয়টি সহযোগী-স্বাস্থ্য কর্মসূচি জুড়ে 417 জন [[undergraduate-education|স্নাতক]] শিক্ষার্থী জরিপ করে, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] দেখেছেন 76.3% (n = 318) দায়িত্বশীল এআই ব্যবহারে পূর্ববর্তী কোনো শিক্ষা পাননি, এবং শিক্ষার্থীরা তাদের ব্যবহারের সীমাবদ্ধতার মধ্যে পেইড সাবস্ক্রিপশন ও ইন্টারনেট সংযোগের নাম দিয়েছেন। তারা যা চেয়েছেন তা নিষেধাজ্ঞার বদলে পাঠ্যক্রম ছিল: এআই সাক্ষরতা ও সক্ষমতা বৃদ্ধি 185টি কোড পেয়েছে, প্রস্তাবিত সহায়তা কৌশলগুলোর তিন-চতুর্থাংশের বেশি।
 
 475 জন কুয়েতি চিকিৎসা শিক্ষার্থীর একটি একক-প্রতিষ্ঠান জরিপে এআই-এর প্রায় সর্বজনীন শিক্ষায়তনিক ব্যবহার পাওয়া গেছে (418 জন শিক্ষার্থী, 88%), যা ক্লিনিকাল যুক্তির বদলে পরীক্ষা-প্রস্তুতিতে কেন্দ্রীভূত [[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]। অধিকাংশ ব্যবহারকারী সাপ্তাহিক বা দৈনিকভাবে এটির উপর নির্ভর করেছেন, এবং এক-তৃতীয়াংশ জানিয়েছেন তাঁরা প্রতিষ্ঠানের নিয়ম জানেন না। সুবিধাজনক নমুনায় স্ব-প্রতিবেদিত লাভ অধ্যয়ন-সহায়ককে শিখন থেকে আলাদা করতে পারে না।
+
+**একটি সহ-শিখন মডেল শিক্ষাদান-করা চিকিৎসককে এআই কথোপকথনের ভেতরে বসায়।** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li ও Ma (2026)]] একটি সংক্রামক-রোগ রোটেশনে 124 জন শিক্ষার্থীর তুলনা করেছেন, প্রতি বাহুতে 62 জন, যেখানে হস্তক্ষেপ সমস্যা-ভিত্তিক সেশনগুলোর বদলে এমন সেশন এনেছে যেখানে শিক্ষার্থীরা একটি রিট্রিভাল-অগমেন্টেড মডেলকে জিজ্ঞাসা করার আগে অনুমানে অঙ্গীকার করে, তারপর অনুষদের সঙ্গে তার আউটপুট নিরীক্ষা করে। সহ-শিখন বাহু একটি নিষ্পক্ষ চার-স্টেশনের OSCE-তে 75.23-এর বিপরীতে 86.45 স্কোর করেছে এবং অজানা-উৎসের জ্বরের যুক্তিতে স্বাধীন অর্পণযোগ্যতা 16.8 দিনের বিপরীতে 11.4 দিনে পৌঁছেছে। সাক্ষাৎকারে শিক্ষকরা কম ডিজিটাল উদ্বেগের কথা বলেছেন; নকশার দুর্বলতা হলো কোহোর্টগুলো ধারাবাহিক ছিল এবং তিনটি উপাদান কখনো আলাদা করা হয়নি।
+
+**রেডিওলজিতে পুলকৃত প্রমাণ ইতিবাচক আর নিশ্চয়তা নিম্ন।** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] 23টি এলোমেলো পরীক্ষায় 1,233 জন শিক্ষার্থী পুল করে দেখেছেন এআই-সমর্থিত শিক্ষাদান স্বল্পমেয়াদি পরীক্ষা-কর্মদক্ষতায় অ-এআই শিক্ষাদানের চেয়ে এগিয়ে (g = 0.96, 95% CI 0.75–1.16; I² = 57.7%), যেখানে 23টি পরীক্ষার 16টি পক্ষপাতের উচ্চ ঝুঁকিতে, ছোট-গবেষণা প্রভাবের প্রমাণ (Egger P = 0.03) এবং GRADE নিশ্চয়তা নিম্ন। পুলকৃত ফলাফলটি মূলত একটি লিখিত জ্ঞান-পরীক্ষা ছিল, সরঞ্জাম ছাড়া চিত্র-ব্যাখ্যা নয়।
 
 ## স্বাস্থ্য-পেশা শিক্ষকদের জন্য প্রভাব
 

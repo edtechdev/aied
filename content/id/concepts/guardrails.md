@@ -7,9 +7,9 @@ ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
 level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
-updated: "2026-12-12T20:00:05-05:00"
+updated: "2026-12-13T22:02:00-05:00"
 translation_of: "concepts/guardrails"
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli."
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,7 @@ Batas lapisan ini bersifat arsitektural alih-alih tingkat prompt: tutor berbasis
 - **QA dengan guru dalam lingkar:** [[ai-tutor-authoring-promptdecipher|PromptDecipher]] menemukan guru hampir tidak pernah menguji bot tutor AI sebelum penerapan, dan menegakkan QA yang digerakkan guru sebagai aktivitas penulisan kelas satu melalui penyuntingan berbasis koreksi dan validasi [[human-in-the-loop-ai|dengan manusia dalam lingkar]].
 
 - **Masukan siswa adalah masalah moderasi, dan nyaris tidak.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian et al. (2025)]] menerapkan obrolan terstruktur di dalam filter keselamatan dua tingkat dalam sebuah ITS matematika dan menemukan hanya 0,31% dari 54.384 pesan siswa dalam penerapan lapangan yang mendapat skor 0,1 atau lebih tinggi pada API moderasi OpenAI, dengan satu-satunya tanda berisiko tinggi berupa positif palsu. Ambang per kategori dikalibrasi melalui red-team — 17 pendidik dan perancang menjalankan 57 percakapan adversarial — sebelum menjadi kebijakan.
+- **Di mana pengaman bertindak menentukan apa yang dapat dilindunginya.** Peringatan memberi informasi dan instruksi system-prompt membentuk balasan, tetapi hanya transformasi sebelum transmisi yang mengubah apa yang diterima penyedia: kondisi yang hanya berisi instruksi membiarkan transmisi eksak pada 1,000 sementara aturan lokal yang stateful memangkas rekonstruksi eksak dari 0,835 menjadi 0,390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Hanya instruksi yang dapat diverifikasi.** [[reflection-agent-fidelity-career-2026|Nepal et al. (2026)]] mengaudit agen refleksi GPT-4o terhadap system prompt-nya sendiri dan menemukan kesetiaan mengikuti keterperiksaan: aturan mekanis (batas panjang balasan) dipatuhi, sementara aturan perilaku ("jangan menyanjung", "tantang dengan lembut") dilanggar di sekitar separuh gilirannya tanpa jejak dalam keluaran, dan pelanggaran perilaku itu bertepatan dengan hasil peserta yang lebih buruk. Implikasi desainnya adalah menetapkan perilaku dalam istilah yang dapat diverifikasi dan mengaudit transkrip secara rutin, karena pagar pengaman yang tidak dapat diperiksa tidak dapat diandalkan.
 - **Lapisan keandalan di sekitar model yang tidak dapat diaudit pendidik.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten dan Bardyn (2026)]] mengelilingi LLM dengan verifikasi eksternal, perbaikan bertarget, dan fallback aman, dikemudikan oleh kerangka perkembangan dan pedagogis serta dijaga agnostik-model dan mempertahankan privasi. Dalam uji coba ruang kelas dengan anak berusia 12–16 tahun yang mengerjakan tugas ko-kreasi bersama robot sosial bertenaga LLM, prototipe terkemudi menarik lebih banyak aktivitas, [[student-engagement|keterlibatan]], dan partisipasi yang sesuai topik dibandingkan baseline hanya-prompt. Poin arsitekturalnya adalah keselamatan dapat dilampirkan *di sekitar* sistem alih-alih menuntut akses internal ke dalamnya, yang membuat pagar pengaman berlapis dapat diterapkan di lingkungan [[k-12|K-12]].
