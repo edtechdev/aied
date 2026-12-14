@@ -1,7 +1,7 @@
 ---
 title: "Vilka är de 10 viktigaste rönen från forskningen om AI i utbildning som lärare bör känna till?"
 created: "2026-08-24T09:42:00-04:00"
-connected_faqs: [addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
+connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
 foundations: [ai-education, ai-literacy, cognitive-offloading, teacher-role]
 assessment: [assessment]

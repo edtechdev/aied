@@ -11,6 +11,8 @@ research_method: [experiment, literature review, survey]
 audience: [learners, instructors]
 level: [higher ed, secondary]
 connected_resources: [gemini-notebook]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 updated: "2026-11-15T16:28:17-05:00"
 translation_of: faqs/study-with-ai
 source_updated: "2026-11-13T00:25:09-05:00"
