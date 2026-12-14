@@ -7,6 +7,8 @@ source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 weight: 90
 audience: [instructors]
 foundations: [ai-literacy, cognitive-offloading]

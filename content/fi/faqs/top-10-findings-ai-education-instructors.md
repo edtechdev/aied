@@ -3,7 +3,7 @@ title: "Mitkä ovat 10 keskeistä löydöstä tekoälyn koulutustutkimuksesta, j
 created: "2026-08-24T09:42:00-04:00"
 updated: "2026-11-14T18:10:00-05:00"
 type: faq
-connected_faqs: [addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
+connected_faqs: [takeaways, addressing-common-misconceptions-ai-education, does-ai-help-students-learn, reduce-ai-cheating, faculty-ai-competencies]
 weight: 100
 foundations: [ai-education, ai-literacy, cognitive-offloading, teacher-role]
 assessment: [assessment]

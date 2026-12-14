@@ -7,6 +7,8 @@ source_updated: "2026-12-01T04:44:19-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: faq
 connected_faqs: [evaluating-ai-interventions-methods, how-ai-impacts-students, top-10-findings-ai-education-instructors]
+connected_podcasts: [the-performance-gap]
+connected_videos: [ai-performance-gap]
 weight: 90
 audience: [instructors]
 foundations: [ai-literacy, cognitive-offloading]

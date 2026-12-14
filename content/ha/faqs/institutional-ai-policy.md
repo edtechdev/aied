@@ -6,6 +6,8 @@ translation_of: "faqs/institutional-ai-policy"
 source_updated: "2026-11-29T08:20:00-05:00"
 translation_note: "Wannan shafi fassarar inji ne daga shafin Turanci, ba a duba shi da masu jin harshen ba tukuna."
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
+connected_podcasts: [the-policy-cascade]
+connected_videos: [ai-in-ed-panic-to-policy]
 weight: 65
 type: faq
 ethics: [equity-in-ai-education, ethics, privacy]
