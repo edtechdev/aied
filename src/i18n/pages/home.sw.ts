@@ -18,6 +18,8 @@ export interface HomeStrings {
   groups: Array<{ id: string; heading: string; html: string }>;
   statsHeading: string;
   statsIntro: string;
+  /** One line under the starting-points heading, linking the takeaways FAQ. */
+  takeawaysHtml: string;
   toc: Array<{ text: string; slug: string; depth: number }>;
   /** Home page concept map: node labels are looked up by concept slug. */
   conceptMap: {
@@ -92,6 +94,8 @@ const sw: HomeStrings = {
       'research-methods-aied': 'Utafiti',
     },
   },
+  takeawaysHtml:
+    `Njia ya haraka zaidi: <a href="/aied/faqs/takeaways/">masomo makuu kutoka kwa utafiti</a> — nini cha kufanya kwa njia tofauti, kulingana na jukumu lako.`,
   toc: [
     { text: 'Kuvinjari tovuti', slug: 'navigating-the-site', depth: 2 },
     { text: 'Zungumza na hifadhi ya maarifa', slug: 'chat-with-the-knowledge-base', depth: 2 },

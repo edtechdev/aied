@@ -68,6 +68,8 @@ const tr: HomeStrings = {
       'research-methods-aied': 'Araştırma',
     },
   },
+  takeawaysHtml:
+    `En hızlı yol: <a href="/aied/faqs/takeaways/">araştırmadan çıkan temel dersler</a> — rolünüze göre neleri farklı yapmalısınız.`,
   toc: [
     { text: 'Siteyi gezinmek', slug: 'navigating-the-site', depth: 2 },
     { text: 'Bilgi tabanıyla sohbet edin', slug: 'chat-with-the-knowledge-base', depth: 2 },

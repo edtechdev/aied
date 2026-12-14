@@ -2924,6 +2924,37 @@
   },
   "tl": {
     "style": "Pormal na Filipino/Tagalog para sa akademikong Filipino; panatilihin sa Ingles ang mga teknikal na termino tulad ng AI, prompt, rubric",
+    "offlineTitle": "Base ng Kaalaman sa AI sa Edukasyon",
+    "offlineDescription": "Awtomatikong salin ng makina ito ng base ng kaalaman sa Ingles at hindi pa nasusuri ng katutubong tagapagsalita. Kabilang dito ang mga pahina ng konsepto at mga FAQ; ang mga pahina ng artikulo ay nananatiling Ingles.",
+    "llmsNotice": "Ang bawat pahina sa ibaba ay naka-link sa address nito sa website, kaya ang isang assistant na kayang mag-browse ng web ay maaaring piliing sundan ang link na iyon; kasama ang teksto upang makasagot pa rin ang assistant na walang browser mula sa tekstong ito. Ang mga indibidwal na artikulo ng pananaliksik sa likod ng mga sintesis na ito ay naka-link mula sa bawat pahina at hindi inuulit dito.",
+    "llmsTruncated": "Ang file na ito ay naglalaman ng {included} sa {total} na mga unang pahina ng konsepto, upang manatili sa ilalim ng 500,000 salitang limitasyon na karaniwang ginagamit ng mga chat product at import tool; ang natitirang mga pahina ay nai-publish sa website.",
+    "offlineNotice": {
+      "publicDomain": "Pampublikong Domino",
+      "noticeLabel": "Paunawa",
+      "coverLabel": "Pabalat",
+      "tocLabel": "Nilalaman",
+      "editedBy": "Iniwasto ni: {editors}.",
+      "produced": "Ang e-book na ito ay ginawa ng isang <strong>AI agent</strong> na nagtatrabaho para sa isang taong editor, at inilabas sa pampublikong domain sa ilalim ng lisensyang <strong>{license}</strong>: walang mga karapatang nakalaan. Maaari mong kopyahin, baguhin, ipamahagi at gamitin ang nilalaman para sa anumang layunin nang hindi humihingi ng pahintulot.",
+      "generated": "Nilikha",
+      "disclaimerLabel": "Pagtatanggi",
+      "disclaimerText": "ang output na nilikha ng AI ay maaaring maglaman ng mga kamalian o pagkakamali.",
+      "howMadeLabel": "Paano ginawa ang tekstong ito",
+      "howMadeText": "ang mga pahina ay binabalangkas sa tulong ng isang malaking language model, pagkatapos ay sinuri, itinama at inilathala ng editor; ang buong pahayag ng paggamit ng AI ay nasa file na <code>{policy}</code> sa source repository.",
+      "contains": "Ang dokumentong ito ay naglalaman ng mga pahina ng konsepto at mga FAQ, ngunit hindi ang daan-daang buod ng artikulo na available sa website ng {name} (<a href=\"{url}/\">{url}/</a>).",
+      "sourceCode": "Ang source code ng website at ng dokumentong ito ay available sa <a href=\"{repo}\">GitHub repository</a>.",
+      "foundIssue": "May nakitang isyu sa nilalaman? <a href=\"{issues}\">Iulat ito sa GitHub</a>, o makipag-ugnayan sa developer ng site, <a href=\"{editorUrl}\">{editor}</a>.",
+      "latestEdition": "Ang pinakabagong edisyon ng {name} ay available online sa {url}/.",
+      "coverAlt": "Pabalat ng open resource na \"Base ng Kaalaman sa AI sa Edukasyon\": minimal na puting background na may makukulay na asul na guhit sa itaas at ibaba; malaking madilim na serif na pamagat; isang radial na concept map na nagpapakita ng saklaw ng resource, na may sentral na node na \"AI sa edukasyon\" na konektado sa labindalawang subtopic node sa paligid nito (assessment, AI literacy, research, evaluation, subjects, modeling, pedagogy, learning, ethics, equity, technology, feedback); sa ibaba, ang public domain mark (CC0)."
+    },
+    "offlineResourceLabels": {
+      "open": "Buksan",
+      "madeBy": "Ginawa ni",
+      "sourceCode": "Source code",
+      "type": "Uri",
+      "access": "Access",
+      "license": "Lisensya",
+      "linkChecked": "Sinuri ang link"
+    },
     "taxonomyHeadings": {
       "Foundations of AI in education": "Pundasyon ng AI sa edukasyon",
       "Learning and instruction": "Pagkatuto at pagtuturo",

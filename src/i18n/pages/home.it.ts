@@ -68,6 +68,8 @@ const it: HomeStrings = {
       'research-methods-aied': 'Ricerca',
     },
   },
+  takeawaysHtml:
+    `La via più rapida: <a href="/aied/faqs/takeaways/">le principali indicazioni della ricerca</a> — cosa fare diversamente, per ruolo.`,
   toc: [
     { text: 'Navigare il sito', slug: 'navigating-the-site', depth: 2 },
     { text: 'Chatta con la base di conoscenze', slug: 'chat-with-the-knowledge-base', depth: 2 },

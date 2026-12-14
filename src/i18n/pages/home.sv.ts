@@ -18,6 +18,8 @@ export interface HomeStrings {
   groups: Array<{ id: string; heading: string; html: string }>;
   statsHeading: string;
   statsIntro: string;
+  /** One line under the starting-points heading, linking the takeaways FAQ. */
+  takeawaysHtml: string;
   toc: Array<{ text: string; slug: string; depth: number }>;
   /** Home page concept map: node labels are looked up by concept slug. */
   conceptMap: {
@@ -92,6 +94,8 @@ const sv: HomeStrings = {
       'research-methods-aied': 'Forskning',
     },
   },
+  takeawaysHtml:
+    `Snabbaste vägen in: <a href="/aied/faqs/takeaways/">de viktigaste lärdomarna från forskningen</a> — vad du bör göra annorlunda, efter roll.`,
   toc: [
     { text: 'Navigera på webbplatsen', slug: 'navigating-the-site', depth: 2 },
     { text: 'Chatta med kunskapsbasen', slug: 'chat-with-the-knowledge-base', depth: 2 },

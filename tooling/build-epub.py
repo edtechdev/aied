@@ -672,12 +672,24 @@ _LOCALIZED_MONTHS = {
            'agosto', 'septiembre', 'octubre', 'noviembre', 'diciembre'],
     'zh': ['1月', '2月', '3月', '4月', '5月', '6月', '7月',
            '8月', '9月', '10月', '11月', '12月'],
+    # Malay and Tagalog write the month in their own language; the order differs,
+    # so each gets its own template below rather than the Spanish one.
+    'ms': ['Januari', 'Februari', 'Mac', 'April', 'Mei', 'Jun', 'Julai',
+           'Ogos', 'September', 'Oktober', 'November', 'Disember'],
+    'tl': ['Enero', 'Pebrero', 'Marso', 'Abril', 'Mayo', 'Hunyo', 'Hulyo',
+           'Agosto', 'Setyembre', 'Oktubre', 'Nobyembre', 'Disyembre'],
 }
 if LOCALE in _LOCALIZED_MONTHS:
     _d = datetime.date.today()
     if LOCALE == 'zh':
         # Chinese writes the year first: 2026年10月9日, not 10月9日, 2026.
         GENERATED_DATE = f'{_d.year}年{_d.month}月{_d.day}日'
+    elif LOCALE == 'ms':
+        # Malay: 14 Disember 2026.
+        GENERATED_DATE = f'{_d.day} {_LOCALIZED_MONTHS[LOCALE][_d.month - 1]} {_d.year}'
+    elif LOCALE == 'tl':
+        # Tagalog follows the English order with its own month: Disyembre 14, 2026.
+        GENERATED_DATE = f'{_LOCALIZED_MONTHS[LOCALE][_d.month - 1]} {_d.day}, {_d.year}'
     else:
         GENERATED_DATE = f'{_d.day} de {_LOCALIZED_MONTHS[LOCALE][_d.month - 1]} de {_d.year}'
 # --- assemble markdown ---
