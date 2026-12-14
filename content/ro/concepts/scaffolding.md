@@ -2,9 +2,9 @@
 connected_resources: [onmicro-ai]
 title: Sprijinul de tip schelă
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:02:45-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/scaffolding"
-source_updated: "2026-12-09T13:50:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 connected_faqs: [designing-ai-into-learning, developing-ai-tutor, asynchronous-online-courses-ai]
@@ -123,6 +123,10 @@ Sprijinul de tip schelă GenAI în etape, într-un domeniu clinic, are în preze
 **Ordinea de livrare este o variabilă de proiectare, nu un detaliu.** Două sisteme IA orchestrate au livrat sprijin conceptual, procedural, strategic și metacognitiv identic la 192 de studenți; singura diferență a fost dacă metacogniția venea prima sau ultima, și doar brațul cu metacogniția prima a produs câștiguri față de un agent generic ([[kozachek-orchestrating-scaffolding-ai-agents-order-2027|Kozachek et al., 2027]]). Intensitatea sprijinului a fost ținută constantă, astfel încât efectul aparține secvenței: un învățăcel care își planifică o abordare înainte de a primi conținut tratează acel conținut altfel decât unul care îl primește și reflectează după aceea. Secvențierea aparține aceluiași vocabular de proiectare ca estomparea și contingentarea.
 
 Un diagnostic conversațional poate face vizibilă forma ghidată de reguli: ETQ-AI răspunde la obiecția unui profesor numind dovezile meta-analitice pe care se sprijină itemul, ceea ce este diferența dintre un sprijin de tip schelă defendabil și o afirmație încrezătoare ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
+
+**Prezența sprijinului de tip schelă nu este distribuția lui.** Wang, Walsh și Palmer au punctat 13 chatbot-uri în 936 de evaluări la germana pentru începători și au constatat că sprijinul era înclinat după competență și fază, nu lipsă ([[wang-genai-chatbots-language-education-domain-comparison-2026|Wang, Walsh și Palmer (2026)]]). Aproape fiecare instrument a atins plafonul la sprijinul de scriere, iar majoritatea la citire, în timp ce sprijinul pentru vorbire sosea concentrat la început, ca propoziții-exemplu înainte de sarcină, iar cel pentru ascultare rămânea generic. Sprijinul fonologic a fost aproape absent din cele 39 de evaluări de vorbire. Pentru un instructor, întrebarea de diagnostic se schimbă, așadar, de la dacă un instrument oferă sprijin de tip schelă la care fază a cărei competențe rămâne nesprijinită, iar răspunsul nu se transferă între competențe.
+
+**Sprijinul de tip schelă poate face munca, iar chatbot-ul doar livrarea.** [[genai-chatbots-audience-awareness-writing-2027|Pottmeyer și colegii (2027)]] au trecut 592 de studenți din opt cursuri printr-una dintre trei condiții înainte de o temă de scriere: trei module asincrone cu sprijin de tip schelă despre scrierea pentru un public specific, cu un chatbot, aceleași module fără el sau control. Ambele grupuri de intervenție au punctat mai sus decât controlul la conștientizarea publicului, iar cele două nu au diferit între ele. Ce a mișcat rezultatul a fost practica structurată pe competență; facilitățile chatbot-ului nu au adăugat nimic măsurabil peste ea.
 
 ## Idei greșite frecvente
 

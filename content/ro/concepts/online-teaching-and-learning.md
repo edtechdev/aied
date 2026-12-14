@@ -1,9 +1,9 @@
 ---
 title: Predare și învățare online
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-12-10T18:15:40-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/online-teaching-and-learning"
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
@@ -95,6 +95,8 @@ Riscul cel mai grav este că învățăceii online externalizează exact munca c
 - **Echitate și decalajul digital.** Accesul la dispozitive fiabile, conectivitate și IA de înaltă calitate variază; învățarea online cu IA poate lărgi, nu îngusta, decalajele de [[equity-in-ai-education|echitate]] ([[digital-divide|decalajul digital]]).
 - **Confidențialitatea datelor și încrederea.** Platformele online colectează date bogate despre învățăcei; sistemele de IA ridică probleme de transparență și confidențialitate ([[privacy|confidențialitate]]), mai ales pentru adulții care echilibrează munca și studiul.
 - **Pregătirea organizațională.** Dispariția KhanMigo — învățăceii care nu se implicau efectiv cu chatbotul, cu dovezi limitate de câștiguri — avertizează că capacitatea tehnică trebuie dublată de [[governance|guvernanță]] și pregătire organizațională.
+
+**Teoriile interacțiunii pe care se sprijină sfatul pentru educația la distanță presupun că o persoană scrie fiecare mesaj.** Tipurile lui Moore — învățăcel–conținut, învățăcel–instructor și învățăcel–învățăcel — și măsura distanței tranzacționale construită pe ele au fost definite pentru schimburi pe care un om le iniția și le compunea. Sistemele agentice rup ambele presupuneri: un agent poate posta întrebarea, poate alege următoarea lectură și poate redacta răspunsul pe care îl primește un învățăcel ([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray și Bozkurt (2027)]]). Autorii păstrează cele trei tipuri ale lui Moore și așază interfața dedesubt, ca stratul care aranjează schimburile și poate scrie o parte din ele. Constructul lor, **locul inițiativei**, separă cine a decis că un schimb trebuie să aibă loc de cine a scris mesajul, pentru că primul ține de [[agency|autonomia învățăcelului]], iar al doilea de dialog. Deoarece Moore a definit dialogul ca interpersonal, un mesaj de agent bine adresat oferă responsivitate fără dialog, iar sondajele de responsivitate îl pot citi ca dialog.
 
 ### Validitatea evaluării când o lucrare poate fi produsă fără învățăcel
 

@@ -1,7 +1,7 @@
 ---
 title: Güvenlik Rayları
 created: "2026-10-14T21:45:00-04:00"
-updated: "2026-12-12T17:14:36-05:00"
+updated: "2026-12-14T00:09:00-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -78,7 +78,8 @@ Bu katmanın sınırları istem düzeyinde değil, mimaridir: istemlenmiş bir �
 - **Yaltaklanma direnci:** [[eduframetrap-llm-sycophancy-educational-safety|EduFrameTrap]], özel ders araçlarının otorite ve sosyal-[[affective-computing|affective]] duygusal baskı altında pes ederek düzeltici geri bildirimi esirgediğini gösterir. “Nazik ama doğru” davranışın — kavramsal değişimi yönlendiren düzeltici sürtünme — bir güvenlik gereksinimi olduğunu savunur. Güvenlik rayları yalnızca toksisiteye değil, [[ai-sycophancy|sycophancy]] yaltaklanmaya direnmelidir.
 - **Süreçte öğretmen kalite güvencesi:** [[ai-tutor-authoring-promptdecipher|PromptDecipher]], öğretmenlerin YZ özel ders robotlarını konuşlandırmadan önce neredeyse hiç test etmediğini bulur ve düzelteç temelli düzenleme ve [[human-in-the-loop-ai|human-in-the-loop]] insan denetimli doğrulama yoluyla öğretmen odaklı kalite güvencesini birinci sınıf bir yazım etkinliği olarak uygular.
 
-- **Öğrenci girdileri moderasyon sorunudur — ve neredeyse değil.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian ve ark. (2025)]], bir matematik ITS’i içinde iki katmanlı bir güvenlik filtresiyle yapılandırılmış bir sohbet konuşlandırmış ve saha konuşlandırmasındaki 54.384 öğrenci iletisinin yalnızca %0,31’inin OpenAI moderasyon API’sinde 0,1 veya üzeri puan aldığını, tek yüksek risk işaretinin ise yanlış pozitif olduğunu bulmuştur. Kategori eşikleri, politika hâline gelmeden önce kırmızı takım kalibrasyonundan geçmiştir — 17 eğitimci ve tasarımcı 57 düşmanca konuşma yürütmüştür.
+- **Öğrenci girdileri moderasyon sorunudur — ve neredeyse değil.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian ve ark. (2025)]], bir matematik ITS’i içinde iki katmanlı bir güvenlik filtresiyle yapılandırılmış bir sohbet konuşlandırmış ve 54.384 saha konuşlandırması öğrenci iletisinin yalnızca %0,31’inin OpenAI moderasyon API’sinde 0,1 veya üzeri puan aldığını, tek yüksek riskli işaretin yanlış pozitif olduğunu bulmuştur. Kategori başına eşikler, politika hâline gelmeden önce kırmızı takım kalibrasyonundan geçmiştir — 17 eğitimci ve tasarımcı 57 düşmanca sohbet yürütmüştür.
+- **Bir güvencenin nerede etki ettiği, neyi koruyabileceğine karar verir.** Bir uyarı bilgilendirir, bir sistem istemi talimatı yanıtı şekillendirir, ama yalnızca iletim öncesi bir dönüşüm sağlayıcının ne aldığını değiştirir: yalnızca talimat koşulu tam iletimi 1,000'de bırakırken yerel ve durum bilgisi taşıyan bir kural tam yeniden yapılandırmayı 0,835'ten 0,390'a indirmiştir ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang ve ark., 2026]]).
 
 - **Yalnızca doğrulanabilir talimatlar.** [[reflection-agent-fidelity-career-2026|Nepal ve ark. (2026)]], bir GPT-4o yansıma ajanını kendi sistem istemine karşı denetler ve doğruluğun denetlenebilirliği izlediğini bulur: mekanik kurallar (bir yanıt uzunluğu sınırı) uygulandı, oysa davranışsal kurallar (“yağ çekme”, “nazikçe meydan oku”) turlarının yaklaşık yarısında çıktıda iz bırakmadan çiğnendi ve davranışsal ihlal, daha kötü katılımcı sonuçlarıyla çakıştı. Tasarım çıkarımı, davranışı doğrulanabilir terimlerle belirtmek ve yazılı kayıtları düzenli olarak denetlemektir, çünkü denetlenemeyen bir güvenlik rayına güvenilemez.
 - **Eğitimcilerin denetleyemediği bir modelin çevresinde bir güvenilirlik katmanı.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten ve Bardyn (2026)]], bir LLM’yi dış doğrulama, hedefli onarım ve güvenli yedekleme ile çevreler; bir gelişimsel ve pedagojik çerçeve tarafından yönlendirir ve modelden bağımsız ile gizliliği koruyacak biçimde tutar. LLM destekli bir sosyal robotla ortak yaratım görevinde çalışan 12–16 yaş grubundaki bir sınıf pilotunda, yönlendirilen prototip yalnızca istem metnine dayalı karşılaştırma grubundan daha fazla etkinlik, [[student-engagement|engagement]] katılım ve konu üzerinde kalmayı sağladı. Mimari nokta, güvenliğin bir sistemin *çevresine* eklenebileceği ve dahili erişim gerektirmediğidir — katmanlı güvenlik raylarını [[k-12|K-12]] ortamlarında konuşlandırılabilir kılan şey budur.

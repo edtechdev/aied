@@ -1,9 +1,9 @@
 ---
 title: Decalajul digital
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:19:40-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/digital-divide"
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 connected_resources: [public-ai-libraries]
@@ -91,6 +91,8 @@ Instruirea școlară structurată în IA este un catalizator psihologic, dar nu 
 ## Conexiuni cu concepte înrudite
 
 Decalajul digital este o preocupare centrală a cercetării despre [[equity-in-ai-education|echitate]], strâns legată de [[ai-literacy|alfabetizarea în IA]] (poziționată ca mecanism central pentru abordarea barierelor structurale) și de [[ethics|etică]] și [[bias-mitigation|atenuarea biasului]] (deoarece biasul algoritmic afectează disproporționat grupurile marginalizate). Se conectează cu [[ai-education|educația în IA]] și [[higher-ed|învățământul superior]] ca medii în care se manifestă decalajele de acces și capacitate și se raportează la [[student-experience|experiența studentului]] întrucât modelează cine poate participa semnificativ la învățarea configurată de IA. Școlarizarea rurală și la distanță este unul dintre contextele în care aceste decalaje se amplifică; vezi [[rural-education|educația rurală]].
+
+**Modelele offline sunt acum o opțiune tehnică, nu doar o aspirație de politică.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]] a evaluat opt modele deschise de la 1.1 la 7 miliarde de parametri, comprimate la precizie 4 biți, ca tutori de matematică offline pe MathDial-Bridge, cu recuperarea exemplelor rezolvate ca augmentare. Modelele cuantizate au rulat fără conexiune la rețea, iar stratul de recuperare le-a schimbat comportamentul tutorial, deși evaluarea se face pe dialog tutorial simulat, nu pe studenți. Distincția contează pentru pretențiile de echitate: bariera hardware este demonstrabil depășibilă, în timp ce beneficiul de învățare pentru studenții fără conectivitate rămâne nemăsurat.
 
 ## Implicații pentru practică
 

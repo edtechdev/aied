@@ -1,9 +1,9 @@
 ---
 title: "Educația medicală și a profesiilor din sănătate"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-12T19:08:00-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/medical-education"
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,10 @@ HPE este un domeniu cu mize mari și bazat pe competențe, unde beneficiile IA (
 Dovezile din Africa subsahariană fac această lacună concretă sub constrângere materială. Sondând 417 [[undergraduate-education|studenți licențiați]] din șase programe de sănătate aliată de la o universitate publică din Ghana, [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]] au constatat că 76.3% (n = 318) nu primiseră nicio predare anterioară despre utilizarea responsabilă a IA, iar studenții au numit abonamentele plătite și conectivitatea la internet între constrângerile asupra utilizării. Ceea ce au cerut a fost curriculum, nu interdicție: alfabetizarea în IA și construirea capacității au atras 185 de coduri, peste trei sferturi dintre strategiile de sprijin sugerate.
 
 Un sondaj într-o singură instituție, pe 475 de studenți la medicină din Kuweit, a găsit o utilizare academică aproape universală a IA (418 studenți, 88%), concentrată pe pregătirea pentru examene, nu pe raționamentul clinic ([[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]). Majoritatea utilizatorilor se bazau pe ea săptămânal sau zilnic, iar o treime au raportat că nu cunosc regulile instituției. Beneficiul auto-raportat într-un eșantion de conveniență nu poate separa ajutorul de studiu de învățare.
+
+**Un model de co-învățare pune clinicianul didactic în interiorul conversației cu IA.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li și Ma (2026)]] au comparat 124 de studenți într-un stagiu de boli infecțioase, 62 pe braț, unde intervenția a înlocuit sesiunile bazate pe probleme cu sesiuni în care studenții se angajau la ipoteze înainte de a interoga un model cu recuperare augmentată, apoi îi audiau rezultatul împreună cu cadrele didactice. Brațul de co-învățare a obținut 86.45 față de 75.23 la un OSCE orb cu patru stații și a atins încrederea independentă pentru raționamentul în febra de origine necunoscută în 11.4 zile, față de 16.8. Educatorii intervievați au descris mai puțină anxietate digitală; slăbiciunea designului este că cohortele au fost succesive și cele trei componente nu au fost niciodată separate.
+
+**În radiologie, dovezile cumulate sunt pozitive, iar certitudinea scăzută.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] au cumulat 23 de studii randomizate cu 1.233 de învățăcei și au găsit instruirea sprijinită de IA înaintea instruirii fără IA la performanța pe termen scurt (g = 0.96, IC 95% 0.75–1.16; I² = 57.7%), cu 16 din cele 23 de studii la risc ridicat de părtinire, dovezi ale efectelor de studiu mic (Egger P = 0.03) și certitudine GRADE scăzută. Rezultatul cumulat era în mare parte un examen scris de cunoștințe, nu interpretarea de imagini fără instrument.
 
 ## Implicații pentru educatorii din profesiile din sănătate
 

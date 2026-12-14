@@ -1,13 +1,13 @@
 ---
 title: "Uundaji wa Mifano ya Wanafunzi na Mafunzo Yanayobadilika"
 created: "2026-10-13T08:05:00-04:00"
-updated: "2026-12-12T18:20:13-05:00"
+updated: "2026-12-13T23:52:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ Dhana potofu zilizofichwa zinaonyesha kushindwa huo huo kutoka upande mwingine: 
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi na Robb (2026)]] wanaonyesha kushindwa huko huko kutoka upande wa kigawanyaji: kuamua vipimo vya mtindo wa kujifunza kutoka kwa mazungumzo ya [[problem-solving|utatuzi wa matatizo]] ya wanafunzi 153 [[undergraduate-education|wa shahada ya kwanza]] kulionekana kuwa wastani katika usahihi hadi ukumbukaji wa kila darasa ulipofichua utabiri wa lebo inayotawala, huku wanafunzi wa Intuitive na Global wakibainishwa vibaya kwa utaratibu na mifano ya few-shot wakati mwingine ikiongeza upendeleo wa darasa la wengi.
 
 **Sasisho linaweza kubadilisha mwanafunzi ambaye hakuna kipya kilichojifunza kumhusu.** Wakati wanafunzi, mazoezi na dhana zinashiriki grafu moja ya kupitisha ujumbe, kuandikisha mwanafunzi mmoja katika uboreshaji unaofuata kunasumbua embeddings za majirani walio hatua kadhaa mbali, hivyo wasifu wa mwanafunzi anayerudi husogea bila ushahidi mpya kuhusu mwanafunzi huyo. Kifuniko cha kujifunza endelevu kuzunguka migongo mitatu ya grafu ya [[cognitive-diagnosis|utambuzi wa kiakili]] kinashinda urekebishaji mdogo wa kawaida katika mipangilio mingi, lakini kusahau kunabaki hasi kwa kila jozi na kwenye ASSIST-17 na SeGCD kifuniko kilisahau zaidi kuliko urekebishaji mdogo (AF-ACC −0.2093 dhidi ya −0.1654), hivyo kuripoti kwa kila kikundi pekee kunaonyesha ni wanafunzi gani waliosogea ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
+
+**Kigeugeu cha mfano wa mwanafunzi mgombea lazima kistahili utendaji mara mbili.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk na Tammets (2026)]] wanapendekeza ukaguzi wa pande mbili: kigeugeu lazima kitenganishe wasifu wa wanafunzi, na pia lazima kihusishwe na utendaji mara msaada unapopunguzwa. Utengano peke yake ni wa mzunguko pale wasifu ulijengwa kutoka kwa vigeugeu hivyo hivyo, kwa sababu mfano unaonyeshwa kurudisha pembejeo zake mwenyewe. Sharti la pili linaongeza tokeo ambalo mfano haukuzalisha, jambo ambalo mfumo unahitaji kabla ya kuchagua au kuondoa msaada. Ukaguzi pia unasogeza mzigo juu, kwa kuwa iwapo kigeugeu kinaweza kupita kunategemea kile kazi inachofanya kionekane; kumbukumbu za mibofyo na ukamilishaji huthibitisha ushiriki badala ya kufikiri.
 
 ## Kuunda mifano katika zama za LLM
 

@@ -1,7 +1,7 @@
 ---
 title: Kujifunza kwa Ushirikiano
 created: "2026-10-13T06:05:00-04:00"
-updated: "2026-12-10T23:03:34-05:00"
+updated: "2026-12-13T23:38:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [collaborative-learning, scaffolding]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [k 12, higher ed]
 confidence: high
 translation_of: concepts/collaborative-learning
-source_updated: "2026-12-06T09:42:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -69,6 +69,8 @@ Mlinganisho mmoja tu wa meta-analysis unaopatikana kwa kazi ya ushirikiano inayo
 
 Ushahidi wa nasibu unaweka nambari kwenye gharama hiyo ya kimahusiano. [[nixon-social-cost-ai-teammate-2026|Nixon et al. (2026)]] waliweka timu 33 za wanafunzi katika wanafunzi wawili pamoja na mwenza wa AI au wanafunzi watatu; katika timu za AI, wanafunzi walijenga juu ya mawazo ya wenzao kidogo (uitikiaji g = −0.78) na waliripoti kuwa wa pamoja kidogo (4.58 dhidi ya 5.27), na kupungua huko kulifuata kiasi cha muda wa hewani ambao AI ilichukua.
 
+**Utu, si uwepo, huamua jinsi chumba kinavyohisi.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan na wenzake (2027)]] waliweka AI ya kuhimiza au ya kupinga katika triadi 572 za watu watatu ambao hawakuambiwa kuwa mashine ipo. Mawakala wanaohimiza waliinua ubora wa mazungumzo ya kikundi kizima juu ya triadi zote za binadamu katika kila kazi (vitengo 0.59 hadi 0.73 vya kawaida kwa binadamu wawili na AI moja), wakati mawakala wanaopinga waliushusha katika kazi za kibunifu (−0.86) na za kimaadili (−0.72) na wakagharimu usalama wa kisaikolojia katika kazi ya kibunifu pekee (−0.67). Utendaji wa mtu binafsi ulisogea mara moja: binadamu wawili wenye wakala anayepinga walishinda makundi yote ya binadamu kwenye kazi ya uchanganuzi (b = 0.85).
+
 **Ubini wa majukumu ni kigezi juu ya ubora, si wingi, wa ujenzi wa maarifa ya ushirikiano.** [[cheng-symbiotic-role-design-human-genai-collaboration-2026|Cheng et al. (2026)]] waliteua majukumu ya kuzunguka ya mwongoza, mchanganuzi na mbobezi kati ya wanafunzi 58 [[higher-ed|wa chuo kikuu cha juu]] na mshirika wao wa AI katika vikundi 16, na waligundua kuwa muundo uliinua *maudhui* ya ramani za akili za kikundi karibu bendi kamili ya SOLO (M = 3.65 hadi 4.59, z = 3.771, p < 0.001) huku hesabu za nodi na matawi zikibaki bila kubadilika — mpangilio badala ya ufunikaji — kwa gharama ya kupanda kwa wastani kwa [[cognitive-offloading|mzigo wa kiakili]] wa ushirikiano (p = 0.023). [[network-analysis|Uchanganuzi wa mlolongo wa Lag]] uliongeza mpito wa kujihusisha wa tathmini na njia ya mgogoro-hadii-kutetea ambayo zana peke yake haikuwa izalisha, ikielekeza [[human-ai-collaboration|ushirikiano wa binadamu–AI]] kama tatizo la kubuni badala ya tatizo la zana.
 
 **GenAI kama wakala na nafasi katika vikundi vidogo — hali inamaanisha.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] wanagundua kuwa *jinsi* timu inavyofikia GenAI inaunda ushirikiano: kwa kiolesura kimoja cha pamoja katika kazi ya wakati mmoja, timu hujenga "ilani za pamoja," hufanya mzunguko wa uso–tathmini–kupachika, na huchukulia mazungumzo kama kumbukumbu ya pamoja; katika kazi za asynchronous, kutoa ilani binafsi na "kuondoa lebo" ya matokeo hugawa [[explainable-ai|uwazi]] na kuongeza gharama ya kudumisha mfano wa pamoja wa kiakili. Lenzi yao ya Kazi ya Ushirikiano Inayosaidiwa na GenAI (GSCW) inaweka GenAI kama wakala anayewezeshwa (msaada wa mtu binafsi hadi mwanachama wa timu) na nafasi ya ushirikiano ya mwingiliano — ikihusisha mpangilio wa upatikanaji moja kwa moja na ubora wa ushiriki wa mwingiliano unaohusiana na [[icap-framework|ICAP]].
@@ -107,6 +109,8 @@ Kujifunza kwa ushirikiano kinajaza juu ya [[icap-framework|mfumo wa ICAP]] (Mwin
 Ramani ya kiwango cha uwanja inafikia hitimisho lile lile kwa upande mwingine: uchanganuzi wa BERTopic wa machapisho 1,048 ya AI katika kujifunza mtandaoni kuanzia 2010 hadi 2023 uligundua kuwa kazi inayoelekezwa kijamii kuhusu kujifunza kwa ushirikiano kunakosaidiwa na AI na maendeleo ya jamii haikupata kuwa mada inayotawala, jambo ambalo waandishi wanahusisha na korpusi inayozingatia [[learning-analytics|uchanganuzi]] wa kiwango cha mtu binafsi ([[chen-bertopic-ai-online-learning-research-topics-2026|Chen et al. (2026)]]).
 
 **Kinachofanya AI itambulike kama mwenza badala ya mkufunzi.** [[lin-ai-peer-collaborative-mathematics-2026|Lin et al. (2026)]] waliwafanya wataalam saba wa kikoa kufanya kazi na wakala wa mtu wa Big Five ambaye msimamo wake wa [[motivation|motisha]] ulibadilika katika kufikiri mbele, utendaji na [[reflection|kujitafakari]] wakati wa kutatua milinganyo ya quadratic. Washiriki walihukumu wakala kwa tabia yake ya kijamii badala ya hisabati yake: nafasi isiyo ya kuhukumu, ufikiri wa kujaribu, kutokamilika kunakofaa na heshima kwa mwendo wa mwanafunzi vilisomwa kama vya mwenza, wakati kukubaliana kipofu na kufundisha kupita kiasi vilimsukuma kurudi kwa mkufunzi. Waandishi pia wanaripoti mvutano unaofaa kuuhifadhi: uwezekano wa kuwa mwenza na manufaa ya kuwa mwenza haukulingana kila wakati, ambao ni hatari ya muda mrefu ya ushirikiano wa marika yenyewe, kwamba marika wanaweza kuthibitisha makosa ya wao kwa wao.
+
+- **Kukubali mwito wa kuchukua hatua si sawa na kuushika.** [[zhang-uptake-ai-trigger-feedback-collaborative-learning-2026|Zhang, Yin na Zhao (2026)]] wanaita mwingiliano unaokosekana *upokeaji wa kikundi*: wanachama kufasiri kichocheo cha AI, kujadili umuhimu na uaminifu wake, kisha kufikia msimamo wa pamoja kuhusu jinsi ya kuitikia. Makundi mawili yanaweza kukubali pendekezo lile lile, moja baada ya kulilinganisha na data yao wenyewe na jingine kwa makubaliano ya papo hapo, na ni la kwanza pekee lililodhibiti chochote. Fremu inatenganisha kukataa kwa hoja, ambako ni udhibiti, na kukubali bila kuchunguza, ambako si, hivyo utafiti unaorekodi tabia ya matokeo pekee hauwezi kuvitenganisha.
 
 ## Mwongozo wa vitendo
 

@@ -1,7 +1,7 @@
 ---
 title: "Giảng dạy (Teaching)"
 created: "2026-11-30T10:58:25-05:00"
-updated: "2026-12-12T18:07:08-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 connected_podcasts: [teacher-role-curator-of-learning]
 connected_videos: [redefining-educator-roles]
 translation_of: "concepts/teacher-role"
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -120,6 +120,8 @@ Những vai trò này nối công việc của giáo viên với [[distributed-c
 Sự thay thế bị từ chối bởi mọi nhóm được hỏi, và điều được coi là có thể ủy thác thì hẹp. Trên 20 người tham gia gồm nhà giáo dục, sinh viên và nhà phát triển giáo dục, công nghệ được định khung như hỗ trợ chứ không phải thay thế: phần duy nhất của vai trò mà người tham gia sẵn sàng trao đi là truyền đạt thông tin, trong khi phán đoán, chẩn đoán và trách nhiệm giải trình được mô tả là đang mở rộng chứ không thu hẹp ([[krebs-educator-roles-higher-education-interviews-2026|Krebs và cộng sự, 2026]]). Căng thẳng trong tường thuật đó nằm ngay bên trong nó: chính những người tham gia ấy mô tả vai trò vừa đang lớn lên vừa khó giới hạn hơn, điều không khớp với câu chuyện thay thế cũng không khớp với câu chuyện bổ sung giản đơn.
 
 Hai năm theo dõi 74 giáo viên [[k-12|K-12]] trong cộng đồng học tập nghề nghiệp tập trung vào AI cho thấy giới hạn của sự chuyển dịch vai trò: 67 người chưa tích hợp AI ở lần phỏng vấn đầu, và đến lần thứ ba vẫn còn 39 người chỉ dùng nó để tự động hóa các nhiệm vụ thường nhật, so với 35 người làm việc ở chất lượng cao. Điều bị bào mòn là phán đoán và mối quan hệ quanh nó. 82% nói rằng đầu ra của AI ghi đè hoặc đặt dấu hỏi lên phán đoán nghề nghiệp của họ, và 82% mô tả việc học sinh hỏi AI trước và giáo viên trở thành người dự phòng — sự giáng chức được báo cáo bởi người tình nguyện trong cộng đồng tập trung vào AI, chứ không phải bởi mẫu kháng cự ([[chiu-k12-sdt-longitudinal-2026|Chiu, 2026]]).
+
+Điều một công cụ có thể sinh ra trở thành điều môn học hiện ra rõ rệt là gì. So sánh tài liệu được sinh với tài liệu do con người viết trên hai nhiệm vụ, [[tan-llm-homogenization-teaching-2026|Tan và cộng sự (2026)]] thấy đầu ra được sinh sụp đổ vào thói quen phổ biến nhất của kho ngữ liệu huấn luyện — bài toán tính toán trong toán, bình luận chỉ sửa lỗi trong viết — và ở nguyên đó sau khi đặt prompt về đa dạng và huấn luyện sau. Lập luận của họ về nghề nghiệp xuất phát từ phân bố đó: khi tài liệu được sinh lấp đầy chương trình học, những thói quen dễ tự động hóa nhất trở nên dễ được nhận ra là giảng dạy hơn, trong khi phán đoán cần cho việc giảng dạy tham vọng hơn có ít dịp được rèn luyện hơn, và đây là một cơ chế cụ thể đứng sau [[deskilling|việc mất kỹ năng nghề nghiệp]]. Điều này cũng định khung lại câu hỏi thích ứng ở trên: công việc giáo viên đáng được bảo vệ không phải thói quen mà một mô hình tái tạo tốt, mà là quyết định đi chệch khỏi nó.
 
 - **Giáo viên không đến với lập trường duy nhất:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook và Han (2027)]] phỏng vấn 30 giáo viên tại trường đại học Úc và thấy định hướng của họ chia khoảng hai-nghiêng về cách dùng GenAI lấy giáo viên làm trung tâm trong đánh giá: bảo vệ đánh giá khỏi lạm dụng, tiết kiệm thời gian chuẩn bị, hoặc né tránh. Lời khuyên tiếp nhận giả định lập trường sẵn lòng duy nhất chỉ nói với khoảng một phần ba khán phòng.
 

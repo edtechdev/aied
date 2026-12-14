@@ -1,7 +1,7 @@
 ---
 title: "Lý thuyết tải nhận thức (Cognitive Load Theory)"
 created: "2026-12-12T18:20:06-05:00"
-updated: "2026-12-12T18:20:06-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -12,7 +12,7 @@ confidence: high
 connected_concepts: [cognitive-offloading, cognitive-surrender, worked-examples, scaffolding, desirable-difficulties, prior-knowledge, metacognition, self-regulated-learning, distributed-cognition, learning-design]
 connected_articles: [wenzel-conversational-ai-feedback-cognitive-load-game-2026, wu-genai-use-patterns-knowledge-organization-2026, yusuf-genai-expertise-reversal-cognitive-load-2026, hahn-ai-worked-examples-physics-undergraduate-2026, genai-cognitive-scaffold-geometric-reasoning-2026, brcic-effortless-trap-productive-struggle-2026, metacognitive-training-optimal-cognitive-offloading-2026, critical-thinking-paradox-genai-learning-2026, sidorkin-extended-executive-cognition-2025, englmeier-ai-scaffolding-self-paced-learning-2025, cognitive-load-genai-reading-rct-2027]
 translation_of: "concepts/cognitive-load-theory"
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,8 @@ Cách lý giải của [[englmeier-ai-scaffolding-self-paced-learning-2025|Englm
 **Đơn vị phân tích.** [[distributed-cognition|Nhận thức phân tán]] và [[sidorkin-extended-executive-cognition-2025|nhận thức điều hành mở rộng của Sidorkin (2025)]] lập luận rằng trong công việc giàu công cụ, tải được giữ chung bởi con người và hệ thống. Lý thuyết tải nhận thức mô hình hóa một trí nhớ làm việc; một người học cộng một tác nhân không phải là một trí nhớ làm việc, và lý thuyết chưa có cách lý giải nào ổn định cho cặp đôi đó.
 
 **Thời gian.** [[critical-thinking-paradox-genai-learning-2026|Lin và Al-Hada (2026)]] gọi tên *món nợ nhận thức*: một sự suy giảm tích lũy có thể có trong hiệu quả khi không có trợ giúp, kéo dài lâu hơn giai đoạn được trợ giúp. Các thước đo tải một phiên không thể nhìn thấy nó, và khái niệm này là lý do chính để coi một phiên học thoải mái là bằng chứng yếu về việc học.
+
+**Một thử nghiệm ngẫu nhiên tìm thấy việc giảm tải khi trợ giúp là tùy chọn và neo vào văn bản được giao.** [[cognitive-load-genai-reading-rct-2027|Veng và Rutherford (2026)]] cho 92 người học tiếng Anh quyền truy cập tùy chọn vào một chatbot trong khi đọc các văn bản thống kê, so với một nhóm đối chứng chủ động cũng trả lời các khảo sát tải dạng cửa sổ bật lên và một nhóm giữ nguyên cách làm thường lệ. Mức hiểu tăng trên cả hai nhóm kia, và chỉ đường dẫn tải ngoại lai mang một hiệu ứng gián tiếp có ý nghĩa: tải ngoại lai giảm, tải có lợi tăng, và tải nội tại không dịch chuyển. Thiết kế là điểm khác biệt: quyền truy cập là tùy chọn và neo vào văn bản được giao, nên trợ giúp đến đúng chỗ việc đọc bị tắc thay vì thay thế chính việc đọc.
 
 ## Hàm ý cho thực hành
 

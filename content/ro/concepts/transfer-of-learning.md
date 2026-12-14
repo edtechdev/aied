@@ -1,9 +1,9 @@
 ---
 title: Transferul învățării
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/transfer-of-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 foundations: [cognitive-offloading]
@@ -104,11 +104,17 @@ Aceasta se aliniază cu cercetarea despre [[intelligent-tutoring|tutoratul cu IA
 
 Nici lacuna nu se limitează la studiile de mai sus. O revizuire a 41 de studii ESL/EFL despre scrierea academică asistată de IA generativă a găsit unul singur, Tekir, care a folosit testare ulterioară întârziată pentru a verifica dacă beneficii reflexive persistă, și niciunul care să demonstreze că beneficiile supraviețuiesc retragerii instrumentului. Niciun alt studiu inclus nu revine la aceiași autori după ce modelul dispare, așa că în acest domeniu intervalul de după retragere nu este măsurat superficial, ci deloc ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo și Ithindi, 2026]]).
 
+**Retragerea instrumentului schimbă condițiile, nu sarcina, așa că o retestare pe aceeași sarcină măsoară independența, nu transferul.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] propune punctarea învățării mediate de IA prin competență reziduală: performanța independentă după ce IA este retrasă, raportată la o bază de referință și enunțată la unul dintre patru niveluri. Doar cele două exterioare, transferul apropiat și cel îndepărtat, sunt transfer în sens strict, în timp ce primele două testează retragerea și întârzierea. Aceeași contabilitate face din dependență ceva măsurabil, pentru că doi învățăcei pot arăta aceeași scădere de la asistat la independent, în timp ce unul a câștigat mult mai mult pe măsura neasistată. Este o lucrare teoretică fără date, iar contribuția ei este ținerea evidenței, nu dovada că vreun program produce competență reziduală.
+
 Transferul între limbi este forma cea mai subțire din dosar. Într-un studiu [[english-education|EAP]] de cincisprezece săptămâni din Arabia Saudită, afirmația că strategiile argumentative s-au transferat în arabă s-a bazat pe 18 segmente autodeclarate din 330 de reflecții codificate, iar nicio sarcină de argumentare nu a fost aplicată în limba maternă pentru a o verifica; aceleași jurnale care au furnizat dovezile au furnizat și instrucțiunea de a reflecta. Transferul autodeclarat este o afirmație despre ceea ce cred învățăceii că au făcut și nu poate separa generalizarea de un student care învață ce ar trebui să conțină o reflecție ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+**Asistența care ridică scorul poate să nu supraviețuiască propriei retrageri.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] au cumulat 23 de studii randomizate despre instruirea radiologică sprijinită de IA și au găsit un câștig mare la performanța pe termen scurt (g = 0,96, IC 95% 0,75–1,16), dar doar patru studii, cu 252 de învățăcei, au evaluat interpretarea fără instrument, iar acestea erau prea heterogene pentru a fi cumulate (I² = 89,5%; interval de predicție −0,60 la 3,07). Autorii numesc retenția și transferul neasistat drept rezultatul pe care domeniul nu l-a măsurat.
 
 ### Conexiuni cu concepte înrudite
 
 Transferul învățării se leagă de [[metacognition|metacogniție]] (automonitorizarea înțelegerii), de teoria încărcării cognitive (încărcare germană versus extraneză), de [[desirable-difficulties|dificultățile dezirabile]] (străduință productivă), de [[scaffolding|sprijinul de tip schelă]] (retragerea ajutorului), de [[cognitive-offloading|supra-dependență]] (dependența de instrument) și de [[sociocultural-learning|învățarea socioculturală]] (IA generalistă operează în afara zonei proximale de dezvoltare, finalizând munca în locul elevilor). Este puntea dintre performanța asistată și învățarea autentică — distincția din [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] și întrebarea centrală pentru eficacitatea [[intelligent-tutoring|tutoratului cu IA]].
+
+**Al doilea test fără IA vine dintr-un studiu de clasă, nu dintr-o revizuire.** [[error-based-instruction-challenge-ai-stem-2026|Agastine și Badhri Narayanaa (2026)]] au măsurat transferul întârziat cu IA retrasă în 12 clase de fizică prestabilite: 459 din 480 de studenți au finalizat testul fără IA, iar condiția de critică a erorilor a păstrat un avantaj la nivel de clasă care a rezistat și când orice singură clasă a fost exclusă. Designul este nerandomizat, așa că estimarea se sprijină pe ajustarea după bază și pe modelarea la nivel de clasă, dar este una dintre puținele încercări de a testa dacă munca de critică a erorilor trece dincolo de instrument.
 
 ## Idei greșite frecvente
 

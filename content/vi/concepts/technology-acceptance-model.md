@@ -1,7 +1,7 @@
 ---
 title: "Các mô hình chấp nhận công nghệ (Technology Adoption Models)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: "concepts/technology-acceptance-model"
-source_updated: "2026-12-13T08:07:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -136,6 +136,10 @@ Tuyên bố về điều tiết của kinh nghiệm trong bài yếu hơn câu c
 **Năng lực của người học có thể đi vào như một cấu trúc duy nhất ở thượng nguồn các niềm tin.** Hầu hết các mở rộng phía người học thêm một biến riêng bên cạnh các cấu trúc của TAM. Một khảo sát 528 sinh viên tại ba trường đại học Indonesia thay vào đó kiểm tra liệu bốn chiều của năng lực AI có hành xử như một năng lực phản thân bậc cao duy nhất trước cả ba đánh giá hay không ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande và cộng sự (2026)]]). Nhận thức, kỹ năng sử dụng, hiểu biết phê phán và nhận thức đạo đức tải giữa .860 và .884 trên một cấu trúc duy nhất trong một PLS-SEM hai giai đoạn rời rạc. Năng lực chung đó liên hệ mạnh nhất với nhận thức về tính dễ sử dụng (β = .777, f² = 1.519), rồi đến tính hữu ích (.406, f² = .182) và thái độ (.276, f² = .062).
 
 Bên trong chuỗi TAM, thái độ mang đường dẫn trực tiếp tới ý định (.510, f² = .333) trong khi tính hữu ích chỉ giữ một đường dẫn trực tiếp nhỏ (.110, p = .028, f² = .013). Các tác giả đọc điều đó như những sinh viên đánh giá một công cụ là hữu ích mà vẫn không dự định dùng thường xuyên khi các quy định đánh giá và quyền riêng tư còn bỏ ngỏ. Đường dẫn của tính dễ cũng là điểm yếu của nghiên cứu: tỷ số heterotrait-monotrait giữa năng lực và tính dễ là .880, cả hai cấu trúc đến từ một công cụ tự báo cáo duy nhất trong một lần đo, và chỉ công trình dọc hay dựa trên kết quả thực hiện mới có thể tách năng lực khỏi phương sai phương pháp chung. Bài báo là bản tiền ấn phẩm, và các hệ số của nó là tương quan cắt ngang chứ không phải hiệu ứng.
+
+**Mắt xích giữa của chuỗi phụ thuộc vào điều sinh viên được yêu cầu đánh giá.** Nghiên cứu Mahande ở trên thấy thái độ mang ý định trong khi tính hữu ích gần như bất động. Một khảo sát toàn cơ sở tại một trường đại học Hoa Kỳ đảo ngược điều đó: trên 189 sinh viên được chín nghiên cứu viên AI giảng dạy, tính hữu ích dự báo thái độ mạnh đến mức đường dẫn trực tiếp từ tính dễ sử dụng tới thái độ không có ý nghĩa ([[tang-acceptance-genai-institution-wide-2026|Tang và cộng sự (2026)]]). Cả hai mẫu đều nằm trong các khóa mà giảng viên đã tích hợp AI, nên khác biệt không phải là đối lập quần thể. Đó là đối lập về đối tượng đánh giá: một năng lực chung so với một tích hợp cụ thể trong khóa học, và trường hợp thứ hai khiến giá trị chứ không phải sự tiện lợi trở thành niềm tin quyết định. Mẫu của Tang cũng đánh giá tính dễ cao nhất và với phương sai thấp nhất, điều làm phẳng mọi đường dẫn chấp nhận một khi công cụ đã quen thuộc.
+
+**Một chatbot của khóa học có thể nâng mọi thước đo ý định mà vẫn không được dùng.** [[course-chatbot-sport-science-seldom-used-2026|Ng, Wagstaff và Naval (2026)]] theo dõi 85 sinh viên khoa học thể thao trong sáu tuần; 41 người chọn một chatbot riêng cho khóa học và 44 người tiếp tục như thường lệ. Cả 41 người đều thử nó, 46 phần trăm dùng một lần, và trung vị là hai phiên. Trong nhóm dùng chatbot, tự tin, kỳ vọng thành công, giá trị đạt được, ảnh hưởng xã hội và sự gắn kết đều tăng, nhưng sau khi hiệu chỉnh theo tiền kiểm chỉ giá trị đạt được khác giữa hai nhóm, và khác biệt đó không sống sót qua hiệu chỉnh trên 15 kết cục. Ý định dùng AI không thay đổi. Chuỗi của mô hình, niềm tin tới ý định tới việc sử dụng, mô tả điều sinh viên nói chứ không phải điều họ làm.
 
 ## Những hiểu lầm phổ biến
 

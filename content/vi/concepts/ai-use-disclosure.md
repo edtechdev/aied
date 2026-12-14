@@ -1,7 +1,7 @@
 ---
 title: "Tuyên bố sử dụng và công bố AI (AI Use and Disclosure Statements)"
 created: "2026-11-30T10:16:17-05:00"
-updated: "2026-12-11T00:01:48-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: "concepts/ai-use-disclosure"
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -80,6 +80,8 @@ Khảo sát hướng dẫn về GenAI của 50 trường đại học Hoa Kỳ �
 - **Một nhãn nội dung thay đổi phần mô tả, không thay đổi phán quyết.** Với 617 người lớn được chỉ định ngẫu nhiên xem hoặc không xem một nhãn "Nội dung do AI tạo/Video tổng hợp", nhãn này làm giảm tính xác thực được cảm nhận (trung bình 4.92 khi không có và 4.21 khi có) nhưng không làm thay đổi niềm tin (B = -0.130, p = 0.216), rủi ro, mức độ chấp nhận và mức độ chia sẻ ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang và Zhang (2026)]]).
 
 Những tài liệu sinh viên thực sự nhận được mang ít hơn những gì các giảng viên viết ra dự định. [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud và cộng sự (2026)]] mã hóa 16 đề cương, tuyên bố chính sách và bài tập do 56 giảng viên tại một trường đại học nghiên cứu công lập lớn ở Trung Tây tự nguyện đóng góp: một tuyên bố về sự cho phép và ghi nhận đạt mức vững chắc ở 59%, quyền riêng tư dữ liệu im lặng ở 75%, quy tắc trích dẫn vững chắc ở 19%, và 81% không có điều khoản sửa đổi. Cũng những giảng viên đó báo cáo ở mức 71% rằng các hướng dẫn của cơ sở định hình tài liệu khóa học của họ "không chút nào" hoặc "một chút", điều này cho thấy lỗ hổng nằm ở chính các hướng dẫn nhiều như ở đề cương. Một điều khoản về công bố chỉ tốt bằng mẫu và chuẩn trích dẫn đứng sau nó.
+
+**Công bố cho người học biết ai đã nói, chứ không cho biết chuẩn mực nào đi kèm giọng nói đó.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan và cộng sự (2027)]] thấy người lớn trong 572 bộ ba cộng tác nhận diện đúng đồng đội AI 30.8% số lần và gọi nhầm đồng đội người là AI 27.6% số lần, vậy mà cá tính được gán cho AI vẫn làm thay đổi chất lượng thảo luận và, ở một điều kiện, làm thay đổi an toàn tâm lý. Độ chính xác nhận diện không điều tiết các hiệu ứng đó. Lập luận của các tác giả đi ngược lại việc coi công bố là toàn bộ biện pháp bảo vệ: một nhãn khiến nguồn trở nên biết được, còn sự khích lệ hay phản biện của cá tính vẫn tiếp tục định hình nhóm dù có ai nhận ra nó hay không.
 
 ## Thiết kế công bố hiệu quả
 

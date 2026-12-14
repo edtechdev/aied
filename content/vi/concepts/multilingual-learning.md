@@ -2,14 +2,14 @@
 connected_resources: [mglearn]
 title: "Học tập đa ngữ (Multilingual Learning)"
 created: "2026-11-30T10:37:34-05:00"
-updated: "2026-11-30T10:37:34-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
 translation_of: "concepts/multilingual-learning"
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ Chuyển ngữ (translanguaging) là một năng lực khả dụng mà các [[c
 Chi phí ngôn ngữ của việc làm quen với công cụ là có thể đo lường: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari và cộng sự (2026)]] phát hiện người học tiếng Anh dành thời gian lâu hơn đáng kể cho một hướng dẫn xây dựng tác tử có giàn giáo so với người bản ngữ, trong khi nhiệm vụ thiết kế mở không cho thấy khác biệt.
 
 Tiếng Anh chiếm ưu thế ngay cả ở nơi bốn ngôn ngữ được dùng hằng ngày. Trong số 42 sinh viên ở Curaçao và Aruba, hai phần ba nêu tiếng Anh là ngôn ngữ ưa thích của họ cho AI, và chỉ các phiên GPT mới chuyển sang tiếng Papiamentu khi cuộc hội thoại trở nên mang tính địa phương ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush và cộng sự (2026)]]).
+
+**Ngôn ngữ không được hỗ trợ là một bức tường cấu trúc, không phải một vấn đề đặt prompt.** Trong các cuộc phỏng vấn 30 giáo viên K-12 ở Nam Phi, Đài Loan và Hoa Kỳ, tám người không thể có được đầu ra Sepedi, Sesotho hay Afrikaans dùng được, và một giáo viên Đài Loan không thể có được cả hai ngôn ngữ địa phương ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao và cộng sự (2026)]]). Các tác giả gọi khoảng cách giữa vốn văn hóa mặc định của một mô hình và những đòi hỏi của một lớp học là **khoảng cách văn hóa** và xếp hạng nó theo công sức giáo viên bỏ ra và việc công sức đó có tạo ra đầu ra dùng được hay không. Chỉnh sửa nhỏ đánh dấu khoảng cách thấp, việc đặt lại prompt kéo dài đánh dấu khoảng cách trung bình, còn ngôn ngữ thiếu vắng, tri thức chưa được số hóa và các bộ lọc nội dung đánh dấu khoảng cách cao, mà không công sức nào của giáo viên đóng lại được. Khoảng cách gắn với một nhiệm vụ chứ không gắn với một công cụ hay một nền văn hóa, nên cùng một giáo viên có thể nằm ở nhiều mức.
 
 ## Thiên kiến trong đánh giá
 

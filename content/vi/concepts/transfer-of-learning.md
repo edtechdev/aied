@@ -1,7 +1,7 @@
 ---
 title: "Chuyển giao học tập (Transfer of Learning)"
 created: "2026-11-30T10:28:08-05:00"
-updated: "2026-12-12T17:54:18-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -11,7 +11,7 @@ confidence: high
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026, wan-ai-radiology-education-meta-analysis-2026, error-based-instruction-challenge-ai-stem-2026]
 translation_of: "concepts/transfer-of-learning"
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -104,11 +104,17 @@ Câu hỏi về quy mô thời gian nay đã có một hình thức hóa. [[cogn
 
 Khoảng trống này cũng không chỉ giới hạn ở các nghiên cứu trên. Một tổng quan 41 nghiên cứu ESL/EFL về viết học thuật có GenAI hỗ trợ tìm thấy chỉ một nghiên cứu, của Tekir, dùng kiểm tra sau trì hoãn để xem các thu hoạch phản tư có tồn tại hay không, và không nghiên cứu nào chứng minh được thu hoạch vẫn còn sau khi rút bỏ công cụ. Không nghiên cứu nào khác trong tập được đưa vào quay lại với chính những người viết đó một khi mô hình không còn, nên trong lĩnh vực này khoảng thời gian sau khi rút bỏ không phải được đo lỏng lẻo mà là chưa được đo ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo và Ithindi, 2026]]).
 
+**Rút bỏ công cụ thay đổi điều kiện chứ không thay đổi nhiệm vụ, nên kiểm tra lại trên cùng nhiệm vụ đo tính độc lập chứ không đo chuyển giao.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] đề xuất chấm việc học qua trung gian AI bằng năng lực dư: hiệu năng độc lập sau khi rút AI, được tham chiếu về một đường cơ sở và báo cáo ở một trong bốn mức. Chỉ hai mức ngoài cùng, chuyển giao gần và chuyển giao xa, là chuyển giao theo nghĩa chặt, trong khi hai mức đầu kiểm tra việc rút bỏ và độ trễ. Cách hạch toán đó cũng biến sự phụ thuộc thành thứ đo được, vì hai người học có thể cho thấy cùng một mức giảm từ có trợ giúp sang độc lập trong khi một người thu được nhiều hơn hẳn trên thước đo không trợ giúp. Đây là một bài lý thuyết không có dữ liệu, và đóng góp của nó là cách hạch toán chứ không phải bằng chứng rằng chương trình nào tạo ra năng lực dư.
+
 Chuyển giao xuyên ngôn ngữ là dạng mỏng nhất trong hồ sơ. Trong một nghiên cứu [[english-education|EAP]] mười lăm tuần ở Ả Rập Saudi, khẳng định rằng các chiến lược lập luận được mang sang tiếng Ả Rập chỉ dựa trên 18 đoạn tự báo cáo trong 330 phản tư được mã hóa, và không có nhiệm vụ lập luận nào được chạy bằng ngôn ngữ thứ nhất để kiểm chứng; chính những nhật ký cung cấp bằng chứng cũng là thứ cung cấp chỉ dẫn phản tư. Chuyển giao tự báo cáo là một phát biểu về điều người học tin rằng họ đã làm, và nó không thể tách khái quát hóa khỏi việc một học sinh học được điều gì đó về một bài phản tư cần chứa những gì ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+**Sự trợ giúp làm tăng điểm có thể không sống sót qua chính việc rút bỏ nó.** [[wan-ai-radiology-education-meta-analysis-2026|Wan và cộng sự (2026)]] gộp 23 thử nghiệm ngẫu nhiên về giảng dạy X quang có AI hỗ trợ và thấy mức tăng lớn về hiệu năng thi ngắn hạn (g = 0.96, KTC 95% 0.75–1.16), nhưng chỉ bốn thử nghiệm với 252 người học đánh giá diễn giải khi không có công cụ, và chúng quá không đồng nhất để gộp (I² = 89.5%; khoảng dự báo −0.60 đến 3.07). Các tác giả gọi tên việc ghi nhớ và chuyển giao không trợ giúp là kết cục mà lĩnh vực chưa đo.
 
 ### Liên hệ với các khái niệm liên quan
 
 Chuyển giao học tập kết nối với [[metacognition|siêu nhận thức]] (tự giám sát sự hiểu biết), Lý thuyết Tải nhận thức (tải có ích so với tải ngoại lai), [[desirable-difficulties|khó khăn có ích]] (vất vả có tính sản xuất), [[scaffolding|giàn giáo]] (giảm dần hỗ trợ), [[cognitive-offloading|Phụ thuộc quá mức]] (phụ thuộc công cụ), và [[sociocultural-learning|học tập văn hóa-xã hội]] (AI đa dụng vận hành ngoài ZPD bằng cách làm bài thay học sinh). Nó là cầu nối giữa hiệu năng có hỗ trợ và việc học thực sự — sự phân biệt của [[stanford-evidence-base-ai-k12-2026|Walker et al. (2026)]] và là câu hỏi trung tâm về hiệu quả của [[intelligent-tutoring|dạy kèm bằng AI]].
+
+**Bài kiểm tra thứ hai không có AI đến từ một nghiên cứu trên lớp học, không phải một tổng quan.** [[error-based-instruction-challenge-ai-stem-2026|Agastine và Badhri Narayanaa (2026)]] đo chuyển giao trì hoãn khi đã rút AI trên 12 lớp vật lý được chỉ định trước: 459 trong 480 sinh viên hoàn thành bài kiểm tra không có AI, và điều kiện phê bình lỗi giữ được lợi thế ở cấp lớp học, lợi thế đó vẫn giữ khi loại bỏ bất kỳ một lớp nào. Thiết kế này không ngẫu nhiên, nên ước lượng dựa vào hiệu chỉnh đường cơ sở và mô hình hóa ở cấp lớp học, nhưng đây là một trong số ít nỗ lực kiểm tra liệu công việc phê bình lỗi có đi được xa hơn công cụ hay không.
 
 ## Những hiểu lầm phổ biến
 

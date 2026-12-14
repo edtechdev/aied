@@ -1,7 +1,7 @@
 ---
 title: Verimli Başarısızlık
 created: "2026-10-14T21:20:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-14T00:18:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -85,6 +85,8 @@ Hatalardan öğrenme, öğrenenlerin neyin yanlış olduğunu ve nedenini görme
 - **Kışkırtma olarak YZ üretimi hatalar:** [[pedagogy-ai-mistakes|YZ hatalarının pedagojisi]], YZ hatalarından ve [[hallucination-risk|hallucinations]] [[teacher-role|öğretme]] araçları olarak kasıtlı yararlanır; hatalı çıktıyı bilişsel bir kışkırtma olarak ele alarak verimli başarısızlık düşüncesiyle örtüşür.
 
 Bu, verimli başarısızlığı [[ai-ed-evaluation|eğitimde YZ’yi değerlendirme]] için merkezi bir mercek yapar: soru YZ’nin yardımcı olup olmadığı değil, **kalıcı öğrenmenin inşa edildiği uğraşı koruyan** biçimde yardımcı olup olmadığıdır.
+
+**İncelenecek hata öğrencinin değil, modelin hatası olabilir.** [[error-based-instruction-challenge-ai-stem-2026|Agastine ve Badhri Narayanaa (2026)]], önceden atanmış 12 fizik sınıfındaki 480 öğrenciye YZ açıklamalarını karşılaştıran dört oturum verdi: bir grup doğru açıklamalarla çalıştı, diğeri bulunup düzeltilmesi gereken yerleştirilmiş hatalar içeren açıklamalarla. Hata eleştirisi koşulu, başlangıç düzeyi düzeltmesinden sonra YZ okuryazarlığında ve kavramsal anlayışta daha fazla kazanç elde etti ve 459 öğrencinin girdiği gecikmeli YZ'siz aktarım testinde yaklaşık dört buçuk puanlık bir sınıf düzeyi avantajını korudu. Öğrencilere makinenin muhakemesini denetlemeyi öğretmek, önce başarısız olmalarını gerektirmeyen bir verimli başarısızlık türüdür.
 
 ## Öğretmenler ve öğretim tasarımı için çıkarımlar
 

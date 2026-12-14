@@ -1,7 +1,7 @@
 ---
 title: Kushindwa kwa Zao (Productive Failure)
 created: "2026-10-13T06:05:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-14T00:02:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, inquiry-based-learning, learning-theories, metacognition, problem-based-learning, scaffolding]
@@ -9,7 +9,7 @@ technology: [generative-ai, learning-analytics]
 assessment: [feedback, learning-gains]
 confidence: high
 translation_of: concepts/productive-failure
-source_updated: "2026-12-13T08:06:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -85,6 +85,7 @@ Mada kuu katika [[research-methods-aied|utafiti]] wa hifadhi hii ya maarifa ni m
 
 Hii inafanya kushindwa kwa zao kuwa lenzi kuu la [[ai-ed-evaluation|kutathmini AI katika elimu]]: swali si kama AI inasaidia, bali kama inasaidia kwa njia inayohifadhi majitahizi ambayo kujifunza kwa kudumu hujengwa kupitia yao.
 
+**Kosa la kujifunza linaweza kuwa la mfano, si la mwanafunzi.** [[error-based-instruction-challenge-ai-stem-2026|Agastine na Badhri Narayanaa (2026)]] waliwapa wanafunzi 480 katika madarasa 12 ya fizikia yaliyogawiwa mapema vipindi vinne vya kulinganisha maelezo ya AI: kundi moja lilifanya kazi na maelezo sahihi, lingine na maelezo yaliyokuwa na makosa yaliyopandwa ya kutafuta na kurekebisha. Hali ya kukosoa makosa ilipata zaidi katika ujuzi wa AI na uelewa wa dhana baada ya marekebisho ya msingi, na kwenye mtihani wa uhamishaji usio na AI uliocheleweshwa uliochukuliwa na wanafunzi 459 ilibakiza faida ya kiwango cha darasa ya takriban pointi nne na nusu. Kufundisha wanafunzi kukagua hoja ya mashine ni aina ya kushindwa kwa zao ambayo haiwahitaji kushindwa kwanza.
 ## Athari kwa waalimu na kubuni ya mafunzo
 
 - **Weka matumizi ya zana nyuma ya jaribio la kwanza.** Griffin na James wanapendekeza kutumia mpangilio wa jaribio-kabla-ya-mafunzo ndani ya [[assessment|kazi moja ya tathmini]]: mwanafunzi anaandika rasimu kutoka maarifa yasiyosaidiwa, kisha anachagua zana, kisha anaamua ni mapendekezo yapi ya kutekeleza, kisha anathibitisha umiliki. Kufanya rasimu kuwa lango lenye tarehe kunabadilisha mpangilio huo kuwa kitu mwalimu anaweza kukagua badala ya tabia ya kutumainiwa. Waandishi pia wanaweka mifano na majibu ya mfano kwenye orodha moja na chatbots, wakidai kwamba kutoa yoyote kati ya hivyo kabla ya wanafunzi kujaribu kazi kunaondoa taabu ya kuandika rasimu ([[griffin-silver-platter-productive-struggle-2025|Griffin na James, 2025]]).

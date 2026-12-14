@@ -2,7 +2,7 @@
 connected_resources: [openmaic, primer]
 title: "Mô phỏng (Simulation)"
 created: "2026-11-30T10:10:11-05:00"
-updated: "2026-12-12T17:58:09-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
@@ -10,7 +10,7 @@ confidence: high
 connected_concepts: [active-learning, adaptive-learning, pedagogical-agent, reinforcement-learning, student-modeling, constructivist, trust-calibration, professional-training, chemistry-education, biology-education, ai-technologies, virtual-and-augmented-reality, virtual-labs, ai-avatars-and-synthetic-instructors]
 connected_articles: [ismail-affective-domain-ai-healthcare-review-2026, hernandez-ai-clinical-simulation-scoping-2026, van-patten-freeman-rath-ai-counselor-education-scoping-2026, learner-agency-ai-simulation-2026, benzion-ai-physics-simulations-virtual-lab, adaptive-virtual-patient-psychotherapy-training, ai-enabled-serious-games, anvil-ai-educational-animations, astra-atco-training-simulator, supplynet-visual-exploratory-learning, medeasy-ai-standardized-patients, remind-robot-mediated-roleplay-antibullying-2026, residencyrl-clinical-rl-training-2026, genai-scenario-based-healthcare-education-2026, conversational-agents-business-simulation-gaming-2026, llm-agents-collaborative-problem-solving-simulation-2026, astra-multi-agent-tutoring-benchmark-2026, simulation-assisted-drone-learning-stem-2026, an-goel-self-directed-modeling-2026, zhuang-zhang-chatgpt-math-teacher-education-2026, jiang-ai-powered-simulation-nursing-education-2026, sophie-clinical-communication-ai-assessment-2026, caee-digital-twins-stem-education-systematic-review-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, theelen-classroom-simulations-four-layer-framework-2026, herrera-alcaino-simulation-curricular-coherence-2026, alvarez-rubio-pedagogy-first-conversational-ai-simulation-2026, tischkau-ai-simulated-patient-formats-2026, ai-multifactorial-virology-lab-teaching-2026, john-currie-pharmacy-simulation-ai-2027, falling-carrington-ai-mirror-physiotherapy-2026]
 translation_of: "concepts/simulation"
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -87,6 +87,8 @@ Học tập dựa trên mô phỏng nay bao gồm bệnh nhân, học sinh và �
 Ba thứ được gọi là mô phỏng trong tài liệu này, và chúng dạy những kỹ năng khác nhau. Một **phòng thí nghiệm ảo** mô phỏng thiết bị, nên mọi số đọc đều được tính toán và mọi hỏng hóc đều được thiết kế; nó là một mô hình của một thí nghiệm. Một **phòng thí nghiệm từ xa** không mô phỏng gì cả, bởi thiết bị và phép đo là thật, chỉ thiếu căn phòng. Một **bản sao số** giữ một bản đối chiếu tính toán sống của một hệ thống vật lý bên cạnh nó, để sinh viên có thể so sánh điều mô hình dự đoán với điều giàn thí nghiệm đã làm.
 
 Sự phân biệt này quan trọng với những gì một nghiên cứu có thể khẳng định. Một so sánh gọi phòng thí nghiệm ảo là "mô phỏng" và phòng thí nghiệm từ xa là "thực hành trực tiếp" đang kiểm thử hai thứ khác nhau cùng lúc, và các nghiên cứu đã công bố làm điều này một cách thường xuyên. [[virtual-labs|Phòng thí nghiệm ảo và từ xa]] trình bày các cách sắp xếp và bằng chứng về chúng; mô phỏng nói về mô hình thay thế thế giới.
+
+**Tính xác thực tách thành nội dung và quá trình, và quá trình là phần một tác tử thường thất bại.** Một tác tử bệnh nhân dạng văn bản được xây cho sinh viên vật lý trị liệu có bệnh sử, triệu chứng và cảm xúc đáng tin, nhưng vẫn hợp tác và dễ đoán ([[falling-carrington-ai-mirror-physiotherapy-2026|Falling và Carrington (2026)]]). Sinh viên học được cách đặt câu hỏi rõ hơn, tường minh hơn, tuyến tính hơn vì đó là điều hệ thống trả lời, nên cuộc trò chuyện thu hẹp thành thu thập thông tin. Độ khó nằm ở tương tác chứ không ở bệnh nhân: cùng một tác tử bị một số sinh viên gọi là khó nói chuyện và được người khác thấy là lôi cuốn. Tác tử của họ, neo vào các mô hình sức khỏe của người Māori, phơi ra một khoảng trống nữa, vì sinh viên và bác sĩ lâm sàng giàu kinh nghiệm khai thác bối cảnh về công việc, whānau và nhà ở, rồi để nó bên cạnh bức tranh y sinh thay vì để nó định hình lại câu hỏi tiếp theo.
 
 ## Những gì không thể ủy thác
 

@@ -1,14 +1,14 @@
 ---
 title: İnsan–YZ İşbirliği
 created: "2026-10-14T07:52:47-04:00"
-updated: "2026-12-10T23:40:24-05:00"
+updated: "2026-12-14T00:12:00-05:00"
 type: concept
 confidence: medium
 foundations: [human-ai-collaboration, ai-literacy]
 technology: [generative-ai, llm]
 pedagogy: [student-ai-interaction]
 translation_of: concepts/human-ai-collaboration
-source_updated: "2026-12-09T12:30:00-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -122,6 +122,8 @@ Bu durum insan–YZ işbirliğini teknik bir kavram kadar *pedagojik* bir kavram
 - **İşbirliği yalnızca öğrenme zamanında değil, tasarım zamanında:** [[yan-co-designing-hybrid-intelligent-learning-2026|Yan ve Kang (2026)]], bir ortaokul fen öğretmeninin işbirlikçi bir gezegen hareketi simülasyonu içinde bir ajanın rolünü birlikte tasarlamasını izler. Öğretmenin ajanın ne zaman sessiz kalması gerektiğine ilişkin yargısı bir tasarım hamlesi oldu; ikame çerçevelemesinin dışarıda bıraktığı ortaklık tam olarak budur. Kanıt, yedi öğretmenle bir iki saatlik atölyedir, bir sınıf denemesi değil.
 
 **Rol tersine çevirme, bedenli ortamlara da taşınabilir.** 10'u IDD olan 21 genç yetişkinle yapılan bir kullanıcı çalışması, ND katılımcıların LLM destekli bir robota NT katılımcılardan daha fazla düzeltici geri bildirim ve daha fazla çevresel yönlendirme verdiğini, ona komut verilecek bir araç değil öğrenebilecek bir ortak gibi davrandığını buldu ([[jin-neurodivergent-teachers-llm-robot-2026|Jin ve ark., 2026]]). Bulgu bir deneme evinden gelir, ama öğretilebilir ajan örüntüsünü ekran tabanlı sohbetin ötesine taşır.
+
+**İşbirlikli öğrenme, klinisyeni alışverişte aracı değil üçüncü taraf yapar.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li ve Ma (2026)]], öğrencilerin model sorgulanmadan önce bir ayırıcı tanıya bağlanmasını, sonra modelin yanıtını neden yanlış olduğunu söyleyebilen bir klinisyenle karşılaştırmasını sağladı. Sıralama tasarım iddiasını taşır: insan önce karar verir, böylece model bir arama uzayını kapatmak yerine genişletir. Eğitimciler, model hatalarını öğrencilerin önünde denetlemenin itibarlarını geri kazandırdığını bildirdi; bu da fakülte direncini bir eğitim eksikliği değil rol sorunu olarak yeniden çerçeveler.
 
 ## Bağlantılar
 

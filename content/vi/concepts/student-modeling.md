@@ -1,13 +1,13 @@
 ---
 title: "Mô hình hóa người học và giảng dạy thích ứng (Learner Modeling and Adaptive Instruction)"
 created: "2026-11-30T10:10:11-05:00"
-updated: "2026-12-12T17:58:43-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: "concepts/student-modeling"
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,8 @@ Hiểu lầm ẩn giấu cho thấy thất bại đó từ phía ngược lại:
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi and Robb (2026)]] cho thấy cùng thất bại đó từ phía bộ phân loại: việc suy ra các chiều kích phong cách học từ hội thoại [[problem-solving|giải quyết vấn đề]] của 153 [[undergraduate-education|sinh viên đại học]] trông ở mức trung bình về độ chính xác cho đến khi độ phục hồi theo từng lớp phơi ra việc dự đoán theo nhãn chiếm ưu thế, với người học kiểu Trực giác và Tổng thể bị nhận diện thiếu một cách có hệ thống và các ví dụ few-shot đôi khi còn khuếch đại thiên lệch lớp đa số.
 
 **Một lần cập nhật có thể làm thay đổi người học mà không có thông tin mới nào về họ.** Khi học sinh, bài tập và khái niệm chia sẻ một đồ thị truyền thông điệp, ghi danh một học sinh ở lần làm mới tiếp theo làm nhiễu embedding của các nút lân cận vài bước, nên hồ sơ của em thay đổi mà không có bằng chứng mới. Một lớp bọc học liên tục quanh ba xương sống [[cognitive-diagnosis|chẩn đoán nhận thức]] dạng đồ thị vượt tinh chỉnh ngây thơ trong hầu hết thiết lập, nhưng mức mai một vẫn âm với mọi cặp, và trên ASSIST-17 với SeGCD lớp bọc còn mai một nhiều hơn việc tinh chỉnh (AF-ACC −0.2093 so với −0.1654), nên chỉ báo cáo theo từng nhóm thuần tập mới cho thấy những người học nào đã bị xê dịch ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu và cộng sự, 2026]]).
+
+**Một biến mô hình người học ứng viên phải giành được tính khả dụng hai lần.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk và Tammets (2026)]] đề xuất một cuộc kiểm toán kép: biến đó phải tách được các hồ sơ người học, và nó cũng phải gắn với hiệu năng một khi sự hỗ trợ bị giảm bớt. Chỉ tách thôi là vòng tròn khi chính các hồ sơ được xây từ những biến đó, vì khi ấy mô hình chỉ được chứng minh là phục hồi được đầu vào của chính nó. Điều kiện thứ hai thêm vào một kết cục mà mô hình không tạo ra, điều một hệ thống cần trước khi nó được phép chọn hoặc rút bớt trợ giúp. Cuộc kiểm toán cũng chuyển gánh nặng lên thượng nguồn, vì việc một biến có vượt qua được hay không phụ thuộc vào điều nhiệm vụ làm cho quan sát được; dấu vết nhấp chuột và hoàn thành xác nhận sự tham gia chứ không xác nhận lập luận.
 
 ## Mô hình hóa thời đại LLM
 

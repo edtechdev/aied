@@ -1,7 +1,7 @@
 ---
 title: "Dạy và học trực tuyến (Online Teaching and Learning)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-10T23:59:07-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -12,7 +12,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: "concepts/online-teaching-and-learning"
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -95,6 +95,8 @@ Việc học trực tuyến đặc biệt dễ tổn thương: phương tiện v
 - **Công bằng và khoảng cách số.** Khả năng tiếp cận thiết bị đáng tin cậy, kết nối và AI chất lượng cao rất khác nhau; việc học trực tuyến với AI có thể mở rộng chứ không thu hẹp các khoảng cách [[equity-in-ai-education|công bằng]] ([[digital-divide|khoảng cách số]]).
 - **Quyền riêng tư dữ liệu và niềm tin.** Các nền tảng trực tuyến thu thập dữ liệu người học phong phú; các hệ thống AI làm dấy lên những quan ngại về tính minh bạch và quyền riêng tư ([[privacy|quyền riêng tư]]), đặc biệt với người lớn đang cân bằng giữa công việc và học tập.
 - **Sự sẵn sàng của tổ chức.** Sự cáo chung của KhanMigo — người học không thực sự tương tác với chatbot, với bằng chứng hạn chế về thu hoạch — cảnh báo rằng năng lực kỹ thuật phải đi kèm [[governance|quản trị]] và sự sẵn sàng của tổ chức.
+
+**Các lý thuyết tương tác mà lời khuyên về giáo dục từ xa dựa vào đều giả định rằng mỗi thông điệp do một con người viết.** Các kiểu người học–nội dung, người học–giảng viên và người học–người học của Moore, cùng thước đo khoảng cách giao dịch được xây trên chúng, được định nghĩa cho những trao đổi do con người khởi xướng và soạn. Các hệ thống tác tử phá vỡ cả hai giả định: một tác tử có thể đăng câu hỏi, chọn bài đọc tiếp theo và soạn câu trả lời mà người học nhận được ([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray và Bozkurt (2027)]]). Các tác giả giữ ba kiểu của Moore và đặt giao diện bên dưới chúng như tầng sắp xếp các trao đổi và có thể viết một phần trong đó. Cấu trúc của họ, **vị trí khởi xướng**, tách việc ai quyết định một trao đổi nên diễn ra khỏi việc ai viết thông điệp, vì điều thứ nhất liên quan tới [[agency|quyền tự chủ của người học]] và điều thứ hai tới đối thoại. Bởi Moore định nghĩa đối thoại là giữa các cá nhân, một thông điệp của tác tử được địa chỉ hóa tốt đem lại sự đáp ứng mà không có đối thoại, và các khảo sát về sự đáp ứng có thể đọc nó như đối thoại.
 
 ### Tính hiệu lực của đánh giá khi một bài nộp có thể được tạo ra mà không cần người học
 

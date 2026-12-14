@@ -1,9 +1,9 @@
 ---
 title: Validitatea evaluării
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-12T19:08:00-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/assessment-validity"
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
 connected_podcasts: [compressed-to-the-middle, photo-at-the-finish-line]
@@ -65,6 +65,7 @@ ai_assist:
 - **Un panel simulat de experți este o cheie de notare mai slabă.** ChatGPT a redactat itemi de concordanță cu scenariul care au trecut de revizuirea experților, însă cheia sa cu 15 experți virtuali a avut o consistență internă mai scăzută (alpha 0.27 și 0.43 față de 0.55 și 0.59) și nu a reușit să separe specialiștii de rezidenți acolo unde panelul uman a reușit ([[keskin-chatgpt-script-concordance-anesthesiology-2026|Keskin et al. (2026)]]).
 
 - **Formatele cu un singur răspuns corect se tensionează față de cunoașterea situațională.** Același cadru a generat curat cunoștințe declarative, enunțate explicit, în timp ce itemii care vizau cunoașterea contextuală, procedurală sau inferențială au produs ambiguitate și opțiuni suprapuse ([[cassano-llm-mcq-video-transcripts-2026|Cassano et al., 2026]]).
+- **Contestabilitatea este o cerință de validitate, nu o garanție externă.** O analiză conceptuală susține că o judecată mediată de IA este validă doar dacă studentul o poate contesta: dovezile individuale de replicare intră în argumentul validității prin această procedură, iar accesul inegal la ea introduce varianță irelevantă pentru construct la inferența privind utilizarea scorului, pe care concordanța din etapa de notare nu o poate detecta ([[ragusa-explainability-contestability-automated-assessment-2026|Ragusa, Masi și Nico, 2026]]).
 - **Evaluarea autentică:** [[authentic-assessment|evaluarea autentică]] și [[ai-assessment-scale-reform|scala de evaluare cu IA]] propun reproiectări ale evaluării care păstrează validitatea.
 - **Încredere și calibrare:** [[automated-assessment|sistemele conștiente de încredere]] îmbunătățesc validitatea prin semnalarea evaluărilor incerte.
 - **Dovezi [[embodied-learning|întrupate]] și multimodale:** evaluarea doar orală poate confunda fluența verbală cu cunoașterea conceptuală; [[multimodal-embodied-cognition-oral-explanations-2026|Morphew et al.]] arată că analiza gesturilor prin viziune computerizată, cuplată cu analiza vorbirii prin LLM, crește validitatea de construct și [[equity-in-ai-education|echitatea]] prin captarea înțelegerii exprimate prin gest, nu doar prin cuvinte — reducând prejudecata față de învățăceii care își exprimă înțelegerea nonverbal.
@@ -185,6 +186,8 @@ O comparație de la an la an poate eșua la verificarea de echivalență înaint
 **Colțul cu vizibilitate și responsabilitate mari are un design lucrat.** Un curs universitar indonezian a combinat portofolii de proces, jurnale de audit ale IA și susțineri orale de cinci minute, astfel încât niciun artefact singur să nu poată purta un argument delegat: schițele arătau cum s-a schimbat o afirmație, jurnalele înregistrau ce a fost verificat, iar susținerile testau ce putea studentul să explice fără ajutor ([[huda-formative-assessment-cognitive-offloading-2026|Huda și Syafira, 2026]]). Baza instructorului erau doi ani de eseuri care deveneau mai fluente și mai superficiale, cu referințe care nu existau. Validitatea aici nu este o proprietate a tipului de sarcină, ci a lanțului probatoriu pe care îl cere cursul.
 
 **Textul generat de IA poate fi mai greu de citit decât textul pe care îl înlocuiește, iar aceasta este o întrebare de validitate.** Într-o comparație randomizată, 110 studenți au evaluat un pasaj ChatGPT despre dezastrul submarinului Kursk ca mai împovărător decât un articol scris de oameni pentru BBC despre același eveniment: 3.20 față de 2.05 pe un compozit din șase itemi, cu 38.2% raportând oboseală mentală, față de 10.9% ([[haguma-reader-burden-ai-text-2026|Haguma et al., 2026]]). Diferențele lingvistice s-au mișcat în direcții diferite după registru, astfel încât nicio formulă unică de lizibilitate nu surprinde efectul. Un test alcătuit din rezultat fluent de model poate măsura rezistența la lectură, nu constructul pe care îl numește.
+
+**Calitatea itemilor nu este un singur scor, iar itemii generați se despart după el.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo și Alves (2026)]] au găsit itemi generați de IA comparabili cu cei umani la dificultate și discriminare într-un examen de pregătire cu 115 itemi, dar mai slabi acolo unde se decide validitatea: mai puțini aveau un singur răspuns corect, mai puțini aveau distractori plauzibili, iar consistența internă a scăzut de la 0.782 pentru itemii umani la 0.639 pentru cei hibrizi și 0.563 pentru cei generați doar prin prompt. Autorii estimează că un test de 30 de itemi alcătuit la fel ar coborî la 0.596 și 0.563.
 
 ## Dovezi recente
 

@@ -1,6 +1,6 @@
 ---
 title: Öğrenme Kazanımları
-updated: "2026-12-12T17:14:59-05:00"
+updated: "2026-12-14T00:30:00-05:00"
 created: "2026-10-14T22:03:00-04:00"
 type: concept
 assessment: [assessment]
@@ -13,7 +13,7 @@ connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -80,7 +80,9 @@ Bilgi tabanının [[rct|RCTs]]leri, [[meta-analysis-systematic-review|meta-analy
 - **Algılanan etkililik gerçek etkililikten ayrışır.** [[ai-literacy-assessment-misalignment|Self-reported performance misaligns with measured performance]] ve [[absent-cognitive-baseline-2026|the absent cognitive baseline]], YZ yerli öğrencilerin öğrenmelerini olduğundan yüksek değerlendirdiğini gösterir — bu nedenle öz bildirime dayalı etkililik iddiaları, nesnel sonuç ölçüleri olmadan güvenilir değildir. [[self-report-measures|Öz bildirim ölçütleri]], bildirilen ile ölçülen sonuçların ayrıştığı vakaları toplar.
 
 - **Kazanımlar, [[automated-assessment|YZ puanlamadan]] değil değil öğretmen zamanının yeniden dağıtımından gelebilir.** 178 Brezilya okulunda (~19.000 son sınıf öğrencisi) yürütülen bir randomize denemede, YZ ve insan [[automated-essay-scoring|kompozisyon puanlaması]] özdeş özdeş sınav kazanımları üretti; ancak YZ sınıflarında yazma üzerine birebir öğretmen konuşmaları ~%35 arttı ve alt çeyrek iki koşul altında da iyileşmedi ([[ai-changing-teaching-workflows|Ler, 2026]]).
-- **Öğretmen aracılı YZ'de hazırlık kazanımları taşıdı, araç taşımadı.** 19 Brezilya devlet okulu matematik sınıfında, eğitimli öğretmenler tarafından okutulan öğrenciler kontrol grubunu geçmiş, ancak bu eğitime AIED-U sisteminin eklenmesi ek bir öğrenme kazanımı üretmemiş ve öğretmen iş yükü kazanımlarla negatif ilişkili olmuştur ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues ve ark. (2026)]]).
+- **Öğretmen aracılı YZ'de hazırlık kazanımları taşıdı, araç taşımadı.** 19 Brezilya devlet okulu matematik sınıfında, eğitimli öğretmenler tarafından okutulan öğrenciler kontrol grubunu geçmiş, ancak o eğitime AIED-U sistemini eklemek daha ileri bir öğrenme kazancı üretmemiş ve öğretmen iş yükü kazanımlarla negatif ilişkili olmuştur ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues ve ark. (2026)]]).
+
+- **Bildirilen destek, ölçülen notlardan ayrışabilir.** Vietnam'daki bir üniversitede iki ayrı İngilizce bölümü sınıfında [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]], yazma geri bildirimi için ChatGPT kullanan bir sınıf ile geleneksel olarak öğretilen bir sınıf arasında dönem sonunda ölçülebilir bir fark bulmadı; yansıtıcı günlükler ve görüşmeler ise dilbilgisi, örgütlenme, revizyon ve önerilerin seçici değerlendirilmesi konusunda yardımı, yanı sıra genel çıktı ve alışkanlık hâline gelen bel bağlamayı anlattı. Çalışma her koşul için tek sınıf ve ardışık dönem notlarıyla yürütülmüştür; bu yüzden ilişki keşfedicidir — ama öğrencilerin bildirdiği ile notların gösterdiği arasındaki boşluk, ölçüm sorununun küçük ölçekli hâlidir.
 
 **Çıkarım:** kanıt ağırlığı, YZ’den **mütevazı, koşullu ve tasarıma bağlı öğrenme kazanımlarını** destekler — YZ yanıt vermekten çok koçluk etmek üzere yapılandırıldığında, koruma rayıyla sınırlandığında ve yardımsız sonuç ölçüleriyle eşleştirildiğinde gerçek; öğrenenin kendi çabasının yerini aldığında ise yok ya da olumsuz. Öğrenme kazanımlarının bir sonuç olarak geçerli, YZ dirençli araçlarla ölçülmesi gerektiği ve [[ai-ed-evaluation|aIEd değerlendirmesi]]’in etkililik iddialarını [[research-methods-aied|methodological]] denetimle eşleştirmesi gerektiği budur.
 

@@ -1,7 +1,7 @@
 ---
 title: "Nadharia ya Mzigo wa Kiakili"
 created: "2026-12-12T19:14:00-05:00"
-updated: "2026-12-12T19:14:00-05:00"
+updated: "2026-12-13T23:42:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -9,7 +9,7 @@ technology: [generative-ai, intelligent-tutoring]
 audience: [instructors, instructional designers, researchers]
 level: [higher ed, secondary]
 translation_of: "concepts/cognitive-load-theory"
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -100,6 +100,7 @@ Maelezo ya [[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier (2025)]
 
 **Muda.** [[critical-thinking-paradox-genai-learning-2026|Lin na Al-Hada (2026)]] wanataja *deni la kiakili*: upungufu unaoweza kuwa wa mkusanyiko katika utendaji usio na msaada unaoendelea baada ya kipindi cha msaada. Vipimo vya mzigo vya kikao kimoja haviwezi kuuona, na kigezo hicho ndicho sababu kuu ya kuchukulia kikao cha starehe kama ushahidi dhaifu wa ujifunzaji.
 
+**Jaribio la nasibu linapata kupungua kwa mzigo wakati msaada ni wa hiari na umeunganishwa na maandishi yaliyopewa.** [[cognitive-load-genai-reading-rct-2027|Veng na Rutherford (2026)]] waliwapa wanafunzi 92 wa lugha ya Kiingereza ufikiaji wa hiari wa chatbot wakati wakisoma maandishi ya takwimu, dhidi ya kikundi cha kudhibiti chenye shughuli kilichojibu tafiti zile zile za mzigo zinazojitokeza na kikundi cha kawaida. Ufahamu ulipanda juu ya vyote viwili, na ni njia ya mzigo usiohusiana pekee iliyobeba athari isiyo ya moja kwa moja yenye umuhimu: mzigo usiohusiana ulishuka, mzigo unaohusiana ulipanda, na mzigo wa ndani haukusogea. Ubuni ni tofauti: ufikiaji ulikuwa wa hiari na umeunganishwa na maandishi yaliyopewa, hivyo msaada ulifika pale usomaji ulipokwama badala ya kuchukua nafasi ya usomaji wenyewe.
 ## Athari kwa Mazoezi
 
 - **Andika bajeti ya mzigo kabla ya kuchagua chombo.** Taja ni uchakataji upi kazi inakusudiwa kuujenga, kisha amua chombo kinaweza kufanya nini. Ikiwa kazi ni kujenga hoja, chombo kinachozalisha hoja kimeondoa kazi hiyo.

@@ -1,6 +1,6 @@
 ---
 title: Dijital Uçurum
-updated: "2026-12-12T17:16:00-05:00"
+updated: "2026-12-14T00:24:00-05:00"
 created: "2026-10-14T22:40:00-04:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
@@ -9,7 +9,7 @@ ethics: [accessibility, equity-in-ai-education]
 confidence: high
 connected_resources: [public-ai-libraries]
 translation_of: concepts/digital-divide
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -98,6 +98,8 @@ Okulda yapılandırılmış YZ eğitimi psikolojik bir katalizördür ama biliş
 ## İlgili kavramlarla bağlantılar
 
 Dijital uçurum, [[equity-in-ai-education|eşitlik]] araştırmalarının temel bir kaygısıdır; yapısal engelleri ele almada merkezi bir mekanizma olarak konumlandırılan [[ai-literacy|YZ okuryazarlığı]] ile ve algoritmik önyargının marjinalleştirilmiş grupları orantısız biçimde etkilemesi nedeniyle [[ethics|etik]] ile [[bias-mitigation|önyargı azaltma]] ile yakından bağlantılıdır. Erişim ve yetkinlik boşluklarının görünür olduğu ortamlar olarak [[ai-education|eğitimde yapay zeka]] ve [[higher-ed|yükseköğretim]] ile bağlantı kurar ve YZ ile şekillenen öğrenmeye kimin anlamlı biçimde katılabileceğini belirlediği ölçüde [[student-experience|öğrenci deneyimi]] ile ilişkilidir. Kırsal ve uzak okul eğitimi, bu boşlukların biriktiği ortamlardan biridir; bkz. [[rural-education|kırsal eğitim]].
+
+**Çevrimdışı modeller artık yalnızca bir politika özlemi değil, teknik bir seçenektir.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]], 1,1 ile 7 milyar parametre arasındaki sekiz açık modeli 4 bit kesinliğe sıkıştırılmış olarak MathDial-Bridge üzerinde çevrimdışı matematik öğretmenleri olarak değerlendirdi; güçlendirme olarak çözülmüş örneklerin getirilmesi kullanıldı. Nicemlenmiş modeller ağ bağlantısı olmadan çalıştı ve getirme katmanı öğretici davranışlarını değiştirdi, ancak değerlendirme öğrencilerle değil benzetilmiş öğretici diyalogla yapıldı. Bu ayrım eşitlik iddiaları için önemlidir: donanım engeli gösterilebilir biçimde aşılabilirken bağlantısı olmayan öğrenciler için öğrenme yararı ölçülmemiş olarak kalır.
 
 ## Uygulama için çıkarımlar
 

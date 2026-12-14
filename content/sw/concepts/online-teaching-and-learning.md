@@ -11,9 +11,9 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
-updated: "2026-12-10T23:49:15-05:00"
+updated: "2026-12-14T00:12:00-05:00"
 contributors: [editor]
 ai_assist:
   - model: stepfun/step-5-preview:free
@@ -99,6 +99,8 @@ Kujifunza mtandaoni ni hatari zaidi hasa: miktadha tayari inawaweka wanafunzi mb
 - **Usawa na pengo la kidijitali.** Upatikanaji wa vifaa vinavyoaminika, muunganisho, na AI ya hali ya juu unatofautiana; kujifunza mtandaoni kwa AI kunaweza kupanua badala ya kupunguza mapengo ya [[equity-in-ai-education|usawa]] ([[digital-divide|mgawanyo wa kidijitali]]).
 - **Faragha ya data na uaminifu.** Mifumo mtandaoni hukusanya data tajiri ya mwanafunzi; mifumo ya AI inazua maswali ya uwazi na faragha ([[privacy|faragha]]), hasa kwa watu wazima wanaosawazisha kazi na masomo.
 - **Utayari wa shirika.** Anguko la KhanMigo — wanafunzi wasioingiliana kweli na chatboti, na ushahidi mdogo wa faida — linaonya kuwa uwezo wa kiufundi lazima uambatane na [[governance|utawala wa AI]] na utayari wa shirika.
+
+**Nadharia za mwingiliano ambazo ushauri wa elimu ya mbali unategemea huchukulia kuwa mtu huandika kila ujumbe.** Aina za Moore za mwanafunzi–maudhui, mwanafunzi–mwalimu na mwanafunzi–mwanafunzi, pamoja na kipimo cha umbali wa mwingiliano kilichojengwa juu yao, zilifafanuliwa kwa mazungumzo ambayo binadamu alianzisha na kuandika. Mifumo yenye mawakala huvunja dhana zote mbili: wakala anaweza kuchapisha swali, kuchagua usomaji unaofuata, na kuandaa jibu ambalo mwanafunzi hupokea ([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray na Bozkurt (2027)]]). Waandishi wanahifadhi aina tatu za Moore na kuweka kiolesura chini yao kama tabaka linalopanga mazungumzo na linaloweza kuandika sehemu yake. Kigezo chao, **mahali pa mwongozo**, hutenganisha nani aliamua mazungumzo yafanyike na nani aliandika ujumbe, kwa kuwa cha kwanza kinahusu [[agency|uhuru wa mwanafunzi]] na cha pili kinahusu mazungumzo. Kwa kuwa Moore alifafanua mazungumzo kama ya binafsi, ujumbe wa wakala ulioelekezwa vizuri hutoa mwitikio bila mazungumzo, na tafiti za mwitikio zinaweza kuusoma kama mazungumzo.
 
 ### Uhalali wa tathmini wakati uwasilishaji unaweza kuzalishwa bila mwanafunzi
 

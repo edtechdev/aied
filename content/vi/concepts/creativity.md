@@ -1,7 +1,7 @@
 ---
 title: "Sáng tạo (Creativity)"
 created: "2026-11-30T10:10:11-05:00"
-updated: "2026-12-10T23:51:43-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -12,7 +12,7 @@ discipline: [cs education, math education, writing education]
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
 connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026, wei-genai-collaborative-problem-solving-story-creation-2025, tan-llm-homogenization-teaching-2026]
 translation_of: "concepts/creativity"
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -49,6 +49,7 @@ Sáng tạo trải dài ở phía phân kỳ của phổ nhận thức — tạo
 - **Nguy cơ đồng nhất hóa:** hỗ trợ từ một mô hình duy nhất có thể làm giảm sự đa dạng ý tưởng giữa các sinh viên, khi cùng một mô hình tạo ra những đầu ra hội tụ. Đây là mối đe dọa trực tiếp với sáng tạo trong [[writing-education|giáo dục viết]] và [[design-education|giáo dục thiết kế]].
 
 - **Đồng nhất hóa là thuộc tính của việc triển khai, không phải của bản thân sự hỗ trợ AI.** Trong một thí nghiệm viết với 247 người tham gia, hỗ trợ từ một mô hình và hỗ trợ từ hai mô hình đều nâng chất lượng bài luận (Δ = 0.332 và 0.234 so với nhóm đối chứng), nhưng chỉ điều kiện hai mô hình khôi phục được sự đa dạng ý tưởng giữa các người tham gia về mức cơ sở ([[multi-agent-llm-social-learning|Kumar và cộng sự (2026)]]). Những đầu ra hội tụ được nói tới là do *một* mô hình mà mọi người cùng dùng tạo ra, nên đòn bẩy thiết kế là số lượng và mức độ khác biệt của các trợ lý chứ không phải sự hiện diện của AI.
+- **Nhiều biến thiên hơn không phải là nhiều vốn liếng hơn.** Cách sửa ở cấp triển khai nêu trên nâng sự đa dạng của những gì được tạo ra; tự nó không mở rộng phạm vi công việc mà người học được yêu cầu làm. [[tan-llm-homogenization-teaching-2026|Tan và cộng sự (2026)]] so sánh sáu mô hình với bài toán và phản hồi bài luận do con người viết và thấy hai phương pháp đặt prompt về đa dạng giảm độ tương đồng từ vựng của các mô hình tiên phong 33.6% và độ tương đồng embedding 28.0%, song đầu ra vẫn đồng nhất hơn tài liệu của con người 66.2%, và việc che các đặc trưng bề mặt loại bỏ 25–51% mức tăng đó. Trong toán, bài toán tính toán giảm từ 81% xuống 64% số mục được sinh so với 49% ở con người, trong khi các nhiệm vụ phân tích, kết nối và sáng tạo vẫn dưới tỷ lệ ban đầu. Một trợ lý thứ hai có thể khôi phục sự đa dạng của cách diễn đạt mà không khôi phục sự đa dạng của những gì sinh viên được mời thử làm, nên một cuộc kiểm toán sáng tạo phải đọc các nhiệm vụ, không chỉ điểm tương đồng.
 
 - **Bảo vệ quyền chủ động sáng tạo:** giữ quá trình sinh tạo của người học trong vòng lặp — các thói quen viết nháp trước, yêu cầu tổng hợp nguyên bản, và dùng AI để thách thức thay vì thay thế — sẽ bảo tồn công việc sáng tạo vốn tạo ra học tập bền vững.
 
@@ -85,6 +86,8 @@ Một khảo sát quốc gia làm phức tạp hóa mô thức đó: trên 5,764
 **Giáo viên có thể đọc sáng tạo theo những cách khác nhau giữa các bối cảnh.** Trong một nghiên cứu hai quốc gia, [[zhang-teachers-judge-creativity-genai-2026|Zhang và cộng sự (2026)]] yêu cầu 654 giảng viên đại học ở Trung Quốc và Hoa Kỳ đánh giá tính sáng tạo của các sản phẩm sinh viên có GenAI hỗ trợ. Tính mới, tính giải quyết vấn đề, tính thẩm mỹ và cảm xúc tạo thành một lõi đánh giá chung, nhưng các mẫu cho trọng số khác nhau với các dấu hiệu — giáo viên Trung Quốc cho trọng số cao hơn cho sự đa dạng và khả năng chuyển giao, giáo viên Hoa Kỳ cho cảm hứng và cảm xúc — một khác biệt mà các tác giả đọc là gắn với bối cảnh chứ không phải một hiệu ứng văn hóa thuần túy. Điểm thực tiễn: đánh giá tính sáng tạo của sản phẩm không giống với việc quy tính sáng tạo cho sinh viên, và hai điều đó phân kỳ khi sản phẩm được tạo ra với AI.
 
 Hành vi sáng tạo được báo cáo có thể tăng mà không cần ai đánh giá sản phẩm. Trong [[ochoa-guevara-didactic-orchestration-creative-thinking-2026|một nghiên cứu sáu tuần với 551 sinh viên]] trong đó các công cụ AI được nhúng vào một trình tự lập kế hoạch theo giai đoạn, tư duy sáng tạo tự báo cáo tăng từ 3.45 lên 3.69 trên thang năm điểm ở cả ba chiều, mạnh nhất ở việc tạo ý tưởng, và các cuộc phỏng vấn cùng quan sát bài học được thu thập song song. Không có nhóm so sánh và không có đánh giá độc lập về những gì sinh viên tạo ra, nên thiết kế này có thể cho thấy sinh viên tin rằng họ sáng tạo hơn mà không cho thấy tác phẩm của họ sáng tạo hơn.
+
+**Một sản phẩm được đánh giá có thể tăng tính mới lạ trong khi tính bền vững vẫn phẳng.** Trong một khóa kể chuyện kỹ thuật số 20 tuần, 60 sinh viên sư phạm làm việc trong các đội năm người, một nửa với một chuỗi công cụ sinh tạo và một nửa với phần mềm thiết kế thông thường, và ba người chấm chuyên gia chấm các dự án hoàn thiện của nhánh AI cao hơn trên cả bốn chiều của rubric ([[wei-genai-collaborative-problem-solving-story-creation-2025|Wei và cộng sự (2025)]]). Khoảng cách lớn nhất là trải nghiệm người dùng và nhỏ nhất là tính bền vững, điều khớp với một quy trình khiến việc lặp hình ảnh trở nên rẻ mà không thay đổi việc một câu chuyện có trụ được qua các định dạng hay không. Sự tương phản với kết quả đồng nhất hóa ở trên là có ích, vì những người chấm này so sánh hai nhánh trong cùng một khóa, nên phát hiện nói về lợi thế của một quy trình chứ không phải sự đa dạng trên toàn lĩnh vực. Các cỡ hiệu ứng in trong bảng đó không nhất quán nội tại và không nên được trích dẫn.
 
 ## Sáng tạo qua các lĩnh vực
 

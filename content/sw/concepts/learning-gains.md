@@ -12,8 +12,8 @@ connected_videos: [ai-performance-gap]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: concepts/learning-gains
-updated: "2026-12-12T18:21:24-05:00"
-source_updated: "2026-12-11T18:35:00-05:00"
+updated: "2026-12-13T23:26:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -77,6 +77,8 @@ Katika [[rct|RCT]] zote, [[meta-analysis-systematic-review|meta-analysis]], na m
 
 - **Faida zinaweza kutoka kwa kugawa upya muda wa mwalimu, si kutoka kwa [[automated-assessment|alama za AI]].** Katika jaribio la nasibu katika shule 178 za Brazil (~wanafunzi 19,000 wa mwaka wa mwisho), [[automated-essay-scoring|alama za insha]] za AI na za binadamu zilizalisha faida za mtihani zinazolingana, lakini madarasa ya AI yaliona ~35% zaidi ya mazungumzo ya moja kwa moja kati ya mwalimu na mwanafunzi kuhusu uandishi, na robo ya chini iliboreshwa chini ya hali zote mbili ([[ai-changing-teaching-workflows|Ler, 2026]]).
 - **Katika AI inayopitia mwalimu, maandalizi yalisogeza faida na zana haikusogeza.** Katika madarasa 19 ya hesabu ya shule za umma za Brazil, wanafunzi waliokuwa wakifundishwa na walimu waliopata mafunzo walifanya vizuri zaidi ya kikundi cha kudhibiti, lakini kuongeza mfumo wa AIED-U kwenye mafunzo hayo hakukuzalisha faida yoyote zaidi ya kujifunza, na mzigo wa kazi wa mwalimu ulihusiana hasi na faida ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al. (2026)]]).
+
+- **Msaada unaoripotiwa unaweza kutofautiana na alama zilizopimwa.** Katika madarasa mawili ya kozi ya Kiingereza katika chuo kikuu cha Vietnam, [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]] hakupata tofauti yoyote inayopimika ya mwisho wa kozi kati ya darasa lililotumia ChatGPT kwa maoni ya uandishi na darasa lililofundishwa kwa njia ya jadi, wakati majarida ya kutafakari na mahojiano yalieleza msaada katika sarufi, mpangilio, urekebishaji na tathmini ya kuchagua mapendekezo, pamoja na matokeo ya jumla na utegemezi wa kizoea. Utafiti huo ni darasa moja kwa kila hali na alama za kozi zinazofuatana, kwa hivyo uhusiano ni wa uchunguzi — lakini pengo kati ya kile wanafunzi wanachoripoti na kile alama zinaonyesha ni tatizo la upimaji kwa kiwango kidogo.
 
 **Hitimisho:** uzito wa ushahidi unaunga mkono **faida za kujifunza za wastani, za masharti, na zinazotegemea ubuni** kutoka kwa AI — halisi wakati AI imepangwa kufundisha na kusaidia mwanafunzi badala ya kujibu, yenye ulinzi, na imeunganishwa na vipimo vya matokeo visivyosaidiwa, na hazipo au hasi wakati inachukua nafasi ya juhudi za mwanafunzi mwenyewe. Hii ndiyo sababu faida za kujifunza kama matokeo zinapaswa kupimwa kwa vyombo sahihi, vinavyostahimili AI, na kwa nini [[ai-ed-evaluation|tathmini ya aIEd]] huunganisha madai ya ufanisi na uchanganuzi wa [[research-methods-aied|mbinu]].
 

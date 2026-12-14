@@ -1,9 +1,9 @@
 ---
 title: Declarații de utilizare și dezvăluire a IA
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:03:46-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/ai-use-disclosure"
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 technology: [generative-ai]
@@ -80,6 +80,8 @@ Analizând îndrumările GenAI ale celor 50 de universități americane clasate 
 - **O etichetă de conținut schimbă descrierea, nu verdictul.** Cu 617 adulți repartizați aleatoriu să vadă sau nu o etichetă „AI-Generated Content/Synthetic Video”, eticheta a scăzut autenticitatea percepută (medii de 4.92 fără și 4.21 cu), dar a lăsat neschimbate încrederea (B = -0.130, p = 0.216), riscul, adoptarea și distribuirea ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang și Zhang (2026)]]).
 
 Documentele pe care le primesc de fapt studenții conțin mai puțin decât intenționează instructorii care le scriu. [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud et al. (2026)]] au codat 16 programe analitice, declarații de politică și teme oferite voluntar de 56 de instructori de la o universitate mare de cercetare publică din Midwest: o declarație de permisiune și recunoaștere era solidă în 59%, confidențialitatea datelor era nespecificată în 75%, regulile de citare erau solide în 19%, iar 81% nu aveau clauză de revizuire. Aceiași instructori au raportat în proporție de 71% că îndrumările instituționale au modelat materialele lor de curs „deloc” sau „puțin”, ceea ce localizează decalajul tot atât în îndrumare, cât și în programa analitică. O clauză de dezvăluire valorează doar cât șablonul și standardul de citare din spatele ei.
+
+**Dezvăluirea le spune învățăceilor cine a vorbit, nu ce norme au venit cu vocea.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] au constatat că adulții din 572 de triade colaborative au identificat corect colegii IA în 30.8% din cazuri și au numit colegi umani drept IA în 27.6% din cazuri, însă persona atribuită IA a schimbat totuși calitatea discuției și, într-o condiție, siguranța psihologică. Acuratețea detectării nu a moderat acele efecte. Argumentul autorilor merge împotriva tratării dezvăluirii ca întreaga garanție: o etichetă face sursa cognoscibilă, iar încurajarea sau disidența persoanei continuă să modeleze grupul indiferent dacă cineva o observă.
 
 ## Proiectarea unei dezvăluiri eficace
 

@@ -8,7 +8,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -26,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, metacognition, desirable-difficulties, cognitive-offloading, scaffolding, sociocultural-learning, intelligent-tutoring, k-12, self-regulated-learning, learning-theories, productive-failure]
 connected_articles: [yan-agentivism-learning-theory-ai-2026, layer-sensitive-cognitive-offloading-writing-2026, stanford-evidence-base-ai-k12-2026, educational-llm-alignment, cognitive-offloading-speedup-illusion, vibe-compiler-metacognition-genai-agency-2026, learnity-graphs-lifelong-learning-framework-2026, young-people-learning-generative-ai-rapid-review-2026, puech-pedagogical-steering-llm-productive-failure-2025, rachatasumrit-example-problem-ratio-2026, ai-particle-physics-education-redesign-2026, shi-genai-experiential-learning-management-education-2026, ai-speaking-practice-communicative-readiness-2026, aifred-desk-robotic-ai-guidance-2026, cognitive-washout-ai-skill-decay-2026, awosiji-residual-competence-transfer-ai-mediated-learning-2026, wan-ai-radiology-education-meta-analysis-2026, error-based-instruction-challenge-ai-stem-2026]
-updated: "2026-12-12T17:19:08-05:00"
+updated: "2026-12-13T23:53:00-05:00"
 
 ---
 
@@ -112,11 +112,17 @@ Zaman ölçeği sorusunun artık bir biçimselleştirmesi var. [[cognitive-washo
 
 Boşluk yalnızca yukarıdaki çalışmalarla sınırlı değildir. GenAI destekli akademik yazma üzerine 41 ESL/EFL çalışmasının bir derlemesi, yansıtıcı kazanımların kalıcı olup olmadığını denetlemek için gecikmeli son test kullanan yalnızca bir çalışma (Tekir) bulmuş, aracın çekilmesinden sonra kazanımların sürdüğünü gösteren hiçbir çalışma bulmamıştır. Dahil edilen başka hiçbir çalışma, model ortadan kalktıktan sonra aynı yazarlara geri dönmez; dolayısıyla bu alanda çekilme sonrası aralık seyrek ölçülmüş değil, ölçülmemiştir ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo ve Ithindi, 2026]]).
 
+**Aracı çekmek görevi değil koşulları değiştirir; bu yüzden aynı görevde yeniden test bağımsızlığı ölçer, aktarımı değil.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]], YZ aracılı öğrenmeyi kalıntı yeterlikle puanlamayı önerir: YZ kaldırıldıktan sonraki bağımsız performans, bir başlangıç düzeyine göre referanslanır ve dört düzeyden birinde raporlanır. Yalnızca dıştaki ikisi, yakın ve uzak aktarım, dar anlamda aktarımdır; ilk ikisi çekilmeyi ve gecikmeyi sınar. Aynı muhasebe bağımlılığı ölçülebilir bir şeye dönüştürür, çünkü iki öğrenen yardımlıdan bağımsıza geçişte aynı düşüşü gösterirken biri yardımsız ölçümde çok daha fazla kazanmış olabilir. Verisi olmayan kuramsal bir makaledir ve katkısı, herhangi bir programın kalıntı yeterlik ürettiğine dair kanıt değil, bu muhasebedir.
+
 Diller arası aktarım, kayıttaki en ince biçimdir. Suudi Arabistan’da on beş haftalık bir [[english-education|EAP]] çalışmasında, tartışma stratejilerinin Arapçaya taşındığı iddiası kodlanmış 330 yansıtmanın 18 öz bildirimli bölümüne dayanmış ve bunu denetlemek için birinci dilde hiçbir tartışma görevi yürütülmemiştir; kanıtı sağlayan aynı günlükler yansıtma yönergesini de sağlamıştır. Öz bildirimli aktarım, öğrenenlerin ne yaptıklarına inandıklarına dair bir ifadedir ve genellemeyi, bir öğrencinin yansıtmanın ne içermesi gerektiğini öğrenmesinden ayıramaz ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed ve ark., 2026]]).
+
+**Puanı yükselten yardım, kendi kaldırılışını atlatamayabilir.** [[wan-ai-radiology-education-meta-analysis-2026|Wan ve ark. (2026)]], YZ destekli radyoloji öğretimine ilişkin 23 randomize denemeyi havuzlayarak kısa vadeli test performansında büyük bir kazanç buldu (g = 0,96, %95 GA 0,75–1,16); ancak aracın kendisi olmadan yorumlamayı değerlendiren yalnızca dört deneme (252 öğrenen) vardı ve bunlar havuzlanamayacak kadar heterojendi (I² = %89,5; öngörü aralığı −0,60 ila 3,07). Yazarlar, alanın ölçmediği sonuç olarak kalıcılığı ve yardımsız aktarımı adlandırır.
 
 ### İlgili kavramlarla bağlantılar
 
 Öğrenmenin aktarımı [[metacognition|metabiliş]] (anlayışın öz izlenmesi), Bilişsel Yük Kuramıyla (üretken ve dışsal yük), [[desirable-difficulties|i̇stenen zorluklar]] (üretken zorlanma), [[scaffolding|i̇skeleleme]] (sönen destek), [[cognitive-offloading|Aşırı Bel Bağlamayla]] (araca bağımlılık) ve [[sociocultural-learning|sosyokültürel öğrenme]] (genel amaçlı YZ’nin öğrenciler için işi tamamlayarak GYÇ’nin dışında işlemesi) bağlantılıdır. Yardımlı performans ile gerçek öğrenme arasındaki köprüdür — [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] ile [[intelligent-tutoring|YZ Öğreticilik]] etkililiği için merkezî soru arasındaki ayrım.
+
+**İkinci YZ'siz test bir derlemeden değil, bir sınıf çalışmasından gelir.** [[error-based-instruction-challenge-ai-stem-2026|Agastine ve Badhri Narayanaa (2026)]], YZ kaldırılmış gecikmeli aktarımı önceden atanmış 12 fizik sınıfında ölçtü: 480 öğrencinin 459'u YZ'siz testi tamamladı ve hata eleştirisi koşulu, herhangi bir tek sınıf dışlandığında da geçerli kalan sınıf düzeyinde bir avantajı korudu. Tasarım randomize değildir; bu yüzden tahmin başlangıç düzeyi düzeltmesine ve sınıf düzeyinde modellemeye yaslanır, ama hata eleştirisi çalışmasının araçtan öteye taşınıp taşınmadığını sınamaya yönelik az sayıdaki girişimden biridir.
 
 ## Yaygın yanlış anlamalar
 

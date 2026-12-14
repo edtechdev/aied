@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Gizlilik
 created: "2026-10-14T21:38:00-04:00"
-updated: "2026-12-10T23:59:56-05:00"
+updated: "2026-12-14T00:39:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -64,6 +64,7 @@ Gizlilik, eğitimde güvenilir YZ’nin ön koşuludur. YZ sistemleri veriyle iy
 - **Gizlilik karara bağlanmak yerine ertelenir.** Edtech profesyonelleriyle yapılan on iki görüşme ve 48 platform gizlilik politikasının denetimi, gizliliğin önemli görülüp ürün yaşam döngüsü boyunca ertelendiğini, sorumluluğun bulut sağlayıcılarına, politika belgelerine ve tedarik zincirinin altındaki okullara devredildiğini gösterir — zayıf gizlilik geri bildiriminin görünmez kıldığı bir örüntü, çünkü sessizlik güvenliğin kanıtı gibi görünür ([[edtech-privacy-deferral-2026|Nair ve Greenstadt, 2026]]).
 - **Gözetim kanıt tabanı etik açısından zayıftır.** 80 çalışmanın derlemesinde %35’i veri kümesini açıklamamış, %40’ı tek bir modeli değerlendirmiş, %30’u yeniden üretilemez ve yalnızca %25’i etik konulara değinmiştir; yanlış pozitifler — normal davranışı işaretlemek — temel bir güvenilirlik riski olmaya devam eder ([[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]]).
 - **Sohbet arayüzleri konuşmanın kendisini sızdırır.** 42 YZ sohbet platformunu denetleyen [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos ve ark. (2026)]], 21’inin konuşma başlıklarını üçüncü taraf izleyicilere gönderdiğini ve yedi eğitim platformunun her birinde ortalama yaklaşık 367 izleyici isteği bulunduğunu, beşinin bağlam sızdırdığını bulmuştur.
+- **Açıklama turlar boyunca birikir.** Altı turlu danışmanlık konuşmalarından oluşan sentetik bir kıyaslamada, önceki turlarda açığa çıkanı saklayan yerel bir güvence, yarı tanıtıcıların ve üçüncü taraf kimliklerinin tam yeniden yapılandırılmasını 0,835'ten 0,390'a indirirken bir eğitim kaydının anlamı 0,939 düzeyinde geri kazanılabilir kaldı ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang ve ark., 2026]]).
 
 - **Yetkinlik ve yetki ayrı ayrı başarısızlığa uğrar.** Öğrenen verisini koruma alanında bir Hipotez ve Kuram çerçevesi iki zıt başarısızlığı adlandırır: bir gizlilik sorununu fark eden ancak bu konuda harekete geçmek için yetkisi ya da onaylanmış bir alternatifi olmayan öğretmenler ile, öğretmenlerin gereksiz bilgi açıkladığı veya desteksiz çıkarımları kabul ettiği koruyucu hizmetler sunan kurumlar ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). Bu çerçeve, öğrenen verisini toplama, aktarma, çıkarım yapma veya açıklama kararının her birini analiz birimi sayar; kanıtlanmış yetkinlik ile kurumsal olanak sağlama ayrı ayrı ölçülür.
 

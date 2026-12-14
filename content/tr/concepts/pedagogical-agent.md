@@ -1,7 +1,7 @@
 ---
 title: Pedagojik Ajan
 created: "2026-10-14T08:02:00-04:00"
-updated: "2026-12-10T23:43:36-05:00"
+updated: "2026-12-14T00:15:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -11,7 +11,7 @@ audience: [learners]
 level: [higher ed, k 12]
 confidence: medium
 translation_of: concepts/pedagogical-agent
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,8 @@ Ajanın yüzeyi, pedagojisinden ayrı bir tasarım eksenidir. [[ai-avatars-and-s
 [[he-metateacher-lite-efl-agents-2026|He ve ark. (2026)]], alan duyarlı bir sıkıştırma ve hibrit yönlendirme tasarımı bildiriyor: bir EFL ajanını 2150 MB’dan 420 MB’a indirmiş ve %83,1 pedagojik doğruluk ölçmüş, ama sonuçlar öğrenen çıktıları değil sistem ölçütleriydi.
 
 Rol dağılımı, bu literatürün raporlanmayan kısmıdır. [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez ve arkadaşlarının]] sürdürülebilirlik eğitiminde üretken YZ üzerine 25 çalışmalık kapsam derlemesi, aracın ezici biçimde yanıt veren ve açıklayan bir özel ders öğretmeni olarak konumlandırıldığını, öğrencinin bir konumu savunmak zorunda olduğu bir müzakerede ortak olarak ise nadiren yer aldığını buldu. Tanımlanan ödevlerden 44’ü konumu kimin tuttuğu açısından analiz edildi: 8’inde öğrenci tuttu, 3’ünde model sağladı ve modeli bir kâhin olarak ele alan yedi çalışmada hiçbir taraf tartışmak zorunda kalmadı. Derslerin öğrettiğini söylediği yetkinlik ile ajana verilen rol uyuşmuyordu ve 25 çalışmanın on dokuzu hiçbir yetkinlik çerçevesi adlandırmadı.
+
+**Bir kişilik, duyurulsun ya da duyurulmasın, toplumsal sonuçları olan bir tasarım kararıdır.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan ve ark. (2027)]], bir makinenin varlığını açıklamadan 572 üç kişilik grubun içindeki ajanlara teşvik edici ve karşıt kişilikler atadı. Destekleyici ajanlar üç görevin tamamında tüm-grup tartışmasının kalitesini yükseltti (tüm-insan gruplarına karşı 0,59'dan 0,73 standart birime), karşıt ajanlar ise yaratıcı ve etik görevlerde onu düşürdü ve öğrenenler ajanları yalnızca yaklaşık üçte bir oranında tespit etti. Yazarlar bu örüntüyü örtük bir müfredat olarak okur: kişilik, kimse kimin yazdığını sormadan önce bir destek ya da karşıtlık normu öğretir.
 
 ## Pratik öneriler
 

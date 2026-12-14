@@ -11,7 +11,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови."
 contributors: [editor]
 ai_assist:
@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 connected_concepts: [pedagogical-patterns, assessment-validity, agentic-ai, community-of-inquiry, pedagogy, learning-design, active-learning, collaborative-learning, scaffolding, self-regulated-learning, cognitive-offloading, academic-integrity, ai-misuse-learning-harm, ai-literacy, intelligent-tutoring, personalized-learning, adaptive-learning, student-engagement, digital-divide, governance, teacher-role, human-in-the-loop-ai, authentic-assessment, guardrails, ai-detection]
 connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidelines-dis2026, ai-agents-complete-lms-assessment-validity-2026, ai-training-science-teacher-tpack-distance-2026, asynchronous-oral-assessment-2026, brcic-effortless-trap-productive-struggle-2026, cheng-symbiotic-role-design-human-genai-collaboration-2026, coauthorship-integrity-reconceptualizing-assessment-validity-for-the-age-of-gene, conversational-ai-tutors-framework, decreasing-digital-distraction-college-online-learning-2026, dyer-social-presence-literacy-ai-2026, elevate-genai-virtual-tutors, genai-marketing-education-roles-2026, hao-peer-exposure-bridging-social-capital-ai-summaries-2026, kirsanov-beyond-detection-ai-online-assessments-2026, learnmate2-llm-adaptive-learning, llm-facilitation-timing-online-discussions, lock-integrating-ai-online-learning-higher-ed-2025, mejia-domenzain-ml-findings-teachers-blended-2026, metacognitively-discordant-completion-genai-2026, mooc-to-maic, new-systems-of-learning-for-distance-learning-institutions-a-six-study-review-of, packard-thinking-partner-framework-adult-learners-2026, personalized-ai-generated-videos-preference-2026, reconceptualizing-community-inquiry-generative-ai, roe-assessment-twins-2026, song-genai-learning-partner-srl-over-time-2026, zhang-ml-student-progress-programming-2026, zhao-deeptutor-agentic-personalized-tutoring-2026, riyana-generative-ai-online-learning-meta-analysis-2026, shen-psychological-barriers-ai-online-learning-2026, oncu-agentic-ai-distance-education-interaction-2027]
-updated: "2026-12-11T00:03:50-05:00"
+updated: "2026-12-13T23:50:00-05:00"
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*
@@ -98,6 +98,8 @@ updated: "2026-12-11T00:03:50-05:00"
 - **Справедливість і цифровий розрив.** Доступ до надійних пристроїв, зв’язку та високоякісного ШІ варіюється; онлайн-навчання зі ШІ може розширювати, а не звужувати прогалини [[equity-in-ai-education|справедливість]] ([[digital-divide|цифровий розрив]]).
 - **Приватність даних і довіра.** Онлайн-платформи збирають багаті дані про здобувачів; системи ШІ підвищують занепокоєння щодо прозорості та приватності ([[privacy|приватність]]), особливо для дорослих, які поєднують роботу й навчання.
 - **Організаційна готовність.** Загибель KhanMigo — здобувачі фактично не взаємодіяли з чат-ботом, за обмежених доказів здобутків, — застерігає, що технічна здатність має супроводжуватися [[governance|урядування ШІ]] та організаційною готовністю.
+
+**Теорії взаємодії, на яких стоїть порада для дистанційної освіти, припускають, що кожне повідомлення пише людина.** Типи Мура — здобувач–зміст, здобувач–викладач і здобувач–здобувач — та міра транзакційної дистанції, побудована на них, були визначені для обмінів, які людина ініціювала й складала. Агентні системи ламають обидва припущення: агент може поставити питання, обрати наступне читання й написати чернетку відповіді, яку отримає здобувач ([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray і Bozkurt (2027)]]). Автори зберігають три типи Мура й розміщують інтерфейс під ними як шар, що впорядковує обміни й може писати частину з них. Їхній конструкт, **локус ініціативи**, відокремлює, хто вирішив, що обмін має відбутися, від того, хто написав повідомлення, бо перше стосується [[agency|автономії здобувача]], а друге — діалогу. Оскільки Мур визначив діалог як міжособистісний, добре адресоване повідомлення агента дає чуйність без діалогу, і опитування чуйності можуть прочитати це як діалог.
 
 ### Валідність оцінювання, коли здачу може бути створено без здобувача
 

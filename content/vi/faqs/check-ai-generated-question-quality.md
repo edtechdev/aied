@@ -1,7 +1,7 @@
 ---
 title: "Làm sao tôi kiểm tra được liệu câu hỏi trắc nghiệm và đề thi do AI tạo ra có thực sự tốt?"
 created: "2026-10-30T16:00:00-04:00"
-updated: "2026-11-15T15:56:55-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: faq
 connected_faqs: [ai-grading-fairness-reliability, redesign-assessment-ai-era, checking-whether-educational-ai-works, does-ai-help-students-learn]
 weight: 78
@@ -11,7 +11,7 @@ methods: [quantitative-research, research-methods-aied]
 research_method: [experiment, case study]
 audience: [instructors, assessment designers, instructional designers]
 level: [higher ed, secondary]
-source_updated: "2026-11-13T00:25:09-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: faqs/check-ai-generated-question-quality
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
@@ -65,6 +65,8 @@ Xem các lựa chọn và quy tắc chấm điểm cùng nhau. Các phương án
 Cuối cùng, hỏi xem câu hỏi loại trừ ai. Khối lượng đọc, bối cảnh văn hóa, hình ảnh và định dạng có thể áp những đòi hỏi không liên quan đến kết quả. Với một sinh viên đa ngôn ngữ hay khuyết tật, một câu hỏi thưởng cho việc đọc nhanh đang đo một thứ bạn không định đo, và [[differential-effects-across-learner-groups|hiệu suất theo nhóm]] là nơi điều đó hiện ra.
 
 Một mô hình thứ hai có thể giúp bạn phát hiện vấn đề, và sự đồng thuận giữa hai mô hình không phải kiểm chứng độc lập về tính đúng đắn. Chúng chia sẻ dữ liệu huấn luyện và các kiểu thất bại. Hãy tự giải câu hỏi, rồi để một người có năng lực xem những câu sẽ được tính điểm.
+
+Sáu chiều được đánh giá từng câu vẫn bỏ sót điều cả bộ câu hỏi làm với tư cách một tổng thể. Hãy đếm các loại nhiệm vụ trong cả lô — việc trả lời mỗi câu đòi hỏi sinh viên làm gì — và so sánh thành phần đó với một học phần do con người soạn trên cùng một mục tiêu. Đối chiếu 1,477 bài toán trong chương trình, sáu mô hình tạo ra những bộ mà các mục tính toán chiếm khoảng 81% tổng số trong khi bộ của con người có 49%, tính toán cộng kiến tạo chiếm khoảng 96%, và phân tích cùng kết nối mỗi loại xuống dưới 1% ([[tan-llm-homogenization-teaching-2026|Tan và cộng sự, 2026]]). Yêu cầu mô hình tạo sự đa dạng không sửa được thành phần đó: hai phương pháp đặt prompt về đa dạng kéo tính toán xuống 64%, vẫn cao hơn hẳn tỷ lệ ở con người, và để nguyên các loại hiếm ở chỗ cũ. Một ngân hàng câu hỏi được sinh có thể chính xác, có đáp án tốt và ăn khớp tốt, mà vẫn âm thầm xóa đi phần lớn công việc diễn giải khỏi một học phần.
 
 ## Đừng để nhãn độ khó quyết định
 

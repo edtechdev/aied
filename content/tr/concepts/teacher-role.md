@@ -1,5 +1,5 @@
 ---
-updated: "2026-12-12T17:18:21-05:00"
+updated: "2026-12-13T23:44:00-05:00"
 title: Öğretmenlik
 created: "2026-10-14T21:30:00-04:00"
 type: concept
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -127,6 +127,8 @@ Bu roller, öğretmen çalışmasını [[distributed-cognition|dağıtık biliş
 Yerine geçme, sorulan her grup tarafından reddedilir ve devredilebilir görülen şey dardır. Eğitimciler, öğrenciler ve eğitim geliştiricilerinden gelen 20 katılımcı boyunca teknoloji, ikame değil yardım olarak çerçevelenmiştir: katılımcıların rolün devredeceği tek parçası bilgi aktarımıdır; yargı, tanılama ve hesap verebilirlik ise daralmak yerine genişleyen şeyler olarak betimlenmiştir ([[krebs-educator-roles-higher-education-interviews-2026|Krebs ve ark., 2026]]). Bu anlatıdaki gerilim kendi içindedir: aynı katılımcılar rolü hem büyüyen hem de sınırlanması zorlaşan bir şey olarak betimlemiştir; bu ne yerine geçme öyküsüne ne de basit bir genişletme öyküsüne uyar.
 
 Tek bir YZ odaklı mesleki öğrenme topluluğundaki 74 [[k-12|ortaokul]] öğretmeninin iki yıl boyunca izlenmesi, rol kaymasının ne kadar ileri gittiğini sınırlar: 67’si ilk görüşmede YZ’yi bütünleştirmemişti ve üçüncü görüşmeye gelindiğinde 39’u hâlâ YZ’yi yalnızca rutin görevleri otomatikleştirmek için kullanıyordu, 35’i ise yüksek nitelikte çalışıyordu. Aşınan şey yargı ve onu çevreleyen ilişkiydi. %82’si YZ çıktısının mesleki yargılarını geçersiz kıldığını ya da sorguladığını söyledi, %82’si ise öğrencilerin önce YZ’ye sorduğunu ve öğretmenin yedeğe dönüştüğünü anlattı — bu, direnen bir örneklemden değil, YZ odaklı bir topluluktaki gönüllülerden bildirilen bir rütbe düşüşüdür ([[chiu-k12-sdt-longitudinal-2026|Chiu (2026)]]).
+
+Bir aracın üretebildiği şey, dersin görünürde ne olduğu haline gelir. Üretilmiş ve insan yazımı materyali iki görevde karşılaştıran [[tan-llm-homogenization-teaching-2026|Tan ve ark. (2026)]], üretilen çıktının eğitim korpusunun kipsel rutinine çöktüğünü — matematikte hesaplama problemleri, yazmada yalnızca düzeltme yorumları — ve çeşitlilik istemleri ile son eğitimden sonra da orada kaldığını bulur. Mesleğe ilişkin argümanları bu dağılımdan izler: üretilmiş materyal müfredatları doldurdukça, otomatikleştirilmesi en kolay rutinler öğretim olarak daha tanınır hâle gelirken daha iddialı öğretim için gereken yargının kullanılacağı fırsatlar azalır; bu, [[deskilling|beceri kaybı]]nın arkasındaki somut mekanizmalardan biridir. Aynı zamanda yukarıdaki uyarlama sorusunu yeniden çerçeveler: korunmaya değer öğretmen işi, bir modelin iyi yeniden ürettiği rutin değil, ondan ayrılma kararıdır.
 
 - **Öğretmenler tek bir tutumla gelmez:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook ve Han (2027)]], bir Avustralya üniversitesinde 30 öğretmenle görüştü ve yönelimlerinin kabaca ikiye bir oranla GenAI’nin değerlendirmede öğretmen odaklı kullanımlarına bölündüğünü buldu: onu kötüye kullanıma karşı güvenceye almak, hazırlık süresinden tasarruf etmek veya ondan kaçınmak. Tek bir istekli tutum varsayan benimseme tavsiyesi, salonun yaklaşık üçte birine hitap eder.
 

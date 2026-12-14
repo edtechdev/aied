@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: "Quyền riêng tư (Privacy)"
 created: "2026-11-30T10:18:40-05:00"
-updated: "2026-12-10T23:59:49-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -13,7 +13,7 @@ institutions: [educational-policy-ai, governance, regulation]
 connected_concepts: [remote-proctoring, learning-analytics, personalized-learning, k-12, ethics, regulation, equity-in-ai-education, governance, educational-policy-ai, pedagogical-safety, legal-issues-and-risks, student-experience, student-support-and-success]
 connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextual-leakage-ai-chat-platforms-2026, villegas-ch-federated-explainable-learning-analytics-2026, learning-analytics-to-educational-interventions-2026, automated-online-exam-proctoring-decade-review-2026, agentic-literacy-debt, ai-fatigue-academic-contexts, ai-lms-middle-school-longitudinal, child-safety-genai, eduzone-llm-safety-k12, spritz-ai-disciplinary-mediation-student-teams-2026, teachlm-post-training-llms-education, bassett-ai-detectors-education-2026, privacy-preserving-multi-llm-federated-cognitive-diagnosis-2026, agarwal-ethical-values-norms-aied-2026, harerimana-remote-proctoring-nursing-scoping-2026, edtech-privacy-deferral-2026, kaziya-learner-data-privacy-governance-2026, wells-genai-research-assistant-sociology-2026, li-authorship-attribution-risk-student-texts-2026, eze-anderson-worsley-cartoonification-visual-privacy-2026, zhang-disclosures-add-up-privacy-llm-2026]
 translation_of: "concepts/privacy"
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -56,6 +56,7 @@ Quyền riêng tư là tiền đề cho AI đáng tin cậy trong giáo dục. B
 - **Quyền riêng tư bị hoãn lại thay vì được quyết định.** Mười hai cuộc phỏng vấn với các chuyên gia edtech và một đợt kiểm toán 48 chính sách quyền riêng tư của nền tảng cho thấy quyền riêng tư được nhận là quan trọng rồi bị trì hoãn xuyên suốt vòng đời sản phẩm, với trách nhiệm được ủy thác cho các nhà cung cấp đám mây, tài liệu chính sách và các trường ở hạ nguồn — một mô thức mà phản hồi yếu ớt về quyền riêng tư giữ ở trạng thái vô hình, vì sự im lặng trông giống như bằng chứng về an toàn ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 - **Nền tảng bằng chứng về coi thi mỏng về mặt đạo đức.** Một tổng quan 80 nghiên cứu phát hiện 35% không công bố bộ dữ liệu của mình, 40% đánh giá một mô hình duy nhất, 30% không thể tái lập và chỉ 25% đề cập đến các vấn đề đạo đức; dương tính giả — gắn cờ cho hành vi bình thường — vẫn là một rủi ro cốt lõi về độ tin cậy ([[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]]).
 - **Giao diện trò chuyện làm lộ chính cuộc hội thoại.** Kiểm toán 42 nền tảng trò chuyện AI, [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos và cộng sự (2026)]] phát hiện 21 nền tảng gửi tiêu đề hội thoại tới các trình theo dõi bên thứ ba, và bảy nền tảng giáo dục trung bình có khoảng 367 yêu cầu từ trình theo dõi mỗi nền tảng, với năm nền tảng làm lộ ngữ cảnh.
+- **Việc tiết lộ tích lũy qua các lượt.** Trong một bộ chuẩn tổng hợp gồm các cuộc hội thoại tư vấn sáu lượt, một biện pháp bảo vệ cục bộ giữ lại những gì các lượt trước đã tiết lộ đã cắt mức tái dựng chính xác các định danh gần như và danh tính bên thứ ba từ 0.835 xuống 0.390 trong khi ý nghĩa của một bản ghi giáo dục vẫn phục hồi được ở mức 0.939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang và cộng sự, 2026]]).
 
 - **Năng lực và thẩm quyền thất bại một cách riêng rẽ.** Một khuôn khổ Giả thuyết và Lý thuyết về bảo vệ dữ liệu người học nêu hai kiểu thất bại đối lập: giáo viên nhận ra vấn đề quyền riêng tư nhưng thiếu thẩm quyền hoặc một phương án thay thế đã được phê duyệt để hành động, và các thể chế cung cấp dịch vụ được bảo vệ trong khi giáo viên tiết lộ thông tin không cần thiết hoặc chấp nhận những suy luận thiếu cơ sở ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). Khuôn khổ này coi mỗi quyết định thu thập, truyền, suy luận hay tiết lộ dữ liệu người học là đơn vị phân tích, với năng lực được chứng minh và sự hỗ trợ của thể chế được đo riêng.
 

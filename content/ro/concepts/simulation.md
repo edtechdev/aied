@@ -2,9 +2,9 @@
 connected_resources: [openmaic, primer]
 title: "Simulare"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-12T18:53:11-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/simulation"
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
 pedagogy: [active-learning, experiential-learning]
@@ -87,6 +87,8 @@ Simularea se conectează cu [[active-learning|învățarea activă]], [[adaptive
 Trei lucruri se numesc simulare în această literatură și ele predau competențe diferite. Un **laborator virtual** simulează aparatul, astfel încât fiecare citire este calculată și fiecare eșec este proiectat; este un model al unui experiment. Un **laborator la distanță** nu simulează nimic, pentru că echipamentul și măsurarea sunt reale și doar camera lipsește. Un **geamăn digital** ține un omolog computațional viu al unui sistem fizic alături de el, astfel încât un student poate compara ce a prezis modelul cu ce a făcut instalația.
 
 Distincția contează pentru ce poate pretinde un studiu. O comparație care numește un laborator virtual „simulare” și un laborator la distanță „practică directă” testează două lucruri deodată, iar studiile publicate fac asta în mod curent. [[virtual-labs|Laboratoarele virtuale și la distanță]] acoperă aranjamentele și dovezile despre ele; simularea acoperă modelul care înlocuiește lumea.
+
+**Fidelitatea se desparte în conținut și proces, iar procesul este partea la care un agent eșuează de obicei.** Un agent-pacient bazat pe text, construit pentru studenți la kinetoterapie, avea istorii, simptome și emoții credibile, dar a rămas cooperant și previzibil ([[falling-carrington-ai-mirror-physiotherapy-2026|Falling și Carrington (2026)]]). Studenții au învățat să pună întrebări mai clare, mai explicite și mai liniare, pentru că la asta răspundea sistemul, așa că conversația s-a prăbușit în colectare de informație. Dificultatea stătea în interacțiune, nu în pacient: același agent a fost numit greu de abordat de unii studenți și captivant de alții. Agentul lor fundamentat în modelele maori de sănătate a expus o lacună suplimentară, pentru că studenții și clinicienii experimentați obțineau context despre muncă, whānau și locuință, apoi îl lăsau alături de tabloul biomedical, în loc să lase acesta să remodeleze următoarea întrebare.
 
 ## Ce nu poate fi delegat
 

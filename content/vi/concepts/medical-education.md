@@ -1,7 +1,7 @@
 ---
 title: "Giáo dục Y khoa và các Ngành Khoa học Sức khỏe (Medical and Health Professions Education)"
 created: "2026-11-30T10:04:33-05:00"
-updated: "2026-12-12T18:00:38-05:00"
+updated: "2026-12-13T23:38:08-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: "concepts/medical-education"
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét."
 contributors: [editor]
 ai_assist:
@@ -96,6 +96,10 @@ HPE là một lĩnh vực có hệ quả cao, dựa trên năng lực, nơi các
 Bằng chứng từ châu Phi hạ Sahara khiến khoảng trống đó trở nên cụ thể dưới ràng buộc vật chất. Khảo sát 417 [[undergraduate-education|sinh viên đại học]] trong sáu chương trình khoa học sức khỏe đồng minh tại một trường đại học công Ghana, [[ago-prompt-literacy-allied-health-2026|Ago và cộng sự (2026)]] phát hiện 76.3% (n = 318) chưa từng được dạy về sử dụng AI có trách nhiệm, và sinh viên nêu các thuê bao trả phí cùng kết nối internet trong số các ràng buộc đối với việc sử dụng của họ. Điều họ yêu cầu là chương trình học chứ không phải sự cấm đoán: năng lực AI và xây dựng năng lực thu được 185 mã, hơn ba phần tư các chiến lược hỗ trợ được đề xuất.
 
 Một khảo sát tại một cơ sở với 475 sinh viên y khoa Kuwait cho thấy việc dùng AI trong học tập gần như phổ biến (418 sinh viên, 88%), tập trung vào chuẩn bị thi hơn là lập luận lâm sàng [[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]. Phần lớn người dùng dựa vào nó hằng tuần hoặc hằng ngày, và một phần ba cho biết không biết quy định của cơ sở. Lợi ích tự báo cáo trong một mẫu thuận tiện không thể tách công cụ học tập khỏi việc học.
+
+**Một mô hình đồng học đặt bác sĩ lâm sàng giảng dạy vào bên trong cuộc trò chuyện với AI.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li và Ma (2026)]] so sánh 124 sinh viên trong một kỳ luân khoa bệnh truyền nhiễm, 62 người mỗi nhánh, trong đó can thiệp thay các buổi học dựa trên vấn đề bằng các buổi mà sinh viên cam kết đưa ra giả thuyết trước khi truy vấn một mô hình tăng cường truy xuất, rồi kiểm toán đầu ra của nó cùng giảng viên. Nhánh đồng học đạt 86.45 so với 75.23 trên một OSCE bốn trạm được làm mù và đạt mức ủy thác độc lập cho lý luận sốt chưa rõ nguồn gốc trong 11.4 ngày so với 16.8. Các nhà giáo dục trong phỏng vấn mô tả ít lo âu kỹ thuật số hơn; điểm yếu của thiết kế là các nhóm là liên tiếp và ba thành phần chưa bao giờ được tách riêng.
+
+**Trong X quang, bằng chứng gộp là tích cực và độ chắc chắn thấp.** [[wan-ai-radiology-education-meta-analysis-2026|Wan và cộng sự (2026)]] gộp 23 thử nghiệm ngẫu nhiên với 1,233 người học và thấy giảng dạy có AI hỗ trợ vượt giảng dạy không dùng AI về hiệu năng thi ngắn hạn (g = 0.96, KTC 95% 0.75–1.16; I² = 57.7%), với 16 trong 23 thử nghiệm ở mức nguy cơ thiên lệch cao, bằng chứng về hiệu ứng nghiên cứu nhỏ (Egger P = 0.03), và độ chắc chắn GRADE thấp. Kết cục gộp phần lớn là một bài thi kiến thức viết, không phải diễn giải hình ảnh khi không có công cụ.
 
 ## Hàm ý cho các nhà giáo dục trong ngành khoa học sức khỏe
 

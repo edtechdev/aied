@@ -1,9 +1,9 @@
 ---
 title: Agent pedagogic
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/pedagogical-agent"
-source_updated: "2026-12-05T06:25:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
@@ -85,8 +85,10 @@ Suprafața agentului este o axă de design separată de pedagogia sa. [[ai-avata
 
 [[he-metateacher-lite-efl-agents-2026|He și colaboratorii (2026)]] raportează un design de compresie conștient de domeniu și rutare hibridă care a redus un agent EFL de la 2150 MB la 420 MB și a măsurat o acuratețe pedagogică de 83.1%, dar rezultatele au fost metrici de sistem, nu rezultate ale învățăceilor.
 
-
 Distribuția rolurilor este partea acestei literaturi care rămâne neraportată. O revizuire de tip scoping a 25 de studii despre IA generativă în educația pentru durabilitate, realizată de [[gutierrez-genai-pedagogical-agent-esd-scoping-review-2026|Gutierrez și colegii]], a constatat că instrumentul este copleșitor turnat în rolul unui tutore care răspunde și explică și rareori în cel al unui partener într-o deliberare în care studentul trebuie să apere o poziție. Dintre atribuirile descrise, 44 au fost analizate pentru cine deținea poziția: învățăcelul în 8, modelul în 3, iar în cele șapte studii care tratau modelul ca oracol niciuna dintre părți nu trebuia să argumenteze. Competența pe care cursurile spuneau că o predau și rolul dat agentului nu se potriveau, iar nouăsprezece dintre cele 25 de studii nu numeau niciun cadru de competențe.
+
+**O persona este o decizie de proiectare cu consecințe sociale, fie că este anunțată, fie că nu.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] au atribuit persoane încurajatoare și contrariante unor agenți din 572 de grupuri de trei persoane, fără a dezvălui că este prezentă o mașină. Agenții suportivi au ridicat calitatea discuției întregului grup în toate cele trei sarcini (0.59 la 0.73 unități standard față de grupurile complet umane), agenții contrarieni au coborât-o în sarcinile creative și etice, iar învățăceii au detectat agenții doar în aproximativ o treime din cazuri. Autorii citesc tiparul ca un curriculum ascuns: persona predă o normă de sprijin sau de disidență înainte ca cineva să întrebe cine a scris-o.
+
 ## Ghid practic
 
 Proiectați pentru agentivitatea învățăcelului, nu pentru comoditatea modelului. Preferați gardurile de siguranță specifice tutoratului — [[scaffolding|sprijin de tip schelă]], indicii, [[socratic-method|întrebare socratică]], vizarea [[misconceptions|ideilor greșite]] — în detrimentul generării brute de răspunsuri, întrucât rezolvarea și predarea diverg. Distribuiți sprijinul după rolul utilizatorului (părinte vs. copil, coleg vs. coleg), nu printr-o singură interfață generică, și tratați colaborarea ca o țintă validă pentru sprijinul de tip schelă. Nu presupuneți că studenții vor prelua sprijinul de tip schelă; evaluați preluarea în contexte reale. Integrați [[human-in-the-loop-ai|supravegherea umană]] în autorare — cum face [[ai-tutor-authoring-promptdecipher|PromptDecipher]], făcând verificarea calității răspunsurilor botului de către profesor o activitate de prim rang — și alegeți backend-uri mai ieftine acolo unde calitatea se menține. Raportați separat scorurile de predare și de rezolvare și validați conținutul generat cu utilizatorii, în loc să presupuneți că generarea echivalează cu utilitatea.

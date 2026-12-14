@@ -1,7 +1,7 @@
 ---
 title: "Yaratıcılık"
 created: "2026-10-14T22:00:00-04:00"
-updated: "2026-12-10T21:58:12-05:00"
+updated: "2026-12-13T23:50:00-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -10,7 +10,7 @@ audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
 translation_of: concepts/creativity
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -61,6 +61,7 @@ Yaratıcılık, bilişsel yelpazenin ayrışık düşünme ucunu — birden fazl
 - **Fikir üretme, değerlendirme ve doğrulama ayrı adımlardır.** Aynı derleme, bir aday fikri önermeyi onu yargılamaktan ayırır. Bir model aday bir hipotez önerebilir, ancak yenilik yine de önceki çalışmalara karşı, kullanışlılık araştırma problemine karşı ve geçerlilik sınama yoluyla yargılanmalıdır ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala ve ark. (2026)]]). Daha hızlı iş akışları ve alternatif bakış açıları sürecin betimlemeleridir, yenilik ya da geçerlilikte ölçülmüş kazanımlar değildir; yaratıcılık literatürünün sürekli geri döndüğü ölçüm disiplini budur.
 
 - **Homojenleşme YZ desteğinin değil konuşlandırmanın bir özelliğidir.** 247 katılımcılı bir yazma deneyinde tek model ve iki model destekli çalışma kompozisyon kalitesini yükseltti (kontrole karşı Δ = 0,332 ve 0,234), ancak katılımcılar arası fikir çeşitliliğini başlangıç düzeyine yalnızca iki model koşulu geri getirdi ([[multi-agent-llm-social-learning|Kumar vd. (2026)]]). Bu sayfanın uyardığı yakınsak çıktılar herkesin kullandığı *tek* bir model tarafından üretilir; bu nedenle tasarım kaldıracı YZ’nin varlığı değil, asistanların sayısı ve birbirinden farklılığıdır.
+- **Daha fazla çeşitlilik, daha geniş bir dağarcık değildir.** Yukarıdaki konuşlandırma düzeltmesi üretilenlerin çeşitliliğini yükseltir; tek başına öğrenenden yapması istenen işin yelpazesini genişletmez. [[tan-llm-homogenization-teaching-2026|Tan ve ark. (2026)]], altı modeli insan yazımı matematik problemleri ve kompozisyon geri bildirimiyle karşılaştırdı ve iki çeşitlilik istemi yönteminin öncü modellerin sözcüksel benzerliğini %33,6, gömme benzerliğini %28,0 azalttığını, ancak çıktıların insan materyalinden hâlâ %66,2 daha homojen kaldığını ve yüzey özelliklerinin maskelenmesinin bu kazancın %25–51'ini ortadan kaldırdığını buldu. Matematikte hesaplama problemleri üretilen maddelerin %81'inden %64'üne düşerken insanda bu oran %49'du; çözümleme, bağlama ve yaratma görevleri ise özgün paylarının altında kaldı. İkinci bir asistan ifade çeşitliliğini geri kazanabilir ama öğrencilerin denemeye davet edildiği şeyin çeşitliliğini geri kazanamaz; bu nedenle bir yaratıcılık denetimi yalnızca benzerlik puanlarını değil, görevleri okumalıdır.
 
 - **Tema sayıları kanıt gücünü değil yayın hacmini betimler.** Derlemenin beş teması bilimsel yaratıcılık ve araştırma desteği (39), eğitimde yaratıcılık (23), pedagojik ve teknolojik yenilik (23), etik ve epistemolojik zorluklar (12) ve insan–YZ işbirliği (2) biçimindedir. Eleştirel bir değerlendirme yapılmadığı için bu sıklıklar yöntemsel niteliğe göre ağırlıklandırılamaz ([[koirala-llm-creativity-knowledge-scoping-2026|Koirala ve ark. (2026)]]).
 
@@ -87,6 +88,8 @@ Ulusal bir anket bu örüntüyü karmaşıklaştırır: 5.764 Çinli üniversite
 **Öğretmenler yaratıcılığı bağlama göre farklı okuyabilir.** İki ülkeli bir çalışmada [[zhang-teachers-judge-creativity-genai-2026|Zhang ve ark. (2026)]], Çin ve ABD’deki 654 yükseköğretim öğretmeninden GenAI destekli öğrenci yapıtlarının yaratıcılığını değerlendirmelerini istedi. Yenilik, çözümleme, estetik ve duyuşsal boyut ortak bir değerlendirme çekirdeği oluştururdu, ancak örneklemler ipuçlarına farklı ağırlık verdi — Çinli öğretmenler çeşitliliğe ve aktarılabilirliğe, ABD’liler ilhama ve duyuşa daha fazla ağırlık verdi — yazarlar bu farkı temiz bir kültürel etkiden çok bağlamla ilişkili olarak okuyor. Pratik nokta: yapıtın yaratıcılığını yargılamak, yaratıcılığı öğrenciye atfetmekle aynı şey değildir ve yapıt YZ ile yapıldığında ikisi ayrışır.
 
 Bildirilen yaratıcı davranış, ürünleri kimse yargılamadan da yükselebilir. YZ araçlarının aşamalı bir planlama dizisine gömüldüğü [[ochoa-guevara-didactic-orchestration-creative-thinking-2026|551 öğrencili altı haftalık bir çalışmada]], kendinden bildirilen yaratıcı düşünme beş puanlık bir ölçekte her üç boyutta da 3,45’ten 3,69’a yükselmiş, en büyük artış fikir üretmede görülmüş ve görüşmeler ile ders gözlemleri de toplanmıştır. Karşılaştırma grubu ve öğrencilerin ne ürettiğine dair bağımsız bir derecelendirme yoktu; dolayısıyla tasarım, öğrencilerin daha yaratıcı olduklarına inandıklarını gösterebilir, işlerinin daha yaratıcı olduğunu gösteremez.
+
+**Yargılanan bir ürün, sürdürülebilirliği sabit kalırken yenilik kazanabilir.** Yirmi haftalık bir dijital hikâye anlatımı dersinde 60 eğitim öğrencisi beşer kişilik takımlarda çalıştı; yarısı üretken araçlar zinciriyle, yarısı geleneksel tasarım yazılımıyla çalıştı ve üç uzman değerlendirici YZ kolunun bitmiş projelerini dört rubrik boyutunun tamamında daha yüksek puanladı ([[wei-genai-collaborative-problem-solving-story-creation-2025|Wei ve ark. (2025)]]). En büyük fark kullanıcı deneyiminde, en küçük fark sürdürülebilirlikteydi; bu, görsel yinelemeyi ucuz kılan ama bir hikâyenin biçimler arasında ayakta kalıp kalmadığını değiştirmeyen bir iş akışına uyar. Yukarıdaki homojenleşme sonucuyla karşıtlık öğreticidir, çünkü bu değerlendiriciler tek bir ders içindeki iki kolu karşılaştırmıştır; dolayısıyla bulgu, bir alan genelinde çeşitlilik değil bir iş akışının avantajıyla ilgilidir. O tablodaki basılı etki büyüklükleri kendi içinde tutarsızdır ve alıntılanmamalıdır.
 
 ## Alanlar arasında yaratıcılık
 

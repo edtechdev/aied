@@ -1,7 +1,7 @@
 ---
 title: Kufundisha
 created: "2026-10-13T14:30:00-04:00"
-updated: "2026-12-12T18:25:24-05:00"
+updated: "2026-12-13T23:40:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,7 +12,7 @@ connected_faqs: [top-10-findings-ai-education-instructors, ai-save-instructor-ti
 
 confidence: high
 translation_of: concepts/teacher-role
-source_updated: "2026-12-10T19:20:01-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Tafsiri ya kiotomatiki ya ukurasa huu wa Kiingereza, ambayo haijakaguliwa na mzungumzaji mzawa."
 contributors: [editor]
 ai_assist:
@@ -131,6 +131,9 @@ Majukumu haya yanaunganisha kazi ya mwalimu na [[distributed-cognition|akili ili
 Kubadilishwa kunakataliwa na kila kundi lililoulizwa, na kile kinachoonwa kuwa cha kukabidhiwa ni kidogo. Miongoni mwa washiriki 20 waliochukuliwa kutoka kwa waelimishaji, wanafunzi, na watengenezaji wa kielimu, teknolojia ilifasiriwa kama msaada badala ya ubadilishaji: sehemu pekee ya jukumu ambayo washiriki wangeikabidhi ni uwasilishaji wa taarifa, huku hukumu, utambuzi, na uwajibikaji vikielezwa kuwa vinapanuka badala ya kupungua ([[krebs-educator-roles-higher-education-interviews-2026|Krebs na wenzake, 2026]]). Msongo katika maelezo hayo ni wa ndani yake: washiriki hao hao walieleza jukumu kuwa linakua na kuwa gumu zaidi kuweka mipaka, jambo ambalo halingani na hadithi ya kubadilishwa wala na hadithi rahisi ya uongezaji.
 
 Miaka miwili ya kufuatilia walimu 74 wa [[k-12|shule za kati]] katika jumuiya moja ya kitaalamu ya kujifunza inayolenga AI huweka mipaka ya umbali ambao mabadiliko ya jukumu hufikia: 67 hawakuwa wameunganisha AI katika mahojiano ya kwanza, na kufikia mahojiano ya tatu 39 bado walikuwa wanaitumia tu kufanya kazi za kawaida ziwe za kiotomatiki, huku 35 wakifanya kazi kwa ubora wa juu. Kilichomomonyoka ni hukumu na uhusiano unaoizunguka. 82% walisema matokeo ya AI yalipindua au kuhoji hukumu yao ya kitaaluma, na 82% walieleza wanafunzi wakiuliza AI kwanza na mwalimu kugeuka kuwa msaidizi wa akiba — kushushwa cheo kulikoripotiwa na wajitoleaji katika jumuiya inayolenga AI badala ya sampuli inayopinga ([[chiu-k12-sdt-longitudinal-2026|Chiu (2026)]]).
+
+Kile ambacho zana inaweza kuzalisha huwa kile ambacho somo linaonekana kuwa. Kwa kulinganisha nyenzo zilizozalishwa na zilizoandikwa na binadamu katika kazi mbili, [[tan-llm-homogenization-teaching-2026|Tan na wenzake (2026)]] wanagundua kuwa matokeo yaliyozalishwa huanguka kwenye utaratibu wa kawaida wa korpusi yake ya mafunzo — matatizo ya kukokotoa katika hesabu, maoni ya masahihisho pekee katika uandishi — na hubaki hivyo baada ya ilani za utofauti na mafunzo ya baadaye. Hoja yao kuhusu taaluma inafuata kutoka usambazaji huo: kadri nyenzo zilizozalishwa zinavyojaza mitaala, taratibu ambazo ni rahisi kufanya kiotomatiki huwa zinajulikana zaidi kama ufundishaji, wakati hukumu inayohitajika kwa mafundisho yenye malengo makubwa inapata nafasi chache za kutumika, jambo ambalo ni utaratibu mmoja wa moja kwa moja nyuma ya [[deskilling|kupunguza ujuzi]]. Pia inaweka upya swali la marekebisho lililo juu: kazi ya mwalimu inayostahili kulindwa si utaratibu ambao mfano unaizalisha vizuri bali uamuzi wa kuutoka.
+
 - **Walimu hawaji na msimamo mmoja:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook na Han (2027)]] walihoji walimu 30 katika chuo kikuu kimoja cha Australia na wakapata mielekeo yao imegawanyika takribani mbili kwa moja kuelekea matumizi yanayolenga mwalimu ya GenAI katika tathmini: kuilinda dhidi ya matumizi mabaya, kuokoa muda wa maandalizi, au kuiepuka. Ushauri wa kupitisha unaodhani msimamo mmoja wa kupenda unashughulikia takribani theluthi moja ya chumba.
 
 Uchunguzi unaweza kujengwa ukitarajia mwalimu kupinga: ETQ-AI huunganisha kila kipengele chake 50 cha dhana potofu na tabaka la mazungumzo lenye ushahidi wa uchanganuzi wa jumla, hivyo hukumu ya mwalimu badala ya hukumu ya AI ndiyo inayosuluhisha kipengele ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).

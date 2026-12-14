@@ -1,7 +1,7 @@
 ---
 title: Tıp ve Sağlık Meslekleri Eğitimi
 created: "2026-10-14T22:45:00-04:00"
-updated: "2026-12-12T17:21:38-05:00"
+updated: "2026-12-13T23:32:00-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -11,7 +11,7 @@ audience: [learners, instructors]
 level: [higher ed]
 confidence: high
 translation_of: concepts/medical-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -89,6 +89,10 @@ Tıp ve sağlık meslekleri eğitiminde YZ, eğitimde-YZ araştırmasının büy
 Sahra-altı Afrika kanıtı, bu boşluğu maddi kısıt altında somutlaştırır. Gana’daki bir kamu üniversitesinde altı yardımcı sağlık programında 417 [[undergraduate-education|lisans öğrencisini]] tarayan [[ago-prompt-literacy-allied-health-2026|Ago ve ark. (2026)]], yüzde 76,3’ünün (n = 318) sorumlu YZ kullanımına ilişkin daha önce hiçbir öğretim almadığını buldu ve öğrenciler kullanımlarındaki kısıtlardan ücretli abonelikleri ve internet bağlantısını saydı. İstedikleri yasaktan çok müfredattı: YZ okuryazarlığı ve kapasite geliştirme, önerilen destek stratejilerinin dörtte üçünden fazlasına tekabül eden 185 kod çekti.
 
 475 Kuveytli tıp öğrencisiyle tek kurumda yapılan bir anket, YZ'nin neredeyse evrensel akademik kullanımını buldu (418 öğrenci, %88) ve bu kullanım klinik akıl yürütmeden çok sınav hazırlığında yoğunlaşıyordu ([[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]). Kullanıcıların çoğu haftada ya da günde bir kez ona bel bağlıyordu ve üçte biri kurumun kurallarını bilmediğini bildirdi. Kolayda örneklemdeki öz bildirimli yarar, çalışma yardımını öğrenmeden ayıramaz.
+
+**İşbirlikli öğrenme modeli, öğreten klinisyeni YZ konuşmasının içine yerleştirir.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li ve Ma (2026)]], bulaşıcı hastalık rotasyonundaki 124 öğrenciyi (her kolda 62) karşılaştırdı; müdahalede probleme dayalı oturumların yerine, öğrencilerin getirimle güçlendirilmiş bir modeli sorgulamadan önce hipotezlere bağlandığı ve ardından çıktısını fakülteyle denetlediği oturumlar kondu. İşbirlikli öğrenme kolu, körlenmiş dört istasyonlu bir OSCE'de 75,23'e karşı 86,45 puan aldı ve nedeni bilinmeyen ateş muhakemesinde bağımsız tevdiye 16,8 güne karşı 11,4 günde ulaştı. Görüşmelerde eğitimciler daha az dijital kaygı tanımladı; tasarımın zayıflığı, kohortların ardışık olması ve üç bileşenin hiçbir zaman ayrıştırılmamasıdır.
+
+**Radyolojide havuzlanmış kanıt olumlu, kesinlik düşüktür.** [[wan-ai-radiology-education-meta-analysis-2026|Wan ve ark. (2026)]], 1.233 öğrenenli 23 randomize denemeyi havuzlayarak YZ destekli öğretimi kısa vadeli test performansında YZ'siz öğretimin önünde buldu (g = 0,96, %95 GA 0,75–1,16; I² = %57,7); 23 denemenin 16'sı yüksek yanlılık riskindeydi, küçük çalışma etkilerine dair kanıt vardı (Egger P = 0,03) ve GRADE kesinliği düşüktü. Havuzlanmış sonuç çoğunlukla yazılı bir bilgi sınavıydı, aracın kendisi olmadan görüntü yorumlama değil.
 
 ### Neden önemli
 

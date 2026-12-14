@@ -1,7 +1,7 @@
 ---
 title: Değerlendirme Geçerliliği
 created: "2026-10-14T22:10:00-04:00"
-updated: "2026-12-12T17:22:51-05:00"
+updated: "2026-12-13T23:30:00-05:00"
 type: concept
 connected_resources: [vfwa]
 connected_faqs: [redesign-assessment-ai-era, reporting-interpreting-aied-research, asynchronous-online-courses-ai, checking-whether-educational-ai-works]
@@ -12,7 +12,7 @@ ethics: [bias-mitigation, equity-in-ai-education]
 confidence: high
 methods: [rct]
 translation_of: concepts/assessment-validity
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -58,6 +58,8 @@ connected_articles: [le-cognitive-offloading-competence-assessment-2026, ai-agen
 - **Süreç verisi göstergeleri kendi geçerlilik kanıtlarını gerektirir.** 26 öğrencinin [[sensor-and-gaze-analytics|göz izlemesinde]], sonuç sayfasında geçirilen süre ve kaydırma kaç arama parçasının incelendiğini izlerken, göz titremesi ve belirli bilgi göstergeleri bakış ölçümleriyle yakınsamadı ([[illmann-log-data-critical-online-reasoning-validation-2026|Illmann vd., 2026]]). Klinik davranışın otomatik gözlemi aynı sınavla karşılaşır: hemşirelik öğrencilerinin kaydedilmiş simülasyonlarında bir gülümseme dedektörü gözlemci derecelendirmeli empatiyle ters yönde hareket etmiş, göz teması ve ısı haritası ölçümleri eğitimli derecelendiricilerle güvenilir bir ilişki göstermemiştir ([[nissan-nursing-empathy-computer-vision-2026|Nissan ve ark. (2026)]]). Görünür bir davranış, derecelendiriciler onu bağlam içinde kalibre edene kadar temsil ettiği yapı değildir.
 - **Algısal kalite bir geçerlilik argümanı değildir.** [[cassano-llm-mcq-video-transcripts-2026|Cassano vd. (2026)]], yedi eğitmene 257 üretilmiş maddeyi açıklık, çeldirici akla yatkınlığı, alaka ve zorluk açısından derecelendirdi; maddeler öğrencilere hiç uygulanmadığından bu, soruların neyi ölçtüğünden ziyade eğitmen algısını ölçer.
 - **Tek en iyi cevap biçimleri durumsal bilgiyle gerilir.** Aynı çerçeve bildirimsel, açıkça belirtilmiş bilgiyi temiz biçimde üretti; ancak bağlamsal, prosedürel veya çıkarımsal bilgiyi hedefleyen maddeler belirsizlik ve örtüşen seçenekler üretti ([[cassano-llm-mcq-video-transcripts-2026|Cassano vd., 2026]]).
+
+- **İtiraz edilebilirlik, dışsal bir güvence değil bir geçerlilik koşuludur.** Kavramsal bir çözümleme, YZ aracılı bir yargının ancak öğrenci ona itiraz edebiliyorsa geçerli olduğunu savunur: bireysel çürütme kanıtı geçerlilik argümanına bu prosedür üzerinden girer ve ona eşit olmayan erişim, puan kullanımı çıkarımında yapıyla ilgisiz varyans doğurur; bunu puanlama aşamasındaki uyum tespit edemez ([[ragusa-explainability-contestability-automated-assessment-2026|Ragusa, Masi ve Nico, 2026]]).
 
 - **Dil sınavlarında hareket eden hedef.** TOEFL iBT, IELTS, PTE Academic ve Duolingo English Test gibi yüksek riskli sınavlar, öğrenciler akademik yaşamdaki bu görevler için artık GenAI kullanırken hâlâ yardımsız, süreli okuma ve yazma talep etmektedir; dolayısıyla yardımsız puanlardan gerçek akademik performansa uzanan dışlama çıkarımı en çok etkilenen adımdır ([[genai-english-proficiency-validity-2026|Gonulal (2026)]]).
 - **Kural kapsamının kendisi bir geçerlilik niteliğidir:** [[wright-transcription-not-generation-2026|Wright (2026)]], 2023’ten bu yana [[higher-ed|yükseköğretim]] çevresinde yazılmış yasakların, değerlendirilen içeriğin üretimini bir biçim dönüştürmesinden ayıracak teknik kesinliğe sahip olmadan "üretken YZ"yi yasakladığını savunur; çünkü optik karakter tanıma, el yazısı metin tanıma ve konuşmadan metne dönüştürme, yeni içerik üretmekten ziyade halihazırda mevcut olanı çıkaran tanıma [[ai-technologies|teknolojileri]]dir. Bir kural platform kimliğine değil işleve bağlandığında, tanımsal bir kaza yüzünden aşırı kapsamlıdır: çok işlevli bir aracın yalnızca döküm yapan kullanımını yakalar ve kuralın önlenmesi tasarlandığı şeyi yapmamış bir öğrenciyi yaptırıma bağlar; bu da, erişilebilirlik için bu araçlara bel bağlayan [[learners|öğrenenler]] üzerinde en ağır biçimde düşer — değerlendirmenin, ölçtüğünü iddia ettiği yapı hakkında destekleyemediği bir çıkarımdır. Wright, sınır durumlar için işlev temelli taslaklar artı dört operasyonel ölçüt (doğruluk, artırma yapmama, izlenebilirlik, tasdik) önermekte; dedektör çıktısına ve stil sezgilerine duyulan güveni, kuralın kendi kanıt dayanağının ne kadar zayıf olduğunun kanıtı olarak ele almaktadır.
@@ -197,6 +199,8 @@ Yıldan yıla bir karşılaştırma, herhangi bir son test okunmadan önce denkl
 **Yüksek görünürlüklü, yüksek sorumluluklu köşenin işlenmiş bir tasarımı vardır.** Endonezya'da bir lisans dersi süreç portföylerini, YZ denetim günlüklerini ve beş dakikalık sözlü savunmaları birleştirerek hiçbir tek eserin devredilmiş bir argümanı taşıyamamasını sağlamıştır: taslaklar bir iddianın nasıl değiştiğini göstermiş, günlükler neyin denetlendiğini kaydetmiş ve savunmalar öğrencinin yardımsız neyi açıklayabildiğini sınamıştır ([[huda-formative-assessment-cognitive-offloading-2026|Huda ve Syafira, 2026]]). Eğitmenin taban çizgisi, giderek daha akıcı ve daha yüzeysel hale gelen ve göndermeleri var olmayan iki yıllık makalelerdi. Burada geçerlilik, görev türünün değil dersin gerektirdiği kanıt zincirinin bir özelliğidir.
 
 **YZ tarafından üretilen metin, yerini aldığı metinden daha zor okunabilir ve bu bir geçerlilik sorusudur.** Randomize bir karşılaştırmada 110 üniversite öğrencisi, Kursk denizaltı felaketi üzerine bir ChatGPT pasajını aynı olay üzerine insan yazımı bir BBC metninden daha yüksek yük olarak derecelendirmiştir: altı maddelik bileşikte 2,05'e karşı 3,20 ve zihinsel yorgunluk bildirenlerin oranı %10,9'a karşı %38,2 ([[haguma-reader-burden-ai-text-2026|Haguma ve ark., 2026]]). Dilsel farklılıklar kayda göre farklı yönlerde hareket etmiştir, bu yüzden hiçbir tek okunabilirlik formülü etkiyi yakalamaz. Akıcı model çıktısından derlenen bir test, adını verdiği yapı yerine okuma dayanıklılığını ölçüyor olabilir.
+
+**Madde kalitesi tek bir puan değildir ve üretilen maddeler bu eksende ayrışır.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo ve Alves (2026)]], 115 maddelik bir hazırlık sınavında YZ tarafından üretilen maddeleri zorluk ve ayırt edicilik açısından insan maddeleriyle karşılaştırılabilir buldu; ancak geçerliliğin belirlendiği yerde daha zayıftılar: daha azı tek bir en iyi cevap taşıyordu, daha azının akla yatkın çeldiricileri vardı ve iç tutarlılık insan maddelerinde 0,782 iken melez maddelerde 0,639'a, yalnızca istek metniyle üretilenlerde 0,563'e düştü. Yazarlar aynı biçimde kurulmuş 30 maddelik bir testin 0,596 ve 0,563'e düşeceğini öngörür.
 
 ## Son kanıtlar
 

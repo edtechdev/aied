@@ -1,13 +1,13 @@
 ---
 title: "Öğrenen Modellemesi ve Uyarlanabilir Öğretim"
 created: "2026-10-14T22:00:00-04:00"
-updated: "2026-12-12T18:12:00-05:00"
+updated: "2026-12-14T00:03:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Bu İngilizce sayfanın bir ana dili konuşanı tarafından gözden geçirilmemiş otomatik çevirisidir."
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ Gizli yanlış kanılar aynı hatayı ters yönden gösterir: [[correct-answer-t
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi ve Robb (2026)]], aynı başarısızlığı sınıflandırıcının tarafından gösterir: 153 [[undergraduate-education|lisans]] öğrencisinin [[problem-solving|problem çözme]] diyaloglarından öğrenme stili boyutlarını çıkarmak, sınıf başına geri çağırma baskın etiketi öngörmeyi ortaya çıkarana kadar doğruluk açısından orta düzeyde görünüyordu; Sezgisel ve Küresel öğrenenler sistematik olarak yetersiz tanımlandı ve az sayıda örnek bazen çoğunluk sınıfı yanlılığını güçlendirdi.
 
 **Bir güncelleme, hakkında yeni hiçbir şey öğrenilmemiş bir öğreneni revize edebilir.** Öğrenciler, alıştırmalar ve kavramlar tek bir mesaj geçirme grafiğini paylaştığında, bir sonraki yenilemede bir öğrenciyi kaydetmek birkaç atlama uzaktaki komşuların gömmelerini tedirgin eder; böylece geri dönen bir öğrencinin profili, o öğrenciye dair yeni kanıt olmadan hareket eder. Üç grafik [[cognitive-diagnosis|bilişsel tanılama]] omurgası etrafındaki bir sürekli öğrenme sarmalayıcısı çoğu ayarda saf ince ayarı geçer, yine de unutma her çift için negatif kalır ve SeGCD ile ASSIST-17'de sarmalayıcı ince ayardan daha fazla unutmuştur (AF-ACC −0,2093’e karşı −0,1654); dolayısıyla yalnızca kohort bazında raporlama hangi öğrenenlerin hareket ettiğini gösterir ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu ve ark., 2026]]).
+
+**Aday bir öğrenen modeli değişkeni, eyleme geçirilebilirliği iki kez kazanmak zorundadır.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk ve Tammets (2026)]], ikili bir denetim önerir: değişken öğrenen profillerini ayırmalı, ayrıca destek azaltıldığında performansla ilişkili olmalıdır. Profiller aynı değişkenlerden kurulduğunda yalnızca ayrım döngüseldir, çünkü model o zaman kendi girdilerini geri kazandığı gösterilmiş olur. İkinci koşul, modelin üretmediği bir sonuç ekler; bir sistemin yardımı seçmeden veya geri çekmeden önce ihtiyaç duyduğu şey budur. Denetim yükü yukarı akışa da taşır, çünkü bir değişkenin geçip geçemeyeceği görevin neyi gözlenebilir kıldığına bağlıdır; tıklama ve tamamlama izleri akıl yürütmeyi değil katılımı doğrular.
 
 ## LLM çağında modelleme
 

@@ -1,9 +1,9 @@
 ---
 title: "Confidențialitate"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-10T18:19:49-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 translation_of: "concepts/privacy"
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 connected_resources: [splatworks]
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
@@ -58,6 +58,8 @@ Un verificator în două etape a ridicat precizia la 0.8893 acolo unde falsurile
 - **Confidențialitatea este amânată, iar nu decisă.** Doisprezece interviuri cu profesioniști din edtech și un audit al 48 de politici de confidențialitate ale platformelor arată că confidențialitatea este recunoscută ca importantă și apoi amânată de-a lungul ciclului de viață al produsului, cu responsabilitatea delegată către furnizorii de cloud, documentele de politică și școlile din aval — un tipar pe care feedbackul slab privind confidențialitatea îl ține invizibil, întrucât tăcerea arată ca o dovadă a siguranței ([[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]).
 - **Baza de dovezi privind supravegherea este subțire în privința eticii.** O revizuire a 80 de studii a constatat că 35% nu și-au divulgat setul de date, 40% au evaluat un singur model, 30% nu au putut fi reproduse și doar 25% au abordat probleme etice; falsurile pozitive — semnalarea unui comportament normal — rămân un risc central de fiabilitate ([[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]]).
 - **Interfețele de chat scurg conversația însăși.** Auditând 42 de platforme de chat IA, [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] au constatat că 21 trimiteau titlurile conversațiilor către trackere terțe, iar cele șapte platforme educaționale aveau în medie aproximativ 367 de cereri de tracker fiecare, cinci dintre ele scurgând context.
+
+- **Dezvăluirea se acumulează de-a lungul replicilor.** Într-un benchmark sintetic de conversații de consiliere de șase replici, o garanție locală care reținea ce dezvăluiseră replicile anterioare a redus reconstrucția exactă a identificatorilor indirecți și a identităților terților de la 0.835 la 0.390, în timp ce sensul unei evidențe educaționale a rămas recuperabil la 0.939 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Competența și autoritatea eșuează separat.** Un cadru de tip Hypothesis and Theory pentru protecția datelor învățăceilor numește două eșecuri contrastante: profesori care recunosc o problemă de confidențialitate, dar nu au autoritatea sau o alternativă aprobată pentru a acționa, și instituții care oferă servicii protejate în timp ce profesorii divulgă informații inutile sau acceptă inferențe nesuportate ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). Cadrul tratează fiecare decizie de a colecta, transmite, infera sau divulga date despre învățăcei ca unitate de analiză, cu competența demonstrată și abilitarea instituțională măsurate separat.
 

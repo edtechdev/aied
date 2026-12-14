@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: "Generarea automată de întrebări"
 created: "2026-12-05T12:00:00-05:00"
-updated: "2026-12-05T12:00:00-05:00"
+updated: "2026-12-13T23:32:41-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -10,7 +10,7 @@ page_kind: [evaluation]
 confidence: high
 methods: [ai-ed-evaluation]
 translation_of: "concepts/automated-question-generation"
-source_updated: "2026-12-04T12:18:03-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 contributors: [editor]
 ai_assist:
@@ -77,10 +77,14 @@ Cel mai amplu test de teren al rafinării iterative indică în direcția opusă
 - **Dependența de sarcină:** fiabilitatea generării variază în funcție de tipul de item. [[cong-confidence-asag-2026|Notarea răspunsurilor scurte]] și [[self-referential-l2-writing-llm-assessment|evaluarea analitică a scrierii]] arată că itemii cu răspuns deschis și cei de scriere sunt mai greu de generat și de notat fiabil decât itemii structurați.
 - **Calitatea cognitivă:** [[llm-educational-question-cognitive-depth|evaluarea profunzimii cognitive]] arată că itemii generați pot înclina spre gândirea de ordin inferior, dacă nu sunt proiectați explicit pentru rezultate de ordin superior.
 
+- **Colapsul tipurilor de itemi, măsurat față de o referință umană:** cele mai puternice dovezi de până acum compară *distribuția* a ceea ce cer itemii generați, nu corectitudinea lor. Pe 1.477 de probleme Illustrative Mathematics și generații potrivite din șase modele, problemele de calcul au fost circa 49% din setul uman, dar 81% din rezultatul promptat direct, iar calculul plus construcția au acoperit aproximativ 96% din itemii generați, în timp ce analiza și conexiunea au căzut fiecare sub 1% ([[tan-llm-homogenization-teaching-2026|Tan et al., 2026]]). Două metode de promptare pentru diversitate și instruirea ulterioară pe demonstrații umane au redus calculul doar la 64% și au lăsat tipurile subreprezentate acolo unde erau: pipeline-ul de generare reproduce rutina modală a datelor sale de instruire, așa că compoziția tipurilor de itemi trebuie specificată și verificată, nu presupusă dintr-un prompt care cere varietate.
+
 - **[[rubrics|Rubricile]] de scriere a itemilor se aplică înainte de aliniere.** Douăzeci și șapte de itemi de chimie generați de GPT-4 au îndeplinit în medie 87,71% din 22 de criterii binare de scriere a itemilor, dar doar 33,33% au redus limbajul specializat și 48,15% au echilibrat lungimea opțiunilor, iar alinierea la nivelul de competență a ajuns la 25,93% acord exact față de dificultatea implicată de Rasch ([[rodemer-ai-generated-mcq-chemistry-assessment-2026|Rodemer et al. (2026)]]). Verificarea care contează este dificultatea empirică, nu lista de control.
 
 - **Etichetarea automată a nivelului cognitiv nu se transferă la itemii generați.** Un clasificator de taxonomie Bloom antrenat pe o bancă de itemi curată s-a prăbușit pe întrebările generate de IA — macro F1 de la 0,88 în distribuție la 0,48 și 0,20 în afara ei — pentru că itemii generați au în medie mult mai multe cuvinte (18,2 față de 9,3) și împart doar o mediană de 10,5% din verbele lor declanșatoare Bloom cu corpusul curat, față de 35,1% pentru un set mai apropiat; reantrenarea pe date etichetate din afara distribuției a fost cel mai mare câștig unic, la un prag de aproximativ N > 1.000 de eșantioane etichetate ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
 - Gemini-2.5-flash a generat 1.260 de distractori semantici pentru 315 probleme Parsons de știința datelor în Python, iar 750 (59,52%) au trecut toate verificările de includere: puțin peste jumătate au compilat, iar 90,78% dintre cei care au compilat au schimbat și ieșirea programului ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
+
+**Enunțarea raționamentului înainte de a scrie itemul schimbă ce măsoară itemul.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo și Alves (2026)]] au pus un model să redacteze mai întâi un model cognitiv de diagnostic diferențial și să scrie întrebarea abia apoi, apoi au comparat 50 de astfel de itemi cu 50 generați doar prin prompt și 50 umani, evaluați de șapte experți în orb. Itemii hibrizi s-au potrivit cu cei umani la calitatea generală și au fost mai des judecați ca testând aplicarea, dar itemii umani au avut mai des un singur răspuns corect fără ambiguitate (0,89 față de 0,81) și distractori plauzibili (0,87 față de 0,80), iar 66 din cei 100 de itemi generați au trecut de evaluare și revizuire.
 
 ## Rolul în învățarea adaptivă și personalizată
 
