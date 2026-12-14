@@ -1,7 +1,7 @@
 ---
 title: "Does Using AI Actually Help My Students Learn?"
 created: "2026-08-25T09:20:00-04:00"
-updated: "2026-12-11T18:35:00-05:00"
+updated: "2026-12-14T09:05:00-05:00"
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 type: faq
@@ -27,6 +27,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-01"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1017
+    role: revision
+    date: "2026-12-14"
     agent: hermes-agent
 ---
 
@@ -55,6 +59,8 @@ Write the capability down before the activity. "Produce a polished report" is a 
 The evidence supports two claims at once, and holding both is the discipline required. A World Bank synthesis, [[burneo-can-edtech-close-learning-gaps-2026|Can EdTech Close Learning Gaps?]], pooled 14 randomized studies across ten economies and estimated a positive average learning effect of 0.125 standard deviations for adaptive and AI-enabled educational technology. It also combined earlier [[adaptive-learning|adaptive systems]] with [[generative-ai|generative AI]] tools, found no statistically established advantage for the newer generative tools, and acknowledged considerable uncertainty in that comparison. The result supports the potential of these interventions, not a claim that any [[conversational-ai|chatbot]] will improve learning. A positive average, in other words, is compatible with a great deal of variation and with no demonstrated edge for the thing you are actually considering.
 
 The more useful studies are the ones that vary the design inside a single experiment. [[genai-feedback-design-multisite-experiment|A multisite randomized study]] with 1,176 first-year undergraduates compared [[peer-assessment|peer feedback]], direct AI feedback, [[self-assessment|self-evaluation]] followed by AI feedback, and a hybrid sequence of self-evaluation, peer feedback, and AI critique. The reflective and hybrid conditions produced stronger [[transfer-of-learning|delayed AI-free transfer]] than direct AI feedback: students did better on a new scientific argumentation task, not only on the essay they were revising. Those conditions also demanded more evaluative work and probably more time, so the study supports the complete feedback design rather than one component in it.
+
+**A district purchase is a different object from a student login, and the national evidence separates them.** [[campos-teacher-facing-genai-district-achievement-2026|Campos et al. (2026)]] tracked 353 districts that bought teacher-facing generative AI platforms and found achievement 0.066 standard deviations higher two years later, rising to 0.136 in middle schools. The reported channel was differentiation of materials rather than freed time, and the median license cost $3.8 per pupil. Read beside the student-facing results above, the split is about who the tool acts on: purchases that change what teachers prepare can raise measured achievement even while student access to an unrestricted tutor lowers it.
 
 ## Check whether the gain survives the tool being taken away
 
