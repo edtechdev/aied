@@ -1,7 +1,7 @@
 ---
 title: Offenlegung der KI-Nutzung
 created: "2026-08-27T11:17:52-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-13T21:05:05-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [assessment, academic-integrity]
@@ -11,7 +11,7 @@ level: [higher ed]
 confidence: high
 institutions: [educational-policy-ai]
 translation_of: concepts/ai-use-disclosure
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T09:55:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -90,6 +90,8 @@ Bei der Sichtung der GenAI-Leitlinien der 50 innovativsten US-Universitäten ver
 - **Ein Inhaltslabel verändert die Beschreibung, nicht das Urteil.** Bei 617 Erwachsenen, die randomisiert ein Label „AI-Generated Content/Synthetic Video“ zu sehen bekamen oder nicht, senkte das Label die wahrgenommene Authentizität (Mittelwerte von 4,92 ohne und 4,21 mit Label), ließ aber Vertrauen (B = -0,130, p = 0,216), Risiko, Adoption und Teilen unverändert ([[fu-ai-label-authenticity-trust-generated-videos-2026|Fu, Zhang und Zhang (2026)]]).
 
 Die Dokumente, die Studierende tatsächlich erhalten, enthalten weniger, als die Lehrenden, die sie verfasst haben, beabsichtigen. [[benmessaoud-genai-course-materials-faculty-2026|BenMessaoud et al. (2026)]] kodierten 16 Syllabi, Richtlinientexte und Aufgaben, die 56 Lehrende einer großen öffentlichen Forschungsuniversität im Mittleren Westen der USA freiwillig zur Verfügung stellten: Eine Erlaubnis- und Anerkennungsregelung war in 59% robust, Datenschutz wurde in 75% nicht angesprochen, Zitationsregeln waren in 19% robust, und 81% hatten keine Revisionsklausel. Dieselben Lehrenden berichteten zu 71%, dass institutionelle Leitlinien ihre Kursmaterialien „gar nicht“ oder „ein wenig“ geprägt hätten, was die Lücke ebenso in den Leitlinien verortet wie im Syllabus. Eine Offenlegungsklausel ist nur so gut wie die Vorlage und der Zitationsstandard dahinter.
+
+**Offenlegung sagt Lernenden, wer gesprochen hat, nicht welche Normen mit der Stimme kamen.** [[yan-tacit-regulation-ai-peer-personas-2027|Yan et al. (2027)]] fanden, dass Erwachsene in 572 kollaborativen Triaden KI-Peers in 30,8 % der Fälle korrekt identifizierten und menschliche Teammitglieder in 27,6 % der Fälle für KI hielten, dass die zugewiesene Persona der KI aber dennoch die Diskussionsqualität und in einer Bedingung die psychologische Sicherheit veränderte. Die Trefferquote moderierte diese Effekte nicht. Das Argument der Autorinnen und Autoren läuft dagegen, Offenlegung als die ganze Schutzmaßnahme zu behandeln: Ein Label macht die Quelle erkennbar, und die Ermutigung oder der Widerspruch der Persona prägt die Gruppe weiter, ob jemand es bemerkt oder nicht.
 
 ## Wirksame Offenlegung gestalten
 

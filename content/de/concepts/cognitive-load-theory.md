@@ -1,7 +1,7 @@
 ---
 title: "Kognitive Belastungstheorie"
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-13T21:22:10-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-load-theory, worked-examples, scaffolding, desirable-difficulties]
@@ -10,7 +10,7 @@ audience: [instructors, instructional designers, researchers]
 level: [higher ed, secondary]
 confidence: high
 translation_of: concepts/cognitive-load-theory
-source_updated: "2026-12-12T04:12:46-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ Die Darstellung selbstgesteuerter KI-Umgebungen von [[englmeier-ai-scaffolding-s
 **Analyseeinheit.** [[distributed-cognition|Verteilte Kognition]] und [[sidorkin-extended-executive-cognition-2025|Sidorkins (2025) erweiterte exekutive Kognition]] argumentieren, dass bei werkzeugreicher Arbeit die Belastung gemeinsam von Person und System gehalten wird. Die kognitive Belastungstheorie modelliert ein Arbeitsgedächtnis; eine lernende Person plus ein Agent ist kein Arbeitsgedächtnis, und die Theorie hat keine geklärte Darstellung des Paars.
 
 **Zeit.** [[critical-thinking-paradox-genai-learning-2026|Lin und Al-Hada (2026)]] nennen *kognitive Schuld*: eine mögliche kumulative Verringerung ungestützter Leistung, die die assistierte Episode überdauert. Belastungsmaße aus einer Sitzung können sie nicht sehen, und das Konstrukt ist der Hauptgrund, eine komfortable Sitzung als schwachen Lernbeleg zu behandeln.
+
+**Eine randomisierte Studie findet die Belastungssenkung, wenn die Hilfe optional und am zugewiesenen Text verankert ist.** [[cognitive-load-genai-reading-rct-2027|Veng und Rutherford (2026)]] gaben 92 Englischlernenden optionalen Zugang zu einem Chatbot beim Lesen von Statistiktexten, gegen eine aktive Kontrolle, die dieselben Pop-up-Belastungsumfragen beantwortete, und eine Gruppe mit üblichem Unterricht. Das Verständnis stieg über beide hinaus, und nur der Pfad über die extrane Belastung trug einen signifikanten indirekten Effekt: Die extrane Belastung fiel, die lernbezogene Belastung stieg, und die intrinsische Belastung bewegte sich nicht. Das Design ist der Unterschied: Der Zugang war optional und am zugewiesenen Text verankert, sodass Hilfe dort ankam, wo das Lesen stockte, statt das Lesen selbst zu ersetzen.
 
 ## Implikationen für die Praxis
 

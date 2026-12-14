@@ -2,13 +2,13 @@
 connected_resources: [openmaic, primer]
 title: "Simulation"
 created: "2026-08-12T21:20:35-04:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-13T21:26:20-05:00"
 type: concept
 pedagogy: [active-learning, experiential-learning]
 technology: [adaptive-learning, pedagogical-agent, reinforcement-learning]
 confidence: high
 translation_of: concepts/simulation
-source_updated: "2026-12-11T16:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -101,6 +101,8 @@ Simulationsbasiertes Lernen umfasst heute synthetische Patienten, Studierende un
 Drei Dinge werden in dieser Literatur Simulation genannt, und sie lehren unterschiedliche Fähigkeiten. Ein **virtuelles Labor** simuliert die Apparatur, sodass jeder Messwert berechnet und jeder Fehler gestaltet ist; es ist ein Modell eines Experiments. Ein **Remote-Labor** simuliert nichts, weil Geräte und Messung real sind und nur der Raum fehlt. Ein **digitaler Zwilling** hält ein lebendes rechnerisches Gegenstück eines physischen Systems daneben, sodass eine studierende Person vergleichen kann, was das Modell vorhersagte, mit dem, was der Aufbau tat.
 
 Die Unterscheidung zählt für das, was eine Studie behaupten kann. Ein Vergleich, der ein virtuelles Labor „Simulation“ und ein Remote-Labor „hands-on“ nennt, prüft zwei verschiedene Dinge auf einmal, und publizierte Studien tun dies routinemäßig. [[virtual-labs|Virtuelle und Remote-Labore]] deckt die Arrangements und die Evidenz dazu ab; Simulation deckt das Modell ab, das die Welt ersetzt.
+
+**Treue zerfällt in Inhalt und Prozess, und der Prozess ist der Teil, an dem ein Agent üblicherweise scheitert.** Ein textbasierter Patientenagent, der für Physiotherapiestudierende gebaut wurde, hatte glaubwürdige Anamnesen, Symptome und Emotionen, blieb aber kooperativ und vorhersehbar ([[falling-carrington-ai-mirror-physiotherapy-2026|Falling und Carrington (2026)]]). Studierende lernten, klarere, explizitere, linearere Fragen zu stellen, weil das System darauf antwortete, sodass das Gespräch zu Informationssammlung zusammenfiel. Die Schwierigkeit lag in der Interaktion und nicht im Patienten: Derselbe Agent wurde von manchen Studierenden als schwer zu sprechen und von anderen als anregend bezeichnet. Ihr Agent, der in Māori-Modellen von Gesundheit verankert war, legte eine weitere Lücke offen, da Studierende und erfahrene Klinikerinnen und Kliniker Kontext zu Arbeit, Whānau und Wohnen erfragten und ihn dann neben dem biomedizinischen Bild liegen ließen, statt ihn die nächste Frage umformen zu lassen.
 
 ## Was nicht delegiert werden kann
 

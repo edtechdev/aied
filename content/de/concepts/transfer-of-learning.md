@@ -1,7 +1,7 @@
 ---
 title: Lerntransfer
 created: "2026-05-07T18:02:28-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-13T21:24:30-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [desirable-difficulties, metacognition, scaffolding, transfer-of-learning]
@@ -9,7 +9,7 @@ technology: [intelligent-tutoring]
 level: [k 12]
 confidence: high
 translation_of: concepts/transfer-of-learning
-source_updated: "2026-12-04T10:35:49-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -111,11 +111,17 @@ Die Frage der Zeitskala hat inzwischen eine Formalisierung. [[cognitive-washout-
 
 Die Lücke ist auch nicht auf die obigen Studien beschränkt. Ein Review von 41 ESL/EFL-Studien zu GenAI-assistiertem akademischem Schreiben fand genau eine Studie, Tekir, die verzögerte Nachtests nutzte, um zu prüfen, ob reflexive Gewinne anhielten, und keine, die belegt, dass Gewinne den Rückzug des Werkzeugs überdauern. Keine andere eingeschlossene Studie kehrt zu denselben Schreibenden zurück, sobald das Modell weg ist, sodass das Intervall nach dem Rückzug in dieser Domäne nicht dünn gemessen, sondern ungemessen ist ([[indongo-ithindi-srl-genai-academic-writing-review-2026|Indongo und Ithindi, 2026]]).
 
+**Das Werkzeug zu entziehen verändert die Bedingungen, nicht die Aufgabe, sodass ein Wiederholungstest derselben Aufgabe Unabhängigkeit und nicht Transfer misst.** [[awosiji-residual-competence-transfer-ai-mediated-learning-2026|Awosiji (2026)]] schlägt vor, KI-vermitteltes Lernen über Restkompetenz zu bewerten: unabhängige Leistung nach Entfernen der KI, bezogen auf eine Baseline und auf einer von vier Stufen berichtet. Nur die beiden äußeren, naher und ferner Transfer, sind Transfer im strengen Sinn, während die ersten beiden Entzug und Verzögerung testen. Dieselbe Buchführung macht Abhängigkeit messbar, da zwei Lernende denselben Rückgang von assistiert zu unabhängig zeigen können, während eine auf dem unassistierten Maß weit mehr gewann. Es ist eine theoretische Arbeit ohne Daten, und ihr Beitrag ist die Buchführung, nicht der Beleg, dass irgendein Programm Restkompetenz erzeugt.
+
 Transfer über Sprachen hinweg ist die dünnste Form im Datensatz. In einer fünfzehnwöchigen [[english-education|EAP]]-Studie in Saudi-Arabien stützte sich die Behauptung, Argumentationsstrategien würden ins Arabische übertragen, auf 18 selbstberichtete Segmente unter 330 kodierten Reflexionen, und es wurde keine Argumentationsaufgabe in der Erstsprache durchgeführt, um dies zu prüfen; dieselben Protokolle, die die Evidenz lieferten, lieferten auch die Anweisung, zu reflektieren. Selbstberichteter Transfer ist eine Aussage darüber, was Lernende glauben getan zu haben, und er kann Generalisierung nicht davon unterscheiden, dass eine lernende Person gerade lernt, was eine Reflexion enthalten sollte ([[ahmed-ai-supported-argumentation-saudi-english-2026|Ahmed et al., 2026]]).
+
+**Unterstützung, die den Wert hebt, überlebt ihre eigene Entfernung möglicherweise nicht.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] poolten 23 randomisierte Studien zu KI-gestützter Radiologieausbildung und fanden einen großen Zugewinn bei kurzfristiger Testleistung (g = 0,96, 95 % CI 0,75–1,16), doch nur vier Studien mit 252 Lernenden bewerteten die Interpretation ohne das Werkzeug, und diese waren zu heterogen, um sie zu poolen (I² = 89,5 %; Vorhersageintervall −0,60 bis 3,07). Die Autoren nennen Retention und unassistierten Transfer als das Ergebnis, das das Feld nicht gemessen hat.
 
 ### Verbindungen zu verwandten Konzepten
 
 Lerntransfer verbindet sich mit [[metacognition|Metakognition]] (Selbstüberwachung des Verständnisses), der Theorie der kognitiven Last (germane gegenüber fremder Last), [[desirable-difficulties|wünschenswerten Schwierigkeiten]] (produktives Ringen), [[scaffolding|Scaffolding]] (ausblendende Unterstützung), [[cognitive-offloading|übermäßiger Abhängigkeit]] (Werkzeugabhängigkeit) und [[sociocultural-learning|soziokulturellem Lernen]] (allgemeine KI operiert außerhalb der ZPD, indem sie Arbeit für Studierende vollzieht). Es ist die Brücke zwischen assistierter Leistung und echtem Lernen –, die Unterscheidung zwischen [[stanford-evidence-base-ai-k12-2026|Walker (2026)]] und die zentrale Frage für die Wirksamkeit von [[intelligent-tutoring|KI-Tutoring]].
+
+**Der zweite KI-freie Test stammt aus einer Klassenraumstudie, nicht aus einem Review.** [[error-based-instruction-challenge-ai-stem-2026|Agastine und Badhri Narayanaa (2026)]] maßen verzögerten Transfer mit entfernter KI über 12 vorab zugewiesene Physik-Klassen: 459 von 480 Studierenden absolvierten den KI-freien Test, und die Bedingung der Fehlerkritik behielt einen Vorteil auf Klassenebene, der hielt, wenn eine einzelne Klasse ausgeschlossen wurde. Das Design ist nicht randomisiert, sodass die Schätzung auf Baseline-Anpassung und Modellierung auf Klassenebene angewiesen ist, aber es ist einer der wenigen Versuche zu prüfen, ob Fehlerkritik über das Werkzeug hinaus trägt.
 
 ## Verbreitete Fehlvorstellungen
 

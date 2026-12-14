@@ -1,13 +1,13 @@
 ---
 title: "Modellierung der Lernenden und adaptive Instruktion"
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-12T16:23:25-05:00"
+updated: "2026-12-13T21:28:15-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -105,6 +105,8 @@ Verborgene Fehlvorstellungen zeigen dasselbe Versagen von der anderen Seite: [[c
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi und Robb (2026)]] zeigen dasselbe Versagen aus der Seite des Klassifikators: das Ableiten von Lernstildimensionen aus den Dialogen zum [[problem-solving|Problemlösen]] von 153 [[undergraduate-education|Studierenden im Grundstudium]] wirkte bei der Genauigkeit moderat, bis der Recall pro Klasse Mehrheitsklassen-Prädiktion offenlegte, wobei intuitive und globale Lernende systematisch unteridentifiziert wurden und Few-Shot-Beispiele den Bias der Mehrheitsklasse manchmal verstärkten.
 
 **Ein Update kann eine lernende Person revidieren, über die nichts Neues gelernt wurde.** Wenn Studierende, Aufgaben und Konzepte sich einen Message-Passing-Graphen teilen, stört die Einschreibung einer lernenden Person beim nächsten Refresh die Einbettungen von Nachbarn mehrere Hops entfernt, sodass sich das Profil einer zurückkehrenden lernenden Person ohne neue Belege über sie verschiebt. Ein Continual-Learning-Wrapper um drei Graph-Backbones der [[cognitive-diagnosis|kognitiven Diagnose]] schlägt naives Fine-Tuning in den meisten Einstellungen, doch das Vergessen bleibt für jedes Paar negativ, und auf ASSIST-17 mit SeGCD vergaß der Wrapper mehr als das Fine-Tuning (AF-ACC −0,2093 gegenüber −0,1654), weshalb nur die Berichterstattung pro Kohorte zeigt, welche Lernenden sich verschoben haben ([[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu et al., 2026]]).
+
+**Eine Kandidatenvariable für das Lernendenmodell muss Handlungsfähigkeit zweimal verdienen.** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk und Tammets (2026)]] schlagen ein doppeltes Audit vor: Die Variable muss Lernendenprofile trennen, und sie muss zudem mit der Leistung zusammenhängen, sobald die Unterstützung reduziert wird. Trennung allein ist zirkulär, wenn die Profile aus denselben Variablen gebaut wurden, weil das Modell dann nachweislich seine eigenen Eingaben wiederfindet. Die zweite Bedingung fügt ein Ergebnis hinzu, das das Modell nicht erzeugt hat, und genau das braucht ein System, bevor es Hilfe auswählen oder zurückziehen darf. Das Audit verlagert zudem die Last stromaufwärts, da es davon abhängt, was die Aufgabe beobachtbar macht; Klick- und Abschlussprotokolle bestätigen Teilnahme und nicht Schlussfolgern.
 
 ## Modellierung im LLM-Zeitalter
 

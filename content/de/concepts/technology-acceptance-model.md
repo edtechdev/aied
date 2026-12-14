@@ -1,7 +1,7 @@
 ---
 title: Technologieadoptionsmodelle
 created: "2026-08-18T14:55:00-04:00"
-updated: "2026-12-13T09:30:00-05:00"
+updated: "2026-12-13T21:18:20-05:00"
 type: concept
 foundations: [ai-literacy]
 technology: [generative-ai, technology-acceptance-model]
@@ -10,7 +10,7 @@ level: [higher ed]
 confidence: high
 methods: [research-methods-aied]
 translation_of: concepts/technology-acceptance-model
-source_updated: "2026-12-13T08:07:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -148,6 +148,10 @@ Die Behauptung des Beitrags zur Moderation durch Erfahrung ist schwächer als se
 **Lernfähigkeit kann als ein einziges Konstrukt stromaufwärts der Überzeugungen eintreten.** Die meisten Erweiterungen auf der Lernendenseite fügen eine eigene Variable neben den TAM-Konstrukten hinzu. Eine Befragung von 528 Studierenden an drei indonesischen Universitäten prüfte stattdessen, ob vier Dimensionen der KI-Kompetenz sich als eine reflektive Fähigkeit höherer Ordnung vor allen drei Bewertungen verhalten ([[mahande-multidimensional-ai-literacy-tam-2026|Mahande et al. (2026)]]). Bewusstsein, Anwendungskompetenzen, kritisches Verständnis und Ethikbewusstsein laden zwischen .860 und .884 auf ein einziges Konstrukt in einem zweistufigen PLS-SEM mit disjunkter Schätzung. Diese geteilte Fähigkeit war am stärksten mit der wahrgenommenen einfachen Nutzung assoziiert (β = .777, f² = 1.519), dann mit Nützlichkeit (.406, f² = .182) und Einstellung (.276, f² = .062).
 
 Innerhalb der TAM-Kette trug die Einstellung den direkten Pfad zur Absicht (.510, f² = .333), während die Nützlichkeit nur einen kleinen direkten Pfad behielt (.110, p = .028, f² = .013). Die Autoren lesen das als Studierende, die ein Werkzeug für nützlich halten und dennoch keine routinemäßige Nutzung planen, solange Bewertungsregeln und Datenschutz offen sind. Der Pfad über die einfache Nutzung ist zugleich die Schwachstelle der Studie: Ihr Heterotrait-Monotrait-Verhältnis zwischen KI-Kompetenz und einfacher Nutzung lag bei .880, beide Konstrukte stammten aus einem einzigen Selbsteinschätzungsinstrument zu einem Zeitpunkt, und nur längsschnittliche oder leistungsbasierte Arbeiten können Fähigkeit von geteilter Methodenvarianz trennen. Der Beitrag ist ein Preprint, und seine Koeffizienten sind Querschnittsassoziationen, nicht Effekte.
+
+**Das mittlere Glied der Kette hängt davon ab, worüber Studierende urteilen sollen.** Die Mahande-Studie oben fand, dass die Einstellung die Absicht trägt, während die Nützlichkeit nahezu wirkungslos war. Eine einrichtungsweite Befragung an einer US-Universität kehrt das um: Über 189 Studierende, die von neun KI-Fellows unterrichtet wurden, sagte die Nützlichkeit die Einstellung so stark vorher, dass der direkte Pfad von der einfachen Nutzung zur Einstellung nicht signifikant war ([[tang-acceptance-genai-institution-wide-2026|Tang et al. (2026)]]). Beide Stichproben saßen in Kursen, in die Lehrende KI eingebaut hatten, sodass der Unterschied kein Populationskontrast ist. Er ist ein Kontrast im Gegenstand des Urteils: eine allgemeine Fähigkeit gegenüber einer konkreten Kursintegration, und die zweite macht den Wert statt der Bequemlichkeit zur entscheidenden Überzeugung. Die Tang-Stichprobe bewertete zudem die einfache Nutzung am höchsten und mit der geringsten Varianz, was jeden Adoptionspfad abflacht, sobald ein Werkzeug vertraut ist.
+
+**Ein Kurs-Chatbot kann jedes Absichtsmaß erhöhen und trotzdem ungenutzt bleiben.** [[course-chatbot-sport-science-seldom-used-2026|Ng, Wagstaff und Naval (2026)]] begleiteten 85 Sportwissenschaftsstudierende sechs Wochen lang; 41 wählten einen kursspezifischen Chatbot und 44 machten wie gewohnt weiter. Alle 41 probierten ihn aus, 46 Prozent nutzten ihn einmal, und der Median lag bei zwei Sitzungen. Innerhalb der Chatbot-Gruppe stiegen Selbstvertrauen, Erfolgserwartung, Erreichungswert, sozialer Einfluss und Verbundenheit, doch nach Pre-Test-Anpassung unterschied sich nur der Erreichungswert zwischen den Gruppen, und dieser Unterschied überstand die Korrektur über 15 Outcomes nicht. Die Absicht, KI zu nutzen, veränderte sich nicht. Die Kette des Modells, Überzeugung zu Absicht zu Nutzung, beschreibt, was Studierende sagen, statt was sie tun.
 
 ## Verbreitete Fehlvorstellungen
 

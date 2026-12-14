@@ -1,7 +1,7 @@
 ---
 title: Leitplanken
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-12-12T16:23:47-05:00"
+updated: "2026-12-13T21:08:20-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -83,6 +83,8 @@ Die Grenzen dieser Schicht sind architektonisch, nicht auf Promptebene: Ein per 
 - **Lehrkraft-in-der-Schleife-QA:** [[ai-tutor-authoring-promptdecipher|PromptDecipher]] fand, dass Lehrkräfte KI-Tutoringbots vor dem Deployment praktisch nie testen, und erzwingt lehrkraftgetriebene QA als erstklassige Autorentätigkeit über korrekturbasiertes Editieren und [[human-in-the-loop-ai|Human-in-the-Loop]]-Validierung.
 
 - **Studierendeneingaben sind das Moderationsproblem, und kaum.** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian et al. (2025)]] setzten einen strukturierten Chat in einem Mathematik-ITS hinter einen zweistufigen Sicherheitsfilter und fanden, dass nur 0,31 % der 54.384 Studierendennachrichten aus dem Feldeinsatz 0,1 oder höher auf der OpenAI-Moderations-API erreichten, wobei die einzige Hochrisiko-Markierung ein Falschpositiv war. Die Schwellenwerte pro Kategorie waren red-team-kalibriert — 17 Lehrkräfte und Designerinnen und Designer führten 57 adversariale Gespräche —, bevor sie zur Richtlinie wurden.
+
+- **Wo eine Schutzmaßnahme ansetzt, entscheidet darüber, was sie schützen kann.** Eine Warnung informiert und eine Systemprompt-Instruktion formt die Antwort, aber nur eine Transformation vor der Übertragung verändert, was beim Anbieter ankommt: Eine reine Instruktionsbedingung ließ die exakte Übertragung bei 1.000, während eine lokale, zustandsbehaftete Regel die exakte Rekonstruktion von 0,835 auf 0,390 senkte ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Nur verifizierbare Instruktionen.** [[reflection-agent-fidelity-career-2026|Nepal et al. (2026)]] auditieren einen GPT-4o-Reflexionsagenten gegen seinen eigenen Systemprompt und finden, dass Treue zur Prüfbarkeit verfolgt: mechanische Regeln (eine Antwortlängengrenze) wurden befolgt, während Verhaltensregeln („nicht schmeicheln“, „sanft herausfordern“) in etwa der Hälfte seiner Turns gebrochen wurden, ohne Spur im Output, und der Verhaltensbruch fiel mit schlechteren Teilnehmerergebnissen zusammen. Die Designimplikation ist, Verhalten in verifizierbaren Begriffen zu spezifizieren und Transkripte routinemäßig zu auditieren, da eine Leitplanke, die nicht geprüft werden kann, nicht verlassen werden kann.
 - **Eine Zuverlässigkeitsschicht um ein Modell, das Lehrende nicht auditieren können.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten und Bardyn (2026)]] umgeben ein LLM mit externer Verifikation, gezielter Reparatur und sicherem Fallback, gesteuert von einem entwicklungsbezogenen und pädagogischen Rahmenwerk und gehalten modellagnostisch und datenschutzbewahrend. In einem Klassenpiloten mit 12–16-Jährigen, die mit einem LLM-betriebenen sozialen Roboter an einer Ko-Kreationsaufgabe arbeiteten, zog der gesteuerte Prototyp mehr Aktivität, [[student-engagement|Engagement]] und ontopic-Teilhabe als eine Prompt-only-Baseline. Der architektonische Punkt ist, dass Sicherheit *um* ein System herum angebracht werden kann, statt internen Zugriff darauf zu erfordern, was geschichtete Leitplanken in [[k-12|K-12]]-Settings einsetzbar macht.

@@ -1,7 +1,7 @@
 ---
 title: "Lerngewinne"
 created: "2026-08-09T16:52:03-04:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-13T21:01:40-05:00"
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 type: concept
@@ -12,7 +12,7 @@ page_kind: [evaluation]
 connected_faqs: [top-10-findings-ai-education-instructors, research-gaps-aied, does-ai-help-students-learn, evaluating-ai-interventions-methods]
 confidence: high
 translation_of: concepts/learning-gains
-source_updated: "2026-12-11T18:35:00-05:00"
+source_updated: "2026-12-13T11:45:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 methods: [ai-ed-evaluation]
 connected_concepts: [rct, meta-analysis-systematic-review, formative-assessment, summative-assessment, cognitive-offloading, math-education, human-in-the-loop-ai, affective-tutoring, theory-development-aied, self-report-measures, research-methods-aied, social-emotional-learning, student-support-and-success]
@@ -84,6 +84,8 @@ Auch die Ausgangsbasis kann aufgebläht sein. Über 39 Physik-Pretest-Fragen sti
 - **Gewinne können aus der Umverteilung von Lehrkräftezeit kommen, nicht aus [[automated-assessment|KI-Benotung]].** In einem randomisierten Experiment über 178 brasilianische Schulen (~19.000 Absolvierende) erzeugten KI- und menschliche [[automated-essay-scoring|Aufsatzbenotung]] identische Klausurgewinne, aber KI-Klassenzimmer sahen ~35 % mehr Einzelgespräche der Lehrkraft über Schreiben, und das untere Quartil verbesserte sich unter keiner Bedingung ([[ai-changing-teaching-workflows|Ler, 2026]]).
 
 - **Bei über die Lehrkraft vermittelter KI erzeugte die Vorbereitung Gewinne, nicht das Werkzeug.** Über 19 brasilianische Mathematiklassen an öffentlichen Schulen hinweg übertrafen Studierende, die von geschulten Lehrkräften unterrichtet wurden, die Kontrollgruppe, aber das Hinzufügen des AIED-U-Systems zu dieser Schulung erzeugte keinen weiteren Lerngewinn, und die Arbeitsbelastung der Lehrkraft hing negativ mit Gewinnen zusammen ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al. (2026)]]).
+
+- **Berichtete Unterstützung kann von gemessenen Noten abweichen.** In zwei intakten Klassen im Englisch-Hauptfach an einer vietnamesischen Universität fand [[chatgpt-writing-feedback-english-majors-2027|Dinh (2027)]] keinen messbaren Unterschied am Kursende zwischen einer Klasse, die ChatGPT für Schreibfeedback nutzte, und einer traditionell unterrichteten Klasse, während reflexive Journale und Interviews Hilfe bei Grammatik, Struktur, Überarbeitung und der selektiven Prüfung von Vorschlägen beschrieben, daneben generische Ausgabe und gewohnheitsmäßige Abhängigkeit. Die Studie umfasst eine Klasse pro Bedingung mit Noten aus aufeinanderfolgenden Kursen, die Assoziation ist also explorativ — aber die Kluft zwischen dem, was Studierende berichten, und dem, was die Noten zeigen, ist das Messproblem im Kleinen.
 
 **Fazit:** das Gewicht der Evidenz stützt **bescheidene, bedingte und designabhängige Lerngewinne** durch KI — real, wenn KI strukturiert ist, um zu coachen statt zu antworten, mit Leitplanken versehen und mit unassistierten Ergebnismaßen gepaart, und abwesend oder negativ, wenn sie die eigene Anstrengung der Lernenden ersetzt. Daher müssen Lerngewinne als Ergebnis mit validen, KI-resistenten Instrumenten gemessen werden, und daher paart [[ai-ed-evaluation|Evaluation von KI in der Bildung]] Wirksamkeitsbehauptungen mit [[research-methods-aied|methodologischer]] Prüfung.
 

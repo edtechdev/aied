@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: Datenschutz
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-13T20:52:10-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -82,6 +82,8 @@ Ein zweistufiger Verifier hob die Präzision auf 0,8893, wo Falschpositive die K
 - **Die Prüfungsaufsichts-Evidenzbasis ist dünn bei Ethik.** Ein Review von 80 Studien fand 35%, die ihren Datensatz nicht offenlegten, 40%, die ein einzelnes Modell evaluierten, 30%, die nicht reproduzierbar waren, und nur 25%, die ethische Fragen adressierten; Falschmeldungen — normales Verhalten zu markieren — bleiben ein zentrales Reliabilitätsrisiko ([[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]]).
 
 - **Chat-Oberflächen geben das Gespräch selbst preis.** Ein Audit von 42 KI-Chat-Plattformen durch [[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]] fand 21, die Gesprächstitel an Drittanbieter-Tracker sendeten, und die sieben Bildungsplattformen kamen im Schnitt auf etwa 367 Tracker-Anfragen je Plattform, wobei fünf Kontext preisgaben.
+
+- **Offenlegung summiert sich über die Gesprächsrunden hinweg.** In einem synthetischen Benchmark aus sechs Runden von Beratungsgesprächen senkte ein lokaler Schutzmechanismus, der festhielt, was frühere Runden offengelegt hatten, die exakte Rekonstruktion von Quasi-Identifikatoren und Identitäten Dritter von 0,835 auf 0,390, während die Bedeutung eines Bildungsdatensatzes mit 0,939 wiederherstellbar blieb ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Kompetenz und Befugnis versagen getrennt voneinander.** Ein Rahmenwerk vom Typ „Hypothesis and Theory“ zum Schutz von Lernendendaten benennt zwei gegensätzliche Versagensformen: Lehrkräfte, die ein Datenschutzproblem erkennen, denen aber die Befugnis oder eine genehmigte Alternative fehlt, um darauf zu reagieren, und Institutionen, die abgesicherte Dienste bereitstellen, während Lehrkräfte unnötige Informationen preisgeben oder unbelegte Inferenzen akzeptieren ([[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]). Es behandelt jede Entscheidung, Lernendendaten zu erheben, zu übermitteln, zu inferieren oder offenzulegen, als Analyseeinheit, wobei nachgewiesene Kompetenz und institutionelle Ermöglichung getrennt voneinander gemessen werden.
 

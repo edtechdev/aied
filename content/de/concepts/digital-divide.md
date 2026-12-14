@@ -1,14 +1,14 @@
 ---
 title: Digitale Kluft
 created: "2026-08-13T18:07:54-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-13T21:03:20-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -106,6 +106,8 @@ Strukturierter schulischer AI-Unterricht ist ein psychologischer Katalysator, ab
 ## Verbindungen zu verwandten Konzepten
 
 Die digitale Kluft ist ein Kernanliegen der Forschung zu [[equity-in-ai-education|Gerechtigkeit in der KI-Bildung]], eng verbunden mit [[ai-literacy|KI-Kompetenz]] (die als zentraler Mechanismus zur Adressierung struktureller Barrieren positioniert ist) und mit [[ethics|Ethik]] und [[bias-mitigation|Bias-Minderung]] (da algorithmischer Bias marginalisierte Gruppen überproportional trifft). Sie verbindet sich mit [[ai-education|KI in der Bildung]] und [[higher-ed|Hochschulbildung]] als den Settings, in denen Zugangs- und Fähigkeitslücken auftreten, und bezieht sich auf [[student-experience|das Erleben der Studierenden]], da sie prägt, wer an KI-geformtem Lernen sinnhaft partizipieren kann. Ländliche und abgelegene Schulbildung ist ein Setting, in dem sich diese Lücken verstärken; siehe [[rural-education|ländliche Bildung]].
+
+**Offline-Modelle sind inzwischen eine technische Option, nicht nur ein politischer Wunsch.** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]] evaluierte acht offene Modelle mit 1,1 bis 7 Milliarden Parametern, auf 4-Bit-Präzision komprimiert, als Offline-Mathematik-Tutoren auf MathDial-Bridge, mit dem Retrieval gelöster Beispiele als Ergänzung. Die quantisierten Modelle liefen ohne Netzwerkverbindung, und die Retrieval-Schicht veränderte ihr Tutorverhalten, wenngleich die Evaluation auf simuliertem Tutor-Dialog statt auf Studierenden beruht. Diese Unterscheidung ist für Gerechtigkeitsaussagen wichtig: Die Hardware-Barriere ist nachweislich überwindbar, während der Lernnutzen für Studierende ohne Konnektivität ungemessen bleibt.
 
 ## Verbreitete Fehlvorstellungen
 

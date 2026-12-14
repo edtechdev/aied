@@ -1,7 +1,7 @@
 ---
 title: Medizinische und Gesundheitsberufebildung
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-12T10:30:00-05:00"
+updated: "2026-12-13T21:16:05-05:00"
 type: concept
 foundations: [teacher-role]
 technology: [adaptive-learning, simulation]
@@ -13,7 +13,7 @@ confidence: high
 connected_concepts: [problem-based-learning, higher-ed, simulation, adaptive-learning, personalized-learning, game-based-learning, experiential-learning, situated-learning, distributed-cognition, teacher-role, assessment, feedback, ai-education, discipline-specific-aied, nursing-education, virtual-and-augmented-reality]
 connected_articles: [wei-ai-pbl-cbl-medical-dental-meta-analysis-2025, zhu-ai-digital-pathology-residents-2026, giancotti-data-provenance-health-ai-curricula-2026, virtual-standardized-patients-osce-evaluation-2026, genai-medical-education-transformation-review-2026, ai-standardized-patient-scaffolding-medical-2026, zhang-platform-scores-miss-ai-teaching-agents-2026, sun-llm-nursing-education-professional-identity-2026, ai-teammate-task-distribution-medical-training-2026, genai-simulate-patient-history-pbl-2026, fowlin-operationalizing-learning-principles-ai, residencyrl-clinical-rl-training-2026, medgame-llm-medical-education-gamification, hdr-brachytherapy-agentic-ai-simulation-2026, alrazeeni-transforming-nursing-education-ai-2026, jiang-ai-powered-simulation-nursing-education-2026, wang-safety-gap-productive-struggle-2026, gen-mentor-dental-radiography-2026, genai-scenario-based-healthcare-education-2026, falahat-chatgpt-grading-pharmacy-exams-2026, olvet-genai-scoring-open-ended-medical-2026, sophie-clinical-communication-ai-assessment-2026, sriram-ethical-ai-medical-education-bibliometric-2026, llm-grading-assistants-public-health-2026, xiang-ai-nursing-education-kas-framework-2026, agency-gap-ai-writing, federated-learning-at-risk-student-prediction-2026, rony-nursing-educators-ai-tpack-2025, bursic-ai-residency-education-curriculum-2026, alshahrani-health-sciences-ai-use-2026, ago-prompt-literacy-allied-health-2026, ai-multifactorial-virology-lab-teaching-2026, ma-ai-medical-education-lmic-2026, koirala-llm-creativity-knowledge-scoping-2026, almutairi-medical-students-ai-use-kuwait-2026, li-faculty-student-co-learning-ume-gme-2026, wan-ai-radiology-education-meta-analysis-2026]
 translation_of: concepts/medical-education
-source_updated: "2026-12-11T18:44:48-05:00"
+source_updated: "2026-12-13T10:35:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -102,6 +102,10 @@ HPE ist eine hochrelevante, kompetenzbasierte Domäne, in der der Nutzen der KI 
 Die Evidenz aus Subsahara-Afrika macht diese Lücke unter materiellen Einschränkungen konkret. In einer Befragung von 417 [[undergraduate-education|Studierenden]] in sechs Studiengängen der Gesundheitsfachberufe an einer ghanaischen öffentlichen Universität fanden [[ago-prompt-literacy-allied-health-2026|Ago et al. (2026)]], dass 76,3 % (n = 318) zuvor keine Unterweisung in verantwortungsvoller KI-Nutzung erhalten hatten, und die Studierenden nannten bezahlte Abonnements und Internetverbindung unter den Einschränkungen ihrer Nutzung. Was sie verlangten, war Curriculum statt Verbot: KI-Kompetenz und Kapazitätsaufbau erhielten 185 Codes, mehr als drei Viertel der vorgeschlagenen Unterstützungsstrategien.
 
 Eine Erhebung an einer einzelnen Einrichtung unter 475 kuwaitischen Medizinstudierenden fand eine nahezu universelle akademische Nutzung von KI (418 Studierende, 88 %), konzentriert auf die Prüfungsvorbereitung statt auf klinisches Schlussfolgern ([[almutairi-medical-students-ai-use-kuwait-2026|Almutairi]]). Die meisten Nutzenden griffen wöchentlich oder täglich darauf zurück, und ein Drittel gab an, die Regeln der Einrichtung nicht zu kennen. Ein selbstberichteter Nutzen in einer Gelegenheitsstichprobe kann Lernhilfe nicht von Lernen trennen.
+
+**Ein Co-Learning-Modell setzt die lehrende Klinikerin oder den lehrenden Kliniker in das KI-Gespräch.** [[li-faculty-student-co-learning-ume-gme-2026|Li, Li und Ma (2026)]] verglichen 124 Studierende in einer Infektiologie-Rotation, 62 pro Arm, wobei die Intervention problembasierte Sitzungen durch solche ersetzte, in denen Studierende sich auf Hypothesen festlegten, bevor sie ein retrieval-augmentiertes Modell befragten, und dessen Ausgabe danach mit der Fakultät prüften. Der Co-Learning-Arm erreichte 86,45 gegenüber 75,23 in einer verblindeten OSCE mit vier Stationen und erreichte die unabhängige Zutrauung für das Schlussfolgern bei Fieber unklarer Herkunft in 11,4 Tagen gegenüber 16,8. Lehrende in Interviews berichteten weniger digitale Angst; die Schwäche des Designs ist, dass die Kohorten aufeinanderfolgten und die drei Komponenten nie getrennt wurden.
+
+**In der Radiologie ist die gepoolte Evidenz positiv und die Gewissheit niedrig.** [[wan-ai-radiology-education-meta-analysis-2026|Wan et al. (2026)]] poolten 23 randomisierte Studien mit 1.233 Lernenden und fanden KI-gestützte Instruktion vor nicht-KI-gestützter Instruktion bei kurzfristiger Testleistung (g = 0,96, 95 % CI 0,75–1,16; I² = 57,7 %), wobei 16 der 23 Studien ein hohes Bias-Risiko aufwiesen, Hinweise auf Kleinstudien-Effekte vorlagen (Egger P = 0,03) und die GRADE-Gewissheit niedrig war. Das gepoolte Ergebnis war überwiegend eine schriftliche Wissensprüfung, nicht die Bildinterpretation ohne das Werkzeug.
 
 ## Implikationen für Gesundheitsberufebildende
 

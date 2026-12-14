@@ -1,7 +1,7 @@
 ---
 title: Online-Lehre und -Lernen
 created: "2026-08-20T04:20:00-04:00"
-updated: "2026-12-09T20:35:00-05:00"
+updated: "2026-12-13T20:56:30-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -12,7 +12,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft."
 contributors: [editor]
 ai_assist:
@@ -103,6 +103,8 @@ Online-Lernen ist besonders verwundbar: das Medium entfernt Lernende bereits von
 - **Gerechtigkeit und die digitale Kluft.** Zugang zu verlässlichen Geräten, Konnektivität und hochwertiger KI variiert; Online-Lernen mit KI kann [[equity-in-ai-education|Gerechtigkeits]]lücken eher verbreitern als verengen ([[digital-divide|digitale Kluft]]).
 - **Daten-Datenschutz und Vertrauen.** Online-Plattformen erheben reiche Lernendendaten; KI-Systeme werfen Transparenz- und Datenschutzbedenken auf ([[privacy|Datenschutz]]), besonders für Erwachsene, die Arbeit und Studium ausbalancieren.
 - **Organisatorische Bereitschaft.** Das Ende von KhanMigo – Lernende, die den Chatbot tatsächlich nicht engagierten, mit begrenzter Evidenz für Zuwächse – mahnt, dass technische Fähigkeit durch [[governance|Governance]] und organisatorische Bereitschaft ergänzt werden muss.
+
+**Die Interaktionstheorien, auf denen Ratschläge für das Fernstudium aufbauen, setzen voraus, dass ein Mensch jede Nachricht schreibt.** Moores Typen Lerner–Inhalt, Lerner–Lehrkraft und Lerner–Lerner sowie das darauf gegründete Maß der transaktionalen Distanz wurden für Austausch definiert, den ein Mensch initiiert und verfasst hat. Agentische Systeme brechen beide Annahmen: Ein Agent kann die Frage stellen, die nächste Lektüre auswählen und die Antwort entwerfen, die eine lernende Person erhält ([[oncu-agentic-ai-distance-education-interaction-2027|Öncü, Yardım Eray und Bozkurt (2027)]]). Die Autorinnen und Autoren behalten Moores drei Typen bei und verorten die Schnittstelle als die Schicht darunter, die Austausch arrangiert und Teile davon schreiben kann. Ihr Konstrukt, der **Locus der Initiative**, trennt, wer entschieden hat, dass ein Austausch stattfinden soll, davon, wer die Nachricht verfasst hat, weil das Erste auf [[agency|Lernautonomie]] wirkt und das Zweite auf Dialog. Weil Moore Dialog als zwischenmenschlich definierte, liefert eine gut adressierte Agenten-Nachricht Responsivität ohne Dialog, und Erhebungen zur Responsivität können sie als Dialog lesen.
 
 ### Assessment-Validität, wenn eine Abgabe ohne die lernende Person produziert werden kann
 
