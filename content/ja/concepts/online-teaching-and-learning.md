@@ -1,7 +1,7 @@
 ---
 title: オンライン教育と学習
 created: "2026-10-10T22:45:47-04:00"
-updated: "2026-12-10T20:38:00-05:00"
+updated: "2026-12-13T21:30:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading, learning-design]
 pedagogy: [online-teaching-and-learning, pedagogy]
@@ -12,7 +12,7 @@ confidence: high
 connected_resources: [claw-ed, id-toolbox, liascript]
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/online-teaching-and-learning
-source_updated: "2026-12-08T03:20:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,8 @@ connected_articles: [aggarwal-genai-cybersecurity-2026, ai-adult-learning-guidel
 - **公平性とデジタル・ディバイド。** 信頼できる機器、接続、高品質な AI へのアクセスは異なります。AI を用いたオンライン学習は、[[equity-in-ai-education|AI 教育における公平性]]のギャップを狭めるのではなく広げることがあります（[[digital-divide|デジタル・ディバイド]]）。
 - **データのプライバシーと信頼。** オンラインのプラットフォームは豊富な学習者データを収集します。AI システムは透明性とプライバシーの懸念を高めます（[[privacy|プライバシー]]）。仕事と学業の両立に忙しい成人にとっては特にそうです。
 - **組織的な準備性。** KhanMigo の行き詰まり——学習者が実際にはチャットボットに関与せず、便益のエビデンスも限定的だった——は、技術的な能力が[[governance|ガバナンス]]と組織的な準備性を伴わなければならないことを戒めています。
+
+**遠隔教育の助言が依拠する相互作用の理論は、すべてのメッセージを人間が書くことを前提としています。** Moore の学習者–内容、学習者–教員、学習者–学習者という類型と、それに基づくトランザクショナル・ディスタンスの尺度は、人間が開始し起草したやり取りのために定義されました。エージェント的なシステムはこの前提を二つとも崩します。エージェントは問いを投稿し、次の読み物を選び、学習者が受け取る返信を起草できます（[[oncu-agentic-ai-distance-education-interaction-2027|Öncü、Yardım Eray & Bozkurt（2027）]]）。著者らは Moore の3類型を保ち、その下にインターフェースを、やり取りを整え、その一部を書きうる層として置きます。彼らの構成概念である**主導性の所在**は、誰がそのやり取りを行うべきか決めたのかと、誰がメッセージを書いたのかを分けます。前者は[[agency|学習者の自律性]]に、後者は対話に関わるからです。Moore は対話を対人的なものと定義したため、よく宛てられたエージェントのメッセージは対話なしの応答性をもたらし、応答性の調査はそれを対話と読むことがあります。
 
 ### 学習者なしに提出物が作れるときの評価の妥当性
 

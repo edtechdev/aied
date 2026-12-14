@@ -2,7 +2,7 @@
 connected_resources: [splatworks]
 title: プライバシー
 created: "2026-10-10T21:52:28-04:00"
-updated: "2026-12-10T20:23:42-05:00"
+updated: "2026-12-13T21:32:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13, institutional-ai-policy]
 type: concept
 technology: [learning-analytics, personalized-learning]
@@ -11,7 +11,7 @@ level: [k 12]
 confidence: high
 institutions: [educational-policy-ai, governance, regulation]
 translation_of: concepts/privacy
-source_updated: "2026-12-06T08:55:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -66,6 +66,7 @@ connected_articles: [stefanile-middle-secondary-ai-guidance-2026, bekos-contextu
 - **プライバシーは決定されず先送りされる。** edtech専門家への12件のインタビューと48のプラットフォームのプライバシーポリシーの監査は、プライバシーが重要と認識されながらも製品ライフサイクルを通じて後回しにされ、責任がクラウド事業者、ポリシー文書、下流の学校へと委任されていることを示している。これは弱いプライバシーフィードバックが見えないままにし続けるパターンである。というのも、沈黙は安全性の証明のように見えるからだ（[[edtech-privacy-deferral-2026|Nair & Greenstadt, 2026]]）。
 - **試験監督のエビデンス基盤は倫理面で薄い。** 80件の研究のレビューでは、35%がデータセットを開示しておらず、40%が単一のモデルのみを評価し、30%が再現不能で、倫理的問題を扱ったのはわずか25%であった。偽陽性――正常な行動を異常と判定すること――は依然として中核的な信頼性のリスクである（[[automated-online-exam-proctoring-decade-review-2026|Malhotra & Chhabra (2026)]]）。
 - **チャットインターフェースは会話そのものを漏らす。** 42のAIチャットプラットフォームを監査した[[bekos-contextual-leakage-ai-chat-platforms-2026|Bekos et al. (2026)]]は、21が会話タイトルを第三者トラッカーに送信していることを発見し、7つの教育プラットフォームでは平均してそれぞれ約367件のトラッカーリクエストがあり、うち5つが文脈を漏らしていた。
+- **開示はターンを重ねるうちに蓄積する。** 6ターンの助言的な会話による合成ベンチマークでは、以前のターンが明かした内容を保持するローカルの安全策が、準識別子と第三者の身元の正確な再構成を0.835から0.390に下げた一方、教育記録の意味は0.939で回復可能なままだった（[[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]）。
 
 - **能力と権限は別々に失敗する。** 学習者データ保護のためのHypothesis and Theoryフレームワークは、対照的な2つの失敗を挙げる。プライバシー問題を認識していながら対処する権限や承認された代替手段を欠く教師と、保護されたサービスを提供している一方で教師が不要な情報を開示したり裏づけのない推論を受け入れたりする機関である（[[kaziya-learner-data-privacy-governance-2026|Kaziya & Lungu (2026)]]）。これは学習者データを収集・送信・推論・開示する個々の決定を分析単位とし、実証された能力と機関による実行支援を別々に測定する。
 

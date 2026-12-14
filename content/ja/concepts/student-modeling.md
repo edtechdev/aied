@@ -1,13 +1,13 @@
 ---
 title: 学習者モデル化と適応的教授
 created: "2026-10-10T22:54:27-04:00"
-updated: "2026-12-12T14:21:48-05:00"
+updated: "2026-12-13T21:10:00-05:00"
 type: concept
 connected_faqs: [making-simulated-students-behave-like-learners]
 technology: [adaptive-learning, cognitive-diagnosis, intelligent-tutoring, knowledge-tracing, learning-analytics, llm, personalized-learning, simulating-students, student-modeling]
 confidence: high
 translation_of: concepts/student-modeling
-source_updated: "2026-12-12T11:40:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -99,6 +99,8 @@ connected_articles: [deceptive-overgeneralization-adaptive-learning-2026, causal
 
 **更新は、何も新しく学んでいない学習者を改訂しえます。**学生、練習問題、概念が一つのメッセージパッシングのグラフを共有していると、次の更新で一人の学生を登録するだけで数ホップ離れた隣人の埋め込みが揺らぎ、戻ってきた学生のプロファイルはその学生についての新しい証拠なしに動きます。三つのグラフの[[cognitive-diagnosis|認知診断]]の骨格の周りに置いた継続学習のラッパーは、多くの設定で素朴なファインチューニングを上回りますが、忘却はどの対でも負のままで、ASSIST-17 の SeGCD ではラッパーがファインチューニングより多く忘却しました（AF-ACC −0.2093 対 −0.1654）。どの学習者が動いたかを示すのは、コホートごとの報告だけです（[[liu-graph-continual-learning-cognitive-diagnosis-2026|Liu 他（2026）]]）。
 [[learning-style-inference-bias-student-ai-dialogues-2026|Zamanifard, Goudarzi and Robb (2026)]]は、分類器の側から同じ失敗を示します。153 人の[[undergraduate-education|学部生]]の[[problem-solving|問題解決]]の対話から学習スタイルの次元を推論することは、正確さの水準では中程度に見えましたが、クラスごとの再現率が支配的なラベルへの予測を露わにし、直観型と全体型の学習者は体系的に同定されず、少数の例が多数派クラスのバイアスを増幅することがありました。
+
+**学習者モデルの候補変数は、実行可能性を二度勝ち取らなければなりません。** [[sikk-tammets-evidence-rich-tasks-model-based-analytics-pbl-2026|Sikk and Tammets (2026)]]は二重の監査を提案します。変数は学習者プロファイルを分離できなければならず、さらに支援が縮小された後の成績とも関連していなければならない、というものです。プロファイルが同じ変数から作られている場合、分離だけでは循環的です。モデルが自分自身の入力を復元できることを示すだけになるからです。第二の条件は、モデルが生み出していない成果を加えます。システムが支援を選んだり撤回したりする前に必要とするのは、これです。この監査は負担を上流へ移します。変数が合格できるかどうかは、課題が何を観察可能にするかに依存するからであり、クリックや完了の記録は推論ではなく参加を裏づけるだけです。
 
 ## LLM 時代のモデル化
 

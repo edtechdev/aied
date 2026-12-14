@@ -2,13 +2,13 @@
 connected_resources: [mglearn]
 title: 多言語学習
 created: "2026-10-10T22:45:44-04:00"
-updated: "2026-11-29T13:37:50-05:00"
+updated: "2026-12-13T20:49:29-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
 discipline: [language learning]
 confidence: medium
-source_updated: "2026-11-29T08:05:00-05:00"
+source_updated: "2026-12-13T10:20:00-05:00"
 translation_of: concepts/multilingual-learning
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -65,7 +65,9 @@ connected_articles: [ai-scoring-language-bias-physics, bilingual-llm-lecture-com
 
 ツールの導入に伴う言語的コストは測定可能である。[[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]]は、英語学習者がスキャフォールドされたエージェント構築チュートリアルに母語話者より有意に長い時間を費やした一方、オープンエンドな設計課題では差が見られなかったことを明らかにした。
 
-4つの言語が日常的に使われている環境でも、英語が優位に立つ。CuraçaoとArubaの42人の学生のうち3分の2が、AIで使いたい言語として英語を挙げ、会話が地元的话题に移るにつれてPapiamentuへ傾いたのはGPTのセッションだけだった（[[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]）。
+4つの言語が日常的に使われている環境でも、英語が優位に立つ。CuraçaoとArubaの42人の学生のうち3分の2が、AIで使いたい言語として英語を挙げ、会話が地元の話題に移るにつれてPapiamentuへ傾いたのはGPTのセッションだけだった（[[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]）。
+
+**未対応の言語はプロンプトの問題ではなく、構造的な壁である。** 南アフリカ、台湾、アメリカ合衆国のK-12教員30人へのインタビューでは、8人がセペディ語、セスート語、アフリカーンス語で使える出力を得られず、台湾の教員1人は2つの現地語のどちらでもまったく出力を得られなかった（[[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]）。著者らは、モデルのデフォルトの文化的レパートリーと教室の要求との間の隔たりを**文化的距離**と呼び、教員が費やす労力と、その労力が使える出力につながるかどうかによって段階づけている。軽微な編集は低い距離、持続的な再プロンプトは中程度の距離、言語の欠如、デジタル化されていない知識、コンテンツフィルターは、教員の労力では埋められない高い距離を示す。距離はツールや文化ではなく課題に付随するため、同じ教員が複数の段階に位置していた。
 
 ## 評価におけるバイアス
 

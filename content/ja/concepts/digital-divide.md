@@ -1,14 +1,14 @@
 ---
 title: デジタルデバイド
 created: "2026-10-10T22:26:43-04:00"
-updated: "2026-12-10T20:52:46-05:00"
+updated: "2026-12-13T21:24:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, ai-guidance-children-under-13]
 type: concept
 foundations: [ai-education, ai-literacy]
 ethics: [accessibility, equity-in-ai-education]
 confidence: high
 translation_of: concepts/digital-divide
-source_updated: "2026-12-08T05:40:00-05:00"
+source_updated: "2026-12-13T11:40:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -98,6 +98,8 @@ AIは、技術の公平性への含意に新しい層を加えます。アルゴ
 ## 関連する概念とのつながり
 
 デジタルデバイドは[[equity-in-ai-education|公平性]]研究の中核的な関心事であり、[[ai-literacy|aIリテラシー]](構造的な障壁に対処する中心的な機構として位置づけられている)と、[[ethics|教育における倫理]]と[[bias-mitigation|バイアスの緩和]](アルゴリズムのバイアスが周縁化された集団に不釣り合いに影響するため)と密接に結びついています。それは、アクセスと能力の格差が現れる場として[[ai-education|教育におけるAI]]と[[higher-ed|高等教育]]につながり、誰がAIに形づくられた学習に意味を持って参加できるかを形づくるものとして[[student-experience|学生の経験]]に関係します。地方や遠隔地の学校教育は、そうした格差が重なり合う一つの場です。[[rural-education|地方の教育]]を参照してください。
+
+**オフラインのモデルは、いまや政策上の願望だけでなく、技術的な選択肢です。** [[offline-llm-math-tutors-low-resource-2026|Cervera (2026)]]は、11億から70億パラメータの8つのオープンモデルを4ビット精度に圧縮し、MathDial-Bridge 上でオフラインの数学チューターとして評価しました。拡張としては解かれた例題の検索を用いています。量子化されたモデルはネットワーク接続なしで動作し、検索の層はチューターとしての振る舞いを変えましたが、評価は学生ではなくシミュレートされたチュータリング対話に対して行われています。この区別は公平性の主張にとって重要です。ハードウェアの障壁は実証的に乗り越え可能である一方、接続のない学生にとっての学習上の利益は、なお測られていません。
 
 ## 実践への含意
 

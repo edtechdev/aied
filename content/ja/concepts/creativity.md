@@ -1,7 +1,7 @@
 ---
 title: 創造性
 created: "2026-10-10T22:25:50-04:00"
-updated: "2026-12-10T19:05:00-05:00"
+updated: "2026-12-13T21:38:00-05:00"
 type: concept
 foundations: [critical-thinking, design-thinking]
 pedagogy: [constructivist, problem-solving]
@@ -9,7 +9,7 @@ technology: [generative-ai]
 audience: [learners]
 confidence: high
 discipline: [cs education, math education, writing education]
-source_updated: "2026-12-07T09:50:00-05:00"
+source_updated: "2026-12-13T21:05:00-05:00"
 translation_of: concepts/creativity
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
@@ -23,7 +23,7 @@ ai_assist:
     date: "2026-10-10"
     agent: hermes-agent
 connected_concepts: [critical-thinking, constructivist, writing-education, student-experience, generative-ai, reducing-ai-misuse, authentic-assessment, collaborative-learning, design-thinking, problem-solving, inquiry-based-learning, cognitive-offloading, scaffolding, arts-and-media-education]
-connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026, wei-genai-collaborative-problem-solving-story-creation-2025]
+connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-configurations-creative-phases-2026, caeai-genai-architectural-design-creative-self-efficacy-2026, bicer-genai-pd-math-creativity-2026, incipit-axiom-grounded-scaffolding-literary-creation-2026, jin-emergent-learner-agency-implicit-hai-2026, chatgpt-critical-creative-thinking-review, enhancing-creative-writing-with-robot-llm-integration-the-interplay-of-embodimen, t2i-competence-paradox-2026, mujib-ai-ibl-creative-math-2026, flowcode-ai-creative-coding, trikonet-trivalence-co-creativity-2026, genai-creativity-k12-scoping-review-2026, multi-agent-llm-social-learning, genai-dependence-research-creativity-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, ai-dependence-creativity-motivation-literacy-2026, ai-exemplar-attribution-creativity-education-2026, zhang-teachers-judge-creativity-genai-2026, koirala-llm-creativity-knowledge-scoping-2026, ochoa-guevara-didactic-orchestration-creative-thinking-2026, genai-songwriting-ownership-emotional-disclosure-2026, wei-genai-collaborative-problem-solving-story-creation-2025, tan-llm-homogenization-teaching-2026]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
@@ -50,6 +50,7 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 - **モダリティは創造の段階に合致する。** 120人の美術・デザイン学生を対象とした2 × 2実験では、発散段階におけるテキストベースのAIが、発散的創造パフォーマンスにおいて画像生成AIを上回りました（平均差0.823、Holm調整済みp < 0.001）（[[wei-genai-configurations-creative-phases-2026|Wei & Li（2026）]]）。画像生成の収束における優位はHolm補正後には残らず（調整済みp = 0.052）、テキストから画像を含むどの順序も、最終的な創造パフォーマンスで代替案を上回りませんでした。段階レベルの利得は、優れた成果物には合算されませんでした。
 - **均質化のリスク：** 単一モデルの支援は学生間のアイデアの多様性を縮小させることがあり、同じモデルが収束的な出力を生み出します。これは[[writing-education|ライティング教育]]および[[design-education|デザイン教育]]における創造性への直接的な脅威です。
 - **均質化はAI支援そのものの性質ではなく、展開の性質である。** 247人の参加者による執筆実験では、単一モデル支援と2モデル支援のいずれもエッセイの質を高めました（対照群に対してΔ = 0.332 と 0.234）が、参加者間のアイデアの多様性をベースラインに回復させたのは2モデル条件だけでした（[[multi-agent-llm-social-learning|Kumar et al.（2026）]]）。問題となっている収束的な出力は、全員が使う*1つ*のモデルによって生み出されるものであり、設計上の梃子はAIの有無ではなく、アシスタントの数と互いの差異なのです。
+- **ばらつきの増加は、レパートリーの増加ではない。** 上の展開上の修正は、生み出されるものの多様性を高めますが、学習者が取り組むよう求められる仕事の幅をそれ自体で広げるわけではありません。[[tan-llm-homogenization-teaching-2026|Tan ら（2026）]]は、6 つのモデルを人間が作成した数学の問題と作文フィードバックと比較し、2 つの多様性プロンプト法が最先端モデルの語彙的類似度を 33.6%、埋め込みの類似度を 28.0% 下げたものの、出力は人間の素材より 66.2% 均質なままで、表層的な特徴をマスクするとその利得の 25〜51% が消えることを見出しました。数学では、計算問題は生成項目の 81% から 64% に下がり、人間では 49% でしたが、分析、関連づけ、創造の課題は元の割合を下回ったままでした。2 人目のアシスタントは言い回しの多様性を回復しても、学生が試みるよう招かれるものの多様性は回復しません。したがって創造性の監査は、類似度のスコアだけでなく、課題そのものを読まなければなりません。
 - **創造的主体性の保護：** 学習者の生成プロセスをループの中に保つこと — まず下書きする習慣、独自の統合を求めること、AIを置き換えではなく挑発のために使うこと — は、持続的な学びを生み出す創造的な営みを守ります。
 - **摩擦は創造的な利得ではない。** 逆張り派のAIペルソナは38.2%のグループで問いかけと内省の言説を促したものの、測定可能な創造的パフォーマンスの向上は生じなかったため、より豊かな相互作用パターンは創造性の証拠ではありません（[[jin-emergent-learner-agency-implicit-hai-2026|Jinら（2026）]]）。
 - **K–12の分野地図：生成AIは主に創造性を*増強*し、それを*測定*することは稀。** PRISMAに準拠した[[meta-analysis-systematic-review|スコーピングレビュー]]が45件の研究（2017–2025）を分類し、K–12文献を4つの用途 — 創造性の[[assessment|評価]]（4研究）、人間–AI協働創造性（3）、[[stakeholders|ステークホルダー]]の認識（14）、創造性増強（34） — に整理し、この分野が依然いかに狭いかを示しています。言語に基づくストーリーテリングと作文がほぼ全てを占め、[[music-education|音楽]]、[[embodied-learning|身体化]]的・空間的な営み、[[equity-in-ai-education|エクイティ]]に焦点を当てた研究はほぼ皆無です。著作性を保持する目的に沿った[[scaffolding|スキャフォールド]]（音声入力、絵コンテ、「多くの選択肢」を示す発散的なプロンプト）は、既製のプラットフォームを上回り、[[llm|LLM]]モデルは発散的思考において人間の評価者に近いスコアを記録しました。しかし著者ら自身の懸念は、この文献群が追跡するのと同じ均質化です — 言語的多様性の縮小、スタイルの収束、AIに汚染された訓練データ、共同作文における[[metacognition|メタ認知的]]怠慢 — 彼らはこれをRuncoの用語「人工創造性」で要約しています。背後に人間の経験を伴わない、創造的に見えるだけの出力です。過度の依存は、認識、協働創造性、[[curriculum-design|カリキュラム]]研究のいずれにおいてもリスクとして再登場しました（[[genai-creativity-k12-scoping-review-2026|Rahimi et al.（2026）]]）。
@@ -80,6 +81,8 @@ connected_articles: [malkani-paul-ai-steam-visual-storytelling-2026, wei-genai-c
 **教員は文脈によって創造性を異なる形で読むかもしれません。** 二か国の研究で、[[zhang-teachers-judge-creativity-genai-2026|Zhangら(2026)]]は中国と米国の高等教育の教員654名に、生成AIが支援した学生の成果物の創造性を判断するよう求めました。新規性、解決、美学、感情は共有された評価の中核を形成しましたが、サンプル間で手がかりの重み付けは異なりました。中国の教員は多様性と転移可能性に、米国の教員はインスピレーションと感情により重い重みを与えたのです。著者らはこの違いを、明確な文化的効果というより文脈に結びついたものとして読みます。実践上の要点は、成果物の創造性を判断することは、学生に創造性を帰属させることと同じではないということであり、成果物がAIとともに作られたとき、この二つは乖離します。
 
 報告される創造的行動は、誰も成果物を評価しないまま上昇しえます。AI ツールを段階的な計画の手順に組み込んだ[[ochoa-guevara-didactic-orchestration-creative-thinking-2026|551 人の学生を対象とする 6 週間の研究]]では、自己報告の創造的思考が 5 点尺度で 3.45 から 3.69 へと三つの次元すべてで動き、アイデアの生成で最も大きく変化しました。インタビューと授業観察も併せて収集されています。比較群も、学生が作ったものの独立した評定もないため、この設計が示せるのは、学生が自分はより創造的になったと信じたことであって、その仕事がより創造的だったことではありません。
+
+**評価された成果物は、持続可能性が横ばいのまま新規性を獲得しえます。** 20週間のデジタル・ストーリーテリングのコースでは、60名の教育学部の学生が5人組で取り組み、半数は生成ツールの連鎖を、半数は従来のデザインソフトを用いました。3名の専門家評定者は、AI群の完成したプロジェクトをルーブリックの4次元すべてで高く評定しました（[[wei-genai-collaborative-problem-solving-story-creation-2025|Wei et al. (2025)]]）。差が最も大きかったのはユーザー体験で、最も小さかったのは持続可能性であり、これは視覚的な反復を安くする一方で、物語が形式をまたいで持ちこたえるかどうかを変えないワークフローに符合します。上の同質化の結果との対比は示唆に富みます。これらの評定者は一つのコース内の2群を比較しているので、この知見は分野をまたぐ多様性ではなく、ワークフローの優位についてのものです。あの表に印字された効果量は内部的に整合しておらず、引用すべきではありません。
 
 ## 領域を横断する創造性
 

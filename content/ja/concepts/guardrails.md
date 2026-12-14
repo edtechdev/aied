@@ -1,7 +1,7 @@
 ---
 title: ガードレール
 created: "2026-10-10T22:38:13-04:00"
-updated: "2026-12-12T16:20:38-05:00"
+updated: "2026-12-13T21:14:00-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -9,7 +9,7 @@ level: [k 12]
 confidence: high
 connected_faqs: [asynchronous-online-courses-ai]
 translation_of: concepts/guardrails
-source_updated: "2026-12-12T15:30:00-05:00"
+source_updated: "2026-12-13T08:12:00-05:00"
 translation_note: "英語ページの自動翻訳です。母語話者による確認はまだ行われていません。"
 contributors: [editor]
 ai_assist:
@@ -79,6 +79,7 @@ connected_articles: [ai-security-literacy-k12-framework-2026, reflection-agent-f
 - **ティーチャー・イン・ザ・ループのQA。** [[ai-tutor-authoring-promptdecipher|PromptDecipher]]は、教員がAIチュータリング・ボットを展開前にテストすることがほぼないことを見出し、訂正に基づく編集と[[human-in-the-loop-ai|人間のイン・ザ・ループ]]の検証により、教員主導のQAを第一級のオーサリング活動として実施します。
 - **検証可能な指示のみ。** [[reflection-agent-fidelity-career-2026|Nepal et al.(2026)]]は、GPT-4oの振り返りエージェントをその自身のシステムプロンプトに対して監査し、忠実性が検証可能性を追いかけることを見出しました。機械的な規則(返信の長さの上限)は守られた一方、行動的な規則(「お世辞を言うな」「優しく異議を唱えよ」)はその回の約半分で破られ、出力には痕跡がなく、行動的な違反は参加者のより悪い結果と同時に生じていました。設計上の含意は、振る舞いを検証可能な言葉で指定し、トランスクリプトを日常的に監査することです。検証できないガードレールは依拠できないからです。
 - **学生の入力こそがモデレーションの問題であり、しかもほとんど問題になりません。** [[levonian-safe-relevant-generative-chats-math-its-2025|Levonian ら（2025）]]は、数学のITSで二層の安全フィルターの内側に構造化チャットを展開し、現場で展開された54,384件の学生メッセージのうち、OpenAIモデレーションAPIで0.1以上と評価されたのはわずか0.31%で、唯一の高リスクフラグは誤検知でした。カテゴリーごとの閾値は、方針になる前にレッドチームで較正されていました——17名の教育者と設計者が57の敵対的会話を実行しました。
+- **安全策がどこで働くかが、何を守れるかを決めます。** 警告は情報を与え、システムプロンプトの指示は返答を形づくりますが、送信前の変換だけがプロバイダに届くものを変えます。指示のみの条件では正確な送信が1.000のままだった一方、ローカルで状態を持つ規則は正確な再構成を0.835から0.390に下げました（[[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]）。
 - **教員が監査できないモデルを囲む信頼性の層。** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten & Bardyn(2026)]]は、LLMを発達的・教育学的な枠組みに導かれた外部検証、的を絞った修復、安全なフォールバックで囲み、モデル非依存でプライバシーを保全する形に保ちます。LLM駆動の社会的ロボットと共創課題に取り組む12–16歳の教室パイロットでは、操縦された試作はプロンプトのみのベースラインよりも多くの活動、[[student-engagement|エンゲージメント]]、話題に沿った参加を引き出しました。アーキテクチャ上の要点は、安全性はシステムに内部アクセスを要求するのではなく*その周囲に*取り付けられうるということです。それが層状のガードレールを[[k-12|K-12]]の環境で展開可能にするものです。
 
 ### 5. 公平性のためのガードレールの監査
