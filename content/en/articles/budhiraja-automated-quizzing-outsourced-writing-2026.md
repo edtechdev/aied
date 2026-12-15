@@ -20,17 +20,16 @@ ai_assist:
     role: drafting
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
 page_kind: [evaluation]
 research_method: [experiment]
 discipline: []
 level: [higher ed]
 audience: [instructors, assessment designers, researchers]
 methods: [quantitative-research]
-  - model: deepseek/deepseek-v4.1-flash-1214
-    role: revision
-    date: "2026-12-14"
-    agent: hermes-agent
-
 ---
 
 > **Synthesis:** Budhiraja and colleagues tested Auth+, a commercial tool that generates six quiz questions about a submitted text and scores how familiar the submitter is with it, in two laboratory experiments with 36 undergraduates each. Participants wrote short responses themselves, or submitted another participant's writing (Experiment 1) or ChatGPT 3.5 output (Experiment 2), then took the quiz with or without five minutes of study first. Mean scores were higher for own writing than for outsourced text, but individual scores were misclassified in every condition, so the quiz can screen for outsourcing but cannot establish authorship. The authors conclude that a failed quiz is not evidence of misconduct on its own.

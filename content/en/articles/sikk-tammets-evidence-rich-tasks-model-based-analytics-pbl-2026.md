@@ -25,14 +25,13 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
-source_depth: full text
-connected_concepts: [problem-based-learning, scaffolding, learning-analytics, student-modeling, formative-assessment, self-regulated-learning, design-based-research]
-connected_articles: [adaptive-ai-scaffold-collaborative-problem-solving-2026]
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
+source_depth: full text
+connected_concepts: [problem-based-learning, scaffolding, learning-analytics, student-modeling, formative-assessment, self-regulated-learning, design-based-research]
+connected_articles: [adaptive-ai-scaffold-collaborative-problem-solving-2026]
 ---
 
 > **Synthesis:** Sikk and Tammets argue that because [[adaptive-learning|adaptive systems]] decide when to help, what help to give, and when to stop, and every one of those decisions rests on evidence the learning task either produced or failed to produce, task design is an upstream condition for [[learning-analytics|learning analytics]] rather than a downstream detail of it. They develop a five-principle framework from two [[design-based-research|design-based research]] cycles in a Grade 8 physics classroom where students designed a lighting system. The framework specifies a four-phase task cycle, a three-layer evidence architecture, a dual audit for candidate [[student-modeling|learner-model]] variables, phase-sensitive [[scaffolding|scaffold]] selection, and evidence-indexed fading. The empirical support is deliberately modest: 71 students in the discovery cycle and 27 in the refinement cycle, a single rater, and a later cohort that scored higher on the complex task but differed in baseline and selection history. The authors present the principles as an empirically informed design account whose effectiveness as a live adaptive policy remains untested.

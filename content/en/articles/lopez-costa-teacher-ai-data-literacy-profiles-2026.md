@@ -25,12 +25,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
-source_depth: full text
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
+source_depth: full text
 ---
 
 > **Synthesis:** López-Costa, Donate-Beby, and Amo-Filvà (2026) ask whether [[secondary-education|secondary teachers]] differ in how [[ai-literacy|AI knowledge]], [[teacher-ai-competency|AI adoption]], concern about AI, and data-use capability combine, not merely in their averages. A [[latent-profile-analysis|latent profile analysis]] of five validated composite indicators from 372 teachers in Catalonia retains a five-profile solution whose largest group, about two-thirds of the sample, reports moderate data use alongside comparatively low AI knowledge and adoption. AI-related concern barely separated the profiles, so the heterogeneity ran through knowledge, adoption, and data capability. One profile pairs strong AI knowledge and adoption with moderate data capability and another the reverse, which the authors read as evidence that competence in one technology domain does not carry over to another. The profiles are an exploratory description: nearly 30 percent of item responses were missing and a single mean imputation carried them.

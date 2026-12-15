@@ -27,13 +27,12 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
-connected_concepts: [technology-acceptance-model, student-experience, institutional-ai-infrastructure, academic-integrity, theories-and-frameworks, self-report-measures]
-connected_articles: [teo-ai-adoption-tertiary-meta-analysis-2026, lu-genai-acceptance-disciplinary-contexts-2026, alrahmi-org-drivers-ai-adoption-he-2026, akbaba-nursing-ai-experiences-tam-2026]
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
+connected_concepts: [technology-acceptance-model, student-experience, institutional-ai-infrastructure, academic-integrity, theories-and-frameworks, self-report-measures]
+connected_articles: [teo-ai-adoption-tertiary-meta-analysis-2026, lu-genai-acceptance-disciplinary-contexts-2026, alrahmi-org-drivers-ai-adoption-he-2026, akbaba-nursing-ai-experiences-tam-2026]
 ---
 
 > **Synthesis:** Tang and colleagues (2026) set a [[technology-acceptance-model|technology acceptance]] study inside a coordinated institutional program rather than a single course. Ten authors at the University of South Carolina report on 189 students taught by nine faculty fellows in a "Teaching with AI" fellowship, surveyed in fall 2024 after the fellows had integrated [[generative-ai|generative AI]] into their courses. The structural model reproduces the canonical acceptance chain with one instructive break: perceived usefulness strongly predicts both attitude and intention, perceived ease of use predicts usefulness and intention, and the direct path from ease of use to attitude is not statistically significant. The authors read that break as evidence that easy is now the baseline and that students form [[student-experience|evaluations]] of these tools on the value they add to learning, not on how little effort they demand. Because the design is cross-sectional, single-institution, and self-reported, it establishes the shape of the relationships among students in this program without showing that the fellowship caused them.
