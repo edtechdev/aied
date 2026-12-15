@@ -1,7 +1,7 @@
 ---
 title: "AI Chatbots and Cognitive Control: Enhancing Executive Functions Through Chatbot Interactions: A Systematic Review"
 created: "2026-11-12T18:00:00-05:00"
-updated: "2026-11-12T18:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/pergantis-chatbots-executive-functions-systematic-review-2025.md']
 source_url: "https://doi.org/10.3390/brainsci15010047"
@@ -25,10 +25,14 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Pergantis, Bamicha, Skianis and Drigas (2025) review how AI chatbots ([[conversational-ai|conversational agents]]) have been used to train [[executive-function|executive functions]] — [[cognitive-psychology|working memory]], inhibition, cognitive flexibility, planning and attention — and what the evidence says about whether those gains last. Following PRISMA 2020, they screened 115 records from Scopus, Web of Science, PubMed and Google Scholar and retained 10 studies covering 1606 participants aged 6–75+. The review reports positive effects across most of the included studies, but almost all were immediate or task-specific; only two studies reported one-month follow-up, and the authors conclude that chatbot-based executive-function training is still at a primary stage and difficult to generalize or reproduce.
+> **Synthesis:** Pergantis, Bamicha, Skianis, and Drigas (2025) review how AI chatbots ([[conversational-ai|conversational agents]]) have been used to train [[executive-function|executive functions]] — [[cognitive-psychology|working memory]], inhibition, cognitive flexibility, planning and attention — and what the evidence says about whether those gains last. Following PRISMA 2020, they screened 115 records from Scopus, Web of Science, PubMed and Google Scholar and retained 10 studies covering 1606 participants aged 6–75+. The review reports positive effects across most of the included studies, but almost all were immediate or task-specific; only two studies reported one-month follow-up, and the authors conclude that chatbot-based executive-function training is still at a primary stage and difficult to generalize or reproduce.
 
 ## What the Review Asked and How It Searched
 
@@ -52,11 +56,11 @@ Two studies reach further. Jang et al. (2021) reported reduced impulsivity, impr
 
 ## Key Findings
 
-1. **Ten studies survived screening from 115 records.** The flow records 115 records, 8 duplicates, 73 title-and-abstract exclusions, 42 texts sought, 38 full texts assessed and 28 full-text exclusions, ending at 10 studies covering 1606 participants aged 6–75+.
+1. **Ten studies survived screening from 115 records.** The flow moved from 115 records through duplicate removal and title-and-abstract exclusions to 10 studies covering 1606 participants aged 6–75+.
 2. **The evidence base is geographically narrow.** Three studies came from the Republic of Korea, two from the USA, one each from Sweden and the UK, one was multinational across the USA, UK and Canada, and two did not specify a country; 744 of the 1606 participants come from a single Swedish survey of adolescents.
 3. **Chatbot type varies more than the generic label suggests.** The corpus includes decision-tree, psychoeducational CBT, gamified, goal-directed, cognitive-training, service-oriented and general-purpose generative AI bots, and the largest test of a general LLM chatbot is a cross-sectional survey of 744 Swedish adolescents.
-4. **The most consistent gains concern attention, behavioral regulation and planning in ADHD samples.** Park et al. (2024) tested 132 children aged 6–7 over six weeks, Sun et al. (2023) tested 27 children aged 6–12, and Jang et al. (2021) tested 46 adults aged 19–60 with one-month retention.
-5. **Working-memory evidence is thinner and mixed.** Klarin et al. (2024) reported improved task efficiency and working memory, while Rostami and Abadi (2023), with 3 students aged 11–13, found mixed working-memory results and a risk of [[cognitive-offloading|over-reliance]] on the chatbot.
+4. **The most consistent gains concern attention, behavioral regulation and planning in ADHD samples.** Park et al. tested 132 children aged 6–7 over six weeks, Sun et al. tested 27 children and Jang et al. 46 adults, with retention at one month.
+5. **Working-memory evidence is thinner and mixed.** Klarin et al. reported improved task efficiency and working memory, while Rostami and Abadi found mixed working-memory results and a risk of [[cognitive-offloading|over-reliance]] on the chatbot in a very small sample.
 6. **Durability, not direction, is the weak point.** Only Jang et al. (2021) and Kim et al. (2024) reported one-month post-intervention effects; the other eight reported immediate, task-specific or during-intervention effects, and no study reported a longer follow-up.
 7. **The authors' own verdict is cautious.** They describe chatbot use for executive-skills training as "at a primary stage" that is still difficult to generalize and reproduce, and they call for a unified framework, better study designs, more diverse populations, larger samples and longitudinal follow-up.
 
@@ -79,4 +83,4 @@ Two studies reach further. Jang et al. (2021) reported reduced impulsivity, impr
 
 ## Citation
 
-Pergantis, P., Bamicha, V., Skianis, C., & Drigas, A. (2025). AI chatbots and cognitive control: Enhancing executive functions through chatbot interactions: A systematic review. *Brain Sciences*, *15*(1), 47. https://doi.org/10.3390/brainsci15010047
+Pergantis, P., Bamicha, V., Skianis, C., and Drigas, A. (2025). [AI chatbots and cognitive control: Enhancing executive functions through chatbot interactions: A systematic review](https://doi.org/10.3390/brainsci15010047). *Brain Sciences*, 15(1), 47.

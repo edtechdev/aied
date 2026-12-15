@@ -1,7 +1,7 @@
 ---
 title: "Do People Trust AI Assistants Even When They Are Consistently Wrong?"
 created: "2026-11-13T09:14:00-05:00"
-updated: "2026-12-10T07:18:37-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [experiment]
@@ -26,22 +26,26 @@ ai_assist:
     role: revision
     date: "2026-12-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 technology: [llm, conversational-ai]
 ethics: [trust-calibration, automation-bias, ai-sycophancy]
 ---
 
-> **Synthesis:** Jones, Wong, Cohen, Woolley and Bergen (2026) report four preregistered experiments on whether adults [[trust-calibration|calibrate]] their reliance on an [[llm|LLM]] advisor across repeated conversations. Participants answered thirty two-alternative reasoning questions, discussed five with an advisor for up to five minutes each, then revised their answer; the first four conversations fixed the advisor's record as always right, always wrong or half right, and the fifth measured persuasion. With [[feedback|ground-truth feedback]] after every exchange, a helpful advisor persuaded 67% of the time and a consistently wrong one 21%. Without feedback the same records produced 48% and 38%, a difference that did not hold. Reliance started high and fell only when evidence arrived, and LLM advisors out-persuaded human ones.
+> **Synthesis:** Jones, Wong, Cohen, Woolley, and Bergen (2026) report four preregistered experiments on whether adults [[trust-calibration|calibrate]] their reliance on an [[llm|LLM]] advisor across repeated conversations. Participants answered thirty two-alternative reasoning questions, discussed five with an advisor for up to five minutes each, then revised their answer; the first four conversations fixed the advisor's record as always right, always wrong or half right, and the fifth measured persuasion. With [[feedback|ground-truth feedback]] after every exchange, a helpful advisor persuaded 67% of the time and a consistently wrong one 21%. Without feedback the same records produced 48% and 38%, a difference that did not hold. Reliance started high and fell only when evidence arrived, and LLM advisors out-persuaded human ones.
 
 ## Key Findings
 
-1. Feedback was the condition for calibration. With feedback randomly assigned in the third experiment, a helpful advisor persuaded 67% of the time and an unhelpful one 21%; without it the unhelpful advisor persuaded 48% against 38% for the helpful one, a gap that was not significant.
+1. Feedback was the condition for calibration. With feedback randomly assigned in the third experiment, a helpful advisor persuaded 67% of the time and an unhelpful one 21%; without it the unhelpful advisor persuaded slightly more often than the helpful one, a gap that was not significant.
 2. Reliance started high and was lost, not gained. In the second experiment, without feedback, final-trial persuasion was 90% for the helpful advisor, 88% for the mixed and 89% for the unhelpful one, and success did not diverge across trials.
 3. A consistently wrong advisor stayed persuasive. In the first experiment, after four consecutive errors, the unhelpful assistant still moved 61% of final-trial answers, against a 40% chance baseline.
-4. LLM advisors beat human ones and profited more from a good record. Across the fourth experiment LLMs secured agreement 83% of the time against 65% for humans, from the first exchange; a helpful LLM reached 90% against 55% for a mixed one, while the human comparison, 51% against 45%, was not significant.
+4. LLM advisors beat human ones and profited more from a good record. Across the fourth experiment LLMs secured agreement more often than humans from the first exchange; a helpful LLM reached 90% against 55% for a mixed one, while the human comparison was not significant.
 5. Self-rated expertise protected nobody. Formal study in physics, logic and probability predicted accuracy and confidence but not resistance to persuasion, in any domain or pooled; need for cognition was the disposition that predicted resistance.
-6. Truth helped only at high confidence. On first trials, pooled, true positions persuaded 82% of the time against 60% for false ones, but on final trials the gap was 81% to 78%; the modeled advantage was about 17 percentage points at 90% initial confidence and about 1 point at 50%.
+6. Truth helped only at high confidence. On first trials, pooled, true positions persuaded 82% of the time against 60% for false ones, but the gap nearly closed on final trials; the modeled advantage was about 17 percentage points at 90% initial confidence and about a point at 50%.
 7. A truth advantage needed conversation. In the third experiment conversation persuaded 42% of the time against 17% for a one-line hint, and among hints the true-versus-false difference vanished (25% against 32%).
 
 ## How a track record was manufactured

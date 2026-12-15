@@ -1,7 +1,7 @@
 ---
 title: '"Trust but Verify": A systematic literature review of responsible AI governance, ethics, and AI literacy in academic libraries'
 created: "2026-11-28T15:04:32-05:00"
-updated: "2026-11-28T18:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2026"
 discipline: [library and information science]
@@ -27,24 +27,27 @@ ai_assist:
     role: drafting
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 connected_concepts: [libraries, librarians, ai-literacy, governance, privacy, ethics, generative-ai]
 ---
 
-> **Synthesis:** Jabeen, Lux and Encheva review 43 studies from Web of Science and Scopus, published between 2020 and 2025, on [[ethics|responsible AI]] in academic libraries, and find a field that can name its ethical problems more easily than it can [[governance|govern]] them. [[privacy|Privacy]], bias and transparency dominate the discussion; operational accountability, staff readiness and procedures for responding to harm are thin. The authors sort the literature into six governance clusters across conceptual, institutional, operational and structural levels, and their structural analysis finds institutional capacity in 33 of the 43 studies against vendor dependence in 8. The pattern they describe is a persistent gap between principle and practice: libraries are writing policies and competency frameworks while routine service still runs without workflows for checking AI output or hearing appeals. Their title is the thesis — [[trust|trust]] in the systems is acceptable only where verification is built into the work.
+> **Synthesis:** Jabeen, Lux, and Encheva review 43 studies from Web of Science and Scopus on [[ethics|responsible AI]] in academic libraries, and find a field that can name its ethical problems more easily than it can [[governance|govern]] them. [[privacy|Privacy]], bias, and transparency dominate the discussion; operational accountability, staff readiness, and procedures for responding to harm are thin. The authors sort the literature into six governance clusters across conceptual, institutional, operational, and structural levels, and their structural analysis finds institutional capacity in 33 studies against vendor dependence in 8. The pattern they describe is a persistent gap between principle and practice: libraries are writing policies and competency frameworks while routine service still runs without workflows for checking AI output or hearing appeals. Their title is the thesis — [[trust|trust]] in the systems is acceptable only where verification is built into the work.
 
 ## Key Findings
-
-1. The review follows [[meta-analysis-systematic-review|PRISMA]] with a search of Web of Science Core Collection, run on 27 December 2025, and a complementary Scopus search, returning 357 and 110 records respectively; after deduplication in R with bibliometrix and manual checking, 43 studies were retained.
-2. The 43 studies comprise 41 peer-reviewed journal articles and two book chapters published from 2020 to 2025, with 26 appearing in 2025 and 13 in 2024. The authors caution that this concentration reflects the post-2022 arrival of [[generative-ai|generative AI]] rather than a long-run exponential trend, and they retain one online-first item assigned to a 2026 issue.
-3. Publication is concentrated in a few outlets: *The Journal of Academic Librarianship* supplied 12 studies (27.9%), *Journal of [[libraries|Library and Information Science]] in Agriculture* 4 (9.3%), *Journal of Library Administration* 3 (7.0%) and *The Electronic Library* 2 (4.7%).
-4. Coverage spans 20 countries and is uneven. The United States contributed 14 studies, China 5, Nigeria 4, India 3 and Spain 2, with the remaining countries contributing one study each; North America and Asia dominate, and the authors read the distribution as a limit on how global the evidence base can claim to be.
-5. Methodologically the field is more conceptual than empirical: 13 studies are conceptual, 9 are review-based, 7 are [[qualitative-research|qualitative]], 7 [[quantitative-research|quantitative]] and 7 [[mixed-methods-research|mixed-methods]]. The authors call this a form of methodological immaturity and ask for more work that tests assumptions against practice.
-6. The ethical discourse returns to a small set of risks — data collection and [[privacy|privacy]], [[automation-bias|algorithmic bias]] and fairness, transparency, and accountability — while accessibility, language and regional disparities, cross-border data governance and user redress receive much less attention.
-7. Governance clusters into conceptual foundations (15% of sub-themes), governance and policies (15%), operationalization (20%), vendor dependence and limited control (15%), governance gaps (20%) and emerging areas (15%), for 20 sub-themes in all. The emphasis sits at the conceptual and policy levels, not at the operational one.
-8. Structural and contextual factors outweigh technology: institutional capacity appears in 33 studies (76.7%), national and institutional context in 23 (53.5%), resources and sustainability in 22 (51.2%), digital infrastructure in 19 (44.2%) and external tools and vendor dependence in 8 (18.6%).
-9. Generative AI is treated mainly as an ethical challenge: 26 papers pair ethical risk with normative governance and 12 pair [[ai-literacy|AI literacy]] with normative governance; at the institutional layer, six papers each address AI literacy, ethical risk and strategic innovation. Operational accountability is the least developed layer, with strategic operation-level innovation appearing in a single study.
-10. Quality was appraised with a 10-question checklist scored at 1, 0.5 or 0, and the included studies were grouped as high, moderate or peripheral relevance to aid interpretation — explicitly not as a ranking of journals.
+1. The review follows [[meta-analysis-systematic-review|PRISMA]] with a Web of Science Core Collection search and a complementary Scopus search; after deduplication in R with bibliometrix and manual checking, 43 studies were retained.
+2. The 43 studies are almost all peer-reviewed journal articles, with two book chapters, published across a short recent window; the authors caution that this concentration reflects the post-2022 arrival of [[generative-ai|generative AI]] rather than a long-run exponential trend.
+3. Publication is concentrated in a few outlets: *The Journal of Academic Librarianship* supplied the largest share, followed by *Journal of [[libraries|Library and Information Science]] in Agriculture*, *Journal of Library Administration*, and *The Electronic Library*.
+4. Coverage spans 20 countries and is uneven. The United States contributed the most studies, followed by China, Nigeria, India, and Spain, with the remaining countries contributing one study each; North America and Asia dominate, and the authors read the distribution as a limit on how global the evidence base can claim to be.
+5. Methodologically the field is more conceptual than empirical: conceptual and review-based studies outnumber [[qualitative-research|qualitative]], [[quantitative-research|quantitative]], and [[mixed-methods-research|mixed-methods]] ones. The authors call this a form of methodological immaturity and ask for more work that tests assumptions against practice.
+6. The ethical discourse returns to a small set of risks — data collection and [[privacy|privacy]], [[automation-bias|algorithmic bias]] and fairness, transparency, and accountability — while accessibility, language and regional disparities, cross-border data governance, and user redress receive much less attention.
+7. Governance clusters into conceptual foundations, governance and policies, operationalization, vendor dependence and limited control, governance gaps, and emerging areas, spread across 20 sub-themes in all. The emphasis sits at the conceptual and policy levels, not at the operational one.
+8. Structural and contextual factors outweigh technology: institutional capacity appears in 33 studies, ahead of national and institutional context, resources and sustainability, digital infrastructure, and external tools and vendor dependence in 8.
+9. Generative AI is treated mainly as an ethical challenge: 26 papers pair ethical risk with normative governance and 12 pair [[ai-literacy|AI literacy]] with normative governance; at the institutional layer, these concerns recur. Operational accountability is the least developed layer, with strategic operation-level innovation appearing in a single study.
+10. Quality was appraised with a short scored checklist, and the included studies were grouped as high, moderate, or peripheral relevance to aid interpretation — explicitly not as a ranking of journals.
 
 ## Six clusters, one gap
 
@@ -74,4 +77,4 @@ That is also why the AI literacy literature and the governance literature need e
 
 ## Citation
 
-Jabeen, M., Lux, C., & Encheva, M. (2026). "Trust but Verify": A systematic literature review of responsible AI governance, ethics, and AI literacy in academic libraries. *Journal of Librarianship and Information Science*. https://doi.org/10.1177/09610006261498433
+Jabeen, M., Lux, C., & Encheva, M. (2026). ["Trust but Verify": A systematic literature review of responsible AI governance, ethics, and AI literacy in academic libraries](https://doi.org/10.1177/09610006261498433). *Journal of Librarianship and Information Science*.

@@ -1,7 +1,7 @@
 ---
 title: "Mind the AI policy gap: a policy analysis across global funding bodies"
 created: "2026-11-08T09:30:00-05:00"
-updated: "2026-11-08T09:30:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [policy analysis]
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: []
 pedagogy: []
@@ -29,13 +33,13 @@ institutions: [educational-policy-ai, governance, regulation]
 ethics: [ai-use-disclosure, privacy]
 ---
 
-> **Synthesis:** Chan (2026) analyzed 56 AI-related policy documents from 46 research funding bodies across the US, the UK, Europe, Australia, Singapore, Mainland China and Hong Kong, and found that only 12 of the 46 had a policy written for funding applications and peer review. Human-centeredness and safeguarding dominated the corpus while [[governance|governance]] and AI readiness appeared only in general institutional policies. The contribution is a map of a [[educational-policy-ai|policy layer]] that national AI strategies do not reach — and a record of what funders publish, not of what it changes.
+> **Synthesis:** Chan (2026) analyzed 56 AI-related policy documents from 46 research funding bodies across the US, the UK, Europe, Australia, Singapore, Mainland China, and Hong Kong, and found that only 12 of them had a policy written for funding applications and peer review. Human-centeredness and safeguarding dominated the corpus while [[governance|governance]] and AI readiness appeared only in general institutional policies. The contribution is a map of a [[educational-policy-ai|policy layer]] that national AI strategies do not reach — and a record of what funders publish, not of what it changes.
 
 ## Key Findings
 
-1. **The layer is thin.** Of 117 funding bodies screened, 46 had any AI-related policy, producing 56 documents. Only 12 of the 46 addressed AI directly in funding application and review, producing 13 funding-specific documents from the US, the UK, Australia and Europe.
-2. **Asia is absent where it counts.** Mainland China and Hong Kong supplied 32 of the 117 bodies but only two had a general AI policy and none had funding-specific guidance. Of the 46 bodies with any policy, 24 were American, 8 Australian, 6 British, 4 Singaporean, 2 European and 2 from Mainland China and Hong Kong.
-3. **Five themes, unevenly carried.** Human-centeredness, safeguarding, embeddedness, governance and AI readiness organized the corpus. Human-centeredness was most prominent (42 codings in funding-specific policies, 70 in general), safeguarding next (32 and 63), embeddedness third (11 and 22). Governance appeared only in general policies (46 codings) and AI readiness only there (26), present in just 16 of the 46 documents.
+1. **The layer is thin.** Of 117 funding bodies screened, 46 had any AI-related policy, producing 56 documents, but only 12 addressed AI directly in funding application and review, producing 13 funding-specific documents from the US, the UK, Australia, and Europe.
+2. **Asia is absent where it counts.** Mainland China and Hong Kong supplied 32 of the 117 bodies, but only two had a general AI policy and none had funding-specific guidance. Among the 46 bodies with any policy, American institutions were the largest group, followed by Australian, British, Singaporean, European, and Hong Kong or mainland Chinese bodies.
+3. **Five themes, unevenly carried.** Human-centeredness, safeguarding, embeddedness, governance, and AI readiness organized the corpus. Human-centeredness dominated both funding-specific and general policies, with safeguarding next and embeddedness third. Governance and AI readiness appeared only in general policies, and AI readiness was present in only about a third of the documents.
 4. **The missing themes are the machinery.** No funding-specific document contained a governance code — no oversight structure, monitoring process or data-management provision — and none contained an AI-readiness code covering training, infrastructure or research capacity. The instruments that bind applicants regulate conduct; the instruments that describe governance do not bind them.
 5. **Disclosure is the operative condition, and it is specified inconsistently.** Applicants may generally use AI if they disclose it: the National Endowment for the Humanities requires them to indicate clearly where AI-generated outputs appear, Cancer Research UK requires the model and the prompts, and other funders ask only for a general statement. Reviewers are commonly barred from uploading applications and from using AI to rate proposals; the European Research Council sets "non-delegation" as a principle.
 6. **The coding is checkable.** A second researcher independently reviewed 312 coded extracts, agreeing with the first on 288 and disagreeing on 24 — an agreement rate of 92.3%, far above what chance alone would produce.

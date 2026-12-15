@@ -1,7 +1,7 @@
 ---
 title: "Is the education gap in generative AI use smaller than the internet's was at a similar level of use? Evidence from 16 European countries"
 created: "2026-10-28T09:21:54-04:00"
-updated: "2026-10-28T12:00:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 authors: ["Watanabe, K."]
 published: "2026-10-27"
@@ -26,18 +26,22 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Watanabe asks a narrower question than "is [[generative-ai|generative AI]] educationally unequal": is the [[equity-in-ai-education|education gap]] in its use smaller than the [[digital-divide|internet's gap]] was in the same country at the same overall level of use? Each country's 2025 generative-AI rate (Eurostat, ages 16–74, last three months) is matched to the internet year whose overall rate sits within 5 points, and the gap between high (ISCED 5–8) and low (ISCED 0–2) education is measured twice — as a log ratio and as a percentage-point difference. Sixteen of 35 countries matched. On both measures the 2025 gap was smaller in most of them: 13 of 16 countries on the ratio and 15 of 16 on points, with the median point gap roughly halving from 56.4 to 28.6 points. The point result keeps its sign in every planned check but shrinks to about ten or eleven points once education composition enters the match, and the ratio result stops being distinguishable once the countries matched at their first internet observation are dropped. Twelve early-adopting EU members, Denmark, France and Germany among them, could not be matched at all, so the comparison describes late-adopting countries rather than Europe.
+> **Synthesis:** Watanabe asks a narrower question than "is [[generative-ai|generative AI]] educationally unequal": is the [[equity-in-ai-education|education gap]] in its use smaller than the [[digital-divide|internet's gap]] was in the same country at the same overall level of use? Each country's recent generative-AI rate (Eurostat, last three months) is matched to the internet year whose overall rate sits close to it, and the gap between high and low education is measured twice — as a log ratio and as a percentage-point difference. Sixteen of the countries with data matched. On both measures the generative-AI gap was smaller in most of them: most countries on the ratio and nearly all on points, with the median point gap roughly halving. The point result keeps its sign in every planned check but shrinks once education composition enters the match, and the ratio result stops being distinguishable once the countries matched at their first internet observation are dropped. Early-adopting EU members, Denmark, France, and Germany among them, could not be matched at all, so the comparison describes late-adopting countries rather than Europe.
 
 ## Key Findings
-1. **The point gap roughly halves.** The median high-minus-low gap fell from 56.4 points for the internet to 28.6 for generative AI, and 15 of the 16 countries moved in the smaller direction.
-2. **The ratio gap is smaller too.** On the ratio, 13 of the 16 countries moved in the smaller direction, which the paper's decision rule classes as a smaller gap.
-3. **The ratio fails a planned check.** Dropping the five countries matched at their first internet observation leaves 9 of 11 negative, no longer distinguishable, while the point result survives in all 11.
-4. **Composition-aware matching shrinks the point estimate.** Standardizing each internet year to the 2025 education mix, across seven countries, gives about eleven points, and matching on the medium-education rate across eight gives about ten, not the 27.6 seen under the simple match.
-5. **Early adopters are absent by construction.** Twelve EU members, Denmark and Germany among them, were excluded because their first observed internet rate already exceeded their 2025 generative-AI rate by more than 5 points.
-6. **A later technology is not enough.** Internet banking against the internet shows the opposite on the ratio, with 12 of 15 countries positive, and no distinguishable difference in points.
-7. **Students were saturated on both sides.** Median student internet use was 85.7% in the matched year, against 85.5% for generative AI in 2025.
+1. **The point gap roughly halves.** The median high-minus-low gap fell from 56.4 points for the internet to 28.6 for generative AI, and almost all of the matched countries moved in the smaller direction.
+2. **The ratio gap is smaller too.** On the ratio, most of the matched countries moved in the smaller direction, which the paper's decision rule classes as a smaller gap.
+3. **The ratio fails a planned check.** Dropping the countries matched at their first internet observation leaves most remaining countries negative but no longer distinguishable, while the point result survives in all of them.
+4. **Composition-aware matching shrinks the point estimate.** Standardizing each internet year to the current education mix, across a subset of countries, gives about eleven points, and matching on the medium-education rate gives about ten, not the larger figure seen under the simple match.
+5. **Early adopters are absent by construction.** Twelve EU members, Denmark and Germany among them, were excluded because their first observed internet rate already exceeded their current generative-AI rate by more than five points.
+6. **A later technology is not enough.** Internet banking against the internet shows the opposite on the ratio, with most countries positive, and no distinguishable difference in points.
+7. **Students were saturated on both sides.** Median student internet use was just over eighty-five percent in the matched year, against about the same for generative AI in the most recent year.
 
 ## How the comparison was built
 The [[research-methods-aied|matching design]] holds the overall rate fixed instead of comparing technologies by time since launch. For each of 35 countries, Eurostat's 2025 generative-AI item (use in the last three months, ages 16–74) supplies a target rate; the matching year is the internet year whose all-individuals rate is closest to that target, subject to all three education cells being present and unflagged, and the country is kept only if the residual is at most 5 points. The gap is then computed twice: as the difference between high and low education rates, and as the log of their ratio, with a log-odds difference as a secondary measure. Countries are the units of [[quantitative-research|analysis]], summarized by the median change and a two-sided exact sign test, with a percentile bootstrap interval from 10,000 resamples. Matched years run from 2003 to 2010 and residuals from −3.3 to +3.8 points. Sixteen countries matched, 14 of them EU members plus North Macedonia and Turkey; the median generative-AI gap was 28.6 points and the median internet gap 56.4.

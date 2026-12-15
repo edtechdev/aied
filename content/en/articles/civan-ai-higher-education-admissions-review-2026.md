@@ -1,7 +1,7 @@
 ---
 title: "The use of Artificial Intelligence in higher education admissions: a scoping review"
 created: "2026-11-30T07:40:43-05:00"
-updated: "2026-11-30T07:40:43-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 authors: ["Civan, B. S."]
 published: "2026"
@@ -29,15 +29,19 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Civan's [[meta-analysis-systematic-review|scoping review]] maps **25 studies** of AI in [[higher-ed|higher education]] admissions, drawn from 673 records found in ERIC, Scopus and Web of Science and narrowed through 634 screened titles and abstracts, 46 full texts and 21 exclusions. The corpus is recent and narrow: 20 of the 25 studies appeared in 2024 or later, 14 were conducted in the United States, and 18 used quantitative designs. Three themes organize the map — institutional systems, applicant use of AI in performance-based assessment, and [[governance|governance]] — and support the review's argument that AI in admissions does not merely speed up processing but redefines how merit is operationalized and how fairness is judged.
+> **Synthesis:** Civan's [[meta-analysis-systematic-review|scoping review]] maps **25 studies** of AI in [[higher-ed|higher education]] admissions, drawn from records found in ERIC, Scopus, and Web of Science and narrowed through title-and-abstract screening, full-text review, and exclusions. The corpus is recent and narrow: most studies appeared in 2024 or later, 14 were conducted in the United States, and 18 used quantitative designs. Three themes organize the map — institutional systems, applicant use of AI in performance-based assessment, and [[governance|governance]] — and support the review's argument that AI in admissions does not merely speed up processing but redefines how merit is operationalized and how fairness is judged.
 
 Admissions is where a university's claims about merit turn into a decision about a person, and every criterion it uses — scores, statements, interviews — carries assumptions about whose achievement counts. Selective institutions now receive far more applications than they have places, and many have adopted AI to answer applicants, screen files and predict outcomes. What that literature contains for the years after 2020, when both application volumes and generative AI capability shifted quickly, had not been mapped.
 
 ## Key Findings
 
-- **The evidence base is four years old and accelerating.** Of the 25 included studies, 1 appeared in 2020, 2 in 2021, none in 2022, 2 in 2023, 10 in 2024, 9 in 2025 and 1 by February 2026.
+- **The evidence base is four years old and accelerating.** Of the included studies, 1 appeared in 2020, 2 in 2021, none in 2022, 2 in 2023, 10 in 2024, 9 in 2025 and 1 by February 2026.
 - **One country and one method dominate.** 14 studies were conducted in the United States, then Vietnam (3) and Saudi Arabia (2), with one each in China, Germany, Lithuania, Morocco, South Korea and Spain; 18 were quantitative, 6 mixed methods and 1 qualitative.
 - **Institutions deploy AI in two places.** 12 studies fell under institutional use, split evenly (6 and 6) between pre-admission chatbots and selection and evaluation; 7 covered applicants' own AI use and 6 fairness and governance.
 - **Chatbot performance is measured against defined intents, not applicant outcomes.** NEU-chatbot reported 97.1% intent detection across more than 50,000 queries in three months, Tayseer covered more than 50 question types at about 90% accuracy, and retrieval-augmented LLMs scored above 0.88 BERTScore F1 against human counselor responses.

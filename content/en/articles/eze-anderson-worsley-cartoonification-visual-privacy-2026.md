@@ -2,7 +2,7 @@
 title: "Evaluating AI-based visual privacy through Cartoonification: Impact on expressive participation and consent for data retention"
 doi: "10.1016/j.caeo.2026.100393"
 created: "2026-12-06T08:17:00-05:00"
-updated: "2026-12-06T09:36:13-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/eze-anderson-worsley-cartoonification-visual-privacy-2026.md']
 confidence: medium
@@ -19,11 +19,15 @@ ai_assist:
     role: drafting
     date: "2026-12-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 evidence_context: educational
 source_depth: full text
 ---
 
-> **Synthesis:** Video-based [[learning-analytics|learning analytics]] can read emotion and participation from a classroom discussion, but students discussing police brutality or racial bias have good reason to resist being recorded. Eze, Anderson and Worsley test one design answer: real-time cartoonification of each participant's own video feed, which preserves analyzable expression while removing the identifiable face. Thirty-six students at a private US university discussed three sensitive topics on a platform with the feature toggled on or off, with nine dyads per condition, and the transcripts were analyzed for emotional tone alongside a post-discussion survey. Concern was the most prevalent emotion throughout, and it was expressed significantly more when cartoonification was active, with a large effect: students spoke with more emotional openness when they could not be identified. The study is small and single-site, but it names a concrete mechanism for reconciling [[privacy|privacy]] protection with the data collection that [[multimodal|multimodal]] analytics depends on.
+> **Synthesis:** Eze, Anderson, and Worsley (2026) note that video-based [[learning-analytics|learning analytics]] can read emotion and participation from a classroom discussion, but that students discussing police brutality or racial bias have good reason to resist being recorded. They test one design answer: real-time cartoonification of each participant's own video feed, which preserves analyzable expression while removing the identifiable face. Thirty-six students at a private US university discussed three sensitive topics on a platform with the feature toggled on or off, with nine dyads per condition, and the transcripts were analyzed for emotional tone alongside a post-discussion survey. Concern was the most prevalent emotion throughout, and it was expressed significantly more when cartoonification was active, with a large effect: students spoke with more emotional openness when they could not be identified. The study is small and single-site, but it names a concrete mechanism for reconciling [[privacy|privacy]] protection with the data collection that [[multimodal|multimodal]] analytics depends on.
 
 ## Key Findings
 1. **Cartoonification produced more emotional expression.** Transcripts showed significantly higher expressed emotional tone when the de-identification feature was active across all three sensitive topics, with a large effect in the nine dyads per condition.

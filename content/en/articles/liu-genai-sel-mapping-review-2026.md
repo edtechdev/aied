@@ -2,7 +2,7 @@
 title: "A systematic mapping review on how generative artificial intelligence impacts social and emotional learning: A case of large language model chatbots"
 published: "2026"
 created: "2026-11-07T09:26:35-05:00"
-updated: "2026-11-07T12:30:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 research_method: [literature review]
 audience: [researchers, instructors, instructional designers]
@@ -18,21 +18,25 @@ ai_assist:
     role: drafting
     date: "2026-11-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Liu, Fang, Cui and Chiu (2026) map 43 empirical studies of [[llm|large language model]] [[conversational-ai|chatbots]] used for [[social-emotional-learning|social and emotional learning]] in [[higher-ed|higher education]], screening 6,878 records from five databases under PRISMA. Coding against a six-domain SEL model, they identify 15 competencies and 19 affordances grouped into seven genres. Cognitive competencies are targeted most often (24 studies), followed by identity (15) and social (14), while values (4) and perspectives (3) are thin. The most common affordances are immediate personalized feedback, information retrieval and interactive question and answer, and most interventions use only one or two of them. The ethical picture is weaker than the design picture: 38 of 43 studies reach only the first tier of transparency, 5 report any equality practice, and none reaches full reproducibility. The contribution is a framework mapping domains to affordances, not evidence that the mapping improves outcomes.
+> **Synthesis:** Liu, Fang, Cui, and Chiu (2026) map the empirical literature on [[llm|large language model]] [[conversational-ai|chatbots]] used for [[social-emotional-learning|social and emotional learning]] in [[higher-ed|higher education]], screening a large multi-database record set under PRISMA. Coding against a six-domain SEL model, they identify a set of competencies and affordances grouped into genres. Cognitive competencies are targeted most often, followed by identity and social, while values and perspectives are thin. The most common affordances are immediate personalized feedback, information retrieval, and interactive question and answer, and most interventions use only one or two of them. The ethical picture is weaker than the design picture: most studies reach only the first tier of transparency, few report any equality practice, and none reaches full reproducibility. The contribution is a framework mapping domains to affordances, not evidence that the mapping improves outcomes.
 
 ## Key Findings
 
-1. **The evidence base is three years deep, not eight.** Although the search window ran from 2017 to 2024, the included studies appeared only in 2022 (n = 1), 2023 (n = 4) and 2024 (n = 38), which the authors connect to the November 2022 launch of [[generative-ai|ChatGPT]]. Asia contributed 27 studies (62.8%), Europe 7 (16.3%), Oceania 5 (11.6%), North America 3 (7.0%) and South America 1 (2.3%).
-2. **Coverage is uneven across the six SEL domains.** Cognitive competencies appear in 24 studies, identity in 15, social in 14 and emotion in 7, while values (4) and perspectives (3) remain marginal. The most studied single competencies are critical thinking (n = 13) and self-efficacy (n = 9).
+1. **The evidence base is three years deep, not eight.** Although the search window began well before, the included studies appeared only after [[generative-ai|ChatGPT]]'s launch, clustered heavily in the most recent year. Asia contributed most studies, followed by Europe, Oceania, North America, and South America.
+2. **Coverage is uneven across the six SEL domains.** Cognitive competencies appear most often, followed by identity and social, while emotion, values, and perspectives remain marginal. The most studied single competencies are critical thinking and self-efficacy.
 3. **Fifteen competencies are distributed across the six domains.** Cognitive: critical thinking, metacognition, cognitive flexibility and self-management and planning. Emotional: emotional regulation. Social: conflict resolution and social [[problem-solving]], prosocial and cooperative skills, communication skills. Values: ethical decision-making and [[ethics|responsible AI]] use. Perspectives: cultural openness and perspective-taking. Identity: self-efficacy, agency and self-esteem.
-4. **Nineteen affordances cluster into seven genres.** The genres are knowledge provision and curation, language support and conversation, assessment and feedback, teaching and management support, simulation and content creation, self-regulated learning and [[personalized-learning|personalization]], and emotional support. Immediate personalized feedback, information retrieval and interactive question and answer were the most common, and the median intervention deployed only two affordances.
-5. **The corpus is methodologically conventional and built on one model family.** Twenty-nine studies were interventional (67.4%) and 14 observational; 18 were [[quantitative-research|quantitative]] (41.7%), nine [[qualitative-research|qualitative]] (20.9%) and 16 [[mixed-methods-research|mixed methods]] (37.2%). Surveys supplied data in 30 studies (70.0%) and interviews in 17 (39.5%), while ChatGPT appeared in 38 studies (88.4%).
-6. **Ethical reporting is thin across every dimension the authors coded.** Thirty-eight of 43 studies reached only Tier 1 transparency and five reached Tier 2, with none meeting Tier 3. Privacy reporting was compliant in 23 of 43 studies, partial in 13 and absent in 7. Only 5 studies reported any equality practice, and 15 reported beneficence safeguards, mostly informal.
-7. **Affect and identity outcomes split rather than converge.** Twenty-one studies reported benefits such as motivation, self-efficacy and perceived support, while 10 reported risks including [[anxiety-and-stress|anxiety]], over-reliance and [[belonging|diminished belonging]]. A [[latent-profile-analysis|latent profile analysis]] separated Enthusiastic Explorers, Adaptable Learners and Ambitious-Anxious Pioneers, showing that one design can engage some students and stress others.
+4. **Nineteen affordances cluster into seven genres.** The genres are knowledge provision and curation, language support and conversation, assessment and feedback, teaching and management support, simulation and content creation, self-regulated learning and [[personalized-learning|personalization]], and emotional support. Immediate personalized feedback, information retrieval, and interactive question and answer were the most common, and most interventions deployed only a few affordances.
+5. **The corpus is methodologically conventional and built on one model family.** Most studies were interventional, drawing on [[quantitative-research|quantitative]], [[qualitative-research|qualitative]], and [[mixed-methods-research|mixed methods]] designs. Surveys were the dominant data source, interviews also featured, and ChatGPT appeared in the large majority.
+6. **Ethical reporting is thin across every dimension the authors coded.** Most studies reached only the lowest transparency tier. Privacy reporting was mixed, few reported any equality practice, and some reported beneficence safeguards, mostly informal.
+7. **Affect and identity outcomes split rather than converge.** Roughly half of the studies reported benefits such as motivation, self-efficacy, and perceived support, while a smaller group reported risks including [[anxiety-and-stress|anxiety]], over-reliance, and [[belonging|diminished belonging]]. A [[latent-profile-analysis|latent profile analysis]] separated Enthusiastic Explorers, Adaptable Learners, and Ambitious-Anxious Pioneers, showing that one design can engage some students and stress others.
 
 ## How the review was built
 

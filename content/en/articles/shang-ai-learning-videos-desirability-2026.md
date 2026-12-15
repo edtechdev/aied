@@ -1,7 +1,7 @@
 ---
 title: "Impacts of AI-Generated Learning Videos on Learning Outcomes: The Mediating Roles of Perceived Desirability and Perceived Feasibility"
 created: "2026-11-11T07:41:53-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -24,10 +24,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Every AI video format beat a conventional instructional video on enjoyment, test performance and willingness to continue, but which format learners received mattered less than how manageable it felt. Shang, Chen and You compared four versions of one short video on Chinese traditional motifs with 221 participants: a conventional video, an AI-generated situated video, an interactive version where multiple-choice answers branched the story, and a version where learners generated a scene of their own with a [[generative-ai|generative tool]]. More [[student-engagement|learner involvement]] did not produce a tidy ladder: the branching version was not better than the situated one, and the co-created version's only clear advantage was on test performance. Perceived feasibility carried every outcome; perceived desirability moved enjoyment and the intention to keep learning but not performance. Appeal recruits; manageability teaches.
+> **Synthesis:** Shang, Chen, and You (2026) found that every AI video format beat a conventional instructional video on enjoyment, test performance, and willingness to continue, but which format learners received mattered less than how manageable it felt. They compared four versions of one short video on Chinese traditional motifs with 221 participants: a conventional video, an AI-generated situated video, an interactive version where multiple-choice answers branched the story, and a version where learners generated a scene of their own with a [[generative-ai|generative tool]]. More [[student-engagement|learner involvement]] did not produce a tidy ladder: the branching version was not better than the situated one, and the co-created version's only clear advantage was on test performance. Perceived feasibility carried every outcome; perceived desirability moved enjoyment and the intention to keep learning but not performance. Appeal recruits; manageability teaches.
 
 ## Key Findings
 
@@ -70,4 +74,4 @@ The study measures outcomes immediately after a single 3 min and 30 s exposure, 
 
 ## Citation
 
-Shang, S., Chen, H., & You, X. (2026). [Impacts of AI-Generated Learning Videos on Learning Outcomes: The Mediating Roles of Perceived Desirability and Perceived Feasibility](https://doi.org/10.1002/jcal.70374). *Journal of Computer Assisted Learning, 42*, e70374. https://doi.org/10.1002/jcal.70374
+Shang, S., Chen, H., & You, X. (2026). [Impacts of AI-Generated Learning Videos on Learning Outcomes: The Mediating Roles of Perceived Desirability and Perceived Feasibility](https://doi.org/10.1002/jcal.70374). *Journal of Computer Assisted Learning, 42*, e70374.

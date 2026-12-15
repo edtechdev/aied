@@ -1,7 +1,7 @@
 ---
 title: "Personalized Exercise Recommendation with Semantically-Grounded Knowledge Tracing"
 created: "2026-09-19T21:07:40-04:00"
-updated: "2026-09-19T22:08:08-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 technology: [knowledge-tracing, reinforcement-learning, adaptive-learning, personalized-learning, recommender-systems-and-learning-paths, llm, machine-learning, learning-analytics]
 methods: [quantitative-research, usability-research, benchmark]
@@ -13,20 +13,25 @@ page_kind: [framework]
 sources: ['raw/papers/neurips2025-exrec.md']
 confidence: high
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Ozyurt, Almaci, Feuerriegel and Sachan target a weakness in [[knowledge-tracing|knowledge tracing]]-guided exercise recommenders: ID-based embeddings that ignore what a question asks, state defined as a full exercise history, reward needing inference over every question, and support for one [[reinforcement-learning|reinforcement learning]] algorithm. ExRec replaces each with a semantic pipeline. An [[llm|LLM]] annotates every question with solution steps and knowledge concepts (KCs) aligned to the Common Core State Standards, contrastive learning builds question and KC embeddings, a calibrated KT model predicts KC-level knowledge states, and a compact-state Markov decision process turns those into an RL reward. Its addition is model-based value estimation (MVE), initializing the critic from the KT model instead of at random. Across four tasks on XES3G5M and a replication on Eedi, non-RL baselines give marginal or negative gains, value-based continuous RL beats policy-based methods, and MVE consistently improves it. The work matters because semantic supervision and environment-aware value estimation make personalized sequencing practical and interpretable.
+> **Synthesis:** Ozyurt, Almaci, Feuerriegel, and Sachan target a weakness in [[knowledge-tracing|knowledge tracing]]-guided exercise recommenders: ID-based embeddings that ignore what a question asks, state defined as a full exercise history, reward needing inference over every question, and support for one [[reinforcement-learning|reinforcement learning]] algorithm. ExRec replaces each with a semantic pipeline. An [[llm|LLM]] annotates every question with solution steps and knowledge concepts (KCs) aligned to the Common Core State Standards, contrastive learning builds question and KC embeddings, a calibrated KT model predicts KC-level knowledge states, and a compact-state Markov decision process turns those into an RL reward. Its addition is model-based value estimation (MVE), initializing the critic from the KT model instead of at random. Across four tasks on XES3G5M and a replication on Eedi, non-RL baselines give marginal or negative gains, value-based continuous RL beats policy-based methods, and MVE consistently improves it. The work matters because semantic supervision and environment-aware value estimation make personalized sequencing practical and interpretable.
 
 ## Key Findings
 
 1. **Prior KT-guided recommenders reduce to four limitations:** ID-based embeddings that overlook question semantics, state defined as the entire exercise history, reward requiring inference over all questions, and support for only one RL algorithm.
-2. **Annotation was steered toward a shared standard.** Aligning GPT-4o output to the Common Core State Standards produced 5,139 unique KC labels in 1,377 clusters, versus 8,378 KCs and 2,024 clusters in the authors' earlier pipeline.
+2. **Annotation was steered toward a shared standard.** Aligning GPT-4o output to the Common Core State Standards produced 5,139 unique KC labels in 1,377 clusters, replacing the authors' earlier pipeline.
 3. **Contrastive learning sharply improved retrieval.** Micro-averaged F1 for question retrieval within a KC cluster rose from 0.2305 with default LLM embeddings to 0.8865 after contrastive training.
-4. **KC calibration enabled direct KC-level prediction.** Frozen embeddings gave 81.26 AUC against 78.33 for ID-based initialization; calibration raised AUC to 81.65 and cut KC-level mean absolute error from 0.08 to 0.028.
+4. **KC calibration enabled direct KC-level prediction.** Frozen embeddings gave 81.26 AUC against 78.33 for ID-based initialization; calibration raised AUC to 81.65.
 5. **Non-RL baselines do not solve the task.** Random and historical-data [[educational-policy-ai|policies]] produced marginal or negative knowledge gains across all four tasks.
 6. **Discrete methods dominate tasks 1 to 3, while value-based continuous methods beat policy-based ones.** DQN, C51, Rainbow and Discrete SAC were strong on the static tasks, and DDPG, TD3 and SAC consistently outperformed TRPO and PPO.
 7. **MVE boosts continuous value-based RL and wins task 4.** On the weakest-KC task, where the target KC can change each step, MVE lifted DDPG, TD3 and SAC beyond the discrete-action methods.
-8. **Improvements replicate on Eedi** (2,324,162 interactions, 47,560 students, 4,019 questions, 1,215 KCs), with percentage-of-maximum gains of SAC w/MVE 20.08, TD3 w/MVE 16.85, DDPG w/MVE 18.87, Rainbow 37.00, DQN 30.51 and random -2.31.
+8. **Improvements replicate on Eedi.** On the larger replication dataset, every trained method posted positive percentage-of-maximum gains, led by Rainbow and the discrete methods, while random scored negative.
 
 ## How the framework works
 

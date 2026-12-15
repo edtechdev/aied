@@ -2,7 +2,7 @@
 title: "Critical Thinking in the GenAI Classroom Transformative Practice beyond Skill-Sets"
 doi: "10.1016/j.caeo.2026.100440"
 created: "2026-12-06T08:17:00-05:00"
-updated: "2026-12-06T09:36:13-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/dillig-bohmer-isse-critical-thinking-genai-classroom-2026.md']
 confidence: high
@@ -21,11 +21,15 @@ ai_assist:
     role: drafting
     date: "2026-12-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 evidence_context: educational
 source_depth: full text
 ---
 
-> **Synthesis:** Arguments about whether [[generative-ai|generative AI]] helps or harms [[critical-thinking|critical thinking]] usually stay at the level of verdicts, while the more useful question is which task designs invite which kind of thinking. Dillig, Böhmer and Isso analyze 82 written reflections from 33 Master's students in a pre-service teacher education program who worked through four GenAI-mediated task types: coaching, [[prompt-engineering|prompt engineering]], learning trajectories and international group work. Coding against a two-dimensional framework that pairs cognitive skill-sets with [[critical-pedagogy|transformative practice]], they find that the skill-set dimension dominates across every task, flexible iterating appears almost universally in prompt engineering, and the transformative categories surface mainly where a task explicitly asks students to reflect on the wider professional and epistemic stakes. Their conclusion is a design claim rather than a technology claim: the pedagogical framing of the interaction, not the presence of GenAI, decides which [[pedagogy|pedagogical]] register students work in.
+> **Synthesis:** Dillig, Böhmer, and Isso (2026) note that arguments about whether [[generative-ai|generative AI]] helps or harms [[critical-thinking|critical thinking]] usually stay at the level of verdicts, while the more useful question is which task designs invite which kind of thinking. The authors analyze 82 written reflections from 33 Master's students in a pre-service teacher education program who worked through four GenAI-mediated task types: coaching, [[prompt-engineering|prompt engineering]], learning trajectories, and international group work. Coding against a two-dimensional framework that pairs cognitive skill-sets with [[critical-pedagogy|transformative practice]], they find that the skill-set dimension dominates across every task, flexible iterating appears almost universally in prompt engineering, and the transformative categories surface mainly where a task explicitly asks students to reflect on the wider professional and epistemic stakes. Their conclusion is a design claim rather than a technology claim: the pedagogical framing of the interaction, not the presence of GenAI, decides which [[pedagogy|pedagogical]] register students work in.
 
 ## Key Findings
 1. **Skill-set thinking dominated every task type.** Across coaching, prompt engineering, learning trajectories and international group work, students most often showed operational, procedural and metacognitive categories, with the transformative dimension appearing selectively rather than as a general outcome.

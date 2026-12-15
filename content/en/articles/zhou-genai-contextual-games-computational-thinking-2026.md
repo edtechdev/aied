@@ -1,7 +1,7 @@
 ---
 title: "Generative AI empowered contextual educational games as facilitators of elementary school students' computational thinking tendencies"
 created: "2026-11-14T05:46:00-05:00"
-updated: "2026-11-14T05:46:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 published: "2026"
 type: article
 sources: ['raw/papers/zhou-genai-contextual-games-computational-thinking-2026.md']
@@ -27,11 +27,15 @@ ai_assist:
     role: drafting
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [computational-thinking, game-based-learning, help-seeking, scaffolding, experiential-learning]
 connected_articles: [ai-pbl-computational-thinking-2026, roboblockly-conversational-block-robotics-ct-2026, ai-game-based-learning-systematic-review-2026, wenzel-conversational-ai-feedback-cognitive-load-game-2026]
 ---
 
-> **Synthesis:** Zhou, Fu, Fang and Hwang put a [[generative-ai|generative AI]] non-player character inside a role-playing game built with RPG Maker MZ and ran it for three weekly sessions in two intact fifth-grade classes in eastern China. After adjusting for pretest scores, the class that could question the AI teacher reported slightly stronger [[computational-thinking|computational thinking]] tendencies than the class that played the same game with scripted dialogue, while a test of algorithmic knowledge found no reliable difference. The question logs suggest the AI worked less as a tutor than as a low-stakes interlocutor students asked to restate a problem, break it into parts, or explain a flowchart symbol. The authors are circumspect about the size of that claim.
+> **Synthesis:** Zhou, Fu, Fang, and Hwang put a [[generative-ai|generative AI]] non-player character inside a role-playing game built with RPG Maker MZ and ran it for three weekly sessions in two intact fifth-grade classes in eastern China. After adjusting for pretest scores, the class that could question the AI teacher reported slightly stronger [[computational-thinking|computational thinking]] tendencies than the class that played the same game with scripted dialogue, while a test of algorithmic knowledge found no reliable difference. The question logs suggest the AI worked less as a tutor than as a low-stakes interlocutor students asked to restate a problem, break it into parts, or explain a flowchart symbol. The authors are circumspect about the size of that claim.
 
 ## Key Findings
 
@@ -82,4 +86,4 @@ The authors lean on that point: dispositions shift within weeks, while understan
 
 ## Citation
 
-Zhou, W.-L., Fu, Q.-K., Fang, J.-W., & Hwang, G.-J. (2026). Generative AI empowered contextual educational games as facilitators of elementary school students' computational thinking tendencies. *British Journal of Educational Technology, 00*, 1–20. https://doi.org/10.1111/bjet.70101
+Zhou, W.-L., Fu, Q.-K., Fang, J.-W., and Hwang, G.-J. (2026). [Generative AI empowered contextual educational games as facilitators of elementary school students' computational thinking tendencies](https://doi.org/10.1111/bjet.70101). *British Journal of Educational Technology*, 1–20.

@@ -1,7 +1,7 @@
 ---
 title: "Perceived Benefits and Reported Uses of Generative AI for Accessibility: An Exploratory Survey of Minnesota Educators"
 created: "2026-11-21T08:10:00-05:00"
-updated: "2026-11-21T08:10:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2026"
 discipline: [learning sciences]
@@ -27,21 +27,25 @@ ai_assist:
     role: drafting
     date: "2026-11-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [generative-ai, accessibility, universal-design-for-learning, special-education, multilingual-learning, teacher-ai-competency, digital-divide, self-report-measures]
 connected_articles: []
 ---
 
-> **Synthesis:** Martinez, Baule, Kappers and Martinez ask whether the [[accessibility|access]] promise of [[generative-ai|generative AI]] matches what [[teacher-role|educators]] actually do with it. In an exploratory secondary analysis of a survey of 293 Minnesota PK-12 and [[higher-ed|higher education]] educators, they compared endorsement of improved accessibility for diverse learners as a benefit with reported use of AI to enhance accessibility for students with disabilities. Among the 160 AI-using educators who answered both items, 133 (83.1%) endorsed the benefit and 51 (31.9%) reported the use; 87 endorsers did not report it, while five respondents reported the use without endorsing the benefit. Self-rated [[teacher-ai-competency|competence]] was associated with reported use among all AI users (44.0% versus 27.9%; about twice the odds after adjustment), but the estimate among endorsers was imprecise, and no subgroup differences were detected despite limited power. Keyword-selected open-ended responses more often described general differentiation and language support than disability-specific accommodation, suggesting the narrow item undercounts broader inclusion work. Because the two items differ in scope and target population, and the survey did not establish whether respondents taught students with disabilities, the comparison describes response proportions rather than a failure to act on a belief.
+> **Synthesis:** Martinez, Baule, Kappers, and Martinez ask whether the [[accessibility|access]] promise of [[generative-ai|generative AI]] matches what [[teacher-role|educators]] actually do with it. In an exploratory secondary analysis of a survey of 293 Minnesota school and [[higher-ed|higher education]] educators, they compared endorsement of improved accessibility for diverse learners as a benefit with reported use of AI to enhance accessibility for students with disabilities. Among the 160 AI-using educators who answered both items, most endorsed the benefit but far fewer reported the use, and a sizeable minority of endorsers did not report it; a handful reported the use without endorsing the benefit. Self-rated [[teacher-ai-competency|competence]] was associated with reported use among all AI users (about twice the odds after adjustment), but the estimate among endorsers was imprecise, and no subgroup differences were detected despite limited power. Keyword-selected open-ended responses more often described general differentiation and language support than disability-specific accommodation, suggesting the narrow item undercounts broader inclusion work. Because the two items differ in scope and target population, and the survey did not establish whether respondents taught students with disabilities, the comparison describes response proportions rather than a failure to act on a belief.
 
 ## Key Findings
 
-- **Endorsement far outpaced reported use.** Among the 160 AI-using educators who answered both items, 133 (83.1%) endorsed improved accessibility for diverse learners as a benefit, while 51 (31.9%) reported using AI to enhance accessibility for students with disabilities.
-- **Most endorsers did not report the use.** Of the 133 endorsers, 87 (65.4%) did not select the reported-use option, whereas five respondents reported the use without endorsing the benefit.
-- **Accessibility was still the third most common activity.** After developing course content (64.2%) and creating assessment materials (60.1%), enhancing accessibility for students with disabilities was the next most frequently selected use (32.4% of the 173 AI users who answered).
-- **Competence tracked with use, imprecisely.** Among all AI users, 44.0% of those rating themselves competent reported accessibility use against 27.9% of others; among endorsers the direction was the same but the interval was wide enough to include no association.
+- **Endorsement far outpaced reported use.** Among the 160 AI-using educators who answered both items, 133 endorsed improved accessibility for diverse learners as a benefit, while just 51 reported using AI to enhance accessibility for students with disabilities.
+- **Most endorsers did not report the use.** Of the 133 endorsers, 87 did not select the reported-use option, whereas five respondents reported the use without endorsing the benefit.
+- **Accessibility was still the third most common activity.** After developing course content and creating assessment materials, enhancing accessibility for students with disabilities was the next most frequently selected use, chosen by about a third of the AI users who answered.
+- **Competence tracked with use, imprecisely.** Among all AI users, those rating themselves competent had about twice the odds of reporting accessibility use; among endorsers the direction was the same but the interval was wide enough to include no association.
 - **Subgroup tests found no detectable differences.** Reported use among endorsers did not differ detectably by sector, setting, gender or highest degree, though the authors caution the tests were underpowered.
-- **The write-in extension changed little.** Four inclusion-related write-ins from paired-sample respondents moved reported use from 51 to at most 55 of 160; the category that mattered instructionally, direct adaptation for learners, added one respondent.
-- **Educators described broader inclusion than the item captured.** Of 29 respondents describing realized or anticipated inclusion-adjacent use, 13 (44.8%) named no specific population, and only 8 of 26 learner-directed descriptions concerned students with disabilities.
+- **The write-in extension changed little.** Four inclusion-related write-ins from paired-sample respondents moved reported use only slightly; the category that mattered instructionally, direct adaptation for learners, added one respondent.
+- **Educators described broader inclusion than the item captured.** Of 29 respondents describing realized or anticipated inclusion-adjacent use, nearly half named no specific population, and only a minority of learner-directed descriptions concerned students with disabilities.
 
 ## Design and measures
 

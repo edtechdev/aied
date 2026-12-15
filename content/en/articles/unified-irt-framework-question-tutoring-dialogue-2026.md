@@ -1,7 +1,7 @@
 ---
 title: "A Unified Response Framework for Questions and Tutoring Dialogues"
 created: "2026-10-16T09:20:00-04:00"
-updated: "2026-10-16T09:20:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/unified-irt-framework-question-tutoring-dialogue-2026.md']
 confidence: high
@@ -23,19 +23,23 @@ ai_assist:
     role: drafting
     date: "2026-10-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Student models for [[online-teaching-and-learning|online learning]] platforms are built almost entirely on responses to standalone questions. [[knowledge-tracing|Knowledge tracing]] tracks ability over time and [[item-response-theory|item response theory]] calibrates item difficulty, but neither looks inside the [[intelligent-tutoring|tutoring dialogues]] that increasingly accompany practice, where a tutor's intermediate questions expose exactly which step a student can and cannot do. Duan, Woodhead, Miller-Vedam and Lan propose URF-QD, which identifies the mathematical subtasks tutors pose mid-dialogue, rewrites each into a self-contained question with GPT-5.4, and models original questions and dialogue subtasks on one shared IRT scale through a text-based difficulty encoder and a dynamic [[student-modeling|student ability]] state. A relative-order regularizer converts tutor moves — scaffold after struggle, push for rigor — into soft constraints on the difficulty of consecutive subtasks. On the Eedi and Khan Academy [[math-education|math]] datasets it beats strong baselines on question difficulty and response correctness prediction, recasting dialogue turns as fine-grained [[formative-assessment|formative assessments]], and it supports a preliminary tutor [[benchmark|benchmark]].
+> **Synthesis:** Duan, Woodhead, Miller-Vedam, and Lan (2026) start from the fact that student models for [[online-teaching-and-learning|online learning]] platforms are built almost entirely on responses to standalone questions. [[knowledge-tracing|Knowledge tracing]] tracks ability over time and [[item-response-theory|item response theory]] calibrates item difficulty, but neither looks inside the [[intelligent-tutoring|tutoring dialogues]] that increasingly accompany practice, where a tutor's intermediate questions expose exactly which step a student can and cannot do. The authors propose URF-QD, which identifies the mathematical subtasks tutors pose mid-dialogue, rewrites each into a self-contained question with GPT-5.4, and models original questions and dialogue subtasks on one shared IRT scale through a text-based difficulty encoder and a dynamic [[student-modeling|student ability]] state. A relative-order regularizer converts tutor moves — scaffold after struggle, push for rigor — into soft constraints on the difficulty of consecutive subtasks. On the Eedi and Khan Academy [[math-education|math]] datasets it beats strong baselines on question difficulty and response correctness prediction, recasting dialogue turns as fine-grained [[formative-assessment|formative assessments]], and it supports a preliminary tutor [[benchmark|benchmark]].
 
 ## Key Findings
 
 1. URF-QD puts original-question responses and tutor-posed dialogue subtasks on one shared 1PL IRT scale, and it leads all four difficulty-prediction metrics on both the Eedi and Khan Academy datasets.
-2. On Eedi it reduces difficulty-prediction MSE by 7.7% over the strongest baseline and improves PCC and SCC by 6.5% and 8.0%, reaching MSE 0.350, PCC 0.458, and SCC 0.447.
-3. On Khan Academy it reaches MSE 0.270, MAE 0.409, and PCC 0.446 over five-fold cross validation, improving all three over its original-question-only counterpart.
-4. Adding dialogue subtasks plus relative-order regularization lifts Eedi response-correctness AUC and accuracy by 6.3% and 4.5% (AUC 0.637, accuracy 0.598); Khan Academy reaches AUC 0.598, accuracy 0.676, and F1 0.798.
-5. Difficulty-order satisfaction rises from 0.699 with no regularization to 0.899 at λ = 1, showing tutor moves constrain the learned subtask difficulties.
-6. GPT-5.4 reaches a macro-F1 of 0.754 for tutor move annotation against human labels, and 85.5% of rewritten subtasks are judged both self-contained and faithful to the original mathematical demand.
+2. On Eedi it reduces difficulty-prediction MSE over the strongest baseline and improves both PCC and SCC.
+3. On Khan Academy it improves on its original-question-only counterpart across error and correlation metrics over cross validation.
+4. Adding dialogue subtasks plus relative-order regularization lifts Eedi response-correctness AUC and accuracy, and Khan Academy similarly improves on AUC, accuracy, and F1.
+5. Difficulty-order satisfaction rises substantially once regularization is added, showing tutor moves constrain the learned subtask difficulties.
+6. GPT-5.4 reaches a macro-F1 of 0.754 for tutor move annotation against human labels, and the large majority of rewritten subtasks are judged both self-contained and faithful to the original mathematical demand.
 
 ## A shared scale built from rewritten subtasks
 

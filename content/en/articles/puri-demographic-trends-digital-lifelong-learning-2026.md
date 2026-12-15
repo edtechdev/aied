@@ -1,7 +1,7 @@
 ---
 title: "Demographic Trends in Digital Lifelong Learning in the Age of AI"
 created: "2026-12-02T09:17:35-05:00"
-updated: "2026-12-02T09:17:35-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/puri-demographic-trends-digital-lifelong-learning-2026.md']
@@ -22,20 +22,24 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Puri, Sockalingam and Herremans ran two small online surveys to ask how adults use and value digital learning and [[generative-ai|AI tools]] across age groups. Survey A (118 usable responses, 2024) found that 84.7% reported using digital learning materials more often than before COVID-19 and that recalled relevance rose after the pandemic; quick and easy lessons were the most valued feature (80.5%), followed by [[adaptive-learning|adaptive learning]] (52.5%), while game-design elements were each chosen by 17% or fewer and gamification-motivation ratings did not differ by age. Survey B (81 responses, 2025) found text generation (70.0%) and conceptual understanding (65.0%) the most common AI uses, with 63% naming inaccurate responses as a concern. The authors analyze the surveys separately because respondent overlap cannot be ruled out, and they present the results as descriptive evidence from convenience samples, not as population estimates.
+> **Synthesis:** Puri, Sockalingam, and Herremans ran two small online surveys to ask how adults use and value digital learning and [[generative-ai|AI tools]] across age groups. Survey A (118 usable responses) found that most reported using digital learning materials more often than before COVID-19 and that recalled relevance rose after the pandemic; quick and easy lessons were the most valued feature (80.5%), followed by [[adaptive-learning|adaptive learning]], while game-design elements were rarely chosen and gamification-motivation ratings did not differ by age. Survey B (81 responses) found text generation and conceptual understanding the most common AI uses, with most naming inaccurate responses as a concern. The authors analyze the surveys separately because respondent overlap cannot be ruled out, and they present the results as descriptive evidence from convenience samples, not as population estimates.
 
 ## Key Findings
-1. **Digital learning use was reported as higher than before the pandemic.** 100 of 118 Survey A respondents (84.7%, with a 95% confidence interval of 77.2% to 90.1%) said they used digital learning materials more often than before COVID-19.
-2. **Recalled relevance rose after the pandemic.** 69 of 118 paired ratings increased and 6 decreased, a statistically significant shift on a Wilcoxon signed-rank test with a large effect, though both ratings were given in one sitting.
-3. **Ease of use dominated feature preference.** 89 of 115 respondents (77.4%) selected ease of use, and quick and easy lessons were the most-liked feature (95 of 118; 80.5%).
-4. **Adaptive learning was valued; game elements were not.** Adaptive learning was chosen by 62 respondents (52.5%) and certification by 51 (43.2%), while each game-design element was selected by 17% or fewer.
-5. **Gamification motivation did not vary by age.** Mean ratings ranged from 3.12 to 3.64 of 5 across age bands, but a Kruskal–Wallis test found no significant difference across groups.
-6. **AI use clustered around text and explanation.** Text generation (70.0%), conceptual understanding (65.0%) and research (52.5%) were the most reported uses in Survey B.
-7. **Inaccuracy was the leading AI concern.** 50 of 79 Survey B respondents (63%) selected inaccurate responses as a concern about AI tools.
+1. **Digital learning use was reported as higher than before the pandemic.** 100 of 118 Survey A respondents (84.7%) said they used digital learning materials more often than before COVID-19.
+2. **Recalled relevance rose after the pandemic.** Paired ratings rose more often than they fell, a statistically significant shift on a Wilcoxon signed-rank test with a large effect, though both ratings were given in one sitting.
+3. **Ease of use dominated feature preference.** Ease of use was selected by 77.4% of respondents, and quick and easy lessons were the most-liked feature (80.5%).
+4. **Adaptive learning was valued; game elements were not.** Adaptive learning was chosen by 52.5% and certification by 43.2%, while each game-design element was selected by 17% or fewer.
+5. **Gamification motivation did not vary by age.** Mean ratings sat in the middle of the scale across age bands, but a Kruskal–Wallis test found no significant difference across groups.
+6. **AI use clustered around text and explanation.** Text generation (70.0%), conceptual understanding (65.0%), and research (52.5%) were the most reported uses in Survey B.
+7. **Inaccuracy was the leading AI concern.** 63% of Survey B respondents selected inaccurate responses as a concern about AI tools.
 
 ## Two small surveys, deliberately kept separate
 

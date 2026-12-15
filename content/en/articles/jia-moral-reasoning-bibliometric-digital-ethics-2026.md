@@ -2,7 +2,7 @@
 title: "Mapping moral reasoning research among college students: a bibliometric analysis of traditional foundations and emerging digital ethics"
 published: "2026-10-31"
 created: "2026-11-02T09:12:23-05:00"
-updated: "2026-11-02T09:24:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/jia-moral-reasoning-bibliometric-digital-ethics-2026.md']
 source_url: "https://doi.org/10.1080/2331186X.2026.2728452"
@@ -18,20 +18,24 @@ ai_assist:
     role: drafting
     date: "2026-11-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 foundations: [ai-literacy]
 ethics: [ethics]
 methods: [network-analysis]
 ---
 
-> **Synthesis:** Jia, Parahakaran, Wider, Zhao and Wang (2026) map 677 Web of Science documents published between 1983 and 2024 to describe how research on college students' moral reasoning is actually organized. Co-citation analysis returns three clusters — moral judgment and its measurement, moral behavior and ethical decision-making, and moral disengagement — while keyword analysis places [[ethics|digital ethics]], [[academic-integrity|academic integrity]], and [[generative-ai|generative AI]] in a small, self-contained periphery. Their protocol is reported in enough detail to repeat: [[meta-analysis-systematic-review|PRISMA]]-based screening, VOSviewer 1.6.20, association-strength normalization, fractional counting, and thresholds rerun at adjacent values to confirm that the cluster solution was not an artifact of one cutoff. The authors read the pattern as theoretical continuity with contextual expansion rather than a paradigm shift: Kohlberg and Rest still hold the field's center, and [[ai-literacy|AI-related ethics]] is being assimilated through the vocabulary of cheating and misconduct. For [[higher-ed|higher education]], the practical claim is that digital ethics belongs inside [[critical-thinking|moral reasoning]] instruction rather than in a separate compliance module.
+> **Synthesis:** Jia, Parahakaran, Wider, Zhao, and Wang (2026) map 677 Web of Science documents published between 1983 and 2024 to describe how research on college students' moral reasoning is actually organized. Co-citation analysis returns three clusters — moral judgment and its measurement, moral behavior and ethical decision-making, and moral disengagement — while keyword analysis places [[ethics|digital ethics]], [[academic-integrity|academic integrity]], and [[generative-ai|generative AI]] in a small, self-contained periphery. Their protocol is reported in enough detail to repeat: [[meta-analysis-systematic-review|PRISMA]]-based screening, VOSviewer, association-strength normalization, fractional counting, and thresholds rerun at adjacent values to confirm that the cluster solution was not an artifact of one cutoff. The authors read the pattern as theoretical continuity with contextual expansion rather than a paradigm shift: Kohlberg and Rest still hold the field's center, and [[ai-literacy|AI-related ethics]] is being assimilated through the vocabulary of cheating and misconduct. For [[higher-ed|higher education]], the practical claim is that digital ethics belongs inside [[critical-thinking|moral reasoning]] instruction rather than in a separate compliance module.
 
 ## Key Findings
 
-1. The corpus comprised 677 documents from the Web of Science Core Collection covering 1983 to 2024, which had received 16,426 citations excluding self-citations, an h-index of 59, and an average of 24.26 citations per article.
+1. The corpus comprised 677 documents from the Web of Science Core Collection covering 1983 to 2024, which had received 16,426 citations excluding self-citations and an average of 24.26 citations per article.
 2. Co-citation analysis at a threshold of 20 citations identified 54 citing references and three clusters: moral judgment and development, moral behavior, and moral disengagement.
-3. Rest (1992) recorded the highest total link strength at 86, followed by Hanlin and Zucker (1986) and Rest et al. (1999) at 84 each — evidence that the Defining Issues Test, not shared theory alone, binds the developmental cluster together.
-4. Keyword analysis retained 57 terms appearing at least five times; "ethics" led with 41 occurrences, ahead of "moral reasoning" at 35, "moral judgment" at 34, and "college students" at 24.
+3. Rest recorded the highest total link strength, closely followed by Hanlin and Zucker and by Rest et al. — evidence that the Defining Issues Test, not shared theory alone, binds the developmental cluster together.
+4. Keyword analysis retained 57 terms appearing at least five times; "ethics" led with 41 occurrences, ahead of "moral reasoning," "moral judgment," and "college students."
 5. Four keyword clusters emerged, and the digital one — academic dishonesty, plagiarism, integrity, piracy — was the smallest at nine keywords, with members carrying low link strength relative to their frequency.
 6. Digital-ethics terms co-occur mainly with one another rather than across the network, which the authors interpret as a coherent specialty that has not diffused into the field's core vocabulary.
 

@@ -1,7 +1,7 @@
 ---
 title: "GAIVA: A Generative AI Framework for Human–AI Collaboration in Educational Video Analysis"
 created: "2026-11-05T20:00:00-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/zhou-gaiva-human-ai-video-analysis-2026.md']
 confidence: high
@@ -18,16 +18,20 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Zhou, Kang and Nguyen introduce GAIVA ([[generative-ai|Generative Artificial Intelligence]] for Video Analysis), a four-phase framework that pairs [[multimodal|multimodal large language models]] with text-only [[llm|large language models]] to transcribe, code, and interpret classroom video while keeping researchers in the loop at every stage. In a case study of five recordings from a simulation-based collaborative science activity, the role-assignment prompt produced the most balanced LLaVA transcriptions, and GPT-4o applied the resulting five-category codebook with inter-rater reliability comparable to human coders, reaching κ = 0.91 for Coordinated Collaboration against a human–human κ of 0.83. The pipeline also surfaced Peripheral Engagement, a construct absent from the guiding theories but stable across all ten coding batches, showing that [[ai-assisted-educational-research|AI-assisted video analysis]] can support both deductive alignment and inductive discovery.
+> **Synthesis:** Zhou, Kang, and Nguyen introduce GAIVA ([[generative-ai|Generative Artificial Intelligence]] for Video Analysis), a four-phase framework that pairs [[multimodal|multimodal large language models]] with text-only [[llm|large language models]] to transcribe, code, and interpret classroom video while keeping researchers in the loop at every stage. In a case study of five recordings from a simulation-based collaborative science activity, the role-assignment prompt produced the most balanced LLaVA transcriptions, and GPT-4o applied the resulting five-category codebook with inter-rater reliability comparable to human coders, reaching κ = 0.91 for Coordinated Collaboration against a human–human κ of 0.83. The pipeline also surfaced Peripheral Engagement, a construct absent from the guiding theories but stable across all ten coding batches, showing that [[ai-assisted-educational-research|AI-assisted video analysis]] can support both deductive alignment and inductive discovery.
 
 ## Key Findings
 
 1. **Prompt strategy drives transcription quality.** Across 250 transcriptions of 50 video segments, the five strategies scored reliably differently on all three dimensions: role-assignment was best balanced, chain-of-thought had the highest accuracy but lagged elsewhere, and the plain baseline scored lowest.
 2. **Human raters applied the scoring [[rubrics|rubric]] reliably.** On a double-coded subset of 50 outputs, the two raters reached 96.7% exact agreement on accuracy and nearly as high agreement on completeness and specificity, so the scores the model was judged against were stable.
-3. **Codebook development converged on five stable categories.** GPT-4o generated candidate codes from 500 transcriptions across 10 batches (each 18,485–19,892 tokens); within-batch consolidation trimmed 69 codes to 63, and cross-batch comparison found coordinated, parallel, and peripheral engagement in 10/10 batches (100% consistency), with asymmetric collaboration at 9/10 (90%) and disengagement at 8/10 (80%).
+3. **Codebook development converged on five stable categories.** GPT-4o generated candidate codes from hundreds of transcriptions across ten batches; within-batch consolidation trimmed the code list, and cross-batch comparison found coordinated, parallel, and peripheral engagement in every batch, with asymmetric collaboration in most and disengagement in a large majority.
 4. **Automated coding matched human agreement on most categories.** Across 50 randomly selected transcriptions, GPT-4o agreed with humans about as closely as the humans agreed with each other on Coordinated Collaboration and somewhat less closely on the rest, with Peripheral Engagement the most common code.
 5. **Transcript-based coding beat direct video coding.** Asking LLaVA to classify clips directly agreed with human coders poorly, close to or below chance on every category, while GPT-4o coding from transcripts reached the moderate to substantial agreement reported above.
 6. **Peripheral Engagement is an inductive discovery.** The construct — students individually focused but displaying peer awareness and readiness to re-engage — recurred across all ten independently generated codebooks yet had no direct precedent in Goodwin's or Dillenbourg's frameworks, illustrating how a consistent AI-assisted pipeline can surface constructs that are hard to notice at scale.
@@ -74,4 +78,4 @@ The staging result is the practical headline. In direct video-based coding, LLaV
 
 ## Citation
 
-Zhou, Y., Kang, J., & Nguyen, H. (2026). GAIVA: A Generative AI Framework for Human–AI Collaboration in Educational Video Analysis. *Journal of Educational Data Mining*, 18(1), 341-386.
+Zhou, Y., Kang, J., & Nguyen, H. (2026). [*GAIVA: A Generative AI Framework for Human–AI Collaboration in Educational Video Analysis*](https://jedm.educationaldatamining.org/index.php/JEDM/article/view/1002). *Journal of Educational Data Mining*, 18(1), 341-386.

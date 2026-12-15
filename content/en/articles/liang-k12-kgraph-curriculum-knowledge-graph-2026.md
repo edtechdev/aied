@@ -1,7 +1,7 @@
 ---
 title: "K12-KGraph: A Curriculum-Aligned Knowledge Graph for Benchmarking and Training Educational LLMs"
 created: "2026-09-29T17:53:57-04:00"
-updated: "2026-09-29T17:53:57-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/liang-k12-kgraph-curriculum-knowledge-graph-2026.md']
 confidence: high
@@ -21,18 +21,22 @@ ai_assist:
     role: drafting
     date: "2026-09-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Liang and colleagues (2026) argue that the [[benchmark|benchmarks]] for Chinese [[k-12|K–12]] education — C-Eval, GaokaoBench and EduEval among them — measure factual recall and leave "curriculum cognition" untested: the prerequisite chains, concept taxonomies and figure–concept links a [[teacher-role|teacher]] needs to sequence instruction. They built K12-KGraph from official People's Education Press textbooks for [[math-education|mathematics]], [[physics-education|physics]], [[chemistry-education|chemistry]] and [[biology-education|biology]], a [[knowledge-graph|knowledge graph]] of nine node types and fourteen relation types, and derived two resources: K12-Bench, a 23,640-question multi-select benchmark in five task [[parents-and-families|families]], and K12-Train, 7,335 fine-tuning samples (2,267 text-only, 5,068 [[multimodal|multimodal]]). Ten models answered K12-Bench zero-shot; Gemini-3-Flash reached 57.1% exact match and the strongest open-weight model, Gemma-4-31B-IT, 46.4%. Under a strictly matched 2,300-sample budget, training on K12-Train-Text beat equally sized subsets of eight mainstream instruction corpora on GaokaoBench and EduEval, and K12-Train-Full led three multimodal educational [[benchmark|benchmarks]] — evidence that curriculum structure, not exam recall, is what [[generative-ai|generative AI]] tutoring still lacks.
+> **Synthesis:** Liang and colleagues (2026) argue that the [[benchmark|benchmarks]] for Chinese [[k-12|K–12]] education — C-Eval, GaokaoBench, and EduEval among them — measure factual recall and leave "curriculum cognition" untested: the prerequisite chains, concept taxonomies, and figure–concept links a [[teacher-role|teacher]] needs to sequence instruction. They built K12-KGraph from official People's Education Press textbooks for [[math-education|mathematics]], [[physics-education|physics]], [[chemistry-education|chemistry]], and [[biology-education|biology]], a [[knowledge-graph|knowledge graph]] of nine node types and fourteen relation types, and derived two resources: K12-Bench, a large multi-select benchmark in five task [[parents-and-families|families]], and K12-Train, a set of text-only and [[multimodal|multimodal]] fine-tuning samples. Ten models answered K12-Bench zero-shot, with the strongest reaching 57.1% exact match, and under a matched budget training on K12-Train-Text beat equally sized subsets of eight mainstream instruction corpora on GaokaoBench and EduEval; K12-Train-Full led three multimodal educational [[benchmark|benchmarks]] — evidence that curriculum structure, not exam recall, is what [[generative-ai|generative AI]] tutoring still lacks.
 
 ## Key Findings
 1. **Benchmarks test answers, not curriculum structure.** The paper separates factual recall from curriculum cognition: prerequisite order, concept taxonomy, experiment–concept links and where an idea sits in the textbook.
 2. **One graph backs both resources.** K12-KGraph covers four subjects of People's Education Press textbooks and defines nine node types and fourteen relation types across textual and [[multimodal|multimodal]] components.
-3. **Ten models stalled on K12-Bench.** Gemini-3-Flash reached 57.1% exact match and Gemma-4-31B-IT 46.4% on 23,640 multi-select questions; Prereq and Neighbor stayed below 35% even for the best model.
+3. **Ten models stalled on K12-Bench.** The best exact-match score was 57.1%, the strongest open-weight model reached 46.4%, and Prereq and Neighbor stayed below 35% even for the best model.
 4. **Smaller models were barely above guessing.** Meta-LLaMA-3-8B-Instruct scored 7.2% exact match overall against a random baseline of 6.7%, while the Ground and Evidence tasks drew the highest scores, above 75% and 72%.
 5. **Curriculum-grounded data was sample-efficient.** At a matched 2,300-sample budget, K12-Train-Text beat eight equally sized instruction corpora, adding 24.1 GaokaoBench points over the strongest baseline on Qwen3-4B-Base and 32.4 on Llama3.1-8B-Base.
 6. **Gains transferred beyond the trained subjects.** K12-Train covers only mathematics, physics, chemistry and biology, yet it also produced the top Chinese (120.18) and humanities mathematics (132.00) scores on GaokaoBench.
-7. **Textual and visual supervision were complementary.** K12-Train-Full, combining 2,267 text-only and 5,068 multimodal samples, led Gaokao-MM (39.9), MDK12-Bench (52.94) and K12Vista (79.95) among all training configurations.
+7. **Textual and visual supervision were complementary.** K12-Train-Full, combining text-only and multimodal samples, led Gaokao-MM, MDK12-Bench, and K12Vista among all training configurations.
 
 ## Building K12-KGraph from the textbooks
 K12-KGraph is extracted from textbook PDFs in [[math-education|mathematics]], [[physics-education|physics]], [[chemistry-education|chemistry]] and [[biology-education|biology]]. The pipeline runs in five stages: an OCR parser converts the PDFs into Markdown and a table-of-contents parser splits them into section files; GPT-5.2 extracts nodes and edges under a schema-aware prompt that requires an evidence citation or confidence score per edge; per-section graphs are merged bottom-up with deduplication; and depth-first cycle detection enforces a DAG over taxonomic and [[recommender-systems-and-learning-paths|prerequisite relations]]. The multimodal side adds Figure and VisualElement nodes with illustrates, refers_to, requires_figure and supports_edge relations that ground knowledge in textbook images. The merged graph holds 6,579 concepts, 1,364 skills, 652 experiments and 1,171 exercises across 48 books, plus 7,388 figures and 10,203 visual elements. Twelve subject specialists verified every node and edge, with Fleiss' κ = 0.84 overall and weakest agreement on the semantic relates_to relation (0.69).

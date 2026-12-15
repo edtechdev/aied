@@ -1,7 +1,7 @@
 ---
 title: "Enhancing the De-identification of Personally Identifiable Information in Educational Data"
 created: "2026-11-05T19:50:53-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/ji-de-identification-personally-identifiable-information-2025.md']
 confidence: high
@@ -18,19 +18,23 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Ji, Shen, Koedinger and Lin evaluate five PII-detection configurations — Microsoft Presidio, Azure AI Language, prompted and fine-tuned [[llm|GPT-4o-mini]], and a two-stage verifier — on two public corpora of student text: the CRAPII MOOC essays (22,688 samples) and the Teacher-Student Chatroom Corpus (260 sessions). The fine-tuned GPT-4o-mini model reaches the highest recall (0.9589) and F5 score (0.9377) at \$0.92 per 1M tokens, about one sixth of Azure AI Language's per-token price, and a verifier stage lifts precision to 0.8893 where false positives would corrupt the corpus. Where the two Microsoft baselines detect African and Asian names significantly less reliably, the fine-tuned model shows no significant group differences, and fine-tuning on just 10 transcripts generalizes to a new corpus at recall 0.9895. The work anchors [[privacy|privacy]] practice: accurate, category-labeled PII detection is the foundation for Hidden-in-Plain-Sight de-identification that replaces sensitive entities with synthetic surrogates instead of merely redacting them.
+> **Synthesis:** Ji, Shen, Koedinger, and Lin (2025) evaluate five PII-detection configurations — Microsoft Presidio, Azure AI Language, prompted and fine-tuned [[llm|GPT-4o-mini]], and a two-stage verifier — on two public corpora of student text: the CRAPII MOOC essays and the Teacher-Student Chatroom Corpus. The fine-tuned GPT-4o-mini model reaches the highest recall (0.9589) at \$0.92 per 1M tokens, about one sixth of Azure AI Language's per-token price, and a verifier stage lifts precision to 0.8893 where false positives would corrupt the corpus. Where the two Microsoft baselines detect African and Asian names significantly less reliably, the fine-tuned model shows no significant group differences, and fine-tuning on just 10 transcripts generalizes to a new corpus at recall 0.9895. The work anchors [[privacy|privacy]] practice: accurate, category-labeled PII detection is the foundation for Hidden-in-Plain-Sight de-identification that replaces sensitive entities with synthetic surrogates instead of merely redacting them.
 
 ## Key Findings
 
-1. **Fine-tuning outperformed every alternative on recall.** On the 13,613-file CRAPII test set, fine-tuned GPT-4o-mini achieved recall 0.9589 with precision 0.6042 (F1 0.7413, F5 0.9377); few-shot prompted GPT-4o-mini reached recall 0.7781 and precision 0.6593 (F1 0.7138).
-2. **Baselines were recall-oriented but imprecise on student text.** Presidio with en_core_web_lg scored precision 0.1505 and recall 0.7103; its transformer variant en_core_web_trf scored precision 0.2092 and recall 0.8368; Azure AI Language scored precision 0.2462 and recall 0.9212 (F1 0.3885).
-3. **A two-stage verifier bought precision at a recall cost.** Verifier Model I (without chain-of-thought) reached the highest precision of all seven configurations (0.8893) with recall 0.8023; Verifier Model II (with chain-of-thought) balanced the trade better at precision 0.7600 and recall 0.8648.
-4. **The fine-tuned model was also the cost winner.** Azure AI Language cost \$63.27 (\$4.90 per 1M tokens) versus \$11.93 (\$0.92 per 1M) for fine-tuned GPT-4o-mini and \$5.22 (\$0.40 per 1M) for prompting; GPT-4o-mini costs 1/200 of GPT-4 per 1M input tokens and 1/100 per 1M output tokens.
-5. **Cultural bias lived in the baselines, not in the fine-tuned model.** Presidio's name recall was 0.7647 for African and 0.8640 for Asian names versus 0.9024 for European and 0.9091 for American names, a gap Mann-Whitney U tests flagged as significant; fine-tuned GPT-4o-mini ranged from 0.9748 to 0.9840 across the four culture groups with no significant differences. Gender gaps were minimal in every model (for example 0.9646 male versus 0.9591 female for GPT-4o-mini).
-6. **Ten transcripts transferred the model to a new corpus.** Fine-tuning on 10 of the 260 TSCC chat sessions raised the fine-tuned model to recall 0.9895 and precision 0.9708 (F1 0.9801, F5 0.9887).
+1. **Fine-tuning outperformed every alternative on recall.** On the CRAPII test set, fine-tuned GPT-4o-mini achieved recall 0.9589 with precision 0.6042; few-shot prompted GPT-4o-mini reached lower recall and precision (F1 0.7138).
+2. **Baselines were recall-oriented but imprecise on student text.** Presidio scored precision 0.1505 and Azure AI Language precision 0.2462 despite higher recall; Presidio's transformer variant scored slightly better on both.
+3. **A two-stage verifier bought precision at a recall cost.** Verifier Model I reached the highest precision of all configurations (0.8893) with recall 0.8023; Verifier Model II traded some precision for better recall.
+4. **The fine-tuned model was also the cost winner.** Fine-tuning cost far less than Azure AI Language and far more than prompting; GPT-4o-mini also costs a fraction of GPT-4 per million input and output tokens.
+5. **Cultural bias lived in the baselines, not in the fine-tuned model.** Presidio and Azure AI Language recalled African names significantly less often than European or American names, while fine-tuned GPT-4o-mini showed no significant differences across the four culture groups, and gender gaps were minimal in every model.
+6. **Ten transcripts transferred the model to a new corpus.** Fine-tuning on just 10 transcripts raised the fine-tuned model to recall 0.9895 and precision 0.9708.
 
 ## Why detection precision shapes de-identification quality
 
@@ -67,4 +71,4 @@ The TSCC dataset holds 260 chatroom sessions with 41.4K conversational turns and
 
 ## Citation
 
-Ji, Z., Shen, Y., Koedinger, K. R., & Lin, J. (2025). Enhancing the De-identification of Personally Identifiable Information in Educational Data. *Journal of Educational Data Mining*, 17(2), 55-85.
+Ji, Z., Shen, Y., Koedinger, K. R., & Lin, J. (2025). [Enhancing the De-identification of Personally Identifiable Information in Educational Data](https://jedm.educationaldatamining.org/index.php/JEDM/article/view/936). *Journal of Educational Data Mining*, 17(2), 55-85.

@@ -1,7 +1,7 @@
 ---
 title: "Are Large Language Models Reliable across Services and over (a Short) Time? An Exploratory Study in Sociology with Pedagogical Implications"
 created: "2026-11-17T05:40:00-05:00"
-updated: "2026-11-17T05:40:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 authors: ["Dixon, J. C.", "Buchmann, H."]
 published: "2026"
@@ -23,10 +23,14 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Dixon and Buchmann (2026) put a 20-question sociology multiple-choice quiz to ChatGPT, DeepSeek and Gemini on every day of two seven-day windows, April 21–27 and June 13–19, 2025, and asked whether the services agree with each other and with themselves. They largely do: combined kappa runs from 0.91 to 1.00, and the three services gave identical answers on 263 of 279 opportunities (94%). The disagreement that exists is not random. It concentrates on two questions that were sensitive, required [[critical-thinking|higher-order thinking]], or both, which is where an instructor's own judgment matters most.
+> **Synthesis:** Dixon and Buchmann (2026) put a sociology multiple-choice quiz to ChatGPT, DeepSeek, and Gemini on every day of two seven-day windows (April and June 2025), and asked whether the services agree with each other and with themselves. They largely do: combined kappa runs from 0.91 to 1.00, and the three services gave identical answers on 263 of 279 opportunities (94%). The disagreement that exists is not random. It concentrates on two questions that were sensitive, required [[critical-thinking|higher-order thinking]], or both, which is where an instructor's own judgment matters most.
 
 ## Key Findings
 

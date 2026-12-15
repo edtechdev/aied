@@ -1,7 +1,7 @@
 ---
 title: "Adoption of artificial intelligence in academic libraries: A systematic review of current practices, challenges, and research opportunities"
 created: "2026-11-05T03:32:52-05:00"
-updated: "2026-11-05T03:55:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2025-12-11"
 doi: "10.1016/j.acalib.2025.103185"
@@ -21,23 +21,27 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [libraries, information-and-media-literacy, librarians, ai-literacy, generative-ai, governance]
 ---
 
-> **Synthesis:** Ayinde, Ebiefung and Oladokun review 29 studies published between 2020 and 2024 to ask what academic libraries actually do with [[generative-ai|AI]], what stops them, and what should be studied next. The practices sort into six dimensions — technical services, reference and information services, administrative and circulation services, collection development, [[information-and-media-literacy|information literacy and user education]], and professional development — and reference is the center of gravity: AI for directional and ready-reference questions appears in 34.48% of the reviewed studies. The barriers are organizational more than technical. Funding is named in 48.28% of studies and technical skill and data-quality gaps in 58.62%, while fear of job loss appears in only 13.79%. The authors read the pattern as a field automating transactional work first and leaving judgment work human, and they call for user-driven research rather than more pilot descriptions.
+> **Synthesis:** Ayinde, Ebiefung, and Oladokun review 29 studies published over a five-year window to ask what academic libraries actually do with [[generative-ai|AI]], what stops them, and what should be studied next. The practices sort into six dimensions — technical services, reference and information services, administrative and circulation services, collection development, [[information-and-media-literacy|information literacy and user education]], and professional development — and reference is the center of gravity: AI for directional and ready-reference questions appears in 34.48% of the reviewed studies. The barriers are organizational more than technical. Funding is named in 48.28% of studies and technical skill and data-quality gaps in 58.62%, while fear of job loss appears in only about one in seven. The authors read the pattern as a field automating transactional work first and leaving judgment work human, and they call for user-driven research rather than more pilot descriptions.
 
 ## Key Findings
 
-1. The review follows PRISMA across Web of Science, Scopus and LISA, moving from 319 records to 221 screened, 80 full texts and 29 included studies; 28 are journal articles and one is a conference paper, and none used a mixed-method design.
+1. The review follows PRISMA across Web of Science, Scopus, and LISA, narrowing the records to 29 included studies; 28 are journal articles and one is a conference paper, and none used a mixed-method design.
 2. Reference and information services are the most prominent application: AI for answering directional and ready-reference questions appears in 34.48% (9) of the 29 studies.
-3. Cataloguing and chat-transcribed or expedited reference tie for second at 27.58% (8) each; classification appears in 24.13%, indexing in 10.34%, and intelligent content extraction, acquisition assistance, metadata generation, automation and rare-resource curation in a single study each (3.45%).
+3. Cataloguing and chat-transcribed or expedited reference tie for second at just over a quarter each; classification follows at about a quarter, indexing at about a tenth, and intelligent content extraction, acquisition assistance, metadata generation, automation, and rare-resource curation in a single study each.
 4. Funding is the most cited institutional barrier at 48.28% (14 studies).
 5. Technical challenges — gaps in technological skill, hallucinated or confusing bot responses, insufficient datasets, deficient bibliographic data — appear in 17 of 29 studies (58.62%).
 6. Infrastructure problems are cited in 12 studies (41.38%), including inadequate infrastructure (20.69%), limited power supply (10.34%), poor networking and outdated technology.
 7. Ethical concerns — academic integrity, bias and false information, intellectual property, plagiarism, copyright, privacy, cybersecurity — appear in 31.03% of studies.
 8. Fear of job loss is the most cited individual challenge, in 4 of 29 studies (13.79%), with resistance to change in 6.89%.
 9. Environmental challenges appear in four articles (13.8%): public misunderstanding of AI capability, global governance disparities, and exposure to international standards.
-10. Only one study used a quality checklist (Liu and Liu, 2023) with an inclusion threshold of 5 or higher; 15 of the 29 (51.72%) were published in 2024, and the *Journal of Academic Librarianship* and *Library Philosophy and Practice* each supplied three (10.3%).
+10. Only one study used a quality checklist (Liu and Liu, 2023) with an inclusion threshold of 5 or higher; over half of the 29 were published in 2024, and the *Journal of Academic Librarianship* and *Library Philosophy and Practice* each supplied three.
 
 ## What the adoption pattern says
 

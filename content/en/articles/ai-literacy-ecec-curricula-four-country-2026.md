@@ -2,7 +2,7 @@
 title: "AI literacy for AI natives? A four-country comparison"
 doi: "10.1007/s44436-026-00045-3"
 created: "2026-10-15T09:15:00-04:00"
-updated: "2026-10-15T09:15:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/ai-literacy-ecec-curricula-four-country-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Using neo-ecological theory and a five-component [[ai-literacy|AI literacy]] progression model, this [[qualitative-research|document analysis]] asks whether early childhood education and care (ECEC) [[curriculum-design|curriculum-guiding documents]] in Australia, China, Japan and South Korea reflect emerging AI literacy. It finds that [[early-childhood-elementary-ai-education|early childhood]] guidance lags far behind AI's spread into children's homes: the Japanese and South Korean curricula and China's national guidelines contain no explicit AI reference, and although Shanghai's strategic action plan folds kindergartens into a citywide [[ai-education|AI education]] agenda, it specifies no learning progressions for young children. Australia shows only limited, uneven alignment, strongest in "Interacting with AI Agents" and entirely absent in "Understanding Human-AI Relationships." Because [[generative-ai|AI]] literacy development is left largely to the home, the authors warn that widening differences in children's foundational capabilities may entrench [[equity-in-ai-education|educational disadvantage]] along AI literacy lines in what some call the "AI arms race." They argue that curriculum documents should articulate explicit, [[culturally-relevant-pedagogy|culturally responsive]] AI literacy priorities and developmental expectations for young children.
+> **Synthesis:** Cohrssen, Madanipour, Guarrella, Chen, and Park (2026), in a [[qualitative-research|document analysis]] using neo-ecological theory and a five-component [[ai-literacy|AI literacy]] progression model, ask whether early childhood education and care (ECEC) [[curriculum-design|curriculum-guiding documents]] in Australia, China, Japan, and South Korea reflect emerging AI literacy. It finds that [[early-childhood-elementary-ai-education|early childhood]] guidance lags far behind AI's spread into children's homes: the Japanese and South Korean curricula and China's national guidelines contain no explicit AI reference, and although Shanghai's strategic action plan folds kindergartens into a citywide [[ai-education|AI education]] agenda, it specifies no learning progressions for young children. Australia shows only limited, uneven alignment, strongest in "Interacting with AI Agents" and entirely absent in "Understanding Human-AI Relationships." Because [[generative-ai|AI]] literacy development is left largely to the home, the authors warn that widening differences in children's foundational capabilities may entrench [[equity-in-ai-education|educational disadvantage]] along AI literacy lines in what some call the "AI arms race." They argue that curriculum documents should articulate explicit, [[culturally-relevant-pedagogy|culturally responsive]] AI literacy priorities and developmental expectations for young children.
 
 ## Key Findings
 1. Japan's and South Korea's national ECEC curricula contain no explicit reference to AI literacy, prioritizing human-to-human relationships, group harmony and offline safety over digital or AI-mediated learning experiences.

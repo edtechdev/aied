@@ -1,7 +1,7 @@
 ---
 title: "Style as a Confound: False Positives in AI Detection of Non-Native Academic Writing"
 created: "2026-10-18T13:56:00-04:00"
-updated: "2026-10-18T13:56:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/2608.26710.md']
 confidence: high
@@ -18,20 +18,24 @@ ai_assist:
     role: drafting
     date: "2026-10-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Park, Jeong and Kim (2026) turn a professional academic editing service into a natural experiment for [[ai-detection|AI-text detection]]: each of 135,389 document pairs holds authorship, topic and content fixed while changing only the language, because a native-speaker editor revised a manuscript written by a non-native English speaker. Across 13 off-the-shelf detectors, false-positive rates on human-written academic text span the whole range from 0.0% to 100.0%, and the token-statistics family flags almost everything — Log-rank 100.0%, GLTR 99.9%. More consequentially, the same edits move detectors in opposite directions: MAGE becomes 10.7 percentage points less likely to cry AI and RADAR 4.7 points less likely, while Fast-DetectGPT rises 4.6 points and LastDE+ 5.8 points, with the size of the shift tracking how heavily the editor revised. The authors therefore read detector output as a mixture of provenance and language-quality signals, which makes professionally edited, non-native-authored work a systematically flagged population.
+> **Synthesis:** Park, Jeong, and Kim (2026) turn a professional academic editing service into a natural experiment for [[ai-detection|AI-text detection]]: each document pair holds authorship, topic, and content fixed while changing only the language, because a native-speaker editor revised a manuscript written by a non-native English speaker. Across 13 off-the-shelf detectors, false-positive rates on human-written academic text span the whole possible range, and the token-statistics family flags almost everything. More consequentially, the same edits move detectors in opposite directions: some become less likely to cry AI, while Fast-DetectGPT and LastDE+ become more likely, with the size of the shift tracking how heavily the editor revised. The authors therefore read detector output as a mixture of provenance and language-quality signals, which makes professionally edited, non-native-authored work a systematically flagged population.
 
 ## Key Findings
 
-1. The design isolates style from authorship. 135,389 original-and-edited manuscript pairs from a commercial academic English editing service (2018–2025), spanning more than 40 disciplines, were scored by 13 publicly available detectors in off-the-shelf configurations.
-2. Baseline false-positive rates occupy the entire possible range. On pre-ChatGPT manuscripts (2018–2022), where any AI classification is by construction a false positive, rates for human-written texts ran from 0.0% to 100.0%.
-3. Token-statistics detectors flag nearly all human academic prose. Before editing they labeled 100.0% of documents (Log-rank), 99.9% (GLTR), 99.8% (Log-likelihood) and 99.8% (Entropy) as AI-generated.
-4. The other families split widely. Classifier-based detectors ranged from 93.1% (RoBERTa) and 88.3% (RADAR) to 16.7% (MAGE), while zero-shot detectors ranged from 25.2% (Fast-DetectGPT) and 19.9% (LastDE+) down to 0.0% (Binoculars).
-5. Editing pushes identical text in both directions. MAGE moved −0.108 in score and −10.7 percentage points in false positives, RADAR −0.037 and −4.7, BiScope −0.019 and −0.5, against Fast-DetectGPT at +0.032 and +4.6, LastDE+ at +0.027 and +5.8, and RoBERTa at +0.017 and +1.7.
-6. The shift scales with editing intensity. MAGE's mean score change runs from −0.032 in the weakest editing quintile to −0.214 in the strongest, with correlations of −0.193 for MAGE and −0.418 for BiScope, while Entropy (+0.343) and Log-rank (+0.293) move toward AI as revision grows; explanatory power stays modest (R2 ≤ 0.041).
-7. Fluency, not meaning, drives the score. Edit-token ratio correlates with score shift at +0.286 for statistical detectors and −0.089 for supervised ones, and function-word and syntactic ratios track shifts more closely than semantic content, so a flag may signal polished English rather than machine authorship.
+1. The design isolates style from authorship. Original-and-edited manuscript pairs from a commercial academic English editing service spanning more than 40 disciplines were scored by 13 publicly available detectors in off-the-shelf configurations.
+2. Baseline false-positive rates occupy the entire possible range. On pre-ChatGPT manuscripts, where any AI classification is by construction a false positive, rates for human-written texts ran from near zero to complete flagging.
+3. Token-statistics detectors flag nearly all human academic prose. Before editing they labeled nearly every document (Log-rank, GLTR, Log-likelihood, Entropy) as AI-generated.
+4. The other families split widely. Classifier-based detectors ranged from nearly complete flagging (RoBERTa, RADAR) to a low rate (MAGE), while zero-shot detectors ranged from about a quarter (Fast-DetectGPT) and a fifth (LastDE+) down to none (Binoculars).
+5. Editing pushes identical text in both directions. MAGE and RADAR became less likely to cry AI, BiScope barely moved, and Fast-DetectGPT, LastDE+, and RoBERTa moved toward AI.
+6. The shift scales with editing intensity. MAGE's score change grows from the weakest editing quintile to the strongest, with Entropy and Log-rank moving toward AI as revision grows, while explanatory power stays modest.
+7. Fluency, not meaning, drives the score. Edit-token ratio correlates with score shift more closely for statistical detectors than for supervised ones, and function-word and syntactic ratios track shifts more closely than semantic content, so a flag may signal polished English rather than machine authorship.
 
 ## Editing as a natural experiment
 

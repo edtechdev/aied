@@ -1,7 +1,7 @@
 ---
 title: "CLST: Cold-Start Mitigation in Knowledge Tracing by Aligning a Generative Language Model as a Students' Knowledge Tracer"
 created: "2026-11-05T19:50:53-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/jung-clst-cold-start-knowledge-tracing-2025.md']
 confidence: high
@@ -18,20 +18,24 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Jung, Yoo, Yoon and Jang align a generative [[llm|large language model]] with [[knowledge-tracing|knowledge tracing]] by expressing the task itself as natural language and fine-tuning the model on problem-solving histories. Their CLST, trained on fewer than 100 students, matched or beat every ID-based baseline in cold-start scenarios across mathematics, social studies and science, and transferred across subjects when target-domain data was scarce. Fine-tuning proved essential, description-based exercise representation beat ID-based representation, and mastery estimates for related knowledge components moved together.
+> **Synthesis:** Jung, Yoo, Yoon, and Jang align a generative [[llm|large language model]] with [[knowledge-tracing|knowledge tracing]] by expressing the task itself as natural language and fine-tuning the model on problem-solving histories. Their CLST, trained on fewer than 100 students, matched or beat every ID-based baseline in cold-start scenarios across mathematics, social studies, and science, and transferred across subjects when target-domain data was scarce. Fine-tuning proved essential, description-based exercise representation beat ID-based representation, and mastery estimates for related knowledge components moved together.
 
 ## Key Findings
 
-1. **Best or tied-best in every cold-start condition.** CLST posted the top AUC on every dataset and training size, ahead of the second-best model by up to 24.52% with 8 training students, 14.66% with 16, 12.31% with 32 and 8.71% with 64.
-2. **Gains were largest where data was scarcest.** Improvement over the best baseline reached 13.69% on NIPS34, 5.62% on Algebra05, 24.52% on Assist09, 11.82% on the Classting science data and 9.62% on the Classting social studies data.
-3. **Natural language descriptions beat IDs.** Representing each exercise by its knowledge-component name outperformed representing it by KC ID in most cases, for example 0.655 versus 0.584 AUC on Algebra05 with 8 students and 0.711 versus 0.691 on Assist09 with 64.
-4. **Fine-tuning is essential.** The model fine-tuned with 8 students' data improved AUC by at least 1.55% and up to 5.66% over the untuned model; with 64 students the gain was at least 5.33% and up to 11.94%, and output calibration improved markedly as fine-tuning data grew from 16 to 64 students.
-5. **Cross-domain transfer works.** With a target-domain training set of 16 students or fewer, the model tuned on another domain performed better in all cases: on Assist09, CLST trained on full NIPS34 or Algebra05 data reached 0.690 and 0.706 AUC respectively.
+1. **Best or tied-best in every cold-start condition.** CLST posted the top AUC on every dataset and training size, ahead of the second-best model by up to 24.52% with 8 training students.
+2. **Gains were largest where data was scarcest.** Improvement over the best baseline was largest on the smallest datasets, including NIPS34, Algebra05, Assist09, and the Classting science and social studies data.
+3. **Natural language descriptions beat IDs.** Representing each exercise by its knowledge-component name outperformed representing it by KC ID in most cases.
+4. **Fine-tuning is essential.** The fine-tuned model improved AUC over the untuned model at every training size, with gains growing with the amount of fine-tuning data, and output calibration improved markedly as the fine-tuning set grew.
+5. **Cross-domain transfer works.** With a small target-domain training set, the model tuned on another domain performed better in all cases, including on Assist09 when trained on full NIPS34 or Algebra05 data.
 6. **Related skills move together.** Learning trajectory and inter-skill influence analyses showed mastery estimates for conceptually related skills rising and falling together; for "Area Circle" the strongest influences were "Area Rectangle" and "Area Triangle".
-7. **Fine-tuning carries a real energy bill.** Training CLST on Algebra05, about 21k samples, took roughly 6.8 hours and an estimated 1.7 kWh on an RTX A6000, while fine-tuning AKT on the same dataset took 50 seconds and 3.47 Wh — about 490 times more energy efficient.
+7. **Fine-tuning carries a real energy bill.** Training CLST on Algebra05 took hours and kilowatt-hours on a single GPU, while fine-tuning AKT on the same dataset took seconds and a tiny fraction of the energy — roughly hundreds of times more energy efficient.
 
 ## Knowledge tracing recast as language processing
 
@@ -68,4 +72,4 @@ The learning trajectory analysis answers RQ3: predicted mastery for a KC rises a
 
 ## Citation
 
-Jung, H., Yoo, J., Yoon, Y., & Jang, Y. (2025). CLST: Cold-Start Mitigation in Knowledge Tracing by Aligning a Generative Language Model as a Students' Knowledge Tracer. *Journal of Educational Data Mining*, 17(2), 86-117.
+Jung, H., Yoo, J., Yoon, Y., & Jang, Y. (2025). [*CLST: Cold-Start Mitigation in Knowledge Tracing by Aligning a Generative Language Model as a Students' Knowledge Tracer*](https://jedm.educationaldatamining.org/index.php/JEDM/article/view/854). *Journal of Educational Data Mining*, 17(2), 86-117.

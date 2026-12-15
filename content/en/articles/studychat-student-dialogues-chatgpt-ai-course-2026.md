@@ -2,7 +2,7 @@
 title: "The StudyChat Dataset: Analyzing Student Dialogues With ChatGPT in an Artificial Intelligence Course"
 doi: "10.48550/arXiv.2503.07928"
 created: "2026-08-16T18:05:58-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [self-regulated-learning]
@@ -14,9 +14,14 @@ sources: ['raw/papers/studychat-student-dialogues-chatgpt-ai-course-2026.md']
 confidence: high
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** McNichols, Ikram and Lan (2026) introduce **StudyChat**, a publicly available dataset capturing real-world student interactions with an [[llm|LLM]]-powered tutoring [[conversational-ai|chatbot]] in a semester-long, university-level AI course. Across two semesters (Fall 2024, Spring 2025) at UMass Amherst, 203 consenting students (of 295 enrolled) produced 2,214 student–LLM conversations totaling 16,851 utterances across 7 programming assignments, plus 924 graded submissions from 158 students. Interactions were logged via a custom web app that replicates [[generative-ai|ChatGPT]]'s core functionality (backed by gpt-4o-mini), and every utterance was annotated with a two-level dialogue-act (DA) schema (8 broad, 31 specific labels) validated through human and LLM agreement (Cohen's κ = 0.91 broad-level). Regression and clustering analyses find that students who prompt LLMs for conceptual understanding and coding help tend to perform better on assignments and exams, while those who use LLMs to write reports and circumvent assignment learning objectives have lower exam outcomes — providing data-driven evidence for how student LLM usage relates to [[learning-gains|learning gains]].
+> **Synthesis:** McNichols, Ikram, and Lan (2026) introduce **StudyChat**, a publicly available dataset capturing real-world student interactions with an [[llm|LLM]]-powered tutoring [[conversational-ai|chatbot]] in a semester-long, university-level AI course. Across two semesters (Fall 2024, Spring 2025) at UMass Amherst, consenting students produced thousands of student–LLM conversations totaling tens of thousands of utterances across several programming assignments, plus graded submissions. Interactions were logged via a custom web app that replicates [[generative-ai|ChatGPT]]'s core functionality (backed by gpt-4o-mini), and every utterance was annotated with a two-level dialogue-act (DA) schema validated through human and LLM agreement. Regression and clustering analyses find that students who prompt LLMs for conceptual understanding and coding help tend to perform better on assignments and exams, while those who use LLMs to write reports and circumvent assignment learning objectives have lower exam outcomes — providing data-driven evidence for how student LLM usage relates to [[learning-gains|learning gains]].
 
 ## Key Findings
 
@@ -48,4 +53,4 @@ page_kind: [evaluation]
 
 ## Citation
 
-McNichols, H., Ikram, F., & Lan, A. (2026). [*The StudyChat Dataset: Analyzing Student Dialogues With ChatGPT in an Artificial Intelligence Course*](https://arxiv.org/abs/2503.07928). In *Proceedings of the 16th International Learning Analytics and Knowledge Conference (LAK '26)*, Bergen, Norway. ACM. https://doi.org/10.48550/arXiv.2503.07928
+McNichols, H., Ikram, F., & Lan, A. (2026). [*The StudyChat Dataset: Analyzing Student Dialogues With ChatGPT in an Artificial Intelligence Course*](https://arxiv.org/abs/2503.07928). In *Proceedings of the 16th International Learning Analytics and Knowledge Conference (LAK '26)*, Bergen, Norway. ACM.

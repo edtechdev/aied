@@ -1,7 +1,7 @@
 ---
 title: "Dynamic Learning Solutions: A System for Personalized Educational Video Generation"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 pedagogy: [video-education]
 technology: [adaptive-learning, generative-ai, multimodal, personalized-learning, rag]
@@ -13,9 +13,14 @@ page_kind: [implementation]
 discipline: [science education, math education]
 audience: [instructors, learners]
 level: k 12
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Dynamic Learning Solutions is an end-to-end pipeline that turns a student-uploaded textbook PDF into a narrated, animated video answer to that student's question. A [[rag|retrieval-augmented generation]] stage built on LangChain indexes the document in Chroma with GPT4All MiniLM-L6 embeddings, retrieves context and writes a multi-scene script with explicit "visuals of" prompts; Stable Diffusion renders each scene, DynamiCrafter animates it, Google [[speech-and-voice-technologies|Text-to-Speech]] narrates it, and MoviePy assembles the synchronised result behind a Streamlit interface. The pipeline is tuned for NCERT textbooks — the standardized Indian school books — with regex cleaning of page furniture and figure-reference handling, and it supports English-to-Hindi, Kannada, Tamil and Telugu narration. The authors report a demonstration to students and teachers who preferred the video explanations to plain text, but the evaluation is [[qualitative-research|qualitative]] only: no retrieval accuracy, no correctness measure and no [[learning-gains|learning gains]] data are reported.
+> **Synthesis:** Sridhar et al. (2026) present Dynamic Learning Solutions, an end-to-end pipeline that turns a student-uploaded textbook PDF into a narrated, animated video answer to that student's question. A [[rag|retrieval-augmented generation]] stage built on LangChain indexes the document in Chroma with GPT4All MiniLM-L6 embeddings, retrieves context and writes a multi-scene script with explicit "visuals of" prompts; Stable Diffusion renders each scene, DynamiCrafter animates it, Google [[speech-and-voice-technologies|Text-to-Speech]] narrates it, and MoviePy assembles the synchronised result behind a Streamlit interface. The pipeline is tuned for NCERT textbooks — the standardized Indian school books — with regex cleaning of page furniture and figure-reference handling, and it supports English-to-Hindi, Kannada, Tamil, and Telugu narration. The authors report a demonstration to students and teachers who preferred the video explanations to plain text, but the evaluation is [[qualitative-research|qualitative]] only: no retrieval accuracy, no correctness measure and no [[learning-gains|learning gains]] data are reported.
 
 ## Key Findings
 1. The system converts a user-uploaded PDF and a natural-language query into a complete educational video, with the RAG stage producing both a scenes file for narration and a prompts file for image generation from one retrieval pass.

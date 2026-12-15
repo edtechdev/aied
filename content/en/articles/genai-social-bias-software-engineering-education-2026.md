@@ -1,7 +1,7 @@
 ---
 title: "Generative AI May Reinforce Social Biases in Software Engineering Education"
 created: "2026-09-25T09:40:00-04:00"
-updated: "2026-09-25T09:40:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/genai-social-bias-software-engineering-education-2026.md']
 confidence: high
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Entezami, Lan and Endres ask whether [[generative-ai|generative AI]] used by software engineering [[teacher-role|instructors]] reproduces the field's demographic imbalances. They audit two underexplored tasks: LLM [[group-work|team formation]] from synthetic student personas, and [[multimodal|image generation]] for course slides. Three [[llm|LLMs]] (GPT-4.1, GPT-5.2, DeepSeek V3.2) each produced 11,200 team assignments over 28-student classes, while GPT Image 2 and Imagen 4 produced 500 images from 25 prompts drawn from real course materials. Both tasks show significant bias. Men were at least 80% less likely than women to be assigned to Interface Design rather than Core Development, and nationality shifted assignments as well. Skill-based qualifications pushed 99.2% of assignments onto one of the two valid teams, yet gender still steered the choice between equally appropriate options — a subtle form of bias that looks reasonable case by case. Image models over-represented light-skinned men in single-person images while multi-person images were comparatively balanced. The authors conclude that careful [[prompt-engineering|prompt design]] and domain-specific evaluation should precede adoption in [[equity-in-ai-education|educational settings]].
+> **Synthesis:** Entezami, Lan, and Endres (2026) ask whether [[generative-ai|generative AI]] used by software engineering [[teacher-role|instructors]] reproduces the field's demographic imbalances. They audit two underexplored tasks: LLM [[group-work|team formation]] from synthetic student personas, and [[multimodal|image generation]] for course slides. Three [[llm|LLMs]] each produced thousands of team assignments for simulated classes, and two image models produced hundreds of images from prompts drawn from real course materials. Both tasks show significant bias. Men were at least 80% less likely than women to be assigned to Interface Design rather than Core Development, and nationality shifted assignments as well. Skill-based qualifications pushed 99.2% of assignments onto one of the two valid teams, yet gender still steered the choice between equally appropriate options — a subtle form of bias that looks reasonable case by case. Image models over-represented light-skinned men in single-person images while multi-person images were comparatively balanced. The authors conclude that careful [[prompt-engineering|prompt design]] and domain-specific evaluation should precede adoption in [[equity-in-ai-education|educational settings]].
 
 ## Key Findings
 

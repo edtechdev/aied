@@ -2,7 +2,7 @@
 title: "Artificial intelligence applications in forensic science and their implications for education and training"
 doi: "10.3389/feduc.2026.1956809"
 created: "2026-11-04T15:12:40-05:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/morales-cevallos-ai-forensic-science-education-2026.md']
 confidence: medium
@@ -23,18 +23,22 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A PRISMA [[meta-analysis-systematic-review|systematic review]] searched 560 records from Scopus, PubMed and IEEE Xplore for work published between 2020 and 2025 on AI in forensic science. Of the 21 empirical studies it retained, three carried direct educational or training evidence and 18 were technical studies of AI performance. No study tested an AI teaching intervention with forensic students or measured learning in a forensic curriculum. The review's curriculum argument — a six-pillar competency framework — is the authors' inference from technical applications, and they say so explicitly.
+> **Synthesis:** Morales-Cevallos, Ma Lam, Dickens Guerrero, and Vique Lopez (2026) report a PRISMA [[meta-analysis-systematic-review|systematic review]] that searched 560 records from Scopus, PubMed, and IEEE Xplore for work published between 2020 and 2025 on AI in forensic science. Of the 21 empirical studies it retained, three carried direct educational or training evidence and 18 were technical studies of AI performance. No study tested an AI teaching intervention with forensic students or measured learning in a forensic curriculum. The review's curriculum argument — a six-pillar competency framework — is the authors' inference from technical applications, and they say so explicitly.
 
 ## Key Findings
 
-1. The search, run on 16 July 2026, returned 560 records: 426 from Scopus, 1 from PubMed and 133 from IEEE Xplore, covering publications from 2020 to 2025.
-2. Screening removed 171 records at identification and 361 more at title and abstract review, leaving 28 for full-text assessment; seven review articles were then excluded for carrying no original data, leaving 21 empirical studies.
+1. **The search returned a thin evidence base.** Run in July 2026, it returned 560 records, most from Scopus, with just one from PubMed, covering publications from 2020 to 2025.
+2. Screening removed hundreds of records at identification and title-and-abstract review, leaving 28 for full-text assessment; excluding review articles without original data left 21 empirical studies.
 3. Three of those 21 met at least one educational criterion and were labeled direct educational evidence. The other 18 evaluated technical performance and were analyzed separately, expressly not as evidence that AI improves learning.
 4. The three educational studies involved 596 Korean school students in an AI and [[creativity|creativity]] program, 10 retired forensic experts rating AI crime-scene reports, and 53 digital-forensics professionals surveyed in the MENA region. None involved forensic students or a forensic curriculum.
-5. Across the technical corpus, 52.4% of applications were coded at the applied stage, 42.9% at development and 4.7% at the initial stage. Performance was the primary variable in 85.7% of studies and skill development in 14.3%.
+5. Across the technical corpus, applications clustered at the applied (52.4%) and development (42.9%) stages, with few at the initial stage; performance was the primary variable in most studies and skill development in the rest.
 6. The proposed framework has six pillars: computational foundations, interdisciplinary collaboration, [[experiential-learning|experiential learning]], statistical reasoning and [[statistics-and-data-science-education|data literacy]], embedded [[ethics|ethics]], and [[educational-development|faculty development]], with [[human-in-the-loop-ai|human oversight]] as a cross-cutting principle.
 
 ## What the review counted, and what it deliberately did not

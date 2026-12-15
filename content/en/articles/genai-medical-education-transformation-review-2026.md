@@ -1,7 +1,7 @@
 ---
 title: "Generative artificial intelligence and the transformation of medical education: a scoping review"
 created: "2026-09-30T11:13:13-04:00"
-updated: "2026-09-30T11:13:13-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_feduc.2026.1907589.md']
 confidence: high
@@ -25,10 +25,14 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Zhao, Yang, Gao and Jiang conducted a [[meta-analysis-systematic-review|scoping review]] following JBI methodology and reported against PRISMA-ScR, searching PubMed, Europe PMC and ERIC for English-language journal articles published from 01 January 2023 through 20 August 2026 and retaining only students enrolled in entry-to-practice medical degrees with documented exposure to a [[generative-ai|GenAI]]-enabled teaching or learning activity. The review charted 153 reports representing 149 linked project-level evidence units by [[research-methods-aied|study design]], learner stage, [[pedagogy|pedagogical]] function, outcome type and follow-up. GenAI is now used as tutor, patient, assessor, [[feedback|feedback]] writer and question author, and the corpus expanded sharply after 2024, with OpenAI GPT or ChatGPT variants named in 102 reports. Controlled trials produced encouraging short-term signals for history taking, communication, clinical reasoning and selected knowledge outcomes, but null or unfavorable findings were also common, only 13 reports contained a follow-up or retention signal, and no patient-level outcome was identified. The authors' central qualification is that the evidence more clearly documents changes in the design and availability of learning activities than durable improvement in learning.
+> **Synthesis:** Zhao, Yang, Gao, and Jiang (2026) conducted a [[meta-analysis-systematic-review|scoping review]] following JBI methodology and reported against PRISMA-ScR, searching PubMed, Europe PMC, and ERIC for English-language journal articles published since 2023 and retaining only students enrolled in entry-to-practice medical degrees with documented exposure to a [[generative-ai|GenAI]]-enabled teaching or learning activity. The review charted 153 reports representing 149 linked project-level evidence units by [[research-methods-aied|study design]], learner stage, [[pedagogy|pedagogical]] function, outcome type, and follow-up. GenAI is now used as tutor, patient, assessor, [[feedback|feedback]] writer, and question author, and the corpus expanded sharply after 2024, with OpenAI GPT or ChatGPT variants named in 102 reports. Controlled trials produced encouraging short-term signals for history taking, communication, clinical reasoning, and selected knowledge outcomes, but null or unfavorable findings were also common, only 13 reports contained a follow-up or retention signal, and no patient-level outcome was identified. The authors' central qualification is that the evidence more clearly documents changes in the design and availability of learning activities than durable improvement in learning.
 
 ## Key Findings
 

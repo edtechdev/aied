@@ -1,7 +1,7 @@
 ---
 title: "SWIM: Student Writing Simulation via Proficiency-Conditioned Generation"
 created: "2026-09-19T21:07:40-04:00"
-updated: "2026-09-19T22:08:08-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 technology: [llm, generative-ai, simulating-students, student-modeling, llm-training-and-fine-tuning, reinforcement-learning]
 assessment: [automated-essay-scoring, assessment]
@@ -14,24 +14,29 @@ page_kind: [evaluation]
 sources: ['raw/papers/2609.03215.md']
 confidence: high
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Do, Kontak and Sachan ask whether an [[llm|LLM]] can be made to write like a student at a chosen proficiency level. They call the problem Student Writing [[simulation|simulation]] (SWIM) and formalize it as proficiency-conditioned essay generation. Given a writing prompt and a target trait-score profile from the ASAP/ASAP++ [[automated-essay-scoring|automated essay scoring]] corpus, a generator must produce an essay matching that profile. The paper compares three families of methods under one shared interface: [[rubrics|rubric]]-grounded [[prompt-engineering|prompt engineering]] (contrastive trait prompting and score-level rubric lookup, with five-shot variants), supervised [[llm-training-and-fine-tuning|fine-tuning]] on real score-essay pairs, and [[reinforcement-learning|reinforcement learning]] with a Proficiency Alignment Reward (PAR) from a frozen multi-trait AES verifier. Fidelity is measured as Quadratic Weighted Kappa (QWK) between the target profile and the AES-predicted profile of the generated essay.
+> **Synthesis:** Do, Kontak, and Sachan ask whether an [[llm|LLM]] can be made to write like a student at a chosen proficiency level. They call the problem Student Writing [[simulation|simulation]] (SWIM) and formalize it as proficiency-conditioned essay generation. Given a writing prompt and a target trait-score profile from the ASAP/ASAP++ [[automated-essay-scoring|automated essay scoring]] corpus, a generator must produce an essay matching that profile. The paper compares three families of methods under one shared interface: [[rubrics|rubric]]-grounded [[prompt-engineering|prompt engineering]] (contrastive trait prompting and score-level rubric lookup, with five-shot variants), supervised [[llm-training-and-fine-tuning|fine-tuning]] on real score-essay pairs, and [[reinforcement-learning|reinforcement learning]] with a Proficiency Alignment Reward (PAR) from a frozen multi-trait AES verifier. Fidelity is measured as Quadratic Weighted Kappa (QWK) between the target profile and the AES-predicted profile of the generated essay.
 > The headline result is a supervision hierarchy. Prompting gives limited and uneven control: Claude Sonnet-4.6 reaches 0.577 average trait QWK and GPT-5.4 only 0.422, while open-weight Qwen models sit near zero. SFT reaches 0.474 and 0.428 on Qwen2.5-7B and Qwen3-4B, and GRPO with PAR pushes those to 0.618 and 0.674.
 > The residual gap is behavioral realism. Prompting over-predicts proficiency and generates over-long essays, and no method reproduces authentic low-proficiency spelling, casing and grammar. For [[writing-education|writing education]], the study argues that faithful [[simulating-students|simulating students]] of writers needs explicit supervision plus a reward aimed at the whole trait profile.
 
 ## Key Findings
 
-1. **Prompting alone gives limited and unequal proficiency control.** The best prompting configuration reaches 0.577 average trait-level QWK for Claude Sonnet-4.6 (SRLP with five-shot examples) and 0.422 for GPT-5.4, while Qwen2.5-7B-Instruct stays near zero under prompting (0.153 at best, SRLP + 5-shot; 0.007 naive).
+1. **Prompting alone gives limited and unequal proficiency control.** The best prompting configuration reaches 0.577 average trait-level QWK for Claude Sonnet and 0.422 for GPT-5.4, while Qwen stays near zero under prompting.
 2. **Score-specific rubric lookup tends to beat coarse trait contrasts.** Across both proprietary models, SRLP generally outperformed contrastive trait prompting, and adding five-shot exemplar essays improved both strategies consistently.
 3. **Prompting steers what students write but not how they write.** Across all eight prompting configurations, content-oriented traits aligned far better than form-oriented ones; Claude's best setting scored 0.695 on content-oriented traits against 0.458 on form-oriented traits, with Conventions the weakest trait in every setting.
-4. **SFT from real score-essay pairs lifts alignment far beyond prompting on the same backbone.** On the shared comparison fold, Qwen2.5-7B-Instruct SFT scored 0.501 average trait QWK versus 0.036 for CTP + 5-shot and 0.153 for SRLP + 5-shot; across five folds it reached 0.474±0.023 while Qwen3-4B reached 0.428±0.062.
-5. **GRPO with PAR improves every trait and every prompt.** Average trait-level QWK rose to 0.618±0.005 for Qwen2.5-7B-Instruct and 0.674±0.060 for Qwen3-4B, gains of +0.144 and +0.246 over SFT, with prompt-level gains of +0.131 and +0.243.
-6. **The gains hold under independent evaluators.** Re-scoring with a DeBERTa-based scorer gave 0.598 for GRPO against 0.479 for SFT, and an evaluation-only verifier gave 0.647 against 0.501, closely tracking the original 0.618 against 0.474.
-7. **Prompting collapses proficiency variation toward the top.** Zero-shot generations had a mean normalized Overall score of 0.74 with 25% at the maximum, against 0.58 for real students, 0.57 for SFT and 0.53 for GRPO.
-8. **Trained models recover realistic essay length without length supervision.** Median length was 304 words under prompting, close to human 167 words for SFT (158) and GRPO (141).
-9. **Low-proficiency linguistic form is not reproduced.** For low targets, grammar errors per 100 words were 1.04 in real essays but 0.16 for SFT and 0.00 for GRPO, while Claude CTP overshot on casing (12.57 versus 0.65 real) and spelling (6.31 versus 4.22).
-10. **Prompt 8 is the exception where prompting wins.** With only 723 essays and roughly 650-word responses, GRPO trained models fell below Claude Sonnet with SRLP, and no method showed memorization (0.00% of generations exceeded ROUGE-L 0.7 against training essays).
+4. **SFT from real score-essay pairs lifts alignment far beyond prompting on the same backbone.** On the shared comparison fold, Qwen SFT scored 0.501 average trait QWK against 0.153 for the best prompting baseline, while the smaller Qwen backbone reached 0.428 across folds.
+5. **GRPO with PAR improves every trait and every prompt.** Average trait-level QWK rose to 0.618 for the 7B Qwen backbone and 0.674 for the 4B one, with gains across every trait and prompt.
+6. **The gains hold under independent evaluators.** Re-scoring with a DeBERTa-based scorer gave 0.598 for GRPO against 0.479 for SFT, and an evaluation-only verifier tracked the same ranking.
+7. **Prompting collapses proficiency variation toward the top.** Zero-shot generations had a mean normalized Overall score of 0.74 with a quarter at the maximum, against 0.58 for real students and lower means for SFT and GRPO.
+8. **Trained models recover realistic essay length without length supervision.** Median length under prompting was close to human length, while SFT and GRPO essays were shorter.
+9. **Low-proficiency linguistic form is not reproduced.** For low targets, grammar error rates were far higher in real essays than in SFT or GRPO output, while Claude CTP overshot badly on casing and spelling relative to real essays.
+10. **Prompt 8 is the exception where prompting wins.** With a small essay set and long responses, GRPO-trained models fell below Claude Sonnet with SRLP, and no method showed memorization against training essays.
 
 ## How the task and methods are defined
 

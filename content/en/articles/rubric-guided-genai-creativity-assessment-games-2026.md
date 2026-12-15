@@ -1,7 +1,7 @@
 ---
 title: "Rubric-Guided Generative AI for Scalable Creativity Assessment in Educational Games"
 created: "2026-09-18T14:00:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 assessment: [assessment, automated-assessment, ai-feedback-quality, educational-measurement]
 pedagogy: [creativity, game-based-learning, project-based-learning]
@@ -14,9 +14,14 @@ audience: [researchers, assessment designers, instructional designers, instructo
 page_kind: [evaluation]
 sources: ['raw/papers/rubric-guided-genai-creativity-assessment-games-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Scoring [[creativity|creativity]] at scale is difficult for a structural reason: the construct is defined as producing something both novel and appropriate, and the established instruments either decontextualise it into divergent-thinking tests or price themselves out of routine use, since the Consensual [[assessment|Assessment]] Technique needs several expert raters per artifact. Rahimi, Li, Esmaeiligoujar and Ercan ask whether a [[rubrics|rubric]]-guided [[llm|large language model]] can close that gap inside a real game. GPT-4o rated 421 student-designed levels from Physics Playground against the same seven-dimension rubric two educational experts had used, under three prompt conditions that varied only the input modality. Given both the level image and its structured JSON data, the model tracked the averaged human scores closely, compared with markedly weaker agreement when the rubric was withheld; a single call was about as consistent as averaging three independent runs. The takeaway is that the leverage sits in [[prompt-engineering|rubric design]] and [[multimodal|multimodal]] input rather than model choice: a validated rubric turns hundreds of scored game levels into a scalable, unobtrusive measure of student creativity, while dropping the image specifically destroys the model's grip on aesthetics and humor.
+> **Synthesis:** Rahimi, Li, Esmaeiligoujar, and Ercan (2026) note that scoring [[creativity|creativity]] at scale is difficult for a structural reason: the construct is defined as producing something both novel and appropriate, and the established instruments either decontextualise it into divergent-thinking tests or price themselves out of routine use, since the Consensual [[assessment|Assessment]] Technique needs several expert raters per artifact. They ask whether a [[rubrics|rubric]]-guided [[llm|large language model]] can close that gap inside a real game. GPT-4o rated 421 student-designed levels from Physics Playground against the same seven-dimension rubric two educational experts had used, under three prompt conditions that varied only the input modality. Given both the level image and its structured JSON data, the model tracked the averaged human scores closely, compared with markedly weaker agreement when the rubric was withheld; a single call was about as consistent as averaging three independent runs. The takeaway is that the leverage sits in [[prompt-engineering|rubric design]] and [[multimodal|multimodal]] input rather than model choice: a validated rubric turns hundreds of scored game levels into a scalable, unobtrusive measure of student creativity, while dropping the image specifically destroys the model's grip on aesthetics and humor.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence for Supporting College Students with Attention-Deficit/Hyperactivity Disorder: Cognitive, Emotional, and Ethical Perspectives"
 created: "2026-11-12T18:00:00-05:00"
-updated: "2026-11-12T18:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/deep-adhd-ai-cognitive-emotional-ethical-2026.md']
 source_url: "https://doi.org/10.46328/ijonses.5915"
@@ -25,10 +25,14 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Deep, Ghosh and Natoli (2026) synthesize a narrative review of 28 peer-reviewed studies on AI for neurodivergent college students with ADHD in [[higher-ed|higher education]], drawn from searches of PubMed, ERIC, SpringerLink, ScienceDirect, PsycINFO and IEEE Xplore. Their claim is jurisdictional rather than clinical: explainable models and biometric frameworks improve risk estimation, but they do not diagnose — they organize data that licensed professionals interpret. Generative and [[assistive-technology|assistive technologies]] such as ChatGPT, socially assistive robots and mobile applications are reported to support writing, [[self-regulated-learning|self-regulation]] and [[executive-function|executive functioning]], while adoption is limited by [[ai-literacy|AI literacy]] gaps and students' reluctance to disclose a diagnosis.
+> **Synthesis:** Deep, Ghosh, and Natoli (2026) synthesize a narrative review of 28 peer-reviewed studies on AI for neurodivergent college students with ADHD in [[higher-ed|higher education]], drawn from searches of PubMed, ERIC, SpringerLink, ScienceDirect, PsycINFO and IEEE Xplore. Their claim is jurisdictional rather than clinical: explainable models and biometric frameworks improve risk estimation, but they do not diagnose — they organize data that licensed professionals interpret. Generative and [[assistive-technology|assistive technologies]] such as ChatGPT, socially assistive robots and mobile applications are reported to support writing, [[self-regulated-learning|self-regulation]] and [[executive-function|executive functioning]], while adoption is limited by [[ai-literacy|AI literacy]] gaps and students' reluctance to disclose a diagnosis.
 
 ## A Support Gap Rather Than a Diagnostic One
 
@@ -90,4 +94,4 @@ The prescription is institutional: policy, training, and governance that protect
 
 ## Citation
 
-Deep, P. D., Ghosh, N., & Natoli, A. P. (2026). Artificial intelligence for supporting college students with Attention-Deficit/Hyperactivity Disorder: Cognitive, emotional, and ethical perspectives. *International Journal on Social and Education Sciences (IJonSES)*, *8*(1), 1-17. https://doi.org/10.46328/ijonses.5915
+Deep, P. D., Ghosh, N., & Natoli, A. P. (2026). [Artificial intelligence for supporting college students with Attention-Deficit/Hyperactivity Disorder: Cognitive, emotional, and ethical perspectives](https://doi.org/10.46328/ijonses.5915). *International Journal on Social and Education Sciences (IJonSES)*, *8*(1), 1-17.

@@ -1,7 +1,7 @@
 ---
 title: "A Survey of Graph-Based Knowledge Tracing from Structural and Propagation Perspectives: Models, Applications, and Future Directions"
 created: "2026-11-05T20:00:00-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/xu-graph-knowledge-tracing-survey-2026.md']
 confidence: high
@@ -17,18 +17,22 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Xu, Kujala, Metsämuuronen and Laakso survey [[knowledge-tracing|graph-based knowledge tracing]] (GbKT), the family of models that use [[knowledge-graph|graph]] neural networks to make explicit the many-to-many relationships among students, exercises and knowledge components that sequential tracers compress away. Screening five databases over 2018–2025, they reduced approximately 184 candidate papers to 73 empirical studies, organized the field with a two-dimensional taxonomy — modeling motivation (knowledge representation versus knowledge-state propagation) crossed with graph structure (homogeneous, heterogeneous, hypergraph, dynamic) — and characterized every family with unified message-passing equations. Their own benchmark of eleven models on four standard datasets finds a graph-based model posting the best AUC in every column, and a systematic analysis of 17 public datasets maps each to the graph structures it can support. The survey reports no new data collection: it contributes the taxonomy, a re-run benchmark and dataset-selection guidance, while statistics about individual models are attributed claims from the reviewed papers.
+> **Synthesis:** Xu, Kujala, Metsämuuronen, and Laakso survey [[knowledge-tracing|graph-based knowledge tracing]] (GbKT), the family of models that use [[knowledge-graph|graph]] neural networks to make explicit the many-to-many relationships among students, exercises and knowledge components that sequential tracers compress away. Screening five databases over 2018–2025, they reduced approximately 184 candidate papers to 73 empirical studies, organized the field with a two-dimensional taxonomy — modeling motivation (knowledge representation versus knowledge-state propagation) crossed with graph structure (homogeneous, heterogeneous, hypergraph, dynamic) — and characterized every family with unified message-passing equations. Their own benchmark of eleven models on four standard datasets finds a graph-based model posting the best AUC in every column, and a systematic analysis of public datasets maps each to the graph structures it can support. The survey reports no new data collection: it contributes the taxonomy, a re-run benchmark and dataset-selection guidance, while statistics about individual models are attributed claims from the reviewed papers.
 
 ## Key Findings
 
-1. **The corpus: 73 studies from 184 initial hits.** Five databases (ACM Digital Library, IEEE Xplore, ERIC, Google Scholar, Web of Science) were searched for "knowledge tracing" combined with "graph" or "GNN" over 2018–2025; approximately 184 results were reduced to 142 after removing duplicates, 35 were excluded by title and abstract review, 107 went to full-text review, and a further 34 failed the inclusion criteria, leaving 73 articles.
+1. **The corpus: 73 studies from a broad screen.** Five databases (ACM Digital Library, IEEE Xplore, ERIC, Google Scholar, and Web of Science) were searched for "knowledge tracing" combined with "graph" or "GNN" over 2018–2025; approximately 184 results were reduced by deduplication and full-text screening to 73 articles meeting the inclusion criteria.
 2. **A two-dimensional taxonomy organizes the field.** Modeling motivation splits into knowledge representation (encoding prerequisite, similarity or categorical relations among knowledge entities) and knowledge-state propagation (the evolution, transfer and forgetting of mastery over time); crossed with four graph structures — homogeneous, heterogeneous, hypergraph and dynamic — the taxonomy covers the field under a unified message-passing formulation in which only the AGGREGATE function differs.
-3. **A graph-based model holds the best AUC on every benchmark dataset.** Across ASSISTments2009, Junyi, ASSISTments2017 and Statics2011, the best AUC in each column is a GbKT model — GRKT 0.7963 (ASSISTments2009), HGR-KT 0.7366 (Junyi), DyGKT 0.7624 (ASSISTments2017), DGEKT 0.9073 (Statics2011) — and graph models as a category generally outperform both BKT-family and sequential deep learning models.
-4. **Graphs support three educational applications.** Learnable adjacency matrices let tracers discover prerequisite structures from response data (GKT, SKT-L, PKT, PSI-KT); psychological factors such as frustration, confusion, focus and boredom become graph nodes (Psy-KT); and multi-hop reasoning powers recommendation and path planning, with LP-KAT reporting a 32.3% mastery-level promotion improvement on Junyi against 25.8% for KNN and 20.1% for GRU4Rec.
-5. **Dataset choice should follow the target graph structure.** The authors evaluate 17 public datasets across KC annotation, behavioral granularity, temporal continuity, domain and graph-modeling suitability: MoocRadar matches 2,513 exercises to 5,600 fine-grained KCs (roughly 2.2 KCs per exercise), while AAAI 2023-GKT supplies 1,175 hierarchically organized KCs with an average sequence length of 307 interactions per student.
+3. **A graph-based model holds the best AUC on every benchmark dataset.** Across the four benchmark datasets, the best AUC in each column is a GbKT model, and graph models as a category generally outperform both BKT-family and sequential deep learning models.
+4. **Graphs support three educational applications.** Learnable adjacency matrices let tracers discover prerequisite structures from response data (GKT, SKT-L, PKT, PSI-KT); psychological factors such as frustration, confusion, focus, and boredom become graph nodes (Psy-KT); and multi-hop reasoning powers recommendation and path planning, with LP-KAT reporting a large mastery-level promotion improvement on Junyi over KNN and GRU4Rec.
+5. **Dataset choice should follow the target graph structure.** The authors evaluate 17 public datasets across KC annotation, behavioral granularity, temporal continuity, domain, and graph-modeling suitability, noting MoocRadar's dense exercise-to-KC mapping and AAAI 2023-GKT's hierarchical KCs and long interaction sequences.
 6. **Four research directions remain open.** Automatic graph-structure discovery, integration with large models, multimodal graph modeling, and interpretability grounded in educational theory; the survey also observes that GbKT remains a black box next to BKT and that the field has almost no fairness research.
 
 ## From sequences to graphs

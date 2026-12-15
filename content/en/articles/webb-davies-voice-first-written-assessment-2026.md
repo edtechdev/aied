@@ -1,7 +1,7 @@
 ---
 title: "Voice-First Written Assessment: Restoring Evidence of Reasoning Through Structural Redesign"
 created: "2026-11-12T13:14:00-05:00"
-updated: "2026-11-12T13:26:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/webb-davies-voice-first-written-assessment-2026.md']
 source_url: "https://osf.io/preprints/edarxiv/tyh8z_v1"
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation]
 ---
 
-> **Synthesis:** Written assessment has always rested on an inferential claim: that a submitted text is dependable evidence of the reasoning that produced it. Webb-Davies, Ratner and Bassett argue that [[generative-ai|generative AI]] has broken that claim, and that the sector's main responses — [[ai-detection|detection]], honor declarations, rules about permitted use — cannot restore it, because they govern conduct rather than evidence. Their proposal, Voice-First Written Assessment (VFWA), separates the capture of reasoning from its expression: an observed, ungraded first stage records how a student thinks in whatever language or modality suits them, and a second stage, completed at home with [[generative-ai|AI]] unrestricted, is graded only in relation to that baseline. It is a framework argument rather than a study: the paper reports no empirical data, no sample and no measured outcomes, and presents the model as a design direction awaiting pilots.
+> **Synthesis:** Webb-Davies, Ratner, and Bassett (2026) note that written assessment has always rested on an inferential claim: that a submitted text is dependable evidence of the reasoning that produced it. They argue that [[generative-ai|generative AI]] has broken that claim, and that the sector's main responses — [[ai-detection|detection]], honor declarations, rules about permitted use — cannot restore it, because they govern conduct rather than evidence. Their proposal, Voice-First Written Assessment (VFWA), separates the capture of reasoning from its expression: an observed, ungraded first stage records how a student thinks in whatever language or modality suits them, and a second stage, completed at home with [[generative-ai|AI]] unrestricted, is graded only in relation to that baseline. It is a framework argument rather than a study: the paper reports no empirical data, no sample and no measured outcomes, and presents the model as a design direction awaiting pilots.
 
 ## The inference the essay can no longer support
 
@@ -81,4 +85,4 @@ Three illustrative configurations carry the model across disciplines: an argumen
 
 ## Citation
 
-Webb-Davies, K., Ratner, S., & Bassett, M. A. (2026). *Voice-first written assessment (VFWA): Restoring evidence of reasoning through structural redesign* [Preprint, version 1]. OSF Preprints. https://osf.io/preprints/edarxiv/tyh8z_v1
+Webb-Davies, K., Ratner, S., and Bassett, M. A. (2026). [*Voice-first written assessment (VFWA): Restoring evidence of reasoning through structural redesign*](https://osf.io/preprints/edarxiv/tyh8z_v1) [Preprint, version 1]. OSF Preprints.

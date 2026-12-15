@@ -1,7 +1,7 @@
 ---
 title: "Shared Agency: The Agency Partnership Framework for Instructor–Student Collaboration"
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [agency, teacher-role]
 pedagogy: [motivation, pedagogical-partnerships, self-determination-theory, self-efficacy]
@@ -12,9 +12,14 @@ research_method: [theoretical analysis]
 audience: [instructors, faculty developers]
 level: [higher ed, adult learning]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This conceptual paper introduces [[agency|agency]] as *shared agency* — a relational construct that emerges not from the student or the faculty alone but from a relationship built through intentional partnership. It presents the Agency Partnership Framework, which operationalizes shared agency through eight relational, psychological, and instructional conditions: Instructor Presence, [[trust|Trust]], Psychological Safety, Dialogue, Voice and Choice, Meaningful Feedback, [[reflection|reflection]], and Shared Responsibility. The framework is grounded in the [[pedagogical-partnerships|pedagogical partnerships]] (Students as Partners) movement, relational agency (Edwards), co-agency (OECD), [[self-determination-theory|self-determination theory]], [[self-efficacy|self-efficacy]] (Bandura), [[adult-learning|adult learning]] (Knowles), and Transformative Learning (Mezirow). A central argument is that offering choice alone does not create autonomy; the conditions enabling meaningful agency must be co-created with students, distinguishing supported autonomy from isolation.
+> **Synthesis:** Anastasia (2026) introduces [[agency|agency]] as *shared agency* — a relational construct that emerges not from the student or the faculty alone but from a relationship built through intentional partnership. It presents the Agency Partnership Framework, which operationalizes shared agency through eight relational, psychological, and instructional conditions: Instructor Presence, [[trust|Trust]], Psychological Safety, Dialogue, Voice, and Choice, Meaningful Feedback, [[reflection|reflection]], and Shared Responsibility. The framework is grounded in the [[pedagogical-partnerships|pedagogical partnerships]] (Students as Partners) movement, relational agency (Edwards), co-agency (OECD), [[self-determination-theory|self-determination theory]], [[self-efficacy|self-efficacy]] (Bandura), [[adult-learning|adult learning]] (Knowles), and Transformative Learning (Mezirow). A central argument is that offering choice alone does not create autonomy; the conditions enabling meaningful agency must be co-created with students, distinguishing supported autonomy from isolation.
 
 ## Shared Agency as a Relational Construct
 

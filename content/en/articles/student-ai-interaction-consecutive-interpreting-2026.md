@@ -14,16 +14,21 @@ audience: [instructors, researchers]
 level: [higher ed]
 page_kind: [framework]
 created: "2026-09-13T08:04:21-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:21:00-05:00"
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Twenty-two Chinese-native interpreting trainees completed bidirectional computer-assisted consecutive interpreting (CACI) tasks in AI-enabled systems built on [[speech-and-voice-technologies|automatic speech recognition]] and machine translation, while [[sensor-and-gaze-analytics|eye-track]]ing, pen-recording and voice-recording captured how they actually divided attention between the AI output and their own note-taking. Cluster analysis of 264 stage-level observations produced four interaction profiles — Intensive Engagers, Fast Scanners, Traditionalists and Frequent Switchers — and 58.3% of observations shifted profile between the comprehension and production stages of the same task. Comprehension-stage patterns, but not production-stage patterns, were significantly associated with [[language-learning|interpreting quality]], and the AI-heaviest profile consistently scored lowest. The study shows that [[student-ai-interaction|student-AI interaction]] in a demanding bilingual task is heterogeneous, unstable across task phases, and not automatically beneficial.
+> **Synthesis:** Kuang, Li, and Weng (2026) had twenty-two Chinese-native interpreting trainees complete bidirectional computer-assisted consecutive interpreting (CACI) tasks in AI-enabled systems built on [[speech-and-voice-technologies|automatic speech recognition]] and machine translation, while [[sensor-and-gaze-analytics|eye-track]]ing, pen-recording, and voice-recording captured how they actually divided attention between the AI output and their own note-taking. Cluster analysis of 264 stage-level observations produced four interaction profiles — Intensive Engagers, Fast Scanners, Traditionalists, and Frequent Switchers — and 58.3% of observations shifted profile between the comprehension and production stages of the same task. Comprehension-stage patterns, but not production-stage patterns, were significantly associated with [[language-learning|interpreting quality]], and the AI-heaviest profile consistently scored lowest. The study shows that [[student-ai-interaction|student-AI interaction]] in a demanding bilingual task is heterogeneous, unstable across task phases, and not automatically beneficial.
 
 ## Key Findings
-1. Four interpretable interaction profiles emerged from the eye-tracking, note-taking and switching measures: Intensive Engagers (heavy AI reliance, AI reading proportion 0.83), Fast Scanners (scanning-based processing, reading proportion 0.27, highest fixation frequency at 218.6), Traditionalists (minimal AI reliance, reading proportion 0.12, deep fixation proportion 0.56) and Frequent Switchers (shifts between AI support and handwritten notes, switch count 36.03 against 3.30 to 7.65 in the other clusters).
+1. Four interpretable interaction profiles emerged from the eye-tracking, note-taking, and switching measures: Intensive Engagers (heavy AI reliance), Fast Scanners (scanning-based processing with the highest fixation frequency), Traditionalists (minimal AI reliance and a large share of deep fixations), and Frequent Switchers (shifting between AI support and handwritten notes far more often than the other clusters).
 2. Interaction patterns were not stable traits: the overall stage-to-stage transition rate was 58.3%, so most students reconfigured how they used the AI between comprehending the source speech and producing the target speech.
 3. Prior AI training mattered: targeted CACI training was associated with more stable, AI-oriented patterns, while untrained participants showed greater reconfiguration across stages.
-4. Only comprehension-stage patterns predicted product quality. Intensive Engagers scored significantly lower on fluency of delivery (5.46 vs 6.17, 6.08, 6.46) and target language quality (5.70 vs 6.35, 6.28, 6.67) than all three other clusters; information completeness and temporal speech measures did not differ by cluster.
+4. Only comprehension-stage patterns predicted product quality. Intensive Engagers scored significantly lower on fluency of delivery and target language quality than all three other clusters; information completeness and temporal speech measures did not differ by cluster.
 5. The authors caution that the four profiles are context-bound behavioral patterns nested within only 22 participants, not stable learner types, and that the pattern differences for output-stage data were not statistically significant.
 
 ## Why the heaviest AI users did not perform best

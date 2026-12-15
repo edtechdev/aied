@@ -1,7 +1,7 @@
 ---
 title: "Good questions, sound measurement? Item-writing quality, psychometric functioning, and competence-level alignment of AI-generated multiple-choice assessments in chemistry education"
 created: "2026-11-12T05:30:00-05:00"
-updated: "2026-11-12T05:30:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [instrument development]
@@ -19,21 +19,25 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 assessment: [assessment-validity, automated-question-generation, item-response-theory]
 methods: [mixed-methods-research, quantitative-research]
 ---
-> **Synthesis:** Rodemer, Franke and Feldon asked whether [[generative-ai|generative AI]] can produce a defensible multiple-choice test in secondary-school [[chemistry-education|chemistry]]. [[prompt-engineering|Prompting]] GPT-4 with the North Rhine-Westphalia electrochemistry [[curriculum-design|curriculum]], they generated 27 four-option items, nine per curriculum competence level, and administered the test to 95 students. On average, 87.71% of items met the [[assessment-validity|item-writing criteria]], but only 33.33% reduced specialized language and 48.15% balanced option length. [[item-response-theory|Rasch]] fit was broadly acceptable, with item reliability .91 and person reliability .66. The sharpest result is that agreement between the levels GPT-4 was told to write and those implied by empirical difficulty was 25.93% exact — 50.00% and κ = 0.429 once categories were combined — and only seven of 27 items kept their classification in at least 70% of bootstrap samples. The test is a usable first draft, not a validated instrument.
+> **Synthesis:** Rodemer, Franke, and Feldon asked whether [[generative-ai|generative AI]] can produce a defensible multiple-choice test in secondary-school [[chemistry-education|chemistry]]. [[prompt-engineering|Prompting]] GPT-4 with the North Rhine-Westphalia electrochemistry [[curriculum-design|curriculum]], they generated four-option items across the curriculum's competence levels and administered the test to 95 students. On average, most items met the [[assessment-validity|item-writing criteria]], but reducing specialized language and balancing option length were the recurring weaknesses. [[item-response-theory|Rasch]] fit was broadly acceptable, with strong item reliability and weaker person reliability. The sharpest result is that agreement between the levels GPT-4 was told to write and those implied by empirical difficulty was low, rising to moderate once categories were combined, and only a minority of items kept their classification across bootstrap samples. The test is a usable first draft, not a validated instrument.
 
 ## Key Findings
 
-1. **The items cleared most item-writing criteria, on average.** Across 22 binary-rated categories applied to 27 items, an average of 87.71% of items met the quality criteria, with pass rates ranging from 33.33% to 100%; two raters agreed at Cohen's κ = 0.93 before consensus resolution.
-2. **Curricular and formal criteria were saturated.** Contextualization, alignment with curriculum content and with specific competencies, avoidance of bias and of absolute statements (in stems and distractors), autonomy of distractors, avoidance of "all of the above," logical order and uniqueness of options were each met by all 27 items (100.00%).
-3. **Language load and option-length balance were the recurring weaknesses.** Only 33.33% of items reduced specialized language (9 items) and only 48.15% balanced answer-choice length (13 items); 3 items contained spelling mistakes and 6 contained syntax errors.
-4. **Rasch fit was acceptable in the aggregate.** Infit MNSQ ranged from 0.83 to 1.17 (mean .998) and Outfit from 0.67 to 1.44 (mean 1.007); against the .7 to 1.3 band, item 15 underfit and item 1 overfit, the rest sitting within 0.79–1.28. Global MADaQ3 was .103 with no item pair significant after Holm correction, though a first residual component with an eigenvalue of 2.49 left unidimensionality unproven.
-5. **Item ordering was stable; person measurement was not precise.** Item reliability was .91 against a .90 target, but person reliability was .66. Overall targeting was close — mean person ability 0.001 logits against mean item difficulty 0.040 logits, a 0.039-logit difference — yet the Wright Map showed gaps of 0.73 logits between Items 1 and 14 (six students), 0.65 logits between Items 6 and 15 (three students), and 0.59 logits between Items 8 and 5 (14 students).
-6. **Distractors varied in diagnostic value.** Ten items contained 12 distractors chosen by less than 5% of test-takers. Of 81 distractors, correlations could be estimated for 77: 61 (79.22%) were negative as expected and 16 (20.78%) were zero or positive, median −.13, range −.49 to .36; correct options correlated positively for 22 of 27 items (81.48%), median .26, range −.10 to .58.
-7. **Intended competence levels did not survive empirical classification.** Exact agreement between a priori and scale-anchored levels was 25.93% across all 27 items; after combining Group > III with Group III and excluding seven unclassified items, agreement was 50.00% with squared-weighted κ = 0.429. Stricter criteria classified 15 items and produced 11.11% exact agreement, 46.67% adjusted agreement and κ = 0.261; a 5,000-replication bootstrap gave median adjusted agreement of 43.48% and median κ of .314, with only seven of 27 items retaining their classification in at least 70% of samples.
+1. **The items cleared most item-writing criteria, on average.** Across more than twenty binary-rated categories applied to the items, the average pass rate was high, though individual criteria ranged widely; two raters agreed closely before consensus resolution.
+2. **Curricular and formal criteria were saturated.** Contextualization, alignment with curriculum content and with specific competencies, avoidance of bias and of absolute statements (in stems and distractors), autonomy of distractors, avoidance of "all of the above," logical order and uniqueness of options were each met by all items.
+3. **Language load and option-length balance were the recurring weaknesses.** Only about a third of items reduced specialized language and about half balanced answer-choice length; a few contained spelling mistakes and syntax errors.
+4. **Rasch fit was acceptable in the aggregate.** Infit and Outfit statistics sat largely inside the conventional acceptance band, with one item underfitting and one overfitting; residual interdependence was negligible, though the residual structure left unidimensionality unproven.
+5. **Item ordering was stable; person measurement was not precise.** Item reliability was high and met the conventional target, but person reliability was only moderate. Overall targeting was close, yet the Wright Map showed gaps between several item pairs, leaving some ability ranges thinly measured.
+6. **Distractors varied in diagnostic value.** Several items contained distractors chosen by very few test-takers. Most estimated distractor-total correlations were negative as expected, though a sizeable minority were zero or positive, and correct options correlated positively for most items.
+7. **Intended competence levels did not survive empirical classification.** Exact agreement between a priori and scale-anchored levels was low across all items; after combining adjacent groups and excluding unclassified items, agreement rose to moderate. Stricter criteria classified fewer items with similarly low agreement, and a bootstrap resample left only a minority of items retaining their classification.
 
 ## How the test was built and how its items were judged
 
@@ -71,4 +75,4 @@ The authors are careful about what this means. Cognitive demand and empirical di
 
 ## Citation
 
-Rodemer, M., Franke, J., & Feldon, D. (2026). [*Good questions, sound measurement? Item-writing quality, psychometric functioning, and competence-level alignment of AI-generated multiple-choice assessments in chemistry education*](https://doi.org/10.3389/feduc.2026.1939585). *Frontiers in Education, 11*, 1939585. https://doi.org/10.3389/feduc.2026.1939585
+Rodemer, M., Franke, J., & Feldon, D. (2026). [*Good questions, sound measurement? Item-writing quality, psychometric functioning, and competence-level alignment of AI-generated multiple-choice assessments in chemistry education*](https://doi.org/10.3389/feduc.2026.1939585). *Frontiers in Education, 11*, 1939585.

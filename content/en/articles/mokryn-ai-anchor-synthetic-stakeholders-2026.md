@@ -1,7 +1,7 @@
 ---
 title: "AI as Anchor: How Interview Sequencing Relates to the Appropriation of Synthetic Stakeholder Voices in Design Education"
 created: "2026-11-18T09:22:29-05:00"
-updated: "2026-11-18T09:30:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 pedagogy: [experiential-learning, project-based-learning]
 technology: [generative-ai, llm, simulating-students]
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-11-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Mokryn, Ayalon, Dines and Shaer (2026) ran a single-semester field study in one design course at the University of Haifa and Wellesley College in which eight teams (N = 21, 19 undergraduate and two graduate students) built an AI-Simulated Stakeholder (AIS) from an [[llm|LLM]], evaluated it through peer review, and then interviewed both the AIS and a human stakeholder in one of two fixed orders. The order mattered for how the synthetic voice was used rather than for whether it was trusted at all. Teams that interviewed the AIS first described it as a broad, often [[simulating-students|stereotypical]] frame that human interviews later narrowed or corrected; teams that interviewed the human first used the AIS mainly to validate and revisit concerns already grounded in lived experience. Across both conditions students called the AIS an "anchor", but its position in the sequence changed what the anchor did. Final designs carried design elements corresponding to 39 of 43 prominent human-derived pain points (90.7%) against 22 of 32 AIS-derived ones (68.8%), and students treated hesitation, contradiction and emotion in human accounts as marks of authenticity rather than as noise.
+> **Synthesis:** Mokryn, Ayalon, Dines, and Shaer (2026) ran a single-semester field study in one design course at the University of Haifa and Wellesley College in which eight teams of undergraduate and graduate students built an AI-Simulated Stakeholder (AIS) from an [[llm|LLM]], evaluated it through peer review, and then interviewed both the AIS and a human stakeholder in one of two fixed orders. The order mattered for how the synthetic voice was used rather than for whether it was trusted at all. Teams that interviewed the AIS first described it as a broad, often [[simulating-students|stereotypical]] frame that human interviews later narrowed or corrected; teams that interviewed the human first used the AIS mainly to validate and revisit concerns already grounded in lived experience. Across both conditions students called the AIS an "anchor", but its position in the sequence changed what the anchor did. Final designs carried design elements corresponding to most of the prominent human-derived pain points and roughly two-thirds of the AIS-derived ones, and students treated hesitation, contradiction, and emotion in human accounts as marks of authenticity rather than as noise.
 
 ## Key Findings
 

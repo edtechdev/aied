@@ -2,7 +2,7 @@
 title: "Responsible student use of generative AI in academic writing: a scoping review of boundaries, educational approaches, and evidence gaps"
 published: "2026-10-21"
 created: "2026-10-28T12:23:31-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [framing-ai-use-for-students, reducing-ai-misuse]
 pedagogy: [student-ai-interaction]
@@ -23,19 +23,23 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Tie, Gil Ortega and Zhao asked how the literature separates responsible from irresponsible student use of [[generative-ai|generative AI]] in [[writing-education|academic writing]], how those boundaries become teaching and guidance, and what evidence exists that the approaches work. Following [[meta-analysis-systematic-review|PRISMA]]-ScR without registration, they searched five databases for English- and Spanish-language [[higher-ed|higher-education]] studies from January 2022 to June 2026 plus citation searching, and moved from 21,720 records to 31 studies. Charting produced 192 practice-level records from 29 studies and 122 approach-level records from 29, with 27 studies contributing to both datasets: 107 (55.7%) Responsible, 42 (21.9%) Contested and 43 (22.4%) Problematic, with 138 carrying conditions from which six principles were synthesized. The conclusion is modest: the principles organize the grounds for judgment, not a list of permitted uses; only 51 of 122 approaches were both implemented and evaluated, mostly through self-report; and no study was appraised for quality.
+> **Synthesis:** Tie, Gil Ortega, and Zhao (2026) asked how the literature separates responsible from irresponsible student use of [[generative-ai|generative AI]] in [[writing-education|academic writing]], how those boundaries become teaching and guidance, and what evidence exists that the approaches work. Following [[meta-analysis-systematic-review|PRISMA]]-ScR without registration, they searched five databases for recent English- and Spanish-language [[higher-ed|higher-education]] studies plus citation searching, and moved from a large initial pool to 31 studies. Coding classified the practice records as Responsible, Contested, or Problematic, with the majority judged Responsible; only 51 of 122 approach records were both implemented and evaluated, mostly through self-report; and no study was appraised for quality. The conclusion is modest: the six principles organize the grounds for judgment, not a list of permitted uses.
 
 ## Key Findings
 
-1. Five databases plus citation searching produced 21,720 records; after removing 6,503 duplicates and 38 retracted, 15,179 were screened at title and abstract and 3,003 in full text, yielding 31 studies.
-2. Of the 192 practice records, 107 (55.7%) were categorized Responsible, 42 (21.9%) Contested and 43 (22.4%) Problematic, and 138 carried conditions or notes.
-3. The 122 approach records divided into 69 [[pedagogy|pedagogical]], 19 guidance, 12 assessment, 8 policy-linked and 14 other; 52 were proposed only, 19 implemented without evaluation and 51 implemented and evaluated.
-4. The clearest effect estimate came from Bravo-Duarte et al. (2026): a small but reliable improvement in [[self-report-measures|self-reported]] verification behavior against a control group, with no reliable differential reduction in trust in ChatGPT.
-5. Jointly reported student and staff judgments amounted to 16 records from three studies: 3 Responsible, 9 Contested and 4 Problematic, which is 8.3% of all coded records but 21.4% of Contested ones.
+1. **A large search yielded a small evidence base.** Five databases plus citation searching produced a large record set; after deduplication and screening, 31 studies remained.
+2. **Most practice records were judged Responsible.** Of the practice records, 107 were categorized Responsible, 42 Contested and 43 Problematic, and 138 carried conditions or notes.
+3. **Approach records span pedagogy, guidance and assessment.** They divided into 69 [[pedagogy|pedagogical]], 19 guidance and other categories; 52 were proposed only, 19 implemented without evaluation and 51 implemented and evaluated.
+4. **The clearest effect estimate is small.** Bravo-Duarte et al. (2026) found a small but reliable improvement in [[self-report-measures|self-reported]] verification behavior against a control group, with no reliable differential reduction in trust in ChatGPT.
+5. **Jointly reported student and staff judgments were rare.** They amounted to 16 records from three studies, a small share of all coded records but a substantial share of Contested ones.
 
 ## What was searched, and what the counts count
 

@@ -1,7 +1,7 @@
 ---
 title: "Reframing artificial intelligence and learning analytics in emerging higher education: towards a human-centred and contextually responsive future"
 created: "2026-11-27T01:33:12-05:00"
-updated: "2026-11-27T01:39:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2026-07-30"
 doi: "10.3389/feduc.2026.1856437"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Alenezi reviewed 31 publications on artificial intelligence and [[learning-analytics|learning analytics]] in emerging [[higher-ed|higher education]], drawn from Latin America, Sub-Saharan Africa, South Asia and the Middle East. The set comprised 20 empirical studies, six conceptual papers and five policy or gray literature sources, each graded from A to D. Predictive early-warning systems, adaptive platforms, [[generative-ai|generative AI]] tools and institutional [[visualization|dashboards]] were the four application areas. Regional emphases differed, but evaluation almost everywhere privileged technical performance over educational impact, [[equity-in-ai-education|equity]] and long-term sustainability. From a three-stage synthesis the review proposes the Human-Centered AI and Learning Analytics Implementation Framework, built on Governance, Pedagogy, Equity and Sustainability. It treats AI and analytics as socio-technical systems requiring context-sensitive adaptation, not technology-driven adoption alone.
+> **Synthesis:** Alenezi reviewed 31 publications on artificial intelligence and [[learning-analytics|learning analytics]] in emerging [[higher-ed|higher education]], drawn from Latin America, Sub-Saharan Africa, South Asia and the Middle East. The set comprised 20 empirical studies, six conceptual papers and five policy or gray literature sources, each graded from A to D. Predictive early-warning systems, adaptive platforms, [[generative-ai|generative AI]] tools and institutional [[visualization|dashboards]] were the four application areas. Regional emphases differed, but evaluation almost everywhere privileged technical performance over educational impact, [[equity-in-ai-education|equity]] and long-term sustainability. From a three-stage synthesis the review proposes the Human-Centered AI and Learning Analytics Implementation Framework, built on Governance, Pedagogy, Equity, and Sustainability. It treats AI and analytics as socio-technical systems requiring context-sensitive adaptation, not technology-driven adoption alone.
 
 ## Key Findings
 
@@ -78,4 +82,4 @@ In the proposed framework, Governance covers data stewardship, [[ethics]] oversi
 
 ## Citation
 
-Alenezi, A. F. (2026). Reframing artificial intelligence and learning analytics in emerging higher education: towards a human-centred and contextually responsive future. *Frontiers in Education, 11*, Article 1856437. https://doi.org/10.3389/feduc.2026.1856437
+Alenezi, A. F. (2026). [Reframing artificial intelligence and learning analytics in emerging higher education: towards a human-centred and contextually responsive future](https://doi.org/10.3389/feduc.2026.1856437). *Frontiers in Education, 11*, Article 1856437.

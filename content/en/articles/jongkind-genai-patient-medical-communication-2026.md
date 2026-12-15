@@ -2,7 +2,7 @@
 title: "Use of a GenAI-patient for medical communication training for undergraduate medical students: a quasi-experimental study"
 published: "2026-10-19"
 created: "2026-10-28T12:23:31-04:00"
-updated: "2026-10-28T12:23:31-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [professional-training, anxiety-and-stress]
@@ -23,11 +23,15 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Jongkind, Pool, Verberne, Meinema, Geerlings and Henselmans (2026) asked whether voluntary practice with a [[conversational-ai|generative AI]] patient before a first [[simulation|standardized-patient]] class would reduce [[anxiety-and-stress|nervousness]] and raise self-assessed preparedness, [[self-efficacy|self-efficacy]] and competence among first-year medical students in Amsterdam. Allocation followed the class schedule rather than randomization: the 182 students taught in the first week received standard [[online-teaching-and-learning|e-learning]] and the 201 taught in the following two weeks were offered a [[rag|retrieval-augmented]] GPT-4o patient, of whom 49 had at least one conversation of more than ten questions. Among the 180 students who answered the questionnaire (84 control, 96 intervention, 47% response), nothing differed on any primary outcome: nervousness sat at the same median in both arms, preparedness, self-efficacy and competence were effectively identical, and every confidence interval spanned zero. Restricting the comparison to the 49 users changed nothing. This is a null result for a single optional text-only rehearsal, and it says nothing about communication skill, which the study never observed.
+> **Synthesis:** Jongkind, Pool, Verberne, Meinema, Geerlings, and Henselmans (2026) asked whether voluntary practice with a [[conversational-ai|generative AI]] patient before a first [[simulation|standardized-patient]] class would reduce [[anxiety-and-stress|nervousness]] and raise self-assessed preparedness, [[self-efficacy|self-efficacy]] and competence among first-year medical students in Amsterdam. Allocation followed the class schedule rather than randomization: students taught in the first week received standard [[online-teaching-and-learning|e-learning]] and those taught in the following two weeks were offered a [[rag|retrieval-augmented]] GPT-4o patient, of whom 49 had at least one conversation of more than ten questions. Among the 180 students who answered the questionnaire, nothing differed on any primary outcome: nervousness sat at the same median in both arms, preparedness, self-efficacy and competence were effectively identical, and every confidence interval spanned zero. Restricting the comparison to the 49 users changed nothing. This is a null result for a single optional text-only rehearsal, and it says nothing about communication skill, which the study never observed.
 
 ## Key Findings
 1. Students offered the AI patient were no less nervous than those who were not, with identical medians in both arms, and their self-rated preparedness was effectively the same (32.0 against 31.5).

@@ -1,7 +1,7 @@
 ---
 title: "Training Empathetic Communication Skills in Medical Students With a Role-Prompted GPT-4o Chatbot"
 created: "2026-11-10T20:42:58-05:00"
-updated: "2026-11-10T20:55:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 pedagogy: [professional-training]
 technology: [generative-ai, llm, conversational-ai, simulating-students, simulation]
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-11-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Müller, Lemberg, Gellert and Zoellick (2026) gave 162 medical students at Charité in Berlin a single conversation with a role-prompted GPT-4o chatbot, in one of four scenarios chosen to exercise [[empathy|empathic communication]]: shared decision-making, motivational interviewing, a sexually transmitted infection consultation, and breaking bad news. Students rated their perceived communication competence before and after, and the mean rose from 5.89 to 6.83 on a 0–10 scale — a gain of 0.94 points, a moderate effect, after an average of 13 prompt-response pairs. Students rated the AI [[feedback|feedback]] useful (7.92 out of 10), but the rated adequacy of that feedback was unrelated to the gain, and the design had no control group, so the improvement cannot be separated from practice, repetition or expectancy.
+> **Synthesis:** Müller, Lemberg, Gellert, and Zoellick (2026) gave 162 medical students at Charité in Berlin a single conversation with a role-prompted GPT-4o chatbot, in one of four scenarios chosen to exercise [[empathy|empathic communication]]: shared decision-making, motivational interviewing, a sexually transmitted infection consultation, and breaking bad news. Students rated their perceived communication competence before and after, and the mean rose from 5.89 to 6.83 on a ten-point scale — a gain of 0.94 points, a moderate effect, after an average of 13 prompt-response pairs. Students rated the AI [[feedback|feedback]] useful (7.92 out of 10), but the rated adequacy of that feedback was unrelated to the gain, and the design had no control group, so the improvement cannot be separated from practice, repetition or expectancy.
 
 **Relevance to [[ai-education|AI in Education]]:** This is a clean example of using a [[conversational-ai|conversational agent]] as a [[simulating-students|simulated patient]] for [[professional-training|professional communication training]] at a scale that standardized patients cannot match — and of the measurement problem that comes with it, since the outcome is self-assessment rather than observed performance.
 

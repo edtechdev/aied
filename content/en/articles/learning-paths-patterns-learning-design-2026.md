@@ -2,7 +2,7 @@
 title: "Learning paths and patterns in learning design: Insights from 500+ courses"
 doi: "10.1016/j.caeo.2026.100412"
 created: "2026-09-13T11:05:00-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [curriculum-design, learning-design]
 pedagogy: [active-learning, constructivist, student-engagement]
@@ -15,17 +15,22 @@ level: [higher ed, k 12, adult learning]
 sources: ['raw/papers/learning-paths-patterns-learning-design-2026.md']
 confidence: high
 methods: [quantitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Divjak, Svetec and Horvat (2026) turn [[learning-analytics|learning analytics]] inward on [[learning-design|learning design]] itself: instead of reconstructing what students did from LMS traces, they analyze the designed sequence of 29,064 teaching and learning activities (TLAs) across 554 courses planned in the free Balanced Design Planning (BDP) tool at the University of Zagreb. Markov chains and sequential pattern mining reveal a design grammar in which Acquisition-type activities are the most common entry point and the most common learning type overall, [[assessment|Assessment]] frequently leads to Discussion, and Practice recurs as a consolidating or closing activity, most visibly in the sequence Acquisition → Practice → Practice → Assessment. Learning type is tied to the level of the intended learning outcome — Acquisition dominates at Bloom level 1 while Production rises at levels 5 and 6 — which the authors read as evidence of constructive alignment in practice. The recurring sequences also resemble flipped classroom, [[inquiry-based-learning|inquiry-based]] and [[project-based-learning|project-based]] designs, though the authors insist that resemblance is not proof of intent.
+> **Synthesis:** Divjak, Svetec, and Horvat (2026) turn [[learning-analytics|learning analytics]] inward on [[learning-design|learning design]] itself: instead of reconstructing what students did from LMS traces, they analyze the designed sequence of 29,064 teaching and learning activities (TLAs) across 554 courses planned in the free Balanced Design Planning (BDP) tool at the University of Zagreb. Markov chains and sequential pattern mining reveal a design grammar in which Acquisition-type activities are the most common entry point and the most common learning type overall, [[assessment|Assessment]] frequently leads to Discussion, and Practice recurs as a consolidating or closing activity, most visibly in the sequence Acquisition → Practice → Practice → Assessment. Learning type is tied to the level of the intended learning outcome — Acquisition dominates at Bloom level 1 while Production rises at levels 5 and 6 — which the authors read as evidence of constructive alignment in practice. The recurring sequences also resemble flipped classroom, [[inquiry-based-learning|inquiry-based]] and [[project-based-learning|project-based]] designs, though the authors insist that resemblance is not proof of intent.
 
 ## Key Findings
 
-1. **Knowledge transmission still dominates designed courses.** Across all 29,064 TLAs analyzed, Acquisition was the single largest learning type (above 20% of activities), followed by Practice, Discussion and [[assessment|assessment]] (each between 15% and 20%), with Investigation and Production last (around 10% each).
-2. **Learning type tracks the cognitive level of the intended outcome.** Acquisition-type TLAs fell from around 50% at Bloom level 1 to around 20% at level 6, while Production-type TLAs rose from 5–10% at levels 1–4 to above 20% at levels 5 and 6; Practice exceeded 20% at levels 3–6 and Discussion peaked at level 4 (above 25%). The authors cite this as supporting constructive alignment between learning outcomes and TLAs.
+1. **Knowledge transmission still dominates designed courses.** Across all TLAs analyzed, Acquisition was the single largest learning type, followed by Practice, Discussion, and [[assessment|assessment]], with Investigation and Production last.
+2. **Learning type tracks the cognitive level of the intended outcome.** Acquisition-type TLAs fell steeply from the lowest to the highest Bloom levels, while Production-type TLAs rose; Practice stayed substantial at higher levels and Discussion peaked in the middle. The authors cite this as supporting constructive alignment between learning outcomes and TLAs.
 3. **Intended outcomes themselves cluster low.** The distribution of learning outcome levels was positively skewed, with most TLAs attached to levels 3 (Applying) and 2 (Understanding), followed by 4 (Analyzing) — a pattern the authors note also appears in earlier work on [[higher-ed|higher education]].
 4. **Design elements co-occur in coherent habits.** Correlation matrices showed [[feedback|feedback]] and [[collaborative-learning|collaboration]] moving together moderately, with the strongest associations between synchronous activities and [[teacher-role|teacher]] presence and between collaboration and [[group-work|group work]]; outcome levels were largely unrelated to the other design elements apart from a weak link with learning types, implying feedback, assessment, group work and collaboration can serve outcomes at any level.
-5. **The transition structure is self-reinforcing and Assessment→Discussion is the strongest edge.** The Markov transition matrix gave its highest values to Assessment → Discussion (0.332), Practice → Practice (0.317) and Acquisition → Acquisition (0.292). Discussion had the lowest mean recurrence time (4.72), followed by Practice (4.92), while Production was the most distant to reach and the most sporadic (mean recurrence time 8.64).
+5. **The transition structure is self-reinforcing and Assessment→Discussion is the strongest edge.** The Markov transition matrix gave its highest values to Assessment → Discussion, Practice → Practice, and Acquisition → Acquisition. Discussion had the lowest mean recurrence time, followed by Practice, while Production was the most distant to reach and the most sporadic.
 6. **Pattern mining isolates one compact design rule and a small set of frequent paths.** The consecutive rule Acquisition → Assessment → Practice → Practice held about three times in four and was 45% more likely than chance, and the single most frequent sequence was Acquisition → Practice → Practice → Assessment (120 occurrences), followed by Discussion → Discussion → Investigation (112).
 7. **Familiar [[pedagogy|pedagogies]] are visible, but only as resemblance.** Sequences such as Acquisition → Assessment → Acquisition → Practice → Practice → Assessment match descriptions of the flipped classroom, Discussion → Investigation → Production → Assessment → Discussion matches inquiry-based phases, and the same cycle can be read as project-based work — yet the authors state these similarities "should not be interpreted as evidence" that such approaches were intentionally implemented.
 

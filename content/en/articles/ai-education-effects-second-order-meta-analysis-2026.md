@@ -1,7 +1,7 @@
 ---
 title: "What Do We Know About the Effects of Artificial Intelligence in Education? A Second-Order Meta-Analysis"
 created: "2026-09-18T14:00:00-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 methods: [ai-ed-evaluation, meta-analysis-systematic-review, quantitative-research]
 assessment: [learning-gains]
@@ -12,13 +12,18 @@ audience: [researchers, instructors, policymakers, administrators]
 page_kind: [synthesis]
 sources: ['raw/papers/ai-education-effects-second-order-meta-analysis-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A second-order [[meta-analysis-systematic-review|meta-analysis]] (SOMA) treats meta-analyses, not primary studies, as its units of analysis: it aggregates the weighted average effect sizes that meta-analysts have already published, weighting each by the uniqueness of the studies beneath it, to answer a question no single synthesis can — what does a field's evidence base say when you stop picking one meta-analysis? This matters for [[ai-education|AI in education]] because the first-order meta-analyses disagree, sometimes flatly, and practitioners have no obvious way to adjudicate. Emslander, Lindner, Eitel, Kasneci and Bardach synthesized 45 meta-analyses yielding 129 meta-analytic effect sizes, based on roughly 197,000 [[learners|learners]] from prekindergarten through university and summarizing 40 years of primary research published between 1985 and 2025. Learners who used [[generative-ai|AI applications]] outperformed controls by a medium effect, a little over half a standard deviation. Effects were larger for general academic outcomes than for STEM performance outcomes, larger in samples that included [[higher-ed|tertiary-education]] students than in younger samples, and larger in more recently published meta-analyses, rising by about a tenth of a standard deviation a year. AI type did not moderate the effect, and quality did not predict it — yet the corpus showed systematic deficits, with none of the 45 meta-analyses preregistered.
+> **Synthesis:** Emslander, Lindner, Eitel, Kasneci, and Bardach (2026) use a second-order [[meta-analysis-systematic-review|meta-analysis]] (SOMA) that treats meta-analyses, not primary studies, as its units of analysis: it aggregates the weighted average effect sizes that meta-analysts have already published, weighting each by the uniqueness of the studies beneath it, to answer a question no single synthesis can — what does a field's evidence base say when you stop picking one meta-analysis? This matters for [[ai-education|AI in education]] because the first-order meta-analyses disagree, sometimes flatly, and practitioners have no obvious way to adjudicate. They synthesized dozens of meta-analyses yielding hundreds of meta-analytic effect sizes, based on roughly two hundred thousand [[learners|learners]] from prekindergarten through university and summarizing four decades of primary research. Learners who used [[generative-ai|AI applications]] outperformed controls by a medium effect, a little over half a standard deviation. Effects were larger for general academic outcomes than for STEM performance outcomes, larger in samples that included [[higher-ed|tertiary-education]] students than in younger samples, and larger in more recently published meta-analyses, rising by about a tenth of a standard deviation a year. AI type did not moderate the effect, and quality did not predict it — yet the corpus showed systematic deficits, with none of the meta-analyses preregistered.
 
 ## Key Findings
 
-1. **A medium overall effect across a large evidence base.** Across 45 meta-analyses and 129 pooled effect sizes covering about 197,000 learners, groups using [[generative-ai|AI tools]] outperformed comparison groups by roughly six-tenths of a standard deviation — a medium effect by conventional standards.
+1. **A medium overall effect across a large evidence base.** Across dozens of meta-analyses and hundreds of pooled effect sizes covering a large learner population, groups using [[generative-ai|AI tools]] outperformed comparison groups by roughly six-tenths of a standard deviation — a medium effect by conventional standards.
 2. **Outcome clusters ranged from small to medium.** General academic outcomes showed the largest advantage, at 0.72 against 0.40 for STEM performance, while language, cognitive and socio-emotional outcomes sat between them, all medium.
 3. **AI type made no reliable difference.** Chatbots and broad AI tools produced the largest medium effects, with [[intelligent-tutoring|intelligent tutoring systems]] and ChatGPT close behind; the [[conversational-ai|AI type]] moderator test was not significant, and [[automated-essay-scoring|automated writing evaluation]] alone included no effect at all.
 4. **Publication year, tertiary level and outcome cluster mattered; sample size and quality did not.** More recent meta-analyses reported larger effects, and those including tertiary students found 0.61 against 0.30 for school-only samples. Neither sample size nor quality score moderated [[ai-education|AI in education]] effects.

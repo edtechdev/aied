@@ -1,7 +1,7 @@
 ---
 title: "Evaluating Generative AI as a Supportive Analytic Partner in Qualitative Coding of Metacognitive Student Reflections"
 created: "2026-11-05T20:00:00-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/marrone-genai-qualitative-coding-metacognitive-reflections-2026.md']
 confidence: high
@@ -18,18 +18,22 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Marrone, Barthakur, Randall, Mottaghi, Kovanovic and De Laat report a multi-stakeholder case study in which a fine-tuned [[generative-ai|generative AI]] model classified sub-elements of [[metacognition|metacognition]] in 14,100 natural classroom reflections from a South Australian secondary school. Built from 4,631 manually coded [[reflection|reflection]] artifacts (18,883 training samples) through a nine-stage co-design process with educators and state education department staff, the fine-tuned GPT-4o-mini model reached 81.94% overall accuracy on the held-out test set, yet it detected the presence of metacognitive constructs without assessing their quality or relevance. The authors argue that GenAI should be positioned not as a replacement for human judgment nor as a mere [[human-in-the-loop-ai|human-in-the-loop]] assistant, but as a supportive analytic partner whose outputs surface boundary cases that provoke renewed human interpretation.
+> **Synthesis:** Marrone, Barthakur, Randall, Mottaghi, Kovanovic, and De Laat report a multi-stakeholder case study in which a fine-tuned [[generative-ai|generative AI]] model classified sub-elements of [[metacognition|metacognition]] in a large corpus of natural classroom reflections from a South Australian secondary school. Built from thousands of manually coded [[reflection|reflection]] artifacts through a nine-stage co-design process with educators and state education department staff, the fine-tuned GPT-4o-mini model reached about 82% overall accuracy on the held-out test set, yet it detected the presence of metacognitive constructs without assessing their quality or relevance. The authors argue that GenAI should be positioned not as a replacement for human judgment nor as a mere [[human-in-the-loop-ai|human-in-the-loop]] assistant, but as a supportive analytic partner whose outputs surface boundary cases that provoke renewed human interpretation.
 
 ## Key Findings
 
-1. **A large naturalistic corpus, coded by hand at sentence level.** The dataset held 14,100 reflections written between 2018 and 2023 by students aged 15-18; after preprocessing (38 exact duplicate rows removed), the research team manually coded 4,631 reflection artifacts into 18,883 labeled samples, 96.1% single-label and 3.9% multi-label, distributed as None (47.4%), Strategy Choice (18.9%), Reflection on Learning (16.5%), Goal Setting (12.4%) and Effort Regulation (8.7%).
-2. **Strong overall accuracy, uneven across constructs.** On the final split (80% training, 10% validation, 10% testing) the fine-tuned GPT-4o-mini model reached 81.94% overall accuracy, while the abstract and conclusion report 80.98%. Full-dataset per-construct accuracy ranged from Goal Setting at 91.28% and No metacognition at 88.24% to Strategy Choice at 81.16%, Reflection on Learning at 67.44% and Effort Regulation at 60.74%.
-3. **More training data helped overall, but not every construct.** Overall accuracy rose from 71.62% with 100 samples to 78.78% with 500 and 79.90% with 1,000. Reflection on Learning never exceeded 72% accuracy even with the full dataset, while Effort Regulation was most accurate on only 100 samples (69.49%).
-4. **Model quality was downstream of human reliability.** In the first round of independent double coding (49 reflections), inter-rater agreement was low to moderate: Strategy Choice κ = 0.51, Effort Regulation κ = 0.44, Goal Setting κ = 0.35, Reflection on Learning κ = 0.32. After a calibration meeting and codebook refinement, a second round (84 reflections) reached Goal Setting κ = 1.00, Strategy Choice κ = 0.58, Effort Regulation κ = 0.57 and Reflection on Learning κ = 0.52, and the third round achieved full agreement across all constructs.
-5. **Co-design carried real cost.** The nine-stage workflow ran from May to November 2024 and took approximately 744 hours; nearly 500 hours of specialist labor went to algorithm development alone, and educator feedback renamed Effort Regulation to "Sustained Effort."
+1. **A large naturalistic corpus, coded by hand at sentence level.** The dataset held a large set of natural reflections written by secondary students; after preprocessing removed duplicate rows, the research team manually coded 4,631 reflection artifacts into 18,883 labeled samples, mostly single-label, with the largest share labeled None and the rest spread across the four metacognitive constructs.
+2. **Strong overall accuracy, uneven across constructs.** On the final split the fine-tuned GPT-4o-mini model reached about 82% overall accuracy, though the abstract and conclusion report a slightly lower figure. Per-construct accuracy was highest for Goal Setting and No metacognition and lowest for Reflection on Learning and Effort Regulation.
+3. **More training data helped overall, but not every construct.** Overall accuracy rose as training data grew, yet Reflection on Learning never exceeded the low 70s and Effort Regulation was most accurate with only the smallest sample.
+4. **Model quality was downstream of human reliability.** In the first round of independent double coding, inter-rater agreement was low to moderate across constructs. After a calibration meeting and codebook refinement, agreement rose sharply in a second round, and the third round achieved full agreement across all constructs.
+5. **Co-design carried real cost.** The nine-stage workflow ran from May to November 2024 and took hundreds of hours, most of the specialist labor going to algorithm development alone; educator feedback renamed Effort Regulation to "Sustained Effort."
 
 ## A model trained on negotiated meaning
 

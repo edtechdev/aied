@@ -1,7 +1,7 @@
 ---
 title: "To Enhance, Not Replace, Learning: Using AI in the College Classroom"
 created: "2026-11-09T06:41:06-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [survey]
@@ -24,6 +24,10 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-education, ai-literacy]
 pedagogy: [student-engagement, student-ai-interaction, scaffolding]
@@ -33,13 +37,13 @@ methods: [mixed-methods-research, quantitative-research]
 ethics: []
 ---
 
-> **Synthesis:** Onodipe, Burke, Kooti and Delaney (2025) document two semesters of light-touch [[generative-ai|GenAI]] integration in 2000-level business statistics and economics courses at two U.S. public colleges: a reusable [[scaffolding|scaffolded]] [[intelligent-tutoring|AI tutor]] prompt, AI-generated exam review, AI-structured [[oral-assessment|oral exams]], and AI-assisted research-topic brainstorming. Across three surveys, students reported using ChatGPT more often, feeling more confident with it, and finding the course more [[student-engagement|engaging]], and most had adopted the instructor's tutor prompt by semester's end. Exam performance did not follow: more frequent use was if anything associated with slightly lower scores. The study is best read as a documented classroom repertoire and a clean case of [[self-report-measures|perceived learning]] outrunning measured learning, not as evidence that the integration raised achievement.
+> **Synthesis:** Onodipe, Burke, Kooti, and Delaney (2025) document two semesters of light-touch [[generative-ai|GenAI]] integration in 2000-level business statistics and economics courses at two U.S. public colleges: a reusable [[scaffolding|scaffolded]] [[intelligent-tutoring|AI tutor]] prompt, AI-generated exam review, AI-structured [[oral-assessment|oral exams]], and AI-assisted research-topic brainstorming. Across three surveys, students reported using ChatGPT more often, feeling more confident with it, and finding the course more [[student-engagement|engaging]], and most had adopted the instructor's tutor prompt by semester's end. Exam performance did not follow: more frequent use was if anything associated with slightly lower scores. The study is best read as a documented classroom repertoire and a clean case of [[self-report-measures|perceived learning]] outrunning measured learning, not as evidence that the integration raised achievement.
 
 ## Key Findings
 
-1. **Use and confidence rose across the semester.** Reported ChatGPT use frequency climbed from 2.987 to 4.375 on a 1–7 scale, confidence from 3.663 to 4.000, and the share using the instructor's [[intelligent-tutoring|AI tutor]] prompt from 74.2% at midsemester to 82.0% at the end.
+1. **Use and confidence rose across the semester.** Reported ChatGPT use frequency climbed from 2.987 to 4.375, confidence from 3.663 to 4.000, and the share using the instructor's [[intelligent-tutoring|AI tutor]] prompt from 74.2% at midsemester to 82.0% at the end.
 2. **Students began writing their own prompts.** The share who generated their own prompt for the course rose from 61.9% to 80.3%, and about a third said peers' discussion-board posts had influenced their AI use outside class.
-3. **Perceived engagement improved, but perceived learning impact did not reach significance.** Self-reported engagement change rose from 2.433 to 2.65 on a 1–3 scale, while rated learning impact moved from 3.223 to 3.452 without reaching significance.
+3. **Perceived engagement improved, but perceived learning impact did not reach significance.** Self-reported engagement change rose from 2.433 to 2.65, while rated learning impact moved from 3.223 to 3.452 without reaching significance.
 4. **General feeling dipped and recovered rather than climbing.** Mean attitude toward AI fell from 3.934 to 3.690 at midsemester and returned to 3.978 at the end, while comfort stayed essentially flat across the three waves.
 5. **Qualitative comments were mostly positive and specifically about explanation.** Most responses described support for learning, many praised efficiency, and smaller shares raised accuracy or misinformation, [[cognitive-offloading|overreliance]], and ethical concerns.
 6. **Exam scores showed no benefit and possibly a small penalty.** In the full panel model, more frequent AI use was associated with lower exam scores at a marginal level of significance; isolating tutor use or test-preparation frequency produced no effect at all.
