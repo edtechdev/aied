@@ -1,7 +1,7 @@
 ---
 title: "How Do I Keep Students from Over-Relying on AI?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-27T18:15:00-05:00"
+updated: "2026-12-15T02:45:00-05:00"
 connected_faqs: [study-with-ai, verify-ai-output, asynchronous-online-courses-ai, ai-disabled-neurodivergent-learners]
 connected_podcasts: [design-dont-detect]
 weight: 80
@@ -24,6 +24,11 @@ ai_assist:
     role: revision
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 A student aces the take-home problem set and leaves half the exam blank. Someone hands in a lab report they cannot walk you through, or a block of code they cannot explain line by line. A colleague wants the tool banned in the first-year course and you are weighing what that costs the students who lean on it most.
@@ -56,7 +61,7 @@ Telling them apart in your own course takes a comparison rather than a number. L
 
 Most of what you can measure here is [[self-report-measures|self-report]]. [[gerlich-ai-tools-cognitive-offloading-critical-thinking|Gerlich (2025)]] surveyed 666 UK participants with 50 interviews and found AI use negatively correlated with [[critical-thinking|critical thinking]] (r = -0.68), with offloading partially mediating (total effect b = -0.42; indirect b = -0.25). [[genai-over-reliance-learning-2026|Gao, Sun and Khan (2026)]] used three-wave time-lagged survey data from 623 Chinese students plus educator interviews and found that effective AI use raises sustainable learning performance and over-reliance at the same time. Both designs are correlational, and both say so.
 
-Behavioral instruments are thinner. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] is a browser-only self-check with no reliability or validity evidence, and its authors warn about item validity. The items record when and how often AI enters a workflow, not whether the student's own reasoning stayed engaged, so a student who scaffolds deliberately with AI early will honestly score as an offloader. PAUSE also cites Padmakumar et al.'s (2026) Offloading Score, which estimates the fraction of effort offloaded from behavioral logs (n = 40 developers). What you want to know is what the student can do unaided.
+Behavioral instruments are thinner. [[pause-ai-cognitive-offloading-self-reflection-2026|PAUSE (Alam, 2026)]] is a browser-only self-check with no reliability or validity evidence, and its authors warn about item validity. The items record when and how often AI enters a workflow, not whether the student's own reasoning stayed engaged, so a student who scaffolds deliberately with AI early will honestly score as an offloader. PAUSE also cites Padmakumar et al.'s (2026) Offloading Score, which estimates the fraction of effort offloaded from behavioral logs (n = 40 developers). What you want to know is what the student can do unaided. [[laroiya-cognitive-offloading-index-ai-pbl-2026|Laroiya (2026)]] built such an index from five years of postgraduate IT project logs (2,783 students), combining AI dependency, prompt efficiency and work data into an adaptive offloading score. Usage volume was only weakly tied to offloading, and moderate offloading tracked the best project outcomes; the evidence is correlational and comes from one institution.
 
 ## Put the student's attempt in front of the tool
 
