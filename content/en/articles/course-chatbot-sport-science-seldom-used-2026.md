@@ -1,7 +1,7 @@
 ---
 title: "Available but Seldom Used: A Quasi-Experiment of a Course-Specific AI Chatbot in Sport Science Education"
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 source_url: "https://doi.org/10.83834/IJTHS.0204061"
 sources: ['raw/papers/course-chatbot-sport-science-seldom-used-2026.md']
@@ -28,62 +28,56 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-> **Synthesis:** Ng, Wagstaff and Naval (2026) gave sport science students a course-specific [[generative-ai|generative AI]] chatbot: every volunteer tried it, most found no reason to return, and the attitudinal gains that accompanied the trial dissolved once the study corrected for the number of outcomes it tested.
+> **Synthesis:** Ng et al. (2026) offered sport science students at a private Singapore college a course-specific chatbot that answers from instructor material, then watched who used it over six weeks. Every student who opted in tried it; nearly half used it once, and the median was two sessions. Compared with classmates who studied as usual, the only belief that shifted was how much they valued being good at AI — and that did not survive correction for the many outcomes tested. Within the chatbot group, confidence, success expectancy and relatedness rose, but the group began lower on confidence and relatedness rose for the comparison class too. Students already had ChatGPT, so a narrow, course-aligned bot had to earn a return visit. Availability alone did not do that, the authors conclude. They suggest building the bot into structured weekly tasks rather than relying on access alone, and measuring actual use alongside shifts in attitudes.
 
 ## Key Findings
-1. **Availability produced first use, not repeat use.** All 41 chatbot-group students logged at least one session, but nearly half logged exactly one and the median was two sessions; no one logged more than 13.
-2. **Only attainment value separated users from non-users.** Adjusted for pre-test scores, the chatbot group scored higher on the five-point scale, with an interval that stayed clear of zero before correction.
-3. **That difference did not survive correction.** Across the 15 scales with the Holm method it fell well short of significance.
-4. **Within-group gains mostly restated where students started.** Five scales rose in the chatbot group, but it began lower on confidence, and the adjusted confidence difference was not reliable.
-5. **Intention to use AI did not move.** Behavioral intention was unchanged within the chatbot group and indistinguishable between groups after adjustment.
-6. **More sessions brought no more change.** Session count was unrelated to change on any scale.
 
-## The adoption puzzle and the log data
+1. **Everyone tried the chatbot; most did not return.** Nearly half used it once, and the median was two sessions over six weeks among those who opted in.
+2. **Confidence rose within the chatbot group, but so did where they started.** The group began lower on confidence, and the adjusted comparison removed the gain.
+3. **Only one belief differed from classmates, and only before correction.** Chatbot students valued being good at AI more; the difference faded after adjusting for many outcomes.
+4. **Intention to use AI did not move.** Neither within the group nor against the comparison class did plans to use AI change over the six weeks.
+5. **More sessions brought no more change.** Session count over the six weeks was unrelated to any change on any of the fifteen belief scales tested.
+6. **A course-aligned bot competes with tools students already use.** Many came in using general AI several times a week, so the specific bot had to displace a habit.
 
-The study ran at a private Singapore institution offering certificate, diploma, and degree programs in sport and exercise science, across two terms in June and September 2024. About 200 students were enrolled; 89 completed both surveys, four were excluded, leaving 85 analyzed — 41 in the chatbot group and 44 in the control. Both groups came from the same classes: students chose their own condition, to avoid coercion from a researcher who taught at the institution.
+## What they set out to test
 
-The tool was a course-specific chatbot (Noodle Factory) configured for four modules — exercise nutrition, biomechanics, anatomy, and health and wellness — answering questions from instructor-supplied material and giving feedback on reports and presentations. Students saw one demonstration and then used it as they chose. Control students had no access, confirmed by the dashboard, though neither group was barred from ChatGPT.
+For any institution that buys its own AI assistant, the question is whether a bot grounded in the instructor's materials will be used, and whether it will change how students think about AI.
 
-The log record is the paper's sharpest contribution. Every chatbot-group student logged at least one session; nearly half logged exactly one and never returned, and a little over half came back at least once. Meanwhile about a third of the chatbot group already used AI tools in their studies several times a week or daily, so the new tool entered a field where a general-purpose alternative was habit.
+The study ran at a private higher education institution in Singapore with sport and exercise science programs. Within the same classes, students chose whether to join the chatbot group or continue as usual — a deliberate choice, the authors say, to avoid pressure from a researcher who taught there. Both groups took the same modules and could still use other AI tools, including ChatGPT. The chatbot was loaded with material from four modules — exercise nutrition, biomechanics, anatomy, and health and wellness — and could answer questions about that content and give feedback on reports and presentations. After one demonstration, students used it as they chose.
 
-## The fifteen outcomes and what survived correction
+Before and after the six weeks, students rated technology acceptance, expectancy-value beliefs (confidence, success expectancy, what they valued) and three basic needs: autonomy, competence and relatedness. The platform logged every session. The analysis compared groups after adjusting for where students started, and corrected for testing fifteen scales at once.
 
-Beliefs were measured with the Values, Expectancy and Motivation Perception of AI in Education questionnaire: 45 items in 15 three-item scales rated 1 to 5, built from three theories and frameworks. Five scales came from the unified theory of acceptance and use of technology, adapted into a [[technology-acceptance-model|technology acceptance]] instrument; six from expectancy-value theory; three from [[self-determination-theory|self-determination theory]]; one from ethics. Six scales were negatively worded and reverse-scored, and internal consistency was adequate at both time points.
+## What the logs showed
 
-Within the chatbot group the term looks like a success. Confidence, success expectancy, attainment value, social influence and relatedness all rose. Behavioral intention did not change, nor did performance expectancy, effort expectancy, intrinsic value, or competence. The control group changed on nothing.
+Every student in the chatbot group logged at least one session. Nearly half logged a single session and never returned; a little over half came back at least once; no one logged more than thirteen. That is the headline: the barrier was not getting started, it was finding a reason to come back.
 
-Because the group started lower on confidence, post-test scores were compared by analysis of covariance, not as raw change. After adjustment, attainment value was the only scale that separated the groups; the others were indistinguishable from the comparison group. The attainment-value difference held in a rank-based analysis and after removing students who gave the same answer to all 45 items, but not after Holm correction.
+Within the chatbot group, five beliefs rose over the term: confidence, success expectancy, attainment value (how important it is to be good at AI), social influence, and relatedness. Intention to use AI did not change, nor did performance expectancy, effort expectancy or intrinsic value. The comparison class changed on nothing, though relatedness edged upward there too.
 
-## Why voluntary use decayed
+Those gains mostly shrunk when the groups were compared properly. The chatbot group had started lower on confidence, and once pre-test scores were taken into account, the confidence and success-expectancy differences were no longer reliable. Relatedness rose in both groups, which points to the term rather than the tool. Only attainment value separated the groups, and that difference did not survive correction for the many outcomes tested. Session count was unrelated to change on any scale.
 
-The study never asked students why they stopped; the authors offer three candidate explanations and label them as such. The first is that availability was not enough: students got one demonstration, no requirement, no reward, and no slot in the schedule, so the barrier was never starting, only returning. The second is that a familiar alternative was one click away. Habit predicts [[generative-ai|generative AI]] use strongly elsewhere, and a narrow, course-aligned tool has to displace a broad one that students already know. Students who returned did not differ from one-time users in prior AI use or any pre-test score. The third is measurement: effort expectancy and facilitating conditions asked about generative AI in general, so course-bot friction would not have registered. Interviews with one-session students are the obvious next step, which the paper says rather than filling the gap.
+## Why availability was not enough
 
-## What it says about course-specific chatbots
+The study did not ask students why they stopped; the authors label their explanations as possibilities. First, nothing required or rewarded use: one demonstration and open access, no slot in the schedule, no assessment attached. Second, a familiar alternative was one click away — many already used general AI several times a week, and a narrow bot aligned to one module has to displace a broader tool students know well. Third, the effort and facilitating-conditions items asked about AI in general, so friction with this particular tool would not have shown up.
 
-The result cautions about a design assumption, not the tool category. A [[rag|retrieval-augmented generation]] (RAG) [[conversational-ai|conversational AI]] grounded in instructor material trades scope for accuracy and alignment, and the trade pays only if students value alignment enough to accept narrower coverage. This study found no evidence that they did when nothing in the course asked them to.
+The attainment-value result is the most interesting fragment: joining a group labeled as AI users appears to have shifted how students saw themselves, regardless of how much they used the tool. No dose-response relationship fits that reading, though the study had little power to detect one at such low use.
 
-The attainment value result is the most interesting fragment, and it points at identity rather than utility: being good at AI became more important to chatbot students' sense of themselves, which fits an account in which joining a group labeled as AI users shifted [[learner-identity|learner identity]] regardless of how much the tool was used. No dose–response relationship fits that reading, though power to detect one was low.
-
-For [[motivation|motivation]] research, the within-group gains warn against pre–post designs without a comparison group: reporting only the chatbot group's rising [[self-efficacy|self-efficacy]] would have described a success the adjusted analysis does not support. The broader lesson matches the acceptance literature, where intentions predict reported use far better than counted use and [[student-ai-interaction|student–AI interaction]] must be observed rather than inferred from attitudes.
+The wider point is a trade-off: [[rag|retrieval-augmented]] [[conversational-ai|conversational AI]] grounded in course material buys accuracy but narrows scope, and the trade pays only if students value alignment enough to give up breadth. Here, nothing asked them to, and it fits a caution in [[student-ai-interaction|student–AI interaction]] research: intentions are poor proxies for counted use.
 
 ## What this means for practice
 
-- **Instructors.** Put the chatbot inside work students already have to do, such as a weekly concept check or a draft they revise, because a demonstration plus open access produced a median of two sessions.
-- **Curriculum designers.** Treat alignment as a claim to test, not a benefit of uploading materials; students weighed it against a general assistant they trusted and mostly went back to it.
-- **Administrators.** Judge a pilot by logged sessions and return rates, not satisfaction alone, since a within-group survey here would have shown broad gains the comparison group did not share.
-- **Educational technology developers.** Compete on the speed and ease of the first useful answer, not only on accuracy, because the incumbent general tool wins on familiarity and breadth.
-- **Researchers.** Ask one-session students why they stopped, and measure beliefs about the specific tool, not generative AI in general.
+- **Instructors.** Put the chatbot inside work students already have to do — a weekly concept check, feedback on a draft — because a demonstration plus open access produced a median of two sessions.
+- **Curriculum designers.** Treat alignment as a claim to test, not a benefit of uploading materials. Students weighed it against a general assistant they already trusted.
+- **Administrators.** Judge a pilot by logged sessions and return rates, not satisfaction alone. A within-group survey here would have shown gains the comparison class did not share.
+- **Researchers.** Ask one-session students why they stopped, and measure beliefs about the specific tool rather than about AI in general.
 
 ## Limitations
 
-- **Self-selection into conditions.** Students chose their group, so the groups may differ in ways the pre-test does not capture; analysis of covariance can itself be biased with baseline differences.
-- **One institution, one discipline, one moment.** 85 students at one private Singapore institution in 2024, mostly Generation Z and male, a snapshot of a fast-moving setting.
-- **Self-report measures throughout.** All constructs came from one 45-item instrument, six scales were reverse-worded, and a companion analysis found positively and negatively worded scales nearly uncorrelated.
-- **Access was tested, not sustained use.** Most students used the chatbot once or twice, so the study cannot say what regular use would do, and it recorded how much but not why.
-- **No learning outcome.** Outcomes were beliefs about AI, not knowledge or performance in the modules, so the study speaks to adoption, not learning.
-- **Small sample, many outcomes.** With 85 students and 15 scales it could detect only moderate effects, and no between-group result survived correction.
+- Students chose their own group, so the two classes may differ in ways the pre-test does not capture, and baseline adjustment can itself be biased in non-randomized studies.
+- Both groups came from the same classes, which means comparison students may have heard about the bot from classmates, though none used it.
+- One institution, one discipline, one term: a small sample of mostly Generation Z and male students, in a fast-moving setting.
+- All outcomes are self-reported beliefs about AI, not knowledge or grades, so the study speaks to adoption, not learning. Use was so low that it cannot say what regular use would do, and it recorded how much, not why.
+- With a small sample and many scales, only moderate effects could be detected, and no between-group difference survived correction.
 
 ## Citation
 

@@ -2,7 +2,7 @@
 title: "Writing with AI: What College Students Learned from Utilizing ChatGPT for a Writing Assignment"
 source_url: "https://doi.org/10.3390/educsci14090976"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/writing-with-ai-college-students-2024.md']
@@ -23,56 +23,53 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
 
-> **Synthesis:** Wang, Aguilar, Bankard, Bui, and Nye (2024) asked undergraduates in an advanced science-writing course to draft two versions of one application letter, one unaided and one built with ChatGPT. A short survey afterwards asked what the experience taught them. Students described a tool that supplied structure and professional phrasing readily and personal substance poorly, and many said they would need to add their own stories, feelings, and connections to the posting before the letter was usable. The authors read that willingness to revise as evidence that permitted use teaches limits rather than invites cheating.
+> **Synthesis:** Wang et al. (2024) asked 47 undergraduates in an advanced science-writing course to draft two versions of one application letter or personal statement, one unaided and one with ChatGPT, then say in a short survey what the tool did well, what it got wrong and what they would fix. Students credited it for quick templates, professional phrasing and connections to the posting, and faulted it for a missing personal voice, a thin case for fit and a flat, generic tone. Most said the remedy was theirs to supply: add personal stories, tie experience to the posting, put in feelings and thoughts. Nearly half had prompted more than once and revised the output, though the course gave no prompting instruction. The authors read that reflection as a sign that permitted use teaches limits rather than invites cheating; the study measured what students said, not how good either draft was. The setting was a single advanced writing course, and the survey was a required part of the assignment.
 
 ## Key Findings
 
+1. **Students credited the tool for structure and phrasing, not for substance.** They praised templates, professional wording and connections to the posting, and called the output a usable starting point.
+2. **The complaint was a missing person.** About half found no personal voice in the letter, and nearly as many said it failed to show how their experience fit the job.
+3. **Nearly half the class iterated without being taught how.** Students supplied resume details, length, a posting or a tone; a couple began checking or correcting what the model invented.
+4. **Students knew what to add themselves.** Adding personal stories was the leading fix, followed by connecting the letter to the posting and adding feelings and thoughts.
+5. **Detailed briefs produced better-received output than vague requests.** The students who liked what they got had generally specified the posting, their experience and the tone they wanted.
+6. **The survey recorded stated beliefs, not learning.** No draft was rated, the two versions were never compared, and the survey was a required part of the assignment.
 
-1. **Iteration was optional and uneven.** About half the students reported a single round of prompting, and the rest reported more than one round and at least two generated versions.
-2. **Prompts ranged from a bare request to a detailed brief.** A basic request was the whole of the initial prompt for about a third; most supplied resume information, a length, or what to highlight, and some asked for emotion.
-3. **Praise clustered on what the tool could transpose.** Students credited template generation, personal touches drawn from the resume, connection to the topic, and sentence quality.
-4. **The weaknesses concerned the person behind the application.** Students cited a missing personal voice and a weak case for fit with the position, along with general and repetitive language, robotic tone, and absent critical thinking.
-5. **Students planned to do the personal work themselves.** Adding personal stories was the leading fix, followed by connecting the letter to the posting and adding feelings and thoughts.
+## What the assignment asked
 
-## Study Design & Method
+Three sections of Advanced Writing for Natural Sciences at a private US university took part in fall 2023, all taught by the same instructor. Of 57 enrolled students, 47 returned the survey. In week two they chose a job posting or graduate program and drafted a cover letter or personal statement from a resume. Each produced two versions: one written without AI and one made with a chatbot. The instructor gave no instruction on prompting beforehand.
 
-Three sections of Advanced Writing for Natural Sciences at a private university on the West Coast of the United States took part in Fall 2023, all taught by the same instructor. Of 57 enrolled students, 55 consented and 47 submitted survey responses. In Week 2 the three classes received one assignment: choose a job posting or a graduate program, then draft a cover letter or personal statement with a resume or CV. Each student was required to produce two versions of the document, one human-generated and one AI-generated. The instructor gave no guidance on using AI tools beforehand and believed students had no prior experience with them for coursework.
+The data came from a five-question "AI Assessment Report" that was part of the assignment: how they made the letter, what worked, what did not, how they would write better with AI, and what they learned. Two coders grouped the answers into themes.
 
-Data came from an "AI Assessment Report" embedded in the assignment, which asked five open-ended questions about the creation process, what worked, what did not, how to write better with AI, and lessons learned. Two coders applied thematic analysis, reaching 77.9% agreement on strengths before revision and 84.2% after, 85.7% on weaknesses, 85.7% on improvements, and 96.4% on process. Sentiment for the attitude question came from TextBlob, scored from −1 to 1. The design is one-group post-treatment-only, with no comparison group and no pre-measure.
+## What they said the tool did well and badly
 
-## Iteration Taught Students Where the Tool Stops
+Praise clustered on the parts of the genre that can be templated. Two-thirds credited the tool with turning resume bullet points into prose and adding personal touches, though many noted these were shallow. Two-thirds pointed to template generation and a usable structure; three in five said it connected the letter to the posting; about half praised sentence quality. A third saw idea generation and a quarter noticed it kept things concise.
 
-The assignment contains a comparison the paper never runs. Every student produced a human draft and an AI draft of the same letter, a within-person contrast available at no extra cost. No rated comparison of the two appears, so the study reports what students believed about the gap but not how wide it was. That omission sets the ceiling on every claim here.
+The criticisms mirrored the praise. Half said the letter lacked a personal voice, and nearly as many said it was weak at showing the match between candidate and role. About half called the language general and repetitive; a third heard a robotic tone and no emotion. A third said the prose lacked critical thinking or originality. One student put the split exactly: the tool synthesized what it knew into extra words, but the writer's personality was not there. Read alongside the praise, that is the line between a resume transposed into prose and the motive behind the application, which the model never had.
 
-A second feature is more informative. Instruction in prompting was withheld, so the 45% (n = 21) who revised were teaching themselves a specification skill. Most revision prompts stayed inside the earlier categories, but two students shifted from supplying context to checking it: one asked the tool to fix information it had invented, another to proofread. Naming a resume, a posting, a length, and a tone is the move a writer makes when briefing a human assistant, and students found it without a model. Read as [[self-regulated-learning|self-regulated learning]], the sequence is a cycle of acting, inspecting the output, and adjusting the next request.
+## What the students planned to change
 
-The praise and the complaint about personal touches are not contradictory. Students who credited the tool with personal touches (68%, n = 32) were describing resume content transposed into prose. Those who found no personal voice (51%, n = 24) were describing motive and feeling, which the tool never had. One respondent drew the line exactly: the tool synthesized known facts into extra verbiage while the writer's personality was not truly conveyed. Judging that difference resembles [[feedback-literacy|feedback literacy]], though the feedback arrives from a machine that cannot say what it does not know.
+Their fixes followed the complaints. Three-quarters wanted to add personal stories or details behind resume lines, half wanted a more explicit connection to the posting, and nearly half wanted to add feelings and thoughts. Nearly half also wanted to cut repetitive or irrelevant material, and just over a quarter planned to replace overly formal wording with language they would actually use. Only a few wanted a restructure, which suggests the template itself was not the problem.
 
-What the instrument cannot see is large. A single post-task survey, completed as a course requirement for the instructor who set the assignment, records stated belief under mild pressure to sound reflective. It cannot show whether either draft was good, whether students preferred their own, whether the described revisions were ever made, or whether the lesson outlasted the semester. Sentiment scoring adds little: one response scored −0.05 for the word "useless" while a comparable mixed response scored 0.38, so polarity tracked vocabulary rather than judgment. The distance between the title's "learned" and the measured perceptions is the paper's central overreach.
-
-## Connection to the broader knowledge base
-
-Application letters make an awkward test case for [[writing-education|writing education]], because the genre rewards the exact quality students said the tool lacked. The authors' remedy, raising the rubric until generated prose no longer clears it, belongs with [[assessment|assessment]] research on how criteria steer student effort. Detection has been the dominant response in [[academic-integrity|academic integrity]] research; here permission plus reflection produced students who could name the tool's limits. For research on generative writing tools, the contribution is the detail students gave about what they would fix, not the summary attitude score. The study also names the middle ground in plain terms, where a tool drafts structure and the student supplies the evidence and motive that make the letter theirs.
+That is a [[self-regulated-learning|self-regulated]] cycle of acting, inspecting the output and adjusting the next request, and students found it without a model to copy. What the design cannot show is whether the revisions helped: no draft was scored, and the paired versions every student produced were never compared. The authors also overstate iteration in their abstract, which says students went through multiple rounds while the results show about half prompted once. Their framing — that permitting AI with reflection teaches students where it stops — is an interpretation of the comments, not a finding.
 
 ## What this means for practice
 
-- **Students.** Write the unassisted draft first and keep it. The pair is the only evidence of what the tool added and what it flattened.
-- **Instructors.** Score personal substance as its own criterion, separate from organization and mechanics. Template quality drew praise from 66% of the class (n = 31), so a rubric that rewards structure will rate generated prose highly.
-- **Course designers.** Teach prompt specification before the task. Students with no instruction improvised their way toward resume, posting, length, and tone prompts on their own time.
-- **Writing center staff.** Ask for the story behind one resume line. Students named personal detail as the fix, and one follow-up question shows whether the detail is there to supply.
-- **Program leads.** Collect the paired drafts as program evidence. The assignment already generates them, and a rated comparison would answer what this survey could not.
+- **Instructors.** Require the unaided draft first and score personal substance as its own criterion, separate from organization and mechanics; template quality will otherwise read as quality.
+- **Instructional designers.** Teach prompt specification before the task: name the audience, the posting, the evidence and the length. Students improvised toward those moves without instruction.
+- **Students.** Keep both drafts side by side. The gap is the best evidence of what the tool added and what it flattened, and producing it is what the assignment was built to do.
+- **Program leaders.** Collect the paired drafts as program evidence and have someone rate them; the assignment already generates the comparison this study never ran.
+- **Writing center staff.** Ask for the story behind one resume line. Students named personal detail as the fix, and one follow-up question tests whether it is there to give.
 
 ## Limitations
 
-- The authors name two limits: the one-group post-treatment-only design cannot show change or its causes, and convenience sampling at a single university restricts generalization. Others follow from the method. All data are self-report, collected once, and the survey was a required part of a graded assignment, so students wrote for their instructor.
-- No writing was rated, and the paired drafts were never compared.
-- The paper also contradicts itself on prompting: the abstract and conclusion say students went through multiple rounds, while the results report that 55% (n = 26) prompted once, and the revision analysis rests on 21 students.
-- Elsewhere the tool count fails to close: 46 students used ChatGPT, and the version breakdown reports 41, 2, and 2.
-- The remaining weaknesses survive only as a range, 11% to 15% (n = 5 to 7), and the base for the demographic percentages is never stated.
-- Prompt examples come from students' recollections rather than logs.
+- One university, three sections of one course, taught by one instructor; the respondents were a convenience sample.
+- The design was one group after the task only, with no comparison group, so it cannot show change or what caused it.
+- All data are self-reported on one occasion, and the survey was part of a graded assignment, so students wrote for their instructor.
+- No writing was rated and the paired drafts were never compared, so what students learned rests on their descriptions.
+- Prompt examples come from recollection rather than logs, and the course gave no prompting instruction, so prompt quality reflects prior habit.
+- The paper contradicts itself on iteration: the abstract says multiple rounds, while the results report that about half of students prompted once.
 
 ## Citation
 

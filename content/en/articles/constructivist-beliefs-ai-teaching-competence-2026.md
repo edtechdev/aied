@@ -2,7 +2,7 @@
 title: "How do constructivist teaching beliefs reach students? The mediating role of AI-integrated teaching competence"
 source_url: "https://doi.org/10.3389/fpsyg.2026.2004262"
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-13T10:55:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 sources: ["raw/papers/constructivist-beliefs-ai-teaching-competence-2026.md"]
 confidence: medium
@@ -27,68 +27,54 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-> **Synthesis:** Zhong and Wang matched teachers' beliefs, their AI capability in a course, and their students' ratings of that course, to test whether [[teacher-ai-competency|AI-integrated teaching competence]] is the route by which [[constructivist|constructivist teaching beliefs]] reach students. The route held, but part of the association ran straight from beliefs to satisfaction, so the mechanism is partial. The ordering is argued from theory and from timing across a semester, not from manipulation.
+> **Synthesis:** Zhong and Wang (2026) followed 67 teachers and their students in education courses at five universities in eastern China across a semester, to ask how a teacher's [[constructivist|constructivist beliefs]] — the conviction that students should build understanding through inquiry rather than receive it — actually reach students once AI is in the room. Beliefs on their own went with higher end-of-course satisfaction, but part of that link ran through the teacher's [[teacher-ai-competency|AI-integrated teaching competence]]: knowing how to use AI to scaffold, give feedback and adapt subject matter while keeping ethical judgment. All five parts of that competence mattered for students' ratings, with the ability to weave technology, pedagogy and content into coherent design the strongest. The authors argue that AI's presence matters less than what the teacher can do with it. The design is observational and relies on self-reports, so it cannot show that building competence would cause satisfaction to rise.
 
 ## Key Findings
 
-1. **Constructivist beliefs went with more satisfied students.** Teachers endorsing knowledge construction and active participation taught courses their students rated more favorably, the paper's first hypothesis.
-2. **Those beliefs also went with stronger AI-integrated teaching competence.** Constructivist teachers reported greater capacity to select, evaluate, and coordinate AI.
-3. **Competence predicted satisfaction after beliefs were controlled.** It survived the belief measure and both sets of covariates, which makes mediation testable.
-4. **The indirect path was supported but modest, and the direct path survived.** The product of the two paths excluded zero under a Monte Carlo interval, yet beliefs stayed positively associated with satisfaction once competence entered, so full mediation would overstate the case.
-5. **All five competence dimensions carried a positive indirect path.** Technological, pedagogical, content, integrative, and ethical dimensions each produced an interval excluding zero — complementarity, not substitution.
-6. **Teachers' self-ratings converged with what students saw.** Reported competence correlated with class-aggregated student ratings of AI-integrated teaching.
+1. **Teachers' constructivist beliefs go with higher course satisfaction.** Students rated a course more highly when its instructor endorsed inquiry, knowledge construction and active participation in the course.
+2. **Beliefs travel through AI teaching competence, not by themselves.** A teacher's capacity to use AI well accounted for a meaningful share of the link to student satisfaction.
+3. **Coherent design carried the strongest link.** Weaving AI with pedagogy and subject matter had the largest indirect association with satisfaction of the five competence parts.
+4. **Technical know-how and ethics both counted.** Basic understanding of AI tools and awareness of fairness, bias and responsible use each had a positive path to satisfaction.
+5. **The study measured satisfaction, not learning.** Students rated courses more favorably; the design did not test whether they learned more or could judge AI output.
 
-## The belief–competence–outcome model
+## What the study asked
 
-The framework separates three things. Beliefs are the interpretive frame through which a teacher decides what counts as worthwhile learning. Competence is the capability to enact that frame with AI: judging what a system does, where it fails, how output relates to disciplinary standards, and how to preserve fairness, privacy, agency, and integrity. Course satisfaction records [[student-experience|student experience]] of that environment, not achievement.
+Two teachers can have the same AI license and similar enthusiasm for student-led learning, and still run very different courses. Zhong and Wang (2026) asked whether the difference lies in what a teacher can do with AI, not only what they believe about learning.
 
-The middle term extends pedagogical content knowledge and [[tpack|Technological, Pedagogical, and Content Knowledge]] with Celik's Intelligent-TPACK, which treats ethical judgment as professional knowledge rather than an add-on. The argument is relational: knowing a tool, a method, and a subject separately does not tell you how to combine them, and a system that generates content and recommends actions raises judgments a slide deck never raised. Beliefs supply direction, competence decides whether direction becomes practice, students evaluate what practice produces.
+They studied education-related professional core courses at five universities in one Chinese province during one semester: 67 teachers, each leading a confirmed AI-using course, and 668 students who rated it. Teachers reported their constructivist beliefs before teaching and their AI-integrated teaching competence at midterm; students reported [[student-experience|course satisfaction]] after teaching ended, before grades were released. The competence measure covered five areas: understanding AI tools, using AI for feedback and scaffolding, using AI to teach subject content, coordinating technology, pedagogy and content in one design, and ethical awareness.
 
-The link is not automatic: constructivist beliefs can be enacted without AI, through authentic problems, discussion, and student reasoning steering [[feedback|feedback]], while technical fluency can improve organization with no pedagogical orientation behind it. Hence a mediator, not a direct effect, is the claim worth testing.
+Students sit within teacher–course units, so the analysis separated the teacher-level question from the student-level outcome. It is a survey, not an experiment: the sequence of measurements supports a plausible order, but nothing was assigned.
 
-## Sample, measures, and the multilevel structure
+## What they found
 
-Sixty-seven teachers, each teaching one professional core course in an education-related discipline, were matched with 668 students at five universities in one province in eastern China, September 2025 to January 2026. Courses ran a full semester under one principal instructor who had confirmed AI would be used; general courses, workshops, supervision, and team-taught courses without a lead were excluded. Students were sampled 8–12 per roster by the research team, not the instructor, and linked by code stored apart from responses; two records were excluded after incomplete or failed attention checks.
+Three links came out. Teachers with stronger constructivist beliefs reported stronger AI-integrated teaching competence, and both were associated with students rating the course more favorably. More telling, the beliefs–satisfaction link shrank once competence was in the model but did not disappear: part of the association ran through competence, part directly from beliefs. Competence is a route, not the whole route.
 
-Before teaching began, teachers completed the 12-item constructivist subscale from Chan and Elliott; at midterm, the 27-item Intelligent-TPACK scale covering AI technological knowledge, technological pedagogical knowledge, technological content knowledge, integrated AI-TPACK, and ethics. After instruction ended but before grades were released, students completed the 21-item course satisfaction scale. All constructs used 7-point scales, translated into Chinese and back-translated.
+Breaking competence into five parts showed that all contributed. The strongest route ran through integrated AI-TPACK — the ability to combine tool, method and subject into a coherent design. Basic technical knowledge, feedback-oriented pedagogical knowledge, content knowledge and ethical awareness each had a smaller positive path. The authors caution that the parts were tested in separate models, so this lists working pathways rather than ranking which matters most once the others are accounted for.
 
-The nesting governs every estimate. Satisfaction is a student-level outcome nested in teacher–course units, and the unconditional model put the intraclass correlation at 0.555: more than half its variance sat between classes, not between students inside a class. Beliefs and competence vary only between teachers, so the focal paths are between-unit associations with random intercepts and no random slopes.
+The finding that ethical awareness mattered is worth pausing on: students appear to notice integrity, fairness and human oversight as part of good AI-supported teaching, not just compliance paperwork. The authors note that earlier work found students less satisfied when AI handled high-stakes grading or wellbeing support; here, what the teacher does with AI and who stays accountable matters more than the tool's presence.
 
-## What the mediation estimates support, and what they do not
+## Why it matters for teacher development
 
-The total association between beliefs and satisfaction was 0.446. The belief-to-competence path was 0.609 and the competence-to-satisfaction path 0.334, giving an indirect association of 0.203 with a 95% interval of [0.083, 0.352]. The direct association remained at 0.243 (p = 0.013), and marginal R² rose from 0.266 to 0.330 when competence entered: partial mediation, as the paper says.
+The paper argues against two shortcuts. One is assuming a student-centered teacher will naturally pick up AI well: beliefs supply direction, but competence has to be built. The other is training teachers on tools in isolation. If the strongest route runs through integrated design, development that starts with an instructional problem and works outward is better aimed than a tour of features.
 
-Robustness checks are more informative than the headline: dropping covariates left the indirect association at 0.202 [0.081, 0.341], while excluding courses with only eight sampled students strengthened the competence-to-satisfaction path to 0.445, raised the indirect association to 0.274 [0.129, 0.451], and left the direct association at 0.184, no longer distinguishable from zero. The mechanism is not a covariate artifact, but its size moves with which classes are in the sample, and 67 units is a small denominator.
-
-The five dimension-specific models produced indirect associations of 0.187 [0.065, 0.336] for integrated AI-TPACK, 0.108 [0.023, 0.221] for technological knowledge, 0.106 [0.008, 0.226] for technological pedagogical knowledge, 0.093 [0.011, 0.201] for ethics, and 0.092 [0.018, 0.195] for technological content knowledge. The dimensions were fitted separately, so these are five pathways rather than a ranking of unique contributions, and the ethics estimate is the smallest and least stable of the five.
-
-What the model does not support is any claim that competence causes satisfaction, or that the 0.203 recovers a causal effect available from better training. It speaks to how students experienced alignment, interaction, and support, not achievement.
-
-## Why a three-wave survey cannot order the variables
-
-Temporal separation helps: beliefs were reported before instruction, competence at midterm, satisfaction after the course closed, and satisfaction came from a different informant. That rules out same-moment artifacts and makes the sequence chronologically possible, not causal.
-
-It does not make it identified. The design is observational, and the authors say unmeasured teacher characteristics, prior course quality, and institutional conditions may contribute. A teacher whose earlier sections went well may report both stronger commitments and higher competence; a department that funds redesign may produce all three at once. No observation of practice, no AI-use records, and no student work were collected, so the mediator remains a self-description of capability.
-
-The cross-source check is the strongest evidence against pure common-method inflation: reported competence correlated 0.713 with class-aggregated student ratings of AI-integrated teaching. But that validates visibility, not mechanism — students noticed AI-integrated teaching, which does not show it produced their satisfaction. With 67 clusters and random intercepts only, the model also cannot test whether the link differs by course type or student population, where a practitioner wants conditional answers.
+The authors also draw a line between using AI to strengthen a constructivist course and letting AI define the pedagogy. A teacher can hold constructivist beliefs without using AI at all, through authentic problems, discussion and student reasoning feeding [[feedback|feedback]]. Technical fluency can improve a course's logistics with no learning theory behind it. What connects the two is the teacher's judgment about where AI serves learning and where it should stay out, which is why ethics belongs in the competence measure.
 
 ## What this means for practice
 
-- **Instructors.** Turn the dimensions into design questions: which AI functions serve this learning goal, how students will check output against disciplinary evidence, and which decisions stay with the instructor. Having AI draft a first response and requiring students to adjudicate it exercises the integrative and ethical dimensions together; course guidance should say which activities permit assistance and who decides the grade.
-- **Faculty developers.** Begin from an instructional problem the teacher already cares about, not a tool catalog, and make ethics concrete rather than residual: acceptable assistance, data protection, bias, human oversight. Ethical practice is less visible than a well-run activity, yet clarity about boundaries is what students notice.
-- **Institutions.** Fund what the mechanism needs: protected time for collaborative course design, worked examples of discipline-specific AI tasks, and policies preserving instructor judgment.
-- **Researchers.** Keep the three-wave, multisource structure but add observation, AI-use logs, and achievement outcomes; this design can show a pathway exists, not where to intervene.
+- **Instructors.** Ask three design questions before adding AI: which part of this learning goal does it serve, how will students check its output against disciplinary evidence, and which judgments stay yours?
+- **Faculty developers.** Start workshops from a teaching problem the participant already has, not a tool catalog. Work concrete ethics cases into the design: what assistance is allowed, how data are protected, who decides the grade.
+- **Instructional designers.** Build the scaffolding and feedback uses explicitly — AI drafting a first response for students to critique, or generating practice items students must validate — rather than treating AI as a content channel.
+- **Administrators.** Fund the conditions the mechanism assumes: protected time for collaborative course design, worked examples of discipline-specific AI tasks, and policies that preserve instructor judgment over assessment.
+- **Researchers.** Keep the three-wave, multi-source structure and add classroom observation, AI-use records and learning outcomes. This design can show a pathway exists; it cannot say what training would change.
 
 ## Limitations
 
-- **Observational, cross-sectional design.** Beliefs came before the course and satisfaction after it, but nothing was manipulated and the whole study spans one semester; the authors state that ordering and multiple reporting sources cannot establish causal effects.
-- **Self-reported predictor and mediator.** Both beliefs and competence came from teachers. Convergence with student ratings is encouraging but does not establish the frequency or quality of enacted practice.
-- **Outcome is satisfaction, not learning.** Satisfaction captures appraisal of the environment and cannot stand in for achievement, transfer, critical evaluation of AI output, or longer-term engagement.
-- **Small, regional, purposive sample.** Sixty-seven teacher–course units from education-related courses in one province, all with confirmed AI use; replication across disciplines, institutions, and patterns of use is needed.
-- **Dimensions analyzed one at a time.** Five separate models describe each pathway while keeping the models tractable, but cannot estimate any dimension net of the others, so the ordering is descriptive.
-- **Model simplifications.** Random slopes were not specified, student covariates were not decomposed within and between courses, and the Monte Carlo interval assumed zero cross-equation covariance.
+- The design is observational across one semester. Timing and separate reporting sources strengthen the story but cannot establish cause; unmeasured teacher traits, prior course quality and institutional conditions may drive all three variables.
+- Beliefs and competence were both teacher self-reports, and practice was never observed directly. They lined up with what students noticed, but that shows the practice was visible, not that it produced satisfaction.
+- The outcome is course satisfaction, not achievement, transfer, or students' ability to judge AI output.
+- The sample is 67 teacher–course units in education-related courses in one Chinese province, all confirmed to use AI; other disciplines, institutions and regions may differ.
+- The five competence parts were modeled one at a time, so their relative importance is not tested head to head, and the teacher-level sample is small.
 
 ## Citation
 

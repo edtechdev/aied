@@ -2,7 +2,7 @@
 title: "Characterizing student adoption of generative AI in technical communication courses"
 source_url: "https://peer.asee.org/characterizing-student-adoption-of-generative-ai-in-technical-communication-courses"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/student-adoption-genai-technical-communication-2025.md']
@@ -23,53 +23,53 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
 
-> **Synthesis:** Lai and Karrobi (2025) asked how and why biomedical engineering students adopt generative AI for technical writing, and answered from one semester of a lab-based measurements course at Boston University. Eighty-eight students completed a pre-course survey, attached a disclosure form to each assignment, and took a mirrored post-course survey around a single lecture and workshop on prompting for writing and editing. Use did not simply rise. Roughly two in five reported no AI use for writing by the end, a smaller group moved toward frequent use, and more than three quarters rated the lecture helpful. The authors read the split as literacy working in both directions.
+> **Synthesis:** Lai and Karrobi (2025) followed one biomedical engineering course that teaches technical writing to see what happens when students get a short, structured introduction to [[generative-ai|generative AI]] for writing. Students took a survey before and after the semester, attached a no-penalty disclosure form to every assignment, and attended one lecture and workshop on prompting, editing and the weaknesses of model output. Use did not simply rise. By the end, more students reported no AI use for writing than before the course, a smaller group moved toward frequent use, and the largest group said their feelings about AI writing were negative. Most rated the instruction helpful. The authors read the split as literacy working in both directions: some students learned the tool was worth using, others that it was not reliable enough. The course is one lab-based engineering class, and the comparison is the same cohort before and after, so what changed beyond the lecture cannot be isolated. One course, one semester, self-report, no control group.
 
 ## Key Findings
 
-1. Instruction changed how students used AI more than whether they used it. Before the course, 21.4% had never tried generative AI for writing; by the end, nearly 40% reported not using it for writing during the course. The share using it often also rose, so the distribution stretched at both ends rather than shifting.
-2. Abstention became the most common position. "No AI usage" moved from a middle-ranked category in the pre-course survey to the largest one after the course, selected by 33 of 83 respondents.
-3. The uses that survived were narrow and surface-level. Editing for clarity, brevity, grammar, and brainstorming led the post-course categories, while search-engine use fell sharply and the authors report less use for closing knowledge gaps.
-4. Feelings about AI for writing tilted negative. The largest group described their response as negative rather than mixed or positive, and skepticism was the most frequently named feeling, ahead of helpful and interest.
-5. Students valued the instruction itself. More than 75% rated the lecture and workshop helpful or very helpful.
+1. **The lecture split the class rather than converting it.** After the module more students reported not using AI for writing, while a smaller group reported using it more often.
+2. **Abstention became the most common single position.** "No AI use" went from a middle-ranked category before the course to the largest one afterward, chosen by a third of respondents.
+3. **What survived was narrow and surface-level.** Students kept AI for editing clarity and grammar and for brainstorming, and largely dropped it as a search engine or a way to fill knowledge gaps.
+4. **Feelings tilted negative.** Negative responses outnumbered positive and mixed ones, and skepticism was the feeling students named most often, ahead of helpfulness and interest.
+5. **Students valued the teaching itself.** More than three quarters of those who answered rated the lecture and workshop helpful or very helpful.
+6. **The abstainers described themselves as confident.** Students who stopped using AI said they were already proficient writers, which is self-perception rather than a measured skill.
+7. **Disclosure without penalty produced usable evidence.** Asking for the tool, purpose and full exchange and stating there was no academic consequence gave instructors a view of where the tool was load-bearing.
 
-## Study Design & Method
+## What the course did
 
-The setting was BE493 Biomedical Measurements & Analysis, a lab-based biomedical engineering course at Boston University with an explicit technical communication component. Eighty-eight students were enrolled: 88% juniors, 2% sophomores, and 10% from an accelerated graduate engineering program whose undergraduate degrees were outside engineering. None had taken a required technical writing course. Data came from three sources. The pre-course survey drew 70 responses on prior technical reading, writing, and presenting experience and on prior AI use. Every assignment also carried a Generative Artificial Intelligence Assistance (GAIA) disclosure form, which stated that use carried no academic consequence and asked for the tool, the purpose, and the full exchange. At the end of term, a mirrored survey drew 83 responses. Between the two, students attended one lecture and workshop on prompt composition, prompt chaining, negative prompting, few-shot examples, and the weaknesses of model output, then ran a paragraph of their own work through a tool and graded the result. Open responses were coded thematically by both authors to consensus. The comparison was pre-course against post-course self-report in one cohort, with no control group.
+The setting was a lab-based biomedical measurements course at Boston University that includes a technical communication component. Eighty-eight students were enrolled, most in their junior year; none had taken a required technical writing course. Before the first assignment they completed a survey on prior technical reading, writing and AI use. Every assignment carried a Generative Artificial Intelligence Assistance disclosure form, and the course told students repeatedly there was no penalty for using AI. Between the two surveys came one lecture and a workshop: prompt composition and chaining, negative prompting, few-shot examples, the kinds of edits models handle badly, and a demonstration in which students graded a model's edits to one of their own paragraphs.
 
-## Literacy cut both ways, so the lecture produced adopters and abstainers
+The design therefore compares a cohort with itself — before against after — plus the disclosure forms. It sits between [[writing-education]] and [[engineering-education]], and it is a teaching case rather than a controlled trial.
 
-The obvious reading of these numbers is that a good lecture backfired. Usage did not climb the way a diffusion story predicts, and 33 of 83 post-course respondents reported no AI use for writing. That reading misplaces the mechanism. Nearly four in five students (78.6%) had already tried generative AI for writing before the course began, so the lecture was not introducing a novelty. It was introducing evaluation to people who had been using the tools without a standard. What changed after the module was the resolution of that use, not its volume.
+## A cohort that moved in two directions
 
-The pre-course categories show the diffuse pattern: AI as a search engine and knowledge shortcut drew 15 mentions, coding 11, idea generation 14, and clarity and grammar editing 26. Afterward, search-engine use collapsed to 3 mentions, and a new category, answering lab worksheet questions, appeared at 10. Editing held at 28 and idea generation rose to 27. Students kept the uses where they hold the draft and the tool works at the sentence surface, and dropped the uses where it stood in for knowledge they lacked. That is a judgment about reliability, formed by watching the tool fail. The workshop supplied exactly that evidence: students graded AI output on their own prose, after a lecture that showed models missing sentence placement, paragraph structure, and scientific accuracy.
+Before the course, nearly four in five students had already tried generative AI for writing, so the lecture was not introducing a novelty. It was introducing a standard. Afterward, the share who used AI frequently rose, and the share who reported no use also rose: the distribution stretched at both ends rather than shifting.
 
-The same evidence pushed students in opposite directions, which is why the outcome looks like polarization rather than a mean shift. Students who moved toward heavier use described the skill as transferable and worth investment; one compared AI skills to research skills. Students who stopped called the output unreliable in technical content, repetitive in reasoning, or ethically compromised, and several asserted they were already competent writers who did not need it. The authors report that abstainers expressed strong self-efficacy and independent proficiency in technical writing. That is a claim about self-perception, not a measured gain, and it matters: the abstention track is a confidence track as much as a skills track.
+The categories show what changed. Search-engine use, the largest non-editing use before the course, collapsed afterward; "answering lab worksheet questions" appeared as a new category. Editing for clarity and grammar and brainstorming survived, and using the tool on lab reports and group projects appeared. Students kept the uses where they held the draft and the tool worked at the surface, and dropped the uses where it stood in for knowledge they lacked. That is an evaluative judgment, and the workshop supplied the evidence for it: students watched the model miss sentence placement, paragraph structure and scientific accuracy on their own prose.
 
-What the design establishes is therefore narrower than an effectiveness claim and more useful. A low-stakes, no-penalty disclosure regime produced readable signal about student reasoning, and structured instruction sorted a cohort along an evaluative dimension the instructors could not previously see. The authors acknowledge the Hawthorne possibility, that attention to AI in the course inflated use; their indirect answer is the pre-post comparison, though attention and instruction moved together and cannot be separated here.
+The same evidence pushed students in opposite directions. Those who increased use called the skill transferable and compared it to research skills; one said developing it was worth investing time in. Those who stopped called the output unreliable in technical content, repetitive in reasoning, or ethically compromised, and several said they were already competent writers who did not need it. The abstention group is therefore a confidence group as much as a skills group. The authors also acknowledge the Hawthorne possibility — attention to AI in the course may itself have raised use — and offer the before-and-after comparison as a partial answer, though attention and instruction moved together.
 
-## Connection to the broader knowledge base
+## What the disclosure form showed
 
-This sits at the meeting point of [[writing-education]] and [[engineering-education]], two areas usually treated separately. The writing pages carry a strong line on coaching rather than composing, and on surface-level versus deep delegation; this paper supplies a naturalistic account of students drawing that line themselves once shown the difference. The engineering pages document technology-acceptance studies that model intention and self-reported reliance across task types, usually cross-sectionally. What differs here is the per-assignment disclosure form, which yields behavior-adjacent evidence rather than attitudinal scales, plus an intervention landing between the surveys. Read against the [[scaffolding]] literature, the lecture and workshop work as a low-risk rehearsal space with boundaries, which is how the authors describe what students valued. The abstention finding complicates [[ai-literacy]] accounts that treat literacy as a driver of adoption; here it is equally a warrant for refusal.
+The form's value was that it asked for the tool, the purpose and the full exchange, under an explicit no-penalty rule. Students disclosed use freely when the instructor was clear there was no penalty, and the record let the instructors see which assignments had the tool doing the work compared with the tool being cosmetic. The authors read the result as a scaffold for novices: a low-risk space with boundaries. For a program, the finding that matters is that a literacy module can make students more deliberate without making them more enthusiastic, and that rising usage is a poor success measure for such a module.
 
 ## What this means for practice
 
-- **Instructors.** Run the grade-the-output exercise before assigning AI-assisted work; having students score a model's edit of their own paragraph produces the evidence this study shows drives later choices.
-- **Instructors.** Ask for the prompt and the exchange, not a yes-or-no disclosure, so the record shows where the tool was load-bearing and where it was cosmetic.
-- **Program directors.** Do not treat rising usage as the success metric for an AI literacy module; a cohort splitting into deliberate users and deliberate abstainers is a plausible good outcome.
-- **Writing center staff.** Expect students who tried AI editing, found it weak on technical accuracy, and returned to human feedback for content while keeping it for grammar and concision.
-- **Assessment designers.** Separate the accuracy question from the authorship question, since these students rejected AI mainly on accuracy and ethics rather than on effort.
+- **Instructors.** Run the grade-the-output exercise before assigning AI-assisted work. Having students score a model's edit of their own paragraph produced the evidence that seemed to drive their later choices.
+- **Instructors.** Ask for the prompt and the exchange, not a yes-or-no disclosure. The record shows where the tool was load-bearing, which a checkbox cannot.
+- **Program directors.** Do not treat rising usage as the success metric for an AI literacy module. A cohort dividing into deliberate users and deliberate abstainers is a plausible good outcome.
+- **Assessment designers.** Separate the accuracy question from the authorship question. These students rejected AI mainly on accuracy and ethics rather than on effort.
+- **Department chairs.** A single lecture with a workshop was enough to change behavior in this course. The cost of trying it is low; the cost of not knowing what students think is higher.
 
 ## Limitations
 
-- The authors lead with an instrument problem: the pre-course survey asked what students had used AI for before the course, while the post-course survey asked what they used it for during the course and offered a checklist plus a write-in field.
-- Category shifts between the two tables therefore partly reflect a change in question format rather than behavior.
-- They also note that requiring an answer to every item may have produced some non-meaningful responses, though they judged the number small.
-- Beyond those, this is a single course at a single institution over one semester, with 88 enrolled and 70 to 83 responses, and no control group; it is a teaching case with before-and-after self-report, not a controlled study.
-- Nothing measures writing quality, so no claim about whether AI use improved or degraded student writing can be tested with these data.
-- The self-efficacy reading rests on open-response language rather than a validated scale, and the disclosure form depends on honest reporting even with the no-penalty assurance.
+- The pre-course survey asked what students had used AI for before the course, while the post-course survey asked what they used it for during the course with a checklist. Some category shifts reflect the change in question format, not behavior.
+- Requiring answers to every item may have produced some non-meaningful responses, though the authors judged the number small.
+- This is one course at one institution over one semester, with 88 enrolled and no control group.
+- Nothing measures writing quality, so whether AI use improved or degraded student writing cannot be tested with these data.
+- The self-efficacy reading rests on open responses rather than a validated scale, and the disclosure form depends on honest reporting even with the no-penalty assurance.
 
 ## Citation
 

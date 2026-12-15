@@ -2,7 +2,7 @@
 title: "Vibe Coding in the Age of Generative AI: Opportunities, Challenges, and Implications for Software Engineering and Computing Education"
 source_url: "https://doi.org/10.20944/preprints202612.1098.v1"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/aribe-vibe-coding-computing-education-2026.md']
@@ -23,56 +23,55 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-> **Synthesis:** Aribe reviews vibe coding, one expression of [[generative-ai]] in which software is described in natural language and a model writes it, and asks what it means for engineering practice and for the people being taught to program. The review is narrative rather than systematic, so its conclusions are argued positions drawn from selected literature, not pooled findings. It argues that the practice lowers the cost of a first working prototype and redistributes expertise toward specification and judgment rather than removing the need for it. The one controlled comparison it cites found tasks finished 27% faster than hand-coding, while the same outputs were less maintainable and carried more security vulnerabilities. The remedy proposed is a six-stage [[human-in-the-loop-ai]] workflow whose review burden rises with the cost of failure.
+
+> **Synthesis:** Aribe (2026) reviews the short literature on vibe coding—building software by describing what you want in plain language and letting a model write it—and asks what it means for computing education. The paper is a narrative review, not a systematic one, and it argues rather than measures: the practice lowers the cost of a first prototype and moves the developer's work toward specifying intent, giving context, testing, and judging output. The one controlled comparison it cites, the author's own study of practicing developers and advanced students, found tasks finished faster but the generated code harder to maintain and more prone to security problems. For teaching, the risk is a student submitting a working program without building the reasoning the program was meant to require. The proposed remedy is a six-stage human-in-the-loop workflow and assessment that asks students to explain, modify, and debug what the model produced. No classroom trial is reported.
 
 ## Key Findings
 
-1. **Vibe coding moves the developer's work from writing code to stating intent and judging the result.** The term was popularized in February 2025; in its strict form the user accepts generated code with little inspection, and the review treats depth of review as a continuum.
-2. **The speed advantage is documented on one small sample, as is its quality cost.** Thirty professional developers and advanced computing students finished tasks 27% faster than with traditional coding and 12% faster than with AI-assisted coding, but their generated outputs scored lower on maintainability and contained more security vulnerabilities.
-3. **A working demonstration is not evidence of working software.** Generated applications can fail under unusual inputs, concurrent use, or real data, and defects are hardest to diagnose when the user cannot read the implementation.
-4. **Security tooling helps with security without discharging the obligation.** A cited study of real developer interactions found vulnerabilities in a subset of the analyzed files, and found that [[llm|large language models]] could detect and repair many but not all.
-5. **Expertise is redistributed rather than retired.** Recordings of real sessions show practitioners alternating between [[prompt-engineering]], rapid inspection, application testing, and direct editing, which makes debugging a hybrid activity and moves the scarce skill to context management and knowing when to intervene.
-6. **In education, the risk is finishing the assignment without learning the material.** Students who lean on generated code may submit working programs while never building the reasoning the program was meant to require; the outcome depends on [[scaffolding]], on what [[assessment]] asks for, and on whether tasks are tied to specification, verification, and testing.
-7. **The proposed safeguard is procedural, not technical.** Six stages run from problem definition and prompt formulation through generation, human review, testing and documentation, to a deployment decision, with review depth set by data sensitivity, user numbers, operational criticality, and potential harm.
+1. **Vibe coding shifts work from writing code to stating intent and checking it.** The user describes behavior in natural language and the model implements; the scarce skill becomes specifying, testing, and when to intervene.
+2. **Speed arrives with a quality cost in the one study cited.** The author's thirty-participant comparison found faster task completion but lower maintainability and more security vulnerabilities than hand or AI-assisted coding.
+3. **A demo is not evidence of working software.** Generated applications can fail on unusual inputs or real data, and defects are hardest to find when the user cannot read the code.
+4. **Security tools help but do not close the gap.** A cited study of real developer sessions found vulnerabilities in some files and found that models could detect and repair many, but not all.
+5. **Expertise moves rather than disappears.** Recorded sessions show developers alternating among prompting, quick inspection, testing, and manual editing; debugging stays a hybrid activity even for experts.
+6. **In education, the risk is finishing without learning.** Students can submit a program that works while missing the reasoning it was supposed to build; scaffolding and assessment decide which outcome occurs.
+7. **The proposed safeguard is a process, not a feature.** Six stages run from defining the problem to a deployment decision, with review depth rising with data sensitivity, user count, and harm.
 
-## Study Design & Method
+## What the review is and is not
 
-This is an unrefereed preprint, posted to Preprints.org on 10 December 2026, and it has not been through peer review.
+The paper is an unrefereed preprint posted in December 2026. It describes itself as a focused narrative review and is candid about what that means: searches in October 2026 across scholarly databases and technical sources, selected for relevance, with no claim of exhaustive coverage, no duplicate-removal procedure, no PRISMA flow, and no formal quality appraisal.
 
-It is a focused narrative review, a description the author states explicitly and defends on the grounds that the terminology is new and the evidence is scattered across software engineering, human-computer interaction, computing education, and practitioner writing. Sources were found through targeted searches in October 2026 across IEEE Xplore, the ACM Digital Library, Microsoft Research, SpringerLink, MDPI, and arXiv, supplemented by commentary from recognized practitioners and technology organizations. Priority went to 2025 and 2026 publications that directly examined vibe coding, AI-assisted programming behavior, software quality and security, or computing education, selected for relevance, identifiable authorship, and bibliographic detail. The paper claims no exhaustive database coverage, no duplicate-removal procedure, no PRISMA flow, no formal quality appraisal, and no original data.
+That design matters for how much weight the conclusions can bear. The quantitative evidence rests on one comparison of thirty professional developers and advanced computing students by the same author, and the review does not describe the tasks, measures, or comparison conditions in detail. The education claims lean on a scoping review of thirty-seven studies that the paper summarizes in a paragraph. No classroom outcome data appear.
 
-Eight references carry the entire argument. One supplies essentially all of the quantitative performance evidence, and it is the author's own earlier study with 30 participants. Another is the author's 2024 paper on a forecasting model, connected to vibe coding only by analogy. The education claims rest largely on one scoping review that the paper summarizes in a paragraph without reporting its methods or its distribution of findings.
+## The shift and its price
 
-## The work moves from writing code to judging it
+The central idea is that vibe coding changes how intent reaches the machine. A developer works through a programming language; a vibe coder states the goal in natural language and lets a model infer an implementation. Prompts become evolving specifications, and the skills that matter become the ones that decide whether the specification was met. Recorded sessions show practitioners moving among prompting, rapid inspection, application testing, and direct editing, so debugging remains a hybrid activity.
 
-The review's central analytical move is to describe vibe coding as a change in how intent reaches the machine. A conventional developer translates a goal into a programming language; a vibe coder states the goal in natural language and lets a model infer an implementation. Prompts in this account are not requests but evolving specifications, and the skills that matter become the ones that decide whether a specification was met.
+The same shift helps and hurts depending on what the person already knows. An expert saves the repetitive implementation work and keeps the judgment needed to supervise the output. A student saves exactly the practice that builds that judgment. That asymmetry is why the review defends programming fundamentals: data structures, algorithms, architecture, and security remain necessary because they let a person tell whether a generated solution is appropriate.
 
-The same shift means opposite things for an expert and a novice, and the paper is strongest where it notices this. For someone who already knows how systems are built, conversational development economizes on implementation, which is the repetitive part. For a student, it economizes on exactly the practice that builds the judgment being used to supervise the tool. The review's defense of programming fundamentals follows from that asymmetry rather than from nostalgia: data structures, algorithms, and architecture remain necessary because they are what allow a person to tell whether a generated solution is appropriate.
+The quality risks are specific: incomplete or inconsistent requirements, assumptions the user did not see, duplicated logic, vulnerable dependencies, exposed credentials, and defects that appear only under unusual inputs. A cited study of real developer interactions found that models could detect and repair many vulnerabilities but not all. A successful demonstration therefore says little about maintenance, security, or scale. Review depth needs to rise with data sensitivity, number of users, and the cost of failure.
 
-## An artifact that no longer proves understanding
+## What a computing course can do about it
 
-If a model can produce a working program, a submitted program stops being evidence that its author understands the problem. The review's response is a set of assessment designs. Students submit the application alongside a requirements specification, selected prompts, a change log, test cases, and an explanation of important code segments; instructors ask for a feature to be modified, a defect traced, or a security decision justified in an oral defense; part of the grade depends on unaided work. The accompanying policy advice is to specify permitted uses per task rather than blessing or banning the tool.
+If a model can produce a working program, the submitted program stops being evidence that its author understands the problem. The review's response is to assess the artifact alongside the process: a requirements specification, selected prompts, a change log, test cases, and a short explanation of important code. Instructors can also ask for a feature to be modified, a defect traced, or a security decision justified in an oral defense, and can require some assessed work to be done without AI.
 
-This is coherent and the least evidenced part of the paper. No study is cited showing that any of these designs actually distinguishes understanding from production, or that oral defenses and process artifacts resist the pressures that make them expensive at scale. The recommendations read as reasonable extrapolations from the diagnosis, not as findings.
-
-## Connection to the broader knowledge base
-
-It belongs with work on assessment validity and academic integrity, where the same question appears in a sharper form: assessment exists to infer a competence from a performance, and vibe coding breaks the inference by making the performance cheap. It also connects to the deskilling debate, with the twist that computing education is the case where the skill under discussion is the discipline's own product rather than a means to an end. It shares ground with AI-literacy arguments that treat tool use as a workflow, which is essentially what the six-stage framework is.
+The proposed six-stage framework runs from problem definition and prompt formulation through generation, human review, testing and documentation, to a deployment decision. It treats prompts as specifications and puts accountability on a person. The weak point is evidence: no cited study shows that any of these assessment designs actually distinguishes understanding from production, and the recommendations are extrapolations from a diagnosis rather than tested classroom findings.
 
 ## What this means for practice
 
-- **Instructors.** require students to explain, modify, and debug what the model produced. The paper's own evidence says review is where the skill now lives, so an assessment that never asks for review trains nothing it claims to value.
-- **Program directors.** keep unaided programming in the curriculum and say why. The expert-novice asymmetry is the argument that survives the paper's thin evidence base.
-- **Students.** treat a passing demonstration as the beginning of verification, not the end of the task. The failure modes described, from edge cases to exposed credentials, are invisible in a successful demo.
-- **Administrators.** write disclosure and permitted-use rules per assignment type. Blanket bans and blanket permission both fail the same way, by removing the judgment the course is supposed to teach.
+- **Instructors.** Require students to explain, modify, and debug the generated code; an assessment that never asks for review trains nothing it claims to value.
+- **Program directors.** Keep unaided programming in the curriculum and say why; the expert-novice difference is the argument that survives the thin evidence.
+- **Students.** Treat a working demonstration as the start of verification, not the end; edge cases and exposed credentials are invisible in a demo.
+- **Administrators.** Write permitted-use and disclosure rules per assignment type; blanket bans and blanket permission both remove the judgment the course teaches.
+- **Faculty developers.** Support staff in using AI coding tools themselves before they assess students; the review's framework assumes the teacher can judge the output.
 
 ## Limitations
 
 - This is an unrefereed preprint; no reviewer has tested its selection of sources or its inferences from them.
-- The narrative design is a second constraint. Without a registered protocol, defined inclusion criteria, or a quality appraisal, the reference set reflects the author's judgment about what is relevant. The paper is candid about this and asks that its recommendations be treated as evidence-informed implications requiring validation, which is the right hedge and an admission that the synthesis cannot establish completeness. A reader cannot tell what was left out, and eight references is a thin base for a claim about a discipline.
-- The quantitative core is thinner than the prose suggests. A 30-person study supplies the 27% and 12% time figures, and the review does not describe the tasks, the measures, or the comparison conditions, so it is unclear what was faster and under what constraints. Usability and workload scores are reported with no benchmark for judging them. Because the same author conducted that study and wrote this review, evidence and synthesis are not independent. Definitions are contested too: the paper's own continuum means studies of vibe coding may examine quite different behavior. No classroom outcome data appears anywhere in the cited corpus, so the education claims are inferences from professional practice. And with an October 2026 cutoff in a field that changes monthly, the tool-specific details will date faster than the argument.
+- The narrative design has no protocol, inclusion criteria, or quality appraisal, so the reference set reflects the author's judgment and cannot establish completeness.
+- The quantitative core is one thirty-person study by the same author, with tasks, measures, and comparison conditions thinly described.
+- No classroom outcome data appear; the education recommendations are extrapolations from professional practice.
+- Tool details are dated to an October 2026 cutoff in a field that changes monthly.
 
 ## Citation
 

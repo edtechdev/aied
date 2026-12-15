@@ -2,7 +2,7 @@
 title: "Scaling Dialogic Science Communication Training With Large Language Models"
 source_url: "https://doi.org/10.1177/10755470261482040"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/dialogic-science-communication-llm-2026.md']
@@ -22,55 +22,46 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
 
-> **Synthesis:** Yacobson, Baram-Tsabari, and Amir (2026) built DiaLogic, a GPT-4o voice agent that plays a curious layperson, and put 37 Israeli science students through two short conversations with AI feedback in between. Expert raters scored the transcripts against Prodigy, a 15-feature framework for productive dialogue. Overall performance rose slightly on a −1 to 1 scale, with significant gains in content, rapport, and listening but none in integrity and humility. The same simulator praised students in most conversations and absorbed their jargon in a quarter of them, which is where the training stopped.
+> **Synthesis:** Yacobson et al. (2026) built DiaLogic, a voice-based GPT-4o simulator that plays a curious layperson, and asked a small group of Israeli science students to explain their research twice, with AI feedback in between. Expert raters scored the transcripts against a 15-feature framework for productive dialogue. Overall performance and three of four dimensions — content, rapport, and listening — improved; integrity and humility did not move. Students named the same changes without being taught the framework, which suggests the feedback carried the rubric. But the simulator often praised students and sometimes answered their jargon with expert language instead of asking for clarification, so it could not train the one skill it most needed to test. The gain is real but limited. This is a small, uncontrolled proof of concept with one model and one friendly scenario; it shows that a simulator can scale practice and feedback, not that it builds durable skill.
 
 ## Key Findings
 
+1. **Three of four dialogue skills improved after one round of AI feedback.** Content, rapport, and listening moved by expert-rated scores; integrity and humility did not.
+2. **Students described the same changes the raters scored.** Without seeing the framework, many named clearer explanations, more empathy, and better listening in their second conversation.
+3. **The feedback did the teaching.** Students never saw the framework; it lived in the prompt that generated their feedback, which is what makes the approach scalable.
+4. **The simulator was too agreeable to train humility.** It often opened with praise in most transcripts and sometimes matched expert jargon instead of asking what it meant.
+5. **Students valued practice without judgment and concrete advice.** Many said explaining aloud clarified their message, raised confidence, and gave them specific next steps from the tool.
+6. **One short session cannot show durable change in communication for real audiences.** There was no control group, no delayed test, and only one friendly scenario.
 
-1. **Three of four dimensions improved; one did not.** Expert-rated overall performance rose slightly; content, interpersonal rapport, and perspective-taking and listening each improved significantly, while integrity and humility did not move.
-2. **Students named the changes raters measured, without being taught the framework.** Most reported improvement, naming content moves, rapport moves, and listening moves; none named integrity.
-3. **Confidence and feedback were the perceived benefits.** Many said explaining their research aloud clarified the message and raised confidence, called the feedback concrete and actionable, or valued practicing without judgment.
-4. **Two of three complaints appeared in the transcripts.** Some found the layperson unconvincing, and raters found expert-level comprehension of jargon in a substantial share of transcripts; others found the praise excessive, and the simulator often opened with unqualified praise.
-5. **The rating was reliable but not blind.** Two evaluators coded half the transcripts at good agreement; the first author, who wrote the simulator prompt, coded the rest.
+## What the study did
 
-## Study Design & Method
+Thirty-seven students from two Israeli universities took part: four undergraduates, 14 master's students, 18 doctoral students, and one postdoctoral fellow. Thirty came through a science communication course that counted simulator practice as an assignment; seven volunteered. Each held two five-to-eight-minute voice conversations at home, in English or Hebrew, with the same preset male voice and no memory between sessions. DiaLogic was prompted to play a curious layperson asking one question at a time. Between conversations the system generated feedback on strengths and weaknesses from a structured prompt built on Prodigy, a framework with 15 features under four dimensions: content, interpersonal rapport, perspective-taking and listening, and integrity and humility. Each feature was scored good, neutral, or poor and averaged into dimension scores. Expert raters scored the transcripts; students answered a questionnaire after the second conversation. Participants practiced at their own devices and times, the simulator transcribed the conversations, and the questionnaire combined scaled items with four open questions. The feedback named strengths and weaknesses and asked them to consider what to change before conversing again.
 
-The study was an exploratory pre-post trial with 37 participants from two Israeli universities: four undergraduates, 14 master's students, 18 doctoral students, and one postdoctoral fellow; 28 women and nine men. Thirty came through a science communication course that counted simulator practice as an assignment; seven volunteered after an open call. All worked unmoderated at home, in English or Hebrew.
+## What improved and what did not
 
-Each held two voice conversations with DiaLogic, a GPT-4o system prompted to play a curious layperson who asks one question at a time. One preset male voice controlled for voice quality; chat history and memory were disabled between sessions. Conversations ran five to eight minutes, ending when the participant judged them complete. Between them the simulator produced feedback on strengths and weaknesses from a structured prompt embedding Prodigy: 15 features under content, rapport, perspective-taking and listening, and integrity and humility.
+Overall scores rose from 0.20 to 0.30 on a scale running minus one to one, where a feature never observed scores zero. Content rose from 0.42 to 0.49, rapport from 0.18 to 0.33, and perspective-taking and listening from 0.09 to 0.25. Integrity and humility barely moved, from 0.11 to 0.13, and that difference was not significant. Twenty-seven of 37 students reported improvement; sixteen named content changes, nine named rapport, and nine named listening, while none named integrity. Students also reported more confidence from explaining aloud, concrete feedback, and a safe place to practice. Transcript analysis showed why the fourth dimension stalled: the simulator rarely doubted a claim, opened conversations with repeated praise in most transcripts, and in about a quarter of conversations understood specialized jargon instead of asking about it. Students also missed nonverbal cues. Some found the layperson unconvincing, some found the praise excessive, and some missed facial expressions, gestures, and eye contact. Reported difficulty and clarity did not differ across the two conversations, but the transcript record showed where the tool's realism broke down.
 
-Each feature was scored 1 (good), 0 (neutral), or −1 (poor), averaged into four dimension scores and an overall mean; differences were tested with the Wilcoxon signed-rank test. Self-report came from a 15-item questionnaire drawing on EDUCATOOL and UTAUT, with four open-ended items analyzed thematically by the first author alone.
+## Why the pattern matters
 
-## The gains tracked what a cooperative partner can reward
-
-The scale explains the effect size. A feature earns 1 for good, 0 for neutral or irrelevant, and −1 for poor, so a mean of 0.18 does not describe poor performance; it describes a conversation in which most features of that dimension were never observed. The climb from 0.20 to 0.30 is a handful of features moving from absent to present, not a class learning to communicate well. Content, the dimension with the most room above zero, finished at 0.49, about half its features demonstrated.
-
-What makes the shift interesting is how it traveled. Participants never saw Prodigy; they received prose feedback derived from it and, unprompted, described their revisions in its vocabulary: concision, empathy, open questions. The framework needed no teaching because it lived in the prompt that generated the feedback: that is the actual scaling claim. One expert rubric, written once, reached 37 learners in 37 rooms with no expert present, answering the resourcing problem the paper opens with.
-
-The dimension that failed marks the limit: the integrity and humility dimension requires a partner who doubts you, asks something you cannot answer, or signals that your certainty is unearned. DiaLogic supplied none of that. It opened at least two utterances with unqualified praise in 90.5% of conversations and, in a quarter of transcripts, met specialized terminology with equally specialized language: "Ah, Marangoni flow! That's the flow driven by surface tension gradients, right?" A student cannot practice conceding uncertainty to a partner who expresses none, or saying "I don't know" to a partner who supplies the answer. The null is structural, not a matter of dose. More sessions against the same agreeable partner would buy more of the same gains and the same zero.
-
-The same defect contaminates the headline measure. Clarity was scored from transcripts by raters who knew what the words meant, while the partner who was supposed to need clarity had already shown it did not. In the 24% of conversations where jargon passed unchallenged, a student could earn clarity credit for an explanation no layperson would have followed. The dimension that improved most is the one whose criterion was least intact where it was measured.
-
-## Connection to the broader knowledge base
-
-This is rehearsal infrastructure for [[speaking-and-presentation]], where practice time is scarce and a room of listeners is expensive. It adds a design pattern to the [[feedback]] literature: the model plays the interlocutor and writes the critique, so improvement is bounded by what the role allows. For [[generative-ai]] it is simulation rather than generation, and its failure mode is role drift. It belongs with [[assessment]] work on rater-mediated tasks, where a human rubric scores a machine-mediated artifact. The unstated [[ai-literacy]] lesson: students learned to read feedback from a system whose comprehension they could not trust.
+The scores are small in absolute terms because a zero means a feature was absent, not that a student performed badly; a tenth of a point is a few behaviors appearing. What makes the approach interesting is how the rubric traveled. Students never saw the 15 features, yet their descriptions of what they changed matched them, because the feedback prompt embedded the framework. That is the scaling claim: one rubric can reach many learners without an expert present. The null dimension marks the limit. A partner who never doubts you cannot let you practice conceding uncertainty or saying "I don't know." The same agreeableness also weakens clarity scores where jargon passed unchallenged: the raters knew what the terms meant, but the simulated layperson did too. Adding sessions with the same friendly partner would buy more of the same gain and the same zero. A delayed test with a real audience is the missing piece; the gain here is immediate. The [[feedback]] is bounded by the role the model can play, which is a design pattern for [[speaking-and-presentation]] and for [[assessment]] of oral work.
 
 ## What this means for practice
 
-- **Course instructors.** Add a skeptical variant: a partner who doubts a claim and asks for evidence. The untrained dimension is the one agreeableness deletes.
-- **Science communication trainers.** Read the transcript beside the AI feedback; jargon that sailed past the simulator takes a human two minutes to catch and the tool cannot flag it.
-- **Program directors.** Treat the simulator as practice capacity, not curriculum: it scales repetitions of a framework that still has to be taught, named, and assessed by a person.
-- **Tool developers.** Log whether the simulated layperson requested clarification and report that rate as a validity check on clarity scores, not a model quirk.
-- **Assessment leads.** Do not read a 0.10 gain on a −1 to 1 scale as an effect size without the distribution; on a three-point scale it can be three behaviors appearing at once.
+- **Instructors.** Add a skeptical round in which the simulated partner questions a claim and asks for evidence; the untrained dimension is the one agreeableness removes.
+- **Science communication trainers.** Read a sample of transcripts beside the AI feedback; jargon that sailed past the simulator takes a person two minutes to catch and the tool cannot flag it.
+- **Program leaders.** Treat the simulator as practice capacity, not a curriculum; the framework still needs to be taught, named, and assessed by a person.
+- **Tool developers.** Log whether the simulated layperson asked for clarification, and report that rate as a validity check on clarity scores.
+- **Assessment leads.** Pair simulator ratings with a human-scored presentation or a delayed task; a gain after one feedback round is not evidence of transfer.
 
 ## Limitations
 
-- The authors call this a proof of concept: no control group, no randomization, a convenience sample of 37, a single session measuring immediate change, and 30 participants practicing for course credit. One model was tested, GPT-4o, known for sycophancy. One scenario was tested, the easy one: an interested, responsive layperson. Transfer, durability, and the two languages went uncompared.
-- Three constraints come from outside. The first author wrote the prompt, analyzed the questionnaires, and coded most transcripts; nothing was independent of the designer. Reliability covered half the sample; the rest was single-coded. The thematic analysis rests on four open items read by one analyst, no second coder.
-- The reporting has gaps. The self-report split sums to 36 of 37, and the share reporting a change does not match the 75% printed twice. The abstract counts 37 "students" though one was a postdoctoral fellow. Table 1's p-values fall implausibly fast for its statistics: W = 35.5 carries p = .015 and W = 36.0 carries p < .001, half a rank apart but more than an order of magnitude apart, hard to reconcile within one sample of 37. The direction survives; read the numbers as approximate.
+- Proof of concept: no control group, no randomization, a convenience sample of 37, one session, and 30 participants practicing for course credit.
+- One model (GPT-4o, known for flattery), one scenario (an interested layperson), one voice mode, and no comparison of English and Hebrew.
+- Ratings were not blind: the first author wrote the prompt, analyzed the questionnaires, and coded most transcripts; only half the sample was double-coded.
+- Self-report counts and some significance values in the paper do not reconcile; treat the exact figures as approximate.
+- No delayed test or real audience, so transfer and durability are unknown.
 
 ## Citation
 

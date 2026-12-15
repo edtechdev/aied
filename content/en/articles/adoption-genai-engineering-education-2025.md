@@ -1,7 +1,7 @@
 ---
 title: "Assessing Student Adoption of Generative Artificial Intelligence across Engineering Education from 2023 to 2024"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 published: "2025"
 source_url: "https://peer.asee.org/55471"
@@ -22,56 +22,50 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
 
-> **Synthesis:** Ovi, Fierro and Smith (2025) surveyed the entire student body at the Colorado School of Mines twice, in May 2023 and September 2024, to track how engineering students adopted generative AI, what they used it for, what worried them, and how they weighed benefits against harms. Never-use fell to about one in six, and nearly half used a chatbot weekly or daily by 2024. Students mostly asked chatbots to explain material, debug code, and revise drafts rather than to produce work outright. Nearly all rated their own use ethical, yet misinformation led their concerns and estimates of catastrophic risk split the campus in two.
+> **Synthesis:** Ovi et al. (2025) surveyed all students at the Colorado School of Mines twice, in spring 2023 and fall 2024, to track how engineering students' use of generative AI changed, what they used it for, what worried them, and how they weighed benefits against harms. Use rose on every measure: by the second survey nearly half reported using a chatbot weekly or daily, and those who never used one had fallen to about one in six. Students mostly asked chatbots to explain material, debug code and improve drafts they had already written, not to write for them. Nearly all rated their own use ethical, yet misinformation, dishonest use and biased training data were their top concerns, and their estimates of catastrophic AI risk split them into two camps. The two surveys bracket the first academic year in which students could use ChatGPT, which makes the rise a snapshot of early adoption rather than a settled norm. The authors warn that the same editing habits can hollow out the practice of debugging and drafting that teaches.
 
 ## Key Findings
 
-1. **Chatbot use became ordinary.** Never-use fell from 30.8% in 2023 to 17.9% in 2024, and weekly or daily use grew to 45.1%.
-2. **Students used chatbots to understand and revise, not to produce.** Explaining difficult topics, replacing search engines, and breaking problems into parts outpaced generating solutions without first solving them. Debugging and explaining code beat drafting code; improving a draft beat producing a first draft.
-3. **Motives were mostly learning-oriented.** Deepening understanding, improving work quality, and curiosity led among the 142 students who ranked reasons; grades, overwhelm, and free time were named by small minorities.
-4. **Self-assessment was permissive; societal worry was not.** Most students rated their own LLM use as ethical, while naming misinformation, dishonest use by others, and biased training data as their leading concerns.
-5. **Use divided by discipline and background.** CS-EE-AMS students were more likely to be daily users, mechanical and civil students less likely, and physics and chemistry students more likely never to use the tools.
-6. **Optimism about the present coexisted with alarm about the future.** Ratings of benefit to one's field fell from a median of 7 to 6, while personal estimates of the probability of AI catastrophe split into two clusters.
+1. **Use became routine within eighteen months.** By 2024 nearly half of students reported using a chatbot at least weekly, and those who never used one had dropped to about one in six.
+2. **Students used chatbots to understand and revise, not to write for them.** Explaining hard topics, replacing search engines, brainstorming and improving their own drafts were far more common than generating a first draft.
+3. **A fifth admitted generating answers without solving the problem.** The survey offered "generating solutions without first solving the problem" as a proxy for misuse, and about one in five selected it.
+4. **Students saw their own use as ethical.** Most rated their own use at the top of the ethics scale, even as they worried about dishonesty by others.
+5. **Accuracy and integrity topped their concerns.** Misinformation led the list, followed by dishonest use and biased training data; job loss and privacy ranked lower among their worries.
+6. **They disagreed about long-term risk.** Estimates of the chance of catastrophic AI outcomes split into two camps, one low and one high, rather than clustering in the middle.
+7. **They want AI in courses and want instructors to set the rules.** Most supported integration, and a majority of those preferred each instructor to decide the policy for their class.
 
-## Study Design & Method
+## Two surveys of one engineering university
 
-Both surveys went to the entire student body at the Colorado School of Mines, a small engineering-focused R-1 university that enrolled 7,608 students in Fall 2023. The authors calculated that 507 responses would give 98% confidence with a 5% margin of error, and exceeded that twice: 601 students in May 2023 and 862 in September 2024. Recruitment ran through provost-approved emails to the undergraduate and graduate listservs; responses were anonymous and entered into a drawing for four \$25 gift cards. The 2023 instrument was largely open-ended and exploratory. The 2024 version repeated the frequency-of-use and benefit-harm items word for word, but replaced free-response use-case questions with multiple-choice options derived from the 2023 codebook, which is why most descriptive results rest on 2024 alone. Departments were clustered into five groups for comparison. The design compares two independent samples, not the same students.
+The Colorado School of Mines is a small, engineering-focused research university. The authors surveyed the whole student body in May 2023 and again in September 2024, getting 601 and 862 responses and treating both samples as representative of the population. The first questionnaire was largely open-ended and exploratory; the second replaced those questions with multiple-choice options drawn from the first year's answers. Only the frequency-of-use and benefit-rating questions were worded identically both years, so most findings describe the 2024 survey. Students answered anonymously and no grades or performance records were linked, so all of it is self-report.
 
-## Students adopted the tool faster than they trusted the technology
+## What changed, and who uses it most
 
-The two headline results look contradictory only if you assume a single attitude toward generative AI. Separate the object of judgment and they cohere. Students rated the chatbot they used on Tuesday night — did it explain the problem set, find the bug, tighten the paragraph — and separately rated the technology as a social force, which they know mostly from news and public argument. The first judgment is empirical and favorable; the second is speculative and dark.
+In the first survey, three in ten students had never used a chatbot for coursework; by the second that had fallen to under two in ten, while weekly and daily use both rose, leaving just under half using one regularly or daily. Other generative tools lagged far behind — most had never used an image, music, voice or video generator — so the authors set them aside.
 
-Frequency data show the first winning. Never-use fell from 30.8% to 17.9% between the two surveys, and growth landed in the weekly and daily categories rather than the experimental middle. Use cases explain why. Students asked for explanations most often, then help replacing search engines, debugging code, and reading code, while drafting a function or a first draft trailed.
+Use clustered by field. Computer science, electrical engineering and applied mathematics students were the most frequent users; mechanical and civil engineering students and physics, chemistry and chemical engineering students were less likely to be daily users. Graduate students used chatbots more than undergraduates. Students reporting the lowest socioeconomic status were more likely to be daily users, an unexpected pattern the authors do not explain.
 
-That pattern makes the ethical self-rating legible. The modal rating of students' own use was 7 out of 7, and most wanted generative AI integrated into coursework. A tool that functions as tutor and editor feels closer to a writing center than to copying.
+## What they do with it, and what they fear
 
-The societal judgment runs the other way. Benefit ratings for one's own field fell even as self-directed ratings stayed neutral-to-positive. On the probability of catastrophe, the mean estimate was far above the risk experts gave in 2022, with a bimodal distribution; higher socioeconomic status predicted lower estimates.
+Explaining challenging topics was the most common learning use, followed by replacing a search engine, exploring unfamiliar concepts, summarizing readings and checking their own solutions. A fifth had asked a chatbot to generate a solution before attempting the problem themselves. In coding, debugging and understanding code outnumbered drafting it; in writing, brainstorming and improving an existing draft outnumbered generating an initial draft. Their stated motives were mostly to understand more deeply, improve the quality of their work and try the technology; grades and being overwhelmed were rarely cited.
 
-The authors read this as cognitive dissonance; a simpler reading is that the ratings answer different questions. The cost of keeping them apart is pedagogical: debugging, tracing, and revision are where misconceptions become visible, and delegating them removes the diagnostic moment. The reassuring finding, that students edit rather than create, is also the worrying one.
-
-## Connection to the broader knowledge base
-
-Research on [[engineering-education|engineering education]] is heavy on single-course studies and on adoption models that explain intention — TAM-style surveys asking why a student means to use a tool. This paper supplies what those cannot: a two-wave baseline with identical items asked twice, which lets it claim adoption rose, not merely that it is high. It also sharpens the [[academic-integrity|academic integrity]] discussion by locating the problem in student perception rather than policy compliance. Students call their own use ethical and worry about everyone else's — the asymmetry behind the [[assessment|assessment]] redesign argument that when students believe the tool is legitimate, detection rules lose purchase and task design does the work. Its sharpest contribution is the use-case split: revision and critique dominate, first-draft generation trails.
+Misinformation was the leading concern, named by nearly three-quarters, followed by dishonest use and biased training data. Despite this, most students rated their own use at the top of the ethics scale, and over nine in ten wanted generative AI integrated into coursework, most of them wanting the instructor to decide how. They were more optimistic about AI's effect on their own learning and efficiency than about its effect on their field, their job prospects or society, and the more often they used chatbots the more beneficial they rated them. Asked for the probability of catastrophic outcomes from AI, the answers formed two peaks rather than one, one around a fifth and one around three-fifths, with a slight majority in the more worried camp.
 
 ## What this means for practice
 
-- **Instructors.** Assume half the room uses a chatbot weekly and half barely at all; design each unit with one activity a non-user can complete and one that shows a daily user what the tool cannot do.
-- **Writing center staff.** Build consultations around revision and critique, where students already use chatbots, and coach writers on what a model's edit flattens or misses.
-- **Program directors.** Ask for a department-level read before writing a school-wide rule: CS-EE-AMS students were the heaviest users and Mech-Civil among the lightest, so one policy will be redundant in one building and novel in another.
-- **Assessment designers.** Since a minority report generating solutions before solving, put the diagnostic step into the assessed artifact — explain your first move, trace this failing function — rather than policing generated output.
-- **Instructors teaching ethics.** Open with misinformation and dishonest use, the concerns students already hold, and save bias, privacy, and job displacement for later sessions.
+- **Instructors.** Assume half the class uses a chatbot weekly; state what is allowed for each assignment and ask for the work behind the answer, because a fifth has used one to get a solution without solving.
+- **Instructional designers.** Build tasks around the uses students already value — explaining, debugging, critiquing a draft — and make the step they skip, such as producing the first attempt or the debugging themselves, the assessed part.
+- **Administrators.** Students overwhelmingly want AI in courses and mostly want instructor-level policy; a single campus rule will satisfy few of them.
+- **Researchers.** Self-report at one university is a baseline, not an outcome; the field needs linked performance data and repeated surveys at consistent points in the term.
 
 ## Limitations
 
-- The authors name opt-in bias, faulty recollection, and self-report as core threats: no grades or performance data were collected, so the study measures what students say, not what their use produced.
-- Waves ran at different points in the term and the 2024 sample held more first-year students; the instrument also changed between waves, so use-case and motivation items are not comparable and most findings are 2024 snapshots.
-- All data come from one site, a small engineering-focused R-1 with 7,608 students; the authors decline to generalize across engineering education.
-- Optional items drew small subsamples (142 for motivations, 140 for paid subscriptions), and several printed percentages do not match their counts.
-- This is a single-institution repeated cross-sectional survey, not a controlled experiment: adoption, use cases, and attitudes came from one instrument, so "frequent users see more benefit" cannot be separated from "students who like the tool use it more."
-- The 2024 survey's use-case options were derived from 2023 free responses, which narrows what respondents could report.
+- One engineering-focused university, two surveys, and no access to grades or task performance.
+- The two questionnaires used different question formats for use cases and concerns, so only frequency and benefit ratings compare directly across years.
+- The first survey was run at the end of a spring term and the second at the start of a fall term, when more first-year students were in the sample.
+- Students answered anonymously, which may reduce reports of misuse but leaves self-report in place of observed behavior.
+- The pattern that low-status and Asian students were over-represented among daily users comes from subgroup comparisons in one sample and may not replicate.
 
 ## Citation
 

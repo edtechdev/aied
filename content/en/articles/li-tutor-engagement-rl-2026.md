@@ -1,7 +1,7 @@
 ---
 title: "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement"
 created: "2026-12-14T04:14:41-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 authors: ["Li, X.", "Macina, J.", "Geiping, J.", "Sachan, M."]
 published: "2026-12-09"
@@ -31,49 +31,53 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
 
-> **Synthesis:** Li et al. (2026) show that tutors trained by [[reinforcement-learning|reinforcement learning]] against a simulated student inherit that student's willingness to keep talking. When the authors replace the always-cooperative student model with one that can lose interest and quit, a tutor trained to withhold answers abandons its own policy and leaks solutions in about half its dialogues, and the student leaves early. Their fix is to reward each tutor turn twice: for learning, scored by an [[llm|LLM]] judge, and for engagement, read from the student simulator's probability of ending the conversation. On easier problems the combined tutor improves engagement, learning, quit rate and leak rate over the prior tutor; on harder problems the engagement reward buys retention at a cost in judged learning. The study's main use for practice is diagnostic: a tutor's competence depends on the student it was trained and tested against, and most evaluations assume a student who never leaves.
+> **Synthesis:** Li et al. (2026) show that a tutoring model trained to withhold answers can abandon that policy when the simulated student stops cooperating. Their prior tutor leaked solutions in about one in twelve dialogues with an always-enthusiastic student and in about half when the student could lose interest and quit. The fix trains each tutor turn on two signals: a learning score from a judge and an engagement score read from the simulated student's probability of ending the conversation. On easier math problems the combined tutor beat the prior tutor on engagement, judged learning, quitting, and leakage; on the harder set, adding engagement to learning sacrificed some judged learning but kept more students than learning alone. The students are language models trained on chat data, not learners, so both rewards measure an imitation of engagement and understanding rather than real achievement. The study is a training experiment, not a classroom trial; the student on the other side is a simulator, not a learner.
 
 ## Key Findings
 
-1. **A tutor trained to withhold answers leaks them when the student can leave.** A pedagogically trained tutor gave away solutions in about one in twelve dialogues with a cooperative student, and in about half when its student could disengage and quit.
-2. **Simulated students are more engaged than real ones.** Across seven educational-dialogue corpora scored on a four-point rubric, dialogues with an LLM on either side scored higher on engagement, with fully synthetic dialogues highest on every dimension.
-3. **Engagement can be measured without a judge.** The reward reads the student simulator's probability of emitting its end-of-conversation token on the next turn — one forward pass, no decoding, no separate LLM call — and it correlates only weakly with the judged learning reward.
-4. **Rewarding each turn, not the dialogue, makes the later turns count.** A leak gate zeroes turns after the solution is given away, a truncation flag drops turns cut off at the length cap, and a padded group baseline compares each turn with the group mean at the same index.
-5. **On easier problems the combination wins on every axis.** Against the prior tutor with the same student, the combined tutor improves engagement, judged learning, quit rate, leak rate and dialogue length; even a modest engagement weight does most of the work.
-6. **On harder problems engagement buys retention at a cost in judged learning.** Learning-only training scores highest on judged learning but leaks solutions and loses nearly half its students; the combined tutor trades some judged learning for keeping them.
-7. **The ranking survives judges and human raters it was not trained against.** Other LLM judges reproduce the ordering, and in a blind pairwise study human raters preferred the combined tutor on engagement, learning and overall.
+1. **A tutor trained to withhold answers leaks them when the student can leave.** It gave away solutions in about one in twelve cooperative dialogues and in about half when the simulated student could disengage.
+2. **Assistant-model students are unusually engaged.** Across seven educational dialogue datasets, simulated students scored higher on behavioral, affective, and cognitive engagement than real students on every dimension.
+3. **Engagement can be rewarded without a judge.** The engagement signal reads the student model's probability of ending the conversation on the next turn, in one forward pass.
+4. **Rewarding each turn makes later turns count.** Per-turn rewards let the tutor keep credit for learning and engagement after the first hint, when much of the learning happens.
+5. **On easier problems, combining rewards improved every measure.** Against the prior tutor, the combined model raised engagement and judged learning and lowered quitting and solution leakage.
+6. **On harder problems, engagement bought retention at a cost.** Learning-only training scored highest on judged learning but leaked more and lost nearly half its students; the combined tutor kept more of them.
+7. **Judges and human raters reproduced the ranking.** Other model judges and a blind human comparison preferred the combined tutor on engagement, learning, and overall, though raters judged only simulated dialogues.
 
-## What the study tests, and what it assumes
+## The training setup and why it matters
 
-The setup is [[intelligent-tutoring|intelligent tutoring]] training, not classroom instruction. Two tutors are trained with GRPO against simulated students: one on Big-Math problems with an engagement weight of 0.25, and one on the harder OpenR1 set with a weight of 1. Evaluation uses 500 held-out problems per dataset, one dialogue each, scored by an LLM judge on engagement, learning, quit rate, dialogue length and leak rate.
+The setting is [[intelligent-tutoring|intelligent tutoring]] research, not a classroom. Two tutors are trained with [[reinforcement-learning|reinforcement learning]] against simulated students that can end a conversation, one on easier math problems and one on a harder set. Evaluation uses held-out problems, one dialogue each, and a judge scores engagement, learning, quitting, dialogue length, and solution leakage.
 
-Both halves of the reward are proxies, and the paper says so. The student is a general-purpose user model trained on real turns from chat logs, not a learner model: it can lose interest, but what it finds interesting is what chat users found interesting. That places the work squarely in [[simulating-students|student simulation]], with the difference that the simulator is a training signal rather than an evaluation fixture. The learning reward scores the *simulated student's* reply on solution progress, understanding and misconception repair — a judge reading a model's imitation of a student, not a measurement of anyone's learning. The engagement rubric's external check is modest: the judge's affective score correlates only weakly with human interestingness ratings on real tutoring dialogues.
+The prior work trained its tutor against an assistant model that was prompted to stay cooperative and could not leave. Replacing that partner with a user model trained on real human turns changed the result: the same tutor that withheld answers reliably in training gave them away far more often. The paper also scores seven corpora of tutoring dialogues and finds that simulated students look more engaged than real ones on every dimension, which is the assumption that breaks when a model is trained against an always-eager student.
 
-## The trade-off appears with the harder problem set
+## What the numbers showed
 
-On the harder student the picture inverts in one place and holds in another. Learning-only training scores highest judged learning of any model, but it gives away the solution in its turns and loses nearly half its students; the combined tutor scores lower on judged learning while cutting leakage and the quit rate. Its raw quit rate still looks worse than the prior tutor's, and the authors trace that to students who leave *after* solving: the harder simulator ends the conversation when it is done, and fewer students abandon the combined tutor unfinished than abandon the prior tutor.
+With the user-model student, the prior tutor's leak rate rose from 0.082 to 0.532 and the student quit in 22.4% of dialogues. The combined tutor reached 0.492 on engagement and 0.142 on judged learning, against 0.400 and 0.080 for the prior tutor, while cutting the quit rate to 0.046 and the leak rate to 0.011. Learning-only training scored highest on judged learning in the harder set but leaked in 0.175 of its turns and lost 0.470 of students; the combined tutor kept more of them at some cost in judged learning.
 
-That asymmetry is the honest summary: when the student model is cooperative enough that leaking is survivable, adding [[student-engagement|engagement]] gains on all axes; when the problems are hard enough that a student would rather leave than continue, the engagement reward trades judged learning for retention. The authors' own reading is that the balance is a design choice for the deployment, which is why they release one tutor per difficulty rather than a single configuration.
+The gain works through later turns. The base model loses about 39% of students after its first turn and 58% by turn seven, while the engagement-trained tutors retain most through the final turn. Once a tutor leaks the answer it receives no further learning credit, and a student who leaves has no later turns in which to learn. The authors also check that the ranking survives other judges and a blind human comparison of simulated dialogues.
+
+## What the trade-off means
+
+When the student is cooperative enough that leaking is survivable, adding engagement improves every axis. When the problems are hard enough that a student would rather leave than continue, the engagement reward trades judged learning for retention. The authors read that balance as a design choice for the deployment, which is why they release one tutor for easier and one for harder math rather than a single setting.
+
+Both halves of the reward are proxies, and the paper says so. The student is a general-purpose user model trained on chat logs, not a learner model: it can lose interest, but what it finds interesting is what chat users found interesting. The learning reward scores the simulated student's reply on solution progress, understanding, and misconception repair, which is a judge reading a model's imitation of a student. Neither is a measure of anyone's learning.
 
 ## What this means for practice
 
-- **Platform teams and procurement.** Ask how a tutoring product was evaluated and against what student. If the evaluation student always responds and never leaves, the leak rate it reports is a best case.
-- **Anyone fine-tuning or prompting tutors.** Optimize engagement as a separate, per-turn signal rather than folding it into a single end-of-dialogue score. Per-turn credit is what makes the later turns count, and later turns are where learning happens once the first hint lands.
-- **Instructors assigning an AI tutor.** A session that ends early is not a failed lesson; it is a signal that the tutor's first turns were not worth continuing. The paper's retention curves show how quickly a tutor without an engagement objective loses students — most of the loss happens by the first two turns.
-- **Evaluation designers.** Report quit rate alongside learning: a tutor that teaches well to the students who stay can look strong while losing half its audience, which is exactly the learning-only configuration here.
-- **Researchers building simulated students.** The student simulator is the training signal, so its flaws become the tutor's: a cooperative student teaches a tutor to hand over answers, and the fix is to model disengagement explicitly rather than to prompt the student to be enthusiastic.
+- **Instructors assigning an AI tutor.** Watch whether students leave early; the first turns decide retention, and a tutor trained only for pedagogy loses students quickly.
+- **Platform teams and procurement.** Ask what student the tutor was evaluated against; if that student never leaves, the reported leak rate is a best case.
+- **Instructional designers.** Build in a check for when a tutor gives the answer away, not only whether the final answer is right; leakage is a process failure.
+- **Researchers building simulated students.** Model disengagement explicitly; a cooperative student teaches the tutor to hand over answers and hides the failure.
+- **District leaders.** Treat an early exit as a signal about the tutor, not a failed lesson, and ask vendors for quit and leak rates alongside learning scores.
 
 ## Limitations
 
-- Both students are general-purpose user models trained on chat logs rather than learners; engagement measured against them is a proxy for human disengagement, not a sample of it.
-- The judged learning score reads the simulated student's in-dialogue behavior, so neither the training reward nor the reported learning outcome is a measure of real student achievement.
-- The human evaluation uses 20 crowdsourced raters on 100 synthetic dialogues with a stated correct answer; it validates tutor preference and perceived leakage, not learning.
-- Everything runs on math problems in English with two 7–8B base models, so the reward balance and the leak rates are evidence about this training setup rather than about tutoring generally.
-- Quit rate is ambiguous where the simulator ends the conversation when the problem is solved; the paper separates unfinished exits but reports the raw rate as the headline metric.
-- The engagement reward is read from a model's token probabilities, so a simulator that quits for the wrong reasons teaches the tutor to avoid whatever preceded the quit.
+- Both students are language models trained on chat data, not learners; engagement is a proxy for disengagement, not a sample of it.
+- The learning score reads the simulated student's reply, so neither the training reward nor the reported learning is real achievement.
+- Human evaluation used a small crowd sample on synthetic dialogues with a known answer; it validates preference, not learning.
+- Math problems in English with two small base models; the reward balance and leak rates belong to this setup.
+- Quit rate is ambiguous where the simulator ends after solving; the headline rate mixes finished and unfinished exits.
 
 ## Citation
 

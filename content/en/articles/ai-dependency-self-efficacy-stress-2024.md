@@ -1,7 +1,7 @@
 ---
 title: "Do you have AI dependency? The roles of academic self-efficacy, academic stress, and performance expectations on problematic AI usage behavior"
 created: "2026-12-11T12:51:54-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 doi: "10.1186/s41239-024-00467-0"
 published: "2024"
@@ -27,53 +27,53 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-
-> **Synthesis:** Zhang, Zhao, Zhou, and Kim surveyed 300 university students in Seoul who had used ChatGPT and tested a serial mediation model built on the I-PACE account of problematic technology use. Academic [[self-efficacy]] did not predict AI dependency directly. It reached dependency only through [[anxiety-and-stress|academic stress]], which raised students' performance expectations of the tool, which in turn drove dependency; those expectations were the strongest proximal predictor in the model. Students described the harm as lost capacity — laziness first, then reduced creativity and weaker critical and independent thinking — with the tool's inaccuracy ranked behind them.
+> **Synthesis:** Zhang et al. (2024) surveyed university students in Seoul who had used ChatGPT, to ask what pushes students into problematic AI use. [[self-efficacy|Confidence in their own study ability]] did not predict dependency directly. It worked through strain: students with lower confidence felt more academic stress, and stressed students expected AI to perform better for them — and that expectation was the strongest predictor of dependency. Use was academic rather than emotional; most turned to it for homework help, few for comfort. Asked what harm they saw, students named laziness and lost creativity most often, then misinformation and weaker critical thinking. The authors read this as an appraisal chain rather than a verdict on the tool: dependence follows the belief that AI will deliver under pressure, not an assessment of whether it is accurate. Because the survey was taken at one point, it describes a pattern of associations, not a causal chain.
 
 ## Key Findings
 
-1. **Low academic confidence alone did not produce dependency.** Students who doubted their ability to handle coursework were not, on average, more dependent on ChatGPT; the link was weak and not statistically significant, contradicting the authors' first hypothesis.
-2. **Stress was the hinge.** Students with weaker academic self-efficacy reported more academic stress, and more stressed students reported more dependency, so confidence mattered only by way of strain.
-3. **Performance expectations were the strongest predictor.** The belief that ChatGPT would help them perform better tracked dependency more closely than any other variable in the model, correlating with it at 0.575, well ahead of stress and of confidence itself.
-4. **The mediation ran in two steps, not one.** Stress raised performance expectations, and expectations raised dependency; expectations alone transmitted nothing, stress alone transmitted little, and the path that joined both was significant.
-5. **Use was academic rather than emotional.** 84% used ChatGPT for academic help such as homework tutoring and research guidance, while only 9% sought psychological support from it, so dependency formed around coursework rather than companionship.
-6. **Students named effort loss as the leading harm.** Increased laziness drew 113 mentions and reduced creativity 112, making inertia and diminished originality the two most frequently reported consequences.
-7. **Misinformation and weakened judgment followed.** Incorrect information drew 67 mentions, with reduced critical and independent thinking close behind, and smaller numbers of students named plagiarism and copyright risk.
+1. **Low academic confidence alone did not predict AI dependency.** Students who doubted their ability to handle coursework were not, on average, more dependent on ChatGPT.
+2. **Stress was the hinge.** Students with lower academic confidence reported more academic stress, and more stressed students reported greater dependency on ChatGPT in this sample.
+3. **The belief that AI would improve performance was the strongest predictor.** Expectations about what ChatGPT would deliver tracked dependency more closely than stress or confidence.
+4. **Strain raised expectations, which raised dependency.** The significant route in the survey ran through both stress and performance expectations, not through either one on its own.
+5. **Students used AI for coursework, rarely for comfort.** Most used it for homework and understanding concepts; very few turned to it for emotional support in this sample.
+6. **Students named loss of effort as the leading harm.** Laziness and reduced creativity topped the list, followed by misinformation and weaker critical and independent thinking.
 
-## Study Design & Method
+## What the study asked
 
-The study is a cross-sectional online survey run in August 2023 through a commercial South Korean panel, with university students in Seoul screened for prior ChatGPT use; 300 participants were analyzed. All constructs were measured on five-point Likert scales adapted from published instruments and translated into Korean, with two bilingual researchers reviewing the translation: seven items for self-efficacy, seven for stress, three for performance expectations, and six for dependency, the last adapted from a Facebook addiction scale. Reported reliabilities were 0.885, 0.702, 0.908, and 0.852, making stress the least reliable measure in the set.
+The authors start from a practical worry: some students lean on AI for coursework and seem unable to cut back. They wanted to know who is most at risk and what the harm looks like.
 
-Hypotheses were tested with Model 6 of the PROCESS macro, a serial mediation model, using 5,000 bootstrap samples and bias-corrected percentile intervals. Mean dependency was 2.806 against means of 3.568 for stress, 3.782 for performance expectations, and 3.796 for self-efficacy, placing the sample mid-scale rather than at a clinical extreme. A separate open-ended question asked respondents to write at least two words about the negative impacts of ChatGPT; two translators rendered the answers into English, the authors merged spelling variants, and the results were displayed as word clouds.
+They ran an online survey in South Korea with university students in Seoul who had used ChatGPT, and analyzed 300 responses. Four measures were taken on five-point scales: academic [[self-efficacy|self-efficacy]] (confidence in handling coursework), [[anxiety-and-stress|academic stress]] about grades and jobs, performance expectations (belief that ChatGPT will help one do better), and AI dependency (statements such as trying to cut back without success). The first three were set in a chain, following a model of problematic technology use that runs from a person's traits through feelings and beliefs to the behavior. An open question at the end asked students to name the negative effects of ChatGPT use; answers were grouped and counted.
 
-## Why dependency follows the appraisal of stress, not the appeal of the tool
+## What they found
 
-The I-PACE model orders problematic use as a sequence: a person factor shapes an affective response, that response shapes a cognition about the behavior, and the cognition shapes execution. Read through that sequence, the coefficients put dependency downstream of how students appraise their situation, not downstream of what the tool can do. The direct path from academic self-efficacy to dependency was essentially flat (β = −0.040, with an interval spanning zero), and the zero-order correlation was −0.116. Whatever pulls students into dependence, it is not simply the absence of confidence looking for a crutch.
+The direct link between confidence and dependency was absent. Students with low academic self-efficacy were not, on average, more dependent on the tool. That contradicts the authors' first expectation and the usual story that dependence is a crutch for low confidence.
 
-Stress supplies the first leg. Lower self-efficacy predicted higher academic stress (β = −0.217), stress predicted dependency (β = 0.143), and the indirect effect was significant but small (β = −0.028). The decisive coefficient sits one step further along: performance expectations predicted dependency at β = 0.548, several times the stress path and the largest estimate in the model. Crucially, self-efficacy did not predict performance expectations (β = −0.048, interval spanning zero), so expectations cannot be the channel through which confidence operates; they are fed by stress instead (β = 0.154), and the serial indirect effect through both was significant (β = −0.017).
+Strain did the work instead. Students with lower confidence reported higher academic stress, and stressed students reported more dependency. The strongest single predictor, however, was performance expectation: the belief that ChatGPT would help them do better. It tracked dependency far more closely than stress did. Confidence did not predict those expectations, so they are not a confidence effect; stress raised them. The route that mattered ran from confidence down to stress, from stress up to expectations, and from expectations to dependency.
 
-The mechanism is an appraisal chain, not a usefulness judgment. A student who doubts their capacity experiences coursework as threatening; the threat makes the promise of a quick, competent answer attractive; and that promise, held as a belief about performance rather than about the tool's design, becomes the proximate cause of dependence. In I-PACE terms the expectation is a cognitive bias, an illusion of what the technology will deliver under pressure. This explains why the effect is easy to miss: confidence does work only in the presence of strain, so samples that do not vary in stress will show little. It also explains why instruction aimed at tool skills or accuracy warnings is poorly matched. Teaching students how a model fails changes what they know about the instrument; it leaves intact the appraisal that the task is threatening and the belief that the instrument secures the grade.
+Two contextual findings round out the picture. First, use was academic: most used ChatGPT for homework help, conceptual understanding or research guidance, and only a small minority for psychological support, so dependency here forms around coursework rather than companionship. Second, asked what goes wrong, students pointed to their own capacities. The most common answers were increased laziness and reduced creativity, with misinformation, weaker critical thinking and weaker independent thinking close behind; plagiarism and copyright concerns drew fewer mentions. These are perceptions, not measured abilities, but they describe a harm students themselves recognize.
 
-## Connection to the broader knowledge base
+## Why the pattern matters
 
-The result gives a motivational origin story to two constructs usually discussed as habits of mind. [[cognitive-offloading]] describes delegating a cognitive step to an external system, and [[cognitive-surrender]] describes giving up the attempt to understand altogether; this study suggests that surrender is preceded by a shift in what the learner expects the task to cost and the tool to return. The capacity losses students reported — creativity, [[critical-thinking|critical thinking]], independent thinking, and information judgment — follow the [[deskilling]] trajectory those constructs predict, though here they are perceptions rather than measured abilities. The strongest predictor belongs to the trust literature: an expectation of improved performance that outruns the tool's actual reliability is miscalibrated [[trust-calibration|trust]], and the pattern resembles [[automation-bias|automation bias]] in that the expected payoff, not the observed accuracy, governs use. Because the stress in the model came from grades and job prospects, [[assessment|assessment]] design sits upstream of the whole chain.
+Read together, the findings point away from the tool's appeal and toward a student's appraisal of their workload. A student who doubts their capacity meets a course they experience as threatening; the threat makes a quick, confident answer look valuable, and that expectation, held as a belief about performance, becomes the near cause of relying on it. Warnings about accuracy miss this: a student who expects AI to secure the grade need not think the tool reliable, only that it will help under pressure.
+
+This matters for how courses are designed. If stress is the hinge, then deadlines, high-stakes single submissions and unclear criteria all feed the chain. If performance expectations are the strongest predictor, then the response has to address what students believe AI will do for their grade, not only what they know about its limits. The authors also argue that [[reducing-ai-misuse|misuse-prevention]] efforts framed around cheating will land poorly with students who see the problem as lost capability; framing it around their own developing judgment fits what they reported. It also sits within work on how students offload thinking ([[cognitive-offloading]]) and when reliance becomes [[trust-calibration|miscalibrated trust]].
 
 ## What this means for practice
 
-- **Instructors.** Reduce avoidable pressure where AI is easiest to lean on: staged deadlines, revision after feedback, fewer single-shot high-stakes submissions. Stress is the hinge in the model and is partly manufactured by course design.
-- **Instructors.** Do not rely on accuracy warnings or tool demonstrations as the main response. Target the belief that AI guarantees a better outcome by having students compare their own unaided work with tool-assisted work on the same task.
-- **Program designers.** Build [[reducing-ai-misuse]] content around capability rather than cheating. Students volunteered laziness and lost creativity far more often than plagiarism, so the case for restraint is strongest when made as one about their own developing judgment.
-- **Support staff.** Screen for dependency alongside academic stress and [[anxiety-and-stress|anxiety]], since the students most at risk are those under strain rather than those most enthusiastic about the technology; only 9% used it for psychological support, so the presenting problem will usually be academic.
-- **Researchers.** Test whether stress reduction or expectation recalibration moves dependency, since the chain locates the actionable variables there rather than in tool literacy alone.
+- **Instructors.** Reduce avoidable pressure where AI is easiest to lean on: staged deadlines, revision after feedback, fewer single-shot high-stakes tasks. Stress is the hinge, and course design helps manufacture it.
+- **Instructors.** Do not rely on accuracy warnings alone. Have students compare their unaided work with tool-assisted work on the same task, so the expectation that AI guarantees a better outcome can be tested.
+- **Program designers.** Build misuse-prevention content around capability rather than cheating. Students named laziness and lost creativity far more often than plagiarism.
+- **Support staff.** Screen for dependency alongside academic stress and anxiety. The students most at risk are those under strain, and the presenting problem will usually be academic rather than emotional.
+- **Researchers.** Test whether lowering stress or recalibrating expectations reduces dependency; the chain puts the actionable levers there rather than in tool literacy alone.
 
 ## Limitations
 
-- The design is cross-sectional, so the ordering the model imposes — confidence, then stress, then expectations, then dependency — cannot be confirmed as causal; a longitudinal design is the authors' own recommendation.
-- Participants were university students in Seoul recruited through an online panel and screened for ChatGPT experience, limiting generalization to other countries, systems, and students who avoid the tool.
-- All measures are self-report, and the consequences analysis rests on a single open-ended question, making the ranking of harms a record of what students believe rather than a measurement of what happened to their abilities.
-- The authors note that they treated reliance on AI as one phenomenon, without separating permitted assistance under course rules from contract cheating, so the study cannot say whether the same motivational chain drives both.
+- The survey is cross-sectional, so the order of the chain — confidence, stress, expectations, dependency — is a model, not an established cause.
+- Participants were university students in Seoul, recruited through an online panel and screened for ChatGPT use; students at other levels, in other systems, or avoiding the tool are not represented.
+- All measures are self-reports, and the harms come from one open-ended question; the ranking records what students believe, not what changed in their abilities.
+- The authors treated reliance on AI as one thing, without separating permitted help from contract cheating, so the study cannot say whether the same chain drives both.
+- The stress measure was the least reliable of the set, and the dependency items were adapted from a social-media addiction scale.
 
 ## Citation
 

@@ -2,7 +2,7 @@
 title: "Multidimensional AI Literacy and Students' Acceptance of AI-Enabled Learning Technologies: A Higher-Order Extension of the Technology Acceptance Model"
 doi: "10.21203/rs.3.rs-11407016/v1"
 created: "2026-12-13T07:52:43-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 sources: ['raw/papers/mahande-multidimensional-ai-literacy-tam-2026.md']
 confidence: medium
@@ -28,58 +28,54 @@ ai_assist:
     agent: hermes-agent
 source_depth: full text
 ---
-
-> **Synthesis:** Mahande and colleagues (2026) surveyed 528 students at three Indonesian universities to ask whether four AI-literacy competencies — awareness, usage skills, critical understanding and ethics awareness — behave as one higher-order learner capability inside the [[technology-acceptance-model|Technology Acceptance Model]]. They do: the four dimensions load on a single reflective construct, and that construct is most strongly associated with perceived ease of use, then perceived usefulness, then attitude. Inside the TAM sequence, attitude rather than usefulness carries the direct association with intention. The authors are explicit that these are associations from one self-reported survey, and the paper is a Research Square preprint that has not been peer reviewed.
+> **Synthesis:** Mahande et al. (2026) surveyed more than 500 students at three Indonesian universities who had already used AI for coursework, to ask what makes students willing to use AI-enabled learning tools. They treated AI literacy as one capability built from four parts: knowing what AI is, being able to use it, judging its output, and understanding the ethics of using it. That combined capability was most strongly tied in the study's model to how easy students found the tools, and more weakly tied to how useful they judged them and how positively they felt about them. Feeling positive mattered more to the intention to keep using AI than usefulness did. The practical reading is that students who can prompt, check and question AI output find the same tools easier to work with; because the survey was taken at one moment, it cannot tell whether literacy came before acceptance or followed from it.
 
 ## Key Findings
 
+1. **Students who know AI better find AI tools easier to use.** The strongest link in the study was between four-part AI literacy and perceived ease of use.
+2. **Literacy also tracks with seeing AI as useful and feeling positive about it.** Those links were weaker than the ease link, so enthusiasm is not the same thing as capability.
+3. **Feeling positive drives intended use more than usefulness does.** Once attitude was in the model, usefulness added little to whether students planned to keep using AI.
+4. **Ethics awareness scored highest among the four literacy parts.** Students were relatively confident about integrity, disclosure and privacy rules for AI use in this sample.
+5. **Intention to use AI was the lowest-rated measure in the study.** This may be healthy caution rather than a gap: students can understand a tool and still decide not to rely on it.
+6. **The four literacy parts hang together as one capability.** The measures moved together closely enough that the study could treat them as one readiness score.
 
-1. The analysis rests on 528 students at three Indonesian universities, after 42 straight-lined responses were dropped.
-2. Respondents were experienced users rather than novices: most had used AI for at least a year, and generative AI or chatbots were the most common category ahead of translation tools, image generators, and writing assistants.
-3. The four dimensions held together as one higher-order capability, with awareness, critical understanding, usage skills and ethics awareness loading in a narrow band on a single reflective construct.
-4. [[ai-literacy|AI literacy]] was most strongly associated with perceived ease of use, then with perceived usefulness, and only modestly with attitude once ease and usefulness were in the model.
-5. Within the TAM sequence, attitude had the largest direct association with behavioral intention; the direct usefulness-to-intention path was statistically detectable but trivial in effect size.
-6. Students rated their own ethics awareness highest among the literacy dimensions and their intention to use AI lowest, which the authors read as calibrated rather than deficient acceptance.
+## What the study asked
 
-## How the higher-order capability was specified and estimated
+Universities often hand students AI tools and then ask whether they like them, while paying less attention to what students can actually do with them. Mahande et al. (2026) wanted to see whether a learner's combined [[ai-literacy|AI literacy]] sits alongside the usual beliefs about ease and usefulness in explaining whether students accept [[generative-ai|generative AI]] for learning.
 
-The sample was criterion-based rather than convenience: respondents had to be active university students who had already used at least one AI-enabled application for learning, so they rated tools they had touched rather than hypothetical descriptions. The questionnaire was administered in Indonesian on a five-point Likert scale, with 32 items adapted from established multidimensional AI-literacy measures and TAM wording contextualized for AI-supported study. Recruitment spanned University A in South Sulawesi, University B in East Kalimantan and University C in the Special Region of Yogyakarta.
+They surveyed students at three Indonesian universities, all of whom had used at least one AI application for study. The questions covered four literacy parts — awareness of AI, practical usage skills, [[critical-ai-literacy|critical understanding]] of AI output, and ethics awareness — and the standard [[technology-acceptance-model|technology acceptance model]] beliefs: perceived ease of use, perceived usefulness, attitude, and intention to keep using. The four literacy parts were tested as pieces of one broader capability rather than as unrelated scores.
 
-Estimation used a disjoint two-stage partial least squares structural equation model in SmartPLS 4 with 5,000 bootstrap resamples. Stage 1 estimated the four literacy dimensions as separate first-order reflective constructs alongside the TAM constructs and saved four latent variable scores; Stage 2 treated those scores as reflective indicators of the higher-order [[ai-literacy|AI literacy]] construct while the TAM constructs kept their original indicators. That two-stage split is what lets the paper claim a higher-order representation without collapsing the four dimensions into one undifferentiated score at the item level.
+## What they found
 
-The measurement model was not left untouched. Three conceptually broad items were dropped because their constructs' heterotrait-monotrait ratios sat above the .90 ceiling: removing AUS1 took the awareness–usage-skills ratio from .939 to .896, removing PU1 took ease–usefulness from .914 to .881, and removing ATT1 took attitude–intention from .905 to .881. The final model retains 29 observed indicators, with loadings from .740 to .889, Cronbach's alpha from .771 to .888, composite reliability from .854 to .922 and average variance extracted from .593 to .778. The higher-order construct itself reported alpha of .896, composite reliability of .928 and average variance extracted of .762. The authors concede the deletions were informed by these data and ask for independent confirmation, which is the right caveat: a measurement model trimmed to clear a discriminant-validity threshold is a fitted model, not a prespecified one.
+The strongest association in the model was between AI literacy and perceived ease of use. Students who reported being able to prompt, choose a tool and work with its output were much more likely to say the tools were easy to learn and use. The link to perceived usefulness was moderate, and the link to attitude was smaller still. The authors read ease as partly a learner-side matter: the same tool feels more manageable to someone who knows how to ask a good question and notices when the answer needs checking.
 
-## What the structural paths show, and what the effect sizes do not
+Within the conventional acceptance chain, ease of use fed usefulness and attitude, and usefulness fed attitude. Attitude had the largest direct link to the intention to keep using AI, while the direct link from usefulness to intention was small. In plain terms, liking the tool mattered more to future use than believing it was useful.
 
-Every one of the eight stated paths was positive and significant at the 5% level. [[ai-literacy|AI literacy]] to perceived ease of use was the largest, at .777 with an effect size of 1.519; literacy to perceived usefulness was .406 (effect size .182) and literacy to attitude .276 (.062). Within TAM, ease of use to usefulness was .444, ease to attitude .242, usefulness to attitude .315, usefulness to intention .110 and attitude to intention .510. The model explained 60.3% of the variance in ease of use, 64.1% in usefulness, 58.4% in attitude and 65.6% in intention, all in-sample figures that the authors decline to present as predictive performance.
+Two details matter for interpretation. Ethics awareness, not usage skill, scored highest among the four literacy parts, which fits students who are positive about AI but alert to integrity and privacy. And intention to use was the lowest-scoring outcome overall. The authors argue this is not a deficit to fix: declining AI when independent practice, privacy or assessment rules call for it is a legitimate choice.
 
-The usefulness-to-intention path is the one to read carefully. It is significant (p = .028) but its effect size is .013, so usefulness adds almost no unique direct variance to intention once attitude and the other predictors are in the model, whereas attitude's .510 with an effect size of .333 carries the sequence. That pattern is consistent with students who judge a tool useful and still do not plan to use it routinely while questions about assessment rules, accuracy and task boundaries are open — which is exactly the interpretation the discussion offers, flagged there as interpretation rather than demonstration.
+## Why the pattern matters
 
-The ease-of-use result deserves the same skepticism the authors apply to it. An effect size of 1.519 is unusually large for a survey path, and the higher-order literacy construct's ratio against perceived ease of use is .880, below the .90 cutoff but close enough that the two constructs are conceptually adjacent as well as empirically distinguishable. Both were self-reported in the same instrument at the same sitting. The authors say plainly that the coefficient may combine a genuine capability relationship with shared evaluative content or common method variance, and that only longitudinal, experimental or performance-based designs can separate the two. Nothing in the model tests mediation, and the supplementary ease-to-intention path of .266 was estimated in the same model as the hypotheses, so the eight path estimates are conditional on a path that was not prespecified.
+The study's useful contribution is conceptual. It treats [[ai-literacy-development|AI literacy development]] as a readiness condition that sits upstream of students' judgments about a tool, rather than as something that follows from owning one. That shifts the question from "is the platform usable?" to "usable for whom, given what they can do with it?"
 
-## Calibrated acceptance rather than maximal adoption
+It also puts the critical and ethical strand inside the same capability. The authors recommend embedding it in real coursework — comparing outputs across prompts, checking claims against sources, documenting why a prompt changed — instead of relying on a standalone policy briefing.
 
-The descriptive pattern is the part an institution can use without believing any causal claim. Students put their ethics awareness at 4.01, critical understanding at 3.84, awareness at 3.81 and usage skills at 3.72 — a profile in which the evaluative and normative dimensions sit above the operational one. Their technology beliefs ran usefulness 3.91, ease of use 3.80 and attitude 3.69, with intention trailing at 3.48.
-
-The authors make that trailing intention do real work. Rather than treating a 3.48 as a deficit to be maximized, they argue that selective non-use can be the appropriate response when independent practice, privacy, assessment validity or disciplinary norms make assistance unsuitable, and that the institutional objective should be purposeful, justified and transparent use. That reading is what keeps [[critical-ai-literacy|critical AI literacy]] inside an acceptance model instead of beside it: a learner who understands a tool's limits may rationally intend to use it less.
-
-The higher-order specification limits what can be said about the individual dimensions. Because the model estimates only the variance the four competencies share, similar loadings do not mean awareness, usage skills, critical understanding and ethics have equal effects on attitude, and the paper does not test dimension-specific paths. For [[ai-literacy-development|AI literacy development]], the finding is a positioning claim rather than a curriculum recipe: the four strands the authors describe — conceptual awareness, prompting and tool selection, verification of accuracy and bias, and integrity, disclosure and privacy — are treated as one readiness condition that institutions should assess alongside access and usability, not as four separately validated levers.
+The main thing to watch is that none of this establishes cause. Self-reported literacy and ease could both reflect general confidence with technology. The finding is a map, not a recipe for what a workshop will produce.
 
 ## What this means for practice
 
-- **Instructors.** Treat ease of use as partly a capability problem. The strongest association in the model runs from literacy to perceived ease of use, so a student who can formulate a prompt, pick the right tool and recognize a wrong output meets the same interface with less friction; teaching those moves is a usability intervention as much as a literacy one.
-- **Administrators.** Assess learner capability alongside access and licensing. The model puts literacy upstream of the beliefs that precede intention, which makes "what can our students understand, operate, question and use appropriately" a readiness question to ask before scaling a tool, not after complaints arrive.
-- **Curriculum designers.** Embed the four strands in authentic tasks rather than a standalone policy briefing: compare outputs across prompts, verify claims against scholarly sources, document why a prompt was revised, and require a justification for when AI assistance is inappropriate. The paper's own examples point this way, and its data cannot say whether such tasks change acceptance.
-- **Researchers.** Do not report the .777 path as a mechanism. With an AI literacy–ease ratio of .880 and both constructs self-reported in one instrument, the honest next step is a performance-based literacy measure plus a longitudinal or experimental design, and a strictly prespecified model that excludes the exploratory ease-to-intention path.
+- **Instructors.** Build the verifying habit into assignments: have students compare two prompts, check a claim against a course source, and explain what they corrected. Ease and critical use appear together in the data.
+- **Instructional designers.** Treat onboarding as more than a login tour. Short tasks that cover tool selection, prompting and error-checking target the capability most tied to students finding AI manageable.
+- **Assessment designers.** Require disclosure of AI use and a record of verification decisions. This makes the ethics strand observable rather than aspirational.
+- **Administrators.** Judge an AI rollout by whether students can use it well, not only by adoption counts. A lower intention score may be appropriate caution rather than a failed campaign.
+- **Researchers.** Test this structure over time and with performance tasks. A single survey cannot say whether literacy produces acceptance or the reverse.
 
 ## Limitations
 
-- This is a preprint posted on Research Square and has not been peer reviewed; the analyses, the trimmed measurement model and the interpretation may all change under review.
-- The design is a single cross-sectional survey, so the paths are theory-consistent associations, not causal effects, and the direction could run from repeated useful experience back to perceived competence.
-- All constructs are self-reported in the same instrument, which invites common method variance; the AI literacy–perceived ease of use ratio of .880 is the clearest sign that the two are conceptually close.
-- The criterion-based sample comes from three Indonesian universities with very unequal representation — 76 of the 528 students are at University C — and is predominantly female (356 of 528), so generalization beyond this setting is untested.
-- Respondents rated whichever AI-enabled tools they happened to use, not one platform, so referent heterogeneity across tools and tasks is built into the measurement rather than controlled.
-- Three indicators were removed on the basis of these data and an exploratory path was estimated beside the hypotheses; the refined 29-indicator instrument needs validation in an independent sample, and a strictly prespecified model was never estimated separately.
+- One survey at one moment, from three Indonesian universities and a mostly female sample; the paths describe association, not cause. Literacy and ease of use were both self-reports on the same questionnaire, so the two may partly measure the same confidence.
+- Students rated whichever AI tools they happened to use, from chatbots to translation and image tools, so the findings cover a class of tools rather than one product.
+- Several survey items were dropped after the researchers inspected the data, so part of the model was tuned to this sample and needs confirming elsewhere.
+- No test scores, no trace of actual use and no comparison group; everything rests on what students said. The preprint has not been peer reviewed.
+- A direct ease-to-intention path was added outside the original hypotheses, and the authors say it is not a confirmed finding.
 
 ## Citation
 

@@ -2,7 +2,7 @@
 title: "Uses and Misuses of AI-assisted writing in Engineering Reports"
 source_url: "https://peer.asee.org/uses-and-misuses-of-ai-assisted-writing-in-engineering-reports"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/uses-misuses-ai-writing-engineering-reports-2024.md']
@@ -24,56 +24,48 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
 
-> **Synthesis:** Manteufel, Hood, Crom and Karimi (2024) describe what happened when a mechanical engineering course at the University of Texas at San Antonio allowed ChatGPT on a sustainable-energy report in Spring 2023. Instructors judged the prose better: sentences ran longer and paragraphs held together better than in earlier, AI-free semesters. The giveaway was style rather than content, since students produced phrases they would never say aloud. None of it was measured: no blind scoring, no authorship detector at the university, no case ever brought. That is the paper's real finding: the submitted report can improve while the evidence that a student wrote it disappears.
+> **Synthesis:** Manteufel et al. (2024) describe what instructors in a mechanical engineering course at the University of Texas at San Antonio saw when ChatGPT was allowed on a sustainable-energy report in spring 2023. The prose got better: sentences ran longer, paragraphs held together, and key terms recurred in ways earlier semesters lacked. What flagged AI use was not content but style, phrases such as "disproportionately borne" that a student would not say aloud. The paper is a record of observation rather than a measurement: no blind scoring, no authorship detector available at the university and no dishonesty case brought. Its practical point is that a report can improve while the evidence that a student wrote it disappears, so a grade earned on the text alone certifies less than it did. For faculty deciding what to do next, the paper's value is what it concedes about evidence: the usual signals of authorship and the usual detectors do not work here.
 
 ## Key Findings
 
-1. **Permitted AI use improved the writing instructors could see.** Sentence structure and paragraph cohesion in the Spring 2023 reports were rated above what earlier, AI-free semesters produced; the authors call the assisted prose excellent overall, though also redundant and vague in the way student reports always are.
-2. **The observable fingerprint was lexical.** Faculty suspected assistance when a report used words absent from the student's spoken vocabulary; the paper's example has costs "disproportionately borne" by low-income households. Because written vocabulary tracks how a student talks, an unexpected register reads as a signal.
-3. **Suspicion did not convert into a case.** The authors have pursued dishonesty before, buying Chegg accounts and embedding unique numbers in exam questions, and they say none of it transfers: AI text leaves no second document to compare against.
-4. **The tool was strong on prose and weak on quantitative or evidentiary work.** Calculations came back wrong, references were unreliable, figures could not be produced directly, so students did the arithmetic, checked citations and built graphics by requesting code and running it in MATLAB.
-5. **Faculty believe the grade can now overstate understanding.** A report reads as competent while the student's grasp of the topic may be thin, since cut-and-paste production leaves the writer's knowledge where it was before the tool was opened.
+1. **The writing improved.** Sentences were longer, paragraphs cohered and technical terms appeared more consistently than in the same assignment in past semesters without AI, and instructors judged the prose excellent.
+2. **Style was the tell, not the content.** Unusual phrases that did not match a student's spoken vocabulary suggested ChatGPT; otherwise the reports read as solid engineering work.
+3. **AI was weak at calculations and figures.** Models gave wrong arithmetic and code, so students did the maths and built graphics themselves or through a multi-step code route.
+4. **References from AI could not be trusted.** Students checked citations, found errors, and many corrected or deleted the AI-generated entries themselves before submitting their reports.
+5. **The university had no authorship detector.** A plagiarism checker run on older reports found almost nothing, and AI-authorship tools were not available to instructors at the time.
+6. **Dishonesty cases were not pursued.** The authors say AI-assisted writing cannot be matched one-to-one to a source, making proof of copying very hard in practice.
+7. **The risk is understanding left behind.** A student who pastes AI sections can submit prose that outruns their grasp of the topic and of the calculations behind it.
 
-## Study Design & Method
+## The assignment
 
-This is a single-course teaching case from the Mechanical Engineering Department at the University of Texas at San Antonio, reported by the four authors from that department. Most assessed work in the course is worked problems tied to ABET student outcome 1; the report carried outcome 4, which asks students to recognize ethical and professional responsibilities in context. In Spring 2023 each student chose a location and wrote "Sustainable Electricity Generation in ___," covering the current generation mix, trends to about 2050, environmental, economic and societal considerations, and the engineer's duties under the NSPE code. Students were permitted to use ChatGPT and given a suggested outline plus a detailed rubric.
+The course is a mechanical engineering class whose report assignment asked students to choose a location and analyze how electricity is generated there, how the mix is changing toward 2050, and the environmental, economic and societal considerations, with a section on the engineer's ethical role. The brief, outline and grading rubric were detailed and prescriptive.
 
-The evidence is instructor observation, not measurement. No enrollment figure, report count, blind rating or scoring protocol appears in the paper, and the comparison is to the authors' recollection of earlier semesters. The only instrument named is the Unicheck similarity detector, run on Spring 2022 reports that predate ChatGPT and therefore say nothing about the assisted cohort. Analysis is limited to excerpts: one Florida paragraph and one MATLAB script.
+## What the instructors saw
 
-## Why a prescriptive rubric makes AI prose look like learning
+ChatGPT was allowed in spring 2023, within months of its release, when few students had experience of it. Instructors noticed that students had little trouble using it to draft a report that met the rubric. Compared with previous semesters without AI, sentence structure and paragraph cohesion were above average, sentences were longer, and key words were carried through the text. The prose was judged excellent. What stood out as non-natural was vocabulary: "disproportionately borne" in a paragraph on Florida's energy policy was the example the authors give of a phrase no student would use in speech. Redundancy and vagueness appeared, but no more than in historical student reports. AI was unreliable for equations, calculations and graphics; students either did those by hand or asked the chatbot for code, pasted it into Matlab and produced a unique figure that way. References were also unreliable: most students checked them and many made corrections or deleted the AI-supplied entries.
 
-The assignment was built to remove ambiguity, and that design is what made the tool effective. A suggested section order, a defined set of considerations to cover, a named code of ethics and a projection horizon near 2050 handed the model most of the structure it needed. The authors record the consequence: with the report this prescriptive, students had little trouble producing work the faculty judged to be of relatively high quality.
+## What the observations show, and what they do not
 
-What rose was the layer the rubric could see — sentence structure, paragraph cohesion, consistent use of key terms — which is also the layer a language model is best at. The content itself was public and descriptive: how a state generates its electricity, what its plan for 2050 looks like, which stakeholders a project affects. Restating that fluently is a composition task, not an analytical one, so the mark measured composition.
+The paper is an instructor narrative, not a study. There is no comparison group, no blind rating, no count of how many reports were affected and no authorship check; "above average" is an impression against remembered semesters, not a measured baseline. The assignment was designed to be prescriptive, with an outline and a rubric, which is exactly the shape of task a model can fill; the same features that make a rubric easy to grade make it easy to satisfy without the understanding a rubric is meant to certify.
 
-Grades had been doing two jobs. They certified that the student could write, and they served as proxy evidence that the student had done the reading and the arithmetic. Once the first job was outsourceable, the second lost its warrant, and the rubric had no column in which to notice.
-
-The tell that remained is a perception, not a measurement. "Disproportionately borne" is visible as foreign only against a baseline of how that particular student speaks. An instructor who has taught someone for a semester can supply that baseline; a large lecture section, or an adjunct meeting the class twice a week, cannot. Nor was there an instrument to substitute, since no one-to-one comparison of writing exists for AI text — precisely what plagiarism procedure depends on. The 3% similarity score from Spring 2022 shows that the pre-AI corpus was clean, not that the assisted one could be checked.
-
-Where the tool failed, the assignment kept its grip: wrong calculations, unreliable references and no direct illustrations meant students did the arithmetic, verified citations and built plots through a code-then-run loop. That division of labor is the useful lesson: quantitative work stayed with the student because the model could not do it, and prose moved to the model because it could. Learning did not vanish so much as migrate into the categories a report rubric weights least.
-
-## Connection to the broader knowledge base
-
-Research on [[engineering-education]] is built mostly from studies that arrive with instruments — attitude surveys, scored rubrics, pre/post designs — so this paper is useful as an outlier: an account of the reports stacked on the desk. Its central problem, that a grade no longer evidences authorship, sits alongside [[assessment]] and [[academic-integrity]], where detection is usually framed as a question of tooling; here the tooling is absent and text comparison cannot stand in for it. [[writing-education]] pages already separate surface delegation from deep delegation and treat the deep kind as the damaging one. This case runs the other way — students kept the data work and handed over the prose — which puts the loss on the grade as evidence rather than on the writer's skill. [[generative-ai]] policy debates gain a documented case of permitted use that improved mechanics while loosening the link between document and understanding.
+Two of the authors' observations are useful beyond the anecdote. First, students learned quickly that the tool was bad at numbers and citations and adjusted, which suggests they were checking outputs they had reason to doubt. Second, the traditional tools the authors had used to catch cheating — posted solutions on a homework-help site, individualized exam numbers, a plagiarism checker — do not apply to text with no single source. They report having no cases to prosecute and doubt a case could be proven. The positive side they concede is real: the tool helped students get past a blank page and produced fewer grammatical errors.
 
 ## What this means for practice
 
-- **Instructors.** Grade what a chatbot cannot fake: the raw data table, the units, sources with access dates, and the script behind each figure. Figures that arrive with runnable code are hard to outsource.
-- **Instructors.** Collect one short handwritten paragraph in class, early, on the report's topic. That gives you the lexical baseline this paper's diagnostic needs and turns "this doesn't sound like them" into a comparison you can file.
-- **Program directors.** Written reports mapped to student outcome 4 are weak accreditation evidence once the prose is delegated. Add a short oral defense of the environmental and ethical section so the outcome rests on what the student can say.
-- **Writing center staff.** Expect polished drafts the writer cannot explain. Ask the student to paraphrase each claim and name its source before touching sentences; the presenting problem looks like style and is usually comprehension.
-- **Department chairs.** Do not treat similarity scores as AI evidence. A 3% result on a pre-AI cohort measures the old problem, and a case built on stylometric suspicion will not survive an appeal; require an oral follow-up conversation instead.
+- **Instructors.** Grade the working, not just the report: calculations, figure code, references and a short oral defense make understanding visible where the prose cannot.
+- **Instructional designers.** Ask for a local dataset or a calculation a model cannot supply, and require annotated references that students have verified.
+- **Administrators.** Build a policy now; this department had none when the tool arrived, and detection was not available afterwards.
+- **Researchers.** Instructor impressions are a starting point; blind scoring and authorship data are needed before claims about AI's effect on writing quality.
 
 ## Limitations
 
-- The authors concede that the level of assistance cannot be confirmed in any individual report, that their work is observation rather than analysis, and that they have never prosecuted an AI-related dishonesty case.
-- Beyond that: one course, one semester, one institution, no control section and no report count, so nothing separates the tool's effect from cohort or assignment effects.
-- Their judgment that prose was above average rests on faculty memory, not scored work.
-- The 3% similarity figure describes reports that predate ChatGPT.
-- The lexical tell depends on instructors knowing how their students talk, which does not scale to a large lecture section.
+- One course, one semester and one assignment, described from the instructors' own teaching.
+- No measured comparison, no blind scoring, no detector and no count of how many reports showed AI use.
+- The cue used to infer use — unnatural vocabulary — is a judgment about style and could misfire on students who write formally or have had editorial help.
+- The authors brought no dishonesty cases, so nothing here tests whether a case could be proven.
+- ChatGPT was new and its capabilities have changed; the observations describe early-2023 models.
 
 ## Citation
 

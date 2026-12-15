@@ -2,7 +2,7 @@
 title: "ChatGPT for Tailoring Software Documentation for Managers and Developers"
 source_url: "https://doi.org/10.1007/978-3-031-72781-8_11"
 created: "2026-12-11T14:50:00-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/chatgpt-software-documentation-audience-2025.md']
@@ -21,60 +21,52 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
 
-> **Synthesis:** Bala, Sahling, Haase and Mendling (2025) asked ChatGPT-4 to rewrite three open-source documentation sets for two audiences, managers and developers, then had 25 practitioners rate the results. The manager versions were judged much better for managers and worse for technical readers, which is what the prompts asked for. The developer versions were judged about equal to the original for technical readers, not worse, so only one of the two audiences was demonstrably served. The readability metrics do not separate the two adapted versions at all, and the four significance tests reported all involve the manager version.
+> **Synthesis:** Bala et al. (2025) asked ChatGPT-4 to rewrite three open-source documentation sets for two audiences, non-technical managers and developers, using a short prompt for each, then had 25 practicing managers and developers rate the originals and the rewrites. The manager versions were rated clearer, better suited to managers and worse for technical readers, as the prompts intended. The developer versions were not better than the originals for developers and for one set were worse, so only the manager audience was demonstrably served. Standard readability scores moved in the intended directions but barely differed between the two adapted versions while the human ratings diverged. The test is small: one model, one prompt per audience, three documents and a narrow panel of raters. The authors read the readability gap as evidence that formulas are no proxy for audience fit, and that a prompt for one reader can make a document worse for another.
 
 ## Key Findings
 
+1. **Rewriting for managers worked.** Managers rated the adapted versions clearer, better detailed and better aligned with their needs than the originals on every rating scale they used.
+2. **Rewriting for developers did not improve them.** Developers rated the adapted versions no better than the originals, and for one documentation set rated them worse.
+3. **Readability scores could not tell the versions apart.** Manager and developer adaptations scored almost identically on standard readability measures, though their audiences' ratings diverged sharply.
+4. **Structure was the visible gain.** The model turned flat or single-paragraph documents into headed, bulleted texts and added a takeaway summary at the end of the manager versions.
+5. **The prompts steered both versions.** Both adaptations were rated more manager-friendly than the originals, whether or not that was the audience the prompt had targeted.
+6. **A small panel of practitioners did the judging.** Twenty-five professionals compared each version with the source, and the reported tests of significance all involve the manager version.
 
-1. **Restructuring was large and visible.** ChatGPT rewrote the documentation sets into many more paragraphs and headers, with the manager versions shorter than the developer ones.
-2. **Manager-adapted text was rated much better for managers.** On a five-point alignment item, manager versions scored well above the originals for manager readers.
-3. **Manager-adapted text was rated clearly worse for technical readers.** Every manager version scored well below its original on technical alignment.
-4. **Developer-adapted text held its own.** On technical alignment the developer version scored above the original on two of three documents and fell only on the Facebook set.
-5. **Only the manager version was tested.** Every significance test involved manager-adapted text; no developer-version comparison was tested, though the paper says the developer version partly failed.
+## What was asked of the model
 
-## Study Design & Method
+The authors took three open-source software documentation sets, from projects labeled Amazon, Euronym and Facebook, and rewrote each with ChatGPT-4. Two templates were used: one told the model the audience was non-technical managers, to avoid technical jargon and focus on why and what; the other told it the audience was developers, to highlight specifications, dependencies and technical detail. Each prompt was run a dozen times per audience per project, giving twelve versions of each. Three readability formulas were computed for every version, and the results were compared with the originals.
 
-The authors took three documentation sets — Amazon, Euronym and Facebook — and wrote one prompt template per audience. The manager template asked for a high-level overview, business benefits and no deep jargon; the developer template asked for technical specification, dependencies and the information needed to implement and modify the code. Both were zero-shot and derived from OpenAI's [[prompt-engineering|prompting guidance]]. Each template produced twelve versions per document, and the authors computed paragraph, header, list, sentence and word counts, plus the Coleman-Liau Index, Flesch Reading Ease and a difficult-word count using standard Python libraries. Code and data are on GitHub.
+A survey then recruited 25 working professionals, 13 developers and 12 managers, mostly aged between 25 and 34. Each read one of the three originals and rated its understandability, level of detail, and fit for managerial and for technical readers, then read the two adapted versions in randomized order and rated them on the same scales, with additional questions on factual errors and omissions.
 
-The expert survey drew 25 professionals, 12 managers and 13 developers, mostly aged 25 to 34 and mostly with three to ten years of experience. Each rater read one of the three originals at random, rated it on understandability, level of detail, alignment with management needs and alignment with technical needs, then rated the two adapted versions in randomized order. The survey also asked about factual errors, inconsistencies and omissions, and the paper does not report those answers.
+## What the ratings showed
 
-## Only one audience was actually served
+The originals were judged better suited to developers than to managers. Both adapted versions, however, were rated better suited to managers than the originals were, the authors suggest because the model made them easier to read overall. For technical readers, the improvement was smaller and, in the Facebook documentation, reversed: developers rated that adapted version worse than the original. On detail, developers rated the adapted versions lower than the originals. In short, the manager rewrite delivered for its audience; the developer rewrite neither improved on the original for technical readers nor preserved its level of detail.
 
-The paper's headline is that [[generative-ai|ChatGPT]] can tailor documentation for both audiences, with managers benefiting more. Its own tables support half of that and contradict the other half.
+The text measurements tell a similar but blunter story. Manager versions were shorter, with fewer paragraphs, more headings and bullets, and lower difficulty scores. Developer versions scored as harder than the originals, which the authors say may signal technical jargon rather than worse writing. Crucially, the manager and developer versions scored almost identically on every readability formula even though raters judged them very differently. The formulas measured the wrong thing for this purpose.
 
-Start with the readability layer, which is one of the study's two pillars. If the two prompts had produced two different documents, the metrics should diverge between the developer and manager versions. They do not. The Coleman-Liau Index for Amazon is 10.66 in the original, 9.90 for developers and 9.91 for managers — a difference of one hundredth of a point between the two adaptations. Difficult words for Amazon: 71.00 original, 68.50 developer, 66.50 manager. For Facebook: 168.00, 89.50 and 88.50. Both adaptations moved the same distance in the same direction, and Flesch Reading Ease separates them only on two of three documents.
+The significance tests reported concern only comparisons involving the manager version: it was rated less aligned with technical readers in the Facebook documentation, more aligned with managers in the Euronym and Amazon documentation, and less aligned with developers in Amazon.
 
-The paper describes the developer versions as scoring "consistently lower" on readability and the manager versions as the opposite. Table 2 shows both adaptations at nearly identical scores, lower than the original on two of the three indices. The quantitative layer therefore does not show audience tailoring at all; it shows paraphrase that simplified the text the same way twice.
+## Why the manager version worked and the developer version did not
 
-The expert ratings do separate the two versions, and that is the study's real contribution: restructure a document for a non-technical reader and a non-technical reader rates it much better, while a technical reader rates it worse. That is a genuine and useful result about rewriting for an audience.
-
-The developer half is where the evidence thins. The narrative says the original documentation was rated "better" for developers than the developer version, but the table shows the developer version at or above the original on two of three documents. And the paper never tests any developer comparison, so the claim that developer adaptation partly failed rests on one document's rating and no inferential test. The four tests it does report are all on manager text: Facebook technical alignment (p = .00015), Euronym manager alignment (p = .00039), Amazon technical alignment (p = .018) and Amazon manager alignment (p = .0027). The study demonstrates that a model can serve a non-expert audience it is explicitly aimed at; it does not demonstrate a two-way tailoring capability.
-
-There is a second gap under the first. The survey asked raters about factual errors, inconsistencies and omissions relative to the source, which is the question that matters for documentation, and no result for those items appears. Without it, the study measures presentation and not accuracy, and a documentation team reading it cannot tell whether the adapted text is true about the software, which is the judgment [[ai-literacy|AI literacy]] has to supply when the tool will not.
-
-## Connection to the broader knowledge base
-
-This is the only study in the [[technical-and-professional-writing|technical and professional writing]] cluster that treats audience adaptation as the object rather than a by-product. The others measure whether students can write a report that is accurate about a system; this one measures whether a model can rewrite an existing document for a different reader. The two questions meet at the same place: presentation is the layer a model handles well and accuracy is the layer that decides whether the document is any use.
-
-It also bears on [[writing-education|writing education]]'s genre claim. The genre here is software documentation, whose conventions the model reproduces readily — headers, lists, summaries, a closing takeaway for the manager version. What the study cannot show is whether the rewritten document says the same thing as the original, because the authors asked that question and did not report the answer.
+The manager prompt asked the model to drop jargon, condense, and lead with purpose; the adaptation it produces is largely a matter of restructuring and shortening, which the model does well. The developer prompt asked for more technical substance, and the model could not add what the original had omitted; it restructured the text and lost detail. Readability formulas reward shorter sentences and simpler words, so they registered the manager rewrite but were blind to the loss of technical content. For anyone teaching or commissioning documentation, the lesson is to judge an adapted document with its intended readers, not with a readability score, and to expect audience prompts to work asymmetrically: a model can translate down well, but it is a weaker instrument for adding depth.
 
 ## What this means for practice
 
-- **Technical writers.** Treat audience rewriting as a real capability with a real limit: a model can move a document toward a named reader, and it will do so by simplifying, which costs the technical reader detail.
-- **Documentation managers.** Ask for correctness review alongside any adapted version. This study's raters were asked about factual errors and the results were not published, so no evidence here supports shipping adapted text unreviewed.
-- **Instructors.** Use the study as a worked case of why one prompt per audience is not a design. The two prompts produced near-identical measured text, which is the pattern to look for in students' own attempts.
-- **Prompt designers.** Specify the reader and the retained content, not only the register. The manager prompt asked for the "why" and "what"; nothing in either prompt asked the model to preserve every technical fact.
+- **Instructors.** Run the same document through two audience prompts and have students defend which version serves which reader; grade the argument, not the grade-level score.
+- **Instructional designers.** Use readability metrics as a screening signal only, and build a rubric that asks whether the technical content a specialist needs has survived.
+- **Technical and professional writing leads.** Keep a human technical author on any developer-facing rewrite; the study found the model adds polish but can drop detail.
+- **Researchers.** Twenty-five raters, three documents and one prompt per audience is a pilot; a blinded, larger panel with several prompts is needed before generalizing.
 
 ## Limitations
 
-- Three documents from open-source projects, 25 raters split 12 and 13, single items per rating dimension and no reliability statistic.
-- Raters knew which version they were reading, so the manager-version advantage carries demand characteristics that a blind design would remove.
-- Twelve generations per document are averaged, which stabilizes the text metrics but says nothing about how much the twelve varied.
-- Readability indices are proxies for difficulty, and the paper concedes that the developer versions' lower scores may reflect technical vocabulary rather than worse prose.
-- The four reported t-tests are a subset of the comparisons the design implies, with no correction for multiple testing, and three documents are too few to tell a per-document reversal from noise.
+- Three short open-source documents, one model version and one prompt per audience.
+- The twelve versions per audience came from repeating the same prompt, not from varied prompts.
+- Twenty-five raters, most in one age band, with the authors reporting significance only for the manager-version comparisons.
+- Raters saw the original and both adaptations, and the paper does not describe blinding them to which version was machine-written.
+- Manager versions were much shorter and more formatted than the originals, so length and format are tangled with audience fit.
+- The study is a short workshop paper with a low stated confidence; the ratings are practitioner judgments, not tests of whether readers understood more.
 
 ## Citation
 

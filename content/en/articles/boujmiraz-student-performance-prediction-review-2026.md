@@ -1,7 +1,7 @@
 ---
 title: "Predicting student performance: A comprehensive review of machine learning, deep learning, and explainable AI approaches"
 created: "2026-12-14T08:52:05-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 sources: ['raw/papers/boujmiraz-student-performance-prediction-review-2026.md']
 confidence: high
@@ -23,58 +23,54 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-
-> **Synthesis:** Boujmiraz et al. (2026) report a [[meta-analysis-systematic-review|PRISMA systematic review]] of 72 peer-reviewed studies published between 2017 and 2024 on [[machine-learning|machine learning]], deep learning and [[explainable-ai|explainable AI]] for student performance prediction, a core task in [[learning-analytics|learning analytics]]. Most of the studies ask whether a student is at risk or will pass rather than what grade they will earn, lean on two public datasets (OULAD and the UCI repository), and train tree-based ensembles and neural networks. Only a handful of the studies that build black-box models go on to explain them. The review compares reported accuracy across studies, so it can say which models score well on which datasets, but not whether any prediction changed what a teacher or a student did.
+> **Synthesis:** Boujmiraz et al. (2026) reviewed peer-reviewed studies on using [[machine-learning|machine learning]] and deep learning to predict student performance, a core task in [[learning-analytics|learning analytics]]. Most studies sort students into groups — at risk or not, pass or fail — rather than forecast grades, because the point is early intervention. Tree-based models and neural networks dominate, and a few open datasets supply much of the evidence; reported accuracy varies more with the data and the preparation than with the model type. Only a handful of studies using black-box models explained their predictions, and few connect a prediction to a teaching decision. Data preparation — choosing features and balancing rare outcomes — accounts for much of the reported gain. The review can say which models score well on which data, not whether a flag changed what a teacher or student did; newer work is absent because its search closed early in 2024.
 
 ## Key Findings
 
-1. **Almost everyone predicts a category, not a grade.** The binary question — at-risk or not, pass or fail, dropout or retention — is what most of the 72 studies answer, because the institutional purpose is early warning; grade regression is the smaller strand, and its error figures are not comparable across studies.
-2. **Two public datasets anchor the field.** Eight studies use the Open University Learning Analytics Dataset and five the UCI mathematics and Portuguese records; many of the rest use proprietary single-institution data, and more than 74% of reported datasets hold fewer than 4,000 instances.
-3. **Tree ensembles are the most-used models, with neural networks close behind.** Random forests and decision trees appear most often, but reported accuracy overlaps heavily across model families, so architecture alone does not explain the spread.
-4. **Explanation is rare and mostly local.** Only 6 studies — 14% of those using neural or ensemble models — applied a post-hoc method, SHAP in 5 and LIME in 1, and few studies carry a prediction through to a teaching decision.
-5. **The review cannot say whether prediction changed practice.** Accuracy is reported on different grading scales and datasets, and the evidence stops at model performance, not at what a teacher or student did with a flag.
+1. **Most prediction flags a category, not a grade.** Reviewed studies typically sort students as at risk, passing, failing or likely to drop out, because the aim is an early warning.
+2. **Two open datasets carry much of the evidence.** Most studies use the Open University's learning analytics dataset or UCI records; many others rely on one institution's private data.
+3. **Tree ensembles and neural networks dominate the reviewed studies.** Reported accuracy overlaps across model families, and the review finds no algorithm that wins on every dataset.
+4. **Data work matters as much as the model.** Feature selection and class balancing account for much of the reported gain, and many datasets are small.
+5. **Explanation is rare.** Only a few studies using black-box models add tools such as SHAP or LIME to show which factors drove a student's flag.
+6. **Predictions rarely reach a teaching decision.** The review finds little evidence connecting a risk flag to what a teacher or student did next in practice.
 
-## From 281 records to 72 studies
+## What the review covered
 
-The review follows PRISMA through planning, searching, selecting and extracting. It searched ScienceDirect, IEEE Xplore and Scopus for English-language full texts from 2017 to 2024 with one query combining machine learning or deep learning with student and performance, grade or success prediction. That query returned 281 records; removing duplicates left 270, screening titles and abstracts removed 173, and 97 went to full-text review, where 22 more failed the inclusion criteria. The 72 retained are peer-reviewed journal articles applying supervised learning to student performance; reviews, proceedings and books were excluded.
+The authors followed the standard systematic-review procedure — a fixed search, explicit inclusion rules, screening, then extraction — and kept 72 peer-reviewed journal articles on supervised learning and student performance, published between 2017 and early 2024. Reviews, conference papers and books were excluded. Most of the studies are in higher education, with a smaller group in secondary and high school, reflecting how much more university data is available.
 
-What the 72 represent is narrower than the count suggests. 54 are set in [[higher-ed|higher education]] and 15 in pre-tertiary schooling, mainly secondary and high school, a split the authors attribute to the availability of university data as open sources. Most evaluate on one institution's records, and a study is counted once for each algorithm family it tried, so the model frequencies sum past 72.
+They compared datasets, input features and labels, algorithms, and how performance was reported, and asked whether studies made the model's reasoning visible — their [[explainable-ai|explainable AI]] question. Because a pass/fail flag and a numeric grade are different tasks, classification and regression studies are compared separately.
 
-## The modeling picture: ensembles, neural networks, two public datasets
+## What it found
 
-Traditional machine learning is reported roughly three times as often as deep learning, which the authors read as earlier and broader adoption rather than better performance. Random forests and decision trees are the most-named models, with logistic regression, gradient boosting and k-nearest neighbors close behind, while multilayer perceptrons lead the neural models. Classification carries the field because a binary flag can be acted on mid-term; grade regression is the smaller strand, and its errors are not comparable when one dataset scores on a four-point scale and another on a hundred-point scale.
+The dominant task is classification. Studies usually ask whether a student belongs to a group such as at-risk or not, pass or fail, dropout or retained, because that flag can trigger support during a course. Predicting an actual grade is the smaller strand, and its error figures cannot be compared across studies when one uses a four-point scale and another a hundred-point scale.
 
-Eight studies use the Open University Learning Analytics Dataset, which joins registrations, assessments, platform interactions and demographics; five use the UCI repository's mathematics and Portuguese records; most of the rest use proprietary data. More than 74% of datasets hold fewer than 4,000 instances, which the review treats as a limit on what deep learning can show and a standing risk of overfitting.
+Two public datasets anchor the field: the Open University's learning analytics dataset, which links registrations, assessments, platform activity and demographics, and the UCI mathematics and Portuguese school records. Many other studies build on a single institution's private records. Most datasets are modest in size, which limits what deep learning can show.
 
-Preprocessing supplies much of the reported gain: feature selection, class-balancing and temporal academic and behavioral features — grades over time, clicks, quiz attempts — appear most often. Where models are compared, the spread within a family is wider than between families, and no algorithm consistently wins across datasets; data quality, feature engineering and tuning matter as much as architecture. A very high reported accuracy describes one label on one dataset, and almost none of the reviewed studies test whether that label means the same thing elsewhere — a [[assessment-validity|validity]] question that accuracy cannot answer.
+Model families range from logistic regression and decision trees to neural networks and hybrids. Tree ensembles and neural networks are the most common, but the review finds no consistent winner: reported accuracy swings more within a family than between families, and the same algorithm behaves differently depending on features, tuning and class balance. Feature selection, balancing for rare outcomes, and behavioral signals such as platform activity and assessment performance recur among the strongest predictors.
 
-## Explainability: six studies, two methods, a policy gap
+That is the argument for explainability. Simple models such as decision trees and logistic regression show their reasoning; ensembles and neural networks do not. Of those using neural or ensemble models, only a minority applied a post-hoc method, mostly SHAP, rarely LIME. Where explanations were produced, they showed that two students with the same risk score can be flagged for different reasons, and that factors which predict well across a population can fail for an individual. That is why the review argues for local explanations before acting on a flag, and treats missing a struggling student as the more serious error.
 
-Decision trees, k-nearest neighbors and logistic regression show their reasoning directly; ensembles and neural networks do not, and the review draws the choice as a trade-off curve rather than a rule. Only 6 studies — 14% of those employing neural or ensemble models — applied a post-hoc method: SHAP in 5 and LIME in 1. Anchors and integrated gradients, common in the wider explainable AI literature, appear in none of the 72, which the review reads as SHAP and LIME having become the field's default vocabulary.
+## What to watch in your own data
 
-SHAP analyses put behavioral engagement — clicks, assessment access, platform navigation — and continuous assessment performance at the top of the importance rankings, and those factors line up with formative assessment principles and [[self-regulated-learning|self-regulated learning]] theory; that alignment, not accuracy, is the review's case for XAI's educational value. The same analyses show high engagement does not reliably mean success: students with similar activity diverge, and a global ranking hides the individual case. A local SHAP example shows a single at-risk student whose risk is pushed up by low homework grades and thin peer connections and pulled down by strong results on particular assessments. LIME on a deep regression model found cumulative GPA contributing positively to accurate predictions and negatively in mispredicted ones, an instability a population-level ranking would never surface.
+The review's most useful warning is about transfer. A model trained on one institution's records learns that institution's patterns. A high accuracy figure describes one label on one dataset and does not tell a school whether the same signal holds for its students.
 
-The case rests on a cost asymmetry: failing to identify a struggling learner is worse than offering support nobody needed, so an explanation of why one student was flagged beats a list explaining why the average student succeeds. The reasons for low adoption are organizational more than technical. Explanations are built inside single institutions, so an important feature may be a local pattern rather than a principle, and feature-based explanation favors what is easy to measure — clicks, time on task, assessment performance — while affective and sociocultural factors stay underexplored. Attribution becomes action only through people: the review points to analytics teams and data-scientist–pedagogy partnerships, and warns that interpretability alone does not repair an imbalanced dataset or an unfair label.
-
-Its agenda is empirical: study how educators read explanations, design explanations that bridge computational reasoning and pedagogical understanding, test whether better explanation produces learning gains, and attend to equity and bias. The review shows that explanation is possible; it cannot show that explanation, or prediction, made [[adaptive-learning|adaptive instruction]] work better for anyone.
+The second warning is about proxies. Explanations lean on what is easy to measure — clicks, time on task, assessment access — while affective and social factors stay in the background. Interpretability alone does not fix a biased label or an unbalanced sample. And a flag becomes support only through people: an analytics team working with teaching staff, with an agreed routine for what happens next.
 
 ## What this means for practice
 
-- **Learning analytics designers.** Publish the grading scale and metric definitions with every accuracy figure, since the review's comparison is hobbled by incomparable errors, and treat explanation as a designed feature with its own test: only 6 reviewed studies explained a black-box model.
-- **Instructors.** Read a risk flag as a question about one student, not a verdict: two flagged students can differ in what drives the risk, and missing a struggling learner costs more than offering support nobody needed.
-- **Administrators.** Compare models on your own records before adopting whatever tops the table — most results come from one institution — and set [[educational-policy-ai|institutional policy]] requiring local validation and a named owner per flag.
-- **Researchers.** Report normalized error metrics, explain the black-box model in the same study, and test across institutions: more than 74% of the datasets here hold fewer than 4,000 instances, and 14% of black-box studies explained anything.
+- **Instructors.** Treat a risk flag as a question about one student, not a verdict. Ask what drove it for that student before changing support, because the same score can have different causes.
+- **Learning analytics designers.** Report the grading scale and metric definitions alongside accuracy, and build an explanation step into any model that will inform a decision. Simple models may be enough where transparency matters most.
+- **Administrators.** Test any model on your own records before adopting it, and name who acts on a flag and how. Most published results come from a single institution.
+- **Researchers.** Report errors in comparable terms, explain black-box models in the same study, and test across settings; the review finds both rare.
+- **Policymakers.** Ask for local validation and a route to appeal before predictive flags affect student options, since the evidence says nothing about effects on students.
 
 ## Limitations
 
-- The search closes in January 2024, covers only 2017 to 2024, and leaves the final year incomplete; everything published since is absent.
-- Only English-language peer-reviewed journal articles were eligible; conference proceedings, reviews and books were excluded, so work reported only at conferences is invisible here.
-- One reviewer did all screening and extraction, cross-checked iteratively but without a second coder, so selection and coding rest on a single person's judgment.
-- Accuracy figures are not commensurable: regression metrics depend on the grading scale, several studies report one metric or none, and ranges replace pooled estimates, so a high percentage is not evidence that one algorithm beats another.
-- Evidence concentrates on OULAD, the UCI repository and proprietary single-institution records, overwhelmingly under 4,000 instances, so nothing here establishes cross-institutional generalization.
-- The review synthesizes prediction performance, not effects: it cannot say whether a flag changed a grade, an instructor's behavior or a student's persistence, and it supports no causal claim about learning.
+- The search stops in early 2024, so later work is absent, and only English-language peer-reviewed journal articles were eligible; conference findings are invisible. Screening and extraction were done by one reviewer rather than a second independent coder.
+- Accuracy figures are not comparable: regression metrics depend on the grading scale, studies report different metrics, and ranges replace pooled estimates.
+- The evidence leans on a few public datasets plus single-institution records, mostly small, so it says nothing about whether a model transfers to another school.
+- The review covers model performance, not consequences: it cannot say whether a flag changed a grade, a teacher's behavior or a student's persistence.
 
 ## Citation
 

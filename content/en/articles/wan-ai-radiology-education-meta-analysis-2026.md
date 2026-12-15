@@ -3,7 +3,7 @@ title: "Effects of artificial intelligence-supported instruction on learner outc
 doi: "10.1186/s12909-026-11008-w"
 source_url: "https://doi.org/10.1186/s12909-026-11008-w"
 created: "2026-12-13T10:20:00-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 sources: ['raw/papers/wan-ai-radiology-education-meta-analysis-2026.md']
 confidence: medium
@@ -28,63 +28,53 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-> **Synthesis:** Wan and colleagues (2026) review controlled studies of adding AI to radiology teaching and find that it raises short-term test scores, but the trials are small, mostly Chinese and mostly at risk of bias, and almost none test whether learners can interpret images without the tool.
+
+> **Synthesis:** Wan et al. (2026) pooled controlled studies of adding AI to radiology teaching and found that learners scored higher on short-term tests, with every randomized trial pointing the same way. The evidence base is thinner than that consistency suggests. Most of the randomized trials came from China, most were judged at high risk of bias, and many gave the AI along with other changes to how the course was taught, such as case-based or problem-based sessions. The test most often used was a knowledge exam taken straight after the course, sometimes with the tool still available, so the review says little about whether learners can read images unaided or remember the material later. The authors rate the certainty as low and call for assessments that switch the AI off, test unfamiliar cases and follow learners over time. Practically, the finding supports AI as part of structured practice and feedback, not as a drop-in addition to an unchanged course.
 
 ## Key Findings
 
-1. **The record base is broad; the pooled base is narrow.** Only 29 retained reports supplied a controlled quantitative comparison, and 23 randomized trials carried the main estimate.
-2. **Most randomized evidence is Chinese-language.** Fifteen of the 23 primary trials were Chinese, had about twice the learners of the English trials and a similar pooled result, with thinner reporting on randomization and assessment.
-3. **AI function did not reliably separate effects.** [[adaptive-learning|Adaptive tutorials]], detection support, image processing and language-model teaching all pointed the same way, but the between-group test was not significant and several categories were too small to pool.
-4. **The estimate describes packages.** In 11 trials AI arrived with other instructional changes such as case-based or problem-based learning, so the tool cannot be separated from the redesign.
-5. **Unaided interpretation was barely tested.** Only a few trials withheld AI during assessment, and their outcomes were too dissimilar to pool.
-6. **Certainty is low, and retention is unknown.** Every trial estimate favored AI, but most were at high risk of bias, the funnel was asymmetric, and outcomes were immediate posttests.
+1. **Adding AI to radiology teaching raised short-term test scores.** Every randomized trial in the pooled analysis pointed the same way, mostly on knowledge exams.
+2. **That evidence is low certainty.** Most trials were judged at high risk of bias, randomization and assessment were thinly described, and selective reporting was hard to rule out.
+3. **The trials cluster in one country.** Most randomized studies came from China, so the result may reflect local curricula, students and exam styles.
+4. **AI arrived bundled with other teaching changes.** Many trials paired the tool with case-based or problem-based redesign, so the gain cannot be credited to the AI alone.
+5. **Testing without the tool was rare.** Few trials checked whether learners could interpret images with AI switched off, and the one clear unaided comparison found no difference.
+6. **The kind of AI did not separate the results.** Adaptive tutorials, detection support, image processing and chatbot teaching all leaned the same way, with no clear winner.
+7. **What was measured was knowledge more than skill.** Tests were immediate and local, leaving retention and transfer to unfamiliar cases untested.
 
-## What the Review Searched and Included
+## What the review covered
 
-Wan and colleagues searched PubMed, Ovid Embase, the Web of Science Core Collection, CENTRAL, CNKI and Wanfang through October 3, 2026, using concept groups for AI, radiology and imaging, and education or training. Eligible learners were medical students, interns, residents, postgraduate students and physicians in further training in radiography, CT, MRI or broad [[medical-education|medical education]] curricula. Ultrasound, nuclear medicine and dental or oral imaging were excluded, as was AI taught as subject matter rather than used in instruction.
+Wan et al. searched the main medical and Chinese databases for controlled studies that compared AI-supported with non-AI instruction in diagnostic radiology, for medical students, residents and physicians in training. Ultrasound, nuclear medicine and dental imaging were excluded, as was teaching about AI rather than teaching with it. Of the thousands of records screened, a few dozen reports were kept, and only those with a quantitative comparison against a concurrent control entered the pooled analysis.
 
-Of 6409 unique records screened, 74 reports representing 73 studies were retained, and only 29 supplied a quantitative comparison with a concurrent non-AI control. Twenty-three randomized trials formed the primary analysis: 8 English-language and 15 Chinese-language reports published from 2015 to 2026, with 1233 learners. Seventeen ran in mainland China, 3 in Australia, and 1 each in Italy, Pakistan and Taiwan. Interventions included adaptive tutorials, AI-assisted reconstruction and lesion detection, AI-supported [[feedback|feedback]], and large language model teaching; in 11 trials AI came with other instructional changes such as case-based or problem-based learning. Outcomes were mostly theory or knowledge examinations.
+The primary analysis drew on randomized trials. Most were run in mainland China, with a handful in Australia, Italy, Pakistan and Taiwan. Interventions included adaptive tutorials, AI-assisted detection and reconstruction during practice, AI-supported feedback and large language model teaching. Outcomes were mostly theory or knowledge examinations written for the local course. The review rated each trial for risk of bias and rated the overall certainty of the evidence.
 
-## The Pooled Effect and How Far It Travels
+## What the pooled evidence shows
 
-Across 23 randomized trials and 1233 learners, the pooled effect favored AI-supported instruction, with moderate heterogeneity and every one of the 23 trial estimates positive. Language did not separate the results: Chinese- and English-language trials gave similar pooled effects. The exploratory cross-design analysis added two allocation-unclear and two nonrandomized studies and kept the estimate positive; sensitivity analyses kept it positive, and the seven trials not judged at high risk of bias gave a larger estimate.
+The pooled estimate favored AI-supported instruction by a wide margin, and no trial contradicted it. That consistency is the strongest part of the case. The estimate held when the analysis was widened to include nonrandomized and allocation-unclear studies, and it held when trials at high risk of bias were set aside — those cleaner trials actually showed a larger effect.
 
-The classical Egger test suggested small-study effects and the funnel plot was asymmetric, while the sample-size-based test was not significant.
+Certainty is where the case weakens. Most trials were at high risk of bias, chiefly because reports said too little about how outcomes were assessed, and some learners had missing results. Randomization was incompletely described in most, and none had a pre-specified analysis plan. Tests suggested that small studies were more likely to be published, which is a classic sign that the pooled number may be inflated. The review therefore rates the evidence low certainty: the direction is consistent, but the size could shrink considerably in a better-conducted trial.
 
-## Certainty of Evidence and What It Does to the Conclusion
+## What it does not show
 
-Risk of bias was the decisive problem. Sixteen of the 23 trials were judged at high risk overall and 7 had some concerns; none was at low risk. High-risk judgments came mainly from outcome measurement, often because reports said too little about how assessment was conducted, and from missing outcome data. Twenty-one trials described randomization incompletely, and all 23 raised concerns about selection of the reported result without a prespecified plan. The high-risk trials contributed most of the random-effects weight.
+The outcome that matters most clinically is unaided reading. Only a few trials withheld the AI during assessment, and their outcomes were too different to pool; one found no difference in independent nodule interpretation. Most trials did not even say whether the tool was available at test time, so a higher posttest could mean the learner performed better with assistance rather than knowing more.
 
-GRADE rated the randomized evidence low certainty, downgrading one level each for risk of bias and possible publication bias and none for inconsistency, indirectness or imprecision. Every trial estimate pointed the same way, but the prediction interval included smaller effects, so a future trial could plausibly find much less. The cross-design evidence was rated very low.
-
-The conclusion is therefore narrower than the effect size suggests: AI-supported instructional packages may improve short-term objective test performance, mainly on knowledge examinations, with low certainty.
-
-## What the Trials Did Not Test: Unaided Interpretation and Transfer
-
-The outcome that matters most is unaided interpretation. Only a few trials explicitly withheld AI for the selected primary outcome or for diagnostic subscores, and one found no significant difference in independent pulmonary-nodule interpretation. Four trials covering 252 learners included an explicitly unaided assessment, but the outcomes differed and were not pooled.
-
-Most trials did not report whether AI was available during testing. A posttest taken with the tool present measures performance with assistance, not retained skill, so the [[assessment-validity|assessment validity]] question stays open. Because outcomes were immediate, locally developed theory examinations without delayed testing or unfamiliar cases, [[transfer-of-learning|transfer of learning]] remains untested.
-
-Subgroups caution against treating AI as one intervention. Adaptive tutorials and personalized feedback pooled lower than detection or interpretation support during case practice, but the omnibus test was not significant and several categories were too small to pool. The review cannot say which function, if any, does the work, and [[human-ai-collaboration|human-AI collaboration]] is only as good as the assessment that follows it.
+The timing is the second gap. Assessments came immediately after the course and used local exams, with no delayed testing or unfamiliar cases. That leaves [[transfer-of-learning|transfer of learning]] untested. And because AI often came packaged with a redesigned course, the estimate describes a bundle — the tool plus more structured practice, cases and feedback — rather than an isolated effect of the technology. For [[assessment-validity|assessment validity]], the lesson is that a posttest measures what the assessment allowed; a test with the tool open cannot stand in for competence.
 
 ## What this means for practice
 
-- **Radiology educators.** Define what the AI is for — wider case exposure, adaptive practice, personalized feedback or assessment support — and judge it against that function, because the pooled estimate mixes all four.
-- **Program directors.** Require an unaided assessment before scaling an AI-supported curriculum; a higher immediate posttest score does not show that residents can interpret studies with the tool switched off.
-- **Instructors.** Read the effect as a signal about structured practice and feedback, not a guarantee, and do not assume that adding AI to an unchanged session will reproduce it.
-- **Researchers.** Report allocation methods, outcome-assessor blinding, missing data and whether AI was available during testing; add delayed tests, unfamiliar cases and a preregistered analysis plan.
-- **Administrators.** Fund evaluation alongside procurement, because with low certainty and a single-country evidence base, local pilots that measure outcomes will be more informative than a purchase justified by one pooled number.
+- **Instructors.** Treat AI as part of structured practice and feedback, and judge it against the function you chose it for: more cases, adaptive practice, or quicker feedback. The pooled estimate mixes all of them.
+- **Program directors.** Require an unaided assessment before scaling an AI-supported curriculum. A higher immediate posttest does not show that residents can interpret studies with the tool off.
+- **Administrators.** Fund evaluation alongside procurement. With low certainty and a single-country evidence base, a local pilot that measures unaided performance will tell you more than one pooled number.
+- **Policymakers.** Ask for evidence on retention and transfer, not just posttest gains, before requiring AI components in radiology training.
+- **Researchers.** Report allocation, blinding, missing data and whether the AI was available during testing, and add delayed and unfamiliar-case assessments.
 
 ## Limitations
 
-- **Risk of bias.** Sixteen of 23 trials were at high risk and none at low risk, so the estimate rests on studies with incomplete randomization, outcome measurement or missing-data reporting.
-- **Small-study effects.** The classical Egger test was significant and the funnel plot asymmetric, though the sample-size-based test was not; uniformly positive effects across mostly small trials are compatible with selective publication.
-- **Short-term, local outcomes.** Most assessments were immediate, locally developed theory examinations, leaving no evidence on retention, delayed performance or transfer to unfamiliar cases.
-- **Bundled interventions and thin comparators.** Eleven trials combined AI with other teaching changes, comparator resources and teaching time were often poorly described, and the review cannot attribute the effect to AI rather than to the redesign.
-- **Fragile handling of two reports.** Two reports had dispersion measures not identifiable as SDs or standard errors; adding them raised heterogeneity sharply and widened the prediction interval to include zero.
-- **Review process limits.** Registration was retrospective, the Chinese-language search and outcome hierarchy were added after the English results were known, SinoMed was not searched, 137 full texts were unavailable, and one study relied on a single-author risk-of-bias judgment.
+- Most randomized trials were judged at high risk of bias and none at low risk, so the estimate rests on studies with incomplete randomization, outcome measurement or missing data.
+- Analyses suggest small-study effects, which is compatible with selective publication in a literature where nearly every trial is positive.
+- Assessments were immediate, locally written exams, so there is no evidence on retention or transfer to new cases.
+- Many trials combined AI with other teaching changes, and comparator resources and teaching time were poorly described.
+- The review was registered retrospectively, some search choices were added after results were known, and one risk-of-bias judgment relied on a single reviewer.
 
 ## Citation
 

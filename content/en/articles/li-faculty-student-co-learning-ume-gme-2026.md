@@ -2,7 +2,7 @@
 title: "Navigating the UME-GME Transition: A Mixed-Methods Evaluation of an AI-Empowered Faculty-Student Co-Learning Model in Infectious Disease Education"
 type: article
 created: "2026-12-13T10:20:00-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 source_url: "https://doi.org/10.1186/s12909-026-11011-1"
 sources: ['raw/papers/li-faculty-student-co-learning-ume-gme-2026.md']
 confidence: medium
@@ -28,66 +28,53 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-> **Synthesis:** Li, Li and Ma (2026) report a retrospective comparison at one Chinese teaching hospital: students and residents who worked infectious-disease cases with faculty and a retrieval-augmented AI decision support tool outscored a matched traditional cohort on a blinded examination, reached independent entrustment sooner, and described a reversal of the faculty anxiety that usually greets new technology.
+
+> **Synthesis:** Li et al. (2026) report a retrospective comparison at one Chinese teaching hospital, where medical students and interns worked infectious-disease cases with faculty and a [[rag|retrieval-augmented]] AI tool. In the AI-supported cohort, students first formed their own hypotheses, then queried the tool and audited its answer alongside faculty. That cohort outscored a matched traditional cohort on a clinical examination scored blind by independent examiners, reached independent [[graduate-education|entrustment]] for core activities sooner, and faculty described less anxiety about digital tools rather than more. Students reported moving from trusting the output to interrogating it, catching omissions that a confident-sounding differential had hidden. The authors present the model as a practical way to ease the transition into residency while answering faculty concerns about new technology. The design is a retrospective comparison of two cohorts taught in sequence, with a virtual patient, the AI tool and a new co-learning routine bundled together, so the study shows what changed in this program rather than isolating what caused it.
 
 ## Key Findings
 
-1. **Co-taught AI sessions accompanied higher examination scores.** Blinded examiners rated that cohort above the traditional one on the total and all four stations, so no single task carried the advantage.
-2. **The largest separation sat in diagnostic thinking.** Hypothesis generation and differential-diagnosis justification divided them most widely; history taking and treatment planning moved less.
-3. **Entrustment for all three core activities arrived sooner.** Time to independent execution shortened for fever-of-unknown-origin reasoning, protective routines, and statutory reporting.
-4. **Faculty described less digital anxiety, not more.** Auditing model output with students, they said, restored the standing of their clinical experience and moved them from authority to facilitator.
-5. **Students described a shift from trusting output to interrogating it.** Joint review, they said, caught omissions that a confident-sounding differential had hidden.
-6. **The co-learning arm received less faculty feedback, which the authors read as relief rather than neglect.** Fewer formative episodes reached them, which the paper attributes to the platform absorbing lower-order work.
+1. **Students who learned with the AI tool scored higher on the clinical examination.** The difference appeared at every station of the exam, not just the total.
+2. **Diagnostic thinking showed the widest gap.** Generating hypotheses and justifying a differential separated the cohorts most; history taking moved least.
+3. **Trainees reached independence sooner.** Entrustment arrived earlier for fever-of-unknown-origin reasoning, protective routines and statutory reporting.
+4. **Faculty reported less anxiety, not more.** Auditing model output with students restored the standing of their clinical judgment and moved them from authority to facilitator.
+5. **Students moved from trusting output to interrogating it.** Joint review caught omissions that a confident-sounding differential had hidden.
+6. **The co-learning group received less faculty feedback.** The authors read this as the platform absorbing routine work, though it could also mean less attention per student.
+7. **The design bundled several changes.** A virtual patient, the AI tool and a new co-learning routine arrived together, so the cause of the gain is not isolated.
 
-## Context: a competency gap at the UME-GME transition
+## What the course changed
 
-China's infectious-disease rotation falls in the final clerkship or internship year, just before residency, and the paper treats that seam as its design problem. Students move from accumulating knowledge to committing to decisions, while the entrustable activities structuring [[graduate-education]] assume reasoning that [[undergraduate-education]] has barely rehearsed. Infectious disease sharpens this: diagnosis is time-sensitive, progression non-linear, sequencing reports and fever workups demand interpretation over recall, and biosafety rules cap bedside practice — gaps that linear lecture formats miss.
+The setting is the [[undergraduate-education|undergraduate]]-to-graduate seam in [[medical-education|medical education]], where students move from accumulating knowledge to committing to decisions. Infectious disease sharpens the problem: diagnosis is time-sensitive, progression is unpredictable, and biosafety rules cap bedside practice.
 
-The gap is not technical. Work on AI in [[medical-education]] concentrates on student outcomes and omits the clinician who teaches, many of whom meet generative tools with what the paper calls digital anxiety: concern about model reliability and what an articulate machine does to their authority. Grounded in [[sociocultural-learning]] and the zone of proximal development, the model treats output as a [[scaffolding|cognitive scaffold]] that faculty and students dismantle together, and assumes knowledge flows both ways. AI becomes a discussion object, and [[collaborative-learning]] replaces the one-way ward round.
+In the co-learning arm, problem-based sessions were replaced outright with joint sessions of the same length and the same cases, so extra instruction time cannot explain the result. Students took a history from a virtual patient, committed to hypotheses with no AI present, then queried a tool built on national antimicrobial guidelines and local pathogen data. They compared its output with their faculty member and hunted for [[hallucination-risk|hallucinated]] content: human judgment first, tool second. Three activities anchored the rotation — managing fever of unknown origin, protective equipment routines and statutory reporting — and the exam rubrics assessed clinical reasoning rather than skill with the tool.
 
-## Design: replacing problem-based sessions with a joint audit
+## What the comparison showed
 
-Retrospective, mixed-methods cohort comparison at a tertiary center affiliated with Central South University, January 2024 to March 2026. Of 145 records screened, 21 were dropped for incomplete OSCE or missing entrustment milestones, leaving 124 in two cohorts of 62; baseline characteristics matched.
+The AI-supported cohort scored higher on the total exam and at all four stations. History taking separated them least and treatment planning moderately; the widest gap sat where reasoning is generated, in hypothesis generation and differential justification. The authors connect that ordering to [[automation-bias]] and premature closure: a broad differential offered after students commit widens the search space while it can still be used, whereas handing the tool over first invites accepting whatever it returns.
 
-Instructional time was matched so extra hours could not explain the result: co-learning replaced problem-based sessions outright, same contact hours, same 8 cases, 4 sessions of 2 hours, groups of 3–4. The platform ran GPT-4o behind a [[rag|retrieval-augmented]] layer built on 2023 Hunan antimicrobial guidelines and local pathogen data. Students took a history from a virtual patient, committed to hypotheses with no AI present, queried the tool, then compared its output with faculty and hunted for [[hallucination-risk|hallucinated]] content — human judgment first, a deliberate [[human-ai-collaboration]] protocol.
+Trainees reached independent execution sooner on all three core activities, with the largest difference on the fever workup. Faculty also delivered fewer formative feedback episodes to the co-learning cohort. The authors read the drop as the platform absorbing lower-order [[cognitive-load-theory|cognitive load]] and freeing faculty for higher-order coaching. That reading fits faster entrustment, but less feedback beside a better exam score is also consistent with less attention per student, and the study cannot decide between them.
 
-Three activities anchored the rotation, made observable by a modified Delphi among regional directors: managing fever of unknown origin, donning and doffing protective equipment, and statutory reporting. Assessment was a 4-station OSCE scored blind by two examiners. Rubrics carried a content validity index of 0.92, set with 10 senior specialists, and measured clinical reasoning rather than tool skill — the [[assessment-validity]] choice that stopped tool proficiency from favoring the cohort using the tool.
+## What faculty and students reported
 
-## Results: the gain sits in diagnostic thinking
+Interviews and focus groups drew on the AI-supported cohort only. Educators described a move from resistance to partnership: dissecting model errors in front of students restored the standing of their clinical experience and let them stop defending an authority they no longer had to perform. Students described a change in [[self-efficacy]] — from using the tool to questioning it — and recalled cases where joint review caught a plausible fever differential that omitted a regional exposure. Both described a flatter hierarchy, with students teaching [[prompt-engineering|prompt writing]] and faculty teaching clinical judgment.
 
-The co-learning cohort outscored the traditional one on the total examination and on all four stations. History taking separated them least and treatment planning moved moderately; the separation was widest where reasoning is generated — hypothesis generation and differential justification.
-
-The authors explain that ordering with [[automation-bias]] and premature closure: a broad differential offered after students commit widens the search space while it can still be used; handing the tool over first invites acceptance of whatever it returns.
-
-## Entrustment speed and the feedback question
-
-Entrustment, tracked against the threshold for independent execution (Ottawa Scale Level 4), moved the same way for all three activities: students reached independence sooner for fever-of-unknown-origin reasoning, protective routines, and statutory reporting, with survival curves diverging sharply.
-
-Faculty delivered fewer formative feedback episodes to the co-learning cohort than to the traditional one. The authors read the drop as the platform absorbing lower-order [[cognitive-load-theory|cognitive load]] and freeing faculty for higher-order coaching. It is equally consistent with less attention per student, and faster entrustment beside half the feedback fits both readings.
-
-## What the interviews add
-
-18 students and 10 clinical educators joined interviews and focus groups, coded by two researchers under Braun and Clarke's framework with peer debriefing; saturation was reached. Educators described a move from resistance to partnership: dissecting model errors with students restored the standing of their clinical experience and let them stop defending an authority they no longer had to perform. Students described a shift in [[self-efficacy]] from using the tool to questioning it; one clerk recalled a plausible fever differential that omitted a regional parasitic exposure the attending caught. Both described a flatter hierarchy, with students teaching [[prompt-engineering]] and faculty teaching clinical judgment.
-
-That is [[critical-ai-literacy]] in practice: appraisal learned as a social routine rather than a warning issued beforehand. It is also where the evidence thins: no pre-intervention measure of anxiety existed, and interviews drew only on the experimental arm, so the strand records perceptions rather than showing the model caused the change. The [[teacher-role]] shift it records is nonetheless the mechanism the scores imply: the sessions only work if someone in the room can say why the model is wrong.
+That is [[critical-ai-literacy]] learned as a social routine rather than a warning issued beforehand, and it is where the evidence thins. No pre-intervention measure of anxiety existed, and no comparison arm was interviewed, so the strand records perceptions, not a demonstrated cause. The [[teacher-role]] shift it records is still the mechanism the scores imply: these sessions only work if someone in the room can say why the model is wrong.
 
 ## What this means for practice
 
-- **Instructors.** Keep the order: hypotheses, tool, joint audit. The widest gains appeared where a differential must be generated and defended; keeping that order is what protects the generation step.
-- **Clinical educators.** Audit model output in front of students rather than pre-screening it; these faculty described authority recovering through visible skepticism, not withheld tools.
-- **Faculty developers.** Treat digital anxiety as a role problem, not a training deficit; these educators reported relief once their clinical judgment became the thing used rather than replaced.
-- **Administrators.** Count time-to-entrustment alongside examination scores; days saved on a required activity are a metric committees can use.
-- **Instructional designers.** Match instructional time and case exposure before claiming an effect, and keep the rubric free of tool proficiency so both cohorts face one standard.
+- **Instructors.** Keep the order: hypotheses first, then the tool, then a joint audit. The widest gains appeared where a differential had to be generated and defended.
+- **Clinical educators.** Audit model output in front of students rather than pre-screening it. These faculty recovered authority through visible skepticism, not withheld tools.
+- **Faculty developers.** Treat digital anxiety as a role problem, not a training gap. Educators reported relief once their clinical judgment became the thing used rather than replaced.
+- **Administrators.** Track time to entrustment alongside exam scores. Days saved on a required activity are a measure committees can act on.
+- **Instructional designers.** Match instructional time and case exposure before claiming an effect, and keep rubrics free of tool proficiency so both cohorts face one standard.
 
 ## Limitations
 
-- **Sequential cohorts.** The groups were taught in sequence, not concurrently, so historical bias is live: rising familiarity with generative AI across the study window could account for part of the advantage.
-- **No component isolation.** A virtual patient, a decision support tool, and the co-learning routine were bundled, and the design cannot say which produced the gains.
-- **Single center.** One well-resourced tertiary hospital in Hunan supplies every record, limiting generalization beyond such settings.
-- **Attrition.** Twenty-one of 145 records were excluded for incomplete data; the excluded group did not differ on age, gender, or GPA, but that does not establish that data were missing completely at random.
-- **Perception-only qualitative strand.** Interviews covered the experimental cohort alone, with no baseline and no comparison arm, so the anxiety and confidence findings are self-report and cannot carry causal weight.
+- The cohorts were taught in sequence, not concurrently, so rising familiarity with AI over the study period could explain part of the advantage.
+- A virtual patient, an AI decision support tool and a co-learning routine were bundled, so the design cannot say which produced the gains.
+- Every record comes from one well-resourced tertiary hospital, which limits generalization to other training settings.
+- Records with incomplete exam or entrustment data were excluded; the excluded group looked similar on background measures, but that does not prove the missing data were harmless.
+- The qualitative strand covered the AI cohort only, with no baseline and no comparison, so the anxiety and confidence findings cannot carry causal weight.
 
 ## Citation
 
