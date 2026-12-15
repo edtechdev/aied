@@ -1,7 +1,7 @@
 ---
 title: השכלה גבוהה
 created: "2026-10-12T20:05:00-04:00"
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 type: concept
 foundations: [ai-education, educational-development]
 technology: [generative-ai]

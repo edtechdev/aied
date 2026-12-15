@@ -4,7 +4,7 @@ created: "2026-11-12T13:54:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Інтерактивний посібник Compass Collaborative при Гарварді, який зіставляє дев'ять вікових діапазонів від 0–2 до 26–40 із десятьма сферами розвитку і для кожного перетину питає, що саме розвивається, які дослідження ШІ існують і як ШІ може допомогти чи зашкодити, — прямо як гіпотези, а не як висновки."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -28,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-11-12"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Автоматичний переклад цієї англійської сторінки, не перевірений носієм мови.*

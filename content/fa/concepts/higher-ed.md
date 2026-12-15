@@ -5,7 +5,7 @@ updated: "2026-12-10T18:12:54-05:00"
 translation_of: "concepts/higher-ed"
 source_updated: "2026-12-06T01:14:29-05:00"
 translation_note: "این ترجمه به‌صورت ماشینی از صفحهٔ انگلیسی تهیه شده و هنوز توسط گویشور بومی بازبینی نشده است."
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 type: concept
 foundations: [ai-education, educational-development]
 technology: [generative-ai]

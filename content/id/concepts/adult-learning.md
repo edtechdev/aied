@@ -2,6 +2,7 @@
 title: "Pembelajar Dewasa"
 created: "2026-08-06T10:43:53-04:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
 research_method: [system development]

@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: Istruzione superiore
 created: "2026-10-14T21:55:00-04:00"
 updated: "2026-12-10T20:19:24-05:00"

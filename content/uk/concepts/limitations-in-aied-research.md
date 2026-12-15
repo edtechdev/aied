@@ -3,6 +3,7 @@ title: "Обмеження досліджень AIEd"
 created: "2026-10-13T21:50:00-04:00"
 updated: "2026-12-10T23:49:05-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: Szkolnictwo wyższe
 type: concept
 foundations: [ai-education, educational-development]

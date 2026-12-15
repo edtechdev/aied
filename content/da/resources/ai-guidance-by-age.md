@@ -4,7 +4,7 @@ created: "2026-11-12T14:10:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "En interaktiv guide fra Harvards Compass Collaborative, der parrer ni aldersbånd fra 0–2 til 26–40 med ti udviklingsdomæner og ved hvert kryds spørger, hvad der er under udvikling, hvilken AI-forskning der findes, og hvordan AI kan hjælpe eller hæmme — udtrykkeligt som hypoteser frem for fund."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Automatisk maskinoversættelse af denne engelske side, der endnu ikke er blevet gennemgået af en modersmålstalere.*

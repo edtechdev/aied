@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: Educación superior
 created: "2026-09-25T03:07:36-04:00"
 updated: "2026-12-07T17:59:55-05:00"

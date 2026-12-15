@@ -4,7 +4,7 @@ created: "2026-11-12T13:53:00-05:00"
 updated: "2026-11-16T19:31:20-05:00"
 type: resource
 summary: "哈佛 Compass Collaborative 的一份互动指南，把从 0–2 岁到 26–40 岁的九个年龄段与十个发展领域配对，并在每个交叉点上追问：什么正在发展、存在哪些 AI 研究、AI 可能如何帮助或妨碍——并明确把这些当作假设而非结论。"
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *本页是英文页面的机器翻译，尚未经母语者审校。*

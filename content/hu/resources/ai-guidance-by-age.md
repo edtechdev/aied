@@ -4,7 +4,7 @@ created: "2026-11-12T14:10:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "A Harvard Compass Collaborative interaktív útmutatója, amely kilenc életszakaszt (0–2-től 26–40-ig) párosít tíz fejlődési területtel, és minden metszéspontban azt kérdezi, mi van fejlődésben, milyen MI-kutatás létezik, és hogyan segíthet vagy akadályozhat a MI — kifejezetten hipotézisként, nem eredményként."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Ennek az angol oldalnak a gépi fordítása, amelyet még nem ellenőrzött anyanyelvi beszélő.*

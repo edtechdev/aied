@@ -3,6 +3,7 @@ title: "Mga Limitasyon sa Pananaliksik sa AIEd (Limitations in AIEd Research)"
 created: "2026-11-30T15:47:39-05:00"
 updated: "2026-12-13T22:55:00-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

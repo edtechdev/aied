@@ -4,7 +4,7 @@ created: "2026-11-12T14:10:00-05:00"
 updated: "2026-11-16T19:27:34-05:00"
 type: resource
 summary: "Un ghid interactiv al Compass Collaborative de la Harvard care îmbină nouă benzi de vârstă, de la 0–2 la 26–40, cu zece domenii de dezvoltare și întreabă, la fiecare intersecție, ce se dezvoltă, ce cercetare despre IA există și cum ar putea IA să ajute sau să împiedice — explicit ca ipoteze, nu ca rezultate."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ.*

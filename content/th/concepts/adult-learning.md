@@ -1,6 +1,7 @@
 ---
 title: ผู้เรียนผู้ใหญ่ (Adult Learners)
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
 research_method: [system development]

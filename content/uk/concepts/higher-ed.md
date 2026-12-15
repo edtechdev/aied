@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: Вища освіта
 created: "2026-10-13T21:30:00-04:00"
 updated: "2026-12-11T00:04:13-05:00"

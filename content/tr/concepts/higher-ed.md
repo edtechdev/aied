@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: Yükseköğretim
 created: "2026-10-14T21:28:00-04:00"
 updated: "2026-12-10T23:59:56-05:00"

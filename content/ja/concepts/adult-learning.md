@@ -3,6 +3,7 @@ title: 成人学習者
 created: "2026-10-10T22:05:10-04:00"
 updated: "2026-11-29T13:30:34-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
 research_method: [system development]

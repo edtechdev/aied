@@ -3,6 +3,7 @@ title: "Ограничения исследований в области ИИ �
 created: "2026-10-13T15:08:00-04:00"
 updated: "2026-12-10T22:09:14-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

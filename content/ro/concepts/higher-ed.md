@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: Învățământul superior
 created: "2026-12-05T12:00:00-05:00"
 updated: "2026-12-10T18:14:28-05:00"

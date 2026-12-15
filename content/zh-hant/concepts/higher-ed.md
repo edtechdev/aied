@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: 高等教育
 created: "2026-12-09T03:55:14-05:00"
 updated: "2026-12-09T03:55:14-05:00"

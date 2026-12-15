@@ -4,7 +4,7 @@ created: "2026-11-12T13:54:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Harvardin Compass Collaborativen interaktiivinen opas, joka yhdistää yhdeksän ikähaarukkaa väliltä 0–2 välille 26–40 kymmeneen kehitykselliseen alueeseen ja kysyy jokaisessa leikkauspisteessä, mitä on kehittymässä, mitä AI-tutkimusta on olemassa ja miten AI voi auttaa tai haitata – nimenomaisesti hypoteeseina eikä löydöksinä."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Tämän englanninkielisen sivun automaattinen konekäännös, jota ei ole vielä tarkastanut äidinkielinen puhuja.*

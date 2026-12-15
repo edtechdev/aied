@@ -7,7 +7,7 @@ source_updated: "2026-11-13T12:50:00-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 type: resource
 summary: "ஹார்வர்டின் Compass Collaborative வெளியிட்ட ஊடாடும் வழிகாட்டி; 0–2 முதல் 26–40 வரையிலான ஒன்பது வயதுப் பிரிவுகளைப் பத்து வளர்ச்சிப் பரப்புகளுடன் இணைத்து, ஒவ்வொரு சந்திப்பிலும் என்ன வளர்கிறது, எந்த AI ஆய்வுகள் உள்ளன, AI எவ்வாறு உதவலாம் அல்லது தடையாகலாம் என்பதைக் கேட்கிறது — கண்டுபிடிப்புகளாக அல்ல, வெளிப்படையாகக் கருதுகோள்களாகவே."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-12-04"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 *இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை.*
 

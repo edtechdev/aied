@@ -6,6 +6,7 @@ translation_of: "concepts/limitations-in-aied-research"
 source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "Traducere automată a acestei pagini în limba engleză, încă neverificată de un vorbitor nativ."
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

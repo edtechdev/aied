@@ -3,6 +3,7 @@ title: Limitações na Pesquisa em AIEd
 created: "2026-08-15T09:18:04-04:00"
 updated: "2026-12-10T20:14:28-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

@@ -4,7 +4,7 @@ created: "2026-11-12T14:20:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "하버드 Compass Collaborative의 인터랙티브 안내서로, 0–2세부터 26–40세까지의 아홉 연령대와 열 가지 발달 영역을 짝지어 각 교차점에서 무엇이 발달 중인지, 어떤 AI 연구가 있는지, AI가 어떻게 도움이 되거나 방해할 수 있는지를 — 결론이 아니라 가설로서 명시적으로 — 묻습니다."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *영어 페이지의 자동 번역이며, 아직 원어민의 검수를 받지 않았습니다.*

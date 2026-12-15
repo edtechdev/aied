@@ -4,7 +4,7 @@ created: "2026-11-12T13:44:00-05:00"
 updated: "2026-11-13T20:20:00-05:00"
 type: resource
 summary: "Un guide interactif du Compass Collaborative de la Harvard Graduate School of Education qui associe neuf tranches d'âge, de 0–2 à 26–40, à dix domaines du développement et demande, à chaque intersection, ce qui est en cours de développement, quelles recherches sur l'IA existent et comment l'IA pourrait aider ou entraver — explicitement comme des hypothèses et non des résultats établis."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Cette page est une traduction automatique de la page anglaise, non relue par un locuteur natif.*

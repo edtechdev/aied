@@ -4,7 +4,7 @@ created: "2026-11-12T13:52:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Интерактивное руководство Compass Collaborative при Гарварде, которое сопоставляет девять возрастных диапазонов от 0–2 до 26–40 с десятью областями развития и для каждого пересечения спрашивает, что развивается, какие исследования ИИ существуют и как ИИ может помочь или помешать, — прямо как гипотезы, а не как выводы."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -28,7 +28,7 @@ ai_assist:
     role: translation
     date: "2026-11-12"
     agent: hermes-agent
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Автоматический перевод данной английской страницы, не проверенный носителем языка.*

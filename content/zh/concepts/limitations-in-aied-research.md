@@ -3,6 +3,7 @@ title: AIEd 研究的局限
 created: "2026-08-15T09:18:04-04:00"
 updated: "2026-12-09T17:00:00-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

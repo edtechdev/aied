@@ -4,7 +4,7 @@ created: "2026-11-12T13:54:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "ハーバード大学の Compass Collaborative によるインタラクティブなガイド。0〜2 歳から 26〜40 歳までの 9 つの年齢帯と 10 の発達領域を組み合わせ、各交点で何が発達しているか、どのような AI 研究があるか、AI がどう助け、どう妨げうるかを問いかけます。これらは知見ではなく仮説として明示されています。"
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *英語ページの自動翻訳です。母語話者による確認はまだ行われていません。*
