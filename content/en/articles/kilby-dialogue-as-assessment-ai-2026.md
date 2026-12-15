@@ -1,7 +1,7 @@
 ---
 title: "Beyond the written product: The importance of dialogue as assessment in the age of AI"
 created: "2026-12-14T04:58:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T06:05:00-05:00"
 type: article
 authors: [Kilby, B.]
 published: "2026"
@@ -63,7 +63,7 @@ The costs are real and only partly addressed. Witnessing reasoning takes more ma
 
 ## When dialogic assessment is fair
 
-Kilby's fairness condition is procedural and epistemic at once. Assessment is fair when criteria are public, when each learner's participation is visible enough to be reviewed, and when the standard is the quality of answerable reasoning rather than polish of delivery. The last condition answers the objection that seminars reward the fluent: a prepared written exchange and a spontaneous viva can evidence the same capacity to give reasons, take up counter-reasons, revise, and apply concepts.
+Kilby's fairness condition is procedural and epistemic at once. Assessment is fair when criteria are public, when each learner's participation is visible enough to be reviewed, and when the standard is the quality of answerable reasoning rather than polish of delivery. The last condition answers the objection that seminars reward the fluent: a prepared written exchange and a spontaneous [[oral-assessment|viva]] can evidence the same capacity to give reasons, take up counter-reasons, revise, and apply concepts.
 
 Fairness extends beyond the encounter. Generative AI and its infrastructures can reshape whose knowledge is foregrounded and whose is marginalized, and Kilby places equity inside the definition of legitimate participation. A design that only hears confident speakers from dominant linguistic backgrounds has not met the standard. The scope conditions keep the claim proportionate: the argument does not privilege speech over writing and does not require dialogue to be synchronous or oral. Authoritative evidence tracks accountable justificatory work wherever uptake, reply, and revision can be made publicly answerable.
 
