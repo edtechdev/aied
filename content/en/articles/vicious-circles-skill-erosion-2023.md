@@ -1,7 +1,7 @@
 ---
 title: "The Vicious Circles of Skill Erosion: A Case Study of Cognitive Automation"
 created: "2026-12-11T13:13:29-05:00"
-updated: "2026-12-11T13:20:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 doi: "10.17705/1jais.00829"
 published: "2023"
@@ -20,62 +20,51 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Rinta-Kahila, Penttinen, Salovaara, Soliman and Ruissalo follow one accounting firm through seven years of fixed asset automation and reconstruct the resulting [[deskilling]] as a system-dynamics model built from 25 interviews with 16 participants. The claim is structural, not personal: offloading a burdensome task relieves it at once, breeds complacency at the individual and organizational level, and removes the practice that sustained the skill. Erosion stayed invisible while the software worked, surfacing only when the firm replaced it and the accountants could no longer produce reports they were legally accountable for.
+> **Synthesis:** Rinta-Kahila et al. (2023) reconstruct how an accounting firm lost the skill to manage fixed assets over seven years of using automation, then discovered the loss when the software was replaced. Drawing on interviews with accountants, managers, and the vendor, the authors model a vicious circle: the system worked reliably, so staff stopped attending to how it worked; the firm saw no reason to enforce training; and the skill the software had taken over disappeared. The loss stayed invisible until a new system exposed the gap, leaving accountants unable to produce reports they were legally responsible for; the authors call it latent because no operational record showed the difference. Reliability is what kept the erosion hidden while the software worked. The lesson for a school or district is not that automation is bad, but that reliability removes the feedback that would keep a skill alive. This is a single case in one firm, modeled from retrospective interviews.
 
 ## Key Findings
 
-1. **The organization removed the practice, and the skill went with it.** For seven years the firm's accountants ran fixed asset management through software that calculated depreciations and produced the tax form. When it was replaced in 2015, they could no longer allocate the differentials it had handled silently: "We kind of didn't even know [that FAMSyst] did this."
-2. **Two remedies competed for the same burden, and the fast one won.** Mindful conduction—attending to activities, maintaining domain knowledge, checking outputs—builds the skill that lightens a hard task, but only after a delay. Reliance lightens it now. The paper models them as rival loops, and the fast one took the burden wherever nothing countervailed.
-3. **Complacency, not fear of the machine, did the damage.** The accountants did not mistrust the system; they stopped attending to it because it never failed. "There was no danger, because [FAMSyst] worked. It worked!"
-4. **Mindfulness fell on all three facets: activity awareness, competence maintenance, output assessment.** The explanation function was rarely opened; accountants tuned out of training because the content was "thought out behind the software"; one "just copy-pasted" the system's suggested answer to a tax inquiry.
-5. **The organization joined the loop.** Efficiency without visible harm removed the business case for maintenance: training was mandatory only for the key user, the rest were "merely encouraged," and skills "were not assessed in any way."
-6. **The loss surfaced only when the automation was withdrawn.** Managers replaced the system to standardize the architecture, "not fully aware of the extent to which FAM functionality was embedded," and learned of it from client and tax-agency queries about mismatches.
-7. **Expertise concentrated in one person, then left.** Maintenance sat with a key user who resigned after the decommissioning decision; the firm brought in the vendor's consultants, and a client asked "How can we trust your figures now?"
+1. **Reliability, not failure, caused the skill loss.** The software rarely erred, so accountants stopped checking, and nothing prompted them to keep the skill current.
+2. **The fast remedy won the same burden.** Relying eased the task immediately; the slower path of maintaining skill paid off later, so it was dropped.
+3. **Complacency spread from person to organization.** Because performance looked fine, the firm required training only for one key user and did not assess the skill.
+4. **The loss surfaced only when the software was removed.** After the replacement, no one could allocate the depreciation differences the old system had handled silently.
+5. **Knowledge concentrated in one person, then walked out.** The key user left after decommissioning, taking the remaining expertise, and clients began asking how figures could be trusted.
+6. **Training and assessment reversed the trend.** Once aware, the firm made training mandatory, ran workshops, and wrote manuals; skills rose again within a year.
+7. **The diagnostic is a probe, not a test.** Ask who can say where a number came from, who can produce it unaided, and who checks it.
 
-## Study Design & Method
+## What the case was
 
-The design is a single revelatory case—a firm that did not know what it had lost. The researchers set out to study accounting automation and found, in the first interviews, three experienced accountants unable to perform fixed asset management without a system the firm had removed. AccComp is an international accounting firm of nearly 1,000 employees in Northern Europe.
+AccComp, a pseudonym, is an international accounting firm in Northern Europe with nearly 1,000 employees and about 130 million euros in revenue. For roughly seven years its accountants used FAMSyst to manage fixed assets: the system calculated depreciation and produced the tax report from a single push of a button. In 2015 the firm replaced FAMSyst and its main system to standardize its architecture, leaving no fixed asset automation. Accountants had to return to manual work in spreadsheets. The researchers set out to study accounting automation; in the first interviews, three experienced accountants said they could no longer manage fixed assets without the removed system. The data are 25 semi-structured interviews with 16 participants from November 2016 to September 2020, 11 documents, and four overlapping lines of inquiry. Two authors open-coded the transcripts; the team built competing causal diagrams in a system dynamics approach and settled on the Shifting the Burden archetype. Two applicability checks followed with practitioners elsewhere.
 
-The data are 25 semi-structured interviews with 16 participants from November 2016 to September 2020, 156,802 transcribed words, and 11 online documents, collected in four overlapping inquiries: orientation with 13 AccComp informants; the task, technology and vendor; a return for organizational policy and the decommissioning; and validation interviews shaped by the emerging model. Two authors open-coded in Atlas.ti; the team built competing causal diagrams until the Shifting the Burden archetype fit. Two applicability checks followed with practitioners from two other accounting firms, testing whether the model is understandable and useful, not whether it predicts.
+## The two loops
 
-## Why reliability, not failure, drives the erosion
+Skill erosion is modeled as a competition between two responses to the same burden. Mindful conduction means attending to the activity, maintaining domain knowledge, and assessing outputs; it lightens a hard task by building competence, but only after a delay long enough that the benefit is invisible when the choice is made. Reliance lightens the task immediately. The fast loop therefore wins wherever nothing countervails, and its side effect closes a reinforcing loop that makes the task harder later. Reliability makes the side effect likely rather than accidental: a system that fails periodically supplies the disconfirming events that would send a user back to the manual task, while one that never fails supplies none. FAMSyst rarely erred, handled legislative updates, and offered explanations on demand. Because explanations were available, reliance was defensible without reading them; the accountants rarely did. At the organizational level, reliance produced visible performance with no visible harm, which weakened enforcement: training was mandatory only for the key user, others were encouraged, and skills were not assessed. The loss stayed latent because an accountant who can no longer do the task and one who stopped looking appear identical in the records.
 
-Skill erodes because the same burden admits two remedies, and only the slow one builds skill. Mindful conduction lightens a hard task by building competence, but only after a delay long enough that the benefit is invisible at the moment of choice. Reliance lightens it at once. Two balancing loops therefore compete, and a side effect of the fast loop closes a reinforcing one.
+## Why it matters beyond accounting
 
-Reliability makes that side effect inevitable rather than accidental. A system that fails periodically supplies the disconfirming events that would send a user back; one that never fails supplies none. FAMSyst rarely erred, handled the task's full complexity including legislative updates, and carried explanation features. The third matters most: because explanations were available on demand, reliance was defensible without consulting them, and the accountants rarely did; a feature meant to support learning licensed skipping it.
-
-The organizational loop turns a habit into a condition. Reliance produced performance the firm could see, and performance with no visible harm is evidence that maintenance is unnecessary. Enforcement weakened, and mindfulness fell across the unit. Neither loop is visible from inside: an accountant who can no longer do the task and one who has merely stopped needing to look identical in every operational record. That is why the authors call the loss latent.
-
-The case also runs the machine backwards, the best evidence for the structure. Once aware, the firm made training mandatory, ran case workshops, required written manuals, and moved know-how from the team leader into the team; skill levels trended upward by mid-2017. A correlation would not predict that recovery; a slack link being tightened would. What the model cannot supply is magnitude: a conceptual diagram, not an estimated one, so no coefficient tells a manager how much erosion a choice buys.
-
-## Connection to the broader knowledge base
-
-The paper's contribution to [[deskilling]] is the coupling of levels. Loss in a person and loss in an organization are described separately; here they are two loops sharing a variable, mindful conduction, so a firm's response to individual loss—stop enforcing maintenance, since it looks unnecessary—becomes a cause of further loss. They also keep the term "skill erosion" because "deskilling" names a managerial strategy of moving work to cheaper labor.
-
-Against [[cognitive-offloading]], the case adds latency. Offloading is a decision made during work, paid for at the next unaided attempt; erosion is the stock of such decisions, paid for years later by someone who never made them. The mechanism is transactive memory: people learn what the system knows and let it replace knowing the thing.
-
-Complacency is the attentional cousin of [[automation-bias]] and the reason [[trust-calibration]] has to be read over time. Bias is favoring a suggestion against evidence; complacency is not looking for evidence. Both are rational responses to a system that is right, so more explanation cuts both ways. Copy-pasting tax responses is [[cognitive-surrender]] under a duty still held, and the difficulty of sustaining augmentation belongs with [[human-ai-collaboration]].
-
-Two consequences follow. Motivation fell because practice did, so [[motivation]] or [[self-efficacy]] interventions arrive after the cause. And the diagnostic proposed is not a skill test but a probe of the three facets—who can say where a figure came from, who can produce it unaided, who checks it—giving [[assessment]] something to measure before the loss is irreversible and making [[metacognition]] observable at work.
+The case adds a lag to offloading. A decision to rely on a tool is paid at the next unaided attempt; a stock of such decisions is paid years later, often by someone who never made them. It also separates [[deskilling]] as a managerial strategy from skill erosion as an unintended by-product of reliability. For schools, the parallel is any tool that plans, grades, writes feedback, or keeps records: the question is not whether it works, but who can do the task unaided if it is withdrawn. The case also runs the mechanism backward, its strongest evidence. Once aware, the firm made training mandatory, ran workshops, wrote manuals, and moved knowledge from the team leader into the team; skill levels recovered by 2017. A correlation would not predict that recovery, but a slack link being tightened would. The model cannot give magnitude: it is a conceptual diagram, not an estimated one. The three facets — activity awareness, competence maintenance, and output assessment — also give an [[assessment]] starting point, because they are observable before the loss is irreversible and make [[metacognition]] visible.
 
 ## What this means for practice
 
-- **Firm partners and operations leads.** Treat a replacement as a skills audit: establish what the software does that no one else can.
-- **Team leaders.** Make maintenance mandatory and assessed. Training that is merely encouraged and skills that are never assessed are what let the loop run.
-- **IT and enterprise architects.** Never concentrate a domain in one key user; the single point of knowledge left with the person who held it.
-- **Vendors and designers.** An explanation available but unused is worse than none, because its presence justifies reliance. Put it in the workflow, not behind a help key.
-- **Professional bodies and accreditors.** Erosion transfers bargaining power to the software provider; periodic unaided performance, not vendor certification, is the counterweight.
+- **School and district leaders.** Treat replacing a grading, planning, or data system as a skills audit; establish what the software does that no one else can.
+- **Principals and team leads.** Make skill maintenance mandatory and assessed, not encouraged; an available but unread explanation is not a safeguard.
+- **Instructional technology staff.** Avoid concentrating a domain in one key user; document the workflow and rotate responsibility so a departure does not remove the knowledge.
+- **Assessment designers.** Probe the three facets: who can say where a number came from, who can produce it unaided, and who checks the output.
+- **Teacher educators.** Teach the habit of monitoring the tool at the moments that matter; reliability is the condition that erodes it.
 
 ## Limitations
 
-- No real-time longitudinal observation: cross-sectional interviews plus retrospective accounts reconstruct the mechanism from memory.
-- Only four employees in the final sample had experienced the erosion firsthand, though their accounts converged with other informants.
-- The authors can say why and how skills eroded, not when; they call for repeated surveys in one organization.
-- One case, one country, one task domain, chosen for access rather than representativeness; other explanations may exist.
-- Voices outside the firm are missing—other managers, developers, legal experts, tax officials.
-- Skill is hard to measure and its requirements shift, so mindfulness stands in for skill; no prevention intervention was tested.
+- One firm and one task, chosen for access; the model explains why and how, not how often.
+- Retrospective interviews reconstruct the process from memory; there was no real-time observation.
+- Only four employees experienced the erosion firsthand; their accounts converged with other informants.
+- The causal model is conceptual, not estimated; it cannot say how much erosion a given choice produces.
+- Voices outside the firm are missing; skill was not measured directly, and mindfulness stood in for it.
 
 ## Citation
 

@@ -1,7 +1,7 @@
 ---
 title: "Harnessing generative AI to assess clinical reasoning: a cognitive model approach to multiple-choice question generation"
 created: "2026-12-13T10:20:00-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 doi: "10.1186/s12909-026-11022-y"
 source_url: "https://doi.org/10.1186/s12909-026-11022-y"
@@ -29,59 +29,51 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-> **Synthesis:** Pugh, Guo and Alves had a [[generative-ai|generative model]] write a differential-diagnosis cognitive model before writing each multiple-choice question, then compared those items with prompt-only items and with questions already in a national licensing bank. Hybrid items matched human items on overall quality and were judged more often to test application. Human writers kept the advantage where fairness is decided — one unambiguously correct answer and plausible distractors — and human items were more reliable. Expert review rejected a third of generated items, so the study describes a division of labor: models draft at volume, experts decide what survives.
+
+> **Synthesis:** Pugh, Guo and Alves (2026) tested whether a [[generative-ai|generative model]] writes better clinical-reasoning questions when it is asked to lay out a differential diagnosis first. They compared questions built that way with questions from a plain prompt and with existing questions from a national licensing bank. The cognitive-model questions matched human ones on overall quality and were judged more often to test application rather than recall. Human writers kept the advantage on the two things that decide fairness — one unambiguously correct answer and plausible wrong options — and their items held together better as a test. Expert review discarded a third of the generated questions, so the workable arrangement is a division of labor: models draft at volume, experts decide what survives. The work was done inside a single licensing body, on one voluntary preparatory exam, so the pass rate for generated items reflects that program's standards and reviewers.
 
 ## Key Findings
 
-1. **The cognitive model step did not cost item quality.** Hybrid items were rated comparably to human items on overall quality and freedom from item-writing flaws; prompt-only items trailed both.
-2. **Human writers kept the two criteria that protect fairness.** Human items were more often judged to have the keyed answer as the best option and plausible distractors.
-3. **AI items looked more like application than recall.** Blinded experts judged hybrid and simple items to assess data interpretation or application more often than human items, before any revision.
-4. **Difficulty and discrimination were statistically indistinguishable.** The three item sets behaved alike on how hard they were and on how well they separated strong from weak candidates.
-5. **Reliability separated the methods.** Internal consistency was highest for human items, lower for hybrid, and lowest for prompt-only items, and the gap survived projection to a common test length.
-6. **Expert review rejected a substantial share of generated items.** Retention was 36 of 50 for hybrid and 30 of 50 for simple, against roughly 95 percent for human-authored items.
-7. **Hybrid items carried slightly fewer quality flags.** 81 percent were free of any flag, against 77 percent of simple and 76 percent of human items.
+1. **Asking the model for the reasoning first did not cost quality.** Questions built from a generated differential diagnosis were rated about as good as human-written ones; questions from a plain prompt scored lower on several criteria.
+2. **Human writers kept the two criteria that protect fairness.** Their items were more often judged to have a single defensible answer and plausible wrong options, which is where the generated questions fell short.
+3. **AI questions looked more like applied reasoning than recall.** Blinded experts judged generated items, of either kind, more likely to ask candidates to interpret data or apply knowledge than the licensing-bank items.
+4. **Difficulty and discrimination looked alike across the three sets.** Generated items, once reviewed, were neither easier nor harder and separated strong from weak candidates about as well as human items did.
+5. **Reliability told a different story.** Human items held together best as a test, hybrid items next, plain-prompt items worst, and the order survived adjusting for test length.
+6. **Reviewers rejected about a third of the generated questions.** They kept 36 of 50 hybrid items and 30 of 50 plain-prompt items, far below the retention usual for human-written items.
+7. **Hybrid items carried slightly fewer quality flags.** About four in five were free of any statistical warning, a little better than human or plain-prompt items.
 
-## How the pipeline turned a diagnosis into an item
+## How the questions were made
 
-The workflow imitated the early stages of human item writing: choose a topic, document the reasoning, draft the item, then check the draft against house style. LangChain and LangGraph orchestrated prompts sent to GPT-4 and Llama-3. One prompt combined interface variables — dimension of care, physician activity, patient age and gender, topic exclusions — to produce subtopics such as chest pain or abdominal pain. Another produced the cognitive model, a set of differential diagnoses grounded in current guidelines, which supplied the material for the question and every distractor, so each wrong option corresponds to a plausible differential. Retrieval augmented generation matched laboratory results to an internal vector database of standard ranges in Canadian units, accounting for age, gender, or menstrual-cycle phase, and further prompts checked each draft against MCC Qualifying Examination Part I item-writing guidelines. Rationales for the key and each distractor were generated afterward.
+The workflow copied the early stages of human item writing: choose a topic, write down the reasoning, draft the question, then check it against the rules. Prompts to GPT-4 and Llama-3 produced a subtopic such as chest pain, then a cognitive model — in practice a differential diagnosis based on current guidelines — and only then the question and its options. Each wrong option corresponded to a plausible diagnosis, which is why the authors expected better distractors. A retrieval step matched laboratory values to standard ranges, and a further prompt checked the draft against licensing-exam item-writing guidelines.
 
-The comparison set was three groups of 50 items at the level of a graduate entering supervised practice, across Internal Medicine, Surgery, Psychiatry, and Obstetrics and Gynecology. One used the hybrid method, one standard prompt engineering without a cognitive model, and one a random draw from the MCCQE Part I bank matched to the generated items' discipline distribution. All items carried a clinical stem, a lead-in question, and between 3 and 5 options.
+Three sets of 50 questions were then compared, all pitched at the level of a graduate entering supervised practice: the hybrid set, a plain-prompt set, and a sample drawn from the licensing bank. Seven blinded experts rated all 150 on six criteria and on cognitive complexity, before any revision.
 
-## What the blinded experts saw
+## What experts and candidates saw
 
-Seven subject matter experts — six family physicians and one emergency medicine specialist, all experienced in writing for the licensing examination — completed an orientation module and a calibration exercise, then rated all 150 items blinded to generation method, anonymously, and without rationales. Six dichotomous metrics covered answer correctness, cues and flaws, distractor plausibility, content appropriateness, edit burden, and overall quality; cognitive complexity was judged with a tool derived from Miller's pyramid, and items rated above recall were tagged by reasoning aspect.
+The experts split their verdict. On overall quality and freedom from obvious flaws, hybrid items matched human items, and both AI methods were rated more often appropriate for the exam. On the criteria that decide whether a question is fair, human items won: a single unambiguously correct answer and plausible distractors. On cognitive complexity the direction reversed — generated items were more often judged to test application or data interpretation, and more often tagged as diagnosis or management rather than information gathering.
 
-The ratings split by criterion. Hybrid items matched human items on overall quality and freedom from obvious cues or flaws, and both AI methods scored higher on content appropriateness. Human writers held the advantage where fairness is decided: a single unambiguously correct answer and plausible distractors, both significant against either AI method. On cognitive complexity the direction reversed, and the reasoning tags skewed the same way, toward diagnosis and management rather than information gathering.
+Then the surviving items went into a real preparatory examination. Sixty-six generated items survived review and joined 49 human items, and around five hundred candidates sat the full form. Difficulty was statistically indistinguishable. So was discrimination, and the human items' small edge there was not significant. Reliability separated them clearly: human items held together best, hybrid next, plain prompt last, and standardizing the test to the same length did not change the order. Human items were also the hardest to replace: about 95 of 100 human-written items survive expert review under this program's own quality assurance, against 66 of 100 generated ones.
 
-## What the exam data showed
+## Where the saving is, and where it is not
 
-Sixty-six generated items survived review and joined 49 pre-existing human items in the 115-item PE-Lite preparatory examination, administered online between April and June 2025 to 534 candidates; 500 completed every item and entered the reliability analysis, and 314 first-time takers who finished in exam mode entered the item analyses.
-
-Difficulty and discrimination were statistically indistinguishable across methods. Reliability did not: internal consistency was highest for the human set, lower for hybrid, and lowest for prompt-only items, with every pairwise comparison significant. Projected to 30 items, the alphas preserved the same order.
-
-## What the findings support, and what they do not
-
-Asking for the differential first hands the model a structured list of competing explanations, which is what an item needs and plausibly explains the application-level ratings and the flag profile. It does not supply the clinical nuance that tells an expert which answer a candidate could defend and which distractor a clinician would actually consider. The reliability gap says the same thing: a test measures consistently when its items cohere in content and demand, and items drawn from separate generated topics cohere less than items written to one blueprint.
-
-For [[assessment-validity|validity]] arguments, generated items can support the intended construct when generation is structured and review is real, but review is doing substantial work: the psychometrics describe items already edited or discarded. Because this was [[formative-assessment|formative assessment]], performance may be flattered relative to a summative sitting. Read beside field evidence that iterative refinement can match expert discrimination, the pattern supports a division of labor: models draft at volume, experts decide what survives. That is a [[human-ai-collaboration|human–AI collaboration]] claim, and for [[medical-education|medical education]] the notable point is that a structural prompt moved items toward application with no expert present at generation time.
+Generating 100 questions took about 20 minutes of staff time. Reviewing them did not: four half-day sessions, 30 experts and roughly 211 hours of staff time to keep 66. The cost per retained item is the number to carry into a budget. The authors conclude that AI can augment expert item writers but not replace them, and they place the fairness gap and the reliability gap on the same list: generated questions do not reliably carry the clinical nuance that tells a writer which answer a candidate could defend and which wrong option a clinician would actually consider. A test measures consistently when its items cohere, and items drawn separately from generated topics cohere less than items written to one blueprint. Because this was [[formative-assessment|formative assessment]], candidates may have treated it differently than a high-stakes sitting. Read alongside field studies of iterative refinement, the pattern is a [[human-ai-collaboration|human–AI collaboration]] claim rather than an automation claim, and for [[medical-education|medical education]] the interesting part is that a structural prompt moved items toward application with no expert present at generation time.
 
 ## What this means for practice
 
-- **Instructors.** Ask the model for the differential or reasoning chain before the item and keep both artifacts; that step distinguished the hybrid items and costs one extra prompt.
-- **Assessment designers.** Budget review as the real cost center: generating 100 items takes about 20 minutes, then four half-day sessions with 30 experts and 211.3 hours of staff time to keep 66. Staff to the 66 percent retention rate, not the generation speed.
-- **Medical educators.** Do not accept a generated item because its difficulty looks right. Difficulty and discrimination were indistinguishable across methods; answer clarity was not, so screen for a single defensible answer first.
-- **Assessment designers.** Expect a reliability penalty when assembling a form from generated items across topics; human items were clearly more reliable than hybrid or prompt-only items, and length standardization did not reverse the order.
-- **Researchers.** Report retention alongside psychometrics and code reasons for rejection; a 66 percent retention rate changes what a favorable difficulty result means, and this study did not classify failures.
+- **Instructors.** Ask for the differential or reasoning chain before the item and keep both. It costs one extra prompt and was the step that distinguished the stronger generated set.
+- **Assessment designers.** Budget the review, not the generation. Generating at speed is almost free; the four review sessions were the cost, and the retention rate sets the real price of a usable item.
+- **Medical educators.** Do not accept a generated item because its difficulty looks right. Difficulty and discrimination were statistically indistinguishable across methods, while answer clarity was not, so screen first for one defensible answer.
+- **Assessment teams building a form.** Expect a reliability penalty when items come from many generated topics. Human items held together better, and matching test length did not close the gap.
+- **Researchers.** Report retention beside psychometrics and record why items were rejected. A retention number changes what a favorable difficulty result means, and this study did not classify its failures.
 
 ## Limitations
 
-- **Model vintage.** Items came from GPT-4 and Llama-3 as available in May 2024, and the authors note that GPT-5 and Gemini 2.5 now reason better, so results may understate current capability.
-- **Reviewed items only.** Psychometric analyses used items that had passed review and revision, so they describe the pipeline plus its editors, not raw output.
-- **Formative setting.** The examination was voluntary preparation rather than a high-stakes sitting, which may have influenced behavior and may not transfer to a summative examination.
-- **Unclassified rejections.** Reasons for discarding items were not systematically recorded, so failure modes behind the retention rate remain undescribed.
-- **Insider authors.** All three authors are employees of the Medical Council of Canada, and the work draws on one program's item bank and review process, limiting generalization.
+- The models were GPT-4 and Llama-3 as available in May 2024; the authors note that newer models reason better, so the results may understate current capability.
+- The psychometric analyses used only items that passed review and revision, so they describe the pipeline plus its editors, not raw output.
+- The examination was optional preparation rather than a high-stakes sitting.
+- Reasons for discarding generated items were not systematically recorded, so the failure modes behind the retention rate are undescribed.
+- All three authors work for the Medical Council of Canada, and the study draws on one program's item bank and review process.
 
 ## Citation
 

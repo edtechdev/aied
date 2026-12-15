@@ -2,7 +2,7 @@
 title: "Artificial Intelligence in Undergraduate Medical Education: Learning Practices, Perceived Benefits, and Concerns"
 source_url: "https://doi.org/10.3390/dermato6040045"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/almutairi-medical-students-ai-use-kuwait-2026.md']
@@ -23,57 +23,52 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-> **Synthesis:** Almutairi surveyed 475 undergraduate [[medical-education|medical students]] at Kuwait University in mid-2026 and found AI use close to universal: 88% had used at least one AI tool for study in the previous six months, and most of those used one weekly or more. Use clustered around comprehension and examinations rather than clinical work. Students credited AI mainly with saving time, while over-dependence outranked wrong answers as their leading worry. The paper calls AI a supplement rather than a replacement, yet its own results show roughly half the cohort unconcerned by each risk and about a third unaware of any institutional policy.
+
+> **Synthesis:** Almutairi (2026) surveyed 475 undergraduate [[medical-education|medical students]] at Kuwait University about how they use AI in their studies, what they think it gives them and what worries them. Use was close to universal: most had used at least one tool in the previous six months, and most of those used one weekly or more. Use followed examinations rather than the clinic. Students turned to AI to simplify concepts, revise for exams and generate practice questions far more than for clinical reasoning or case discussion, and they valued it mainly for saving time and improving understanding. Over-dependence outranked wrong answers as their leading concern, yet about half the cohort was unconcerned by each risk, and about a third did not know whether their school had a policy. Because the questionnaire reached students through their own networks, respondents are likely to be the most digitally engaged, and the study records what students say they do rather than what they can do. One institution, one questionnaire, self-reported benefits.
 
 ## Key Findings
 
-1. **Almost every student had used AI to study, and most users relied on it weekly.** Of 475 respondents, 418 reported at least one AI tool for academic use in the previous six months; most of those used it weekly or daily.
-2. **Chat-based large language models were the default, and students stacked tools rather than swapping them.** Most used [[llm|large language model]] platforms, with summarisation tools, AI question banks and medical diagnostic assistants behind. The paper reads this as complementarity without reporting tools per student.
-3. **Use followed the assessment calendar more closely than the clinical one.** Concept learning, examination preparation and generating exam questions led; summarising lectures beat clinical reasoning and case discussion.
-4. **Students valued speed and comprehension above marks.** Time-saving, better understanding, improved exam preparation and easier access were the leading perceived benefits.
-5. **Over-dependence, not inaccuracy, was the most widely shared concern.** Over-dependence, inaccurate information, ethical or [[academic-integrity|academic integrity]] concerns and unreliable referencing each split the cohort close to half.
-6. **Year of study made almost no difference, and the difference the paper does claim is not in its table.** Regular use was similar for clinical and pre-clinical students and reported as not significant. It then says pre-clinical students used AI more for concept learning and clinical students more for reasoning, citing a table that holds only whole-sample totals.
-7. **Institutional policy was largely invisible.** About one-third reportedly did not know whether their institution had an AI policy; no figure or table entry supports this, and the questionnaire lists no policy item.
+1. **Almost every student used AI to study, and most users relied on it weekly.** In a Kuwait medical school, nearly nine in ten had used at least one tool for academic work in six months.
+2. **Chat-based language models were the default, and students stacked tools.** Most used a [[llm|large language model]] platform, with summarizing tools and question banks behind it, which the author reads as tools used alongside each other rather than swapped.
+3. **Use followed the exam calendar, not the clinic.** Simplifying concepts, exam preparation and generating practice questions led, while clinical reasoning and case discussion drew fewer students.
+4. **Students valued speed and understanding more than marks.** Time-saving, better understanding of difficult material and easier access to information were the benefits they named most.
+5. **Over-dependence worried them more than wrong answers.** Over-dependence was the most common concern, though the four risks each divided the cohort close to half.
+6. **Year of study barely mattered.** Clinical and pre-clinical students reported similar rates of regular use, and the difference the paper claims is not the one its tables show.
+7. **The rules were invisible to many.** About a third of students did not know whether their institution had a policy on AI use.
 
-## Study Design & Method
+## What was asked, and of whom
 
-This was a single-institution, cross-sectional, descriptive and analytical survey at the Faculty of Medicine, Kuwait University, whose seven-year program runs one foundation year, three pre-clinical and three clinical years. Data collection ran from April to June 2026. The author reports 475 completed questionnaires from an estimated eligible population of 560 students. That is a coverage estimate, not a response rate: recruitment was non-probability convenience sampling through student social media groups, mailing lists and student networks, so the denominator is an estimate rather than a verified enrollment list, and students outside those networks had no route in. Of the respondents, 226 were pre-clinical and 249 clinical, close enough to an even split to give the year comparison some weight.
+This was a single-institution survey at the Faculty of Medicine, Kuwait University, whose program runs one foundation year, three pre-clinical and three clinical years. Data collection ran from April to June 2026. The author reports 475 completed questionnaires from an estimated 560 eligible students, but recruitment was through student social media groups, mailing lists and student networks, so that is a coverage estimate rather than a verified response rate and students outside those networks had no route in.
 
-The instrument was a purpose-built, self-administered Google Forms questionnaire of 62 items in seven sections covering background, use patterns, purposes, platforms and perceived advantages and limitations, with five-point Likert scales. Two dermatologists and a medical education specialist reviewed content, and it was revised in response. The paper states that no formal pilot was conducted and reports no reliability statistic. Participation was anonymous and voluntary with one response each; cases with missing data or duplicates were excluded, though the number excluded is not given. Analysis used SPSS 26, with chi-square and t-tests. Reported comparisons are narrow — prevalence, regular use and purposes, all by year. Purpose and tool percentages are shares of the 418 users.
+The instrument was a purpose-built online questionnaire of 62 items with five-point scales, reviewed by two dermatologists and a medical education specialist. No pilot was reported and no reliability statistic is given. Respondents split almost evenly between pre-clinical and clinical years, which gives the year comparison some weight; the analyses otherwise report prevalence, regular use and purposes, with purpose and tool shares calculated among the 418 students who used AI at all.
 
-## A study aid organized around examinations rather than clinical training
+## A study aid organized around examinations
 
-The paper frames AI as an adjunct to medical learning in general. Its purpose data describe something narrower. Simplifying concepts and preparing for examinations lead by a wide margin. Summarising lecture material drew more students than clinical reasoning and case discussion, and only about a quarter used a diagnostic assistant at all. In a curriculum whose final three years are clinical, that ordering suggests AI is an examination instrument first and a clinical one second.
+The purposes students reported describe something narrower than "AI in medical education." Learning and simplifying concepts led, exam preparation came next, then generating practice questions. Summarizing lecture material drew more students than clinical reasoning and case discussion, and only about a quarter used a diagnostic assistant at all. In a curriculum whose final three years are clinical, that ordering suggests AI is an examination instrument first and a clinical one second.
 
-Compressing notes and rehearsing exam questions is consequential work, but it is not reasoning about a patient. The author's claim that AI functions as "a supporting cognitive tool rather than an alternative to conventional resources" is supported by the tool data: several tools, used alongside textbooks and question banks. The further suggestion that this prepares students for clinical decision-making is not, and the year comparison, even if tabulated, is a gap of under four percentage points.
+That is consequential work, but it is not reasoning about a patient. The author's claim that AI works as "a supporting cognitive tool rather than an alternative to conventional resources" is supported by the tool data: several tools, used alongside textbooks and question banks. The further suggestion that this prepares students for clinical decision-making is not. The likelier explanation is that assessment steers behavior: where exams reward recall and question accuracy, students point AI at recall and question accuracy. That predicts that changing the examinations would shift usage more reliably than any circular. It also means the most direct lever on use is exam design, and the years comparison — clinical students slightly more likely to use AI regularly, though not significantly so — is too small a gap to carry a developmental story.
 
-The likelier reading is that assessment steers the behavior: where examinations reward recall and question accuracy, students point AI at recall and question accuracy. That is a claim about incentives rather than technology, and it predicts that changing the examinations would shift usage more reliably than any statement of policy.
+## Concern that never meets behavior
 
-## Concern without evidence of caution
+The paper argues that students need training in critical appraisal because the risks of misinformation and lost analytical independence are rising. Its numbers show widespread awareness of those risks and say nothing about whether awareness changes anything. Most worried about over-dependence while two-thirds of users opened a tool at least weekly, and the survey never crosses the two: without a tabulation of concern by frequency, a reader cannot tell whether the worried are the light or the heavy users. Both measures come from the same instrument, and no item asks what the student does when the tool is wrong. The four concern items also behave like separate opinions rather than one outlook, where a coherent risk profile would cluster.
 
-The paper argues that students need training in critical appraisal because the risks of misinformation and lost analytical independence are rising. Its numbers show widespread awareness of those risks and say nothing about whether awareness changes anything. Most worried about over-dependence while two-thirds of users opened a tool at least weekly, and the survey never crosses the two: without a tabulation of concern by frequency, a reader cannot tell whether the worried are the light or the heavy users.
-
-Both measures come from the same instrument, which makes the pairing easy to hold. A student can report daily use and genuine worry without inconsistency, because no item asks what the student does when the tool is wrong. The four concern items also behave like separate opinions rather than one disposition, where a coherent risk profile would cluster.
-
-## Connection to the broader knowledge base
-
-The study belongs with the prevalence-survey literature in medical education, most of which shares its shape: one institution, one questionnaire, high self-reported adoption, and benefits and concerns that never connect. Read against work on [[critical-thinking|critical thinking]] and [[deskilling|deskilling]], the interesting quantity is not the 88% but the 26.3% who use diagnostic assistants, because that is where AI use would begin to touch clinical judgment rather than examination performance. Read against the [[ai-literacy|AI literacy]] literature, the survey supplies a baseline most institutional programs never collect: students already use the tools heavily, are unsure of the rules, and worry more about dependence than error.
+Read against work on [[critical-thinking|critical thinking]] and [[deskilling|deskilling]], the interesting quantity is not the high usage figure but the quarter who use a diagnostic assistant, because that is where AI would begin to touch clinical judgment rather than examination performance. Read against the [[ai-literacy|AI literacy]] literature, the survey supplies a baseline most programs never collect: students already use the tools heavily, are unsure of the rules, and worry more about dependence than about error.
 
 ## What this means for practice
 
-- **Medical educators.** Do not read heavy AI use as competent use. Those who most need appraisal training are the weekly users, and a prevalence count cannot identify them.
+- **Medical educators.** Do not read heavy AI use as competent use. The students who most need appraisal training are the weekly users, and a prevalence count cannot identify them.
 - **Assessment leads.** Use concentrates on examinations, so exam design is the most direct lever. Marks that reward reasoning a chat tool cannot rehearse will shift behavior faster than a circular.
-- **Curriculum designers.** Build explicit AI-supported clinical reasoning tasks in the clinical years; students do not seem to transfer an exam habit into case discussion.
-- **Faculty and institutions.** Publish the policy where students will see it. A third of the cohort not knowing whether a rule exists is a communication failure, not a compliance one.
+- **Curriculum designers.** Build explicit AI-supported clinical reasoning tasks in the clinical years; students do not appear to transfer an exam habit into case discussion.
+- **Faculty and institutions.** Publish the policy where students will see it. A third of the cohort not knowing whether a rule exists is a communication problem, not a compliance problem.
 - **Researchers.** Report response rates against verified enrollment and cross-tabulate concern against frequency of use. Both are cheap and would sharpen the next survey.
 
 ## Limitations
 
-- The design cannot support causal or developmental claims. One sweep at one institution shows what students reported in a three-month window; it cannot show whether AI use helped or harmed learning, or whether heavy use preceded or followed examination pressure. Recruitment through social media likely over-represents digitally engaged students, inflating the 88%, and the reported confidence intervals assume random sampling, overstating the precision of a convenience estimate.
-- Self-report is the second constraint. Students recalled six months of use and judged their own benefits, inviting recall error and social desirability. The benefit items measure perceived improvement, not performance, which the paper concedes.
-- Some reporting gaps remain. The abstract gives 68.2% without saying it is a share of users (285 of 418), and never reports how many of all 475 respondents used AI regularly. The claim that gender made no difference has no table behind it, the claim about purposes by year cites a table without that comparison, and the one-third policy figure has no supporting entry. Any could be a production slip, but as published none can be checked.
+- One cross-sectional sweep at one institution shows what students reported in a three-month window; it cannot show whether AI use helped or harmed learning, or whether heavy use preceded or followed exam pressure.
+- Recruitment through social media likely over-represents digitally engaged students, and the reported confidence intervals assume random sampling.
+- Self-report asks students to recall six months of use and to judge their own benefits; the benefit items measure perceived improvement, not performance, which the paper concedes.
+- Some reporting gaps remain: the abstract gives a regular-use share without saying it is a share of users, the claim that gender made no difference has no table behind it, the claim about purposes by year cites a table without that comparison, and the policy figure has no supporting entry.
 
 ## Citation
 

@@ -1,7 +1,7 @@
 ---
 title: "The effects of over-reliance on AI dialogue systems on students' cognitive abilities: a systematic review"
 created: "2026-12-11T12:51:54-05:00"
-updated: "2026-12-11T12:51:54-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 doi: "10.1186/s40561-024-00316-7"
 published: "2024"
@@ -24,52 +24,50 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Zhai, Wibowo and Li ran a [[meta-analysis-systematic-review|PRISMA systematic review]] of 14 articles from four databases to ask how over-reliance on [[conversational-ai|generative dialogue systems]] affects students' decision-making, critical thinking and analytical reasoning. Their account puts the cause in the learner's judgment rather than in the tool: hallucinated, biased or unsourced output arrives in confident prose, and students who cannot judge reliability accept it. The authors then sort the harm by the capacity it touches, arguing that displaced effort erodes decision-making, uncritical acceptance erodes analytical reasoning, and both flatten [[critical-thinking|critical thinking]]. The evidence is mostly perceptual and drawn from higher education.
+> **Synthesis:** Zhai et al. (2024) review fourteen studies to ask how over-reliance on [[conversational-ai|AI dialogue systems]] affects students' decision-making, critical thinking and analytical reasoning. Their account places the harm in the learner's judgment rather than in the tool: confident prose carrying errors, biases or no sources is accepted by students who cannot tell whether it is reliable. They group the ethical concerns — hallucination, algorithmic bias, plagiarism, privacy, transparency — as both causes and amplifiers of that acceptance, then trace how each might erode a different capacity. The review is a map of reported concerns from higher education, mostly in academic writing and research; most of its studies measure perception and worry rather than cognitive change, so it identifies a risk to manage rather than a decline already demonstrated. The reviewed studies rarely test thinking directly, which is why the case rests on the conditions of use rather than on scores.
 
 ## Key Findings
 
-1. **Over-reliance is defined as a failure of judgment about the tool.** The authors define it as accepting AI-generated recommendations without question until task performance suffers, tracing it to two linked difficulties: assessing how reliable the system is and deciding how much trust its suggestions deserve. The learner's estimate, not the model's capability, is what moves.
-2. **Fluency hides the property students are supposed to check.** In the reviewed study that tested detection, 68% of chatbot-written abstracts were correctly identified, but 14% of genuine abstracts were also mistaken for machine-written, so even software-assisted judges misread the signal learners are told to watch.
-3. **Fabricated references survive a search.** When references produced by dialogue systems were audited, 28 of 178 could not be located by search, so a citation that looks checkable often is not.
-4. **Decision-making loses effort before it loses accuracy.** In one surveyed sample, 68.9% of students showed increased laziness and 27.7% a degradation in decision-making, a decline the authors describe as progressive over the study.
-5. **Students expect a critical-thinking cost while still valuing the tool.** In a case study of Indonesian undergraduates, 75% expected reduced critical thinking and 73% expected excessive reliance, reported alongside gains in writing quality and confidence.
-6. **Analytical reasoning fails at the point of acceptance.** Reviewed studies describe learners who cannot reconstruct the context behind an AI paraphrase or tell machine reasoning from human reasoning, leaving biased or invented content accepted as though analyzed.
-7. **The direct cognitive evidence rests on small studies.** Two of the reviewed interaction studies enrolled 16 and 15 students; the larger samples report perceptions of harm rather than measured ability.
+1. **Over-reliance starts with an unjudged answer.** Students accept AI output without checking when they cannot assess how reliable it is, and the output arrives in fluent, confident prose.
+2. **Ethical flaws and dependence feed each other.** Hallucinated or biased content, missing sources and unclear data provenance are both what students should catch and what makes catching them hard.
+3. **Decision-making is the first capacity at risk.** Studies describe students handing over choices and judgments to the system and losing the practice of weighing evidence themselves.
+4. **Critical thinking and analytical reasoning follow.** Accepting a confident answer short-circuits comparing sources, testing claims and building an argument, the habits critical thinking depends on.
+5. **The benefits are real and mostly about speed and confidence.** Reviewed studies report faster research, smoother writing and more self-assurance alongside the concerns, though reported far less often.
+6. **The training-ground view of language is what goes unexercised.** A student who lets the system supply the reasoning no longer practises the reasoning the qualification is meant to certify.
+7. **The proposed remedy is practice at judging.** The authors' recommendations center on teaching students to evaluate AI output, compare it with human sources and be assessed on understanding rather than polish.
 
-## Study Design & Method
+## What the review covered
 
-The review follows PRISMA reporting and Macdonald's five-step procedure: define scope, search, select, analyze by content, report. Four databases — ProQuest, IEEE Xplore, ScienceDirect and Web of Science — were searched for English-language full-text journal articles published between 2017 and 2023, a window the authors justify by the arrival of transformer models. Inclusion required a generative dialogue system used in research or education and an explicit ethical focus; editorials, opinion pieces, dissertations and trade publications were excluded. Deduplication left 70 records, criteria screening left 35, and title-and-abstract review left the 14 analyzed. Two screeners applied the criteria, and coding ran through six steps to concept aggregation. Analysis used Kools and colleagues' dimensional analysis, which builds codes into dimensions, ranks them in an explanatory matrix, and organizes them under the dimension that explains the most. The output is a narrative synthesis: no effect size is pooled across studies, and no risk-of-bias instrument or inter-rater agreement statistic is reported.
+The authors followed the PRISMA reporting standard and searched four databases for English-language journal articles and conference papers published between 2017 and 2023, excluding books, editorials, reviews and trade publications. From an initial set of seventy records, fourteen met the criteria for the final review. They analyzed them with thematic coding and a dimensional-analysis method, then organized the findings by two questions: how over-reliance affects cognitive abilities across subjects and levels, and which ethical concerns cause it. The studies reviewed are small and mostly interview, survey or case-based; several of the counts the review reports (three studies on decision-making, eight on critical thinking, three on analytical thinking) show how thin the evidence base is for each claim.
 
-## Why the harm begins with reliability judgment, not with the tool
+## What the review reports
 
-The mechanism has three links, and only the first two are directly evidenced. Whether an answer is true is not visible in the text; what learners can see — fluency, confidence, the look of a citation — is at best weakly related to it. Gao and colleagues make the gap concrete: with detection software and assessors working on 50 abstracts from five journals, 68% of chatbot-written abstracts were caught and 14% of real ones were flagged — a weak instrument for a trained panel and none for a student reading at speed. The provenance check is the step the tool omits: 69 of 178 audited references lacked a DOI and 28 could not be found at all, and Kim and colleagues' paraphrase study supplied no explanation of context for a learner to verify the rewrite.
+Over-reliance is defined as accepting AI recommendations without question when the user cannot judge their reliability. The review reports a double edge: AI dialogue systems improve writing proficiency, confidence and the speed of research, while also being described as reducing creativity, encouraging dependence and weakening critical and analytical thinking. The mechanisms it traces are familiar from judgment research. Confident but wrong output is hard to distinguish from correct output, especially for learners with less subject knowledge, who are described as more likely to trust the system. AI paraphrases often come without an explanation, so a learner cannot check the reasoning. Heuristics — preferring the fast answer to the effortful one — let acceptance cost less than verification. On the ethics side, the review treats hallucination, algorithmic bias, plagiarism, privacy and transparency not as separate problems but as the conditions that make over-reliance likely and hard to correct. It notes that plagiarism detectors were described in the reviewed work as largely unsuccessful on AI-assisted text, which pushes the response toward assessment design and away from detection.
 
-The second link is time. The review's own explanation for acceptance is that decision-making "tends toward fast and optimal solutions rather than slow ones constrained by practicality," while analytical scrutiny requires significant cognitive effort and time. Taking the answer is then not indolence but a load-allocation decision made under deadline, which is why its remedies make verification cheap and scheduled.
+## Why the harm begins with judgment
 
-The third link is asserted rather than measured: expertise and confidence move in opposite directions. Li and Little find that users with less subject-matter expertise are the most likely to trust incorrect advice, especially early in training, while Malik and colleagues find the same tools raise confidence among 245 undergraduates at 25 institutions who also reported gains in writing quality. Confidence rising while verification skill does not is the calibration failure the review names in its definition, and it reports no study that tests this directly. The review's contribution is a division of the damage: decision-making absorbs displaced effort, with 27.7% of 285 students in Pakistan and China reporting decline; critical thinking absorbs the erosion of dispositions such as skepticism and truth-seeking, which eight reviewed studies examine; analytical reasoning absorbs uncritical acceptance of content whose reasoning the learner never reconstructs. The outcomes are listed as parallel, but the evidence is not — decision-making has the largest survey, critical thinking the most studies, analytical reasoning the thinnest support.
-
-## Connection to the broader knowledge base
-
-The review supplies the judgment side of a story usually told about tools. Its definition matches what [[automation-bias|automation bias]] describes behaviorally — the machine's output treated as correct by default — and its remedy matches [[trust-calibration|trust calibration]], since the authors want trust proportioned to demonstrated reliability, not fluency. Its account of acceptance under time pressure is a [[cognitive-load-theory|cognitive load]] story: the heuristic is chosen because the analytical route is expensive, not because the learner cannot take it. The harm it documents is the [[cognitive-offloading|offloading]] case where what gets outsourced is the check rather than the arithmetic, and the finding that students stop practicing independent analysis describes the path to [[deskilling|deskilling]]. The plagiarism strand, where detection tools caught less than 15% of cases in one reviewed study, bears directly on [[assessment|assessment]] design.
+Read as a whole, the review's argument is that the tool does not remove thinking by itself; it removes it when the learner cannot cheaply check the output. That is why the authors' recommended responses are all forms of practiced evaluation: compare the AI's claims with your own and with sources, explain where the output is biased, and be asked to justify a judgment rather than submit a polished artifact. They also suggest AI can be turned toward the problem, for example by prompting learners to critique its output. These are proposals extracted from the reviewed literature, not tested interventions in this review.
 
 ## What this means for practice
 
-- **Instructors.** Grade the verification step, not only the product: require a source trace for every AI-supplied claim, since the citation is the part students are least able to check.
-- **Instructional designers.** Put the slow step on the timetable: if scrutiny competes with a deadline it loses, so build a scheduled review pass into the task.
-- **Assessment designers.** Do not lean on detection. One reviewed study found tools catching less than 15% of cases, so process evidence — drafts, prompts, revision logs — carries more weight than a similarity score.
-- **Administrators.** Fund AI literacy as [[reducing-ai-misuse|misuse reduction]] rather than tool training: its recommendations concern judging reliability, bias and sourcing, not operating the interface.
-- **Researchers.** Measure calibration instead of asking about it. The reviewed evidence is dominated by expectations of harm; the field needs pre/post ability measures with verification tasks built in.
+- **Instructors.** Build in the check: ask students to verify a claim against a named source, compare the AI's answer with their own first attempt, and say where the output is wrong and why.
+- **Instructional designers.** Assess the reasoning trail — notes, sources, revisions — rather than only the final text; include tasks where the AI's confident answer is incorrect and must be caught.
+- **Administrators.** Fund AI literacy that covers evaluation and provenance, not only tool operation; do not lean on detectors, which the reviewed studies describe as unreliable.
+- **Researchers.** The field needs direct measures of cognitive outcomes over time; most evidence here is perception, and secondary schooling is barely represented.
 
 ## Limitations
 
-- The authors state that the review covers only negative effects and only in research and education, which they say may skew the overall picture.
-- The authors describe the search as covering "only 14 databases" and potentially missing relevant work; the article reports four, so the base is narrower than the limitation text implies.
-- The scope is higher education: the authors state that cognitive developmental differences among teenagers and primary or secondary students are not considered.
-- Fourteen included studies, many of them opinion or perception studies and several with samples of 15 to 16 students, cannot establish that over-reliance caused a decline rather than accompanied one.
-- No risk-of-bias appraisal, quality rating, or inter-rater agreement statistic is reported, so each study's weight is left to the reader.
-- The favored mechanism — reliability judgment failing first, capacity eroding after — is asserted rather than tested; no included study measures judgment accuracy against later cognitive performance.
+- Fourteen studies, drawn from four databases and limited to English-language work from 2017 to 2023.
+- The review is confined to higher education and to academic writing and research; younger students and other subjects are absent.
+- Most included studies report perceptions, worries or small cases, not measured changes in thinking.
+- The review looks mainly at harms by design, so the benefits it reports are incidental.
+- It counts how many studies mention a concern rather than weighing their quality, and offers no pooled estimate of how large any decline is.
 
 ## Citation
 

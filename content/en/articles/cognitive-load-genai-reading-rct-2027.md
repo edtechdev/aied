@@ -1,7 +1,7 @@
 ---
 title: "Reduction in Cognitive Load Mediates the Effect of Help From a GenAI Chatbot: Evidence From a Randomized Trial"
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 sources: ["raw/papers/cognitive-load-genai-reading-rct-2027.md"]
 confidence: medium
@@ -28,63 +28,48 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-> **Synthesis:** Veng and Rutherford (2027) gave students in an asynchronous statistics course for English language learners optional on-demand access to a GenAI chatbot while they read. End-of-course comprehension scores rose, and that gain ran through lower extraneous [[cognitive-load-theory|cognitive load]] rather than through easier texts, lighter vocabulary demands, or the act of monitoring one's own effort.
+
+> **Synthesis:** Veng and Rutherford (2027) gave English language learners in an asynchronous introductory statistics course in Cambodia a reading space with an embedded [[generative-ai|GenAI]] chatbot that students could call on by selecting a passage, and compared them with classmates reading the same texts without it. After eight weeks the students with the chatbot scored higher on a reading comprehension test than both comparison groups, and the gain ran through lower extraneous [[cognitive-load-theory|cognitive load]] — the effort spent decoding dense wording — not through easier vocabulary. They also reported more effort spent on understanding, and their vocabulary learning did not suffer. Chat logs show them changing how they used the tool: whole-text summaries early on gave way to definitions, simpler wording and worked examples. The study is one small randomized trial in a single elective course; it shows what optional, learner-initiated help can do there, not that the gains persist, transfer to other subjects, or would hold if the chatbot did the reading for students.
 
 ## Key Findings
 
-1. **Access to the chatbot improved statistics reading comprehension.** After controlling for pretest scores, the treatment group outscored both comparison groups, by a wide margin against business-as-usual and a narrower one against the active control, with effect sizes in the moderate-to-large range.
-2. **The effect traveled through extraneous load.** The treatment lowered extraneous load and raised germane load, but only the extraneous pathway produced an indirect effect that reached significance; the germane pathway did not.
-3. **Intrinsic load stayed put.** Both surveyed groups read the same statistical concepts, and treatment did not reduce intrinsic load — demand inherent to the material, not to its presentation.
-4. **Vocabulary learning was not sacrificed.** Adjusted for English proficiency, the treatment group did not differ significantly from business-as-usual on the vocabulary test.
-5. **Help-seeking changed across the course.** Whole-reading summaries, used by 27 of 31 students early on, had disappeared by Week 8, while section-level summaries, definitions, examples, and comprehension checks persisted or grew.
-6. **Reading stayed active.** Of 3,358 logged interactions, the largest shares went to clarifying language (36%) and building conceptual understanding (26%), with comprehension monitoring at 19%.
-7. **Reporting load changed nothing by itself.** The active control group, which answered the same pop-up surveys without chatbot access, did no better than business-as-usual.
+1. **Optional chatbot help raised reading comprehension.** Students in the statistics course who had the GenAI reading space scored higher than classmates who read the same texts without it.
+2. **The gain ran through lighter extraneous load.** Students with the chatbot reported less effort spent decoding dense wording and more spent understanding and organizing ideas.
+3. **Vocabulary learning held.** Students who used the chatbot finished with vocabulary scores no lower on the course's vocabulary test than classmates who relied on the texts alone.
+4. **Students changed how they used the tool.** Early whole-text summaries faded after a few weeks, replaced by definitions, simpler wording and worked examples as they grew familiar with the material.
+5. **Most gained, not all.** Scores spread wider in the chatbot group, and a small number of students scored below the comparison average on the final test.
+6. **The help was optional and unprescribed.** Nobody required use or taught prompting strategies; students chose a passage and asked their own question of the tool.
 
-## Design: optional help anchored to the assigned text
+## The reading space and the trial
 
-The trial ran inside an eight-week asynchronous introductory statistics course at a Cambodian university, taught in English as content-based instruction so that students studied statistics and academic English together. Of 93 enrolled students, 92 consented and all finished the course and posttest. Individual randomization before the course produced a treatment group (n = 31), an active control that completed the same load surveys without the chatbot (n = 33), and business-as-usual (n = 28). One instructor taught all three sections with identical content and assessments; only the reading platform differed.
+Undergraduates from different majors were taking an eight-week, asynchronous introductory statistics elective in Cambodia, taught in English, many of them reading academic English as a second language. They were randomly assigned to three conditions: a reading space with an embedded chatbot; the same space with a pop-up survey asking how much mental effort they were spending; or business as usual. All three groups read the same texts and took the same pre- and post-tests with the same instructor. The treatment group's tutorial showed only how to open the chatbot and select text. Because university policy required a short orientation for any course using GenAI, only the treatment group attended one; the effect therefore bundles access with that briefing, the authors note.
 
-The platform is the intervention worth understanding. Students selected a passage, which opened an "Ask a question" button, and typed a request in their own words. The [[generative-ai|generative AI]] chatbot, built on GPT-4o, received the selection with the full weekly reading as context, replied in a side panel, and accepted follow-ups. It never intervened on its own, offered no menu of functions, and declined anything unrelated to the reading. On 325 questions written by the development team, 92% of answers were rated accurate by the instructor and a content team member. This is [[scaffolding]] by design: the tutorial showed only how to select text and ask a question.
+## What happened
 
-Outcomes came from a 39-item comprehension test worth 250 points and a 30-item vocabulary-in-context test worth 175 points, both built from the weekly readings and reviewed by two subject-matter experts. Perceived [[cognitive-load-theory|cognitive load]] was collected with a 10-item scale adapted from Leppink and colleagues, answered on an 11-point scale from 0 to 10 at the midpoint and end of each reading — 16 assessments per student, aggregated within weeks, then across weeks. Analyses followed an intent-to-treat logic, so estimates describe the effect of providing access regardless of how much any student used it.
+After eight weeks, the chatbot group's average comprehension score was substantially higher than either comparison group's. The authors report an effect about the size of the average for GenAI in education, and larger than the average for non-GenAI personalized tools in low- and middle-income countries. Vocabulary was not harmed: with English proficiency controlled, the groups did not differ. Students with the chatbot reported lower extraneous load and higher germane load than the active control, which also reported load; the groups did not differ on intrinsic load, the inherent difficulty of the statistics. Extraneous load, not germane load, carried the comprehension gain.
 
-## Results: higher comprehension, stable vocabulary
+The average also hides spread. Treatment scores varied more than control scores, and about seven students in the chatbot group scored below the control average. The authors cannot say whether that reflects how much or how well students used the tool; they did not test which uses were associated with the gain.
 
-The comprehension model was statistically significant (Wald χ²(3) = 14.77, p = .002, R² = 0.258), and condition added 15% of variance beyond the pretest. Bonferroni-adjusted comparisons put the treatment above both controls, while the two control groups were indistinguishable. The treatment group's spread was much wider (M = 95.43, SD = 51.23, against 72.03 and 69.50), and around seven students scored below the control average — variation the authors attribute partly to how differently students used the tool, untested at this sample size.
+## What the logs showed
 
-Vocabulary told a quieter story. English proficiency dominated that model (b = 1.82, R² = 0.624), and neither the treatment nor the active control differed significantly from business-as-usual. The authors read this as evidence that localized simplification coexists with vocabulary growth, because students kept reading most of each text in its original form.
-
-## Mechanism: extraneous load carried the effect
-
-The load models separated cleanly. Treatment membership explained 37.6% of the variance in extraneous load and 42.0% of the variance in germane load, but only 7.8% of intrinsic load, and the intrinsic model was not statistically significant. That is what [[cognitive-load-theory]] predicts when complexity is held constant and only support changes: the material stays hard, the decoding burden falls.
-
-In the mediation model, the total effect of treatment on comprehension was significant (b = 29.08), the direct effect was not (b = 2.63, p = .837), and the indirect path through extraneous load was (b = 15.17, β = 0.19, p = .025). Extraneous load itself predicted comprehension negatively (b = −10.44, β = −0.33, p = .013). Germane load rose in the treatment group but did not predict comprehension (b = 8.14, p = .110), which the authors treat as consistent with the argument that germane-load scales capture self-regulated effort more than a distinct load. Model fit sat at the boundary of acceptability.
-
-## Use that shifted from whole texts to targeted help
-
-All 31 treatment students used the chatbot, averaging 2.23 visits to the reading space per week and 13.54 interactions per student per week. The trajectory matters more than the volume. Translation into Khmer, used by 20 students early, fell away as students reported that switching languages broke their reading flow; simplification in English (1,109 interactions) grew instead. Whole-reading summaries were concentrated in the first four weeks and had vanished by Week 8, replaced by section-level summaries (516 interactions) that peaked as readings turned to hypothesis testing and regression. Definitions (461) and examples (420) were requested by every student.
-
-Comprehension checks (643 interactions) were the most interesting category for [[self-regulated-learning]]: students wrote their own explanation and asked the chatbot to evaluate it, describing the platform as a place to test understanding "without being judged." This is [[help-seeking]] aimed at monitoring rather than at task completion, and it is the pattern least consistent with [[cognitive-offloading]]. The authors argue that GenAI acted as a cognitive scaffold because reading remained the work: even a summarized passage still had to be interpreted and integrated. The claim rests on logs and reflections, not on a measure of processing depth.
-
-Two design choices look load-bearing: anchoring responses to a selected passage kept requests local and kept the disciplinary text central, and restricting the topic of requests rather than their type preserved student choice while limiting off-task use to 28 interactions. Minimal guidance did not prevent productive use, but neither did it prevent the early reliance on whole-text summaries.
+All thirty-one treatment students used the chatbot, about twice a week on average. Clarifying language was the most common purpose, followed by building conceptual understanding, monitoring comprehension, and identifying main ideas. Whole-text summaries were concentrated in the first four weeks and then disappeared, while section-level summaries held steady and requests for definitions and examples grew. The authors read this as learners becoming more strategic as their confidence grew; they also allow that early whole-text summaries may simply have failed to help. Either way the pattern answers a design question: the tool was aimed at the text the student was reading, not at replacing the reading.
 
 ## What this means for practice
 
-- **Instructors.** Treat on-demand GenAI help as a comprehension scaffold for dense disciplinary reading, and distinguish help that builds understanding (definitions, examples, checking an explanation) from help that replaces the reading (a whole-text summary).
-- **Instructors in English-medium programs.** Prefer simplification in English over translation for sustained reading: students here reported that code-switching disrupted focus, and translation use declined on its own.
-- **Curriculum designers.** Pair GenAI-supported reading with brief vocabulary work if simplification becomes routine: no harm appeared over eight weeks, but reduced exposure to academic vocabulary over longer periods remains untested.
-- **Researchers.** Measure load during the task rather than after it, keep an active control that reports load without the tool, and test whether mediation by extraneous load replicates outside statistics and outside one asynchronous course.
+- **Instructors.** Put AI help where students hit dense passages — definitions, plainer wording, a worked example on the same text — and not as a substitute for the reading.
+- **Instructional designers.** Build the interaction into the reading environment so the student selects the passage; expect whole-text summary requests to fade once students know the material.
+- **Administrators.** A short orientation is part of the treatment, not a formality; budget the staff time and measure comprehension at the end of the course.
+- **Researchers.** The differences among students in the same treatment group are the next question; linking particular uses to comprehension needs a larger sample.
 
 ## Limitations
 
-- **Short duration and self-selected sample.** Eight weeks in one free, credit-bearing summer elective with no attrition; volunteers may have been more motivated than students in required courses.
-- **Single context.** One Cambodian university with English as the medium of instruction, studied while GenAI policies were still forming.
-- **Confounded orientation.** Only the treatment group attended the university's required 60-minute GenAI workshop, so the estimate bundles chatbot access with a brief orientation the design cannot separate.
-- **Single rater and developer-researcher.** Written responses were scored by one blinded instructor, so interrater reliability could not be estimated, and the first author co-developed the platform.
-- **Self-reported load.** Cognitive load was measured by validated self-report only, with no eye-tracking, think-aloud, or behavioral triangulation.
-- **Unstratified randomization and uneven benefit.** Randomization was not stratified on English proficiency or pretest comprehension, baseline differences directionally favored the controls, and treatment scores spread widely.
+- One elective course at one Cambodian university, eight weeks, with students who chose a short summer preparatory course.
+- The treatment group also received a GenAI orientation workshop that the comparison groups did not, so access and orientation cannot be separated.
+- Cognitive load was self-reported at pop-ups during reading, and only the two non-business-as-usual groups were surveyed.
+- Written responses were scored by one rater; the first author co-developed the platform, which the authors note may have shaped interpretation.
+- Randomization was not stratified, and the treatment group began slightly lower on English proficiency; the authors say the result held after adjusting for it.
+- Whether a larger sample, a longer course, or other subjects would show the same benefit is untested.
 
 ## Citation
 

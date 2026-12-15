@@ -1,7 +1,7 @@
 ---
 title: "Exploring automation bias in human–AI collaboration: a review and implications for explainable AI"
 created: "2026-12-11T12:51:54-05:00"
-updated: "2026-12-11T12:51:54-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 doi: "10.1007/s00146-025-02422-7"
 published: "2025"
@@ -22,63 +22,58 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Romeo and Conti (2025) reviewed 35 peer-reviewed studies published between January 2015 and April 2025, covering 19,774 participants, to establish how [[automation-bias]] operates in [[human-ai-collaboration]] rather than with older computer-based aids. Following PRISMA 2020, they split the phenomenon into two errors with different causes: acting on incorrect advice (commission) and failing to act when the system stayed silent (omission). Professional experience sharply reduces the first and leaves the second largely unchanged, which is why [[explainable-ai]] raises accuracy in some studies and changes nothing in others.
+> **Synthesis:** Romeo and Conti (2025) review experiments on [[automation-bias|automation bias]] in [[human-ai-collaboration|human–AI collaboration]] and argue that two different failures are being measured under one name. In commission errors, a person acts on a wrong recommendation; in omission errors, a person fails to act because a silent system did not alert them. Professional experience reduces the first but not the second, which helps explain why explanations sometimes improve accuracy and sometimes leave it unchanged. An explanation attaches to a recommendation and can prompt a check, but it has nothing to attach to when the system says nothing. The authors conclude that verification behavior, not transparency, is the more reliable point of intervention; the review treats explanations as useful only when they prompt an actual check. The review covers experiments in medicine, security, finance, and public administration, mostly with professionals rather than students, so its lessons for classrooms are analogies rather than tested classroom findings.
 
 ## Key Findings
 
-### Two failures, not one
+1. **Automation bias takes two forms.** Commission errors follow a wrong recommendation; omission errors happen when a person takes no action because a quiet system neither informed nor alerted them.
+2. **Experience protects against one form only.** More experienced professionals were less likely to follow incorrect advice, while errors of omission were similar across experience levels.
+3. **Explanations often raised trust without raising accuracy.** Heatmaps, local explanations, and multiple formats left wrong recommendations about as likely to be accepted; trust-calibration feedback did not help.
+4. **Forcing a check worked better than explaining.** Interfaces that made users commit to a judgment before seeing the advice reduced overreliance, even though users preferred the simpler systems.
+5. **Verification effort tracked accuracy; accountability did not.** Thorough review improved decisions, warning users that the system could err increased checking, and assigning responsibility for the outcome did not.
+6. **AI literacy related to overreliance in a curve.** Users with little background tended to reject the system, those with moderate background over-relied most, and those with extensive background showed balanced reliance.
+7. **The evidence base is experimental and mostly clinical.** Studies came from medicine, security, finance, and public administration, with few classroom samples and almost no student participants.
 
-1. **The review's organizing distinction is between acting on bad advice and failing to act without it.** Commission errors occur when a decision-maker follows an incorrect automated suggestion without verifying it; omission errors occur when no action is taken because the aid neither informed nor alerted the user.
-2. **Experience reduced commission errors but not omission errors.** Among 27 radiologists given incorrect AI BI-RADS mammogram suggestions, less experienced readers made more commission errors while omission errors were similar across all groups, and accuracy in that group fell from 79.7 to 19.8%. In a separate experiment, participants detected AI misses less readily than false alarms.
+## What the review covered
 
-### Explanations move trust more reliably than accuracy
+The authors followed PRISMA 2020 and searched four databases for peer-reviewed English-language experiments published from 2015 to April 2025. They kept studies that measured automation bias or over-reliance directly and excluded preprints, conference papers, theses, reviews, qualitative work, and trust-calibration studies that did not address the bias. Two screeners worked independently and resolved disagreements by discussion.
 
-3. **Explanations frequently raised trust without raising accuracy.** Heatmaps, local explanations, and multiple explanation formats left incorrect recommendations about as likely to be accepted; local explanations produced stronger bias after a positive first impression, and trust-calibration feedback did not help.
-4. **Where explanations helped, the gain came from forcing a check, not from explanation content.** Cognitive forcing functions cut overreliance on incorrect advice relative to simple explainable AI, yet participants preferred and trusted the simpler systems more, so preference and performance diverged.
-5. **Explanation quality has a narrow working range.** The simplest explanations were the most misleading when the AI was wrong, complex explanations added enough load to impair processing, and a single aggregated dashboard score shortened verification without improving decisions.
+The final set covered 35 studies from 21 journals and 19,774 participants. Healthcare supplied the largest share, followed by national security, finance, public administration, human resources, and mental healthcare. Measurement varied: some studies counted agreement with an incorrect recommendation, some counted answer switching, and some used weight of advice. That heterogeneity is why the review pools no effect sizes and instead reads consistency across experiments.
 
-### What actually protects
+## Why explanations miss one kind of error
 
-6. **Verification effort, not transparency, tracked decision accuracy.** Higher verification intensity improved decisions, warning users that the system could err increased verification, and assigning responsibility for the outcome did not.
-7. **AI literacy related to overreliance non-linearly.** Users with minimal AI background leaned toward rejecting the system, those with moderate background were the most over-reliant in a pattern consistent with the Dunning–Kruger effect, and those with extensive background showed the most balanced reliance.
+An explanation attaches to a recommendation: it says why the system advised something. Commission errors occur where such advice exists, so there is something to explain and a check that could catch it. Cognitive forcing functions reduced reliance on wrong advice in several studies, and what separated them from ordinary [[explainable-ai|explainable AI]] explanations was whether the interface made the user commit to a judgment first. Verification intensity behaved the same way: thorough review improved decisions, while an aggregated dashboard score shortened review without improving it. Short decision windows increased anchoring on the AI; longer observation windows increased trust in one's own judgment.
 
-## Study Design & Method
+Omission errors have no such handle. They arise when the user is not informed or alerted by the aid, so there is no advisory to explain; the interface is silent and an explanation has nothing to attach to. Expertise, the strongest protective factor against commission errors, leaves omission errors largely untouched. Users also detect a model's misses less readily than its false alarms. That is a prompting problem rather than an explanatory one, which is why the review places verification engagement at the center.
 
-The authors followed PRISMA 2020, searching SCOPUS, ScienceDirect, PubMed, and Google Scholar in May 2025 with database-specific Boolean strings built on a PICo frame. Inclusion required peer-reviewed English-language journal articles from January 2015 to April 2025 using quantitative and experimental designs and addressing automation bias or over-reliance; preprints, conference proceedings, theses, reviews, and qualitative studies were excluded, as were trust-calibration or acceptability studies that did not address automation bias directly. Two independent screeners reached a 0.95 Cohen's kappa before resolving disagreements by discussion.
+## Trust and training
 
-The final set comprises 35 studies from 21 journals and 19,774 participants across cognitive psychology, human factors engineering, human–computer interaction, and healthcare. Healthcare was the most studied domain at 11 of 35 studies, or 31.4%, followed by national security, finance, public administration, human resources, and mental healthcare. Measurement was heterogeneous: agreement with an incorrect recommendation, answer switching, and weight of advice all served as operational definitions. Five research questions covered causal and mediating factors, co-occurring biases, explainability, AI literacy, and individual differences.
+Trust mediates reliance without explaining it. Situational trust predicts reliance, while dispositional trust can push the other way, and learned trust can carry from one AI system to the next in a way interpersonal trust does not. A plausible interface can therefore produce confidence in a recommendation without producing a check. The review also connects its findings to [[cognitive-load-theory|cognitive load]]: checking the AI adds work, and explanations that are too dense or too thin become one more heuristic.
 
-## Why explanations repair commission errors and cannot repair omission errors
-
-The distinction reads as bookkeeping until it predicts where an explanation can land. An explanation attaches to a recommendation: it says why the system advised it. Commission errors occur where such advice exists, so there is something to explain, and the mechanism is the cost of verifying it. Cognitive forcing functions reduced reliance on incorrect recommendations where simple explanations and uncertainty displays did not (Buçinca et al. 2021), and what separated them was whether the interface made users commit to a judgment before seeing the advice. Verification intensity behaved the same way in personnel selection: thorough review improved accuracy, while a single aggregated matching score shortened review without improving decisions (Kupfer et al. 2023). Time pointed the same direction: shorter decision windows increased anchoring on the AI, longer observation windows increased trust in one's own judgment (Cao et al. 2023).
-
-Omission errors have no such handle. They arise when the user is "not informed or alerted by the decision aid," so the situation contains no advisory to explain; the interface is silent and an explanation has nothing to attach to. Nothing in the reviewed literature shows an explanation restoring an action that was never prompted. What the review does show is that professional expertise, the strongest protective factor against commission errors, leaves omission errors untouched (Dratsch et al. 2023), and that users detect a model's misses less readily than its false alarms (Matzen et al. 2024).
-
-This reading also dissolves the apparent contradiction in the explainable AI literature. Buçinca et al. (2021) found that greater cognitive demand fostered critical engagement, while Vasconcelos et al. (2023) argued that easier explanations carry higher utility in harder tasks. Both are claims about the commission pathway, and both depend on the explanation being processed at the moment of decision. Where it is not, because it is too thin to carry uncertainty or too dense to read under load, it becomes one more heuristic: radiologists read heatmaps as visual cues and over-diagnosed when the advice was wrong (Rezazade Mehrizi et al. 2023).
-
-Trust mediates this without explaining it. Trust accounted for up to 24.1% of the variance in reliant behavior, appropriate or not (Küper et al. 2025), and learned trust carries from one AI system to the next in a way interpersonal trust does not (Duan et al. 2024), which is why overreliance appears with AI teammates and not with human ones. Trust sets how much checking a user will do; it does not tell the user that a check was owed. That is the omission problem, and it is a prompting problem, not an explanatory one.
-
-## Connection to the broader knowledge base
-
-The review gives [[trust-calibration]] an empirical spine: reliance should track actual reliability, and the two errors sit on either side of that target. Verification cost connects to [[cognitive-load-theory]], since the load of checking the AI, rather than of the task itself, is what this review and its predecessors converge on. The preference results mark a boundary for [[cognitive-offloading]]: users choose the system that asks less of them, and the forcing-function studies show what that costs. For novices, accuracy gains from AI support carry a [[deskilling]] risk, placing the findings in [[medical-education]] and [[professional-training]], where the same tool can scaffold a trainee or replace the judgment it was meant to build.
+The studies point to guided training that shows both correct and incorrect outputs, with hands-on experience of the interface. [[ai-literacy|AI literacy]] did not protect in a straight line: people with little background tended to reject the tool, those with moderate background were the most over-reliant, and those with extensive background were more balanced. For novice professionals, the review flags a [[deskilling|deskilling]] risk, because a tool can support a trainee or replace the judgment the training was meant to build. For [[medical-education|medical education]] and [[professional-training|professional training]], the design advice is best grounded; most of the reviewed studies observe professionals in clinical or other high-stakes settings.
 
 ## What this means for practice
 
-- **Clinical and professional educators.** Train the two failure modes separately. Commission errors need practice verifying advice under time pressure; omission errors need drills on what a silent system means.
-- **Instructional designers.** Where the task allows, put the human decision before the AI recommendation and treat forced commitment as the debiasing feature.
-- **Tool owners and procurement leads.** Judge decision support on accuracy under incorrect advice, not user satisfaction; users reliably prefer the interface that makes them check less.
-- **Program administrators.** Build AI literacy past the moderate-familiarity peak and pair briefing with hands-on exposure.
+- **Instructors.** Teach the two failure modes separately: practice checking a recommendation against evidence, and practice noticing what a silent system did not flag.
+- **Instructional designers.** Where the task allows, have learners record their own judgment before showing the AI's suggestion; the forced commitment is the active ingredient.
+- **Administrators.** Judge decision-support tools on accuracy when the advice is wrong, not on user satisfaction; users tend to prefer the interface that asks less of them.
+- **Faculty developers.** Move AI literacy past the moderate-familiarity peak with hands-on exposure to both correct and incorrect outputs, not one-off warnings.
+- **Researchers.** Test these designs with students and classroom tasks; most of the reviewed evidence comes from clinical and professional settings.
 
 ## Limitations
 
-- Peer-reviewed English-language journal articles from 2015 onward only, excluding earlier foundational work, current preprints, and research from non-English-speaking settings.
-- Experimental designs only, so qualitative and mixed-methods work is absent, and excluding conference proceedings, theses, and reviews removes much human–computer interaction research.
-- Studies of acceptability or trust calibration were dropped unless tied to automation bias, narrowing the view of adjacent constructs.
-- The authors report that their search string lacked sensitivity and missed records through indexing gaps and terminology variation.
-- Cultural and socio-demographic factors could not be examined: cross-cultural studies were largely absent, leaving gender and age as the only demographic variables.
-- No effect sizes are pooled, so the weight of any factor rests on consistency across heterogeneous experiments.
+- English-language peer-reviewed experiments from 2015 onward; earlier work, preprints, and non-English settings are absent.
+- Experimental designs only; qualitative and mixed-methods work and much human-computer interaction conference research were excluded.
+- Studies of acceptability or trust calibration were excluded unless tied to automation bias.
+- The authors say their search lacked sensitivity and missed records through indexing and terminology variation.
+- Cultural and socioeconomic factors could not be examined; gender and age were the only demographics available.
+- No effect sizes are pooled, so confidence rests on consistency across heterogeneous experiments.
 
 ## Citation
 

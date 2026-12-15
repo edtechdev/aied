@@ -1,7 +1,7 @@
 ---
 title: "AI as a Mirror, Not a Solution: Reflections on AI and Relational Practice in Physiotherapy Education"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-13T08:55:10-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 published: "2026"
 doi: "10.15619/nzjp.v54i3.650"
@@ -29,52 +29,55 @@ ai_assist:
     role: drafting
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation]
 ---
 
-> **Synthesis:** Falling and Carrington (2026) set out to build a better rehearsal space for clinical communication: text-based patient agents that physiotherapy students could interview repeatedly and safely. The agents were convincing as content, the authors report, but thin as process. Students learned to ask clearer, more explicit, more linear questions because that is what the system answered well, and [[conversational-ai|conversation]] collapsed into information gathering. A later agent, Tipene, grounded in Māori models of health, exposed the same pattern one level deeper: students and experienced clinicians asked about context and then failed to reason with it. The agents are most valuable, the authors conclude, as a [[reflection|mirror]] of what a curriculum teaches and assesses.
+> **Synthesis:** Falling and Carrington (2026) describe what happened when they built text-based patient agents for physiotherapy students to practice clinical communication with. The agents were convincing as content and thin as process: they stayed cooperative and predictable, so students simplified their questions to suit the system and the conversation became a sequence of information requests. A later agent grounded in Māori models of health exposed the same pattern closer to the bone. Students and experienced clinicians asked about work, family and the loss of rugby, then failed to let any of it change their reasoning. The authors conclude that the agents did not solve the problem of teaching relational practice; they made visible what the curriculum trains and assesses. What they offer instead is a set of directions — better agent design, staged use, assessment that scores how context changes reasoning — argued rather than tested. This is a reflective account by one team, with no data, no comparison group and no measured outcome.
 
 ## Key Findings
-1. **Content realism did not produce interactional realism.** The agents had believable stories and emotion, but stayed cooperative and predictable, so the hard parts of clinical work never had to be navigated.
-2. **Students changed their communication to suit the system.** They simplified phrasing and asked more direct, structured questions than they would with a real patient, because that produced reliable answers.
-3. **Nonverbal cues disappeared.** Without pauses, tone, body language, or silence, students reported feeling as if they were ignoring patients even when their questioning was clinically safe.
-4. **Gathering context was not using it.** With Tipene, students asked about work, sport, whānau, and living situations, then left that material beside the biomedical picture instead of letting it shape the next question.
-5. **Experience did not close the gap.** Experienced physiotherapists built rapport more comfortably and used te reo Māori deliberately, but their contextual information also failed to consistently reshape clinical reasoning.
-6. **Difficulty was located in the patient.** The same agent was called hard to talk to by some students and engaging by others, which made the interaction, not the patient, the variable that explained the difference.
-7. **The tool works best as a diagnostic of teaching.** The agents did not fix the integration problem; they made visible what learners, and the curriculum, treat relational and culturally responsive practice as requiring.
 
-## A patient who was realistic in the wrong dimension
-The first agents stood in for patients during subjective assessment. Each had a backstory, a symptom pattern, and enough variation to move past scripted peer role-play, and each session produced a transcript. Students found the exchanges more "real" than role-playing with classmates, and the agents carried enough narrative momentum that early learners could keep a conversation going without generating depth themselves.
+1. **The agents were realistic in content, not in process.** They had stories and emotion but stayed cooperative and predictable, so students never had to navigate uncertainty, resistance or contradiction.
+2. **Students adapted their talk to the system.** They became clearer, more explicit and more linear than they would with a patient, because that is what produced reliable answers.
+3. **The parts of conversation that carry relationship disappeared.** Pauses, tone, body language and silence were absent, and some students felt they were ignoring the patient even when their questions were safe.
+4. **Context was gathered and then parked.** With the new agent, students asked about work, sport and family, then left that information beside the biomedical picture rather than acting on it.
+5. **Experience did not fix it.** Experienced physiotherapists built rapport more comfortably and used te reo Māori deliberately, and their contextual material still failed to reshape their reasoning.
+6. **Difficulty was placed in the patient.** Some students called the same agent hard to talk to while others found it smooth, which points at the interaction rather than the patient.
+7. **The tool works best as a mirror on teaching.** The agents did not fix the integration of relational and cultural practice; they showed what learners and the curriculum treat as required.
 
-The trouble was structural. These patients did not ramble, contradict themselves, resist, or disengage, so the conversation advanced even when the student struggled. Clinical difficulty, the authors argue, is rarely in extracting the right information; it is in navigating uncertainty, emotion, resistance, and contradiction. Softening those features produced a patient realistic in content and constrained in process. Students were learning to communicate, but specifically to communicate with the system, a point that bears on [[simulation|simulation]] fidelity, where interactional authenticity is the hardest property to manufacture.
+## Why they built it, and what they built
 
-## Culture was named, not integrated
-The second phase turned to cultural practice. In Aotearoa New Zealand, clinical education draws on frameworks such as Te Whare Tapa Whā, the Hui process, and the Meihana model, which ask clinicians to integrate physical, social, emotional, and spiritual dimensions of health. Students learn the frameworks; the persistent challenge is translating them into an encounter. Tipene, an agent whose identity, circumstances, and feedback were grounded in Māori models of health, was built to probe that translation.
+The project began as an attempt to help, not to critique. Simulation is established in health professions training, but simulated encounters are hard to make relationally complex, and students struggle with communication and clinical reasoning. So the team built text-based patient agents for practice at subjective assessment. Each agent had a backstory, a symptom pattern and variation that peer role-play lacks, and each session produced a transcript.
 
-The transcripts were reassuring in content and unsettling in reasoning. Students asked about work, sport, whānau, and living situations, and were respectful. When Tipene mentioned giving up rugby, they noted it but rarely explored what the loss meant to him. Context was elicited, then parked. The authors resist reading this as ordinary novice reasoning, because experienced clinicians showed the same pattern: stronger biomedical reasoning, more deliberate cultural engagement, and still a gap between knowing that context matters, knowing how to ask, and knowing what to do with the answer. Some became more hesitant rather than adaptive, pulling back out of concern about getting it wrong.
+It worked in many ways. Students described the exchanges as more real than role-playing with classmates, and the agents carried the momentum of a conversation, letting early learners keep going without inventing depth themselves. The trouble was what kind of realism had been produced. The agents did not ramble, contradict themselves, become frustrated or resist, so the conversation advanced even when the student struggled. Students adapted to that: they simplified their language and asked more direct, structured questions because that worked better with the system. Pauses, tone, body language and the ability to sit in silence vanished, and some students described feeling as though they were ignoring the patient. They were learning to communicate, but specifically with the system — a problem for [[simulation|simulation]] fidelity, where interactional authenticity is the hardest property to manufacture.
 
-That reframes [[culturally-relevant-pedagogy|culturally responsive teaching]] as more than frameworks and question sets. Asking the right questions and using te reo Māori are necessary but not sufficient; the skill under examination is whether context and worldview are allowed to change the interaction and the reasoning that follows.
+## Culture named, not used
 
-## A mirror held up to the curriculum
-The most striking pattern was where difficulty was placed. When an encounter felt awkward, some students called the agent hard to talk to or withholding, while others with the same agent found it smooth. Since the patient and backstory stayed stable, the patient could not carry the explanation; the interaction could. That tendency has a history in physiotherapy, where difficult encounters have been framed largely in terms of patient behavior, even by clinicians who, asked what would help, name their own communication skills.
+A second agent, Tipene, was built with a Māori identity and backstory grounded in Māori models of health, to see whether students could translate frameworks they had been taught into an encounter. Students asked about work, sport, whānau and living situations, and were respectful. When Tipene mentioned giving up rugby, they noted it but rarely explored what the loss meant to him. Context was elicited and then left beside the biomedical picture.
 
-The authors do not claim the agents solved anything. Better design is possible: less cooperative patients, more resistance, more direct challenge to assumptions. But refinement would not touch the curricular issue. If programs assess information gathering and treat context as a box to tick, students will learn to gather and tick. [[process-oriented-assessment|Process-oriented assessment]] and staged use of the tool are offered as directions, not tested remedies.
+The authors resist reading this as ordinary novice reasoning, because experienced clinicians showed the same pattern: stronger biomedical reasoning, more deliberate cultural engagement, and still a gap between knowing that context matters, knowing how to ask, and knowing what to do with the answer. Some became more hesitant rather than adaptive when they feared getting it wrong. That reframes [[culturally-relevant-pedagogy|culturally responsive teaching]] as more than frameworks and question sets: the skill under examination is whether context is allowed to change the interaction and the reasoning that follows.
 
-The closing image is the useful one. An agent is a [[student-ai-interaction|surface]] on which a learner's defaults become legible: what they prioritize, where reasoning retreats under pressure, and what the curriculum has implicitly rewarded. The question shifts from whether AI can teach relational practice to what it means to learn it in environments that struggle to hold the full complexity of human interaction.
+Where difficulty was located is the pattern that points at the curriculum. Some students called the same agent hard to talk to while others found it engaging, so the patient could not explain the difference; the interaction could. Physiotherapy has a history of framing difficult encounters in terms of patient behavior, even when clinicians asked what would help name their own communication. The team does not claim the agents solved anything. Better design is possible — less cooperative patients, more resistance, more direct challenge — but refinement would not touch the curricular issue: if a program assesses information gathering and treats context as a box to tick, students learn to gather and tick. [[process-oriented-assessment|Process-oriented assessment]] and staged use are offered as directions, not tested remedies. An agent is a surface on which a learner's defaults become legible — what they prioritize, where reasoning retreats under pressure, and what the curriculum has implicitly rewarded — which makes it a [[reflection|mirror]] of teaching more than a solution.
 
 ## What this means for practice
+
 - **Instructors.** Read a simulation transcript for what the student did with the answer, not only whether the right question was asked, and debrief the moment context was collected but not used.
-- **Curriculum designers.** Teach the step after elicitation explicitly: how a patient's context should change the next question, the interpretation, and the working hypothesis.
+- **Curriculum designers.** Teach the step after elicitation explicitly: how a patient's context should change the next question, the interpretation and the working hypothesis.
 - **Faculty developers.** Treat hesitancy around cultural practice as a teachable response, not a knowledge deficit, and rehearse recovering from awkward moments.
 - **Assessment designers.** Score integration of contextual information, not its presence on a checklist, so respectful questioning without adaptive reasoning is not marked as competence.
+- **Program leaders.** Use the agent where the curriculum is willing to act on what it reveals. If gathered context is not assessed, the tool will confirm that it does not matter.
 
 ## Limitations
-- This is a reflective guest editorial with no data: no sample, instrument, comparison group, or measured outcome, so every claim is the authors' interpretation of their own design work.
-- The account comes from a single team at the University of Otago, and the agents changed across iterations, so impressions from different phases are not directly comparable.
+
+- This is a reflective guest editorial with no data: no sample, instrument, comparison group or measured outcome, so every claim is the authors' interpretation of their own design work.
+- The account comes from one team at the University of Otago, and the agents changed across iterations, so impressions from different phases are not directly comparable.
 - Student and clinician responses are reported selectively, as quoted remarks and the authors' reading of transcripts, with no stated analytic procedure.
 - The number and selection of experienced physiotherapists who interacted with Tipene are not reported, limiting any novice-versus-expert comparison.
-- The remedies, better agent design and staged curricular use, are argued rather than evaluated, and cost, privacy, and the risk of normalizing synthetic patients go unaddressed.
+- The remedies — better agent design and staged curricular use — are argued rather than evaluated, and cost, privacy and the risk of normalizing synthetic patients go unaddressed.
 
 ## Citation
 

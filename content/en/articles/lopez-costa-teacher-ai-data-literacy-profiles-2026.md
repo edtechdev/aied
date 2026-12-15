@@ -1,7 +1,7 @@
 ---
 title: "Teacher Profiles in AI and Data Literacy: A Person-Centred Analysis"
 created: "2026-12-11T09:12:00-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 authors: ["López-Costa, M.", "Donate-Beby, B.", "Amo-Filvà, D."]
 published: "2026-12-10"
@@ -32,45 +32,53 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** López-Costa, Donate-Beby, and Amo-Filvà (2026) ask whether [[secondary-education|secondary teachers]] differ in how [[ai-literacy|AI knowledge]], [[teacher-ai-competency|AI adoption]], concern about AI, and data-use capability combine, not merely in their averages. A [[latent-profile-analysis|latent profile analysis]] of five validated composite indicators from 372 teachers in Catalonia retains a five-profile solution whose largest group, about two-thirds of the sample, reports moderate data use alongside comparatively low AI knowledge and adoption. AI-related concern barely separated the profiles, so the heterogeneity ran through knowledge, adoption, and data capability. One profile pairs strong AI knowledge and adoption with moderate data capability and another the reverse, which the authors read as evidence that competence in one technology domain does not carry over to another. The profiles are an exploratory description: nearly 30 percent of item responses were missing and a single mean imputation carried them.
+> **Synthesis:** López-Costa et al. (2026) asked whether [[secondary-education|secondary teachers]] differ in how their [[ai-literacy|AI knowledge]], [[teacher-ai-competency|AI adoption]], concern about AI and data-use capability go together, not just in their averages. They surveyed 372 teachers in Catalonia with five validated scales and sorted teachers into [[latent-profile-analysis|latent profiles]]. Most of the sample — about seven in ten — fell into one large group reporting moderate data use alongside low AI knowledge and adoption, while smaller groups were more specialized. Concern about AI barely separated the groups; what differed was knowledge, adoption and data capability. Notably, a small group strong in data use was not strong in AI, and the AI adopters were not data users, which the authors read as evidence that competence in one technology does not carry to the other. The profiles are an exploratory description of self-reported capability, not observed classroom practice, and missing answers mean the group boundaries should be treated cautiously.
 
 ## Key Findings
 
-1. **One profile holds most teachers.** The Emerging Integrators profile contains about seven in ten teachers, with low AI knowledge and adoption and moderate general and applied data use.
-2. **Specialized groups are small.** AI-Oriented Adopters, Data-Intensive Integrators, Data-Oriented Users, and a Low-Engagement Profile each account for about one in ten or fewer.
-3. **Concern was not the axis of difference.** Conditional means for AI perception ranged narrowly across the five profiles, so worry about AI did not sort teachers the way knowledge and adoption did.
-4. **AI capability and data capability do not co-move.** AI knowledge correlated strongly with AI adoption but only weakly with general data use, while the two data indicators correlated strongly with each other.
-5. **The solution is specification-sensitive.** A freer covariance model improved fit but left its smallest class with eight teachers, and modal assignments agreed with the retained model only moderately.
-6. **Missing data constrains the reading.** Nearly 30% of item responses were missing, including every selected response for 46 participants, and item-level mean imputation kept those records.
-7. **The instruments measure self-reported task capability.** AI knowledge is self-rated ability on [[generative-ai|generative]] content-creation tasks and adoption is [[self-report-measures|reported use]] frequency, not observed classroom integration.
+1. **Most teachers sit in one broad middle group.** About seven in ten reported moderate data use with comparatively low AI knowledge and adoption.
+2. **AI fluency and data fluency are separate.** AI knowledge went with AI adoption more than with data use, and the profiles show the two capabilities dividing.
+3. **A data-strong group was not AI-strong.** The data-intensive teachers reported the highest data use but only moderate AI knowledge and adoption.
+4. **AI adopters were not data specialists.** The small group highest on AI knowledge and adoption reported only moderate data use, well below the data-intensive group.
+5. **Worry about AI did not sort teachers.** Concern varied little across groups, so it does not explain why teachers differed.
+6. **Support needs differ in kind.** A single AI workshop reaches the small group already adopting and leaves the large group, whose constraint is basic AI knowledge.
+7. **The profiles are a starting point, not a diagnosis.** The authors call them exploratory and say any support strategy built on them needs independent evaluation.
 
-## What the profiles distinguish
+## What was asked and how
 
-The five groups differ most on data use, AI knowledge, and AI adoption, and least on concern. Data-Intensive Integrators report the highest general and applied data use with moderate AI knowledge and adoption; AI-Oriented Adopters invert that pattern. The authors treat the asymmetry as the substantive finding: a teacher who is fluent with analytics is not thereby fluent with generative AI, and a teacher experimenting with AI may have little [[learning-analytics|learning analytics]] practice. The largest group sits between the two, which makes it the natural target for basic [[professional-training|professional learning]] rather than advanced data work. What the profiles do not show is pedagogical readiness; the labels summarize self-reported configurations and, as the authors put it, do not establish observed classroom integration.
+The question was whether the pieces of teacher capability travel together. A school might assume that a teacher comfortable with data is also ready for generative AI, or that enthusiasm predicts adoption. The authors tested that by measuring five self-rated indicators in one survey: AI knowledge (self-rated ability on [[generative-ai|generative]] content-creation tasks), frequency of AI adoption, concern about AI, general data use, and applied data use.
 
-## Why a person-centered view changes the support question
+The 372 teachers were a non-probability sample of secondary teachers in Catalonia, not a national census. Rather than averaging each indicator across the sample, the analysis looked for groups of teachers who share a profile across all five. The authors compared solutions with one to seven groups, checked how sharply teachers were classified, and re-estimated the chosen solution under a freer statistical model to see which groups held.
 
-The same sample had already been analyzed variable by variable. A partial least squares model found AI knowledge and general data use predicting AI adoption, a small negative association for AI perception, and 30.5% of variance explained. Those coefficients describe what moves adoption on average; they cannot say whether the teachers who adopt are also the ones who use data, or whether support should be sequenced. The profiles answer that question descriptively, and the answer is that support needs differ in kind. A district that runs one "AI in the classroom" workshop reaches the small group already adopting and leaves the largest group where they are, because their constraint is AI knowledge rather than enthusiasm or concern. The authors are careful that the profiles are descriptive starting points, not diagnoses, and that any support strategy built on them needs independent evaluation.
+## What the five groups look like
 
-## How stable the five-profile solution is
+The retained solution has five profiles, one much larger than the rest. The large group, labeled Emerging Integrators, combines moderate general and applied data use with comparatively low AI knowledge and adoption. Four smaller groups account for the remainder: a Low-Engagement group reporting little on every measure, Data-Oriented Users with stronger data scores and low AI scores, Data-Intensive Integrators with the highest data use and moderate AI, and AI-Oriented Adopters at the other end — strong AI knowledge and adoption, weaker data capability.
 
-Four solutions from one to seven profiles were compared under a constrained model, and fit improved to five before flattening; the seven-profile solution contained an empty modal class. Robustness testing then re-estimated five and six profiles under a freer covariance structure across 50 random starts. The freer five-profile model fitted better and classified more sharply but produced a class of eight teachers, and three of the five configurations reproduced closely while AI-Oriented Adopters and Data-Oriented Users moved with the specification. Bootstrap likelihood ratio tests were reported but treated as non-decisive because repeated lower-bound p-values could not separate adjacent solutions. That combination, a defensible five-profile summary plus two provisional peripheries, is a more honest description than a claim of five stable teacher types.
+The asymmetry is the substantive finding. Within the data, AI knowledge went with AI adoption but only weakly with general data use, and the two data indicators moved together. So the preparedness question is not a single ladder. A teacher fluent with assessment spreadsheets or dashboard data is not thereby fluent with generative tools, and a teacher experimenting with chatbots may have little analytics practice. Concern about AI is close to flat across the groups, which rules it out as the main axis of difference.
+
+The structure is also softer than a list of five types suggests. Two of the smaller groups shifted when the model was re-estimated with a freer covariance structure, and the authors call those groups provisional. The label for each profile summarizes self-reported responses; the paper says directly that it does not establish observed classroom integration.
+
+## What it means for support
+
+For planning [[professional-training|professional learning]], the profiles argue for separate strands rather than one offering. AI training aimed at adopters will reach a small minority; the majority need basic generative-AI knowledge and hands-on use. Data training aimed at the data-intensive group will not help teachers whose constraint is AI knowledge. The Low-Engagement group may need a different approach again, since they report little on every dimension.
+
+The paper is careful about the leap from survey to strategy. Profiles describe how indicators co-occur; they do not identify what causes a teacher to move, nor what support would work. The authors present the profiles as a starting point for designing targeted training and for evaluating it, and caution that any strategy built on them needs its own test.
 
 ## What this means for practice
 
-- **Faculty developers.** Plan AI training and data-literacy training as separate strands; the largest profile needs basic generative-AI knowledge and hands-on adoption, while a small group needs analytics depth that AI workshops will not supply.
-- **School and district administrators.** Screen staff configurations rather than assuming a single readiness level, and expect roughly two-thirds of secondary teachers to sit at low AI knowledge and adoption with moderate data use.
-- **Researchers.** Report specification sensitivity alongside fit statistics, including covariance structure, entropy, smallest class size, and missing-data handling, since two of these five profiles changed with the covariance model.
-- **Assessment designers.** Prefer instruments that separate AI knowledge, AI adoption, concern, and data capability; a single composite score would average away exactly the asymmetry these profiles found.
+- **Faculty developers.** Plan AI training and data-literacy training as separate strands. The largest group needs basic generative-AI knowledge and hands-on adoption, while a small group needs analytics depth that an AI workshop will not supply.
+- **School leaders.** Do not assume one readiness level across staff. Expect a majority to be comfortable with data yet new to AI, and target the first AI sessions at that group.
+- **Instructors.** Check your own profile honestly: comfort with data or with one tool is not the same as understanding how generative models produce output, which is what students need modeled.
+- **Researchers.** Report specification sensitivity alongside fit, including covariance structure and missing-data handling, since two of these five profiles changed with the model.
+- **Policymakers.** Fund separate AI and data-literacy strands in teacher professional learning, and evaluate them, because the profiles are descriptive and not a tested prescription.
 
 ## Limitations
 
-- 2,865 of 9,672 item responses (29.62%) were missing, including all selected items for 46 participants, and single mean imputation does not represent uncertainty about them.
-- The design is cross-sectional and self-report, so it cannot show whether reported capability translates into enacted classroom practice.
-- The 372 teachers were a non-probability sample from Catalonia, so the profile proportions describe this sample rather than the wider teacher population.
-- Two profiles, AI-Oriented Adopters and Data-Oriented Users, were sensitive to the covariance specification and are interpreted provisionally.
-- Twenty-six ordinal items were compressed into five bounded 0-to-1 composites, a reduction that approximates the within-profile distributions.
-- The comparison between constrained and freer models used one imputed dataset, so recovery under alternative missing-data treatments is untested.
+- The study is cross-sectional and self-report, so it cannot show whether reported capability becomes classroom practice.
+- The teachers were a non-probability sample from one region, so the shares describe this sample, not all secondary teachers.
+- Nearly three in ten item responses were missing, and one fill-in value carried them forward, so the group boundaries are approximate.
+- Two of the five profiles were sensitive to the statistical specification and are interpreted only provisionally.
+- The comparison between candidate models rests on a single imputed dataset, so recovery under other missing-data treatments is untested.
 
 ## Citation
 

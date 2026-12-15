@@ -2,7 +2,7 @@
 title: "Customized GenAI Chatbots and Students' Ability to Write for a Specific Audience"
 source_url: "https://doi.org/10.1016/j.compcom.2026.103044)."
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 sources: ['raw/papers/genai-chatbots-audience-awareness-writing-2027.md']
 confidence: medium
@@ -28,65 +28,53 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-> **Synthesis:** Pottmeyer and colleagues (2027) placed three short, [[scaffolding|scaffolded]] audience-awareness exercises before a graded writing assignment. They raised the quality of students' audience tailoring whether a customized [[generative-ai|generative AI]] chatbot delivered them or an equivalent non-AI version did — the technology matched good practice but added nothing to it.
+
+> **Synthesis:** Pottmeyer et al. (2027) ran the same short sequence of audience-awareness exercises before a graded writing assignment in eight university courses, varying only whether students did the exercises with a customized [[generative-ai|chatbot]] or with websites, a checklist and a rubric. Both groups wrote better than classmates who got no extra practice, and the two groups did not differ from each other. The gain came almost entirely from how students used evidence. Students in all conditions felt more confident about writing for an audience, and the largest confidence gain came from the non-AI version. The exercises were the active ingredient; the model was a delivery mechanism, and an expensive one to build. The authors do not call the chatbot inert: it made a sequence possible that an instructor could not easily stage three times, and it matched the non-AI version at a cost a course would have to weigh. The comparison arm was an earlier semester rather than a simultaneous control, and the site was a selective university whose courses already taught the skill.
 
 ## Key Findings
 
-1. **Practice moved the writing; the platform did not.** Students who completed either version of the three-activity intervention outscored control classmates on an audience-awareness rubric, and the two intervention groups did not differ.
-2. **The gain concentrated in how students handled evidence.** Only one of the four rubric components separated the conditions: use of evidence. Vocabulary, tone, and level of expertise did not move.
-3. **Control students were nowhere near ceiling.** Even with motivated students and explicit instruction in six of the eight courses, the control mean sat in the sixties.
-4. **Self-efficacy rose in every condition.** In the three courses that ran pre- and post-surveys, students felt more confident writing for a particular audience afterward, regardless of condition.
-5. **The largest confidence jump came from the non-AI practice.** The one condition-by-time interaction in the survey was driven by the genAI- group, not the chatbot group.
-6. **This is a design claim rather than a tool claim.** The authors credit targeted, rubric-aligned, spaced practice with feedback, and warn that off-the-shelf tools would not reproduce it.
+1. **Practice improved the writing; the kind of practice did not.** Students who did either version of the three exercises scored higher on audience awareness than classmates who did none, and the two versions tied.
+2. **The gain showed up in one place only.** Of the four things the rubric scored, only use of evidence separated the groups; vocabulary, tone and level of expertise did not move.
+3. **Control students were far from ceiling.** Even with motivated students and explicit instruction in most courses, the comparison group averaged in the sixties on the rubric.
+4. **Confidence rose in every group.** In the courses that surveyed students before and after, all three groups felt more able to write for a particular audience by the end.
+5. **The non-AI version produced the largest confidence gain.** The only difference in how confidence grew favored the group that researched audiences on websites and checked itself against a rubric.
+6. **The design, not the model, is the expensive part.** Building and testing the three custom agents took a subject-matter expert, a learning engineer and two educational developers.
+7. **Off-the-shelf tools would not reproduce this.** The authors warn that students prompting a general chatbot on their own should not expect the same result.
 
 ## How the study was built
 
-The study ran in eight courses at a highly selective, research-intensive university in the midwestern United States, selected from twenty-eight applicants. Five disciplines appear, undergraduate through graduate, and every course already required an individual assignment written to a named audience outside the instructor — a recommendation report to a company's C-suite executives, an op-ed, an email to employees during a crisis. Across two academic semesters, 592 students took part.
+Eight courses at a selective research university in the Midwest were chosen from 28 applications, across five disciplines and both undergraduate and graduate levels. Each already had an individual assignment written to an audience outside the instructor — a recommendation report to a company's executives, an op-ed, an email to employees during a crisis — and each instructor had taught the course before. Across two semesters, 592 students took part.
 
-Each course fielded three conditions, with students randomly assigned within a course to one of the two intervention arms. The genAI+ arm completed three asynchronous modules built on customized ChatGPT 4o agents; the genAI- arm completed an isomorphic version with the same skills, active learning, and time on task, but researched audiences on instructor-provided websites and self-evaluated against a checklist. The third arm was a historical control: the same course, instructor, and assignment from a prior semester no more than eighteen months earlier, with drafts, feedback, timing, and assignment weight held constant.
+Within each course, students were randomly assigned to one of two intervention arms, with a historical control from the same instructor's earlier semester. The genAI+ arm completed three asynchronous modules built on customized ChatGPT agents that were given the assignment and the research rubric. The genAI− arm did the same three activities, with the same skills and time on task, but researched audiences on instructor-provided websites and checked their own work against a checklist. The sequence moved from comparing versions of a text written for different audiences, to building an audience profile, to rewriting for a new audience and getting feedback on the rewrite. Activities were released one per day, and the assignment that followed was the [[transfer-of-learning|transfer task]], written without AI.
 
-The activities moved from dependence toward autonomy. The first, 45-60 min, had students compare versions of a text written for different audiences, with genAI+ students prompting an agent to rewrite a sample for five audiences. The second, 30-45 min, had them build an audience profile of background, values, needs, and preferred tone. The third, 30-45 min, had them rewrite a standard text for a new audience, then either receive agent [[feedback]] built on the research rubric or run a guided self-evaluation. All reflections were written without AI. Canvas released one activity per 24-hour period, an application of [[retrieval-spacing-interleaving|spaced practice]], and completion earned participation points worth 1-5% of final course grades.
+## What the two versions produced
 
-Scoring used a four-component rubric — vocabulary, tone, level of expertise, use of evidence — on six levels from absent to achieved all the time, converted to percentages. Instructors rescored de-identified work from all conditions after grades were submitted, with prior academic performance as a covariate. The assignment itself served as the [[transfer-of-learning|transfer task]], one to three weeks after the modules, written without AI.
+Both intervention arms beat the control; neither beat the other. Control students averaged in the high sixties on the rubric and both intervention groups sat around 71, a move the authors describe as roughly half a letter grade from about ninety minutes of asynchronous work. Nearly all of the movement came from one of four components: use of evidence. Vocabulary, tone and level of expertise showed no condition effect. A covariate for whether the course already taught audience awareness dropped out, because students in courses that taught it scored higher overall but the intervention worked the same way in both kinds of course.
 
-## What the three conditions produced
+The survey result ran the other way. In the three courses that collected surveys in the control semester, students in every condition felt more confident by the end, and the biggest increase was in the non-AI group. The authors offer two readings without choosing: performance may be the more sensitive measure when a course already teaches the skill heavily, and a larger sample might expose a mechanism this subset cannot. What the survey measured was confidence, not demonstrated skill, and the two diverged here.
 
-Both intervention arms beat the control, and neither beat the other. Control students averaged 67% on the rubric; both intervention groups sat around 71%, a 4% increase the authors describe as roughly half a letter grade from a 90-minute asynchronous intervention. Nearly all of that movement came from one component: on use of evidence, control students scored significantly lower than both intervention arms, while vocabulary, tone, and level of expertise showed no condition effect. The no-AI arm scored higher on three of the four components — vocabulary, tone, and use of evidence — and the chatbot arm on level of expertise.
+## Why the AI added nothing, and when that is not the point
 
-A covariate for existing instruction dropped out. Students in courses that already taught audience awareness outperformed students in courses that only named an audience in the prompt, but it did not interact with condition, so the authors removed it. Background instruction raised everyone's floor without changing what the intervention did.
+The affordances the study used — role play across audiences, rapid generation of worked examples, instant feedback — are the usual reasons to bring a chatbot into a writing course. None beat a checklist and a set of websites. What did work was spacing three short exercises before the draft, aligning each to a rubric component, and requiring a reflection written without AI.
 
-## The self-efficacy subset
-
-Three instructors ran the pre- and post-survey in their control semester as well, giving a subset for a two-way mixed analysis with prior performance as a covariate. Students in all three conditions reported significantly higher [[self-efficacy]] for writing to an audience at post than at pre. The condition-by-time interaction was significant, and the genAI- group's improvement was larger than either of the others.
-
-That inverts the performance pattern. The authors offer two readings without settling on one: performance may be the more sensitive measure when a course already teaches the skill heavily, and all three self-efficacy courses were high-support, so even control students were getting instruction. A larger sample might expose a mechanism this subset cannot.
-
-The survey was a composite of two six-item sets on confidence in adapting arguments to an audience: belief, not demonstrated skill, and the two diverged here.
-
-## What it means when the AI adds nothing
-
-The affordances the intervention used — role play across audiences, rapid generation of many worked examples, instant and varied feedback — are the usual reason to bring a chatbot into a writing course. None beat a checklist and a set of websites. What did was spacing three short exercises before the draft, aligning each to a rubric component, and requiring a reflection written without AI.
-
-The authors are careful about what this means. It does not mean chatbots are inert: the genAI+ arm did as well as the genAI- arm, and the technology creates practice that would otherwise not exist in a course where an instructor cannot stage audience analysis three times. It does mean the pedagogical design, not the model, is doing the work, and a chatbot bolted onto a weak activity will not rescue it.
-
-An implementation warning applies. Building and testing the agents took significant effort — a subject matter expert, a learning engineer, and two educational developers defined the skills, wrote the rubric, and quality-assured outputs — and students using off-the-shelf tools with their own prompts should not expect these results. The [[generative-ai|chatbot]] is a delivery mechanism for a designed sequence, and the sequence is the expensive part.
+The authors are careful about what this means. It does not mean chatbots are inert: the agent arm matched the other and made possible a sequence an instructor could not easily stage three times. It does mean the design, not the model, does the work, and an off-the-shelf tool bolted onto a weak activity will not rescue it. The [[generative-ai|chatbot]] here is a delivery mechanism for a designed sequence, and the sequence is the costly part. A course that wants audience practice for the first time can start with the non-AI version, which matched the agent at a fraction of the cost.
 
 ## What this means for practice
 
-- **Instructors.** Put audience practice before the draft, not after it. The modules ran one to three weeks out, and the gain showed up on the assignment that followed.
+- **Instructors.** Put audience practice before the draft, not after. The modules ran one to three weeks ahead and the gain appeared on the assignment that followed.
 - **Instructional designers.** Build each activity against a named rubric component and end with feedback on the student's own rewrite. The only component that moved was the one the activities kept returning to.
-- **Faculty developers.** Treat the non-AI version as a legitimate first implementation. Websites, a checklist, and a written reflection matched a customized agent at a fraction of the cost.
+- **Faculty developers.** Treat the non-AI version as a legitimate first implementation. Websites, a checklist and a reflection matched a customized agent.
 - **Course teams in low-support disciplines.** Start here if the course asks for audience-tailored writing but teaches nothing about audience. Students with existing instruction started higher; students without it have further to climb.
+- **Program leaders.** Do not fund the chatbot before the sequence. The evidence says the short, spaced, rubric-aligned practice is what changed the writing, and it can be delivered without AI.
 
 ## Limitations
 
-- **One skill, four components.** Audience awareness was operationalized as vocabulary, tone, level of expertise, and use of evidence; other outcomes may behave differently.
-- **Elite, writing-rich sample.** The site was a highly selective research university where student familiarity with genAI is high, many courses already taught the skill, and eligibility required an individual rather than a group assignment — which excluded several STEM courses that taught no audience awareness at all, the setting where the intervention might matter most.
-- **Historical control.** The comparison arm was a prior semester taught by the same instructor, not a concurrently randomized group, so term and cohort differences are controlled by design choices rather than randomization.
-- **Small self-efficacy subset.** Only three courses collected control-semester surveys, and all were high-support courses, so the survey findings describe a narrow slice.
-- **Tool and version dependence.** The agents were purpose-built on ChatGPT 4o with the assignment and rubric in their knowledge base; results are tied to that configuration and to the testing effort.
+- Audience awareness was measured as four components; other writing outcomes may behave differently.
+- The site was a highly selective university where familiarity with AI is high and many courses already taught the skill. Eligibility required an individual assignment, which excluded several STEM courses that taught no audience awareness at all.
+- The comparison arm was a prior semester taught by the same instructor, not a concurrently randomized group.
+- Only three courses collected control-semester surveys, and all were high-support courses.
+- The agents were purpose-built on ChatGPT 4o with the assignment and rubric in their knowledge base; results are tied to that configuration and to the testing effort behind it.
 
 ## Citation
 

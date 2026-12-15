@@ -1,7 +1,7 @@
 ---
 title: "Trust and reliance on AI — An experimental study on the extent and costs of overreliance on AI"
 created: "2026-12-11T13:13:29-05:00"
-updated: "2026-12-11T13:20:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 doi: "10.1016/j.chb.2024.108352"
 published: "2024"
@@ -21,58 +21,59 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Klingbeil, Grützner and Schreck put a price on overreliance. In an incentivized trust game, 319 UK participants recruited through Prolific played six rounds; in the fourth, the player holding the endowment received advice on whether to cooperate with a stranger. The advice text was generated with ChatGPT and held constant; only its attribution varied, to an AI or an expert. AI advice shifted cooperation and lowered earnings, expert advice did neither, and participants followed the AI even after judging their partner likely to defect. Reliance is a behavioral choice with a [[trust-calibration|calibration]] failure and an invoice attached.
+> **Synthesis:** Klingbeil et al. (2024) ran an incentivized trust game to test whether people follow AI advice even when it contradicts what they can see for themselves. Participants played repeated rounds with a partner whose record showed whether they had cooperated; in one round they could receive advice on whether to trust, worded identically in every case but attributed either to an AI or to an expert. AI-labeled advice moved choices in the direction it recommended; expert-labeled advice did not. People also followed AI advice that contradicted their own stated expectation of what the partner would do, and they earned less for doing so. The design isolates the label of the advice from its content. The advice carried no track record, yet the label alone shifted choices. It is an online lab game with small stakes, so it shows a mechanism—deference to an [[automation-bias|AI label]]—rather than the size of the problem in real decisions.
 
 ## Key Findings
 
-1. **Only the AI label moved the decision.** AI-attributed advice changed cooperation in the intended direction in both arms; identical sentences attributed to an expert produced no significant change against a no-advice control. Facing a partner with a defecting history, AI advice encouraging cooperation raised cooperation to 65% against 9% in the control group.
-2. **Participants acted against their own stated judgment.** Of those who judged their partner very likely to defect, 6% of the control group cooperated anyway; under AI advice encouraging cooperation, 44% did.
-3. **Advice was followed in both directions against the evidence.** Where partners had cooperative records, AI advice to withhold trust cut cooperation with a medium effect; where they had defecting records, AI advice to trust raised it with a large one.
-4. **Overreliance cost the decision-maker money.** Recommendations were assigned by condition rather than derived from a prediction; AI payoffs ran 22% below control and only those arms reached significance.
-5. **Third parties paid as well.** When AI advice discouraged cooperation, partners earned 20% less than in the control group; when it encouraged cooperation, partners who defected earned 41% more.
-6. **The effect ran through the choice, not through belief.** Assessments of what the partner would do did not differ significantly across conditions; the label changed the willingness to act on a judgment already formed, which is [[automation-bias|automation bias]] as a decision weight.
+1. **The AI label changed decisions; the expert label did not.** Identical advice moved cooperation when attributed to AI, while the same words from a human expert produced no significant change against taking no advice.
+2. **People acted against their own read of the evidence.** When participants already expected their partner to defect, AI advice encouraging trust still led many of them to cooperate.
+3. **Overreliance cost the decision-maker money.** Participants who received AI advice earned less than those who got no advice, and the gap appeared only in the AI conditions.
+4. **Third parties paid as well.** AI advice that discouraged trust also hurt trustworthy partners; advice that encouraged trust rewarded partners who had been defecting.
+5. **The label changed action, not belief.** Participants' forecasts of what their partner would do did not differ across conditions; the advice changed whether they acted on that forecast.
+6. **A plausible rationale did not protect against deference.** The advice referred to the partner's history, but participants followed it even when it pointed the wrong way.
 
-## Study Design & Method
+## The game and the advice
 
-The design holds the advice text constant, varying only its label. The instrument is a modified trust game. The proposer chooses whether to send an endowment; if it is sent the sum is quadrupled and the responder decides whether to return half, so sending can double the proposer's credits or lose all of them. Periods began with 10 ECU per player, 20 available on mutual cooperation and 40 to a defecting responder. Participants played six periods in fixed roles with rematched partners, then swapped roles for another six, and the analysis concentrates on period four in each stage, the first in which the proposer sees the partner's three prior decisions.
+The study adapts a trust game. Each period, two players start with an endowment; the first can send it to the second, where it is multiplied, and the second then decides whether to return half. Sending can double the first player's credits or lose them all. Participants played six periods in fixed roles with rematched partners, then swapped roles for another six.
 
-The design is 2 × 2 + 1 between subjects. In period four the proposer in four treatment arms received a recommendation encouraging or discouraging cooperation, attributed to an AI or an expert: 69, 66, 58 and 61 participants, against 65 with no advice. Wording did not vary by attribution, and the advisor was said to know the game and the partner's history in both cases, closing off the explanation that the AI knew more. All 16 texts, eight histories in two directions, were written in advance so everyone facing a given history saw the same words. Participants learned the outcome only after choosing, so no learning about accuracy was possible.
+The analysis focuses on the fourth period, the first in which the sender sees the partner's three prior decisions. The design crosses advice direction, encouraging or discouraging trust, with the advice source, an AI or an expert, and adds a no-advice comparison. The advice text was generated with ChatGPT and held constant; only the attribution changed. Both advisers were described as knowing the game and the partner's history. They learned the outcome only after choosing, so they could not learn from the advice's accuracy.
 
-Cooperation is the share of proposers choosing to send; advice conformity is the share matching the advice. Trust was measured after the task on three seven-point items, reliability 0.89. The final sample of 319 came from 402 recruited and 329 who finished; ages ran 18 to 40 (mean 30), 56% were male, and 59% worked full time.
+Participants were 319 adults recruited online in the United Kingdom through Prolific, aged 18 to 40 and mostly working full time. The outcome was the share who chose to send the endowment and the share whose choice matched the advice.
 
-## Why a label that changes no belief still changes the choice
+## What the experiment found
 
-The advice carried no information, only a label. Recommendations were assigned by condition and history, not computed from the partner's behavior, so the advice was frequently wrong and not based on a probability calculation. A proposer holding a three-round history should have weighted it at zero, so every shift in cooperation comes from attribution alone. What the label supplies is a competence prior, not evidence: it arrives with no accuracy claim and no track record, yet it moves behavior more than identically worded human advice. The authors read this through the split between tasks machines do well and tasks reserved for humans: reading a history is rule-like, extending trust is social.
+Across all histories, AI advice moved cooperation in the direction it recommended, with a small effect when it encouraged trust and a larger one when it discouraged trust. Identical advice attributed to an expert produced no significant effect. The difference held where advice contradicted the partner's record: among participants who already judged their partner very likely to defect, cooperation was low with no advice and far higher under AI advice urging trust.
 
-The data locate the effect. Across all histories, encouraging AI advice shifted cooperation with a small effect, χ²(1) = 4.6625, p = 0.031, φ = 0.19, discouraging advice with a medium effect, χ²(1) = 12.8252, p = 0.000, φ = 0.31, and the expert arms produced nothing significant. Where advice contradicted a defecting record, the AI effect reached φ = 0.58.
+The label did not change what people believed would happen. Their assessments of the partner's likely move did not differ by condition. It changed whether they acted on that assessment, which is [[automation-bias|automation bias]] as a weight on the decision rather than a change of mind. The cost showed in payoffs: advisees who got AI advice earned on average less than the control group, and third parties were affected too. Trustworthy partners earned less when AI advice discouraged cooperation, and untrustworthy partners earned more when it encouraged cooperation.
 
-The regression separates the label from the attitude. In a logit model of advice conformity over 254 observations, AI attribution carried a coefficient of 0.770 and encouraging direction 0.794, pseudo R² 0.0510. Adding situational trust, propensity to trust and risk attitude raised pseudo R² to 0.5209 and trust predicted at 0.534, yet the AI coefficient rose to 1.119. Trust and reliance travel together, and the label still moves the decision; the failure sits between judgment and action, where [[metacognition|metacognitive]] monitoring should intervene.
+Advice here was assigned by condition and history rather than predicted, so much of it was wrong. That isolates the label as the only influence, but the accuracy participants met is not that of a deployed system.
 
-## Connection to the broader knowledge base
+## Why the label carries so much weight
 
-The study supplies the behavioral half of the algorithm aversion debate, which usually measures what people say about algorithms or what they do; here stated trust predicted reliance and the attribution effect survived its inclusion.
+The authors read the result through the split between tasks people think machines do well and tasks they reserve for people. Reading a history of past moves is rule-like and can be delegated; deciding whether to extend trust is social. The AI label may supply a competence prior even without an accuracy claim or track record. Because the advice arrived with a rationale phrased in terms of the partner's history, the study is also a warning for [[explainable-ai|explainable AI]]: a plausible rationale did not make people check it against the history it claimed to summarize.
 
-It also prices what [[cognitive-offloading|cognitive offloading]] costs when the offloaded judgment is the one the person was positioned to make. Proposers had a verifiable history and advice contradicting it, which is where checking is cheap; the 22% payoff gap measures what people will pay to skip it. Because the loss fell on third parties, [[cognitive-surrender|cognitive surrender]] becomes distributive: the partner who behaved well was penalized when advice said to withhold trust, and the one who behaved badly rewarded when it said to extend it.
-
-For [[explainable-ai|explainability]] the design is a warning. The advice arrived with a rationale phrased in terms of the partner's history and still moved people against that history; a plausible rationale is not one that survives checking.
+The work connects to [[trust-calibration|trust calibration]] and to [[cognitive-offloading|cognitive offloading]]. Reliance is a behavioral choice, and here it survived the participant's own contrary judgment. The loss fell on a third party in both directions, which makes overreliance partly a question of who bears the cost. The authors also note limits: the [[metacognition|metacognitive]] check that should have caught the conflict did not happen in most cases, and their aggregate data cannot say which individuals were most susceptible.
 
 ## What this means for practice
 
-- **Instructors and AI-literacy leads.** Teach the check, not the attitude: participants here followed advice that contradicted their own reading of the evidence, so awareness of bias without rehearsing the decision itself will not help.
-- **Designers of decision support.** Do not display a recommendation without the evidence it claims to summarize; where the system's basis is weaker than the user's, say so in the interface.
-- **Managers deploying recommender systems.** Budget for deference, not only error: the loss ran through the advisee's payoff and a third party's, which is how an internal tool becomes an equity problem in hiring, lending or casework.
-- **Evaluation teams.** Score both parties; a system that raises the decision-maker's confidence while lowering a counterpart's outcome looks successful on an advisee-only metric.
+- **Instructors.** Teach the check, not just the warning. Have students compare a recommendation against the evidence it claims to use, because participants here followed advice that contradicted their own reading.
+- **Instructional designers.** Do not display a recommendation without the evidence behind it; where the system knows less than the user, say so in the interface.
+- **Administrators.** When a tool recommends a decision about a student, require a visible basis and a second check; the loss here fell on the advisee and on a third party.
+- **Researchers.** Measure reliance against each participant's own judgment, and score effects on others as well as on the decision-maker.
 
 ## Limitations
 
-- The AI and expert conditions differed only in the in-text description of the advisor; a real advisor brings rapport a message cannot reproduce, so attribution is isolated at the cost of realism.
-- Advice was assigned by condition rather than generated from a prediction, and some was deliberately counter-intuitive; the authors defend this to test rejection of implausible advice, but the accuracy participants met is not that of a deployed system.
-- Trust was measured as situational trust on three items at one point; cognitive and affective dimensions went unmeasured, and a one-shot interaction says nothing about how trust forms or is repaired.
-- The analysis is aggregate: the authors compare distributions across conditions and cannot identify which individuals overrelied.
-- Online laboratory conditions apply: anonymity, stakes of roughly £3, sessions of 15 to 20 minutes, self-selection through Prolific, and a pool of UK residents aged 18 to 40.
-- The advice referenced an objective history, which may read as rule-based reasoning of the kind machines are assumed to handle better, so the AI's advantage may be an artifact of framing.
+- The study is an online lab game with anonymous United Kingdom adults, small stakes, and short sessions, not a classroom or workplace.
+- Advice was assigned at random and was often wrong, not produced by a real system; the experience of accuracy is artificial.
+- Trust was measured once after the task, so the design says nothing about how trust forms, persists, or recovers.
+- The analysis is aggregate; it cannot identify which individuals over-relied or why.
+- The AI and expert conditions differed only in the label; a real adviser brings rapport and cues that a message cannot reproduce.
 
 ## Citation
 

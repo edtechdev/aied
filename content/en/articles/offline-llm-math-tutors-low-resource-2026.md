@@ -1,7 +1,7 @@
 ---
 title: "Offline LLM Math Tutors for Low-Resource Students: Reasoning Reliability, Retrieval Grounding, and Quantization"
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-13T10:55:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 sources: ['raw/papers/offline-llm-math-tutors-low-resource-2026.md']
 confidence: medium
@@ -27,65 +27,49 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-> **Synthesis:** Cervera (2026) asks whether small open models, compressed to 4-bit precision and run without a network, can tutor arithmetic well enough to matter for the students that cloud-dependent tools never reach, and finds that retrieval with solved examples helps only some of them — a property of how a model was built rather than of how many parameters it carries.
+
+> **Synthesis:** Cervera (2026) tested whether small language models, compressed to 4-bit precision and run without an internet connection, can serve as math tutors for students whose schools have neither reliable internet nor modern hardware, and whether feeding the model solved examples before it answers makes it more reliable. Across a set of open models, retrieval helped some, made little difference to others, and hurt one — a pattern that followed the model rather than its size. The best configuration answered about half of the step-by-step arithmetic tutorials it was given. The thesis concludes that an offline tutor is feasible on ordinary hardware but wrong too often to be left alone with a student, and that a teacher or student should check its working. The finding is a warning against treating an offline AI tutor as a solved problem: a school that buys one still has to choose the model and check its answers. No students or teachers took part, so whether it helps anyone learn is untested.
 
 ## Key Findings
 
+1. **A small offline model can run on an ordinary laptop.** During a short deployment check, a compressed model answered problems in usable time without a graphics card or a network connection.
+2. **Solved examples helped some models and hurt one.** Supplying retrieved worked examples raised accuracy for models that could use them, did nothing for several others, and lowered accuracy for one.
+3. **Size did not predict which models benefited.** A smaller model gained where a larger one did not, so choosing one means testing it with its retrieval setup rather than picking the biggest model.
+4. **The best model was still wrong about half the time.** Its accuracy is too low to leave a student unsupervised with the tutor, though it could serve as a worked example to check.
+5. **Right answers rarely came with misleading working.** When a model reached the correct answer, its working usually overlapped the reference solution, though the check only looks for numbers in common.
+6. **The evaluation caught a flaw in its own test.** Duplicated problems let the retrieval system return the exact problem being asked, inflating early results; the author fixed the pipeline before reporting.
+7. **Nobody was taught with it.** The thesis measured model outputs on existing tutoring dialogues; no student or teacher tested whether such a tool improves learning.
 
-1. **Compression makes a tutor portable, not trustworthy.** In 4-bit quantization, which cuts memory by about three quarters, the strongest configuration answered only about half of the shorter-split problems correctly.
-2. **Retrieval's benefit tracks the model, not its size.** [[rag|RAG]] raised answer accuracy for some small models, moved it little for several others, and lowered it for one.
-3. **The best offline configuration sits below every baseline it was compared with.** Phi-3 Mini with RAG reached about 51% answer accuracy against 60% for the smallest MathTutorBench model, a large gap on a related problem-solving task.
-4. **The retrieval pipeline was contaminated by the dataset's own duplicates and had to be repaired.** The splits repeat problems at high rates, so an early pipeline could hand the model the problem under test as a "similar example."
-5. **Right answers rarely came with explanations that ignored the reference reasoning.** The answer-only outcome stayed under 1% in every model and condition, never exceeding 0.7%.
-6. **Offline inference was demonstrated on consumer hardware, not evaluated at scale.** On a MacBook Air with no GPU, 4-bit versions of two models ran at usable speeds across a small sample of problems.
-7. **What was measured is model output on dialogues, not learning.** No students or teachers took part, so the thesis can say how often a compressed model answers correctly, and nothing about whether a student learns more.
+## Why offline matters, and what was tested
 
-## The access problem the thesis starts from
+The thesis starts from a practical gap: most AI tutoring tools assume a reliable connection to a large cloud-hosted model, which leaves out students with bad internet or modest hardware. Small models compressed to 4 bits can run locally, at the cost of some reasoning. The author evaluated eight open models from 1.1 to 7 billion parameters under 4-bit quantization, each with and without a retrieval step that pulled solved examples into the prompt. The test set was a public corpus of tutor-student dialogues built on grade-school arithmetic word problems, in English, split by dialogue length into a short and a long set. Two measures were used: did the final answer match, and how much did the explanation overlap the reference solution.
 
-Existing AI tutoring systems assume a reliable connection to a large cloud-hosted model, excluding students who lack the bandwidth or hardware. The thesis treats this as a [[digital-divide|digital divide]] question rather than a model-quality one: the capability exists, and the deployment assumption keeps it out of reach. Small quantized models run locally on modest machines, but compression strips out parametric knowledge that multi-step arithmetic depends on. The wager: if accuracy is partly a retrieval problem, grounded small models could approach hosted reliability, making offline deployment a viable alternative rather than a degraded fallback.
+## What the models did
 
-## Eight models, one compression setting
+Retrieval helped three models by a consistent margin on both splits, made little difference to four, and lowered accuracy for one. The averages were misleading: the overall gain was driven almost entirely by the three models that benefited. The strongest model, a 3.8-billion-parameter model with retrieval, answered about half the short-dialogue problems and fewer of the longer ones. Against published results for larger tutoring models on a related benchmark, even that best configuration fell below every model reported, including the smallest.
 
-The eight models span 1.1 to 7 billion parameters across five families: TinyLlama-1.1B, Qwen2.5-1.5B-Instruct, Gemma-2-2B, Phi-2 (2.7B), Qwen2.5-3B-Instruct, Phi-3-Mini (3.8B), Qwen3-4B, and Mistral-7B-Instruct. Selection is built for comparison, not a leaderboard: three Qwen sizes allow within-family scaling, Phi-2 and Phi-3 Mini allow a predecessor-successor comparison, and Gemma 2B and Mistral 7B bracket the range with different architectures.
+Explanations were a softer target than answers. Because the explanation measure only checked for numbers shared with the reference, scores were far higher than answer accuracy, and the rate at which a model got the answer right through a disconnected explanation was under one in a hundred across all models. The author flags that limit: it shows models were not obviously rejecting their own reasoning, not that the reasoning was sound. The failure analysis shows why answer accuracy alone is not enough. One model's response to a bicycle-and-tire puzzle multiplied the bike count instead of the tire count and compounded the error; the strongest model reasoned correctly through four steps and then ran out of its 256-token generation limit before stating the answer, and was scored wrong. Duplicate problems in the corpus also meant an early version of the retrieval step could serve a problem as its own example; the author found this and reran everything on a de-duplicated corpus.
 
-All [[llm|language models]] were quantized to 4 bits with NormalFloat4 through bitsandbytes, with double quantization and float16 computation. The authors intended GGUF models under llama.cpp, which runs on CPU only and matches the intended scenario, but dropped that route after repeated compatibility problems on the computing cluster. NF4 compresses to the same precision but needs a GPU, so the main experiment does not itself demonstrate the CPU-only target; two models and 15 problems make the deployment check a feasibility test, not a measure of real-time tutoring.
+## What the thesis offers a low-resource classroom
 
-## What solved examples changed, and for whom
-
-Retrieval was deliberately simple: problems and reference solutions from the shorter split were embedded with all-MiniLM-L6-v2 and indexed in FAISS with exact L2 search, and the three nearest neighbors were inserted into the prompt as [[worked-examples|worked examples]] before the problem to be solved. This is few-shot prompting with examples chosen by similarity rather than fixed in advance.
-
-The contamination bug matters more than its fix suggests. Because problems recur across dialogues, the index often held the problem being tested along with its answer, so a model could be shown its own solution and credited for copying it. The fix filters any entry whose problem text exactly matches the query, searching a wider pool first. All reported results use the corrected pipeline, so gains come from similar rather than identical examples.
-
-Three patterns emerge. Phi-3 Mini, Qwen3-4B, and Mistral 7B gain consistently on both splits, up to 23.0 points for Qwen3-4B. Four models barely move. Phi-2 gets worse, the finding that most complicates the story: it is not merely unable to use retrieved context but appears to be thrown by it, perhaps by blending example with problem. The average gain across all eight models, 5.7 points on the shorter split and 4.5 on the longer, therefore misleads; restricted to the three that benefit, it is closer to 15 points.
-
-Explanation accuracy sits above answer accuracy everywhere, from 38.8% to 84.2%, and the metric explains why: a response counts as explaining correctly if at least 50% of the reference solution's numbers appear in it. TinyLlama scores around 40 to 47% on explanations while answering almost nothing correctly.
-
-## What the evaluation can and cannot claim
-
-The design supports claims about output correctness under specific conditions: answers scored by exact match against a reference answer pulled from a `FINAL ANSWER:` line, explanations by the number-overlap proxy. It supports no claim about learning. The dialogues are existing transcripts, and no learner used the system, so higher accuracy is a property of the model, not evidence of a tutoring effect.
-
-Three limits narrow this. Each condition ran once, without repeated seeds, so no variance or confidence intervals are reported and the directional patterns rest on their consistency across models. The 256-token cap truncated responses mid-reasoning, which a manual check found affected a substantial fraction of Phi-2's responses and a smaller share of Phi-3 Mini's, so part of the measured gap reflects generation limits rather than arithmetic ability. And the comparison to published [[benchmark|benchmark]] results is unmatched in dataset, prompting, and metric, so the distance to larger models is approximate.
-
-The practical reading fits those limits. A model wrong on roughly half its problems should not be trusted unsupervised, but one whose explanations track the reference approach far more often than its final number does can still serve as a checkable worked approach for a student or teacher to review and correct.
+An offline tutor that is wrong half the time is not a tutor. It is closer to a supply of worked examples that a teacher or student has to check. The thesis's more useful contributions for that setting are procedural: test candidate models on your own problems, with and without your retrieval setup, and read the explanations as well as the answers.
 
 ## What this means for practice
 
-- **Educational technology developers.** Treat model choice as an empirical test, not a spec sheet decision. Benchmark the candidate with the retrieval setup intended for deployment: a model that ignores retrieved context wastes the architecture, and one confused by it performs worse than with no retrieval at all.
-- **Researchers.** Report the retrieval configuration alongside the model: a quantized model's accuracy without its pipeline is not the number a deployment would see, and a contaminated index can manufacture large gains.
-- **Instructors.** Frame an offline tutor as a worked example to check rather than an answer key, and keep a human in the loop where a plausible explanation accompanies a wrong number.
-- **Instructional designers.** Budget for explanation review, not just answer review: the failure that harms learners is the confidently reasoned wrong walkthrough, and current metrics for catching it are weak.
-- **Equity designers.** Hardware is the new gate: a 4-bit model that runs on a laptop removes the connectivity barrier but replaces it with a device-dependent capability threshold — the same [[equity-in-ai-education|equity]] problem in a different form.
+- **Instructional designers.** Treat an offline model as a worked-example or hint source that a teacher has checked, not a replacement for a tutor; test candidates on local problem sets with and without retrieval.
+- **Instructors.** Ask students to compare the model's steps with the textbook solution and to say where it goes wrong; that is the skill the tool can support now.
+- **Policymakers.** Offline models lower the hardware and connectivity bar, but procurement should require a local accuracy check in the language and curriculum they will be used in.
+- **Researchers.** The evaluation needs real learners, a step-level check of reasoning rather than number overlap, and validation on the hardware the tool is meant to run on.
 
 ## Limitations
 
-- **Scope of the thesis.** The study covers English arithmetic word problems drawn from GSM8K by way of MathDial-Bridge; nothing here establishes how these models handle algebra, geometry, or another language.
-- **Simulated dialogue rather than students.** MathDial conversations involve simulated students and Bridge dialogues come from novice tutors, and no learner or teacher was observed, so results are not learning outcomes.
-- **Retrieval contamination is only partly closed.** Exact-match self-retrieval was fixed, but the retrieval corpus and evaluation set draw from the same pool, and paraphrased near-duplicates were not ruled out.
-- **A proxy for explanation quality.** The 50% number-overlap threshold was chosen for reproducibility and never validated against human judgment, so the low rate of misleading explanations may understate the problem.
-- **Single runs and a token cap.** One run per condition with no confidence intervals, plus a limit that truncated some correct reasoning chains, means small differences between models should not be treated as reliable.
-- **Hardware variance.** The main experiment ran on GPU infrastructure with NF4 while the target is CPU-only GGUF inference, and the two-model, 15-problem check does not establish performance across low-resource devices.
+- A master's thesis, not a peer-reviewed journal study; each model was run once per condition with no repeated runs or statistical tests.
+- Responses were cut off at a 256-token limit, so some answers scored wrong were truncated rather than mistaken.
+- Explanations were scored by how many numbers they shared with the reference solution, not by whether the reasoning was valid.
+- The evaluation ran on graphics-card hardware; the fully offline laptop deployment was only spot-checked on two models and a handful of problems.
+- Arithmetic word problems from one English-language grade-school source; other mathematics, other languages and classroom use are untested.
+- Problem-level duplication was high, and near-duplicate contamination beyond exact matches was not separately ruled out.
 
 ## Citation
 

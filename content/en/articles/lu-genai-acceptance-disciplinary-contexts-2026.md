@@ -1,7 +1,7 @@
 ---
 title: "Generative AI Acceptance for Learning-Material Design Across Three Disciplinary-Institutional Contexts: Symmetric, Configurational and Predictive Evidence"
 created: "2026-12-12T17:56:09-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 authors: ["Dang-Nhac Lu", "Nhat-Quang Le", "Gia-Bao Lu", "Tuan-Ha Vu"]
 venue: "Education Sciences"
@@ -29,58 +29,56 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
 
-> **Synthesis:** Lu and colleagues (2026) surveyed 605 students and staff at six Vietnamese universities and grouped them into communication, engineering and economics. A technology acceptance model estimated on the pooled sample can report that a construct does not matter when it matters a great deal in some parts of that sample: perceived usefulness and perceived risk both look null when pooled, then diverge sharply by field — usefulness has no effect in communication and a substantial one in economics, while risk predicts intention only among engineering respondents. Using three analytical frames on the same respondents, they argue the acceptance mechanism is not one mechanism but three, and that [[differential-effects-across-learner-groups|averaging across disciplines]] describes no actual group. Their second finding runs against [[technology-acceptance-model|TAM]]'s dual-factor expectation: perceived risk correlates positively with intention in every field, which they read as salience — concern grows with exposure — rather than as deterrence.
+> **Synthesis:** Lu et al. (2026) asked whether the reasons students and staff intend to use [[generative-ai|generative AI]] to design learning materials are the same across academic fields. They surveyed 605 students and staff at six Vietnamese universities, grouped into communication, engineering and economics, and analyzed the same answers three ways. Pooled, a standard acceptance model found that perceived usefulness and perceived risk did not predict intention at all. Split by field, usefulness had no effect in communication and a substantial one in economics, social influence dominated in communication, and risk was the only predictor that mattered in engineering. In every field concern about risk moved with intention rather than against it, which the authors read as salience: people who know the tool notice its failures. The design cannot separate a field from its institution, so the findings describe three academic contexts rather than three disciplines. The practical claim is that a single campus-wide survey can report an average that no department recognizes as its own.
 
 ## Key Findings
 
-1. **The pooled model hid three effects.** Perceived usefulness and perceived risk were indistinguishable from zero in the pooled sample, and facilitating conditions sat on the significance boundary. Within fields, usefulness ranged from no effect to a substantial positive one, and risk from a small negative to a moderate positive.
-2. **Each field has a different engine.** Social influence dominated among communication respondents, perceived usefulness among economics respondents, and perceived risk among engineering respondents. Explained variance was comparable across fields, between 0.470 and 0.524, so the fields are organized differently rather than modeled unevenly.
-3. **Perceived risk moved with intention, not against it.** The association was positive in all three fields and strongest where technical command was greatest; adjusted for the other antecedents it stayed significant only in engineering. The authors read the scale as measuring how salient risks are to someone who has used the tool, since you cannot notice fabricated output without meeting it.
-4. **The between-field differences are exploratory, not established.** Four differences were nominally significant among constructs that passed invariance testing; three survived false-discovery-rate control and none survived a Holm correction, and all four were smaller than the study's minimum detectable effect. Only the two risk differences rest on coefficients the measurement model separates in both fields compared.
-5. **Engineering respondents did not distinguish the enablers.** Usefulness, ease of use, facilitating conditions and social influence collapsed into one undifferentiated judgment of whether the tool works, with three heterotrait-monotrait ratios above the threshold. This is why individual enabler coefficients within engineering are not interpreted one by one.
-6. **Aggregating indicators cost nothing measurable.** Collapsing 26 indicators into five construct means produced no detectable loss of predictive accuracy, and a random forest matched the linear benchmark to within a rounding error. The authors read this as a limit on the case for indicator-level machine learning at this sample size.
-7. **A null can be an artefact of aggregation.** The pooled model predicted acceptably well out of sample while describing no observed group, which is the paper's methodological claim: adequate prediction does not license substantive conclusions about a mechanism.
+1. **A pooled survey hid three different reasons to adopt.** Averaged together, usefulness and risk looked irrelevant; within fields they ranged from no effect to a substantial one, and in opposite directions.
+2. **Each field settled the question on its own terms.** Communication respondents moved with social influence, economics respondents with usefulness, engineering respondents with perceived risk.
+3. **Risk went with intention, not against it.** Concern about risk was associated with a greater intention to use the tool in every field, not less, and most strongly among engineers.
+4. **The gaps between fields are provisional.** Only two of the four differences the study flagged rest on constructs the measurement model keeps separate in both fields compared.
+5. **Engineers did not separate the enablers.** Among engineering respondents usefulness, ease of use, social influence and facilitating conditions collapsed into one judgment of whether the tool works.
+6. **The outcome was intention, not use.** Respondents said whether they meant to use the tool; the study did not observe them doing it.
 
 ## What the study did
 
-Data came from an online questionnaire fielded in October and November 2026 at six Vietnamese public universities, yielding 696 responses. Twenty uniform responders and 71 respondents under 18 were removed under rules fixed before analysis, leaving 605: 335 in communication and social sciences, 164 in engineering and technology, and 106 in economics and business. The instrument measured six constructs with 31 five-point items adapted from TAM and UTAUT and reworded for the task of designing [[learning-design|learning materials]] with generative AI.
+The data came from an open online questionnaire at six public universities in Vietnam in late 2026: 696 responses, reduced to 605 after removing respondents who gave the same answer to every item and those under 18. Communication and social sciences supplied 335, engineering and technology 164, economics and business 106. Nearly all were students, so the results speak to how learners approach making their own study materials rather than to how lecturers design teaching. The instrument measured six familiar constructs — usefulness, ease of use, social influence, facilitating conditions, perceived risk and intention — reworded for designing [[learning-design|learning materials]] with AI.
 
-Three analyses ran on the same respondents: a partial least squares structural model estimated pooled and per field, after measurement invariance testing; a fuzzy-set qualitative comparative analysis asking which combinations of conditions suffice for high intention; and a matched-fold comparison of five predictive models with a Shapley decomposition of indicator weights.
+Three analyses ran on the same respondents: a structural model estimated once on everyone and once per field, a configuration analysis of which combinations of conditions go with high intention, and a comparison of five predictive models. That design is the paper's point. Most acceptance research fits one model to one sample, describing a university rather than a discipline. Here the pooled model predicted intention reasonably well, yet the reasons it gave did not hold in any of the three groups.
 
 ## Three fields, three mechanisms
 
-The structural estimates by field are the paper's center. Perceived usefulness runs from −0.012 in communication to 0.344 in economics. Perceived risk runs from −0.037 in economics to 0.214 in engineering. Social influence, the largest pooled effect, is itself heterogeneous: 0.491 in communication, 0.276 in economics, and not significant in engineering.
+Pooled, only ease of use and social influence predicted intention; usefulness and risk did not, and facilitating conditions fell just short. Within fields the picture changed. In communication the only substantial predictor was social influence: whether colleagues and teachers treat the tool as legitimate. Usefulness had no effect, which the authors read not as indifference to efficiency but as evidence that efficiency is not the dimension where the question is settled.
 
-The authors explain the pattern through epistemic culture rather than through tool properties. In a field whose professional product is public discourse, whether a tool is legitimate is settled collectively, and social influence is the mechanism of that settlement; in a field organized around instrumental value, usefulness is the criterion. The near-zero usefulness coefficient in communication is not indifference to efficiency, they argue, but evidence that efficiency is not the dimension on which the question is decided.
+In economics, usefulness had the largest effect of any predictor in any field. Instrumental demonstration is likely to be what works there: measured comparisons of preparation time and output quality on tasks the audience actually performs.
 
-## Risk as salience
+In engineering the enablers were not separable — usefulness, ease of use, social influence and facilitation all collapsed into one judgment of whether the tool works — so the only interpretable predictor was perceived risk. That is why the engineering findings rest on one coefficient, and why the authors call their sharpest claim exploratory.
 
-The risk result is the paper's most unusual claim and its most carefully hedged. Perceived risk correlated with intention at 0.280 in communication, 0.481 in engineering and 0.293 in economics, and all six risk items carried the same sign in all three fields. Economics respondents reported the highest mean risk (3.98 against 3.76 and 3.67) yet showed no adjusted effect, which undercuts a simple story about concern suppressing intention.
+The between-field differences that survive statistical correction are fewer than the headline suggests: only two of four rest on constructs the model keeps distinct in both fields. The authors also note that two of the three fields come from one institution each, so field and institution cannot be separated. The [[institutional-ai-infrastructure|institutional layer]] matters most where a program decides whether a use is legitimate. The practical claim is sturdier than the numbers: a campus-wide survey reporting "staff find AI useful" may be averaging communities with opposed reasons for adopting it, and splitting by department costs nothing.
 
-The authors consider acquiescent response style — every item is positively worded — and argue that a general disposition to agree is shared across all six constructs, so estimating risk alongside four other positive antecedents partials most of it out; the effect still survives in engineering and vanishes elsewhere. That difference between fields is what a person-level response style cannot explain. They present salience as the more parsimonious reading, not a demonstrated mechanism, and name the study that would test it: measuring prior exposure and modeling it as an antecedent of both salience and intention.
+## Risk as attention rather than aversion
 
-## Why the unit of analysis matters
+The most unusual result is the risk finding. Perceived risk correlated positively with intention in all three fields, and strongest among the engineers. The authors consider a response-style explanation — every item is worded positively, so a general tendency to agree could produce this — and note that estimating risk alongside four other positive predictors removes most of it, yet the effect survives in engineering and vanishes elsewhere.
 
-The conclusion proposes a shift in what acceptance research studies. Most of it estimates one model at the level of the university; the evidence here suggests the operative unit is smaller, and that what drives adoption is less a property of the tool than a property of the community deciding whether using it is legitimate. The design cannot separate those, since two of the three fields are each represented by a single institution — the data identify a disciplinary-institutional context, not a discipline. That is also why the [[institutional-ai-infrastructure|institutional layer]] matters here: policy, norms and expectations are the medium in which a field's legitimacy judgment forms.
+Their reading is salience: people who use the tool have met its failures, so concern grows with exposure rather than deterring use. The scale cannot test that, because the study is cross-sectional and asks nothing about prior exposure. If the reading is right, the response to concern in a technically engaged department is not reassurance but more information — teaching fabricated output, training-data bias and silent degradation as technical content. The authors call this an interpretation, not a demonstrated [[technology-acceptance-model|mechanism]].
 
 ## What this means for practice
 
-- **Administrators and policymakers.** A campus-wide survey that reports "staff find AI useful" may be averaging communities with opposite reasons for adopting it; disaggregate by field or department before writing policy from the mean.
-- **Faculty developers.** Professional development pitched at individual usefulness will miss communication and arts faculty, whose adoption turns on collective legitimacy, and will overreach with engineering faculty, who already treat the tool as one undifferentiated verdict.
-- **Instructors designing materials with AI.** Expect risk concern to rise as colleagues use the tool more, not less; treating expressed concern as resistance misreads what is usually informed awareness.
-- **Researchers.** Run invariance testing as a gate rather than a formality, and report the smallest detectable effect before interpreting between-group differences — this study's four nominally significant differences were all below its own threshold.
+- **Administrators.** Disaggregate before you decide. A campus-wide acceptance survey can report results that hold in no department; recording the respondent's faculty and estimating within groups costs no extra data collection.
+- **Faculty developers.** Pitch by field. Usefulness and efficiency demonstrations are what economics faculty respond to, while communication faculty are moved by what respected colleagues treat as legitimate.
+- **Instructors.** Expect concern about risk to rise as colleagues use the tool more, not to fall. Treating it as resistance misreads what is often informed awareness.
+- **Researchers.** Report the smallest difference a sample could detect before interpreting between-group gaps, and run invariance checks as a gate rather than a formality; four nominally significant differences here were below the study's own threshold.
 
 ## Limitations
 
-- **Discipline and institution are confounded.** Communication and engineering are each one university, so a field difference cannot be separated from an institutional one, and a multi-institution replication is the study the authors say is needed.
-- **The sample is a convenience sample drawn from an open link**, with no denominator and therefore no response rate; 64.6 per cent of respondents were women, but 27.4 per cent in engineering, which makes the communication-economics comparison the least exposed to a gender confound.
-- **The perceived-risk reading is an interpretation.** It was formulated after the pattern appeared, the instrument is unbalanced and not reverse-keyed, and no exposure measure exists in a cross-sectional design.
-- **The measurement model failed in one field.** Four constructs were not discriminable among engineering respondents, so only the two risk comparisons among the between-field differences are formed from coefficients the model separates.
-- **No ethics committee reviewed the study.** The authors state that Vietnamese rules require committee review only for biomedical research, that no prospective review took place, and that a written institutional confirmation was issued after collection.
-- **The paper's own recommendation is replication.** Convergence across three analytical frames is not replication across samples, and the authors say so plainly.
+- Field and institution are confounded: communication and engineering are each one university, so a field difference cannot be separated from an institutional one.
+- The sample is a convenience sample from an open link, with no denominator and therefore no response rate.
+- The risk reading was formulated after the pattern appeared; the instrument is unbalanced, and no measure of prior exposure exists in a cross-sectional design.
+- The measurement model failed within engineering, where four constructs were not distinguishable, so individual enabler coefficients in that field are not interpreted.
+- The outcome is intention, not observed use, and more than nine in ten respondents were students.
+- No ethics committee reviewed the study; the authors say Vietnamese rules require review only for biomedical research.
 
 ## Citation
 

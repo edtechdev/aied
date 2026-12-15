@@ -2,7 +2,7 @@
 title: "The partnership model of learner-GenAI collaboration: Mapping competencies and interaction dynamics in higher education"
 source_url: "https://doi.org/10.1016/j.iheduc.2026.101120"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-11T16:20:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 published: "2027"
 sources: ['raw/papers/porat-learner-genai-partnership-2027.md']
@@ -23,61 +23,52 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
 ---
-> **Synthesis:** Porat and colleagues asked 19 Israeli students, ten of them design majors, to describe how they use generative AI in their own academic work, and then to demonstrate a real workflow, so that their accounts could be checked against what they did on screen. What emerged was a division of labor that moved with the task: 397 of 602 coded interactions were ones the student directed, 148 were ones the model carried and 57 were shared. Students also named the skills they believed they had built — prompting, briefing, breaking problems down, checking output — and described thanking software that has no feelings. The paper is careful about what its counts are: statements, not students.
+
+> **Synthesis:** Porat et al. (2027) interviewed 19 self-selected university students in one national system, many of them design majors, and watched them work with generative AI to see how they describe the partnership and what skills they say it builds. Students reported moving between three modes: leading the interaction, handing the task to the model, and collaborating on a shared output. Leading was the most common in their accounts, and the skills they named most often were preparatory and operational—figuring out what they wanted, writing a precise prompt, and supplying context—rather than critical evaluation. Students also thanked, apologized to, and role-played with tools that have no social design, which the authors read as relational engagement rather than evidence of learning. The counts are statements rather than students, and the study has no outcome measure, so it maps how these students talk about their use rather than what the use teaches them.
 
 ## Key Findings
 
+1. **Students described themselves as leading most interactions.** About two thirds of coded statements described learner-led work, where the student set the task and used the model to consult, draft, or revise.
+2. **Prompting was the skill they named most.** Students talked most about writing precise prompts, especially for images, followed by technical familiarity and supplying context.
+3. **The hard part was preparing the request.** Students said they had to put an idea into words and break a problem into steps before the model could help.
+4. **Critical evaluation was claimed more than shown.** Students said they check outputs and never accept the first answer, but gave few accounts of how they actually tested a claim.
+5. **Politeness came from the user, not the tool.** Students thanked and encouraged the model, and a few assigned it a mentor role, despite tools with no social cues.
+6. **The paper cannot say what the partnership produces.** Statements are not students, there is no comparison group or learning measure, and students may underestimate how much the model steers.
 
-1. **Students said they led most of their work with generative AI, and the coding puts that at two thirds.** Of 602 statements about interaction, about two thirds described learner-led partnerships, where the student set the task and used the model to consult, draft or revise; most of the rest were labeled AI-led, with a smaller collaborative share. The paper's own AI-led share does not match its count.
-2. **Prompt writing was the competency students named most, and image prompting more than text.** Prompting drew the largest share of skill statements, split with visual tools ahead of text. Technical familiarity followed, then contextual thinking — the skill of supplying the assignment before asking.
-3. **The hardest part, students said, was preparatory: saying what you mean before you ask.** Mental verbalisation and decomposition of a complex problem, with contextual thinking, account for about a quarter of the skill statements; the quotations are unglamorous: "you need to develop the ability to explain in words the image in your mind".
-4. **Critical evaluation was asserted more often than it was described.** [[critical-thinking|Critical thinking]] drew the same count as contextual thinking and only a few concerned images; creative and reproduction skills drew few statements. Students gave principles — "never accept the first output blindly" — rather than accounts of how a claim was checked.
-5. **Politeness was the commonest way students related to the software, and nothing in the software asked for it.** Courtesy and companionship accounted for nearly all such statements, with role-play rare; the paper's sub-counts do not add up to its total.
-6. **The authors concede that students may not know how much the model steered.** They cite evidence that learners underestimate AI's influence on task direction. The two-thirds share records how students described the division of labor, not how it divided.
+## Who was studied and how
 
-## Study Design & Method
+Nineteen students were recruited through social media, professional groups, and learning leaders, with referral used to widen the spread of institutions. They were aged 23 to 50, mostly women, and studying design, education, computer science, or behavioral sciences across universities, colleges, and technological institutes. None was taking a course about artificial intelligence.
 
-Nineteen students were recruited purposively through social media, professional groups and digital learning leaders, with snowball referral to widen institutional spread. Between September 2023 and May 2024 each sat an interview of 40 to 60 minutes, face to face or over Zoom, followed by a five-to-ten-minute demonstration of a real artifact, narrated step by step: how prompts were formed, how outputs were judged. Three coders, one independent of design and data collection, coded inductively to full consensus; the unit of analysis was the statement, not the participant.
+Between September 2023 and May 2024 each sat an interview of 40 to 60 minutes, in person or over video, followed by a short demonstration of a real artifact. The student narrated the work step by step: how the prompt was formed, what was done with the output, how it was judged and revised. Three coders analyzed the transcripts, one independent of design and data collection, and reached consensus. The unit of analysis was the statement, not the person.
 
-The sample was 17 women and 2 men, aged 23 to 50, with 10 undergraduates, 6 graduate and 3 doctoral students. Ten studied design, six education or learning technologies, two computer science and one behavioral sciences, across six universities, ten colleges and three technological institutes. None was enrolled in a course about artificial intelligence. Three quarters reported text tools, ChatGPT the most cited at 46%; a quarter reported visual tools, Midjourney at 19%. Those percentages do not divide into 19 people, so they are best read as shares of mentions.
+## Three modes and the skills around them
 
-Three pools of statements carry the findings: 135 for skills, 602 for partnership types and 54 — or 57, on the sub-counts — for anthropomorphism. The denominators differ, so their percentages are not comparable. The ten skill sub-counts do not add up to the 135 statements claimed, leaving 12 units unaccounted for.
+The paper reports 602 statements about interaction. Almost two thirds described learner-led partnerships, where the student set the task and used the model to consult, refine, or modify. About a quarter described AI-led work, where the student handed over summarization, drafting, or editing and kept oversight. Collaborative work, where the output evolved through exchange, was the smallest share. Students described moving among the modes as tasks demanded, which undercuts a reading in which one mode is a trait of the student. The reported percentage for AI-led statements does not match its count, so the shares are approximate.
 
-## Who leads is a property of the task, not of the student
+A separate pool of 135 statements covered skills. [[prompt-engineering|Prompting]] drew the most, split between visual and textual tools; technical familiarity came next, then contextual thinking, mental verbalization, and decomposition. [[critical-thinking|Critical thinking]] drew as many statements as contextual thinking but was mostly asserted as a principle—never accept the first output blindly—rather than described as a check. Creative and reproduction skills drew few. Anthropomorphism drew 54 statements: courtesy and companionship accounted for nearly all of them, with role-play rare. Those sub-counts also exceed the reported total.
 
-The three partnership types are distinguished by what the student does, not by what the tool is. In AI-led episodes — summarising a reading, producing a first draft, editing a paragraph — the student hands over the work and keeps oversight. In collaborative episodes, the smallest group at 9.5%, the output changes through exchange: one student described being led to "images I hadn't thought of at all". Learner-led episodes, the bulk of the data, run from explicit prompting through consultation to modification.
+## What the study can and cannot tell a course team
 
-That supports the paper's structural claim, that students move between modes as tasks demand, and undercuts a reading in which partnership type is a trait of the person. It also exposes what the taxonomy cannot say: a program in which every task rewarded summarising would hold a student in AI-led episodes for a degree, and nothing here would notice. The authors name the barriers to moving further — limited AI literacy, no structured training — but infer them from interviews rather than observing a change in [[agency|agency]].
+The paper's structural claim is that the partnership type belongs to the task, not to the student: the same person may hand over a summary, then lead a revision, then co-create an image. That is useful for course design because a program can reward one mode so consistently that a student never practices another. The authors name limited [[ai-literacy|AI literacy]] and a lack of structured training as barriers to moving further, but they infer those barriers from interviews rather than observing a change in [[agency|agency]].
 
-A second limit sits in the composition. Ten of the nineteen were design students working on visual projects, which is where co-creation is most visible. Whether learner-led dominance is a property of academic tasks generally or of this particular room cannot be settled, because partnership counts are not broken down by discipline or tool.
-
-## Courtesy is something the user brings
-
-The anthropomorphism finding is the paper's most surprising and its least measured. These tools have no face and no design for social presence, yet students thanked them, apologised to them and, in three cases, assigned them a role — one asked the model to act as a final-project mentor and plan two weeks of work around a teaching timetable. Voice assistants and companion robots are built to invite this; here it appeared without invitation.
-
-The authors read relational depth as tracking interaction depth: minimal in AI-led episodes, courteous in learner-led ones, most intense in collaborative ones. They then hold two readings at once — that emotional engagement may [[scaffolding|scaffold]] persistence in demanding work, and that anthropomorphism raises the risk of over-trust in output. Neither is tested, and both fit the same quotations: the study shows that students talk to the model as though it were someone, not what that does to their learning.
-
-## Connection to the broader knowledge base
-
-The paper extends Zhu et al.'s three collaboration types — human-led, AI-led, even contribution — from problem-solving with a single chatbot in a structured course to self-directed work across text and image tools. It joins the [[ai-literacy|AI literacy]] argument from the other side: frameworks such as Long and Magerko's put evaluation and ethics at the center, and these authors argue they under-specify the interactional skills — [[prompt-engineering|prompt engineering]], articulation, decomposition — that students report building. The AI-led share marks the territory the [[cognitive-offloading|cognitive offloading]] literature warns about, but with no outcome measure the study can say offloading is available, not that it happened.
+Two limits sit inside the design. Ten of the nineteen students were design majors working on visual projects, where co-creation is most visible, so the dominance of learner-led work may be a property of this group. The study also has no outcome measure: it can show that [[cognitive-offloading|cognitive offloading]] is available, not that it happened or what it did to learning. The politeness finding holds two readings at once—that [[scaffolding|relational engagement]] may sustain persistence, and that it may raise over-trust—and tests neither.
 
 ## What this means for practice
 
-- **Course designers.** Build the preparatory step into tasks: require the verbalised brief, the decomposition and the context before any prompt is written.
-- **Instructors.** Name the partnership mode a task expects, and set one task that cannot be completed in the AI-led mode; left alone, most of these students stayed in learner-led work.
-- **AI literacy leads.** Assess evaluation rather than use. Critical thinking was the skill students claimed most readily and illustrated least.
-- **Advisers.** Do not read politeness as engagement with the subject; it is a relational habit students bring, and the paper cannot tell whether it sustains work or softens judgment.
-- **Researchers.** Report partnership counts by discipline and participant; with 19 self-selected students, these distributions describe a conversation, not a population.
+- **Instructors.** Name the partnership mode a task expects. For AI-led work, say what the student must still show; for learner-led work, require the brief and the check.
+- **Instructional designers.** Build the preparatory step into assignments: a written brief, a decomposition, and the context the model needs before any prompt is written.
+- **Faculty developers.** Assess evaluation directly rather than asking whether students evaluate; a short defense of how a claim was checked is more telling than a self-report.
+- **Advisers.** Do not read politeness as engagement with the subject; students bring courtesy to the tool, and the study cannot tell what it does to their judgment.
+- **Researchers.** Report partnership counts per student and by discipline; with a small self-selected sample, these shares describe a conversation, not a population.
 
 ## Limitations
 
-- Nineteen self-selected students in one national system, with no comparison group and no outcome measure; nothing shows that any partnership type produces more learning.
-- The counts are statements, not people: one articulate participant can supply many units, and per-participant distributions are not reported.
-- Skills are what students said they developed, elicited by direct questions; no task was scored, and the demonstration was five to ten minutes, narrated by the participant.
-- The authors concede that self-directed use differs from structured courses with instructor-set tasks.
-- Three arithmetic inconsistencies — the AI-led share, the anthropomorphism base and 12 unassigned skill units — make the proportions approximate.
+- Nineteen self-selected students, no comparison group, and no outcome measure; nothing shows which partnership mode teaches more.
+- Counts are statements, not people; one articulate participant can supply many units, and per-student distributions are not reported.
+- Skills are self-reported; no work was scored, and the demonstration was brief and narrated by the student.
+- Several reported percentages and sub-counts do not match their totals, so shares are approximate.
+- Self-directed use differs from instructor-set tasks, and the sample is design-heavy and mostly women.
 
 ## Citation
 

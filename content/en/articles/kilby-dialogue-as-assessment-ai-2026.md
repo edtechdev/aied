@@ -1,7 +1,7 @@
 ---
 title: "Beyond the written product: The importance of dialogue as assessment in the age of AI"
 created: "2026-12-14T04:58:00-05:00"
-updated: "2026-12-14T18:05:00-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 authors: [Kilby, B.]
 published: "2026"
@@ -31,59 +31,54 @@ level: [higher ed]
 audience: [instructors, researchers, assessment designers]
 ---
 
-> **Synthesis:** Kilby (2026) argues that once a competent essay can be generated in seconds, the written product can no longer serve as default evidence that a student understands what the text appears to say. His response is not to ban writing but to move evaluative authority: knowledge is achieved in social practice (Rorty), understanding becomes visible in application to a matter that can answer back (Gadamer), and utterances are addressed and answerable (Bakhtin), so [[assessment|assessment]] should recognize accountable dialogue. Four goods name what that requires — visibility of reasons, uptake and response, revision under challenge, and application to cases. Writing keeps its place as initiator, scaffold, and record, but no longer as a surrogate for understanding.
+> **Synthesis:** Kilby (2026) argues that when competent prose can be generated in seconds, a submitted essay can no longer serve as default evidence that a student understands what it says. His response is not to ban writing but to move evaluative authority to accountable dialogue: reasons made public, taken up by others, revised under challenge, and applied to cases that can push back. He draws on Rorty, Gadamer, and Bakhtin to treat knowledge as a social achievement, understanding as visible in application, and utterances as addressed and answerable. Writing keeps important roles—starting inquiry, making reasons explicit, and keeping a record—but not the role of standing in for understanding. He is not arguing that writing should matter less in a curriculum, only that it cannot certify on its own. The paper is a philosophical argument with no trial, instrument, or reliability data, so its four criteria are a proposal for assessment design, not a validated rubric.
 
-*Conceptual argument: this is a philosophical paper with no dataset, no participants, and no measured outcomes. Every empirical result below belongs to the study that produced it, and the four goods are the author's proposal, not a tested instrument.*
+*Conceptual argument: no dataset or measured outcomes; the four goods are a proposal, not a tested instrument.*
 
 ## Key Findings
 
-1. **The displacement thesis: written artifacts lose default evidential authority.** Where learners can readily outsource competent prose, Kilby argues, institutions should stop treating a submitted essay or thesis as authoritative evidence of understanding — a claim about evidential standing, not curriculum volume.
-2. **Justification is a social achievement, so the unit of assessment is participation.** Following Rorty, Kilby holds that a claim's authority comes from how it fares when others take it up, press objections, and test its scope, not from a private state that writing mirrors.
-3. **Understanding shows itself in application to something that can resist.** On Gadamer's account, interpretation and application are moments of one process, so grasp is displayed when reasons meet a case that can surprise or contradict them; fluent prose produced without that encounter cannot show it.
-4. **Utterances are addressed and answerable, so quality appears only under reply.** From Bakhtin, Kilby takes addressivity: contributions anticipate response and accrue meaning across chains of uptake and challenge. A lively exchange without uptake has no epistemic standing.
-5. **Four goods specify what dialogic reasoning requires:** visibility of reasons, uptake and response, revision under challenge, and application to cases — interlocking criteria realizable in seminars, vivas, written exchanges, or recorded colloquia.
-6. **Rule-tightening cannot restore validity; task architecture must change.** Kilby cites Corbin and colleagues' claim that instruction-only responses to generative AI produce an "enforcement illusion," since compliance cannot be secured by rules students may ignore.
+1. **A written product no longer proves understanding by default.** Where learners can outsource competent prose, Kilby argues, an essay or thesis cannot stand alone as authoritative evidence of the reasoning behind it.
+2. **Justification is social, so assessment should look at participation.** A claim's standing comes from how it fares when others take it up, press objections, and test its scope, not from a private state.
+3. **Understanding becomes visible when applied to something that resists.** Grasp shows when reasons meet a case that can surprise or contradict them; fluent prose produced without that encounter cannot show it.
+4. **Quality appears in the chain of reply.** Contributions anticipate response and gain meaning through uptake and challenge, so an exchange without uptake has little epistemic standing.
+5. **Four goods name what dialogue must show.** Visibility of reasons, uptake and response, revision under challenge, and application to cases can be evidenced in seminars, vivas, or written exchanges.
+6. **Tightening rules cannot restore validity.** The paper cites work arguing that instruction-only responses create an enforcement illusion; validity has to be built into the task, not asserted in a policy.
+7. **Dialogue is not required to be spoken or synchronous.** Written exchanges and prepared contributions can carry the same accountability if they remain open to reply and revision.
 
-## What the written product cannot show
+## The problem with the essay as evidence
 
-The argument targets a century-old inference: that producing a text reliably indexes the reasoning behind it. Generative AI did not create that inference, it exposed it. An elegant essay could always be assembled without the student meeting a counterexample; the inference was cheap enough to leave unexamined. Now that detachment is routine, the gap is an [[assessment]] validity problem, and policy aimed at provenance addresses the wrong object.
+The argument targets a long-standing inference: that producing a text reliably indexes the reasoning behind it. Generative AI did not create that inference, but it made detachment routine, so the gap is now an assessment validity problem and policy aimed at provenance addresses the wrong object.
 
-Kilby draws on other researchers' results to show what changes. Balcerzak and colleagues (2025), in a controlled study of AI-assisted task performance, reported higher average performance alongside compressed score variance and reduced reliability, weakening an instrument's capacity to discriminate independent ability. That result is Balcerzak's, not Kilby's.
-
-What follows is narrower than a ban: writing remains central for initiating inquiry, making reasons explicit before discussion, and stabilizing a record peers can audit. What changes is the standing of the finished product alone, which inherits authority only when it can be situated in uptake, challenge, and revision. Hence [[ai-detection]] and prohibition-centered [[academic-integrity]] practice sit at the edge: detection asks whether a text had the wrong author, while Kilby asks whether any text can carry the weight institutions assign it.
+Kilby draws on other researchers' results. A controlled study by Balcerzak and colleagues found higher average performance under AI access alongside compressed score variance and reduced reliability, weakening a test's capacity to discriminate independent ability. That result belongs to that study. The claim here is narrower than a ban: writing remains central for inquiry, making reasons explicit, and keeping a record, but the finished product no longer stands alone. [[ai-detection|AI detection]] and prohibition-centered [[academic-integrity|academic integrity]] practice therefore sit at the edge.
 
 ## What dialogue makes assessable, and what it costs
 
-The four goods describe what becomes observable when reasons are exchanged in public. Visibility separates a claim from its support; uptake shows whether a student restated a position before answering; revision under challenge is the clearest evidence on offer, as when a learner narrows a claim because a counterinstance landed; application is where concepts meet a matter that answers back. The evidence is a move in an exchange, not a feature of a document — which is why [[oral-assessment]] fits so naturally, and why Kilby refuses to make speech the criterion.
+The four goods describe what becomes observable when reasons are exchanged in public. Visibility separates a claim from its support. Uptake shows whether a student restated a position before answering. Revision under challenge is the clearest evidence on offer, as when a learner narrows a claim because a counterinstance landed. Application is where concepts meet a matter that answers back. The evidence is a move in an exchange, not a document; [[oral-assessment|oral assessment]] fits naturally without making speech the criterion.
 
-The costs are real and only partly addressed. Time: witnessing reasoning is more labor-intensive than marking essays, and no workload estimate is offered. Scaling: his answer is structural — one well-designed discussion can place several learners' claims under challenge, so the question is whether each student's participation is publicly visible and reviewable. That shifts the difficulty from contact hours to the design of records.
-
-Equity is treated most seriously: dialogic performance can reward spontaneity and confidence in ways loosely coupled to depth of understanding. Kilby locates the standard in answerability rather than fluency, requiring modality-flexible demonstration — preparation, written exchange, and revisable contributions all count, so long as claims sit under the possibility of response. This links his argument to the [[formative-assessment]] tradition he cites.
-
-A fourth cost goes largely unexamined. Recorded colloquia and auditable exchanges produce a durable record of a student's speech, which makes judgment reviewable and is also surveillance: transcripts of hesitation, misstatement, and accent retained for moderation. The paper treats the record as accountability without weighing its cost to the person recorded.
+The costs are real and only partly addressed. Witnessing reasoning takes more marker time than essays, and no workload estimate is offered. His answer to scale is structural: one well-designed discussion can place several learners' claims under challenge, so the question becomes whether each student's participation is publicly visible and reviewable. Equity is treated most seriously: dialogic performance can reward spontaneity and confidence in ways loosely coupled to depth of understanding. Kilby locates the standard in answerability rather than fluency, requiring modality-flexible demonstration—preparation, written exchange, and revision all count if claims sit under the possibility of response. That links the argument to the [[formative-assessment|formative assessment]] tradition. A fourth cost goes unexamined: recorded colloquia produce a durable record of speech, making judgment reviewable and also surveillance.
 
 ## When dialogic assessment is fair
 
-Kilby's fairness condition is procedural and epistemic at once. Assessment is fair when criteria are public, when each learner's participation is visible enough to be reviewed, and when the standard is the quality of answerable reasoning rather than polish of delivery. The last condition blocks the objection that seminars reward the fluent: if what is assessed is the capacity to give reasons, take up counter-reasons, revise, and apply concepts under the possibility of reply, then a prepared written exchange and a spontaneous viva can evidence the same capacity.
+Kilby's fairness condition is procedural and epistemic at once. Assessment is fair when criteria are public, when each learner's participation is visible enough to be reviewed, and when the standard is the quality of answerable reasoning rather than polish of delivery. The last condition answers the objection that seminars reward the fluent: a prepared written exchange and a spontaneous viva can evidence the same capacity to give reasons, take up counter-reasons, revise, and apply concepts.
 
-He extends fairness beyond the encounter: generative AI and its infrastructures can reshape whose knowledge is foregrounded and whose is marginalized, and Kilby cites work on epistemic and cultural domination to place equity inside the definition of legitimate participation. A design that only hears confident speakers from dominant linguistic backgrounds has not met the standard.
-
-The scope conditions keep the claim proportionate. The argument does not privilege speech over writing, and it does not require dialogue to be synchronous or oral; authority tracks accountable justificatory work wherever uptake, reply, and revision can be made publicly answerable. Nor does it promise a settled fix: Kilby calls the problem wicked: responses are better or worse rather than correct.
+Fairness extends beyond the encounter. Generative AI and its infrastructures can reshape whose knowledge is foregrounded and whose is marginalized, and Kilby places equity inside the definition of legitimate participation. A design that only hears confident speakers from dominant linguistic backgrounds has not met the standard. The scope conditions keep the claim proportionate: the argument does not privilege speech over writing and does not require dialogue to be synchronous or oral. Authoritative evidence tracks accountable justificatory work wherever uptake, reply, and revision can be made publicly answerable.
 
 ## What this means for practice
 
-- **Instructors.** Assess the trajectory, not the artifact. Sequence a task so a claim is stated, challenged, revised, and reapplied to a new case; grade the sequence rather than the final file.
-- **Instructors.** Write the four goods into task criteria. Name them in rubric language: reasons open to challenge, prior positions taken up accurately, revisions shown when counterevidence lands, concepts applied to a case that can resist.
-- **Assessment designers.** Grade individual moves inside shared dialogue. One well-run discussion can evidence several learners; record who introduced, restated, revised, or applied a claim instead of scoring airtime.
-- **Program designers.** Keep the essay, change what it certifies. Use writing to seed inquiry, prepare positions, and preserve revisions; treat a submission as one node in the evidence, not the verdict.
+- **Instructors.** Grade a trajectory, not only the final file: sequence a claim, a challenge, a revision, and an application to a new case.
+- **Assessment designers.** Write the four goods into criteria in plain language so students know what will be looked for and raters can point to a move.
+- **Program designers.** Keep the essay but change what it certifies; use writing to launch inquiry and record revisions, and treat the submission as one piece of evidence.
+- **Faculty developers.** Offer several ways to show answerable reasoning—seminar, written exchange, viva, recorded reflection—so fluency and confidence are not the test.
+- **Administrators.** Ask what record a dialogic design creates and how it is stored; auditable transcripts of student speech are also surveillance.
 
 ## Limitations
 
-- **No implementation evidence.** Nothing here has been trialed: no course redesign, no pilot, no comparison of dialogic and product-based designs.
-- **No reliability data.** The goods are not operationalized, and the paper reports no rater agreement, scoring protocol, or construct-validity evidence. Two assessors could reasonably disagree about whether a contribution showed "revision under challenge."
-- **Dialogue is a contested construct.** Kilby separates accountable dialogue from animated talk by a structural test — do turns enable uptake and specify disagreement — but leaves the test to judgment, which is where disputes about seminar participation usually begin.
-- **Costs are named, not analyzed.** Workload, class size, and marker labor are acknowledged without estimate, and the record-keeping that answers the scaling objection raises unanswered privacy questions.
-- **Equity is addressed in principle only.** Modality-flexible answerability is a reasoned response to the fluency objection, not evidence that it neutralizes the advantage confident speakers hold.
+- Conceptual argument: no course redesign, pilot, or comparison of dialogic and product-based assessment.
+- The four goods are not operationalized; no rater agreement, scoring protocol, or validity evidence is reported.
+- The test for real dialogue versus animated talk is left to judgment, which is where disputes over participation begin.
+- Workload, class size, and marker labor are named but not estimated.
+- The privacy cost of retaining transcripts of student speech is acknowledged but not weighed.
+- Equity is addressed in principle; modality-flexible answerability is argued, not shown to neutralize the fluency advantage.
 
 ## Citation
 

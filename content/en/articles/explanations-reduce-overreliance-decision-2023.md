@@ -1,7 +1,7 @@
 ---
 title: "Explanations Can Reduce Overreliance on AI Systems During Decision-Making"
 created: "2026-12-11T12:51:54-05:00"
-updated: "2026-12-11T12:51:54-05:00"
+updated: "2026-12-14T20:07:19-05:00"
 type: article
 doi: "10.1145/3579605"
 published: "2023"
@@ -22,68 +22,58 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-14"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Vasconcelos, Jörke, Grunde-McLaughlin, Gerstenberg, Bernstein and Krishna ran five experiments (N = 731) in which crowdworkers picked one of four maze exits with a simulated AI that was accurate 80% of the time. Participants saw the suggestion alone or the suggestion plus an [[explainable-ai|explanation]], while maze difficulty, explanation legibility and monetary reward varied. Explanations reduced overreliance — accepting a wrong suggestion, the error [[automation-bias]] names — only in the hardest mazes and only in their most checkable form, because people weigh the cost of verifying against the cost of accepting.
+> **Synthesis:** Vasconcelos et al. (2023) tested whether an [[explainable-ai|explanation]] helps people catch an AI's mistakes or merely lends the tool credibility. Across five experiments, volunteers chose the exit of a maze with a simulated AI that was right four times in five, seeing either its answer alone or its answer plus an explanation. Explanations reduced overreliance — accepting a wrong answer, the error [[automation-bias]] names — only when the maze was hard and the explanation was quick to check, such as a highlighted path rather than the same path written out. In an easy maze the explanation changed nothing, because checking cost almost nothing to begin with. When the AI's wrong step was made to stand out, acceptance of errors fell to almost nothing, and paying more for a correct answer lowered it too. The findings come from a low-stakes puzzle played by crowdworkers; the study cannot say how they carry to classrooms, where stakes and time pressure differ.
 
 ## Key Findings
-1. **Harder mazes raised overreliance under prediction only.** Wrong answers were accepted more often in the 25×25 maze than in the 10×10 one, by an estimated 3.967 points.
-2. **In the easy maze an explanation changed nothing.** The estimated prediction-versus-explanation difference was 0.164, not distinguishable from zero, because checking already cost almost nothing.
-3. **In the hardest maze the highlight explanation cut overreliance.** The prediction-only group accepted wrong answers more often than the explanation group, by an estimated 1.74 points.
-4. **Legibility mattered as much as presence.** Highlighting the path beat writing it out as words, by 1.63 points in the medium maze and 1.632 in the hard one.
-5. **Making the error visible removed overreliance entirely.** When the path turned blue after crossing a wall, average overreliance in the hard task was 0%, below every other condition.
-6. **Raising the reward also cut it.** Paying \$0.50 instead of \$0.01 per correct maze lowered overreliance by an estimated 0.93 points; the explanation still helped, by 2.47 points.
-7. **People gave up money for easier checking.** They valued the medium-maze AI over the easy-maze one by 16.96 credits, and a highlight explanation over a written one by 18.61 credits.
 
-## Study Design & Method
+1. **Harder tasks raise acceptance of wrong AI answers.** With the same flawed AI, overreliance grew as the maze grew larger, because checking the suggestion cost more effort.
+2. **An explanation helps only where checking is expensive.** In easy mazes an explanation changed nothing: the answer was nearly as cheap to verify as to accept.
+3. **How an explanation is presented matters as much as having one.** A path highlighted on the maze cut error acceptance more than the same path written out in words.
+4. **Making the mistake visible works best.** Showing the exact illegal move removed nearly all acceptance of wrong answers, beating an ordinary explanation.
+5. **Higher stakes reduce careless acceptance.** Paying more for a correct answer lowered overreliance, consistent with people weighing the reward for being right against the cost of checking.
+6. **The mechanism is the cost of checking, not trust.** The AI's accuracy was fixed and no trust cues were shown, so what shifted behavior was verification effort.
+7. **The lesson for tool design is to point at the error.** Explanations should surface the step that makes an answer wrong rather than narrate a plausible rationale.
 
-The task is a visual search with a measurable error branch: each maze has one start and four exits, so a blind guess coincides with a wrong prediction 25% of the time, which separates overreliance — the share of wrong predictions a person accepts — from chance. Grid size sets difficulty: 10×10 easy, 25×25 medium, 50×50 hard.
+## What was tested
 
-The AI is simulated and fixed at exactly 80% accuracy; human accuracy in pilot work was 83.5%, so blind acceptance loses on accuracy alone.
+Each maze had four exits, so a guess had a fixed chance of matching a wrong suggestion, which separates accepting errors from ordinary reliance. The simulated AI was correct four times in five, maze size set difficulty, and participants were US crowdworkers in a short paid session.
 
-Explanations came in four forms, drawn from the ground-truth path: the route painted on the maze (highlight), spelled out as words (written), stopped at the wall the AI crossed (incomplete), or continued past it in blue (salient). Correct predictions got accurate paths; incorrect ones crossed a wall.
+Explanations drew on the true path: a route painted on the grid, the same route written out as words, a route that stopped where the AI hit a wall, or one that continued past the wall in blue so the illegal step stood out. Trust cues — an accuracy figure, a named assistant, anthropomorphic framing — were removed, so only the cost of checking or the reward for being right varied.
 
-Each study ran a training phase with feedback, then a test block of questions that included AI errors in randomized positions. Trust cues were neutralized rather than manipulated — no anthropomorphizing, no accuracy figure, no feedback — so movement in overreliance would belong to the cost manipulations.
+## What they found
 
-Participants were US Prolific workers with a 95% approval rating, paid \$4 for 20 minutes. The studies recruited 340, 340 (170 new), 286 (31 new), 114 and 76, reported as N = 731 because later studies reuse earlier participants. Analysis used Bayesian mixed models with random intercepts for participant and maze.
+In the easy maze, the explanation was inert: both groups accepted wrong answers at about the same rate, since checking took almost no effort. In the hard maze the same explanation cut overreliance, though only by a point or two on a percentage scale.
 
-## Why a checkable error, not a trusted voice, is what makes an explanation work
+Presentation did the work. In the medium and hard mazes, the highlighted path beat the written path by a similar margin, and in the hardest maze the written version was no better than no explanation at all. Study 3 pushed this further: against the incomplete explanation, the ordinary highlight added little, but the blue path that made the wall-crossing visible brought acceptance of wrong answers to roughly zero, below every other condition.
 
-The outcome counts only trials where the AI was wrong, so a low value marks correction of a specific mistake, not general docility. That is what makes the trust account testable. If an explanation worked by lending credibility, any explanation, legible or not, should raise acceptance. Study 2 found otherwise: in all three difficulty conditions the written explanation was indistinguishable from no explanation. An unreadable explanation is not a weak credential; it is inert.
+Reward moved behavior in the same direction. Raising the bonus for a correct maze answer — from a nominal amount to a much larger one — lowered overreliance, and the explanation still helped on top of that. A final study priced the conditions directly: participants gave up more credits for an AI whose explanation was easier to check and for the harder maze. That ordering matched the error-acceptance results, which is what a cost–benefit account predicts and a trust account does not.
 
-What moves overreliance is the ratio between the price of checking and the price of not checking. The same highlight explanation bought 1.74 points of reduction in the hard condition and 0.164 in the easy one; only the cost of the task changed. Study 2 mirrored it, fixing the maze and varying only how expensive the explanation was to read: highlight beat written by 1.63 points. Two manipulations moving one quantity in opposite directions support one mechanism.
+## Why the cost of checking explains it
 
-Study 3 pushes salience to its limit. Against the incomplete explanation, prediction-only overrelied by 3.336 points and written by 3.205; the ordinary highlight was indistinguishable from incomplete; the salient explanation, painting the illegal crossing in blue, overrelied less than any other condition, at a mean of 0%. As the cost of noticing the specific error nears zero, acceptance follows, with no floor above zero — what a cost account predicts and a trust account does not.
+The paper reframes overreliance as a strategic choice rather than a cognitive flaw: a person weighs the effort of verifying a suggestion against the effort of just taking it. Fix the AI's accuracy and remove all trust cues, and reliance still swings with the price of checking. That is why an unreadable explanation is inert rather than a weak signal.
 
-Study 5 prices it directly: participants gave up 16.96 more credits for the medium-task AI than the easy one and 18.61 more for highlight over written, matching the overreliance ordering.
-
-Cognitive forcing functions fit the same ledger: they raise the price of accepting, suppress overreliance and appropriate acceptance alike, and leave accuracy unmoved — so acceptance rates cannot adjudicate.
-
-## Connection to the broader knowledge base
-
-Automation research usually treats this failure as a disposition, but Study 1 found no interaction with the tendency to enjoy effortful thinking in the hard task, only an exploratory one in the medium task, so the disposition is demoted.
-
-The result presses on [[trust-calibration]]: calibration asks whether reliance tracks reliability, and the remedy is a better model of accuracy, yet accuracy was fixed at 80% and every cue removed while reliance varied widely by condition.
-
-Read against [[cognitive-load-theory]], verifying is work and accepting is not, so effort goes where the return is highest; overreliance becomes [[cognitive-offloading]] under load and disappears when the load is removed. For [[reducing-ai-misuse]] the paper yields three levers — raise the cost of accepting, lower the cost of checking, raise the payoff for being right — of which only the second is specific to explanation design.
-
-That changes what an [[explainable-ai]] evaluation should report: correction rate on error trials and acceptance on correct ones, separately. Clinicians under time pressure had no time for feature-based explanations and asked whether the tool had been validated.
+For classrooms this is a design rule for any tool that recommends, scores or drafts. It connects to [[cognitive-offloading]]: verifying is work, accepting is not. A teacher marking with an AI-suggested grade, or a student checking an AI-drafted paragraph, will read the suggestion more closely when the tool shows which line or claim drove it and when being right clearly matters. [[trust-calibration]] alone will not fix this, because calibration assumes people are trying to estimate the tool's accuracy rather than minimize effort.
 
 ## What this means for practice
 
-- **Designers of decision support.** Design the error into the display, not the confidence score. The condition that eliminated overreliance showed the specific illegal move; surfacing the step that would make an answer wrong beats a fluent rationale.
-- **Instructional designers.** Shorten verification instead of lengthening explanation. A written path cost more to check than the maze itself and bought nothing over no explanation.
-- **Spend explanation effort on hard cases.** The same explanation did nothing in a 10×10 maze and worked in a 50×50 one; route aids where unaided checking is expensive.
-- **Report correction and acceptance separately.** A two-condition test on easy items finds nothing and is then read as evidence that explanations do not work.
-- **Teach the failure signature.** Knowing what a wrong output looks like lets a person check one claim instead of redoing the whole task.
+- **Instructional designers.** Show the step behind the recommendation. A visible pointer to the line, claim or calculation that would make an answer wrong does more than a paragraph of rationale, especially on hard items.
+- **Instructors.** Put explanations on the hard tasks, not every task. When students grade or check an AI draft, ask them to name the one claim they verified and how; that makes checking concrete rather than optional.
+- **District leaders.** Weigh the time to check, not only the time saved. A tool that saves minutes on easy work and costs minutes of verification on hard work may not pay off in a busy classroom.
+- **Policymakers.** Treat "explainable" as a design claim to test. Evidence that explanations help should show corrected errors by users, not just the presence of a rationale.
+- **Researchers.** Report correction on error cases and acceptance on correct cases separately. A test that mixes them can miss a real effect or invent one.
 
 ## Limitations
 
-- **Low-stakes and gamified.** The maze is a controlled puzzle some participants found enjoyable; enjoyment and stakes both enter the ledger, so transfer to consequential settings is untested, and prospect theory may change the cost of error where stakes are high.
-- **Explanations were perfect and procedurally formatted.** The generator always drew an accurate path when right and a wall-crossing path when wrong; real systems do not, and degraded quality is hypothesized to act like degraded legibility but is not tested. Feature-attribution and contrastive explanations may not say whether a prediction is true.
-- **Crowdworkers, one session.** US Prolific workers with no domain expertise and no long-term relationship to the tool; expert time pressure can inflate costs until explanations become unusable.
-- **The salience result rests on small cells.** Study 3 was exploratory and not pre-registered, with 16 participants in the incomplete condition and 15 in the salient one, with no differences marked credible.
-- **Scope and effect size.** One to two points on a percentage scale is modest, and pilot variations in progress bars, question counts, AI naming, feedback and stated accuracy each shifted results. Open-ended settings have no correct exit to check against, and trust was removed rather than studied, so nothing here says how trust and cost interact.
+- The task was a low-stakes, somewhat enjoyable puzzle, played in a single session. Stakes, time pressure and long-term use can change the balance the paper describes.
+- The explanations were perfect and procedural: the path always showed the true route when the AI was right and the wall crossing when it was wrong. Real systems produce partial, imperfect explanations.
+- Participants were US crowdworkers with no domain expertise and no relationship to the tool, so the findings say little about expert practitioners or repeated classroom use.
+- The strongest result, the blue path that made an error obvious, came from a small exploratory study that was not pre-registered.
 
 ## Citation
 
