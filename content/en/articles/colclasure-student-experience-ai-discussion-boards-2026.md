@@ -1,7 +1,7 @@
 ---
 title: "Student Experience of AI-Driven Discussion Boards in an Undergraduate Course"
 created: "2026-11-29T07:36:00-05:00"
-updated: "2026-11-29T07:46:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Colclasure, B. C.", "Greig, J.", "Ruth, T. K.", "Beasley, V."]
 published: "2026"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Colclasure, Greig, Ruth, and Beasley surveyed 96 undergraduates in a general elective arts and [[humanities-education|humanities]] course about their [[student-experience|experience]] of Packback, an AI-driven discussion board [[edtech-platform|platform]] they had to buy for \$49.00 USD. On the User Experience Questionnaire, students rated perspicuity (1.52), dependability (1.22), and efficiency (1.06) positively on a -3 to 3 scale, but were neutral on attractiveness (0.54), stimulation (0.31), and novelty (0.48). Standard deviations of 0.97 to 1.36 mean the averages hide a divided class.
+> **Synthesis:** Colclasure, Greig, Ruth, and Beasley surveyed 96 [[undergraduate-education|undergraduates]] in a general elective arts and [[humanities-education|humanities]] course about their [[student-experience|experience]] of Packback, an AI-driven discussion board [[edtech-platform|platform]] they had to buy. On the User Experience Questionnaire, students rated perspicuity, dependability, and efficiency positively, but were neutral on attractiveness, stimulation, and novelty. Standard deviations near or above one scale point mean the averages hide a divided class.
 
 When a required platform sits in front of students for a semester, how does it feel to use, and does that vary by student? The [[online-teaching-and-learning|online discussion board]] is a fair test, because students work there without an instructor present.
 
@@ -60,7 +60,7 @@ Benchmarked against 468 studies and over 21,000 respondents, attractiveness and 
 
 ## Where the differences were, and were not
 
-Only the pragmatic composite moved. Women averaged 1.54 (SD = 0.86) against 1.03 for men (SD = 0.98); t[92] = -2.673, p<.05, d = .553. Agriculture majors averaged 1.44 (SD = 0.98) against 1.00 outside the college (SD = 1.00); t[94] = 2.102, p<.05, d = .441. Lowerclassmen scored 1.43 against 1.04 for upperclassmen, not significant (p=.06).
+Only the pragmatic composite moved. Women averaged 1.54 (SD = 0.86) against 1.03 for men (SD = 0.98); t[92] = -2.673, p<.05, d = .553. Agriculture majors averaged 1.44 (SD = 0.98) against 1.00 outside the [[higher-ed|college]] (SD = 1.00); t[94] = 2.102, p<.05, d = .441. Lowerclassmen scored 1.43 against 1.04 for upperclassmen, not significant (p=.06).
 
 Nothing separated attractiveness or the hedonic scales; the gender gap there ran 0.40 to 0.72 (p=.237). Modality and prior use produced no significant difference anywhere, which cuts against the familiarity effect in earlier [[technology-acceptance-model|acceptance research]]. Because the platform was required for a grade, the authors caution that the neutral hedonic scores may reflect the absence of choice as much as the product.
 

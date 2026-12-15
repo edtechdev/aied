@@ -1,7 +1,7 @@
 ---
 title: "Who Offloads and Who Co-Creates? Comparing Undergraduate and MBA Learners in Agent-Driven Business English Project-Based Learning"
 created: "2026-12-03T06:15:57-05:00"
-updated: "2026-12-03T06:15:57-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 doi: "10.5539/hes.v16n4p185"
@@ -30,16 +30,16 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Shi, Wu, and Zhang (2026) ran the same rule-governed [[project-based-learning|project-based]] Business [[language-learning|English]] course for two intact classes at one Chinese university — 30 first-year undergraduates and 30 MBA students, same instructor, same textbook — and asked which group slid into [[cognitive-offloading|cognitive offloading]] and which into [[human-ai-collaboration|co-creation]] with the [[agentic-ai|agent]]. Neither, disproportionately. Offloading containment was effectively identical, no outcome dimension survived correction, and the sample split instead into a "deeply engaged" 56.7% and a "prudent self-reliant" 43.3% that ran through both cohorts. Cohort added at most .021 to explained variance. The authors read the similarity as an accomplishment of the rules rather than a property of the learners.
+> **Synthesis:** Shi, Wu, and Zhang (2026) ran the same rule-governed [[project-based-learning|project-based]] Business [[language-learning|English]] course for two intact classes at one Chinese university — 30 first-year [[undergraduate-education|undergraduates]] and 30 MBA students, same instructor, same textbook — and asked which group slid into [[cognitive-offloading|cognitive offloading]] and which into [[human-ai-collaboration|co-creation]] with the [[agentic-ai|agent]]. Neither, disproportionately. Offloading containment was effectively identical, no outcome dimension survived correction, and the sample split instead into a "deeply engaged" 56.7% and a "prudent self-reliant" 43.3% that ran through both cohorts. Cohort added at most .021 to explained variance. The authors read the similarity as an accomplishment of the rules rather than a property of the learners.
 
 ## Key Findings
 
 1. **Offloading was held to the same level in both populations.** Module 1 averaged 3.89 for undergraduates and 3.86 for MBA students on the five-point scale, and neither the parametric nor the rank-based test separated them. "I often copy agent output directly without thinking" averaged 2.30 in both cohorts.
 2. **No outcome dimension survived correction for multiple comparisons.** AI courseware support favored undergraduates (4.09 against 3.80) and [[process-oriented-assessment|process-based assessment]] favored MBA students (3.95 against 3.71), and both differences dissolved once the tests were corrected; every other dimension sat within a third of a point.
 3. **Error detection was the one medium-sized divide.** "I can detect flaws or errors in agent-generated content" scored 3.40 for undergraduates against 3.93 for MBA students — confidence rather than audited competence, the authors stress.
-4. **The sample divided into two types, not two cohorts.** Cluster analysis returned "deeply engaged" (n = 34, 56.7%; co-creation 4.21, risk 3.41) and "prudent self-reliant" (n = 26, 43.3%; co-creation 3.94, risk 2.51), and the type was independent of cohort.
+4. **The sample divided into two types, not two cohorts.** Cluster analysis returned a "deeply engaged" group with higher co-creation and risk scores and a "prudent self-reliant" group with lower scores on both, and the type was independent of cohort.
 5. **Co-creation and dependence rose together.** The two types differed far more on risk than on co-creation, so heavy [[student-ai-interaction|engagement with the agent]] bought no protection from dependence; the split ran 20 to 10 among undergraduates against 14 to 16 among MBA students.
-6. **Cohort explained almost nothing.** Background covariates accounted for between about two and seven percent of variance, and adding cohort changed that by at most two points across Modules 1, 2, 3 and 6, with cohort and background together explaining under 8% of variance.
+6. **Cohort explained almost nothing.** Background covariates accounted for between about two and seven percent of variance, and adding cohort changed that by at most two points, with cohort and background together explaining under 8% of variance.
 7. **Prior AI experience conferred no protection.** Twenty-one undergraduates (70.0%) had used [[generative-ai|generative AI]] often or frequently before the course, against 12 MBA students (40.0%), and the heavier-user group did not offload less.
 
 ## What the study actually measured

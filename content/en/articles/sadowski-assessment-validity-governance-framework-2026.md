@@ -1,7 +1,7 @@
 ---
 title: "Protecting assessment validity in AI-augmented higher education: a governance framework for responsible integration"
 created: "2026-11-30T08:03:34-05:00"
-updated: "2026-11-30T09:40:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Sadowski, B. M.", "Oliveira, M."]
 published: "2026"
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Sadowski and Oliveira argue that the threat [[generative-ai|generative AI]] poses to university [[assessment|assessment]] is not cheating but [[cognitive-offloading|cognitive offloading]], and that the response therefore belongs to institutional [[governance|governance]] rather than to detection tools or instructor vigilance. Their evidence is a single-case study of a departmental Task Force at a European technical university (October 2024–April 2025) that ran two contrasting pilots: optional, unscaffolded [[rag|retrieval-augmented]] chatbots in a cognitive psychology course (35 users of 116 enrolled), which produced high satisfaction and no exam difference (*d* = 0.08), and [[process-oriented-assessment|process-focused assessment]] in three writing-intensive courses (70 students, 1,450 logged interactions), where interaction quality correlated with essay scores (*r* = .54). The framework maps each of Messick's six [[assessment-validity|validity]] facets to a governance mechanism and a concrete instrument.
+> **Synthesis:** Sadowski and Oliveira argue that the threat [[generative-ai|generative AI]] poses to [[higher-ed|university]] [[assessment|assessment]] is not cheating but [[cognitive-offloading|cognitive offloading]], and that the response therefore belongs to institutional [[governance|governance]] rather than to detection tools or instructor vigilance. Their evidence is a single-case study of a departmental Task Force at a European technical university that ran two contrasting pilots: optional, unscaffolded [[rag|retrieval-augmented]] chatbots in a cognitive psychology course (35 users of 116 enrolled), which produced high satisfaction and no exam difference (*d* = 0.08), and [[process-oriented-assessment|process-focused assessment]] in three writing-intensive courses (70 students, 1,450 logged interactions), where interaction quality correlated with essay scores (*r* = .54). The framework maps each of Messick's six [[assessment-validity|validity]] facets to a governance mechanism and a concrete instrument.
 
 *(Single-case study: two contrasting pilots in one department, differing on domain, sample, outcome measure, and scaffolding, so the comparison illustrates governance choices rather than testing them.)*
 
@@ -98,4 +98,4 @@ The postscript matters. From September 2025 the university adopted the blueprint
 
 ## Citation
 
-Sadowski, B. M., & Oliveira, M. (2026). *Protecting assessment validity in AI-augmented higher education: a governance framework for responsible integration*. *Assessment in Education: Principles, Policy & Practice*. https://doi.org/10.1080/0969594X.2026.2736625
+Sadowski, B. M., & Oliveira, M. (2026). [*Protecting assessment validity in AI-augmented higher education: a governance framework for responsible integration*](https://doi.org/10.1080/0969594X.2026.2736625). *Assessment in Education: Principles, Policy & Practice*.

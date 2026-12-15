@@ -1,7 +1,7 @@
 ---
 title: "Instructor-designed AI improves learning in a randomized trial across 19 universities"
 created: "2026-11-17T09:29:14-05:00"
-updated: "2026-11-17T09:40:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Li, J.", "Bray, R.", "Martin, S.", "Van den Steen, N.", "Wu, A.", "Ni, X."]
 published: "2026"
@@ -27,7 +27,7 @@ ai_assist:
     role: drafting
 ---
 
-> **Synthesis:** A pre-registered [[rct|randomized controlled trial]] asked whether AI designed by frontline instructors, rather than a chatbot prescribed from the top, improves learning. Across 7,200 students in 55 classes at 19 universities over three semesters, spring 2025 to spring 2026, classes were randomly assigned to deploy their instructor's AI innovation immediately or after a one-term delay. Learning, measured on proctored in-person examinations that AI could not assist, rose by roughly a third of a standard deviation at the student level and a quarter at the class level relative to each class's own history, and both gains were unlikely to be chance. Engagement and course evaluations did not move. The instructors built 33 kinds of intervention, from Socratic coaching agents to stakeholder role-play, and students who used them rated the experience far above the achievement data alone would predict.
+> **Synthesis:** Li et al. (2026) report a pre-registered [[rct|randomized controlled trial]] asking whether AI designed by frontline instructors, rather than a chatbot prescribed from the top, improves learning. Across 55 classes at 19 universities over three semesters, from spring 2025 to spring 2026, classes were randomly assigned to deploy their instructor's AI innovation immediately or after a one-term delay. Learning, measured on proctored in-person examinations that AI could not assist, rose by roughly a third of a standard deviation at the student level and a quarter at the class level relative to each class's own history, and both gains were unlikely to be chance. Engagement and course evaluations did not move. The instructors built 33 kinds of intervention, from Socratic coaching agents to stakeholder role-play, and students who used them rated the experience far above the achievement data alone would predict.
 
 ## Key Findings
 
@@ -37,7 +37,7 @@ ai_assist:
 - **No single AI design dominated.** Instructors produced 33 distinct student-facing interventions across seven pedagogical functions, with the average class's innovation serving 3.0 of those functions.
 - **Students valued practice and explanation most.** Of 1,414 informative answers, about half named practice and exam preparation, a third recall and problem solving, and nearly a quarter content tailored to the course.
 - **Perception tracked satisfaction, not scores.** Students who said the AI improved the educational experience rated "I learned a lot in this course" at 4.18, against 3.35 for students who said it worsened the experience.
-- **The effect is large for an education intervention.** The paper sets that class-level gain against a much smaller median for pre-K–12 randomized interventions and a larger benchmark for active learning in undergraduate STEM.
+- **The effect is large for an education intervention.** The paper sets that class-level gain against a much smaller median for pre-K–12 randomized interventions and a larger benchmark for active learning in [[undergraduate-education|undergraduate]] STEM.
 
 ## A waitlist trial inside 55 real courses
 

@@ -1,7 +1,7 @@
 ---
 title: "Promoting deeper thinking through artificial intelligence supported argumentation in Saudi English classrooms"
 created: "2026-11-30T07:40:38-05:00"
-updated: "2026-11-30T07:40:38-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Ahmed, S. N.", "Rehman, S. u.", "Hamid, S."]
 published: "2026"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Fifty-four male Foundation Year students at a Saudi public university, placed at CEFR A2 to B1, spent fifteen weeks arguing in [[language-learning|English]] with two [[conversational-ai|chatbots]] and writing weekly reflections on their reasoning. No comparison condition was used: the same students were rated on a four-point spoken-argumentation [[rubrics|rubric]] at week 1, week 4 and the end of the semester. Claim clarity rose across the three ratings and rebuttal quality with it, while logical organization fell and use of evidence did not move. The study shows most clearly that chatbot scaffolding changes how students talk through an argument, and least clearly that it changes how they think.
+> **Synthesis:** Ahmed, Rehman and Hamid (2026) followed fifty-four male Foundation Year students at a Saudi public [[higher-ed|university]], placed at CEFR A2 to B1, through fifteen weeks of arguing in [[language-learning|English]] with two [[conversational-ai|chatbots]] and writing weekly reflections on their reasoning. No comparison condition was used: the same students were rated on a four-point spoken-argumentation [[rubrics|rubric]] at week 1, week 4 and the end of the semester. Claim clarity rose across the three ratings and rebuttal quality with it, while logical organization fell and use of evidence did not move. The study shows most clearly that chatbot scaffolding changes how students talk through an argument, and least clearly that it changes how they think.
 
 Foundation Year programs in the Gulf exist to move students across a language threshold quickly, and the exam-oriented teaching that does it leaves academic argumentation to chance: learners arrive at undergraduate study able to produce correct sentences and unable to hold a claim against a counterargument. Chatbot tutors that generate counterarguments on demand look like a direct remedy, but the evidence for them comes almost entirely from native-English undergraduates in Western universities. Whether the same [[scaffolding|scaffolding]] works for A2 to B1 learners in a Saudi classroom across a full semester, and whether any gain reflects reasoning rather than rehearsal, is what this study set out to test.
 
@@ -46,7 +46,7 @@ Foundation Year programs in the Gulf exist to move students across a language th
 
 ## A single-group design, reported as such
 
-Reported statistics, at weeks 1, 4 and end: claim clarity 2.10 (SD 0.48), 2.47, 2.78 (SD 0.55), F(2, 106) = 8.01, p = .001, partial η2 = .13, Bonferroni pre–mid p = .012 and pre–post p < .001; rebuttal 2.13, 2.25, 2.58, F(2, 106) = 3.30, p = .041, partial η2 = .06, mid–post p = .038; use of evidence 2.14, 2.20, 2.16, F(2, 106) = 0.24, p = .791, partial η2 = .004; logical organization 2.32, 2.18, 2.05, F(2, 106) = 2.61, p = .078, partial η2 = .05. Observation checklist: turn-taking 1.40 to 2.90, F(7, 371) ≈ 97.2, partial η2 ≈ .65, over 432 ratings.
+Reported statistics, at weeks 1, 4 and end: claim clarity 2.10 (SD 0.48), 2.47, 2.78 (SD 0.55), F(2, 106) = 8.01, p = .001, partial η2 = .13, Bonferroni pre–mid p = .012 and pre–post p < .001; rebuttal 2.13, 2.25, 2.58, F(2, 106) = 3.30, p = .041, partial η2 = .06, mid–post p = .038; use of evidence 2.14, 2.20, 2.16, F(2, 106) = 0.24, p = .791, partial η2 = .004; logical organization 2.32, 2.18, 2.05, F(2, 106) = 2.61, p = .078, partial η2 = .05. Observation checklist: turn-taking 1.40 to 2.90, F(7, 371) ≈ 97.2, partial η2 ≈ .65.
 
 The study is a quasi-experimental embedded mixed-methods design run in the Spring 2025 semester in one Foundation Year program at a Saudi public university. The 54 participants were male, aged 18 to 20, in two intact English for Academic Purposes classes at CEFR A2 to B1, with no prior experience using AI for academic learning. The paper names its comparison precisely: a "pre-test, mid-test, post-test repeated-measures design" in which each student is measured against their own earlier performance. A control group was not included, on the stated grounds of intact classroom organization and the ethics of withholding instructional support.
 
@@ -68,7 +68,7 @@ The observer ratings are the largest effects in the paper and the weakest eviden
 
 Barzilai and Zohar's account of epistemic thinking supplies the outcome construct: cognitive complexity, intellectual openness and metacognitive regulation. The study operationalizes the first two through the rubric, treating claim clarity and rebuttal quality as their visible traces, and the third through the weekly logs, which is why the logs carry so much of the argument about [[metacognition|metacognition]]. No instrument measures reasoning independently of English, and no argumentation task was run in Arabic.
 
-So the claim that students became deeper thinkers rests on the interpretation that better claims and rebuttals are evidence of deeper processing, not on a separate measure of it. The most distinctive claim, that strategies [[transfer-of-learning|transferred]] across languages, rests on 18 coded segments out of 330, all self-report. The illustrative quote, "I transferred rebuttals to native language reflections" (P29, week 14), is a student's account of what they did, and transfer clustering in the final cycle fits students learning what their reflections should contain as well as it fits delayed generalization.
+So the claim that students became deeper thinkers rests on the interpretation that better claims and rebuttals are evidence of deeper processing, not on a separate measure of it. The most distinctive claim, that strategies [[transfer-of-learning|transferred]] across languages, rests on a small fraction of the coded segments, all self-report. The illustrative quote, "I transferred rebuttals to native language reflections" (P29, week 14), is a student's account of what they did, and transfer clustering in the final cycle fits students learning what their reflections should contain as well as it fits delayed generalization.
 
 None of this makes the gains illusory. The rubric movement is a real change in what these students produced, and reflections that treat the bot as fallible — "Sometimes the AI answer is not fully correct, so I check with my teacher" (participant 12) — show the behavior the [[cognitive-offloading|offloading]] literature says a design must produce. What the study establishes is that scaffolded chatbot dialogue, wrapped in teacher mediation and reflective writing, accompanied improvement in two argumentation domains. Whether it built [[critical-thinking|critical thinking]] that outlasts the semester is untested.
 

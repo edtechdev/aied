@@ -1,7 +1,7 @@
 ---
 title: "Exploring prompt literacy in allied health professions education: an explanatory sequential mixed-methods study of student and educator perspectives"
 created: "2026-11-16T10:20:00-05:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Ago, J. L.", "Kwao, R. K.", "Quranchie, D."]
 published: "2026-11-13"
@@ -33,16 +33,16 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** At one public university in Ghana, [[generative-ai|GenAI]] is already part of how allied health students study, and almost nobody taught them how to use it. Of 417 surveyed undergraduates, 76.3% (n = 318) reported no prior training in [[ai-literacy|responsible AI use]], and 40.8% said the guidance they got from academic staff was inadequate. Ago, Kwao and Quranchie integrated that survey, 205 coded open-ended responses, and interviews with 18 students and eight academic staff into four explanatory categories. Students who could prompt used the exchange as task design, setting the level, format and sequence of an explanation or a self-test. Students who could not prompt got fluent answers with little basis for auditing them, which is the study's central concept: a prompt-verification paradox, in which AI is most attractive exactly where the learner's [[prior-knowledge|prior knowledge]] is thinnest and their capacity to catch an error is lowest. [[prompt-engineering|Prompt engineering]] is the smaller half of what participants needed.
+> **Synthesis:** Ago, Kwao and Quranchie (2026) found that at one public [[higher-ed|university]] in Ghana, [[generative-ai|GenAI]] is already part of how allied health students study, and almost nobody taught them how to use it. Of 417 surveyed [[undergraduate-education|undergraduates]], 76.3% reported no prior training in [[ai-literacy|responsible AI use]], and 40.8% said the guidance they got from academic staff was inadequate. The authors integrated that survey, coded open-ended responses, and interviews with students and academic staff into four explanatory categories. Students who could prompt used the exchange as task design, setting the level, format and sequence of an explanation or a self-test. Students who could not prompt got fluent answers with little basis for auditing them, which is the study's central concept: a prompt-verification paradox, in which AI is most attractive exactly where the learner's [[prior-knowledge|prior knowledge]] is thinnest and their capacity to catch an error is lowest. [[prompt-engineering|Prompt engineering]] is the smaller half of what participants needed.
 
 ## Key Findings
 
-1. **Most students had never been taught responsible AI use.** 76.3% of the 417 surveyed undergraduates (n = 318) reported no prior training, and guidance from academic staff was rated inadequate by 40.8% (51 strongly disagreed, 119 disagreed) against 28.1% who rated it appropriate (82 agreed, 35 strongly agreed), with 130 (31.2%) neutral.
+1. **Most students had never been taught responsible AI use.** 76.3% of the 417 surveyed undergraduates reported no prior training, and guidance from academic staff was rated inadequate by 40.8% against 28.1% who rated it appropriate.
 2. **Routine use did not mean the ability to direct the system.** Limited AI literacy and competence accounted for 26 of the open-ended codes, 17 of them describing low technical know-how that reduced prompting efficiency and output quality. One fourth-year radiography student: "Sometimes I wish I could give AI a very good prompt to get some good answers, but then I'm not good with that. I'm not able to use it properly."
 3. **Prompting worked as dialogue when it worked at all.** Students specified the level of explanation, the response format, the number and focus of practice questions, and when answers should be revealed, turning lecture slides into a self-test. One third-year medical laboratory science student asked for the answers to come at the end so the exercise stayed a test.
-4. **The errors students reported are the ones verification exists to catch.** Inaccurate or misleading responses drew 39 codes, information overload and inconsistent outputs 26, vague or overly complex responses 10, hallucinations 8, and fabricated or inaccurate references 6.
+4. **The errors students reported are the ones verification exists to catch.** Inaccurate or misleading responses were the most-cited problem, followed by information overload and inconsistent outputs, vague or overly complex responses, hallucinations, and fabricated or inaccurate references.
 5. **The prompt-verification paradox surfaced in one student's account of their own risk.** "In a case where I do not really have a lot of knowledge about the material I'm giving to AI, the possibility of me taking every single thing AI gives me is high, and that's dangerous because sometimes AI is wrong" (fourth-year, occupational therapy).
-6. **Students asked for curriculum rather than prohibition.** AI literacy and capacity building accounted for 185 codes (76.76%) of the suggested support strategies: classroom teaching and ethical AI education 55, workshops and professional development 60, curriculum integration 42, structured training programs 28. Subscription costs (9 codes) and internet access (3 codes) were named as material constraints on use.
+6. **Students asked for curriculum rather than prohibition.** AI literacy and capacity building accounted for 185 of the codes on suggested support strategies, spanning classroom teaching and ethical AI education, workshops and professional development, curriculum integration, and structured training programs. Subscription costs and internet access were named as material constraints on use.
 
 ## Prompting where training had not reached
 

@@ -1,7 +1,7 @@
 ---
 title: "Self-Regulated Learning in Generative AI-Assisted Academic Writing: A Systematic Review of ESL/EFL University Students"
 created: "2026-11-30T06:20:25-05:00"
-updated: "2026-11-30T06:20:25-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Indongo, J.", "Ithindi, S."]
 published: "2026"
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Indongo and Ithindi synthesized 41 empirical studies published between 2021 and March 2026 on how [[generative-ai|generative AI]] writing assistants bear on [[self-regulated-learning|self-regulated learning]] in ESL/EFL university writing, following PRISMA 2020 and combining the studies narratively rather than statistically. The unit throughout is the study, not the student: 92.7% of the 41 examine the performance phase, 58.5% forethought, 51.2% self-reflection, and only 15 (36.6%) examine all three in one design. Their conclusion is that AI supports regulation when pedagogy activates the whole cycle and displaces it when use is unguided, but the displacement evidence is thinner than the support evidence and the review cannot weigh the two against each other.
+> **Synthesis:** Indongo and Ithindi (2026) synthesized 41 empirical studies published since 2021 on how [[generative-ai|generative AI]] writing assistants bear on [[self-regulated-learning|self-regulated learning]] in ESL/EFL [[higher-ed|university]] writing, following PRISMA 2020 and combining the studies narratively rather than statistically. The unit throughout is the study, not the student: the large majority examine the performance phase, with forethought and self-reflection examined less often, and fewer than half examine all three in one design. Their conclusion is that AI supports regulation when pedagogy activates the whole cycle and displaces it when use is unguided, but the displacement evidence is thinner than the support evidence and the review cannot weigh the two against each other.
 
 Generative AI writing assistants are now ordinary equipment in ESL/EFL [[writing-education|academic writing courses]], and the argument about them has hardened into two claims that are usually asserted rather than tested against the same evidence: that the tools scaffold planning, monitoring and revision, and that they let students skip precisely those processes. A field that has produced dozens of studies in five years should be able to say which claim the data favor, and under what conditions.
 

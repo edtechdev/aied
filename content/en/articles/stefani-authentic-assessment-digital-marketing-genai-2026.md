@@ -1,7 +1,7 @@
 ---
 title: "Quality of Authentic Assessment in Digital Marketing Education in the GenAI Era"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T16:40:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-10-29"
 doi: "10.3390/info17111075"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Stefani and Vamvatsikou traced three cycles of an [[authentic-assessment]] redesign in an undergraduate digital marketing course, analyzing three assignment briefs and 65 student submissions from 2024, 2025, and 2026. The first brief demanded a real mini-campaign but yielded no defensible performance evidence because students lacked audiences, time, and budgets. The second replaced execution with strategic simulation and predictive indicators, which made planning visible but produced unanchored targets and opaque AI-assisted production. The third added external evidence, benchmark expectations, a weighted [[rubrics|rubric]], and mandatory AI-use disclosure. All 17 readable 2026 artifacts acknowledged AI, but only three gave comprehensive accounts, and verification, risk awareness, and human accountability remained largely invisible. The authors propose that authenticity can rest on evidence-based professional judgment rather than literal execution, and that [[ai-use-disclosure]] must be distinguished from [[ethics|Responsible AI]] competence.
+> **Synthesis:** Stefani and Vamvatsikou traced three cycles of an [[authentic-assessment]] redesign in an [[undergraduate-education|undergraduate]] digital marketing course, analyzing three assignment briefs and 65 student submissions from 2024, 2025, and 2026. The first brief demanded a real mini-campaign but yielded no defensible performance evidence because students lacked audiences, time, and budgets. The second replaced execution with strategic simulation and predictive indicators, which made planning visible but produced unanchored targets and opaque AI-assisted production. The third added external evidence, benchmark expectations, a weighted [[rubrics|rubric]], and mandatory AI-use disclosure. All 17 readable 2026 artifacts acknowledged AI, but only three gave comprehensive accounts, and verification, risk awareness, and human accountability remained largely invisible. The authors propose that authenticity can rest on evidence-based professional judgment rather than literal execution, and that [[ai-use-disclosure]] must be distinguished from [[ethics|Responsible AI]] competence.
 
 ## Key Findings
 1. **Execution authenticity failed structurally.** Students produced websites and [[learning-analytics|analytics]] setups, but none of the first-cycle submissions established a defensible chain from exposure to a justified optimization decision.
@@ -73,4 +73,4 @@ In 2026, all 17 readable submissions acknowledged AI use, three gave comprehensi
 - The study analyzes artifacts, not [[learning-gains|learning gains]], and source-level fact-checking of cited market statistics remains incomplete.
 
 ## Citation
-Stefani A and Vamvatsikou E (2026) Quality of Authentic Assessment in Digital Marketing Education in the GenAI Era. Information 17:1075. https://doi.org/10.3390/info17111075
+Stefani, A., & Vamvatsikou, E. (2026). [*Quality of Authentic Assessment in Digital Marketing Education in the GenAI Era*](https://doi.org/10.3390/info17111075). *Information, 17*, 1075.

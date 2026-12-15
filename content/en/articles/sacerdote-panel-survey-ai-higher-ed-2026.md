@@ -1,7 +1,7 @@
 ---
 title: "Impacts of AI in Higher Education: A Panel Survey of Undergraduates"
 created: "2026-11-27T09:35:00-05:00"
-updated: "2026-11-27T09:35:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-11"
 doi: "10.3386/w36021"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** The first wave of a new panel survey finds that [[higher-ed|undergraduates]] use AI extensively for tasks that appear to help learning and for tasks that appear to undermine it. Respondents describe a large gap between their own [[ai-misuse-learning-harm|misuse of AI]] and what they believe their peers do. They broadly agree that AI harms writing and makes take-home work less fair, while also valuing it for real-time conceptual explanations, practice quizzes and study guides. Most Dartmouth respondents expect AI to change the nature of jobs rather than eliminate them, and most report having taught themselves the AI skills they use. The authors argue that rules and teaching should vary by discipline. All of these are self-reports from a working paper, not measured learning outcomes.
+> **Synthesis:** Sacerdote and Parris-Bacon (2026) report, in the first wave of a new panel survey, that [[higher-ed|undergraduates]] use AI extensively for tasks that appear to help learning and for tasks that appear to undermine it. Respondents describe a large gap between their own [[ai-misuse-learning-harm|misuse of AI]] and what they believe their peers do. They broadly agree that AI harms writing and makes take-home work less fair, while also valuing it for real-time conceptual explanations, practice quizzes and study guides. Most Dartmouth respondents expect AI to change the nature of jobs rather than eliminate them, and most report having taught themselves the AI skills they use. The authors argue that rules and teaching should vary by discipline. All of these are self-reports from a working paper, not measured learning outcomes.
 
 ## Key Findings
 1. **Helpful and harmful uses coexist.** Students report frequent use both for explaining concepts and generating study aids and for drafting essays, copying text with little editing and finding problem set answers without understanding them.
@@ -42,7 +42,7 @@ verified: [citation, numbers]
 7. **Skills are self-taught but teaching is wanted.** Most students taught themselves, yet many ask for formal AI training in courses and workshops.
 
 ## What the survey measured
-The first wave ran from June 2026 through September 2026 across three groups: 1,201 current Dartmouth undergraduates, 332 incoming Dartmouth first-years in the class of 2030 surveyed before arrival, and 1,003 U.S. college students from the College Pulse panel at four-year colleges and universities. Each group received a similar but not identical survey, tailored to the institution most recently attended. Dartmouth students were emailed and offered a \$20 gift card; those surveys ran on Qualtrics, while College Pulse fielded the national survey.
+The first wave ran from June 2026 through September 2026 across three groups: 1,201 current Dartmouth [[undergraduate-education|undergraduates]], 332 incoming Dartmouth first-years in the class of 2030 surveyed before arrival, and 1,003 U.S. college students from the College Pulse panel at four-year colleges and universities. Each group received a similar but not identical survey, tailored to the institution most recently attended. Dartmouth students were emailed and offered a \$20 gift card; those surveys ran on Qualtrics, while College Pulse fielded the national survey.
 
 The Dartmouth sample is 21 percent Pell eligible, matching the institution-wide rate, but skewed toward female students (56 percent versus 50 percent in the population) and international students (26 percent versus 13 percent). Respondents checked tasks they use AI for and tasks they believe peers use it for, then rated statements about learning, assessment, guidance and careers. The harmful-use questions were deliberately explicit. These are self-reports and perceptions about [[student-ai-interaction|student AI use]], not observed behavior or [[learning-gains|learning gains]].
 
@@ -75,4 +75,4 @@ Finally, Table 12 reports 85.8 percent of Dartmouth students saying they mostly 
 - This is only the first wave of a panel. The employer survey is described as still in the field, and the authors state that future waves will probe the self-peer gap more precisely. Dartmouth College funded the survey costs.
 
 ## Citation
-Sacerdote, Bruce, and Mason Parris-Bacon (2026). "Impacts of AI in Higher Education: A Panel Survey of Undergraduates." NBER Working Paper 36021. National Bureau of Economic Research. https://doi.org/10.3386/w36021.
+Sacerdote, B., & Parris-Bacon, M. (2026). [*Impacts of AI in Higher Education: A Panel Survey of Undergraduates*](https://doi.org/10.3386/w36021). NBER Working Paper 36021. National Bureau of Economic Research.

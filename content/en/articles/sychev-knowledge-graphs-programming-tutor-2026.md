@@ -1,7 +1,7 @@
 ---
 title: "Adapting Knowledge Graphs Representation for Storing Learning Problems in an Intelligent Programming Tutor: LOQI Format for Human-Readable Knowledge Graphs"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T17:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-11-12"
 doi: "10.3390/info17111142"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Sychev and colleagues present LOQI, an author-centric language for moderate-sized, human-read [[knowledge-graph]] documents used by intelligent tutors. LOQI puts typed classes, enumerations, objects, constraints, metadata, and reasoning relations in one compact document, aiming to reduce the debugging burden of verbose triple serializations. The authors evaluated it in three ways: structural metrics over 20,973 code-tracing graphs, a preference survey with 34 technically trained readers, and [[benchmark|benchmarks]] against generic reasoning backends. A separate classroom study followed 87 undergraduates using a LOQI-based tutor for recursive code tracing and found higher post-test scores, but it had no comparison group. The paper concludes that LOQI is a practical authoring format for execution-level tutoring graphs, with partial support for [[reading-education|readability]] gains and no general advantage on conventional query workloads.
+> **Synthesis:** Sychev and colleagues present LOQI, an author-centric language for moderate-sized, human-read [[knowledge-graph]] documents used by intelligent tutors. LOQI puts typed classes, enumerations, objects, constraints, metadata, and reasoning relations in one compact document, aiming to reduce the debugging burden of verbose triple serializations. The authors evaluated it in three ways: structural metrics over 20,973 code-tracing graphs, a preference survey with 34 technically trained readers, and [[benchmark|benchmarks]] against generic reasoning backends. A separate classroom study followed 87 [[undergraduate-education|undergraduates]] using a LOQI-based tutor for recursive code tracing and found higher post-test scores, but it had no comparison group. The paper concludes that LOQI is a practical authoring format for execution-level tutoring graphs, with partial support for [[reading-education|readability]] gains and no general advantage on conventional query workloads.
 
 ## Key Findings
 1. **The format targets whole-graph authoring.** LOQI is designed for graphs that humans must read and debug as complete documents, not just query through isolated lookups.
@@ -69,10 +69,10 @@ In the classroom study, 87 undergraduates completed a 10-question pre-test, ten 
 ## Limitations
 - The classroom study had one group, one session, and an immediate post-test, with no randomized alternative condition.
 - The post-test counted toward the course grade while the pre-test did not, which may have inflated gains; internet access was allowed during tutoring but not during either test.
-- Participants came from one university, the tests lacked formal reliability estimates, and the post-test mean suggests a possible ceiling effect.
+- Participants came from one [[higher-ed|university]], the tests lacked formal reliability estimates, and the post-test mean suggests a possible ceiling effect.
 - The preference survey used technically trained readers from one institution and fixed left/right layouts; JSON-LD and Cypher were each tested in only one wave.
 - The compactness corpus consisted of homogeneous generated expression graphs, not arbitrary knowledge graphs.
 - Migration effort from existing RDF models, LOQI's learning curve, and broader Semantic Web interoperability remain unquantified.
 
 ## Citation
-Sychev O, Denisov M, Prokudin A and Shashkov D (2026) Adapting Knowledge Graphs Representation for Storing Learning Problems in an Intelligent Programming Tutor: LOQI Format for Human-Readable Knowledge Graphs. Information 17:1142. https://doi.org/10.3390/info17111142
+Sychev, O., Denisov, M., Prokudin, A., & Shashkov, D. (2026). [*Adapting Knowledge Graphs Representation for Storing Learning Problems in an Intelligent Programming Tutor: LOQI Format for Human-Readable Knowledge Graphs*](https://doi.org/10.3390/info17111142). *Information, 17*, 1142.

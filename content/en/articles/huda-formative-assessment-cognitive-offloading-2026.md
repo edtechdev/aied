@@ -1,7 +1,7 @@
 ---
 title: "Reconstructing Formative Assessment in the GenAI Era to Mitigate Student Cognitive Offloading"
 created: "2026-12-02T03:35:00-05:00"
-updated: "2026-12-02T03:35:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 pedagogy: [self-regulated-learning]
 technology: [generative-ai, llm]
@@ -25,7 +25,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** The paper asks how [[formative-assessment|formative assessment]] can be rebuilt so that students cannot pass by handing their reasoning to [[generative-ai|generative AI]]. In one undergraduate course in Indonesia, the authors completed the first cycle of a [[design-based-research|design-based research]] study, combining process-[[eportfolio|portfolios]], AI Critical Audit Logs, and five-minute oral defenses into one assessment structure. Interviews with an instructor, a student, and an assessment expert suggest the structure made reasoning and verification more visible. No measured gains in [[critical-thinking|higher-order thinking]] or [[cognitive-offloading|cognitive dependency]] are reported, so the contribution is a feasibility-tested design, not evidence that learning improved.
+> **Synthesis:** Huda and Syafira (2026) ask how [[formative-assessment|formative assessment]] can be rebuilt so that students cannot pass by handing their reasoning to [[generative-ai|generative AI]]. In one [[undergraduate-education|undergraduate]] course in Indonesia, the authors completed the first cycle of a [[design-based-research|design-based research]] study, combining process-[[eportfolio|portfolios]], AI Critical Audit Logs, and five-minute oral defenses into one assessment structure. Interviews with an instructor, a student, and an assessment expert suggest the structure made reasoning and verification more visible. No measured gains in [[critical-thinking|higher-order thinking]] or [[cognitive-offloading|cognitive dependency]] are reported, so the contribution is a feasibility-tested design, not evidence that learning improved.
 
 ## Key Findings
 
@@ -70,4 +70,4 @@ The study says nothing about durable learning, since one cycle cannot show wheth
 
 ## Citation
 
-Huda, M., & Syafira, A. (2026). *Reconstructing Formative Assessment in the GenAI Era to Mitigate Student Cognitive Offloading*. EDUNOVATION: Journal of Education and Innovation, 1(3), 255-272.
+Huda, M., & Syafira, A. (2026). [*Reconstructing Formative Assessment in the GenAI Era to Mitigate Student Cognitive Offloading*](https://journal.novantara.org/index.php/edunovation). EDUNOVATION: Journal of Education and Innovation, 1(3), 255-272.

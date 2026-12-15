@@ -1,7 +1,7 @@
 ---
 title: "Students’ emotional regulation in response to feedback from teachers, peers, and technology/AI tools"
 created: "2026-12-03T16:22:32-05:00"
-updated: "2026-12-03T16:22:32-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 doi: "10.1080/0969594X.2026.2738711"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Twenty-nine Singapore secondary students talked through hypothetical [[feedback|feedback]] scenes from a [[teacher-role|teacher]], a peer and an AI tool, and said how they would manage the feeling each one produced. Six strategies came out — changing the situation, moving attention, reappraising, managing the visible response, building competence, seeking support — and what decided between them was not one thing but six: learner, feedback, interpersonal, task, teacher and cultural factors. The finding worth carrying away is a source asymmetry. Teacher and [[peer-assessment|peer feedback]] were regulated both relationally and informationally; [[ai-feedback-quality|AI feedback]] was judged almost entirely on accuracy and usefulness, with the wish to be recognized redirected to people.
+> **Synthesis:** Rasooli et al. (2026) asked twenty-nine Singapore [[secondary-education|secondary students]] to talk through hypothetical [[feedback|feedback]] scenes from a [[teacher-role|teacher]], a peer and an AI tool, and say how they would manage the feeling each one produced. Six strategies came out — changing the situation, moving attention, reappraising, managing the visible response, building competence, seeking support — and what decided between them was not one thing but six: learner, feedback, interpersonal, task, teacher and cultural factors. The finding worth carrying away is a source asymmetry. Teacher and [[peer-assessment|peer feedback]] were regulated both relationally and informationally; [[ai-feedback-quality|AI feedback]] was judged almost entirely on accuracy and usefulness, with the wish to be recognized redirected to people.
 
 ## Key Findings
 

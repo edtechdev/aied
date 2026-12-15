@@ -1,7 +1,7 @@
 ---
 title: "Agentic AI in education: design logic, evidence quality, and theoretical foundations"
 created: "2026-11-24T01:05:00-05:00"
-updated: "2026-12-02T14:10:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 venue: "Frontiers in Education, 11"
@@ -26,17 +26,17 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Raman, Tang and Nedungadi code 170 primary studies of [[agentic-ai|agentic AI]] in education, published between 2022 and 2026 and retrieved from a single Scopus search, against the ADO-TCM framework. The corpus is weighted toward [[higher-ed|higher education]] and toward language and STEM teaching. What they describe is a field building capable systems without a theory of learning: 153 of 170 papers engage no learning theory in title or abstract, 97 never state whether the agent acts autonomously, and 125 provide only weak evidence by the authors' own test. The constructive half of the review is a set of propositions about what agent initiative does to [[agency|learner agency]] — scaffolding anticipation, autonomy load and distributed autonomy — offered as proposals for future testing rather than as findings.
+> **Synthesis:** Raman, Tang and Nedungadi code 170 primary studies of [[agentic-ai|agentic AI]] in education, published between 2022 and 2026 and retrieved from a single Scopus search, against the ADO-TCM framework. The corpus is weighted toward [[higher-ed|higher education]] and toward language and STEM teaching. What they describe is a field building capable systems without a theory of learning: most papers engage no learning theory in title or abstract, many never state whether the agent acts autonomously, and most provide only weak evidence by the authors' own test. The constructive half of the review is a set of propositions about what agent initiative does to [[agency|learner agency]] — scaffolding anticipation, autonomy load and distributed autonomy — offered as proposals for future testing rather than as findings.
 
 ## Key Findings
 
-1. **Theory is largely absent.** 153 of 170 papers (90.0%) engage no learning theory in title or abstract, 11 (6.5%) use concepts without naming them and 6 (3.5%) name a theory; none integrates one deeply, cognitive load theory appears once, and neither schema theory nor sociocultural theory appears at all.
-2. **The evidence base is weak by the review's own standard.** 125 papers (73.5%) meet fewer than two of the three evidence criteria, 5 (2.9%) meet all three, 19 (11.2%) use a comparison group and 16 (9.4%) report an effect size.
-3. **Autonomy is rarely reported.** 97 papers (57.1%) do not say whether the agent acts autonomously; among those that do, 44 describe semi-autonomous systems, 24 fully autonomous and 5 supervised.
-4. **Roles are bundled rather than argued.** 74 papers (43.5%) give one agent several pedagogical roles, 38 (22.4%) make assessment the primary role, and multi-problem papers bundle roles more often (51.7%) than single-problem ones (25.9%).
-5. **Capability is the stated reason for building.** 84 papers (49.4%) justify development by leveraging AI capabilities and 81 (47.6%) by enhancing engagement, while only 31 (18.2%) identify a gap in prior research and 40 (23.5%) report consulting teachers or students.
-6. **Coverage runs opposite to enrollment.** Undergraduates appear in 37 papers (21.8%), graduate and professional students in 28 (16.5%) and K-12 pupils in 15 (8.8%); students with disabilities appear in 15 (8.8%), English language learners in 3 (1.8%) and at-risk students in 1 (0.6%).
-7. **Positive outcomes outnumber tested ones.** 48 papers (28.2%) report positive results, but only 1 of those provides strong evidence and 42 weak evidence; 35 (20.6%) report no outcome in the abstract and 122 (71.8%) no effect size.
+1. **Theory is largely absent.** Nearly all of the 170 papers engage no learning theory in title or abstract; a few use concepts without naming them, fewer name a theory, and none integrates one deeply — cognitive load theory appears once, schema theory and sociocultural theory not at all.
+2. **The evidence base is weak by the review's own standard.** 125 papers meet fewer than two of the three evidence criteria; 5 meet all three, and only a minority use a comparison group or report an effect size.
+3. **Autonomy is rarely reported.** 97 papers do not say whether the agent acts autonomously; among those that do, most describe semi-autonomous systems, with fewer fully autonomous and a handful supervised.
+4. **Roles are bundled rather than argued.** 74 papers give one agent several pedagogical roles and 38 make assessment the primary role; multi-problem papers bundle roles more often than single-problem ones.
+5. **Capability is the stated reason for building.** About half justify development by leveraging AI capabilities and nearly as many by enhancing engagement, while only a small minority identify a gap in prior research or report consulting teachers or students.
+6. **Coverage runs opposite to enrollment.** Undergraduates appear in 37 papers, graduate and professional students less often and [[k-12|K-12]] pupils less again; students with disabilities, English language learners and at-risk students appear rarely.
+7. **Positive outcomes outnumber tested ones.** 48 papers report positive results, but only 1 of those provides strong evidence; many report no outcome in the abstract and most report no effect size.
 
 ## What makes an agent agentic rather than a chatbot
 

@@ -1,7 +1,7 @@
 ---
 title: "Affectra: AI-Driven Bayesian Application for Estimating General Anxiety Status in University Students"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T16:10:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-11-13"
 doi: "10.3390/info17111149"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Affectra is an Android application that combines three biosensor signals with two social-contextual inputs in a Bayesian logistic regression model to estimate questionnaire-defined [[anxiety-and-stress|anxiety]] status among university students. In a sample of 252 Pakistani undergraduates aged 18 to 25 who completed simulated cognitive and behavioral tasks, the model reported mean accuracy of 91%, precision of 92% and an area under the ROC curve of 0.97. Social disconnectedness and passive social media usage were the strongest positive predictors, while higher heart rate variability was protective; skin conductance and breathing rate were inconclusive. Outputs include posterior probabilities with 95% highest density intervals. Because labels came from a retrospective GAD-7 administered after the tasks and there was no independent external validation, the results describe performance inside this simulated study setting, not a diagnostic tool.
+> **Synthesis:** Khuda et al. (2026) describe Affectra, an Android application that combines three biosensor signals with two social-contextual inputs in a Bayesian logistic regression model to estimate questionnaire-defined [[anxiety-and-stress|anxiety]] status among [[higher-ed|university]] students. In a sample of Pakistani undergraduates who completed simulated cognitive and behavioral tasks, the model reported high accuracy, precision and discrimination. Social disconnectedness and passive social media usage were the strongest positive predictors, while higher heart rate variability was protective; skin conductance and breathing rate were inconclusive. Outputs include posterior probabilities with highest density intervals. Because labels came from a retrospective GAD-7 administered after the tasks and there was no independent external validation, the results describe performance inside this simulated study setting, not a diagnostic tool.
 
 ## Key Findings
 1. **A [[multimodal]] but small predictor set.** The model uses standardized heart rate variability, skin conductance and breathing rate plus social disconnectedness and passive social media usage.
@@ -43,17 +43,17 @@ verified: [citation, numbers]
 
 ## What Affectra measures
 
-The application records SDNN as a time-domain heart rate variability measure, average skin conductance and average breathing rate through eSense biosensors connected to Android. Heart rate variability was sampled at 500 Hz and analyzed at 5 Hz; skin conductance was sampled at 5 Hz. Observed means were 70.259 ± 38.666 for SDNN, 9.999 ± 5.536 for skin conductance and 15.117 ± 4.726 for breathing rate. Social disconnectedness and passive social media usage were rated on a 0–1 scale and dichotomized at 0.5.
+The application records SDNN as a time-domain heart rate variability measure, average skin conductance and average breathing rate through eSense biosensors connected to Android. Heart rate variability, skin conductance and breathing rate were sampled at standard physiological rates. Observed values were summarized as means with standard deviations for each signal. Social disconnectedness and passive social media usage were rated on a bounded scale and dichotomized at its midpoint.
 
-[[primary-education|Primary]] data were collected from June 2025 to August 2025. From 260 recruits, 8 postgraduates older than 25 were excluded, leaving 252 students: 139 males (approximately 55%) and 113 females (approximately 45%). Participants completed tasks such as letter matching, Go/No-Go tapping, a combined mode and a cognitive flexibility task. Task performance was not a model predictor. GAD-7 defined binary class membership as GAD-7 > 10 = 1 and GAD-7 ≤ 10 = 0. Predicted probabilities were grouped for display as 0.00–<0.40, 0.40–<0.70 and 0.70–1.00.
+[[primary-education|Primary]] data were collected in mid-2025. After exclusions, 252 students remained, roughly evenly split by gender. Participants completed tasks such as letter matching, Go/No-Go tapping, a combined mode and a cognitive flexibility task. Task performance was not a model predictor. GAD-7 defined binary class membership using a conventional threshold, and predicted probabilities were grouped for display into low, moderate and high bands.
 
 ## What the model reported
 
-The authors used participant-level ten-fold cross-validation with an approximate 90:10 training-to-held-out ratio, empirical Bayes priors from maximum-likelihood logistic regression, and NUTS sampling with 1000 warmup steps. Convergence was reported as acceptable, with R̂ near 1.0 and effective sample sizes above 400. Aggregated metrics were mean accuracy 0.910, precision 0.921, AUC 0.969, true positive rate 0.893 and true negative rate 0.930 in the fold table, while the narrative reports accuracy of 91%, precision of 92%, AUC of 0.97, TPR of 88.1% and TNR of 93.0%.
+The authors used participant-level ten-fold cross-validation, empirical Bayes priors from maximum-likelihood logistic regression, and NUTS sampling. Convergence was reported as acceptable. Aggregated metrics in the fold table and the narrative agreed: accuracy and precision above 0.9, an AUC near 0.97, and true positive and negative rates close to 0.9.
 
-For standardized heart rate variability, the posterior odds ratio was 0.035, 95% HDI (0.017, 0.076), with BF10 = 266.7, described as extreme evidence. Social disconnectedness had an odds ratio of 7.791, 95% HDI (4.428, 14.253), BF10 = 61.9; passive social media usage had an odds ratio of 2.593, 95% HDI (1.493, 4.599), BF10 = 12.03. For skin conductance and breathing rate, the 95% HDIs were (0.445, 1.078) and (0.456, 1.145) with BF10 = 0.65 and 0.89, respectively.
+Higher standardized heart rate variability was protective, with an odds ratio well below one and extreme Bayes evidence. Social disconnectedness and passive social media usage were both risk factors, with odds ratios above one and positive Bayes evidence, stronger for disconnectedness. For skin conductance and breathing rate, the credible intervals spanned no effect and the Bayes evidence was only anecdotal.
 
-Three use cases illustrate the output. One participant with SDNN of 50.23 ms, skin conductance of 7.02 μS and breathing rate of 12.35 breaths/min received a 70.78% probability of the high-anxiety class, with a 95% HDI of 53.36–83.68%. A second case produced 48.61% with a 95% HDI of 30.89–66.70%, and a third produced 8.18% with a 95% HDI of 4.04–15.87%. The authors stress that the intervals describe uncertainty in the probability estimate, not anxiety severity scores.
+Three use cases illustrate the output: the model returned a high probability for one participant, a mid-range probability for another, and a low probability for a third, each with a wide credible interval. The authors stress that the intervals describe uncertainty in the probability estimate, not anxiety severity scores.
 
 ## What this means for practice
 - **Researchers.** Treat Affectra as a research-oriented application and validate it on independently collected data before considering operational use.
@@ -62,7 +62,7 @@ Three use cases illustrate the output. One participant with SDNN of 50.23 ms, sk
 - **Researchers.** Assess probability calibration and report whether estimates add information beyond existing assessment approaches before integrating them into [[student-support-and-success|student support]].
 
 ## Limitations
-- The evaluation used 252 students from public and private universities in Pakistan and does not establish generalization to other institutions, cultures or academic populations.
+- The evaluation used a small sample from public and private universities in Pakistan and does not establish generalization to other institutions, cultures or academic populations.
 - GAD-7 was administered after the experimental tasks and assesses a retrospective period, so the labels do not capture momentary task-induced anxiety.
 - Physiological indicators are not specific to anxiety and may reflect other cognitive, behavioral or environmental influences.
 - Probability calibration was not independently assessed; accuracy, precision and AUC do not show that predicted probabilities match observed frequencies.
@@ -70,4 +70,4 @@ Three use cases illustrate the output. One participant with SDNN of 50.23 ms, sk
 - The structured tasks did not reproduce routine classroom conditions, and the system is explicitly not presented as a validated diagnostic tool.
 
 ## Citation
-Khuda IE, Aftab A, Siddiqui A and Kadri MB (2026) Affectra: AI-Driven Bayesian Application for Estimating General Anxiety Status in University Students. Information 17:1149. https://doi.org/10.3390/info17111149
+Khuda IE, Aftab A, Siddiqui A and Kadri MB (2026). [Affectra: AI-Driven Bayesian Application for Estimating General Anxiety Status in University Students](https://doi.org/10.3390/info17111149). *Information, 17*, article 1149.

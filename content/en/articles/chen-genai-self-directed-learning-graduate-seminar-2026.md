@@ -1,7 +1,7 @@
 ---
 title: "Generative AI-supported learning, self-directed learning, and motivation in a graduate seminar: an exploratory single-group study"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-11-15T06:40:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/chen-genai-self-directed-learning-graduate-seminar-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.2008734"
@@ -26,7 +26,7 @@ ai_assist:
     date: "2026-11-15"
     agent: Hermes-Agent
 ---
-> **Synthesis:** A 16-week graduate Training and Development Seminar in Taiwan measured [[self-directed-learning|self-directed learning]] and course [[motivation|motivation]] before and after a semester of AI-supported professional training work. Both totals rose across all responses (self-directed learning 80.62 to 87.38; ARCS motivation 98.08 to 106.54), and eight matchable records gained 7.25 and 9.88 points on average (exact p-values .015625 and .03125). Reflections describe AI as an always-available structuring aid with obvious professional relevance, alongside worry about dependence and self-doubt. With no comparison group, it documents plausible change in one seminar, not an effect of AI support.
+> **Synthesis:** Chen (2026) studied a 16-week graduate Training and Development Seminar in Taiwan, measuring [[self-directed-learning|self-directed learning]] and course [[motivation|motivation]] before and after a semester of AI-supported professional training work. Both totals rose across all responses, and the eight matchable records gained on both measures on average, but with no comparison group this documents plausible change in one seminar, not an effect of AI support. Reflections describe AI as an always-available structuring aid with obvious professional relevance, alongside worry about dependence and self-doubt.
 
 ## Key Findings
 
@@ -39,7 +39,7 @@ ai_assist:
 
 ## What the numbers can and cannot support
 
-An elective seminar meeting three hours per week over 16 weeks in academic year 2024–2025 drew 13 graduate students, 10 master's and three doctoral. Measurement used a 20-item SDLI-based questionnaire (20–100) and a 24-item ARCS questionnaire (24–120), with alpha between .864 and .941. Only eight email addresses matched pretest records of 11 September 2024 to posttest records of 12–17 December 2024; five records at each occasion could not be linked, so inference used eight, description all 13.
+An elective seminar meeting three hours per week over 16 weeks in academic year 2024–2025 drew 13 [[graduate-education|graduate students]], 10 master's and three doctoral. Measurement used a 20-item SDLI-based questionnaire (20–100) and a 24-item ARCS questionnaire (24–120), with alpha between .864 and .941. Only eight email addresses matched pretest records of 11 September 2024 to posttest records of 12–17 December 2024; five records at each occasion could not be linked, so inference used eight, description all 13.
 
 The proposal planned action research, but no dated cycle record survives; the article reports itself as exploratory single-group pretest–posttest. Its outcome is [[self-directed-learning|self-directed learning]], not [[self-regulated-learning|self-regulation]]: an SDLI total says nothing about whether SRL components changed. Fan et al. (2025) found ChatGPT-assisted writing improved essays without matching transfer or intrinsic motivation gains; Bastani et al. (2025) showed practice-time assistance diverging from later unaided performance; Deng et al. (2025) synthesized 69 experimental articles with no significant overall effect on [[self-efficacy|self-efficacy]]. No unaided transfer test was run.
 

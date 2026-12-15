@@ -1,7 +1,7 @@
 ---
 title: "The Tailoring Premium: AI Design, Behavioral Engagement, and Human Capital Formation"
 created: "2026-11-28T03:19:26-05:00"
-updated: "2026-11-28T03:19:26-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 foundations: [curriculum-design]
 pedagogy: [student-engagement, motivation, self-efficacy]
@@ -26,7 +26,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** **The Tailoring Premium** — A pre-registered field [[rct|randomized trial]] with *N* = 2,440 Flemish secondary students tested what a school system actually buys when it pays for [[curriculum-design|curriculum-integrated]] AI. Students were randomized within classrooms to traditional instruction, a general-purpose chatbot, or a chatbot engineered for the specific financial-literacy module, with both chatbots running on the same underlying [[llm|large language model]] backbone. The [[conversational-ai|general-purpose chatbot]] produced learning outcomes indistinguishable from traditional teaching (−0.004 SD). The tailored chatbot raised immediate [[learning-gains|learning]] by 0.126 standard deviations. The authors locate the mechanism in [[student-engagement|engagement]] rather than model quality: assignment to the tailored tool raised module completion by 13.2 percentage points against a 23.8% control baseline, while the generic tool did not move completion at all. For the students the tailored design pulled across the completion threshold, finishing the module was worth 1.147 SD immediately and 0.309 SD on a knowledge-retention test two months later. Framed as the field's "build versus buy" decision, the study argues that the [[personalized-learning|personalization]] dividend comes from solving a behavioral participation constraint, not from a smarter model.
+> **Synthesis:** Polanco-Jiménez and De Witte (2025) report **The Tailoring Premium** from a pre-registered field [[rct|randomized trial]] with 2,440 Flemish [[secondary-education|secondary students]], asking what a school system actually buys when it pays for [[curriculum-design|curriculum-integrated]] AI. Students were randomized within classrooms to traditional instruction, a general-purpose chatbot, or a chatbot engineered for the specific financial-literacy module, with both chatbots running on the same underlying [[llm|large language model]] backbone. The [[conversational-ai|general-purpose chatbot]] produced learning outcomes indistinguishable from traditional teaching, while the tailored chatbot raised immediate [[learning-gains|learning]]. The authors locate the mechanism in [[student-engagement|engagement]] rather than model quality: assignment to the tailored tool raised module completion by 13.2 percentage points, while the generic tool did not move completion at all. For the students the tailored design pulled across the completion threshold, finishing the module was worth a large immediate gain and a smaller one on a knowledge-retention test two months later. Framed as the field's "build versus buy" decision, the study argues that the [[personalized-learning|personalization]] dividend comes from solving a behavioral participation constraint, not from a smarter model.
 
 ## Key Findings
 

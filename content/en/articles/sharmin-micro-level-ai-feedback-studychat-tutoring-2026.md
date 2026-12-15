@@ -1,7 +1,7 @@
 ---
 title: "Micro-level AI Feedback Features and Student Responses in Consecutive LLM Tutoring Interactions"
 created: "2026-11-24T09:25:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Shayla Sharmin", "Mohammad Fahim Abrar", "Mohammad Al-Ratrout", "Roghayeh Leila Barmaki"]
 venue: "Journal of Computer Assisted Learning"
@@ -29,15 +29,15 @@ verified: [citation, numbers]
 
 > **Synthesis:** Sharmin, Abrar, Al-Ratrout, and Barmaki (2026) reanalyze 16,851 student–AI interactions from the StudyChat dataset to ask whether three micro-level [[feedback]] features — concrete elaboration, affective language, and response length — predict whether an [[intelligent-tutoring|LLM tutor]]'s next turn clears a student's expressed confusion. An annotation pipeline isolated 1,718 confusion windows from 152 users in an [[higher-ed|undergraduate]] [[cs-education|AI course]], and logistic generalized estimating equation models tested each feature against the next-turn outcome. Concrete elaboration, covering [[metaphors-and-analogies|analogies]], comparisons, and [[worked-examples|worked examples]], was associated with about twice the odds of observed understanding, while each additional 100 words of AI response lowered understanding and raised re-confusion. Affective language showed no detectable association with either outcome. The study argues that turn-level [[learning-analytics|analysis of interaction logs]] reveals effects that session-level evaluations average away.
 
-*Secondary analysis of 16,851 user–AI conversational rows from StudyChat, a naturalistic record of students working with an [[llm]] tutor in an undergraduate artificial intelligence course. Logistic generalized estimating equation models with odds ratios and 95% confidence intervals, run on 1,718 confusion windows contributed by 152 users; response length scaled per 100 words.*
+*Secondary analysis of 16,851 user–AI conversational rows from StudyChat, a naturalistic record of students working with an [[llm]] tutor in an [[undergraduate-education|undergraduate]] artificial intelligence course. Logistic generalized estimating equation models with odds ratios and 95% confidence intervals, run on 1,718 confusion windows contributed by 152 users; response length scaled per 100 words.*
 
 ## Key Findings
 
 1. **Concrete elaboration helped; length hurt.** Elaboration was associated with about twice the odds of next-turn understanding, while every additional 100 words of response lowered the odds of understanding by about a fifth.
 2. **Longer answers also brought back confusion.** Each extra 100 words was associated with about 10% higher odds of re-confusion in the following interaction, after accounting for the other two features.
-3. **Affective language did not move either outcome.** Understanding occurred in 10.1% of windows with encouragement, [[empathy]], or apology and 11.9% without, a gap too small to tell from chance; re-confusion occurred in 31.3% versus 25.1%, also short of the conventional threshold.
+3. **Affective language did not move either outcome.** Understanding occurred at similar rates with and without encouragement, [[empathy]], or apology, and re-confusion rates were also close enough to be indistinguishable from chance.
 4. **The features rarely co-occurred.** Only 9 of 1,718 windows (0.5%) contained both concrete elaboration and affective language, so the estimates are close to independent tests of distinct moves.
-5. **Confusion windows were common and consequential.** Re-confusion followed 443 windows (25.8%) and observable understanding 201 (11.7%); AI responses in these windows averaged 442.3 words, with a median of 439 and wide variation around that average.
+5. **Confusion windows were common and consequential.** Re-confusion followed 443 windows (25.8%) and observable understanding 201 (11.7%); AI responses in these windows were long and varied widely around that average.
 6. **Human annotators largely agreed with the LLM labels.** Agreement was strongest for confusion (κ = .922–.949) and understanding (κ = .869), and weaker for follow-up and new-context judgments (κ = .651–.674).
 ## Turn-level signals in a naturalistic tutoring corpus
 

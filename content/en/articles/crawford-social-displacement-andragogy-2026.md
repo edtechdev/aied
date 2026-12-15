@@ -1,7 +1,7 @@
 ---
 title: "Social displacement and relational andragogy in generative artificial intelligence-enhanced learning and teaching"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Crawford, J.", "Cowling, M."]
 published: "2026"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** This conceptual paper argues that the consequential effect of [[generative-ai|generative AI]] in higher education is not cheating but displacement of [[help-seeking|help-seeking]]: a chatbot absorbs the question a student would otherwise have put to a classmate, tutor, librarian, or adviser. Crawford and Cowling extend media displacement theory from competition between media to the removal of interpersonal encounters, and propose the ABCs of Human-GenAI Support Decision-Making, in which achievement, burdens, and [[belonging|connections]] jointly determine whether a student works alone, asks a person, asks AI, or combines them. Their institutional answer, relational andragogy, names five conditions that build students' capacity to judge which support a situation needs.
+> **Synthesis:** Crawford and Cowling (2026) argue that the consequential effect of [[generative-ai|generative AI]] in [[higher-ed|higher education]] is not cheating but displacement of [[help-seeking|help-seeking]]: a chatbot absorbs the question a student would otherwise have put to a classmate, tutor, librarian, or adviser. They extend media displacement theory from competition between media to the removal of interpersonal encounters, and propose the ABCs of Human-GenAI Support Decision-Making, in which achievement, burdens, and [[belonging|connections]] jointly determine whether a student works alone, asks a person, asks AI, or combines them. Their institutional answer, relational [[adult-learning|andragogy]], names five conditions that build students' capacity to judge which support a situation needs.
 
 *This is a conceptual paper with no primary data; every empirical claim below is attributed to the study it comes from.*
 

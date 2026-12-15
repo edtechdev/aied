@@ -1,7 +1,7 @@
 ---
 title: "Latent profile analysis of AI dependence and academic procrastination among Chinese medical undergraduates: associations with positive acceptance and striving"
 created: "2026-11-20T09:15:00-05:00"
-updated: "2026-11-20T09:15:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 pedagogy: [motivation, anxiety-and-stress, self-regulated-learning]
 technology: [generative-ai]
@@ -25,16 +25,16 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Medical undergraduates are heavy users of [[generative-ai|generative AI]], and the field has tended to assume that dependence and academic procrastination rise together. Chi, Zhang and Jia tested that assumption at the level of the individual student rather than the variable. In a cross-sectional survey of 530 undergraduates at two Chinese medical [[higher-ed|universities]], they ran a [[latent-profile-analysis|latent profile analysis]] on four AI-dependence dimensions and three procrastination dimensions, then compared the resulting groups on background characteristics and on positive acceptance and striving. Three profiles fit best. A quarter of the sample (25.8%) combined high dependence with high procrastination and reported the lowest adaptive resources; a third (33.0%) showed elevated functional and cognitive reliance on AI while procrastinating no more than the low-dependence group. Heavier and more familiar use belonged to the functional-reliance group, not the co-occurring one, which is the paper's practical point: the pattern of reliance, not its amount, carries risk.
+> **Synthesis:** Chi, Zhang and Jia (2026) test the assumption that dependence and academic procrastination rise together among medical [[undergraduate-education|undergraduates]], who are heavy users of [[generative-ai|generative AI]], at the level of the individual student rather than the variable. In a cross-sectional survey of 530 undergraduates at two Chinese medical [[higher-ed|universities]], they ran a [[latent-profile-analysis|latent profile analysis]] on four AI-dependence dimensions and three procrastination dimensions, then compared the resulting groups on background characteristics and on positive acceptance and striving. Three profiles fit best. About a quarter of the sample combined high dependence with high procrastination and reported the lowest adaptive resources; about a third showed elevated functional and cognitive reliance on AI while procrastinating no more than the low-dependence group. Heavier and more familiar use belonged to the functional-reliance group, not the co-occurring one, which is the paper's practical point: the pattern of reliance, not its amount, carries risk.
 
 ## Key Findings
 
-- **Three profiles fit best, not a continuum.** The retained solution put 41.1% in low dependence–low procrastination, 25.8% in high dependence–high procrastination, and 33.0% in functional and cognitive reliance with low procrastination.
-- **A third used AI heavily without procrastinating.** Class 3's emotional dependence (3.10) and loss of control (2.88) sat near Class 1's (2.70 and 2.72), while its functional reliance (3.44) approached Class 2's (3.63).
-- **The co-occurring group carried the resource deficit.** Class 2 averaged 30.50 on positive acceptance against 43.30 for Class 1 and 40.98 for Class 3; striving showed the same ordering (38.58 against 57.43 and 55.18).
-- **Familiarity separated the two heavy-use groups.** Low rather than high AI familiarity predicted Class 2 membership over Class 3, and Class 3 held the largest share of high-familiarity students at 42.9%.
-- **First-choice major tracked the functional profile.** Non-first-choice enrollment predicted Class 1 over Class 3 and Class 2 over Class 3; 77.7% of Class 3 was first-choice.
-- **Frequency alone did not sort risk.** Among Class 2 students, 20.4% used AI seldom, the highest such share of any profile, while 54.0% used it always, so the frequency-risk relationship was not monotonic.
+- **Three profiles fit best, not a continuum.** The retained solution put a little over two-fifths in low dependence–low procrastination, about a quarter in high dependence–high procrastination, and a third in functional and cognitive reliance with low procrastination.
+- **A third used AI heavily without procrastinating.** The functional-reliance group's emotional dependence and loss of control sat near the low-dependence group's, while its functional reliance approached the high-dependence group's.
+- **The co-occurring group carried the resource deficit.** The co-occurring group averaged lower on positive acceptance than the low-dependence and functional-reliance groups, and striving showed the same ordering.
+- **Familiarity separated the two heavy-use groups.** Low rather than high AI familiarity predicted co-occurring membership over functional reliance, and the functional-reliance group held the largest share of high-familiarity students.
+- **First-choice major tracked the functional profile.** Non-first-choice enrollment predicted low-dependence over functional reliance and co-occurring over functional reliance, and most of the functional-reliance group was first-choice.
+- **Frequency alone did not sort risk.** Among co-occurring students, about a fifth used AI seldom, the highest such share of any profile, while over half used it always, so the frequency-risk relationship was not monotonic.
 
 ## Three subgroups, not a severity ladder
 

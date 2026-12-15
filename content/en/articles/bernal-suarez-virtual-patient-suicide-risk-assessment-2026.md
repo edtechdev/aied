@@ -1,7 +1,7 @@
 ---
 title: "Elicitation, disclosure, and scoring errors in the assessment of suicidal thoughts and behaviors: transcript analysis of undergraduate psychology students interviewing an LLM-based virtual patient"
 created: "2026-12-04T09:13:27-05:00"
-updated: "2026-12-04T09:44:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 doi: "10.3389/fpsyg.2026.1973816"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Twenty-one final-year undergraduate psychology students interviewed an LLM-based [[simulation|virtual patient]] with a predefined suicide-risk profile, then completed the Columbia Suicide Severity Rating Scale Screen Version. Scores were often wrong in ways an overall accuracy figure hides: only 57.1% correctly scored the item establishing ideation with intent, and 38.1% placed the patient below the high-risk category. Transcript analysis of 20 interviews located nine errors on that item, four before any disclosure and five after intent had been disclosed, and students who administered the screen in a structured sequence scored it correctly in 9 of 10 cases against 2 of 10 who explored conversationally. Perceived [[self-efficacy]] rose from 6.22 to 7.10 on a 0–10 scale without any demonstrated relation to accuracy.
+> **Synthesis:** Bernal-Suárez and González-Martín (2026) had final-year [[undergraduate-education|undergraduate]] psychology students interview an LLM-based [[simulation|virtual patient]] with a predefined suicide-risk profile, then complete the Columbia Suicide Severity Rating Scale Screen Version. Scores were often wrong in ways an overall accuracy figure hides: only a little over half correctly scored the item establishing ideation with intent, and more than a third placed the patient below the high-risk category. Transcript analysis of 20 interviews located nine errors on that item, some before any disclosure and some after intent had been disclosed, and students who administered the screen in a structured sequence scored it correctly in 9 of 10 cases against 2 of 10 who explored conversationally. Perceived [[self-efficacy]] rose across the session without any demonstrated relation to accuracy.
 
 ## Key Findings
 

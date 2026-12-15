@@ -2,7 +2,7 @@
 title: "Comparison of human versus AI-Assisted workflows for developing structured clinical single-best-answer questions in dental education"
 published: "2026-11-13"
 created: "2026-11-16T10:20:00-05:00"
-updated: "2026-11-16T10:20:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/islam-human-vs-ai-sba-dental-2026.md']
 source_url: "https://doi.org/10.1186/s12909-026-10745-2"
@@ -25,7 +25,7 @@ ai_assist:
 source_depth: full text
 evidence_context: educational
 ---
-> **Synthesis:** Dental schools lean on faculty to write single-best-answer items, and item writing is slow work that competes with everything else a clinical teacher does. This prospective paired comparison at one dental college had 8 faculty produce 300 matched questions — 150 written by hand and 150 drafted by a custom platform built on Google Gemini 2.5 Pro, then reviewed, edited, and finalized by the author. Recorded item-finalization time fell from 6.0 to 1.0 minutes per item, blinded expert ratings rose from 4.1 to 4.7 on a five-point scale, and platform items sat inside prespecified difficulty and discrimination bands more often. Because generative drafting, a fixed output template, and mandatory faculty editing moved together, the study supports [[human-in-the-loop-ai|human-in-the-loop]] augmentation of item writing rather than autonomous [[automated-question-generation|automated question generation]], and it reports item statistics from routine [[formative-assessment|formative assessments]] rather than evidence of [[assessment-validity|assessment validity]].
+> **Synthesis:** Islam and colleagues (2026) examine single-best-answer item writing, slow work that competes with everything else a clinical teacher does. This prospective paired comparison at one dental [[higher-ed|college]] had eight faculty produce matched questions — half written by hand and half drafted by a custom platform built on Google Gemini, then reviewed, edited, and finalized by the author. Recorded item-finalization time fell from 6.0 to 1.0 minutes per item, blinded expert ratings rose to 4.7 on a five-point scale, and platform items sat inside prespecified difficulty and discrimination bands more often. Because generative drafting, a fixed output template, and mandatory faculty editing moved together, the study supports [[human-in-the-loop-ai|human-in-the-loop]] augmentation of item writing rather than autonomous [[automated-question-generation|automated question generation]], and it reports item statistics from routine [[formative-assessment|formative assessments]] rather than evidence of [[assessment-validity|assessment validity]].
 
 ## Key Findings
 - **Eight faculty, 300 items, 150 matched pairs.** Experienced item writers at Fatima Jinnah Dental College (mean teaching and assessment experience approximately 7 years) each produced two questions per assigned learning objective, one manually and one through the platform, with the generation order counterbalanced to limit priming.

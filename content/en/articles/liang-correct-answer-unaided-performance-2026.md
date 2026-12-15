@@ -1,7 +1,7 @@
 ---
 title: "What does a correct answer reveal? AI-assisted practice and performance without AI"
 created: "2026-12-04T09:13:27-05:00"
-updated: "2026-12-09T12:20:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Liang, M."]
 published: "2026"
@@ -28,17 +28,17 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Liang (2026) asks what a correct practice answer tells a teacher when a student produced it with an AI assistant open. The study is a secondary analysis of the released mathematics data from Bastani and colleagues' high school experiment: 11,596 matched practice–test response pairs from 839 students in grades 9–11 at a Turkish high school, across textbook-and-notes support, [[generative-ai|general-purpose AI]], and tutoring-oriented AI. Practice success was far more common with general-purpose AI than with textbook and notes (48.3 versus 28.1 percent), but correct practice responses were much less often followed by full credit on the matched unaided problem (16.2 versus 36.8 percent), a difference of −20.61 percentage points. Keeping partial credit, correct practice was associated with 18.83 more points under textbook and notes but only 5.89 more under general-purpose AI. Tutoring-oriented AI raised practice success to 67.0 percent but did not show a statistically established advantage in what correctness revealed, which reframes [[assessment-validity|assessment validity]] as a question about the conditions of production.
+> **Synthesis:** Liang (2026) asks what a correct practice answer tells a teacher when a student produced it with an AI assistant open. The study is a secondary analysis of the released mathematics data from Bastani and colleagues' [[secondary-education|high school]] experiment: matched practice–test response pairs from students in grades 9–11 at a Turkish high school, across textbook-and-notes support, [[generative-ai|general-purpose AI]], and tutoring-oriented AI. Practice success was far more common with general-purpose AI than with textbook and notes, but correct practice responses were much less often followed by full credit on the matched unaided problem, a gap of about twenty percentage points. Keeping partial credit, correct practice was associated with a much larger unaided-score advantage under textbook and notes than under general-purpose AI. Tutoring-oriented AI raised practice success to 67.0 percent but did not show a statistically established advantage in what correctness revealed, which reframes [[assessment-validity|assessment validity]] as a question about the conditions of production.
 
 ## Key Findings
 
-1. **Assistance raised practice success.** Correct practice responses were 28.1 percent of matched pairs under textbook-and-notes support, 48.3 percent under general-purpose AI, and 67.0 percent under tutoring-oriented AI.
-2. **Correct practice was less diagnostic under general-purpose AI.** Among correct practice responses, 36.8 percent under textbook and notes were followed by full credit on the matched unaided problem, against 16.2 percent under general-purpose AI, a gap of 20.61 percentage points (95 percent CI −27.26 to −12.56).
-3. **The pattern held when partial credit was kept.** Correct rather than incorrect practice was associated with an 18.83-point higher unaided score under textbook-and-notes support but only 5.89 points under general-purpose AI, a between-condition difference of −12.94 points (95 percent CI −16.90 to −8.97).
-4. **Tutoring-oriented AI was not established as better on this measure.** Its confirmation rate was 21.6 percent against 16.2 percent for general-purpose AI, a difference of 5.43 points (95 percent CI −0.58 to 10.97), and its adjusted association was 8.81 points against 5.89, a difference of 2.92 points whose interval included zero.
-5. **Prior achievement added information that practice correctness did not.** Adding [[prior-knowledge|prior grade point average]] reduced held-out prediction error for unaided scores from 26.95 to 24.29 percentage points, and among 5,468 correct practice responses from 29.97 to 26.65.
+1. **Assistance raised practice success.** Correct practice was more common under general-purpose AI than under textbook-and-notes support, and more common still under tutoring-oriented AI.
+2. **Correct practice was less diagnostic under general-purpose AI.** Among correct practice responses, 36.8 percent under textbook and notes were followed by full credit on the matched unaided problem, against 16.2 percent under general-purpose AI, a gap of 20.61 percentage points whose interval excluded zero.
+3. **The pattern held when partial credit was kept.** Correct rather than incorrect practice was associated with an 18.83-point higher unaided score under textbook-and-notes support but only 5.89 points under general-purpose AI, a between-condition difference whose interval excluded zero.
+4. **Tutoring-oriented AI was not established as better on this measure.** Its confirmation rate was 21.6 percent against 16.2 percent for general-purpose AI, a difference whose interval included zero; its adjusted association was 8.81 points against 5.89, also inconclusive.
+5. **Prior achievement added information that practice correctness did not.** Adding [[prior-knowledge|prior grade point average]] reduced held-out prediction error for unaided scores from 26.95 to 24.29 percentage points, and among correct practice responses from 29.97 to 26.65.
 6. **The reproduction of the original aggregate results shows the same split.** Adjusted practice scores were 13.70 points higher under general-purpose AI and 36.13 points higher under tutoring-oriented AI than under textbook and notes, while unaided test scores were 5.43 points lower and 0.43 points lower respectively.
-7. **The finding was not an artifact of the full-credit cutoff.** At a 60 percent score criterion, 51.0 percent of correct practice responses were confirmed under textbook and notes, against 26.3 percent under general-purpose AI and 30.7 percent under tutoring-oriented AI.
+7. **The finding was not an artifact of the full-credit cutoff.** At a more lenient 60 percent criterion, confirmation was far more common under textbook and notes than under either AI condition.
 
 ## Why a correct answer is not evidence of independent readiness
 

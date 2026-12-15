@@ -1,7 +1,7 @@
 ---
 title: "A Meta-Analysis of Generative AI Tools’ Effects on Learning Outcomes in Online Learning Environments"
 created: "2026-12-06T09:16:40-05:00"
-updated: "2026-12-06T09:28:34-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 pedagogy: [online-teaching-and-learning]
 technology: [generative-ai]
@@ -26,7 +26,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Seventeen quantitative studies of [[generative-ai|generative AI]] in [[online-teaching-and-learning|online learning]] pool to a small positive effect on learning outcomes — about a third of a standard deviation — with between-study heterogeneity high enough that the average fits almost no individual course. The base is thin: 1,582 learners across the treatment and comparison arms of every study, 22 effect sizes, and outcome measures that run from achievement tests to motivation and anxiety scales under one label. The moderators the authors report are exploratory subgroup patterns — blended delivery above fully online, four-to-eight-week implementations above shorter and longer ones, humanities and engineering above social and health sciences, elaborative tools above assistive ones — several resting on a handful of estimates and none tested for a formal between-group difference. Read the paper as a defensible floor rather than a design recipe. Generative AI embedded in an online course tends to help a little; nothing here shows it helps on its own, and no configuration is established. Its real contribution is the population it isolates, not the size of the number.
+> **Synthesis:** Riyana et al. (2026) pool seventeen quantitative studies of [[generative-ai|generative AI]] in [[online-teaching-and-learning|online learning]], finding a small positive effect on learning outcomes — about a third of a standard deviation — with between-study heterogeneity high enough that the average fits almost no individual course. The base is thin: 1,582 learners across the treatment and comparison arms of every study, 22 effect sizes, and outcome measures that run from achievement tests to motivation and anxiety scales under one label. The moderators the authors report are exploratory subgroup patterns — blended delivery above fully online, four-to-eight-week implementations above shorter and longer ones, humanities and engineering above social and health sciences, elaborative tools above assistive ones — several resting on a handful of estimates and none tested for a formal between-group difference. Read the paper as a defensible floor rather than a design recipe. Generative AI embedded in an online course tends to help a little; nothing here shows it helps on its own, and no configuration is established. Its real contribution is the population it isolates, not the size of the number.
 
 ## Key Findings
 
@@ -54,7 +54,7 @@ Heterogeneity is substantial: Q = 83.817, df = 21, p = 0.001, I² = 74.945%, tau
 
 Publication bias was checked twice. The funnel plot looked broadly symmetric, and Rosenthal's fail-safe N of 335 clears the conventional tolerance of 5k + 10 = 120 for 22 effects. Both are weak instruments: fail-safe N asks how many null results it would take to erase the effect, not whether small studies overstate it, and the authors call the funnel plot exploratory.
 
-It is also the smallest of the cited syntheses — 0.392 overall (Zhu et al., 2025), 0.533 for university students (Sun & Zhou, 2024), 0.857 for achievement (Liu et al., 2025) — though those reviews also include online studies.
+It is also the smallest of the cited syntheses — 0.392 overall (Zhu et al., 2025), 0.533 for [[higher-ed|university]] students (Sun & Zhou, 2024), 0.857 for achievement (Liu et al., 2025) — though those reviews also include online studies.
 
 ## What the moderators suggest, and what they cannot
 

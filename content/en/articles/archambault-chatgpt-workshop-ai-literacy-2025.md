@@ -1,7 +1,7 @@
 ---
 title: "Fostering AI Literacy in Undergraduates: A ChatGPT Workshop Case Study"
 created: "2026-11-30T07:41:26-05:00"
-updated: "2026-11-30T07:41:26-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Archambault, S. G.", "Murph, N. L.", "Ramachandran, S."]
 published: "2025"
@@ -29,9 +29,9 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Three [[librarians|librarians]] at Loyola Marymount University ran a [[generative-ai|ChatGPT]] literacy workshop four times between 2023 and 2024, assessing it with pre- and post-surveys, in-session polls, a Padlet reflection and a scored prompt worksheet, and drawing the numbers below from one sixty-minute online session with 43 first-year students. Self-reported understanding of how ChatGPT works rose from 38% to 85% and confidence in writing prompts from 51% to 79%, both significant on five-point items. On the single multiple-choice question about how the model generates output, the correct rate moved only 33% to 44%, and 35% still believed ChatGPT searches the internet. The workshop moved [[self-report-measures|self-reported confidence]] far faster than it moved knowledge, and the authors say so plainly.
+> **Synthesis:** Archambault, Murph and Ramachandran (2025), [[librarians|librarians]] at Loyola Marymount University, ran a [[generative-ai|ChatGPT]] literacy workshop four times, assessing it with pre- and post-surveys, in-session polls, a Padlet reflection and a scored prompt worksheet, and drawing the numbers below from one sixty-minute online session with first-year students. Self-reported understanding of how ChatGPT works rose from 38% to 85% and confidence in writing prompts from 51% to 79%, both significant on five-point items. On the single multiple-choice question about how the model generates output, the correct rate moved only 33% to 44%, and 35% still believed ChatGPT searches the internet. The workshop moved [[self-report-measures|self-reported confidence]] far faster than it moved knowledge, and the authors say so plainly.
 
-Undergraduate [[ai-literacy|AI literacy]] instruction arrives mostly as a [[libraries|library]] workshop: one session, an invited audience, and an assessment built from the survey the librarians were going to hand out anyway. That format makes confidence the easiest outcome to collect and the one most likely to rise for reasons other than learning. This case study reports both kinds of evidence for the same session, what students said about their understanding and what they produced on a scored worksheet, and the two do not agree.
+[[undergraduate-education|Undergraduate]] [[ai-literacy|AI literacy]] instruction arrives mostly as a [[libraries|library]] workshop: one session, an invited audience, and an assessment built from the survey the librarians were going to hand out anyway. That format makes confidence the easiest outcome to collect and the one most likely to rise for reasons other than learning. This case study reports both kinds of evidence for the same session, what students said about their understanding and what they produced on a scored worksheet, and the two do not agree.
 
 ## Key Findings
 
@@ -44,7 +44,7 @@ Undergraduate [[ai-literacy|AI literacy]] instruction arrives mostly as a [[libr
 
 ## Three segments, one session
 
-The workshop was built on three learning outcomes, each mapped to a frame of the ACRL "Framework for Information Literacy for Higher Education": recognize how ChatGPT generates output (Information Creation as a Process), reflect on the ethical challenges of using it (Authority Is Constructed and Contextual), and write a prompt with the CREATE framework (Searching as Strategic Exploration). The technical segment covered the three training stages, generative pre-training, supervised fine-tuning and reinforcement learning through human feedback, demonstrated on a model trained only on Jane Austen. The ethics segment ran eight themes, from labor and copyright through privacy and datafication, ending in a Padlet reflection. The third taught CREATE and set a worksheet scenario about explaining natural language processing.
+The workshop was built on three learning outcomes, each mapped to a frame of the ACRL "Framework for Information Literacy for [[higher-ed|Higher Education]]": recognize how ChatGPT generates output (Information Creation as a Process), reflect on the ethical challenges of using it (Authority Is Constructed and Contextual), and write a prompt with the CREATE framework (Searching as Strategic Exploration). The technical segment covered the three training stages, generative pre-training, supervised fine-tuning and reinforcement learning through human feedback, demonstrated on a model trained only on Jane Austen. The ethics segment ran eight themes, from labor and copyright through privacy and datafication, ending in a Padlet reflection. The third taught CREATE and set a worksheet scenario about explaining natural language processing.
 
 Sessions ran on Zoom, four times across 2023 and 2024 in ninety-minute or sixty-minute versions, and one was run at the request of three faculty members to complement their courses. Postphenomenology served as the design lens, technological mediation and multistability in particular, so that students would consider how the tool reshapes research habits rather than only how to operate it.
 

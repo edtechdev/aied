@@ -1,7 +1,7 @@
 ---
 title: "From theory to practice: design and preliminary evaluation of a multi-component AI chatbot learning environment for digital intelligence education in primary schools"
 created: "2026-12-02T09:17:35-05:00"
-updated: "2026-12-02T09:17:35-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 doi: "10.1186/s40561-026-00479-5"
@@ -27,16 +27,16 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Samat and colleagues designed DQ Friend, a LINE-based [[conversational-ai|chatbot learning environment]] for digital intelligence (DQ) education in Thai primary schools, and tested it with 60 Grade 6 pupils from nine schools over eight weeks. The design operationalizes [[constructivist|constructivism]], [[situated-learning|situated learning]] and cognitive [[sociocultural-learning|apprenticeship]] in six components, with a Gemini 1.5 Flash [[generative-ai|generative-AI]] coach for on-demand explanation and graduated hints for [[scaffolding|scaffolding]]. Pupils improved from 17.9 to 29.5 points on a 40-item DQ [[assessment|assessment]] averaging an 11.6-point gain and completed 94.3% of missions with no decline over the eight weeks, while help requests fell steadily from 2.3 to 0.8 per mission. Because the study used a one-group pre-test–post-test design with the same test twice and no comparison group, the gains are exploratory evidence of feasibility and promise, not proof of effectiveness.
+> **Synthesis:** Samat and colleagues designed DQ Friend, a LINE-based [[conversational-ai|chatbot learning environment]] for digital intelligence (DQ) education in Thai [[primary-education|primary schools]], and tested it with 60 Grade 6 pupils from nine schools over eight weeks. The design operationalizes [[constructivist|constructivism]], [[situated-learning|situated learning]] and cognitive [[sociocultural-learning|apprenticeship]] in six components, with a Gemini 1.5 Flash [[generative-ai|generative-AI]] coach for on-demand explanation and graduated hints for [[scaffolding|scaffolding]]. Pupils improved from 17.9 to 29.5 points on a 40-item DQ [[assessment|assessment]] averaging an 11.6-point gain and completed 94.3% of missions with no decline over the eight weeks, while help requests fell steadily across the period. Because the study used a one-group pre-test–post-test design with the same test twice and no comparison group, the gains are exploratory evidence of feasibility and promise, not proof of effectiveness.
 
 ## Key Findings
-1. **Gains were large but uncontrolled.** Total DQ scores rose from 17.87 to 29.45 out of 40, a mean gain of 11.58 points worth more than two standard deviations — far beyond conventional thresholds for a large effect.
-2. **Gains were widely distributed, not driven by a few pupils.** 59 of 60 pupils scored higher at post-test; the interquartile range of gains was 7–15 points and only one pupil's score fell (by four points).
+1. **Gains were large but uncontrolled.** Total DQ scores rose substantially, from a mean of 17.87 to 29.45 on the 40-item assessment, a gain the authors describe as more than two standard deviations — far beyond conventional thresholds for a large effect.
+2. **Gains were widely distributed, not driven by a few pupils.** Almost every pupil scored higher at post-test; the interquartile range of gains was 7–15 points and only one pupil's score fell.
 3. **Lower scorers gained more.** Gain fell steadily with pre-test score: the lowest, middle and highest pre-test tertiles gained 15.6, 12.2 and 6.9 points respectively, so the program narrowed the gap rather than widening it.
 4. **Digital communication lagged.** Its gain (2.43 points) was smaller than the mean of the other three areas by 0.62 points, a significant within-pupil contrast that mirrored its lower mission scores (73.2%).
-5. **Engagement held across eight weeks.** Pupils completed 1,132 of 1,200 mission instances (94.3%), weekly completion ranged from 91.1% to 96.7% with no downward trend, and the AI coach saw about four turns per mission throughout.
-6. **Scaffolding faded as competence grew.** Help-base requests per mission declined monotonically from 2.3 in week 1 to 0.8 in week 8, while every pupil used the expert consultation at least once.
-7. **Satisfaction was high but is not evidence of superiority.** The learning-experience mean was 4.68 of 5 and 98.3% chose 4 or 5 on the overall item, but the authors treat this as end-of-program acceptability inflated by novelty.
+5. **Engagement held across eight weeks.** Pupils completed almost all mission instances, weekly completion remained above 91% with no downward trend, and the AI coach saw about four turns per mission throughout.
+6. **Scaffolding faded as competence grew.** Help-base requests per mission declined monotonically from 2.3 in week one to 0.8 in week eight, while every pupil used the expert consultation at least once.
+7. **Satisfaction was high but is not evidence of superiority.** The learning-experience mean was 4.68 of 5 and 98.3% gave the top overall rating, but the authors treat this as end-of-program acceptability inflated by novelty.
 
 ## Why a chatbot for digital intelligence
 
@@ -73,4 +73,4 @@ The authors are unusually disciplined about the inference. A one-group pre-test�
 
 ## Citation
 
-Samat, C., Kanjug, I., Wattanachai, S., Vongthatam, P., Singha, P., & Kwangmuang, P. (2026). [*From theory to practice: design and preliminary evaluation of a multi-component AI chatbot learning environment for digital intelligence education in primary schools*](https://doi.org/10.1186/s40561-026-00479-5). Smart Learning Environments. https://doi.org/10.1186/s40561-026-00479-5
+Samat, C., Kanjug, I., Wattanachai, S., Vongthatam, P., Singha, P., & Kwangmuang, P. (2026). [*From theory to practice: design and preliminary evaluation of a multi-component AI chatbot learning environment for digital intelligence education in primary schools*](https://doi.org/10.1186/s40561-026-00479-5). Smart Learning Environments.

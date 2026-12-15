@@ -1,7 +1,7 @@
 ---
 title: "Code Craft: the digital design thinking and learning platform to enhance computational thinking and digital literacy"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:30:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Koraneekij, P.", "Khlaisang, J."]
 published: "2026"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Koraneekij and Khlaisang (2026) report a three-phase design and development study that produced "Code Craft," a web platform for Thai undergraduates that combines a five-step [[design-thinking|design-thinking]] cycle with gamification and low-code app building to teach [[computational-thinking|computational thinking]] and digital literacy. The first phase surveyed 400 undergraduates across four regions and found that the strongest perceived need was not the technology itself but skills that open access to the labor market (Priority Needs Index 0.400), followed by simply being introduced to learning platforms and tools (0.397); 71.8 percent had never learned through gamification. The third phase ran 28 students through eight weeks of three-hour sessions and scored their work on a three-point [[rubrics|rubric]] at three points, with mean computational thinking rising from 1.13 to 1.80 to 2.49 and digital literacy from 1.51 to 2.13 to 2.82. Satisfaction averaged 4.70 out of 5. The authors call the result preliminary evidence of effectiveness: a one-group time series with no comparison group, which they say is appropriate to piloting an innovation but not to establishing effect sizes. This is an article-in-press version, so pagination may change.
+> **Synthesis:** Koraneekij and Khlaisang (2026) report a three-phase design and development study that produced "Code Craft," a web platform for Thai [[undergraduate-education|undergraduates]] that combines a five-step [[design-thinking|design-thinking]] cycle with gamification and low-code app building to teach [[computational-thinking|computational thinking]] and digital literacy. The first phase surveyed 400 undergraduates across four regions and found that the strongest perceived need was not the technology itself but skills that open access to the labor market, followed by simply being introduced to learning platforms and tools; most had never learned through gamification. The third phase ran 28 students through eight weeks of three-hour sessions and scored their work on a three-point [[rubrics|rubric]] at three points. Mean computational thinking and digital literacy scores rose at each point, and satisfaction was high. The authors call the result preliminary evidence of effectiveness: a one-group time series with no comparison group, which they say is appropriate to piloting an innovation but not to establishing effect sizes. This is an article-in-press version, so pagination may change.
 
 ## Key Findings
 

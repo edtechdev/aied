@@ -1,7 +1,7 @@
 ---
 title: "Generative AI in Instructional Problem-Solving Structures: A Systematic Review of LLM-Based Applications Across Well- and Ill-Structured Problems"
 created: "2026-11-30T06:56:46-05:00"
-updated: "2026-11-30T06:56:46-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Liu, H.", "Wang, T.", "Shen, J."]
 published: "2027"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Liu, Wang and Shen synthesized 94 empirical studies published between 2023 and 2025 to ask whether [[generative-ai|generative AI]] does the same instructional work in well-structured and ill-structured problems. It does not. Instructionally configured [[llm|LLM]] approaches dominate both — 71.05% of the 38 well-structured studies and 71.43% of the 56 ill-structured ones — but general-purpose [[conversational-ai|chatbots]] appear in 26.32% of well-structured studies against 3.57% of ill-structured ones, while [[multimodal|multimodal]] production and multi-agent or role-play approaches are nearly absent from the former (0.00% and 2.63%) and common in the latter (12.50% each). The split runs through roles, monitoring demands and reported effects: verification and procedural support on one side, exploration and representation on the other. The argument is that [[generative-ai|GenAI]]'s educational value depends on alignment with task demands, not on model capability.
+> **Synthesis:** Liu, Wang and Shen synthesized 94 empirical studies published between 2023 and 2025 to ask whether [[generative-ai|generative AI]] does the same instructional work in well-structured and ill-structured problems. It does not. Instructionally configured [[llm|LLM]] approaches dominate both structures, but general-purpose [[conversational-ai|chatbots]] are far more common in well-structured studies, while [[multimodal|multimodal]] production and multi-agent or role-play approaches are nearly absent there and common in ill-structured ones. The split runs through roles, monitoring demands and reported effects: verification and procedural support on one side, exploration and representation on the other. The argument is that [[generative-ai|GenAI]]'s educational value depends on alignment with task demands, not on model capability.
 
 The learning sciences have separated well-structured from ill-structured problems for decades: clear goals, explicit rules and stable criteria on one side; ambiguous goals, incomplete constraints and shifting solution paths on the other. [[generative-ai|Generative AI]] research has largely ignored the distinction, treating AI-supported [[problem-solving|problem solving]] as one practice with one expected effect. If the distinction is real, it should show in the tools educators choose, the roles the AI plays, and the learning reported.
 
@@ -71,7 +71,7 @@ The authors read the chronology as a response to those risks: studies from 2023 
 ## Limitations
 
 - The review contains no meta-analysis and reports no pooled effect size. Its percentages describe how many studies were coded in each category, so nothing here estimates how much GenAI helps.
-- The evidence base is concentrated in higher education: 78 studies (83.0%), against 14 in K–12 (14.9%, of which 2 were at the primary level) and 2 in vocational training (2.1%). The patterns may not hold for younger learners, still developing the evaluative and regulatory capacity the review says the benefits depend on.
+- The evidence base is concentrated in [[higher-ed|higher education]]: 78 studies (83.0%), against 14 in [[k-12|K–12]] (14.9%, of which 2 were at the primary level) and 2 in vocational training (2.1%). The patterns may not hold for younger learners, still developing the evaluative and regulatory capacity the review says the benefits depend on.
 - Causal claims are not supported by the design mix: 9 randomized controlled trials (9.6%) against 34 quantitative non-randomized studies (36.2%), 18 qualitative studies (19.1%) and 10 quantitative descriptive ones (10.6%).
 - Assigning one primary configuration per study compresses multi-tool interventions, and the precedence rules privilege role-play and simulation over structured-prompt use, inflating that category relative to another coding scheme.
 - Reported effects are the reviewed authors' own, synthesized thematically rather than re-analyzed; in a field this young, positive findings may be more visible than methodological constraints, and the authors caution that lower-quality studies should not be weighted equally.

@@ -1,7 +1,7 @@
 ---
 title: "Generative AI for Inorganic Chemistry Problems and Chemistry Students’ Self-Rated Ability to Verify Its Responses: An Exploratory Study"
 created: "2026-11-21T08:13:00-05:00"
-updated: "2026-11-21T08:13:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 discipline: [chemistry education]
@@ -30,7 +30,7 @@ connected_concepts: [generative-ai, chemistry-education, ai-literacy, self-effic
 connected_articles: []
 ---
 
-> **Synthesis:** Bauyrzhan and colleagues ask two questions at once: how accurately three free [[generative-ai|generative AI]] chatbots handle ordinary inorganic chemistry problems, and how well chemistry students believe they can check the answers. Between 11 and 20 May 2025, ChatGPT (GPT-4o), Gemini (2.5 Flash) and DeepSeek (V3) each solved 42 course problems once. On the 38 problems whose statements and keys the authors verified, 109 of 111 substantive responses were correct; DeepSeek's lower headline accuracy came from server non-responses rather than chemistry errors. When the problem itself was defective — three flawed statements and one ambiguous one — none of the eight substantive responses reached the intended solution or said the problem could not be solved as written, although most noted an inconsistency and still answered. A survey of 570 students at three [[higher-ed|universities]] in Southern Kazakhstan found near-universal ChatGPT use, with 61.6% rating themselves able to tell correct from incorrect AI information; that [[self-efficacy|self-rating]] behaved like an AI self-efficacy item rather than a separate judgment. The study is exploratory and does not measure actual error detection.
+> **Synthesis:** Bauyrzhan and colleagues ask two questions at once: how accurately three free [[generative-ai|generative AI]] chatbots handle ordinary inorganic chemistry problems, and how well chemistry students believe they can check the answers. In May 2025, ChatGPT (GPT-4o), Gemini (2.5 Flash) and DeepSeek (V3) each solved 42 course problems once. On the problems whose statements and keys the authors verified, 109 of 111 substantive responses were correct; DeepSeek's lower headline accuracy came from server non-responses rather than chemistry errors. When the problem itself was defective — three flawed statements and one ambiguous one — none of the eight substantive responses reached the intended solution or said the problem could not be solved as written, although most noted an inconsistency and still answered. A survey of 570 students at [[higher-ed|universities]] in Southern Kazakhstan found near-universal ChatGPT use, with 61.6% rating themselves able to tell correct from incorrect AI information; that [[self-efficacy|self-rating]] behaved like an AI self-efficacy item rather than a separate judgment. The study is exploratory and does not measure actual error detection.
 
 ## Key Findings
 
@@ -48,7 +48,7 @@ Part B evaluated three freely available chatbots through their standard web inte
 
 During scoring the authors noticed defective statements and answer-key inconsistencies, then re-verified every statement against the Kazakh original and every worked solution. Three problems were classified as flawed — inconsistent or underspecified as written — and one as ambiguous, leaving 38 verified problems. These naturally occurring defects were kept and analyzed separately rather than removed.
 
-Part A surveyed 570 undergraduate and graduate students at three universities in Southern Kazakhstan through convenience sampling, using a 15-item questionnaire administered online in Kazakh. An exploratory factor analysis retained a single factor: the first eigenvalue was 9.68 against 1.35 expected from random data, and the second 0.95 against 1.26; the common factor accounted for 62.1% of item variance. The authors therefore defined measures by item content rather than the original groupings, kept the verification item separate, and used the other subsets as statistical controls. Because the components differ in time, participants and unit of analysis, they were integrated only at the interpretation stage.
+Part A surveyed 570 [[undergraduate-education|undergraduate]] and graduate students at three universities in Southern Kazakhstan through convenience sampling, using a 15-item questionnaire administered online in Kazakh. An exploratory factor analysis retained a single factor: the first eigenvalue was 9.68 against 1.35 expected from random data, and the second 0.95 against 1.26; the common factor accounted for 62.1% of item variance. The authors therefore defined measures by item content rather than the original groupings, kept the verification item separate, and used the other subsets as statistical controls. Because the components differ in time, participants and unit of analysis, they were integrated only at the interpretation stage.
 
 ## Accurate on well-posed problems, unquestioning on flawed ones
 

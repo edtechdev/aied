@@ -1,7 +1,7 @@
 ---
 title: "What do we know about AI literacy? An ADO-TCM systematic review and future research agenda"
 created: "2026-12-02T13:46:44-05:00"
-updated: "2026-12-05T20:30:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -27,7 +27,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Tram and Nguyen (2027) read 214 articles on [[ai-literacy|AI literacy]] from Scopus, Web of Science, EBSCO, IEEE Xplore and ACM Digital Library through the SPAR-4-SLR protocol. The paper was accepted on 4 November 2026 and published online in 2026, in the 2027 volume. Their analytical frame is ADO-TCM: antecedents, decisions and outcomes, read through theories, contexts and methods. It yields six components — AI knowledge, evaluative competence, [[problem-solving]] competence, collaborative competence, [[agency|autonomous agency]] and [[ethics|AI ethics]] — and three theoretical shelves: learner attitudes toward AI, [[curriculum-design|curriculum]] integration, and educator competence. The unsettling result is methodological. Surveys supplied 50.1% of data collection and interviews 22.2%, so half the field's claims about what learners know rest on what learners say about themselves.
+> **Synthesis:** Tram and Nguyen (2027) reviewed the [[ai-literacy|AI literacy]] literature from Scopus, Web of Science, EBSCO, IEEE Xplore and ACM Digital Library through the SPAR-4-SLR protocol; the paper appeared online ahead of the 2027 volume. Their analytical frame is ADO-TCM: antecedents, decisions and outcomes, read through theories, contexts and methods. It yields six components — AI knowledge, evaluative competence, [[problem-solving]] competence, collaborative competence, [[agency|autonomous agency]] and [[ethics|AI ethics]] — and three theoretical shelves: learner attitudes toward AI, [[curriculum-design|curriculum]] integration, and educator competence. The unsettling result is methodological. Surveys supplied about half of data collection and interviews came second, so much of the field's claims about what learners know rest on what learners say about themselves.
 
 ## Key Findings
 
@@ -62,7 +62,7 @@ The imbalance is the finding. Adoption theory is well stocked because the field'
 
 ## What the agenda asks a curriculum to do
 
-The review ends with twenty-six research objectives, and read together they describe a curriculum rather than a research program. Literacy should be staged to development: visual, playful and hands-on activity for young children, technical and ethical reasoning through project work in [[secondary-education|secondary school]], algorithmic understanding and socio-ethical evaluation in [[higher-ed|higher education]]. It should be continuous, running from primary through tertiary and vocational study instead of stopping at a workshop, and embedded in mathematics, science and language rather than parked in a standalone course. [[parents-and-families|Parental involvement]] is named as a gap on the evidence of a single study, informal and non-formal learning as the setting the literature ignores, and school-industry co-design as the mechanism nobody has evaluated.
+The review ends with twenty-six research objectives, and read together they describe a curriculum rather than a research program. Literacy should be staged to development: visual, playful and hands-on activity for [[early-childhood-elementary-ai-education|young children]], technical and ethical reasoning through project work in [[secondary-education|secondary school]], algorithmic understanding and socio-ethical evaluation in [[higher-ed|higher education]]. It should be continuous, running from primary through tertiary and vocational study instead of stopping at a workshop, and embedded in mathematics, science and language rather than parked in a standalone course. [[parents-and-families|Parental involvement]] is named as a gap on the evidence of a single study, informal and non-formal learning as the setting the literature ignores, and school-industry co-design as the mechanism nobody has evaluated.
 
 Two items in the agenda bear directly on assessment. The first is the demand for measures beyond self-report, which is a design instruction: a program that cannot show a learner evaluating a biased output, or solving a domain problem with a tool, has no evidence it taught anything. The second is disciplinary tailoring. The same six components look different in a STEM course, where model optimization is assessable, and in a business course, where forecasting and decision support are; a generic literacy course teaches neither.
 

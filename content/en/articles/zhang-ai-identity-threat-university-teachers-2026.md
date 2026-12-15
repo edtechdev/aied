@@ -1,7 +1,7 @@
 ---
 title: "AI Identity Threat and Job Crafting Among University Teachers"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T13:20:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-11-16"
 doi: "10.3390/bs16112166"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Zhang and Cui followed 563 university teachers at two institutions in central China across three waves to ask whether AI-related identity concerns precede changes in work. A random-intercept cross-lagged panel model separated stable differences between teachers from fluctuations within them. Teachers reporting more AI identity threat than usual subsequently sought more supervisor feedback in both intervals. Feedback seeking was associated with later job crafting in the second interval, while the first interval was inconclusive. The three-wave indirect association was positive. The authors caution that the two observation intervals were unequal, academic-calendar effects may contribute, and observational data cannot establish causal mediation. Feedback requests may link identity concerns to later work adjustment, but how feedback was received and used was not measured.
+> **Synthesis:** Zhang and Cui followed 563 [[higher-ed|university]] teachers at two institutions in central China across three waves to ask whether AI-related identity concerns precede changes in work. A random-intercept cross-lagged panel model separated stable differences between teachers from fluctuations within them. Teachers reporting more AI identity threat than usual subsequently sought more supervisor feedback in both intervals. Feedback seeking was associated with later job crafting in the second interval, while the first interval was inconclusive. The three-wave indirect association was positive. The authors caution that the two observation intervals were unequal, academic-calendar effects may contribute, and observational data cannot establish causal mediation. Feedback requests may link identity concerns to later work adjustment, but how feedback was received and used was not measured.
 
 ## Key Findings
 1. **Threat preceded feedback requests.** Higher-than-usual AI identity threat was associated with more supervisor-directed feedback seeking in both observed intervals.
@@ -42,9 +42,9 @@ verified: [citation, numbers]
 
 ## What the three waves measured
 
-Data were collected in February, April, and July 2026 at two provincially administered comprehensive universities in central China, approximately two and three months apart. The baseline group included 563 teachers; 544 responded at T2 (96.6%) and 526 at T3 (93.4%). At baseline, 68.4% were women, 72.8% held a doctorate, and 75.5% were in the lecturer-or-below category; natural sciences accounted for 40.5%. AI identity threat was measured with 12 adapted items on a seven-point agreement scale (α = 0.955–0.958), supervisor-directed feedback seeking with five items on a seven-point frequency scale (α = 0.923–0.938), and individual job crafting with six items on a seven-point frequency scale (α = 0.940–0.945). The feedback and crafting items were answered in relation to AI use or AI-related changes in academic work.
+Data were collected in February, April, and July 2026 at two provincially administered comprehensive universities in central China, approximately two and three months apart. Most of the baseline group of 563 teachers responded at both follow-ups. At baseline, the sample skewed toward women, doctoral holders, and lecturers or below; natural sciences accounted for a substantial share. AI identity threat was measured with adapted items on a seven-point agreement scale, supervisor-directed feedback seeking with items on a seven-point frequency scale, and individual job crafting with items on a seven-point frequency scale. The feedback and crafting items were answered in relation to AI use or AI-related changes in academic work.
 
-The primary random-intercept cross-lagged panel model used 69 item indicators with scalar invariance constraints and fit as χ²(2301) = 2896.517, CFI = 0.983, TLI = 0.983, RMSEA = 0.021 (90% CI [0.019, 0.024]), and SRMR = 0.029. Separate measurement models for each construct met strict-invariance criteria; strict-model CFI values were 0.989 for threat, 0.985 for feedback seeking, and 0.981 for crafting. The authors note that high alpha values may reflect scale length and overlapping item content, especially repeated wording about respect and recognition among the threat items.
+The primary random-intercept cross-lagged panel model used multiple item indicators with scalar invariance constraints and fit the data well. Separate measurement models for each construct met strict-invariance criteria. The authors note that high alpha values may reflect scale length and overlapping item content, especially repeated wording about respect and recognition among the threat items.
 
 ## What changed within teachers
 
@@ -71,4 +71,4 @@ Adjacent-wave threat-to-crafting paths were not significant (β = −0.116, p = 
 
 ## Citation
 
-Zhang Z and Cui W (2026) AI Identity Threat and Job Crafting Among University Teachers. *Behavioral Sciences*, 16, 2166. https://doi.org/10.3390/bs16112166
+Zhang Z and Cui W (2026) [AI Identity Threat and Job Crafting Among University Teachers](https://doi.org/10.3390/bs16112166). *Behavioral Sciences*, 16, 2166.

@@ -1,7 +1,7 @@
 ---
 title: "Exploring the Role of Generative AI as a Research Assistant in Undergraduate Sociology Research Methods"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:00:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Wells, M. J."]
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Wells (2026) reports a single-semester pilot in which 24 undergraduates in a 3000-level sociology research methods course used Microsoft Copilot for six of eighteen scaffolded research workshops, while being barred from using it to write the proposal itself. The design is an [[theories-and-frameworks|expectation-confirmation model]] study: students rated the tool's expected usefulness before the course and their actual experience after it. Expectations were high and were largely met. More than 83% expected Copilot to help them finish tasks faster, and after use approximately 91% agreed it had; 30% rated the experience excellent and 57% good; 91% would recommend it for future sections. The reservations are instructive. 30% (n = 7) hit outputs that misread the instructor's prompt, were vague, exceeded their understanding, or invented survey instruments outright, and continuance was softer than satisfaction, with 57% intending to keep using it and nearly 40% saying they were unlikely to. The paper is most useful as a template for how to bound a [[generative-ai|GenAI]] research assistant to specific tasks rather than to the finished product.
+> **Synthesis:** Wells (2026) reports a single-semester pilot in which [[undergraduate-education|undergraduates]] in a sociology research methods course used Microsoft Copilot for several scaffolded research workshops, while being barred from using it to write the proposal itself. The design is an [[theories-and-frameworks|expectation-confirmation model]] study: students rated the tool's expected usefulness before the course and their actual experience after it. Expectations were high and were largely met. Most students expected Copilot to help them finish tasks faster and, after use, most agreed that it had, rated the experience good or excellent, and would recommend it for future sections. The reservations are instructive. About a third hit outputs that misread the instructor's prompt, were vague, exceeded their understanding, or invented survey instruments outright, and continuance was softer than satisfaction, with a majority intending to keep using it and a sizable minority saying they were unlikely to. The paper is most useful as a template for how to bound a [[generative-ai|GenAI]] research assistant to specific tasks rather than to the finished product.
 
 ## Key Findings
 

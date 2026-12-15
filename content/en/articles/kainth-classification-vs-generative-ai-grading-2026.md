@@ -1,7 +1,7 @@
 ---
 title: "Classification AI vs Generative AI in grading and feedback"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Kainth, M."]
 published: "2026"
@@ -36,12 +36,12 @@ The question is where the model sits in the workflow, not which model wins. Ofqu
 ## Key Findings
 
 - **The architecture decides what can be audited.** Per-question classifiers have fully specifiable training data and repeatable outputs; prompted generative graders have neither.
-- **Most questions were marked in under a minute.** 66.2% of more than 100,000 questions were marked in under one minute, 79.4% in under two minutes, and 48.8% of more than 15,000 assignments in under five.
-- **Confidence predicts agreement.** Acceptance rose from approximately 58% in the 0–20% band to approximately 91% in the 80–100% band across 15,400 suggestions.
-- **Fine-grained rubrics are the boundary.** Exact accuracy was 89% on two-band rubrics but 46% on five-band rubrics, recovering to 83% at high confidence.
-- **Feedback reuse changes the economics.** 196,000 unique items were reused a mean 8.5 times at one university, 1.41 at another.
-- **Markers never accepted everything.** Acceptance ranged from 77.6% to 89.5%, the pattern human-in-the-loop design should produce.
-- **Students did not report faster turnaround.** 20 of 30 rated feedback more consistent, yet return times did not follow marking time.
+- **Most questions were marked in under a minute.** About two-thirds of more than 100,000 questions were marked in under one minute, and nearly half of assignments in under five.
+- **Confidence predicts agreement.** Acceptance rose from roughly three in five in the lowest confidence band to roughly nine in ten in the highest, across 15,400 suggestions.
+- **Fine-grained rubrics are the boundary.** Exact accuracy was high on two-band rubrics but fell below half on five-band rubrics, recovering at high confidence.
+- **Feedback reuse changes the economics.** Some 196,000 unique items were reused many times over at one [[higher-ed|university]], and somewhat more than once at another.
+- **Markers never accepted everything.** Acceptance stayed high but never complete, the pattern human-in-the-loop design should produce.
+- **Students did not report faster turnaround.** Most rated feedback more consistent, yet return times did not follow marking time.
 
 ## How the comparison was framed
 
