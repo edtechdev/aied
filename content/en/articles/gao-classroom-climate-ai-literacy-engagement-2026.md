@@ -1,7 +1,7 @@
 ---
 title: "Classroom Social Climate, AI Literacy, and Student Engagement in AI-Mediated English Learning: Linear and Configurational Perspectives"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-09T12:00:00-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Gao, Y.", "Quan, Q."]
 published: "2026"
@@ -24,20 +24,24 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Gao and Quan (2026) surveyed 570 English-as-a-foreign-language students at one university in eastern China who had used AI tools for English learning in the preceding semester, then modeled self-reported classroom social climate, AI literacy, resilience, and self-efficacy against [[student-engagement|classroom engagement]]. Structural equation modeling put standardized coefficients of 0.284 for social climate and 0.158 for [[ai-literacy|AI literacy]] on engagement, with [[self-efficacy|self-efficacy]] (0.286) and resilience (0.160) also associated with it, and the model explained 44.6 percent of engagement variance. A fuzzy-set qualitative comparative analysis found four combinations sufficient for high engagement, three of which paired a psychological resource with either classroom climate or AI literacy, at an overall solution consistency of 0.808 and coverage of 0.863. The authors read the pattern through [[self-determination-theory|Self-Determination Theory]]. A common-method-factor check supplies the main caution: the indirect pathways did not survive it intact, and engagement variance explained fell to 30.3 percent once shared method variance was modeled.
+> **Synthesis:** Gao and Quan (2026) surveyed 570 [[language-learning|English-as-a-foreign-language]] students at one [[higher-ed|university]] in eastern China who had used AI tools for English learning in the preceding semester, then modeled self-reported classroom social climate, AI literacy, resilience, and self-efficacy against [[student-engagement|classroom engagement]]. In their structural model, perceived classroom climate and [[ai-literacy|AI literacy]] both carried positive direct associations with engagement, climate the stronger of the two, with [[self-efficacy|self-efficacy]] and resilience also associated with it. A [[qualitative-research|fuzzy-set qualitative comparative analysis]] found four combinations sufficient for high engagement, three of which paired a psychological resource with either classroom climate or AI literacy. The authors read the pattern through [[self-determination-theory|Self-Determination Theory]]. A common-method-factor check supplies the main caution: the indirect pathways did not survive it intact, and engagement variance explained fell by roughly a third once shared method variance was modeled.
 
 ## Key Findings
 
-1. **Perceived climate and AI literacy both carried direct associations with engagement.** Classroom social climate had the stronger of the two direct associations and AI literacy a smaller but clear one, in a structural model that fit the data well.
-2. **The psychological resources carried more of the association for AI literacy than for climate.** Roughly half of AI literacy's total association with engagement ran through self-efficacy, resilience and the other psychological resources, against about three in ten for climate, and AI literacy's path through self-efficacy was the largest single indirect route.
-3. **Every bivariate correlation was positive.** Engagement rose with classroom social climate, self-efficacy, resilience and AI literacy alike, and each of those associations was moderate and statistically reliable.
-4. **Four configurations were sufficient for high engagement.** They paired climate with resilience, climate with self-efficacy, AI literacy with self-efficacy, and resilience with self-efficacy; individual consistencies ran from 0.848 to 0.875, with overall solution consistency 0.808 and coverage 0.863.
-5. **Low engagement had its own asymmetric solution.** Four configurations covered it at overall consistency 0.866 and coverage 0.727, and relatively low perceived classroom social climate appeared in three of the four.
-6. **No single condition was necessary.** Nothing reached the 0.90 necessity threshold; the highest consistency for high engagement was self-efficacy at 0.795, and for low engagement it was low perceived climate at 0.783.
-7. **The indirect pathways were sensitive to a method-factor specification.** Under a common latent method factor, the AI literacy to resilience path roughly halved and lost significance, engagement variance explained fell from 44.6 to 30.3 percent, and none of the bootstrap confidence intervals excluded zero.
+1. **Perceived climate and AI literacy both carried direct associations with engagement.** Classroom social climate had the stronger direct association and AI literacy a smaller but clear one, in a structural model that fit the data well.
+2. **The psychological resources carried more of the association for AI literacy than for climate.** Roughly half of AI literacy's total association with engagement ran through self-efficacy, resilience and the other psychological resources, against about three in ten for climate.
+3. **Every bivariate correlation was positive.** Engagement rose with classroom social climate, self-efficacy, resilience and AI literacy alike, and each association was moderate.
+4. **Four configurations were sufficient for high engagement.** They paired climate with resilience, climate with self-efficacy, AI literacy with self-efficacy, and resilience with self-efficacy, each consistent enough to count.
+5. **Low engagement had its own asymmetric solution.** Four configurations covered it, and relatively low perceived classroom social climate appeared in three of the four.
+6. **No single condition was necessary.** Nothing reached the necessity threshold; the highest consistency for high engagement was self-efficacy, and for low engagement low perceived climate.
+7. **The indirect pathways were sensitive to a method-factor specification.** Under a common latent method factor, the AI literacy to resilience path roughly halved and lost significance, and engagement variance explained fell by roughly a third.
 
 ## Why the configurational analysis changes the reading of the linear model
 
@@ -60,7 +64,7 @@ AI use itself is thin in the data. Instructions required prior use of AI tools f
 ## What this means for practice
 
 - **Instructors.** Treat classroom relationships and AI capability as separate levers: the structural estimates put perceived climate ahead of AI literacy, so a well-organized peer discussion about how classmates use AI may matter as much as adding another tool.
-- **Administrators.** Fund AI literacy instruction as guided evaluation of AI output rather than tool training, since the literacy measure that carried the association covers awareness, use, evaluation, and ethics rather than familiarity alone.
+- **Administrators.** Fund AI literacy instruction as guided evaluation of AI output rather than tool training, since the literacy measure that carried the association covers awareness, use, evaluation, and [[ethics|ethics]] rather than familiarity alone.
 - **Educational technology developers.** Design for the psychological route as well as the task route: prompts that let a learner revisit a difficulty and revise an AI draft target the self-efficacy and resilience constructs most associated with engagement here.
 - **Researchers.** Report method-factor sensitivity alongside the structural model; without it, the mediation results in this study would read far stronger than the data support.
 

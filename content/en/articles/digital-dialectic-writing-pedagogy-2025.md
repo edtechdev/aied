@@ -2,7 +2,7 @@
 title: "Playing the digital dialectic game: Writing pedagogy with generative AI"
 source_url: "https://doi.org/10.1016/j.compcom.2025.102915"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/digital-dialectic-writing-pedagogy-2025.md']
@@ -23,9 +23,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Colby (2025) asked 24 writing teachers how they teach with [[generative-ai|generative AI]] and what they see as its advantages and disadvantages. The answers show a conservative pattern: teachers put the tool at the ends of the writing process — brainstorming at the start and sentence-level comparison at the end — and kept drafting and whole-draft revision for students. Ethics came first: several teachers taught how the model works, its biases and its costs, then had students test the tool before composing with it. Colby reads the practice as "critical play," a dialectic of request, critique and refinement in which the student holds rhetorical responsibility. The main gains teachers named were speed and surprise; the main costs were thin, generalized prose and plagiarism. The study is a self-selected survey of self-report: it records what teachers say they do, not what students learned or how they were graded, and it is a map of practice rather than a test of it.
+> **Synthesis:** Colby (2025) asked 24 [[teacher-role|writing teachers]] how they teach with [[generative-ai|generative AI]] and what they see as its advantages and disadvantages. The answers show a conservative pattern: teachers put the tool at the ends of the [[writing-education|writing process]] — brainstorming at the start and sentence-level comparison at the end — and kept drafting and whole-draft revision for students. [[ethics|Ethics]] came first: several teachers taught how the model works, its biases and its costs, then had students test the tool before composing with it. Colby reads the practice as "critical play," a dialectic of request, critique and refinement in which the student holds rhetorical responsibility. The main gains teachers named were speed and surprise; the main costs were thin, generalized prose and [[academic-integrity|plagiarism]]. The study is a self-selected survey of [[self-report-measures|self-report]]: it records what teachers say they do, not what students learned or how they were graded, and it is a map of practice rather than a test of it.
 
 ## Key Findings
 
@@ -34,12 +38,12 @@ ai_assist:
 3. **Invention was the commonest use.** Asking the tool for angles, counterarguments and research directions was the practice most teachers reported.
 4. **Revision was taught by comparison.** Students set their own draft beside a generated version and accounted for the choices they kept or rejected.
 5. **Speed and thin prose arrived as a pair.** Teachers named fast drafting a gain and flat, generalized text the cost, and some worried students would accept output unrevised.
-6. **Plagiarism was answered with teaching, not detection.** Teachers taught disclosure, query craft and source checking instead of policing the tool.
+6. **Plagiarism was answered with teaching, not [[ai-detection|detection]].** Teachers taught disclosure, query craft and source checking instead of policing the tool.
 7. **No one measured learning.** The survey reports what teachers say they do, not what students gained or how assignments were graded.
 
 ## What the survey captured
 
-The survey was posted to two writing-teacher listservs and circulated by referral, gathering 24 completed responses about six months after GPT-4 was released. Three open questions asked how teachers used generative AI in the writing class, what advantages they saw and what disadvantages. "Generative AI" covered any natural language system, and "writing" covered first-year composition, technical communication and multimodal work.
+The survey was posted to two writing-teacher listservs and circulated by referral, gathering 24 completed responses about six months after GPT-4 was released. Three open questions asked how teachers used generative AI in the writing class, what advantages they saw and what disadvantages. "Generative AI" covered any natural language system, and "writing" covered [[composition|first-year composition]], [[technical-and-professional-writing|technical communication]] and [[multimodal|multimodal]] work.
 
 Responses were short — often a sentence or two — and Colby coded them in two passes: first by stage of the writing process and by ethics, then theoretically, grouping the practices under game and play. She reports no second coder or reliability check and describes the result as an interpretive snapshot rather than a generalizable portrait. The counts below are therefore a map of what a self-selected group of teachers said in 2023, not a census of the field.
 
@@ -53,7 +57,7 @@ That distribution is more conservative than the article's phrase "co-writing thr
 
 Teachers reported both speed and poor quality for the same reason: the tool drafts quickly and generically. Some said students would accept the first output without revising; others said the flatness of generated prose was itself teachable, because it gave students something to improve. That is a procedure — request, compare, revise — rather than an attitude.
 
-Plagiarism was the most frequently named ethical risk, and the response was instructional: teach disclosure, teach query craft as a skill, teach students to check sources because the model can invent citations. [[critical-thinking|Critical thinking]] sits inside the assignment in this account, though whether students could detect the bias they were told about is not shown. The survey never asked how any of this is graded. Once a passable draft costs seconds, the gradeable artifact shifts toward the comparison, the query log and the reflection, and the revision assignments described here already produce those, but the article does not say how they were assessed.
+Plagiarism was the most frequently named ethical risk, and the response was instructional: teach disclosure, teach query craft as a skill, teach students to check sources because the model can invent citations. [[critical-thinking|Critical thinking]] sits inside the assignment in this account, though whether students could detect the [[bias-mitigation|bias]] they were told about is not shown. The survey never asked how any of this is graded. Once a passable draft costs seconds, the gradeable artifact shifts toward the comparison, the query log and the [[reflection|reflection]], and the revision assignments described here already produce those, but the article does not say how they were assessed.
 
 ## What this means for practice
 
@@ -68,7 +72,7 @@ Plagiarism was the most frequently named ethical risk, and the response was inst
 - The 24 respondents were self-selected from two listservs and a referral chain, so the counts describe an interested group, not the field.
 - Responses were short, with no student work, no observation and no follow-up, so practices are self-reported rather than seen.
 - Coding was done by one analyst with no second rater or reliability figure, and overlapping categories mean the counts cannot be summed into a respondent profile.
-- Nothing measured student learning, so claims about insight, transfer or access are readings of teacher language rather than outcomes.
+- Nothing measured student learning, so claims about insight, [[transfer-of-learning|transfer]] or access are readings of teacher language rather than outcomes.
 - The survey dates from the months when these models were new and predates the tools now in use; it also omits any institution or course-level detail.
 
 ## Citation

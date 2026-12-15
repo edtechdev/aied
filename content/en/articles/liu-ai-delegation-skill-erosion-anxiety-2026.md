@@ -1,7 +1,7 @@
 ---
 title: "“We are worried too!”: examining AI delegation, skill-erosion anxiety, and self-efficacy among college students"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-09T12:00:00-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Liu, Q.", "Zhao, S.", "Wang, Z.", "Gao, H."]
 published: "2026"
@@ -27,10 +27,14 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Liu, Zhao, Wang, and Gao (2026) surveyed 266 Chinese vocational foreign-language majors about what they hand to [[generative-ai|generative AI]] and whether they fear losing their own language ability as a result. Skill-erosion anxiety was widespread: 75.2 percent scored above the scale midpoint. Delegating translation, polishing, and written assignments showed no overall association with that anxiety, and neither did practice-oriented uses. The association was instead conditional on [[self-efficacy|self-efficacy]]: productive delegation went with greater fear among learners who doubted their unaided capability, was flat near the mean, and showed a suggestion of reversal at the very top of the scale. The interaction was negative in all nine specifications the authors estimated. The direct self-efficacy estimate was not stable, ranging from −0.61 to +0.21 depending on whether an agreement-style factor was modeled, which the authors present as a finding about [[self-report-measures|positively keyed batteries]] rather than about competence. For [[cognitive-offloading]], the study's contribution is to show that the affective cost of delegation depends on what is delegated and how the delegator appraises their own capability.
+> **Synthesis:** Liu, Zhao, Wang, and Gao (2026) surveyed 266 Chinese [[vocational-education|vocational]] [[language-learning|foreign-language]] majors about what they hand to [[generative-ai|generative AI]] and whether they fear losing their own language ability as a result. Skill-erosion [[anxiety-and-stress|anxiety]] was widespread: 75.2 percent scored above the scale midpoint. Delegating translation, polishing, and written assignments showed no overall association with that anxiety, and neither did practice-oriented uses. The association was instead conditional on [[self-efficacy|self-efficacy]]: productive delegation went with greater fear among learners who doubted their unaided capability, was flat near the mean, and showed a suggestion of reversal at the very top of the scale. The interaction was negative in all nine specifications the authors estimated. The direct self-efficacy estimate was not stable, ranging from −0.61 to +0.21 depending on whether an agreement-style factor was modeled, which the authors present as a finding about [[self-report-measures|positively keyed batteries]] rather than about competence. For [[cognitive-offloading]], the study's contribution is to show that the affective cost of delegation depends on what is delegated and how the delegator appraises their own capability.
 
 ## Key Findings
 
@@ -57,7 +61,7 @@ Two rival readings survive. A calibration account predicts the same interaction 
 
 ## Why the self-efficacy estimate is a range, not a number
 
-Every model was estimated twice, with and without an item-level random intercept representing the tendency to agree. Adding the factor improved fit, and its variance was substantial (0.392), with loadings from 0.379 to 0.573. With it, self-efficacy was associated with less anxiety (β = −0.608); without it, the same model reversed the sign to +0.211. Latent correlations with anxiety flipped in the same way for self-regulated learning, perceived AI literacy, and critical evaluation, all positive without the factor and negative with it.
+Every model was estimated twice, with and without an item-level random intercept representing the tendency to agree. Adding the factor improved fit, and its variance was substantial (0.392), with loadings from 0.379 to 0.573. With it, self-efficacy was associated with less anxiety (β = −0.608); without it, the same model reversed the sign to +0.211. Latent correlations with anxiety flipped in the same way for self-regulated learning, perceived [[ai-literacy|AI literacy]], and [[critical-thinking|critical evaluation]], all positive without the factor and negative with it.
 
 The factor's magnitude is nonetheless fragile. The battery as analyzed is entirely positively keyed, and when its single semantically opposite item is reverse-scored the estimated variance collapses from 0.392 to 0.001. External checks support a style reading over carelessness — factor scores correlated 0.762 with the proportion endorsed but 0.004 with completion time — yet with no reverse-keyed anchor the data cannot adjudicate. The authors therefore report self-efficacy as a range and argue that a literature reporting that competence fails to protect learners may be accumulating findings on an unreported modeling decision. It is a [[assessment-validity|validity]] argument aimed at a whole genre of [[self-report-measures|self-report]] research, and it bears on [[student-ai-interaction|survey work on student AI use]] generally.
 
@@ -74,7 +78,7 @@ The factor's magnitude is nonetheless fragile. The battery as analyzed is entire
 - The instrument has no reverse-keyed indicator as analyzed, so the agreement factor is identified only by its unit-loading structure and its variance collapses when the one opposite-worded item is recoded.
 - [[self-efficacy|Self-efficacy]] and [[self-regulated-learning|self-regulated learning]] failed discriminant validity (Heterotrait–Monotrait ratio 0.89, latent correlation 0.85), so the moderator is described as perceived capability for independent study rather than as an efficacy belief specifically.
 - Delegation was a count of domains, recording whether a domain is used but not how often or completely, so it cannot separate occasional consultation from wholesale submission.
-- The sample is a convenience sample from higher-vocational colleges, 90.2 percent female and surveyed once, so generalization to university language majors or other settings is unwarranted.
+- The sample is a convenience sample from higher-vocational colleges, 90.2 percent female and surveyed once, so generalization to [[higher-ed|university]] language majors or other settings is unwarranted.
 - The skill-erosion scale has been examined only in this sample, and invariance across sex could not be tested with 26 male respondents.
 
 ## Citation

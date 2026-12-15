@@ -1,7 +1,7 @@
 ---
 title: "AI as a Mirror, Not a Solution: Reflections on AI and Relational Practice in Physiotherapy Education"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2026"
 doi: "10.15619/nzjp.v54i3.650"
@@ -33,11 +33,15 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation]
 ---
 
-> **Synthesis:** Falling and Carrington (2026) describe what happened when they built text-based patient agents for physiotherapy students to practice clinical communication with. The agents were convincing as content and thin as process: they stayed cooperative and predictable, so students simplified their questions to suit the system and the conversation became a sequence of information requests. A later agent grounded in Māori models of health exposed the same pattern closer to the bone. Students and experienced clinicians asked about work, family and the loss of rugby, then failed to let any of it change their reasoning. The authors conclude that the agents did not solve the problem of teaching relational practice; they made visible what the curriculum trains and assesses. What they offer instead is a set of directions — better agent design, staged use, assessment that scores how context changes reasoning — argued rather than tested. This is a reflective account by one team, with no data, no comparison group and no measured outcome.
+> **Synthesis:** Falling and Carrington (2026) describe what happened when they built text-based [[conversational-ai|patient agents]] for physiotherapy students to practice clinical communication with. The agents were convincing as content and thin as process: they stayed cooperative and predictable, so students simplified their questions to suit the system and the conversation became a sequence of information requests. A later agent grounded in Māori models of health exposed the same pattern closer to the bone. Students and experienced clinicians asked about work, family and the loss of rugby, then failed to let any of it change their reasoning. The authors conclude that the agents did not solve the problem of teaching relational practice; they made visible what the [[curriculum-design|curriculum]] trains and assesses. What they offer instead is a set of directions — better agent design, staged use, [[process-oriented-assessment|assessment that scores how context changes reasoning]] — argued rather than tested. This is a reflective account by one team, with no data, no comparison group and no measured outcome.
 
 ## Key Findings
 
@@ -47,13 +51,13 @@ verified: [citation]
 4. **Context was gathered and then parked.** With the new agent, students asked about work, sport and family, then left that information beside the biomedical picture rather than acting on it.
 5. **Experience did not fix it.** Experienced physiotherapists built rapport more comfortably and used te reo Māori deliberately, and their contextual material still failed to reshape their reasoning.
 6. **Difficulty was placed in the patient.** Some students called the same agent hard to talk to while others found it smooth, which points at the interaction rather than the patient.
-7. **The tool works best as a mirror on teaching.** The agents did not fix the integration of relational and cultural practice; they showed what learners and the curriculum treat as required.
+7. **The tool works best as a mirror on teaching.** The agents did not fix the integration of relational and cultural practice; they showed what [[learners|learners]] and the curriculum treat as required.
 
 ## Why they built it, and what they built
 
-The project began as an attempt to help, not to critique. Simulation is established in health professions training, but simulated encounters are hard to make relationally complex, and students struggle with communication and clinical reasoning. So the team built text-based patient agents for practice at subjective assessment. Each agent had a backstory, a symptom pattern and variation that peer role-play lacks, and each session produced a transcript.
+The project began as an attempt to help, not to critique. [[simulation|Simulation]] is established in [[medical-education|health professions]] training, but simulated encounters are hard to make relationally complex, and students struggle with communication and clinical reasoning. So the team built text-based patient agents for practice at subjective assessment. Each agent had a backstory, a symptom pattern and variation that peer role-play lacks, and each session produced a transcript.
 
-It worked in many ways. Students described the exchanges as more real than role-playing with classmates, and the agents carried the momentum of a conversation, letting early learners keep going without inventing depth themselves. The trouble was what kind of realism had been produced. The agents did not ramble, contradict themselves, become frustrated or resist, so the conversation advanced even when the student struggled. Students adapted to that: they simplified their language and asked more direct, structured questions because that worked better with the system. Pauses, tone, body language and the ability to sit in silence vanished, and some students described feeling as though they were ignoring the patient. They were learning to communicate, but specifically with the system — a problem for [[simulation|simulation]] fidelity, where interactional authenticity is the hardest property to manufacture.
+It worked in many ways. Students described the exchanges as more real than role-playing with classmates, and the agents carried the momentum of a conversation, letting early learners keep going without inventing depth themselves. The trouble was what kind of realism had been produced. The agents did not ramble, contradict themselves, become frustrated or resist, so the conversation advanced even when the student struggled. Students adapted to that: they simplified their language and asked more direct, structured questions because that worked better with the system. Pauses, tone, body language and the ability to sit in silence vanished, and some students described feeling as though they were ignoring the patient. They were learning to communicate, but specifically with the system — a problem for simulation fidelity, where interactional authenticity is the hardest property to manufacture.
 
 ## Culture named, not used
 
@@ -74,10 +78,10 @@ Where difficulty was located is the pattern that points at the curriculum. Some 
 ## Limitations
 
 - This is a reflective guest editorial with no data: no sample, instrument, comparison group or measured outcome, so every claim is the authors' interpretation of their own design work.
-- The account comes from one team at the University of Otago, and the agents changed across iterations, so impressions from different phases are not directly comparable.
+- The account comes from one team at the [[higher-ed|University of Otago]], and the agents changed across iterations, so impressions from different phases are not directly comparable.
 - Student and clinician responses are reported selectively, as quoted remarks and the authors' reading of transcripts, with no stated analytic procedure.
 - The number and selection of experienced physiotherapists who interacted with Tipene are not reported, limiting any novice-versus-expert comparison.
-- The remedies — better agent design and staged curricular use — are argued rather than evaluated, and cost, privacy and the risk of normalizing synthetic patients go unaddressed.
+- The remedies — better agent design and staged curricular use — are argued rather than evaluated, and cost, [[privacy|privacy]] and the risk of normalizing synthetic patients go unaddressed.
 
 ## Citation
 

@@ -1,7 +1,7 @@
 ---
 title: "Harnessing generative AI to assess clinical reasoning: a cognitive model approach to multiple-choice question generation"
 created: "2026-12-13T10:20:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 doi: "10.1186/s12909-026-11022-y"
 source_url: "https://doi.org/10.1186/s12909-026-11022-y"
@@ -29,6 +29,10 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Pugh, Guo and Alves (2026) tested whether a [[generative-ai|generative model]] writes better clinical-reasoning questions when it is asked to lay out a differential diagnosis first. They compared questions built that way with questions from a plain prompt and with existing questions from a national licensing bank. The cognitive-model questions matched human ones on overall quality and were judged more often to test application rather than recall. Human writers kept the advantage on the two things that decide fairness — one unambiguously correct answer and plausible wrong options — and their items held together better as a test. Expert review discarded a third of the generated questions, so the workable arrangement is a division of labor: models draft at volume, experts decide what survives. The work was done inside a single licensing body, on one voluntary preparatory exam, so the pass rate for generated items reflects that program's standards and reviewers.
@@ -45,7 +49,7 @@ ai_assist:
 
 ## How the questions were made
 
-The workflow copied the early stages of human item writing: choose a topic, write down the reasoning, draft the question, then check it against the rules. Prompts to GPT-4 and Llama-3 produced a subtopic such as chest pain, then a cognitive model — in practice a differential diagnosis based on current guidelines — and only then the question and its options. Each wrong option corresponded to a plausible diagnosis, which is why the authors expected better distractors. A retrieval step matched laboratory values to standard ranges, and a further prompt checked the draft against licensing-exam item-writing guidelines.
+The workflow copied the early stages of human [[automated-question-generation|item writing]]: choose a topic, write down the reasoning, draft the question, then check it against the rules. Prompts to GPT-4 and Llama-3 produced a subtopic such as chest pain, then a cognitive model — in practice a differential diagnosis based on current guidelines — and only then the question and its options. Each wrong option corresponded to a plausible diagnosis, which is why the authors expected better distractors. A retrieval step matched laboratory values to standard ranges, and a further prompt checked the draft against licensing-exam item-writing guidelines.
 
 Three sets of 50 questions were then compared, all pitched at the level of a graduate entering supervised practice: the hybrid set, a plain-prompt set, and a sample drawn from the licensing bank. Seven blinded experts rated all 150 on six criteria and on cognitive complexity, before any revision.
 
@@ -53,7 +57,7 @@ Three sets of 50 questions were then compared, all pitched at the level of a gra
 
 The experts split their verdict. On overall quality and freedom from obvious flaws, hybrid items matched human items, and both AI methods were rated more often appropriate for the exam. On the criteria that decide whether a question is fair, human items won: a single unambiguously correct answer and plausible distractors. On cognitive complexity the direction reversed — generated items were more often judged to test application or data interpretation, and more often tagged as diagnosis or management rather than information gathering.
 
-Then the surviving items went into a real preparatory examination. Sixty-six generated items survived review and joined 49 human items, and around five hundred candidates sat the full form. Difficulty was statistically indistinguishable. So was discrimination, and the human items' small edge there was not significant. Reliability separated them clearly: human items held together best, hybrid next, plain prompt last, and standardizing the test to the same length did not change the order. Human items were also the hardest to replace: about 95 of 100 human-written items survive expert review under this program's own quality assurance, against 66 of 100 generated ones.
+Then the surviving items went into a real preparatory [[summative-assessment|examination]]. Sixty-six generated items survived review and joined 49 human items, and around five hundred candidates sat the full form. Difficulty was statistically indistinguishable. So was discrimination, and the human items' small edge there was not significant. Reliability separated them clearly: human items held together best, hybrid next, plain prompt last, and standardizing the test to the same length did not change the order. Human items were also the hardest to replace: about 95 of 100 human-written items survive expert review under this program's own quality assurance, against 66 of 100 generated ones.
 
 ## Where the saving is, and where it is not
 
@@ -65,7 +69,7 @@ Generating 100 questions took about 20 minutes of staff time. Reviewing them did
 - **Assessment designers.** Budget the review, not the generation. Generating at speed is almost free; the four review sessions were the cost, and the retention rate sets the real price of a usable item.
 - **Medical educators.** Do not accept a generated item because its difficulty looks right. Difficulty and discrimination were statistically indistinguishable across methods, while answer clarity was not, so screen first for one defensible answer.
 - **Assessment teams building a form.** Expect a reliability penalty when items come from many generated topics. Human items held together better, and matching test length did not close the gap.
-- **Researchers.** Report retention beside psychometrics and record why items were rejected. A retention number changes what a favorable difficulty result means, and this study did not classify its failures.
+- **Researchers.** Report retention beside [[educational-measurement|psychometrics]] and record why items were rejected. A retention number changes what a favorable difficulty result means, and this study did not classify its failures.
 
 ## Limitations
 

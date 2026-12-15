@@ -1,7 +1,7 @@
 ---
 title: "Beyond Acceptance: Perceived AI Literacy and Teacher Self-Efficacy—Toward Developmentally Responsible AI Integration in Primary Education"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Stifano, C.", "Torre, S.", "Ligorio, M. B.", "Centrone, M.", "Lillo, L. S.", "Silletti, F.", "Semeraro, C.", "Cassibba, R.", "Coppola, G.", "Musso, P."]
 published: "2026-12-05"
@@ -27,10 +27,14 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Stifano and colleagues paired a survey of 93 Italian primary teachers with nine interviews to ask whether teachers' sense of their own AI competence matters more than their enthusiasm for AI. [[ai-literacy|Perceived AI literacy]] was moderately associated with general [[self-efficacy|teacher self-efficacy]], while positive attitudes toward AI were essentially unrelated to it. Interview accounts described AI as a planning and material-adaptation aid that stayed under teacher verification, ethical oversight, and relational judgment. The authors offer developmentally responsible integration as an interpretive lens rather than a tested construct, and they are explicit that the design cannot establish causal direction.
+> **Synthesis:** Stifano and colleagues paired a [[self-report-measures|survey]] of 93 Italian primary teachers with nine interviews to ask whether teachers' sense of their own AI competence matters more than their enthusiasm for AI. [[ai-literacy|Perceived AI literacy]] was moderately associated with general [[self-efficacy|teacher self-efficacy]], while positive attitudes toward AI were essentially unrelated to it. Interview accounts described AI as a planning and material-adaptation aid that stayed under teacher verification, [[ethics|ethical]] oversight, and relational judgment. The authors offer developmentally responsible integration as an interpretive lens rather than a tested construct, and they are explicit that the design cannot establish causal direction.
 
 ## Key Findings
 
@@ -39,14 +43,14 @@ source_depth: full text
 3. **Classroom use was limited.** 23.7% never used AI with children, 28.0% used it rarely, and 2.2% very often; the common uses were adapting materials (59.1%), searching for ideas (57.0%), adapting for special educational needs (43.0%), and planning (36.6%).
 4. **School guidance was largely absent.** 48.4% reported no rules on AI use, 35.5% did not know whether rules existed, 6.5% described unclear rules, and 9.7% reported clear guidance.
 5. **AI was valued as an extender, not a substitute.** Interviewees credited it with saving time on repetitive work and supporting differentiation, while insisting that only teachers know children's abilities and must select and adapt any output.
-6. **Some boundaries were nondelegable.** Teachers placed the teacher–child relationship, emotional sensitivity, and professional judgment outside what AI could assume, and warned that excessive delegation could weaken independent reflection.
+6. **Some boundaries were nondelegable.** Teachers placed the teacher–child relationship, emotional sensitivity, and professional judgment outside what AI could assume, and warned that excessive delegation could weaken independent [[reflection|reflection]].
 7. **Literacy dimensions diverged.** On a ten-point scale, AI self-competency and core AI literacy scored highest, at about 6.20 and 6.06, whereas creating AI scored lowest, at 2.86.
 
 ## What the study measured
 
-The study ran in May 2026 across six primary schools in Apulia, southern Italy, recruited through master's students on teaching placement there. The [[mixed-methods-research|mixed-methods design]] kept the two strands independent: an online questionnaire drew 104 responses, of which 11 were dropped for missing scale scores, leaving 93 teachers, while nine teachers were purposively selected from 27 volunteers for roughly 30-minute interviews. The [[quantitative-research|quantitative]] sample was 98.9% women, averaged 48.09 years old, and split into classroom teachers (66.7%) and special education support teachers (33.3%). Interviews were analyzed with reflexive thematic analysis, yielding seven themes; no intercoder reliability was computed, by design.
+The study ran in May 2026 across six primary schools in Apulia, southern Italy, recruited through master's students on [[teacher-education|teaching placement]] there. The [[mixed-methods-research|mixed-methods design]] kept the two strands independent: an online questionnaire drew 104 responses, of which 11 were dropped for missing scale scores, leaving 93 teachers, while nine teachers were purposively selected from 27 volunteers for roughly 30-minute interviews. The [[quantitative-research|quantitative]] sample was 98.9% women, averaged 48.09 years old, and split into classroom teachers (66.7%) and special education support teachers (33.3%). Interviews were analyzed with reflexive thematic analysis, yielding seven themes; no intercoder reliability was computed, by design.
 
-All quantitative measures were [[self-report-measures|self-report]]: the GAAIS for attitudes, the TAAI for acceptance, the short Meta AI Literacy Scale rated 0–10, and an Italian teacher self-efficacy scale (10 items, four-point). Because the ten-item literacy composite contains AI self-efficacy items that sit conceptually next to teacher self-efficacy, the authors used the four-item AI literacy subscale as the primary predictor and treated the composite as supplementary. The focal correlation is therefore not inflated by an efficacy component, but it is still a perception measured by questionnaire. Structural validity of the Italian adaptations was not independently examined in this sample.
+All quantitative measures were [[self-report-measures|self-report]]: the GAAIS for attitudes, the TAAI for acceptance, the short Meta AI Literacy Scale rated 0–10, and an Italian teacher self-efficacy scale (10 items, four-point). Because the ten-item literacy composite contains AI self-efficacy items that sit conceptually next to teacher self-efficacy, the authors used the four-item AI literacy subscale as the primary predictor and treated the composite as supplementary. The focal correlation is therefore not inflated by an efficacy component, but it is still a perception measured by questionnaire. Structural [[assessment-validity|validity]] of the Italian adaptations was not independently examined in this sample.
 
 ## Why attitudes and literacy came apart
 
@@ -69,7 +73,7 @@ The status of that framework matters. The authors present it as an interpretive 
 ## What this means for practice
 
 - **Instructors.** Judge your own AI use by what it leaves you deciding, not by how much time it saves. The teachers in this sample kept selection, adaptation, and verification for themselves, and that is the posture the evidence supports.
-- **Faculty developers.** Build professional learning around [[pedagogy|pedagogical]] judgment — when a use is warranted, for which children, under what conditions it should be avoided — rather than around tool tours. Raising perceived literacy without raising critical scrutiny would miss the point.
+- **Faculty developers.** Build professional learning around [[pedagogy|pedagogical]] judgment — when a use is warranted, for which children, under what conditions it should be avoided — rather than around tool tours. Raising perceived literacy without raising [[critical-thinking|critical scrutiny]] would miss the point.
 - **Administrators.** Write guidance that distinguishes teacher-facing uses from child-facing ones. Nearly half of these teachers reported no school rules and another third did not know whether rules existed, leaving responsibility to default to individuals.
 - **Researchers.** Replace perceived literacy with performance tasks and follow teachers longitudinally. Until someone shows that literacy gains precede efficacy gains, the causal story in this paper is a hypothesis.
 

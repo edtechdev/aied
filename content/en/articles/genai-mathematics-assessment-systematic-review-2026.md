@@ -1,7 +1,7 @@
 ---
 title: "Generative AI in mathematics assessment: a systematic review of applications, benefits, and implementation challenges"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Mensah, F. S.", "Enu, J.", "Acheampong, P. A."]
 published: "2026-12-07"
@@ -28,24 +28,28 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Twenty-eight empirical studies published between November 2022 and August 2026 show [[generative-ai|generative AI]] spreading across the mathematics [[assessment|assessment]] cycle, from item generation and scoring to diagnosis, [[feedback|feedback]], [[self-assessment|self-assessment]], and analytics, while the evidence behind each use weakens as the claim moves from automation toward educational consequence. The strongest findings concern technical feasibility and task-specific agreement with human scores; better validity, durable learning, and changed teacher decisions are reported more often than demonstrated. Mathematical errors, sensitivity to prompts and model versions, and near-universal reliance on expert verification constrain how far any result travels. The authors' organizing claim is that performing an assessment operation, judging mathematics correctly, and improving learning are three separate claims needing three kinds of evidence.
+> **Synthesis:** Mensah et al. (2026) review what the empirical research shows about [[generative-ai|generative AI]] in mathematics [[assessment|assessment]], from item generation and scoring to diagnosis, [[feedback|feedback]], [[self-assessment|self-assessment]] and analytics. Across 28 empirical studies published from late 2022 onward, the evidence is strongest on technical feasibility and on task-specific agreement with human scores, and it weakens as the claim moves toward [[assessment-validity|validity]], durable learning or changed teacher decisions. Mathematical errors, sensitivity to prompts, exemplars and model versions, and near-universal reliance on expert verification limit how far any individual result travels. The authors' organizing claim is that performing an assessment operation, judging mathematics correctly, and improving learning are three separate claims that need three kinds of evidence. The review also maps where generative AI is actually used: scoring, diagnosis and formative feedback dominate, while item generation, psychometric support, self-assessment and analytics remain thin. It maps what primary studies reported rather than re-testing any model.
 
 ## Key Findings
 
-1. **Scoring, diagnosis, and feedback absorbed most of the research.** Scoring or coding appeared in 15 of the 28 studies, error diagnosis in 13, and formative feedback in 11; item generation (4), psychometric support, self-assessment, and analytics (3 each) trailed.
-2. **Agreement with human judgment held, but only locally.** [[agentic-ai|Multi-agent]] coding of teacher knowledge reached weighted κ = .79, trained GPT–teacher score correlation in Grade 12 reached r = .996, and handwritten calculus grading reported an F1-score of .934, each against its own tasks and reference scores.
-3. **Efficiency was claimed far more than measured.** It was the most frequently reported benefit (15 studies), yet only one study quantified it: a 35.71% cut in time to generate STACK-compatible problems, with a 79% success rate.
-4. **Generated feedback did not reliably produce learning.** Among 34 students aged 11–13, task performance did not differ significantly between GenAI and instructor feedback, though the GenAI group showed lower cognitive load; error correction elsewhere was short-term.
-5. **Inaccuracy persisted underneath fluent output.** Studies documented wrong calculations, misread notation, inconsistent error detection, and plausible whole-solution grades that concealed invalid reasoning; 13 studies reported technical or mathematical accuracy problems.
-6. **Human verification was the most consistent condition.** Sixteen studies required expert verification, but some demonstrated the need through observed errors, others built it into system design, and others merely recommended it.
-7. **Teacher decision support was the thinnest benefit.** Only two studies produced assessment information intended to support instructional decisions, and neither showed teachers interpreting, contesting, or acting on it in ways that improved teaching.
+1. **Scoring, diagnosis, and feedback absorbed most of the research.** Most studies examined automated scoring or error diagnosis, with formative feedback next; [[automated-question-generation|item generation]], psychometric support, self-assessment, and analytics trailed far behind.
+2. **Agreement with human judgment held, but only locally.** Each strong result — [[agentic-ai|multi-agent]] coding of teacher knowledge, scoring of advanced mathematics, grading of handwritten calculus — was obtained on its own task against its own reference scores.
+3. **Efficiency was claimed far more than measured.** It was the most frequently reported benefit, yet only one study quantified a time saving, and that on generating a single problem type.
+4. **Generated feedback did not reliably produce learning.** In the studies that measured learning, GenAI feedback performed about as well as instructor feedback and produced lower [[cognitive-load-theory|cognitive load]]; error correction elsewhere was short-term.
+5. **Inaccuracy persisted underneath fluent output.** Studies documented wrong calculations, misread notation, inconsistent error detection, and plausible whole-solution grades that concealed invalid reasoning; many reported technical or mathematical accuracy problems.
+6. **Human verification was the most consistent condition.** Many studies required expert verification, though some demonstrated the need through observed errors, others built it into system design, and others merely recommended it.
+7. **Teacher decision support was the thinnest benefit.** Only a couple of studies produced assessment information intended to support instructional decisions, and neither showed teachers interpreting, contesting, or acting on it in ways that improved teaching.
 
 ## What the review examined
 
-The team searched Web of Science, Scopus, and ERIC for peer-reviewed English studies of [[math-education|mathematics education]] published between 1 November 2022 and 31 August 2026, following PRISMA 2020 but, notably, without registering a protocol. Searches returned 1,437 records; 408 duplicates were removed, 1,029 were screened, 993 excluded at title and abstract, and of 36 full texts assessed, 8 were dropped, leaving 28 studies. Inclusion turned on what the model actually did: studies that only used [[llm|language models]] to embed, classify, or predict were excluded, so a study counted as GenAI only when a model generated, interpreted, or diagnosed assessment evidence. Because designs, models, tasks, and outcomes differed, the authors ran a thematic rather than statistical [[meta-analysis-systematic-review|synthesis]]. Twenty-two of the 28 studies used OpenAI's GPT family; ten were set in [[higher-ed|higher education]], eight secondary, four primary.
+The team searched Web of Science, Scopus, and ERIC for peer-reviewed English studies of [[math-education|mathematics education]] published between 1 November 2022 and 31 August 2026, following PRISMA 2020 but, notably, without registering a protocol. Searches returned 1,437 records; 408 duplicates were removed, 1,029 were screened, 993 excluded at title and abstract, and of 36 full texts assessed, 8 were dropped, leaving 28 studies. Inclusion turned on what the model actually did: studies that only used [[llm|language models]] to embed, classify, or predict were excluded, so a study counted as GenAI only when a model generated, interpreted, or diagnosed assessment evidence. Because designs, models, tasks, and outcomes differed, the authors ran a thematic rather than statistical [[meta-analysis-systematic-review|synthesis]]. Twenty-two of the 28 studies used OpenAI's GPT family; ten were set in [[higher-ed|higher education]], eight [[secondary-education|secondary]], four primary.
 
 ## Where generative AI is actually used
 
@@ -55,7 +59,7 @@ The rest is thin. Item generation appears in four studies, usually with computer
 
 ## What the evidence supports, and what it does not
 
-Benefits skew toward speed. Efficiency and scalability appeared in 15 studies, but the authors separate automation from measured workload reduction, and only one study supplied a time saving. Agreement and scoring performance appeared in nine studies, and these are the most concrete results in the corpus: weighted κ = .79 for coding middle-school teachers' content and [[pedagogy|pedagogical]] content knowledge, r = .996 between trained GPT and teacher scores on Grade 12 work, and an F1-score of .934 on 1,055 handwritten calculus solutions. Each is evidence of scoring correspondence under specified conditions; none is [[assessment-validity|validity]] evidence, since agreement with a reference score cannot show that the construct was represented.
+Benefits skew toward speed. Efficiency and scalability appeared in 15 studies, but the authors separate automation from measured workload reduction, and only one study supplied a time saving. Agreement and scoring performance appeared in nine studies, and these are the most concrete results in the review: weighted κ = .79 for coding middle-school teachers' content and [[pedagogy|pedagogical]] content knowledge, r = .996 between trained GPT and teacher scores on Grade 12 work, and an F1-score of .934 on 1,055 handwritten calculus solutions. Each is evidence of scoring correspondence under specified conditions; none is [[assessment-validity|validity]] evidence, since agreement with a reference score cannot show that the construct was represented.
 
 Where learning was measured, results are mixed. In the 34-student integer study, GenAI and instructor [[feedback]] produced no significant performance difference, though the GenAI condition carried lower cognitive load — feedback becoming more available without becoming more effective. Another intervention reported higher mean scores (7.61 versus 5.05, p = .0006), but multiple components and unequal participation mean the gain cannot be attributed to its assessment component.
 
@@ -63,7 +67,7 @@ Where learning was measured, results are mixed. In the 34-student integer study,
 
 [[assessment|Assessment]] in mathematics is not answer checking. Valid judgment can turn on notation, intermediate transformations, diagrams, justification, and proof, which is why technical performance and educational value diverge. A response can reach the right answer through invalid reasoning; an unconventional solution can be sound. Studies found fluent explanations that were mathematically wrong, grading that lost coherence across a long solution, and arithmetic verification failures on atypical reasoning.
 
-The challenge counts reflect this: reliability, validity, and generalization concerns appeared in 18 studies, prompt and implementation sensitivity in another 18, evidence limitations in 15, and human oversight in 16. Reported performance cannot be read apart from the prompts, exemplars, and model versions that produced it. The authors therefore argue for differentiated [[human-ai-collaboration|human–AI collaboration]] rather than a generic [[human-in-the-loop-ai|human in the loop]]: machine scoring, pattern detection, and draft feedback on one side; interpretation of ambiguity, judgment of unusual reasoning, and consequential decisions on the other. The review found almost no direct evidence of how teachers use these judgments, a gap a [[teacher-role|teacher]] cannot close merely by being present.
+The challenge counts reflect this: reliability, validity, and generalization concerns appeared in 18 studies, prompt and implementation sensitivity in another 18, [[limitations-in-aied-research|evidence limitations]] in 15, and human oversight in 16. Reported performance cannot be read apart from the prompts, exemplars, and model versions that produced it. The authors therefore argue for differentiated [[human-ai-collaboration|human–AI collaboration]] rather than a generic [[human-in-the-loop-ai|human in the loop]]: machine scoring, pattern detection, and draft feedback on one side; interpretation of ambiguity, judgment of unusual reasoning, and consequential decisions on the other. The review found almost no direct evidence of how teachers use these judgments, a gap a [[teacher-role|teacher]] cannot close merely by being present.
 
 ## What this means for practice
 
@@ -77,10 +81,10 @@ The challenge counts reflect this: reliability, validity, and generalization con
 
 - The search covered only English-language, peer-reviewed journal articles in three databases through 31 August 2026, with no citation searching; Scopus results were restricted to Mathematics and [[social-sciences-education|Social Sciences]], likely excluding [[cs-education|computer science]] venues.
 - The protocol was not prospectively registered, and no standardized risk-of-bias instrument was applied across designs, so quality judgments are not directly comparable between studies.
-- Twenty-two of the 28 studies used OpenAI models and 14 appeared in 2026, a partial publication year, so the corpus describes a narrow and rapidly dated technological slice.
+- Twenty-two of the 28 studies used OpenAI models and 14 appeared in 2026, a partial publication year, so the evidence base describes a narrow and rapidly dated technological slice.
 - Several key results rest on small or simulated evidence: nine students in the self-assessment study, synthetic rather than authentic student responses in one feedback study, and multiple studies with fewer than 20 participants.
 - The review synthesized what primary studies reported; the authors did not re-run any model or verify the mathematical correctness of individual outputs.
-- Learner, ethical, and trust concerns appeared in only six studies, so [[cognitive-offloading|overreliance]], fairness, and [[academic-integrity|academic integrity]] surface here as a research gap rather than documented effects.
+- Learner, [[ethics|ethical]], and [[trust|trust]] concerns appeared in only six studies, so [[cognitive-offloading|overreliance]], fairness, and [[academic-integrity|academic integrity]] surface here as a research gap rather than documented effects.
 
 ## Citation
 

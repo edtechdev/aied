@@ -1,7 +1,7 @@
 ---
 title: "Using generative AI to scaffold questioning practices in mathematics teacher education"
 created: "2026-12-09T12:42:11-05:00"
-updated: "2026-12-09T12:43:11-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Saxena, P."]
 published: "2026"
@@ -24,14 +24,18 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Saxena (2026) ran a qualitative case study with four in-service mathematics teachers in a graduate methods course, asking them to design higher-order questions for a middle school algebra task. Each teacher first analyzed the problem, anticipated student responses and wrote questions unaided; then used ChatGPT to generate and revise further prompts, judging the output as they went. The cognitive apprenticeship frame organizes both the task sequence and the analysis — modeling, scaffolding, articulation, reflection — and the paper's evidence is the comparison of teacher-written and AI-written questions plus the teachers' reflections and class discussion. The pattern: AI reliably produced questions that asked for generalization, transfer and structural comparison, while teachers' own questions were more variable and often procedural; and the teachers said the model had no sense of classroom dynamics, emotional nuance or what their particular students were ready for. For [[scaffolding]] and [[teacher-ai-competency]], the contribution is evidence that the useful learning happened in the revising, not in the generating.
+> **Synthesis:** Saxena (2026) ran a [[qualitative-research|qualitative case study]] with four in-service [[teacher-role|mathematics teachers]] in a [[graduate-education|graduate methods course]], asking them to design higher-order questions for a [[math-education|middle school algebra]] task. Each teacher first analyzed the problem, anticipated student responses and wrote questions unaided; then used [[generative-ai|ChatGPT]] to generate and revise further [[prompt-engineering|prompts]], judging the output as they went. The [[sociocultural-learning|cognitive apprenticeship]] frame organizes both the task sequence and the analysis — modeling, scaffolding, articulation, reflection — and the paper's evidence is the comparison of teacher-written and AI-written questions plus the teachers' [[reflection|reflections]] and class discussion. The pattern: AI reliably produced questions that asked for generalization, [[transfer-of-learning|transfer]] and structural comparison, while teachers' own questions were more variable and often procedural; and the teachers said the model had no sense of classroom dynamics, emotional nuance or what their particular students were ready for. For [[scaffolding]] and [[teacher-ai-competency]], the contribution is evidence that the useful learning happened in the revising, not in the generating.
 
 ## Key Findings
 
-1. **AI-generated questions clustered in the higher-order categories the task was meant to elicit.** Across the five skill categories the analysis used — higher order thinking, metacognitive thinking, adaptive reasoning, strategic thinking and computational thinking — ChatGPT's questions reliably asked students to abstract, generalize and model algebraically.
+1. **AI-generated questions clustered in the higher-order categories the task was meant to elicit.** Across the five skill categories the analysis used — [[critical-thinking|higher order thinking]], [[metacognition|metacognitive thinking]], adaptive reasoning, strategic thinking and [[computational-thinking|computational thinking]] — ChatGPT's questions reliably asked students to abstract, generalize and model algebraically.
 2. **Teachers' questions covered the same categories but with different emphases.** Many were grounded in procedural recall or hypothetical scenarios; some responded directly to anticipated student thinking by asking for restatement, clarification of terminology or comparison, while others lacked the precision to push reasoning.
 3. **The difference was in subtypes, not in categories.** AI produced transfer questions ("What if the number of home and away games were not equal?") and structural-comparison questions ("how is this problem similar to other ratio problems we've solved?") that teachers' unaided sets largely did not contain.
 4. **The teachers judged AI competent at reasoning support and blind to the classroom.** Their reflections credited it with supporting abstraction and algebraic reasoning and faulted it for missing classroom dynamics, emotional nuance and student readiness.
@@ -40,7 +44,7 @@ source_depth: full text
 
 ## What the comparison actually showed
 
-The study's design is the argument. Participants did not begin with the chatbot; they began with the problem, their own anticipation of student responses and their own questions. The AI then supplied a second set, and the class examined both.
+The study's design is the argument. Participants did not begin with the [[conversational-ai|chatbot]]; they began with the problem, their own anticipation of student responses and their own questions. The AI then supplied a second set, and the class examined both.
 
 That order converts a model's fluent output into a contrast case. A teacher who has just written eleven procedural questions can see, in the AI set, what a generalization question looks like — and can also see that the AI set never asks whether this particular class is ready for it.
 
@@ -48,12 +52,12 @@ That order converts a model's fluent output into a contrast case. A teacher who 
 
 The boundaries participants named are the ones that matter for classroom use: no knowledge of the specific students, no read on emotional state, no sense of what the class has already struggled with. Those are not defects the next model iteration fixes; they are information the teacher holds and the model does not.
 
-That is also why the appendix documenting prompt evolution is the most practical artifact in the paper. It shows a prompt moving from generic, to grade-level specific, to strategy specific — the trace of a teacher learning to state pedagogical intent precisely enough for the tool to be useful.
+That is also why the appendix documenting prompt evolution is the most practical artifact in the paper. It shows a prompt moving from generic, to grade-level specific, to strategy specific — the trace of a teacher learning to state [[pedagogy|pedagogical]] intent precisely enough for the tool to be useful.
 
 ## What this means for practice
 
 - **Instructors.** Sequence the task as this study did: unaided questioning first, AI comparison second, revision third. The contrast is what teaches, and generating first would remove it.
-- **Faculty developers.** Use prompt-evolution examples — generic, then grade-level, then strategy-specific — as the worked example in methods courses. The progression is short enough to teach in one session and specific enough to copy.
+- **Faculty developers.** Use prompt-evolution examples — generic, then grade-level, then strategy-specific — as the [[worked-examples|worked example]] in methods courses. The progression is short enough to teach in one session and specific enough to copy.
 - **Curriculum designers.** When building AI-supported planning templates, leave a field for the classroom knowledge the model cannot have: prior struggles, emotional climate, readiness. Participants' critique of the tool points directly at what that field should capture.
 - **Researchers.** Four teachers in one course is a case, not a distribution; the natural next step is a design that measures whether the comparison changes the questions teachers write months later, unaided.
 

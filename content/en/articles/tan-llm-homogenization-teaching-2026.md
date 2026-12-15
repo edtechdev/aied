@@ -1,7 +1,7 @@
 ---
 title: "LLMs and the Homogenization of Teaching"
 created: "2026-12-13T20:55:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Tan, M.", "Nam, H.", "Subramonyam, H.", "Demszky, D."]
 published: "2026-11-10"
@@ -32,6 +32,10 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Tan et al. (2026) compared six [[llm|language models]] with human-authored math problems and essay [[feedback|feedback]] and found the generated material more alike than the human material it imitates. The models collapsed onto the most common instructional moves: computation in math and correction in feedback. Two prompting methods built to increase variety changed vocabulary and numbers without restoring the rarer tasks, and fine-tuning or preference training helped small models on similarity scores while sometimes making outputs less usable. The authors argue that models inherit and amplify the most normative routines of human teaching, and that fixing this needs richer instructional data, not just a better sampler. This finding matters because a narrow repertoire narrows what students are asked to do, even when each item is correct. The study analyzes instructional material, not students; it cannot show that homogenized tasks teach worse, only that the range of work on offer is thinner.
@@ -42,13 +46,13 @@ ai_assist:
 2. **Models default to computation in math.** Compute problems made up most generated items, while analyze, connect, and create tasks were rare or absent compared with human sets. The default asks students to calculate.
 3. **Feedback defaults to correction and commands.** Model comments asked for mechanical fixes far more often than human comments and rarely asked students to interpret or evaluate their ideas.
 4. **Surface variety is not instructional variety.** Diversity prompts changed wording and numbers, but the distribution of task types and revision types barely moved even when similarity scores improved.
-5. **Post-training improved similarity scores and cost quality.** Fine-tuned models were less alike on the metrics, yet a substantial share of outputs were not solvable, understandable, or accurate.
+5. **[[llm-training-and-fine-tuning|Post-training]] improved similarity scores and cost quality.** Fine-tuned models were less alike on the metrics, yet a substantial share of outputs were not solvable, understandable, or accurate.
 6. **Models amplify the most routine human practice.** Training on teacher demonstrations teaches the common move, not the judgment about when to depart from it that teachers exercise.
 7. **The study measures materials, not learning.** No students, classrooms, or outcomes were tested, so the claim is about opportunity, not its effect on students.
 
 ## What the study compared
 
-The design is a corpus comparison, not a classroom trial. Human references were 1,477 practice problems drawn from 20 units of Illustrative Mathematics, spanning grade 6 through Algebra II, and 3,021 inline comments written by 61 experienced U.S. middle and high school English teachers on 448 essays for 18 assignments. Six models were tested, two frontier and four open-weight. Under direct prompting, each model generated matched samples. Two prompting methods were added: verbalized sampling, which asks for several responses with probabilities, and negatively correlated sampling, which asks for differing responses. Two small open-weight models were also fine-tuned on human demonstrations or preference pairs. Outputs were scored on lexical and semantic similarity and on a codebook of what the work asks a student to do: math task types from compute to create, feedback revision types such as operate, elaborate, interpret, and evaluate, and rhetorical strategies such as correction, command, and questions. Labels came from a language-model judge validated on samples. Three judges screened acceptability; disputed cases were adjudicated by hand.
+The design is a corpus comparison, not a classroom trial. Human references were 1,477 practice problems drawn from 20 units of Illustrative Mathematics, spanning grade 6 through Algebra II, and 3,021 inline comments written by 61 experienced U.S. middle and [[secondary-education|high school]] English teachers on 448 essays for 18 assignments. Six models were tested, two frontier and four open-weight. Under direct [[prompt-engineering|prompting]], each model generated matched samples. Two prompting methods were added: verbalized sampling, which asks for several responses with probabilities, and negatively correlated sampling, which asks for differing responses. Two small open-weight models were also fine-tuned on human demonstrations or preference pairs. Outputs were scored on lexical and semantic similarity and on a codebook of what the work asks a student to do: math task types from compute to create, feedback revision types such as operate, elaborate, interpret, and evaluate, and rhetorical strategies such as correction, command, and questions. Labels came from a language-model judge validated on samples. Three judges screened acceptability; disputed cases were adjudicated by hand.
 
 ## What they found
 
@@ -68,7 +72,7 @@ Diversity prompting cut frontier-model similarity, but outputs stayed more homog
 
 ## Limitations
 
-- Two U.S. K-12 tasks and corpora: Illustrative Mathematics problems and ELA feedback; other subjects and curricula may have different routines.
+- Two U.S. [[k-12|K-12]] tasks and corpora: Illustrative Mathematics problems and ELA feedback; other subjects and curricula may have different routines.
 - Instructional-form labels came from a judge calibrated on a sample, so shares carry judge error.
 - Post-training covered two small models and subsets of units; losses describe this setup.
 - No student outcome or classroom comparison; the study cannot show that broader task repertoires produce broader thinking.

@@ -1,7 +1,7 @@
 ---
 title: "Agreement and Run-to-Run Stability of LLM-Generated Programming Skill Profiles: An Exploratory Study"
 created: "2026-12-10T09:10:07-05:00"
-updated: "2026-12-10T09:10:07-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Mrittika, R. T.", "Mahamud, M. S.", "Tabassum, A.", "Abid, M. B.", "Arefin, M. F."]
 published: "2026"
@@ -24,21 +24,25 @@ ai_assist:
     role: drafting
     date: "2026-12-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Learning analytics wants fine-grained skill profiles so it can target support, and [[llm|LLMs]] look like a cheap way to produce them from assessment data. This study asked three models to estimate mastery on 12 programming skills for 69 students, then compared their profiles with a [[cognitive-diagnosis|cognitive diagnosis]] model and with themselves across five repeated sessions. Agreement was limited: the models' mean errors were larger than a simple constant baseline that predicted the median DINA profile for every student. Repeating the same prompt changed between 10 and 34 percent of mastery decisions, and no model emerged as consistently best. The result is a caution for [[learning-analytics|learning analytics]] systems that would act on generated profiles: a plausible-looking mastery estimate can be less accurate than a baseline that ignores the student entirely.
+> **Synthesis:** Mrittika et al. (2026) ask whether an [[llm|LLM]] can produce fine-grained skill profiles from [[assessment|assessment]] data cheaply enough for [[learning-analytics|learning analytics]] to act on, and what would show that the profiles are sound. They prompted three models to estimate mastery on a set of programming skills for a class of students, then compared the profiles with a [[cognitive-diagnosis|cognitive diagnosis]] model and with themselves across repeated sessions of the same prompt. Agreement was limited: the models' errors were larger than a simple constant baseline that predicted the median DINA profile for every student. Repeating the prompt changed a tenth to a third of mastery decisions, and no model emerged as consistently best. The result is a caution for systems that would act on generated profiles: a plausible-looking mastery estimate can be less accurate than a baseline that ignores the student entirely, and needs independent [[assessment-validity|accuracy evidence]] before it guides support. The models were prompted through public web interfaces rather than a controlled API, and the study did not link profile accuracy to learning outcomes.
 
 ## Key Findings
 
-1. LLM mastery estimates showed only weak agreement with the DINA reference, with mean absolute errors of 13.18 to 14.58 percentage points across three models.
-2. A constant baseline that assigned the DINA median to every student had a lower mean error of 9.01 points than any LLM.
-3. Across five repeated runs, 10 to 34 percent of student-skill pairs crossed the 50 percent mastery threshold, changing the categorical decision.
-4. Single-run reliability was low, with intraclass correlations of 0.26 to 0.52; Gemini 3.6 Flash was the most stable and Claude Opus 5.5 the least.
-5. GPT-5.5 and Gemini 3.6 Flash agreed strongly with each other (concordance 0.889) but both showed ceiling effects, assigning exactly 100 percent mastery to 61 and 52 percent of pairs.
-6. DINA and G-DINA were statistically indistinguishable on these data, so DINA served as a comparison reference rather than verified ground truth.
-7. No model reliably beat the simple baselines, and the authors conclude that generated profiles need independent [[assessment-validity|accuracy evidence]] before they guide learner support.
+1. **Agreement with the reference was weak.** LLM mastery estimates showed only weak agreement with the DINA reference, with errors of more than a dozen percentage points for all three models.
+2. **A constant baseline beat every model.** A baseline that assigned the DINA median to every student had a lower mean error than any of the three LLMs.
+3. **Repeating the prompt moved mastery decisions.** Across five repeated runs, a tenth to a third of student-skill pairs crossed the mastery threshold, changing the categorical decision.
+4. **Single-run reliability was low.** Intraclass correlations were weak, and stability varied by model: one model was the most stable and another the least, with no clear overall winner.
+5. **Models agreed with each other more than with the reference.** Two models agreed strongly with each other but both showed ceiling effects, assigning complete mastery to a large share of pairs.
+6. **The reference itself was not verified ground truth.** DINA and G-DINA were statistically indistinguishable on these data, so DINA served as a comparison reference rather than verified ground truth.
+7. **No model reliably beat the simple baselines.** The authors conclude that generated profiles need independent [[assessment-validity|accuracy evidence]] before they guide learner support or trigger an intervention.
 
 ## The comparison problem
 
@@ -46,7 +50,7 @@ The study starts from a practical need. Overall programming scores hide which sp
 
 ## How the profiles were generated
 
-The data came from seven voluntary programming contests with 69 undergraduate [[cs-education|computer science]] students and 64 problems. First-attempt verdicts were coded as solved or attempted-but-not-solved, and unattempted problems were treated as missing. A 12-skill Q-matrix was built and validated by programming instructors. DINA and G-DINA were fitted contest by contest, and the resulting mastery probabilities were aggregated across contests with a skill-specific weight. GPT-5.5, Claude Opus 5.5, and Gemini 3.6 Flash each received the full Q-matrix and response matrices and produced a mastery profile for all 69 students across 12 skills. Each model was prompted five times in separate web-interface sessions between 23 and 25 September 2026, with no shared outputs or feedback between runs. The median of the five runs became the model's profile, and scores of 50 percent or higher counted as mastery.
+The data came from seven voluntary programming contests with 69 [[undergraduate-education|undergraduate]] [[cs-education|computer science]] students and 64 problems. First-attempt verdicts were coded as solved or attempted-but-not-solved, and unattempted problems were treated as missing. A 12-skill Q-matrix was built and validated by programming [[teacher-role|instructors]]. DINA and G-DINA were fitted contest by contest, and the resulting mastery probabilities were aggregated across contests with a skill-specific weight. GPT-5.5, Claude Opus 5.5, and Gemini 3.6 Flash each received the full Q-matrix and response matrices and produced a mastery profile for all 69 students across 12 skills. Each model was prompted five times in separate web-interface sessions between 23 and 25 September 2026, with no shared outputs or feedback between runs. The median of the five runs became the model's profile, and scores of 50 percent or higher counted as mastery.
 
 ## What agreement looked like
 
@@ -68,7 +72,7 @@ The most damaging result is the baseline comparison. Because mastery was imbalan
 - The sample was 69 students in seven voluntary contests, and not every student attempted every contest, so the response matrices were sparse.
 - DINA served as a comparison reference, not verified ground truth, and sparse or overlapping skill coverage limits the interpretation of both DINA and the LLM profiles.
 - The Q-matrix was built and validated by instructors, so the skill definitions carry expert judgment that the models inherit.
-- The models were accessed through public web interfaces with default settings, and the five runs used one prompting protocol rather than a systematic prompt search.
+- The models were accessed through public web interfaces with default settings, and the five runs used one [[prompt-engineering|prompting]] protocol rather than a systematic prompt search.
 - The study does not link profile accuracy to learning outcomes, so it cannot say whether a better profile would improve support.
 
 ## Citation

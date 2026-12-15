@@ -1,7 +1,7 @@
 ---
 title: "Evaluating Copilot as an Essay Rater: Interrater Agreement and Rasch Analysis of Ethical Reasoning Scores"
 created: "2026-12-07T03:33:51-05:00"
-updated: "2026-12-07T03:33:51-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Liu, K.", "Hathcoat, J. D.", "Bao, Y.", "Castleton, H. R."]
 published: "2026"
@@ -25,13 +25,17 @@ ai_assist:
     role: drafting
     date: "2026-12-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Can a general-purpose [[generative-ai|generative AI]] LLM serve as a second rater for a complex performance assessment? This measurement study had Microsoft Copilot (GPT-4) and ten trained human raters score 100 undergraduate ethical-reasoning essays on a five-criterion, 0–4 rubric. Copilot's severity was inside the human range and its use of the rating scale was orderly, but its agreement with humans was **criterion-dependent**: it preserved rank ordering and improved reliability on three analytic criteria while rarely assigning the same score category, and it was unreliable on the two interpretive criteria. A Many-Facet Rasch model fitted well and located Copilot as a measurable rater facet, not a separate validation problem. The qualitative follow-up found Copilot over-rewarding emotionally vivid moral narratives. The authors conclude that generative AI is best used as a **supplemental rater inside a hybrid human–AI system**, with human judgment reserved for interpretive scoring.
+> **Synthesis:** Liu et al. (2026) ask whether a general-purpose [[generative-ai|generative AI]] [[llm|LLM]] can serve as a second rater for a complex performance [[assessment|assessment]]. This [[educational-measurement|measurement]] study had Microsoft Copilot and trained human raters score [[undergraduate-education|undergraduate]] [[ethics|ethical-reasoning]] essays on a five-criterion [[rubrics|rubric]]. Copilot's severity was inside the human range and its use of the rating scale was orderly, but its agreement with humans was **criterion-dependent**: it preserved rank ordering and improved reliability on three analytic criteria while rarely assigning the same score category, and it was unreliable on the two interpretive criteria. A [[item-response-theory|Many-Facet Rasch]] model fitted well and located Copilot as a measurable rater facet, not a separate validation problem. The [[qualitative-research|qualitative]] follow-up found Copilot over-rewarding emotionally vivid moral narratives. The authors conclude that generative AI is best used as a **supplemental rater inside a hybrid human–AI system**, with human judgment reserved for interpretive scoring. The qualitative follow-up is what identifies the vivid-narrative bias.
 
 ## Key Findings
 
-1. **Copilot differed from humans by criterion.** It scored above the human-pair average only on identifying an ethical situation (2.96 against 2.56) and well below it on the four analytic criteria, most sharply on explaining, where humans scored about three times higher.
+1. **Copilot differed from humans by criterion.** It scored above the human-pair average only on identifying an ethical situation and well below it on the four analytic criteria, most sharply on explaining, where humans scored far higher.
 2. **Reliability moved in opposite directions.** Adding Copilot as a third rater lowered internal consistency on identification and on the final criterion but raised it on the three middle analytic criteria. Copilot reinforced rank ordering on the structured analytic criteria but not on identification and weighing.
 3. **Exact agreement was low where alpha rose.** Copilot matched the human-pair average more often than humans matched each other on A and E, but far less often on B, C and D. A single reliability coefficient would hide this criterion-level pattern.
 4. **The Rasch model treated Copilot as an ordinary rater.** The model fitted the data well and explained 64.3% of raw-score variance; Copilot's severity fell inside the range spanned by the human raters — more severe than average but no outlier.
@@ -49,14 +53,14 @@ The practical implication is criterion-level deployment. Structured criteria suc
 - **Assessment professionals.** Use an LLM as a supplemental rater, not a replacement, and report agreement by criterion. Overall alpha or a single weighted kappa can conceal the pattern found here, where agreement on B–D was low despite improved reliability.
 - **Assessment designers.** Reserve human judgment for interpretive criteria and use the model for consistency checks, discrepancy flags and structured justification drafts. Those justifications can become rater-training material.
 - **Instructors and program leads.** Screen for narrative and emotional-salience bias before accepting an AI-elevated score. A vivid story is not the same as explicit [[rubrics|rubric]] evidence of ethical reasoning.
-- **Researchers.** Treat an LLM as an estimable rater facet when the design supports it, but test more than one model, prompting strategy and RAG condition before generalizing. This study used one approved platform and could not control temperature.
+- **Researchers.** Treat an LLM as an estimable rater facet when the design supports it, but test more than one model, [[prompt-engineering|prompting strategy]] and [[rag|RAG]] condition before generalizing. This study used one approved [[edtech-platform|platform]] and could not control temperature.
 
 ## Limitations
 
-- The sample was 100 essays from one low-stakes institutional assessment at a single university; generalization to other constructs, rubrics and stakes is untested.
+- The sample was 100 essays from one low-stakes institutional assessment at a single [[higher-ed|university]]; generalization to other constructs, rubrics and stakes is untested.
 - Only Copilot on GPT-4 was evaluated, because it was the institution's only approved tool; temperature and deployment settings were not controlled.
 - Retrieval augmentation relied on Copilot's built-in handling of uploaded rater materials rather than a customized retrieval condition, which may have limited its incorporation of domain knowledge.
-- The authors call for multiple LLMs, alternative prompting, systematized RAG and fine-tuning before broader claims about institutional AI scoring are supported.
+- The authors call for multiple LLMs, alternative prompting, systematized RAG and [[llm-training-and-fine-tuning|fine-tuning]] before broader claims about institutional AI scoring are supported.
 
 ## Citation
 

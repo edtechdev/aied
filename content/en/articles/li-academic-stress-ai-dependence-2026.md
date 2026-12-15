@@ -1,7 +1,7 @@
 ---
 title: "Academic stress and AI dependence among university students: a moderated mediation model of cognitive offloading motivation and critical thinking"
 created: "2026-12-08T02:14:52-05:00"
-updated: "2026-12-08T02:14:52-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 foundations: [cognitive-offloading, critical-thinking]
 pedagogy: [self-regulated-learning, student-ai-interaction, anxiety-and-stress]
@@ -23,6 +23,10 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -30,16 +34,16 @@ source_depth: full text
 
 ## Key Findings
 
-1. **Academic stress was associated with greater AI dependence.** Students who perceived more workload, examination pressure, and time pressure reported more reliance on AI, even after accounting for gender, grade level, and daily AI-use duration.
-2. **Motivation to offload cognitive work carried part of that association.** Stress was positively associated with wanting AI to take over mental effort, and that motivation was in turn positively associated with dependence.
-3. **Critical thinking weakened the first link.** The association between academic stress and offloading motivation was smaller among students who reported more questioning, evaluation, and reflection in AI-supported academic work.
+1. **Academic stress was associated with greater AI dependence.** Students who perceived more workload, [[summative-assessment|examination]] pressure, and time pressure reported more reliance on AI, even after accounting for gender, grade level, and daily AI-use duration.
+2. **[[motivation|Motivation]] to offload cognitive work carried part of that association.** Stress was positively associated with wanting AI to take over mental effort, and that motivation was in turn positively associated with dependence.
+3. **Critical thinking weakened the first link.** The association between academic stress and offloading motivation was smaller among students who reported more questioning, evaluation, and [[reflection|reflection]] in AI-supported academic work.
 4. **The indirect path shrank as critical thinking rose.** The estimated association running from stress through offloading to dependence was largest at low critical-thinking scores and smallest at high scores.
 5. **Use duration was not the explanation.** Daily AI-use duration did not reach significance in either equation once stress, offloading motivation, and critical thinking were in the model.
 6. **The design supports description, not causation.** All measures came from one questionnaire, so the results describe associations among students at one point in time rather than showing that stress causes dependence or that critical-thinking instruction would reduce it.
 
 ## How the study was designed
 
-The authors used a cross-sectional online survey of full-time undergraduate and postgraduate students at three [[higher-ed|universities]] in Guangxi, China, collecting data from March 1 to June 15, 2025. Recruitment ran through class WeChat groups, instructors, and campus forums. Of 1,300 submissions, 122 were excluded for completing too quickly, straightlining, or both, leaving 1,178 students: 564 men (47.9%) and 614 women (52.1%), aged 18 to 28. The three universities contributed 471, 412, and 295 students.
+The authors used a cross-sectional online survey of full-time [[undergraduate-education|undergraduate]] and [[graduate-education|postgraduate]] students at three [[higher-ed|universities]] in Guangxi, China, collecting data from March 1 to June 15, 2025. Recruitment ran through class WeChat groups, instructors, and campus forums. Of 1,300 submissions, 122 were excluded for completing too quickly, straightlining, or both, leaving 1,178 students: 564 men (47.9%) and 614 women (52.1%), aged 18 to 28. The three universities contributed 471, 412, and 295 students.
 
 All 21 items were administered in Chinese. Academic stress used five items adapted from the Perception of Academic Stress Scale; offloading motivation, AI dependence, and AI-context critical thinking used five, six, and five study-developed items. Alpha values ranged from 0.846 to 0.880, and a four-factor confirmatory model fit well (robust CFI and TLI of 0.998, RMSEA of 0.010).
 
@@ -65,22 +69,22 @@ The results held under HC3 standard errors, and a Cook's distance sensitivity an
 
 The study's contribution is to put stress, offloading motivation, and critical thinking into one model of AI dependence, separating amount of use from the motive to delegate mental work.
 
-The design cannot establish order. Students who already depend on AI may experience more academic stress, or a third factor such as low academic self-efficacy may shape both. The authors also note that other routes from stress to dependence remain plausible, including performance anxiety, avoidance coping, and emotional comfort from a conversational system. The direct association between stress and dependence stayed significant after offloading motivation entered the model, which is consistent with those additional pathways.
+The design cannot establish order. Students who already depend on AI may experience more academic stress, or a third factor such as low academic [[self-efficacy|self-efficacy]] may shape both. The authors also note that other routes from stress to dependence remain plausible, including performance anxiety, avoidance coping, and emotional comfort from a conversational system. The direct association between stress and dependence stayed significant after offloading motivation entered the model, which is consistent with those additional pathways.
 
 The measures are another boundary. The offloading and dependence items were developed by the research team rather than drawn from a validated instrument, and the critical-thinking items capture self-perceived tendencies. The sample was a nonprobability group from three universities in one Chinese region. The authors present the findings as a candidate process to test, not as a completed account of AI dependence.
 
 ## What this means for practice
 
-- **Instructors.** Treat heavy AI reliance as a possible response to academic pressure, not only as a policy violation. Check whether deadlines, workload, and assessment design are creating the conditions for avoidance-oriented delegation.
+- **Instructors.** Treat heavy AI reliance as a possible response to academic pressure, not only as a policy violation. Check whether deadlines, workload, and [[assessment|assessment design]] are creating the conditions for avoidance-oriented delegation.
 - **Assessment designers.** Require [[process-oriented-assessment|process evidence]] that makes the division of cognitive work visible: staged drafts, brief oral explanations, revision memos, and records of which AI suggestions were accepted, rejected, or verified.
-- **Administrators.** Coordinate academic advising, workload planning, and assessment calendars with AI policy. A ban addresses access but not the stress that makes immediate delegation attractive.
+- **Administrators.** Coordinate [[student-support-and-success|academic advising]], workload planning, and assessment calendars with [[educational-policy-ai|AI policy]]. A ban addresses access but not the stress that makes immediate delegation attractive.
 - **Researchers.** Test the model longitudinally and with behavioral measures of verification. The current evidence cannot show whether critical-thinking instruction changes the stress-to-offloading path or only marks students who already regulate AI differently.
 
 ## Limitations
 
 - The cross-sectional design cannot establish temporal order or causality, and students who already depend on AI may also report more academic stress.
 - All focal variables were self-reported in one survey, so common-method and response bias remain possible.
-- The sample was recruited by convenience from three universities in Guangxi, China. The measures were abbreviated or study-developed item sets with good internal consistency but limited evidence of content and criterion validity, and the critical-thinking items capture reported tendencies rather than observed verification or learning gains.
+- The sample was recruited by convenience from three universities in Guangxi, China. The measures were abbreviated or study-developed item sets with good internal consistency but limited evidence of content and criterion [[assessment-validity|validity]], and the critical-thinking items capture reported tendencies rather than observed verification or [[learning-gains|learning gains]].
 
 ## Citation
 

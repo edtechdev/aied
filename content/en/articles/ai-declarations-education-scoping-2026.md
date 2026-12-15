@@ -1,7 +1,7 @@
 ---
 title: "Author Declarations and Generative AI: A Scoping Paper on AI Declarations in Education"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-07T10:58:50-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Bellamy, C.", "Ross, B.", "Harris, J. O."]
 published: "2026-12-05"
@@ -26,23 +26,27 @@ ai_assist:
     role: drafting
     date: "2026-12-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** An AI declaration can tell an assessor what a model contributed, what the student did and how the output was checked — but it is self-report, and it cannot establish authorship or learning on its own. This scoping paper compares how publishing and broadcasting disclose AI use, then draws on a La Trobe University survey of students who completed declarations using the AI Assessment Scale. A majority found value in declaring: 32 of 50 respondents (64%) said they always or often saw value, and 33 of 55 (60%) said the declaration prompted them to think more carefully about their AI use. But 19 of 50 (38%) said they sometimes, often or always under-reported it, and open responses described uncertainty about what was permitted. The paper's argument for [[assessment|assessment]] is that declarations work only when the task, the permitted uses and the evidence are designed together — a declaration attached to an unchanged task cannot carry the [[assessment-validity|validity]] weight institutions ask of it.
+> **Synthesis:** Bellamy et al. (2026) ask what an AI declaration can actually tell an assessor. Their scoping paper compares how publishing and broadcasting [[ai-use-disclosure|disclose AI use]], then draws on a survey of students who completed declarations built on the AI Assessment Scale. Most respondents saw the point of declaring: they said the declaration prompted them to think more carefully about their AI use. A sizeable minority admitted they sometimes, often or always under-reported that use, and open responses described uncertainty about what was permitted and how to report language editing. The paper's argument for [[assessment|assessment]] is that a declaration is a [[self-report-measures|self-report]]: it can show process, not authorship or learning. Declarations work, the authors argue, only when the task, the permitted uses and the evidence are designed together; attached to an unchanged task, one cannot carry the [[assessment-validity|validity]] weight institutions ask of it. The authors present the paper as a framework for design, not a test of whether declarations improve learning.
 
 ## Key Findings
 
 1. **Declarations are evidence about process, not proof of authorship.** They can explain how AI was used and where the student exercised [[evaluative-judgment|judgment]], but they cannot by themselves establish that the student did the work or learned from it.
 2. **Assessment design should drive the declaration.** Permitted uses, declaration prompts and other evidence should be consistent with the capability being assessed, rather than bolted onto a task designed before AI existed.
 3. **Disclosure practices vary by context.** The paper compares Wiley's journal guidance with the Australian Broadcasting Corporation's approach to show how disclosures reflect different audiences, production processes and responsibilities.
-4. **Students often see value in declaring.** In the La Trobe survey, 32 of 50 respondents (64%) always or often saw value in completing the declaration.
-5. **Declarations can prompt reflection.** On a separate item, 33 of 55 respondents (60%) said the declaration always or often prompted them to think more carefully about their AI use.
-6. **Under-reporting is common.** Nineteen of 50 respondents (38%) said they sometimes, often or always under-reported their AI use, even when they saw value in declaring.
+4. **Students often see value in declaring.** Most respondents to the La Trobe University survey said they always or often saw value in completing the declaration before submitting their work.
+5. **Declarations can prompt reflection.** On a separate survey item, most respondents said the declaration always or often prompted them to think more carefully about how they were using AI.
+6. **Under-reporting is common.** A sizeable share of respondents said they sometimes, often or always under-reported their AI use, even when they saw value in declaring.
 7. **Clarity is the recurring problem.** Open responses described uncertainty about what was allowed and how to report language editing — for example, using a tool to improve grammar while keeping one's own ideas.
 
 ## What a declaration can and cannot do
 
-The paper is careful about the evidentiary status of disclosure. A declaration is a [[self-report-measures|self-report]], and self-reports are useful for prompting reflection and starting a conversation, not for verifying authorship. That places it alongside other process evidence — drafts, revision histories, oral defense — rather than in place of them. An institution that treats a signed declaration as proof of integrity has moved the problem rather than solved it.
+The paper is careful about the evidentiary status of disclosure. A declaration is a [[self-report-measures|self-report]], and self-reports are useful for prompting [[reflection|reflection]] and starting a conversation, not for verifying authorship. That places it alongside other process evidence — drafts, revision histories, [[oral-assessment|oral defense]] — rather than in place of them. An institution that treats a signed declaration as proof of integrity has moved the problem rather than solved it.
 
 The comparison with publishing and broadcasting is instructive because those fields have settled conventions for crediting contributions. A journal asks authors to explain why AI was used, how it was used and what was checked; a broadcaster discloses synthetic voices or imagery to audiences. Neither treats disclosure as a substitute for editorial responsibility. [[higher-ed|Higher education]], the paper suggests, can borrow the structure without importing the assumption that disclosure equals compliance.
 
@@ -60,11 +64,11 @@ The AI Assessment Scale context matters here. The scale assigns levels of permit
 
 ## Limitations
 
-- The paper is a scoping paper: its examples are selective and illustrative, not a systematic review, and it does not evaluate effectiveness.
+- The paper is a scoping paper: its examples are selective and illustrative, not a [[meta-analysis-systematic-review|systematic review]], and it does not evaluate effectiveness.
 - The student survey is single-institution (La Trobe University), cross-sectional, and small — 50 to 55 respondents per item.
 - The survey relies on self-report about self-report, so under-reporting is likely underestimated.
 - The comparison with publishing and broadcasting is analogical; those contexts have different accountability structures from higher education.
-- No evidence is presented that declarations improve learning or reduce misconduct.
+- No evidence is presented that declarations improve learning or reduce [[academic-integrity|misconduct]].
 
 ## Citation
 

@@ -1,7 +1,7 @@
 ---
 title: "Assessment of Pre-Service Teachers in Higher Education: Process-Product Evidence Under Generative AI"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Sun, S.", "Bai, S."]
 published: "2026"
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Sun and Bai ask a validity question rather than a cheating question: when [[generative-ai|generative AI]] can produce a competent-looking lesson plan, does an instructor's score on the final plan still support a claim about a pre-service [[teacher-role|teacher]]'s planning competence? In one [[graduate-education|postgraduate]] teacher-education course, they built a two-stage agent that scaffolded problem analysis and evaluated plans through guidance instead of complete outputs, then compared instructor scores with the worksheets and reflections the agent left behind. Most of the 60 students produced no complete process trail, and among four cases that solved the same problem, similar and even high scores rested on very different levels of documented reasoning. The study is a pilot with one course and four compared cases, so it demonstrates an evidentiary problem and a workable analytic lens rather than an effect.
+> **Synthesis:** Sun and Bai ask a validity question rather than a cheating question: when [[generative-ai|generative AI]] can produce a competent-looking lesson plan, does an instructor's score on the final plan still support a claim about a pre-service [[teacher-role|teacher]]'s planning competence? In one [[graduate-education|postgraduate]] teacher-education course, they built a two-stage [[agentic-ai|agent]] that scaffolded problem analysis and evaluated plans through guidance instead of complete outputs, then compared instructor scores with the worksheets and [[reflection|reflections]] the agent left behind. Most of the 60 students produced no complete process trail, and among four cases that solved the same problem, similar and even high scores rested on very different levels of documented reasoning. The study is a pilot with one course and four compared cases, so it demonstrates an evidentiary problem and a workable analytic lens rather than an effect.
 
 ## Key Findings
 
@@ -40,11 +44,11 @@ source_depth: full text
 
 ## Why a polished lesson plan is not evidence of planning
 
-GenAI unsettles a familiar assumption in [[ai-education|AI education]]: that a polished submission represents the capability being judged. [[llm|Large language models]] can produce coherent, rubric-responsive lesson plans, so the difficulty is not confined to plagiarism or authorship. Under a [[assessment-validity|validity]] argument, a score supports an interpretation only when the observations behind it do, and if [[academic-integrity|academic integrity]] is treated as the whole problem, an [[assessment|assessment]] can be clean and still uninterpretable. Frameworks such as the Artificial Intelligence Assessment Scale set five levels of permitted AI use, but permission is not evidence. Planning is a chain of connected decisions about content, learners, strategies, sequencing, and evaluation, and pre-service teachers may not notice weak or incorrect suggestions without careful evaluation. A polished plan can therefore conceal exactly the reasoning a [[teacher-ai-competency|teacher AI competency]] course exists to build.
+GenAI unsettles a familiar assumption in [[ai-education|AI education]]: that a polished submission represents the capability being judged. [[llm|Large language models]] can produce coherent, rubric-responsive lesson plans, so the difficulty is not confined to plagiarism or authorship. Under a [[assessment-validity|validity]] argument, a score supports an interpretation only when the observations behind it do, and if [[academic-integrity|academic integrity]] is treated as the whole problem, an [[assessment|assessment]] can be clean and still uninterpretable. Frameworks such as the Artificial Intelligence Assessment Scale set five levels of permitted AI use, but permission is not evidence. Planning is a chain of connected decisions about content, [[learners|learners]], strategies, sequencing, and evaluation, and pre-service teachers may not notice weak or incorrect suggestions without careful evaluation. A polished plan can therefore conceal exactly the reasoning a [[teacher-ai-competency|teacher AI competency]] course exists to build.
 
 ## A two-stage agent built to leave a trace
 
-The pilot ran in one postgraduate [[teacher-education|teacher education]] course on coding and computational thinking at a Hong Kong university, where 60 pre-service teachers analyzed a problem and then built an aligned lesson plan. Computational thinking supplied the instructional context, not the theoretical focus. In Stage 1 the agent guided analysis of the problem context, decomposition, pattern recognition, abstraction, and algorithmic thinking; in Stage 2 it checked alignment among emerging ideas, objectives, activities, strategies, and assessment, then offered individualized revision suggestions as [[feedback|feedback]] on the developing plan. It was constrained from generating a finished solution or lesson plan, so the [[scaffolding|scaffolding]] stayed procedural while the decisions remained the student's. The analysis adapted validity principles into a process-product-provenance lens and scored the stage worksheets with two study-specific [[rubrics|rubrics]], crediting only concrete, internally consistent evidence; generic labels, blanks, and contradictions earned nothing.
+The pilot ran in one postgraduate [[teacher-education|teacher education]] course on coding and computational thinking at a Hong Kong [[higher-ed|university]], where 60 pre-service teachers analyzed a problem and then built an aligned lesson plan. Computational thinking supplied the instructional context, not the theoretical focus. In Stage 1 the agent guided analysis of the problem context, decomposition, pattern recognition, abstraction, and algorithmic thinking; in Stage 2 it checked alignment among emerging ideas, objectives, activities, strategies, and assessment, then offered individualized revision suggestions as [[feedback|feedback]] on the developing plan. It was constrained from generating a finished solution or lesson plan, so the [[scaffolding|scaffolding]] stayed procedural while the decisions remained the student's. The analysis adapted validity principles into a process-product-provenance lens and scored the stage worksheets with two study-specific [[rubrics|rubrics]], crediting only concrete, internally consistent evidence; generic labels, blanks, and contradictions earned nothing.
 
 ## What the evidence chain showed
 

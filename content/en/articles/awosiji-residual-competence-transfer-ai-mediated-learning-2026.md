@@ -1,7 +1,7 @@
 ---
 title: "Whose Competence? A Theory of Residual Competence and Transfer in AI-Mediated Learning"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Temiloluwa Akinlabi Awosiji"]
 venue: "Artificial Intelligence in Educational Research"
@@ -36,8 +36,12 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Awosiji (2026) argues that research on AI in education has mostly measured what students can produce with the tool in hand, while what they can do once it is removed is a different educational outcome. The paper is conceptual: no sample, no intervention, no test of its claims. It builds a framework around residual competence — the knowledge and skill a learner can demonstrate independently after AI-mediated learning — and around the gap between assisted and unassisted performance. Four propositions name generative processing by the learner as the mechanism: support that returns retrieving, explaining and verifying to the student should leave more behind, fading and monitoring should help partly through that same route, and the difference should widen on delayed and far-transfer tests. A separate principle says whether a gap matters is a curricular choice, not an empirical one: some competences must stand alone, while others may remain hybrid. The evidence the theory draws on is small and recent.
+> **Synthesis:** Awosiji (2026) argues that research on [[ai-education|AI in education]] has mostly measured what students can produce with the tool in hand, while what they can do once it is removed is a different educational outcome. The paper is conceptual: no sample, no intervention, no test of its claims. It builds a framework around residual competence — the knowledge and skill a learner can demonstrate independently after AI-mediated learning — and around the gap between assisted and unassisted performance. Four propositions name generative processing by the learner as the mechanism: support that returns retrieving, explaining and verifying to the student should leave more behind, fading and monitoring should help partly through that same route, and the difference should widen on delayed and [[transfer-of-learning|far-transfer]] tests. A separate principle says whether a gap matters is a curricular choice, not an empirical one: some competences must stand alone, while others may remain hybrid. The evidence the theory draws on is small and recent.
 
 ## Key Findings
 
@@ -51,13 +55,13 @@ ai_assist:
 
 ## What the framework is for
 
-Awosiji develops the framework as a conceptual synthesis rather than an empirical study. It draws together Salomon, Perkins and Globerson's distinction between the effects with and the effects of technology, research on transfer, work on [[scaffolding|scaffolding]] and the assistance dilemma, and research on cognitive offloading, desirable difficulties and metacognition. The motivating problem is practical: examinations, job interviews, workplaces with limited tools and unreliable connectivity all call for competence the learner personally holds. Two recent results sharpen it — secondary students with unrestricted access to a GPT tutor did better in practice and worse once the tutor was removed, and university students tended to rely on AI support rather than learn from it.
+Awosiji develops the framework as a conceptual synthesis rather than an empirical study. It draws together Salomon, Perkins and Globerson's distinction between the effects with and the effects of technology, research on transfer, work on [[scaffolding|scaffolding]] and the assistance dilemma, and research on [[cognitive-offloading|cognitive offloading]], [[desirable-difficulties|desirable difficulties]] and [[metacognition|metacognition]]. The motivating problem is practical: examinations, job interviews, workplaces with limited tools and unreliable connectivity all call for competence the learner personally holds. Two recent results sharpen it — [[secondary-education|secondary students]] with unrestricted access to a [[generative-ai|GPT tutor]] did better in practice and worse once the tutor was removed, and [[higher-ed|university students]] tended to rely on AI support rather than learn from it.
 
-The paper is explicit about scope: it says little about motivation, identity or affect, which shape whether learners choose to rely on AI at all.
+The paper is explicit about scope: it says little about [[motivation|motivation]], identity or affect, which shape whether learners choose to rely on AI at all.
 
 ## Five quantities, and why the baseline decides
 
-The framework's unit is a difference rather than a score. Baseline competence is the learner's independent performance before AI-mediated learning starts. AI-assisted performance is a property of the human-AI system rather than of the learner alone. Residual competence is independent performance after the AI has been withdrawn, measured at one of four levels: immediate independent performance, delayed retention, near transfer, or far transfer. Two derived quantities carry the argument: the residual learning gain, which is the change in competence the learner owns, and the withdrawal gap, which is the share of assisted performance the learner cannot reproduce alone.
+The framework's unit is a difference rather than a score. Baseline competence is the learner's independent performance before AI-mediated learning starts. AI-assisted performance is a property of the human-AI system rather than of the learner alone. Residual competence is independent performance after the AI has been withdrawn, measured at one of four levels: immediate independent performance, delayed retention, near transfer, or far transfer. Two derived quantities carry the argument: the residual [[learning-gains|learning gain]], which is the change in competence the learner owns, and the withdrawal gap, which is the share of assisted performance the learner cannot reproduce alone.
 
 The paper's worked example shows why the gap cannot stand in for learning. Two learners both show a 20-point gap; one moves from 30 to 80 with AI and 60 without, the other from 60 to 90 and 70 without. The second ends higher, but the first gained 30 points independently against 10. Even that comparison attributes nothing to AI, since comparable learners who studied without AI might also have improved. Four measurement requirements follow: assisted and independent tasks need parallel forms or a common scale, their order needs counterbalancing so practice is not mistaken for AI's effect, timing must be explicit because immediate and delayed tests answer different questions, and time limits, resources and stakes must match apart from the tool.
 
@@ -72,7 +76,7 @@ The propositions explain variation in outcomes; they do not say which outcome is
 - **Instructors.** Run brief unassisted probes at intervals and use those results, rather than success under assistance, to decide when support is faded.
 - **Assessment designers.** Map each outcome as residual or hybrid before writing the assessment, and grade residual outcomes on independent evidence at the required retention or transfer level.
 - **Curriculum designers.** Declare which competences must stand alone and tell students why, rather than permitting AI on some tasks and prohibiting it on others.
-- **Senior leaders.** When procuring an AI tutor, ask for residual learning gain against a no-AI comparison, not usage or satisfaction, and require the vendor's assistance policy.
+- **Senior leaders.** When procuring an [[intelligent-tutoring|AI tutor]], ask for residual learning gain against a no-AI comparison, not usage or satisfaction, and require the vendor's assistance policy.
 - **Researchers.** Measure baseline competence, include a no-AI comparison, and report the level — immediate, delayed, near or far transfer — at which residual competence was assessed.
 
 ## Limitations

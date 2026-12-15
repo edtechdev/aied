@@ -1,7 +1,7 @@
 ---
 title: "AI Diffusion Gaps: Unequal Integration of AI Across K-12 Schools"
 created: "2026-12-14T08:26:11-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Campos, C.", "Singleton, J."]
 venue: "Becker Friedman Institute for Economics, University of Chicago (BFI Working Paper No. 2026-82)"
@@ -27,14 +27,18 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Campos and Singleton (2026) surveyed a national sample of U.S. school principals about how far their schools have built the supports that turn [[generative-ai|generative AI]] use into guided practice: written policy, teacher training, guidance for students, leadership involvement and AI-enabled tools. Use is close to universal while those supports lag behind it. The authors report two diffusion gaps. Schools serving more disadvantaged students score lower on their measure of integration, and charter and private schools score lower than traditional public schools. The gaps survive most school-level explanations, and the one factor that narrows the disadvantage gap is district scale, which points to system capacity rather than general spending. Nothing in the survey measures what teachers do in classrooms, so the index describes school conditions rather than instruction. The survey is a single snapshot reported by principals, so it cannot show that weaker integration causes lower learning, or that raising integration would change achievement.
+> **Synthesis:** Campos and Singleton (2026) surveyed a national sample of U.S. school principals about how far their schools have built the supports that turn [[generative-ai|generative AI]] use into guided practice: written [[educational-policy-ai|policy]], [[teacher-education|teacher training]], guidance for students, leadership involvement and AI-enabled tools. Use is close to universal while those supports lag behind it. The authors report two diffusion gaps. Schools serving more disadvantaged students score lower on their measure of integration, and charter and private schools score lower than [[k-12|traditional public schools]]. The gaps survive most school-level explanations, and the one factor that narrows the disadvantage gap is district scale, which points to system capacity rather than general spending. Nothing in the survey measures what teachers do in classrooms, so the index describes school conditions rather than instruction. The survey is a single snapshot reported by principals, so it cannot show that weaker integration causes lower learning, or that raising integration would change [[learning-gains|achievement]].
 
 ## Key Findings
 
-1. **Teacher use spread far faster than the training built to support it.** Most principals reported teachers using AI by the latest school year, a jump in three years, but fewer than two-thirds of schools had professional development.
-2. **Most schools still had no written AI rule.** A majority of principals reported no written policy, and the policies that exist almost always cover academic honesty and plagiarism.
+1. **Teacher use spread far faster than the training built to support it.** Most principals reported [[teacher-role|teachers]] using AI by the latest school year, a jump in three years, but fewer than two-thirds of schools had [[educational-development|professional development]].
+2. **Most schools still had no written AI rule.** A majority of principals reported no written policy, and the policies that exist almost always cover academic honesty and [[academic-integrity|plagiarism]].
 3. **Student use is supplemental, not the new classroom.** Principals said AI almost never replaces whole-class teaching; students use it mainly for homework help, essay drafting and study guides.
 4. **Educators use it as a productivity aid.** Teachers turn to AI most for administrative work, lesson planning and grading, and principals themselves use it for busywork and meeting preparation.
 5. **Poorer schools are less integrated.** Schools serving more disadvantaged students score lower across policy, training, guidance and tools together, whether disadvantage is measured by lunch subsidies, test scores or neighborhood income.
@@ -45,13 +49,13 @@ ai_assist:
 
 The authors wanted to separate use from integration: whether a school uses AI, and whether it has built the rules, training and tools that shape how it is used. They sent principals a fifteen-minute questionnaire between December 2025 and February 2026 and drew 1,254 responses from public, charter and private schools nationally. Invitations were tied to principals, so responses could be matched to school demographics, achievement scores and district finance records.
 
-Integration was scored on an index that averages a school's written policy, whether students are encouraged to use AI within rules, how many teachers adopted it, how broadly the principal uses it, future plans, whether the school has an AI tutoring license, and whether staff had professional development. Each school gets one score: the paper's measure of how far AI has been built into the school rather than merely present in it.
+Integration was scored on an index that averages a school's written policy, whether students are encouraged to use AI within rules, how many teachers adopted it, how broadly the principal uses it, future plans, whether the school has an [[intelligent-tutoring|AI tutoring]] license, and whether staff had professional development. Each school gets one score: the paper's measure of how far AI has been built into the school rather than merely present in it.
 
 ## Use arrived first, and stayed shallow
 
 Principals reported teacher use rising from a handful of schools in 2022 to almost all of them by 2025. Training moved more slowly, reaching about two-thirds of schools. Most schools had no written policy, no AI tutoring license and no pandemic relief money spent on AI. Where policies existed they almost always covered honesty and plagiarism, and stances toward student use were permissive rather than prohibitive.
 
-Most principals said AI never or very rarely replaces whole-class instruction. Students use it for homework help, essay drafting, brainstorming, study guides and tutoring, and principals described its effect on learning as mixed, with the largest group seeing no effect either way. Teachers use it for administrative tasks, lesson planning, grading and assessment, and principals use it for busywork and meeting preparation. The authors read this as schools capturing the convenience of the tool while instructional infrastructure stays thin.
+Most principals said AI never or very rarely replaces whole-class instruction. Students use it for homework help, essay drafting, brainstorming, study guides and tutoring, and principals described its effect on learning as mixed, with the largest group seeing no effect either way. Teachers use it for administrative tasks, lesson planning, grading and [[assessment|assessment]], and principals use it for busywork and meeting preparation. The authors read this as schools capturing the convenience of the tool while instructional infrastructure stays thin.
 
 ## Two gaps that the usual explanations do not close
 

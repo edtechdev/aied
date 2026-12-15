@@ -1,7 +1,7 @@
 ---
 title: "Learners’ AI dependence and critical thinking: The psychological mechanism of fatigue and the social buffering role of AI literacy"
 created: "2026-12-11T13:13:29-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 doi: "10.1016/j.actpsy.2025.105725"
 published: "2025"
@@ -26,8 +26,12 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Tian and Zhang (2025) surveyed 580 university students in China to ask whether relying on [[generative-ai|generative AI]] wears down [[critical-thinking|critical thinking]] through mental fatigue, and whether information literacy protects against the wear. Heavier dependence went with weaker critical thinking, and mental fatigue carried part of that link: dependent students reported more exhaustion, and exhausted students thought less critically. Information literacy worked as a buffer: at the same level of dependence, students who rated themselves better at finding and judging information scored higher on critical thinking and tired more slowly. The survey cannot show which came first — dependence, fatigue and weaker thinking were measured at one point in time and all from self-report. The practical point is that evaluating AI output and noticing one's own depletion are separate skills, and even careful evaluators pay a cost for heavy use.
+> **Synthesis:** Tian and Zhang (2025) surveyed 580 [[higher-ed|university]] students in China to ask whether relying on [[generative-ai|generative AI]] wears down [[critical-thinking|critical thinking]] through mental fatigue, and whether [[information-and-media-literacy|information literacy]] protects against the wear. Heavier [[cognitive-offloading|dependence]] went with weaker critical thinking, and mental fatigue carried part of that link: dependent students reported more exhaustion, and exhausted students thought less critically. Information literacy worked as a buffer: at the same level of dependence, students who rated themselves better at finding and judging information scored higher on critical thinking and tired more slowly. The survey cannot show which came first — dependence, fatigue and weaker thinking were measured at one point in time and all from [[self-report-measures|self-report]]. The practical point is that evaluating AI output and noticing one's own depletion are separate skills, and even careful evaluators pay a cost for heavy use.
 
 ## Key Findings
 
@@ -40,7 +44,7 @@ ai_assist:
 
 ## What the survey measured
 
-Tian and Zhang asked university students in China, in one classroom survey, about four things at once: how dependent they were on AI, how mentally fatigued they felt, how strong their information literacy was, and how well they thought critically. All four were self-report scales; the dependence items asked whether a student had tried to cut down on AI use and failed, which is closer to compulsion than to hours logged. The study is cross-sectional. Every measure was taken in the same session, so the model can show that the variables travel together but cannot establish which came first: heavier use may produce fatigue and weaker thinking, or students who already think less critically may be the ones who lean on AI. Participants also sat through a short demonstration of AI tools before answering, which the authors flag as a possible nudge.
+Tian and Zhang asked university students in China, in one [[quantitative-research|classroom survey]], about four things at once: how dependent they were on AI, how mentally fatigued they felt, how strong their information literacy was, and how well they thought critically. All four were self-report scales; the dependence items asked whether a student had tried to cut down on AI use and failed, which is closer to compulsion than to hours logged. The study is cross-sectional. Every measure was taken in the same session, so the model can show that the variables travel together but cannot establish which came first: heavier use may produce fatigue and weaker thinking, or students who already think less critically may be the ones who lean on AI. Participants also sat through a short demonstration of AI tools before answering, which the authors flag as a possible nudge.
 
 ## What they found
 
@@ -52,7 +56,7 @@ Information literacy changed the picture in two places. On the critical-thinking
 
 The authors' explanation is that AI use delivers two opposite strains at the same time. Delegate the reasoning and the student is under-loaded, with less practice at the thinking that keeps it sharp. Supervise the output and the student is overloaded, checking fast, confident text at a pace that wears them down. Both strains land in the same reported fatigue, which is why a score cannot tell a student who offloads everything from one who checks everything.
 
-For a teacher, that also means a student who looks disengaged after a long AI session should not automatically be read as unmotivated: the same behavior can come from too little cognitive work or too much.
+For a [[teacher-role|teacher]], that also means a student who looks disengaged after a long AI session should not automatically be read as unmotivated: the same behavior can come from too little cognitive work or too much.
 
 That ambiguity is also the paper's weak point. Its abstract and conclusion say information literacy amplifies fatigue under heavy reliance, while its results section, simple-slope analysis and the negative interaction coefficient describe the opposite: students with higher literacy fatigue more slowly. The discussion even states that the data do not suggest higher literacy exacerbates fatigue. The buffering reading fits the numbers; the amplification sentence appears to be an earlier hypothesis that survived into the summary. For a practitioner, the safe claim is narrower: literacy may protect judgment while still costing effort to use.
 
@@ -67,7 +71,7 @@ That ambiguity is also the paper's weak point. Its abstract and conclusion say i
 ## Limitations
 
 - One country, one university-age sample, one sitting: the survey cannot establish the order of dependence, fatigue and weaker thinking.
-- Everything was self-reported, including information literacy, which here was a self-assessment of information-technology ability rather than a test of AI judgment.
+- Everything was self-reported, including information literacy, which here was a [[self-assessment|self-assessment]] of [[information-technology|information-technology]] ability rather than a test of AI judgment.
 - No grades, task accuracy or retention were measured, so the practical size of the effect on actual work is inferred rather than shown.
 - The authors' own summary and results disagree about whether literacy amplifies or attenuates fatigue; the coefficients and simple slopes point to attenuation.
 - A brief AI demonstration preceded the questionnaire, which the authors say may have primed students' responses.

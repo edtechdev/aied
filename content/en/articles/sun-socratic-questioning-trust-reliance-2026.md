@@ -1,7 +1,7 @@
 ---
 title: "How Does AI-Empowered Socratic Questioning Influence Students' Trust and Reliance?"
 created: "2026-12-10T09:10:07-05:00"
-updated: "2026-12-10T09:10:07-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Sun, S.", "Ma, Y.", "Cui, Z.", "Zhang, Y.", "Bai, S."]
 published: "2026"
@@ -26,25 +26,29 @@ ai_assist:
     role: drafting
     date: "2026-12-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** A Socratic questioning agent that refuses to give direct answers can raise students' [[trust]] in [[generative-ai|generative AI]] without raising their [[cognitive-offloading|reliance]] on it, according to a pre-post study of 40 postgraduate students in a computational thinking course. The authors separate destructive trust, built on convenience and apparent effectiveness, from critical trust, built on evaluating evidence, assumptions, and limits. Their agent used six types of [[socratic-method|Socratic questions]] to push students back into their own reasoning, and the questionnaire results showed trust trending upward while perceived ease of use fell and self-reported reliance stayed flat. Reflective writing suggested real cognitive engagement, but the design cannot show that the shift was caused by the questioning rather than by the course or the novelty of the tool.
+> **Synthesis:** Sun et al. (2026) report a pre-post study of [[graduate-education|postgraduate students]] in a [[computational-thinking|computational thinking]] course, where a Socratic questioning agent that refuses to give direct answers can raise students' [[trust]] in [[generative-ai|generative AI]] without raising their [[cognitive-offloading|reliance]] on it. The authors separate destructive trust, built on convenience and apparent effectiveness, from critical trust, built on evaluating evidence, assumptions, and limits. Their agent used six types of [[socratic-method|Socratic questions]] to push students back into their own reasoning, and the questionnaire results showed trust trending upward while perceived ease of use fell and self-reported reliance stayed flat. [[reflection|Reflective writing]] suggested real cognitive engagement, but the design cannot show that the shift was caused by the questioning rather than by the course or the novelty of the tool. The authors are careful about causality: the course itself taught computational thinking, so the single-group pre-post gain cannot be attributed to the agent alone without a comparison group.
 
 ## Key Findings
 
-1. Trust rose from 4.89 to 5.37 on a seven-point scale, a trend that fell just short of conventional statistical significance.
-2. Self-reported reliance did not change (5.50 to 5.75), which is the result the authors treat as the study's central puzzle.
-3. Perceived ease of use fell significantly, from a median of 6.00 to 5.25, suggesting the agent was valued for support rather than convenience.
-4. Computational thinking test scores rose from 7.17 to 8.00 out of 10; 22 of 40 students improved, 11 declined, and 7 were unchanged.
-5. Half of the reflective essays reached at least the second of three cognitive-depth levels, showing reasoning behind revisions rather than simple task description.
-6. Human-AI synergy was weaker: 19 of 40 reflections showed no clear evidence of meaningful interaction with the agent's guidance.
-7. Scope of application was weakest of all, with 24 of 40 students showing no evidence of transferring the approach to other teaching contexts.
+1. **Trust rose, though just short of statistical significance.** Students reported more trust in the agent after the course, a trend the authors treat as suggestive rather than established.
+2. **Self-reported reliance did not change.** Students did not report outsourcing more of their thinking, which is the result the authors treat as the study's central puzzle.
+3. **Perceived ease of use fell.** Students found the agent harder to use over time, suggesting they valued it as a support for thinking rather than as a convenience.
+4. **Computational thinking test scores improved.** More students improved than declined on the test, a moderate gain in a single-group design that cannot be attributed to the agent alone.
+5. **Half of the reflections reached deeper cognitive levels.** About half the reflective essays showed multi-perspective or systemic reasoning about revisions rather than simple description of the task.
+6. **Human-AI synergy was weaker.** Nearly half of the reflections showed no clear evidence of meaningful [[student-ai-interaction|interaction]] with the agent's guidance, and few reached the top level.
+7. **Transfer to other teaching contexts was weakest.** Most students showed no evidence of applying the approach beyond the course, a narrower result than the trust finding is sometimes taken to mean.
 
 ## The agent and the course
 
-The intervention ran in a postgraduate course on coding and [[computational-thinking|computational thinking]] at a Hong Kong university. Sixty students enrolled and 40 completed both surveys, both tests, and the final reflection, forming the matched analytic sample. The agent was built on Google Gemini 3 Flash Preview through OpenRouter and organized around five computational thinking stages: problem definition, decomposition, pattern recognition, abstraction, and algorithm design. At each stage students entered worksheet content and asked questions, and the system answered with one of six Socratic question types drawn from Paul and Elder's framework, including clarification, probing assumptions, reasons and evidence, viewpoints, implications, and questioning the question. Completing one stage unlocked the next, so the tool functioned as a staged scaffold rather than an open chat window. The eight-week intervention sat between weeks 5 and 13 of the course, and the final reflection asked students to describe changes in their design process, their reasoning, and their insights.
+The intervention ran in a postgraduate course on coding and computational thinking at a Hong Kong [[higher-ed|university]]. Sixty students enrolled and 40 completed both surveys, both tests, and the final reflection, forming the matched analytic sample. The agent was built on Google Gemini 3 Flash Preview through OpenRouter and organized around five computational thinking stages: problem definition, decomposition, pattern recognition, abstraction, and algorithm design. At each stage students entered worksheet content and asked questions, and the system answered with one of six Socratic question types drawn from Paul and Elder's framework, including clarification, probing assumptions, reasons and evidence, viewpoints, implications, and questioning the question. Completing one stage unlocked the next, so the tool functioned as a staged scaffold rather than an open chat window. The eight-week intervention sat between weeks 5 and 13 of the course, and the final reflection asked students to describe changes in their design process, their reasoning, and their insights.
 
 ## What changed, and what did not
 
@@ -52,7 +56,7 @@ The survey results are more interesting for their pattern than their significanc
 
 ## Reading the reflections
 
-The reflective writing was scored on three dimensions adapted from Marzano's taxonomy and the ICAP framework. Cognitive depth was the most accessible: 15 students reached level 2 and five reached level 3, so half showed multi-perspective or systemic reasoning about their revisions. Human-AI synergy was more uneven. Nearly half the reflections showed no clear evidence of meaningful human-AI interaction, and only six reached the top level of integrating the agent's input with a shift in assumptions or decisions. Scope of application was the most demanding dimension, with 60 percent of students showing no transfer at all and only two reaching the top level. The pattern suggests the agent supported immediate reasoning more reliably than durable [[transfer-of-learning|transfer]] or consistent co-construction, which is a narrower claim than "critical trust" sometimes carries.
+The reflective writing was scored on three dimensions adapted from Marzano's taxonomy and the [[icap-framework|ICAP framework]]. Cognitive depth was the most accessible: 15 students reached level 2 and five reached level 3, so half showed multi-perspective or systemic reasoning about their revisions. Human-AI synergy was more uneven. Nearly half the reflections showed no clear evidence of meaningful human-AI interaction, and only six reached the top level of integrating the agent's input with a shift in assumptions or decisions. Scope of application was the most demanding dimension, with 60 percent of students showing no transfer at all and only two reaching the top level. The pattern suggests the agent supported immediate reasoning more reliably than durable [[transfer-of-learning|transfer]] or consistent co-construction, which is a narrower claim than "critical trust" sometimes carries.
 
 ## Why the authors call it critical trust
 

@@ -1,7 +1,7 @@
 ---
 title: "When disclosures add up: privacy risks and safeguards for LLM use in higher education"
 created: "2026-12-13T08:06:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Zhenxin Zhang", "Kanghua Mo", "Ziyu Ding", "Fuan Xiao", "Lang Li"]
 venue: "International Journal of Educational Technology in Higher Education"
@@ -28,9 +28,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Zhang et al. (2026) test what happens when a student discloses a disability, a money problem, and a named adviser across separate turns of one conversation with a campus-support chatbot. A [[privacy|privacy]] filter that reads each message alone never sees the combination; one that keeps a running record of what was already disclosed can act on it. In a synthetic [[benchmark|benchmark]] of six-turn advising conversations, keeping that record cut exact recovery of identifying details by more than half, but the meaning of sensitive categories stayed easy to recognize. An instruction telling the assistant to protect privacy changed nothing before transmission, because the provider had already received the text. Auditing public guidance from universities, the authors found warnings about not sharing personal data but no explicit guidance on cumulative disclosure or controls that act before transmission. The benchmark uses simulated conversations and a closed list of candidate answers, so the rates are not estimates of real student identification.
+> **Synthesis:** Zhang et al. (2026) test what happens when a student discloses a disability, a money problem, and a named adviser across separate turns of one conversation with a campus-support [[conversational-ai|chatbot]]. A [[privacy|privacy]] filter that reads each message alone never sees the combination; one that keeps a running record of what was already disclosed can act on it. In a synthetic [[benchmark|benchmark]] of six-turn advising conversations, keeping that record cut exact recovery of identifying details by more than half, but the meaning of sensitive categories stayed easy to recognize. An instruction telling the assistant to protect privacy changed nothing before transmission, because the provider had already received the text. Auditing public guidance from universities, the authors found warnings about not sharing personal data but no explicit guidance on cumulative disclosure or controls that act before transmission. The benchmark uses simulated conversations and a closed list of candidate answers, so the rates are not estimates of real student identification.
 
 ## Key Findings
 
@@ -58,7 +62,7 @@ A broader rule that acted on the current turn alone reduced aggregate reconstruc
 
 The design argument is about position. A student-facing notice informs; an assistant instruction shapes behavior after the provider has received the text; a local [[guardrails|transformation]] changes what leaves the device. Only the last can reduce what the provider sees. The authors also note a cost in the advising pilot: two safeguarded replies refused accommodation requests on privacy grounds where unprotected replies explained the difference between an informal adjustment and a formal application.
 
-The guidance audit found static non-disclosure warnings most often under the majority rule, and no accepted classification of cumulative disclosure or pre-transmission protection. Agreement between the coding models was high in raw terms but low after chance correction, and the result shifted with the consensus rule. The authors describe the wording of the sampled documents, not sector prevalence or change over time. The analysis points to a layered design: timely student communication, purpose-aware local minimization, constrained provider retention, and institutional oversight.
+The guidance audit found static non-disclosure warnings most often under the majority rule, and no accepted classification of cumulative disclosure or pre-transmission protection. Agreement between the coding models was high in raw terms but low after chance correction, and the result shifted with the consensus rule. The authors describe the wording of the sampled documents, not sector prevalence or change over time. The analysis points to a layered design: timely student communication, purpose-aware local minimization, constrained provider retention, and [[governance|institutional oversight]].
 
 ## What this means for practice
 

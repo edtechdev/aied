@@ -2,7 +2,7 @@
 title: "The partnership model of learner-GenAI collaboration: Mapping competencies and interaction dynamics in higher education"
 source_url: "https://doi.org/10.1016/j.iheduc.2026.101120"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2027"
 sources: ['raw/papers/porat-learner-genai-partnership-2027.md']
@@ -23,9 +23,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Porat et al. (2027) interviewed 19 self-selected university students in one national system, many of them design majors, and watched them work with generative AI to see how they describe the partnership and what skills they say it builds. Students reported moving between three modes: leading the interaction, handing the task to the model, and collaborating on a shared output. Leading was the most common in their accounts, and the skills they named most often were preparatory and operational—figuring out what they wanted, writing a precise prompt, and supplying context—rather than critical evaluation. Students also thanked, apologized to, and role-played with tools that have no social design, which the authors read as relational engagement rather than evidence of learning. The counts are statements rather than students, and the study has no outcome measure, so it maps how these students talk about their use rather than what the use teaches them.
+> **Synthesis:** Porat et al. (2027) interviewed 19 self-selected [[higher-ed|university]] students in one national system, many of them design majors, and watched them work with [[generative-ai|generative AI]] to see how they describe the partnership and what skills they say it builds. Students reported moving between three modes: leading the interaction, handing the task to the model, and collaborating on a shared output. Leading was the most common in their accounts, and the skills they named most often were preparatory and operational—figuring out what they wanted, writing a precise [[prompt-engineering|prompt]], and supplying context—rather than [[critical-thinking|critical evaluation]]. Students also thanked, apologized to, and role-played with tools that have no social design, which the authors read as relational engagement rather than evidence of learning. The counts are statements rather than students, and the study has no outcome measure, so it maps how these students talk about their use rather than what the use teaches them.
 
 ## Key Findings
 
@@ -44,15 +48,15 @@ Between September 2023 and May 2024 each sat an interview of 40 to 60 minutes, i
 
 ## Three modes and the skills around them
 
-The paper reports 602 statements about interaction. Almost two thirds described learner-led partnerships, where the student set the task and used the model to consult, refine, or modify. About a quarter described AI-led work, where the student handed over summarization, drafting, or editing and kept oversight. Collaborative work, where the output evolved through exchange, was the smallest share. Students described moving among the modes as tasks demanded, which undercuts a reading in which one mode is a trait of the student. The reported percentage for AI-led statements does not match its count, so the shares are approximate.
+The paper reports 602 statements about interaction. Almost two thirds described learner-led partnerships, where the student set the task and used the model to consult, refine, or modify. About a quarter described AI-led work, where the student handed over summarization, drafting, or editing and kept oversight. [[collaborative-learning|Collaborative work]], where the output evolved through exchange, was the smallest share. Students described moving among the modes as tasks demanded, which undercuts a reading in which one mode is a trait of the student. The reported percentage for AI-led statements does not match its count, so the shares are approximate.
 
-A separate pool of 135 statements covered skills. [[prompt-engineering|Prompting]] drew the most, split between visual and textual tools; technical familiarity came next, then contextual thinking, mental verbalization, and decomposition. [[critical-thinking|Critical thinking]] drew as many statements as contextual thinking but was mostly asserted as a principle—never accept the first output blindly—rather than described as a check. Creative and reproduction skills drew few. Anthropomorphism drew 54 statements: courtesy and companionship accounted for nearly all of them, with role-play rare. Those sub-counts also exceed the reported total.
+A separate pool of 135 statements covered skills. [[prompt-engineering|Prompting]] drew the most, split between visual and textual tools; technical familiarity came next, then contextual thinking, mental verbalization, and decomposition. [[critical-thinking|Critical thinking]] drew as many statements as contextual thinking but was mostly asserted as a principle—never accept the first output blindly—rather than described as a check. [[creativity|Creative]] and reproduction skills drew few. Anthropomorphism drew 54 statements: courtesy and companionship accounted for nearly all of them, with role-play rare. Those sub-counts also exceed the reported total.
 
 ## What the study can and cannot tell a course team
 
-The paper's structural claim is that the partnership type belongs to the task, not to the student: the same person may hand over a summary, then lead a revision, then co-create an image. That is useful for course design because a program can reward one mode so consistently that a student never practices another. The authors name limited [[ai-literacy|AI literacy]] and a lack of structured training as barriers to moving further, but they infer those barriers from interviews rather than observing a change in [[agency|agency]].
+The paper's structural claim is that the partnership type belongs to the task, not to the student: the same person may hand over a summary, then lead a revision, then co-create an image. That is useful for [[learning-design|course design]] because a program can reward one mode so consistently that a student never practices another. The authors name limited [[ai-literacy|AI literacy]] and a lack of structured training as barriers to moving further, but they infer those barriers from interviews rather than observing a change in [[agency|agency]].
 
-Two limits sit inside the design. Ten of the nineteen students were design majors working on visual projects, where co-creation is most visible, so the dominance of learner-led work may be a property of this group. The study also has no outcome measure: it can show that [[cognitive-offloading|cognitive offloading]] is available, not that it happened or what it did to learning. The politeness finding holds two readings at once—that [[scaffolding|relational engagement]] may sustain persistence, and that it may raise over-trust—and tests neither.
+Two limits sit inside the design. Ten of the nineteen students were design majors working on visual projects, where co-creation is most visible, so the dominance of learner-led work may be a property of this group. The study also has no outcome measure: it can show that [[cognitive-offloading|cognitive offloading]] is available, not that it happened or what it did to learning. The politeness finding holds two readings at once—that [[scaffolding|relational engagement]] may sustain persistence, and that it may raise [[trust-calibration|over-trust]]—and tests neither.
 
 ## What this means for practice
 
@@ -66,9 +70,9 @@ Two limits sit inside the design. Ten of the nineteen students were design major
 
 - Nineteen self-selected students, no comparison group, and no outcome measure; nothing shows which partnership mode teaches more.
 - Counts are statements, not people; one articulate participant can supply many units, and per-student distributions are not reported.
-- Skills are self-reported; no work was scored, and the demonstration was brief and narrated by the student.
+- Skills are [[self-report-measures|self-reported]]; no work was scored, and the demonstration was brief and narrated by the student.
 - Several reported percentages and sub-counts do not match their totals, so shares are approximate.
-- Self-directed use differs from instructor-set tasks, and the sample is design-heavy and mostly women.
+- [[self-directed-learning|Self-directed]] use differs from instructor-set tasks, and the sample is design-heavy and mostly women.
 
 ## Citation
 

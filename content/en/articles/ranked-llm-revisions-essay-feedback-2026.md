@@ -1,7 +1,7 @@
 ---
 title: "Less Is More: Generating High-Impact Essay Feedback via Ranked LLM Revisions"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Stahl, M.", "Biermann, L.", "Wachsmuth, H."]
 published: "2026"
@@ -25,20 +25,24 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Stahl, Biermann, and Wachsmuth treat essay [[feedback]] as a prioritization problem rather than a generation problem. Their pipeline analyzes an essay against fifteen quality criteria, generates candidate revisions that each target specific identified issues, ranks those candidates by how much predicted quality they add per unit of text changed, and writes feedback by comparing the original essay with the winning revision. Across two [[llm|language models]] and essays from fifth and ninth graders, feedback produced this way led [[simulating-students|simulated students]] to smaller, more targeted edits that raised essay scores more efficiently than feedback written directly from the essay, and human raters scored it higher on prioritization, manageability, and helpfulness. The approach needs no [[llm-training-and-fine-tuning|fine-tuning]] or ground-truth revision data, but costs six to seven times the generated tokens of direct prompting.
+> **Synthesis:** Stahl et al. (2026) treat essay [[feedback]] as a prioritization problem rather than a generation problem. Their pipeline analyzes an essay against fifteen quality criteria, generates candidate revisions that each target specific identified issues, ranks those candidates by how much predicted quality they add per unit of text changed, and writes feedback by comparing the original essay with the winning revision. Across two [[llm|language models]] and essays from fifth and ninth graders, feedback produced this way led [[simulating-students|simulated students]] to smaller, more targeted edits that raised essay scores more efficiently than feedback written directly from the essay, and human raters scored it higher on prioritization, manageability, and helpfulness. The approach needs no [[llm-training-and-fine-tuning|fine-tuning]] or ground-truth revision data, but costs six to seven times the generated tokens of direct prompting. In simulation the first round did most of the work, and the human ratings came from adults rather than from students revising their own essays.
 
 ## Key Findings
 
-1. **Direct prompting produces feedback students cannot act on.** Baseline feedback triggered simulated rewrites that replaced most of the essay (edit distance of .625 or higher for both models) and produced the lowest edit efficiency of any condition.
-2. **Ranking by edit efficiency beat ranking by score gain.** Selecting revisions by edit efficiency reached the highest efficiency (.207 for LLaMA, .202 for MiniMax), while ranking by predicted score alone bought larger gains (.489/.610) at far higher edit distances (.562/.753).
-3. **Grouping issues by criterion helped one model, not the other.** Grouped revisions gave LLaMA its best efficiency (.117), but MiniMax revised so aggressively that grouping added text without improving efficiency (.084 against .090).
-4. **Issue density tracked human quality judgments.** Extracted issues correlated negatively with human overall scores (Spearman's rho = −0.59), falling from 0.27 issues per word in the lowest-scoring essays to 0.06 in the highest.
-5. **Human raters favored prioritization over specificity.** The best variant scored 6.10 for prioritization, 6.21 for manageability, and 5.46 as a mean across five criteria, while direct feedback scored higher on specificity (5.61) and actionability (5.43) but lower overall (4.97).
-6. **Simulated revisions confirmed the manageability claim.** Single and grouped revision-to-feedback variants were the only approaches significantly more edit-efficient than direct feedback for both models, and kept that advantage when the simulated student chose for itself what to implement.
-7. **Gains compounded across rounds but concentrated early.** Cumulative score improvement reached .573 and .540 after five rounds against .352 and .311 in a single round, while per-round gains collapsed to .021 and .015.
+1. **Direct prompting produces feedback students cannot act on.** Feedback written straight from the essay triggered simulated rewrites that replaced most of the essay and produced the lowest edit efficiency of any condition.
+2. **Ranking by edit efficiency beat ranking by score gain.** Selecting revisions by how much quality they added per unit of text changed reached the highest efficiency, while ranking by predicted score alone bought larger gains at far higher edit distances.
+3. **Grouping issues by criterion helped one model, not the other.** Grouped revisions gave one model its best efficiency, but the other revised so aggressively that grouping added text without improving efficiency.
+4. **Issue density tracked human quality judgments.** Extracted issues correlated negatively with human overall scores: the lowest-scoring essays carried far more issues per word than the highest-scoring ones.
+5. **Human raters favored prioritization over specificity.** The best pipeline variant scored highest on prioritization and manageability, while direct feedback scored higher on specificity and actionability but lower overall.
+6. **Simulated revisions confirmed the manageability claim.** Single and grouped revision-to-feedback variants were the only approaches significantly more edit-efficient than direct feedback for both models, and kept that advantage when the simulated student chose what to implement.
+7. **Gains compounded across rounds but concentrated early.** Cumulative improvement grew substantially over five rounds while per-round gains collapsed, so the first round does most of the work and later rounds tidy up.
 
 ## From direct prompting to ranked revisions
 
@@ -61,7 +65,7 @@ Applied for five consecutive rounds, with each simulated revision fed back as th
 - **Instructors.** Cap the number of issues you forward. One well-chosen comment that says what to change and why beats a complete inventory, because students act on what looks achievable, not on what is exhaustive.
 - **Instructors.** Tell students which comment to work on first. Raters in this study treated prioritization and manageability as the strongest signals of helpfulness, ahead of how specific or actionable the wording was.
 - **Developers.** Do not rely on prompt wording to produce prioritized feedback. If your system has a quality model, use it to score candidate revisions and select the one with the best gain-per-edit ratio before generating any feedback text.
-- **Developers.** Budget for the scoring passes, not just the generation call: 31 scorer passes per essay and roughly six to seven times the tokens of direct prompting change what a per-student cost model looks like.
+- **Developers.** Budget for the scoring passes, not just the generation call: dozens of scorer passes per essay and roughly six to seven times the tokens of direct prompting change what a per-student cost model looks like.
 - **Researchers.** Evaluate feedback by the revision it induces, not only by [[rubrics|rubric]] ratings of the feedback text. LLM judges and human raters here ranked the same baselines in opposite orders.
 
 ## Limitations
@@ -69,7 +73,7 @@ Applied for five consecutive rounds, with each simulated revision fed back as th
 - The five essay-quality classifiers that rank revisions also measure improvement in every automatic result, so the headline metric is not independent of the objective; only the LLM judges and human raters sit outside that loop, a [[assessment-validity|validity]] problem the authors state plainly.
 - Automatic evaluation rests on LLM-simulated students. A relaxed [[simulation|simulator]] preserved the findings, but real students may misread or partially apply feedback, and that gap is untested here.
 - The human study is small: 54 feedback texts and 18 adult raters from a co-author's network, Krippendorff's alpha of 0.26 for helpfulness, and adults standing in for fifth and ninth graders rather than students revising their own essays.
-- The corpus is 1,320 German school essays on three prompts at two grade levels, and the objective requires expert quality annotations, so transfer to other languages, genres, or levels needs a scorer that may not exist.
+- The corpus is 1,320 German [[k-12|school]] essays on three prompts at two grade levels, and the objective requires expert quality annotations, so transfer to other languages, genres, or levels needs a scorer that may not exist.
 - Both generation models share one LLaMA-based analysis step, and MiniMax produced no candidate revisions for 9 of the 132 test essays, so the pipeline was never run end to end with a second model.
 
 ## Citation

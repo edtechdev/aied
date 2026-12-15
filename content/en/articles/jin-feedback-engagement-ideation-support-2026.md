@@ -1,7 +1,7 @@
 ---
 title: "Feedback engagement and perceived ideation support in generative AI-assisted writing: observational evidence for adaptive educational feedback"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-09T12:00:00-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Jin, X.", "Li, L."]
 published: "2026"
@@ -27,20 +27,24 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Jin and Li (2026) ask what interaction records can tell a writing assistant about the next response to offer, and they answer with exploratory secondary analyses of two released corpora rather than a new study. From RECIPE4U, 1,913 utterances from 130 university English learners in South Korean writing courses yielded 1,095 adjacent essay pairs from 115 learners once verified response continuity was required; from CoAuthor, 582 argumentative-writing sessions came from 47 writers. Repeated dialogue intents occurred in 32.3 percent of adjacent pairs against a within-session permutation mean of 26.8 percent, but text changed in only 22.6 percent of eligible pairs (248 of 1,095), and none of three planned request-type contrasts survived Holm adjustment. Of 893 exchanges rated 4–5, 664 (74.4 percent) produced no immediate textual change. In CoAuthor, a 10-percentage-point higher suggestion uptake was associated with more perceived ideation support (0.167) and less text ownership (−0.107). For [[feedback-literacy]] and [[self-regulated-learning]], the evidence argues for asking learners what they intend to do next rather than inferring it from a rating or an edit.
+> **Synthesis:** Jin and Li (2026) ask what interaction records can tell a [[generative-ai|writing assistant]] about the next response to offer, and they answer with exploratory secondary analyses of two released corpora rather than a new study. One corpus records classroom exchanges between [[higher-ed|university]] English learners and an AI writing assistant in [[writing-education|writing courses]]; the other records sessions from US crowd workers drafting an argumentative essay. Repeated dialogue intents occurred more often than chance within sessions, but text changed in only about a fifth of eligible exchanges, and a favorable rating usually accompanied an unchanged draft. In the crowd-worker sessions, a higher suggestion uptake was associated with more perceived ideation support and less text ownership. For [[feedback-literacy]] and [[self-regulated-learning]], the evidence argues for asking learners what they intend to do next rather than inferring it from a rating or an edit. The authors are careful that the two corpora cannot answer that question about the same learners.
 
 ## Key Findings
 
-1. **Dialogue intents repeated more than chance within sessions.** Identical intents appeared in 454 of 1,405 adjacent dialogue pairs (32.3 percent), against a permutation mean of 375.8 pairs (26.8 percent), with a two-sided permutation test at 0.00050.
-2. **Most classroom exchanges left the essay unchanged.** Text changed in 248 of 1,095 adjacent essay pairs, or 22.6 percent, and changed pairs came from 56 learners, with course proportions ranging from 9.3 percent to 37.9 percent.
-3. **Request type did not predict the next change after correction.** Against language-use requests, the odds ratios were 0.958 for revision requests, 0.577 for evaluation requests, and 0.478 for information requests, with Holm-adjusted p-values of 0.889, 0.247, and 0.093.
-4. **A favorable rating usually accompanied an unchanged draft.** Of 893 exchanges rated 4–5, 664 (74.4 percent) showed no immediate textual change, with a learner-bootstrap interval of 68.4 to 80.0 percent, and changes were more frequent at ratings 4–5 than at 1–3 (25.6 percent against 9.4 percent, a descriptive difference of 16.2 points).
-5. **Uptake tracked ideation support and ownership in opposite directions.** Per 10-percentage-point higher suggestion uptake, perceived ideation support was 0.167 points higher and text ownership 0.107 points lower on seven-point scales, alongside confidence at 0.100 and satisfaction at 0.084; all four associations survived Holm adjustment.
-6. **Equal-writer weighting kept two of the four associations.** The ideation estimate was 0.160 and the ownership estimate −0.134, while confidence (0.067) and satisfaction (0.056) had intervals that included zero.
-7. **The ideation and ownership slopes differed within the same sessions.** The ideation-minus-ownership contrast was 0.274 points per 10-percentage-point uptake increase, with an interval of 0.130 to 0.418.
+1. **Dialogue intents repeated more than chance within sessions.** The same intent label appeared in adjacent turns more often than a within-session permutation would produce, suggesting learners return to the same kind of request.
+2. **Most classroom exchanges left the essay unchanged.** Across the classroom corpus, only about a fifth of adjacent essay pairs showed any textual change, and that share varied widely by course.
+3. **Request type did not predict the next change after correction.** Differences between revision, evaluation and information requests did not survive correction for multiple comparisons, so the intent label alone was a weak routing signal.
+4. **A favorable rating usually accompanied an unchanged draft.** Among exchanges rated highly, roughly three quarters showed no immediate change in the text, so a good rating cannot stand in for an edit.
+5. **Uptake tracked ideation support and ownership in opposite directions.** Higher suggestion uptake went with feeling more helped on ideas and less like the author of the text, alongside confidence and satisfaction.
+6. **Equal-writer weighting kept two of the four associations.** Ideation support and ownership held under equal weighting of writers, while confidence and satisfaction weakened, leaving help and authorship cost as the robust pair.
+7. **The ideation and ownership slopes differed within the same sessions.** In the same dataset, the association with perceived ideation support was larger than the association with reduced ownership, a gap the authors call meaningful.
 
 ## Two corpora that answer different questions
 

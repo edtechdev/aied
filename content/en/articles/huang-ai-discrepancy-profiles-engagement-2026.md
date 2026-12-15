@@ -1,7 +1,7 @@
 ---
 title: "Learner engagement across AI discrepancy profiles: the role of AI self-efficacy"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-09T12:00:00-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Huang, L.", "Guo, Y.", "Xiao, Y.", "Luo, Y.", "Long, L.", "Chen, M."]
 published: "2026"
@@ -26,20 +26,24 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Huang and colleagues (2026) ask whether students engage differently with a [[generative-ai|generative AI]] tutor that is wrong in different ways. Two hundred forty undergraduates each completed three short tasks about Nikola Tesla, Marie Curie, and Alan Turing against a DeepSeek model, in a within-participant design with three conditions: an accurate response, a subtle factual [[hallucination-risk|hallucination]], and an obvious factual hallucination accompanied by an adjacent correct statement. Interaction logs, transcript coding, and a post-task questionnaire produced 720 task-level observations of behavioral, cognitive, agentic, and emotional [[student-engagement|engagement]]. The obvious condition drew the most activity and the most correction while producing the least enjoyment; the subtle condition produced the most elaboration. Pre-task [[self-efficacy|AI interaction self-efficacy]] moderated seven of ten outcome-level tests, but only task duration, prompt reformulation, and emotional engagement survived the strictest sensitivity analysis, so efficacy reads as a boundary condition rather than a general enhancer.
+> **Synthesis:** Huang et al. (2026) ask whether students engage differently with a [[generative-ai|generative AI]] tutor that is wrong in different ways. Two hundred forty [[higher-ed|undergraduates]] each completed three short tasks about Nikola Tesla, Marie Curie and Alan Turing against a [[llm|DeepSeek model]], in three conditions: an accurate response, a subtle factual [[hallucination-risk|hallucination]], and an obvious factual hallucination accompanied by an adjacent correct statement. Transcript coding and a post-task questionnaire measured behavioral, cognitive, agentic and emotional [[student-engagement|engagement]]. The obvious condition drew the most activity and the most correction while producing the least enjoyment; the subtle condition produced the most elaboration. Pre-task [[self-efficacy|AI interaction self-efficacy]] moderated several outcomes, but only a few survived sensitivity analysis, so efficacy reads as a boundary condition rather than a general enhancer. All three conditions shared the same platform, topic and factual rule, so the comparison turns on how the error appeared. The design cannot separate noticeability from implausibility, and the study measured engagement rather than learning.
 
 ## Key Findings
 
-1. **Obvious errors produced the longest and most active interactions.** Model-adjusted task duration rose from 4.54 to 7.28 to 8.21 minutes across the accurate, subtle, and obvious conditions, external search-window switching from 1.97 to 3.98 to 5.81, and expected follow-up turns from 3.24 to 3.90 to 4.85.
-2. **Monitoring, reformulation, and challenge all climbed with error visibility.** [[metacognition|Metacognitive monitoring]] rose from 0.03 to 0.29 to 0.61 segments per 100 words, prompt reformulation from 0.004 to 0.150 to 0.452, and explicit challenge of the target claim from 10.3 to 49.6 to 83.2 percent.
-3. **The subtle error produced the most elaboration.** The adjusted probability of elaborative strategy use was 10.3 percent in the accurate condition, 33.2 percent in the subtle condition, and 18.0 percent in the obvious condition.
-4. **Emotional engagement fell only when the error was glaring.** Adjusted means were 5.35 in the accurate condition and 5.29 in the subtle condition, then 4.24 in the obvious condition on a seven-point scale.
-5. **The three conditions produced non-parallel engagement profiles.** A joint model found a significant condition by indicator interaction, F(16, 3824.00) = 70.10, so the dimensions moved in different directions rather than rising or falling together.
-6. **Self-efficacy moderated seven of ten outcome-level tests.** Task duration, follow-up turns, monitoring, reformulation, constructive directives, emotional engagement, and explicit challenge survived Benjamini–Hochberg correction; external window switching and both elaboration outcomes did not.
-7. **Only three moderation effects survived the strictest sensitivity analysis.** Restricting to good-quality recordings retained task duration, prompt reformulation, and emotional engagement, and the authors call those the most robust.
+1. **Obvious errors produced the longest and most active interactions.** Task duration, searching, follow-up turns, monitoring, reformulation and explicit challenge all rose as the error became more visible; none rose as much for the subtle error.
+2. **Monitoring, reformulation, and challenge all climbed with error visibility.** [[metacognition|Metacognitive monitoring]], prompt reformulation and explicit challenge of the target claim each increased from the accurate to the subtle to the obvious condition.
+3. **The subtle error produced the most elaboration.** Elaborative strategy use was highest when the hallucination was plausible and unmarked, above both the accurate and the obvious conditions.
+4. **Emotional engagement fell only when the error was glaring.** Enjoyment held steady when the response was accurate or subtly wrong, then fell when the error was obvious.
+5. **The three conditions produced non-parallel engagement profiles.** A joint model found a significant condition by indicator interaction, so the dimensions moved in different directions rather than rising or falling together.
+6. **Self-efficacy moderated most outcome-level tests.** Task duration, follow-up turns, monitoring, reformulation, constructive directives, emotional engagement and explicit challenge survived correction; external window switching and both elaboration outcomes did not.
+7. **Only a few moderation effects survived the strictest sensitivity analysis.** Restricting to good-quality recordings retained task duration, prompt reformulation and emotional engagement, and the authors call those the most robust.
 
 ## What the three conditions actually varied
 
@@ -55,7 +59,7 @@ The obvious condition looked like the most engaged: longer, more turns, more sea
 
 The framework is four-dimensional, adding agentic engagement to the behavioral, cognitive, and emotional triad. Agentic engagement covers the moves that matter in [[human-ai-collaboration|human-AI collaboration]]: rewriting a prompt, telling the model to narrow its scope or supply evidence, and rejecting a claim outright. Those moves rose sharply in both error conditions, the pattern a designer would want if the goal is a student who treats the model as a fallible partner rather than an oracle.
 
-What the study did not measure is whether any of that activity improved learning. There was no retention test, no transfer task, and no final-product accuracy check, and the authors say so. Within the subtle condition, the 118 participants who challenged the claim showed descriptively higher elaboration and monitoring than the 122 who did not, and slightly higher emotional engagement, though these comparisons do not establish an effect of noticing an error. Correction is also not erasure: the authors cite the continued-influence literature to note that correcting a false claim does not guarantee its influence disappears.
+What the study did not measure is whether any of that activity improved learning. There was no retention test, no [[transfer-of-learning|transfer]] task, and no final-product accuracy check, and the authors say so. Within the subtle condition, the 118 participants who challenged the claim showed descriptively higher elaboration and monitoring than the 122 who did not, and slightly higher emotional engagement, though these comparisons do not establish an effect of noticing an error. Correction is also not erasure: the authors cite the continued-influence literature to note that correcting a false claim does not guarantee its influence disappears.
 
 ## Self-efficacy as a boundary condition
 
@@ -80,7 +84,7 @@ The residual weakness: condition and topic were fully confounded in Task 1, and 
 
 ## Limitations
 
-- Participants came from one university and completed short factual tasks about scientists, so generalization to other disciplines or to complex work such as programming or academic writing is untested.
+- Participants came from one university and completed short factual tasks about scientists, so generalization to other disciplines or to complex work such as programming or [[writing-education|academic writing]] is untested.
 - The obvious profile combined a within-response contradiction with lower plausibility, preventing separate estimates of their effects, and the study did not measure perceived salience or error recognition during the formal tasks.
 - Each participant completed only one task per condition, Task 1 confounded topic with condition, and higher-order carryover remains possible.
 - The study did not measure retention, transfer, or final-product accuracy, and the analysis describes task-level profiles.

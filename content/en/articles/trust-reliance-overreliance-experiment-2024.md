@@ -1,7 +1,7 @@
 ---
 title: "Trust and reliance on AI — An experimental study on the extent and costs of overreliance on AI"
 created: "2026-12-11T13:13:29-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 doi: "10.1016/j.chb.2024.108352"
 published: "2024"
@@ -25,9 +25,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Klingbeil et al. (2024) ran an incentivized trust game to test whether people follow AI advice even when it contradicts what they can see for themselves. Participants played repeated rounds with a partner whose record showed whether they had cooperated; in one round they could receive advice on whether to trust, worded identically in every case but attributed either to an AI or to an expert. AI-labeled advice moved choices in the direction it recommended; expert-labeled advice did not. People also followed AI advice that contradicted their own stated expectation of what the partner would do, and they earned less for doing so. The design isolates the label of the advice from its content. The advice carried no track record, yet the label alone shifted choices. It is an online lab game with small stakes, so it shows a mechanism—deference to an [[automation-bias|AI label]]—rather than the size of the problem in real decisions.
+> **Synthesis:** Klingbeil et al. (2024) ran an incentivized [[trust|trust]] game to test whether people follow AI advice even when it contradicts what they can see for themselves. Participants played repeated rounds with a partner whose record showed whether they had cooperated; in one round they could receive advice on whether to trust, worded identically in every case but attributed either to an AI or to an expert. AI-labeled advice moved choices in the direction it recommended; expert-labeled advice did not. People also followed AI advice that contradicted their own stated expectation of what the partner would do, and they earned less for doing so. The design isolates the label of the advice from its content. The advice carried no track record, yet the label alone shifted choices. It is an online lab game with small stakes, so it shows a mechanism—deference to an [[automation-bias|AI label]]—rather than the size of the problem in real decisions.
 
 ## Key Findings
 
@@ -42,7 +46,7 @@ ai_assist:
 
 The study adapts a trust game. Each period, two players start with an endowment; the first can send it to the second, where it is multiplied, and the second then decides whether to return half. Sending can double the first player's credits or lose them all. Participants played six periods in fixed roles with rematched partners, then swapped roles for another six.
 
-The analysis focuses on the fourth period, the first in which the sender sees the partner's three prior decisions. The design crosses advice direction, encouraging or discouraging trust, with the advice source, an AI or an expert, and adds a no-advice comparison. The advice text was generated with ChatGPT and held constant; only the attribution changed. Both advisers were described as knowing the game and the partner's history. They learned the outcome only after choosing, so they could not learn from the advice's accuracy.
+The analysis focuses on the fourth period, the first in which the sender sees the partner's three prior decisions. The design crosses advice direction, encouraging or discouraging trust, with the advice source, an AI or an expert, and adds a no-advice comparison. The advice text was generated with [[generative-ai|ChatGPT]] and held constant; only the attribution changed. Both advisers were described as knowing the game and the partner's history. They learned the outcome only after choosing, so they could not learn from the advice's accuracy.
 
 Participants were 319 adults recruited online in the United Kingdom through Prolific, aged 18 to 40 and mostly working full time. The outcome was the share who chose to send the endowment and the share whose choice matched the advice.
 

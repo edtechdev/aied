@@ -1,7 +1,7 @@
 ---
 title: "Too Perfect to Be Human: Detecting LLM Contamination in Survey Open-Ends Depends on Respondent Satisficing"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Li, M."]
 published: "2026"
@@ -25,22 +25,26 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** The open-ended survey item was the last reliable manual filter against fraudulent respondents, because bad actors produced duplicative or nonsensical free text. [[llm|Large language models]] erased that filter, and the signal left on short open-ends is not authorship but respondent effort: real people satisfice, writing brief low-effort answers under time pressure, so a fluent and specific answer looks machine-written because it is good. An adaptive offender therefore evades detection by writing as tersely and unhelpfully as a hurried human, and its answers are worthless as data, while a fixed detector at a defensible false-positive rate catches almost none of them and is wrong on the overwhelming majority of the accusations it makes. Evasion does cost informativeness in every run the authors test, but that lever works only after retraining and only at a measurable cost in discarded human answers.
+> **Synthesis:** Li (2026) examines what is left of the long-standing manual filter against fraudulent survey respondents once a model can write the open-ended answer. The open-ended item worked because bad actors produced duplicative or nonsensical free text; [[llm|Large language models]] erase that signal, and what remains on short open-ends is not authorship but respondent effort. Real people satisfice, writing brief low-effort answers under time pressure, so a fluent and specific answer looks machine-written because it is good. An adaptive offender therefore evades detection by writing as tersely and unhelpfully as a hurried human, and its answers are worthless as data, while a fixed detector at a defensible false-positive rate catches almost none of them and is wrong on the overwhelming majority of the accusations it makes. Evasion does cost informativeness in every run the study tests, but that lever works only after retraining and only at a measurable cost in discarded human answers.
 
 ## Key Findings
 
-1. **What survives on short answers is effort, not authorship.** A detector restricted to 14 surface features such as terminal punctuation and casing reaches AUROC 0.92 against 0.94 for the full model; residualizing on those features drops the full detector to 0.69.
-2. **Adaptively targeted detection has no deployable operating point.** Against an offender optimized to evade it, the fixed detector reaches TPR@1%FPR of 0.008 and precision of 0.08 at 10% bot prevalence, so more than 90% of its accusations are wrong.
-3. **Evading detection costs informativeness in every run.** Across 6 independent trajectories spanning Gemma, Qwen and Llama offenders, evasion and informativeness correlated negatively (mean r of −0.63), and only one of 88 round points met both cutoffs of the evasive-and-informative corner.
-4. **Prompting large models does not reach that corner.** 7 open-weight models from 27B to 120B, asked to look lazy and stay specific, stayed informative (0.98) but detectable (evasion 0.14).
-5. **A joint criterion helps only after retraining, and at a human cost.** Requiring informativeness raised the offender's best evasion floor from 0.17 to 0.38 and lifted recall on answers of at most ten words from 4% to 40%, while the informativeness screen kept 74% of genuine human answers.
+1. **What survives on short answers is effort, not authorship.** A detector limited to surface features such as punctuation and casing matched the full model, so what it reads is how much care the respondent took.
+2. **Adaptively targeted detection has no deployable operating point.** Against an offender trained to evade it, the fixed detector caught almost no bots and was wrong on most of the answers it flagged.
+3. **Evading detection costs informativeness.** Across independent evasion runs with several open-weight offenders, evasion and informativeness traded off, and almost no configuration reached both the evasive and the informative corner.
+4. **[[prompt-engineering|Prompting]] large models does not reach that corner.** Open-weight models asked to look lazy while staying specific remained informative and still looked machine-written, so a prompt-level fix did not solve the tradeoff.
+5. **A joint criterion helps only after retraining, and at a human cost.** Requiring informativeness raised the offender's evasion floor and lifted recall on very short answers, but dropped a quarter of real human answers.
 
 ## Why the open end stopped working
 
-Silicon sampling, where researchers condition a model on demographic backstories to simulate respondents, is not the threat here: an [[llm|LLM]] answer displaces a real respondent's answer, so it is contamination to be removed however informative it is. Commercial detectors report high in-domain performance, release no data or method, and sit at chance on obfuscated short questionnaire text, and public [[benchmark|benchmarks]] for machine-generated text contain no survey open-ends. [[ai-detection|Detection research]] itself transfers badly, because curvature and perplexity-ratio detectors accumulate signal across long passages and weaken on inputs of a few words; Ghostbuster is unreliable below roughly 100 tokens, while survey open-ends have a median length of 9 words.
+[[ai-assisted-educational-research|Silicon sampling]], where researchers condition a model on demographic backstories to simulate respondents, is not the threat here: an [[llm|LLM]] answer displaces a real respondent's answer, so it is contamination to be removed however informative it is. Commercial detectors report high in-domain performance, release no data or method, and sit at chance on obfuscated short questionnaire text, and public [[benchmark|benchmarks]] for machine-generated text contain no survey open-ends. [[ai-detection|Detection research]] itself transfers badly, because curvature and perplexity-ratio detectors accumulate signal across long passages and weaken on inputs of a few words; Ghostbuster is unreliable below roughly 100 tokens, while survey open-ends have a median length of 9 words.
 
 What remains is a corpus collected post hoc, with no intake-time trap to catch a machine, in which some unknown subset of the free text was written by no respondent at all. The question is not how to build a better classifier but what one can be trusted to tell a research team.
 
@@ -74,7 +78,7 @@ A text-only authenticity score is at best a weak triage signal, to be combined w
 ## Limitations
 
 - One access-restricted corpus of 10,669 human open-ends in three Latin-script languages, with only eight survey items that appear in both training and test data by design.
-- Offenders are open-weight models in the 3–8B range trainable with GRPO on a single GPU; a large adaptively trained adversary is untested because checkpoints above 31B are FP8 or exceed one device.
+- Offenders are open-weight models in the 3–8B range trainable with [[llm-training-and-fine-tuning|GRPO]] on a single GPU; a large adaptively trained adversary is untested because checkpoints above 31B are FP8 or exceed one device.
 - Informativeness is an LLM judge validated against three human coders on a single 200-response sample, and the authors call it ordinally valid but absolutely generous.
 - Evasion is one minus the defender's AUROC, so text rated as more human than human text counts as evasion above 0.5.
 - The informativeness filter's cost was measured only against ordinary generator text with static detectors, not against the evading offender.

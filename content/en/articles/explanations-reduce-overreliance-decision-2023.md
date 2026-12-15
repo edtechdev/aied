@@ -1,7 +1,7 @@
 ---
 title: "Explanations Can Reduce Overreliance on AI Systems During Decision-Making"
 created: "2026-12-11T12:51:54-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 doi: "10.1145/3579605"
 published: "2023"
@@ -26,6 +26,10 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Vasconcelos et al. (2023) tested whether an [[explainable-ai|explanation]] helps people catch an AI's mistakes or merely lends the tool credibility. Across five experiments, volunteers chose the exit of a maze with a simulated AI that was right four times in five, seeing either its answer alone or its answer plus an explanation. Explanations reduced overreliance — accepting a wrong answer, the error [[automation-bias]] names — only when the maze was hard and the explanation was quick to check, such as a highlighted path rather than the same path written out. In an easy maze the explanation changed nothing, because checking cost almost nothing to begin with. When the AI's wrong step was made to stand out, acceptance of errors fell to almost nothing, and paying more for a correct answer lowered it too. The findings come from a low-stakes puzzle played by crowdworkers; the study cannot say how they carry to classrooms, where stakes and time pressure differ.
@@ -37,7 +41,7 @@ ai_assist:
 3. **How an explanation is presented matters as much as having one.** A path highlighted on the maze cut error acceptance more than the same path written out in words.
 4. **Making the mistake visible works best.** Showing the exact illegal move removed nearly all acceptance of wrong answers, beating an ordinary explanation.
 5. **Higher stakes reduce careless acceptance.** Paying more for a correct answer lowered overreliance, consistent with people weighing the reward for being right against the cost of checking.
-6. **The mechanism is the cost of checking, not trust.** The AI's accuracy was fixed and no trust cues were shown, so what shifted behavior was verification effort.
+6. **The mechanism is the cost of checking, not [[trust|trust]].** The AI's accuracy was fixed and no trust cues were shown, so what shifted behavior was verification effort.
 7. **The lesson for tool design is to point at the error.** Explanations should surface the step that makes an answer wrong rather than narrate a plausible rationale.
 
 ## What was tested

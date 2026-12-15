@@ -2,7 +2,7 @@
 title: "Artificial Intelligence in Undergraduate Medical Education: Learning Practices, Perceived Benefits, and Concerns"
 source_url: "https://doi.org/10.3390/dermato6040045"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/almutairi-medical-students-ai-use-kuwait-2026.md']
@@ -23,9 +23,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Almutairi (2026) surveyed 475 undergraduate [[medical-education|medical students]] at Kuwait University about how they use AI in their studies, what they think it gives them and what worries them. Use was close to universal: most had used at least one tool in the previous six months, and most of those used one weekly or more. Use followed examinations rather than the clinic. Students turned to AI to simplify concepts, revise for exams and generate practice questions far more than for clinical reasoning or case discussion, and they valued it mainly for saving time and improving understanding. Over-dependence outranked wrong answers as their leading concern, yet about half the cohort was unconcerned by each risk, and about a third did not know whether their school had a policy. Because the questionnaire reached students through their own networks, respondents are likely to be the most digitally engaged, and the study records what students say they do rather than what they can do. One institution, one questionnaire, self-reported benefits.
+> **Synthesis:** Almutairi (2026) surveyed 475 [[undergraduate-education|undergraduate]] [[medical-education|medical students]] at Kuwait University about how they use AI in their studies, what they think it gives them and what worries them. Use was close to universal: most had used at least one tool in the previous six months, and most of those used one weekly or more. Use followed [[summative-assessment|examinations]] rather than the clinic. Students turned to AI to simplify concepts, revise for exams and generate practice questions far more than for clinical reasoning or [[case-based-learning|case discussion]], and they valued it mainly for saving time and improving understanding. Over-dependence outranked wrong answers as their leading concern, yet about half the cohort was unconcerned by each risk, and about a third did not know whether their school had a [[educational-policy-ai|policy]]. Because the questionnaire reached students through their own networks, respondents are likely to be the most digitally engaged, and the study records what students say they do rather than what they can do. One institution, one questionnaire, [[self-report-measures|self-reported]] benefits.
 
 ## Key Findings
 
@@ -45,21 +49,21 @@ The instrument was a purpose-built online questionnaire of 62 items with five-po
 
 ## A study aid organized around examinations
 
-The purposes students reported describe something narrower than "AI in medical education." Learning and simplifying concepts led, exam preparation came next, then generating practice questions. Summarizing lecture material drew more students than clinical reasoning and case discussion, and only about a quarter used a diagnostic assistant at all. In a curriculum whose final three years are clinical, that ordering suggests AI is an examination instrument first and a clinical one second.
+The purposes students reported describe something narrower than "AI in medical education." Learning and simplifying concepts led, exam preparation came next, then generating practice questions. Summarizing lecture material drew more students than clinical reasoning and case discussion, and only about a quarter used a diagnostic assistant at all. In a [[curriculum-design|curriculum]] whose final three years are clinical, that ordering suggests AI is an examination instrument first and a clinical one second.
 
-That is consequential work, but it is not reasoning about a patient. The author's claim that AI works as "a supporting cognitive tool rather than an alternative to conventional resources" is supported by the tool data: several tools, used alongside textbooks and question banks. The further suggestion that this prepares students for clinical decision-making is not. The likelier explanation is that assessment steers behavior: where exams reward recall and question accuracy, students point AI at recall and question accuracy. That predicts that changing the examinations would shift usage more reliably than any circular. It also means the most direct lever on use is exam design, and the years comparison — clinical students slightly more likely to use AI regularly, though not significantly so — is too small a gap to carry a developmental story.
+That is consequential work, but it is not reasoning about a patient. The author's claim that AI works as "a supporting cognitive tool rather than an alternative to conventional resources" is supported by the tool data: several tools, used alongside textbooks and question banks. The further suggestion that this prepares students for clinical decision-making is not. The likelier explanation is that [[assessment|assessment]] steers behavior: where exams reward recall and question accuracy, students point AI at recall and question accuracy. That predicts that changing the examinations would shift usage more reliably than any circular. It also means the most direct lever on use is exam design, and the years comparison — clinical students slightly more likely to use AI regularly, though not significantly so — is too small a gap to carry a developmental story.
 
 ## Concern that never meets behavior
 
-The paper argues that students need training in critical appraisal because the risks of misinformation and lost analytical independence are rising. Its numbers show widespread awareness of those risks and say nothing about whether awareness changes anything. Most worried about over-dependence while two-thirds of users opened a tool at least weekly, and the survey never crosses the two: without a tabulation of concern by frequency, a reader cannot tell whether the worried are the light or the heavy users. Both measures come from the same instrument, and no item asks what the student does when the tool is wrong. The four concern items also behave like separate opinions rather than one outlook, where a coherent risk profile would cluster.
+The paper argues that students need training in [[critical-thinking|critical appraisal]] because the risks of misinformation and lost analytical independence are rising. Its numbers show widespread awareness of those risks and say nothing about whether awareness changes anything. Most worried about over-dependence while two-thirds of users opened a tool at least weekly, and the survey never crosses the two: without a tabulation of concern by frequency, a reader cannot tell whether the worried are the light or the heavy users. Both measures come from the same instrument, and no item asks what the student does when the tool is wrong. The four concern items also behave like separate opinions rather than one outlook, where a coherent risk profile would cluster.
 
-Read against work on [[critical-thinking|critical thinking]] and [[deskilling|deskilling]], the interesting quantity is not the high usage figure but the quarter who use a diagnostic assistant, because that is where AI would begin to touch clinical judgment rather than examination performance. Read against the [[ai-literacy|AI literacy]] literature, the survey supplies a baseline most programs never collect: students already use the tools heavily, are unsure of the rules, and worry more about dependence than about error.
+Read against work on critical thinking and [[deskilling|deskilling]], the interesting quantity is not the high usage figure but the quarter who use a diagnostic assistant, because that is where AI would begin to touch clinical judgment rather than examination performance. Read against the [[ai-literacy|AI literacy]] literature, the survey supplies a baseline most programs never collect: students already use the tools heavily, are unsure of the rules, and worry more about dependence than about error.
 
 ## What this means for practice
 
 - **Medical educators.** Do not read heavy AI use as competent use. The students who most need appraisal training are the weekly users, and a prevalence count cannot identify them.
 - **Assessment leads.** Use concentrates on examinations, so exam design is the most direct lever. Marks that reward reasoning a chat tool cannot rehearse will shift behavior faster than a circular.
-- **Curriculum designers.** Build explicit AI-supported clinical reasoning tasks in the clinical years; students do not appear to transfer an exam habit into case discussion.
+- **Curriculum designers.** Build explicit AI-supported clinical reasoning tasks in the clinical years; students do not appear to [[transfer-of-learning|transfer]] an exam habit into case discussion.
 - **Faculty and institutions.** Publish the policy where students will see it. A third of the cohort not knowing whether a rule exists is a communication problem, not a compliance problem.
 - **Researchers.** Report response rates against verified enrollment and cross-tabulate concern against frequency of use. Both are cheap and would sharpen the next survey.
 

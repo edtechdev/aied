@@ -1,7 +1,7 @@
 ---
 title: "Misconceptions in CS Students’ Mental Models of AI Code Completion Tools"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-07T09:10:00-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Nabid, R. A.", "Hospet, M. R.", "MacNeil, S."]
 published: "2026-12-04"
@@ -25,19 +25,23 @@ ai_assist:
     role: drafting
     date: "2026-12-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Students use AI code completion long before anyone explains how it works, and their explanations of failure are often wrong in ways that change what they do next. Surveying 145 computing students across an introductory Python course and an upper-level software design course, this study found that 56.6% held at least one [[misconceptions|misconception]] about why a completion tool produces bad suggestions. The most common errors were attributing failure to the AI's general capability or to problem difficulty (15 students each), followed by the belief that the prompt was wrong (12) or their own code misled the tool (11). Provenance beliefs were the second-largest cluster: 29 students thought the tool retrieves other users' stored code, and 18 thought it looks things up online. Only 5.5% misunderstood the tool's scope of access. For [[cs-education|computing education]], the findings argue that [[ai-literacy|AI literacy]] for [[student-ai-interaction|student-AI interaction]] has to include a working model of how suggestions are generated, not just rules for when to accept them.
+> **Synthesis:** Nabid et al. (2026) find that students use [[generative-ai|AI code completion]] long before anyone explains how it works, and that their explanations of failure are often wrong in ways that change what they do next. Surveying computing students in an introductory Python course and an upper-level software design course, the authors found that over half held at least one [[misconceptions|misconception]] about why a completion tool produces bad suggestions. The most common errors were attributing failure to the AI's general capability or to problem difficulty, followed by the belief that the prompt was wrong or that their own code had misled the tool. Provenance beliefs formed the second-largest cluster: many thought the tool retrieves other users' stored code, and others thought it looks things up online. Only a small share misunderstood the tool's scope of access. For [[cs-education|computing education]], the findings argue that [[ai-literacy|AI literacy]] for [[student-ai-interaction|student-AI interaction]] has to include a working model of how suggestions are generated, not just rules for when to accept them.
 
 ## Key Findings
 
-1. **Misconceptions are the norm, not the exception.** Over half of the 145 students (56.6%) held at least one misconception about why the tool generates incorrect or irrelevant code, and 40.0% held a misconception about where its knowledge comes from.
-2. **Failure attribution was the weakest area.** Students blamed AI capability (n = 15) or problem complexity (n = 15), then their own prompt (n = 12), their own code (n = 11), bad training data (n = 9) or an inadequate knowledge base (n = 8).
-3. **Provenance beliefs were dominated by one idea.** Twenty-nine students believed the tool retrieves other users' stored code; 18 believed it searches the internet; 12 thought it reuses the current user's earlier code; 7 named GitHub repositories.
-4. **Mechanism explanations were vague rather than absent.** Sixteen students offered a mechanism belief, most commonly pattern recognition (n = 9) or internet browsing (n = 6), usually without any account of how the process works.
-5. **Scope of access was the best-understood aspect.** Only 5.5% held a misconception; the common error (n = 6) was assuming the tool sees only an explicit prompt, as a chat assistant does.
-6. **Experience did not imply understanding.** Of the sample, 35.2% had never used a completion tool, 46.2% used one occasionally, and only 18.6% used one regularly — yet misconceptions appeared across both courses, including the upper-level design course.
-7. **The coding was reasonably reliable.** Two researchers open-coded the responses and applied a codebook with weighted Cohen's κ = 0.65, treating correct, partially correct and incorrect as ordinal categories.
+1. **Misconceptions are the norm, not the exception.** More than half of the students held at least one misconception about why the tool generates bad code, and many about where its knowledge comes from.
+2. **Failure attribution was the weakest area.** Students blamed the AI's capability or the problem's difficulty, then their own prompt or code, and rarely pointed to training data or a limited knowledge base.
+3. **Provenance beliefs were dominated by one idea.** Many students believed the tool retrieves other users' stored code, others that it searches the internet, and some that it reuses the current user's earlier code or a public repository.
+4. **Mechanism explanations were vague rather than absent.** Some students offered a mechanism belief, most commonly pattern recognition or internet browsing, usually without any account of how the process works.
+5. **Scope of access was the best-understood aspect.** Only a small share held a misconception; the common error was assuming the tool sees only an explicit prompt, as a chat assistant does.
+6. **Experience did not imply understanding.** Many students had never used a completion tool and few used one regularly, yet misconceptions appeared across both courses, including the upper-level design course.
+7. **The coding was reasonably reliable.** Two researchers open-coded the responses against a codebook and treated correct, partially correct and incorrect as ordinal categories, with substantial but imperfect agreement.
 
 ## What students believe about the tool
 
@@ -49,7 +53,7 @@ Failure attribution carries the most instructional consequence. A student who be
 
 [[misconceptions|Misconceptions]] are not neutral trivia. They shape [[help-seeking|help-seeking]], persistence and [[cognitive-offloading|offloading]] decisions: if the tool is believed to be retrieving peer code, accepting a suggestion feels like consulting a colleague; if it is believed to be pattern-matching from training data, the same suggestion invites verification. Prior work by the same group found that most students accept completions passively, and this study supplies a plausible cognitive reason — students do not have a model that would tell them what to check.
 
-The finding also bears on how [[critical-thinking|critical thinking]] is taught in programming courses. Instructors often teach evaluation as a habit ("always read the suggestion"), but a habit without a mechanism is fragile. Teaching the mechanism — next-token prediction over a training corpus, conditioned on the visible context — gives students a reason to expect confident errors and a basis for predicting where they will occur.
+The finding also bears on how [[critical-thinking|critical thinking]] is taught in programming courses. [[teacher-role|Instructors]] often teach evaluation as a habit ("always read the suggestion"), but a habit without a mechanism is fragile. Teaching the mechanism — [[llm|next-token prediction]] over a training corpus, conditioned on the visible context — gives students a reason to expect confident errors and a basis for predicting where they will occur.
 
 ## What this means for practice
 

@@ -1,7 +1,7 @@
 ---
 title: "Appropriate Reliance on AI Advice: Conceptualization and the Effect of Explanations"
 created: "2026-12-11T12:51:54-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 doi: "10.1145/3581641.3584066"
 published: "2023"
@@ -26,8 +26,12 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Schemmer et al. (2023) ran an online experiment with 200 adults to separate two things usually lumped together as reliance: following AI advice that is right and overriding advice that is wrong. Participants judged hotel reviews as deceptive or genuine on their own, then saw an AI recommendation and decided again. Feature-importance explanations raised the share of cases where a participant had been wrong, the AI right, and the participant switched — from about three in ten to about four in ten — without significantly changing how often people kept a correct answer against bad advice. Trust did the opposite: more trust in the AI raised following and lowered independent judgment together. No condition produced a team that beat its better member, which the authors treat as the test of appropriate reliance. The task was narrow, the participants were crowd-workers, and only one kind of explanation was tested.
+> **Synthesis:** Schemmer et al. (2023) ran an online experiment with 200 adults to separate two things usually lumped together as reliance: following AI advice that is right and overriding advice that is wrong. Participants judged hotel reviews as deceptive or genuine on their own, then saw an AI recommendation and decided again. Feature-importance [[explainable-ai|explanations]] raised the share of cases where a participant had been wrong, the AI right, and the participant switched — from about three in ten to about four in ten — without significantly changing how often people kept a correct answer against bad advice. [[trust|Trust]] did the opposite: more trust in the AI raised following and lowered independent judgment together. No condition produced a team that beat its better member, which the authors treat as the test of appropriate reliance. The task was narrow, the participants were crowd-workers, and only one kind of explanation was tested.
 
 ## Key Findings
 
@@ -52,7 +56,7 @@ The team-level test still failed. AI-assisted accuracy averaged 53.94 percent wi
 
 ## Why an explanation is not just information
 
-[[explainable-ai|Explanations]] do two jobs. It can supply a reason the decision-maker lacked — highlighted words say what made this review look deceptive, and the reader can check that claim against the text. It also signals that the advisor shows its work, and that signal travels with the advice whether the advice is right or wrong. Only the first job helps when the advice is correct: there is a valid reason to find. The second raises acceptance wherever it is applied, which is why trust pushed following up and independent judgment down together.
+Explanations do two jobs. It can supply a reason the decision-maker lacked — highlighted words say what made this review look deceptive, and the reader can check that claim against the text. It also signals that the advisor shows its work, and that signal travels with the advice whether the advice is right or wrong. Only the first job helps when the advice is correct: there is a valid reason to find. The second raises acceptance wherever it is applied, which is why trust pushed following up and independent judgment down together.
 
 That is why [[trust-calibration|calibrating trust]] and calibrating confidence are different tasks. It also gives practitioners a test for whether explanations are worth using. The relevant question is whether the explanation can be checked against the case at hand. If it names evidence the reader can verify, it may improve discrimination; if it only certifies that the system has a reason, it may simply move the acceptance rate without improving the team. Trust is the slower lever: it is a general attitude toward the system, so it moves both behaviors at once rather than tuning one of them. The two outcomes are not substitutes. The study tested one explanation type on one classification task, and its participants were not domain experts, so the finding does not settle explanations in general.
 
@@ -70,7 +74,7 @@ That is why [[trust-calibration|calibrating trust]] and calibrating confidence a
 - The sequential procedure (decide before seeing advice) may itself reduce over-reliance and anchor the person; it is also not always possible in live settings.
 - AI performance was deliberately set near chance inside the experiment, so the task is harder than most classroom use, and no participant was a professional deception screener.
 - The concept is defined for classification tasks; regression and other advice settings were not tested.
-- One explanation type (word highlights) on text was used, and trust, confidence and reliance were self-reported or single-session.
+- One explanation type (word highlights) on text was used, and trust, confidence and reliance were [[self-report-measures|self-reported]] or single-session.
 - A pretest had suggested explanations reduced over-reliance, but the larger sample did not confirm it.
 
 ## Citation

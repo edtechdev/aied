@@ -1,7 +1,7 @@
 ---
 title: "Generative AI Acceptance for Learning-Material Design Across Three Disciplinary-Institutional Contexts: Symmetric, Configurational and Predictive Evidence"
 created: "2026-12-12T17:56:09-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Dang-Nhac Lu", "Nhat-Quang Le", "Gia-Bao Lu", "Tuan-Ha Vu"]
 venue: "Education Sciences"
@@ -29,9 +29,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Lu et al. (2026) asked whether the reasons students and staff intend to use [[generative-ai|generative AI]] to design learning materials are the same across academic fields. They surveyed 605 students and staff at six Vietnamese universities, grouped into communication, engineering and economics, and analyzed the same answers three ways. Pooled, a standard acceptance model found that [[technology-acceptance-model|perceived usefulness]] and perceived risk did not predict intention at all. Split by field, usefulness had no effect in communication and a substantial one in economics, social influence dominated in communication, and risk was the only predictor that mattered in engineering. In every field concern about risk moved with intention rather than against it, which the authors read as salience: people who know the tool notice its failures. The design cannot separate a field from its institution, so the findings describe three academic contexts rather than three disciplines. The practical claim is that a single campus-wide survey can report an average that no department recognizes as its own.
+> **Synthesis:** Lu et al. (2026) asked whether the reasons students and staff intend to use [[generative-ai|generative AI]] to design learning materials are the same across academic fields. They surveyed 605 students and staff at six Vietnamese [[higher-ed|universities]], grouped into communication, [[engineering-education|engineering]] and economics, and analyzed the same answers three ways. Pooled, a standard acceptance model found that [[technology-acceptance-model|perceived usefulness]] and perceived risk did not predict intention at all. Split by field, usefulness had no effect in communication and a substantial one in economics, social influence dominated in communication, and risk was the only predictor that mattered in engineering. In every field concern about risk moved with intention rather than against it, which the authors read as salience: people who know the tool notice its failures. The design cannot separate a field from its institution, so the findings describe three academic contexts rather than three disciplines. The practical claim is that a single campus-wide survey can report an average that no department recognizes as its own.
 
 ## Key Findings
 
@@ -44,7 +48,7 @@ ai_assist:
 
 ## What the study did
 
-The data came from an open online questionnaire at six public universities in Vietnam in late 2026: 696 responses, reduced to 605 after removing respondents who gave the same answer to every item and those under 18. Communication and social sciences supplied 335, engineering and technology 164, economics and business 106. Nearly all were students, so the results speak to how learners approach making their own study materials rather than to how lecturers design teaching. The instrument measured six familiar constructs — usefulness, ease of use, social influence, facilitating conditions, perceived risk and intention — reworded for designing [[learning-design|learning materials]] with AI.
+The data came from an open online questionnaire at six public universities in Vietnam in late 2026: 696 responses, reduced to 605 after removing respondents who gave the same answer to every item and those under 18. Communication and [[social-sciences-education|social sciences]] supplied 335, engineering and technology 164, economics and business 106. Nearly all were students, so the results speak to how [[learners|learners]] approach making their own study materials rather than to how lecturers design teaching. The instrument measured six familiar constructs — usefulness, ease of use, social influence, facilitating conditions, perceived risk and intention — reworded for designing [[learning-design|learning materials]] with AI.
 
 Three analyses ran on the same respondents: a structural model estimated once on everyone and once per field, a configuration analysis of which combinations of conditions go with high intention, and a comparison of five predictive models. That design is the paper's point. Most acceptance research fits one model to one sample, describing a university rather than a discipline. Here the pooled model predicted intention reasonably well, yet the reasons it gave did not hold in any of the three groups.
 

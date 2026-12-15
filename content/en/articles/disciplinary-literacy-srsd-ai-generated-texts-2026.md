@@ -1,7 +1,7 @@
 ---
 title: "Advancing Disciplinary Literacy in Secondary ELA Through Self-Regulated Strategy Development (SRSD) and AI-Generated Texts"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-09T09:06:54-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Pardue, S.", "Beach, K. D."]
 published: "2026-12-08"
@@ -27,6 +27,10 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -43,15 +47,15 @@ source_depth: full text
 
 ## What the strategy instruction actually taught
 
-CUT to the Message is an English Language Arts strategy embedded in the SRSD framework, and the intervention's stages matter more than the text source. Students learned to identify what a narrative is about, locate the evidence that supports a theme statement, and write a response that cites it, with [[scaffolding|scaffolded]] practice that faded as performance stabilized. The dependent measure was a [[rubrics|rubric]] scoring theme identification and textual evidence citation out of 12, applied to passages students read under baseline, intervention, and maintenance conditions. The baseline data were low, stable, and flat, which is the condition a single-case design needs to attribute a change to instruction rather than to a trend. The immediate level change after instruction, replicated across participants, is what supports the functional relation the authors claim.
+CUT to the Message is an [[english-education|English Language Arts]] strategy embedded in the SRSD framework, and the intervention's stages matter more than the text source. Students learned to identify what a narrative is about, locate the evidence that supports a theme statement, and write a response that cites it, with [[scaffolding|scaffolded]] practice that faded as performance stabilized. The dependent measure was a [[rubrics|rubric]] scoring theme identification and textual evidence citation out of 12, applied to passages students read under baseline, intervention, and maintenance conditions. The baseline data were low, stable, and flat, which is the condition a single-case design needs to attribute a change to instruction rather than to a trend. The immediate level change after instruction, replicated across participants, is what supports the functional relation the authors claim.
 
 ## Why AI-generated texts are the interesting part
 
-The comparison is not a test of whether a model can teach; it is a test of whether the practice materials a model writes are good enough to be used. Two things had to hold for that, and both did, within the limits of four students. Students comprehended AI-generated passages as well as published ones, which suggests the generated texts carried readable narrative structure and answerable themes. And students did not find them off-putting, with perception ratings that were positive and nearly identical across sources. For teachers of secondary students with [[neurodiversity|disabilities]], that matters practically: a model can generate passages at a controlled reading level with a clear theme on demand, which is exactly the supply problem that limits strategy practice. The authors are careful that the materials came from ChatGPT-4 at a point in time and are prompt-sensitive, so a passage that works today is not guaranteed to be reproducible.
+The comparison is not a test of whether a model can teach; it is a test of whether the practice materials a model writes are good enough to be used. Two things had to hold for that, and both did, within the limits of four students. Students comprehended AI-generated passages as well as published ones, which suggests the generated texts carried readable narrative structure and answerable themes. And students did not find them off-putting, with perception ratings that were positive and nearly identical across sources. For [[teacher-role|teachers]] of secondary students with [[neurodiversity|disabilities]], that matters practically: a model can generate passages at a controlled reading level with a clear theme on demand, which is exactly the supply problem that limits strategy practice. The authors are careful that the materials came from [[llm|ChatGPT-4]] at a point in time and are prompt-sensitive, so a passage that works today is not guaranteed to be reproducible.
 
 ## What four students can establish, and what they cannot
 
-Single-case designs are built to establish a functional relation for the participants studied, and this one does that convincingly, with procedural fidelity and interobserver agreement computed to guard against researcher bias. What they cannot do is generalize. The four participants differ from one another in diagnosis, reading fluency, and grade, but they share a school, a region, and a researcher who delivered all instruction and scored all data. Cleo's absences are not a footnote; they removed one of four participants from the post-intervention comparison. The gain is also measured on a researcher-scored rubric for two specific reading skills, not on a standardized comprehension measure, so the study shows that students learned to identify themes and cite evidence, not that their reading comprehension broadly improved.
+Single-case designs are built to establish a functional relation for the participants studied, and this one does that convincingly, with procedural fidelity and interobserver agreement computed to guard against researcher bias. What they cannot do is generalize. The four participants differ from one another in diagnosis, reading fluency, and grade, but they share a school, a region, and a researcher who delivered all instruction and scored all data. Cleo's absences are not a footnote; they removed one of four participants from the post-intervention comparison. The gain is also measured on a researcher-scored rubric for two specific reading skills, not on a [[educational-measurement|standardized comprehension measure]], so the study shows that students learned to identify themes and cite evidence, not that their reading comprehension broadly improved.
 
 ## What this means for practice
 

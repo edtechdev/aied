@@ -1,7 +1,7 @@
 ---
 title: "Transformation of Programming Education Methodology in the Context of Artificial Intelligence: A Literature Review, Conceptual Model, Kazakh-Language Pilot Study and Morphology-Aware Answer Selection"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-12T01:00:00-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Tukeyev, U.", "Rysbek, B.", "Mansurova, M."]
 published: "2026-12-08"
@@ -27,10 +27,14 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Tukeyev, Rysbek, and Mansurova (2026) combine a [[meta-analysis-systematic-review|literature review]], a conceptual model for AI-supported [[cs-education|programming instruction]], a small Kazakh-language pilot, and a technical experiment on answer selection. The model keeps three steps in order: the student reasons independently first, then verifies AI-supported responses critically, then applies the result unaided to a new task. In a Kazakh-language [[vocational-education|vocational college]] pilot with 22 matched students, recorded scores averaged 84.73 in the traditional period and 87.23 in the AI-supported period, a 2.50-point gain that both a paired t-test and a Wilcoxon signed-rank test put beyond chance, with a confidence interval that excluded zero. The authors are unusually explicit that the design cannot attribute the gain to the method, because the periods covered different modules and the AI-supported period came later in the year. The paper is best read as a worked example of designing [[scaffolding]] around [[generative-ai]] rather than as evidence that the design raises achievement.
+> **Synthesis:** Tukeyev, Rysbek, and Mansurova (2026) combine a [[meta-analysis-systematic-review|literature review]], a conceptual model for AI-supported [[cs-education|programming instruction]], a small Kazakh-language pilot, and a technical experiment on answer selection. The model keeps three steps in order: the student reasons independently first, then verifies AI-supported responses critically, then applies the result unaided to a new task. In a Kazakh-language [[vocational-education|vocational college]] pilot with 22 matched students, recorded scores averaged 84.73 in the traditional period and 87.23 in the AI-supported period, a 2.50-point gain that both a paired t-test and a Wilcoxon signed-rank test put beyond chance, with a confidence interval that excluded zero. The authors are unusually explicit that the design cannot attribute the gain to the method, because the periods covered different modules and the AI-supported period came later in the year. The paper is best read as a worked example of designing [[scaffolding]] around [[generative-ai]] rather than as evidence that the design raises [[learning-gains|achievement]].
 
 ## Key Findings
 
@@ -48,19 +52,19 @@ The conceptual model is the part with [[transfer-of-learning|transfer]] value. I
 
 ## The pilot, read honestly
 
-The pilot took place in a technical and vocational college in Almaty because its programming modules had 108 scheduled hours and a formal, document-verified assessment system, conditions a general school could not easily reproduce. The traditional period ran 13 October to 1 November 2025 and the AI-supported period 16 March to 11 April 2026, on different modules, with the same instructor grading both and no blinding. The authors report the descriptive difference on period-specific samples (84.52 versus 87.22) separately from the paired difference (2.50 points) and warn that the two should not be confused.
+The pilot took place in a technical and vocational college in Almaty because its programming modules had 108 scheduled hours and a formal, document-verified assessment system, conditions a general school could not easily reproduce. The traditional period ran 13 October to 1 November 2025 and the AI-supported period 16 March to 11 April 2026, on different modules, with the same [[teacher-role|instructor]] grading both and no blinding. The authors report the descriptive difference on period-specific samples (84.52 versus 87.22) separately from the paired difference (2.50 points) and warn that the two should not be confused.
 
-Their own limitation section is unusually complete for a paper of this kind: different modules, a later period that lost about a week to public holidays, no blinded re-grading, grades from non-identical assessments, unsupervised AI use not logged, and no measurement of performance at each stage of the model, so the difference cannot be attributed to the method as a whole or to any single step. Scores also sat high in both periods, and the authors report a weak negative relation between baseline score and gain, consistent with ceiling compression among the highest scorers. Read plainly, the pilot shows the protocol can be run inside a real course with real grades, which is what a feasibility study should show; it does not show that the protocol caused the learning.
+Their own [[limitations-in-aied-research|limitation]] section is unusually complete for a paper of this kind: different modules, a later period that lost about a week to public holidays, no blinded re-grading, grades from non-identical assessments, unsupervised AI use not logged, and no [[educational-measurement|measurement]] of performance at each stage of the model, so the difference cannot be attributed to the method as a whole or to any single step. Scores also sat high in both periods, and the authors report a weak negative relation between baseline score and gain, consistent with ceiling compression among the highest scorers. Read plainly, the pilot shows the protocol can be run inside a real course with real grades, which is what a feasibility study should show; it does not show that the protocol caused the learning.
 
 ## Why the language-processing work is a separate claim
 
 The second half of the paper asks a narrower technical question: does Kazakh-specific morphological preprocessing improve an LLM's ability to select the right answer to a programming question. The controlled four-condition design compares raw and morphology-aware representations with segmentation and post-processing across two model backbones. Token overlap improved from 0.357553 to 0.369002 after [[llm-training-and-fine-tuning|fine-tuning]] with morphology-aware segmentation, and exact-match accuracy at rank one stayed under one percent in every condition.
 
-Most statistically significant changes concerned similarity between the question and its representation, which is not correctness, and the few TokenF1 gains were small and untested against multiplicity. That is a useful negative result for anyone building Kazakh-language educational tools: [[educational-nlp|preprocessing]] helps a little on graded similarity metrics, but the selection task itself remains unsolved at this scale. The authors state that this component was not deployed in the pilot and does not validate learning or school-level implementation, which keeps the paper's two contributions from inflating each other.
+Most statistically significant changes concerned similarity between the question and its representation, which is not correctness, and the few TokenF1 gains were small and untested against multiplicity. That is a useful negative result for anyone building Kazakh-language educational tools: [[educational-nlp|preprocessing]] helps a little on graded similarity metrics, but the selection task itself remains unsolved at this scale. The authors state that this component was not deployed in the pilot and does not validate learning or [[k-12|school-level]] implementation, which keeps the paper's two contributions from inflating each other.
 
 ## What this means for practice
 
-- **Programming instructors.** Put the unaided attempt before the AI step and add an independent transfer task afterwards; the sequence, not the chatbot, is the transferable part of this design.
+- **Programming instructors.** Put the unaided attempt before the AI step and add an independent transfer task afterwards; the sequence, not the [[conversational-ai|chatbot]], is the transferable part of this design.
 - **Curriculum designers.** Build the verification stage into the assessed work, because a final grade drawn only from the assisted stage measures the tool rather than the student.
 - **Researchers.** Report paired and between-student effect sizes with their denominators, as these authors do, since the same data can yield 0.70 or 0.33 depending on the standardizer.
 - **Administrators.** Treat the 2.50-point gain as feasibility evidence, not effect evidence, and fund a parallel-group comparison before scaling the protocol across a program.
@@ -68,7 +72,7 @@ Most statistically significant changes concerned similarity between the question
 ## Limitations
 
 - A single group of 22 matched students in one Kazakh-language technical and vocational college, with 23 students in the first period and scores concentrated at the upper end of the scale, so the sample is small, specific, and vulnerable to ceiling compression.
-- The two periods covered different course modules with no common standardized examination, and the AI-supported period came later in the academic year, so maturation, accumulated experience, and a holiday interruption are confounded with the method.
+- The two periods covered different course modules with no common standardized [[summative-assessment|examination]], and the AI-supported period came later in the academic year, so maturation, accumulated experience, and a holiday interruption are confounded with the method.
 - There was no concurrent control group, the same instructor graded both periods, and grading was not independent or blinded; final grades came from different assessments without identical component weights.
 - Performance at each stage of the model was not measured, so the gain cannot be attributed to the model as a whole or to any step within it.
 - The answer-selection experiment was not deployed in the pilot and reached exact-match accuracy below one percent at rank one, so that component is not yet usable.

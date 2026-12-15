@@ -1,7 +1,7 @@
 ---
 title: "Beyond AI literacy: Development and validation of the university teacher AI leadership scale"
 created: "2026-12-08T02:32:06-05:00"
-updated: "2026-12-08T02:32:06-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-ai-competency, teacher-role]
 pedagogy: [professional-training]
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Xie, Phumpatrakom, and Lu developed a 30-item scale for university teachers' perceived influence over how colleagues, students, and institutions understand, adopt, and [[governance|govern]] [[generative-ai|generative AI]]. Their University Teacher AI Leadership Scale (UTAILS) separates strategic direction, academic-practice guidance, capacity building, and responsible governance, and the four-domain structure held in exploratory and confirmatory samples. The scale is a measurement proposal, not evidence that these leadership practices improve teaching or institutional decisions.
+> **Synthesis:** Xie, Phumpatrakom, and Lu developed a 30-item scale for [[teacher-role|university teachers]]' perceived influence over how colleagues, students, and institutions understand, adopt, and [[governance|govern]] [[generative-ai|generative AI]]. Their University Teacher AI Leadership Scale (UTAILS) separates strategic direction, academic-practice guidance, capacity building, and responsible governance, and the four-domain structure held in exploratory and confirmatory samples. The scale is a [[educational-measurement|measurement]] proposal, not evidence that these leadership practices improve teaching or institutional decisions.
 
 ## Key Findings
 
@@ -36,23 +40,23 @@ source_depth: full text
 4. **Reliability was high within each domain.** Internal-consistency and composite-reliability estimates exceeded conventional thresholds, and average variance extracted was strong for all four domains.
 5. **The domains were empirically distinguishable within the scale.** Factor correlations were low and heterotrait–monotrait ratios were well below the usual descriptive cutoff, although no external AI-literacy measure was administered.
 6. **Gender invariance held under the tested model.** Configural, metric, scalar, and strict invariance constraints produced little change in fit across men and women in the confirmatory sample.
-7. **The validation stops short of external evidence.** All items are self-reports of perceived practice, the samples were nonprobability, and the authors did not test whether scores predict observed leadership, colleague learning, or institutional decisions.
+7. **The [[assessment-validity|validation]] stops short of external evidence.** All items are [[self-report-measures|self-reports]] of perceived practice, the samples were nonprobability, and the authors did not test whether scores predict observed leadership, colleague learning, or institutional decisions.
 
 ## What the scale measures
 
-UTAILS defines university teacher AI leadership as teachers' professional influence on how students, colleagues, academic teams, and institutions understand, adopt, and govern AI in academic work. The definition deliberately separates influence from [[ai-literacy|AI literacy]] and from generic [[teacher-ai-competency|AI competence]]: a teacher can evaluate AI output well without helping colleagues redesign assessment or participating in institutional policy.
+UTAILS defines university teacher AI leadership as teachers' professional influence on how students, colleagues, academic teams, and institutions understand, adopt, and govern AI in academic work. The definition deliberately separates influence from [[ai-literacy|AI literacy]] and from generic [[teacher-ai-competency|AI competence]]: a teacher can evaluate AI output well without helping colleagues redesign [[assessment|assessment]] or participating in [[educational-policy-ai|institutional policy]].
 
-The four domains are AI Strategic Leadership (eight items), AI Academic Practice Leadership (eight items), AI Capacity-Building Leadership (seven items), and Responsible AI Governance Leadership (seven items). Strategic items concern shared goals, risk interpretation, and communication of expectations. Academic-practice items concern demonstrating teaching approaches, advising colleagues on assessment, and negotiating responsible research practices. Capacity-building items concern mentoring, identifying learning needs, sharing resources, and sustaining development. Governance items concern disclosure expectations, privacy, integrity norms, accountability, and consultation.
+The four domains are AI Strategic Leadership (eight items), AI Academic Practice Leadership (eight items), AI Capacity-Building Leadership (seven items), and Responsible AI Governance Leadership (seven items). Strategic items concern shared goals, risk interpretation, and communication of expectations. Academic-practice items concern demonstrating teaching approaches, advising colleagues on assessment, and negotiating responsible research practices. Capacity-building items concern mentoring, identifying learning needs, sharing resources, and sustaining development. Governance items concern disclosure expectations, [[privacy|privacy]], integrity norms, accountability, and consultation.
 
 The items are first-person statements about specific academic practices, written without named AI products. Respondents use a six-category agreement scale from 0 (strongly disagree) to 5 (strongly agree), with all items positively keyed. Higher scores indicate stronger endorsement of the practice, not its frequency or effectiveness.
 
 ## How the instrument was developed
 
-Item generation began with a literature review and semi-structured interviews with 28 university teachers from six Chinese provinces. Fourteen were women and fourteen men; eight held a formal leadership role and twenty did not. Teaching experience averaged 15.25 years. The interviews asked when teachers had influenced AI-related practice, who was involved, and in what academic or organizational setting.
+Item generation began with a [[meta-analysis-systematic-review|literature review]] and semi-structured interviews with 28 university teachers from six Chinese provinces. Fourteen were women and fourteen men; eight held a formal leadership role and twenty did not. Teaching experience averaged 15.25 years. The interviews asked when teachers had influenced AI-related practice, who was involved, and in what academic or organizational setting.
 
 The initial pool contained 42 statements. Three experts reviewed them for conceptual relevance, clarity, redundancy, and coverage, and fifteen additional teachers completed cognitive interviews about wording and response options. The combined process removed twelve statements and retained 30 for factor analysis.
 
-Two independent samples completed the same questionnaire. The exploratory sample contained 406 teachers; the confirmatory sample contained 521. Both were recruited from higher education institutions in six provinces and included teachers with and without formal leadership responsibilities. The authors describe the samples as purposive rather than nationally representative. All responses were complete and within the permitted range.
+Two independent samples completed the same questionnaire. The exploratory sample contained 406 teachers; the confirmatory sample contained 521. Both were recruited from [[higher-ed|higher education]] institutions in six provinces and included teachers with and without formal leadership responsibilities. The authors describe the samples as purposive rather than nationally representative. All responses were complete and within the permitted range.
 
 ## What the validation shows
 
@@ -66,7 +70,7 @@ Cronbach's alpha ranged from .945 to .965 across domains, composite reliability 
 
 The paper is a Research Square preprint and has not completed peer review. Its validation is internal: it shows that the 30 items cohere into four distinguishable domains and that the structure is stable across the exploratory and confirmatory samples and across gender. It does not show that the scale predicts anything outside itself.
 
-The authors are explicit about the missing evidence. No external criterion measure was administered, so incremental validity beyond AI literacy or existing competence measures is untested. All items are positively worded self-reports, which can reflect confidence, acquiescence, or socially desirable self-presentation. The samples are nonprobability groups from six Chinese provinces, and the authors do not claim national representativeness. The cross-sectional design cannot show that leadership practices cause better teaching, stronger collegial learning, or more effective governance. Test–retest reliability and responsiveness to professional development remain unexamined.
+The authors are explicit about the missing evidence. No external criterion measure was administered, so incremental validity beyond AI literacy or existing competence measures is untested. All items are positively worded self-reports, which can reflect confidence, acquiescence, or socially desirable self-presentation. The samples are nonprobability groups from six Chinese provinces, and the authors do not claim national representativeness. The cross-sectional design cannot show that leadership practices cause better teaching, stronger collegial learning, or more effective governance. Test–retest reliability and responsiveness to [[educational-development|professional development]] remain unexamined.
 
 The domain scores also carry an opportunity interpretation. A teacher may endorse governance items less because they lack access to institutional decision-making, not because they are less willing to contribute. The authors recommend using profiles for developmental discussion rather than high-stakes personnel decisions until institutional, disciplinary, and role invariance are tested.
 

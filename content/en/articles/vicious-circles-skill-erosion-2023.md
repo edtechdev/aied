@@ -1,7 +1,7 @@
 ---
 title: "The Vicious Circles of Skill Erosion: A Case Study of Cognitive Automation"
 created: "2026-12-11T13:13:29-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 doi: "10.17705/1jais.00829"
 published: "2023"
@@ -24,9 +24,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Rinta-Kahila et al. (2023) reconstruct how an accounting firm lost the skill to manage fixed assets over seven years of using automation, then discovered the loss when the software was replaced. Drawing on interviews with accountants, managers, and the vendor, the authors model a vicious circle: the system worked reliably, so staff stopped attending to how it worked; the firm saw no reason to enforce training; and the skill the software had taken over disappeared. The loss stayed invisible until a new system exposed the gap, leaving accountants unable to produce reports they were legally responsible for; the authors call it latent because no operational record showed the difference. Reliability is what kept the erosion hidden while the software worked. The lesson for a school or district is not that automation is bad, but that reliability removes the feedback that would keep a skill alive. This is a single case in one firm, modeled from retrospective interviews.
+> **Synthesis:** Rinta-Kahila et al. (2023) reconstruct how an accounting firm lost the skill to manage fixed assets over seven years of using automation, then discovered the loss when the software was replaced. Drawing on interviews with accountants, managers, and the vendor, the authors model a vicious circle: the system worked reliably, so staff stopped attending to how it worked; the firm saw no reason to enforce [[professional-training|training]]; and the skill the software had taken over disappeared. The loss stayed invisible until a new system exposed the gap, leaving accountants unable to produce reports they were legally responsible for; the authors call it latent because no operational record showed the difference. Reliability is what kept the erosion hidden while the software worked. The lesson for a [[k-12|school]] or district is not that automation is bad, but that reliability removes the [[feedback|feedback]] that would keep a skill alive. This is a single case in one firm, modeled from retrospective interviews.
 
 ## Key Findings
 
@@ -48,7 +52,7 @@ Skill erosion is modeled as a competition between two responses to the same burd
 
 ## Why it matters beyond accounting
 
-The case adds a lag to offloading. A decision to rely on a tool is paid at the next unaided attempt; a stock of such decisions is paid years later, often by someone who never made them. It also separates [[deskilling]] as a managerial strategy from skill erosion as an unintended by-product of reliability. For schools, the parallel is any tool that plans, grades, writes feedback, or keeps records: the question is not whether it works, but who can do the task unaided if it is withdrawn. The case also runs the mechanism backward, its strongest evidence. Once aware, the firm made training mandatory, ran workshops, wrote manuals, and moved knowledge from the team leader into the team; skill levels recovered by 2017. A correlation would not predict that recovery, but a slack link being tightened would. The model cannot give magnitude: it is a conceptual diagram, not an estimated one. The three facets — activity awareness, competence maintenance, and output assessment — also give an [[assessment]] starting point, because they are observable before the loss is irreversible and make [[metacognition]] visible.
+The case adds a lag to [[cognitive-offloading|offloading]]. A decision to rely on a tool is paid at the next unaided attempt; a stock of such decisions is paid years later, often by someone who never made them. It also separates [[deskilling]] as a managerial strategy from skill erosion as an unintended by-product of reliability. For schools, the parallel is any tool that plans, grades, writes feedback, or keeps records: the question is not whether it works, but who can do the task unaided if it is withdrawn. The case also runs the mechanism backward, its strongest evidence. Once aware, the firm made training mandatory, ran workshops, wrote manuals, and moved knowledge from the team leader into the team; skill levels recovered by 2017. A correlation would not predict that recovery, but a slack link being tightened would. The model cannot give magnitude: it is a conceptual diagram, not an estimated one. The three facets — activity awareness, competence maintenance, and output assessment — also give an [[assessment]] starting point, because they are observable before the loss is irreversible and make [[metacognition]] visible.
 
 ## What this means for practice
 

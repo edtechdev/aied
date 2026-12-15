@@ -1,7 +1,7 @@
 ---
 title: "Exploring the Factors Influencing Artificial Intelligence Adoption among Gen Z University Students: the Role of Self-Efficacy and Perceived Trust"
 created: "2026-12-08T04:41:49-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 pedagogy: [self-efficacy]
 technology: [technology-acceptance-model, generative-ai]
@@ -20,6 +20,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-12-08"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -46,7 +50,7 @@ The instrument adapted 28 items across eight constructs: performance expectancy,
 
 The structural model fit the data acceptably (χ²/df = 2.392, CFI = 0.940, TLI = 0.932, RMSEA = 0.063, SRMR = 0.056). Performance expectancy predicted intention at 0.292 (p = .001), self-efficacy at 0.362 (p < .001), and perceived trust at 0.141 (p = .006). Effort expectancy (0.163, p = .108) and social influence (0.041, p = .437) did not reach significance. Behavioral intention predicted use at 0.739 (p < .001).
 
-The authors read the social-influence null as a generational shift: Gen Z may weigh personal efficacy and expected performance more than what peers or instructors think they should do. That interpretation is plausible but not tested against a comparison generation. The trust result is more concrete: students who believed AI was reliable, honest, and safe for learning were more willing to use it, even after accounting for performance expectations and self-efficacy.
+The authors read the social-influence null as a generational shift: Gen Z may weigh personal efficacy and expected performance more than what peers or [[teacher-role|instructors]] think they should do. That interpretation is plausible but not tested against a comparison generation. The trust result is more concrete: students who believed AI was reliable, honest, and safe for learning were more willing to use it, even after accounting for performance expectations and self-efficacy.
 
 The multigroup results were mixed. Gender produced no significant differences on any tested path. Course major moderated performance expectancy and trust: both predicted intention for non-engineering students (0.357 and 0.262) but not for engineering students (0.215 and 0.039). Self-efficacy was significant in both groups (0.251 and 0.424), and the difference was not reliable. For experience, the paper reports larger coefficients for the less-experienced group on performance expectancy (0.338 versus 0.146), self-efficacy (0.212 versus 0.434), and trust (0.237 versus 0.096), but the difference p-values are .383, .060, and .237. Only the self-efficacy difference approaches conventional significance, so the text's claim that experience moderates every relationship outruns its table.
 

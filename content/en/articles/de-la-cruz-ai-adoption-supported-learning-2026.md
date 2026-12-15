@@ -1,7 +1,7 @@
 ---
 title: "From AI adoption to AI-supported learning: perceived usefulness, student engagement, and perceived academic performance in a post-adoption model"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-09T12:00:00-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["De La Cruz Mendoza, F. A.", "Talledo Monroy, B.", "Berrios Fernandez, E. P."]
 published: "2026"
@@ -25,20 +25,24 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** De La Cruz Mendoza, Talledo Monroy and Berrios Fernandez (2026) test a post-adoption model in which established AI use is associated with perceived usefulness, which is in turn associated with engagement and perceived academic performance. A cross-sectional survey of 467 undergraduate engineering students at a Peruvian university was analyzed with covariance-based structural equation modeling, with frequency of AI use entered as a behavioral-intensity covariate. All six direct paths were significant: AI use to perceived usefulness (0.935), usefulness to engagement (0.521) and to perceived performance (0.297), engagement to perceived performance (0.257), and frequency of use to engagement (0.396) and to perceived performance (0.456). The specific sequential indirect association was 0.093, with a bootstrap interval of [0.060, 0.139], and the model explained 91.7 percent of the in-sample variance in perceived performance. The authors are explicit that this is a [[self-report-measures|self-reported]] perceptual outcome measured at the same occasion as its predictors. For [[technology-acceptance-model|technology acceptance]] and [[student-engagement]], the contribution is a model of what happens after adoption, not a claim that use improves achievement.
+> **Synthesis:** De La Cruz Mendoza et al. (2026) test a post-adoption model in which established AI use is associated with perceived usefulness, which is in turn associated with engagement and perceived academic performance. A cross-sectional survey of [[undergraduate-education|undergraduate]] engineering students at a Peruvian [[higher-ed|university]] was analyzed with structural equation modeling, with frequency of AI use entered as a behavioral-intensity covariate. All six direct paths were positive, and the model explained most of the variance in perceived performance; the specific sequence from use through usefulness and engagement was also supported. The authors are explicit that this is a [[self-report-measures|self-reported]] perceptual outcome measured at the same occasion as its predictors, and that the constructs overlap too closely for the coefficients to carry causal weight. For [[technology-acceptance-model|technology acceptance]] and [[student-engagement]], the contribution is a model of what happens after adoption, not a claim that use improves achievement. The authors present the model as a post-adoption reframing, not a replication of acceptance research.
 
 ## Key Findings
 
-1. **AI use and perceived usefulness were nearly the same variable.** AI use was associated with perceived usefulness at 0.935, the largest coefficient in the model, and the authors report a heterotrait–monotrait ratio of 0.908 for that pair, above the 0.90 criterion they adopt.
-2. **Usefulness predicted both engagement and perceived performance.** Perceived usefulness was associated with engagement at 0.521 and with perceived academic performance at 0.297.
-3. **Engagement predicted perceived performance independently.** Engagement was associated with perceived performance at 0.257, while frequency of AI use showed associations of 0.396 with engagement and 0.456 with perceived performance.
-4. **Frequency, not integration, carried the largest total association with perceived performance.** Frequency of use had a total association of 0.558 with perceived performance, against 0.431 for perceived usefulness and 0.403 for AI use through downstream pathways.
-5. **The proposed sequence was statistically supported.** The specific indirect association from AI use through usefulness and engagement to perceived performance was 0.093, with an interval excluding zero, and the product of the three standardized paths was approximately 0.125.
-6. **All six direct hypotheses were supported in a well-fitting model.** Fit was a chi-square to degrees-of-freedom ratio of 2.45, a comparative fit index of 0.984, a Tucker–Lewis index of 0.978, and a root mean square error of approximation of 0.056.
-7. **Discriminant validity was not established for several pairs.** Beyond the AI use and usefulness pair, the heterotrait–monotrait ratios were 0.913 for usefulness and perceived performance and 0.930 for perceived performance and frequency, while the latent correlation between AI use and frequency of use was 0.903.
+1. **AI use and perceived usefulness were nearly the same variable.** The two constructs ran so close together that the authors' own discriminant test flagged the pair, suggesting students rate the tool they use and the tool they find useful as one thing.
+2. **Usefulness predicted both engagement and perceived performance.** Students who found AI more useful also reported more engagement and better perceived academic performance, with the usefulness–engagement link the stronger of the two.
+3. **Engagement predicted perceived performance independently.** Even allowing for usefulness and frequency of use, engagement still tracked perceived performance, while frequency of use also showed its own association with both engagement and performance.
+4. **Frequency carried the largest total association with perceived performance.** How often students used AI mattered more in total than how useful they found it or how deeply they had integrated it into their study.
+5. **The proposed sequence was statistically supported.** The path from use through usefulness and engagement to perceived performance held together, though the authors stress it is a theoretical ordering rather than temporal mediation.
+6. **All six direct hypotheses were supported in a well-fitting model.** The measurement and structural model met the authors' fit criteria, which is why they keep interpreting the paths despite the overlap among constructs.
+7. **Discriminant validity was not established for several pairs.** Several construct pairs were empirically too close — use with usefulness, usefulness with performance, and frequency with both — so the coefficients travel with that caveat.
 
 ## A post-adoption model that runs the acceptance sequence backwards
 

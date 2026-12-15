@@ -2,7 +2,7 @@
 title: "Beyond AI literacy: A curriculum architecture for developing AI-augmented disciplinary judgement in management education"
 source_url: "https://doi.org/10.1016/j.ijme.2026.101606"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2027"
 sources: ['raw/papers/thai-ai-disciplinary-judgement-management-2027.md']
@@ -23,15 +23,19 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Thai (2027) argues that teaching management students generic [[ai-literacy|AI literacy]] cannot produce what employers now ask for: graduates who can defend a decision that AI helped make. The paper is conceptual — no students, no trial, no data — and builds a program-level architecture from evaluative judgment theory and the automation–augmentation paradox. Its unit is the professional decision rather than the tool, so the design is meant to survive changes in software. In a marketing illustration it names ten knowledge clusters, eleven skill clusters, five decision domains and two cross-cutting dimensions, and sequences them across a degree as introduce, develop and assure. Assessment moves from the finished artifact to a five-part record of process, ending in a recommendation a named stakeholder could act on. Every element is labeled as derived, illustrative or awaiting validation, and the author concedes that a well-kept record can become a performance of judgment rather than evidence of it.
+> **Synthesis:** Thai (2027) argues that teaching [[business-education|management students]] generic [[ai-literacy|AI literacy]] cannot produce what employers now ask for: graduates who can defend a decision that AI helped make. The paper is conceptual — no students, no trial, no data — and builds a program-level architecture from [[evaluative-judgment|evaluative judgment]] theory and the automation–augmentation paradox. Its unit is the professional decision rather than the tool, so the design is meant to survive changes in software. In a marketing illustration it names ten knowledge clusters, eleven skill clusters, five decision domains and two cross-cutting dimensions, and sequences them across a degree as introduce, develop and assure. [[assessment|Assessment]] moves from the finished artifact to a five-part record of process, ending in a recommendation a named [[stakeholders|stakeholder]] could act on. Every element is labeled as derived, illustrative or awaiting validation, and the author concedes that a well-kept record can become a performance of judgment rather than evidence of it.
 
 ## Key Findings
 
 1. **The gap is a standard, not a body of knowledge.** Students can know that models fabricate and still be unable to say whether a forecast is defensible, a shortlist fair or a campaign manipulative.
 2. **Decisions, not tools, are the organizing unit.** The architecture groups capability by the professional decision that AI mediates, so it is meant to outlast changes in software.
-3. **Every decision is taught under two cross-cutting rules.** Governance covers privacy, bias and accountability; auditability covers what the AI did, what was rejected and what stayed human.
+3. **Every decision is taught under two cross-cutting rules.** [[governance|Governance]] covers [[privacy|privacy]], bias and accountability; auditability covers what the AI did, what was rejected and what stayed human.
 4. **A domain counts as covered only if both are assessed inside it.** The matrix rule stops a dimension that every subject mentions from being assured by none of them.
 5. **Assessment moves from artifact to a record of process.** Students submit a decision brief, an audit trail, validation evidence, a governance declaration and a practitioner-ready recommendation.
 6. **One page written without AI carries individual marks.** Each student defends a validation choice in a supervised session, so a team cannot submit a trail no individual could defend.
@@ -45,7 +49,7 @@ The case against generic literacy is narrower than the title. The construct pres
 
 ## Three layers and a matrix rule
 
-The analytical layer names the knowledge and skills a graduate needs; the curriculum layer groups them into professional decision domains; the assessment layer is where evidence of judgment is produced. The grouping rule is the portable part: instead of listing tools, the program names the decisions where AI changes what a graduate must know, do, judge and justify, and every subject maps onto one of those domains. Marketing yields five — customer insight, strategy, campaign and brand, AI-mediated discovery, data and measurement — crossed by two dimensions: governance, and human–AI collaboration and auditability. A domain counts as covered only when both are assessed within it, which prevents the common failure where every subject mentions ethics and none examines it.
+The analytical layer names the knowledge and skills a graduate needs; the curriculum layer groups them into professional decision domains; the assessment layer is where evidence of judgment is produced. The grouping rule is the portable part: instead of listing tools, the program names the decisions where AI changes what a graduate must know, do, judge and justify, and every subject maps onto one of those domains. Marketing yields five — customer insight, strategy, campaign and brand, AI-mediated discovery, data and measurement — crossed by two dimensions: governance, and [[human-ai-collaboration|human–AI collaboration]] and auditability. A domain counts as covered only when both are assessed within it, which prevents the common failure where every subject mentions [[ethics|ethics]] and none examines it.
 
 Sequencing runs introduce, develop, assure across a degree, with the explicit warnings that capability must not be confined to digital or analytics subjects, and that no single subject must be left responsible for assuring it. The same logic applies to a discipline outside marketing: a four-step translation is offered, with the caveat that the evidence base in some fields is thinner and must be declared.
 
@@ -53,7 +57,7 @@ Sequencing runs introduce, develop, assure across a degree, with the explicit wa
 
 The assessment spine follows from one premise: judgment is visible only in process. Framing a problem leaves a decision brief; interpreting output leaves validation evidence; managing exceptions leaves an AI-use audit trail; governing consequences leaves a governance declaration; owning the decision leaves a recommendation to a named stakeholder. In the illustrative task, teams of three advise a retail chain on personalizing offers, with AI allowed for analysis and drafting but not for the recommendation; each student then writes a one-page justification without AI, and individual components carry about a third of the mark.
 
-The author then undercuts his own instrument. None of the five components is conclusive: a validation memo can be drafted with the tools it documents, and an audit trail can be generated by the system it records. The answer is triangulation — reading components against each other, per-student justifications, sampled oral defense — plus a rule that forbids padding. The deeper risk is performativity: when the record becomes the object of evaluation, people learn to produce the record rather than the practice. That risk is named, not solved. The architecture belongs to the [[assessment-validity|assessment validity]] argument that a polished artifact no longer evidences learning, moved to the program level where [[curriculum-design|curriculum design]] and accreditation operate.
+The author then undercuts his own instrument. None of the five components is conclusive: a validation memo can be drafted with the tools it documents, and an audit trail can be generated by the system it records. The answer is triangulation — reading components against each other, per-student justifications, sampled [[oral-assessment|oral defense]] — plus a rule that forbids padding. The deeper risk is performativity: when the record becomes the object of evaluation, people learn to produce the record rather than the practice. That risk is named, not solved. The architecture belongs to the [[assessment-validity|assessment validity]] argument that a polished artifact no longer evidences learning, moved to the program level where [[curriculum-design|curriculum design]] and accreditation operate.
 
 ## What this means for practice
 

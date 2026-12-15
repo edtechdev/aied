@@ -1,7 +1,7 @@
 ---
 title: "Offline LLM Math Tutors for Low-Resource Students: Reasoning Reliability, Retrieval Grounding, and Quantization"
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 sources: ['raw/papers/offline-llm-math-tutors-low-resource-2026.md']
 confidence: medium
@@ -27,9 +27,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Cervera (2026) tested whether small [[llm|language models]], compressed to 4-bit precision and run without an internet connection, can serve as math tutors for students whose schools have neither reliable internet nor modern hardware, and whether feeding the model solved examples before it answers makes it more reliable. Across a set of open models, retrieval helped some, made little difference to others, and hurt one — a pattern that followed the model rather than its size. The best configuration answered about half of the step-by-step arithmetic tutorials it was given. The thesis concludes that an offline tutor is feasible on ordinary hardware but wrong too often to be left alone with a student, and that a teacher or student should check its working. The finding is a warning against treating an offline [[intelligent-tutoring|AI tutor]] as a solved problem: a school that buys one still has to choose the model and check its answers. No students or teachers took part, so whether it helps anyone learn is untested.
+> **Synthesis:** Cervera (2026) tested whether small [[llm|language models]], compressed to 4-bit precision and run without an internet connection, can serve as [[math-education|math tutors]] for students whose schools have neither reliable internet nor modern hardware, and whether feeding the model [[worked-examples|solved examples]] before it answers makes it more reliable. Across a set of [[open-source|open]] models, [[rag|retrieval]] helped some, made little difference to others, and hurt one — a pattern that followed the model rather than its size. The best configuration answered about half of the step-by-step arithmetic tutorials it was given. The thesis concludes that an offline tutor is feasible on ordinary hardware but wrong too often to be left alone with a student, and that a [[teacher-role|teacher]] or student should check its working. The finding is a warning against treating an offline [[intelligent-tutoring|AI tutor]] as a solved problem: a school that buys one still has to choose the model and check its answers. No students or teachers took part, so whether it helps anyone learn is untested.
 
 ## Key Findings
 
@@ -47,7 +51,7 @@ The thesis starts from a practical gap: most AI tutoring tools assume a reliable
 
 ## What the models did
 
-Retrieval helped three models by a consistent margin on both splits, made little difference to four, and lowered accuracy for one. The averages were misleading: the overall gain was driven almost entirely by the three models that benefited. The strongest model, a 3.8-billion-parameter model with retrieval, answered about half the short-dialogue problems and fewer of the longer ones. Against published results for larger tutoring models on a related benchmark, even that best configuration fell below every model reported, including the smallest.
+Retrieval helped three models by a consistent margin on both splits, made little difference to four, and lowered accuracy for one. The averages were misleading: the overall gain was driven almost entirely by the three models that benefited. The strongest model, a 3.8-billion-parameter model with retrieval, answered about half the short-dialogue problems and fewer of the longer ones. Against published results for larger tutoring models on a related [[benchmark|benchmark]], even that best configuration fell below every model reported, including the smallest.
 
 Explanations were a softer target than answers. Because the explanation measure only checked for numbers shared with the reference, scores were far higher than answer accuracy, and the rate at which a model got the answer right through a disconnected explanation was under one in a hundred across all models. The author flags that limit: it shows models were not obviously rejecting their own reasoning, not that the reasoning was sound. The failure analysis shows why answer accuracy alone is not enough. One model's response to a bicycle-and-tire puzzle multiplied the bike count instead of the tire count and compounded the error; the strongest model reasoned correctly through four steps and then ran out of its 256-token generation limit before stating the answer, and was scored wrong. Duplicate problems in the corpus also meant an early version of the retrieval step could serve a problem as its own example; the author found this and reran everything on a de-duplicated corpus.
 
@@ -59,8 +63,8 @@ An offline tutor that is wrong half the time is not a tutor. It is closer to a s
 
 - **Instructional designers.** Treat an offline model as a worked-example or hint source that a teacher has checked, not a replacement for a tutor; test candidates on local problem sets with and without retrieval.
 - **Instructors.** Ask students to compare the model's steps with the textbook solution and to say where it goes wrong; that is the skill the tool can support now.
-- **Policymakers.** Offline models lower the hardware and connectivity bar, but procurement should require a local accuracy check in the language and curriculum they will be used in.
-- **Researchers.** The evaluation needs real learners, a step-level check of reasoning rather than number overlap, and validation on the hardware the tool is meant to run on.
+- **Policymakers.** Offline models lower the hardware and connectivity bar, but procurement should require a local accuracy check in the language and [[curriculum-design|curriculum]] they will be used in.
+- **Researchers.** The evaluation needs real [[learners|learners]], a step-level check of reasoning rather than number overlap, and validation on the hardware the tool is meant to run on.
 
 ## Limitations
 

@@ -2,7 +2,7 @@
 title: "Fostering Sustainable Entrepreneurship Education: How AI Literacy Shapes College Students' Entrepreneurial Psychological Resilience"
 source_url: "https://doi.org/10.3390/su182312423"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/chen-yang-ai-literacy-entrepreneurial-resilience-2026.md']
@@ -23,9 +23,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Chen and Yang (2026) surveyed 668 university students in China who had taken at least one entrepreneurship course and modeled a chain in which [[ai-literacy|AI literacy]] is associated with stronger entrepreneurial psychological resilience through feeling that the course was effective and through creativity. Every link was positive, but most of the association between AI literacy and resilience was direct: the two mediators carried only a small share, and the education-effectiveness link was the weakest. All four constructs were self-reported at one sitting, so the survey cannot establish order or cause. The resilience items were adapted from workplace research and students answered about simulated course setbacks rather than real ventures, which makes the outcome a measure of confidence, not of learning or of business survival in a real venture. It is best read as a hypothesis about where AI literacy might fit in a curriculum, not as evidence that teaching it produces resilient graduates.
+> **Synthesis:** Chen and Yang (2026) surveyed 668 [[higher-ed|university]] students in China who had taken at least one entrepreneurship course and modeled a chain in which [[ai-literacy|AI literacy]] is associated with stronger entrepreneurial psychological resilience through feeling that the course was effective and through [[creativity|creativity]]. Every link was positive, but most of the association between AI literacy and resilience was direct: the two mediators carried only a small share, and the education-effectiveness link was the weakest. All four constructs were [[self-report-measures|self-reported]] at one sitting, so the survey cannot establish order or cause. The resilience items were adapted from workplace research and students answered about simulated course setbacks rather than real ventures, which makes the outcome a measure of confidence, not of learning or of business survival in a real venture. It is best read as a hypothesis about where AI literacy might fit in a [[curriculum-design|curriculum]], not as evidence that teaching it produces resilient graduates.
 
 ## Key Findings
 
@@ -34,13 +38,13 @@ ai_assist:
 3. **Course effectiveness was the weak leg.** Students' view that their entrepreneurship course was effective was only weakly tied to their reported resilience in the model.
 4. **Creativity carried more than the course did.** Students who rated themselves more creative reported more resilience, and creativity followed AI literacy more strongly than course effectiveness did.
 5. **All of it is self-report at one moment.** Literacy, course quality, creativity and resilience were rated by the same students in one sitting, so order and cause are unknown.
-6. **The model is a hypothesis, not a finding.** The authors say the sequence needs longitudinal or experimental testing before anyone treats it as a pathway.
+6. **The model is a hypothesis, not a finding.** The authors say the sequence needs [[longitudinal-research|longitudinal]] or experimental testing before anyone treats it as a pathway.
 
 ## What was surveyed
 
-The sample was 668 students from 389 Chinese universities, each of whom had completed at least one entrepreneurship course or program and had some experience with AI tools. They answered an online questionnaire in Simplified Chinese in spring 2026, recruited through a survey platform using eligibility screening. Of 950 who started, 668 passed the attention checks and consistency screens. Most were undergraduates; about half studied natural sciences, half social sciences; just over half had a parent who had started a business.
+The sample was 668 students from 389 Chinese universities, each of whom had completed at least one [[business-education|entrepreneurship course]] or program and had some experience with AI tools. They answered an online questionnaire in Simplified Chinese in spring 2026, recruited through a survey platform using eligibility screening. Of 950 who started, 668 passed the attention checks and consistency screens. Most were undergraduates; about half studied natural sciences, half social sciences; just over half had a parent who had started a business.
 
-Each construct was measured with an established scale: AI literacy as a second-order construct covering awareness, use, evaluation and ethics; entrepreneurship education effectiveness as students' view that the course showed them what entrepreneurs do and how; creativity as self-rated ability to generate novel ideas and try new approaches; and entrepreneurial psychological resilience as six items adapted from a workplace resilience scale. The instructions asked students to answer about coursework and simulated projects, not jobs. The model was estimated with partial least squares structural equation modeling, controlling for gender, age, hometown, major, university level, educational stage and family business background.
+Each construct was measured with an established scale: AI literacy as a second-order construct covering awareness, use, evaluation and [[ethics|ethics]]; entrepreneurship education effectiveness as students' view that the course showed them what entrepreneurs do and how; creativity as self-rated ability to generate novel ideas and try new approaches; and entrepreneurial psychological resilience as six items adapted from a workplace resilience scale. The instructions asked students to answer about coursework and simulated projects, not jobs. The model was estimated with partial least squares structural equation modeling, controlling for gender, age, hometown, major, university level, educational stage and family business background.
 
 ## What the model showed
 

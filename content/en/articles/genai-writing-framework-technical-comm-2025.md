@@ -2,7 +2,7 @@
 title: "How to Write With GenAI: A Framework for Using Generative AI to Automate Writing Tasks in Technical Communication"
 source_url: "https://doi.org/10.1177/00472816251332208"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/genai-writing-framework-technical-comm-2025.md']
@@ -21,13 +21,17 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Getto et al. (2026) propose a task-based framework for using generative AI in technical communication writing, built on a human-in-the-loop model in which the writer stays the final authority over every output. The writer lists the tasks in a project, tests each against four questions — is it measurable and achievable, does it need current specialist knowledge, must the model convincingly play a human expert, can the writer state the standard in advance — and automates only what passes. Rule-governed work such as grammar and style, formatting, templates, metadata and boilerplate is the reliable ground; verifying new technical details or speaking as a subject-matter expert is not. Four heuristics — defining tasks, prompting, quality control and scaling — are decision points rather than stages. The authors write from technical communication scholarship and practice, and the examples come from their own writing sessions. It is a framework illustrated with the authors' own examples, not an evaluation.
+> **Synthesis:** Getto et al. (2026) propose a task-based framework for using [[generative-ai|generative AI]] in [[technical-and-professional-writing|technical communication]] writing, built on a [[human-in-the-loop-ai|human-in-the-loop]] model in which the writer stays the final authority over every output. The writer lists the tasks in a project, tests each against four questions — is it measurable and achievable, does it need current specialist knowledge, must the [[llm|model]] convincingly play a human expert, can the writer state the standard in advance — and automates only what passes. Rule-governed work such as grammar and style, formatting, templates, metadata and boilerplate is the reliable ground; verifying new technical details or speaking as a subject-matter expert is not. Four heuristics — defining tasks, prompting, quality control and scaling — are decision points rather than stages. The authors write from technical communication scholarship and practice, and the examples come from their own writing sessions. It is a framework illustrated with the authors' own examples, not an evaluation.
 
 ## Key Findings
 
-1. **The unit of analysis is the task, not the tool.** Writing is broken into discrete tasks that can be listed and sorted, and each is judged separately for whether a model can carry it.
+1. **The unit of analysis is the task, not the tool.** [[writing-education|Writing]] is broken into discrete tasks that can be listed and sorted, and each is judged separately for whether a model can carry it.
 2. **Suitability is settled before any prompt is written.** Four diagnostic questions — measurable and achievable, current domain knowledge, high-fidelity human role, stateable standard — decide which tasks enter the workflow.
 3. **Rule-governed work is the reliable ground.** Grammar and style checking, formatting, templates, metadata, terminology consistency and boilerplate are strong candidates because the standard can be stated in advance.
 4. **The four heuristics are not a pipeline.** Defining tasks, prompting, quality control and scaling recur across a project; prompting may begin while tasks are still being sorted.
@@ -50,13 +54,13 @@ Read closely, though, the boundary is drawn by the writer's specification work r
 
 Prompting is one heuristic among four: the framework treats [[prompt-engineering|prompt engineering]] as necessary but not sufficient, and it is not a license to treat prompt craft as the whole skill. Quality control is verification against sources external to the model rather than a reread, because these systems produce language that imitates human speech rather than language that tracks truth.
 
-There is no study here: no sample, no comparison condition, no measured outcome for accuracy, speed or quality. The worked examples are the authors' own ChatGPT sessions from December 2024, and the tables of suitable and unsuitable tasks rest on their combined experience and one stated rule — automate what is rote and structured. The analysis draws on O*NET and Bureau of Labor Statistics task lists for technical writers and sets aside technical editing, content strategy, instructional design and user experience.
+There is no study here: no sample, no comparison condition, no measured outcome for accuracy, speed or quality. The [[worked-examples|worked examples]] are the authors' own ChatGPT sessions from December 2024, and the tables of suitable and unsuitable tasks rest on their combined experience and one stated rule — automate what is rote and structured. The analysis draws on O*NET and Bureau of Labor Statistics task lists for technical writers and sets aside technical editing, content strategy, instructional design and user experience.
 
 ## What this means for practice
 
 - **Technical writers.** Inventory a project's tasks before opening a model, and write the acceptance criterion for each; a task with no stated standard is not ready to delegate.
 - **Instructional designers.** Assign the task inventory as the deliverable, so students practice the judgment the framework depends on instead of prompt wording alone.
-- **Instructors.** Use the teaching tables as a starting list — syllabi, rubrics, handouts, activity sheets — but have students verify anything that depends on current subject knowledge outside the model.
+- **Instructors.** Use the teaching tables as a starting list — syllabi, [[rubrics|rubrics]], handouts, activity sheets — but have students verify anything that depends on current subject knowledge outside the model.
 - **Editors.** Verify against a source outside the model, using style guides, regulatory documents and targeted expert review rather than a second read of the same draft.
 - **Documentation managers.** Treat scale as a reward for oversight: widen automation only where the review step is already reliable and staffed.
 

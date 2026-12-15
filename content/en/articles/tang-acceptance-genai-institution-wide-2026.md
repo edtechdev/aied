@@ -2,7 +2,7 @@
 title: "Modeling Students' Acceptance of Generative Artificial Intelligence in Higher Education: Evidence From an Institution-Wide Initiative"
 doi: "10.1002/fer3.70060"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Hengtao Tang", "Sicheng Wang", "Gareth Rees-White", "Yanfeng Xu", "Oz Ince", "Michael Stoeltzner", "Allison Byxbe", "Shan Qiao", "Omar Roy", "Gloria Washington"]
 venue: "Future in Educational Research"
@@ -31,11 +31,15 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [technology-acceptance-model, student-experience, institutional-ai-infrastructure, academic-integrity, theories-and-frameworks, self-report-measures]
 connected_articles: [teo-ai-adoption-tertiary-meta-analysis-2026, lu-genai-acceptance-disciplinary-contexts-2026, alrahmi-org-drivers-ai-adoption-he-2026, akbaba-nursing-ai-experiences-tam-2026]
 ---
 
-> **Synthesis:** Tang et al. (2026) surveyed students who met [[generative-ai|generative AI]] in courses taught by faculty in a coordinated campus fellowship, to see what makes students willing to keep using it. Across nine fellows' courses at one university, students rated the tools easy to use but only moderately useful for their learning, and the study's structural model found that usefulness carried more weight than convenience in their attitudes and their intention to use. Ease of use mattered mainly because it made the tools seem more useful; its direct link to attitude was not significant. The authors read that as a sign that usability has become a baseline expectation, with students asking whether the tool adds value to their work. Because the design is one cross-sectional survey of self-reported intention in one semester at a single university, it shows how these students' views fit together, not whether the fellowship changed them or whether stated intention becomes use.
+> **Synthesis:** Tang et al. (2026) surveyed students who met [[generative-ai|generative AI]] in courses taught by faculty in a coordinated campus fellowship, to see what makes students willing to keep using it. Across nine fellows' courses at one [[higher-ed|university]], students rated the tools easy to use but only moderately useful for their learning, and the study's structural model found that usefulness carried more weight than convenience in their attitudes and their intention to use. Ease of use mattered mainly because it made the tools seem more useful; its direct link to attitude was not significant. The authors read that as a sign that [[usability-research|usability]] has become a baseline expectation, with students asking whether the tool adds value to their work. Because the design is one cross-sectional survey of [[self-report-measures|self-reported]] intention in one semester at a single university, it shows how these students' views fit together, not whether the fellowship changed them or whether stated intention becomes use.
 
 ## Key Findings
 
@@ -64,14 +68,14 @@ That pattern matters for how a program talks about its tools. A feature tour can
 
 The authors offer three explanations for the missing path. The first is a ceiling: almost everyone already finds generative AI easy to use, so ease has little room to explain differences in attitude. The second is mediation: ease may raise usefulness first, and the value a student then sees is what changes the evaluation. The third is that attitudes have other sources the model did not measure. The paper's literature review raises [[academic-integrity|academic integrity]], fairness, and acceptable use, and the authors note that perceived risk was never part of the model.
 
-The institutional setting is the study's distinctive contribution to the [[theories-and-frameworks|acceptance literature]]. Earlier work often sampled one course or one tool; here exposure was coordinated across several courses in different fields, which the authors argue helps students see discipline-specific applications and form a usefulness judgment rather than a novelty reaction. The design cannot test that claim, and the authors say so: a single-group, single-semester survey does not isolate the effect of the fellowship.
+The institutional setting is the study's distinctive contribution to the [[theories-and-frameworks|acceptance literature]]. Earlier work often sampled one course or one tool; here exposure was coordinated across several courses in different fields, which the authors argue helps students see [[discipline-specific-aied|discipline-specific]] applications and form a usefulness judgment rather than a novelty reaction. The design cannot test that claim, and the authors say so: a single-group, single-semester survey does not isolate the effect of the fellowship.
 
 ## What this means for practice
 
 - **Instructors.** Show how the tool improves a specific piece of work in your course before teaching features; usefulness, not a feature tour, is what predicts students' intention to use it.
 - **Faculty developers.** Treat ease of use as a floor rather than a goal. Spend workshop time on assignment design and on helping students see what changed in their work.
 - **Administrators.** Pair access and training with explicit guidance on integrity and acceptable use; the authors point to those concerns as missing from the model.
-- **Instructional designers.** Build generative AI into tasks where its contribution is visible and course-specific, such as feedback cycles or worked examples in the discipline.
+- **Instructional designers.** Build generative AI into tasks where its contribution is visible and course-specific, such as [[feedback|feedback]] cycles or [[worked-examples|worked examples]] in the discipline.
 - **Researchers.** Move beyond stated intention to actual use and multi-course samples; this study supports the shape of the model, not the effect of the fellowship.
 
 ## Limitations
@@ -80,7 +84,7 @@ The institutional setting is the study's distinctive contribution to the [[theor
 - The design is cross-sectional and self-reported, which can inflate relationships and cannot show whether stated intention becomes sustained use.
 - Students were nested within courses but that clustering was not modeled, and demographic variables were not entered as controls.
 - Perceived risk, social influence, and institutional trust were not measured; the authors propose them as additions for a fuller account.
-- The measurement model fit acceptably but not uniformly, and one fit index sat above the usual guideline.
+- The [[educational-measurement|measurement model]] fit acceptably but not uniformly, and one fit index sat above the usual guideline.
 
 ## Citation
 
