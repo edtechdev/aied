@@ -138,6 +138,14 @@ not part of `run-gates.py`; run it by hand on the date window (`--since YYYY-MM-
   in the window, not only the batch being edited. Fixing those links changes the candidate set for
   the concept screen: amend the existing entry for each touched article (`no_change` + `reason`),
   do not append a second record, and rerun `check-concept-screen.py --changed`.
+- **A green screen gate does not mean every discipline page was considered.** The gate sees only
+  `discipline:` values and inline links, so a missing field makes the page invisible to it. For
+  every article in the window, name the discipline page that owns its course, setting or training
+  pathway (a psychology course -> `psychology education`, an introductory programming course ->
+  `cs education`, adult ESL -> `english education`), confirm the field is set and the page appears
+  in the concept-screen entry, and fix any article where the page was never screened. A clean
+  `check-concept-screen.py` run on a page that omitted the field is a bookkeeping pass, not a
+  discipline decision.
 
 ## Support files
 

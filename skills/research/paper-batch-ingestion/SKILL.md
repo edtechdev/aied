@@ -201,6 +201,16 @@ skips the twins leaves 20–40 translated pages failing parity even though the E
   run `check-concept-screen.py`, and expect to patch the record once for the methods slug — that failure is
   a bookkeeping miss, not evidence of a weave you should add.
 - **Append the record through `yaml.safe_dump` and back it up first.** Reason strings carry apostrophes and quotes (`students' own`, `'keyword' 12`), so a hand-built single-quoted YAML block breaks parsing; load the list, append dictionaries, dump with `sort_keys=False`,  re-parse with a count assertion, and keep a backup because the file is gitignored.
+- **Name the discipline page from the study setting, not just from the written frontmatter.** The
+  gate can only see `discipline:` values and inline links, so an omitted field hides the page from
+  every check. For each article ask which discipline page owns the course, program, population or
+  training pathway (a third-year psychology course -> `psychology education`; an introductory
+  Python course -> `cs education`; adult ESL -> `english education`; counselor training ->
+  `psychology education`), set `discipline:` to that enum value and make sure the page appears in
+  the screen. If the enum has no honest value, still add the discipline page slug to the screen
+  manually with page evidence rather than letting the missing field stand as a no-change verdict.
+  A clean `run-gates.py` pass is not evidence that the discipline page was considered when the
+  field was never written.
 - **A later link repair enlarges that article's candidate set.** Adding body wikilinks to an
   already-screened page makes the new targets candidates; `check-concept-screen.py` then fails
   `N concept candidate(s) with no recorded decision`. Amend that article's EXISTING entry — add

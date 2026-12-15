@@ -1,7 +1,7 @@
 ---
 title: Psychology Education
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T13:38:30-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -21,7 +21,7 @@ ai_assist:
     date: "2026-12-15"
     agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
-connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
+connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026, toffolo-critical-ai-engagement-sotl-2026, li-resistance-feedback-counselor-training-2026]
 ---
 
 > **Psychology education** — the teaching of psychology as a discipline: the introductory and methods sequence, the undergraduate major, and the clinical and counseling training that leads to practice. It has the largest AI literature of any discipline in this base, and most of that literature does not study the psychology [[curriculum-design|curriculum]] at all. Psychology students are the most convenient sample in [[higher-ed|higher education]]. They supply the respondents for generic studies of [[motivation|motivation]] and feedback. A smaller set of studies examines the courses themselves: assessment design in a second-year unit, an [[intelligent-tutoring|AI tutor]] in a statistics course, and the clinical training where AI is both a tool and a professional risk. The distinction matters because a finding that psychology students use [[generative-ai|generative AI]] in one way is not a finding about teaching psychology.
@@ -54,6 +54,8 @@ Assessment generation is the second strand. [[baudin-ai-generated-mcq-psychology
 
 Statistics is the third, and the best-evidenced intervention. [[ai-tutor-statistical-programming-adoption-2026|Préau and colleagues]] deployed a purpose-built "R-Tutor" inside a semester-long R programming course for psychology undergraduates at Tübingen, in a preregistered [[longitudinal-research|longitudinal design]], with the tutor prompted to guide rather than to answer.
 
+**A verification-focused redesign in an undergraduate course.** Toffolo, Vaassens and Hargis (2026) redesigned two assignments in a third-year psychology course so students generated a scholarly text, checked its sources against course readings and reflected on their use. Among 51 students, self-reported GenAI literacy rose from 79.88 to 93.76 and critical evaluation from 19.27 to 23.45, with larger total gains for less experienced users; the uncontrolled pre–post design cannot show causal or durable effects ([[toffolo-critical-ai-engagement-sotl-2026|Toffolo et al. (2026)]]).
+
 One edited volume takes the same question course by course rather than study by study. [[integrating-generative-ai-in-psychology-courses|Integrating Generative AI in Psychology Courses]] gathers twenty-one accounts from the Society for the Teaching of Psychology, organized by the course an instructor is about to teach: foundational and cross-cutting, clinical and counseling, and [[research-methods-aied|research methods]] with statistics. Its chapters are practitioner reports rather than studies, and they are unevenly evidenced, but they supply what the experimental literature here cannot, namely designs that ran in particular classrooms. Three commitments recur across them: stage access so students have something to judge the tool against, require verification and make it visible, and treat the instructor's judgment about when not to use the tool as the intended outcome.
 
 ## Clinical and counseling training
@@ -65,6 +67,8 @@ Clinical psychology is where AI enters as a professional question rather than a 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] modeled 286 psychology students and psychotherapy trainees across six domains and found three to four latent classes in every one. There is no average trainee: skepticism, learning anxiety, job anxiety and risk concern form separate profiles, and the profiles differ by whether the tool is a feedback aid or a treatment recommender.
 
 A second simulated-client study moves from anxiety to assessment. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez and González-Martín (2026)]] had 21 final-year students interview an [[llm|LLM]] patient and score the Columbia screen: confidence rose, but 38.1% placed the patient below the high-risk category, and transcript coding split the errors between questions never asked and disclosures later retracted.
+
+**Supervisor feedback can be scaled with a fine-tuned open model.** Li, Xie and Lan (2026) trained a resistance-aware feedback supervisor on expert-annotated counselor responses and tested it in a randomized three-group trial with practicing counselors; full structured feedback improved all four supervisor-rated practice dimensions, while a score alone did not ([[li-resistance-feedback-counselor-training-2026|Li et al. (2026)]]). The trial tests continuing professional training rather than pre-service coursework, and its outcomes are supervisor ratings of written responses rather than client outcomes.
 
 ## What psychology students know, believe and do
 

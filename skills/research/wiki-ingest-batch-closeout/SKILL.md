@@ -30,7 +30,9 @@ Three sources of candidates, not two:
 
 An enumeration built from facets and links alone leaves the discipline and level pages unscreened, and
 `check-concept-screen.py` then fails with `N concept candidate(s) with no recorded decision` on nearly
-every article. Build the candidate map once, write it to JSON, and hand each worker its own slice;
+every article. Before accepting those three sources, read the paper's setting for its discipline page
+independently of frontmatter: a missing `discipline:` field makes the gate blind to the page, and the
+screen must still decide it. Build the candidate map once, write it to JSON, and hand each worker its own slice;
 workers must not re-derive it, or they miss exactly the pairs you missed.
 
 ## 2. Screen with decisions only, apply centrally

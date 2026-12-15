@@ -1,7 +1,7 @@
 ---
 title: "Using generative AI to scaffold questioning practices in mathematics teacher education"
 created: "2026-12-09T12:42:11-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T13:38:30-05:00"
 type: article
 authors: ["Saxena, P."]
 published: "2026"
@@ -14,7 +14,7 @@ level: [graduate]
 audience: [instructors, faculty developers]
 research_method: [case study]
 page_kind: [evaluation]
-discipline: [math education]
+discipline: [math education, teacher education]
 sources: ['raw/papers/saxena-scaffolding-questioning-mathematics-2026.md']
 confidence: low
 evidence_context: educational
@@ -31,7 +31,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Saxena (2026) ran a [[qualitative-research|qualitative case study]] with four in-service [[teacher-role|mathematics teachers]] in a [[graduate-education|graduate methods course]], asking them to design higher-order questions for a [[math-education|middle school algebra]] task. Each teacher first analyzed the problem, anticipated student responses and wrote questions unaided; then used [[generative-ai|ChatGPT]] to generate and revise further [[prompt-engineering|prompts]], judging the output as they went. The [[sociocultural-learning|cognitive apprenticeship]] frame organizes both the task sequence and the analysis — modeling, scaffolding, articulation, reflection — and the paper's evidence is the comparison of teacher-written and AI-written questions plus the teachers' [[reflection|reflections]] and class discussion. The pattern: AI reliably produced questions that asked for generalization, [[transfer-of-learning|transfer]] and structural comparison, while teachers' own questions were more variable and often procedural; and the teachers said the model had no sense of classroom dynamics, emotional nuance or what their particular students were ready for. For [[scaffolding]] and [[teacher-ai-competency]], the contribution is evidence that the useful learning happened in the revising, not in the generating.
+> **Synthesis:** Saxena (2026) ran a [[qualitative-research|qualitative case study]] with four in-service [[teacher-role|mathematics teachers]] in a [[teacher-education|graduate methods course]], asking them to design higher-order questions for a [[math-education|middle school algebra]] task. Each teacher first analyzed the problem, anticipated student responses and wrote questions unaided; then used [[generative-ai|ChatGPT]] to generate and revise further [[prompt-engineering|prompts]], judging the output as they went. The [[sociocultural-learning|cognitive apprenticeship]] frame organizes both the task sequence and the analysis — modeling, scaffolding, articulation, reflection — and the paper's evidence is the comparison of teacher-written and AI-written questions plus the teachers' [[reflection|reflections]] and class discussion. The pattern: AI reliably produced questions that asked for generalization, [[transfer-of-learning|transfer]] and structural comparison, while teachers' own questions were more variable and often procedural; and the teachers said the model had no sense of classroom dynamics, emotional nuance or what their particular students were ready for. For [[scaffolding]] and [[teacher-ai-competency]], the contribution is evidence that the useful learning happened in the revising, not in the generating.
 
 ## Key Findings
 

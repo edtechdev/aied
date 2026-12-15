@@ -1,12 +1,13 @@
 ---
 title: "Code similarity does not establish incompetence: longitudinal evidence from generative AI-assisted programming"
 created: "2026-12-08T04:41:49-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-15T13:43:00-05:00"
 type: article
 assessment: [assessment-validity, academic-integrity]
 technology: [generative-ai]
 audience: [instructors, administrators, researchers]
 level: [higher ed]
+discipline: [cs education]
 research_method: [longitudinal study]
 page_kind: [evaluation]
 evidence_context: educational
@@ -27,7 +28,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Du (2026) linked students' conversations with a course [[generative-ai|ChatGPT]]-based assistant to their programming submissions in an [[undergraduate-education|undergraduate AI course]] and found that students' own code resembled their own assistant conversations more than it resembled assignment-matched peers' code. That student-specific similarity was measurable, but it did not reliably predict coursework or later [[summative-assessment|examination]] performance, and adding it barely improved prediction. Similarity was common — about two-thirds of linked submissions met the exposure criterion — but its association with marks was small and uncertain. The paper's central claim is [[assessment-validity|validity]]-focused: similarity can show that a conversation and a submission are related, not that the student understood, copied, or can [[transfer-of-learning|transfer]] the code. The analysis compared each student's submissions with those of peers on the same assignment and asked whether similarity predicted coursework or examination marks. A match is consistent with verification and adaptation, with uncritical acceptance, with independently written similar code, or with a source outside the recorded conversation, so it is evidence for a question, not a verdict about competence.
+> **Synthesis:** Du (2026) linked students' conversations with a course [[generative-ai|ChatGPT]]-based assistant to their programming submissions in an [[undergraduate-education|undergraduate]] [[cs-education|AI programming course]] and found that students' own code resembled their own assistant conversations more than it resembled assignment-matched peers' code. That student-specific similarity was measurable, but it did not reliably predict coursework or later [[summative-assessment|examination]] performance, and adding it barely improved prediction. Similarity was common — about two-thirds of linked submissions met the exposure criterion — but its association with marks was small and uncertain. The paper's central claim is [[assessment-validity|validity]]-focused: similarity can show that a conversation and a submission are related, not that the student understood, copied, or can [[transfer-of-learning|transfer]] the code. The analysis compared each student's submissions with those of peers on the same assignment and asked whether similarity predicted coursework or examination marks. A match is consistent with verification and adaptation, with uncritical acceptance, with independently written similar code, or with a source outside the recorded conversation, so it is evidence for a question, not a verdict about competence.
 
 ## Key Findings
 
