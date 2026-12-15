@@ -1,7 +1,7 @@
 ---
 title: "Generative AI literacy and administrative staff's innovative work behavior: the context of vocational colleges in Northeastern China"
 created: "2026-11-09T09:05:00-05:00"
-updated: "2026-11-14T11:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [survey]
@@ -33,7 +33,7 @@ institutions: [change-management]
 ethics: []
 ---
 
-> **Synthesis:** Zhao, Jiang, Phakdeephirot, Numtong and Wang (2026) surveyed 765 administrative staff at [[vocational-education|vocational colleges]] in Liaoning, Jilin and Heilongjiang to ask whether [[ai-literacy|generative AI literacy]] relates to their innovative work behavior. The population matters: respondents were non-academic administrators in academic affairs, student services, finance and human resources, not teachers or students, so nothing here describes classroom practice. Literacy split into five dimensions, from basic operational skill to compliance and ethical awareness, and the model tested two routes — perceived dynamic capabilities and AI knowledge sharing — plus moderation by organizational structure. Every dimension was positively associated with the outcome, directly and through both routes, if modestly, and a composite analysis found structure strengthened all five links. The data are cross-sectional and [[self-report-measures|self-reported]], so these are associations, not effects.
+> **Synthesis:** Zhao, Jiang, Phakdeephirot, Numtong, and Wang (2026) surveyed 765 administrative staff at [[vocational-education|vocational colleges]] in Liaoning, Jilin and Heilongjiang to ask whether [[ai-literacy|generative AI literacy]] relates to their innovative work behavior. The population matters: respondents were non-academic administrators in academic affairs, student services, finance and human resources, not teachers or students, so nothing here describes classroom practice. Literacy split into five dimensions, from basic operational skill to compliance and ethical awareness, and the model tested two routes — perceived dynamic capabilities and AI knowledge sharing — plus moderation by organizational structure. Every dimension was positively associated with the outcome, directly and through both routes, if modestly, and a composite analysis found structure strengthened all five links. The data are cross-sectional and [[self-report-measures|self-reported]], so these are associations, not effects.
 
 ## Key Findings
 

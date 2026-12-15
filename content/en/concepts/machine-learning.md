@@ -4,7 +4,7 @@ type: concept
 technology: [ai-technologies, generative-ai, learning-analytics, machine-learning, student-modeling]
 confidence: medium
 created: "2026-08-29T12:55:12-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 reviewed_by: [editor]
 connected_concepts: [student-modeling, learning-analytics, intelligent-tutoring, adaptive-learning, personalized-learning, reinforcement-learning, generative-ai, llm]
 connected_articles: [at-risk-students-ml-prediction, trace-course-grade-prediction-2026, precision-education-student-digital-twins-2026, sc2r-counterfactual-recourse-educational-2026, interactive-online-learning-ai-2025, adaptive-scaffolding-cognitive-engagement-its, pedagogical-safety-rl, automated-online-exam-proctoring-decade-review-2026, pradeesh-outcome-knowledge-tracing-affinity-2026, bird-multimodal-educational-literature-2026, razavi-powers-item-difficulty-llm-2026, schuetze-knowledge-tracing-forgetting-2026, zhang-ml-student-progress-programming-2026, riedmann-reinforcement-learning-education-review-2026, yin-arthur-ai-teaching-assistant-engineering-econ-2026, culturally-aware-student-stress-chatbot-2026, synthetic-educational-data-structural-fidelity-2026]
@@ -80,7 +80,7 @@ Faculty developers can run a by-hand feature matrix as a low-cost way into machi
 
 ## Common Misconceptions
 
-**"Accurate prediction requires an opaque model."** Interpretability and performance are more separable than that assumption allows. [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries and Koprinska (2025)]] show that intrinsically interpretable decision trees — **pruned to just 3-5 leaf nodes** — hold their own on student-progress prediction in programming. When a five-node tree matches a black box on your task, the black box is buying opacity rather than accuracy, and in an educational setting where a decision must be explained to a student the glass box is the better trade.
+**"Accurate prediction requires an opaque model."** Interpretability and performance are more separable than that assumption allows. [[zhang-ml-student-progress-programming-2026|Zhang, Jeffries, and Koprinska (2025)]] show that intrinsically interpretable decision trees — **pruned to just 3-5 leaf nodes** — hold their own on student-progress prediction in programming. When a five-node tree matches a black box on your task, the black box is buying opacity rather than accuracy, and in an educational setting where a decision must be explained to a student the glass box is the better trade.
 
 **"Machine learning in education is a neutral prediction technology."** Its applications carry the discipline's governance failures with them, and proctoring is the clearest case. A model that infers something about a student from behavioral or physiological signals is making an accusation with a confidence score attached, and the evidence base for that inference is much weaker than the deployment rate suggests.
 

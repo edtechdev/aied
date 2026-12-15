@@ -1,7 +1,7 @@
 ---
 title: "Practices of studying with AI chatbots: A typology of how university students use ChatGPT"
 created: "2026-11-22T08:18:00-05:00"
-updated: "2026-11-22T08:18:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 published: "2026-11-14"
 type: article
 authors: ["Michael Grothe-Hammer", "Svenja Hammer", "Lisa Berkel-Otto"]
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
 
-> **Synthesis:** Grothe-Hammer, Hammer and Berkel-Otto (2026) ask not whether students use [[conversational-ai|AI chatbots]] but what they actually do with them, and what not using them now means. Drawing on 15 focus groups with 61 [[teacher-education]] students at a German university, and analyzing the transcripts with practice theory and structuration theory, they identify five practices: using the chatbot as a support tool, as a learning facilitator, as sole author (copying generated text), as first author (modifying generated text), and as second author (supplying their own ideas and letting the AI write them up). Non-use emerges as a practice in its own right, and for some students it has become a source of pride and self-validation rather than a deficit. The study's central message is that [[academic-integrity|authorship and originality]] are already negotiated in everyday practice, and that students still need their own academic competencies to judge the accuracy and quality of what the tool returns.
+> **Synthesis:** Grothe-Hammer, Hammer, and Berkel-Otto (2026) ask not whether students use [[conversational-ai|AI chatbots]] but what they actually do with them, and what not using them now means. Drawing on 15 focus groups with 61 [[teacher-education]] students at a German university, and analyzing the transcripts with practice theory and structuration theory, they identify five practices: using the chatbot as a support tool, as a learning facilitator, as sole author (copying generated text), as first author (modifying generated text), and as second author (supplying their own ideas and letting the AI write them up). Non-use emerges as a practice in its own right, and for some students it has become a source of pride and self-validation rather than a deficit. The study's central message is that [[academic-integrity|authorship and originality]] are already negotiated in everyday practice, and that students still need their own academic competencies to judge the accuracy and quality of what the tool returns.
 
 *Exploratory [[qualitative-research|qualitative]] study of 15 focus groups; the five practices are empirically reconstructed divisions of labor between students and chatbots, not legal authorship categories, and the authors state that the typology is a basis for guidelines rather than a prevalence estimate.*
 

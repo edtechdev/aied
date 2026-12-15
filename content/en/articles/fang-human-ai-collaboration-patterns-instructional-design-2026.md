@@ -2,7 +2,7 @@
 title: "Human–AI collaborative patterns in GenAI-supported instructional design among pre-service teachers: an analysis of interaction sequences and cognitive load"
 doi: "10.1186/s41239-026-00628-3"
 created: "2026-10-16T20:13:06-04:00"
-updated: "2026-12-10T06:43:39-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.1186_s41239-026-00628-3.md']
 confidence: high
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Fang, Feng, Yan and Zhou (2026) recorded what 67 pre-service teachers did with [[generative-ai|generative AI]] while designing lesson plans — two rounds, two weeks apart, on DeepSeek-V2.5 with no prompt training — then split each round at the median of plan quality. The better plans did not come from the students who asked more, planned more or said more: those counts were statistically indistinguishable. They came from students who evaluated the AI's output and acted on that judgment — who named what was wrong and revised immediately — and who kept revising instead of jumping to the next task. The weaker half cycled instead through clarification attempts that never resolved anything. With comparable [[self-report-measures|self-reported]] effort, the more effective group reported less [[cognitive-psychology|cognitive]] strain and far less frustration, a "doing more with less" pattern the authors attribute to where attention was aimed rather than how much was spent.
+> **Synthesis:** Fang, Feng, Yan, and Zhou (2026) recorded what 67 pre-service teachers did with [[generative-ai|generative AI]] while designing lesson plans — two rounds, two weeks apart, on DeepSeek-V2.5 with no prompt training — then split each round at the median of plan quality. The better plans did not come from the students who asked more, planned more or said more: those counts were statistically indistinguishable. They came from students who evaluated the AI's output and acted on that judgment — who named what was wrong and revised immediately — and who kept revising instead of jumping to the next task. The weaker half cycled instead through clarification attempts that never resolved anything. With comparable [[self-report-measures|self-reported]] effort, the more effective group reported less [[cognitive-psychology|cognitive]] strain and far less frustration, a "doing more with less" pattern the authors attribute to where attention was aimed rather than how much was spent.
 
 ## Key Findings
 

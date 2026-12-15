@@ -1,7 +1,7 @@
 ---
 title: "Engage, understand, reflect, and learn: an exploratory qualitative study of AI-generated reflective visuals in students’ assessments"
 created: "2026-12-02T13:46:44-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-11-16"
 venue: "Frontiers in Education, 11"
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Al-Muhtadi, Bowles and Elhaj asked what happens when ten first-year students in one general education course turned their [[reflection|reflections]] into AI-generated images inside four graded assignments. Two open-ended surveys, analyzed thematically and supplemented by Likert ratings, described images that made abstract course concepts concrete and that exposed, through their inadequacy, what students had not yet understood. The authors' central claim is that the educational value lay less in the finished picture than in the iterative work of [[prompt-engineering|prompting]], judging and refining it. That claim rests on ten students' self-reports in a single Middle Eastern [[higher-ed|university]] course, so it is a hypothesis about [[authentic-assessment|reflective assessment]] design rather than a demonstration of [[learning-gains|learning gains]].
+> **Synthesis:** Al-Muhtadi, Bowles, and Elhaj asked what happens when ten first-year students in one general education course turned their [[reflection|reflections]] into AI-generated images inside four graded assignments. Two open-ended surveys, analyzed thematically and supplemented by Likert ratings, described images that made abstract course concepts concrete and that exposed, through their inadequacy, what students had not yet understood. The authors' central claim is that the educational value lay less in the finished picture than in the iterative work of [[prompt-engineering|prompting]], judging and refining it. That claim rests on ten students' self-reports in a single Middle Eastern [[higher-ed|university]] course, so it is a hypothesis about [[authentic-assessment|reflective assessment]] design rather than a demonstration of [[learning-gains|learning gains]].
 
 ## Key Findings
 

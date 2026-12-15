@@ -2,7 +2,7 @@
 title: "Towards a New AI-TPACK Framework: Evidence from China"
 doi: "10.1016/j.caeai.2026.100686"
 created: "2026-10-06T17:12:00-04:00"
-updated: "2026-10-06T17:12:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [teacher-ai-competency, ai-literacy]
 ethics: [ethics]
@@ -25,7 +25,7 @@ reviewed_by: [editor]
 pedagogy: [tpack]
 ---
 
-> **Synthesis:** Chen, Yu, Liu and An (2026) surveyed 454 university teachers across 45 Chinese universities to test whether AI-integrated teaching competence — [[tpack|AI-TPACK]] — accumulates from separate knowledge domains or forms through their interaction. Their structural model finds a suppression pattern: isolated AI-technological knowledge had a *negative* direct association with integrated competence even though its total effect was strongly positive, because its contribution ran indirectly through [[pedagogy|pedagogical]], content, and [[ethics|ethical]] knowledge. Pedagogical mediation carried the largest share of that indirect effect, and AI-ethical knowledge both transmitted technological knowledge and channeled it onward through pedagogy and content. The authors read the pattern as evidence that [[teacher-ai-competency|teacher AI competence]] develops through ethically mediated integration rather than the addition of discrete skills.
+> **Synthesis:** Chen, Yu, Liu, and An (2026) surveyed 454 university teachers across 45 Chinese universities to test whether AI-integrated teaching competence — [[tpack|AI-TPACK]] — accumulates from separate knowledge domains or forms through their interaction. Their structural model finds a suppression pattern: isolated AI-technological knowledge had a *negative* direct association with integrated competence even though its total effect was strongly positive, because its contribution ran indirectly through [[pedagogy|pedagogical]], content, and [[ethics|ethical]] knowledge. Pedagogical mediation carried the largest share of that indirect effect, and AI-ethical knowledge both transmitted technological knowledge and channeled it onward through pedagogy and content. The authors read the pattern as evidence that [[teacher-ai-competency|teacher AI competence]] develops through ethically mediated integration rather than the addition of discrete skills.
 
 ## Key Findings
 

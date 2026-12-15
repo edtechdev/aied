@@ -2,7 +2,7 @@
 title: "Control vs. Agency: Exploring the History of AI in Education"
 doi: "10.1007/s11528-025-01064-2"
 created: "2026-08-23T13:00:00-04:00"
-updated: "2026-09-19T10:40:23-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [agency, ai-education, history-of-aied]
 pedagogy: [constructivist]
@@ -14,7 +14,7 @@ audience: [researchers, instructors]
 page_kind: [framework]
 ---
 
-> **Synthesis:** Mishra, Henriksen, Woo and Oster (2025) trace the history of [[ai-education|AI in education]] from cybernetics and the 1956 Dartmouth conference through the cognitive revolution and [[intelligent-tutoring|Intelligent Tutoring Systems]] to today's [[generative-ai|GenAI]], arguing that a seemingly mundane 1955 naming decision—John McCarthy choosing "artificial intelligence" over "cybernetics"—shaped the field's trajectory for decades. The paper frames the field's evolution as an "essential tension" between **control** and **agency**, [[embodied-learning|embodied]] in the contrast between John Anderson's structured cognitive tutors and Seymour Papert's [[constructivist|constructionist]] approach emphasizing creative [[agency|learner agency]]. This tension recurs with each new technology wave and now resurfaces in debates about whether GenAI will reinforce traditional structures or promote greater learner agency and creativity.
+> **Synthesis:** Mishra, Henriksen, Woo, and Oster (2025) trace the history of [[ai-education|AI in education]] from cybernetics and the 1956 Dartmouth conference through the cognitive revolution and [[intelligent-tutoring|Intelligent Tutoring Systems]] to today's [[generative-ai|GenAI]], arguing that a seemingly mundane 1955 naming decision—John McCarthy choosing "artificial intelligence" over "cybernetics"—shaped the field's trajectory for decades. The paper frames the field's evolution as an "essential tension" between **control** and **agency**, [[embodied-learning|embodied]] in the contrast between John Anderson's structured cognitive tutors and Seymour Papert's [[constructivist|constructionist]] approach emphasizing creative [[agency|learner agency]]. This tension recurs with each new technology wave and now resurfaces in debates about whether GenAI will reinforce traditional structures or promote greater learner agency and creativity.
 
 ## Core Finding
 

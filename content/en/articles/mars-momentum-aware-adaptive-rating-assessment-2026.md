@@ -1,7 +1,7 @@
 ---
 title: "MARS: A Momentum-Aware Adaptive Rating System for Personalized Assessment"
 created: "2026-10-16T09:20:00-04:00"
-updated: "2026-10-16T09:20:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/mars-momentum-aware-adaptive-rating-assessment-2026.md']
 confidence: high
@@ -25,7 +25,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Sahu, Naik and Gupta (2026) present MARS, an interpretable adaptive-assessment framework that models a question bank as a directed weighted [[knowledge-graph|knowledge graph]] and updates learner proficiency with dynamic rating sensitivity, response-quality scaling, and momentum-aware learner velocity instead of fixed Elo-style steps. As an alternative to calibrated [[item-response-theory|item response theory]] item banks and black-box [[knowledge-tracing|knowledge tracing]], MARS keeps a handful of explicit learner scalars so every recommendation ships with an explanation tuple, and it routes questions under a time-budgeted mark-maximization objective (50 questions, one hour, a quarter penalty for each wrong answer). Evaluated on ASSISTments 2009 and the synthetic persona-based MARS-SimExam, MARS is not the strongest [[benchmark|benchmark]] predictor — graph knowledge tracing predicts responses more accurately on ASSISTments — but it produces smoother rating updates than fixed Elo and the best time-budgeted routing score of the policies tested, while cutting overtime from 50.0% to 5.6%. The contribution is a deployment-oriented [[student-modeling|student modeling]] and routing layer for [[adaptive-learning|adaptive learning]], not a replacement for neural knowledge tracing in passive prediction.
+> **Synthesis:** Sahu, Naik, and Gupta (2026) present MARS, an interpretable adaptive-assessment framework that models a question bank as a directed weighted [[knowledge-graph|knowledge graph]] and updates learner proficiency with dynamic rating sensitivity, response-quality scaling, and momentum-aware learner velocity instead of fixed Elo-style steps. As an alternative to calibrated [[item-response-theory|item response theory]] item banks and black-box [[knowledge-tracing|knowledge tracing]], MARS keeps a handful of explicit learner scalars so every recommendation ships with an explanation tuple, and it routes questions under a time-budgeted mark-maximization objective (50 questions, one hour, a quarter penalty for each wrong answer). Evaluated on ASSISTments 2009 and the synthetic persona-based MARS-SimExam, MARS is not the strongest [[benchmark|benchmark]] predictor — graph knowledge tracing predicts responses more accurately on ASSISTments — but it produces smoother rating updates than fixed Elo and the best time-budgeted routing score of the policies tested, while cutting overtime from 50.0% to 5.6%. The contribution is a deployment-oriented [[student-modeling|student modeling]] and routing layer for [[adaptive-learning|adaptive learning]], not a replacement for neural knowledge tracing in passive prediction.
 
 ## Key Findings
 

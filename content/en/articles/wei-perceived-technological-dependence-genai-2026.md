@@ -1,7 +1,7 @@
 ---
 title: "Psychological mechanisms of perceived technological dependence on generative artificial intelligence tools: perceived knowledge, trust, anxiety, and self-efficacy"
 created: "2026-10-25T09:59:50-04:00"
-updated: "2026-10-25T10:05:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-10-23"
 doi: "10.3389/fpsyg.2026.1928967"
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Wei, Zhang and Heo (2026) extend the Technology Acceptance Model to ask what sits between knowing a [[generative-ai|generative AI]] tool and coming to depend on it. Using [[technology-acceptance-model|PLS-SEM]] on 526 design students who had used AI-generated content tools for design work, the study models perceived reliability, perceived ease of use, usefulness, perceived intelligence, perceived AIGC knowledge, [[trust|trust]], [[anxiety-and-stress|anxiety]], [[self-efficacy|self-efficacy]] and usage intention as antecedents of **perceived technological dependence**. Perceived knowledge, trust, reliability, usefulness, intelligence and anxiety were each positively associated with self-efficacy, while perceived ease of use was not. Perceived knowledge was positively associated with trust, self-efficacy and usage intention and negatively with anxiety; trust, anxiety and self-efficacy each carried a significant *indirect* pathway from knowledge to usage intention; and usage intention was strongly associated with reported dependence. The authors are explicit that the cross-sectional data establish neither temporal order nor that reported dependence is harmful overuse.
+> **Synthesis:** Wei, Zhang, and Heo (2026) extend the Technology Acceptance Model to ask what sits between knowing a [[generative-ai|generative AI]] tool and coming to depend on it. Using [[technology-acceptance-model|PLS-SEM]] on 526 design students who had used AI-generated content tools for design work, the study models perceived reliability, perceived ease of use, usefulness, perceived intelligence, perceived AIGC knowledge, [[trust|trust]], [[anxiety-and-stress|anxiety]], [[self-efficacy|self-efficacy]] and usage intention as antecedents of **perceived technological dependence**. Perceived knowledge, trust, reliability, usefulness, intelligence and anxiety were each positively associated with self-efficacy, while perceived ease of use was not. Perceived knowledge was positively associated with trust, self-efficacy and usage intention and negatively with anxiety; trust, anxiety and self-efficacy each carried a significant *indirect* pathway from knowledge to usage intention; and usage intention was strongly associated with reported dependence. The authors are explicit that the cross-sectional data establish neither temporal order nor that reported dependence is harmful overuse.
 
 ## Key Findings
 

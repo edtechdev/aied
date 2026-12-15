@@ -1,7 +1,7 @@
 ---
 title: "Beyond Positive or Negative: Latent Profiles of University Students' AI Attitude and Their Career-Development Correlates"
 created: "2026-09-30T12:06:45-04:00"
-updated: "2026-09-30T12:06:45-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16091460.md']
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Song, Hu and Li ran a three-wave, time-lagged survey of 379 first-year business-[[administrator|administration]] students at one Chinese university, measuring six AI-appraisal indicators at Wave 2 — perceived humanlikeness, adaptability and quality of AI, AI use [[anxiety-and-stress|anxiety]], STARA awareness, and AI creative [[self-efficacy|self-efficacy]] — and career outcomes at Wave 3. A [[latent-profile-analysis|latent profile analysis]] retained four profiles: Positive Empowerment (19.2%), Anxious Acceptance (37.5%), Low-Perception Detached (37.2%) and High-Perception High-Vigilance (6.1%). Learning agility, digital literacy, future work self-salience and perceived university digital support were prospectively associated with membership, chiefly separating Low-Perception Detached from the more engaged profiles, and Positive Empowerment and High-Perception High-Vigilance reported the highest career crafting and self-perceived employability despite opposite levels of threat. The central boundary condition is design: the three waves were only two weeks apart, no causal direction is established, and the smallest profile held 23 students.
+> **Synthesis:** Song, Hu, and Li ran a three-wave, time-lagged survey of 379 first-year business-[[administrator|administration]] students at one Chinese university, measuring six AI-appraisal indicators at Wave 2 — perceived humanlikeness, adaptability and quality of AI, AI use [[anxiety-and-stress|anxiety]], STARA awareness, and AI creative [[self-efficacy|self-efficacy]] — and career outcomes at Wave 3. A [[latent-profile-analysis|latent profile analysis]] retained four profiles: Positive Empowerment (19.2%), Anxious Acceptance (37.5%), Low-Perception Detached (37.2%) and High-Perception High-Vigilance (6.1%). Learning agility, digital literacy, future work self-salience and perceived university digital support were prospectively associated with membership, chiefly separating Low-Perception Detached from the more engaged profiles, and Positive Empowerment and High-Perception High-Vigilance reported the highest career crafting and self-perceived employability despite opposite levels of threat. The central boundary condition is design: the three waves were only two weeks apart, no causal direction is established, and the smallest profile held 23 students.
 
 ## Key Findings
 

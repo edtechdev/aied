@@ -1,7 +1,7 @@
 ---
 title: "Beyond the Pyramid: Bloom's Taxonomy Meets Generative AI"
 created: "2026-11-21T02:33:00-05:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 discipline: [learning sciences]
@@ -30,7 +30,7 @@ connected_concepts: [metacognition, assessment, ai-literacy, critical-thinking, 
 connected_articles: []
 ---
 
-> **Synthesis:** Austin, Gulya and Kassorla argue that [[generative-ai|generative AI]] has broken the assumption on which [[assessment|assessment]] taxonomies were built — that a finished academic product evidences the thinking that produced it. Their conceptual analysis traces a movement across four frameworks: Bloom's hierarchical cognition, Fink's relational significant learning, Kassorla's Inverted Bloom's Taxonomy, which starts from an AI-assisted artifact and works backward, and Austin's own UnBlooms™, a non-hierarchical recursive loop that repositions rather than rejects Bloom. The through-line is that recursion, [[reflection|reflection]] and metacognitive growth, not the ladder, become the real work of learning when answers are instant and understanding is not. The paper is explicitly conceptual: it compares frameworks and their treatment of process, product, cognition, [[agency]] and [[metacognition|metacognition]], and reports no empirical data.
+> **Synthesis:** Austin, Gulya, and Kassorla argue that [[generative-ai|generative AI]] has broken the assumption on which [[assessment|assessment]] taxonomies were built — that a finished academic product evidences the thinking that produced it. Their conceptual analysis traces a movement across four frameworks: Bloom's hierarchical cognition, Fink's relational significant learning, Kassorla's Inverted Bloom's Taxonomy, which starts from an AI-assisted artifact and works backward, and Austin's own UnBlooms™, a non-hierarchical recursive loop that repositions rather than rejects Bloom. The through-line is that recursion, [[reflection|reflection]] and metacognitive growth, not the ladder, become the real work of learning when answers are instant and understanding is not. The paper is explicitly conceptual: it compares frameworks and their treatment of process, product, cognition, [[agency]] and [[metacognition|metacognition]], and reports no empirical data.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "Governing academic integrity: Ensuring the authenticity of higher thinking in the era of generative artificial intelligence"
 doi: "10.1007/s10805-025-09639-7"
 created: "2026-09-18T05:08:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [reducing-ai-misuse]
 technology: [generative-ai, ai-technologies]
@@ -17,7 +17,7 @@ sources: ['raw/papers/coates-governing-academic-integrity-indicators-2025.md']
 confidence: high
 ---
 
-> **Synthesis:** Coates, Croucher and Calderon argue that [[academic-integrity|academic integrity]] in the era of [[generative-ai|generative AI]] is a [[governance|governance]] problem before it is a detection problem, because contemporary academic governance is "not well positioned or poised" to handle threats to the authentication of student [[assessment|assessment]], which the authors place at the foundation of qualification integrity. The paper answers two questions: what information would help [[administrator|academic governors]] improve their work, and what reforms would ensure that information is used. Its answer to the first is an academic integrity indicator framework of 130 items under eight dimensions, developed from 2021 through a research review, five Australian university case studies, prototyping, expert confirmation and [[quantitative-research|quantitative]] piloting. Its answer to the second is a reform program targeting governance architectures, people, and technologies and resources, underwritten by external pressure from [[regulation|regulation]], [[benchmark|benchmarking]] and cross-institutional competition. The authors present the program as formative and call for psychometric validation before the indicators are used for [[educational-measurement|measurement]] or comparison.
+> **Synthesis:** Coates, Croucher, and Calderon argue that [[academic-integrity|academic integrity]] in the era of [[generative-ai|generative AI]] is a [[governance|governance]] problem before it is a detection problem, because contemporary academic governance is "not well positioned or poised" to handle threats to the authentication of student [[assessment|assessment]], which the authors place at the foundation of qualification integrity. The paper answers two questions: what information would help [[administrator|academic governors]] improve their work, and what reforms would ensure that information is used. Its answer to the first is an academic integrity indicator framework of 130 items under eight dimensions, developed from 2021 through a research review, five Australian university case studies, prototyping, expert confirmation and [[quantitative-research|quantitative]] piloting. Its answer to the second is a reform program targeting governance architectures, people, and technologies and resources, underwritten by external pressure from [[regulation|regulation]], [[benchmark|benchmarking]] and cross-institutional competition. The authors present the program as formative and call for psychometric validation before the indicators are used for [[educational-measurement|measurement]] or comparison.
 
 ## Key Findings
 

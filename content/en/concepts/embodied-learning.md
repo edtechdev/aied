@@ -1,7 +1,7 @@
 ---
 title: Embodied Learning
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [computational-thinking]
 pedagogy: [active-learning, embodied-learning, situated-learning]
@@ -46,7 +46,7 @@ A second, more theoretical strand of embodiment research concerns the role of th
 
 - **Embodied AI as a design principle.** The **E3-HOT framework** argues that to sustain learners' cognitive agency and [[critical-thinking|higher-order thinking]] (rather than encouraging [[cognitive-offloading|cognitive outsourcing]]), AI should be designed around *embodied intelligence* — situational embedding, embodied participation, and cognitive creation — within a virtual–real integrated learning environment.([[zhu-e3-hot-embodied-intelligence-sustainable-learning|Zhu et al., 2026]])
 - **The limits of disembodied [[generative-ai|generative AI]].** Post-cognitivist scholarship argues that current GenAI systems lack proprioception, multimodal agency, and embodied practice, and advocates an "embodied AI" grounded in situationality, emergence, and sensorimotor coupling, proposing a perceptual–[[affective-computing|affective]] choreography for human–[[student-ai-interaction|AI interaction]].([[videla-embodied-ai-education-choreography|Videla et al., 2026]])
-- **Enactivism relocates cognition in structural coupling.** [[videla-why-education-cannot-be-automated-2026|Videla, Ross and Aros (2026)]] develop radical and extensive enactivism, in which cognition is constitutively worldly rather than representational, so educational technologies become ecological participants that expand perception and joint action instead of cognitive tools that deliver content.
+- **Enactivism relocates cognition in structural coupling.** [[videla-why-education-cannot-be-automated-2026|Videla, Ross, and Aros (2026)]] develop radical and extensive enactivism, in which cognition is constitutively worldly rather than representational, so educational technologies become ecological participants that expand perception and joint action instead of cognitive tools that deliver content.
 - **Embodiment, situatedness, and social construction.** In [[science-education|science learning]], AI tools function as "mediational artifacts" that enable digital communities of practice and boundary-crossing, connecting embodied, authentic inquiry to real-world and interdisciplinary contexts.([[li-ai-science-situated-learning-teachers-2025|Li, 2025]]) This ties embodiment to [[situated-learning|situated learning]] and [[distributed-cognition|distributed cognition]].
 
 Embodied learning connects to [[educational-robotics|educational robotics]], [[educational-robotics|educational robotics]], [[educational-robotics|educational robotics]], [[active-learning|active learning]], [[experiential-learning|experiential learning]], [[situated-learning|situated learning]], [[distributed-cognition|distributed cognition]], [[computational-thinking|computational thinking]], and [[social-emotional-learning|social-emotional learning]].

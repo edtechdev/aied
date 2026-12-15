@@ -1,7 +1,7 @@
 ---
 title: "Generative AI feedback use and deep cognitive engagement in university EFL writing: a mixed-methods study"
 created: "2026-11-12T09:30:00-05:00"
-updated: "2026-11-14T11:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [survey, interviews, structural equation modeling]
@@ -32,7 +32,7 @@ assessment: [feedback, ai-feedback-quality, self-report-measures]
 methods: [mixed-methods-research, quantitative-research]
 ---
 
-> **Synthesis:** [[feedback|Feedback]] only changes writing when a learner does something with it, and He, Wu, Zhang and Chen (2026) ask what that something is when the feedback is machine-generated. They surveyed 486 university [[language-learning|EFL]] students at three Chinese universities and followed up with 20 interviews, modeling reported [[generative-ai|GenAI]] feedback use as directly associated with [[student-engagement|deep cognitive engagement]] in [[writing-education|writing]] and indirectly through learning autonomy and [[self-regulated-learning|self-regulated learning]]. [[ai-literacy|AI literacy]] strengthened the use–autonomy link, roughly doubling the slope at higher modeled literacy. Interviews show why averages mislead: a student with high measured literacy treated fluent output as fallible reference, one with low literacy used suggestions directly, and a third polished sentences under time pressure without asking why. Every construct is a same-time self-report, the instrument author-developed, and no writing outcome was measured.
+> **Synthesis:** [[feedback|Feedback]] only changes writing when a learner does something with it, and He, Wu, Zhang, and Chen (2026) ask what that something is when the feedback is machine-generated. They surveyed 486 university [[language-learning|EFL]] students at three Chinese universities and followed up with 20 interviews, modeling reported [[generative-ai|GenAI]] feedback use as directly associated with [[student-engagement|deep cognitive engagement]] in [[writing-education|writing]] and indirectly through learning autonomy and [[self-regulated-learning|self-regulated learning]]. [[ai-literacy|AI literacy]] strengthened the use–autonomy link, roughly doubling the slope at higher modeled literacy. Interviews show why averages mislead: a student with high measured literacy treated fluent output as fallible reference, one with low literacy used suggestions directly, and a third polished sentences under time pressure without asking why. Every construct is a same-time self-report, the instrument author-developed, and no writing outcome was measured.
 
 ## Key Findings
 

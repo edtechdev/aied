@@ -1,7 +1,7 @@
 ---
 title: "AI-mediated vocabulary learning in tertiary education: a scoping review of technologies, pedagogical approaches, and learner perceptions"
 created: "2026-12-03T09:16:00-05:00"
-updated: "2026-12-03T09:16:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-12-02"
 doi: "10.3389/feduc.2026.1913011"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Derangula and Jennifer map 36 studies of AI-supported vocabulary learning in [[higher-ed|tertiary]] education, drawn from 62,499 screened abstracts across Scopus, Web of Science, IEEE Xplore and ERIC. The tools are used mostly as instructional and learning facilitators, supporting [[personalized-learning|personalized learning]], [[feedback|adaptive feedback]] and [[student-engagement|engagement]], and the studies are largely grounded in [[constructivist|constructivist]], cognitive and [[self-regulated-learning|self-regulated learning]] frameworks. The authors find the field fragmented by tool, approach and design, and they flag thin evidence on long-term retention, diverse learner populations and experimental control. As a [[meta-analysis-systematic-review|scoping review]] it maps what exists rather than estimating what works, which makes it a useful orientation for [[language-learning|language teachers]] and a warning about the strength of the underlying literature.
+> **Synthesis:** Derangula and Jennifer map 36 studies of AI-supported vocabulary learning in [[higher-ed|tertiary]] education, drawn from 62,499 screened abstracts across Scopus, Web of Science, IEEE Xplore, and ERIC. The tools are used mostly as instructional and learning facilitators, supporting [[personalized-learning|personalized learning]], [[feedback|adaptive feedback]] and [[student-engagement|engagement]], and the studies are largely grounded in [[constructivist|constructivist]], cognitive and [[self-regulated-learning|self-regulated learning]] frameworks. The authors find the field fragmented by tool, approach and design, and they flag thin evidence on long-term retention, diverse learner populations and experimental control. As a [[meta-analysis-systematic-review|scoping review]] it maps what exists rather than estimating what works, which makes it a useful orientation for [[language-learning|language teachers]] and a warning about the strength of the underlying literature.
 
 ## Key Findings
 1. **The field is large but fragmented.** Thirty-six studies met inclusion criteria after screening 62,499 abstracts, and they vary widely in tool, pedagogy and [[research-methods-aied|research design]].

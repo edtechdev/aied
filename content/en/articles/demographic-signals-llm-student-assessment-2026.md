@@ -1,7 +1,7 @@
 ---
 title: "The Role of Implicit and Explicit Demographic Signals in Large Language Model-based Student Assessment"
 created: "2026-09-16T09:40:00-04:00"
-updated: "2026-09-21T04:33:06-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 technology: [educational-nlp, llm]
 assessment: [assessment-validity, automated-essay-scoring, formative-assessment]
@@ -15,7 +15,7 @@ discipline: [learning sciences]
 methods: [ai-ed-evaluation, quantitative-research]
 ---
 
-> **Synthesis:** Rooein, Benedetto and Hovy run a controlled counterfactual audit of demographic sensitivity in six instruction-tuned [[llm|LLMs]] across three educational tasks — [[automated-essay-scoring|Automated Essay Scoring]] (AES), [[formative-assessment|Formative Feedback]] (FF) and metalinguistic question answering (QA). Explicit personas (25 attributes from the AI Gap dataset) and implicit conversation histories both move model behavior across 192,480 inference calls. Most models stay stable under explicit conditioning in AES, where the largest shift came from Llama-70B scoring well above its own default under implicit conditioning, but open-ended tasks show systematic differences in readability, length and sentiment — a split verdict for [[assessment|assessment]]: invariance is required in high-stakes scoring, some adaptation may be pedagogically legitimate in instruction, and current models cannot reliably separate task-relevant information from demographic cues, a threat to [[assessment-validity|validity]] and [[equity-in-ai-education|equity]].
+> **Synthesis:** Rooein, Benedetto, and Hovy run a controlled counterfactual audit of demographic sensitivity in six instruction-tuned [[llm|LLMs]] across three educational tasks — [[automated-essay-scoring|Automated Essay Scoring]] (AES), [[formative-assessment|Formative Feedback]] (FF) and metalinguistic question answering (QA). Explicit personas (25 attributes from the AI Gap dataset) and implicit conversation histories both move model behavior across 192,480 inference calls. Most models stay stable under explicit conditioning in AES, where the largest shift came from Llama-70B scoring well above its own default under implicit conditioning, but open-ended tasks show systematic differences in readability, length and sentiment — a split verdict for [[assessment|assessment]]: invariance is required in high-stakes scoring, some adaptation may be pedagogically legitimate in instruction, and current models cannot reliably separate task-relevant information from demographic cues, a threat to [[assessment-validity|validity]] and [[equity-in-ai-education|equity]].
 
 ## Research Questions and Design
 

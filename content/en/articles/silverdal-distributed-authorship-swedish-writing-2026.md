@@ -2,7 +2,7 @@
 title: "AI and I—Distributed authorships in the Swedish upper secondary writing classroom"
 doi: "10.1007/s42438-026-00705-w"
 created: "2026-11-02T03:55:38-05:00"
-updated: "2026-11-02T05:40:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [case study]
@@ -23,7 +23,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Silverdal, Hermansson and Lindgren examine what authorship becomes when upper secondary students write with [[generative-ai|GenAI]] in an ordinary Swedish language classroom. The empirical material is three students' recorded writing sessions on a Kafka-inspired short-story assignment, plus complementary interviews, analyzed with rhizomatic mapping and Deleuze and Guattari's notions of assemblage, affect and becoming. Three assemblages emerge, and the contrast between the first two is the paper's finding. In one, an eight-minute event, the student delegates the story to ChatGPT, declares the output better than he could write and copies it across, repositioning himself as the less capable writer — yet the analysis refuses to read this as an absence of ability, tracing instead how he interprets the task, negotiates the word count with a peer, and reorients the genre through successive prompts. In another, co-writing appears as intense critical labor. Because the same activity produced both, the authors argue that [[ai-literacy|distributed authorship]] is a relational accomplishment rather than a per-student trait, and that [[teacher-role|teacher]] guidance is what decides whether writing with GenAI is [[equity-in-ai-education|equitable]].
+> **Synthesis:** Silverdal, Hermansson, and Lindgren examine what authorship becomes when upper secondary students write with [[generative-ai|GenAI]] in an ordinary Swedish language classroom. The empirical material is three students' recorded writing sessions on a Kafka-inspired short-story assignment, plus complementary interviews, analyzed with rhizomatic mapping and Deleuze and Guattari's notions of assemblage, affect and becoming. Three assemblages emerge, and the contrast between the first two is the paper's finding. In one, an eight-minute event, the student delegates the story to ChatGPT, declares the output better than he could write and copies it across, repositioning himself as the less capable writer — yet the analysis refuses to read this as an absence of ability, tracing instead how he interprets the task, negotiates the word count with a peer, and reorients the genre through successive prompts. In another, co-writing appears as intense critical labor. Because the same activity produced both, the authors argue that [[ai-literacy|distributed authorship]] is a relational accomplishment rather than a per-student trait, and that [[teacher-role|teacher]] guidance is what decides whether writing with GenAI is [[equity-in-ai-education|equitable]].
 
 ## Setting and Method
 

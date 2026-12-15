@@ -1,7 +1,7 @@
 ---
 title: "DraftTrace: A Multi-View Analytics Environment for AI-Integrated Writing"
 created: "2026-10-01T09:07:02-04:00"
-updated: "2026-10-01T09:07:02-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/drafttrace-ai-writing-analytics-2026.md']
 confidence: high
@@ -24,7 +24,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** [[generative-ai|generative AI]] has broken the assumption that a finished essay reveals the work behind it, and Chandarana, De and Gupta argue no single measure repairs it. DraftTrace captures three complementary views — the final product, the [[writing-education|writing process]], and the student's interactions with an integrated AI assistant — and reconstructs how a document develops over time into submission-, longitudinal- and class-level [[learning-analytics|learning analytics]]. Deployed with 81 students in a graduate NLP course, it compared their sessions against 81 automated LLM-typed responses and 11 copy-typed sessions. Product measures (readability, word length) separate LLM-formulated text from student prose regardless of entry method; process measures (typing speed, revisions, editor departures) separate how text was entered. Copy-typing becomes visible only when the two are read together, and interaction traces show clarification early and verification late.
+> **Synthesis:** [[generative-ai|generative AI]] has broken the assumption that a finished essay reveals the work behind it, and Chandarana, De, and Gupta argue no single measure repairs it. DraftTrace captures three complementary views — the final product, the [[writing-education|writing process]], and the student's interactions with an integrated AI assistant — and reconstructs how a document develops over time into submission-, longitudinal- and class-level [[learning-analytics|learning analytics]]. Deployed with 81 students in a graduate NLP course, it compared their sessions against 81 automated LLM-typed responses and 11 copy-typed sessions. Product measures (readability, word length) separate LLM-formulated text from student prose regardless of entry method; process measures (typing speed, revisions, editor departures) separate how text was entered. Copy-typing becomes visible only when the two are read together, and interaction traces show clarification early and verification late.
 
 ## Key Findings
 1. **Three views, jointly captured.** DraftTrace aligns product, process and AI-interaction signals in one environment, tagging assistant-inserted text at the transaction level to link interaction evidence to product and process.

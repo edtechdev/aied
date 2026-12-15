@@ -1,7 +1,7 @@
 ---
 title: "What Comes Next? Teens Learning About and Designing Markov Chains Through Unplugged AI Activities"
 created: "2026-12-01T09:25:09-05:00"
-updated: "2026-12-01T09:50:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/noh-markov-chains-unplugged-teens-2026.md']
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Noh, Morales-Navarro and Kafai built five unplugged activities that teach Markov chains as a way into how [[generative-ai|generative language models]] produce text, then piloted them with 19 consenting teenagers aged 14–15 at a science center in the northeastern United States. The sequence moves from single-token prediction through bigrams, state transition diagrams, data collection with a modified [[game-based-learning|rock-paper-scissors game]], and a designed-then-tested dataset, using nothing but paper, fractions and familiar games. The design answers an access problem: most AI learning activities assume devices, prior coding and available internet, while these assume only fraction arithmetic, which is why every group completed the first activity. The evidence is an experience report — worksheet errors, facilitator notes and post-workshop reflections — and it suggests the activities moved some learners from a "search and summarize" model of ChatGPT toward describing it as picking words by probability, a shift the authors explicitly decline to attribute to the intervention across the cohort.
+> **Synthesis:** Noh, Morales-Navarro, and Kafai built five unplugged activities that teach Markov chains as a way into how [[generative-ai|generative language models]] produce text, then piloted them with 19 consenting teenagers aged 14–15 at a science center in the northeastern United States. The sequence moves from single-token prediction through bigrams, state transition diagrams, data collection with a modified [[game-based-learning|rock-paper-scissors game]], and a designed-then-tested dataset, using nothing but paper, fractions and familiar games. The design answers an access problem: most AI learning activities assume devices, prior coding and available internet, while these assume only fraction arithmetic, which is why every group completed the first activity. The evidence is an experience report — worksheet errors, facilitator notes and post-workshop reflections — and it suggests the activities moved some learners from a "search and summarize" model of ChatGPT toward describing it as picking words by probability, a shift the authors explicitly decline to attribute to the intervention across the cohort.
 
 ## Key Findings
 1. **The entry barrier was fractions, not code.** Activity one required only dividing counts, and all groups computed the next-token probability with the correct numerator and denominator.

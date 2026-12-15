@@ -1,7 +1,7 @@
 ---
 title: "Generative AI, Cognitive Offloading, and Learner Agency in Higher Education: A Scoping Review"
 created: "2026-09-30T13:47:20-04:00"
-updated: "2026-09-30T13:47:20-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16071150.md']
 confidence: high
@@ -27,7 +27,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Wang, Wang, Yang and Ren conducted a PRISMA-ScR-informed [[meta-analysis-systematic-review|scoping review]] of research on [[generative-ai|generative AI]], [[cognitive-offloading|cognitive offloading]] and [[agency|learner agency]] in [[higher-ed|higher education]], searching six database sources on 24 June 2026 for English-language journal literature published from 2022 onward. From 8020 retrieved records, 2693 duplicates were removed, 5327 records were screened by title and abstract, 691 full texts were assessed, and 123 studies entered the final charting matrix and synthesis. The review maps a dual-pattern account: agency-supportive patterns run through [[self-regulated-learning|self-regulated learning]], [[self-efficacy|self-efficacy]], [[feedback-literacy|feedback literacy]] and reflective engagement, while agency-eroding patterns run through cognitive offloading, overreliance, dependence and uncritical uptake. It reports no pooled effect — the synthesis is configurative and interpretive, the corpus is heterogeneous, and no formal critical appraisal or risk-of-bias assessment was conducted.
+> **Synthesis:** Wang, Wang, Yang, and Ren conducted a PRISMA-ScR-informed [[meta-analysis-systematic-review|scoping review]] of research on [[generative-ai|generative AI]], [[cognitive-offloading|cognitive offloading]] and [[agency|learner agency]] in [[higher-ed|higher education]], searching six database sources on 24 June 2026 for English-language journal literature published from 2022 onward. From 8020 retrieved records, 2693 duplicates were removed, 5327 records were screened by title and abstract, 691 full texts were assessed, and 123 studies entered the final charting matrix and synthesis. The review maps a dual-pattern account: agency-supportive patterns run through [[self-regulated-learning|self-regulated learning]], [[self-efficacy|self-efficacy]], [[feedback-literacy|feedback literacy]] and reflective engagement, while agency-eroding patterns run through cognitive offloading, overreliance, dependence and uncritical uptake. It reports no pooled effect — the synthesis is configurative and interpretive, the corpus is heterogeneous, and no formal critical appraisal or risk-of-bias assessment was conducted.
 
 ## Key Findings
 

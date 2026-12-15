@@ -1,7 +1,7 @@
 ---
 title: "AI-Supported Programming Environments and Pair Programming Role Strategies in Secondary School: An Exploratory Study"
 created: "2026-11-21T08:25:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 discipline: [cs education]
@@ -30,7 +30,7 @@ connected_concepts: [cs-education, generative-ai, collaborative-learning, distri
 connected_articles: []
 ---
 
-> **Synthesis:** Zhu, Wu, Zhao and Shang ask whether AI support and pair-programming role strategy combine differently enough to matter for novice programmers. Four intact eighth-grade classes in a public junior [[secondary-education|secondary school]] in Xi'an, China, were randomly assigned to four conditions crossing AI support (with or without the Lingma coding assistant) with role strategy (fixed or rotating), and 198 students in 99 pairs completed an eight-week Python course whose focal intervention was three sessions on conditional structures. Programming performance differed across the four classrooms and across sessions, with a significant classroom-condition-by-session interaction: the AI-supported rotating-role classroom scored higher than the non-AI fixed-role classroom in Session 1 and higher than the AI-supported fixed-role classroom in Session 2, with no other pairwise comparison reaching significance. [[computational-thinking|Computational thinking]] showed no significant differences after pretest control. The non-AI fixed-role classroom reported higher cognitive load than two rotating-role classrooms and higher programming anxiety than all three others. Because one intact class carried each condition, the authors present the results as exploratory differences among observed classrooms rather than causal effects of AI support or role rotation.
+> **Synthesis:** Zhu, Wu, Zhao, and Shang ask whether AI support and pair-programming role strategy combine differently enough to matter for novice programmers. Four intact eighth-grade classes in a public junior [[secondary-education|secondary school]] in Xi'an, China, were randomly assigned to four conditions crossing AI support (with or without the Lingma coding assistant) with role strategy (fixed or rotating), and 198 students in 99 pairs completed an eight-week Python course whose focal intervention was three sessions on conditional structures. Programming performance differed across the four classrooms and across sessions, with a significant classroom-condition-by-session interaction: the AI-supported rotating-role classroom scored higher than the non-AI fixed-role classroom in Session 1 and higher than the AI-supported fixed-role classroom in Session 2, with no other pairwise comparison reaching significance. [[computational-thinking|Computational thinking]] showed no significant differences after pretest control. The non-AI fixed-role classroom reported higher cognitive load than two rotating-role classrooms and higher programming anxiety than all three others. Because one intact class carried each condition, the authors present the results as exploratory differences among observed classrooms rather than causal effects of AI support or role rotation.
 
 ## Key Findings
 

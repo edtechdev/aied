@@ -1,7 +1,7 @@
 ---
 title: Large Language Models (LLMs)
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 connected_faqs: [making-ai-better-at-supporting-learning]
 foundations: [ai-literacy]
@@ -77,6 +77,6 @@ Instructional designers can add an architectural check before a model's claim re
 
 ## Common Misconceptions
 
-- **"The model's raw capability determines how well it can diagnose errors."** **Grounding** does: [[reddig-maclellan-personalized-feedback-llm-2026|Reddig, Arora and MacLellan (2025)]] showed supplying GPT-4 the tutor interface **substantially changed** its error diagnosis. What the model is given about the learner's context does more work than which model it is.
+- **"The model's raw capability determines how well it can diagnose errors."** **Grounding** does: [[reddig-maclellan-personalized-feedback-llm-2026|Reddig, Arora, and MacLellan (2025)]] showed supplying GPT-4 the tutor interface **substantially changed** its error diagnosis. What the model is given about the learner's context does more work than which model it is.
 - **"Any frontier model behaves the same as a [[pedagogical-agent|learning partner]]."** [[oppenheimer-llms-collaborative-learning-partners-2026|Oppenheimer, Cash and Connell Pensky (2025)]] studied **three frontier families** — ChatGPT, Gemini and Claude — in a classroom comparison, precisely because the families are not interchangeable as collaborators.
 - **"Better models mean less [[scaffolding|scaffolding]] needed."** GPT-4 **scaffolded with a semantically precise, iteratively co-refined rubric** could approximate human [[evaluative-judgment|evaluative judgment]] in [[design-based-research|design-based research]]. The approximation came from the rubric refined over iterations, not from the model alone.

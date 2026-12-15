@@ -1,7 +1,7 @@
 ---
 title: "Benefit or Bottleneck? Assessing the impact of structured reflection on learning from AI-driven explanatory feedback"
 created: "2026-09-18T13:40:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 assessment: [feedback, formative-assessment, ai-feedback-quality]
 pedagogy: [metacognition, self-regulated-learning, desirable-difficulties]
@@ -16,7 +16,7 @@ sources: ['raw/papers/structured-reflection-ai-explanatory-feedback-2026.md']
 confidence: high
 ---
 
-> **Synthesis:** Asher, Gold and Carvalho asked whether adding structured reflection to [[generative-ai|AI-generated]] explanatory [[feedback|feedback]] helps learning or only adds friction. In a preregistered between-subjects experiment, 302 US adults on Prolific learned introductory Python in one of three arms: a Crash Course video, Practice with personalized feedback from Claude Sonnet 3.5, or [[reflection|Reflective Practice]] that paired identical feedback with self-explanation prompts. Reflection lost on every measure. It roughly doubled time spent on feedback and cut practice volume by about two-fifths, while each problem yielded the same learning gain with or without reflection. Practice participants therefore ended the session with higher mastery — roughly four in five against two in three — and kept a small non-significant lead on transfer. Both practice arms still beat the video baseline by a wide margin. The scaffolding reflection was meant to provide for novices never materialised; where individual differences emerged, they favored more practice for moderately knowledgeable learners. The takeaway: when [[ai-feedback-quality|AI feedback]] is already elaborated and personalized, self-explanation prompts may be a redundant time sink.
+> **Synthesis:** Asher, Gold, and Carvalho asked whether adding structured reflection to [[generative-ai|AI-generated]] explanatory [[feedback|feedback]] helps learning or only adds friction. In a preregistered between-subjects experiment, 302 US adults on Prolific learned introductory Python in one of three arms: a Crash Course video, Practice with personalized feedback from Claude Sonnet 3.5, or [[reflection|Reflective Practice]] that paired identical feedback with self-explanation prompts. Reflection lost on every measure. It roughly doubled time spent on feedback and cut practice volume by about two-fifths, while each problem yielded the same learning gain with or without reflection. Practice participants therefore ended the session with higher mastery — roughly four in five against two in three — and kept a small non-significant lead on transfer. Both practice arms still beat the video baseline by a wide margin. The scaffolding reflection was meant to provide for novices never materialised; where individual differences emerged, they favored more practice for moderately knowledgeable learners. The takeaway: when [[ai-feedback-quality|AI feedback]] is already elaborated and personalized, self-explanation prompts may be a redundant time sink.
 
 The study was preregistered and its materials are public: the preregistration is at [osf.io/xe3vj](https://osf.io/xe3vj) and the data and analysis code at [osf.io/2gqvm](https://osf.io/2gqvm).
 

@@ -1,7 +1,7 @@
 ---
 title: Item Response Theory
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 technology: [knowledge-tracing, student-modeling]
 assessment: [assessment-validity, educational-measurement, psychometrically-aware-ai]
@@ -45,7 +45,7 @@ IRT treats ability (θ) and item parameters (difficulty, discrimination, sometim
 
 - **Separating human from GenAI responses with person-fit statistics:** [[irt-human-genai-mcq-responses|Strugatski and Alexandron (2026)]] apply person-fit statistics (PFS) within IRT to distinguish human from [[generative-ai|generative AI]] responses on multiple-choice [[assessment|assessments]]. PFS flag GenAI responses as 'aberrant' responders in two authentic contexts (a [[chemistry-education|chemistry]] test and a national exam), show that different [[conversational-ai|chatbots]] produce distinct response patterns (a heterogeneous group of 'intelligences'), and reveal that newer GenAI versions become more human-like — positioning IRT as a robust framework for [[academic-integrity|integrity]] screening in high-stakes testing.
 
-- **The same items may not measure the same latent construct for an LLM.** [[assessment-latent-structure-human-llm-2026|Strugatski, Zeinfeld and Alexandron (2026)]] compared human and LLM factor structures across two instruments with exploratory factor analysis and congruence matching; LLM–human similarity reliably stayed below the human–human baseline, so IRT parameters fitted on humans do not transfer automatically.
+- **The same items may not measure the same latent construct for an LLM.** [[assessment-latent-structure-human-llm-2026|Strugatski, Zeinfeld, and Alexandron (2026)]] compared human and LLM factor structures across two instruments with exploratory factor analysis and congruence matching; LLM–human similarity reliably stayed below the human–human baseline, so IRT parameters fitted on humans do not transfer automatically.
 
 - **LLM difficulty estimation against Rasch IRT parameters:** [[razavi-powers-item-difficulty-llm-2026|Razavi and Powers (2026)]] evaluate whether GPT-4o can estimate the difficulty of K-5 math and [[reading-education|reading assessment]] items (N = 5170) calibrated under the Rasch IRT model. A zero-shot direct estimation approach correlated moderately-to-strongly with true Rasch difficulties (r = 0.83 math, r = 0.81 reading) but was uneven across grades and often no better than a grade-mean dummy regressor for grades K and 1, likely due to range restriction in lower-grade item difficulties. A feature-based strategy — LLM-extracted cognitive and linguistic features fed into tree-based models — outperformed direct estimation (correlations up to r = 0.87), with grade level and word count the top predictors. The study underscores that LLM difficulty estimates must be validated against empirically fitted IRT parameters, and that structured feature extraction can sharpen prediction where holistic zero-shot judgment falls short.
 

@@ -2,7 +2,7 @@
 title: "Generative AI dependency and perceived learning outcomes among university students: an indirect association involving effort regulation"
 published: "2026-11-01"
 created: "2026-11-03T09:20:00-05:00"
-updated: "2026-11-03T09:20:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/li-genai-dependency-effort-regulation-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2011342"
@@ -26,7 +26,7 @@ assessment: [self-report-measures, learning-gains]
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Li, Zhang and Yang surveyed 982 students at three institutions in Guangdong and tested whether [[cognitive-offloading|generative AI dependency]] reaches [[learning-gains|perceived learning outcomes]] by eroding [[self-regulated-learning|effort regulation]]. Dependency was negatively associated with effort regulation, effort regulation was positively associated with outcomes, and the indirect path through effort was negative and significant while the direct path between dependency and outcomes was not. The total association was small and stopped being significant once frequency of AI use was controlled — the authors' practical point is that how often students use [[generative-ai|generative AI]] says less than whether reliance displaces the effort they would otherwise regulate themselves. The design is cross-sectional and entirely [[self-report-measures|self-report]], so every path is an association.
+> **Synthesis:** Li, Zhang, and Yang surveyed 982 students at three institutions in Guangdong and tested whether [[cognitive-offloading|generative AI dependency]] reaches [[learning-gains|perceived learning outcomes]] by eroding [[self-regulated-learning|effort regulation]]. Dependency was negatively associated with effort regulation, effort regulation was positively associated with outcomes, and the indirect path through effort was negative and significant while the direct path between dependency and outcomes was not. The total association was small and stopped being significant once frequency of AI use was controlled — the authors' practical point is that how often students use [[generative-ai|generative AI]] says less than whether reliance displaces the effort they would otherwise regulate themselves. The design is cross-sectional and entirely [[self-report-measures|self-report]], so every path is an association.
 
 ## Key Findings
 

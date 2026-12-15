@@ -1,7 +1,7 @@
 ---
 title: "Unpacking student interactions in GenAI-assisted social annotation: An epistemic network analysis of cognitive and social presence"
 created: "2026-09-27T07:48:25-04:00"
-updated: "2026-09-27T07:48:25-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/genai-social-annotation-epistemic-network-analysis-2026.md']
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Pan, Lai, Guo and Lin (2026) ask what changes when a [[conversational-ai|conversational agent]] joins a shared reading text. In a quasi-experimental design, 63 Chinese undergraduate students from two classes worked through five reading tasks in five consecutive weeks on the social annotation platform CollaboRead. One class (N = 33) annotated with a [[generative-ai|GenAI]] chatbot (GPT-4o mini) that scaffolded both [[community-of-inquiry|cognitive presence]] and social presence; the other (N = 30) annotated without it. The GenAI-assisted class reported higher cognitive engagement and emotional engagement and scored higher on reading performance, with no significant difference in [[student-engagement|behavioral engagement]]. [[network-analysis|Epistemic network analysis]] of the logs showed the assisted class tying social presence to integration and resolution, yet the benefit was uneven: high-achieving groups wove the [[scaffolding|scaffolding]] into their discourse far more than low-achieving groups, which stayed in a self-referential loop.
+> **Synthesis:** Pan, Lai, Guo, and Lin (2026) ask what changes when a [[conversational-ai|conversational agent]] joins a shared reading text. In a quasi-experimental design, 63 Chinese undergraduate students from two classes worked through five reading tasks in five consecutive weeks on the social annotation platform CollaboRead. One class (N = 33) annotated with a [[generative-ai|GenAI]] chatbot (GPT-4o mini) that scaffolded both [[community-of-inquiry|cognitive presence]] and social presence; the other (N = 30) annotated without it. The GenAI-assisted class reported higher cognitive engagement and emotional engagement and scored higher on reading performance, with no significant difference in [[student-engagement|behavioral engagement]]. [[network-analysis|Epistemic network analysis]] of the logs showed the assisted class tying social presence to integration and resolution, yet the benefit was uneven: high-achieving groups wove the [[scaffolding|scaffolding]] into their discourse far more than low-achieving groups, which stayed in a self-referential loop.
 
 ## Key Findings
 

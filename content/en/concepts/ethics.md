@@ -1,7 +1,7 @@
 ---
 title: Ethics
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, institutional-ai-policy]
 type: concept
 foundations: [ai-literacy]
@@ -44,7 +44,7 @@ Ethics is the normative backbone of AI in education: every AI tool, policy, and 
 [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] argue from Swedish survey and focus-group data that institutions should decide generative AI questions through a partnership ethic rather than a cheating frame, drawing on Carolyn Merchant's mutual interdependence, respect for diversity, inclusiveness, accountability and commitment to long-term [[sustainability|sustainability]]: 31% of participants raised ethics unprompted, and most wanted clearer institutional guidance than they had.
 
 ## Core ethical dimensions
-- **Ethics as productive, not only restrictive.** [[learning-analytics-genai-learning-design|Rienties, Divjak and Law (2026)]] conclude that ethical fitness and trustworthiness are constitutive of educational quality — ethical fitness predicts technical-artistic balance in creative work, so ethics is a design variable rather than a final compliance stage.
+- **Ethics as productive, not only restrictive.** [[learning-analytics-genai-learning-design|Rienties, Divjak, and Law (2026)]] conclude that ethical fitness and trustworthiness are constitutive of educational quality — ethical fitness predicts technical-artistic balance in creative work, so ethics is a design variable rather than a final compliance stage.
 
 - **Fairness and bias:** [[bias-mitigation|bias mitigation]] and [[equity-in-ai-education|equity]] research address whether AI systems treat all learners fairly. [[ai-scoring-language-bias-physics|Language bias]] and [[bias-mitigation|bias mitigation]] studies document real-world inequities, and [[marked-pedagogies-linguistic-bias-writing-feedback|writing-feedback research]] shows that personalizing [[ai-feedback-quality|AI feedback]] with student attributes can itself become a bias vector.
 - **Privacy and consent:** [[privacy|privacy]] research examines data collection, student surveillance, and the power imbalance between institutions and learners — a constraint that grows sharper as analytics become more granular and AI-driven.
@@ -108,7 +108,7 @@ That practical case is reinforced by empirical work on how ethics functions insi
 
 Ethical awareness, reflective reasoning, and [[self-report-measures|self-reported]] responsible practice develop largely independently. Across three annual waves of 350 Nigerian computing [[higher-ed|undergraduates]], [[ayanwale-ethical-engagement-ai-growth-modeling-2026|Ayanwale et al. (2026)]] found all three rose substantially, yet their growth factors were near-uncorrelated and initial awareness did not predict later growth.
 
-Confidence in ethical procedure can rise while self-knowledge stays where it was. [[pal-ethically-aware-learning-ai-classroom-2026|Pal, Jones and Hoover (2026)]] built GenAI into an undergraduate leadership ethics elective, sequencing the same [[case-based-learning|case]] once unaided and once with ChatGPT, and analyzed 38 matched confidence surveys from roughly 80 students. On a 0–10 scale, self-rated ability to recognize the ethical dilemma moved from 7.24 to 8.39 and to make a sound and justifiable decision from 7.24 to 8.45, both at p < .001, and using ethical theories to explain a decision rose from 5.39 to 7.08. The two introspective items — identifying one's own virtues, values and rights (p = .063) and explaining how personal values affect a decision (p = .124) — did not move, which locates the gain in procedural skill rather than moral self-knowledge.
+Confidence in ethical procedure can rise while self-knowledge stays where it was. [[pal-ethically-aware-learning-ai-classroom-2026|Pal, Jones, and Hoover (2026)]] built GenAI into an undergraduate leadership ethics elective, sequencing the same [[case-based-learning|case]] once unaided and once with ChatGPT, and analyzed 38 matched confidence surveys from roughly 80 students. On a 0–10 scale, self-rated ability to recognize the ethical dilemma moved from 7.24 to 8.39 and to make a sound and justifiable decision from 7.24 to 8.45, both at p < .001, and using ethical theories to explain a decision rose from 5.39 to 7.08. The two introspective items — identifying one's own virtues, values and rights (p = .063) and explaining how personal values affect a decision (p = .124) — did not move, which locates the gain in procedural skill rather than moral self-knowledge.
 
 ## Connections
 

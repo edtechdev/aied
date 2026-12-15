@@ -1,7 +1,7 @@
 ---
 title: "How Do We Write and Implement an Institutional AI Policy?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-11T18:35:00-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 connected_podcasts: [the-policy-cascade]
 connected_videos: [ai-in-ed-panic-to-policy]
 connected_faqs: [course-ai-policy, equity-ethics-pedagogical-safety-research, adopting-ai-options-and-issues]
@@ -91,7 +91,7 @@ Then the translation count. [[genai-policies-higher-ed-computing|Ganguly et al. 
 
 Put that question to your committee in those terms: how many of our courses detectably translate this document? A low number is a support failure, and the remedy is worked examples, faculty development and assessment support published alongside the rule. That support ecosystem is how [[qian-governing-genai-higher-ed-policy-2026|Qian (2026)]] separates institutions from one another, and it is the difference between a policy students receive and a policy their instructor improvises around.
 
-[[coates-governing-academic-integrity-indicators-2025|Coates, Croucher and Calderon (2025)]] supply the instrument for the accountability end: an academic integrity indicator framework built for institutional governors through research reviews, multi-institutional case studies, prototyping and expert confirmation, together with reforms to governance architectures, people and technologies. Indicators let a committee report upward without commissioning another [[meta-analysis-systematic-review|literature review]].
+[[coates-governing-academic-integrity-indicators-2025|Coates, Croucher, and Calderon (2025)]] supply the instrument for the accountability end: an academic integrity indicator framework built for institutional governors through research reviews, multi-institutional case studies, prototyping and expert confirmation, together with reforms to governance architectures, people and technologies. Indicators let a committee report upward without commissioning another [[meta-analysis-systematic-review|literature review]].
 
 ## Write the evidence standard before you need it
 
@@ -109,7 +109,7 @@ No study measures whether an institution's AI policy changed student behavior, s
 
 The largest descriptive baseline is regional rather than national. [[unesco-ai-higher-education-latin-america-caribbean-2026|UNESCO IESALC's survey]] of 200 higher education institutions across 19 countries in Latin America and the Caribbean found 87% reporting AI in use against 26% with a formal AI strategy, 8% with a dedicated budget and 9% with any formal evaluation mechanism, while 57% monitored nothing at all. Treat those figures as the comparison set for your own institution: adoption without an evaluation mechanism is the modal case, not the outlier.
 
-Two habits follow. Attach an evaluation plan to the policy: what you will measure, when, and who owns the finding. And when a colleague cites another institution's policy as proof that a measure works, check whether the claim is about a document or about an outcome. [[policy-deficit-ai-sel-2026|Tran, Liu and Nguyen (2026)]] reviewed 65 peer-reviewed papers on AI and [[social-emotional-learning|social-emotional learning]] and found nearly three-quarters mentioned no policy implications at all. Of the minority that did, most lacked the actor-specific detail real policymaking needs: who should act, on what, why, when and how.
+Two habits follow. Attach an evaluation plan to the policy: what you will measure, when, and who owns the finding. And when a colleague cites another institution's policy as proof that a measure works, check whether the claim is about a document or about an outcome. [[policy-deficit-ai-sel-2026|Tran, Liu, and Nguyen (2026)]] reviewed 65 peer-reviewed papers on AI and [[social-emotional-learning|social-emotional learning]] and found nearly three-quarters mentioned no policy implications at all. Of the minority that did, most lacked the actor-specific detail real policymaking needs: who should act, on what, why, when and how.
 
 ## What institutions get wrong about this
 

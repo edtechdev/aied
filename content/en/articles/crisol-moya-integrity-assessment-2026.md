@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence in higher education: Student perceptions, academic integrity and challenges for assessment"
 created: "2026-11-08T09:30:00-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [survey]
@@ -32,7 +32,7 @@ methods: [quantitative-research]
 ethics: []
 ---
 
-> **Synthesis:** Crisol Moya, Romero López and Gámiz Sánchez (2026) surveyed 546 undergraduates at the University of Granada on five dimensions of AI in their studies: [[academic-integrity|academic integrity]], the skills students believe they need, what they use AI for, its benefits and its problems. Integrity ranked first and perceived problems last, with every dimension packed into a narrow band. Only reported use and perceived skill needs varied by degree program, and only slightly. The distinction worth keeping is between what students do with [[generative-ai|generative AI]] and how much they say integrity matters: the second is uniformly high across programs, so it cannot justify discipline-specific ethics training. The digital-citizenship framework the paper proposes is mapped onto the survey after the fact rather than tested by it.
+> **Synthesis:** Crisol Moya, Romero López, and Gámiz Sánchez (2026) surveyed 546 undergraduates at the University of Granada on five dimensions of AI in their studies: [[academic-integrity|academic integrity]], the skills students believe they need, what they use AI for, its benefits and its problems. Integrity ranked first and perceived problems last, with every dimension packed into a narrow band. Only reported use and perceived skill needs varied by degree program, and only slightly. The distinction worth keeping is between what students do with [[generative-ai|generative AI]] and how much they say integrity matters: the second is uniformly high across programs, so it cannot justify discipline-specific ethics training. The digital-citizenship framework the paper proposes is mapped onto the survey after the fact rather than tested by it.
 
 ## Key Findings
 

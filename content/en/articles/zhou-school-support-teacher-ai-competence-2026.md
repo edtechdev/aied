@@ -1,7 +1,7 @@
 ---
 title: "The relationship between school support and teachers' perceived AI teaching application competence: the mediating roles of psychological and cognitive factors and the moderating role of practical experience"
 created: "2026-11-18T09:22:29-05:00"
-updated: "2026-11-18T09:55:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 technology: [generative-ai]
 methods: [quantitative-research]
@@ -26,7 +26,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Zhou, Xie and Chen (2026) surveyed 782 primary and secondary teachers across 16 Chinese schools and modeled [[teacher-ai-competency|perceived AI teaching application competence]] with partial least squares structural equation modeling. Perceived school support had no significant direct association with competence, but it worked entirely through four mediators: AI-TPACK, [[self-efficacy|self-efficacy]], psychological resilience and [[anxiety-and-stress|AI anxiety]]. The strongest direct predictor of competence was AI-TPACK, followed by self-efficacy and practical experience, while AI anxiety was negative. Practical experience also moderated the model: the self-efficacy path to competence was non-significant at low experience and significant at mean and high experience, and the model explained nearly three-quarters of the variance in competence.
+> **Synthesis:** Zhou, Xie, and Chen (2026) surveyed 782 primary and secondary teachers across 16 Chinese schools and modeled [[teacher-ai-competency|perceived AI teaching application competence]] with partial least squares structural equation modeling. Perceived school support had no significant direct association with competence, but it worked entirely through four mediators: AI-TPACK, [[self-efficacy|self-efficacy]], psychological resilience and [[anxiety-and-stress|AI anxiety]]. The strongest direct predictor of competence was AI-TPACK, followed by self-efficacy and practical experience, while AI anxiety was negative. Practical experience also moderated the model: the self-efficacy path to competence was non-significant at low experience and significant at mean and high experience, and the model explained nearly three-quarters of the variance in competence.
 
 ## Key Findings
 

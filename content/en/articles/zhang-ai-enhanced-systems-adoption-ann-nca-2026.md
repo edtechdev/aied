@@ -2,7 +2,7 @@
 title: "Symmetrical and asymmetrical insights into student adoption of AI-enhanced digital educational systems"
 doi: "10.3389/fpsyg.2026.1970854"
 created: "2026-11-04T13:24:11-05:00"
-updated: "2026-11-04T15:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/zhang-ai-enhanced-systems-adoption-ann-nca-2026.md']
 confidence: high
@@ -22,7 +22,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Zhang, Xin and Qing (2026) surveyed 301 Chinese [[higher-ed|university]] students who had used an AI-enhanced learning system in the previous 12 months, then ran three analyses on the same data: [[quantitative-research|PLS-SEM]] for average linear paths, a [[machine-learning|neural network]] for predictor importance, and necessary condition analysis for floors. Ease of use was the strongest predictor of intention in both the path model and the network, yet it was not a necessary condition: students reached high intention without it. Usefulness was necessary, but only weakly. Underneath both results sits a feature-level pattern: [[personalized-learning|personalization]], intelligence, content completeness and interactivity each moved exactly one of the two [[technology-acceptance-model|TAM]] beliefs, responsiveness moved both, and anthropomorphism moved neither.
+> **Synthesis:** Zhang, Xin, and Qing (2026) surveyed 301 Chinese [[higher-ed|university]] students who had used an AI-enhanced learning system in the previous 12 months, then ran three analyses on the same data: [[quantitative-research|PLS-SEM]] for average linear paths, a [[machine-learning|neural network]] for predictor importance, and necessary condition analysis for floors. Ease of use was the strongest predictor of intention in both the path model and the network, yet it was not a necessary condition: students reached high intention without it. Usefulness was necessary, but only weakly. Underneath both results sits a feature-level pattern: [[personalized-learning|personalization]], intelligence, content completeness and interactivity each moved exactly one of the two [[technology-acceptance-model|TAM]] beliefs, responsiveness moved both, and anthropomorphism moved neither.
 
 ## Key Findings
 

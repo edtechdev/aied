@@ -1,7 +1,7 @@
 ---
 title: "The Effects of Agent Type and Feedback Style on Self-Directed Learning: A Mixed-Methods Study"
 created: "2026-09-30T12:34:56-04:00"
-updated: "2026-09-30T12:34:56-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16071069.md']
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Han, Cao, Wang and Luo ran a 2 × 2 mixed factorial experiment with 51 postgraduate students in a graduate educational technology course, crossing agent type (customized vs. general-purpose) as a between-subjects factor with [[feedback|feedback]] style (Socratic vs. directive) as a within-subjects factor. Each student completed two [[learning-design|instructional design]] tasks, receiving [[socratic-method|Socratic]] feedback in Week 1 and directive feedback in Week 2, and the study combined coded interaction logs, a learning experience questionnaire, gain scores and thematic analysis of [[reflection|reflection]] reports. Customized agents produced feedback that was rated higher in accuracy and specificity, Socratic feedback was associated with stronger comprehension monitoring, and directive feedback with higher cognitive load. The most important qualification is that the two feedback styles were delivered in a fixed, non-counterbalanced sequence, so the feedback-style contrasts are condition-related patterns rather than clean causal effects.
+> **Synthesis:** Han, Cao, Wang, and Luo ran a 2 × 2 mixed factorial experiment with 51 postgraduate students in a graduate educational technology course, crossing agent type (customized vs. general-purpose) as a between-subjects factor with [[feedback|feedback]] style (Socratic vs. directive) as a within-subjects factor. Each student completed two [[learning-design|instructional design]] tasks, receiving [[socratic-method|Socratic]] feedback in Week 1 and directive feedback in Week 2, and the study combined coded interaction logs, a learning experience questionnaire, gain scores and thematic analysis of [[reflection|reflection]] reports. Customized agents produced feedback that was rated higher in accuracy and specificity, Socratic feedback was associated with stronger comprehension monitoring, and directive feedback with higher cognitive load. The most important qualification is that the two feedback styles were delivered in a fixed, non-counterbalanced sequence, so the feedback-style contrasts are condition-related patterns rather than clean causal effects.
 
 ## Key Findings
 

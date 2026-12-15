@@ -1,7 +1,7 @@
 ---
 title: "The relationship between AI-assisted learning and academic performance through learning engagement"
 created: "2026-11-10T18:19:20-05:00"
-updated: "2026-11-14T11:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [survey, structural equation modeling]
@@ -34,7 +34,7 @@ institutions: []
 ethics: []
 ---
 
-> **Synthesis:** Yuan, Xiaoying and Wenmin (2026) surveyed [[higher-ed|university]] students in Shanxi Province, China, once, and fitted a model in which [[student-engagement|student engagement]] carries part of the association between [[ai-technologies|AI-assisted learning]] and academic achievement. All three constructs were self-rated on five-point [[self-report-measures|self-report]] scales, and the GPA students reported was set aside rather than modeled, so the outcome is perceived [[learning-gains|performance]]. Engagement absorbed about half the total link, and the direct remainder was small but held above zero — enough to call the mediation partial. The authors are explicit that one cross-sectional wave cannot order the variables, and their own reading is that AI's value depends on whether use deepens [[self-regulated-learning|self-regulation]] rather than supplying ready answers.
+> **Synthesis:** Yuan, Xiaoying, and Wenmin (2026) surveyed [[higher-ed|university]] students in Shanxi Province, China, once, and fitted a model in which [[student-engagement|student engagement]] carries part of the association between [[ai-technologies|AI-assisted learning]] and academic achievement. All three constructs were self-rated on five-point [[self-report-measures|self-report]] scales, and the GPA students reported was set aside rather than modeled, so the outcome is perceived [[learning-gains|performance]]. Engagement absorbed about half the total link, and the direct remainder was small but held above zero — enough to call the mediation partial. The authors are explicit that one cross-sectional wave cannot order the variables, and their own reading is that AI's value depends on whether use deepens [[self-regulated-learning|self-regulation]] rather than supplying ready answers.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Automating Self-Affirmation Essay Coding: Fine-Tuned BERT Performance Comparable to Human Coders and Comparison with GPT-4"
 created: "2026-11-05T20:00:00-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/ye-fine-tuned-bert-coding-comparison-gpt4-2026.md']
 confidence: high
@@ -22,7 +22,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Ye, Borman and Borman report an empirical study that automates the [[qualitative-research|coding]] of self-affirmation essays from a large randomized trial with 7th-grade students: a fine-tuned BERT classifier agreed with human coders about as closely as two human coders agreed with each other, slightly above that human [[benchmark|benchmark]]. GPT-4 evaluated through zero-shot and few-shot prompting stayed below both the fine-tuned model and human-level agreement, and adding example essays did not close the gap. The model's performance held across stereotype-threatened and non-threatened students, generalized at the same level of agreement to a dataset collected by a different research team, and is released publicly, making [[machine-learning|automated coding]] of intervention writing a practical option for [[llm-training-and-fine-tuning|fine-tuning]] rather than frontier-model [[prompt-engineering|prompting]].
+> **Synthesis:** Ye, Borman, and Borman report an empirical study that automates the [[qualitative-research|coding]] of self-affirmation essays from a large randomized trial with 7th-grade students: a fine-tuned BERT classifier agreed with human coders about as closely as two human coders agreed with each other, slightly above that human [[benchmark|benchmark]]. GPT-4 evaluated through zero-shot and few-shot prompting stayed below both the fine-tuned model and human-level agreement, and adding example essays did not close the gap. The model's performance held across stereotype-threatened and non-threatened students, generalized at the same level of agreement to a dataset collected by a different research team, and is released publicly, making [[machine-learning|automated coding]] of intervention writing a practical option for [[llm-training-and-fine-tuning|fine-tuning]] rather than frontier-model [[prompt-engineering|prompting]].
 
 ## Key Findings
 

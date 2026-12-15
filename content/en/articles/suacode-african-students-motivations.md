@@ -1,7 +1,7 @@
 ---
 title: "\"Why SuaCode?\": Understanding African Students' Motivations for Taking a Smartphone-Based Online Coding Course"
 created: "2026-07-28T04:33:04-04:00"
-updated: "2026-09-20T03:45:11-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy]
 pedagogy: [online-teaching-and-learning]
@@ -15,7 +15,7 @@ confidence: high
 level: [secondary, higher ed]
 ---
 
-> **Synthesis:** Addo, Munagah, Kumbol, Uchidiuno and Boateng study why African students enroll in SuaCode, a smartphone-based online coding course (from the team behind the Kwame AI [[teacher-role|teaching]] assistant) addressing the fact that under 1% of African secondary-school leavers have fundamental coding skills. Understanding learner motivations informs the design of accessible, AI-supported MOOCs for low-resource contexts. The work speaks directly to [[equity-in-ai-education|equity]] and [[inclusive-learning|inclusive learning]], to broadening participation in [[cs-education|CS education]], and to policy questions in [[ai-literacy-equity-programming-policy|Dumitran et al. (2026)]]; outcome evidence for AI-supported programming learning connects to [[genai-meta-analysis-programming-learning|Maier et al., 2026]].
+> **Synthesis:** Addo, Munagah, Kumbol, Uchidiuno, and Boateng study why African students enroll in SuaCode, a smartphone-based online coding course (from the team behind the Kwame AI [[teacher-role|teaching]] assistant) addressing the fact that under 1% of African secondary-school leavers have fundamental coding skills. Understanding learner motivations informs the design of accessible, AI-supported MOOCs for low-resource contexts. The work speaks directly to [[equity-in-ai-education|equity]] and [[inclusive-learning|inclusive learning]], to broadening participation in [[cs-education|CS education]], and to policy questions in [[ai-literacy-equity-programming-policy|Dumitran et al. (2026)]]; outcome evidence for AI-supported programming learning connects to [[genai-meta-analysis-programming-learning|Maier et al., 2026]].
 
 ## Key Findings
 

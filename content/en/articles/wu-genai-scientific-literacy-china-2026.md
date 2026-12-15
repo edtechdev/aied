@@ -1,7 +1,7 @@
 ---
 title: "Generative AI use and scientific literacy among 15-year-olds in Beijing, Shanghai, Jiangsu, and Zhejiang, China"
 created: "2026-11-10T18:19:20-05:00"
-updated: "2026-11-14T11:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [secondary analysis, survey]
@@ -34,7 +34,7 @@ institutions: []
 ethics: [equity-in-ai-education]
 ---
 
-> **Synthesis:** Wu, Jiao, Yang, Wang and Dong (2026) use the first PISA cycle to ask 15-year-olds how often and why they use [[conversational-ai|AI chatbots]] for schoolwork. Across four prosperous Chinese regions, [[generative-ai|GenAI use]] and [[science-education|scientific literacy]] were unrelated on the surface, and that zero turned out to be two opposing routes cancelling. Students who used chatbots more than their schoolmates reported more [[help-seeking|academic help-seeking]] and more [[metacognition|metacognitive strategy use]]; the help they sought from teachers and classmates went with higher scores, while holding it constant, heavier use went with lower scores. What students used the tool for mattered more than how often. The design is cross-sectional, so these are [[quantitative-research|associations]], not effects, and [[self-regulated-learning|self-regulation]] is the frame that makes the routes legible.
+> **Synthesis:** Wu, Jiao, Yang, Wang, and Dong (2026) use the first PISA cycle to ask 15-year-olds how often and why they use [[conversational-ai|AI chatbots]] for schoolwork. Across four prosperous Chinese regions, [[generative-ai|GenAI use]] and [[science-education|scientific literacy]] were unrelated on the surface, and that zero turned out to be two opposing routes cancelling. Students who used chatbots more than their schoolmates reported more [[help-seeking|academic help-seeking]] and more [[metacognition|metacognitive strategy use]]; the help they sought from teachers and classmates went with higher scores, while holding it constant, heavier use went with lower scores. What students used the tool for mattered more than how often. The design is cross-sectional, so these are [[quantitative-research|associations]], not effects, and [[self-regulated-learning|self-regulation]] is the frame that makes the routes legible.
 
 ## Key Findings
 1. **Frequency of use told you nothing on its own.** Overall chatbot use was unrelated to scientific literacy, but the zero was an average of opposing paths: heavier users also came from more advantaged homes and reported more self-regulation.

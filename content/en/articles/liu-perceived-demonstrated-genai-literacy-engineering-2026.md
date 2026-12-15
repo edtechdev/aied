@@ -2,7 +2,7 @@
 title: "Perceived and demonstrated generative AI literacy in engineering problem solving: the role of verification behavior"
 published: "2026-11-04"
 created: "2026-11-05T09:05:00-05:00"
-updated: "2026-11-05T09:05:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/liu-perceived-demonstrated-genai-literacy-engineering-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1981428"
@@ -27,7 +27,7 @@ assessment: [assessment-validity, self-assessment, self-report-measures]
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Liu, Zhang and Pan gave 1,206 mechanical engineering students at three Chinese [[higher-ed|universities]] both a 20-item self-report of their [[ai-literacy|AI literacy]] and a 12-item scenario test of the same construct, then two engineering tasks, and found the two measures share only about 7% of their variance. [[self-assessment|Perceived competence]] is therefore not a proxy for [[assessment-validity|demonstrated competence]]. What did predict task performance was the reported frequency of verification: students who said they check AI output scored higher, verification carried roughly a third of the association between demonstrated literacy and performance, and the moderation by perceived literacy was real but tiny. For engineering instructors the actionable variable is not how capable students believe they are but whether they habitually check the output, which is a behavior a course can require.
+> **Synthesis:** Liu, Zhang, and Pan gave 1,206 mechanical engineering students at three Chinese [[higher-ed|universities]] both a 20-item self-report of their [[ai-literacy|AI literacy]] and a 12-item scenario test of the same construct, then two engineering tasks, and found the two measures share only about 7% of their variance. [[self-assessment|Perceived competence]] is therefore not a proxy for [[assessment-validity|demonstrated competence]]. What did predict task performance was the reported frequency of verification: students who said they check AI output scored higher, verification carried roughly a third of the association between demonstrated literacy and performance, and the moderation by perceived literacy was real but tiny. For engineering instructors the actionable variable is not how capable students believe they are but whether they habitually check the output, which is a behavior a course can require.
 
 ## Key Findings
 

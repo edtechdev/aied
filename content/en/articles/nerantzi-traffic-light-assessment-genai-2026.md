@@ -1,7 +1,7 @@
 ---
 title: "A reflective conversation on assessment in the age of generative AI using the traffic light framework at the University of Leeds"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Nerantzi, C.", "Palfreyman, J.", "Pavlopoulou, M."]
 published: "2026-09-10"
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Nerantzi, Palfreyman and Pavlopoulou (2026) reconstruct a panel conversation among three people at the University of Leeds — two postgraduate students, one of whom is also an academic, and a further academic — about the [[higher-ed|university]]'s red, amber and green traffic light system for [[generative-ai|generative AI]] use in [[assessment|assessment]]. The framework has run across all faculties since 2023 and assigns each assignment a color: red bans AI, amber allows it within rules the module tutor sets, green teaches and encourages responsible use. The three voices agree that the colors reduced early uncertainty about [[academic-integrity|academic integrity]] but disagree about whether the system still earns its place, and their sharpest criticism lands on amber, which each tutor interprets differently, and on the framework's silence about learning: a red assignment says nothing about whether a student may use AI to study. The conversation also works through assignments the three taught or took under amber and green, including a strategy module where the academic, as a student, documented her AI use in a dedicated appendix. The authors close by arguing that the traffic light has served its purpose and should be replaced by something that connects learning and assessment and keeps [[evaluative-judgment|human judgment]] and collaboration at the center.
+> **Synthesis:** Nerantzi, Palfreyman, and Pavlopoulou (2026) reconstruct a panel conversation among three people at the University of Leeds — two postgraduate students, one of whom is also an academic, and a further academic — about the [[higher-ed|university]]'s red, amber and green traffic light system for [[generative-ai|generative AI]] use in [[assessment|assessment]]. The framework has run across all faculties since 2023 and assigns each assignment a color: red bans AI, amber allows it within rules the module tutor sets, green teaches and encourages responsible use. The three voices agree that the colors reduced early uncertainty about [[academic-integrity|academic integrity]] but disagree about whether the system still earns its place, and their sharpest criticism lands on amber, which each tutor interprets differently, and on the framework's silence about learning: a red assignment says nothing about whether a student may use AI to study. The conversation also works through assignments the three taught or took under amber and green, including a strategy module where the academic, as a student, documented her AI use in a dedicated appendix. The authors close by arguing that the traffic light has served its purpose and should be replaced by something that connects learning and assessment and keeps [[evaluative-judgment|human judgment]] and collaboration at the center.
 
 *No primary data: this is a reflective conversation curated and edited from a conference panel, and every figure below is the authors' account of their own institution rather than a measured finding.*
 

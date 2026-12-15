@@ -1,7 +1,7 @@
 ---
 title: "How Should I Use AI to Study and Learn Effectively?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-12-11T18:35:00-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 connected_podcasts: [the-performance-gap]
 connected_videos: [ai-performance-gap]
 connected_faqs: [reducing-over-reliance, verify-ai-output, how-ai-impacts-students, ai-anxiety-wellbeing]
@@ -49,7 +49,7 @@ A policy you can paste into any [[conversational-ai|chatbot]] tonight: *explain 
 
 ## Ask for a tutor and name the job
 
-Vague requests get vague help. [[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg, Feldman-Maggor and Wong (2026)]] interviewed 20 STEM students about how they sought help and found a four-stage sequence worth copying: deciding whether help was needed, choosing whom to ask, deciding what kind of help to request, and judging what came back. These students went to the model first because it was the lowest-barrier option, in one student's words "first [[generative-ai|ChatGPT]], then classmates, and lastly teachers," and they asked for hints, step-by-step guidance, and concept explanations rather than finished solutions. Another described the chatbot as "a hint, an assisting tool, but not the standalone solution."
+Vague requests get vague help. [[viberg-efficiency-effectiveness-srl-llm-help-seeking-2026|Viberg, Feldman-Maggor, and Wong (2026)]] interviewed 20 STEM students about how they sought help and found a four-stage sequence worth copying: deciding whether help was needed, choosing whom to ask, deciding what kind of help to request, and judging what came back. These students went to the model first because it was the lowest-barrier option, in one student's words "first [[generative-ai|ChatGPT]], then classmates, and lastly teachers," and they asked for hints, step-by-step guidance, and concept explanations rather than finished solutions. Another described the chatbot as "a hint, an assisting tool, but not the standalone solution."
 
 What that sounds like typed out: "I keep getting the wrong sign when I integrate by parts; here is my attempt; where does it break?" A named sticking point gets a useful reply, and "help me with this assignment" gets a draft. Ask for a worked example of one problem type, study its shape, then do the next one alone. Ask for the concept explained as though you will be tested on it, then explain it back without looking. Ask for questions, one at a time, and hold your answer until you have committed to one.
 

@@ -1,7 +1,7 @@
 ---
 title: "Analysis of AI Research Projects in 1st-Year English Composition"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Dumin, L."]
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Dumin (2026) describes a five-week group project in a first-year English composition course in which 28 students, working in groups of three or four, each took one [[llm|large language model]] — ChatGPT, Claude, Gemini or Bing/Copilot — and applied rhetorical analysis to its output rather than to a human text. The project ran twice, six months apart, with two different cohorts, and the comparison between them is the paper's real contribution: the first group was more confident, more inclined to experiment across models and more worried about bias in the abstract, while the second group evaluated sources more systematically, was more cautious about its own skill, and was far more concerned with the editing burden and the loss of authorial voice. The author reads this as a maturing of [[ai-literacy|AI literacy]] and an argument for rhetorical analysis as the bridge between literacy frameworks and an actual classroom assignment. The evidence is 28 students' reflections from one instructor's courses, with no comparison group and no measure of writing quality.
+> **Synthesis:** Dumin (2026) describes a five-week group project in a first-year English composition course in which 28 students, working in groups of three or four, each took one [[llm|large language model]] — ChatGPT, Claude, Gemini, or Bing/Copilot — and applied rhetorical analysis to its output rather than to a human text. The project ran twice, six months apart, with two different cohorts, and the comparison between them is the paper's real contribution: the first group was more confident, more inclined to experiment across models and more worried about bias in the abstract, while the second group evaluated sources more systematically, was more cautious about its own skill, and was far more concerned with the editing burden and the loss of authorial voice. The author reads this as a maturing of [[ai-literacy|AI literacy]] and an argument for rhetorical analysis as the bridge between literacy frameworks and an actual classroom assignment. The evidence is 28 students' reflections from one instructor's courses, with no comparison group and no measure of writing quality.
 
 ## Key Findings
 

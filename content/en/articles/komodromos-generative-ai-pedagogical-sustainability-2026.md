@@ -1,7 +1,7 @@
 ---
 title: "Generative AI and Pedagogical Sustainability in Higher Education: A Critical Integrative Review with a European Application"
 created: "2026-11-21T13:00:00-05:00"
-updated: "2026-11-21T13:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Komodromos, M."]
 published: "2026"
@@ -34,7 +34,7 @@ verified: [citation, numbers, links, quotes]
 
 *No primary data: a critical integrative review synthesizing 77 secondary sources and policy texts, with no sample, instrument or fieldwork of its own.*
 
-> **Synthesis:** Komodromos (2026) asks when [[generative-ai|generative AI]] can produce durable learning without eroding the economic, social, environmental and institutional conditions learning depends on. From 77 purposively selected database and [[educational-policy-ai|policy]] sources, the review defines [[sustainability|pedagogical sustainability]] as learning that endures and transfers under maintainable conditions, then proposes the Sustainable GenAI Pedagogy Framework (SGPF): durable learning value is a non-compensable gate weighed against four condition pillars, while a maturity model operationalizes the institutional pillar across five levels and six dimensions, calibrated to the AI Act, GDPR and EHEA standards. Average effects on achievement, motivation and [[critical-thinking|higher-order thinking]] are positive but heterogeneous; the language-skill effect is probably inflated by small studies, metacognitive benefit is weakly evidenced, and durability is untested.
+> **Synthesis:** Komodromos (2026) asks when [[generative-ai|generative AI]] can produce durable learning without eroding the economic, social, environmental and institutional conditions learning depends on. From 77 purposively selected database and [[educational-policy-ai|policy]] sources, the review defines [[sustainability|pedagogical sustainability]] as learning that endures and transfers under maintainable conditions, then proposes the Sustainable GenAI Pedagogy Framework (SGPF): durable learning value is a non-compensable gate weighed against four condition pillars, while a maturity model operationalizes the institutional pillar across five levels and six dimensions, calibrated to the AI Act, GDPR, and EHEA standards. Average effects on achievement, motivation and [[critical-thinking|higher-order thinking]] are positive but heterogeneous; the language-skill effect is probably inflated by small studies, metacognitive benefit is weakly evidenced, and durability is untested.
 
 ## Key Findings
 

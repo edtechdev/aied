@@ -1,7 +1,7 @@
 ---
 title: Technological Pedagogical Content Knowledge (TPACK)
 created: "2026-08-14T10:37:25-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 source_updated: "2026-12-09T13:50:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role, teacher-ai-competency]
@@ -93,7 +93,7 @@ mediators rather than directly, and the result held after controlling for gender
 model's practical claim is a sequence with an entry point: AI literacy is necessary but insufficient, and the work of integration
 happens where technological, pedagogical, and content knowledge are combined — which is also where teachers' confidence in teaching
 the subject is built.
-- **Validation as a fourth competency.** [[human-ai-collaboration-design-education-rubric-2026|Orhon, Cekerol and Ugur (2026)]] extend the model with **AI-Validation Knowledge** — subjecting probabilistic AI output to discipline-specific verification before treating it as evidence of a legitimate decision — and pair it with a process-oriented [[rubrics|rubric]] for [[design-education|design education]].
+- **Validation as a fourth competency.** [[human-ai-collaboration-design-education-rubric-2026|Orhon, Cekerol, and Ugur (2026)]] extend the model with **AI-Validation Knowledge** — subjecting probabilistic AI output to discipline-specific verification before treating it as evidence of a legitimate decision — and pair it with a process-oriented [[rubrics|rubric]] for [[design-education|design education]].
 
 The framework also travels into professional learning as the design constraint rather than the outcome. [[riandi-chatbot-tpack-ecopedagogy-green-energy-2026|Riandi and colleagues (2026)]] built a [[conversational-ai|chatbot]] for Indonesian [[secondary-education|junior high]] science teachers that had to hold adaptive TPACK together with ecopedagogical reflection about green energy, while leaving authority over accuracy, appropriateness and ethics with the teacher. The evaluation is preliminary — one cohort, 53 teachers and 64 students, no comparison group — so it demonstrates that the three strands can be designed into one module, not that the design improves teaching.
 

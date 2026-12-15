@@ -1,7 +1,7 @@
 ---
 title: "Inclusive assessment design in the age of GenAI: Advancing pedagogy and practice"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["McDonald, S.", "Saunders, G.", "Kennedy, E.", "Tansell, A."]
 published: "2026-09-10"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** McDonald, Saunders, Kennedy and Tansell (2026) ran three focus groups with 19 students — 17 [[undergraduate-education|undergraduates]] and 2 taught postgraduates — across every department in the Faculty of Science at a Russell Group [[higher-ed|university]], asking how [[assessment|assessment]] felt in a course where [[generative-ai|generative AI]] was prohibited unless a module said otherwise. The students were not asking for permission and not asking for a ban. They wanted assessment that certifies something a person did, and they read the technology through that lens: useful for finding a paper, useless as a substitute for understanding it, and corrosive where it replaced the skill a degree is supposed to certify. Three themes organize the analysis: human-led learning in which GenAI moves from threat to learning partner, [[equity-in-ai-education|equity]] problems that run in both directions, and the value students place on flexibility, diversity and authenticity. The authors read the findings through [[universal-design-for-learning|Universal Design for Learning]] and constructive alignment, and their recommendations ask institutions to license tools, publish criteria, diversify formats and treat students as co-designers rather than as suspects.
+> **Synthesis:** McDonald, Saunders, Kennedy, and Tansell (2026) ran three focus groups with 19 students — 17 [[undergraduate-education|undergraduates]] and 2 taught postgraduates — across every department in the Faculty of Science at a Russell Group [[higher-ed|university]], asking how [[assessment|assessment]] felt in a course where [[generative-ai|generative AI]] was prohibited unless a module said otherwise. The students were not asking for permission and not asking for a ban. They wanted assessment that certifies something a person did, and they read the technology through that lens: useful for finding a paper, useless as a substitute for understanding it, and corrosive where it replaced the skill a degree is supposed to certify. Three themes organize the analysis: human-led learning in which GenAI moves from threat to learning partner, [[equity-in-ai-education|equity]] problems that run in both directions, and the value students place on flexibility, diversity and authenticity. The authors read the findings through [[universal-design-for-learning|Universal Design for Learning]] and constructive alignment, and their recommendations ask institutions to license tools, publish criteria, diversify formats and treat students as co-designers rather than as suspects.
 
 ## Key Findings
 

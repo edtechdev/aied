@@ -1,7 +1,7 @@
 ---
 title: "Neurodiversity and generative AI in higher education: A sequential multi-method qualitative study of students’ interactions, motivations, and strategies"
 created: "2026-12-04T18:10:00-05:00"
-updated: "2026-12-04T18:10:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/le-cunff-neurodivergent-students-genai-higher-ed-2027.md']
 source_url: "https://doi.org/10.1016/j.ijer.2026.103135"
@@ -27,7 +27,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Le Cunff, Dommett and Compton ran a sequential qualitative study of how students use [[generative-ai|generative AI]] in [[higher-ed|higher education]]: 24 students (12 neurodivergent, 12 neurotypical) completed a 20-minute summarizing task in Microsoft Copilot and then narrated a replay of their own screen recording, followed by focus groups with 14 participants (7 and 7). Both groups used the tool strategically — summarizing, sourcing, rephrasing, checking — and both reasoned about [[academic-integrity|integrity]]. The asymmetry lay in the reasons. Neurodivergent participants explicitly named their cognitive processing needs, used the tool to conserve energy and manage [[executive-function|executive function]] demands, and humanized some interactions, while neurotypical accounts leaned on time and convenience. The authors present these as sample-specific patterns, not group differences.
+> **Synthesis:** Le Cunff, Dommett, and Compton ran a sequential qualitative study of how students use [[generative-ai|generative AI]] in [[higher-ed|higher education]]: 24 students (12 neurodivergent, 12 neurotypical) completed a 20-minute summarizing task in Microsoft Copilot and then narrated a replay of their own screen recording, followed by focus groups with 14 participants (7 and 7). Both groups used the tool strategically — summarizing, sourcing, rephrasing, checking — and both reasoned about [[academic-integrity|integrity]]. The asymmetry lay in the reasons. Neurodivergent participants explicitly named their cognitive processing needs, used the tool to conserve energy and manage [[executive-function|executive function]] demands, and humanized some interactions, while neurotypical accounts leaned on time and convenience. The authors present these as sample-specific patterns, not group differences.
 
 ## Key Findings
 1. **Both groups used GenAI strategically, and gave different reasons for the same moves.** Students summarized sources, found a third source, listed gaps, compared articles and refined phrasing; time saving dominated neurotypical talk, cognitive load and fatigue neurodivergent talk.

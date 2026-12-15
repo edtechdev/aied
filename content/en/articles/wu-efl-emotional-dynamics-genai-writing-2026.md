@@ -2,7 +2,7 @@
 title: "Engagement or disengagement: understanding the emotional dynamics of EFL learners in GenAI-assisted writing from the sociocultural perspective"
 published: "2026-10-21"
 created: "2026-10-28T12:21:37-04:00"
-updated: "2026-10-28T12:21:37-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [student-ai-interaction, student-engagement, sociocultural-learning, anxiety-and-stress]
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Wu, Yang and Lin (2026) traced how three Chinese EFL learners' [[student-engagement|emotional engagement]] with [[generative-ai|GenAI]]-assisted writing moved across three tasks in a 14-week first-year medical English course, asking which individual and environmental factors shaped it. The focal students came from 14 volunteers drawn from a survey of 241 students in seven classes, followed through three rounds of stimulated-recall interviews (7 h and 5 min in total), reflective reports, chatlogs and drafts. The authors name three trajectories: positive-resilient for Leo, pragmatic-transformative for Grace, and vulnerable-contingent for Sarah, whose path ended in a breakdown that included leaving the classroom mid-task. With three participants, the study can show these trajectories are possible and describe what produced them in these three learners. It cannot estimate how common any is, and it supports no claim about EFL learners as a population.
+> **Synthesis:** Wu, Yang, and Lin (2026) traced how three Chinese EFL learners' [[student-engagement|emotional engagement]] with [[generative-ai|GenAI]]-assisted writing moved across three tasks in a 14-week first-year medical English course, asking which individual and environmental factors shaped it. The focal students came from 14 volunteers drawn from a survey of 241 students in seven classes, followed through three rounds of stimulated-recall interviews (7 h and 5 min in total), reflective reports, chatlogs and drafts. The authors name three trajectories: positive-resilient for Leo, pragmatic-transformative for Grace, and vulnerable-contingent for Sarah, whose path ended in a breakdown that included leaving the classroom mid-task. With three participants, the study can show these trajectories are possible and describe what produced them in these three learners. It cannot estimate how common any is, and it supports no claim about EFL learners as a population.
 
 ## Key Findings
 

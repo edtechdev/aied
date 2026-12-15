@@ -1,7 +1,7 @@
 ---
 title: "The association between generative AI use and university students' critical thinking: a moderated mediation model of GenAI feedback literacy and reflective thinking"
 created: "2026-11-17T06:05:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_fpsyg.2026.1939286.md']
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Yan, Fang and Zou surveyed 421 Chinese [[undergraduate-education|undergraduates]] once during the 2024–2025 academic year and asked whether [[generative-ai|generative AI]] use and [[critical-thinking|critical thinking]] are linked through AI [[feedback-literacy|feedback literacy]], and whether reflective thinking changes that link. Use was associated with higher self-rated analytical skill, but the direct association was indistinguishable from zero once feedback literacy entered the model, and the indirect route carried 71.98 per cent of the total. The link was conditional in both directions: the direct route held only for less reflective students, and the [[feedback|feedback]] route was stronger for more reflective ones. Every variable came from one self-report questionnaire at one time, so no ordering is established.
+> **Synthesis:** Yan, Fang, and Zou surveyed 421 Chinese [[undergraduate-education|undergraduates]] once during the 2024–2025 academic year and asked whether [[generative-ai|generative AI]] use and [[critical-thinking|critical thinking]] are linked through AI [[feedback-literacy|feedback literacy]], and whether reflective thinking changes that link. Use was associated with higher self-rated analytical skill, but the direct association was indistinguishable from zero once feedback literacy entered the model, and the indirect route carried 71.98 per cent of the total. The link was conditional in both directions: the direct route held only for less reflective students, and the [[feedback|feedback]] route was stronger for more reflective ones. Every variable came from one self-report questionnaire at one time, so no ordering is established.
 
 ## Key Findings
 

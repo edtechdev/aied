@@ -1,7 +1,7 @@
 ---
 title: "Latent profile analysis of AI dependence and academic procrastination among Chinese medical undergraduates: associations with positive acceptance and striving"
 created: "2026-11-20T09:15:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [motivation, anxiety-and-stress, self-regulated-learning]
 technology: [generative-ai]
@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Chi, Zhang and Jia (2026) test the assumption that dependence and academic procrastination rise together among medical [[undergraduate-education|undergraduates]], who are heavy users of [[generative-ai|generative AI]], at the level of the individual student rather than the variable. In a cross-sectional survey of 530 undergraduates at two Chinese medical [[higher-ed|universities]], they ran a [[latent-profile-analysis|latent profile analysis]] on four AI-dependence dimensions and three procrastination dimensions, then compared the resulting groups on background characteristics and on positive acceptance and striving. Three profiles fit best. About a quarter of the sample combined high dependence with high procrastination and reported the lowest adaptive resources; about a third showed elevated functional and cognitive reliance on AI while procrastinating no more than the low-dependence group. Heavier and more familiar use belonged to the functional-reliance group, not the co-occurring one, which is the paper's practical point: the pattern of reliance, not its amount, carries risk.
+> **Synthesis:** Chi, Zhang, and Jia (2026) test the assumption that dependence and academic procrastination rise together among medical [[undergraduate-education|undergraduates]], who are heavy users of [[generative-ai|generative AI]], at the level of the individual student rather than the variable. In a cross-sectional survey of 530 undergraduates at two Chinese medical [[higher-ed|universities]], they ran a [[latent-profile-analysis|latent profile analysis]] on four AI-dependence dimensions and three procrastination dimensions, then compared the resulting groups on background characteristics and on positive acceptance and striving. Three profiles fit best. About a quarter of the sample combined high dependence with high procrastination and reported the lowest adaptive resources; about a third showed elevated functional and cognitive reliance on AI while procrastinating no more than the low-dependence group. Heavier and more familiar use belonged to the functional-reliance group, not the co-occurring one, which is the paper's practical point: the pattern of reliance, not its amount, carries risk.
 
 ## Key Findings
 

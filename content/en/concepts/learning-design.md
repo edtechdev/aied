@@ -1,7 +1,7 @@
 ---
 title: Learning Design
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy, curriculum-design, educational-development, learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -125,7 +125,7 @@ The model is also a list of what it leaves out. Reviewing the five ADDIE phases,
 Fowlin et al. (2026) add an operational move for deciding where AI enters: unbundle an activity into the components best done independently and those best coupled with AI, keeping the educator's judgment central to the split ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
 
 **Make content traceable and reviewable.** Let a human designer review and correct AI output before it reaches learners, and structure AI generation so the pedagogical rationale (why this content, in this order) is inspectable — addressing both quality and the opacity concerns that undermine [[trust|trust]]-generated instruction.([[bridging-instructional-design-framework-math|Castillo Ventura et al. (2026)]])([[cotal-formative-assessment-scoring-2026|Cohn et al., 2026]])
-- **Review AI-generated media at the script stage, not after synthesis.** PedaCo puts educator review on the script — where pedagogical errors are cheap to fix — before anything is rendered; rated instructional validity rose from 3.07 to 3.86, while the automated post-synthesis layer improved only two of five dimensions ([[ai-video-dual-gatekeeping-2026|Kim, Baek and Kwak (2026)]]).
+- **Review AI-generated media at the script stage, not after synthesis.** PedaCo puts educator review on the script — where pedagogical errors are cheap to fix — before anything is rendered; rated instructional validity rose from 3.07 to 3.86, while the automated post-synthesis layer improved only two of five dimensions ([[ai-video-dual-gatekeeping-2026|Kim, Baek, and Kwak (2026)]]).
 
 **Design for [[accessibility|accessibility]] from the start.** Apply [[universal-design-for-learning|UDL]] principles when building AI tools and AI-generated materials so they serve diverse learners, rather than retrofitting accessibility after the fact.([[ludia-udl-ai-thought-partner-2026|Stark et al., 2026]])
 

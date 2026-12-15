@@ -1,7 +1,7 @@
 ---
 title: "Integrating Slides, Mathematics, and Simulation in One Page: GenAI-Assisted HTML Learning Objects for Engineering Courses"
 created: "2026-11-13T09:12:00-05:00"
-updated: "2026-11-13T10:45:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [system development, survey]
@@ -30,7 +30,7 @@ technology: [generative-ai, multimodal, visualization, simulation]
 assessment: [formative-assessment]
 ---
 
-> **Synthesis:** Dao, Le, Phan and Nguyen (2026) describe an instructor-in-the-loop workflow in which [[generative-ai|generative AI]] turns a course's slides, LaTeX notes and MATLAB models into one single-file HTML page carrying narrative, typeset mathematics, an interactive [[visualization|visualization]], a browser [[simulation|simulation]] and an assessment item. The part worth borrowing is the release gate: a page ships only after its simulation reproduces a reference solution within tolerance. Students in a small screened sample saw the link between equation and simulation but rated [[usability-research|usability]] marginal; no learning was measured.
+> **Synthesis:** Dao, Le, Phan, and Nguyen (2026) describe an instructor-in-the-loop workflow in which [[generative-ai|generative AI]] turns a course's slides, LaTeX notes and MATLAB models into one single-file HTML page carrying narrative, typeset mathematics, an interactive [[visualization|visualization]], a browser [[simulation|simulation]] and an assessment item. The part worth borrowing is the release gate: a page ships only after its simulation reproduces a reference solution within tolerance. Students in a small screened sample saw the link between equation and simulation but rated [[usability-research|usability]] marginal; no learning was measured.
 
 ## Key Findings
 

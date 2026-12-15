@@ -2,7 +2,7 @@
 connected_resources: [clarity, pedagogical-promptbook, snorkl]
 title: Feedback
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 assessment: [ai-feedback-quality, assessment, automated-assessment, feedback, feedback-literacy, formative-assessment, peer-assessment]
 connected_faqs: [developing-ai-tutor, ai-feedback-at-scale]
@@ -140,7 +140,7 @@ The core feedback insight is that **feedback quality and feedback literacy are t
 
 Enactment, not provision, is where a well-formed feedback system loses most of its yield. Every draft in a 24-week study of 347 IELTS candidates received the same argument-level feedback package and every learner held unlimited access to a chatbot, yet only 1,066 of 2,077 initial drafts were revised at all and 48.68% of coded episodes were passive. The revisions that did occur almost always helped the text in front of the learner — 85.4% raised the draft's score, by +0.60 bands on average — while growth on new prompts still separated the profiles, 0.107 against 0.02 band points per week ([[zhang-genai-feedback-l2-writing-icap-2027|Zhang et al., 2027]]).
 
-[[corbin-recognition-feedback-2026|Corbin, Tai and Flenady (2026)]] place mutual recognition beneath that pairing: each party must grant the other standing before quality or literacy can operate, so the same comment guides one student and vanishes for another.
+[[corbin-recognition-feedback-2026|Corbin, Tai, and Flenady (2026)]] place mutual recognition beneath that pairing: each party must grant the other standing before quality or literacy can operate, so the same comment guides one student and vanishes for another.
 
 Which student-side capacities matter is empirically separable: among 1,507 secondary students who each received one standardized automated feedback message on an argumentative text, only behavioral engagement with feedback and instrumental attitudes towards it predicted revision performance — students at the 75th percentile on either dimension improved by about 0.10 or 0.11 WLE points more than comparable students at the 25th, roughly the 46th to the 54th percentile — while global receptivity, cognitive engagement and experiential attitudes were unrelated to it and [[technology-acceptance-model|perceived usefulness]] mediated no dimension's path to performance. Usefulness worked on the other outcome instead: global receptivity's effect on situational interest ran entirely through perceived usefulness (indirect β = 0.09, 95% CI [0.06, 0.13]), so revision gains tracked durable habits of acting on feedback while interest tracked the appraisal of a particular message. ([[jansen-argumentative-writing-feedback-receptivity-2026|Jansen et al., 2026]])
 

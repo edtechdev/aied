@@ -1,7 +1,7 @@
 ---
 title: Pedagogical Agent
 created: "2026-08-08T11:47:01-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 connected_faqs: [ai-agents-support-students-instructors]
 type: concept
 pedagogy: [scaffolding, student-ai-interaction]
@@ -113,7 +113,7 @@ Design for the learner's agency, not the model's convenience. Favor tutoring-spe
 
 Before building or adopting an agent, check whether its design enforces a learning goal: staged hints, required reasoning before an answer is released, a signal of uncertainty, and a record of what the student contributed. [[aref-designed-to-fail-agent-usability-typology-2026|Aref (2026)]] names the absence of those features as design failure rather than student misuse, and treats traceability as the precondition for ethical use. The typology is conceptual and its types are not yet measurable.
 
-Learner preference is a poor proxy for scaffolding quality: students in AI-supported mathematical modeling performed best with Peer and Teaching Assistant roles yet rated the more directive Tutor and Excellent Student roles highest on usefulness and [[self-efficacy|self-efficacy]] ([[preferred-scaffolding-ai-mathematical-modeling|Zhu, Yang and Yang (2026)]]).
+Learner preference is a poor proxy for scaffolding quality: students in AI-supported mathematical modeling performed best with Peer and Teaching Assistant roles yet rated the more directive Tutor and Excellent Student roles highest on usefulness and [[self-efficacy|self-efficacy]] ([[preferred-scaffolding-ai-mathematical-modeling|Zhu, Yang, and Yang (2026)]]).
 
 A review of 46 studies of AI agents in computer-supported collaborative learning distinguishes cognitive scaffolding, social facilitation and instructional orchestration, and finds cognitive gains consistent while behavioral, social and emotional outcomes are context-dependent — so the agent's function should be chosen for the outcome it is meant to produce ([[ba-ai-agents-cscl-review-2026|Ba et al. (2026)]]).
 

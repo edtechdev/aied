@@ -2,7 +2,7 @@
 title: "Educating minds with generative AI"
 doi: "10.1038/s44271-026-00522-8"
 created: "2026-09-18T14:40:00-04:00"
-updated: "2026-09-24T12:05:18-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [human-ai-collaboration, critical-thinking, cognitive-offloading, ai-literacy, learning-design, philosophy-of-ai-in-education, theory-development-aied]
 pedagogy: [learning-theories, scaffolding, distributed-cognition, embodied-learning, situated-learning, collaborative-learning, metacognition, desirable-difficulties]
@@ -19,7 +19,7 @@ sources: ['raw/papers/educating-minds-generative-ai-2026.md']
 confidence: high
 ---
 
-> **Synthesis:** Di Paolo, Clark and Wachter argue that framing [[generative-ai|generative AI]] as a tool for efficiency and [[personalized-learning|personalized learning]] misses what it does to schooling. Working from 4E cognition and extended views of mind ([[distributed-cognition|distributed cognition]]), they treat schools as hybrid cognitive ecologies where tools, norms and routines shape how [[learners|learners]] attend and remember. [[llm|LLM]] systems are therefore not an added aid but an epistemic infrastructure: unlike books or Logo they are active, persistent, generalist and autonomous, consolidating explanation, [[feedback|feedback]] and evaluation in one interface. Two misalignments are amplified rather than created: a [[pedagogy|pedagogical]] gap between learning-science accounts of learning and the screen-bound logic of most educational AI, and a goal gap between measurable performance and aims such as agency, collaboration and [[ethics|ethical]] formation. Their proposal: treat GenAI as a diagnostic catalyst and redesign schooling as a multitechnological cognitive ecology, AI one tool among many.
+> **Synthesis:** Di Paolo, Clark, and Wachter argue that framing [[generative-ai|generative AI]] as a tool for efficiency and [[personalized-learning|personalized learning]] misses what it does to schooling. Working from 4E cognition and extended views of mind ([[distributed-cognition|distributed cognition]]), they treat schools as hybrid cognitive ecologies where tools, norms and routines shape how [[learners|learners]] attend and remember. [[llm|LLM]] systems are therefore not an added aid but an epistemic infrastructure: unlike books or Logo they are active, persistent, generalist and autonomous, consolidating explanation, [[feedback|feedback]] and evaluation in one interface. Two misalignments are amplified rather than created: a [[pedagogy|pedagogical]] gap between learning-science accounts of learning and the screen-bound logic of most educational AI, and a goal gap between measurable performance and aims such as agency, collaboration and [[ethics|ethical]] formation. Their proposal: treat GenAI as a diagnostic catalyst and redesign schooling as a multitechnological cognitive ecology, AI one tool among many.
 
 ## Key Findings
 

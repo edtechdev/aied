@@ -1,7 +1,7 @@
 ---
 title: Arts and Media Education
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [design-thinking]
 pedagogy: [creativity, embodied-learning, project-based-learning]
@@ -36,7 +36,7 @@ The discipline itself is studio and performing-arts education, narrower than its
 
 ## Visual Arts, Image Generation and Digital Media
 
-Text-to-image tools are the case where the studio's iterative workflow is most directly at stake, and the evidence is not a simple story of gain or loss. [[t2i-competence-paradox-2026|Liu, Meng and Zhang (2026)]] surveyed 417 art and design students alongside instructor focus groups and interviews. Performance expectancy, social influence, novelty value and creative competence all positively predicted intention to use text-to-image tools, while effort expectancy and facilitating conditions predicted negatively — which they read as shortcut-oriented use in coursework where ease and availability enable quick output rather than sustained engagement. Their competence paradox is the notable result: creative competence supports intention but also predicts more selective, restrained actual use, as students weigh authorship, originality and skill preservation against efficiency. They argue for pedagogy addressing [[ai-literacy|AI literacy]] around creative process, prompt crafting and output evaluation, with studio process and effort as the assessed object.
+Text-to-image tools are the case where the studio's iterative workflow is most directly at stake, and the evidence is not a simple story of gain or loss. [[t2i-competence-paradox-2026|Liu, Meng, and Zhang (2026)]] surveyed 417 art and design students alongside instructor focus groups and interviews. Performance expectancy, social influence, novelty value and creative competence all positively predicted intention to use text-to-image tools, while effort expectancy and facilitating conditions predicted negatively — which they read as shortcut-oriented use in coursework where ease and availability enable quick output rather than sustained engagement. Their competence paradox is the notable result: creative competence supports intention but also predicts more selective, restrained actual use, as students weigh authorship, originality and skill preservation against efficiency. They argue for pedagogy addressing [[ai-literacy|AI literacy]] around creative process, prompt crafting and output evaluation, with studio process and effort as the assessed object.
 
 The adoption question has a discipline-specific answer in [[zhu-creative-agency-trust-genai-art-2026|Zhu (2026)]], who surveyed 450 art majors at eight Zhejiang institutions with a [[technology-acceptance-model|UTAUT]] model extended by [[trust|trust]]. Trust was the strongest path to behavioral intention (β = 0.425), ahead of social influence (0.155), while [[metacognition|metacognitive]] control ran more directly to intention (β = 0.146) than to trust (β = 0.099). The authors read that as this discipline's stake: art's stopping rules are unclear, so holding creative [[agency|agency]] means deciding repeatedly what to keep, revise or discard. A randomized follow-up with 80 students had blinded experts rate generated images, and prompted students scored higher on semantic content (d = 0.67), visual style (d = 1.30) and spatial composition (d = 0.63).
 

@@ -1,7 +1,7 @@
 ---
 title: "How Should Parents and Teachers Approach AI with Children Under 13?"
 created: "2026-09-16T15:25:00-04:00"
-updated: "2026-12-15T08:12:36-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -47,7 +47,7 @@ The short answer you can give the board: tier access by age, teach children how 
 
 ## Set the rule by age band
 
-Tiered design is not something you have to invent. [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang and Wu (2026)]] evaluated an age-tiered AI literacy resource built for Taiwan's K-12 system in two editions: an elementary edition for ages 9 to 12 of scaffolded, platform-based, non-generative activities, and an advanced edition for ages 13 to 18 with ethical reasoning and supervised [[generative-ai|generative AI]] use.
+Tiered design is not something you have to invent. [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang, and Wu (2026)]] evaluated an age-tiered AI literacy resource built for Taiwan's K-12 system in two editions: an elementary edition for ages 9 to 12 of scaffolded, platform-based, non-generative activities, and an advanced edition for ages 13 to 18 with ethical reasoning and supervised [[generative-ai|generative AI]] use.
 
 Their evaluation is a single post-exposure survey of 831 participants, and the elementary cohort rated the materials significantly higher on performance expectancy, effort expectancy, playfulness and behavioral intention, with perceived playfulness the strongest correlate of intention in both groups. The authors are explicit about the limit: roughly thirty minutes of exposure, measuring acceptance rather than [[learning-gains|learning]], ethical competence or actual use. Read it as evidence that this sequence is teachable and appealing; it says nothing about whether the sequence works.
 
@@ -59,7 +59,7 @@ What the tiering buys you is a defensible order of operations. Plenty of schools
 
 [[play-ai-pre-k-kindergarten-ai-literacy-2026|Play With AI]] is a play-centered pre-K and kindergarten [[curriculum-design|curriculum]] built on [[embodied-learning|embodied play]], tangible coding as a procedural bridge, guided dialogue as reflective [[scaffolding|scaffolding]], and teacher co-design as the [[sustainability|sustainability]] anchor. Across design cycles teachers' self-rated comfort rose, and children reasoned about AI as human-designed, built sequencing and debugging through tangible coding, and reflected on fairness through guided dialogue. [[ai-play-framework-early-childhood-2026|AI-Play]] takes the unplugged route, with screen-free activities parents can run at home.
 
-For the youngest, the risk is belief. [[creative-project-approach-ai-early-childhood-2025|Yang, Li and Lee (2025)]] caution that generative social robots can produce content preoperational children accept as true, that these systems are not developmentally calibrated in the feedback they give, and that their cost and availability widen existing [[digital-divide|divides]]. [[ai-toys-child-development-2026|Xu, Girouard and Shi (2026)]] describe the mechanism as a redistribution of agency in play: control shifts toward the child-toy interaction, constraining play when the toy organizes it and enabling it when the toy follows the child's imagination. The same toy can do either, which is why the adult's presence is the design variable you control.
+For the youngest, the risk is belief. [[creative-project-approach-ai-early-childhood-2025|Yang, Li, and Lee (2025)]] caution that generative social robots can produce content preoperational children accept as true, that these systems are not developmentally calibrated in the feedback they give, and that their cost and availability widen existing [[digital-divide|divides]]. [[ai-toys-child-development-2026|Xu, Girouard, and Shi (2026)]] describe the mechanism as a redistribution of agency in play: control shifts toward the child-toy interaction, constraining play when the toy organizes it and enabling it when the toy follows the child's imagination. The same toy can do either, which is why the adult's presence is the design variable you control.
 
 Adult co-use means something specific here: sitting with the child, asking what the toy or the screen just did, and keeping the making visible. Quiet monitoring from the doorway is not the same arrangement, and for a four-year-old it misses the belief problem entirely.
 
@@ -77,7 +77,7 @@ The boundary tracks capability more than birthday. A 9-year-old who reads fluent
 
 Assume the responsibility will be unclear unless you settle it in writing. In interviews with 33 US K-12 teachers, [[k12-teachers-ai-companion-literacy-2026|Xiao et al. (2026)]] found 10 named the parent-facing companion scenario as the most concerning, 17 said a teacher should get involved and 11 said it depends. Their visibility test left home AI use outside school jurisdiction absent observable effects, and parents came out as primarily responsible while being described as unaware or overstretched. That is a jurisdictional vacancy, and a policy written as if it did not exist governs the easy half of the problem.
 
-[[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]] formalize the arrangements as additive, synergistic and compensatory models, and state plainly that the synergistic version has no supporting evidence. A working family-school arrangement has to be built on purpose, which means telling parents what to do at home rather than only what not to do.
+[[family-school-autonomy-support-genai-2026|Fan, Li, and Zhang (2026)]] formalize the arrangements as additive, synergistic and compensatory models, and state plainly that the synergistic version has no supporting evidence. A working family-school arrangement has to be built on purpose, which means telling parents what to do at home rather than only what not to do.
 
 Disclosure is the school's job, not the family's detective work. Write down which tools the school uses, what data they keep, and how a family can ask. [[privacy]], [[pedagogical-safety|pedagogical safety]] and [[ai-use-disclosure|AI use disclosure]] cover the substance, and [[equity-ethics-pedagogical-safety-research|the equity, ethics, privacy and safety synthesis]] covers how thin most of it is in practice.
 

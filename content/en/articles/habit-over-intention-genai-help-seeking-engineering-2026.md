@@ -1,7 +1,7 @@
 ---
 title: "Habit over intention: Generative-AI use and the displacement of human help-seeking in Philippine engineering education"
 created: "2026-11-19T09:52:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 evidence_context: educational
 source_url: "https://doi.org/10.1016/j.caeai.2026.100696"
@@ -28,7 +28,7 @@ confidence: medium
 page_kind: [synthesis]
 ---
 
-> **Synthesis:** Pao, Domingo and Bernardo (2026) surveyed 392 engineering students and educators in the Philippines and found that **habit, not intention, is what predicts whether people stop asking other people for help once [[generative-ai|generative AI]] is available**. Half of GenAI users said they ask a person for help less often, and fewer than one in six named a human as the first resource they turn to when stuck. [[academic-integrity|Academic integrity]] concern was the only construct that reduced that displacement, which makes integrity framing — not tool prohibition — the plausible lever for keeping [[cognitive-offloading|interactional learning]] in the curriculum.
+> **Synthesis:** Pao, Domingo, and Bernardo (2026) surveyed 392 engineering students and educators in the Philippines and found that **habit, not intention, is what predicts whether people stop asking other people for help once [[generative-ai|generative AI]] is available**. Half of GenAI users said they ask a person for help less often, and fewer than one in six named a human as the first resource they turn to when stuck. [[academic-integrity|Academic integrity]] concern was the only construct that reduced that displacement, which makes integrity framing — not tool prohibition — the plausible lever for keeping [[cognitive-offloading|interactional learning]] in the curriculum.
 
 ## Key Findings
 

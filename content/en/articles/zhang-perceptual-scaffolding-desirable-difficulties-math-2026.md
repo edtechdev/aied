@@ -1,7 +1,7 @@
 ---
 title: "Using Bayesian Knowledge Tracing to Evaluate Perceptual Scaffolding and Desirable Difficulties in a Math Intervention"
 created: "2026-11-05T20:00:00-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/zhang-perceptual-scaffolding-desirable-difficulties-math-2026.md']
 confidence: medium
@@ -22,7 +22,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Zhang, Pradhan, Lee, Pei, Sales and Ottmar fit a cue-condition-specific [[knowledge-tracing|Bayesian knowledge tracing]] (BKT) model to an open dataset of 688 U.S. sixth graders solving order-of-operations problems, testing how congruent and incongruent spacing and color cues embedded in the [[visualization|training materials]] shifted guessing, slipping, learning and forgetting. Congruent cues raised guessing and lowered slipping — immediate scaffolding — while incongruent color cues impaired immediate performance yet produced the highest learning rate and the lowest forgetting rate, the signature of a [[desirable-difficulties|desirable difficulty]]. BKT-based classifications of the cues aligned with behavior-based classifications for five of eight cue conditions, supporting the framework as a lens on the assistance dilemma of perceptual [[scaffolding|support]] in [[math-education|math education]].
+> **Synthesis:** Zhang, Pradhan, Lee, Pei, Sales, and Ottmar fit a cue-condition-specific [[knowledge-tracing|Bayesian knowledge tracing]] (BKT) model to an open dataset of 688 U.S. sixth graders solving order-of-operations problems, testing how congruent and incongruent spacing and color cues embedded in the [[visualization|training materials]] shifted guessing, slipping, learning and forgetting. Congruent cues raised guessing and lowered slipping — immediate scaffolding — while incongruent color cues impaired immediate performance yet produced the highest learning rate and the lowest forgetting rate, the signature of a [[desirable-difficulties|desirable difficulty]]. BKT-based classifications of the cues aligned with behavior-based classifications for five of eight cue conditions, supporting the framework as a lens on the assistance dilemma of perceptual [[scaffolding|support]] in [[math-education|math education]].
 
 ## Key Findings
 

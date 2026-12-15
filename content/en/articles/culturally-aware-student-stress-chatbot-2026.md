@@ -1,7 +1,7 @@
 ---
 title: "An AI-Powered Culturally Aware Chatbot for Stress Detection and Wellness Support among Pakistani University Students Using NLP and Machine Learning"
 created: "2026-09-11T09:35:00-04:00"
-updated: "2026-11-17T11:55:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [anxiety-and-stress, well-being]
 technology: [conversational-ai, machine-learning]
@@ -15,7 +15,7 @@ level: [higher ed]
 page_kind: [evaluation]
 ---
 
-> **Synthesis:** Bashir and Afzal describe *Sukoon*, a hybrid system that pairs a [[machine-learning|machine learning]] stress classifier with a culturally adapted [[conversational-ai|conversational]] chatbot for Pakistani university students. A Random Forest model trained on 1,100 survey responses across 20 features reaches 89.09% accuracy over three stress levels, and its output drives a Stepped Care response architecture in which an [[open-source|open source]] [[llm|LLM]] delivers tiered wellness guidance in English, Urdu and Roman Urdu. The most culturally significant finding is that [[teacher-role|teacher]]-student relationship was the second-strongest predictor of [[anxiety-and-stress|student stress]] (10.0%), behind blood pressure — evidence, the authors argue, that [[global-south|region-specific]] [[well-being|well-being]] support cannot be imported from Western tools. The paper is a system-and-pipeline contribution evaluated on classification accuracy and simulated conversations rather than on student outcomes.
+> **Synthesis:** Bashir and Afzal describe *Sukoon*, a hybrid system that pairs a [[machine-learning|machine learning]] stress classifier with a culturally adapted [[conversational-ai|conversational]] chatbot for Pakistani university students. A Random Forest model trained on 1,100 survey responses across 20 features reaches 89.09% accuracy over three stress levels, and its output drives a Stepped Care response architecture in which an [[open-source|open source]] [[llm|LLM]] delivers tiered wellness guidance in English, Urdu, and Roman Urdu. The most culturally significant finding is that [[teacher-role|teacher]]-student relationship was the second-strongest predictor of [[anxiety-and-stress|student stress]] (10.0%), behind blood pressure — evidence, the authors argue, that [[global-south|region-specific]] [[well-being|well-being]] support cannot be imported from Western tools. The paper is a system-and-pipeline contribution evaluated on classification accuracy and simulated conversations rather than on student outcomes.
 
 ## Why culturally grounded well-being support
 

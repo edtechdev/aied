@@ -1,7 +1,7 @@
 ---
 title: "Generative AI as meaning-mediating infrastructure in education: a critical integrative review of inclusion, exclusion, and semantic transduction"
 created: "2026-11-21T13:00:00-05:00"
-updated: "2026-11-21T13:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 published: "2026"
 type: article
 authors: ["Steven Watson", "Christian Morgner", "Erik Brezovec"]
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
 
-> **Synthesis:** Watson, Morgner and Brezovec (2026) ask how [[generative-ai|generative AI]] reshapes [[equity-in-ai-education|educational inequality]] and conclude that these systems matter less through isolated outputs than as meaning-mediating infrastructure. Through what they call semantic transduction, [[llm|large language models]] reformat prompts, [[rubrics|rubrics]], [[feedback]], and disciplinary genres into communicatively plausible forms, changing who can be recognized as a legitimate participant. Treating [[inclusive-learning|inclusion]] and exclusion as selective communicative processes rather than opposites or properties of individual ability, they trace three recurring sites: access and capability divides, misrecognition through templates of good performance, and normative drift in pedagogy, authorship, and assessment. Consequences fall unevenly on [[accessibility|disabled]] learners, [[neurodiversity|neurodivergent]] students, [[multilingual-learning|multilingual]] writers, and groups already marked by the [[digital-divide|digital divide]]. Individual [[ai-literacy|AI literacy]] is necessary but insufficient; the authors propose an infrastructural [[governance|governance agenda]] spanning policy transparency, procurement, participation, redress, and audit.
+> **Synthesis:** Watson, Morgner, and Brezovec (2026) ask how [[generative-ai|generative AI]] reshapes [[equity-in-ai-education|educational inequality]] and conclude that these systems matter less through isolated outputs than as meaning-mediating infrastructure. Through what they call semantic transduction, [[llm|large language models]] reformat prompts, [[rubrics|rubrics]], [[feedback]], and disciplinary genres into communicatively plausible forms, changing who can be recognized as a legitimate participant. Treating [[inclusive-learning|inclusion]] and exclusion as selective communicative processes rather than opposites or properties of individual ability, they trace three recurring sites: access and capability divides, misrecognition through templates of good performance, and normative drift in pedagogy, authorship, and assessment. Consequences fall unevenly on [[accessibility|disabled]] learners, [[neurodiversity|neurodivergent]] students, [[multilingual-learning|multilingual]] writers, and groups already marked by the [[digital-divide|digital divide]]. Individual [[ai-literacy|AI literacy]] is necessary but insufficient; the authors propose an infrastructural [[governance|governance agenda]] spanning policy transparency, procurement, participation, redress, and audit.
 
 *Critical integrative review: the article reports no dataset of its own, estimates no effect sizes, and quantifies no prevalence. Every figure and finding described below is attributed to the sources it synthesizes.*
 

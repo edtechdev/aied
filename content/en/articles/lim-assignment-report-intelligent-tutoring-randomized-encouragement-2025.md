@@ -1,7 +1,7 @@
 ---
 title: "Evaluating the Effects of Assignment Report Usage on Student Outcomes in an Intelligent Tutoring System: A Randomized-Encouragement Design"
 created: "2026-11-05T19:50:53-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/lim-assignment-report-intelligent-tutoring-randomized-encouragement-2025.md']
 confidence: high
@@ -21,7 +21,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Lim, Heffernan and Sales report a randomized-encouragement design on ASSISTments, an online mathematics platform, in which teachers new to the system were randomly assigned to receive a prompt urging them to open the [[learning-analytics|assignment report]] after creating an assignment. Viewing the first-assignment report did not significantly change the proportion of students starting the next assignment or their value-added scores, but it raised the proportion who completed it, an effect confirmed by an Anderson-Rubin test that is robust to the study's weak instrument. The causal effect sat with the teachers the encouragement could actually move, those with smaller classes.
+> **Synthesis:** Lim, Heffernan, and Sales report a randomized-encouragement design on ASSISTments, an online mathematics platform, in which teachers new to the system were randomly assigned to receive a prompt urging them to open the [[learning-analytics|assignment report]] after creating an assignment. Viewing the first-assignment report did not significantly change the proportion of students starting the next assignment or their value-added scores, but it raised the proportion who completed it, an effect confirmed by an Anderson-Rubin test that is robust to the study's weak instrument. The causal effect sat with the teachers the encouragement could actually move, those with smaller classes.
 
 ## Key Findings
 

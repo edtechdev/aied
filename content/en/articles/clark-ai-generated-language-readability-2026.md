@@ -1,7 +1,7 @@
 ---
 title: "Why is AI-generated language so hard to understand?"
 created: "2026-11-05T01:50:00-05:00"
-updated: "2026-11-07T11:43:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 published: "2026-10-21"
 type: article
 evidence_context: non_educational
@@ -26,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Clark, Martin and Mahowald ask why recent [[llm|language model]] output reads as harder than earlier output or than human writing. They build a corpus from 14 models in three settings — multi-turn chat, coding sessions, and single-turn student-essay prompts — and measure six psycholinguistic features that the [[cognitive-psychology|processing literature]] associates with comprehension cost: low-frequency n-grams, dependency length, object relative clauses, stacked noun compounds, denominal verbs, and inanimate subjects with animate verbs. A round-trip translation through Japanese supplies a meaning-preserving paraphrase for every sentence, so a feature that thins out after paraphrasing is a stylistic choice the model made rather than a property of the content. Frontier and near-frontier models over-use rare n-grams, denominal verbs, inanimate subjects and reduced object relatives; all nine frontier and near-frontier models exceed human baselines on inanimate subjects and low-frequency n-grams, and most also run longer dependencies, more stacked nouns and more reduced object relatives in conversation. The authors attribute the pattern to post-training for math, code and reasoning, where information density is rewarded and clarity is not, and support that hypothesis with a [[reinforcement-learning|reinforcement-learning]] length-penalty experiment. The study involves no learners or classrooms; its educational bearing is that AI-written explanations, feedback and reading material carry this linguistic profile into the classroom.
+> **Synthesis:** Clark, Martin, and Mahowald ask why recent [[llm|language model]] output reads as harder than earlier output or than human writing. They build a corpus from 14 models in three settings — multi-turn chat, coding sessions, and single-turn student-essay prompts — and measure six psycholinguistic features that the [[cognitive-psychology|processing literature]] associates with comprehension cost: low-frequency n-grams, dependency length, object relative clauses, stacked noun compounds, denominal verbs, and inanimate subjects with animate verbs. A round-trip translation through Japanese supplies a meaning-preserving paraphrase for every sentence, so a feature that thins out after paraphrasing is a stylistic choice the model made rather than a property of the content. Frontier and near-frontier models over-use rare n-grams, denominal verbs, inanimate subjects and reduced object relatives; all nine frontier and near-frontier models exceed human baselines on inanimate subjects and low-frequency n-grams, and most also run longer dependencies, more stacked nouns and more reduced object relatives in conversation. The authors attribute the pattern to post-training for math, code and reasoning, where information density is rewarded and clarity is not, and support that hypothesis with a [[reinforcement-learning|reinforcement-learning]] length-penalty experiment. The study involves no learners or classrooms; its educational bearing is that AI-written explanations, feedback and reading material carry this linguistic profile into the classroom.
 
 ## Key Findings
 

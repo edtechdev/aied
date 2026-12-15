@@ -2,7 +2,7 @@
 title: "Enhancing teachers' AI competency: A professional development intervention study based on intelligent-TPACK framework"
 doi: "10.1016/j.caeai.2025.100521"
 created: "2026-10-07T13:20:00-04:00"
-updated: "2026-10-09T00:49:28-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [teacher-ai-competency, educational-development]
 pedagogy: [metacognition, self-efficacy, tpack]
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Tan, Cheng and Ling (2025) ran a six-month professional development program built on the Intelligent-TPACK framework with 64 university teachers in Hong Kong, comparing them against 61 colleagues who received no systematic training. The program raised overall AI competency by roughly half a standard deviation, and the gain was concentrated in technical and technological-pedagogical knowledge rather than in the integrated or ethical domains. Their second finding is the unusual one: some teachers in *both* groups scored lower after the program than before it, and follow-up interviews read those declines as [[metacognition|metacognitive]] recalibration — a shift from unconscious to conscious incompetence, in the pattern the Dunning–Kruger effect predicts — rather than as lost skill. How often teachers attended predicted their gains, while how much they felt they had participated did not, and the authors argue that a self-report instrument can record real growth as a falling score.
+> **Synthesis:** Tan, Cheng, and Ling (2025) ran a six-month professional development program built on the Intelligent-TPACK framework with 64 university teachers in Hong Kong, comparing them against 61 colleagues who received no systematic training. The program raised overall AI competency by roughly half a standard deviation, and the gain was concentrated in technical and technological-pedagogical knowledge rather than in the integrated or ethical domains. Their second finding is the unusual one: some teachers in *both* groups scored lower after the program than before it, and follow-up interviews read those declines as [[metacognition|metacognitive]] recalibration — a shift from unconscious to conscious incompetence, in the pattern the Dunning–Kruger effect predicts — rather than as lost skill. How often teachers attended predicted their gains, while how much they felt they had participated did not, and the authors argue that a self-report instrument can record real growth as a falling score.
 
 ## Key Findings
 

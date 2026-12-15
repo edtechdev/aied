@@ -2,7 +2,7 @@
 title: "A systematic review of language educators' practices and development with GenAI"
 doi: "10.1016/j.ijaied.2026.100010"
 created: "2026-09-03T13:40:00-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -16,7 +16,7 @@ page_kind: [synthesis]
 methods: [meta-analysis-systematic-review]
 ---
 
-> **Synthesis:** **A systematic review of language educators' practices and development with GenAI** — Li, Exter, Feng, Tang and Xu (2026) report a PRISMA-aligned [[meta-analysis-systematic-review|systematic review]] of 23 SSCI-indexed empirical studies (December 2022–September 2024) on how language educators across pre-service, in-service, and [[higher-ed|higher-education]] contexts perceive, adopt, and learn to integrate [[generative-ai|GenAI]]. Synthesizing findings through the Aristotelian knowledge typology of episteme (theoretical understanding), techne (practical skill), and phronesis (practical wisdom), the review finds cautious, selective adoption weighted toward behind-the-scenes preparation, persistent competency gaps, and only three structured professional-development interventions that nonetheless signal gains in knowledge, confidence, and identity.
+> **Synthesis:** **A systematic review of language educators' practices and development with GenAI** — Li, Exter, Feng, Tang, and Xu (2026) report a PRISMA-aligned [[meta-analysis-systematic-review|systematic review]] of 23 SSCI-indexed empirical studies (December 2022–September 2024) on how language educators across pre-service, in-service, and [[higher-ed|higher-education]] contexts perceive, adopt, and learn to integrate [[generative-ai|GenAI]]. Synthesizing findings through the Aristotelian knowledge typology of episteme (theoretical understanding), techne (practical skill), and phronesis (practical wisdom), the review finds cautious, selective adoption weighted toward behind-the-scenes preparation, persistent competency gaps, and only three structured professional-development interventions that nonetheless signal gains in knowledge, confidence, and identity.
 
 ## Key Findings
 

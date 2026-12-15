@@ -1,7 +1,7 @@
 ---
 title: Case-Based Learning
 created: "2026-11-07T09:26:35-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [problem-based-learning, productive-failure]
@@ -65,7 +65,7 @@ Cases also carry a social dimension. A case discussion makes reasoning public: s
 
 The new evidence clusters around three uses: generating cases, delivering cases, and synthesizing the evidence.
 
-**Generating cases.** [[higashitsuji-chatgpt-case-creation-nursing-2025|Higashitsuji, Otsuka and Watanabe (2025)]] compared manual and ChatGPT-assisted case creation by eight nursing faculty. Median creation time fell from 106.0 to 71.0 minutes, a statistically significant difference, while perceived burden and discussion quality showed no significant change. The study is a feasibility trial with nine students and a blinded nonrandomized crossover, so it supports a plausible time saving rather than equivalence. The important design question is not whether a model can produce a case. It is whether the generated case preserves the clinical reasoning the instructor intended, and whether anyone checks it before students use it.
+**Generating cases.** [[higashitsuji-chatgpt-case-creation-nursing-2025|Higashitsuji, Otsuka, and Watanabe (2025)]] compared manual and ChatGPT-assisted case creation by eight nursing faculty. Median creation time fell from 106.0 to 71.0 minutes, a statistically significant difference, while perceived burden and discussion quality showed no significant change. The study is a feasibility trial with nine students and a blinded nonrandomized crossover, so it supports a plausible time saving rather than equivalence. The important design question is not whether a model can produce a case. It is whether the generated case preserves the clinical reasoning the instructor intended, and whether anyone checks it before students use it.
 
 **Delivering cases.** [[trewren-ai-perioperative-case-based-learning-2026|Trewren and colleagues (2026)]] built five perioperative cases, loaded them into a custom LLM platform, and had four anesthetic trainees interrogate the cases as patient assessments. Across 547 question-and-answer pairs, 99.3% (543/547) were judged appropriate and none were fabricated; the four failures were refusals to report information the case contained. This is evidence that a grounded model can hold a case together under questioning. It is not evidence that trainees learned more than they would from a conventional case discussion, and the study did not compare the two.
 

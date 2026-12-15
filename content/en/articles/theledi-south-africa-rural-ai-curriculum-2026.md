@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence, curriculum and teaching practices in South African higher education: undergraduate students’ perspectives from a rural university"
 created: "2026-12-02T13:46:44-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 venue: "Frontiers in Education, 11"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Theledi and Malatji interviewed 12 [[undergraduate-education|undergraduate students]] at the University of Mpumalanga’s Siyabuswa Campus, a rural South African institution, about how [[generative-ai|generative AI]] relates to their [[curriculum-design|curriculum]] and to lecturers’ practice. The [[qualitative-research|qualitative]] single-case study used semi-structured interviews of roughly 30–45 minutes in March 2026, thematic analysis, and two interpretive lenses: the [[technology-acceptance-model|Technology Acceptance Model]] and Vygotsky’s [[sociocultural-learning|sociocultural perspective]]. Students described ChatGPT, Gemini and Microsoft Copilot as a convenient supplement for explaining concepts, summarizing readings and preparing for assessments, while reporting inconsistent lecturer guidance, unverified outputs, subscription and connectivity barriers, and a wish for explicit [[ai-literacy|AI literacy]] teaching. The authors are disciplined about what this supports: accounts of use, not evidence of [[learning-gains|learning gains]] or formal curriculum change.
+> **Synthesis:** Theledi and Malatji interviewed 12 [[undergraduate-education|undergraduate students]] at the University of Mpumalanga’s Siyabuswa Campus, a rural South African institution, about how [[generative-ai|generative AI]] relates to their [[curriculum-design|curriculum]] and to lecturers’ practice. The [[qualitative-research|qualitative]] single-case study used semi-structured interviews of roughly 30–45 minutes in March 2026, thematic analysis, and two interpretive lenses: the [[technology-acceptance-model|Technology Acceptance Model]] and Vygotsky’s [[sociocultural-learning|sociocultural perspective]]. Students described ChatGPT, Gemini, and Microsoft Copilot as a convenient supplement for explaining concepts, summarizing readings and preparing for assessments, while reporting inconsistent lecturer guidance, unverified outputs, subscription and connectivity barriers, and a wish for explicit [[ai-literacy|AI literacy]] teaching. The authors are disciplined about what this supports: accounts of use, not evidence of [[learning-gains|learning gains]] or formal curriculum change.
 
 ## Key Findings
 

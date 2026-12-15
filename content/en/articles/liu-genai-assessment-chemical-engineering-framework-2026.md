@@ -1,7 +1,7 @@
 ---
 title: "Generative AI and Assessment Redesign in Chemical Engineering Education: A Conceptual Framework for Learning Evidence"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-11-14"
 doi: "10.3390/info17111151"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation]
 ---
 
-> **Synthesis:** Liu et al. (2026) ask in this narrative review where [[generative-ai|generative AI]] weakens the evidence that a chemical engineering submission represents a student's own engineering judgment, and what additional observations could support a defensible judgment. It identifies four recurring failure mechanisms: answer substitution, compression of reasoning into final products, smoothing of design rationales, and loss of individual attribution. Detection, prohibition, disclosure and [[authentic-assessment|authentic tasks]] each address part of the problem but none establishes that a student can explain or defend the work. The proposed Authenticity, Process Visibility, Verification, Reflection and Transparency framework coordinates five evidence functions according to the specific inference at risk. This review reports no new empirical data; APVRT is a conceptual proposal whose effects on judgment validity, fairness and workload remain unevaluated.
+> **Synthesis:** Liu et al. (2026) ask in this narrative review where [[generative-ai|generative AI]] weakens the evidence that a chemical engineering submission represents a student's own engineering judgment, and what additional observations could support a defensible judgment. It identifies four recurring failure mechanisms: answer substitution, compression of reasoning into final products, smoothing of design rationales, and loss of individual attribution. Detection, prohibition, disclosure and [[authentic-assessment|authentic tasks]] each address part of the problem but none establishes that a student can explain or defend the work. The proposed Authenticity, Process Visibility, Verification, Reflection, and Transparency framework coordinates five evidence functions according to the specific inference at risk. This review reports no new empirical data; APVRT is a conceptual proposal whose effects on judgment validity, fairness and workload remain unevaluated.
 
 ## Key Findings
 1. **The problem is evidential, not simply about use.** A polished calculation or report may no longer reveal which assumptions and judgments were the student's own.

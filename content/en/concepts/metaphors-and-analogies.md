@@ -1,7 +1,7 @@
 ---
 title: Metaphors and Analogies
 created: "2026-11-07T08:43:02-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking, misconceptions]
 pedagogy: [student-engagement]
@@ -59,7 +59,7 @@ That question separates metaphor work from [[explainable-ai|Explainable AI]]. Ex
 
 Several studies now offer windows into the metaphors people actually use. They do not converge on one image, which is part of the point.
 
-[[fear-awe-genai-metaphor-workshops-2025|Vallis, Wilson and Casey (2025)]] ran metaphor-analysis workshops with students, academics, and educational support staff. Participant metaphors clustered into four broad categories: *Functions* (tool-like comparisons such as a Swiss army knife), *Roles* (human-like relationships such as helper, study buddy, or frenemy), *Qualities* (unreliable or unknowable comparisons such as a black box or a slippery slope), and *Agency* (autonomous or threatening comparisons such as a competitor or a sinister robot). Two tensions ran through the set: human versus machine agency, and the known versus the unknowable. The workshop did not resolve those tensions. It made them available for discussion, which is what a metaphor-based intervention can realistically do.
+[[fear-awe-genai-metaphor-workshops-2025|Vallis, Wilson, and Casey (2025)]] ran metaphor-analysis workshops with students, academics, and educational support staff. Participant metaphors clustered into four broad categories: *Functions* (tool-like comparisons such as a Swiss army knife), *Roles* (human-like relationships such as helper, study buddy, or frenemy), *Qualities* (unreliable or unknowable comparisons such as a black box or a slippery slope), and *Agency* (autonomous or threatening comparisons such as a competitor or a sinister robot). Two tensions ran through the set: human versus machine agency, and the known versus the unknowable. The workshop did not resolve those tensions. It made them available for discussion, which is what a metaphor-based intervention can realistically do.
 
 [[engineering-faculty-metaphors-ai-understanding-2026|Gerhardt and colleagues (2026)]] interviewed 57 engineering instructors across disciplines and [[higher-ed|universities]] and analyzed the analogies they volunteered. The instructors mostly framed generative AI as either a human-like social being or agent (an assistant, a PhD student) or a technical object (a search engine, a tool). Few framed it as an environmental or systemic force. The authors organize the responses along five dimensions: ontology, epistemology, operation, relationship, and power or capability. Their concern is not that instructors use metaphors, but that colleagues in the same department can hold incompatible ones while assuming they share a language. That makes metaphor elicitation a faculty-development diagnostic, not just a classroom technique.
 
@@ -89,7 +89,7 @@ A three-week EAP intervention puts that auditing stance into a revision sequence
 
 ## Metaphor as critical AI literacy
 
-The most direct framework for teaching with metaphors comes from [[roe-perkins-furze-metaphors-critical-ai-literacy-2025|Roe, Perkins and Furze (2025)]]. They define critical AI literacy as understanding how AI systems work while also examining their social, environmental, and cultural consequences. Starting from a list of 13 common AI metaphors, they select four for classroom use and assess each against four criteria: accessibility, explanatory power, critical AI literacy potential, and pedagogical utility.
+The most direct framework for teaching with metaphors comes from [[roe-perkins-furze-metaphors-critical-ai-literacy-2025|Roe, Perkins, and Furze (2025)]]. They define critical AI literacy as understanding how AI systems work while also examining their social, environmental, and cultural consequences. Starting from a list of 13 common AI metaphors, they select four for classroom use and assess each against four criteria: accessibility, explanatory power, critical AI literacy potential, and pedagogical utility.
 
 The four are:
 

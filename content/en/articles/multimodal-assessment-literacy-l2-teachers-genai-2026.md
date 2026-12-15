@@ -2,7 +2,7 @@
 title: "Conceptualizing and developing second language teachers' multimodal assessment literacy in the GenAI era"
 doi: "10.1016/j.tate.2026.105790"
 created: "2026-10-09T08:40:48-04:00"
-updated: "2026-10-09T08:41:43-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [teacher-ai-competency, ai-literacy, teacher-role]
 pedagogy: [scaffolding, professional-training, sociocultural-learning, collaborative-learning]
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Jiang, Xin, Lam, Young and Lo conceptualize *[[multimodal|multimodal]] [[assessment|assessment]] literacy* (MAL) for [[language-learning|second language]] teachers as three dimensions — knowledge, value and competence — and then test the framework by running a year-long, Hong Kong Education Bureau-funded [[educational-development|professional development]] program with 30 primary and secondary English teachers across six core schools. Multimodal assessment matters to the authors because [[generative-ai|GenAI]] has made the traditional language-centric essay increasingly gameable and because meaning-making itself has become multimodal; MAL is the literacy teachers need to design, implement and evaluate assessment tasks that elicit responses across linguistic, visual, aural, gestural and spatial modes. The program moved knowledge and competence with large effects — knowledge of strategies rose from 3.13 to 4.15 out of 5 and competence in supporting students from 3.05 to 3.98 — while the value subdimensions did not shift significantly, which the authors read as evidence that beliefs take longer to change than skill. Practice then pushed two additions into the framework: a disposition to keep multimodal assessment alive against competing curricular priorities, and the competence to mobilize GenAI critically across key learning stages.
+> **Synthesis:** Jiang, Xin, Lam, Young, and Lo conceptualize *[[multimodal|multimodal]] [[assessment|assessment]] literacy* (MAL) for [[language-learning|second language]] teachers as three dimensions — knowledge, value and competence — and then test the framework by running a year-long, Hong Kong Education Bureau-funded [[educational-development|professional development]] program with 30 primary and secondary English teachers across six core schools. Multimodal assessment matters to the authors because [[generative-ai|GenAI]] has made the traditional language-centric essay increasingly gameable and because meaning-making itself has become multimodal; MAL is the literacy teachers need to design, implement and evaluate assessment tasks that elicit responses across linguistic, visual, aural, gestural and spatial modes. The program moved knowledge and competence with large effects — knowledge of strategies rose from 3.13 to 4.15 out of 5 and competence in supporting students from 3.05 to 3.98 — while the value subdimensions did not shift significantly, which the authors read as evidence that beliefs take longer to change than skill. Practice then pushed two additions into the framework: a disposition to keep multimodal assessment alive against competing curricular priorities, and the competence to mobilize GenAI critically across key learning stages.
 
 ## Key Findings
 

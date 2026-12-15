@@ -1,7 +1,7 @@
 ---
 title: "Exploring AI Peer in Collaborative Mathematics Learning"
 created: "2026-10-30T09:23:42-04:00"
-updated: "2026-10-30T09:59:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-10-28"
 sources: ['raw/papers/lin-ai-peer-collaborative-mathematics-2026.md']
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, quotes, links]
 ---
 
-> **Synthesis:** Lin, Deng, Pan, Yu and Cristea (2026) ask what makes a language-model agent recognizable as a peer rather than a tutor, and answer with seven expert interviews rather than with learning outcomes. Their agent combines a Big Five personality profile with [[motivation|motivational]]-state modulation that shifts across forethought, performance and [[reflection|self-reflection]] phases, and it was tested on quadratic equations in a [[math-education|mathematics]] task with researchers who took the student role for twenty minutes each. The central finding is that participants judged the agent by its social behavior, not its mathematics: a non-judgmental space, tentative reasoning, appropriate imperfection and respect for the learner's pace made it a peer, while blind agreement and over-instruction pushed it back toward [[intelligent-tutoring|tutor]]. The paper proposes design dimensions for [[collaborative-learning|collaborative learning]] agents and is explicit that it did not measure learning.
+> **Synthesis:** Lin, Deng, Pan, Yu, and Cristea (2026) ask what makes a language-model agent recognizable as a peer rather than a tutor, and answer with seven expert interviews rather than with learning outcomes. Their agent combines a Big Five personality profile with [[motivation|motivational]]-state modulation that shifts across forethought, performance and [[reflection|self-reflection]] phases, and it was tested on quadratic equations in a [[math-education|mathematics]] task with researchers who took the student role for twenty minutes each. The central finding is that participants judged the agent by its social behavior, not its mathematics: a non-judgmental space, tentative reasoning, appropriate imperfection and respect for the learner's pace made it a peer, while blind agreement and over-instruction pushed it back toward [[intelligent-tutoring|tutor]]. The paper proposes design dimensions for [[collaborative-learning|collaborative learning]] agents and is explicit that it did not measure learning.
 
 ## Key Findings
 1. **Seven experts, twenty minutes each.** Participants were researchers in [[usability-research|user experience]], [[learning-sciences|learning sciences]], educational technology and [[cs-education|computer science]] with three to over twenty years of experience, meeting the agent online in 30-minute sessions.

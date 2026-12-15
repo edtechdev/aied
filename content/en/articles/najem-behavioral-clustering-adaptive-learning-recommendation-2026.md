@@ -1,7 +1,7 @@
 ---
 title: "Behavioral clustering for adaptive learning object recommendation in higher education using learning analytics for personalized student success"
 created: "2026-09-30T06:50:00-04:00"
-updated: "2026-09-30T06:50:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.1007_s44217-026-02181-7.md']
 confidence: medium
@@ -24,7 +24,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Najem, Zaoui Seghroucheni and Ziti cluster 14,003 anonymized student records into six behavioral learner profiles and map those profiles onto a proposed [[recommender-systems-and-learning-paths|learning-object recommendation]] framework. K-Means++ with k = 6 was chosen through the Elbow Method and Silhouette Analysis and benchmarked against four competing algorithms, reaching the best separation of the five. The clusters span from Highly Engaged Achievers to At-Risk Learners and separate sharply on outcomes: a mean exam-score gap of 40.17 points between the highest and lowest clusters, with cluster membership accounting for most of the variation in final grade. The recommendation half of the paper is explicitly conceptual — an affinity-scoring model combined with a Felder-Silverman mapping matrix and a diversity penalty — and the authors state that it awaits validation in live [[learning-analytics|LMS]] environments. The caveat that matters most is stated in the abstract: the clustering inputs are [[self-report-measures|self-reported]] behavioral and psychological proxies rather than [[student-modeling|LMS interaction traces]].
+> **Synthesis:** Najem, Zaoui Seghroucheni, and Ziti cluster 14,003 anonymized student records into six behavioral learner profiles and map those profiles onto a proposed [[recommender-systems-and-learning-paths|learning-object recommendation]] framework. K-Means++ with k = 6 was chosen through the Elbow Method and Silhouette Analysis and benchmarked against four competing algorithms, reaching the best separation of the five. The clusters span from Highly Engaged Achievers to At-Risk Learners and separate sharply on outcomes: a mean exam-score gap of 40.17 points between the highest and lowest clusters, with cluster membership accounting for most of the variation in final grade. The recommendation half of the paper is explicitly conceptual — an affinity-scoring model combined with a Felder-Silverman mapping matrix and a diversity penalty — and the authors state that it awaits validation in live [[learning-analytics|LMS]] environments. The caveat that matters most is stated in the abstract: the clustering inputs are [[self-report-measures|self-reported]] behavioral and psychological proxies rather than [[student-modeling|LMS interaction traces]].
 
 ## Key Findings
 1. The dataset contains 14,003 anonymized student records with 16 attributes, of which 12 behavioral, psychological and environmental variables served as clustering inputs; the study is a secondary analysis of existing records rather than a deployment in a live course.

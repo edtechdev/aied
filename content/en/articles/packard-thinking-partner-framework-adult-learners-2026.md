@@ -2,7 +2,7 @@
 title: "Teaching with AI, Not Against It: A Thinking Partner Framework for Working Adult Learners in Compressed Online Formats"
 doi: "10.67695/NLRP7634"
 created: "2026-10-16T19:36:40-04:00"
-updated: "2026-10-17T07:09:05-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.67695_NLRP7634.md']
 confidence: medium
@@ -27,7 +27,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Packard, Fuller, Holmes and Kayanuma (2026) describe the **Thinking Partner Framework**, built and revised across six semesters of six-week, fully asynchronous graduate [[research-methods-aied|research methods]] courses serving roughly 440 [[k-12|K-12]] teachers. Instead of banning [[generative-ai|generative AI]] or policing it with [[ai-detection|detection]] tools, the design positions AI as a [[socratic-method|Socratic]] partner and requires students to document the dialogue: checkpoint submissions reached a 96% average completion rate across the six semesters. The paper's sharpest claim is an [[academic-integrity|integrity]] reframing — once learning processes are visible, integrity becomes alignment between claimed and actual process rather than a matter for surveillance — while its evidence stays honestly where it belongs, in systematic observations from one instructor's practice rather than measured effects.
+> **Synthesis:** Packard, Fuller, Holmes, and Kayanuma (2026) describe the **Thinking Partner Framework**, built and revised across six semesters of six-week, fully asynchronous graduate [[research-methods-aied|research methods]] courses serving roughly 440 [[k-12|K-12]] teachers. Instead of banning [[generative-ai|generative AI]] or policing it with [[ai-detection|detection]] tools, the design positions AI as a [[socratic-method|Socratic]] partner and requires students to document the dialogue: checkpoint submissions reached a 96% average completion rate across the six semesters. The paper's sharpest claim is an [[academic-integrity|integrity]] reframing — once learning processes are visible, integrity becomes alignment between claimed and actual process rather than a matter for surveillance — while its evidence stays honestly where it belongs, in systematic observations from one instructor's practice rather than measured effects.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "On the conversational persuasiveness of GPT-4"
 created: "2026-11-11T15:51:59-05:00"
-updated: "2026-11-14T11:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2025"
 doi: "10.1038/s41562-025-02194-6"
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Salvi, Horta Ribeiro, Gallotti and West (2025) ran a preregistered randomized experiment in which US adults held short, structured online debates against either a live human or GPT-4, with or without a handful of demographic facts about them. The unbriefed chatbot argued about as well as a person. The briefed chatbot did better: it moved more participants and won most debates that were not draws. The brief was ordinary survey material — age, gender, ethnicity, education, employment, politics — plus one instruction to use it. Warning people did not undo the effect; participants often suspected an AI and were persuaded anyway. That makes this a [[ai-literacy|AI literacy]] and [[trust|trust]] problem before it is a [[personalized-learning|personalization]] story: no classroom, no student and no learning outcome was involved.
+> **Synthesis:** Salvi, Horta Ribeiro, Gallotti, and West (2025) ran a preregistered randomized experiment in which US adults held short, structured online debates against either a live human or GPT-4, with or without a handful of demographic facts about them. The unbriefed chatbot argued about as well as a person. The briefed chatbot did better: it moved more participants and won most debates that were not draws. The brief was ordinary survey material — age, gender, ethnicity, education, employment, politics — plus one instruction to use it. Warning people did not undo the effect; participants often suspected an AI and were persuaded anyway. That makes this a [[ai-literacy|AI literacy]] and [[trust|trust]] problem before it is a [[personalized-learning|personalization]] story: no classroom, no student and no learning outcome was involved.
 
 ## Key Findings
 

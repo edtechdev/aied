@@ -42,7 +42,7 @@ A synthesis begins with the study's authors in APA in-text form — surnames onl
 where it reads naturally:
 
 - two authors: "Campos and Singleton (2026) fielded...";
-- three or more: "Campos et al. (2026) link..." or "Kaya and colleagues (2026) find...";
+- three or more: "Campos et al. (2026) link..." or "Kaya and colleagues (2026) find..."; when the names are spelled out, use the serial (Oxford) comma before *and* or *or* in any series of three or more, e.g. "Toffolo, Vaassens, and Hargis (2026)";
 - one author: "Cervera (2026) asks...".
 
 Never given names ("Christopher Campos, Eric Chyn, Ryan Lee and John Singleton" is a

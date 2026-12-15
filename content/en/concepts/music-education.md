@@ -1,7 +1,7 @@
 ---
 title: Music Education
 created: "2026-11-16T20:55:00-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 pedagogy: [creativity, embodied-learning, self-regulated-learning]
 technology: [generative-ai, multimodal]
@@ -51,11 +51,11 @@ Embodiment becomes a design constraint rather than a caveat for disabled musicia
 
 ## Assessment: analysis, quizzes and adaptive practice
 
-[[automated-assessment|Automated scoring]] of written music analysis is further along than most of the discipline, and its limits are documented. [[gpt4o-mini-music-analysis-scoring|Lin, Jin and Min (2026)]] benchmarked GPT-4o-mini against teacher mean scores on 300 university-level music analysis responses across Harmony, Form, Reasoning and Terminology: few-shot chain-of-thought [[prompt-engineering|prompting]] agreed most strongly with teacher means, [[rag|retrieval augmentation]] systematically over-scored, and agreement was weaker on Terminology than on Reasoning. Their recommendation is strategy-specific calibration, [[assessment-validity|dimension-level validation]] and continued [[human-in-the-loop-ai|human oversight]] rather than single-pass deployment.
+[[automated-assessment|Automated scoring]] of written music analysis is further along than most of the discipline, and its limits are documented. [[gpt4o-mini-music-analysis-scoring|Lin, Jin, and Min (2026)]] benchmarked GPT-4o-mini against teacher mean scores on 300 university-level music analysis responses across Harmony, Form, Reasoning and Terminology: few-shot chain-of-thought [[prompt-engineering|prompting]] agreed most strongly with teacher means, [[rag|retrieval augmentation]] systematically over-scored, and agreement was weaker on Terminology than on Reasoning. Their recommendation is strategy-specific calibration, [[assessment-validity|dimension-level validation]] and continued [[human-in-the-loop-ai|human oversight]] rather than single-pass deployment.
 
 What students make of AI [[assessment|assessment]] is a separate question. [[lee-ai-music-quiz-disciplinary-thinking-2026|Lee (2026)]] gave 34 first-year musicology students a gamified AI quiz after a lecture on music and the supernatural; they agreed they understood the topic, but engagement, feedback and the comparison with a normal tutorial all sat near the middle of the scale with wide spread. The format divided them more than the content did.
 
-[[adaptive-learning|Adaptive systems]] promise the loop that individual practice cannot supply. [[zhu-adaptive-teaching-assistance-genai-big-data-2026|Zhu, Luo and Li (2026)]] align performance audio with symbolic score through a cross-modal transformer, quantify rhythm and pitch error, and generate practice tracks by [[reinforcement-learning|reinforcement learning]]. Rhythm error detection reached 91.2% recall and 98.4% specificity (F1 = 0.904) against 83.7% for a CNN baseline, and across 120 participants the experimental group improved faster (Group × Time β = 0.52, 95% CI [0.31, 0.73]). It is the most complete engineering demonstration in this cluster and, like the violin study, evidence about a mechanism rather than a curriculum.
+[[adaptive-learning|Adaptive systems]] promise the loop that individual practice cannot supply. [[zhu-adaptive-teaching-assistance-genai-big-data-2026|Zhu, Luo, and Li (2026)]] align performance audio with symbolic score through a cross-modal transformer, quantify rhythm and pitch error, and generate practice tracks by [[reinforcement-learning|reinforcement learning]]. Rhythm error detection reached 91.2% recall and 98.4% specificity (F1 = 0.904) against 83.7% for a CNN baseline, and across 120 participants the experimental group improved faster (Group × Time β = 0.52, 95% CI [0.31, 0.73]). It is the most complete engineering demonstration in this cluster and, like the violin study, evidence about a mechanism rather than a curriculum.
 
 ## Engagement, motivation and the classroom
 

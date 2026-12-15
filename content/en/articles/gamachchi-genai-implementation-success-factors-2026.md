@@ -1,7 +1,7 @@
 ---
 title: "Critical Success Factors in Generative AI Implementation in Education: A Multi-Vendor Case Study Analysis"
 created: "2026-12-10T09:10:07-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Gamachchi, A.", "Nagahawatta, R.", "Wickramatunga, C.", "Kaluarachchi, C.", "Nallaperuma, K."]
 published: "2026"
@@ -31,7 +31,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Gamachchi et al. (2026) ask what a successful [[generative-ai|generative AI]] rollout in education actually requires. They coded 78 educational implementation cases published by OpenAI, Anthropic, Microsoft and Google Cloud against 18 critical success factors drawn from the literature, then added conditions that emerged from the cases themselves. Impact evaluation, user-centric design and customization were the most frequently evidenced factors, while organizational capability-building and responsible implementation were much less visible. Three education-specific candidates emerged: [[pedagogy|pedagogical alignment]], [[change-management|change management]] and AI readiness, and [[equity-in-ai-education|accessible and equitable deployment]]. The authors fold the factors into a three-layer architecture covering educational value and fit, operational embedding and capability, and responsible and adaptive sustainment. The authors are explicit that the cases are public narratives rather than independently audited implementations. Two researchers coded the cases independently. The corpus is vendor-published customer stories selected to show success, so it records what vendors choose to disclose rather than what implementation achieves.
+> **Synthesis:** Gamachchi et al. (2026) ask what a successful [[generative-ai|generative AI]] rollout in education actually requires. They coded 78 educational implementation cases published by OpenAI, Anthropic, Microsoft, and Google Cloud against 18 critical success factors drawn from the literature, then added conditions that emerged from the cases themselves. Impact evaluation, user-centric design and customization were the most frequently evidenced factors, while organizational capability-building and responsible implementation were much less visible. Three education-specific candidates emerged: [[pedagogy|pedagogical alignment]], [[change-management|change management]] and AI readiness, and [[equity-in-ai-education|accessible and equitable deployment]]. The authors fold the factors into a three-layer architecture covering educational value and fit, operational embedding and capability, and responsible and adaptive sustainment. The authors are explicit that the cases are public narratives rather than independently audited implementations. Two researchers coded the cases independently. The corpus is vendor-published customer stories selected to show success, so it records what vendors choose to disclose rather than what implementation achieves.
 
 ## Key Findings
 

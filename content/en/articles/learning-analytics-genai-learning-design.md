@@ -2,7 +2,7 @@
 title: "From insight to intervention: learning analytics and generative AI support for learning design and educational decision-making"
 doi: "10.1186/s41239-026-00622-9"
 created: "2026-10-18T08:42:00-04:00"
-updated: "2026-10-18T10:37:53-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/learning-analytics-genai-learning-design.md']
 confidence: high
@@ -27,7 +27,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Rienties, Divjak and Law (2026) edit a special issue on [[learning-analytics|learning analytics]] and [[generative-ai|generative AI]] in [[learning-design|learning design]], and their editorial's argument is that neither technology becomes educationally valuable through technical capability alone. Synthesizing four contributions across student, [[teacher-role|teacher]], disciplinary and institutional levels, they identify the mediators of value as learning design, community and interaction, digital literacy, educator and learner [[agency|agency]], ethical fitness, organizational strategy, resources and [[stakeholders|stakeholder]] engagement. Their sharpest claim is methodological: the evidence base is dominated by cross-sectional, [[self-report-measures|self-report]], discourse-based and expert-judgment studies, so the field must move from demonstrating associations and proposing frameworks to intervention research that tests causal mechanisms, implementation conditions, longer-term outcomes and distributional effects.
+> **Synthesis:** Rienties, Divjak, and Law (2026) edit a special issue on [[learning-analytics|learning analytics]] and [[generative-ai|generative AI]] in [[learning-design|learning design]], and their editorial's argument is that neither technology becomes educationally valuable through technical capability alone. Synthesizing four contributions across student, [[teacher-role|teacher]], disciplinary and institutional levels, they identify the mediators of value as learning design, community and interaction, digital literacy, educator and learner [[agency|agency]], ethical fitness, organizational strategy, resources and [[stakeholders|stakeholder]] engagement. Their sharpest claim is methodological: the evidence base is dominated by cross-sectional, [[self-report-measures|self-report]], discourse-based and expert-judgment studies, so the field must move from demonstrating associations and proposing frameworks to intervention research that tests causal mechanisms, implementation conditions, longer-term outcomes and distributional effects.
 
 ## Key Findings
 

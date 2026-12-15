@@ -1,7 +1,7 @@
 ---
 title: "Teacher-guided AI for linguacultural learning in Kazakhstan: an exploratory mixed-methods study"
 created: "2026-12-01T09:15:00-05:00"
-updated: "2026-12-01T09:15:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 doi: "10.3389/feduc.2026.2032788"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Sharipzhanova and Seidaliyeva ran a four-week, teacher-guided AI package in four intact Grade 9 English-as-a-foreign-language classes in Almaty (N = 144), pairing ChatGPT, Duolingo and Grammarly with predefined prompts, teacher verification, intercultural comparison and structured revision. On a researcher-built 40-item assessment of taught content, the AI-supported classes moved from a mean of 20.65 on Form A to 32.52 on Form B, while comparison classes moved from 20.56 to 24.62 — a descriptive contrast the authors repeatedly refuse to call an effect, because the two forms were never equated and each condition held only two classes. The study's stated contribution is [[qualitative-research|qualitative]]: six teachers identified verification of cultural claims as the process that connects [[generative-ai|generated material]] to contextualized interpretation and classroom revision in [[language-learning|language learning]]. The same accounts document inaccurate or homogenized cultural output, novelty effects, technical interruptions and extra teacher workload, which is why the authors offer three testable propositions rather than a claim about [[learning-gains|learning gains]].
+> **Synthesis:** Sharipzhanova and Seidaliyeva ran a four-week, teacher-guided AI package in four intact Grade 9 English-as-a-foreign-language classes in Almaty (N = 144), pairing ChatGPT, Duolingo, and Grammarly with predefined prompts, teacher verification, intercultural comparison and structured revision. On a researcher-built 40-item assessment of taught content, the AI-supported classes moved from a mean of 20.65 on Form A to 32.52 on Form B, while comparison classes moved from 20.56 to 24.62 — a descriptive contrast the authors repeatedly refuse to call an effect, because the two forms were never equated and each condition held only two classes. The study's stated contribution is [[qualitative-research|qualitative]]: six teachers identified verification of cultural claims as the process that connects [[generative-ai|generated material]] to contextualized interpretation and classroom revision in [[language-learning|language learning]]. The same accounts document inaccurate or homogenized cultural output, novelty effects, technical interruptions and extra teacher workload, which is why the authors offer three testable propositions rather than a claim about [[learning-gains|learning gains]].
 
 ## Key Findings
 1. **The AI classes gained more on the taught-content test, descriptively.** Mean scores on a 40-point test rose from 20.65 on Form A to 32.52 on Form B in the AI-supported classes, a gain of 11.87 points, against 4.06 points in the comparison classes.

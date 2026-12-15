@@ -1,7 +1,7 @@
 ---
 title: Ordered Network Analysis of Epistemic Emotions during Collaborative Problem Solving
 created: "2026-07-28T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [problem-solving]
 technology: [affective-computing, affective-tutoring, human-in-the-loop-ai, learning-analytics, llm]
@@ -10,7 +10,7 @@ confidence: high
 audience: [researchers, learning analytics designers]
 ---
 
-> **Synthesis:** Anindho, Venkatesha, Ocumpaugh and Blanchard apply Ordered [[network-analysis|Network Analysis]] to trace how epistemic emotions such as confusion and frustration persist and transition during co-[[situated-learning|situated]] collaborative [[problem-solving|problem solving]]. The work advances affect-aware [[learning-analytics|learning analytics]] by modeling the temporal ordering of emotional states rather than static frequencies, informing when interventions should trigger in [[affective-tutoring|affective tutoring]] systems and [[multimodal|multimodal]] detectors like [[multimodal-affective-its-presentation|Suen et al. (2026)]]. It grounds affect dynamics in [[collaborative-learning|collaborative learning]] contexts, complements sensor-based approaches like [[affective-text-wearable-student-health|Harry et al. (2026)]] and [[video-education|video-based]] [[engagement-assessment-video|Leng et al. (2026)]].
+> **Synthesis:** Anindho, Venkatesha, Ocumpaugh, and Blanchard apply Ordered [[network-analysis|Network Analysis]] to trace how epistemic emotions such as confusion and frustration persist and transition during co-[[situated-learning|situated]] collaborative [[problem-solving|problem solving]]. The work advances affect-aware [[learning-analytics|learning analytics]] by modeling the temporal ordering of emotional states rather than static frequencies, informing when interventions should trigger in [[affective-tutoring|affective tutoring]] systems and [[multimodal|multimodal]] detectors like [[multimodal-affective-its-presentation|Suen et al. (2026)]]. It grounds affect dynamics in [[collaborative-learning|collaborative learning]] contexts, complements sensor-based approaches like [[affective-text-wearable-student-health|Harry et al. (2026)]] and [[video-education|video-based]] [[engagement-assessment-video|Leng et al. (2026)]].
 
 ## Key Findings
 

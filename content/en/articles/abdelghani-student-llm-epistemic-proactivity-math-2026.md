@@ -1,7 +1,7 @@
 ---
 title: "Student-LLM Interactions During Math Learning: Limited Epistemic Proactivity Overall, but Within-Chat Change Predicts Performance Without AI"
 created: "2026-10-30T09:20:00-04:00"
-updated: "2026-10-30T09:20:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-10-28"
 sources: ['raw/papers/abdelghani-student-llm-epistemic-proactivity-math-2026.md']
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, quotes, links]
 ---
 
-> **Synthesis:** Abdelghani, Kaiser and Murayama (2026) treat epistemic proactivity — whether learners keep responsibility for the thinking that produces learning — as something that develops inside a conversation rather than a disposition students carry in. They coded 880 substantive turns from 112 German secondary students working open-ended mathematical modeling problems with Mistral, sorting behavior into [[self-regulated-learning|self-regulated learning]] moves, [[help-seeking|help-seeking]] content, and signs of epistemic vigilance. The aggregate picture is thin: 81.5% of student turns were requests, explicit [[ai-ed-evaluation|evaluation of AI]] output was rare, and the help-seeking mix drifted from understanding toward answers as sessions went on. The paper's real contribution is temporal. The steepness of that drift, not any static measure of proactivity, predicted performance on a post-test taken without AI, which reframes [[metacognition|metacognition]] under [[generative-ai|generative AI]] as a trajectory to be watched rather than a level to be scored.
+> **Synthesis:** Abdelghani, Kaiser, and Murayama (2026) treat epistemic proactivity — whether learners keep responsibility for the thinking that produces learning — as something that develops inside a conversation rather than a disposition students carry in. They coded 880 substantive turns from 112 German secondary students working open-ended mathematical modeling problems with Mistral, sorting behavior into [[self-regulated-learning|self-regulated learning]] moves, [[help-seeking|help-seeking]] content, and signs of epistemic vigilance. The aggregate picture is thin: 81.5% of student turns were requests, explicit [[ai-ed-evaluation|evaluation of AI]] output was rare, and the help-seeking mix drifted from understanding toward answers as sessions went on. The paper's real contribution is temporal. The steepness of that drift, not any static measure of proactivity, predicted performance on a post-test taken without AI, which reframes [[metacognition|metacognition]] under [[generative-ai|generative AI]] as a trajectory to be watched rather than a level to be scored.
 
 ## Key Findings
 1. **Interaction was request-dominated.** Of 880 substantive student turns, 717 (81.5%) were requests, against 9.9% planning, 6.4% monitoring and 2.2% evaluation, so most of the self-regulation cycle was absent from the record.

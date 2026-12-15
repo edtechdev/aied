@@ -1,7 +1,7 @@
 ---
 title: "The pedagogical power of recognition in feedback"
 created: "2026-11-13T16:24:05-05:00"
-updated: "2026-11-13T16:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: 2026-02-25
 doi: "10.1080/13562517.2026.2633634"
@@ -26,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 verified: [citation]
 ---
-> **Synthesis:** Corbin, Tai and Flenady argue that [[feedback|feedback]] works only inside mutual recognition — each party granting the other standing to participate in a practice — so the same comment can guide one student and vanish for another. Recognition supplies the architecture the relational turn lacked, names three ways it breaks down, and makes repair a matter of rebuilding standing rather than sharpening wording.
+> **Synthesis:** Corbin, Tai, and Flenady argue that [[feedback|feedback]] works only inside mutual recognition — each party granting the other standing to participate in a practice — so the same comment can guide one student and vanish for another. Recognition supplies the architecture the relational turn lacked, names three ways it breaks down, and makes repair a matter of rebuilding standing rather than sharpening wording.
 
 *This is a theoretical paper with no dataset of its own; findings it cites are attributed to the studies that produced them.*
 

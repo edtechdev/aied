@@ -1,7 +1,7 @@
 ---
 title: Cognitive Load Theory
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 source_updated: "2026-12-11T11:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -69,7 +69,7 @@ The theory's sharpest prediction is the expertise reversal effect: guidance that
 
 Substitution predicted *less* effort spent understanding and integrating the material (β = −0.228); augmentation predicted more (β = 0.303). That effort was the strongest predictor of how organized students found their knowledge afterwards (β = 0.533, with 38.9% of the variance explained), and the mediated routes followed the same split: −0.121 through investment for substitution against 0.162 for augmentation. Relieving load and doing the cognitive work are two outcomes, and a tool can deliver the first while removing the second.
 
-[[wenzel-conversational-ai-feedback-cognitive-load-game-2026|Wenzel, Geiger and Liening (2026)]] separated access from use in a five-week business simulation with 234 students and 1,147 weekly observations. Merely providing [[conversational-ai|conversational AI]] feedback moved neither extraneous load (β = .071, p = .481) nor germane load (β = .019, p = .807). Students who used it regularly reported higher germane load than non-users (β = −.468, p < .001) and controls (β = −.253, p = .028), while extraneous load was never reduced by access or by use.
+[[wenzel-conversational-ai-feedback-cognitive-load-game-2026|Wenzel, Geiger, and Liening (2026)]] separated access from use in a five-week business simulation with 234 students and 1,147 weekly observations. Merely providing [[conversational-ai|conversational AI]] feedback moved neither extraneous load (β = .071, p = .481) nor germane load (β = .019, p = .807). Students who used it regularly reported higher germane load than non-users (β = −.468, p < .001) and controls (β = −.253, p = .028), while extraneous load was never reduced by access or by use.
 
 The pattern inside that study is the theoretically interesting one. Intrinsic load drove extraneous load (β = .647), [[metacognition|metacognitive self-regulation]] drove germane load (β = .363), and extraneous load was negatively associated with germane load (β = −.178), which is what the theory specifies. Both loads also declined across the five weeks (extraneous β = −.388), a novelty effect visible on a cognitive measure rather than an engagement one.
 

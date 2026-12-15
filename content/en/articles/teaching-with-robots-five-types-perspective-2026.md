@@ -2,7 +2,7 @@
 title: "Theoretical Perspectives on Teaching with Robots: From Interdisciplinary Prerequisites and Necessities in Today's Classrooms to Five Different Types of Robots"
 doi: "10.3390/aieduc2030028"
 created: "2026-09-16T08:12:20-04:00"
-updated: "2026-09-19T07:32:15-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [design-thinking, teacher-role, theory-development-aied]
 pedagogy: [embodied-learning, pedagogy, situated-learning, social-emotional-learning, well-being]
@@ -16,7 +16,7 @@ level: [k 12, special education]
 page_kind: [framework]
 ---
 
-> **Synthesis:** Christ, Riedl, Schmid, Zürcher and Thilo (2026) argue that [[educational-robotics|social robots]] can act as embodied [[pedagogy|pedagogical]] partners in post-pandemic European classrooms, where rising child and adolescent mental-health problems coincide with shortages of teachers, school psychologists and [[special-education|special education]] staff. The paper is conceptual and reports no new data: it synthesizes research on [[embodied-learning|embodied cognition]], touch and physical play, [[social-emotional-learning|social-emotional learning]], and child–robot interaction into a 4E cognition heuristic (embodied, embedded, enacted, extended), then uses design-thinking workshops with a seven-expert team to derive five types of classroom robots anchored in the Swiss MindMatters mental-health program. The five types run from non-interactive demonstration to one-on-one empathic dialogue, each mapped onto competence domains and paired with [[ethics|ethical safeguards]]. The contribution is a generative design space for future evaluation, not evidence of effectiveness.
+> **Synthesis:** Christ, Riedl, Schmid, Zürcher, and Thilo (2026) argue that [[educational-robotics|social robots]] can act as embodied [[pedagogy|pedagogical]] partners in post-pandemic European classrooms, where rising child and adolescent mental-health problems coincide with shortages of teachers, school psychologists and [[special-education|special education]] staff. The paper is conceptual and reports no new data: it synthesizes research on [[embodied-learning|embodied cognition]], touch and physical play, [[social-emotional-learning|social-emotional learning]], and child–robot interaction into a 4E cognition heuristic (embodied, embedded, enacted, extended), then uses design-thinking workshops with a seven-expert team to derive five types of classroom robots anchored in the Swiss MindMatters mental-health program. The five types run from non-interactive demonstration to one-on-one empathic dialogue, each mapped onto competence domains and paired with [[ethics|ethical safeguards]]. The contribution is a generative design space for future evaluation, not evidence of effectiveness.
 
 ## Key Findings
 

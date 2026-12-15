@@ -1,7 +1,7 @@
 ---
 title: "When AI performs, what remains? An integrative review of generative AI and cognitive capital in individuals and organizations"
 created: "2026-10-30T09:23:42-04:00"
-updated: "2026-10-30T09:48:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-10-28"
 sources: ['raw/papers/riva-cognitive-capital-generative-ai-review-2026.md']
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, quotes, links]
 ---
 
-> **Synthesis:** Riva, La Rocca, Wiederhold and Gaggioli (2026) ask what happens over time to the knowledge and judgment that stay with people once [[generative-ai|generative AI]] takes over the effortful steps. Their organizing construct is cognitive capital: the accumulated, renewable and depletable stock of knowledge, capability and practice that lets a person or an organization learn, interpret, judge and adapt. The review's analytic move is to separate individual capital, organizational capital and the capability of the human-AI system, so that a gain in joint performance can be observed alongside a loss in human capability rather than hidden by it. Four mechanisms — substitution of practice, [[scaffolding|scaffolding]] and feedback, [[metacognition|metacognitive]] calibration, and organizational aggregation — carry seven principles and a set of falsifiable propositions. Nothing here is measured by the authors; the contribution is a frame and a measurement agenda built from studies that measured other things.
+> **Synthesis:** Riva, La Rocca, Wiederhold, and Gaggioli (2026) ask what happens over time to the knowledge and judgment that stay with people once [[generative-ai|generative AI]] takes over the effortful steps. Their organizing construct is cognitive capital: the accumulated, renewable and depletable stock of knowledge, capability and practice that lets a person or an organization learn, interpret, judge and adapt. The review's analytic move is to separate individual capital, organizational capital and the capability of the human-AI system, so that a gain in joint performance can be observed alongside a loss in human capability rather than hidden by it. Four mechanisms — substitution of practice, [[scaffolding|scaffolding]] and feedback, [[metacognition|metacognitive]] calibration, and organizational aggregation — carry seven principles and a set of falsifiable propositions. Nothing here is measured by the authors; the contribution is a frame and a measurement agenda built from studies that measured other things.
 
 ## Key Findings
 1. **Assisted performance is not retained competence.** The review's first principle separates what a person can do with the tool from what remains without it, and treats the difference as the outcome of interest rather than a caveat.

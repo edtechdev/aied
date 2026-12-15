@@ -1,7 +1,7 @@
 ---
 title: "Ethically Aware Learning in an AI-Enabled Classroom"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Pal, P. R.", "Jones, S. J.", "Hoover, J. D."]
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Pal, Jones and Hoover (2026) report a semester-long case study of an [[undergraduate-education|undergraduate]] leadership ethics elective at Texas Tech University in which [[generative-ai|GenAI]] was built into the course rather than fenced off at its edges: a flexible use policy that required students to record when and how they used a tool, a first-week debate on the [[ethics|ethics of AI in education]], a two-stage [[case-based-learning|case sequence]] that ran once without technology and once with ChatGPT, and a confidence survey given before and after. Roughly 80 students across two sections took the course, and 38 matched survey pairs were analyzed. Students did not conclude that AI use was unethical; they concluded that unrestricted use was, and they drew the line at a tool doing the work rather than supporting it. On 14 of the 16 ethical-decision-making items, self-rated confidence rose significantly, with the two exceptions being the introspective items about naming and explaining one's own values — a pattern that locates the gain in procedural skill rather than moral self-knowledge, and that the design cannot attribute to the AI component alone.
+> **Synthesis:** Pal, Jones, and Hoover (2026) report a semester-long case study of an [[undergraduate-education|undergraduate]] leadership ethics elective at Texas Tech University in which [[generative-ai|GenAI]] was built into the course rather than fenced off at its edges: a flexible use policy that required students to record when and how they used a tool, a first-week debate on the [[ethics|ethics of AI in education]], a two-stage [[case-based-learning|case sequence]] that ran once without technology and once with ChatGPT, and a confidence survey given before and after. Roughly 80 students across two sections took the course, and 38 matched survey pairs were analyzed. Students did not conclude that AI use was unethical; they concluded that unrestricted use was, and they drew the line at a tool doing the work rather than supporting it. On 14 of the 16 ethical-decision-making items, self-rated confidence rose significantly, with the two exceptions being the introspective items about naming and explaining one's own values — a pattern that locates the gain in procedural skill rather than moral self-knowledge, and that the design cannot attribute to the AI component alone.
 
 ## Key Findings
 

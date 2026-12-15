@@ -1,7 +1,7 @@
 ---
 title: "Explainability metrics and user studies disagree about which explanation is best"
 created: "2026-11-11T06:40:37-05:00"
-updated: "2026-11-14T11:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 evidence_context: non_educational
@@ -27,7 +27,7 @@ ai_assist:
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Kares and colleagues (2027) ran a preregistered between-subjects study with 166 participants, comparing three saliency-map techniques — LIME, Grad-CAM and Guided Backpropagation — across the three families of evidence that [[explainable-ai|explainable AI]] is evaluated with: what users say about the explanation, what users can do with it, and what mathematical metrics say about it. The three families disagreed. Satisfaction and [[trust|trust]] ratings found no differences at all, task performance favored Grad-CAM, and mathematical metrics favored Guided Backpropagation, some of them pointing the opposite way to the human evidence. The study is not about education, but its conclusion is the one an educational software team needs before shipping "explainable" feedback: a favorable metric is not evidence that a learner or [[teacher-role|teacher]] understands the model.
+> **Synthesis:** Kares and colleagues (2027) ran a preregistered between-subjects study with 166 participants, comparing three saliency-map techniques — LIME, Grad-CAM, and Guided Backpropagation — across the three families of evidence that [[explainable-ai|explainable AI]] is evaluated with: what users say about the explanation, what users can do with it, and what mathematical metrics say about it. The three families disagreed. Satisfaction and [[trust|trust]] ratings found no differences at all, task performance favored Grad-CAM, and mathematical metrics favored Guided Backpropagation, some of them pointing the opposite way to the human evidence. The study is not about education, but its conclusion is the one an educational software team needs before shipping "explainable" feedback: a favorable metric is not evidence that a learner or [[teacher-role|teacher]] understands the model.
 
 ## Key Findings
 

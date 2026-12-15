@@ -2,7 +2,7 @@
 title: "From generation to judgment: the multidimensional structure of design thinking mindset and differences across learning stages in AIGC-supported fashion film design learning"
 published: "2026-11-02"
 created: "2026-11-03T09:20:00-05:00"
-updated: "2026-11-03T09:20:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/design-thinking-aigc-fashion-film-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.2014649"
@@ -26,7 +26,7 @@ technology: [generative-ai]
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Liu, Guo, Mu, Rao, Ni, Shen and You surveyed 409 first- and third-year students at three Chinese universities who had used [[generative-ai|AIGC tools]] in fashion film design projects, and tested whether [[design-thinking|design thinking mindset]] holds its five-dimensional structure across year groups. It did: the five dimensions formed a distinguishable, correlated structure that held its meaning across year groups, and third-year students scored higher on all five, with the largest gap in abductive reasoning and the smallest in empathy. The authors' argument is that [[creativity|generative capacity]] is not the same thing as design judgment, so a program that only teaches students to produce more alternatives leaves the mindset untested.
+> **Synthesis:** Liu, Guo, Mu, Rao, Ni, Shen, and You surveyed 409 first- and third-year students at three Chinese universities who had used [[generative-ai|AIGC tools]] in fashion film design projects, and tested whether [[design-thinking|design thinking mindset]] holds its five-dimensional structure across year groups. It did: the five dimensions formed a distinguishable, correlated structure that held its meaning across year groups, and third-year students scored higher on all five, with the largest gap in abductive reasoning and the smallest in empathy. The authors' argument is that [[creativity|generative capacity]] is not the same thing as design judgment, so a program that only teaches students to produce more alternatives leaves the mindset untested.
 
 ## Key Findings
 

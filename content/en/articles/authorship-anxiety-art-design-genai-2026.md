@@ -2,7 +2,7 @@
 title: "Uneven automation: comparing authorship anxiety and generative AI use among art and design undergraduate students"
 published: "2026-11-02"
 created: "2026-11-03T09:20:00-05:00"
-updated: "2026-11-03T09:20:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/authorship-anxiety-art-design-genai-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1948564"
@@ -27,7 +27,7 @@ methods: [mixed-methods-research]
 ethics: [ai-use-disclosure]
 ---
 
-> **Synthesis:** He, Liu, Ye, Jiang, Li and Wang surveyed 2,441 [[generative-ai|generative AI]]-using students across 33 art and design institutions in China and interviewed 22 of them, asking whether [[creativity|authorship]] anxiety varies by field. It does not: authorship anxiety stayed in a narrow band, from 4.62 to 4.90 on the scale, across seven disciplinary categories, with no reliable overall difference and a negligible fine-art-versus-design gap. What differed was use — design students found GenAI more useful and used it more often — and the interviews explain the split: fine-art students grounded authorship in [[embodied-learning|embodied]] making and human imperfection, while design students located it in judgment, selection and control.
+> **Synthesis:** He, Liu, Ye, Jiang, Li, and Wang surveyed 2,441 [[generative-ai|generative AI]]-using students across 33 art and design institutions in China and interviewed 22 of them, asking whether [[creativity|authorship]] anxiety varies by field. It does not: authorship anxiety stayed in a narrow band, from 4.62 to 4.90 on the scale, across seven disciplinary categories, with no reliable overall difference and a negligible fine-art-versus-design gap. What differed was use — design students found GenAI more useful and used it more often — and the interviews explain the split: fine-art students grounded authorship in [[embodied-learning|embodied]] making and human imperfection, while design students located it in judgment, selection and control.
 
 ## Key Findings
 

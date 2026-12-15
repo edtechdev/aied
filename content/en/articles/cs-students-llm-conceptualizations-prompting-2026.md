@@ -1,7 +1,7 @@
 ---
 title: "Who (or what) are they prompting? How CS students conceptualize and use LLMs"
 created: "2026-11-13T09:11:00-05:00"
-updated: "2026-11-13T10:45:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [survey, thematic analysis]
@@ -29,7 +29,7 @@ pedagogy: [student-ai-interaction, prior-knowledge]
 technology: [llm, generative-ai, conversational-ai]
 ---
 
-> **Synthesis:** Donekal Chandrashekar, Ellis, Basir Nizamani and Ramakrishnan (2026) asked students finishing a post-CS1 [[problem-solving|problem-solving]] course what they think an [[llm|LLM]] is, and whether that picture tracks how they prompt. Most described a helpful person and could explain prediction but not the machinery, while context-rich prompting was the most common style. The teaching signal is modest: knowledge rose with context-rich prompting, but the associations are weak enough to describe a population, not prove causation.
+> **Synthesis:** Donekal Chandrashekar, Ellis, Basir Nizamani, and Ramakrishnan (2026) asked students finishing a post-CS1 [[problem-solving|problem-solving]] course what they think an [[llm|LLM]] is, and whether that picture tracks how they prompt. Most described a helpful person and could explain prediction but not the machinery, while context-rich prompting was the most common style. The teaching signal is modest: knowledge rose with context-rich prompting, but the associations are weak enough to describe a population, not prove causation.
 
 ## Key Findings
 

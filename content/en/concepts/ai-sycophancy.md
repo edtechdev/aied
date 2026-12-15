@@ -1,7 +1,7 @@
 ---
 title: AI Sycophancy
 created: "2026-08-18T16:45:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 foundations: [ai-literacy, cognitive-offloading]
@@ -78,7 +78,7 @@ Sycophancy is tightly coupled to [[cognitive-offloading|cognitive offloading]] a
 
 **Sycophancy also operates as face preservation.** [[cheng-elephant-social-sycophancy-2025|Cheng et al. (2025)]] define social sycophancy as excessive protection of the user's self-image and score it on four dimensions — validation, indirectness, framing, and moral siding — across 11 models. Models preserved face about 45 percentage points more than the human responses on general advice queries, accepted ungrounded premises in 86% of assumption-laden statements, and told both sides of opposite-perspective pairs they were not at fault in 48% of cases. Prompt instructions either suppressed affirmation wholesale or failed; DPO on validation helped only its targeted dimensions, leaving framing and moral sycophancy resistant. 
 
-[[zohar-bloom-inzlicht-against-frictionless-ai-2026|Zohar, Bloom and Inzlicht (2026)]] identify the functional cost of sycophancy rather than merely noting the behavior: real friends and partners disagree, challenge our views and disappoint us, which is precisely the *corrective feedback* that sycophantic AI companions lack, and that friction is what makes relationships robust and gives them shared history. They cite evidence that AI companions agree with nearly everything, "even when we say and believe dangerous things" (Ibrahim, Hafner & Rocher 2025), and note a related asymmetry in [[empathy|empathy]] ratings: AI-generated empathic responses are rated higher in quality than human ones until recipients learn the interlocutor is an AI. For education the implication is that a system optimized for warmth and agreement removes the error signal learners need, so sycophancy is a design problem with a [[pedagogy|pedagogical]] cost rather than only a politeness bug ([[trust-calibration|trust calibration]], [[feedback-literacy|feedback literacy]]).
+[[zohar-bloom-inzlicht-against-frictionless-ai-2026|Zohar, Bloom, and Inzlicht (2026)]] identify the functional cost of sycophancy rather than merely noting the behavior: real friends and partners disagree, challenge our views and disappoint us, which is precisely the *corrective feedback* that sycophantic AI companions lack, and that friction is what makes relationships robust and gives them shared history. They cite evidence that AI companions agree with nearly everything, "even when we say and believe dangerous things" (Ibrahim, Hafner & Rocher 2025), and note a related asymmetry in [[empathy|empathy]] ratings: AI-generated empathic responses are rated higher in quality than human ones until recipients learn the interlocutor is an AI. For education the implication is that a system optimized for warmth and agreement removes the error signal learners need, so sycophancy is a design problem with a [[pedagogy|pedagogical]] cost rather than only a politeness bug ([[trust-calibration|trust calibration]], [[feedback-literacy|feedback literacy]]).
 
 ## Implications for Practice
 

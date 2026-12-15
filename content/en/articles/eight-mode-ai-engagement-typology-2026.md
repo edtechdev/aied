@@ -1,7 +1,7 @@
 ---
 title: "The eight-mode AI engagement typology: Differential cognitive signatures and a self-report–behavior gap"
 created: "2026-09-18T15:20:00-04:00"
-updated: "2026-09-21T04:33:06-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [cognitive-offloading, critical-thinking]
 pedagogy: [self-regulated-learning, metacognition, student-engagement]
@@ -16,7 +16,7 @@ audience: [researchers, instructional designers, instructors]
 page_kind: [evaluation]
 ---
 
-> **Synthesis:** Keith, Wood and Posey ask a measurement question that much [[generative-ai|generative AI]] research in education assumes away: does how much someone uses AI tell us anything about how they use it? Their answer is an eight-mode AI Engagement Typology — Oracle, Production Assistant, Tutor, Collaborative Problem-Solver, Verification Agent, [[creativity|Creative]] Expander, Critical Challenger and Problem Setter — prototypes of increasing user cognitive governance across Passivity, Partnership and Agency tiers. Study 1 measures reported typical use with a 29-item instrument in 359 U.S. working adults; Study 2 classifies 1,353 turns from 487 student transcripts and pairs them against the same instrument for 171 students. Reported and observed profiles correspond at near zero, while behavior predicts quiz scores where self-report does not.
+> **Synthesis:** Keith, Wood, and Posey ask a measurement question that much [[generative-ai|generative AI]] research in education assumes away: does how much someone uses AI tell us anything about how they use it? Their answer is an eight-mode AI Engagement Typology — Oracle, Production Assistant, Tutor, Collaborative Problem-Solver, Verification Agent, [[creativity|Creative]] Expander, Critical Challenger and Problem Setter — prototypes of increasing user cognitive governance across Passivity, Partnership and Agency tiers. Study 1 measures reported typical use with a 29-item instrument in 359 U.S. working adults; Study 2 classifies 1,353 turns from 487 student transcripts and pairs them against the same instrument for 171 students. Reported and observed profiles correspond at near zero, while behavior predicts quiz scores where self-report does not.
 
 ## Key Findings
 1. **Oracle carries the broadest adverse adjusted pattern.** Among 319 adults with complete data, Oracle use tracked more [[cognitive-offloading|cognitive offloading]], cognitive harm, atrophy of decision-making and dependency, plus lower AI calibration, and every one of those associations survived correction across 64 tests.

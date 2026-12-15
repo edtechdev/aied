@@ -1,7 +1,7 @@
 ---
 title: Technologies
 created: "2026-08-19T18:10:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [agentic-ai]
 technology: [ai-technologies, educational-nlp, educational-robotics, generative-ai, knowledge-graph, llm, multimodal, prompt-engineering, rag, reinforcement-learning, simulation]
@@ -40,7 +40,7 @@ ai_assist:
 - **Simulated environments and remote labs.** [[simulation|Simulations]] and [[virtual-and-augmented-reality|immersive environments]] supply practice that is otherwise expensive, unsafe or unavailable; [[virtual-labs|virtual and remote labs]] are the laboratory case, where the software has to reproduce both the apparatus and the reasoning the apparatus is meant to teach.
 - **Knowledge-based systems.** [[knowledge-graph|Knowledge graphs]] and [[educational-nlp|educational NLP]] represent and process domain knowledge, increasingly combined with LLMs for grounded, explainable tutoring.
 
-A function-based taxonomy travels further into teacher [[educational-development|professional development]] than a list of model architectures. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf and Massey (2025)]] organized a one-day workshop for nine [[secondary-education|high school]] teachers around six families of AI application — classification, recognition, memory, decision-making, optimization and prediction — each paired with an application the teachers already used, from spam filtering to credit scoring. Teachers arrived split on whether AI was a threat, with 40% saying so and 40% undecided, and every participant reported learning something new. The organizing unit is what the system does, which a teacher can recognize in a classroom tool without knowing how it was trained.
+A function-based taxonomy travels further into teacher [[educational-development|professional development]] than a list of model architectures. [[jaksic-engaging-high-school-teachers-ai-2025|Jaksic, Ansaf, and Massey (2025)]] organized a one-day workshop for nine [[secondary-education|high school]] teachers around six families of AI application — classification, recognition, memory, decision-making, optimization and prediction — each paired with an application the teachers already used, from spam filtering to credit scoring. Teachers arrived split on whether AI was a threat, with 40% saying so and 40% undecided, and every participant reported learning something new. The organizing unit is what the system does, which a teacher can recognize in a classroom tool without knowing how it was trained.
 
 ## Techniques and methods
 

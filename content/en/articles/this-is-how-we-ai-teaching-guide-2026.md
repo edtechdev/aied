@@ -1,7 +1,7 @@
 ---
 title: "This is How We AI: A Practical Approach to Teaching with Artificial Intelligence"
 created: "2026-10-13T09:08:48-04:00"
-updated: "2026-10-13T09:08:48-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/this-is-how-we-ai-teaching-guide-2026.md']
 confidence: medium
@@ -21,7 +21,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Hanshaw, Brewer and Hunt (2026), writing as faculty and academic leaders at Los Angeles Pacific University, argue that [[ai-education|AI in higher education]] is not primarily a tool problem but a teaching-practice shift, and that the governing question is no longer whether students use AI but how it is positioned pedagogically. Drawing on empirical studies of AI course assistants run in LAPU courses, the guide offers a role typology, design patterns, readiness checklists, and low-risk entry points while holding that [[teacher-role|faculty expertise]] becomes more valuable, not less. Its central claim is that [[framing-ai-use-for-students|faculty framing of AI]] shapes student behavior far more than any tool or policy: two instructors can use the same AI in the same course and produce entirely different outcomes. The guide therefore favors [[process-oriented-assessment|process-based assignments]] and guided [[ai-use-disclosure|transparency]] over bans, detection, and surveillance, arguing that ignoring AI only leaves its use unstructured, unexamined, and inequitable. It is a practice guide, not peer-reviewed research, and its evidence comes largely from one institution's own implementations.
+> **Synthesis:** Hanshaw, Brewer, and Hunt (2026), writing as faculty and academic leaders at Los Angeles Pacific University, argue that [[ai-education|AI in higher education]] is not primarily a tool problem but a teaching-practice shift, and that the governing question is no longer whether students use AI but how it is positioned pedagogically. Drawing on empirical studies of AI course assistants run in LAPU courses, the guide offers a role typology, design patterns, readiness checklists, and low-risk entry points while holding that [[teacher-role|faculty expertise]] becomes more valuable, not less. Its central claim is that [[framing-ai-use-for-students|faculty framing of AI]] shapes student behavior far more than any tool or policy: two instructors can use the same AI in the same course and produce entirely different outcomes. The guide therefore favors [[process-oriented-assessment|process-based assignments]] and guided [[ai-use-disclosure|transparency]] over bans, detection, and surveillance, arguing that ignoring AI only leaves its use unstructured, unexamined, and inequitable. It is a practice guide, not peer-reviewed research, and its evidence comes largely from one institution's own implementations.
 
 ## Key Findings
 

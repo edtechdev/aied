@@ -2,7 +2,7 @@
 title: "Computational thinking: A meta-review of systematic reviews and meta-analyses"
 doi: "10.1016/j.edurev.2026.100794"
 created: "2026-08-24T12:30:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [computational-thinking]
 assessment: [assessment]
@@ -15,7 +15,7 @@ audience: [researchers, curriculum designers, instructors]
 methods: [meta-analysis-systematic-review]
 ---
 
-> **Synthesis:** **In brief:** Astor, Rönnlund, Fawcett and Gredebäck synthesize the 128 systematic reviews and meta-analyses written in the broad field of [[computational-thinking|computational thinking]] (CT) to clarify the concept's foundations and map research trends. They identify Education (primarily K-12), Programming, Tools, [[pedagogy|Pedagogical]] approaches, and [[assessment|Assessment]] as the dominant themes, show CT review research is concentrated among authors from China, the US, Turkey, Brazil, and Hong Kong, and flag a recent surge of only-loosely-cross-referenced reviews as emerging redundancy. Their central finding is that the CT literature is **conceptually fragmented** — yet the differing definitions remain fundamentally aligned, allowing a coherent unified definition of CT as reasoning with *abstract models that use computational steps and algorithms to solve problems*.
+> **Synthesis:** **In brief:** Astor, Rönnlund, Fawcett, and Gredebäck synthesize the 128 systematic reviews and meta-analyses written in the broad field of [[computational-thinking|computational thinking]] (CT) to clarify the concept's foundations and map research trends. They identify Education (primarily K-12), Programming, Tools, [[pedagogy|Pedagogical]] approaches, and [[assessment|Assessment]] as the dominant themes, show CT review research is concentrated among authors from China, the US, Turkey, Brazil, and Hong Kong, and flag a recent surge of only-loosely-cross-referenced reviews as emerging redundancy. Their central finding is that the CT literature is **conceptually fragmented** — yet the differing definitions remain fundamentally aligned, allowing a coherent unified definition of CT as reasoning with *abstract models that use computational steps and algorithms to solve problems*.
 
 The meta-review spans the full CT field rather than any single intervention or technology. It uses content analysis of 128 systematic reviews and meta-analyses to examine definitional coherence, global distribution, potential review inflation, and thematic coverage. The authors find that CT research is increasingly recognized as a critical 21st-century skill comparable to reading, [[writing-education|writing]], and [[math-education|mathematics]], with strong integration into [[curriculum-design|curricula]] across all [[education-levels|levels of education]] but a heavy emphasis on [[k-12]]. Five themes dominate the review literature: Education (primarily K-12), Programming, Tools, Pedagogical approaches, and Assessment.
 

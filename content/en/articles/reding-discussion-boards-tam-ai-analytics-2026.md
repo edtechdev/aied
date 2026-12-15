@@ -1,7 +1,7 @@
 ---
 title: "Student Perceptions of Discussion Boards: A Technology Acceptance Model Study to Inform AI-Enabled Learning Analytics Design"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Reding, T.", "Gartner, A.", "Nugent, C."]
 published: "2026-05-31"
@@ -30,7 +30,7 @@ ai_assist:
 reviewed_by: [editor]
 evidence_context: educational
 ---
-> **Synthesis:** Reding, Gartner and Nugent (2026) held four virtual focus groups in Spring 2024 with 26 [[undergraduate-education|undergraduates]] enrolled in STEM courses at a large Midwestern [[higher-ed|university]], and coded the transcripts deductively against the [[technology-acceptance-model|Technology Acceptance Model]] to find out what a discussion board has to do to be worth a student's time. The answer is not about the board software. Students called the Canvas tool easy to use and then described the work around it as busywork: posts written to satisfy a grade, replies that repeat what classmates already said, and threads that are hard to navigate once a conversation goes past one level. Usefulness tracked the prompt. When a prompt demanded application or exposed students to how classmates were reasoning, students described learning from the board; when a prompt was vague, repetitive or disconnected from the course, they described checking a box. The study is the first phase of the NSF-funded INSIGHTS project, and its purpose is instrumental: the authors convert these perceptions into design requirements for [[learning-analytics|learning analytics]] dashboards, one instructor-facing and one student-facing, that are meant to raise the cognitive demand of discussion without adding to instructor workload.
+> **Synthesis:** Reding, Gartner, and Nugent (2026) held four virtual focus groups in Spring 2024 with 26 [[undergraduate-education|undergraduates]] enrolled in STEM courses at a large Midwestern [[higher-ed|university]], and coded the transcripts deductively against the [[technology-acceptance-model|Technology Acceptance Model]] to find out what a discussion board has to do to be worth a student's time. The answer is not about the board software. Students called the Canvas tool easy to use and then described the work around it as busywork: posts written to satisfy a grade, replies that repeat what classmates already said, and threads that are hard to navigate once a conversation goes past one level. Usefulness tracked the prompt. When a prompt demanded application or exposed students to how classmates were reasoning, students described learning from the board; when a prompt was vague, repetitive or disconnected from the course, they described checking a box. The study is the first phase of the NSF-funded INSIGHTS project, and its purpose is instrumental: the authors convert these perceptions into design requirements for [[learning-analytics|learning analytics]] dashboards, one instructor-facing and one student-facing, that are meant to raise the cognitive demand of discussion without adding to instructor workload.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "What Makes AI-Chatbots Pedagogically Valuable for L2 Literacy? Initial Psychometric Evaluation of a Design-Features Framework"
 created: "2026-11-23T11:30:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [framework]
 research_method: [instrument development, survey]
@@ -27,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Wiboolyasarin, Wiboolyasarin, Kamonsawad, Tiranant and Jinowat (2026) asked what makes a gamified educational chatbot valuable for second-language reading and writing, then tested the answer rather than assuming it. Surveying 533 Thai pre-service teachers, in-service teachers and [[higher-ed|university]] lecturers, they built a design-feature questionnaire through literature synthesis, interviews, Q-methodology, expert review and a pilot, then reduced and refined it with exploratory and confirmatory modeling. Three interpretable domains emerged — adaptive, accessible and classroom-integrated support; gamified motivation and progress tracking; and pedagogically rich, culturally relevant content delivery — but the domains were too strongly correlated to stand as separate scales. A bifactor representation fit best and showed a dominant general factor of perceived pedagogical design quality with smaller domain-specific residuals. The authors present the resulting 39-item pool as provisional and require independent validation before evaluative use.
+> **Synthesis:** Wiboolyasarin, Wiboolyasarin, Kamonsawad, Tiranant, and Jinowat (2026) asked what makes a gamified educational chatbot valuable for second-language reading and writing, then tested the answer rather than assuming it. Surveying 533 Thai pre-service teachers, in-service teachers and [[higher-ed|university]] lecturers, they built a design-feature questionnaire through literature synthesis, interviews, Q-methodology, expert review and a pilot, then reduced and refined it with exploratory and confirmatory modeling. Three interpretable domains emerged — adaptive, accessible and classroom-integrated support; gamified motivation and progress tracking; and pedagogically rich, culturally relevant content delivery — but the domains were too strongly correlated to stand as separate scales. A bifactor representation fit best and showed a dominant general factor of perceived pedagogical design quality with smaller domain-specific residuals. The authors present the resulting 39-item pool as provisional and require independent validation before evaluative use.
 
 ## Key Findings
 

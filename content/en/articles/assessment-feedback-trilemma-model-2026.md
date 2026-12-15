@@ -2,7 +2,7 @@
 title: "Trade-offs in assessment and feedback design: a trilemma-based model"
 doi: "10.1080/02602938.2026.2734350"
 created: "2026-10-17T03:41:52-04:00"
-updated: "2026-10-17T07:09:05-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/assessment-feedback-trilemma-model-2026.md']
 confidence: medium
@@ -24,7 +24,7 @@ source_depth: full text
 verified: [citation, links]
 ---
 
-> **Synthesis:** Pedlow, Fischer and Williams (2026) argue that the problem in assessment and feedback design is not a shortage of principles but the absence of a way to reason about competing ones. Their Dual Trilemma Framework recasts design as the deliberate making of trade-offs: [[authentic-assessment|authenticity]], [[assessment-validity|observability]] and feasibility in assessment, and [[feedback|usability]], sources and [[sustainability|sustainability]] in feedback. [[generative-ai|Generative AI]] is the occasion rather than the subject — it intensified longstanding tensions around authorship, the evidentiary value of student-produced work and the visibility of student thinking. The proposed response is not to pick poles but to distribute them across a coherent assessment system over time, so that different activities make complementary contributions.
+> **Synthesis:** Pedlow, Fischer, and Williams (2026) argue that the problem in assessment and feedback design is not a shortage of principles but the absence of a way to reason about competing ones. Their Dual Trilemma Framework recasts design as the deliberate making of trade-offs: [[authentic-assessment|authenticity]], [[assessment-validity|observability]] and feasibility in assessment, and [[feedback|usability]], sources and [[sustainability|sustainability]] in feedback. [[generative-ai|Generative AI]] is the occasion rather than the subject — it intensified longstanding tensions around authorship, the evidentiary value of student-produced work and the visibility of student thinking. The proposed response is not to pick poles but to distribute them across a coherent assessment system over time, so that different activities make complementary contributions.
 
 ## Key Findings
 

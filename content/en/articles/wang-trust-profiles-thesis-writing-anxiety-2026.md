@@ -1,7 +1,7 @@
 ---
 title: "Profiles of trust in generative AI and undergraduate thesis-writing anxiety: the mediating role of learner engagement"
 created: "2026-12-01T09:25:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Wang, X.", "Ni, J.", "Shi, X."]
 published: "2026"
@@ -30,7 +30,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Wang, Ni and Shi (2026) ask whether [[trust|trust in generative AI]] sorts [[undergraduate-education|undergraduates]] into groups that differ in [[anxiety-and-stress|thesis-writing anxiety]], and whether engagement with the tool carries part of that difference. A [[latent-profile-analysis|latent profile analysis]] of senior students at [[higher-ed|universities]] in Gansu Province, surveyed in the second month of their final spring semester, resolved three profiles: low trust, high trust intention with moderate trust belief, and moderate trust intention with high trust belief. Writing anxiety rose across those profiles, so the group that believed most strongly in GenAI's capabilities while remaining least willing to depend on them reported the most anxiety. A parallel mediation model found indirect associations through emotional and cognitive [[student-engagement|engagement]] in the same direction and through social engagement in the opposite direction, while behavioral engagement carried none. The design is cross-sectional, so the pathways are associations rather than established mechanisms.
+> **Synthesis:** Wang, Ni, and Shi (2026) ask whether [[trust|trust in generative AI]] sorts [[undergraduate-education|undergraduates]] into groups that differ in [[anxiety-and-stress|thesis-writing anxiety]], and whether engagement with the tool carries part of that difference. A [[latent-profile-analysis|latent profile analysis]] of senior students at [[higher-ed|universities]] in Gansu Province, surveyed in the second month of their final spring semester, resolved three profiles: low trust, high trust intention with moderate trust belief, and moderate trust intention with high trust belief. Writing anxiety rose across those profiles, so the group that believed most strongly in GenAI's capabilities while remaining least willing to depend on them reported the most anxiety. A parallel mediation model found indirect associations through emotional and cognitive [[student-engagement|engagement]] in the same direction and through social engagement in the opposite direction, while behavioral engagement carried none. The design is cross-sectional, so the pathways are associations rather than established mechanisms.
 
 ## Key Findings
 

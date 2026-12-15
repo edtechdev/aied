@@ -1,7 +1,7 @@
 ---
 title: "Engaging High School Teachers with Artificial Intelligence Concepts, Applications, and Developments"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Jaksic, N.", "Ansaf, B.", "Massey, M."]
 published: "2025-03-31"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Jaksic, Ansaf and Massey (2025) describe a one-day, hands-on [[professional-training|professional development]] workshop for nine [[secondary-education|high school]] teachers from two local school districts, built to change what teachers believe about [[ai-technologies|artificial intelligence]] by showing them what it already does in their daily lives. The morning workshop covered four modules: intelligent behaviors and systems, [[ethics|ethics]], six families of AI application (classification, recognition, memory, decision-making, optimization, prediction), and AI tools that support teaching. A pre-workshop survey found the group split on whether AI is a threat — some thought so, some did not, and the rest were undecided — and unsure about what their students knew. The exit survey, whose percentages imply eight respondents, was uniformly positive: every teacher reported learning something new, all rated the workshop excellent or very good, and one declined to join a follow-on project, which the authors traced to that teacher having just taken an administrative post. One participant integrated AI content into a coding course, and one author went on to build a three-credit graduate elective, ED 537 AI in [[k-12|K-12]] Education. The authors present this as a proof of concept for university-school partnership, and it is best read as one: nine self-selected teachers, same-day self-report, no comparison group.
+> **Synthesis:** Jaksic, Ansaf, and Massey (2025) describe a one-day, hands-on [[professional-training|professional development]] workshop for nine [[secondary-education|high school]] teachers from two local school districts, built to change what teachers believe about [[ai-technologies|artificial intelligence]] by showing them what it already does in their daily lives. The morning workshop covered four modules: intelligent behaviors and systems, [[ethics|ethics]], six families of AI application (classification, recognition, memory, decision-making, optimization, prediction), and AI tools that support teaching. A pre-workshop survey found the group split on whether AI is a threat — some thought so, some did not, and the rest were undecided — and unsure about what their students knew. The exit survey, whose percentages imply eight respondents, was uniformly positive: every teacher reported learning something new, all rated the workshop excellent or very good, and one declined to join a follow-on project, which the authors traced to that teacher having just taken an administrative post. One participant integrated AI content into a coding course, and one author went on to build a three-credit graduate elective, ED 537 AI in [[k-12|K-12]] Education. The authors present this as a proof of concept for university-school partnership, and it is best read as one: nine self-selected teachers, same-day self-report, no comparison group.
 
 ## Key Findings
 

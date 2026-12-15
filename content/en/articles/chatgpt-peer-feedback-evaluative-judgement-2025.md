@@ -1,7 +1,7 @@
 ---
 title: "Comparing ChatGPT Feedback and Peer Feedback in Shaping Students' Evaluative Judgement of Statistical Analysis: A Case Study"
 created: "2026-09-30T12:06:47-04:00"
-updated: "2026-09-30T12:06:47-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs15070884.md']
 confidence: high
@@ -27,7 +27,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Xie, Zhang and Wilson report a case study of one 14-week doctoral-level statistical analysis course at a research-intensive university in Malaysia. The 32 enrolled students completed a mid-term correlation-analysis assignment and then received [[feedback|feedback]] either from [[generative-ai|ChatGPT]]-4o or from structured peer sessions, wrote a reflection on the experience, and six were purposively selected for follow-up interviews, three from each condition. Read through Nelson's hard, soft and dynamic dimensions of [[evaluative-judgment|evaluative judgment]], the reflections and interviews show that each modality supported the three dimensions differently: ChatGPT-4o gave fast, detailed procedural guidance but left correctness depending on the student's own capacity to verify it, while peer dialogue triggered comparison, reflection and collaboration but varied in statistical quality and at times produced consensus reached for practical rather than evidential reasons. The design is a single-cohort case study with six interviewees, so the findings describe these students' experiences rather than established effects.
+> **Synthesis:** Xie, Zhang, and Wilson report a case study of one 14-week doctoral-level statistical analysis course at a research-intensive university in Malaysia. The 32 enrolled students completed a mid-term correlation-analysis assignment and then received [[feedback|feedback]] either from [[generative-ai|ChatGPT]]-4o or from structured peer sessions, wrote a reflection on the experience, and six were purposively selected for follow-up interviews, three from each condition. Read through Nelson's hard, soft and dynamic dimensions of [[evaluative-judgment|evaluative judgment]], the reflections and interviews show that each modality supported the three dimensions differently: ChatGPT-4o gave fast, detailed procedural guidance but left correctness depending on the student's own capacity to verify it, while peer dialogue triggered comparison, reflection and collaboration but varied in statistical quality and at times produced consensus reached for practical rather than evidential reasons. The design is a single-cohort case study with six interviewees, so the findings describe these students' experiences rather than established effects.
 
 ## Key Findings
 

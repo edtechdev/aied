@@ -1,7 +1,7 @@
 ---
 title: Simulating Learners' Task-Selection Strategies and System Constraints in Mastery Learning
 created: "2026-05-22T04:33:04-04:00"
-updated: "2026-10-28T00:58:16-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [agency]
 pedagogy: [mastery-learning, student-engagement]
@@ -15,7 +15,7 @@ sources: ['raw/papers/2605.21613.md']
 confidence: high
 ---
 
-> **Synthesis:** Noh, Chowdhary, Ooge, Aleven and Borchers (2026) ask what happens when the shared control that [[intelligent-tutoring|intelligent tutoring systems]] increasingly grant learners collides with the efficiency that [[mastery-learning|mastery-based progression]] is supposed to deliver. Rather than run the experiment on students, they simulate it: [[simulating-students|simulated learners]] driven by models fitted to two real tutoring datasets choose their own skills a thousand times over, under eight task-selection strategies and four system constraints. One strategy — Minimize Worst Case Loss, which picks whichever skill risks the least — produced roughly **thirty times** the overpractice of the others. A constraint that narrows the choice to skills just below mastery cut that by an order of magnitude, and left efficient learners untouched. The paper's case is methodological as much as empirical: [[simulation|simulation]] over logged interaction data is a cheap way to find out *when and for whom* [[guardrails|guardrails]] on learner choice are worth the autonomy they cost.
+> **Synthesis:** Noh, Chowdhary, Ooge, Aleven, and Borchers (2026) ask what happens when the shared control that [[intelligent-tutoring|intelligent tutoring systems]] increasingly grant learners collides with the efficiency that [[mastery-learning|mastery-based progression]] is supposed to deliver. Rather than run the experiment on students, they simulate it: [[simulating-students|simulated learners]] driven by models fitted to two real tutoring datasets choose their own skills a thousand times over, under eight task-selection strategies and four system constraints. One strategy — Minimize Worst Case Loss, which picks whichever skill risks the least — produced roughly **thirty times** the overpractice of the others. A constraint that narrows the choice to skills just below mastery cut that by an order of magnitude, and left efficient learners untouched. The paper's case is methodological as much as empirical: [[simulation|simulation]] over logged interaction data is a cheap way to find out *when and for whom* [[guardrails|guardrails]] on learner choice are worth the autonomy they cost.
 
 ## Overview
 

@@ -1,7 +1,7 @@
 ---
 title: "Can students identify AI? – A cross-sectional quantitative study about AI recognition in tablet-based MCQ assessment among fifth-year undergraduate medical students at Saarland University, Germany"
 created: "2026-09-30T06:50:00-04:00"
-updated: "2026-09-30T06:50:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.1186_s12909-026-10410-8.md']
 confidence: high
@@ -25,7 +25,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Vogt, Wolf, Jordan, Volz-Willems, Jäger and Dupont put [[automated-question-generation|AI-generated multiple-choice questions]] into a real exam and asked whether students could tell them apart from National Licensing Exam items. In a Family Medicine tablet-based exam, 119 fifth-year [[medical-education|medical students]] answered 30 AI-generated and 30 licensing-exam MCQs, generated from their own digital learning materials with [[generative-ai|ChatGPT]]-4o and Gemini 1.5 Pro through an expert-panel workflow that accepted 82% of the drafted items. Students' source attribution did not differ between the two kinds of question, and [[item-response-theory|item difficulty]], distractor distribution and student-perceived curricular alignment were statistically indistinguishable — with one exploratory exception, a difficulty difference between the Gemini items and the licensing-exam items. The finding the authors emphasize is not that the AI items were good but that students could not reliably tell: recognition was above chance yet imperfect, and many students believed after the exam that they had "recognized AI questions very easily." Their conclusion is a narrow, defensible one — AI-drafted MCQs are feasible inside a structured human-review process, and the workload shift is from writing items to reviewing them.
+> **Synthesis:** Vogt, Wolf, Jordan, Volz-Willems, Jäger, and Dupont put [[automated-question-generation|AI-generated multiple-choice questions]] into a real exam and asked whether students could tell them apart from National Licensing Exam items. In a Family Medicine tablet-based exam, 119 fifth-year [[medical-education|medical students]] answered 30 AI-generated and 30 licensing-exam MCQs, generated from their own digital learning materials with [[generative-ai|ChatGPT]]-4o and Gemini 1.5 Pro through an expert-panel workflow that accepted 82% of the drafted items. Students' source attribution did not differ between the two kinds of question, and [[item-response-theory|item difficulty]], distractor distribution and student-perceived curricular alignment were statistically indistinguishable — with one exploratory exception, a difficulty difference between the Gemini items and the licensing-exam items. The finding the authors emphasize is not that the AI items were good but that students could not reliably tell: recognition was above chance yet imperfect, and many students believed after the exam that they had "recognized AI questions very easily." Their conclusion is a narrow, defensible one — AI-drafted MCQs are feasible inside a structured human-review process, and the workload shift is from writing items to reviewing them.
 
 ## Key Findings
 1. 119 fifth-year medical students at Saarland University took a tablet-based Family Medicine MCQ exam containing 30 AI-generated and 30 National Licensing Exam (NLE) questions; AI items were generated from the course's own digital learning materials using ChatGPT-4o and Gemini 1.5 Pro.

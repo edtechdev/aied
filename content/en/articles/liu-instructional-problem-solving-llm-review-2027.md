@@ -1,7 +1,7 @@
 ---
 title: "Generative AI in Instructional Problem-Solving Structures: A Systematic Review of LLM-Based Applications Across Well- and Ill-Structured Problems"
 created: "2026-11-30T06:56:46-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Liu, H.", "Wang, T.", "Shen, J."]
 published: "2027"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Liu, Wang and Shen synthesized 94 empirical studies published between 2023 and 2025 to ask whether [[generative-ai|generative AI]] does the same instructional work in well-structured and ill-structured problems. It does not. Instructionally configured [[llm|LLM]] approaches dominate both structures, but general-purpose [[conversational-ai|chatbots]] are far more common in well-structured studies, while [[multimodal|multimodal]] production and multi-agent or role-play approaches are nearly absent there and common in ill-structured ones. The split runs through roles, monitoring demands and reported effects: verification and procedural support on one side, exploration and representation on the other. The argument is that [[generative-ai|GenAI]]'s educational value depends on alignment with task demands, not on model capability.
+> **Synthesis:** Liu, Wang, and Shen synthesized 94 empirical studies published between 2023 and 2025 to ask whether [[generative-ai|generative AI]] does the same instructional work in well-structured and ill-structured problems. It does not. Instructionally configured [[llm|LLM]] approaches dominate both structures, but general-purpose [[conversational-ai|chatbots]] are far more common in well-structured studies, while [[multimodal|multimodal]] production and multi-agent or role-play approaches are nearly absent there and common in ill-structured ones. The split runs through roles, monitoring demands and reported effects: verification and procedural support on one side, exploration and representation on the other. The argument is that [[generative-ai|GenAI]]'s educational value depends on alignment with task demands, not on model capability.
 
 The learning sciences have separated well-structured from ill-structured problems for decades: clear goals, explicit rules and stable criteria on one side; ambiguous goals, incomplete constraints and shifting solution paths on the other. [[generative-ai|Generative AI]] research has largely ignored the distinction, treating AI-supported [[problem-solving|problem solving]] as one practice with one expected effect. If the distinction is real, it should show in the tools educators choose, the roles the AI plays, and the learning reported.
 

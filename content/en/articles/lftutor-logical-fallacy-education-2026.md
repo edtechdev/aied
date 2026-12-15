@@ -1,7 +1,7 @@
 ---
 title: "Tackling the Root of Misinformation by Teaching Laypeople about Logical Fallacies via Socratic Questioning and Critical Argumentation"
 created: "2026-09-19T21:07:40-04:00"
-updated: "2026-09-19T22:08:08-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [critical-thinking]
 pedagogy: [socratic-method, problem-solving]
@@ -15,7 +15,7 @@ confidence: high
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Shi, Wang, Ni, Pal Chowdhury and Sachan ask whether an [[llm|LLM]] can teach laypeople to recognize logical fallacies rather than simply flag them, and build LFTutor, an [[intelligent-tutoring|intelligent tutoring]] system that steers every turn of a debate through intent-based [[pedagogy|pedagogical]] strategies. The framework decomposes a student's reply with the Toulmin model of argument structure, detects one of four student intents, selects one of four strategies (Responding, Evidence, Assumption, Refutation) ordered by Toulmin component priority, and routes the drafted reply through a verifier agent before it is sent.
+> **Synthesis:** Shi, Wang, Ni, Pal Chowdhury, and Sachan ask whether an [[llm|LLM]] can teach laypeople to recognize logical fallacies rather than simply flag them, and build LFTutor, an [[intelligent-tutoring|intelligent tutoring]] system that steers every turn of a debate through intent-based [[pedagogy|pedagogical]] strategies. The framework decomposes a student's reply with the Toulmin model of argument structure, detects one of four student intents, selects one of four strategies (Responding, Evidence, Assumption, Refutation) ordered by Toulmin component priority, and routes the drafted reply through a verifier agent before it is sent.
 > Because no established metric set existed for this task, the authors derived eight evaluation dimensions from a pilot study and from education and argumentation literature: Divergence, Stance Change, Repetition, Lack of Refutation, Lack of Evidence Inquiry, Strategy Fixation, Unexplained LF Terms and Passive Guidance. Automatic evaluation with GPT-4o over 1,000 dialogues per framework gives LFTutor an average of 84.5% of dialogues passing each metric, against 61.5% for a heuristics-enhanced baseline and 31.2% for a role-play baseline; with adversarial students the gap narrows to 60.7% versus 30.2%. In a human study, 20 participants rated LFTutor significantly better on eight of nine metrics.
 > The contribution is double: a reusable way to measure [[critical-thinking|critical thinking]] tutoring quality through dialogue-level evaluation, and evidence that structured dialogue control, not a better prompt, is what separates a fallacy tutor from a debating [[conversational-ai|chatbot]].
 

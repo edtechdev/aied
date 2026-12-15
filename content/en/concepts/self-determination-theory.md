@@ -1,7 +1,7 @@
 ---
 title: Self-Determination Theory
 created: "2026-08-10T17:38:45-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-education, teacher-ai-competency]
 pedagogy: [motivation, self-determination-theory]
@@ -72,13 +72,13 @@ Across 31 studies of university English teachers, the contextual factors around 
 
 A co-agency framework bounds SDT's reach in AI-mediated education: it changes the circumstances under which autonomy, competence, and relatedness arise but leaves [[equity-in-ai-education|equity]] of power, data ownership, and accountability unaddressed, which is why its authors set human epistemic accountability as a non-negotiable condition outside the theory ([[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]]).
 
-**Autonomy support as the frame for children's GenAI use.** [[family-school-autonomy-support-genai-2026|Fan, Li and Zhang (2026)]] relocate the question of responsible use from restriction to need support, arguing that the distinction that matters is whether adults around a child support autonomy rather than control it, and distinguishing dependent from autonomous [[cognitive-offloading|cognitive offloading]] within SDT terms. Dependent offloading transfers [[agency|agency]] and lowers intrinsic motivation; autonomous offloading [[scaffolding|scaffolds]] while the learner retains epistemic control. Two features of the review are directly relevant to SDT application: it insists that autonomy support is not permissiveness, and it treats the family-school coordination that current guidance assumes as an untested hypothesis, formalizing additive, synergistic and compensatory versions that only a factorial trial contrasting family-only, school-only, coordinated and usual-practice guidance could discriminate.
+**Autonomy support as the frame for children's GenAI use.** [[family-school-autonomy-support-genai-2026|Fan, Li, and Zhang (2026)]] relocate the question of responsible use from restriction to need support, arguing that the distinction that matters is whether adults around a child support autonomy rather than control it, and distinguishing dependent from autonomous [[cognitive-offloading|cognitive offloading]] within SDT terms. Dependent offloading transfers [[agency|agency]] and lowers intrinsic motivation; autonomous offloading [[scaffolding|scaffolds]] while the learner retains epistemic control. Two features of the review are directly relevant to SDT application: it insists that autonomy support is not permissiveness, and it treats the family-school coordination that current guidance assumes as an untested hypothesis, formalizing additive, synergistic and compensatory versions that only a factorial trial contrasting family-only, school-only, coordinated and usual-practice guidance could discriminate.
 
 ## Connections to related concepts
 
 SDT connects directly to [[motivation|motivation]] as its parent construct, to [[affective-computing|affective computing]] and [[affective-tutoring|affective tutoring]] for emotion-aware AI design, and to [[student-experience|student experience]] for how learners experience AI-mediated environments. The theory's emphasis on autonomy connects to [[self-regulated-learning|self-regulated learning]], while its competence dimension connects to [[self-efficacy-tutoring-learning|Cen et al. (2026)]] and [[teacher-ai-competency|teacher AI competency]]. SDT is particularly relevant to [[professional-training|professional training]] and [[educational-development|educational development]] because need-supportive design is a transferable principle for preparing educators to use AI.
 
-**The three needs are not exercised evenly by generative-AI research.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna and Jiang (2026)]] coded 39 studies against a 20-activity classification and found 14 activities present, with seven competence-related types against five for autonomy and two for relatedness. Six activities were absent from every study, and most ask the student to judge or challenge the tool: creating challenging problems, anticipating the tool's outputs, grading those outputs and debating with it. Relatedness is the need the literature least tests.
+**The three needs are not exercised evenly by generative-AI research.** [[pan-generative-ai-student-motivation-sdt-review-2026|Pan, Abuhassna, and Jiang (2026)]] coded 39 studies against a 20-activity classification and found 14 activities present, with seven competence-related types against five for autonomy and two for relatedness. Six activities were absent from every study, and most ask the student to judge or challenge the tool: creating challenging problems, anticipating the tool's outputs, grading those outputs and debating with it. Relatedness is the need the literature least tests.
 
 ## Implications for Practice
 

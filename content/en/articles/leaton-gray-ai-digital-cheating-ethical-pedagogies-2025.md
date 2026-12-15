@@ -2,7 +2,7 @@
 title: "AI-based digital cheating at university, and the case for new ethical pedagogies"
 doi: "10.1007/s10805-025-09642-y"
 created: "2026-09-18T05:12:00-04:00"
-updated: "2026-09-19T07:16:01-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [reducing-ai-misuse, framing-ai-use-for-students]
 pedagogy: [critical-pedagogy, motivation, self-efficacy, self-determination-theory]
@@ -17,7 +17,7 @@ sources: ['raw/papers/leaton-gray-ai-digital-cheating-ethical-pedagogies-2025.md
 confidence: high
 ---
 
-> **Synthesis:** Leaton Gray, Edsall and Parapadakis argue that [[generative-ai|generative AI]] has not created a crisis of [[academic-integrity|academic integrity]] so much as exposed one: massified, standardized and depersonalized [[assessment|assessment]] regimes already measured little more than the ability to locate, compile and paraphrase information, which is exactly what [[llm|large language models]] now do cheaply and convincingly. Working from Ajzen's [[theory-of-planned-behavior|Theory of Planned Behavior]], Bandura's [[self-efficacy|self-efficacy]] theory and situational crime prevention, they ask how far assessment practice creates the conditions for AI-facilitated misconduct and how [[ethics|ethical]] pedagogy might mitigate it. Their answer is grounded in the published case of Baird and Clare (2017), an Australian business capstone where 25 situational prevention techniques reportedly cut misconduct cases from 183 to 27 within a year. Detection and [[remote-proctoring|online proctoring]], they conclude, are unreliable and anti-educational, since [[governance|governance]] built on suspicion deepens estrangement between students and institutions; the sustainable path is assessment redesigned around authenticity, [[personalized-learning|personalization]] and iterative engagement.
+> **Synthesis:** Leaton Gray, Edsall, and Parapadakis argue that [[generative-ai|generative AI]] has not created a crisis of [[academic-integrity|academic integrity]] so much as exposed one: massified, standardized and depersonalized [[assessment|assessment]] regimes already measured little more than the ability to locate, compile and paraphrase information, which is exactly what [[llm|large language models]] now do cheaply and convincingly. Working from Ajzen's [[theory-of-planned-behavior|Theory of Planned Behavior]], Bandura's [[self-efficacy|self-efficacy]] theory and situational crime prevention, they ask how far assessment practice creates the conditions for AI-facilitated misconduct and how [[ethics|ethical]] pedagogy might mitigate it. Their answer is grounded in the published case of Baird and Clare (2017), an Australian business capstone where 25 situational prevention techniques reportedly cut misconduct cases from 183 to 27 within a year. Detection and [[remote-proctoring|online proctoring]], they conclude, are unreliable and anti-educational, since [[governance|governance]] built on suspicion deepens estrangement between students and institutions; the sustainable path is assessment redesigned around authenticity, [[personalized-learning|personalization]] and iterative engagement.
 
 ## Core Argument
 

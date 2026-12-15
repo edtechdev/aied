@@ -1,7 +1,7 @@
 ---
 title: "Competency‑based and emotional predictors of pre‑service teachers’ orientation towards the responsible use of Generative AI"
 created: "2026-11-29T08:24:53-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Pinto-Llorente, A. M.", "Martín-Sánchez, Ó. J.", "Del Moral-Marcos, M. T."]
 published: "2026"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Pinto-Llorente, Martín-Sánchez and Del Moral-Marcos surveyed 298 pre-service teachers at two Spanish [[higher-ed|universities]] on a validated 25-item instrument covering attitudes, digital flow, creativity, [[anxiety-and-stress|anxiety]] and responsible use of [[generative-ai|GenAI]]. [[creativity|Creativity]] and digital flow were the strongest predictors of a responsible-use orientation, while how often students used GenAI made no unique positive contribution, and anxiety about future use was unrelated to responsible use at all. Anxiety was higher among women and younger students and, counterintuitively, correlated positively with favorable attitudes and with flow, which the authors interpret as pressure that accompanies engagement rather than its opposite. For [[teacher-education|initial teacher education]] the finding argues against exposure-based preparation.
+> **Synthesis:** Pinto-Llorente, Martín-Sánchez, and Del Moral-Marcos surveyed 298 pre-service teachers at two Spanish [[higher-ed|universities]] on a validated 25-item instrument covering attitudes, digital flow, creativity, [[anxiety-and-stress|anxiety]] and responsible use of [[generative-ai|GenAI]]. [[creativity|Creativity]] and digital flow were the strongest predictors of a responsible-use orientation, while how often students used GenAI made no unique positive contribution, and anxiety about future use was unrelated to responsible use at all. Anxiety was higher among women and younger students and, counterintuitively, correlated positively with favorable attitudes and with flow, which the authors interpret as pressure that accompanies engagement rather than its opposite. For [[teacher-education|initial teacher education]] the finding argues against exposure-based preparation.
 
 Responsible use is usually treated as the outcome of knowing enough about AI, and teacher preparation programs often assume that more practice with the tools produces it. This study tests that assumption against a competence-and-emotion model in one national context where GenAI use among pre-service teachers is already near-universal.
 

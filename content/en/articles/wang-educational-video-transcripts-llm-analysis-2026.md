@@ -1,7 +1,7 @@
 ---
 title: "Analyzing Educational Video Transcripts with LLMs: Accuracy, Named Entities, and Interpretability"
 created: "2026-11-05T20:00:00-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/wang-educational-video-transcripts-llm-analysis-2026.md']
 confidence: medium
@@ -22,7 +22,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Wang, Pritchard and Rosenberg validate a transcript-to-entity workflow for mining [[video-education|educational video]]: they [[benchmark|benchmark]] five [[speech-and-voice-technologies|automatic speech recognition]] (ASR) systems against a human reference transcript, grade GPT-4o, GPT-5.5 and an off-the-shelf spaCy transformer on a 600-token human-consensus named-entity benchmark, and apply the best-fitting model to 48 episodes of the Crash Course U.S. History series. The central result is a task-dependent trade-off: spaCy was the strongest general entity detector, matching the human reference on almost every row, while GPT-5.5 led codebook-constrained entity typing on the 41 gold-entity rows, so model choice follows the downstream analytic task rather than any universal superiority. That conclusion matters for [[learning-analytics|learning analytics]] and [[ai-assisted-educational-research|AI-assisted qualitative research]], where transcript-derived text increasingly stands in for the video itself.
+> **Synthesis:** Wang, Pritchard, and Rosenberg validate a transcript-to-entity workflow for mining [[video-education|educational video]]: they [[benchmark|benchmark]] five [[speech-and-voice-technologies|automatic speech recognition]] (ASR) systems against a human reference transcript, grade GPT-4o, GPT-5.5 and an off-the-shelf spaCy transformer on a 600-token human-consensus named-entity benchmark, and apply the best-fitting model to 48 episodes of the Crash Course U.S. History series. The central result is a task-dependent trade-off: spaCy was the strongest general entity detector, matching the human reference on almost every row, while GPT-5.5 led codebook-constrained entity typing on the 41 gold-entity rows, so model choice follows the downstream analytic task rather than any universal superiority. That conclusion matters for [[learning-analytics|learning analytics]] and [[ai-assisted-educational-research|AI-assisted qualitative research]], where transcript-derived text increasingly stands in for the video itself.
 
 ## Key Findings
 

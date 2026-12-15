@@ -1,7 +1,7 @@
 ---
 title: Executive Function
 created: "2026-11-12T18:35:44-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -85,7 +85,7 @@ Children and adults given an identical ChatGPT task differed in how their contro
 
 Their [[ethics|ethical]] discussion generalizes beyond ADHD. Accommodation, [[privacy|privacy]], consent and over-reliance belong to the same question. A tool that compensates well can remove the practice that would have built the capacity, and the learner least able to judge that trade-off is often the one who needs the compensation most. That is an argument for pairing support with periodic unaided work, not for withholding support.
 
-The accommodation frame rarely reaches the interface, though the interface sets the demand. [[neurodiversity|Neurodivergent]] students summarizing in Copilot described long sessions as "a scrolling nightmare" and lost track of what each conversation thread held, friction they named as a design failure that penalized them rather than as a personal deficit ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett and Compton (2027)]]). Keeping one's place across threads is working-memory work, and an interface that leaves it to the learner charges them for the platform's architecture.
+The accommodation frame rarely reaches the interface, though the interface sets the demand. [[neurodiversity|Neurodivergent]] students summarizing in Copilot described long sessions as "a scrolling nightmare" and lost track of what each conversation thread held, friction they named as a design failure that penalized them rather than as a personal deficit ([[le-cunff-neurodivergent-students-genai-higher-ed-2027|Le Cunff, Dommett, and Compton (2027)]]). Keeping one's place across threads is working-memory work, and an interface that leaves it to the learner charges them for the platform's architecture.
 
 ## Where the construct is heading
 
@@ -107,7 +107,7 @@ Administrators can read accommodation requests as questions about which capacity
 
 Four limits recur across the studies. Most measure once, so they cannot show that a capacity changed rather than that a performance differed. Self-report instruments dominate, and self-report and task measures disagree. The training literature has almost no follow-up past a month. Almost nothing separates compensation from development experimentally, which is the distinction the field most needs tested.
 
-The one review that couples offloading to executive function is [[papasideri-cognitive-offloading-genai-narrative-review-2026|Papasideri, Chatziioannou and Palaiologos (2026)]], a narrative synthesis with no pooled data. It reports that heavier offloading goes with lower self-reported critical thinking and weaker [[self-regulated-learning|self-regulated learning]], and with reduced connectivity under [[llm|LLM]] assistance in the EEG study it summarizes. Those are associations drawn from separate studies rather than a mediation model, and the authors say so. Read beside the training evidence, the review sharpens the central distinction: a tool can raise performance on the task in front of the learner while lowering the effort that builds capacity behind it.
+The one review that couples offloading to executive function is [[papasideri-cognitive-offloading-genai-narrative-review-2026|Papasideri, Chatziioannou, and Palaiologos (2026)]], a narrative synthesis with no pooled data. It reports that heavier offloading goes with lower self-reported critical thinking and weaker [[self-regulated-learning|self-regulated learning]], and with reduced connectivity under [[llm|LLM]] assistance in the EEG study it summarizes. Those are associations drawn from separate studies rather than a mediation model, and the authors say so. Read beside the training evidence, the review sharpens the central distinction: a tool can raise performance on the task in front of the learner while lowering the effort that builds capacity behind it.
 
 ## Common Misconceptions
 

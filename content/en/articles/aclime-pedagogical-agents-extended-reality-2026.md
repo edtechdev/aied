@@ -2,7 +2,7 @@
 title: "Learning with pedagogical agents in extended reality: A conceptual research-based framework of agent-centered learning in immersive media environments (ACLIME)"
 doi: "10.31234/osf.io/e6smh_v1"
 created: "2026-09-18T12:35:00-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [scaffolding, learning-theories, situated-learning, embodied-learning]
 technology: [pedagogical-agent, virtual-and-augmented-reality]
@@ -17,7 +17,7 @@ sources: ['raw/papers/aclime-pedagogical-agents-extended-reality-2026.md']
 confidence: high
 ---
 
-> **Synthesis:** Ross and Kaspar propose ACLIME, a conceptual framework for agent-centered learning in immersive media: [[pedagogical-agent|pedagogical agent]]s embedded in [[virtual-and-augmented-reality|virtual and augmented reality]] as the focal point of learner interaction. Three layers: a technical foundation of high immersion, multimodal body-based interactivity, and the realism of agent and learner representation; [[learning-design|instructional design]] principles moderating how those possibilities become design features; and four psychological clusters — the learner's virtual self-experience, the experience of the agent ([[community-of-inquiry|social presence]], human-agent space, agent awareness), social interaction with the agent, and immediate learning factors. Unlike CAMIL, CATLM-VR and TICOL it keeps the agent in the model, covers AR as well as VR, and integrates [[learning-theories|learning theories]] as temporal dynamics. It is a synthesis, not an empirical test, leaving out long-term outcomes and learner characteristics.
+> **Synthesis:** Ross and Kaspar propose ACLIME, a conceptual framework for agent-centered learning in immersive media: [[pedagogical-agent|pedagogical agent]]s embedded in [[virtual-and-augmented-reality|virtual and augmented reality]] as the focal point of learner interaction. Three layers: a technical foundation of high immersion, multimodal body-based interactivity, and the realism of agent and learner representation; [[learning-design|instructional design]] principles moderating how those possibilities become design features; and four psychological clusters — the learner's virtual self-experience, the experience of the agent ([[community-of-inquiry|social presence]], human-agent space, agent awareness), social interaction with the agent, and immediate learning factors. Unlike CAMIL, CATLM-VR, and TICOL it keeps the agent in the model, covers AR as well as VR, and integrates [[learning-theories|learning theories]] as temporal dynamics. It is a synthesis, not an empirical test, leaving out long-term outcomes and learner characteristics.
 
 ## Key Findings
 1. **The framework names its own parts, and its clusters carry named dimensions.** Immersion, body-based interactivity and agent and learner realism feed three psychological clusters plus immediate learning factors; design principles moderate, and outcomes such as [[transfer-of-learning|transfer]] are factored out. Virtual self-experience: physical presence, self-presence, embodiment, cybersickness. Experience of the agent: social presence, human-agent space (replacing social space in [[collaborative-learning|collaborative learning]]), agent awareness. Social interaction: similarity to human-human interaction, task-related versus social-relational direction, intensity, persistence, the proteus effect.

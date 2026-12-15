@@ -2,7 +2,7 @@
 title: "Generative AI in computing education: A systematic review and a framework for responsible integration"
 doi: "10.1016/j.caeai.2026.100677"
 created: "2026-09-11T11:35:00-04:00"
-updated: "2026-09-19T07:32:15-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [scaffolding]
@@ -17,7 +17,7 @@ confidence: high
 methods: [meta-analysis-systematic-review]
 ---
 
-> **Synthesis:** Kumar, Wongsirichot and Nanthaamornphong (2026) synthesize **72 peer-reviewed empirical studies** from **33 venues** (January 2022 – April 2026) on [[generative-ai|generative AI]] in [[cs-education|computing education]] across four questions — effects on learning, [[cognitive-offloading|over-reliance]], [[assessment|assessment]] and integrity, and [[pedagogy|pedagogy]] — and consolidate them into 14 themes. The most robustly replicated finding is also the most misleading: GenAI reliably raises short-term completion and reduces time-on-task (36 studies, strongest evidence in the corpus), yet those efficiency gains "do not transfer to independent performance" (21 studies) — students complete more while understanding less unless critical [[student-engagement|engagement]] with the output is structurally required. Benefit also depends on [[prior-knowledge|prior knowledge]], with well-prepared students converting AI help into durable skill while under-prepared students risk using it as a crutch. The review's integrative contribution is the **VIE Framework** — Verification, Implementation, and [[equity-in-ai-education|Equity]] — three interdependent design requirements, each with documented failure modes when treated in isolation.
+> **Synthesis:** Kumar, Wongsirichot, and Nanthaamornphong (2026) synthesize **72 peer-reviewed empirical studies** from **33 venues** (January 2022 – April 2026) on [[generative-ai|generative AI]] in [[cs-education|computing education]] across four questions — effects on learning, [[cognitive-offloading|over-reliance]], [[assessment|assessment]] and integrity, and [[pedagogy|pedagogy]] — and consolidate them into 14 themes. The most robustly replicated finding is also the most misleading: GenAI reliably raises short-term completion and reduces time-on-task (36 studies, strongest evidence in the corpus), yet those efficiency gains "do not transfer to independent performance" (21 studies) — students complete more while understanding less unless critical [[student-engagement|engagement]] with the output is structurally required. Benefit also depends on [[prior-knowledge|prior knowledge]], with well-prepared students converting AI help into durable skill while under-prepared students risk using it as a crutch. The review's integrative contribution is the **VIE Framework** — Verification, Implementation, and [[equity-in-ai-education|Equity]] — three interdependent design requirements, each with documented failure modes when treated in isolation.
 
 ## Overview
 

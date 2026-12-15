@@ -1,7 +1,7 @@
 ---
 title: "Mapping the landscape of undergraduate artificial intelligence use in higher education: a scoping review"
 created: "2026-11-27T05:37:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-07-09"
 doi: "10.3389/feduc.2026.1851969"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Orsava, Ma, Cecchini and Kum (2026) mapped 35 peer-reviewed studies of [[higher-ed|undergraduates]]' direct use of artificial intelligence, published between 2022 and 2024. Use clusters around assignment help, [[language-learning|language learning]] and on-demand support, and students consistently value speed and accessibility. [[motivation|Motivational]] benefits are the most consistent reported outcome, while evidence on [[critical-thinking|critical thinking]] and creativity remains contested. Recurring concerns include inaccurate outputs, [[academic-integrity|academic integrity]], weaker human contact and uneven literacy. The review proposes an AI Engagement Mode Framework in which outcomes depend on whether students direct the tool or delegate to it, and whether it supplements or displaces human instruction. It closes with a research agenda dominated by the need for [[longitudinal-research|longitudinal]] and adequately powered experimental work.
+> **Synthesis:** Orsava, Ma, Cecchini, and Kum (2026) mapped 35 peer-reviewed studies of [[higher-ed|undergraduates]]' direct use of artificial intelligence, published between 2022 and 2024. Use clusters around assignment help, [[language-learning|language learning]] and on-demand support, and students consistently value speed and accessibility. [[motivation|Motivational]] benefits are the most consistent reported outcome, while evidence on [[critical-thinking|critical thinking]] and creativity remains contested. Recurring concerns include inaccurate outputs, [[academic-integrity|academic integrity]], weaker human contact and uneven literacy. The review proposes an AI Engagement Mode Framework in which outcomes depend on whether students direct the tool or delegate to it, and whether it supplements or displaces human instruction. It closes with a research agenda dominated by the need for [[longitudinal-research|longitudinal]] and adequately powered experimental work.
 
 ## Key Findings
 

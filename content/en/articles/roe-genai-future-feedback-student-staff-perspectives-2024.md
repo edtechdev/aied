@@ -1,7 +1,7 @@
 ---
 title: "Is GenAI the Future of Feedback? Understanding Student and Staff Perspectives on AI in Assessment"
 created: "2026-11-30T08:08:37-05:00"
-updated: "2026-11-30T08:08:37-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Roe, J.", "Perkins, M.", "Ruelle, D."]
 published: "2024"
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Roe, Perkins and Ruelle surveyed 35 academic staff and 282 students at three Southeast Asian campuses about their familiarity with [[generative-ai|generative AI]] and their comfort with it in [[assessment|assessment]] and [[feedback|feedback]], then analyzed the free text with reflexive thematic analysis. Neither group knew the tools well or wanted a model marking and feeding back alone, but comfort rose once a teacher's feedback followed the machine's, the only use case both groups endorsed. Staff were the more permissive group on [[ai-detection|AI text detection]] and on lowering grades because of it. The open text shows what the ratings hide: confusion about what detectors examine, and penalties imposed on weak evidence.
+> **Synthesis:** Roe, Perkins, and Ruelle surveyed 35 academic staff and 282 students at three Southeast Asian campuses about their familiarity with [[generative-ai|generative AI]] and their comfort with it in [[assessment|assessment]] and [[feedback|feedback]], then analyzed the free text with reflexive thematic analysis. Neither group knew the tools well or wanted a model marking and feeding back alone, but comfort rose once a teacher's feedback followed the machine's, the only use case both groups endorsed. Staff were the more permissive group on [[ai-detection|AI text detection]] and on lowering grades because of it. The open text shows what the ratings hide: confusion about what detectors examine, and penalties imposed on weak evidence.
 
 [[higher-ed|Higher education]] has been reorganizing assessment around assumptions about what students and staff want from AI: faster feedback, less marking, a dependable way to catch work not written by the person who submitted it. The evidence behind those assumptions usually comes from one side of the relationship. Asking both groups the same questions in the same institutions produces a split that is less about enthusiasm for the technology than about which burden each carries, the soundness of a grade or the accusation that follows a flag.
 

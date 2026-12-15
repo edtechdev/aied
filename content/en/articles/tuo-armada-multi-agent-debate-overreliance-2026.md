@@ -2,7 +2,7 @@
 title: "Countering the Risks of AI Overreliance: Leveraging Multi-Agent Debate for Complementary Human–AI Decision-Making in Legal Contexts"
 doi: "10.1145/3848504"
 created: "2026-10-16T04:08:00-04:00"
-updated: "2026-10-16T13:16:04-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [human-ai-collaboration, critical-thinking, agency, reducing-ai-misuse]
 pedagogy: [metacognition, problem-solving, desirable-difficulties]
@@ -27,7 +27,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Tuo, Wang, Miller and Demartini (2026) test whether the *single-recommendation* paradigm is itself the source of human-AI [[cognitive-offloading|overreliance]]. In a 3 × 2 between-subjects study with 186 lay participants judging civil cases on the [[llm|LLM]]-supported QCAT platform, replacing "here is the AI's answer" with a [[agentic-ai|multi-agent]] debate whose **system-preferred position is withheld** (ARMADA) cut detrimental switching to an incorrect AI position from roughly half of trials to under a tenth, but also suppressed beneficial adoption of a correct AI position, from about two-thirds to a quarter. Complementary team performance — the team beating both human and AI alone — appeared in exactly one condition: when the AI was *less* accurate than humans on challenging cases. The authors' reading is that [[trust-calibration|calibration]] designs treat overreliance as a [[bias-mitigation|bias]] to correct, while withholding a recommendation is **protective** rather than corrective: it defends the human's initial judgment and leaves the correction of error to deliberation the human must perform.
+> **Synthesis:** Tuo, Wang, Miller, and Demartini (2026) test whether the *single-recommendation* paradigm is itself the source of human-AI [[cognitive-offloading|overreliance]]. In a 3 × 2 between-subjects study with 186 lay participants judging civil cases on the [[llm|LLM]]-supported QCAT platform, replacing "here is the AI's answer" with a [[agentic-ai|multi-agent]] debate whose **system-preferred position is withheld** (ARMADA) cut detrimental switching to an incorrect AI position from roughly half of trials to under a tenth, but also suppressed beneficial adoption of a correct AI position, from about two-thirds to a quarter. Complementary team performance — the team beating both human and AI alone — appeared in exactly one condition: when the AI was *less* accurate than humans on challenging cases. The authors' reading is that [[trust-calibration|calibration]] designs treat overreliance as a [[bias-mitigation|bias]] to correct, while withholding a recommendation is **protective** rather than corrective: it defends the human's initial judgment and leaves the correction of error to deliberation the human must perform.
 
 ## Key Findings
 

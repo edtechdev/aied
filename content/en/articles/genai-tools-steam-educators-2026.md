@@ -1,7 +1,7 @@
 ---
 title: "GenAI and AI tools for STEAM educators: evidence-informed strategies and resources for the future of teaching"
 created: "2026-09-30T11:13:37-04:00"
-updated: "2026-09-30T11:13:37-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_feduc.2026.1948064.md']
 confidence: high
@@ -27,7 +27,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Dahal, Hasan and Islam report a structured narrative synthesis rather than a [[meta-analysis-systematic-review|meta-analysis]], a choice the authors justify because the corpus mixes primary studies, systematic and integrative reviews, [[theories-and-frameworks|theoretical frameworks]] and intergovernmental policy instruments whose effects cannot be pooled. Structured searches of Scopus, Web of Science, ERIC and Google Scholar, supplemented by the UNESCO Digital Library and the OECD iLibrary, ran from January 2016 to 2025 and identified 107 records; after duplicate removal and two-stage screening, 15 met the eligibility criteria and formed the reviewed corpus, with further foundational and contextual literature cited to support the [[pedagogy|pedagogical]] argument. The review charts those sources thematically into seven categories and proposes an integrated framework for responsible human–AI collaboration across STEAM disciplines. Its claims are synthesis-level: no formal risk-of-bias appraisal was applied, and empirical results are attributed to their original sources rather than pooled.
+> **Synthesis:** Dahal, Hasan, and Islam report a structured narrative synthesis rather than a [[meta-analysis-systematic-review|meta-analysis]], a choice the authors justify because the corpus mixes primary studies, systematic and integrative reviews, [[theories-and-frameworks|theoretical frameworks]] and intergovernmental policy instruments whose effects cannot be pooled. Structured searches of Scopus, Web of Science, ERIC and Google Scholar, supplemented by the UNESCO Digital Library and the OECD iLibrary, ran from January 2016 to 2025 and identified 107 records; after duplicate removal and two-stage screening, 15 met the eligibility criteria and formed the reviewed corpus, with further foundational and contextual literature cited to support the [[pedagogy|pedagogical]] argument. The review charts those sources thematically into seven categories and proposes an integrated framework for responsible human–AI collaboration across STEAM disciplines. Its claims are synthesis-level: no formal risk-of-bias appraisal was applied, and empirical results are attributed to their original sources rather than pooled.
 
 ## Key Findings
 

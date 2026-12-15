@@ -1,7 +1,7 @@
 ---
 title: "GenAI literacy and GenAI-assisted self-regulated learning behaviors: the roles of learning agency and challenge emotions"
 created: "2026-09-30T10:34:15-04:00"
-updated: "2026-09-30T10:34:15-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_fpsyg.2026.1902668.md']
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Yang, Liu, Zhao and Wang surveyed 434 [[special-education|special education]] undergraduates in China who had prior experience with [[generative-ai|generative AI]], measuring [[ai-literacy|GenAI literacy]], [[agency|learning agency]], challenge emotions (playfulness, flow, excitement, arousal) and GenAI-assisted [[self-regulated-learning|self-regulated learning]] behaviors (SRLB) in a cross-sectional online questionnaire. A serial mediation model estimated in lavaan with 5,000 bootstrap resamples supported all four hypotheses: GenAI literacy was positively associated with SRLB directly and indirectly through learning agency, through challenge emotions, and through the two in sequence. The association ran mainly through learning agency rather than challenge emotions alone, and the direct association stayed significant, indicating partial mediation. The design is cross-sectional, so no causal direction is established, and the sample is a specific population, which bounds how far the estimates generalize.
+> **Synthesis:** Yang, Liu, Zhao, and Wang surveyed 434 [[special-education|special education]] undergraduates in China who had prior experience with [[generative-ai|generative AI]], measuring [[ai-literacy|GenAI literacy]], [[agency|learning agency]], challenge emotions (playfulness, flow, excitement, arousal) and GenAI-assisted [[self-regulated-learning|self-regulated learning]] behaviors (SRLB) in a cross-sectional online questionnaire. A serial mediation model estimated in lavaan with 5,000 bootstrap resamples supported all four hypotheses: GenAI literacy was positively associated with SRLB directly and indirectly through learning agency, through challenge emotions, and through the two in sequence. The association ran mainly through learning agency rather than challenge emotions alone, and the direct association stayed significant, indicating partial mediation. The design is cross-sectional, so no causal direction is established, and the sample is a specific population, which bounds how far the estimates generalize.
 
 ## Key Findings
 

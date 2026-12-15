@@ -1,7 +1,7 @@
 ---
 title: "AI Empathy as a Human Disposition in Generative AI Interaction: Development and Preliminary Psychometric Evaluation of a Cognitive–Affective–Motivational Scale"
 created: "2026-09-30T12:34:12-04:00"
-updated: "2026-09-30T12:34:12-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16101717.md']
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Kang, Lee and Kang developed and preliminarily evaluated the 42-item AI Empathy Scale for Generative [[student-ai-interaction|AI Interaction]] (AIES-G), which treats AI empathy as a human disposition expressed within [[generative-ai|generative AI]] interaction rather than as a property of the system. Two hundred one participants in four intact educational cohorts completed the scale before and after GenAI-supported coursework, and the authors examined the post-test factor structure with exploratory factor analysis alongside internal consistency and pre-test–post-test responsiveness. Parallel analysis and Velicer's MAP criterion both supported six factors (48.2% of item variance), but the items did not reproduce the six intended subfactors: Prosocial Intention formed no factor of its own and two retained factors did not represent intended content dimensions. Internal consistency was acceptable to strong and scores excluding Personal Distress increased (dz = 1.46), while Personal Distress met the prespecified equivalence criterion. The key qualification is that one exploratory sample supplied the structure, reliability and responsiveness evidence, so the framework is provisional.
+> **Synthesis:** Kang, Lee, and Kang developed and preliminarily evaluated the 42-item AI Empathy Scale for Generative [[student-ai-interaction|AI Interaction]] (AIES-G), which treats AI empathy as a human disposition expressed within [[generative-ai|generative AI]] interaction rather than as a property of the system. Two hundred one participants in four intact educational cohorts completed the scale before and after GenAI-supported coursework, and the authors examined the post-test factor structure with exploratory factor analysis alongside internal consistency and pre-test–post-test responsiveness. Parallel analysis and Velicer's MAP criterion both supported six factors (48.2% of item variance), but the items did not reproduce the six intended subfactors: Prosocial Intention formed no factor of its own and two retained factors did not represent intended content dimensions. Internal consistency was acceptable to strong and scores excluding Personal Distress increased (dz = 1.46), while Personal Distress met the prespecified equivalence criterion. The key qualification is that one exploratory sample supplied the structure, reliability and responsiveness evidence, so the framework is provisional.
 
 ## Key Findings
 

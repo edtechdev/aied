@@ -1,7 +1,7 @@
 ---
 title: "Scaffolding or substitution? Generative and Agentic AI in humanities learning under a Human-in-the-Loop lens"
 created: "2026-11-08T09:16:04-05:00"
-updated: "2026-11-08T09:16:04-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [literature review]
@@ -28,7 +28,7 @@ methods: []
 ethics: [hallucination-risk]
 ---
 
-> **Synthesis:** Capodieci, Bruno and Quaratino (2026) review [[generative-ai|generative]] and [[agentic-ai|agentic]] AI in [[humanities-education|humanities education]] through the [[human-in-the-loop-ai|human-in-the-loop]] principle, sorting approximately 42 sources gathered between June and July 2026 along one axis: how deeply the AI is woven into the interpretive task, from an external object of scrutiny to an embedded component of it. Their central move is to collapse two variables the field usually reports side by side: depth of mediation and the operationalization of human oversight are, they argue, one mechanism read from two angles, and what decides whether a gain survives is not where a check sits but whether the learner retained [[agency|authorship]] over the sequence that produced the output. The evidence is a map, not a test: agentic AI has one documented humanities case, the causal studies sit outside the discipline, and the paper's transversal-competence claim is offered as a hypothesis.
+> **Synthesis:** Capodieci, Bruno, and Quaratino (2026) review [[generative-ai|generative]] and [[agentic-ai|agentic]] AI in [[humanities-education|humanities education]] through the [[human-in-the-loop-ai|human-in-the-loop]] principle, sorting approximately 42 sources gathered between June and July 2026 along one axis: how deeply the AI is woven into the interpretive task, from an external object of scrutiny to an embedded component of it. Their central move is to collapse two variables the field usually reports side by side: depth of mediation and the operationalization of human oversight are, they argue, one mechanism read from two angles, and what decides whether a gain survives is not where a check sits but whether the learner retained [[agency|authorship]] over the sequence that produced the output. The evidence is a map, not a test: agentic AI has one documented humanities case, the causal studies sit outside the discipline, and the paper's transversal-competence claim is offered as a hypothesis.
 
 *Critical narrative review: the authors collect no data of their own. There is no sample, instrument or measured outcome, so every figure below is either an attributed claim about a study in the corpus or a count of the corpus, never a finding of this paper.*
 

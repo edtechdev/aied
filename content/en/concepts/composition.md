@@ -1,7 +1,7 @@
 ---
 title: "Composition"
 created: "2026-12-11T14:30:00-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -46,9 +46,9 @@ The studies below are recent and unusually concrete. They disagree about whether
 
 ## What the evidence shows
 
-**Students spread the work across tools, one per stage.** [[genai-first-year-writing-framework-2024|Cummings, Monroe and Watkins (2024)]] describe a year of teaching in which three writing faculty assigned different tools at different stages: a research assistant for finding sources, a counterargument generator for invention, an editing tool for revision. Students credited the tools most at invention and research, where a blank page is the obstacle. The interface decided adoption as much as model quality did, and when the requirement was lifted, most students stopped — fewer than a quarter kept using the assigned tools in later sections.
+**Students spread the work across tools, one per stage.** [[genai-first-year-writing-framework-2024|Cummings, Monroe, and Watkins (2024)]] describe a year of teaching in which three writing faculty assigned different tools at different stages: a research assistant for finding sources, a counterargument generator for invention, an editing tool for revision. Students credited the tools most at invention and research, where a blank page is the obstacle. The interface decided adoption as much as model quality did, and when the requirement was lifted, most students stopped — fewer than a quarter kept using the assigned tools in later sections.
 
-**Iteration, not volume, separated the strong users.** [[writing-with-ai-college-students-2024|Wang, Aguilar, Bankard, Bui and Nye (2024)]] had 47 [[undergraduate-education|undergraduates]] produce a cover letter with ChatGPT and then analyze their own transcripts. Most prompted once: 55% sent a single request, and only 32% supplied anything beyond a basic instruction. What students valued was transposition — the model turning their experience into professional register, praised by 66% for template generation and 68% for personal touches. What they rejected was voice: 51% said the draft lacked their voice, 47% that it did not fit the position, and 77% said they would add their own stories. The paper's title claims students learned from the experience; nothing in the design measures learning.
+**Iteration, not volume, separated the strong users.** [[writing-with-ai-college-students-2024|Wang, Aguilar, Bankard, Bui, and Nye (2024)]] had 47 [[undergraduate-education|undergraduates]] produce a cover letter with ChatGPT and then analyze their own transcripts. Most prompted once: 55% sent a single request, and only 32% supplied anything beyond a basic instruction. What students valued was transposition — the model turning their experience into professional register, praised by 66% for template generation and 68% for personal touches. What they rejected was voice: 51% said the draft lacked their voice, 47% that it did not fit the position, and 77% said they would add their own stories. The paper's title claims students learned from the experience; nothing in the design measures learning.
 
 **Teachers gave up invention and line editing, and kept the middle.** [[digital-dialectic-writing-pedagogy-2025|Shultz Colby (2025)]] surveyed 24 writing teachers about their practice. Sorted by stage, the pattern is conservative: 13 mentioned using AI for invention, 8 for sentence-level editing, but only 4 for drafting and 4 for whole-draft revision. Seven worried about uncritical acceptance, and 6 raised [[academic-integrity|plagiarism]]. The teachers who used AI ethically did so by testing the tool's affordances before assigning it, which was the least common move (5 mentions) and the most transferable.
 

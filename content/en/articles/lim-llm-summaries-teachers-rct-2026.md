@@ -1,7 +1,7 @@
 ---
 title: "LLM-Generated Summaries for Teachers: A Randomized Field Experiment in a Digital Learning Platform"
 created: "2026-11-11T07:42:40-05:00"
-updated: "2026-11-11T08:20:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 evidence_context: educational
 published: "2026"
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Lim, Worden, Sales and Heffernan ran a pre-registered randomized field experiment on ASSISTments, a digital [[edtech-platform|learning platform]] used in [[k-12|K-12]] mathematics, to test whether [[llm|LLM]]-generated assignment summaries reduce the cost of reading reports. 874 teachers were randomized to business-as-usual reports or to reports carrying a "Generate Summary" feature, and about 40% of the treatment group used it at least once. Access produced no statistically significant change in logged teacher behavior, yet students of treated teachers started and completed more assignments: about 3–4 percentage points under intent-to-treat, with +7.7pp and +9.1pp among teachers who used them. The authors interpret the split as [[teacher-role|teacher]] follow-up happening off the platform, and argue that scaling such support requires room in the workflow, not only better summaries.
+> **Synthesis:** Lim, Worden, Sales, and Heffernan ran a pre-registered randomized field experiment on ASSISTments, a digital [[edtech-platform|learning platform]] used in [[k-12|K-12]] mathematics, to test whether [[llm|LLM]]-generated assignment summaries reduce the cost of reading reports. 874 teachers were randomized to business-as-usual reports or to reports carrying a "Generate Summary" feature, and about 40% of the treatment group used it at least once. Access produced no statistically significant change in logged teacher behavior, yet students of treated teachers started and completed more assignments: about 3–4 percentage points under intent-to-treat, with +7.7pp and +9.1pp among teachers who used them. The authors interpret the split as [[teacher-role|teacher]] follow-up happening off the platform, and argue that scaling such support requires room in the workflow, not only better summaries.
 
 ## Key Findings
 

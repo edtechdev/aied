@@ -1,7 +1,7 @@
 ---
 title: "Teacher or Artificial Intelligence? The Effect of Decision-Making Agent on Junior High School Students' Decision Acceptance: A Moderated Mediation Model"
 created: "2026-09-30T13:47:09-04:00"
-updated: "2026-09-30T13:47:09-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16071227.md']
 confidence: high
@@ -27,7 +27,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Zhang, Fan and Qi ran a 2 (decision-making agent: [[teacher-role|teacher]] vs. AI) × 2 (explanatory [[feedback|feedback]]: with vs. without) between-subjects experiment with 250 seventh-grade students in a city in Henan Province, China, who read a vignette in which a mathematics exercise was graded 6 out of 10 either by their regular teacher or by an automated system. Students reported significantly higher decision acceptance and perceived fairness for teacher-made decisions than for AI-generated ones, and perceived fairness partially mediated the agent–acceptance link, carrying 67.52% of the total effect. Explanatory feedback moderated only the path from the decision-making agent to perceived fairness, and it widened rather than closed the human–AI fairness gap. The most important qualification is that fairness and acceptance were [[self-report-measures|self-report measures]] taken at a single time point, so the mediating pathway is correlational, and the 6 out of 10 score keeps every finding inside an unfavorable-outcome condition.
+> **Synthesis:** Zhang, Fan, and Qi ran a 2 (decision-making agent: [[teacher-role|teacher]] vs. AI) × 2 (explanatory [[feedback|feedback]]: with vs. without) between-subjects experiment with 250 seventh-grade students in a city in Henan Province, China, who read a vignette in which a mathematics exercise was graded 6 out of 10 either by their regular teacher or by an automated system. Students reported significantly higher decision acceptance and perceived fairness for teacher-made decisions than for AI-generated ones, and perceived fairness partially mediated the agent–acceptance link, carrying 67.52% of the total effect. Explanatory feedback moderated only the path from the decision-making agent to perceived fairness, and it widened rather than closed the human–AI fairness gap. The most important qualification is that fairness and acceptance were [[self-report-measures|self-report measures]] taken at a single time point, so the mediating pathway is correlational, and the 6 out of 10 score keeps every finding inside an unfavorable-outcome condition.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "AI literacy and scenario-based ethical judgment about generative AI among undergraduate students"
 doi: "10.1007/s10805-026-09757-w"
 created: "2026-09-18T05:09:07-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -18,7 +18,7 @@ sources: ['raw/papers/reed-ai-literacy-ethical-judgment-scenarios-2026.md']
 confidence: high
 ---
 
-> **Synthesis:** Reed, Ferdig, Dodson, Gunstad and Hughes (2026) surveyed 531 undergraduates at one public Midwestern university using six scenario-based ethical vignettes and the 20-item Generative AI Literacy Assessment Test (GLAT) to test whether [[ai-literacy|AI literacy]] predicts applied [[ethics|ethical judgment]] about [[generative-ai|generative AI]]. Students largely agreed on which uses were acceptable: 57.6% classified all six scenarios correctly, and objective AI literacy showed a small but significant positive association with classification accuracy. The authors conclude that AI literacy contributes to but does not fully explain ethical judgment, and that the ceiling effect points to a need for more discriminating scenarios and earlier, practice-oriented AI ethics instruction.
+> **Synthesis:** Reed, Ferdig, Dodson, Gunstad, and Hughes (2026) surveyed 531 undergraduates at one public Midwestern university using six scenario-based ethical vignettes and the 20-item Generative AI Literacy Assessment Test (GLAT) to test whether [[ai-literacy|AI literacy]] predicts applied [[ethics|ethical judgment]] about [[generative-ai|generative AI]]. Students largely agreed on which uses were acceptable: 57.6% classified all six scenarios correctly, and objective AI literacy showed a small but significant positive association with classification accuracy. The authors conclude that AI literacy contributes to but does not fully explain ethical judgment, and that the ceiling effect points to a need for more discriminating scenarios and earlier, practice-oriented AI ethics instruction.
 
 ## Key Findings
 

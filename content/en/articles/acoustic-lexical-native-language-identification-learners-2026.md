@@ -1,7 +1,7 @@
 ---
 title: "Acoustic and Lexical Signals for Native Language Identification of Language Learners"
 created: "2026-10-26T10:37:00-04:00"
-updated: "2026-10-26T10:37:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/native-language-identification-llm-speech-learners-2026.md']
@@ -27,7 +27,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Uluslu, Qian, Knill and Gales (2026) compare two ways of identifying a language learners first language from their spoken English: a [[multimodal|WavLM-based]] audio classifier and a zero-shot [[llm|GPT-4o]] classifier reading transcripts, evaluated on a CEFR-balanced set. Audio outperformed transcripts overall when full transcripts were available, and the comparison was analyzed across proficiency levels rather than pooled. The study is a measurement paper for spoken second-language assessment rather than a classroom intervention, and its value for education is in showing what a transcript-only system, including an LLM, can and cannot infer about a speaker.
+> **Synthesis:** Uluslu, Qian, Knill, and Gales (2026) compare two ways of identifying a language learners first language from their spoken English: a [[multimodal|WavLM-based]] audio classifier and a zero-shot [[llm|GPT-4o]] classifier reading transcripts, evaluated on a CEFR-balanced set. Audio outperformed transcripts overall when full transcripts were available, and the comparison was analyzed across proficiency levels rather than pooled. The study is a measurement paper for spoken second-language assessment rather than a classroom intervention, and its value for education is in showing what a transcript-only system, including an LLM, can and cannot infer about a speaker.
 
 ## Key Findings
 

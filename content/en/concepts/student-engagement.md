@@ -1,7 +1,7 @@
 ---
 title: Student Engagement
 created: "2026-08-13T05:32:35-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 source_updated: "2026-12-09T12:30:00-05:00"
 type: concept
 foundations: [ai-education]
@@ -84,7 +84,7 @@ The choice of metric is definitional: a study that measures engagement as *time-
 
 When posting is graded, a post count cannot separate engagement from compliance. In four focus groups with 26 STEM undergraduates, most said they posted only to satisfy the grade, and one described discussion work as "just another something you have to check off the list" ([[reding-discussion-boards-tam-ai-analytics-2026|Reding, Gartner and Nugent, 2026]]). A behavioral metric is weakest exactly where the activity is assessed, because the grade supplies the activity the metric records.
 
-**Self-report and behavioral records of the same use can diverge almost completely.** Keith, Wood and Posey (2026) measured AI engagement modes twice in the same 171 students: once with a 29-item self-report instrument, and once by classifying 1,353 transcript turns. No paired profile correlation survived correction at |r| ≥ .30, mean total-variation distance was .701 and only .002 closer than random re-pairing, and behavioral composition raised explained variance by .166 against .031 for self-report. Only observed profiles tracked quiz scores, where explanation-seeking turns accompanied higher scores (r = .33, p < .001) ([[eight-mode-ai-engagement-typology-2026|Keith et al., 2026]]). A self-report of how a student engages carried almost no information about how that student actually engaged, which makes the metric-choice warning above a measured result rather than a caution.
+**Self-report and behavioral records of the same use can diverge almost completely.** Keith, Wood, and Posey (2026) measured AI engagement modes twice in the same 171 students: once with a 29-item self-report instrument, and once by classifying 1,353 transcript turns. No paired profile correlation survived correction at |r| ≥ .30, mean total-variation distance was .701 and only .002 closer than random re-pairing, and behavioral composition raised explained variance by .166 against .031 for self-report. Only observed profiles tracked quiz scores, where explanation-seeking turns accompanied higher scores (r = .33, p < .001) ([[eight-mode-ai-engagement-typology-2026|Keith et al., 2026]]). A self-report of how a student engages carried almost no information about how that student actually engaged, which makes the metric-choice warning above a measured result rather than a caution.
 
 - **Engagement as a fragile, situation-dependent signal:** [[polished-artifacts-fragile-engagement-2026|Polished artifacts, fragile engagement]] and [[genai-tutor-engagement-patterns|multi-institution engagement patterns]] find that engagement varies by context, task, and learner — the same tool produces strong engagement for some students and shallow, output-chasing behavior for others.
 

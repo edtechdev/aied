@@ -1,7 +1,7 @@
 ---
 title: "Exploring the Potential of AI in Nurturing Learner Empathy, Pro-Social Values and Environmental Stewardship"
 created: "2026-11-10T20:42:58-05:00"
-updated: "2026-11-10T20:50:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [experiential-learning, inquiry-based-learning]
 technology: [generative-ai, sensor-and-gaze-analytics, learning-analytics]
@@ -26,7 +26,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Lim, Nguyen Duc and Nguyen Thien (2024) describe a design concept in which learners wear DIY electrodermal-activity wristbands and environmental sensors record the microclimate around them, then use interpretable machine learning to see how air quality, temperature, humidity and infrared radiation relate to their own physiological stress. In a second experiment they use generative image fill (Adobe Firefly) to turn a pristine landscape into a visibly polluted one, on the theory that an AI-generated image is a stronger emotional stimulus than a photograph. With five participants in the first experiment and four in the second, the paper demonstrates a pipeline and reports that AI-altered images produced roughly twice the electrodermal arousal of real polluted images (2.27 versus 1.07). It does not measure [[empathy|empathy]], pro-environmental attitudes or stewardship; those remain the framing, not the outcome.
+> **Synthesis:** Lim, Nguyen Duc, and Nguyen Thien (2024) describe a design concept in which learners wear DIY electrodermal-activity wristbands and environmental sensors record the microclimate around them, then use interpretable machine learning to see how air quality, temperature, humidity and infrared radiation relate to their own physiological stress. In a second experiment they use generative image fill (Adobe Firefly) to turn a pristine landscape into a visibly polluted one, on the theory that an AI-generated image is a stronger emotional stimulus than a photograph. With five participants in the first experiment and four in the second, the paper demonstrates a pipeline and reports that AI-altered images produced roughly twice the electrodermal arousal of real polluted images (2.27 versus 1.07). It does not measure [[empathy|empathy]], pro-environmental attitudes or stewardship; those remain the framing, not the outcome.
 
 **Relevance to [[ai-education|AI in Education]]:** The chapter is a useful blueprint for [[experiential-learning|experiential]] environmental education that puts the learner's own body in the data, and a caution about how easily "empathy" gets claimed when what was measured is arousal. It connects [[sensor-and-gaze-analytics|sensing]] and [[learning-analytics|learning analytics]] to [[sustainability|sustainability]] education.
 

@@ -2,7 +2,7 @@
 title: A Machine Learning Approach for Predicting Student Progress in Online Programming Education
 doi: "10.1007/s40593-025-00510-9"
 created: "2026-09-03T13:50:00-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [online-teaching-and-learning]
 technology: [learning-analytics, machine-learning, student-modeling]
@@ -15,7 +15,7 @@ level: [k 12]
 page_kind: [evaluation]
 ---
 
-> **Synthesis:** **A Machine Learning Approach for Predicting Student Progress in Online Programming Education.** Zhang, Jeffries and Koprinska propose an [[machine-learning|machine learning]] approach that predicts student progress at the *module* level in large-scale [[online-teaching-and-learning|online]] [[cs-education|programming]] courses: an intrinsically interpretable [[student-modeling|decision-tree model]] predicts a student's performance on the final problem of a module from content-interaction features derived from their [[learning-analytics|log data]]. Across four large-scale K-12 programming courses (~35,000 students), the [[explainable-ai|glass-box]] decision trees delivered competitive accuracy (85–91%) against black-box models such as random forests and SVMs, while producing interpretable tree-based [[visualization|visualizations]] and slide rankings that educators found useful for intervening with at-risk learners and improving [[learning-design|course design]].
+> **Synthesis:** **A Machine Learning Approach for Predicting Student Progress in Online Programming Education.** Zhang, Jeffries, and Koprinska propose an [[machine-learning|machine learning]] approach that predicts student progress at the *module* level in large-scale [[online-teaching-and-learning|online]] [[cs-education|programming]] courses: an intrinsically interpretable [[student-modeling|decision-tree model]] predicts a student's performance on the final problem of a module from content-interaction features derived from their [[learning-analytics|log data]]. Across four large-scale K-12 programming courses (~35,000 students), the [[explainable-ai|glass-box]] decision trees delivered competitive accuracy (85–91%) against black-box models such as random forests and SVMs, while producing interpretable tree-based [[visualization|visualizations]] and slide rankings that educators found useful for intervening with at-risk learners and improving [[learning-design|course design]].
 
 ## Key Findings
 

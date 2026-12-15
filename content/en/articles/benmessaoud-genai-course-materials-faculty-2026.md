@@ -1,7 +1,7 @@
 ---
 title: "GenAI in Course Materials: Faculty Use and Perceptions"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 evidence_context: educational
 authors: ["BenMessaoud, F.", "Brewer, R.", "Buchenot, A.", "Jones, K.", "Longtin, K.", "Scherzinger, L."]
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** BenMessaoud, Brewer, Buchenot, Jones, Longtin and Scherzinger (2026) surveyed 56 instructors at a large public Midwestern research [[higher-ed|university]] and coded the 16 syllabi, policy statements and assignments those instructors volunteered, to see how institutional guidance on [[generative-ai|generative AI]] actually reaches students. The faculty are neither enthusiastic nor hostile. Most use GenAI at least weekly, 66% call student use ethical "in certain scenarios" when no rule is given, and 77% say it supports learning outcomes in certain scenarios. The course documents are thinner than the attitudes: a permission and acknowledgement statement is robust in 59% of them, most say nothing about [[privacy|data privacy]], and one mentions the university's own data policy, even though data management is the one thing the institution's binding policy regulates. The authors read the pattern as a [[educational-policy-ai|policy]] failure rather than a faculty one, since most respondents say institutional guidelines shaped their course materials "none" or "a little", and they close with a call for clearer frameworks and faculty development rather than stricter enforcement.
+> **Synthesis:** BenMessaoud, Brewer, Buchenot, Jones, Longtin, and Scherzinger (2026) surveyed 56 instructors at a large public Midwestern research [[higher-ed|university]] and coded the 16 syllabi, policy statements and assignments those instructors volunteered, to see how institutional guidance on [[generative-ai|generative AI]] actually reaches students. The faculty are neither enthusiastic nor hostile. Most use GenAI at least weekly, 66% call student use ethical "in certain scenarios" when no rule is given, and 77% say it supports learning outcomes in certain scenarios. The course documents are thinner than the attitudes: a permission and acknowledgement statement is robust in 59% of them, most say nothing about [[privacy|data privacy]], and one mentions the university's own data policy, even though data management is the one thing the institution's binding policy regulates. The authors read the pattern as a [[educational-policy-ai|policy]] failure rather than a faculty one, since most respondents say institutional guidelines shaped their course materials "none" or "a little", and they close with a call for clearer frameworks and faculty development rather than stricter enforcement.
 
 ## Key Findings
 

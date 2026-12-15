@@ -2,7 +2,7 @@
 title: "Interactive online learning method for students based on artificial intelligence"
 doi: "10.1007/s44163-025-00401-x"
 created: "2026-08-20T04:40:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [online-teaching-and-learning]
@@ -14,7 +14,7 @@ confidence: medium
 page_kind: [evaluation]
 ---
 
-> **Synthesis:** Li and Yin (2025) propose a hybrid **DMO-GRU** framework for AI-powered interactive [[online-teaching-and-learning|online learning]], combining the Dwarf Mongoose Optimization (DMO) algorithm with a Gated Recurrent Unit (GRU) [[machine-learning|neural network]]. DMO performs feature selection and automatic hyperparameter tuning, while GRU captures temporal patterns in sequential student data. Evaluated on classification and regression tasks against Linear Regression, Random Forest, SVR and XGBoost, the model reports the best accuracy, precision, recall and F1 score of the comparison, and the lowest prediction error on every regression measure, while also supporting interactive audio, video and one-to-one learning modes intended to boost engagement.
+> **Synthesis:** Li and Yin (2025) propose a hybrid **DMO-GRU** framework for AI-powered interactive [[online-teaching-and-learning|online learning]], combining the Dwarf Mongoose Optimization (DMO) algorithm with a Gated Recurrent Unit (GRU) [[machine-learning|neural network]]. DMO performs feature selection and automatic hyperparameter tuning, while GRU captures temporal patterns in sequential student data. Evaluated on classification and regression tasks against Linear Regression, Random Forest, SVR, and XGBoost, the model reports the best accuracy, precision, recall and F1 score of the comparison, and the lowest prediction error on every regression measure, while also supporting interactive audio, video and one-to-one learning modes intended to boost engagement.
 
 ## Key Findings
 

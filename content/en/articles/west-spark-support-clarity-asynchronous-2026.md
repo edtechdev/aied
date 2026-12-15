@@ -1,7 +1,7 @@
 ---
 title: "Exploring the Role of Generative AI in Enhancing Perceptions of Support and Clarity in Online Asynchronous Classes"
 created: "2026-11-10T19:39:31-05:00"
-updated: "2026-11-10T22:25:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/west-spark-support-clarity-asynchronous-2026.md']
 source_url: "https://openprairie.sdstate.edu/ijrpld/14"
@@ -25,7 +25,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** West, Clark and Hanshaw (2026) compared students who used Spark, a custom Socratic [[generative-ai|generative AI]] assistant built for Azusa Pacific University Global's asynchronous online courses, with students who did not, drawing on 4,587 end-of-course surveys across multiple terms. Spark users rated Student Experience and Sense of Clarity slightly higher, by less than a tenth of a point on a five-point scale, and the small advantage survived controls for course and instructor. Sentiment analysis of the open comments found no difference between the groups. The authors are careful about the inference: the pattern is consistent with Spark serving some functions of a Vygotskian [[sociocultural-learning|More Knowledgeable Other]], but the design cannot show that [[intelligent-tutoring|Spark]] caused the difference or that learning improved.
+> **Synthesis:** West, Clark, and Hanshaw (2026) compared students who used Spark, a custom Socratic [[generative-ai|generative AI]] assistant built for Azusa Pacific University Global's asynchronous online courses, with students who did not, drawing on 4,587 end-of-course surveys across multiple terms. Spark users rated Student Experience and Sense of Clarity slightly higher, by less than a tenth of a point on a five-point scale, and the small advantage survived controls for course and instructor. Sentiment analysis of the open comments found no difference between the groups. The authors are careful about the inference: the pattern is consistent with Spark serving some functions of a Vygotskian [[sociocultural-learning|More Knowledgeable Other]], but the design cannot show that [[intelligent-tutoring|Spark]] caused the difference or that learning improved.
 
 ## Key Findings
 

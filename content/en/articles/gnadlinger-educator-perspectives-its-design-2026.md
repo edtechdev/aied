@@ -1,7 +1,7 @@
 ---
 title: "Towards incorporating educators’ perspectives into the meta-system design of intelligent tutoring systems"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Gnadlinger, F.", "Kriglstein, S."]
 published: "2026"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Gnadlinger and Kriglstein (2026) start from a suspicion about the standard blueprint of [[intelligent-tutoring|intelligent tutoring systems]]: the four-model picture — Domain, Learner, Tutor and Interface — describes a system built for learners and leaves out the educator who has to run it. To test that, they ran a PRISMA-guided [[meta-analysis-systematic-review|systematic review]] across seven databases, screened the literature down to 21 studies of ITSs deployed in real classrooms, and extracted several hundred statements through five analytical lenses (Domain, Learner, Tutor, Educator and Feedback). The distribution is the finding. Statements about the educator lens were the most numerous, but most concerned learner analytics and monitoring, with fewer on authoring and configuration and professional development, and only a handful on teaching support. [[learning-analytics|Dashboards]] tell teachers about students; almost nothing tells teachers how to teach with the system or how to change it. A [[network-analysis|network analysis]] confirms the pattern: the strongest co-occurrence is Learner–Educator and the weakest is Domain–Educator. The authors respond with a revised meta-system design that makes educators plural actors in the environment, adds an Educator Interface, wraps the system in the phases of the [[learning-design|Learning Design]] teaching cycle, and draws a bidirectional [[feedback|feedback]] triangle among educator, learner and system.
+> **Synthesis:** Gnadlinger and Kriglstein (2026) start from a suspicion about the standard blueprint of [[intelligent-tutoring|intelligent tutoring systems]]: the four-model picture — Domain, Learner, Tutor, and Interface — describes a system built for learners and leaves out the educator who has to run it. To test that, they ran a PRISMA-guided [[meta-analysis-systematic-review|systematic review]] across seven databases, screened the literature down to 21 studies of ITSs deployed in real classrooms, and extracted several hundred statements through five analytical lenses (Domain, Learner, Tutor, Educator and Feedback). The distribution is the finding. Statements about the educator lens were the most numerous, but most concerned learner analytics and monitoring, with fewer on authoring and configuration and professional development, and only a handful on teaching support. [[learning-analytics|Dashboards]] tell teachers about students; almost nothing tells teachers how to teach with the system or how to change it. A [[network-analysis|network analysis]] confirms the pattern: the strongest co-occurrence is Learner–Educator and the weakest is Domain–Educator. The authors respond with a revised meta-system design that makes educators plural actors in the environment, adds an Educator Interface, wraps the system in the phases of the [[learning-design|Learning Design]] teaching cycle, and draws a bidirectional [[feedback|feedback]] triangle among educator, learner and system.
 
 *No primary data: this is a conceptual/design contribution.*
 

@@ -1,7 +1,7 @@
 ---
 title: "Exploring AI peer in collaborative mathematics learning"
 created: "2026-11-02T03:55:38-05:00"
-updated: "2026-11-02T05:55:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [framework]
 research_method: [interviews, thematic analysis]
@@ -22,7 +22,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Lin, Deng, Pan, Yu and Cristea ask what makes an [[agentic-ai|AI agent]] recognizable as a *peer* rather than a tutor, and study it with seven expert researchers who each spent about twenty minutes collaboratively solving quadratic equations with an adaptive [[llm|LLM]]-based agent — one with a Big Five-informed persona and [[motivation|motivational]] state modulation — followed by a structured interview. The central finding is that participants judged the agent almost entirely on its **social behavior, not its mathematical capability**. It read as a peer when it created a non-judgmental space, reasoned tentatively, showed appropriate imperfection, and respected the learner's pace; it read as a tutor when it agreed blindly, moved ahead, or disclosed the answer early. The paper's sharper conceptual point is that **peer** is an interactional accomplishment rather than a property an agent has, and that peer-likeness and peer-usefulness are not the same outcome — one participant found a mistake-prone peer likable while another found it useless. Six design dimensions come out of the analysis, and the study intentionally measures no learning outcomes.
+> **Synthesis:** Lin, Deng, Pan, Yu, and Cristea ask what makes an [[agentic-ai|AI agent]] recognizable as a *peer* rather than a tutor, and study it with seven expert researchers who each spent about twenty minutes collaboratively solving quadratic equations with an adaptive [[llm|LLM]]-based agent — one with a Big Five-informed persona and [[motivation|motivational]] state modulation — followed by a structured interview. The central finding is that participants judged the agent almost entirely on its **social behavior, not its mathematical capability**. It read as a peer when it created a non-judgmental space, reasoned tentatively, showed appropriate imperfection, and respected the learner's pace; it read as a tutor when it agreed blindly, moved ahead, or disclosed the answer early. The paper's sharper conceptual point is that **peer** is an interactional accomplishment rather than a property an agent has, and that peer-likeness and peer-usefulness are not the same outcome — one participant found a mistake-prone peer likable while another found it useless. Six design dimensions come out of the analysis, and the study intentionally measures no learning outcomes.
 
 ## Design and Study
 

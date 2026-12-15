@@ -2,7 +2,7 @@
 title: "Examining AI interaction profiles in generative AI supported fraction division problem posing"
 published: "2026-11-04"
 created: "2026-11-05T09:05:00-05:00"
-updated: "2026-11-05T09:05:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/incikabi-fraction-division-problem-posing-genai-2026.md']
 source_url: "https://doi.org/10.3389/fpsyg.2026.1946583"
@@ -26,7 +26,7 @@ assessment: [learning-gains]
 methods: [mixed-methods-research, qualitative-research]
 ---
 
-> **Synthesis:** Incikabi asked 57 pre-service [[math-education|mathematics]] teachers to pose a fraction-division problem unaided and then a second one with Gemini, and scored both against a [[rubrics|rubric]] that separates general-mathematical quality from content-specific meanings of fraction division. AI-supported problems scored higher overall (6.65 against 5.95), but the gain was concentrated where a model can help most: context and language improved, while problem type and solvability did not move because they had almost no room to. Coding the interaction logs produced three profiles — AI-Reliant, AI-Collaborative and AI-Assistant — and the differences between them were not statistically reliable at this sample size. The paper's value is the scoring instrument and the honest negative result, not a claim that AI improves [[problem-solving|problem posing]].
+> **Synthesis:** Incikabi asked 57 pre-service [[math-education|mathematics]] teachers to pose a fraction-division problem unaided and then a second one with Gemini, and scored both against a [[rubrics|rubric]] that separates general-mathematical quality from content-specific meanings of fraction division. AI-supported problems scored higher overall (6.65 against 5.95), but the gain was concentrated where a model can help most: context and language improved, while problem type and solvability did not move because they had almost no room to. Coding the interaction logs produced three profiles — AI-Reliant, AI-Collaborative, and AI-Assistant — and the differences between them were not statistically reliable at this sample size. The paper's value is the scoring instrument and the honest negative result, not a claim that AI improves [[problem-solving|problem posing]].
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: Student Use of and Views on GenAI for Writing
 doi: "10.1177/0092055X261478622"
 created: "2026-09-12T08:05:00-04:00"
-updated: "2026-11-17T12:05:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 pedagogy: [student-ai-interaction]
@@ -16,7 +16,7 @@ confidence: high
 discipline: [writing education]
 ---
 
-> **Synthesis:** Kuznetsov, Sheely and Baker (2026) surveyed 504 sociology students and interviewed 12 more to find out how students actually use [[generative-ai|generative AI]] for coursework and writing. Two thirds use it, but selectively — asking follow-up questions about course content, summarizing readings and generating practice questions dominate, while generating assignment text is rare. The sharpest finding is a guidance gap: 81 percent of students had been given some instructions about AI use, yet only 46 percent found them very clear, and about one in four reported no guidance or unclear guidance. The authors argue the fix is not detection but explicit, course-level [[educational-policy-ai|policy]] paired with [[scaffolding|scaffolding]] that removes the pressures pushing students toward AI.
+> **Synthesis:** Kuznetsov, Sheely, and Baker (2026) surveyed 504 sociology students and interviewed 12 more to find out how students actually use [[generative-ai|generative AI]] for coursework and writing. Two thirds use it, but selectively — asking follow-up questions about course content, summarizing readings and generating practice questions dominate, while generating assignment text is rare. The sharpest finding is a guidance gap: 81 percent of students had been given some instructions about AI use, yet only 46 percent found them very clear, and about one in four reported no guidance or unclear guidance. The authors argue the fix is not detection but explicit, course-level [[educational-policy-ai|policy]] paired with [[scaffolding|scaffolding]] that removes the pressures pushing students toward AI.
 
 ## Overview
 

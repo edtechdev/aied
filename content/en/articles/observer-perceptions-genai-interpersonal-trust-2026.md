@@ -1,7 +1,7 @@
 ---
 title: "Observer Perceptions of GenAI Use and Interpersonal Trust: The Roles of Warmth, Competence, and AI Literacy"
 created: "2026-09-30T13:46:55-04:00"
-updated: "2026-09-30T13:46:55-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16071221.md']
 confidence: high
@@ -27,7 +27,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Zhang, Geng and Qi surveyed 406 university students in Henan, China, in April 2026, asking each participant to recall a specific classmate who had used [[generative-ai|generative AI]] and then to rate that classmate's GenAI use, perceived [[ai-literacy|AI literacy]], warmth and competence, and the participant's own [[trust|trust]] in them. GenAI use was negatively associated with interpersonal trust, and perceived warmth and perceived competence each carried part of that association. Perceived AI literacy moderated only the direct path: the negative association was significant when perceived AI literacy was low and non-significant when it was high, while the indirect paths through warmth and competence were unchanged. The design is a single cross-sectional recall survey, so the reported paths are associations rather than effects, and every rating is one student's perception of a remembered peer rather than a measure of a real working relationship.
+> **Synthesis:** Zhang, Geng, and Qi surveyed 406 university students in Henan, China, in April 2026, asking each participant to recall a specific classmate who had used [[generative-ai|generative AI]] and then to rate that classmate's GenAI use, perceived [[ai-literacy|AI literacy]], warmth and competence, and the participant's own [[trust|trust]] in them. GenAI use was negatively associated with interpersonal trust, and perceived warmth and perceived competence each carried part of that association. Perceived AI literacy moderated only the direct path: the negative association was significant when perceived AI literacy was low and non-significant when it was high, while the indirect paths through warmth and competence were unchanged. The design is a single cross-sectional recall survey, so the reported paths are associations rather than effects, and every rating is one student's perception of a remembered peer rather than a measure of a real working relationship.
 
 ## Key Findings
 

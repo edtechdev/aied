@@ -2,7 +2,7 @@
 title: "Reflecting Reality, Amplifying Bias? Using Metaphors to Teach Critical AI Literacy"
 doi: "10.5334/jime.961"
 created: "2026-11-07T08:43:02-05:00"
-updated: "2026-11-07T12:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking, misconceptions]
 pedagogy: [student-engagement]
@@ -21,7 +21,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Roe, Perkins and Furze (2025) turn metaphor from a decorative explanation into a structured method for teaching critical AI literacy. Working from Conceptual Metaphor Theory and UNESCO's AI competency framework for students, they assemble 13 common metaphors for AI, assess them against four criteria, and develop four classroom-ready choices: AI as a funhouse mirror, a map, an echo chamber, and a black box. Each metaphor is paired with a short activity and a teacher-led discussion that connects a technical feature of [[generative-ai|generative AI]] to a social or ethical consequence. The contribution is a design framework for [[ai-literacy|AI literacy]], not evidence that metaphor-based teaching improves learning; the authors describe the activities as a starting point for future validation.
+> **Synthesis:** Roe, Perkins, and Furze (2025) turn metaphor from a decorative explanation into a structured method for teaching critical AI literacy. Working from Conceptual Metaphor Theory and UNESCO's AI competency framework for students, they assemble 13 common metaphors for AI, assess them against four criteria, and develop four classroom-ready choices: AI as a funhouse mirror, a map, an echo chamber, and a black box. Each metaphor is paired with a short activity and a teacher-led discussion that connects a technical feature of [[generative-ai|generative AI]] to a social or ethical consequence. The contribution is a design framework for [[ai-literacy|AI literacy]], not evidence that metaphor-based teaching improves learning; the authors describe the activities as a starting point for future validation.
 
 *This page summarizes a conceptual article. The authors develop a framework and sample activities, but present no study of their own: they did not teach the activities or measure learning. Claims about what metaphors can do are proposals, and the figures and examples below come from the sources the authors cite.*
 

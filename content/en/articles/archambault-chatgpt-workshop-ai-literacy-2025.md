@@ -1,7 +1,7 @@
 ---
 title: "Fostering AI Literacy in Undergraduates: A ChatGPT Workshop Case Study"
 created: "2026-11-30T07:41:26-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Archambault, S. G.", "Murph, N. L.", "Ramachandran, S."]
 published: "2025"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Archambault, Murph and Ramachandran (2025), [[librarians|librarians]] at Loyola Marymount University, ran a [[generative-ai|ChatGPT]] literacy workshop four times, assessing it with pre- and post-surveys, in-session polls, a Padlet reflection and a scored prompt worksheet, and drawing the numbers below from one sixty-minute online session with first-year students. Self-reported understanding of how ChatGPT works rose from 38% to 85% and confidence in writing prompts from 51% to 79%, both significant on five-point items. On the single multiple-choice question about how the model generates output, the correct rate moved only 33% to 44%, and 35% still believed ChatGPT searches the internet. The workshop moved [[self-report-measures|self-reported confidence]] far faster than it moved knowledge, and the authors say so plainly.
+> **Synthesis:** Archambault, Murph, and Ramachandran (2025), [[librarians|librarians]] at Loyola Marymount University, ran a [[generative-ai|ChatGPT]] literacy workshop four times, assessing it with pre- and post-surveys, in-session polls, a Padlet reflection and a scored prompt worksheet, and drawing the numbers below from one sixty-minute online session with first-year students. Self-reported understanding of how ChatGPT works rose from 38% to 85% and confidence in writing prompts from 51% to 79%, both significant on five-point items. On the single multiple-choice question about how the model generates output, the correct rate moved only 33% to 44%, and 35% still believed ChatGPT searches the internet. The workshop moved [[self-report-measures|self-reported confidence]] far faster than it moved knowledge, and the authors say so plainly.
 
 [[undergraduate-education|Undergraduate]] [[ai-literacy|AI literacy]] instruction arrives mostly as a [[libraries|library]] workshop: one session, an invited audience, and an assessment built from the survey the librarians were going to hand out anyway. That format makes confidence the easiest outcome to collect and the one most likely to rise for reasons other than learning. This case study reports both kinds of evidence for the same session, what students said about their understanding and what they produced on a scored worksheet, and the two do not agree.
 

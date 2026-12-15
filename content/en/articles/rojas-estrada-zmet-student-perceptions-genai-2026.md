@@ -1,7 +1,7 @@
 ---
 title: "Student perceptions of generative artificial intelligence in university education: a study using the ZMET technique"
 created: "2026-12-02T13:46:44-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-11-16"
 venue: "Frontiers in Education, 11"
@@ -27,7 +27,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Rojas-Estrada and colleagues used the Zaltman Metaphor Elicitation Technique with 20 social-science [[undergraduate-education|undergraduates]], five from each of four public [[higher-ed|universities]] in Mexico, Chile, Argentina and Peru, to ask how students picture [[generative-ai|generative AI]] in their studies. Each participant chose seven images in advance, then talked through them in a 50–65 minute interview that also asked what AI would sound, taste, smell, and feel like. The metaphors fall into three broad positions: AI as a tool that extends thinking, as an interlocutor with a voice, and as a symbolic authority whose answers can feel clearer than a lecture. Relief and ethical unease coexist in the same accounts, and students describe [[trust|trust]] and [[academic-integrity|authorship]] as unsettled questions rather than settled policies.
+> **Synthesis:** Rojas-Estrada and colleagues used the Zaltman Metaphor Elicitation Technique with 20 social-science [[undergraduate-education|undergraduates]], five from each of four public [[higher-ed|universities]] in Mexico, Chile, Argentina, and Peru, to ask how students picture [[generative-ai|generative AI]] in their studies. Each participant chose seven images in advance, then talked through them in a 50–65 minute interview that also asked what AI would sound, taste, smell, and feel like. The metaphors fall into three broad positions: AI as a tool that extends thinking, as an interlocutor with a voice, and as a symbolic authority whose answers can feel clearer than a lecture. Relief and ethical unease coexist in the same accounts, and students describe [[trust|trust]] and [[academic-integrity|authorship]] as unsettled questions rather than settled policies.
 
 ## Key Findings
 

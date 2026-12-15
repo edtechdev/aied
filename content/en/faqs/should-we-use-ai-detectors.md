@@ -1,7 +1,7 @@
 ---
 title: "Should We Use AI Detectors?"
 created: "2026-09-17T09:21:00-04:00"
-updated: "2026-11-20T07:49:27-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: faq
 connected_faqs: [redesign-assessment-ai-era, course-ai-policy, reduce-ai-cheating, addressing-common-misconceptions-ai-education]
 connected_podcasts: [design-dont-detect]
@@ -54,7 +54,7 @@ There is a reference-data problem underneath all of it. Detectors are trained an
 
 The strongest controlled test examined 642 published English abstracts across four domains and two time periods. At a 0.50 threshold, two commercial detectors flagged guideline-compliant light AI editing at 38-80%, flagged unmodified 2023-25 originals at 9-15% (non-[[stem-education|STEM]] far above STEM, p<0.001), and, once text had been run through a humanizing service, caught fewer than 4% of AI-labeled rewrites, a false-negative rate above 96%. The authors call this an integrity catch-22: the students who disclose and edit lightly are the ones the tool catches, and the students who set out to evade it are not. Their recommendation is explicit, that detector scores should never serve as standalone misconduct evidence ([[karr-ai-detection-humanization-2026|Karr et al., 2026]]).
 
-Reviews have stopped trying to rank the tools at all. A [[meta-analysis-systematic-review|systematic review]] of 90 studies published between 2020 and 2026 reports that false-positive rates vary so widely across tools and evaluation settings that direct [[quantitative-research|quantitative]] comparison is impossible, naming algorithmic and language bias, limited contextual understanding, surface-level linguistic features and insufficiently diverse training data among the causes ([[maghami-ai-detection-false-positives-2026|Maghami, Ho and Camilleri (2026)]]). The remedies it names are procedural rather than technical: transparent detection practice, [[human-in-the-loop-ai|human review]], AI literacy, clear institutional policy and an accessible appeal route.
+Reviews have stopped trying to rank the tools at all. A [[meta-analysis-systematic-review|systematic review]] of 90 studies published between 2020 and 2026 reports that false-positive rates vary so widely across tools and evaluation settings that direct [[quantitative-research|quantitative]] comparison is impossible, naming algorithmic and language bias, limited contextual understanding, surface-level linguistic features and insufficiently diverse training data among the causes ([[maghami-ai-detection-false-positives-2026|Maghami, Ho, and Camilleri (2026)]]). The remedies it names are procedural rather than technical: transparent detection practice, [[human-in-the-loop-ai|human review]], AI literacy, clear institutional policy and an accessible appeal route.
 
 An independent [[benchmark|benchmark]] reaches the same place from a different direction. None of 14 tools reached 80% accuracy, and simple paraphrasing, minor editing or a humanizing service roughly halves even that performance. At realistic base rates, false positives outnumber true positives ([[teichmann-detecting-undetectable-misconduct-2026|Teichmann, 2026]]).
 
@@ -66,7 +66,7 @@ Then there is expiry. A 2026 study reframes detection as an adaptation problem: 
 
 The comparison also depends on the task the reader is given. In a controlled design where 30 pre-2022 article introductions were rewritten across five plausible conditions, blinded human raters scored 19% overall, indistinguishable from chance, while three commercial detectors separated the same five conditions (p < 0.001 for all) yet agreed only weakly with one another on the absolute score, ICC 0.57 to 0.95 ([[cheng-ai-detection-tools-humans-2025|Cheng et al. (2025)]]). That task asked raters to place text among five editing conditions rather than to pass a yes-or-no judgment on one student's essay, so it does not overturn the marker studies below, but it removes any comfort that a human in the room is the reliable instrument.
 
-And the machine has never clearly beaten a careful reader. [[leaton-gray-ai-digital-cheating-ethical-pedagogies-2025|Leaton Gray, Edsall and Parapadakis (2025)]] report machine detection of AI or paraphrased text at roughly 80% against 78.4% for human reviewers, and cite evidence that AI-generated text has passed as human-authored in up to 80% of cases. That margin disappears into the error band the human already brings, which is too thin to ground a finding ([[leaton-gray-ai-digital-cheating-ethical-pedagogies-2025|Leaton Gray et al., 2025]]).
+And the machine has never clearly beaten a careful reader. [[leaton-gray-ai-digital-cheating-ethical-pedagogies-2025|Leaton Gray, Edsall, and Parapadakis (2025)]] report machine detection of AI or paraphrased text at roughly 80% against 78.4% for human reviewers, and cite evidence that AI-generated text has passed as human-authored in up to 80% of cases. That margin disappears into the error band the human already brings, which is too thin to ground a finding ([[leaton-gray-ai-digital-cheating-ethical-pedagogies-2025|Leaton Gray et al., 2025]]).
 
 ## Work out whose work the error lands on
 
