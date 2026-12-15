@@ -1,7 +1,7 @@
 ---
 title: "What Is the Evidence on AI Literacy Interventions in Higher Education?"
 created: "2026-08-24T09:52:00-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-15T10:02:30-05:00"
 type: faq
 connected_faqs: [incorporating-ai-literacy, verify-ai-output]
 weight: 50
@@ -16,6 +16,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-10-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 ---
 
@@ -74,6 +78,8 @@ Read that as a boundary on what a course can promise. Literacy education cannot 
 Şan and Orhan Karsak used a psycholinguistic Word Association Test with 436 Turkish undergraduates (1,376 coded responses, inter-rater κ = 0.87) to map how students represent AI. Associations clustered around instrumental utility, with convenience (f = 145) and speed (f = 110) dominating. Algorithmic transparency, privacy, and [[governance|governance]] concepts were rare, and structurally isolated from that utility cluster (Kendall's τ = -0.819). Their argument follows: an ethics module delivered into a cognitive structure with no schema to receive it will likely fail. Curricula need explicit bridges from everyday tool knowledge to ethical and governance frameworks, and micro-credentials should sequence content to close that gap instead of repeating what students already know ([[san-orhan-karsak-ai-cognition-micro-credentials-2026|Şan et al., 2026]]).
 
 A [[situated-learning|situated]] account comes from Dai and Chan's seven focus groups with 28 postgraduate researchers, who used AI unevenly across the research workflow. Use was heavier in low-stakes procedural work such as formatting, translation, and explanation, and markedly more cautious where scholarly contribution was at stake. Participants drew their own boundaries between assisting and substituting their reasoning. The authors treat [[ai-literacy|AI literacy]] as a situated capacity rather than a static competency list, and recommend [[scaffolding|scaffolding]] each dimension across real tasks instead of enforcing binary rules ([[dai-chan-responsible-genai-research-ai-literacy-2026|Dai et al., 2026]]).
+
+Students' starting point is often outside the classroom. In interviews with faculty and students across the California State University system, MacDougall and Ruediger (2026) found students picked up AI knowledge mostly from social media and rarely used library or campus resources. Both groups wanted the same foundation in how LLMs generate outputs, why they err and how to verify them ([[macdougall-negotiating-ai-literacy-csu-2026|MacDougall and Ruediger (2026)]]). The term AI literacy itself is contested: some read it as assuming adoption, and the authors argue it should include the informed choice not to use AI.
 
 ## Check the credential before you award it
 
