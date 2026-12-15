@@ -1,7 +1,7 @@
 ---
 title: "From digital competence to AI-responsive pedagogy: a scoping review of technology-supported teacher education"
 created: "2026-09-30T11:13:08-04:00"
-updated: "2026-09-30T11:13:08-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_feduc.2026.1949296.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Patiño Hernández, Chiappe and Ortega González report a PRISMA-ScR [[meta-analysis-systematic-review|scoping review]] of technology-supported [[teacher-role|teacher]] education drawn from two analytically distinct Scopus samples: 155 studies on digitally supported teacher education (RQ1 and RQ2) and 40 AI-focused studies (RQ3), 195 publications in total, covering 2006 through 2025. Coding combined primary-category classification, descriptive frequency analysis and, for the AI subset, multi-label coding. Competence and ICT-integration frameworks were the most frequent strategy in the larger subset (46.5%), digital competence development the most reported advantage (76.1%) and infrastructure or access the most reported barrier (45.2%); in the AI subset, [[educational-development|professional development]] (35.0%) and [[learning-design|instructional design]] and assessment (32.5%) led the approaches, with [[pedagogy|pedagogical]] innovation or redesign (35.0%) the leading reported benefit and superficial integration (35.0%) the leading concern. The key qualification is the authors' own: the RQ1/RQ2 search string named competence-oriented terms explicitly but carried no equivalent descriptors for instructional design or assessment, so the frequencies describe the retrieved corpus rather than the field.
+> **Synthesis:** Patiño Hernández, Chiappe, and Ortega González report a PRISMA-ScR [[meta-analysis-systematic-review|scoping review]] of technology-supported [[teacher-role|teacher]] education drawn from two analytically distinct Scopus samples: 155 studies on digitally supported teacher education (RQ1 and RQ2) and 40 AI-focused studies (RQ3), 195 publications in total, covering 2006 through 2025. Coding combined primary-category classification, descriptive frequency analysis, and, for the AI subset, multi-label coding. Competence and ICT-integration frameworks were the most frequent strategy in the larger subset, digital competence development the most reported advantage, and infrastructure or access the most reported barrier; in the AI subset, [[educational-development|professional development]] and [[learning-design|instructional design]] and assessment led the approaches, with [[pedagogy|pedagogical]] innovation or redesign the leading reported benefit and superficial integration the leading concern. The key qualification is the authors' own: the RQ1/RQ2 search string named competence-oriented terms explicitly but carried no equivalent descriptors for instructional design or assessment, so the frequencies describe the retrieved corpus rather than the field.
 
 ## Key Findings
 

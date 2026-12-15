@@ -2,7 +2,7 @@
 title: "Iranian and Ghanaian Secondary School Teachers’ Self-Reported AI-TPACK Readiness"
 doi: "10.1016/j.caeo.2026.100437"
 created: "2026-12-06T08:17:00-05:00"
-updated: "2026-12-06T09:36:13-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/parviz-arthur-li-ai-tpack-readiness-iran-ghana-2026.md']
 confidence: high
@@ -23,11 +23,15 @@ ai_assist:
     role: drafting
     date: "2026-12-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 evidence_context: educational
 source_depth: full text
 ---
 
-> **Synthesis:** Teachers' [[tpack|AI-TPACK]] readiness — the mix of technological, pedagogical, content, integrated and ethical competences needed to teach with AI — is ordinarily reported one country at a time, which leaves any national score with nothing to sit beside. Parviz, Arthur and Li surveyed 749 in-service [[secondary-education|secondary school]] teachers in Iran (n = 402) and Ghana (n = 347) with an adapted AI-TPACK questionnaire, confirmed a five-factor structure in the combined sample, and compared the two national groups with Mann–Whitney tests. Ghanaian teachers reported higher readiness on all five dimensions, with medium effect sizes, while gender differences were negligible and mostly disappeared within countries. The authors are explicit that the gap describes two samples' [[self-report-measures|self-ratings]] rather than two education systems: [[educational-measurement|measurement invariance]] was never established, and country was confounded with the language of the questionnaire.
+> **Synthesis:** Parviz, Arthur, and Li (2026) examine teachers' [[tpack|AI-TPACK]] readiness — the mix of technological, pedagogical, content, integrated, and ethical competences needed to teach with AI — which is ordinarily reported one country at a time, leaving any national score with nothing to sit beside. The authors surveyed 749 in-service [[secondary-education|secondary school]] teachers in Iran (n = 402) and Ghana (n = 347) with an adapted AI-TPACK questionnaire, confirmed a five-factor structure in the combined sample, and compared the two national groups with Mann–Whitney tests. Ghanaian teachers reported higher readiness on all five dimensions, with medium effect sizes, while gender differences were negligible and mostly disappeared within countries. The authors are explicit that the gap describes two samples' [[self-report-measures|self-ratings]] rather than two education systems: [[educational-measurement|measurement invariance]] was never established, and country was confounded with the language of the questionnaire.
 
 ## Key Findings
 1. **Ghanaian teachers reported higher readiness on every dimension.** The two samples differed on AI technological, pedagogical and content knowledge, integrated AI-TPACK and ethical competence, with Ghana's 347 teachers ranking above Iran's 402 on all five.

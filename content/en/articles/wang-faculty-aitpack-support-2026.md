@@ -1,7 +1,7 @@
 ---
 title: "External support and university faculty’s AI-TPACK: a serial mediation model of perceived ease of use, perceived usefulness, and behavioral intention"
 created: "2026-11-27T01:33:12-05:00"
-updated: "2026-11-27T01:38:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2026-09-03"
 doi: "10.3389/feduc.2026.1923624"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wang, Xiao and Zhang surveyed 593 [[higher-ed|university]] faculty members at 11 universities in one Chinese province to ask how external support relates to self-reported [[tpack|AI-TPACK]]. Drawing on the [[technology-acceptance-model|technology acceptance model]], they specified an ordering from support through perceived ease of use, perceived usefulness and behavioral intention to perceived AI-integrative knowledge. The five constructs were psychometrically distinguishable, and support was positively associated with AI-TPACK. Most of the indirect association ran through ease of use and usefulness, including several short and serial routes. The unique pathway through intention alone was not supported. Because everything was measured at one time, the results describe associations within a fitted model, not a demonstrated developmental or causal sequence; the outcome is self-reported competence rather than observed teaching.
+> **Synthesis:** Wang, Xiao, and Zhang surveyed 593 [[higher-ed|university]] faculty members at 11 universities in one Chinese province to ask how external support relates to self-reported [[tpack|AI-TPACK]]. Drawing on the [[technology-acceptance-model|technology acceptance model]], they specified an ordering from support through perceived ease of use, perceived usefulness and behavioral intention to perceived AI-integrative knowledge. The five constructs were psychometrically distinguishable, and support was positively associated with AI-TPACK. Most of the indirect association ran through ease of use and usefulness, including several short and serial routes. The unique pathway through intention alone was not supported. Because everything was measured at one time, the results describe associations within a fitted model, not a demonstrated developmental or causal sequence; the outcome is self-reported competence rather than observed teaching.
 
 ## Key Findings
 
@@ -44,17 +48,17 @@ verified: [citation, numbers]
 
 ## What the study measured
 
-The cross-sectional questionnaire was administered online in August 2025. Faculty came from 11 universities in Hubei Province, China, across comprehensive, science and engineering, normal, political science and law, and agriculture and forestry institutions. Participants were nominated through a digital literacy enhancement program and an [[ai-education|AI education]] case initiative. Of 611 completed [[self-report-measures|questionnaires]], 18 were removed under two predefined data-quality rules: seven had a completion time under 60 seconds and 11 showed invariant responding. That left 593 valid questionnaires, a valid questionnaire rate of 97.1%. The sample was 268 men (45.2%) and 325 women (54.8%); 357 respondents held a [[graduate-education|doctoral]] degree (60.2%), and 429 worked in [[social-sciences-education|social sciences]] (72.3%). The authors note that program-based recruitment may have attracted faculty with greater prior interest in AI or access to support.
+The cross-sectional questionnaire was administered online in August 2025. Faculty came from 11 universities in Hubei Province, China, across comprehensive, science and engineering, normal, political science and law, and agriculture and forestry institutions. Participants were nominated through a digital literacy enhancement program and an [[ai-education|AI education]] case initiative. After two predefined data-quality rules removed a small number of responses — implausibly fast completion and invariant responding — 593 valid [[self-report-measures|questionnaires]] remained, a high valid-response rate. The sample was roughly balanced by gender, with a majority holding a [[graduate-education|doctoral]] degree and most working in [[social-sciences-education|social sciences]]. The authors note that program-based recruitment may have attracted faculty with greater prior interest in AI or access to support.
 
-The 18-item instrument used a five-point Likert format: six items measured external support, three perceived usefulness, three perceived ease of use, three behavioral intention to use AI, and three AI-TPACK. Generic technology wording was contextualized to AI-supported university teaching. Three experts reviewed item wording, and a pilot with 21 university teachers led to refinement of five items. Construct scores were item means. The analysis combined exploratory and confirmatory factor analysis with structural equation modeling, and indirect effects were evaluated with 5,000 bootstrap resamples and 95% confidence intervals. Gender and teaching years were included as covariates.
+The instrument used a five-point Likert format: six items measured external support, three perceived usefulness, three perceived ease of use, three behavioral intention to use AI, and three AI-TPACK. Generic technology wording was contextualized to AI-supported university teaching. Three experts reviewed item wording, and a pilot with university teachers led to refinement of several items. Construct scores were item means. The analysis combined exploratory and confirmatory factor analysis with structural equation modeling, and indirect effects were evaluated with bootstrap resampling and confidence intervals. Gender and teaching years were included as covariates.
 
 ## What the measurement and models showed
 
-Cronbach’s alpha ranged from .788 to .898 across the five constructs, with .898 for the 18-item instrument. KMO was .889 and Bartlett’s test was significant, χ²(153) = 5,457.501, p < .001. Five factors had eigenvalues above 1 (6.617, 2.400, 1.490, 1.329 and 1.205) and together accounted for 62.207% of the variance. [[primary-education|Primary]] loadings ran from .553 to .885, and the largest cross-loading was .152. The five-factor confirmatory model fit acceptably: χ²/df = 2.546, RMSEA = .051, SRMR = .044, CFI = .964 and TLI = .956. Standardized loadings ranged from .659 to .826, composite reliability from .800 to .915 and average variance extracted from .568 to .642. In Harman’s single-factor test, the first unrotated factor accounted for 36.760% of the variance.
+Reliability was strong across the five constructs. KMO and Bartlett’s test supported factorability. Five factors had eigenvalues above one and together accounted for a substantial share of the variance. [[primary-education|Primary]] loadings were strong and cross-loadings small. The five-factor confirmatory model fit acceptably on the usual indices. Standardized loadings, composite reliability, and average variance extracted all met conventional thresholds. In Harman’s single-factor test, the first unrotated factor accounted for well under half the variance.
 
-The structural model also fit acceptably: χ²(159) = 371.704, χ²/df = 2.338, RMSEA = .047, SRMR = .047, CFI = .961 and TLI = .953. It explained 17.4% of the variance in ease of use, 25.9% in usefulness, 29.7% in intention and 39.9% in AI-TPACK. Support was positively associated with ease of use (β = .418, p < .001), usefulness (β = .203, p < .001), intention (β = .102, p = .038) and AI-TPACK (β = .238, p < .001). Ease of use related to usefulness (β = .390, p < .001) and AI-TPACK (β = .231, p < .001); usefulness related to AI-TPACK (β = .213, p < .001); and intention related to AI-TPACK (β = .146, p = .007). Gender was not significant (β = .001, p = .976), while teaching years showed a small negative association (β = −.099, p = .009).
+The structural model also fit acceptably. It explained modest variance in ease of use and usefulness, more in intention, and the largest share in AI-TPACK. Support was positively associated with ease of use, usefulness, intention, and AI-TPACK. Ease of use related to usefulness and AI-TPACK; usefulness related to AI-TPACK; and intention related to AI-TPACK. Gender was not significant, while teaching years showed a small negative association.
 
-For support to AI-TPACK, the direct effect was B = .308, 95% CI [.107, .461], the total indirect effect B = .287, 95% CI [.203, .386], and the total effect B = .595, 95% CI [.365, .798]. The support → ease of use → AI-TPACK route was B = .125, 95% CI (.052,.235), and support → usefulness → AI-TPACK was B = .056, 95% CI [.012, .128]. The intention-only route was not supported, B = .019, 95% CI [−.001, .068]. Three serial routes had intervals excluding zero: through ease of use and usefulness, B = .045, 95% CI (.022,.096); through ease of use and intention, B = .028, 95% CI [.009, .056]; and through usefulness and intention, B = .008, 95% CI [.001, .021]. The full specified chain was B = .007, 95% CI [.001, .017].
+For support to AI-TPACK, the direct and total indirect effects were positive, as was the total effect. The support → ease of use → AI-TPACK and support → usefulness → AI-TPACK routes were supported. The intention-only route was not supported. Three serial routes had intervals excluding zero: through ease of use and usefulness; through ease of use and intention; and through usefulness and intention. The full specified chain was supported but small.
 
 ## What this means for practice
 
@@ -74,4 +78,4 @@ For support to AI-TPACK, the direct effect was B = .308, 95% CI [.107, .461], th
 
 ## Citation
 
-Wang, M., Xiao, B., & Zhang, S. (2026). External support and university faculty’s AI-TPACK: a serial mediation model of perceived ease of use, perceived usefulness, and behavioral intention. *Frontiers in Education, 11*, Article 1923624. https://doi.org/10.3389/feduc.2026.1923624
+Wang, M., Xiao, B., & Zhang, S. (2026). [External support and university faculty’s AI-TPACK: a serial mediation model of perceived ease of use, perceived usefulness, and behavioral intention](https://doi.org/10.3389/feduc.2026.1923624). *Frontiers in Education, 11*, Article 1923624.

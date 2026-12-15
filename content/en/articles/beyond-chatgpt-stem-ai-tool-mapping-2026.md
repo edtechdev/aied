@@ -2,7 +2,7 @@
 title: "Beyond ChatGPT: A Comparative Mapping of AI Research in STEM and Engineering Education and the Contemporary AI Tool Ecosystem"
 published: "2026-11-01"
 created: "2026-11-03T09:25:00-05:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/beyond-chatgpt-stem-ai-tool-mapping-2026.md']
 source_url: "https://doi.org/10.3390/educsci16111834"
@@ -19,21 +19,25 @@ ai_assist:
     role: drafting
     date: "2026-11-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 technology: [ai-technologies, generative-ai, conversational-ai]
 methods: [meta-analysis-systematic-review]
 foundations: [ai-education]
 ---
 
-> **Synthesis:** Terkowsky, Kaufhold, Meimers, Göring, Boettcher and Wilkesmann mapped the research visibility of 85 curated [[ai-technologies|AI tools]] against the wider tool ecosystem in STEM and [[engineering-education|engineering education]], using 340 standardized searches and semantic screening of titles and abstracts. Of the 85 tools, only 36 appeared anywhere in the literature, and [[conversational-ai|Conversational AI and LLMs]] accounted for 73.7% of the 927 positive paper–tool connections across 592 publications, while only 23 publications had an established laboratory context. The authors call the mismatch a complexity gap: the tool ecosystem is functionally diverse and the research literature is not, and [[ai-education|AI in education]] research is therefore studying a narrow slice of what students and laboratories could use.
+> **Synthesis:** Terkowsky, Kaufhold, Meimers, Göring, Boettcher, and Wilkesmann (2026) mapped the research visibility of 85 curated [[ai-technologies|AI tools]] against the wider tool ecosystem in STEM and [[engineering-education|engineering education]], using semantic screening of titles and abstracts. Of those tools, only 36 appeared anywhere in the literature, and [[conversational-ai|Conversational AI and LLMs]] accounted for nearly three-quarters of the positive paper–tool connections identified, while only 23 publications had an established laboratory context. The authors call the mismatch a complexity gap: the tool ecosystem is functionally diverse and the research literature is not, and [[ai-education|AI in education]] research is therefore studying a narrow slice of what students and laboratories could use.
 
 ## Key Findings
 
-1. **Most of the curated ecosystem is invisible in research.** Only 36 of 85 AI tools and systems appeared in the screened literature, so 49 tools had no positive paper–tool connection at all.
+1. **Most of the curated ecosystem is invisible in research.** Only 36 of 85 AI tools and systems appeared in the screened literature, so most had no positive paper–tool connection at all.
 2. **Conversational AI and LLMs dominate the literature.** That category accounted for 73.7% of the 927 positive paper–tool connections identified across 592 unique publications.
-3. **Laboratory contexts are poorly represented.** Only 23 of the 592 publications had an established laboratory context; the other 569 were classified within STEM or engineering education without one.
-4. **Retrieval was broad, screening was semantic.** 340 standardized searches produced 14,378 raw retrieval events, reduced to 5,782 records, then to 6,582 unique paper–tool candidates representing 4,588 publications before semantic screening.
-5. **The design compares a curated ecosystem with its own research footprint.** Because the same 85-item sampling frame drove retrieval and comparison, the study measures research visibility within a defined ecosystem rather than the whole AI-in-STEM literature.
+3. **Laboratory contexts are poorly represented.** Only 23 publications had an established laboratory context; the rest were classified within STEM or engineering education without one.
+4. **Retrieval was broad, screening was semantic.** 340 standardized searches produced tens of thousands of retrieval events before semantic screening, which relied on titles and snippets rather than full texts.
+5. **The design compares a curated ecosystem with its own research footprint.** Because the same sampling frame drove retrieval and comparison, the study measures research visibility within a defined ecosystem rather than the whole AI-in-STEM literature.
 6. **Screening used titles and snippets, not full texts.** Semantic coding relied on publication titles and consolidated Google Scholar snippets, which the authors name as the study's central limitation.
 
 ## A mapping review, not an effectiveness review

@@ -1,7 +1,7 @@
 ---
 title: "PicPrompt: A Game-Based Tool for Teaching Prompt Engineering Through Text-to-Image Generation in K–12 Settings"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:30:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 authors: ["Kumar, P.", "Lim, P.", "Sotelo, A.", "Driscoll, P."]
 published: "2026-09-30"
@@ -26,10 +26,14 @@ ai_assist:
     role: drafting
     date: "2026-11-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 evidence_context: educational
 ---
-> **Synthesis:** Kumar, Lim, Sotelo and Driscoll (2026) built PicPrompt, a multiplayer game in which one player writes a [[prompt-engineering|prompt]] that a text-to-image model turns into a picture and the others race to guess what the prompt said, then vote on the closest guess. It is Pictionary with an image generator standing in for the drawing, and the design intent is that the loop of writing, seeing, guessing and voting makes prompt craft visible to children. They tested it with 22 students in grades 2 through 9 across three sessions at an informal learning site in February 2026. Self-rated prompt-writing knowledge rose from 2.23 to 2.73 on a four-point scale, a small gain that did not reach significance, and the clearest change was at the floor: students who had never written a prompt fell from 8 of 22 to 1. Enjoyment was high and most students said they would recommend the game. The study has no control group, a nine-grade span playing the same game with the same survey, and a post-survey so fatigued that nearly two-thirds of students left the repeated writing task blank — the authors call the work exploratory, and that is the right reading.
+> **Synthesis:** Kumar, Lim, Sotelo, and Driscoll (2026) built PicPrompt, a multiplayer game in which one player writes a [[prompt-engineering|prompt]] that a text-to-image model turns into a picture and the others race to guess what the prompt said, then vote on the closest guess. It is Pictionary with an image generator standing in for the drawing, and the design intent is that the loop of writing, seeing, guessing, and voting makes prompt craft visible to children. They tested it with 22 students from primary through middle school across three sessions at an informal learning site in February. Self-rated prompt-writing knowledge rose from 2.23 to 2.73 on a four-point scale, a small gain that did not reach significance, and the clearest change was at the floor: students who had never written a prompt fell from 8 of 22 to 1. Enjoyment was high and most students said they would recommend the game. The study has no control group, a nine-grade span playing the same game with the same survey, and a post-survey so fatigued that nearly two-thirds of students left the repeated writing task blank — the authors call the work exploratory, and that is the right reading.
 
 ## Key Findings
 

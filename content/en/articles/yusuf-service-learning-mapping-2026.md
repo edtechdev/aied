@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence in service-learning: A systematic mapping review and future research agenda for higher education"
 created: "2026-11-08T09:30:00-05:00"
-updated: "2026-11-08T09:30:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [literature review]
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [theory-development-aied]
 pedagogy: [experiential-learning, reflection]
@@ -27,7 +31,7 @@ methods: [meta-analysis-systematic-review]
 ethics: [equity-in-ai-education]
 ---
 
-> **Synthesis:** Yusuf, Atan and Ting (2026) ran a PRISMA-guided [[meta-analysis-systematic-review|systematic mapping review]] of 26 peer-reviewed studies of AI in service-learning in [[higher-ed|higher education]], retrieved from 745 records, and found that AI use clusters in preparation (18 studies) and action (15), thins at evaluation (8) and again at [[reflection|reflection]] (3), while direct service (18) delivered onsite (13) remains the dominant configuration. The mapping's most consequential result is negative: the outcomes it records are the ones conventional service-learning already produces — knowledge application in 23 studies, transferable skills in 20, civic orientation in 14 — and only two studies report anything for community beneficiaries, so the corpus cannot separate what AI adds from what the pedagogy was already doing.
+> **Synthesis:** Yusuf, Atan, and Ting (2026) ran a PRISMA-guided [[meta-analysis-systematic-review|systematic mapping review]] of 26 peer-reviewed studies of AI in service-learning in [[higher-ed|higher education]], retrieved from more than seven hundred records, and found that AI use clusters in preparation (18 studies) and action (15), thins at evaluation and again at [[reflection|reflection]], while direct service delivered onsite remains the dominant configuration. The mapping's most consequential result is negative: the outcomes it records are the ones conventional service-learning already produces — knowledge application, transferable skills, and civic orientation — and only two studies report anything for community beneficiaries, so the corpus cannot separate what AI adds from what the pedagogy was already doing.
 
 ## Key Findings
 

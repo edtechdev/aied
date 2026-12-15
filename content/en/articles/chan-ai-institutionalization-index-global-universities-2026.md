@@ -2,7 +2,7 @@
 title: "How colleges and universities are adopting AI in higher education: a global comparative analysis"
 doi: "10.26300/jhxw-rg10"
 created: "2026-10-13T11:30:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 audience: [administrators, policymakers, researchers]
 level: [higher ed]
@@ -16,9 +16,13 @@ ai_assist:
     role: drafting
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Chan (2026) built the AI Institutionalization Index (AIII) — 20 binary indicators across five domains (governance & leadership, academic structure, research ecosystem, policy & compliance, campus life) — and coded the official websites of all 100 universities in the Times [[higher-ed|Higher Education]] 2026 World University Rankings (reviewed January–May 2026, English-language pages only, conservative yes-only coding). The headline finding is a **discourse–structure disjuncture**: every one of the 100 has an AI task force, 100% offer a master's AI degree, and 61% offer an AI certificate — but only 12% have executive AI leadership, only 5% require an introductory AI course for undergraduates, and **0% have an AI accessibility policy despite 93% deploying AI-powered campus services**. A second headline: AI institutionalization is **not** associated with prestige — the association with global rank is essentially zero, and it is no stronger with the Times institutional score — so adoption is driven by institutional strategy and regional context, not rankings. Regional differences are real but modest: North America scored highest, with Oceania and Canada, Europe and Asia following in a narrow band. The result is a six-model typology in which only a small subset — mostly large US publics like Purdue, UT Austin, Illinois, Georgia Tech, Carnegie Mellon — reach "deep institutionalization" (AIII > 0.80). **The evidence boundary is substantial and the author states it: the AIII is a new instrument with no established validity or reliability testing; the coding is binary (no intensity), website-only (may undercount, especially in the [[global-south|Global South]]), controls for nothing (endowment, enrollment, public/private), and the sample is elite top-100 only.**
+> **Synthesis:** Chan (2026) built the AI Institutionalization Index (AIII) — binary indicators across five domains (governance & leadership, academic structure, research ecosystem, policy & compliance, campus life) — and coded the official websites of all 100 universities in the Times [[higher-ed|Higher Education]] World University Rankings, English-language pages only with conservative yes-only coding. The headline finding is a **discourse–structure disjuncture**: AI task forces and master's AI degrees are universal, yet only 12% have executive AI leadership, only 5% require an introductory AI course for undergraduates, and **not one has an AI accessibility policy despite 93% deploying AI-powered campus services**. A second headline: AI institutionalization is **not** associated with prestige — the association with global rank is essentially zero, and it is no stronger with the Times institutional score — so adoption is driven by institutional strategy and regional context, not rankings. Regional differences are real but modest: North America scored highest, with Oceania and Canada, Europe, and Asia following in a narrow band. The result is a six-model typology in which only a small subset — mostly large US publics like Purdue, UT Austin, Illinois, Georgia Tech, Carnegie Mellon — reach "deep institutionalization". **The evidence boundary is substantial and the author states it: the AIII is a new instrument with no established validity or reliability testing; the coding is binary (no intensity), website-only (may undercount, especially in the [[global-south|Global South]]), controls for nothing (endowment, enrollment, public/private), and the sample is elite top-100 only.**
 
 ## Summary
 

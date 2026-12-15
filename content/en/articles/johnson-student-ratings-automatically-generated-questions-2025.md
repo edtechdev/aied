@@ -1,7 +1,7 @@
 ---
 title: "Intrinsic and Contextual Factors Impacting Student Ratings of Automatically Generated Questions: A Large-Scale Data Analysis"
 created: "2026-11-05T19:50:53-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/johnson-student-ratings-automatically-generated-questions-2025.md']
 confidence: high
@@ -18,19 +18,23 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Johnson, Dittel and Van Campenhout analyze more than 5.2 million student-question interaction sessions with [[automated-question-generation|automatically generated]] fill-in-the-blank questions in the CoachMe practice feature of the VitalSource Bookshelf ereader, using the platform's thumbs up and thumbs down ratings as a lens on question quality. Ratings were rare — 3.31 thumbs up and 2.00 thumbs down per 1,000 sessions — but mixed-effects explanatory models of the 27,719 rated sessions show that negative ratings track features the generation process controls, including answer word part of speech, sentence and answer importance, and feedback type. The authors estimate that thresholding the two importance variables would cut the thumbs down rate to approximately 1.62 per 1,000 sessions, and they release the data and analysis code in an open repository.
+> **Synthesis:** Johnson, Dittel, and Van Campenhout analyze more than five million student-question interaction sessions with [[automated-question-generation|automatically generated]] fill-in-the-blank questions in the CoachMe practice feature of the VitalSource Bookshelf ereader, using the platform's thumbs up and thumbs down ratings as a lens on question quality. Ratings were rare — about three thumbs up and two thumbs down per thousand sessions — but mixed-effects explanatory models of the rated sessions show that negative ratings track features the generation process controls, including answer word part of speech, sentence and answer importance, and feedback type. The authors estimate that thresholding the two importance variables would cut the thumbs down rate to about 1.6 per thousand sessions, and they release the data and analysis code in an open repository.
 
 ## Key Findings
 
-1. **Massive scale, sparse ratings.** The data set holds 5,214,211 student-question sessions spanning 809,848 questions, 432,930 students, and 9,320 textbooks, collected between January 2022 and January 2024. Ratings were given in only 27,719 sessions — 17,285 thumbs up and 10,434 thumbs down, or 3.31 and 2.00 per 1,000 sessions — and just 15,111 students (3.49%) and 22,844 questions (2.82%) ever attracted a rating.
-2. **First-attempt success is the strongest signal.** Answering correctly on the first try cut the odds of a thumbs down to 0.439 in the question-intercept model and 0.294 in the student-intercept model; the raw rates were 3.04 thumbs down per 1,000 sessions when the first answer was wrong versus 1.19 when it was right.
-3. **The importance of the sentence and the answer drives thumbs down.** A question made from the least important sentence in a chapter was far more likely to be rated down than one from the most important sentence (odds ratio = 2.38), and answer word importance, measured by chapter-level tf-idf, added an odds ratio of 1.64.
-4. **The answer word's part of speech matters.** Adverb answers had an odds ratio of 2.44 (3.09 with student intercepts) and verb answers 1.89, while noun (1.16) and adjective answers sat close to the baseline; per 1,000 sessions, adverbs drew 5.23 thumbs down versus 1.76 for adjectives.
-5. **Thumbs up models are nearly empty.** Only H1, H2 and H7 were significant in the thumbs up question-intercept model, all with very small effect sizes: the features explain dissatisfaction, not satisfaction.
-6. **Student-level variance dominates.** The student-intercepts model fit far better than the question-intercepts model (BIC 101,572.9 vs 123,342.0), and hypotheses H1 through H8 were supported, H9 only partially, and H10 (manual review) in neither model.
+1. **Massive scale, sparse ratings.** The data set holds millions of student-question sessions spanning hundreds of thousands of questions, students, and textbooks, collected between January 2022 and January 2024. Ratings appeared in only a small fraction of sessions, and few students or questions ever attracted one.
+2. **First-attempt success is the strongest signal.** Answering correctly on the first try sharply cut the odds of a thumbs down in both models, and the raw thumbs down rate was much lower when the first answer was right than when it was wrong.
+3. **The importance of the sentence and the answer drives thumbs down.** Questions made from the least important sentence in a chapter were far more likely to be rated down than ones from the most important sentence, and answer word importance added further odds.
+4. **The answer word's part of speech matters.** Adverb answers carried the highest odds of a thumbs down, with verb answers elevated too, while noun and adjective answers sat close to the baseline.
+5. **Thumbs up models are nearly empty.** Only a few predictors were significant in the thumbs up question-intercept model, all with very small effect sizes: the features explain dissatisfaction, not satisfaction.
+6. **Student-level variance dominates.** The student-intercepts model fit far better than the question-intercepts model, and most hypotheses were supported, one only partially, and the manual-review hypothesis in neither model.
 
 ## A five million session rating data set
 
@@ -65,4 +69,4 @@ Finally, the authors estimate the payoff of tuning the generator. Thresholding e
 
 ## Citation
 
-Johnson, B. G., Dittel, J. S., & Van Campenhout, R. (2025). Intrinsic and Contextual Factors Impacting Student Ratings of Automatically Generated Questions: A Large-Scale Data Analysis. *Journal of Educational Data Mining*, 17(1), 217-247.
+Johnson, B. G., Dittel, J. S., & Van Campenhout, R. (2025). [Intrinsic and Contextual Factors Impacting Student Ratings of Automatically Generated Questions: A Large-Scale Data Analysis](https://jedm.educationaldatamining.org/index.php/JEDM/article/view/839). *Journal of Educational Data Mining*, 17(1), 217-247.

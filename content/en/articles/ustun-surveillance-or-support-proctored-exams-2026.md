@@ -1,7 +1,7 @@
 ---
 title: "Surveillance or Support? A Systematic Literature Review of Artificial Intelligence Supported Proctored Online Exams"
 created: "2026-11-05T15:30:00-05:00"
-updated: "2026-11-05T15:30:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/ustun-surveillance-or-support-proctored-exams-2026.md']
 confidence: low
@@ -15,6 +15,10 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 pedagogy: [online-teaching-and-learning]
 technology: [machine-learning, sensor-and-gaze-analytics]
@@ -25,14 +29,14 @@ institutions: [educational-policy-ai]
 foundations: [ai-education]
 ---
 
-> **Synthesis:** Ustun, Kayali, Yavuz and Bozkurt review 32 studies of artificial intelligence-supported proctored online examinations (AI-SPOE) from Scopus and Web of Science, pairing PRISMA selection with Leximancer text mining of abstracts and keywords. They map a tool stack running from face, voice and iris verification to gaze and posture analytics and lockdown browsers, and the four integrity mechanisms those tools serve. The verdict is split: authentication and behavior analysis do catch impersonation and cheating, but false positives, lighting and bandwidth failures, [[anxiety-and-stress|test anxiety]] and [[privacy|privacy]] harms fall hardest on students with the least technical and material margin. The review's recommendation is not more surveillance but [[authentic-assessment|alternative assessment]] alongside human-machine hybrid proctoring.
+> **Synthesis:** Ustun, Kayali, Yavuz, and Bozkurt review 32 studies of artificial intelligence-supported proctored online examinations (AI-SPOE) from Scopus and Web of Science, pairing PRISMA selection with Leximancer text mining of abstracts and keywords. They map a tool stack running from face, voice and iris verification to gaze and posture analytics and lockdown browsers, and the four integrity mechanisms those tools serve. The verdict is split: authentication and behavior analysis do catch impersonation and cheating, but false positives, lighting and bandwidth failures, [[anxiety-and-stress|test anxiety]] and [[privacy|privacy]] harms fall hardest on students with the least technical and material margin. The review's recommendation is not more surveillance but [[authentic-assessment|alternative assessment]] alongside human-machine hybrid proctoring.
 
 ## Key Findings
 
-1. **Thirty-two studies survived screening.** An unfiltered search returned 127 records, 70 in Web of Science and 57 in Scopus; filters and exclusions left 55, and removing 23 duplicates left 32 articles for analysis.
+1. **Thirty-two studies survived screening.** An unfiltered search returned 127 records in Web of Science and Scopus; filters and exclusions left 55, and removing duplicates left 32 articles for analysis.
 2. **Automated proctoring dominates the field.** Of the 32 studies, 59% examined automated proctoring systems, 28% mixed methods, 6% simultaneous surveillance, and 9% adopted a conceptual or literature-based approach with no technical surveillance method.
-3. **Coding reliability was high.** The first two authors pilot-coded five co-authored articles, between 10% and 20% of the sample, and reported 92% internal consistency, above the 80% acceptability threshold they cite.
-4. **"Online" is the corpus's gravitational center.** Leximancer theme hits were 147 for online, 89 for system, 50 for data, 24 for analysis, and 21 for ethical, with face, recognition and academic dishonesty clustering in the smaller themes.
+3. **Coding reliability was high.** The first two authors pilot-coded five co-authored articles and reported 92% internal consistency, above the 80% acceptability threshold they cite.
+4. **"Online" is the corpus's gravitational center.** Leximancer ranked online, system, and data as the leading themes, with face, recognition, and academic dishonesty clustering in the smaller themes.
 5. **The harms sort into five categories.** The review groups implementation problems as technical failures, lack of knowledge and skills, psychological problems, access problems, and integration problems.
 
 ## What the 32 studies can and cannot show

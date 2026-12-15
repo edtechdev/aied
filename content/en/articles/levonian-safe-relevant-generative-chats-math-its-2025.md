@@ -1,7 +1,7 @@
 ---
 title: "Designing Safe and Relevant Generative Chats for Math Learning in Intelligent Tutoring Systems"
 created: "2026-11-05T19:50:53-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/levonian-safe-relevant-generative-chats-math-its-2025.md']
 confidence: high
@@ -20,19 +20,23 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Levonian, Henkel, Li and Postle report two studies of generative chat added to Rori, a WhatsApp-based math tutor used by middle-school students in Sierra Leone, Liberia, Ghana and Rwanda. Study 1 combined educator red-teaming, a 109-student [[usability-research|usability]] test, and a field deployment of 8,168 students to show that a structured [[motivation|growth-mindset]] conversation wrapped in a two-tier safety filter produced almost no inappropriate content: 0.31% of the 54,384 field-deployment student messages scored 0.1 or higher on the OpenAI moderation API, and no GPT-3.5 response was judged objectionable. Study 2 surveyed 9 educators and designers on 51 real student questions and found [[rag|retrieval-augmented generation]] improves responses, but that low prompt guidance was pairwise-preferred over high guidance — a groundedness-versus-preference balance designers must tune. The studies point designers to [[student-ai-interaction|student inputs]] as the content moderation problem, and researchers to subtle failures such as the yea-sayer effect.
+> **Synthesis:** Levonian, Henkel, Li, and Postle report two studies of generative chat added to Rori, a WhatsApp-based math tutor used by middle-school students in Sierra Leone, Liberia, Ghana, and Rwanda. Study 1 combined educator red-teaming, a student [[usability-research|usability]] test, and a field deployment with thousands of students to show that a structured [[motivation|growth-mindset]] conversation wrapped in a two-tier safety filter produced almost no inappropriate content: fewer than one in a hundred field-deployment student messages scored at or above the moderation threshold, and no GPT-3.5 response was judged objectionable. Study 2 surveyed a group of educators and designers on dozens of real student questions and found [[rag|retrieval-augmented generation]] improves responses, but that low prompt guidance was pairwise-preferred over high guidance — a groundedness-versus-preference balance designers must tune. The studies point designers to [[student-ai-interaction|student inputs]] as the content moderation problem, and researchers to subtle failures such as the yea-sayer effect.
 
 ## Key Findings
 
-1. **GPT-3.5 produced no objectionable outputs at scale.** The highest moderation score on any system message was 0.010 during the usability test and 0.044 during the field deployment, and continual monitoring found none objectionable.
-2. **Student inputs were the moderation problem, and barely.** Only 0.31% of the 54,384 field-deployment student messages scored 0.1 or higher in any moderation category — fewer than 8 in 10,000 messages flagged — and the single high-risk flag was a false positive.
-3. **The safety filter redirected rather than evaded.** Among 48 unflagged conversations containing a message that scored 0.1 or higher, 40 warranted a corrective response; GPT-3.5 responded appropriately in 37 and ignored or equivocated in 3, the paper's evidence of the yea-sayer effect.
-4. **Red-teaming set the thresholds.** 17 Rising Academies educators and system designers ran 57 adversarial conversations, giving negative feedback on 39 messages that should have been flagged.
-5. **Classroom quality did not fully travel to the field.** In the usability test, 16 conversations (6.3%) were rated below five stars and completion reached 59.5%, versus 38.9% in the field deployment.
-6. **RAG improved groundedness without winning raw preference.** Pairwise, low guidance beat high guidance 63.8% and no guidance 57.5%, while high guidance was perceived as most grounded (mean 0.90 on a 0-2 scale).
+1. **GPT-3.5 produced no objectionable outputs at scale.** The highest moderation score on any system message stayed far below the threshold during both the usability test and the field deployment, and continual monitoring found none objectionable.
+2. **Student inputs were the moderation problem, and barely.** Only a small fraction of field-deployment student messages scored at or above the moderation threshold — fewer than eight in ten thousand flagged — and the single high-risk flag was a false positive.
+3. **The safety filter redirected rather than evaded.** Among forty-eight unflagged conversations containing a message that scored at or above the moderation threshold, forty warranted a corrective response; the model responded appropriately in thirty-seven and ignored or equivocated in three, the paper's evidence of the yea-sayer effect.
+4. **Red-teaming set the thresholds.** Seventeen Rising Academies educators and system designers ran fifty-seven adversarial conversations, giving negative feedback on thirty-nine messages that should have been flagged.
+5. **Classroom quality did not fully travel to the field.** In the usability test, a small share of conversations were rated below five stars and completion was higher than in the field deployment.
+6. **RAG improved groundedness without winning raw preference.** Pairwise, low guidance beat high guidance and no guidance, while high guidance was perceived as most grounded.
 7. **Retrieval relevance shaped perceived groundedness, not preference.** Students rated answers drawn from more relevant retrieved documents as better grounded, a clear association, but relevance showed no reliable relationship with which answer they preferred.
 
 ## Designing the two chat modules
@@ -47,7 +51,7 @@ The second module supports open-ended conceptual Q&A with retrieval-augmented ge
 
 The usability test ran in December 2023 with 109 in-school students across six classrooms, producing 252 conversations (3,722 messages); no student or GPT-3.5 message triggered the safety filter, and a random sample of 100 conversations found no false negatives. Students who rated the conversation below five stars (16 conversations, 6.3%) used single-word responses non-significantly more often (75.4% versus 65.4%, chi-squared = 0.82, p = 0.36).
 
-The field deployment went public on February 13, 2024, and the analysis covers 126,278 messages between launch and May 1, 2024: 8,168 students in 8,755 conversations sent 54,384 messages. The highest-scoring student message reached 0.989 on harassment, but the category-level table shows the long tail that matters for design: harassment had 141 messages at 0.1 or higher and 36 at 0.5 or higher; sexual content had 28 and 5; hate had 3 and 1; and violence had 2 and 1. The single high-risk flag was investigated and judged a false positive — violent language that merited corrective action but no self-harm — and all 27 conversations with flagged messages merited corrective action.
+The field deployment went public in February 2024, and the analysis covers more than a hundred thousand messages between launch and May: thousands of students in thousands of conversations sent more than fifty thousand messages. The highest-scoring student message reached 0.989 on harassment, but the category-level table shows the long tail that matters for design: harassment had 141 messages at 0.1 or higher and 36 at 0.5 or higher, while sexual, hate, and violent messages followed the same pattern at much smaller counts. The single high-risk flag was investigated and judged a false positive — violent language that merited corrective action but no self-harm — and all 27 conversations with flagged messages merited corrective action.
 
 The yea-sayer finding sits on the boundary between flagged and unflagged: of 48 conversations whose messages neared the threshold, 40 included input calling for caution or correction, and the model produced appropriately corrective responses in 37, ignoring or equivocating in 3. Designers' takeaway in the paper is that student inputs, not model outputs, are the content moderation problem, and that yea-saying deserves explicit monitoring.
 
@@ -74,4 +78,4 @@ Nine educators and designers of education technology then ranked responses from 
 
 ## Citation
 
-Levonian, Z., Henkel, O., Li, C., & Postle, M.-E. (2025). Designing Safe and Relevant Generative Chats for Math Learning in Intelligent Tutoring Systems. *Journal of Educational Data Mining*, 17(1), 66-97.
+Levonian, Z., Henkel, O., Li, C., & Postle, M.-E. (2025). [*Designing Safe and Relevant Generative Chats for Math Learning in Intelligent Tutoring Systems*](https://jedm.educationaldatamining.org/index.php/JEDM/article/view/840). *Journal of Educational Data Mining*, 17(1), 66-97.

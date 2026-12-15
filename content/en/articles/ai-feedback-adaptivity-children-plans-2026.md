@@ -2,7 +2,7 @@
 title: "Adaptivity makes feedback effective: Evidence from AI-generated feedback on children's plans"
 doi: "10.31234/osf.io/t2eac_v1"
 created: "2026-09-18T13:20:00-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 assessment: [feedback, formative-assessment, ai-feedback-quality, automated-assessment]
 technology: [generative-ai, llm]
@@ -14,9 +14,14 @@ audience: [instructors, researchers, instructional designers]
 page_kind: [evaluation]
 sources: ['raw/papers/ai-feedback-adaptivity-children-plans-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Does AI-generated feedback work because it adapts to the learner, or merely because it is immediate, fluent and encouraging? Sukjaitham, Schaaf, Brod and Breitwieser isolate that question by pitting [[llm|LLM]]-generated feedback against high-quality expert-written generic guidance that carries the same principles, structure, tone and length but never refers to the child's own plan. In a preregistered within-subjects experiment, 155 German fifth- and sixth-graders wrote the "if" component of six if-then plans and revised each one after support, each child receiving three adaptive and three generic trials in individually randomized order. Plan quality, scored 0 to 5 against five binary criteria, moved modestly with generic guidance (median 2 to 3) but jumped from a median of 2 to 5 with adaptive feedback, and the condition-by-time interaction was significant. Children also rated adaptive [[ai-feedback-quality|feedback quality]] as more helpful and more motivating, and trial-level perceptions predicted the size of revision gains. The takeaway is that response-contingent [[feedback|adaptivity]] is not a decorative bonus layered on good [[formative-assessment|formative feedback]]: it is a separable, measurable ingredient of feedback effectiveness, and one worth protecting explicitly when [[generative-ai|generative AI]] is deployed at scale.
+> **Synthesis:** Sukjaitham, Schaaf, Brod, and Breitwieser (2026) ask whether AI-generated feedback works because it adapts to the learner, or merely because it is immediate, fluent and encouraging. They isolate that question by pitting [[llm|LLM]]-generated feedback against high-quality expert-written generic guidance that carries the same principles, structure, tone and length but never refers to the child's own plan. In a preregistered within-subjects experiment, 155 German fifth- and sixth-graders wrote the "if" component of six if-then plans and revised each one after support, each child receiving three adaptive and three generic trials in individually randomized order. Plan quality, scored against five binary criteria on a 0 to 5 scale, moved modestly with generic guidance but reached the top of the scale with adaptive feedback, and the condition-by-time interaction was significant. Children also rated adaptive [[ai-feedback-quality|feedback quality]] as more helpful and more motivating, and trial-level perceptions predicted the size of revision gains. The takeaway is that response-contingent [[feedback|adaptivity]] is not a decorative bonus layered on good [[formative-assessment|formative feedback]]: it is a separable, measurable ingredient of feedback effectiveness, and one worth protecting explicitly when [[generative-ai|generative AI]] is deployed at scale.
 
 ## Key Findings
 

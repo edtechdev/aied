@@ -1,7 +1,7 @@
 ---
 title: "Beyond Direct Answering: Aligning Educational LLMs as Socratic Guides via Heuristic Reinforcement Learning"
 created: "2026-09-23T08:11:17-04:00"
-updated: "2026-09-23T08:11:17-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2026-07-25"
 sources: ['raw/papers/wang-socratic-guides-heuristic-reinforcement-learning-2026.md']
@@ -10,6 +10,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-23"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 page_kind: [evaluation]
 research_method: [experiment]
@@ -26,7 +30,7 @@ source_depth: full text
 verified: [citation, links, numbers]
 ---
 
-> **Synthesis:** Wang, Song, Liu and Zou (2026) target a specific failure of educational [[llm|LLMs]]: they behave as direct answerers, naming the concept in the opening turn instead of leading the learner to it. The paper presents HeuristicEdu, which aligns Qwen2.5-7B-Instruct toward [[socratic-method|Socratic tutoring]] in two phases — supervised warm-up on SocraticEdu, a 797-trajectory Chinese science dialogue corpus, then Group Relative Policy Optimization (GRPO) under a heuristic reward over cognitive depth, engagement and directness. Two outcome-oriented measures, [[scaffolding|scaffolding]] Effectiveness (SE) and Conversation Depth (CD), come from a four-turn LLM-simulated loop. On 30 held-out questions the best variant lifts SE from 30.0% to 63.3% and cuts keyword leakage from 30.0% to 13.3%, while an unaligned 72B baseline reaches 0% SE and 96.7% leakage. The contribution is behavioral alignment and [[ai-ed-evaluation|evaluation]] design, not evidence about student learning.
+> **Synthesis:** Wang, Song, Liu, and Zou (2026) target a specific failure of educational [[llm|LLMs]]: they behave as direct answerers, naming the concept in the opening turn instead of leading the learner to it. The paper presents HeuristicEdu, which aligns a 7B Qwen backbone toward [[socratic-method|Socratic tutoring]] in two phases — supervised warm-up on SocraticEdu, a Chinese science dialogue corpus, then Group Relative Policy Optimization (GRPO) under a heuristic reward over cognitive depth, engagement, and directness. Two outcome-oriented measures, [[scaffolding|scaffolding]] Effectiveness (SE) and Conversation Depth (CD), come from a four-turn LLM-simulated loop. On held-out questions the best variant lifts SE from 30.0% to 63.3% and cuts keyword leakage by more than half, while an unaligned baseline still leaks almost everything. The contribution is behavioral alignment and [[ai-ed-evaluation|evaluation]] design, not evidence about student learning.
 
 ## Key Findings
 
@@ -39,7 +43,7 @@ verified: [citation, links, numbers]
 
 ## Treating answer disclosure as an optimization target
 
-Tutoring dialogues are reconstructed from platform logs. A character-level TF–IDF and logistic-regression scientific-intent filter (macro-F1 = 0.9805 ± 0.0022) removes 1,601 off-topic questions and keeps 8,911; Sentence-BERT embeddings and K-Means (K=15) organize the rest, and 134 high-view seeds support 395 replayed real trajectories and 402 synthetic ones. Phase 1 fine-tunes Qwen2.5-7B-Instruct on the 797-trajectory corpus for 3 epochs at batch size 16; Phase 2 applies [[reinforcement-learning|GRPO]] with group size 8, PPO clip 0.2 and KL coefficient 0.01.
+Tutoring dialogues are reconstructed from platform logs. A character-level TF–IDF and logistic-regression scientific-intent filter removes off-topic questions and keeps the rest; Sentence-BERT embeddings and K-Means organize the remaining queries, and high-view seeds support the replayed real and synthetic trajectories. Phase 1 fine-tunes Qwen2.5-7B-Instruct on the trajectory corpus; Phase 2 applies [[reinforcement-learning|GRPO]] with standard clipping and KL settings.
 
 The reward is Rtotal = α·Rcog + β·Reng − γ·Rdir. Rcog rewards cognitive lift: a Qwen-turbo judge assigns [[bloom-taxonomy|Bloom's Taxonomy]] levels to the student's turn and the tutor's response, and the normalized difference scores movement toward higher-order demand — where [[critical-thinking|critical thinking]] enters the design. Reng scores cues that correlated with child follow-ups in the logs: rhetorical questions, analogical framing, extreme-value language and hypotheses. Rdir penalizes premature disclosure of seed-specific keyword sets, with a Kquery correction exempting terms the student already introduced. The work belongs to [[llm-training-and-fine-tuning|LLM training and fine-tuning]], not to [[prompt-engineering|prompt engineering]] alone.
 
@@ -49,7 +53,7 @@ Because BLEU- and ROUGE-style measures say little about tutoring, the paper intr
 
 ## What the results show
 
-The parameter-training track follows an alignment ladder: prompt-only PT-Base reaches SE 0.300 with 30.0% leakage, SFT alone 0.500 with 26.7%, and GRPO with Rcog and Reng but no directness penalty 0.633 with 13.3% leakage and the best CD (0.722). Adding Rdir at γ=0.2 drops SE to 0.433 and raises leakage to 0.233. The authors attribute that conflict to Rdir suppressing high-frequency scientific vocabulary broadly, cancelling part of what Reng rewards; a nine-trial hyperparameter search found every configuration with γ ≥0.20 and β ≤0.40 yielding J < 0. The prompt-engineering reference leaked least (6.7%) but stayed behind on SE and J, so decoding-time constraints cut leakage without closing the scaffolding gap. Qwen-72B without alignment scores 0.000 SE and 0.967 leakage.
+The parameter-training track follows an alignment ladder: prompt-only PT-Base reaches SE 0.300, SFT alone 0.500, and GRPO with Rcog and Reng but no directness penalty 0.633 with the best CD. Adding Rdir at a small weight drops SE and raises leakage. The authors attribute that conflict to Rdir suppressing high-frequency scientific vocabulary broadly, cancelling part of what Reng rewards; a hyperparameter search found every stronger directness penalty hurt the composite. The prompt-engineering reference leaked less but stayed behind on SE and J, so decoding-time constraints cut leakage without closing the scaffolding gap. Qwen-72B without alignment scores 0.000 SE and 0.967 leakage.
 
 ## What this means for practice
 

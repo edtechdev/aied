@@ -2,7 +2,7 @@
 title: "Belief to behavior: how AI self-efficacy shapes AI acceptance through AI literacy"
 published: "2026-10-30"
 created: "2026-11-03T05:54:36-05:00"
-updated: "2026-11-03T10:40:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/isbulan-ai-self-efficacy-acceptance-literacy-2026.md']
 source_url: "https://doi.org/10.1057/s41599-026-09615-5"
@@ -18,6 +18,10 @@ ai_assist:
     role: drafting
     date: "2026-11-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, motivation, anxiety-and-stress]
@@ -25,7 +29,7 @@ technology: [technology-acceptance-model]
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** İşbulan, Uysal, Caylan Ergene and Ergene surveyed 622 undergraduates at a public university in Türkiye and tested a sequence in which [[motivation|motivational]] belief comes first, [[ai-literacy|AI literacy]] carries part of the effect, and [[technology-acceptance-model|AI acceptance]] follows. [[self-efficacy|AI self-efficacy]] predicted acceptance directly and through literacy, and acceptance was in turn negatively associated with [[anxiety-and-stress|AI anxiety]], though that last link was weak. The design is cross-sectional and [[self-report-measures|self-report]], so the authors read the paths as associations rather than causes — they say the acceptance–anxiety link may run either way. Gender and academic year were not entered as controls, and the sample was 79.6% female and drawn from one institution; the authors name each of these as a limit rather than adjusting for it.
+> **Synthesis:** İşbulan, Uysal, Caylan Ergene, and Ergene surveyed 622 undergraduates at a public university in Türkiye and tested a sequence in which [[motivation|motivational]] belief comes first, [[ai-literacy|AI literacy]] carries part of the effect, and [[technology-acceptance-model|AI acceptance]] follows. [[self-efficacy|AI self-efficacy]] predicted acceptance directly and through literacy, and acceptance was in turn negatively associated with [[anxiety-and-stress|AI anxiety]], though that last link was weak. The design is cross-sectional and [[self-report-measures|self-report]], so the authors read the paths as associations rather than causes — they say the acceptance–anxiety link may run either way. Gender and academic year were not entered as controls, and the sample was 79.6% female and drawn from one institution; the authors name each of these as a limit rather than adjusting for it.
 
 ## Key Findings
 
@@ -33,8 +37,8 @@ methods: [quantitative-research]
 2. **AI literacy carries part of that effect, not all of it.** The indirect path through literacy was significant under a bias-corrected bootstrap with 5,000 resamples, and the direct path stayed significant, so the study describes partial mediation: knowledge explains some of the confidence–acceptance relationship and something else explains the rest.
 3. **The correlation pattern is consistent but not redundant.** Self-efficacy correlated moderately with AI literacy and more strongly with AI acceptance; AI literacy correlated most strongly of all with acceptance, the strongest bivariate association in the study. Literacy is the closest correlate of acceptance while still being distinguishable from confidence.
 4. **Acceptance and anxiety move in opposite directions, weakly.** AI acceptance was negatively associated with AI anxiety but explained only about 5% of its variance, and the authors warn explicitly against reading the sign as causal because students with lower initial anxiety may simply be more willing to accept AI.
-5. **The measures were adapted, validated Turkish scales.** AI Self-Efficacy (21 items, adapted from Wang and Chuang), AI Acceptance (20 items across four factors, built on UTAUT), AI Literacy (12 items across four dimensions, from Wang et al.) and AI Anxiety (21 items) — with in-sample reliability of 0.87, 0.90, 0.77 and 0.92 respectively. Harman's single-factor test accounted for 20.17% of variance, which the authors report against common-method bias.
-6. **The sample is larger than the analysis needs.** Of 740 students invited, 669 completed the survey (90.4%); 47 were removed for straight-lining or extreme z-scores beyond ±3.29, leaving 622. A power analysis put the requirement at roughly 485 participants to detect a small effect at 80% power, so the study reports about 89.3% power for that effect size.
+5. **The measures were adapted, validated Turkish scales.** AI Self-Efficacy, AI Acceptance, AI Literacy, and AI Anxiety were adapted from established instruments with acceptable in-sample reliability. Harman's single-factor test accounted for a modest share of variance, which the authors report against common-method bias.
+6. **The sample is larger than the analysis needs.** Of 740 students invited, 669 completed the survey; after removing straight-liners and extreme z-scores, 622 remained. A power analysis put the requirement at roughly 485 participants, so the study reports ample power for a small effect.
 
 ## What this means for practice
 

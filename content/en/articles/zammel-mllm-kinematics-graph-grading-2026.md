@@ -1,7 +1,7 @@
 ---
 title: "Stress Testing a Multimodal Large Language Model Grading Assistant on Kinematics Graph Reading"
 created: "2026-11-18T04:25:22-05:00"
-updated: "2026-11-18T04:35:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 evidence_context: educational
 published: "2026"
@@ -23,18 +23,22 @@ ai_assist:
     role: drafting
     date: "2026-11-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** If a [[multimodal|multimodal model]] can describe the physics in a hand-drawn kinematics graph, can it grade the graph? Zammel, Soares, Carvalhido and Kortemeyer generate deliberately damaged versions of four kinematics graphs and read the criterion-level awards attached to them. The grader does some physics well: in one reverse-generated case it withholds the stopping points because a smooth turning point is not a sustained interval of rest, and its slope estimates track the encoded cutoffs. It also awards 10/10 to a severely distorted velocity–time graph with disconnected, branching traces and no clear zero-velocity reference, while other submissions under the same configuration lost substantial credit. The failure is not blindness to the graph: nothing in the prompt fixes what the numerical cutoffs mean when the axes are unnumbered, so an exact partial-credit award can rest on a plotting convention the instructor never supplied.
+> **Synthesis:** Zammel, Soares, Carvalhido, and Kortemeyer (2026) ask whether a [[multimodal|multimodal model]] that can describe the physics in a hand-drawn kinematics graph can grade the graph. They generate deliberately damaged versions of four kinematics graphs and read the criterion-level awards attached to them. The grader does some physics well: in one reverse-generated case it withholds the stopping points because a smooth turning point is not a sustained interval of rest, and its slope estimates track the encoded cutoffs. It also awards 10/10 to a severely distorted velocity–time graph with disconnected, branching traces and no clear zero-velocity reference, while other submissions under the same configuration lost substantial credit. The failure is not blindness to the graph: nothing in the prompt fixes what the numerical cutoffs mean when the axes are unnumbered, so an exact partial-credit award can rest on a plotting convention the instructor never supplied.
 
 ## Key Findings
 
 1. **A degraded graph can earn full marks.** A velocity–time submission with disconnected fragments, apparent branchings and distorted axes received 10/10, with an explanation asserting a sustained flat segment on the v = 0 line that the image does not clearly establish.
-2. **Full credit was not blanket leniency.** Across the 300 forward-generated Exercise 4 submissions the mean award was 8.16/10, and at least 16 received less than 6/10.
+2. **Full credit was not blanket leniency.** Across 300 forward-generated Exercise 4 submissions the mean award was 8.16 out of 10, with a tail of low awards.
 3. **Some judgments were correct and checkable.** In a reverse example the grader withheld all 4 stopping points for a graph that peaks and falls, distinguishing a turning point from rest over an interval, and its slope estimates of approximately 0.68 and −0.65 were consistent with the encoded ±0.1 cutoffs.
-4. **A passing total can hide a missing criterion.** Because criteria are additive, 3/3 forward, 0/4 stopping and 3/3 reverse totals 6/10 — reaching the study's 0.60 cutoff while failing the requirement the exercise is built around.
+4. **A passing total can hide a missing criterion.** Because criteria are additive, a response can score full marks on forward and reverse motion while scoring zero on the stopping points, reaching the passing cutoff while failing the requirement the exercise is built around.
 5. **The acceleration criterion spanned 0% to 100% across five selected graphs.** Three of the five explanations state that unnumbered axes prevent a numerical curvature measurement; the full-credit explanation invokes the displayed grid spacing to argue the curvature exceeds 0.05, a convention the grading instructions never defined.
 6. **The cutoffs arrived without their intended meaning, and review is the recommendation.** Values such as 0.05 and ±0.1 were meant to separate clearly expressed features from drawing irregularities, but the grader received them without units, without a coordinate convention for unnumbered graphs and without that purpose. The authors recommend instructor review of every score, including full-credit responses.
 
@@ -79,4 +83,4 @@ The authors separate two things a rubric can conflate: uncertainty about reading
 
 ## Citation
 
-Zammel, O., Soares, C., Carvalhido, F., & Kortemeyer, G. (2026). [*Stress Testing a Multimodal Large Language Model Grading Assistant on Kinematics Graph Reading*](https://arxiv.org/abs/2611.22726). arXiv:2611.22726 [physics.ed-ph]. https://doi.org/10.48550/arXiv.2611.22726.
+Zammel, O., Soares, C., Carvalhido, F., & Kortemeyer, G. (2026). [*Stress Testing a Multimodal Large Language Model Grading Assistant on Kinematics Graph Reading*](https://arxiv.org/abs/2611.22726). arXiv:2611.22726 [physics.ed-ph].

@@ -1,7 +1,7 @@
 ---
 title: "Human-AI Collaboration for Qualitative Analysis in Participatory Design: Refining the Writing Analytics Tool"
 created: "2026-11-05T20:00:00-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/potter-participatory-design-writing-analytics-2026.md']
 confidence: high
@@ -20,21 +20,25 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Potter, Serhan, Patne, Öncel, Ahmed, Arner, Islam, Roscoe, Allen, Crossley and McNamara report a participatory design cycle for the Writing Analytics Toolkit (WAT), an open-source platform that provides [[formative-assessment|formative]] [[feedback|feedback]] on student writing. Nine experienced college writing instructors evaluated the alpha version of WAT Classroom (WAT-C) in two focus group sessions, and the team analyzed the transcripts with a hybrid [[human-ai-collaboration|human-AI]] workflow in which GPT-4o generated inductive codes and preliminary themes inside a secure, retrieval-augmented platform that researchers then reviewed, critiqued and refined. Focus group themes and a post-session survey converged on four design priorities — clearer, more concise feedback, increased instructor customization, reduced administrative burden, and a simplified user interface — which directly informed revisions including a redesigned feedback display, customizable metric targets, [[learning-analytics|LMS]] integration and a streamlined layout. The study is an empirical, [[design-based-research|design-based research]] case of [[ai-assisted-educational-research|LLM-assisted qualitative analysis]] in which the model accelerated early coding but redistributed rather than removed researcher labor.
+> **Synthesis:** Potter, Serhan, Patne, Öncel, Ahmed, Arner, Islam, Roscoe, Allen, Crossley, and McNamara report a participatory design cycle for the Writing Analytics Toolkit (WAT), an open-source platform that provides [[formative-assessment|formative]] [[feedback|feedback]] on student writing. Nine experienced college writing instructors evaluated the alpha version of WAT Classroom (WAT-C) in two focus group sessions, and the team analyzed the transcripts with a hybrid [[human-ai-collaboration|human-AI]] workflow in which GPT-4o generated inductive codes and preliminary themes inside a secure, retrieval-augmented platform that researchers then reviewed, critiqued and refined. Focus group themes and a post-session survey converged on four design priorities — clearer, more concise feedback, increased instructor customization, reduced administrative burden, and a simplified user interface — which directly informed revisions including a redesigned feedback display, customizable metric targets, [[learning-analytics|LMS]] integration and a streamlined layout. The study is an empirical, [[design-based-research|design-based research]] case of [[ai-assisted-educational-research|LLM-assisted qualitative analysis]] in which the model accelerated early coding but redistributed rather than removed researcher labor.
 
 ## Key Findings
 
-1. **Nine instructors evaluated the alpha tool.** Nine college writing instructors with 97 cumulative years of teaching (average 9.4 years, ranging from 1 to over 20 years) participated in two roughly two-hour focus group sessions held over consecutive days via Zoom, each with two breakout rooms.
-2. **The transcripts were segmented for the model.** To respect GPT-4o's approximate 10,000-token limit, the team split the focus group data into 17 topic-based files ranging from about 324 to 5,758 words each, processed through Arizona State University's secure CreateAI Chat platform, a [[rag|retrieval-augmented]] system operating at a fixed temperature of 0.5.
-3. **The hybrid workflow produced four refined themes.** GPT-4o generated initial codes, definitions and quotations under a structured, chain-of-thought prompt framework; three core researchers re-coded the transcripts independently, two external researchers validated the full transcripts, and the team consolidated four themes: improving metric and feedback clarity, instructor customization and flexibility, integration with existing tools, and interface improvements for pedagogical impact.
+1. **Nine instructors evaluated the alpha tool.** Nine college writing instructors with decades of cumulative teaching experience, ranging from early-career to long-serving, participated in focus group sessions held over consecutive days via Zoom, each with two breakout rooms.
+2. **The transcripts were segmented for the model.** To respect GPT-4o's token limit, the team split the focus group data into a set of topic-based files, processed through Arizona State University's secure CreateAI Chat platform, a [[rag|retrieval-augmented]] system.
+3. **The hybrid workflow produced four refined themes.** GPT-4o generated initial codes, definitions, and quotations under a structured, chain-of-thought prompt framework; three core researchers re-coded the transcripts independently, two external researchers validated the full transcripts, and the team consolidated four themes: improving metric and feedback clarity, instructor customization and flexibility, integration with existing tools, and interface improvements for pedagogical impact.
 4. **The model required substantial human oversight.** GPT-4o occasionally excluded or reworded quotations even when prompted to return verbatim excerpts, so all quotations were reviewed and contextualized by researchers; the model did not hallucinate new quotations, and every excerpt traced to the source data.
-5. **The workflow redistributed labor rather than saving it.** The model accelerated early-stage coding, but verification, contextualization and triangulation added review layers, so the AI-assisted analysis did not reduce the overall analytic workload.
-6. **Instructors rated descriptive analytics above predictive scores.** Development of Ideas received the highest mean usefulness rating of the advanced metrics (4.75, SD 2.05), followed by Academic Focus (4.25) and Varied Sentence Structure (4.22), while Word Concreteness (2.67) rated lowest and the predictive quality scores rated lowest overall, with Overall Quality Score at 2.33 (SD 1.22).
-7. **Customization was the most valued affordance.** Uploading personalized [[rubrics|rubrics]] rated highest at 4.56 (SD 1.51) and assigning multiple drafts 4.44 (SD 0.88), while creating summary writing tasks rated lowest at 2.00 (SD 1.50).
-8. **Adoption intentions were modest.** Instructors rated the likelihood that WAT would improve student outcomes at 3.33 (SD 1.41) and likelihood of using WAT at 3.00 (SD 1.58), and the lowest rating, 2.56 (SD 0.73) for effect on instructional time, signaled workload concern.
+5. **The workflow redistributed labor rather than saving it.** The model accelerated early-stage coding, but verification, contextualization, and triangulation added review layers, so the AI-assisted analysis did not reduce the overall analytic workload.
+6. **Instructors rated descriptive analytics above predictive scores.** Development of Ideas received the highest mean usefulness rating of the advanced metrics, followed by Academic Focus and Varied Sentence Structure, while Word Concreteness rated lowest and the predictive quality scores rated lowest overall.
+7. **Customization was the most valued affordance.** Uploading personalized [[rubrics|rubrics]] rated highest, followed by assigning multiple drafts, while creating summary writing tasks rated lowest.
+8. **Adoption intentions were modest.** Instructors rated the likelihood that WAT would improve student outcomes and the likelihood of using WAT only moderately, and rated its effect on instructional time lowest, signaling workload concern.
 
 ## Two focus group sessions with nine instructors
 

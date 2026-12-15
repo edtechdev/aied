@@ -1,7 +1,7 @@
 ---
 title: "Recognition of Triggers for Regulation and Learners’ Regulatory Responses in Agent-Supported Collaborative Learning"
 created: "2026-11-24T06:25:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 published: "2026-11-24"
 type: article
 authors: ["Anni-Sofia Roberts", "Joni Lämsä", "Justin Edwards", "Sanna Järvelä"]
@@ -25,6 +25,10 @@ ai_assist:
     role: drafting
     date: "2026-11-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, quotes]
 connected_notebooks:
@@ -33,7 +37,7 @@ connected_notebooks:
 
 ---
 
-> **Synthesis:** Roberts, Lämsä, Edwards and Järvelä (2026) ran a Wizard-of-Oz field study in which a [[metacognition|metacognitive]] agent called MAI listened to 14 groups of [[teacher-education|preservice teachers]] and played prompts when its keyword rules fired. Across 11 h 31 min of video, MAI detected 58 triggers; task understanding and task enactment challenges dominated, and only 5.2% were purely socio-emotional. Groups responded to 55% of prompts, but a shared strategic change followed in only 9 of 58 cases. Cognitive-trigger prompts were judged timely by at least some group members 82% of the time, while prompts about a lack of shared perspective were judged relevant 52% of the time and provoked visible defensiveness.
+> **Synthesis:** Roberts, Lämsä, Edwards, and Järvelä (2026) ran a Wizard-of-Oz field study in which a [[metacognition|metacognitive]] agent called MAI listened to 14 groups of [[teacher-education|preservice teachers]] and played prompts when its keyword rules fired. Across the full video corpus, MAI detected 58 triggers; task understanding and task enactment challenges dominated, and purely socio-emotional triggers were rare. Groups responded to just over half of prompts, but a shared strategic change followed in only about one in six cases. Cognitive-trigger prompts were judged timely by at least some group members most of the time, while prompts about a lack of shared perspective were judged relevant about half the time and provoked visible defensiveness.
 
 *Wizard-of-Oz study with 52 Finnish preservice teachers in 14 face-to-face groups during a single 60-min inquiry task on energy forms and conservation. MAI was simulated by researchers following a keyword decision tree; an OpenAI GPT-4 [[conversational-ai|chatbot]] that avoided direct answers handled typed questions. Overall inter-rater kappa 0.79.*
 

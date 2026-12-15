@@ -1,7 +1,7 @@
 ---
 title: "Perspicacious: An Educational Intelligence Platform for Instructional Designers"
 created: "2026-11-11T09:12:53-05:00"
-updated: "2026-11-11T09:17:02-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 evidence_context: educational
 published: 2026-11-10
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** [[automated-question-generation|Automated question generation]] and knowledge-component discovery both exist as [[research-methods-aied|research methods]]; almost none of that work reaches the [[learning-design|learning designers]] who would use it, because the methods live in scripts and notebooks. Wei, Sutton and Carvalho built Perspicacious to close that gap — one interface that takes learning objectives, generates [[assessment|assessment items]] through a generate-then-validate pipeline, and extracts knowledge components from an uploaded item bank — and tested it with eight instructional designers. The designers rated it well (mean SUS 78.8) and seven of eight expected to use it in their own work, but the study's more useful output is what they demanded before adoption: steerability, richer item formats, provenance for each generated item, and a warm start so a small job does not spend most of its time waiting. The cost model is candid too: extracting knowledge components from a 576-question bank ran US \$1.98–4.11 and took 36–158 minutes depending on the budget.
+> **Synthesis:** Wei, Sutton, and Carvalho (2026) note that [[automated-question-generation|Automated question generation]] and knowledge-component discovery both exist as [[research-methods-aied|research methods]]; almost none of that work reaches the [[learning-design|learning designers]] who would use it, because the methods live in scripts and notebooks. They built Perspicacious to close that gap — one interface that takes learning objectives, generates [[assessment|assessment items]] through a generate-then-validate pipeline, and extracts knowledge components from an uploaded item bank — and tested it with eight instructional designers. The designers rated it well (mean SUS 78.8) and seven of eight expected to use it in their own work, but the study's more useful output is what they demanded before adoption: steerability, richer item formats, provenance for each generated item, and a warm start so a small job does not spend most of its time waiting. The cost model is candid too: extracting knowledge components from a 576-question bank ran US \$1.98–4.11 and took 36–158 minutes depending on the budget.
 
 ## Key Findings
 

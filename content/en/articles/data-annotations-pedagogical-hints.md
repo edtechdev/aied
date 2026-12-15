@@ -1,7 +1,7 @@
 ---
 title: "Data Annotations as Pedagogical Hints: From Subjective Labels to Critical Thinking"
 created: "2026-07-23T04:33:04-04:00"
-updated: "2026-09-20T03:44:50-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding, student-engagement]
@@ -13,9 +13,14 @@ discipline: [cs education]
 level: [higher ed]
 sources: ['raw/papers/2607.20149.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[machine-learning|Machine learning]] courses typically hand students pre-labeled datasets, hiding the subjectivity baked into human annotation and cultivating an overly trusting view of AI data pipelines. This two-university study (Fontys, Netherlands and IT University Copenhagen; N=43) had students annotate skin-lesion images for hair coverage on a 3-point scale, then surveyed their understanding of annotation ambiguity, data quality, bias, and fairness. [[self-report-measures|Self-reported]] familiarity with these concepts rose substantially across the board, and most students came to recognize that personal interpretation shapes labels — positioning hands-on annotation as a lightweight, transferable exercise for building [[ai-literacy|AI literacy]] and the kind of data skepticism central to [[critical-thinking-genai-scaffolding|Vendrell et al. (2026)]].
+> **Synthesis:** Raumanns et al. (2026) note that [[machine-learning|Machine learning]] courses typically hand students pre-labeled datasets, hiding the subjectivity baked into human annotation and cultivating an overly trusting view of AI data pipelines. This two-university study (Fontys, Netherlands, and IT University Copenhagen; N=43) had students annotate skin-lesion images for hair coverage on a 3-point scale, then surveyed their understanding of annotation ambiguity, data quality, bias, and fairness. [[self-report-measures|Self-reported]] familiarity with these concepts rose substantially across the board, and most students came to recognize that personal interpretation shapes labels — positioning hands-on annotation as a lightweight, transferable exercise for building [[ai-literacy|AI literacy]] and the kind of data skepticism central to [[critical-thinking-genai-scaffolding|Vendrell et al. (2026)]].
 
 The [[pedagogy|pedagogical]] claim is that interpretive diversity in labeling is itself a teachable object: rather than treating disagreement as noise to be resolved, instructors can surface it to teach [[bias-mitigation|bias mitigation]] and fairness reasoning within [[cs-education|CS education]]. This complements knowledge base threads on [[student-experience|student experience]] and epistemic vigilance by targeting the data layer — students who have personally wrestled with ambiguous labels are less likely to treat model outputs as ground truth.
 

@@ -1,7 +1,7 @@
 ---
 title: "AI-Powered Feedback System for Writing: A Review of Automated Writing Evaluation (AWE) Tools"
 created: "2026-09-29T09:15:00-04:00"
-updated: "2026-09-29T09:15:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/ai-powered-writing-feedback-awe-review-2026.md']
 confidence: high
@@ -22,9 +22,13 @@ ai_assist:
     role: drafting
     date: "2026-09-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This review synthesizes 50 empirical studies published between 2019 and 2024 on how AI-powered feedback shapes [[writing-education|writing education]]. The authors find that [[automated-essay-scoring|Automated Writing Evaluation]] (AWE) tools such as Grammarly, Quillbot and DeepL Write improve writing precision, fluency and grammatical proficiency through immediate, customized [[feedback|feedback]], and that they support organization and [[self-directed-learning|self-directed learning]]. Three themes organize the evidence: writing accuracy improvement (25 studies), engagement and motivation (20 studies) and reduced [[teacher-role|teacher]] workload (15 studies). It also documents risks — weaker [[critical-thinking|critical thinking]] and [[creativity|creativity]] in learners who lean heavily on AWE, shallow discourse-level feedback, and tools tuned to standardized English norms. It positions AWE as supplementary [[scaffolding|scaffolding]]: [[formative-assessment|formative assessment]] works best when automated [[automated-assessment|automated assessment]] feedback is paired with teacher mediation, peer review and explicit [[feedback-literacy|feedback literacy]] instruction.
+> **Synthesis:** Gres, Riyanti, and Yuliana (2026) synthesize 50 empirical studies published between 2019 and 2024 on how AI-powered feedback shapes [[writing-education|writing education]]. The authors find that [[automated-essay-scoring|Automated Writing Evaluation]] (AWE) tools such as Grammarly, Quillbot, and DeepL Write improve writing precision, fluency and grammatical proficiency through immediate, customized [[feedback|feedback]], and that they support organization and [[self-directed-learning|self-directed learning]]. Three themes organize the evidence: writing accuracy improvement (25 studies), engagement and motivation (20 studies) and reduced [[teacher-role|teacher]] workload (15 studies). It also documents risks — weaker [[critical-thinking|critical thinking]] and [[creativity|creativity]] in learners who lean heavily on AWE, shallow discourse-level feedback, and tools tuned to standardized English norms. It positions AWE as supplementary [[scaffolding|scaffolding]]: [[formative-assessment|formative assessment]] works best when automated [[automated-assessment|automated assessment]] feedback is paired with teacher mediation, peer review and explicit [[feedback-literacy|feedback literacy]] instruction.
 
 ## Key Findings
 

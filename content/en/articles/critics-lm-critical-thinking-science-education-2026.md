@@ -1,7 +1,7 @@
 ---
 title: "CRITICS - Critical Science Without Borders: Language Models to Promote Critical Thinking in Science Education"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [critical-thinking]
 technology: [educational-nlp]
@@ -13,9 +13,14 @@ research_method: [position paper]
 discipline: [science education, language learning]
 audience: [researchers, instructors, assessment designers]
 level: [higher ed, secondary]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** CRITICS is a **project-description paper**, not an empirical study: it sets out the design of a three-year CHIST-ERA IV Cofund 2025 project that joins [[llm|LLM]]-based machine translation of scientific documents with the automated generation of science teaching materials and critical-question-based feedback. The stated problem is linguistic: most research articles and advanced teaching resources exist almost exclusively in English or other high-resource languages, which restricts [[science-education|science education]] and [[critical-thinking|critical thinking]] development for students and teachers working in low-resource languages such as Basque. The proposed system has three components — a terminologically precise document-level translation system, a Teaching and [[pedagogical-patterns|Learning Sequence]] generator that derives structured lessons from translated literature via argumentation graphs, and an LLM-based automatic assessor that generates critical questions and textual [[feedback|feedback]] aligned to learning goals — all wired into a continuous improvement loop where [[assessment|assessment]] feeds back into translation quality and resource development. Crucially, the paper reports no results: it presents objectives, work packages, planned data sources and evaluation methodology, with validation planned at TRL 5 involving domain experts, so any claim about effect on student learning remains prospective. The consortium's [[regulation|regulatory]] and [[equity-in-ai-education|equity]] framing — democratizing scientific knowledge across Basque, Lithuanian, French and German — is the paper's clearest and most developed contribution.
+> **Synthesis:** Agerri et al. (2026) describe CRITICS as a **project-description paper**, not an empirical study: it sets out the design of a three-year CHIST-ERA IV Cofund 2025 project that joins [[llm|LLM]]-based machine translation of scientific documents with the automated generation of science teaching materials and critical-question-based feedback. The stated problem is linguistic: most research articles and advanced teaching resources exist almost exclusively in English or other high-resource languages, which restricts [[science-education|science education]] and [[critical-thinking|critical thinking]] development for students and teachers working in low-resource languages such as Basque. The proposed system has three components — a terminologically precise document-level translation system, a Teaching and [[pedagogical-patterns|Learning Sequence]] generator that derives structured lessons from translated literature via argumentation graphs, and an LLM-based automatic assessor that generates critical questions and textual [[feedback|feedback]] aligned to learning goals — all wired into a continuous improvement loop where [[assessment|assessment]] feeds back into translation quality and resource development. Crucially, the paper reports no results: it presents objectives, work packages, planned data sources and evaluation methodology, with validation planned at TRL 5 involving domain experts, so any claim about effect on student learning remains prospective. The consortium's [[regulation|regulatory]] and [[equity-in-ai-education|equity]] framing — democratizing scientific knowledge across Basque, Lithuanian, French, and German — is the paper's clearest and most developed contribution.
 
 ## Key Findings
 

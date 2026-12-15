@@ -1,7 +1,7 @@
 ---
 title: "Putting AI to the Test: Evidence from a Large-Scale RCT in Rural China"
 created: "2026-11-24T09:00:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 published: "2026-11-24"
 type: article
 authors: ["Yue Ma", "Tianli Feng", "Robert Fairlie", "Chengfang Liu", "Prashant Loyalka", "Scott Rozelle", "Xinwu Zhang"]
@@ -25,12 +25,16 @@ ai_assist:
     role: drafting
     date: "2026-11-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 
 ---
 
-> **Synthesis:** Ma, Feng, Fairlie, Liu, Loyalka, Rozelle and Zhang (2026) randomly assigned 8,647 [[primary-education|primary]] school students in 315 classes across 105 rural Chinese schools to one of three arms: an AI-driven adaptive computer-assisted learning program, a matched non-adaptive version, or no CAL at all. Over 11 weeks and 80 minutes per week, the AI arm produced no significant math gains against either comparison. The difference against regular CAL was -0.037 standard deviations and against pure control -0.036 standard deviations with a standard error of 0.027, precise enough to rule out anything larger than a very small positive effect. There was no positive effect in any baseline ability tercile, while regular CAL modestly helped middle-tercile students.
+> **Synthesis:** Ma, Feng, Fairlie, Liu, Loyalka, Rozelle, and Zhang (2026) randomly assigned 8,647 [[primary-education|primary]] school students in rural Chinese schools to one of three arms: an AI-driven adaptive computer-assisted learning program, a matched non-adaptive version, or no CAL at all. Over 11 weeks and 80 minutes per week, the AI arm produced no significant math gains against either comparison. The difference against regular CAL was -0.037 standard deviations and against pure control -0.036, precise enough to rule out anything larger than a very small positive effect. There was no positive effect in any baseline ability tercile, while regular CAL modestly helped middle-tercile students.
 
 *[[rct|Randomized controlled trial]] registered at the AEA RCT Registry (AEARCTR-0007888). Grades 4 to 6 in 105 rural primary schools in Sichuan Province, China, March to June 2021. Math achievement z-scored on the control group mean and standard deviation; minimum detectable effect size 0.10 SD for each pairwise comparison.*
 

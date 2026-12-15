@@ -1,7 +1,7 @@
 ---
 title: "LearnAdapt Praxis: Controlled AI Assistance and Evidence Traces for Adult Workplace Learning"
 created: "2026-10-05T09:50:49-04:00"
-updated: "2026-10-05T10:00:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/learnadapt-praxis-adult-workplace-learning-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A useful AI-generated workplace artifact is not, by itself, evidence that its user can explain or reproduce the reasoning behind it. Kadir presents LearnAdapt Praxis, a five-stage learning workspace — Frame, Learn, Build, Validate and Transfer — that keeps assisted work separate from an independent transfer attempt. During active transfer, project-level server controls withdraw coaching, earlier draft access, and learner export; versioned specifications, validation observations, and a separate transfer response preserve inspectable evidence. A reproducibly scripted rehearsal ran 120 serial project episodes across three fictional workplace contexts and four injected provider conditions, and all 3,990 recorded checks met their specified expectations, producing 240 specification versions and 1,200 activity events with 60 retained hints. Separate authentication regressions found and fixed a real session-expiry defect. The report is explicit that this verifies engineering properties only: it does not establish [[learning-gains|learning gains]], model-output quality, unaided assessment validity, population [[usability-research|usability]] or production capacity.
+> **Synthesis:** Kadir (2026) argues that a useful AI-generated workplace artifact is not, by itself, evidence that its user can explain or reproduce the reasoning behind it. The paper presents LearnAdapt Praxis, a five-stage learning workspace — Frame, Learn, Build, Validate, and Transfer — that keeps assisted work separate from an independent transfer attempt. During active transfer, project-level server controls withdraw coaching, earlier draft access, and learner export; versioned specifications, validation observations, and a separate transfer response preserve inspectable evidence. A reproducibly scripted rehearsal ran 120 serial project episodes across three fictional workplace contexts and four injected provider conditions, and all 3,990 recorded checks met their specified expectations. Separate authentication regressions found and fixed a real session-expiry defect. The report is explicit that this verifies engineering properties only: it does not establish [[learning-gains|learning gains]], model-output quality, unaided assessment validity, population [[usability-research|usability]] or production capacity.
 
 ## Key Findings
 1. **The workflow boundaries held under scripted test.** All 120 episodes completed the authorized path and all 3,990 nested checks met their specified expectations with zero unexpected failures.

@@ -1,7 +1,7 @@
 ---
 title: "A Didactic Analysis of the Design of Geometry Tasks Using Generative Artificial Intelligence by Prospective Primary School Teachers"
 created: "2026-10-29T09:15:13-04:00"
-updated: "2026-10-29T10:34:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 authors: ["Ledezma, C.", "Valderrama, N.", "Díez-Palomar, J."]
 published: "2026-10-26"
@@ -27,9 +27,13 @@ ai_assist:
     role: drafting
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Ledezma, Valderrama and Díez-Palomar (2026) analyze what 13 prospective primary school teachers at a Spanish [[higher-ed|university]] prioritized when designing geometry tasks with [[generative-ai|generative AI]], coding 158 text units from their written reports and their chat logs against the Didactic Suitability Criteria and six indicators of task-instruction quality. The three groups reached for epistemic and cognitive goals — rich mathematical processes, representative objects, high cognitive demand — and attached them to interactional, mediational and ecological concerns such as cooperative work, [[teacher-role|teacher]] mediation, manipulatives and real-life contexts. The tool proved genuinely useful for broadening ideas and sequencing activities and unreliable in the same breath: it produced formulaic and ambiguous output, and in one exchange a stated scale that was arithmetically wrong (4 real meters drawn as 8 centimeters described as 1 m = 4 cm, where the correspondence is 1:50). The study's practical finding is that intentions for [[agency|autonomy]] and argumentation frequently failed to reach the task instructions students would actually read.
+> **Synthesis:** Ledezma, Valderrama, and Díez-Palomar (2026) analyze what 13 prospective primary school teachers at a Spanish [[higher-ed|university]] prioritized when designing geometry tasks with [[generative-ai|generative AI]], coding 158 text units from their written reports and their chat logs against the Didactic Suitability Criteria and six indicators of task-instruction quality. The three groups reached for epistemic and cognitive goals — rich mathematical processes, representative objects, high cognitive demand — and attached them to interactional, mediational and ecological concerns such as cooperative work, [[teacher-role|teacher]] mediation, manipulatives and real-life contexts. The tool proved genuinely useful for broadening ideas and sequencing activities and unreliable in the same breath: it produced formulaic and ambiguous output, and in one exchange a stated scale that was arithmetically wrong. The study's practical finding is that intentions for [[agency|autonomy]] and argumentation frequently failed to reach the task instructions students would actually read.
 
 ## Key Findings
 

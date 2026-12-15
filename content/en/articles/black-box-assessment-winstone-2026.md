@@ -1,7 +1,7 @@
 ---
 title: "Black Box Assessment: Rethinking Integrity and Learning for a Time of Generative AI"
 created: "2026-11-12T15:05:00-05:00"
-updated: "2026-11-12T15:05:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/black-box-assessment-winstone-2026.md']
 source_url: "https://doi.org/10.1080/02602938.2026.2661365"
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation]
 ---
 
-> **Synthesis:** Winstone, Gravett and Elkington treat the [[generative-ai|GenAI]] assessment problem as a wicked problem in Rittel and Webber's sense — no correct solution, no stable problem space, trade-offs everywhere — and argue that the sector's dominant responses are *discursive* rather than *structural*: traffic-light systems, declarations and permitted-use rules tell students what is allowed without changing the task. Their alternative, Black Box Assessment, keeps the task and changes what is assessed, requiring students to submit "windows" into the process — drafts, logs, reflections, records of GenAI use — and rewriting learning outcomes and [[rubrics|rubrics]] so that error, revision and cognitive change earn credit. The paper is a conceptual blueprint: it reports no data, no pilot and no outcome, and it says so. Its contribution is the design argument and the four principles behind it.
+> **Synthesis:** Winstone, Gravett, and Elkington treat the [[generative-ai|GenAI]] assessment problem as a wicked problem in Rittel and Webber's sense — no correct solution, no stable problem space, trade-offs everywhere — and argue that the sector's dominant responses are *discursive* rather than *structural*: traffic-light systems, declarations and permitted-use rules tell students what is allowed without changing the task. Their alternative, Black Box Assessment, keeps the task and changes what is assessed, requiring students to submit "windows" into the process — drafts, logs, reflections, records of GenAI use — and rewriting learning outcomes and [[rubrics|rubrics]] so that error, revision and cognitive change earn credit. The paper is a conceptual blueprint: it reports no data, no pilot and no outcome, and it says so. Its contribution is the design argument and the four principles behind it.
 
 ## Why the usual answers do not hold
 
@@ -81,4 +85,4 @@ They also address the workload objection with a concrete arithmetic: a 2,500-wor
 
 ## Citation
 
-Winstone, N. E., Gravett, K., & Elkington, S. (2026). Black box assessment: Rethinking integrity and learning for a time of generative AI. *Assessment & Evaluation in Higher Education*. Advance online publication. https://doi.org/10.1080/02602938.2026.2661365
+Winstone, N. E., Gravett, K., & Elkington, S. (2026). [Black box assessment: Rethinking integrity and learning for a time of generative AI](https://doi.org/10.1080/02602938.2026.2661365). *Assessment & Evaluation in Higher Education*. Advance online publication.

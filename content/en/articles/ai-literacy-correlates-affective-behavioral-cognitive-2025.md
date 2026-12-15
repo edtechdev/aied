@@ -2,7 +2,7 @@
 title: "How AI literacy correlates with affective, behavioral, cognitive and contextual variables: A systematic review"
 doi: "10.1016/j.caeai.2025.100493"
 created: "2026-09-21T12:17:00-04:00"
-updated: "2026-09-21T12:17:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development]
 pedagogy: [motivation, self-efficacy, anxiety-and-stress]
@@ -14,22 +14,27 @@ level: [k 12, higher ed]
 confidence: high
 sources: ['raw/papers/ai-literacy-correlates-affective-behavioral-cognitive-2025.md']
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Bewersdorff, Nerdel and Zhai synthesize the empirical evidence linking [[ai-literacy|AI literacy]] to surrounding variables, analyzing 31 studies that used six of the 15 instruments catalogued by Lintner (2024), covering 14 countries and a combined sample of N = 12,071. Structuring results with the affect, behavior, cognition framework extended by a background and surrounding category, they find consistently strong positive correlations with AI self-efficacy, positive AI attitudes, [[motivation|motivation]] and digital competencies, and negative correlations with [[anxiety-and-stress|AI anxiety]]. Demographic variables barely move the needle: age, gender and socio-economic status show weak or non-significant correlations. The decisive caveat is measurement. Self-assessment scales produced substantially stronger correlations than the single performance-based test, with AI self-efficacy correlating at r = .84 versus r = .26 after weighting, which the authors read as [[self-efficacy|self-efficacy]] and [[assessment-validity|assessment validity]] entanglement, and possible [[metacognition|metacognitive]] inflation, rather than as evidence about [[ai-literacy|AI literacy]] itself.
+> **Synthesis:** Bewersdorff, Nerdel, and Zhai synthesize the empirical evidence linking [[ai-literacy|AI literacy]] to surrounding variables across 31 studies covering 14 countries and a combined sample of N = 12,071. Structuring results with the affect, behavior, and cognition framework extended by a background and surrounding category, they find consistently strong positive correlations with AI self-efficacy, positive AI attitudes, [[motivation|motivation]], and digital competencies, and negative correlations with [[anxiety-and-stress|AI anxiety]]. Demographic variables barely move the needle: age, gender, and socio-economic status show weak or non-significant correlations. The decisive caveat is measurement. Self-assessment scales produced substantially stronger correlations than the single performance-based test, with AI self-efficacy correlating far more strongly after weighting, which the authors read as [[self-efficacy|self-efficacy]] and [[assessment-validity|assessment validity]] entanglement, and possible [[metacognition|metacognitive]] inflation, rather than as evidence about [[ai-literacy|AI literacy]] itself.
 
 ## Key Findings
 
-- Thirty-one studies from 29 publications and six AI literacy instruments spanned 14 countries with a combined sample of N = 12,071 (median 300, range 113 to 1,465).
-- Motivation in AI-supported learning correlated positively, from 0.350 up to 0.71, with the highest value reported among teachers.
-- AI anxiety correlated negatively with AI literacy, from −0.19 to −0.645, while positive AI attitudes (GAAIS) correlated 0.47 to 0.82 and negative attitudes up to −0.58.
-- AI self-efficacy and self-competency correlations ranged from 0.14 to 0.93, and digital literacy constructs from 0.21 to 0.85.
-- After Fisher's z weighting, self-assessment scales yielded AI self-efficacy r = .84 versus r = .26 for the performance-based test, and positive AI attitude r = .53 versus r = .20.
-- Age correlated weakly or non-significantly with AI literacy (mean ages 21.4 to 33.3 years), and socio-economic status correlated 0.081 (family) and −0.089 (student).
-- Intention to use AI correlated 0.21 to 0.54 among university students and 0.76 among teachers, but the performance-based test showed 0.00 with AI use.
+- Thirty-one studies from 29 publications and six AI literacy instruments spanned 14 countries with a combined sample of N = 12,071.
+- Motivation in AI-supported learning correlated positively with AI literacy, with the highest value reported among teachers.
+- AI anxiety correlated negatively with AI literacy, while positive AI attitudes (GAAIS) correlated positively and negative attitudes negatively.
+- AI self-efficacy, self-competency, and digital literacy constructs all correlated positively with AI literacy.
+- After Fisher's z weighting, self-assessment scales yielded much stronger correlations than the performance-based test for both AI self-efficacy and positive AI attitude.
+- Age correlated weakly or non-significantly with AI literacy, and socio-economic status showed near-zero correlations for family and student measures.
+- Intention to use AI correlated positively among university students and teachers, but the performance-based test showed no relationship with AI use.
 
 ## How the Review Was Built
 
-The review follows [[meta-analysis-systematic-review|PRISMA]] 2020, with identification and screening done by the authors without AI screening tools. It starts from Lintner's (2024) evaluation of 16 AI literacy instruments and retains 15 candidates. A Google Scholar "Cited by" search on February 3 and 4, 2025 returned 982 publications; duplicates left 698, non-English exclusion left 576, review exclusion 544, abstract access 489, and empirical-data restriction 359. Requiring correlations with a full AI literacy score, not subscales, narrowed this to 29 publications reporting 31 studies. Variables were grouped by systematic content analysis into affective, behavioral, cognitive and background or surrounding categories. The self-assessment versus performance-based comparison covered three variables and used Fisher's z transformation weighted by study sample sizes.
+The review follows [[meta-analysis-systematic-review|PRISMA]] 2020, with identification and screening done by the authors without AI screening tools. It starts from Lintner's (2024) evaluation of 16 AI literacy instruments and retains 15 candidates. A Google Scholar "Cited by" search in early February 2025 returned 982 publications; successive exclusions for duplicates, language, reviews, abstract access, and data availability narrowed this to 29 publications reporting 31 studies. Requiring correlations with a full AI literacy score, not subscales, ensured only comparable studies were retained. Variables were grouped by systematic content analysis into affective, behavioral, cognitive, and background or surrounding categories. The self-assessment versus performance-based comparison covered three variables and used Fisher's z transformation weighted by study sample sizes.
 
 ## What Correlates With AI Literacy
 

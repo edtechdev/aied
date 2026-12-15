@@ -1,7 +1,7 @@
 ---
 title: "How Does Turning to AI for Companionship Predict Loneliness and Vice Versa?"
 created: "2026-11-11T15:51:59-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2026"
 doi: "10.1177/09567976261427747"
@@ -25,9 +25,13 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Does turning to a chatbot for company make people lonelier, or do lonely people turn to chatbots? Folk and Dunn followed 2,149 adults in the United Kingdom, the United States, Canada and Australia across four surveys over a year, and the answer depended on how [[well-being|loneliness]] was measured. On a single item about feeling emotionally isolated, heavier [[conversational-ai|chatbot]] use predicted more isolation four months later, and isolation also predicted more use. On a twenty-item scale of social connection, feeling less connected predicted more later use, but use did not predict a later drop in connection. The authors treat these analyses as exploratory, so the pattern is a well-measured lead rather than a verdict on AI companionship.
+> **Synthesis:** Folk and Dunn (2026) ask whether turning to a chatbot for company makes people lonelier, or whether lonely people turn to chatbots. They followed 2,149 adults in the United Kingdom, the United States, Canada, and Australia across four surveys over a year, and the answer depended on how [[well-being|loneliness]] was measured. On a single item about feeling emotionally isolated, heavier [[conversational-ai|chatbot]] use predicted more isolation four months later, and isolation also predicted more use. On a twenty-item scale of social connection, feeling less connected predicted more later use, but use did not predict a later drop in connection. The authors treat these analyses as exploratory, so the pattern is a well-measured lead rather than a verdict on AI companionship.
 
 ## Key Findings
 

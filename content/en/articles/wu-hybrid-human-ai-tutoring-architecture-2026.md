@@ -1,7 +1,7 @@
 ---
 title: "The New Kid on the Tutoring Block: Definitions, Developments, and Future Directions for Hybrid Human-AI Tutoring"
 created: "2026-11-09T06:41:06-05:00"
-updated: "2026-11-09T06:41:06-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 page_kind: [framework]
 research_method: [position paper]
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [human-ai-collaboration, ai-education]
 pedagogy: [scaffolding, student-engagement]
@@ -28,7 +32,7 @@ ethics: [equity-in-ai-education, differential-effects-across-learner-groups, sus
 institutions: [educational-policy-ai]
 ---
 
-> **Synthesis:** Wu, Gurung, Koedinger and Thomas (2026) treat hybrid human-AI tutoring as a redesign of the division of labor in tutoring rather than a new kind of tool, and organize the field around an "iron triangle" of effectiveness, affordability and scalable reach. They distinguish four emerging architectures — AI-delivered with [[human-in-the-loop-ai|human review]] (Eedi + LearnLM), AI-delivered with human support (an AI literacy tutor; PLUS), alternating human and AI sessions (Saga Technology), and human-delivered with AI augmentation (Tutor CoPilot) — and show through five examples that similar overall levels of human involvement can conceal very different assignments of tutoring functions. The essay's evidence review is sobering: [[intelligent-tutoring|tutoring]] costs run from about \$1,022 to \$3,100 per student for human models against \$15 per student annually for Khanmigo, while only 20 of 800 papers on [[llm|LLM]]-based K–12 tutoring provided strong causal evidence and none did so in U.S. K–12 settings. The authors' conclusion is conditional: AI can make instructional functions abundant, but [[student-engagement|engagement]] and relationships remain the binding constraint, and the [[equity-in-ai-education|equity]] risk is tiered tutoring in which the least advantaged students receive the most AI and the least human attention.
+> **Synthesis:** Wu, Gurung, Koedinger, and Thomas (2026) treat hybrid human-AI tutoring as a redesign of the division of labor in tutoring rather than a new kind of tool, and organize the field around an "iron triangle" of effectiveness, affordability, and scalable reach. They distinguish four emerging architectures — AI-delivered with [[human-in-the-loop-ai|human review]] (Eedi + LearnLM), AI-delivered with human support (an AI literacy tutor; PLUS), alternating human and AI sessions (Saga Technology), and human-delivered with AI augmentation (Tutor CoPilot) — and show through five examples that similar overall levels of human involvement can conceal very different assignments of tutoring functions. The essay's evidence review is sobering: [[intelligent-tutoring|tutoring]] costs run far higher per student for human models than the annual cost of a commercial AI tutor such as Khanmigo, while only a small fraction of papers on [[llm|LLM]]-based K–12 tutoring provided strong causal evidence and none did so in U.S. K–12 settings. The authors' conclusion is conditional: AI can make instructional functions abundant, but [[student-engagement|engagement]] and relationships remain the binding constraint, and the [[equity-in-ai-education|equity]] risk is tiered tutoring in which the least advantaged students receive the most AI and the least human attention.
 
 ## Key Findings
 

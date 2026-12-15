@@ -1,7 +1,7 @@
 ---
 title: "The Contribution of Generative Artificial Intelligence as a Novice Learner to Students in the Learning by Teaching Model"
 created: "2026-09-25T21:06:17-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70299"
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This quasi-experimental study asks whether [[generative-ai|generative AI]] is more effective for learning as a novice learner than as a teacher. Sixty-eight [[teacher-education|preservice teachers]] at a Chinese teachers' university were divided into an experimental group (n=33) that explained the flipped classroom concept to a GAI novice learner (GAI-NL) built on Baidu's ERNIE 3.5, and a control group (n=35) that asked questions of a GAI teacher (GAI-T). The GAI-NL role used dialogue strategies such as Request for Explanation, Verification Reasoning and Opposing Perspective, sequenced along [[bloom-taxonomy|Bloom's taxonomy]] and routed by judgment nodes. The experimental group scored clearly higher on defining the flipped classroom and on its teaching activities, and generated more and higher-quality questions. [[self-efficacy|Self-efficacy]] and perceived usefulness were also higher, but planning and monitoring did not improve. Assigning GAI the student role, the authors argue, operationalizes [[learning-by-teaching|learning by teaching]] without the difficulty of finding a suitable peer.
+> **Synthesis:** Wang, Wang, Liu, and Cao (2026) asked whether [[generative-ai|generative AI]] is more effective for learning as a novice learner than as a teacher. Sixty-eight [[teacher-education|preservice teachers]] at a Chinese teachers' university were divided into an experimental group that explained the flipped classroom concept to a GAI novice learner (GAI-NL) built on Baidu's ERNIE 3.5, and a control group that asked questions of a GAI teacher (GAI-T). The GAI-NL role used dialogue strategies such as Request for Explanation, Verification Reasoning, and Opposing Perspective, sequenced along [[bloom-taxonomy|Bloom's taxonomy]] and routed by judgment nodes. The experimental group scored clearly higher on defining the flipped classroom and on its teaching activities, and generated more and higher-quality questions. [[self-efficacy|Self-efficacy]] and perceived usefulness were also higher, but planning and monitoring did not improve. Assigning GAI the student role, the authors argue, operationalizes [[learning-by-teaching|learning by teaching]] without the difficulty of finding a suitable peer.
 
 ## Key Findings
 
@@ -68,4 +72,4 @@ The authors explain the advantage through the mechanics of explanation: preparin
 
 ## Citation
 
-Wang, Haiyan; Wang, Congyao; Liu, Jiawen; Cao, Mei. (2026). *[The Contribution of Generative Artificial Intelligence as a Novice Learner to Students in the Learning by Teaching Model](https://doi.org/10.1002/jcal.70299)*. Journal of Computer Assisted Learning, 42, e70299. https://doi.org/10.1002/jcal.70299
+Wang, Haiyan; Wang, Congyao; Liu, Jiawen; Cao, Mei. (2026). [*The Contribution of Generative Artificial Intelligence as a Novice Learner to Students in the Learning by Teaching Model*](https://doi.org/10.1002/jcal.70299). Journal of Computer Assisted Learning, 42, e70299.

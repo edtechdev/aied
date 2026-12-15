@@ -1,7 +1,7 @@
 ---
 title: "Penny for Your Prompts: A Measurement Study of Contextual Leakage in AI Chat Platforms"
 created: "2026-10-28T09:21:54-04:00"
-updated: "2026-10-28T12:00:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 authors: ["Bekos, P.", "Tsouvalas, B.", "Nikiforakis, N.", "Polychronakis, M."]
 published: "2026-10-27"
@@ -27,17 +27,21 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Bekos, Tsouvalas, Nikiforakis and Polychronakis (2026) run the first large-scale measurement of contextual leakage in AI chatbots, auditing the web interfaces of 42 platforms — 25 general-purpose and 17 task-specific agents for education, health and legal advice — with network capture plus JavaScript-engine instrumentation that attributes each leak to the user action that caused it. They find that 21 platforms send conversation titles to third-party trackers and nine transmit verbatim prompts, and that 11 of the 13 leaking general-purpose platforms also hand over the registration email, turning an anonymous disclosure into a named record. The mechanism is unremarkable: trackers read the page title, which on a chatbot holds an auto-generated summary of what the user asked. Education platforms were the heaviest trackers in the sample, averaging roughly 367 tracker requests per platform with about 24 percent carrying user content. For anyone running a [[edtech-platform|course chatbot]], the finding moves [[privacy|privacy]] risk from the model provider to the analytics tag on the page.
+> **Synthesis:** Bekos, Tsouvalas, Nikiforakis, and Polychronakis (2026) run the first large-scale measurement of contextual leakage in AI chatbots, auditing the web interfaces of 42 platforms — general-purpose and task-specific agents for education, health, and legal advice — with network capture plus JavaScript-engine instrumentation that attributes each leak to the user action that caused it. They find that about half the platforms send conversation titles to third-party trackers and several transmit verbatim prompts, and that most leaking general-purpose platforms also hand over the registration email, turning an anonymous disclosure into a named record. The mechanism is unremarkable: trackers read the page title, which on a chatbot holds an auto-generated summary of what the user asked. Education platforms were the heaviest trackers in the sample, averaging hundreds of tracker requests per platform with roughly a quarter carrying user content. For anyone running a [[edtech-platform|course chatbot]], the finding moves [[privacy|privacy]] risk from the model provider to the analytics tag on the page.
 
 ## Key Findings
 
-1. **Leakage is systemic rather than exceptional.** 21 of 42 platforms sent conversation titles to at least one third-party tracker and nine sent the verbatim prompt; 13 of the 25 general-purpose platforms leaked a title.
-2. **Context usually arrives attached to identity.** 11 of the 13 leaking general-purpose platforms also sent the registration email to trackers, and on eight a single company received both signals.
-3. **Task-specific tutors leak as readily as general ones.** 8 of the 17 domain-specific platforms leaked titles and five leaked full prompts, and all eight also transmitted the user's email.
-4. **Education platforms tracked hardest in this sample.** Education averaged about 367 tracker requests per platform with 24 percent carrying user content, against 317 (9 percent) for legal and 124 (3 percent) for health.
-5. **One education platform drove most of the category's leakage.** SciSpace accounted for roughly 80 percent of education's leaking requests, so the category gap reflects individual platforms rather than the domain.
+1. **Leakage is systemic rather than exceptional.** Roughly half of the platforms sent conversation titles to at least one third-party tracker and several sent the verbatim prompt; more than half of the general-purpose platforms leaked a title.
+2. **Context usually arrives attached to identity.** Most of the leaking general-purpose platforms also sent the registration email to trackers, and on several a single company received both signals.
+3. **Task-specific tutors leak as readily as general ones.** Most domain-specific platforms leaked titles and several leaked full prompts, and all of those also transmitted the user's email.
+4. **Education platforms tracked hardest in this sample.** Education averaged about 367 tracker requests per platform with roughly a quarter carrying user content, far more than legal or health platforms.
+5. **One education platform drove most of the category's leakage.** SciSpace accounted for roughly four-fifths of education's leaking requests, so the category gap reflects individual platforms rather than the domain.
 6. **The capture mechanism is ordinary page metadata.** On eight of nine leaking platforms a script read the page title property; Meta Pixel instead queried the title element, and Microsoft Clarity walked the page text.
 7. **Privacy notices do not describe this collection.** Several platforms state that user data is not sold or shared for targeted advertising while advertising and analytics pixels on their interfaces collected conversational context.
 

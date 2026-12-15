@@ -1,7 +1,7 @@
 ---
 title: "A Stratified Multi-Rater Evaluation of LLM-Based Virtual Standardized Patients with a Deployed Data-Generation Platform"
 created: "2026-10-22T09:23:20-04:00"
-updated: "2026-10-22T09:26:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 pedagogy: [professional-training]
 technology: [llm, conversational-ai, pedagogical-agent, simulation]
@@ -20,14 +20,18 @@ ai_assist:
     role: drafting
     date: "2026-10-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Yi, Park and Kim tested whether [[llm|LLM]]-based virtual standardized patients can stand in for human standardized patients in OSCE-style history taking. Four backbones — GPT-4o, Claude 3.5 Sonnet, Llama-3.1 70B and HyperCLOVA X — answered the same 70 Korean-language student prompts across three cases (hematuria, fever in pregnancy, chronic cough), alongside a board-certified internist writing the utterance-aligned reference answers. Seventeen senior medical students scored the 350 responses double-blind and fully crossed on three sentence-level and six encounter-level Likert metrics, producing 7,480 ratings analyzed with a linear mixed-effects model stratified over an 11-category history-taking taxonomy. At the encounter level three models stayed within 0.5 Likert points of the expert on Comprehensibility, Consistency and [[hallucination-risk|Hallucination]]-freeness, and four of 24 source × metric contrasts were not statistically significant; Llama-3.1 70B fell significantly below the reference on all six. Stratification localized the failures to clinical reasoning, patient education, and a Korean negative-form penalty on Fluency.
+> **Synthesis:** Yi, Park, and Kim (2026) tested whether [[llm|LLM]]-based virtual standardized patients can stand in for human standardized patients in OSCE-style history taking. Four backbones — GPT-4o, Claude 3.5 Sonnet, Llama-3.1 70B, and HyperCLOVA X — answered the same Korean-language student prompts across three cases (hematuria, fever in pregnancy, chronic cough), alongside a board-certified internist writing the utterance-aligned reference answers. Seventeen senior medical students scored the responses double-blind and fully crossed on three sentence-level and six encounter-level Likert metrics, analyzed with a linear mixed-effects model stratified over a history-taking taxonomy. At the encounter level three models stayed within 0.5 Likert points of the expert on Comprehensibility, Consistency, and [[hallucination-risk|Hallucination]]-freeness, and four of 24 source × metric contrasts were not statistically significant; Llama-3.1 70B fell significantly below the reference on all six. Stratification localized the failures to clinical reasoning, patient education, and a Korean negative-form penalty on Fluency.
 
 ## Key Findings
 1. **Three of four models held within 0.5 Likert points of the expert reference on Comprehensibility, Consistency and Hallucination-freeness**, the three encounter metrics where [[simulation|virtual patient]] quality was most defensible.
-2. **Four of 24 source × metric contrasts were not statistically significant:** Hallucination-freeness in Claude 3.5 Sonnet and GPT-4o, Consistency in GPT-4o, and Engagement in HyperCLOVA X (-0.02 [-0.31, 0.27]).
-3. **Llama-3.1 70B fell significantly below the human reference on all six encounter metrics**, trailing every other source, with the largest gap on Coherence (-1.86 [-2.14, -1.59]).
+2. **Four of 24 source × metric contrasts were not statistically significant:** Hallucination-freeness in Claude 3.5 Sonnet and GPT-4o, Consistency in GPT-4o, and Engagement in HyperCLOVA X.
+3. **Llama-3.1 70B fell significantly below the human reference on all six encounter metrics**, trailing every other source, with the largest gap on Coherence.
 4. **Sentence-level factual alignment was nearly saturated:** pooled Accuracy stayed within 0.09 Likert points of the reference for all four models, while Fluency separated them from 4.91 (human) to 3.69 (Llama-3.1 70B).
 5. **Weakness concentrated in Clinical reasoning and Patient education**, the categories requiring synthesis across the prior dialogue rather than symptom recall; Llama-3.1 70B exceeded 1 Likert point below the reference on Fluency on those and on Greeting & ID check.
 6. **A Korean negative-form penalty appeared on Fluency:** the extra drop from affirmative to negative-polarity questions was 0.149 [-0.286, -0.011] for Llama-3.1 70B, the only interval excluding zero, and it did not track Korean-language ability.
@@ -35,11 +39,11 @@ ai_assist:
 
 ## Four backbones against one expert reference
 
-The three scenarios — hematuria, fever in a pregnant patient, chronic cough — came from the Korean OSCE/CPX training guide and were refined by a board-certified internal medicine faculty member with thirteen years of experience in clinical skills assessment. Seventy input prompts (23 hematuria, 23 fever, 24 cough) were sampled from authentic transcripts of prior cohorts at the same school, then tagged on two axes: an 11-category history-taking taxonomy grounded in AMEE Guide No. 81, and a three-level linguistic-form label (affirmative, negative, open-ended). Each [[simulation|virtual patient]] was built by persona injection, one six-field system prompt of 700–900 Korean characters instantiated per case, with inference held constant at temperature 0.7, top-p 0.95 and a 1,024-token cap. Five sources — the four models and the expert, writing without sight of model outputs — produced 350 responses. Seventeen senior medical students (mean age 24.8 ± 1.9 years; 5 women [29.4%]) scored them after a 60-minute calibration session, asynchronously over four weeks.
+The three scenarios — hematuria, fever in a pregnant patient, chronic cough — came from the Korean OSCE/CPX training guide and were refined by a board-certified internal medicine faculty member with thirteen years of experience in clinical skills assessment. Seventy input prompts were sampled from authentic transcripts of prior cohorts at the same school, then tagged on two axes: an 11-category history-taking taxonomy grounded in AMEE Guide No. 81, and a three-level linguistic-form label (affirmative, negative, open-ended). Each [[simulation|virtual patient]] was built by persona injection, one six-field system prompt instantiated per case, with inference settings held constant. Five sources — the four models and the expert, writing without sight of model outputs — produced the responses. Seventeen senior medical students scored them after a calibration session, asynchronously over four weeks.
 
 ## Encounter-level gaps and the four null results
 
-The human reference led on all six encounter metrics: 4.84 on Comprehensibility, 4.49 on Hallucination-freeness, 4.80 on Coherence, 4.75 on Consistency, 4.18 on Engagement and 4.61 on Overall Satisfaction. Claude 3.5 Sonnet, GPT-4o and HyperCLOVA X clustered below it — GPT-4o at 4.59 on Comprehensibility, Claude 3.5 Sonnet at 4.39 on Consistency, HyperCLOVA X at 4.02 on Hallucination-freeness — and the abstract reports the three falling 0.08 to 0.47 Likert points below the reference on those metrics. What matters for an adoption decision is where the intervals cross zero, and in four cells they did. Llama-3.1 70B was the exception in kind rather than degree: it trailed every other source on all six metrics, reaching 2.94 on Coherence and 2.71 on Overall Satisfaction against 4.80 and 4.61 for the expert, an additional 1.5–2 point spread below the reference. Sentence-level scores were higher and more compressed, and the Fluency ordering anticipated the encounter-level Coherence ordering.
+The human reference led on all six encounter metrics, scoring between 4.18 and 4.84. Claude 3.5 Sonnet, GPT-4o, and HyperCLOVA X clustered below it, and the abstract reports the three falling 0.08 to 0.47 Likert points below the reference on those metrics. What matters for an adoption decision is where the intervals cross zero, and in four cells they did. Llama-3.1 70B was the exception in kind rather than degree: it trailed every other source on all six metrics by a wide margin. Sentence-level scores were higher and more compressed, and the Fluency ordering anticipated the encounter-level Coherence ordering.
 
 ## What stratification surfaced
 

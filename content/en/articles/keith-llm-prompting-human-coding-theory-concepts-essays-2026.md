@@ -1,7 +1,7 @@
 ---
 title: "Comparing Zero-Shot Large Language Model Prompting with Human Coding of Theory Concepts in Student Essays"
 created: "2026-11-05T20:00:00-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/keith-llm-prompting-human-coding-theory-concepts-essays-2026.md']
 confidence: high
@@ -17,10 +17,14 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Keith, Pavlik, Stives and Kerr compare human coding of theory concepts in college student essays with [[llm|large language model]] coding across four models, five zero-shot prompt variants, and three coding dimensions. In a secondary analysis of 67 pre-AI essays from two undergraduate criminological theory courses, the choice of model mattered far more than the wording of the prompt: Claude Sonnet 4 came closest to human coding while GPT-4.1 Mini lagged on correlation, error, and bias. [[prompt-engineering|Prompt variations]] had little overall effect, and every model agreed with humans best on the simplest judgment — whether a concept was listed — while error and positive bias climbed sharply when judging whether definitions were correct.
+> **Synthesis:** Keith, Pavlik, Stives, and Kerr compare human coding of theory concepts in college student essays with [[llm|large language model]] coding across four models, five zero-shot prompt variants, and three coding dimensions. In a secondary analysis of 67 pre-AI essays from two undergraduate criminological theory courses, the choice of model mattered far more than the wording of the prompt: Claude Sonnet 4 came closest to human coding while GPT-4.1 Mini lagged on correlation, error, and bias. [[prompt-engineering|Prompt variations]] had little overall effect, and every model agreed with humans best on the simplest judgment — whether a concept was listed — while error and positive bias climbed sharply when judging whether definitions were correct.
 
 ## Key Findings
 
@@ -32,23 +36,23 @@ reviewed_by: [editor]
 
 ## The corpus and the design
 
-The essays came from two Criminological Theory courses at a large southeastern public university, completed in Fall 2014 and Spring 2015, before AI tools existed. The analytic sample holds 39 students who wrote 67 papers: 33 papers on an assignment pairing social control theory with self-control theory, and 34 on one pairing deterrence theory with rational choice theory; 22 students completed both papers. A four-person team built the codebook from the course readings, and each paper was coded on three dimensions per concept: whether the student listed the concept, attempted a definition, or defined it correctly.
+The essays came from two Criminological Theory courses at a large southeastern public university, completed before AI tools existed. The analytic sample holds 39 students who wrote 67 papers across two assignments, one pairing social control theory with self-control theory and the other pairing deterrence theory with rational choice theory. A four-person team built the codebook from the course readings, and each paper was coded on three dimensions per concept: whether the student listed the concept, attempted a definition, or defined it correctly.
 
-Four closed-source models were prompted — ChatGPT-4.1 Mini, ChatGPT-4.1 Full, Gemini 2.5 Pro, and Claude Sonnet 4 — with five zero-shot prompts per model: a bare zero-shot prompt plus variants adding a persona, the theory authors' names, a concept definition, or detailed coding instructions. Each prompt ended by demanding a binary 1 or 0 answer, and temperature was set to 0. This produced 60,060 prompts, collapsed to 8,040 data rows across 240 design cells (4 models × 5 prompts × 3 dimensions × 4 theories). Rather than a single agreement statistic, the authors report Pearson correlations (Fisher-Z transformed), absolute error modeled with binomial regression, and normalized signed bias, since the three metrics separate rank-order agreement, disagreement magnitude, and systematic over- or under-identification. The prompting code was released publicly (imrryr/LLM-queries).
+Four closed-source models were prompted — ChatGPT-4.1 Mini, ChatGPT-4.1 Full, Gemini 2.5 Pro, and Claude Sonnet 4 — with five zero-shot prompts per model: a bare zero-shot prompt plus variants adding a persona, the theory authors' names, a concept definition, or detailed coding instructions. Each prompt ended by demanding a binary answer, and temperature was set to zero. This produced tens of thousands of prompts, collapsed into thousands of data rows across the full model-by-prompt-by-dimension-by-theory design. Rather than a single agreement statistic, the authors report Pearson correlations (Fisher-Z transformed), absolute error modeled with binomial regression, and normalized signed bias, since the three metrics separate rank-order agreement, disagreement magnitude, and systematic over- or under-identification. The prompting code was released publicly (imrryr/LLM-queries).
 
 ## Model choice outweighs prompt design
 
-The correlation regression accounted for substantial variance (R² = .63, adjusted R² = .57). Coding dimension (partial η² = .39) and theory (partial η² = .39) were the strongest factors, with the LLM next (partial η² = .19, F = 15.91, p < .001) and prompt type nonsignificant (F = 1.77, p = 0.136). The prompt-by-dimension interaction was significant (F = 2.58, p = 0.010) but small (partial η² = .09). Correlations ordered the models into tiers: Claude Sonnet 4 and GPT-4.1 Full sat together (Δz = 0.02, p = .88), Gemini 2.5 Pro trailed GPT-4.1 Full (Δz = 0.10, p = .015), and GPT-4.1 Mini stood alone at the bottom.
+The correlation regression accounted for substantial variance. Coding dimension and theory were the strongest factors, with the LLM next and prompt type nonsignificant; the prompt-by-dimension interaction was significant but small. Correlations ordered the models into tiers: Claude Sonnet 4 and GPT-4.1 Full sat together, Gemini 2.5 Pro trailed GPT-4.1 Full, and GPT-4.1 Mini stood alone at the bottom.
 
-The error model told the same story with sharpened stakes. The LLM factor explained 0.057 deviance (χ² = 979.10), the dimension 0.101 (χ² = 1750.46), and theory 0.084 (χ² = 1448.43), with fixed-effect McFadden R² = .157 and fixed-plus-random R² = .192. Estimated per-concept error probabilities ran from .13 (Claude Sonnet 4) through .15 (GPT-4.1 Full), .20 (Gemini 2.5 Pro), to .26 (GPT-4.1 Mini). In the bias model, Claude Sonnet 4 sat essentially unbiased (−0.03) while GPT-4.1 Mini was the most biased at 0.23, and the LLM factor again dominated (F = 578.36, partial η² = .178; marginal R² = 0.3594, conditional R² = 0.463).
+The error model told the same story with sharpened stakes. Model, dimension and theory each explained deviance, with fixed-effect and fixed-plus-random models accounting for modest variance. Estimated per-concept error probabilities rose from Claude Sonnet 4 through GPT-4.1 Full and Gemini 2.5 Pro to GPT-4.1 Mini. In the bias model, Claude Sonnet 4 sat essentially unbiased while GPT-4.1 Mini was the most biased, and the LLM factor again dominated.
 
-Cost did not track quality. Gemini 2.5 Pro, the priciest run at \$178.13 for 43.5 million tokens (its reasoning output billed heavily), finished behind GPT-4.1 Full, which cost \$56.77 for 28.3 million tokens, while Claude Sonnet 4 cost \$169.18 for 35.9 million tokens and performed best overall. GPT-4.1 Mini was cheapest at \$11.34 for 28.3 million tokens and worst on every metric.
+Cost did not track quality. Gemini 2.5 Pro, the priciest run, finished behind GPT-4.1 Full, while Claude Sonnet 4 cost slightly less than Gemini and performed best overall. GPT-4.1 Mini was cheapest and worst on every metric.
 
 ## Where prompts help and where they hurt
 
-Prompt effects were subtle but patterned. Every model was strongest at listing judgments (Δz = 0.15 over defining, Δz = 0.33 over correctly defining, both p < .001) and weakest when a definition had to be judged correct. Adding information rarely bought accuracy: the definition prompts could hurt performance precisely where a definition was required, and neither instruction nor definition prompts helped the listing task. In the error analysis, definition and instruction variants lowered errors for correct-definition judgments but impaired detection of listing relative to other prompt categories, echoing the interaction pattern in correlations.
+Prompt effects were subtle but patterned. Every model was strongest at listing judgments and weakest when a definition had to be judged correct. Adding information rarely bought accuracy: the definition prompts could hurt performance precisely where a definition was required, and neither instruction nor definition prompts helped the listing task. In the error analysis, definition and instruction variants lowered errors for correct-definition judgments but impaired detection of listing relative to other prompt categories, echoing the interaction pattern in correlations.
 
-The bias gradient made the failure mode concrete. Correctly defining carried the largest bias (0.254), followed by defining (0.071) and listing (0.027), all pairwise differences significant. Prompt condition also shifted bias: zero-shot instructions (0.157) and plain zero-shot (0.142) produced the most over-identification, while zero-shot with the authors' names (0.092) and with a definition (0.079) produced the least. The authors interpret this as models "seeing" concepts everywhere once given loose instructions, and as evidence that for well-defined binary tasks zero-shot prompts can reach high agreement — provided the model is chosen well.
+The bias gradient made the failure mode concrete. Correctly defining carried the largest bias, followed by defining and by listing, all pairwise differences significant. Prompt condition also shifted bias: zero-shot instructions and plain zero-shot produced the most over-identification, while zero-shot with the authors' names and with a definition produced the least. The authors interpret this as models "seeing" concepts everywhere once given loose instructions, and as evidence that for well-defined binary tasks zero-shot prompts can reach high agreement — provided the model is chosen well.
 
 ## What this means for practice
 
@@ -67,4 +71,4 @@ The bias gradient made the failure mode concrete. Correctly defining carried the
 
 ## Citation
 
-Keith, S., Pavlik, P. I., Stives, K. L., & Kerr, L. J. (2026). Comparing Zero-Shot Large Language Model Prompting with Human Coding of Theory Concepts in Student Essays. *Journal of Educational Data Mining*, 18(1), 286-317.
+Keith, S., Pavlik, P. I., Stives, K. L., and Kerr, L. J. (2026). [Comparing Zero-Shot Large Language Model Prompting with Human Coding of Theory Concepts in Student Essays](https://doi.org/10.5281/zenodo.19443160). *Journal of Educational Data Mining*, 18(1), 286-317.

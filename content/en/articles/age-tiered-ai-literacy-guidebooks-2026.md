@@ -2,7 +2,7 @@
 title: "Measuring Acceptance of Age-Tiered AI Literacy Guidebooks: A Developmentally Informed Study of K-12 Students and Teachers"
 doi: "10.1016/j.caeai.2026.100661"
 created: "2026-09-13T11:05:00-04:00"
-updated: "2026-09-19T06:55:23-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [ai-literacy, curriculum-design, teacher-role]
 technology: [adaptive-learning, generative-ai, technology-acceptance-model]
@@ -16,9 +16,14 @@ level: [primary education, secondary, k 12]
 page_kind: [framework]
 sources: ['raw/papers/age-tiered-ai-literacy-guidebooks-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Wang, Chuang and Wu (2026) evaluate the reception of an age-tiered AI literacy resource, the AI Learning Application Guidebook, built for Taiwan's K-12 system in two editions: an Elementary edition for learners aged 9 to 12 with scaffolded, platform-based, non-generative activities, and an Advanced edition for learners aged 13 to 18 with authentic applications, ethical reasoning and supervised [[generative-ai|generative AI]] use. In a single post-exposure survey of 831 participants (794 students and 37 teachers), split-sample factor analysis supports a four-factor [[technology-acceptance-model|acceptance]] structure of Performance Expectancy, Effort Expectancy, Perceived Playfulness and Behavioral Intention, with measurement invariance holding across the two student editions while [[teacher-role|teacher]] data remain exploratory. The Elementary cohort reported significantly higher levels on all four constructs than the Advanced cohort, and perceived playfulness was the strongest correlate of behavioral intention in both groups. The authors are unusually blunt about the limits: the study measures short-term acceptance of [[ai-literacy|AI literacy]] materials after roughly 30 minutes of exposure, not [[learning-gains|learning gains]], ethical competence or actual use.
+> **Synthesis:** Wang, Chuang, and Wu (2026) evaluate the reception of an age-tiered AI literacy resource, the AI Learning Application Guidebook, built for Taiwan's school system in two editions: an Elementary edition for younger learners with scaffolded, platform-based, non-generative activities, and an Advanced edition for older learners with authentic applications, ethical reasoning, and supervised [[generative-ai|generative AI]] use. In a single post-exposure survey of 831 participants (students and teachers), split-sample factor analysis supports a four-factor [[technology-acceptance-model|acceptance]] structure of Performance Expectancy, Effort Expectancy, Perceived Playfulness, and Behavioral Intention, with measurement invariance holding across the two student editions while [[teacher-role|teacher]] data remain exploratory. The Elementary cohort reported significantly higher levels on all four constructs than the Advanced cohort, and perceived playfulness was the strongest correlate of behavioral intention in both groups. The authors are unusually blunt about the limits: the study measures short-term acceptance of [[ai-literacy|AI literacy]] materials after roughly 30 minutes of exposure, not [[learning-gains|learning gains]], ethical competence or actual use.
 
 ## Key Findings
 

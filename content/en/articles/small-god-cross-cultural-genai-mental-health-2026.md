@@ -1,7 +1,7 @@
 ---
 title: "“It feels like a small God”: A thematic analysis of cross-cultural imaginations of generative AI among users seeking emotional and mental health support"
 created: "2026-09-18T13:40:00-04:00"
-updated: "2026-09-24T12:21:53-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 pedagogy: [social-emotional-learning, well-being]
 technology: [conversational-ai, llm, generative-ai]
@@ -13,18 +13,23 @@ audience: [researchers, instructors, learners]
 page_kind: [evaluation]
 sources: ['raw/papers/small-god-cross-cultural-genai-mental-health-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Xiang, Bassey and Luo asked repeat users of [[generative-ai|generative AI]] for emotional and [[well-being|mental health]] support one open question: "What would ChatGPT be like in your imagination?" From 4,387 Prolific respondents screened in April 2024, 270 people across 29 countries answered, 38% of them South African, 27% with at least one mental health diagnosis. [[qualitative-research|Thematic analysis]] produced two meta-themes: an ontological identity, the "what" GenAI is imagined to be, with 11 subthemes across four quadrants; and a functional characterization, the "how" it is described, with 14 subthemes under looking, feeling, knowing, doing and relating. Imaginations ran from server racks to "a small god." A post-hoc count found 33% imagining human characters, 26% anthropomorphic attributes and 15% an omniscient being, which the authors read as comfort and as a pathway to overtrust, dependence and bias wherever [[learners|learners]] turn to [[conversational-ai|chatbots]] for support.
+> **Synthesis:** Xiang, Bassey, and Luo asked repeat users of [[generative-ai|generative AI]] for emotional and [[well-being|mental health]] support one open question: "What would ChatGPT be like in your imagination?" From 4,387 Prolific respondents screened in 2024, 270 people across 29 countries answered, many of them South African and more than one in four with at least one mental health diagnosis. [[qualitative-research|Thematic analysis]] produced two meta-themes: an ontological identity, the "what" GenAI is imagined to be, with subthemes across four quadrants; and a functional characterization, the "how" it is described, with subthemes under looking, feeling, knowing, doing, and relating. Imaginations ran from server racks to "a small god." A post-hoc count found about a third imagining human characters, a quarter anthropomorphic attributes, and about one in seven an omniscient being, which the authors read as comfort and as a pathway to overtrust, dependence, and bias wherever [[learners|learners]] turn to [[conversational-ai|chatbots]] for support.
 
 ## Key Findings
 
-1. **A cross-cultural sample of existing users.** Of 4,387 people pre-screened on Prolific in April 2024, 270 repeat ChatGPT users for emotional support across 29 countries were analyzed, 38% South African.
-2. **The sample carried real mental health load.** Mean age was 30.06; 57.8% identified as female, 41% as Black, 52.2% as Christian; 27% reported a diagnosis and 58.2% had been in therapy.
+1. **A cross-cultural sample of existing users.** Of 4,387 people pre-screened on Prolific in 2024, 270 repeat ChatGPT users for emotional support across 29 countries were analyzed, many of them South African.
+2. **The sample carried real mental health load.** Mean age was about thirty; most identified as female, over four in ten as Black, and just over half as Christian; about a quarter reported a diagnosis and more than half had been in therapy.
 3. **Meta-theme one: ontological identity, 11 forms in four quadrants.** Crossing human and non-human with abstract and concrete axes yielded spiritual beings, mind-like presences, holograms, robots and fictional characters.
 4. **Meta-theme two: functional characterization, 14 attributes in five groups.** Looking, feeling, knowing, doing and relating covered appearance, emotion, supernatural cognition, competence, and the relational qualities of trust, integrity, independence and affability.
 5. **The spiritual register gave the paper its title.** One participant imagined "a small god that answers and gives direction to almost every question."
-6. **Post-hoc counts quantify the anthropomorphism.** 90 responses (33%) imagined a human character, 71 (26%) used anthropomorphic attributes and 40 (15%) described an omniscient being.
+6. **Post-hoc counts quantify the anthropomorphism.** About a third imagined a human character, a quarter used anthropomorphic attributes, and 15% described an omniscient being.
 
 ## How the data were collected and coded
 

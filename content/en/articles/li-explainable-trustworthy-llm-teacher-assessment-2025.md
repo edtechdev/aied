@@ -2,7 +2,7 @@
 title: "Towards trustworthy and explainable-by-design large language models for automated teacher assessment"
 doi: "10.3390/info16100882"
 created: "2026-09-18T05:10:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [human-ai-collaboration, teacher-role, teacher-ai-competency]
 pedagogy: [pedagogy, professional-training, scaffolding]
@@ -18,15 +18,20 @@ level: [k 12]
 audience: [researchers, faculty developers, assessment professionals]
 sources: ['raw/papers/li-explainable-trustworthy-llm-teacher-assessment-2025.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Li, Yang and Fang propose an explainable-by-design framework for automated [[teacher-role|teacher]] assessment that deliberately embeds [[trust|trust]] controls in the inference path instead of adding them afterwards. Three modules do the work: Dual-Lens Hierarchical Attention, where a global lens attends over curriculum standards and a local lens over [[discipline-specific-aied|subject-specific]] [[rubrics|rubric]] moves; Trust-Gated Inference, combining Monte Carlo dropout calibration with adversarial [[bias-mitigation|debiasing]]; and an On-the-Spot Explanation generator that is parameterized by the same fused representation and predicted score used to make the [[assessment|assessment]] decision. On TeacherEval-2023 the system reports 82.4% inter-rater consistency, an explanation credibility score of 0.78, a 1.8% fairness gap, and expected calibration error of 0.032, with attention-to-rubric alignment at 78% against 32% for the strongest baseline, and a 41% reduction in [[human-in-the-loop-ai|human review]] workload.
+> **Synthesis:** Li, Yang, and Fang propose an explainable-by-design framework for automated [[teacher-role|teacher]] assessment that deliberately embeds [[trust|trust]] controls in the inference path instead of adding them afterwards. Three modules do the work: Dual-Lens Hierarchical Attention, where a global lens attends over curriculum standards and a local lens over [[discipline-specific-aied|subject-specific]] [[rubrics|rubric]] moves; Trust-Gated Inference, combining Monte Carlo dropout calibration with adversarial [[bias-mitigation|debiasing]]; and an On-the-Spot Explanation generator that is parameterized by the same fused representation and predicted score used to make the [[assessment|assessment]] decision. On TeacherEval-2023 the system reports 82.4% inter-rater consistency, a 1.8% fairness gap, and a 41% reduction in [[human-in-the-loop-ai|human review]] workload, alongside an explanation credibility score and attention-to-rubric alignment well above the strongest baseline.
 
 ## Key Findings
 
 1. **Trust controls are built into the scoring path, not bolted on.** The authors frame the gap in the literature as three deficits: explanations that are post hoc and rarely curriculum-anchored, trust safeguards seldom integrated into inference, and thin robustness testing under classroom noise. Their answer is a single pipeline in which the fused attention vector feeds both the scorer and the explanation decoder, and uncertainty drives a reject-and-refer output when Monte Carlo dropout variance exceeds a learned threshold.
-2. **Agreement with expert raters beats every baseline tested.** On TeacherEval-2023 the framework reaches an Inter-rater Consistency Score (ICS) of 82.4%, against 78.4% for the Rubric-Aligned [[pedagogy|Pedagogical]] Transformer and under 76% for GPT-4 zero-shot, Instructor-LM and fine-tuned BERT.
-3. **Explainability is claimed as architectural, and tested three ways.** Attention-to-rubric alignment reaches 78.0% against 32.1% for BERT, 38.4% for Instructor-LM and 41.7% for GPT-4 zero-shot. Faithfulness is probed by counterfactual deletion of rubric-critical spans (measuring the resulting change in prediction and explanation drift) and by human ratings on a rubric-anchored checklist. The exact explanation-credibility score rises to 0.78, an increase of 0.31 over BERT-base.
+2. **Agreement with expert raters beats every baseline tested.** On TeacherEval-2023 the framework reaches an Inter-rater Consistency Score (ICS) of 82.4%, against 78.4% for the Rubric-Aligned [[pedagogy|Pedagogical]] Transformer and under 76% for zero-shot GPT, Instructor-LM and fine-tuned BERT.
+3. **Explainability is claimed as architectural, and tested three ways.** Attention-to-rubric alignment reaches 78.0% against 32.1% for BERT and 41.7% for GPT-4 zero-shot. Faithfulness is probed by counterfactual deletion of rubric-critical spans (measuring the resulting change in prediction and explanation drift) and by human ratings on a rubric-anchored checklist. The explanation-credibility score rises to 0.78 over BERT-base.
 4. **Fairness improves alongside accuracy rather than trading against it.** The adversarial debiasing term drives the fairness gap to 1.8%, against 6 to 8% for baselines, and ablating it raises the gap by 3.9 points; removing [[curriculum-design|curriculum alignment]] from the explanation generator also lowers explanation quality.
 5. **The system survives noise and domain shift, with reservations about calibration.** With 15% simulated ASR transcription errors the ICS falls only 4.1% relative, against drops above 12% for all baselines; transfer without [[llm-training-and-fine-tuning|fine-tuning]] retains nearly all source-domain ICS, but calibration error rises.
 6. **The efficiency trade-off is explicit.** Inference latency rises 18.3% over BERT because of Monte Carlo dropout and layered attention, a cost the authors justify by the 41% reduction in human review workload.

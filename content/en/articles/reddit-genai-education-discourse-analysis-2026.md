@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT vs Teachers vs Students: Large-Scale Analysis of Generative AI Discourse in Education Communities on Reddit"
 created: "2026-10-07T07:16:24-04:00"
-updated: "2026-10-07T07:40:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [teacher-role, reducing-ai-misuse]
 pedagogy: [anxiety-and-stress]
@@ -22,20 +22,23 @@ ai_assist:
     role: drafting
     date: "2026-10-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Yüce, Dai, Owens and Elmas (2026) analyzed 270,929 [[generative-ai|GenAI]]-related posts and comments from 26 education subreddits — [[higher-ed|higher education]], [[k-12|K-12]] teaching, and professional programs — covering November 2022 to April 2026. Topic modeling produced 17 themes that cluster into five groups, and the largest is [[academic-integrity|academic integrity]] at 37.1% of all AI-related records, with Misconduct Enforcement the single biggest theme at 12.1%. The discourse moves through three phases — a detection crisis, an enforcement surge, and a practical turn that begins in mid-2024 — and the authors' cross-role analysis shows where faculty and students actually meet: 17.4% of threads are mixed, and a third of that contact happens inside [[ai-detection|detection]] and enforcement disputes.
+> **Synthesis:** Yüce, Dai, Owens, and Elmas (2026) analyzed 270,929 [[generative-ai|GenAI]]-related posts and comments from 26 education subreddits — [[higher-ed|higher education]], [[k-12|school-level]] teaching, and professional programs — covering the period since ChatGPT's launch. Topic modeling produced themes that cluster into five groups, with [[academic-integrity|academic integrity]] the largest and Misconduct Enforcement the single biggest theme. The discourse moves through three phases — a detection crisis, an enforcement surge, and a practical turn — and the authors' cross-role analysis shows where faculty and students actually meet: about a sixth of threads are mixed, and a third of that contact happens inside [[ai-detection|detection]] and enforcement disputes.
 
 ## Key Findings
-
-1. **Integrity enforcement dominates the conversation.** The academic-integrity cluster accounts for 37.1% of AI-related records, and Misconduct Enforcement (12.1%) is the largest single theme, ahead of AI Detection & False Accusations (10.8%), Personal Misconduct Narratives (7.8%), and AI [[writing-education|Writing Quality]] & Evasion (6.4%).
-2. **The discourse ran through three phases.** A detection crisis from November 2022 to August 2023 (AI detection averaged 14.1% of records, peaking at 21.6% immediately after ChatGPT's launch) gave way to an enforcement surge from September 2023 to June 2024, when enforcement rose from an 8.8% mean to 12.5% and statistically drove the breakpoint.
-3. **A practical turn followed, and enforcement reasserted itself.** From July 2024 to April 2026, AI-Assisted Workflow gained 2.1 percentage points, Assessment Redesign 1.4, and Tool Selection 1.1, while AI Detection fell 4.4 — yet Misconduct Enforcement spiked to 15.1% in Q4 2024, at the start of the 2024–25 academic year.
+1. **Integrity enforcement dominates the conversation.** The academic-integrity cluster accounts for 37.1% of AI-related records, and Misconduct Enforcement is the largest single theme, ahead of AI Detection & False Accusations (10.8%) and AI [[writing-education|Writing Quality]] & Evasion.
+2. **The discourse ran through three phases.** A detection crisis from November 2022 to August 2023 gave way to an enforcement surge through June 2024, when enforcement rose and statistically drove the breakpoint.
+3. **A practical turn followed, and enforcement reasserted itself.** From July 2024 onward, AI-Assisted Workflow, Assessment Redesign, and Tool Selection gained share while AI Detection fell, yet Misconduct Enforcement spiked at the start of that academic year.
 4. **Negativity is what mobilises communities.** Sentiment and engagement moved in opposite directions: the more negative a theme's tone, the more comments it drew. Frontline AI Reactions had the most negative tone and 37.5 comments per post, more than double the corpus average of 16.2.
-5. **Faculty and students meet through conflict.** Of 67,682 threads, 11,804 (17.4%) are mixed-role; AI Detection & False Accusations hosts 2,228 of them (18.9%) and Misconduct Enforcement 1,587 — together 32.3% of all cross-role contact, against 1,244 threads of deliberative co-discussion.
-6. **Students initiate, faculty reply.** Students opened 68.4% of the 6,527 mixed threads with an identifiable root author; faculty produced more cross-role replies (17,904 edges to students versus 11,063 the other way), and genuinely two-way exchange occurs in only 22.9% of mixed threads.
-7. **Cross-role threads are longer and deeper.** Mixed threads run a median of 6 records against 3 for faculty-only and 2 for student-only threads, reach 2 comment levels rather than 1, and stay alive a median of 20.0 hours versus 9.5 and 4.9.
+5. **Faculty and students meet through conflict.** About a sixth of threads are mixed-role; AI Detection & False Accusations hosts the largest share of them and Misconduct Enforcement the next, together about a third of all cross-role contact.
+6. **Students initiate, faculty reply.** Students opened most mixed threads with an identifiable root author; faculty produced more cross-role replies, and genuinely two-way exchange occurs in under a quarter of mixed threads.
+7. **Cross-role threads are longer and deeper.** Mixed threads run longer than faculty-only or student-only threads, reach deeper comment levels, and stay alive far longer.
 
 ## What the corpus is and how it was labeled
 
@@ -57,7 +60,7 @@ Sentiment tracks that structure. Across the 13 themes with at least 90 mixed thr
 
 ## Community differences the aggregates hide
 
-The subreddit-level tables separate stakeholders who are often treated as one audience. r/Professors is the most faculty-voiced community in the corpus (90.6% faculty) and leads with Misconduct Enforcement at 22%; r/Teachers (80.0% faculty) distributes across frontline reactions, enforcement, and cognitive dependency, and is where concerns about eroding [[critical-thinking|critical thinking]] and writing skills concentrate. Student-facing university communities — r/UniUK, r/College, r/GradSchool — lead with AI detection (22–24%), driven by false-positive accusations and credential worries. Professional programs diverge by [[anxiety-and-stress|anxiety]] type: Career Anxiety dominates r/medicalschool (31%) and r/nursing (32%), while r/LawSchool splits between career anxiety and analytical deliberation (18% each). The authors also note the mix's limits: r/edtech discussion contains substantial promotional content from tool vendors, which shapes its Learning Quality, workflow, and tool-selection profile.
+The subreddit-level tables separate stakeholders who are often treated as one audience. r/Professors is the most faculty-voiced community in the corpus and leads with Misconduct Enforcement; r/Teachers distributes across frontline reactions, enforcement, and cognitive dependency, and is where concerns about eroding [[critical-thinking|critical thinking]] and writing skills concentrate. Student-facing university communities — r/UniUK, r/College, r/GradSchool — lead with AI detection, driven by false-positive accusations and credential worries. Professional programs diverge by [[anxiety-and-stress|anxiety]] type: Career Anxiety dominates r/medicalschool (31%) and r/nursing (32%), while r/LawSchool splits between career anxiety and analytical deliberation (18% each). The authors also note the mix's limits: r/edtech discussion contains substantial promotional content from tool vendors, which shapes its Learning Quality, workflow, and tool-selection profile.
 
 ## What this means for practice
 

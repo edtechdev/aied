@@ -1,7 +1,7 @@
 ---
 title: "Integrating Topic Modeling and LLM Prompt Engineering into a Human-driven Approach to Analyze Interview Transcripts"
 created: "2026-11-05T20:00:00-05:00"
-updated: "2026-11-06T13:58:13-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/ober-prompt-engineering-interview-transcripts-2026.md']
 confidence: medium
@@ -22,16 +22,19 @@ ai_assist:
     role: revision
     date: "2026-11-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Ober, Courey and Flor build a hybrid, [[human-in-the-loop-ai|human-in-the-loop]] framework that combines grounded human coding, topic modeling, and [[llm|LLM]] [[prompt-engineering|prompt engineering]] to analyze interview transcripts at scale, then demonstrate it on six semi-structured focus groups with 13 U.S. middle and high school teachers discussing how communication and digital literacy should be conceptualized and assessed in competency-based education. Two GPT-4 implementations, ChatGPT-4o and Copilot, labeled the data-derived topics with only minor differences — 33.3% of communication cluster labels and 43.8% of digital literacy labels were identical, with average cosine similarities between 0.835 and 0.880 — and no hallucinations surfaced under [[human-in-the-loop-ai|human review]]. The teachers framed communication as multimodal, digital literacy as a fluid skill, and both as difficult to assess in standardized formats. The study is an empirical demonstration of [[ai-assisted-educational-research|AI-assisted qualitative research]]: it documents the design, the sample, and the stability of machine-generated labels rather than comparing the framework against alternatives.
+> **Synthesis:** Ober, Courey, and Flor build a hybrid, [[human-in-the-loop-ai|human-in-the-loop]] framework that combines grounded human coding, topic modeling, and [[llm|LLM]] [[prompt-engineering|prompt engineering]] to analyze interview transcripts at scale, then demonstrate it on six semi-structured focus groups with 13 U.S. middle and high school teachers discussing how communication and digital literacy should be conceptualized and assessed in competency-based education. Two GPT-4 implementations, ChatGPT-4o and Copilot, labeled the data-derived topics with only minor differences — a substantial share of communication and digital literacy labels were identical, with average cosine similarities between 0.835 and 0.880 — and no hallucinations surfaced under [[human-in-the-loop-ai|human review]]. The teachers framed communication as multimodal, digital literacy as a fluid skill, and both as difficult to assess in standardized formats. The study is an empirical demonstration of [[ai-assisted-educational-research|AI-assisted qualitative research]]: it documents the design, the sample, and the stability of machine-generated labels rather than comparing the framework against alternatives.
 
 ## Key Findings
-
-1. **A three-strand framework held together across the full pipeline.** Preliminary human coding using grounded-theory approaches produced six high-level themes; SentenceBERT embeddings clustered by Affinity Propagation yielded 78 first-level clusters and 32 H-clusters for communication and 79 and 32 for digital literacy; LLM prompting generated labels for each cluster; and a final mapping step folded the data-derived codes into a refined codebook.
-2. **Human review removed talk that was not thematic.** 18 H-clusters for communication and 16 for digital literacy were dropped because they captured conversational filler ("What?", "Okay", "Right, exactly") rather than distinct meanings, leaving 14 meaningful H-clusters for communication and 16 for digital literacy.
-3. **Two GPT-4 models labeled the topics consistently.** ChatGPT-4o and Copilot produced identical labels for 33.3% (7 out of 21) of the communication H-clusters analyzed and 43.8% (7 out of 16) of the digital literacy ones; average cosine similarity between the models was 0.835 for communication labels and 0.827 for their descriptions, and 0.848 and 0.880 for digital literacy labels and descriptions.
+1. **A three-strand framework held together across the full pipeline.** Preliminary human coding using grounded-theory approaches produced six high-level themes; SentenceBERT embeddings clustered by Affinity Propagation yielded first-level clusters and H-clusters for communication and digital literacy; LLM prompting generated labels for each cluster; and a final mapping step folded the data-derived codes into a refined codebook.
+2. **Human review removed talk that was not thematic.** H-clusters for communication and digital literacy were dropped because they captured conversational filler ("What?", "Okay", "Right, exactly") rather than distinct meanings, leaving clean sets of meaningful H-clusters for both.
+3. **Two commercial LLM deployments labeled the topics consistently.** ChatGPT and Copilot produced identical labels for roughly a third of the communication H-clusters analyzed and 43.8% of the digital literacy ones, with average cosine similarity between 0.83 and 0.88 across labels and descriptions.
 4. **The codebook became more structured and more complete.** Version 2 added a "teaching" category, separated prioritization of whole skills from subskill prioritization, and made social and contextual dimensions explicit, replacing general terms such as "definitions" with actionable questions.
 5. **Teachers described both skills with stable themes.** Communication was framed as multimodal — speaking, listening, writing, presenting — with audience awareness central, while digital literacy was framed as fluid, turning on information evaluation, digital citizenship, and critical thinking in an age of misinformation and AI-generated content.
 

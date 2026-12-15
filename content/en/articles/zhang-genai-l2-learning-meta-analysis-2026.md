@@ -1,7 +1,7 @@
 ---
 title: "When Does GenAI Work for L2 Learning? A Three-Level Meta-Analysis"
 created: "2026-11-12T15:45:00-05:00"
-updated: "2026-11-12T15:45:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/zhang-genai-l2-learning-meta-analysis-2026.md']
 source_url: "https://doi.org/10.1002/rev3.70252"
@@ -25,10 +25,14 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Zhang, Aubrey, Wu and Chiu synthesize 67 effect sizes from 48 controlled studies (N = 5196) published between 2023 and 2026 to ask not *whether* [[generative-ai|GenAI]] helps [[language-learning|second language learning]] but *when*. The unadjusted pooled effect is large; after removing three extreme outliers it falls to a moderate level and stays significant. The variation is systematic. Effects are largest where GenAI provides [[feedback|feedback]] and assessment, moderate where it acts as an interaction partner, and small where it is an instructional integrator — and configurations that keep the learner in charge outperform autonomous AI-led ones. Their conclusion is that GenAI's effectiveness is a property of instructional design, not of the technology.
+> **Synthesis:** Zhang, Aubrey, Wu, and Chiu synthesize 67 effect sizes from 48 controlled studies (N = 5196) to ask not *whether* [[generative-ai|GenAI]] helps [[language-learning|second language learning]] but *when*. The unadjusted pooled effect is large; after removing three extreme outliers it falls to a moderate level and stays significant. The variation is systematic. Effects are largest where GenAI provides [[feedback|feedback]] and assessment, moderate where it acts as an interaction partner, and small where it is an instructional integrator — and configurations that keep the learner in charge outperform autonomous AI-led ones. Their conclusion is that GenAI's effectiveness is a property of instructional design, not of the technology.
 
 ## What the synthesis did that earlier ones did not
 
@@ -89,4 +93,4 @@ Study design also moderated the estimate: randomized trials showed larger effect
 
 ## Citation
 
-Zhang, Z., Aubrey, S., Wu, X., & Chiu, T. K. F. (2026). When does GenAI work for L2 learning? A three-level meta-analysis. *Review of Education, 2026*(3), 20496613. https://doi.org/10.1002/rev3.70252
+Zhang, Z., Aubrey, S., Wu, X., & Chiu, T. K. F. (2026). [When does GenAI work for L2 learning? A three-level meta-analysis](https://doi.org/10.1002/rev3.70252). *Review of Education, 2026*(3), 20496613.

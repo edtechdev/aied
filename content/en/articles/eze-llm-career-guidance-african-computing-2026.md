@@ -1,7 +1,7 @@
 ---
 title: "Evaluating Large Language Models for career guidance: a comparative analysis of computing competency recommendations across ten African countries"
 created: "2026-11-15T08:14:28-05:00"
-updated: "2026-11-15T08:45:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 pedagogy: [career-development-and-readiness]
 technology: [llm, generative-ai]
@@ -24,14 +24,18 @@ ai_assist:
     role: drafting
     date: "2026-11-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Eze, Lunn and Berhane (2026) asked what six [[llm|large language models]] tell computing students in ten African countries about entry-level careers, and how much of that advice fits local conditions. Sixty standardized prompts were answered by [[generative-ai|ChatGPT]]-4, DeepSeek, Gemini, Claude 3.5, Llama 3, and Mistral AI, and the responses were coded against the Computing Curricula 2020 framework through the lenses of digital colonialism and Ubuntu philosophy. Technical competencies such as cloud computing and programming appeared consistently, but non-technical competencies — especially [[ethics|ethics]] and responsible AI use — varied sharply, and models recognized country-specific ecosystems, language requirements, and national policies only 35.4% of the time on average. [[open-source]] models led on contextual awareness (Llama 4.47/5, DeepSeek 4.25/5) ahead of ChatGPT-4 (3.90/5) and Claude (3.46/5), while Mistral scored 0.00/4.
+> **Synthesis:** Eze, Lunn, and Berhane (2026) asked what six [[llm|large language models]] tell computing students in ten African countries about entry-level careers, and how much of that advice fits local conditions. Sixty standardized prompts were answered by [[generative-ai|ChatGPT]], DeepSeek, Gemini, Claude, Llama, and Mistral, and the responses were coded against the Computing Curricula 2020 framework through the lenses of digital colonialism and Ubuntu philosophy. Technical competencies such as cloud computing and programming appeared consistently, but non-technical competencies — especially [[ethics|ethics]] and responsible AI use — varied sharply, and models recognized country-specific ecosystems, language requirements, and national policies only 35.4% of the time on average. [[open-source]] models led on contextual awareness, ahead of ChatGPT and Claude, while Mistral scored lowest.
 
 ## Key Findings
 1. **Contextual awareness averaged 35.4%.** Across the ten countries, models recognized local technology ecosystems, language requirements, and national policies barely a third of the time.
-2. **Open-source models led on context, but not uniformly.** Llama scored 4.47/5 and DeepSeek 4.25/5 against ChatGPT-4's 3.90/5 and Claude's 3.46/5, yet Mistral scored 0.00/4.
+2. **Open-source models led on context, but not uniformly.** Llama and DeepSeek scored highest on contextual awareness, ahead of ChatGPT and Claude, yet Mistral scored near zero.
 3. **Technical advice converged; professional advice did not.** Cloud computing and programming appeared consistently, while ethics and responsible AI use varied substantially between models.
 4. **Development philosophy did not predict responsiveness.** Mistral's near-zero contextual score despite being open-source shows that openness alone does not produce locally grounded guidance.
 5. **The study is the first multi-country comparison of its kind.** Sixty responses across six models and ten countries had not previously been compared for computing career guidance.

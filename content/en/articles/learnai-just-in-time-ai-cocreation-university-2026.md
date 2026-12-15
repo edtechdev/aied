@@ -1,7 +1,7 @@
 ---
 title: "LearnAI: Just-in-Time AI Co-Creation Across Disciplines at a University"
 created: "2026-08-20T02:55:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [agency, ai-literacy, curriculum-design, educational-development, learning-design]
 pedagogy: [self-efficacy]
@@ -12,17 +12,21 @@ audience: [faculty developers, learners]
 level: [higher ed]
 sources: ['raw/papers/2608.19164.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** LearnAI is a two-layer institutional framework for just-in-time [[ai-literacy|AI co-creation]] that bridges the gap between one-off conceptual workshops and technical CS courses. A Wide-Exposure Layer builds AI awareness at scale by embedding short presentations in existing courses (18 courses across five disciplines), while a Customized Co-Creation Layer offers opt-in one-on-one sessions where mixed-ability learners work with trained undergraduate [[peer-assessment|tutors]] through a 5-Stage [[pedagogy|pedagogical]] Script (Problem Framing, Tool-Task Mapping, Iterative Co-Prompting, Deployment and Verification, [[ethics|Ethical]] [[reflection|reflection]]). Over two semesters 35 clients co-created 36 portfolio websites and 20+ deployed web applications, with interviews suggesting a shift from treating AI as a passive answer machine to engaging it as a collaborative tool under human direction — a concrete [[human-in-the-loop-ai|human-in-the-loop]] reframing of [[cognitive-offloading|over-reliance]].
+> **Synthesis:** Qu, Zheng, Buzaid, and Crawford (2026) present LearnAI, a two-layer institutional framework for just-in-time [[ai-literacy|AI co-creation]] that bridges the gap between one-off conceptual workshops and technical CS courses. A Wide-Exposure Layer builds AI awareness at scale by embedding short presentations in existing courses across five disciplines, while a Customized Co-Creation Layer offers opt-in one-on-one sessions where mixed-ability learners work with trained undergraduate [[peer-assessment|tutors]] through a 5-Stage [[pedagogy|pedagogical]] Script (Problem Framing, Tool-Task Mapping, Iterative Co-Prompting, Deployment, and Verification, [[ethics|Ethical]] [[reflection|reflection]]). Over two semesters clients co-created 36 portfolio websites and 20+ deployed web applications, with interviews suggesting a shift from treating AI as a passive answer machine to engaging it as a collaborative tool under human direction — a concrete [[human-in-the-loop-ai|human-in-the-loop]] reframing of [[cognitive-offloading|over-reliance]].
 
 ## Key Findings
-
-1. LearnAI operationalizes [[ai-literacy|AI literacy]] as situated, just-in-time [[problem-solving|problem-solving]] rather than abstract awareness, pairing a Wide-Exposure Layer (short [[learning-design|presentations]] in 18 existing courses across five disciplines, reaching 293 enrolled students) with an opt-in Customized Co-Creation Layer that serves [[equity-in-ai-education|mixed-ability learners]] from non-coders to advanced CS majors.
+1. LearnAI operationalizes [[ai-literacy|AI literacy]] as situated, just-in-time [[problem-solving|problem-solving]] rather than abstract awareness, pairing a Wide-Exposure Layer (short [[learning-design|presentations]] in 18 existing courses across five disciplines) with an opt-in Customized Co-Creation Layer that serves [[equity-in-ai-education|mixed-ability learners]] from non-coders to advanced CS majors.
 2. The 5-Stage Pedagogical Script (Problem Framing, Tool-Task Mapping, Iterative Co-Prompting, Deployment and Verification, Ethical Reflection) provides a repeatable structure for moving clients from an "Oracle" (passive answer-seeking) to a "Process Partner" mindset, emphasizing [[prompt-engineering|prompting as specification]], [[scaffolding|gradual tutor release of control]], and [[human-in-the-loop-ai|verification of outputs]] against requirements.
-3. Over two semesters, 35 clients co-created 36 portfolio websites and over 20 deployed web applications, with tutor facilitation (four undergraduate CS tutors, 70+ sessions) distributed across disciplines including nursing, business, education, and software engineering.
+3. Over two semesters, 35 clients co-created 36 portfolio websites and over 20 deployed web applications, with tutor facilitation (a small team of undergraduate CS tutors across dozens of sessions) distributed across disciplines including nursing, business, education, and software engineering.
 4. Interviews with five clients and two tutors document a recurring cognitive shift: clients moved from describing AI as an answer machine ("ChatGPT, ask questions") toward describing it as a [[collaborative-learning|collaborator]] requiring human direction, with [[transfer-of-learning|transfer]] cases where clients independently recombined tools after sessions ended.
-5. A small paired pre/post AI-readiness dataset (N = 7) showed a descriptive mean gain of 7.4 percentage points (82.5% → 89.9%), treated as preliminary context only, with five of seven clients improving — while documented boundary cases (overwhelmed clients, deliberate AI rejecters) qualify the [[framing-ai-use-for-students|adoption narrative]].
+5. A small paired pre/post AI-readiness dataset showed a descriptive mean gain of 7.4 percentage points, treated as preliminary context only, with most clients improving — while documented boundary cases (overwhelmed clients, deliberate AI rejecters) qualify the [[framing-ai-use-for-students|adoption narrative]].
 
 ## Institutional Design and Just-in-Time Learning
 

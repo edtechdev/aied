@@ -2,7 +2,7 @@
 title: "What Do They Think? Undergraduate Perceptions of Student-AI Use"
 doi: "10.55982/openpraxis.18.4.1322"
 created: "2026-11-05T15:30:00-05:00"
-updated: "2026-11-05T15:30:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/niebuhr-undergraduate-perceptions-student-ai-use-2026.md']
 confidence: medium
@@ -17,15 +17,19 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Niebuhr, Gómez-Franco, Pickus, Finch and Badilla-Quintana report an exploratory survey of 214 undergraduates at two public North American universities, one small Midwestern and one large Western institution, on how they read their peers' use of [[generative-ai|generative AI]]. Two questions organize the study: whether students think AI encourages [[academic-integrity|academic dishonesty]], and whether they see it as conferring an unfair advantage. A majority — 71.6% — said it encourages dishonesty, while 56.6% said it does not confer an unfair advantage, and 86.6% believed most of their peers use AI for university work. Logistic regression tied the dishonesty judgment to clear university guidelines, perceived career value and in-person study, while the open-ended answers locate the real cost in learning rather than in grades.
+> **Synthesis:** Niebuhr, Gómez-Franco, Pickus, Finch, and Badilla-Quintana report an exploratory survey of 214 undergraduates at two public North American universities, one small Midwestern and one large Western institution, on how they read their peers' use of [[generative-ai|generative AI]]. Two questions organize the study: whether students think AI encourages [[academic-integrity|academic dishonesty]], and whether they see it as conferring an unfair advantage. A majority — 71.6% — said it encourages dishonesty, while 56.6% said it does not confer an unfair advantage, and 86.6% believed most of their peers use AI for university work. Logistic regression tied the dishonesty judgment to clear university guidelines, perceived career value and in-person study, while the open-ended answers locate the real cost in learning rather than in grades.
 
 ## Key Findings
 
-1. **Most students read AI as a dishonesty risk.** 141 respondents (71.6%) said AI encourages academic dishonesty, against 56 (28.4%) who said it does not.
-2. **Unfair advantage divided the sample.** 86 respondents (43.4%) saw an unfair advantage for users, while 112 (56.6%) did not.
+1. **Most students read AI as a dishonesty risk.** 141 respondents (71.6%) said AI encourages academic dishonesty, against 56 who said it does not.
+2. **Unfair advantage divided the sample.** 86 respondents (43.4%) saw an unfair advantage for users, while 112 did not.
 3. **Peer use was treated as the norm.** 174 respondents (86.6%) believed most of their peers use AI for university work, and students who used AI themselves were about three times as likely to say so (odds ratio = 3.02).
 4. **Clear guidelines went with less concern.** Students who believed their university had developed clear AI guidelines had lower odds of saying AI encourages dishonesty (b = –0.61, odds ratio = 0.54).
 5. **Career value and modality both mattered.** Believing AI skills would help their career lowered the odds of a dishonesty judgment (odds ratio = 0.39), while students taught mostly in person were 2.5 times more likely than online students to say AI encourages dishonesty (odds ratio = 2.49).

@@ -1,7 +1,7 @@
 ---
 title: "Making learning visible in the age of generative AI: reported assessment practices for cognitive engagement and self-regulated learning, and the development and external appraisal of a higher education assessment framework"
 created: "2026-11-20T09:15:00-05:00"
-updated: "2026-11-20T09:15:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 pedagogy: [self-regulated-learning, student-engagement]
 technology: [generative-ai]
@@ -22,18 +22,22 @@ ai_assist:
     role: drafting
     date: "2026-11-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Lasekan, Ubilla and Mathew (2026) asked what [[higher-ed|higher education]] educators publicly say they are doing about [[generative-ai|GenAI]] and [[assessment|assessment]], and whether the reasoning they claim to want is actually made inspectable. They collected posts and comments from Reddit plus Hacker News, Stack Exchange, Lemmy and Mastodon covering December 2022 to October 2026, reducing 29,355 unique records to 5,091 that named at least one of 11 practices, then built a seven-component framework and appraised it against 40 external documents. Security dominated: detection and sanction appeared in 43.2% of records and supervised in-class tasks in 28.5%, while planning, monitoring and [[reflection|reflection]] vocabulary appeared together in only 2.2%. A masking check showed much of the [[metacognition|metacognitive]] language was definitional, with reflection vocabulary falling from 94.2% to 5.5% once shared words were removed. The framework described all 40 documents (mean fit 3.9/5), but their emphasis on authentic design and student co-design forced an eighth component, and no practice was described as eliciting both engagement and a regulatory cycle.
+> **Synthesis:** Lasekan, Ubilla, and Mathew (2026) asked what [[higher-ed|higher education]] educators publicly say they are doing about [[generative-ai|GenAI]] and [[assessment|assessment]], and whether the reasoning they claim to want is actually made inspectable. They collected posts and comments from Reddit plus Hacker News, Stack Exchange, Lemmy, and Mastodon, reducing a large record set to those naming at least one reported practice, then built a seven-component framework and appraised it against external documents. Security dominated: detection and sanction appeared far more often than planning, monitoring, and [[reflection|reflection]] vocabulary, which rarely appeared together. A masking check showed much of the [[metacognition|metacognitive]] language was definitional, with reflection vocabulary falling sharply once shared words were removed. The framework described the appraisal documents well, but their emphasis on authentic design and student co-design forced an eighth component, and no practice was described as eliciting both engagement and a regulatory cycle.
 
 ## Key Findings
 
-- **Security dominates reported practice.** [[ai-detection|Detection]], surveillance and sanction appeared in 43.2% of the 5,091 records and supervised in-class tasks in 28.5%, against 10.5% for oral verification and 6.4% for reflection.
-- **Emphasis is shifting toward process designs.** Detection's share of practice-coded records fell from 56.4% in 2023 to 37.6% in 2026, while oral verification (6.6% to 13.9%) and process evidence (7.1% to 12.0%) roughly doubled.
+- **Security dominates reported practice.** [[ai-detection|Detection]], surveillance, and sanction appeared in 43.2% of the 5,091 records, far ahead of oral verification and reflection.
+- **Emphasis is shifting toward process designs.** Detection's share of practice-coded records fell over the period, while oral verification and process evidence roughly doubled.
 - **Implementation is reported more often than assumed.** Of all records, 31.0% described at least one implemented practice and 35.4% only proposals, contradicting the earlier claim that proposals outnumbered implementations two to one.
-- **Connected regulation is almost never described.** Planning, monitoring and reflection or revision vocabulary appeared together in just 2.2% of records, so no single practice was described as eliciting a connected self-regulatory cycle.
-- **Much mechanism language is definitional.** Reflection words accompanied 94.2% of reflective-task records but 5.5% once shared practice words were masked; monitoring fell from 64.2% to 39.7% and revision from 80.0% to 46.0%.
-- **External documents invert the priorities.** All 40 appraisal documents fitted the framework (mean 3.9/5), but authentic task design was central in 62% of implemented cases against 8% for secured checkpoints.
+- **Connected regulation is almost never described.** Planning, monitoring, and reflection or revision vocabulary appeared together in just 2.2% of records, so no single practice was described as eliciting a connected self-regulatory cycle.
+- **Much mechanism language is definitional.** Reflection words accompanied most reflective-task records but only a small fraction once shared practice words were masked; monitoring and revision fell in similar fashion.
+- **External documents invert the priorities.** All 40 appraisal documents fitted the framework, but authentic task design was far more central than secured checkpoints.
 
 ## What the corpus can and cannot show
 

@@ -2,7 +2,7 @@
 title: "Why Pay for an AI Tutor When You Can Design It? Student-Created AI Agents as Co-Designed Instructional Tools for a Large Software Design and Engineering Course"
 doi: "10.18260/B4D7-9A-43218"
 created: "2026-10-13T11:01:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [ai-literacy]
 discipline: [cs education]
@@ -20,9 +20,13 @@ ai_assist:
     role: drafting
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Zangari, Abramson, Aponte-Archila, Hackney, Muñoz, Omojokun and Feijóo-García (2026) tested a "self-flipped" twist on [[intelligent-tutoring|AI tutoring]] in a large software design and engineering course (over 700 enrolled): instead of *using* an AI tutor, students *built* one. Part A was a scaffolded one-week Dialogflow CX tutorial; Part B was an open-ended one-week assignment to design a [[conversational-ai|conversational agent]] explaining three design patterns (Strategy, Composite, Observer) to a peer. Of 710 students, 345 voluntarily completed the post-assessment questionnaire. Students valued the open-ended design freedom (22.3% named it the top positive theme for Part B) and learning chatbot skills (17.7%), but the top negative theme was unclear instructions (23.7%), followed by relevance doubts (17.6%) and tool difficulty (12.4%); Part A's tutorial was simultaneously the most-liked (22.0%) and most-disliked (30.0%) element. Correlations between perceived learning and objective quiz scores were real but modest even after correcting for multiple comparisons. **The evidence boundary is severe and the authors state it: no control group (sacrificing internal validity by design), volunteer self-selection (n = 345 of N = 710), no quality assessment of the student-created agents, and interrater reliability for the [[qualitative-research|qualitative]] coding ranging only from fair to moderate (κ = 0.24–0.44).** The authors themselves frame the results as "preliminary and exploratory evidence of [[student-engagement|student engagement]] rather than causal proof of pedagogical superiority," and flag the alternative explanation that the perceived-learning/objective-score correlations "could potentially reflect students with increased abilities instead of highlighting the strategy's effectiveness."
+> **Synthesis:** Zangari, Abramson, Aponte-Archila, Hackney, Muñoz, Omojokun, and Feijóo-García (2026) tested a "self-flipped" twist on [[intelligent-tutoring|AI tutoring]] in a large software design and engineering course (over 700 enrolled): instead of *using* an AI tutor, students *built* one. Part A was a scaffolded one-week Dialogflow CX tutorial; Part B was an open-ended one-week assignment to design a [[conversational-ai|conversational agent]] explaining three design patterns (Strategy, Composite, Observer) to a peer. Of the enrolled students, roughly half volunteered to complete the post-assessment questionnaire. Students valued the open-ended design freedom and learning chatbot skills, but the top negative theme was unclear instructions, followed by relevance doubts and tool difficulty; Part A's tutorial was simultaneously the most-liked and most-disliked element. Correlations between perceived learning and objective quiz scores were real but modest even after correcting for multiple comparisons. **The evidence boundary is severe and the authors state it: no control group (sacrificing internal validity by design), volunteer self-selection, no quality assessment of the student-created agents, and interrater reliability for the [[qualitative-research|qualitative]] coding ranging only from fair to moderate (κ = 0.24–0.44).** The authors themselves frame the results as "preliminary and exploratory evidence of [[student-engagement|student engagement]] rather than causal proof of pedagogical superiority," and flag the alternative explanation that the perceived-learning/objective-score correlations "could potentially reflect students with increased abilities instead of highlighting the strategy's effectiveness."
 
 ## Summary
 

@@ -1,7 +1,7 @@
 ---
 title: "Human-centered AI Literacy in Schools: Evidence-based Multi-stakeholder Recommendations for Primary & Secondary (K-12) Education"
 created: "2026-11-12T22:56:24-05:00"
-updated: "2026-11-13T00:55:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/cerioli-human-centered-ai-literacy-schools-2026.md']
 source_depth: full text
@@ -23,12 +23,16 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 connected_concepts: [ai-literacy, information-and-media-literacy, teacher-ai-competency, educational-policy-ai]
 connected_articles: [ai-adoption-readiness-ukraine-education-managers-2026, adarkwah-genai-unesco-policy-2026]
 ---
 
-> **Synthesis:** Governments are splitting into two camps on [[generative-ai|generative AI]] in schools — scaling tools or restricting them — and the iRAISE report argues that both leave the same work undone. Drawing on a structured review, policy documents from France, Canada, Egypt and Qatar, and consultations with officials and NGOs, it reframes [[ai-literacy|AI literacy]] as the newest layer of [[information-and-media-literacy|digital and media literacy]] rather than a separate subject. Its central claim is an implementation gap: most countries name media and information literacy in national frameworks, far fewer put it into curricula in any depth, and almost none measure whether students acquire it.
+> **Synthesis:** Cerioli (2026) argues that governments are splitting into two camps on [[generative-ai|generative AI]] in schools — scaling tools or restricting them — and that the iRAISE report shows both leave the same work undone. Drawing on a structured review, policy documents from France, Canada, Egypt, and Qatar, and consultations with officials and NGOs, it reframes [[ai-literacy|AI literacy]] as the newest layer of [[information-and-media-literacy|digital and media literacy]] rather than a separate subject. Its central claim is an implementation gap: most countries name media and information literacy in national frameworks, far fewer put it into curricula in any depth, and almost none measure whether students acquire it.
 
 *The source is a multi-stakeholder policy report, not a peer-reviewed study: it presents no new primary data, its figures come from published research and official statistics, and its country analysis rests on document review and interviews with officials, NGOs and experts rather than with children, families or teachers.*
 

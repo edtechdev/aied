@@ -1,7 +1,7 @@
 ---
 title: "MetaTeacher-Lite: A Theory-Driven Framework for Pedagogical Knowledge Preservation in Lightweight EFL Teaching Agents"
 created: "2026-11-27T10:00:00-05:00"
-updated: "2026-11-27T10:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2026"
 doi: "10.3233/FAIA261338"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** He, Chen and Wang present MetaTeacher-Lite, a lightweight [[pedagogical-agent|pedagogical agent]] for [[english-education|English as a Foreign Language]] (EFL) instruction, assembled from a compressed [[llm|language model]], a symbolic rule engine and a router that chooses between them. The paper describes a compression pipeline intended to retain [[pedagogy|pedagogical]] reasoning chains, then [[benchmark|benchmarks]] accuracy, latency, model size and processor use against several baselines. The reported gains are technical: a much smaller deployable model with higher expert-scored pedagogical accuracy than comparably sized alternatives, faster responses, and an ablation that attributes part of the accuracy to the distillation stage. The design is framed with cognitive load theory and hybrid-intelligence ideas and offered as a blueprint for resource-constrained settings. The reported experiments include no learners or classrooms and do not test student learning.
+> **Synthesis:** He, Chen, and Wang present MetaTeacher-Lite, a lightweight [[pedagogical-agent|pedagogical agent]] for [[english-education|English as a Foreign Language]] (EFL) instruction, assembled from a compressed [[llm|language model]], a symbolic rule engine and a router that chooses between them. The paper describes a compression pipeline intended to retain [[pedagogy|pedagogical]] reasoning chains, then [[benchmark|benchmarks]] accuracy, latency, model size and processor use against several baselines. The reported gains are technical: a much smaller deployable model with higher expert-scored pedagogical accuracy than comparably sized alternatives, faster responses, and an ablation that attributes part of the accuracy to the distillation stage. The design is framed with cognitive load theory and hybrid-intelligence ideas and offered as a blueprint for resource-constrained settings. The reported experiments include no learners or classrooms and do not test student learning.
 
 ## Key Findings
 1. **The system divides work between two engines.** A router sends each query to deterministic pedagogical rules, the compressed language model, or a hybrid path that uses a rule template and then asks the model to elaborate.
@@ -69,4 +73,4 @@ The dual-engine table reports 7.4 ms overall latency, against 63.1 ms for Symbol
 
 ## Citation
 
-He M, Chen L and Wang Y (2026) MetaTeacher-Lite: A Theory-Driven Framework for Pedagogical Knowledge Preservation in Lightweight EFL Teaching Agents. *Education, Network and Information Technology*, Frontiers in Artificial Intelligence and Applications (FAIA 432), IOS Press. doi:10.3233/FAIA261338
+He, M., Chen, L., and Wang, Y. (2026). [*MetaTeacher-Lite: A Theory-Driven Framework for Pedagogical Knowledge Preservation in Lightweight EFL Teaching Agents*](https://doi.org/10.3233/FAIA261338). *Education, Network and Information Technology*, Frontiers in Artificial Intelligence and Applications (FAIA 432), IOS Press.

@@ -1,7 +1,7 @@
 ---
 title: "Chain-of-thought LLMs provide complementary critical thinking assessments on problem-posing tasks in Latin America"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-11-30T09:15:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2026"
 doi: "10.3389/feduc.2026.1964084"
@@ -26,20 +26,24 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Araya and colleagues asked 154 students, pre-service teachers and in-service teachers in Chile, Mexico and Peru to solve a deductive "lost-object" puzzle and then to write a new one for a classmate, scoring the resulting problems for clarity and [[creativity|creativity]] with two human raters and two GPT-5.5 configurations. Most participants could solve the puzzle — 66.02% overall, 79.66% among students — but very few could construct one requiring an extended chain of reasoning, with only 4.0% to 10.1% of submissions reaching the maximum of six necessary clues. Human–LLM agreement was moderate: percentage agreement generally exceeded 40% and quadratic weighted kappa generally exceeded 0.30, close to the level the two humans reached with each other. The authors read this as [[automated-assessment|automated assessment]] that is complementary to expert judgment rather than a substitute for it, valuable because it produces rubric-shaped reasons a teacher can audit. The study is also a feasibility demonstration for [[critical-thinking]] [[assessment|assessment]] built on student-authored artifacts across a [[global-south|Latin American]] sample that is unusual in a literature dominated by high-achieving students in the United States, China and Turkey.
+> **Synthesis:** Araya and colleagues asked a sample of students, pre-service teachers, and in-service teachers in Chile, Mexico, and Peru to solve a deductive "lost-object" puzzle and then to write a new one for a classmate, scoring the resulting problems for clarity and [[creativity|creativity]] with human raters and GPT-5.5 configurations. Most participants could solve the puzzle, but very few could construct one requiring an extended chain of reasoning, with only a small share of submissions reaching the maximum number of necessary clues. Human–LLM agreement was moderate: percentage agreement and quadratic weighted kappa were generally acceptable and close to the level the two humans reached with each other. The authors read this as [[automated-assessment|automated assessment]] that is complementary to expert judgment rather than a substitute for it, valuable because it produces rubric-shaped reasons a teacher can audit. The study is also a feasibility demonstration for [[critical-thinking]] [[assessment|assessment]] built on student-authored artifacts across a [[global-south|Latin American]] sample that is unusual in a literature dominated by high-achieving students in the United States, China, and Turkey.
 
 ## Key Findings
-1. **Solving did not transfer to posing.** 66.02% of participants solved the initial lost-object problem, including 79.66% of students, but only 4.0% to 10.1% of posed problems earned the maximum six necessary clues.
-2. **Human–LLM agreement was moderate, not close.** Percentage agreement generally exceeded 40% and quadratic weighted kappa generally exceeded 0.30; the strongest clarity pairing, R1 holistic against four-shot holistic, reached 0.718.
-3. **The models were far harsher about necessary-clue chains.** Zero scores on the necessary-clues indicator were 67.8% for R1 and 22.8% for R2, against 87.2% for zero-shot and 82.6% for four-shot.
-4. **Four-shot prompting moved the model toward the human rater.** Four-shot scored higher than zero-shot algorithmically (1.215 against 0.872), and its kappa with R1 was higher than zero-shot's in both scoring procedures.
-5. **Clarity was uniformly weak.** Mean clarity sat near 1 on the 0–4 scale for every evaluator, which the authors treat as a shared finding about the problems rather than rater noise.
-6. **Transcription accuracy tracked legibility more than model choice.** Of 896 transcriptions, 251 contained errors (28%), rising to 42.2% for work the model called illegible or moderately legible and 60.3% where text spilled outside its bubble.
-7. **The human raters disagreed with each other more than with the model.** R1's mean algorithmic clarity score was 0.987 against R2's 2.114, while both models sat between the two humans.
+1. **Solving did not transfer to posing.** Most participants solved the initial lost-object problem, including most students, but only a small share of posed problems earned the maximum number of necessary clues.
+2. **Human–LLM agreement was moderate, not close.** Percentage agreement and quadratic weighted kappa were moderate; the strongest clarity pairing, R1 holistic against four-shot holistic, reached 0.718.
+3. **The models were far harsher about necessary-clue chains.** Zero scores on the necessary-clues indicator were far more common for the human raters than for either model.
+4. **Four-shot prompting moved the model toward the human rater.** Four-shot scored higher than zero-shot algorithmically, and its kappa with R1 was higher than zero-shot's in both scoring procedures.
+5. **Clarity was uniformly weak.** Mean clarity sat near the bottom of the rating scale for every evaluator, which the authors treat as a shared finding about the problems rather than rater noise.
+6. **Transcription accuracy tracked legibility more than model choice.** Errors appeared in a substantial minority of transcriptions, and the rate rose for work the model called illegible or moderately legible and for text that spilled outside its bubble.
+7. **The human raters disagreed with each other more than with the model.** R1 rated clarity lower than R2, while both models sat between the two humans.
 
 ## The task: solve one puzzle, then design another
 

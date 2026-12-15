@@ -1,7 +1,7 @@
 ---
 title: "Bias and Reliability in Learning-Style Inference from Student–AI Dialogues: An Evaluation of GPT-4o and Gemini 2.0 Flash"
 created: "2026-10-21T09:27:54-04:00"
-updated: "2026-10-21T09:30:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/learning-style-inference-bias-student-ai-dialogues-2026.md']
 confidence: high
@@ -23,17 +23,21 @@ ai_assist:
     role: drafting
     date: "2026-10-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Personalized learning increasingly promises to read learners from their conversations, but this evaluation shows how fragile that promise is. Working from Index of Learning Styles questionnaire labels for 153 [[higher-ed|undergraduate]] participants, Zamanifard, Goudarzi and Robb asked GPT-4o and Gemini 2.0 Flash to infer three Felder-Silverman dimensions from short, task-focused problem-solving dialogues. Under five-fold cross-validation with deterministic prompting, accuracy and support-weighted F1 looked moderate on Sensing-Intuitive and Sequential-Global, yet neither model cleared the empirical majority-class baselines on those dimensions. Macro-F1, balanced accuracy and per-class recall showed why: the scores came from overpredicting the dominant label, with Intuitive and Global learners systematically under-identified. Few-shot prompting produced mixed effects and sometimes made the bias worse — in one condition GPT-4o identified 0 of 39 Intuitive learners — while Active-Reflective classification stayed unstable and even leaned in opposite directions across the two models. The paper's contribution is a methodological warning for [[student-modeling|student modeling]]: LLM-generated learner-style labels are uncertain, bias-prone signals rather than stable learner profiles, and dialogue-based [[personalized-learning|personalized learning]] needs bias-aware evaluation and uncertainty-sensitive design.
+> **Synthesis:** Zamanifard, Goudarzi, and Robb (2026) evaluate how fragile the promise of personalized learning is when it rests on reading learners from their conversations. Working from Index of Learning Styles questionnaire labels for 153 [[higher-ed|undergraduate]] participants, they asked GPT-4o and Gemini 2.0 Flash to infer three Felder-Silverman dimensions from short, task-focused problem-solving dialogues. Under five-fold cross-validation with deterministic prompting, accuracy and support-weighted F1 looked moderate on Sensing-Intuitive and Sequential-Global, yet neither model cleared the empirical majority-class baselines on those dimensions. Macro-F1, balanced accuracy and per-class recall showed why: the scores came from overpredicting the dominant label, with Intuitive and Global learners systematically under-identified. Few-shot prompting produced mixed effects and sometimes made the bias worse — in one condition GPT-4o identified none of the 39 Intuitive learners — while Active-Reflective classification stayed unstable and even leaned in opposite directions across the two models. The paper's contribution is a methodological warning for [[student-modeling|student modeling]]: LLM-generated learner-style labels are uncertain, bias-prone signals rather than stable learner profiles, and dialogue-based [[personalized-learning|personalized learning]] needs bias-aware evaluation and uncertainty-sensitive design.
 
 ## Key Findings
-1. **Aggregate accuracy never meaningfully beat the majority-class baseline.** On zero-shot Sensing-Intuitive, GPT-4o reached 70% and Gemini 2.0 Flash 73% against a 74.5% majority baseline; on Sequential-Global, GPT-4o reached 67% against 64.1%.
-2. **Moderate weighted F1 hid weak balanced recognition.** Both models scored 68% support-weighted F1 on zero-shot Sensing-Intuitive, but macro-F1 was 57% for GPT-4o and 52% for Gemini, with balanced accuracy of 56% and 53%.
-3. **Intuitive and Global learners were systematically under-identified.** GPT-4o recognized 11 of 39 Intuitive learners (28.2%) and 13 of 55 Global learners (23.6%); Gemini recognized 5 of 39 (12.8%) and 6 of 55 (10.9%).
-4. **Few-shot prompting sometimes amplified the bias.** On Sensing-Intuitive, GPT-4o's Intuitive recall fell to 0 of 39 while its Sensing recall rose to 112 of 114 (98.2%); on Sequential-Global its accuracy dropped from 67% to 57%.
-5. **Active-Reflective stayed unstable and model-specific.** Zero-shot GPT-4o favored Reflective learners, identifying 65 of 73 (89.0%), while Gemini favored Active learners, identifying 78 of 80 (97.5%); few-shot prompting reversed GPT-4o's preference.
+1. **Aggregate accuracy never meaningfully beat the majority-class baseline.** On zero-shot Sensing-Intuitive, both models landed below the 74.5% majority baseline; on Sequential-Global, GPT-4o only edged past its baseline.
+2. **Moderate weighted F1 hid weak balanced recognition.** Both models scored 68% support-weighted F1 on zero-shot Sensing-Intuitive, but macro-F1 and balanced accuracy sat far lower.
+3. **Intuitive and Global learners were systematically under-identified.** GPT-4o recognized roughly a quarter of Intuitive learners and under a quarter of Global learners; Gemini recognized about an eighth and a tenth.
+4. **Few-shot prompting sometimes amplified the bias.** On Sensing-Intuitive, GPT-4o's Intuitive recall fell to zero while its Sensing recall reached almost all; on Sequential-Global its accuracy dropped from 67% to 57%.
+5. **Active-Reflective stayed unstable and model-specific.** Zero-shot GPT-4o favored Reflective learners, identifying 65 of 73, while Gemini favored Active learners, identifying 78 of 80; few-shot prompting reversed GPT-4o's preference.
 6. **Numerical score prediction was abandoned during prompt refinement.** Initial prompts asked the models for ILS-style scores summing to 11; those were unstable, so the task became categorical classification instead.
 7. **The authors read the bias as possibly learned, not merely statistical.** Overprediction of Sensing and Sequential labels may reflect dominant patterns in [[llm-training-and-fine-tuning|pretraining]] data rather than successful detection of real learner-style differences.
 

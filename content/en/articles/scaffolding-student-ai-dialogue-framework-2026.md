@@ -1,7 +1,7 @@
 ---
 title: "Scaffolding Students-AI Dialogue: A Framework for Safe Educational Interactions"
 created: "2026-09-18T13:40:00-04:00"
-updated: "2026-09-24T12:29:56-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 pedagogy: [scaffolding, self-regulated-learning, sociocultural-learning, critical-pedagogy]
 technology: [conversational-ai, llm, pedagogical-agent]
@@ -14,9 +14,14 @@ audience: [instructors, instructional designers, researchers, learners, parents 
 page_kind: [framework]
 sources: ['raw/papers/scaffolding-student-ai-dialogue-framework-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Adolescents are the fastest and largest age group adopting [[llm|large language models]]: 84% of Swiss 14–19-year-olds report regular [[generative-ai|generative AI]] use against 60% of 30–49-year-olds, yet these systems were never designed for their educational, emotional or developmental needs. Content filters can block harmful output but cannot make an interaction pedagogically sound, and prompts cannot reliably steer a probabilistic model across a multi-turn [[conversational-ai|conversation]]. Muss, Leisten and Bardyn (Université de Neuchâtel, ETH Zurich and AI Swiss) answer with SCAFFOLD, the Steered Contextual AI Framework for Orchestrating Learning Dialogue: a model-agnostic, [[open-source|open source]] system of frames that surrounds generation with external verification, targeted repair and pre-approved safe fallback at every turn. The paper specifies how educators design a students-[[student-ai-interaction|AI interaction]], then the six-stage frame engine, then a classroom pilot with 12–16-year-olds; it is offered as shared infrastructure for the field so that [[pedagogical-safety|pedagogical safety]] and [[learning-design|learning design]] become auditable properties rather than vendor promises.
+> **Synthesis:** Muss, Leisten, and Bardyn (2026) note that adolescents are the fastest and largest age group adopting [[llm|large language models]]: 84% of Swiss teenagers report regular [[generative-ai|generative AI]] use against a smaller share of adults, yet these systems were never designed for their educational, emotional or developmental needs. Content filters can block harmful output but cannot make an interaction pedagogically sound, and prompts cannot reliably steer a probabilistic model across a multi-turn [[conversational-ai|conversation]]. Muss, Leisten, and Bardyn (Université de Neuchâtel, ETH Zurich, and AI Swiss) answer with SCAFFOLD, the Steered Contextual AI Framework for Orchestrating Learning Dialogue: a model-agnostic, [[open-source|open source]] system of frames that surrounds generation with external verification, targeted repair and pre-approved safe fallback at every turn. The paper specifies how educators design a students-[[student-ai-interaction|AI interaction]], then the six-stage frame engine, then a classroom pilot with secondary-school students; it is offered as shared infrastructure for the field so that [[pedagogical-safety|pedagogical safety]] and [[learning-design|learning design]] become auditable properties rather than vendor promises.
 
 ## Key Findings
 

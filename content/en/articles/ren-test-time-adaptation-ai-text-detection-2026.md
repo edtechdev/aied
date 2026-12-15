@@ -1,7 +1,7 @@
 ---
 title: "Hitting a Moving Target: Test-Time Adaptation for AI Text Detection under Continual Distribution Shift"
 created: "2026-10-18T13:52:00-04:00"
-updated: "2026-10-18T13:52:00-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/2606.25152.md']
 confidence: high
@@ -18,10 +18,14 @@ ai_assist:
     role: drafting
     date: "2026-10-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Ren, Raghavan and Garg (2026) argue that the [[ai-detection|AI-text detection]] problem is not separability but motion. Their supervised baselines separate human from machine prose almost perfectly in distribution, yet the flagship commercial detector Pangram drops to a balanced accuracy of 63.5% and an AI recall of 27% against a rewriting prompt built to evade it — compared with a 93.3% detection rate for the authors' test-time adaptation approach on the same text. Because a published detector is a Stackelberg leader that an evader can probe in real time, the paper reframes detection as an adaptation problem: a positive-unlabeled classifier updated on unlabeled inference-time batches holds a balanced accuracy of 94.4% and an AI recall of 99% at the final round of the authors' adversarial game, where supervised retraining holds 69.3% and 49.2%. For [[academic-integrity|academic integrity]] the paper cuts both ways — it shows detection can be made more robust, and it shows that the error it fixes, labeling real human writing as machine-written, is the one that harms students.
+> **Synthesis:** Ren, Raghavan, and Garg (2026) argue that the [[ai-detection|AI-text detection]] problem is not separability but motion. Their supervised baselines separate human from machine prose almost perfectly in distribution, yet the flagship commercial detector Pangram drops to a balanced accuracy of 63.5% and an AI recall of 27% against a rewriting prompt built to evade it — compared with a 93.3% detection rate for the authors' test-time adaptation approach on the same text. Because a published detector is a Stackelberg leader that an evader can probe in real time, the paper reframes detection as an adaptation problem: a positive-unlabeled classifier updated on unlabeled inference-time batches holds a balanced accuracy of 94.4% and an AI recall of 99% at the final round of the authors' adversarial game, where supervised retraining holds 69.3% and 49.2%. For [[academic-integrity|academic integrity]] the paper cuts both ways — it shows detection can be made more robust, and it shows that the error it fixes, labeling real human writing as machine-written, is the one that harms students.
 
 ## Key Findings
 
@@ -29,7 +33,7 @@ source_depth: full text
 2. A black-box evader can defeat the recognized commercial leader. A rewriting prompt produced by an [[agentic-ai|agentic]] autoresearch loop leaves Pangram detecting 27.0% of adversarial AI text against 93.3% for the authors' test-time approach, with Pangram's balanced accuracy falling to 63.5%.
 3. Test-time adaptation survives repeated rounds. At the final iteration PU + TTA holds a balanced accuracy of 94.4% and an AI recall of 99%, where supervised learning holds 69.3% and 49.2%.
 4. New model releases break supervised detectors. A detector trained on Llama 3.3 70B Instruct reaches only 55% AI recall on gpt-oss-120b abstracts, and Pangram called GPT 5.4 abstracts human most of the time after that model shipped on March 5, 2026 (34.0% predicted fully or assisted AI).
-5. Drift in human writing produces the harmful error. Simulating LLM adoption after 2010, a fixed supervised detector's recall on human text decays from 85.9% to 73.4% across the decade while test-time models hold 90.2% and 91.1% down to 89.8% and 85.9%; the widely used prevalence estimator of Liang et al. grows biased by 11.4%.
+5. Drift in human writing produces the harmful error. Simulating LLM adoption after 2010, a fixed supervised detector's recall on human text decays across the decade while test-time models hold near their level; the widely used prevalence estimator of Liang et al. grows biased by 11.4%.
 6. A small unlabeled test-time batch is enough. Sensitivity analysis shows modest amounts of in-distribution AI text in the unlabeled set suffice, and a streaming self-supervised variant adapts without full-model retraining.
 7. The task has a stated expiry condition. Balanced accuracy cannot exceed half of one plus the total-variation distance between the human and AI distributions, so convergence of the two would defeat every learning-based detector.
 
@@ -67,4 +71,4 @@ Even a working detector depends on data that is going away. Responding to a new 
 
 ## Citation
 
-Ren, K., Raghavan, M. & Garg, N. (2026). [*Hitting a Moving Target: Test-Time Adaptation for AI Text Detection under Continual Distribution Shift*](https://arxiv.org/abs/2606.25152). arXiv:2606.25152. NeurIPS 2026.
+Ren, K., Raghavan, M., & Garg, N. (2026). [*Hitting a Moving Target: Test-Time Adaptation for AI Text Detection under Continual Distribution Shift*](https://arxiv.org/abs/2606.25152). arXiv:2606.25152. NeurIPS 2026.

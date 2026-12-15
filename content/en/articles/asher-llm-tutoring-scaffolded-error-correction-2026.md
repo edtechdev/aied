@@ -1,7 +1,7 @@
 ---
 title: "Turning Errors into Successes: Designing LLM Tutoring Around Scaffolded Error Correction"
 created: "2026-11-17T09:29:14-05:00"
-updated: "2026-11-17T09:40:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 authors: ["Asher, M. W.", "Cao, M.", "Carvalho, P. F."]
 published: "2026"
@@ -23,9 +23,13 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[generative-ai|Generative AI]] [[intelligent-tutoring|tutors]] usually sit beside the problem and wait to be asked, which gives students a way to skip the practice that makes tutoring work. Asher, Cao and Carvalho tested a different placement: after every error, an [[llm|LLM]] tutor stepped in and used [[socratic-method|Socratic questioning]] to walk the learner back to a correct equation. In a preregistered online experiment, 400 adults practiced setting up constraint equations and received one of four responses to each attempt: the correct answer, a generic explanation, a personalized explanation, or Socratic tutoring. The tutor resolved 64% of the errors it saw, and Socratic participants scored nine percentage points higher on practice-aligned posttest items than the explanation-only conditions, a reliable gain, while reporting more interest, less frustration and lower perceived cost despite spending nearly twice as long. Personalized explanations added nothing over generic ones, and neither reliably beat simply showing the correct answer.
+> **Synthesis:** Asher, Cao, and Carvalho (2026) note that [[generative-ai|Generative AI]] [[intelligent-tutoring|tutors]] usually sit beside the problem and wait to be asked, which gives students a way to skip the practice that makes tutoring work. Asher, Cao, and Carvalho tested a different placement: after every error, an [[llm|LLM]] tutor stepped in and used [[socratic-method|Socratic questioning]] to walk the learner back to a correct equation. In a preregistered online experiment, 400 adults practiced setting up constraint equations and received one of four responses to each attempt: the correct answer, a generic explanation, a personalized explanation, or Socratic tutoring. The tutor resolved 64% of the errors it saw, and Socratic participants scored nine percentage points higher on practice-aligned posttest items than the explanation-only conditions, a reliable gain, while reporting more interest, less frustration and lower perceived cost despite spending nearly twice as long. Personalized explanations added nothing over generic ones, and neither reliably beat simply showing the correct answer.
 
 ## Key Findings
 

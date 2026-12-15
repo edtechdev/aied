@@ -1,7 +1,7 @@
 ---
 title: "Student Adoption of an AI Tutor for Statistical Programming: A Longitudinal Study"
 created: "2026-09-18T14:40:00-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [self-efficacy, self-regulated-learning, help-seeking]
@@ -16,9 +16,14 @@ audience: [instructors, researchers, instructional designers]
 page_kind: [evaluation]
 sources: ['raw/papers/ai-tutor-statistical-programming-adoption-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Préau, Burke, Müller, Rebholz and Papenmeier report a preregistered longitudinal study of a purpose-built [[intelligent-tutoring|AI tutor]] deployed inside a semester-long R programming course for undergraduate psychology students at the University of Tübingen. The "R-Tutor" was a university-hosted wrapper around the OpenAI API, system-prompted to guide students toward solutions rather than supply them, and offered in a general mode and a weekly homework mode. Across 49 pretest and 34 posttest respondents, 76-84% of students used the tutor in the exam-relevant weeks and self-reported spending 53% of their study tool time with it against 8% with unvetted [[generative-ai|generative AI]] tools. Usage fell to 50-58% once weekly content stopped being exam-relevant, then rebounded to 64% on the general tutor in the week before the oral [[summative-assessment|examination]]. Tutor use predicted better weekly [[transfer-of-learning|transfer]]-task performance (12 percentage points, about a 31% relative gain) and about ten times the odds of achieving the best final grade, with no evidence of harm to effort or confidence. The paper's surprise is what did not matter: [[trust|trust]] in AI and attitudes toward AI predicted nothing, while only a self-report scale of programming persistence did. The authors read the pattern as situational demand rather than disposition driving adoption.
+> **Synthesis:** Préau, Burke, Müller, Rebholz, and Papenmeier report a preregistered longitudinal study of a purpose-built [[intelligent-tutoring|AI tutor]] deployed inside a semester-long R programming course for undergraduate psychology students at the University of Tübingen. The "R-Tutor" was a university-hosted wrapper around the OpenAI API, system-prompted to guide students toward solutions rather than supply them, and offered in a general mode and a weekly homework mode. Most students used the tutor in the exam-relevant weeks and self-reported spending over half of their study tool time with it against under a tenth with unvetted [[generative-ai|generative AI]] tools. Usage fell once weekly content stopped being exam-relevant, then rebounded on the general tutor in the week before the oral [[summative-assessment|examination]]. Tutor use predicted better weekly [[transfer-of-learning|transfer]]-task performance and about ten times the odds of achieving the best final grade, with no evidence of harm to effort or confidence. The paper's surprise is what did not matter: [[trust|trust]] in AI and attitudes toward AI predicted nothing, while only a self-report scale of programming persistence did. The authors read the pattern as situational demand rather than disposition driving adoption.
 
 ## Key Findings
 

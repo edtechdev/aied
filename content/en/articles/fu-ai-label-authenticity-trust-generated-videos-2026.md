@@ -2,7 +2,7 @@
 title: "From AI labels to trust: cognitive pathways linking authenticity judgments, risk perception, and trust in AI-generated videos"
 published: "2026-10-20"
 created: "2026-10-28T12:40:58-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [video-education]
@@ -22,11 +22,15 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Fu, Zhang and Zhang (2026) asked whether an [[ai-use-disclosure|AI disclosure label]] changes [[trust|trust]] in an [[video-education|AI-generated instructional video]]. The design was a 2 x 2 between-subjects experiment: 617 adults aged 18 to 25, recruited through Credamo, were randomly assigned to label present or absent crossed with high or low video quality, in cells of 154, 154, 154 and 155. All watched the same 5 min and 24 s Sora-generated video on the Pomodoro method, then rated authenticity, processing, trust, risk and intentions. The label lowered perceived authenticity (a mean of 4.21 with the label against 4.92 without) and directly changed nothing else: trust, risk, adoption and sharing were all unaffected. Trust tracked authenticity and systematic processing, with a small indirect path through risk. Nothing measured is learning: the outcomes are judgments about a video and intentions toward it, taken once after viewing, so the study can say how a labeled video is evaluated, not whether anyone understood it.
+> **Synthesis:** Fu, Zhang, and Zhang (2026) asked whether an [[ai-use-disclosure|AI disclosure label]] changes [[trust|trust]] in an [[video-education|AI-generated instructional video]]. The design was a between-subjects experiment in which adults aged 18 to 25, recruited through Credamo, were randomly assigned to label present or absent crossed with high or low video quality. All watched the same Sora-generated video on the Pomodoro method, then rated authenticity, processing, trust, risk, and intentions. The label lowered perceived authenticity and directly changed nothing else: trust, risk, adoption, and sharing were all unaffected. Trust tracked authenticity and systematic processing, with a small indirect path through risk. Nothing measured is learning: the outcomes are judgments about a video and intentions toward it, taken once after viewing, so the study can say how a labeled video is evaluated, not whether anyone understood it.
 
 ## Key Findings
 

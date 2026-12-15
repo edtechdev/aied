@@ -1,7 +1,7 @@
 ---
 title: "A Framework for Considering Exploration, Interpretation, and Confirmation During Data Analysis: Computationally Assisted Analysis of Teacher–Group Interactions"
 created: "2026-11-05T20:00:00-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 sources: ['raw/papers/hur-computational-analysis-teacher-group-interactions-2026.md']
 confidence: medium
@@ -18,19 +18,23 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Hur, Palaguachi, Machaka, Krist, Dyer, D'Angelo and Bosch propose a framework for analytic agency that classifies each of three stages of data analysis — exploration, interpretation, and confirmation — as primarily human- or computer-led, giving [[ai-assisted-educational-research|computationally assisted research]] a vocabulary for naming who shapes what becomes detectable and meaningful. They demonstrate it in a [[multimodal|multimodal]] case study of teacher–student group interactions in 15 high-school mathematics classroom videos: a pose-based detector surfaced 317 interaction events, yet mixed-effects models found significant change almost exclusively in the pose keypoints the detector privileged, plus a decrease in [[llm|LLM]]-marked confusion after interactions, with no audio feature shifting. Qualitative coding of 63 video segments suggests the pipeline captured spatial co-presence — the teacher present in 49.2% of segments — more than sustained interaction, at-teacher gaze in 25.4%, illustrating how computer-led exploration shapes what [[learning-analytics|learning analytics]] interpretation can later find.
+> **Synthesis:** Hur, Palaguachi, Machaka, Krist, Dyer, D'Angelo, and Bosch propose a framework for analytic agency that classifies each of three stages of data analysis — exploration, interpretation, and confirmation — as primarily human- or computer-led, giving [[ai-assisted-educational-research|computationally assisted research]] a vocabulary for naming who shapes what becomes detectable and meaningful. They demonstrate it in a [[multimodal|multimodal]] case study of teacher–student group interactions in high-school mathematics classroom videos: a pose-based detector surfaced hundreds of interaction events, yet mixed-effects models found significant change almost exclusively in the pose keypoints the detector privileged, plus a decrease in [[llm|LLM]]-marked confusion after interactions, with no audio feature shifting. Qualitative coding of video segments suggests the pipeline captured spatial co-presence — the teacher present in 49.2% of segments — more than sustained interaction, with at-teacher gaze in 25.4%, illustrating how computer-led exploration shapes what [[learning-analytics|learning analytics]] interpretation can later find.
 
 ## Key Findings
 
 1. **The framework classifies analytic agency by stage.** Exploration, interpretation, and confirmation are each classed as primarily human- or computer-led; profiling common methods this way turns a researcher's position into specific, nameable leadership choices. In the case study the first two stages ran computer-led, and no formal confirmation stage existed.
-2. **The detector surfaced 317 teacher–group interaction events** across the 21 student groups, averaging about 15 events per group but varying widely, from 1 to 46; the average event lasted about half a minute, with the longest running close to four minutes.
-3. **Ground-truth recall was 55%.** Manual coding of one group per teacher's video identified 20 true interactions; the detector found 11. Of the 9 missed events, 3 fell outside the group's spatial boundary box, 4 involved visual obstruction or crouching, and 2 had no clear cause.
+2. **The detector surfaced hundreds of teacher–group interaction events** across the 21 student groups, averaging roughly fifteen per group but varying widely; the average event lasted about half a minute, with the longest running close to four minutes.
+3. **The detector missed about half of ground-truth interactions.** Manual coding of one group per teacher's video identified the true interactions; the detector found about half of them. The misses split between events outside the group's spatial boundary box, events with visual obstruction or crouching, and events with no clear cause.
 4. **LLM indicators agreed with humans most on objective constructs.** Across 200 randomly sampled dialogue instances, agreement was substantial for explicit questions and discussing math, but only slight for need help and might be confused.
-5. **Audio features showed no significant change in either comparison**, while mixed-effects models found significant shifts in 11 keypoint coordinates for before versus during and 5 for before versus after, alongside a small decrease in the confusion transcript indicator after interactions.
-6. **The clips read as co-presence rather than interaction.** In 63 coded segments, students looked at task materials in 30 (47.6%) and at the teacher in 16 (25.4%); the teacher was present inside the group boundary in 31 segments (49.2%), while overt help-seeking appeared in just 1 (1.6%).
+5. **Audio features showed no significant change in either comparison**, while mixed-effects models found significant shifts in keypoint coordinates before versus during and before versus after interactions, alongside a small decrease in the confusion transcript indicator after interactions.
+6. **The clips read as co-presence rather than interaction.** In coded segments, students looked mostly at task materials rather than at the teacher; the teacher was present inside the group boundary in 49.2% of segments, while overt help-seeking rarely appeared.
 
 ## The analytic agency framework
 

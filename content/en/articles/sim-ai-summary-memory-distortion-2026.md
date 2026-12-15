@@ -1,7 +1,7 @@
 ---
 title: "AI-Enabled Human Memory Manipulation: Misleading AI-Generated Summaries Distort Human Memory"
 created: "2026-11-07T12:07:00-05:00"
-updated: "2026-11-07T12:07:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 published: "2026-09-23"
 type: article
 evidence_context: non_educational
@@ -22,11 +22,15 @@ ai_assist:
     role: drafting
     date: "2026-11-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links, quotes]
 ---
 
-> **Synthesis:** Sim, Eiger and Kohno ask whether errors in an [[generative-ai|AI-generated summary]] can change what a person remembers about the event the summary describes. They first prompted ChatGPT-5.5 and Gemini 2.5 Flash-Lite five times each to summarize two 25-second videos of a car-pedestrian accident, producing 20 summaries, and coded every omission, inaccuracy and addition against 19 central details. All 20 summaries contained mistakes. The summaries omitted 51.6% of central details on average, and 95% left out the collision itself. The authors then ran a human experiment with 328 analyzed participants. Participants watched one video, waited 24 to 48 hours, read a summary that either matched or contradicted the traffic sign in the video, and completed a memory recognition test. Among participants who read a consistent summary, 83.6% correctly identified the sign; among those who read a misleading summary, 44.8% did. The effect held whether the summary was labeled as AI-written or human-written. The study measures memory for a short video, not classroom learning, so its educational value is a warning about source fidelity in AI summaries rather than evidence that students learn less.
+> **Synthesis:** Sim, Eiger, and Kohno ask whether errors in an [[generative-ai|AI-generated summary]] can change what a person remembers about the event the summary describes. They first prompted ChatGPT-5.5 and Gemini 2.5 Flash-Lite repeatedly to summarize short videos of a car-pedestrian accident, producing a set of summaries, and coded every omission, inaccuracy, and addition against a list of central details. Every summary contained mistakes. The summaries omitted most central details on average and nearly all left out the collision itself. The authors then ran a human experiment with several hundred analyzed participants. Participants watched one video, waited a day or two, read a summary that either matched or contradicted the traffic sign in the video, and completed a memory recognition test. Among participants who read a consistent summary, the large majority correctly identified the sign; among those who read a misleading summary, fewer than half did. The effect held whether the summary was labeled as AI-written or human-written. The study measures memory for a short video, not classroom learning, so its educational value is a warning about source fidelity in AI summaries rather than evidence that students learn less.
 
 ## Key Findings
 

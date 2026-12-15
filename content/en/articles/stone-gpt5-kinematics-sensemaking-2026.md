@@ -1,7 +1,7 @@
 ---
 title: "AI is ready, but are the students. From answer-making to sense-making"
 created: "2026-11-11T08:59:44-05:00"
-updated: "2026-11-11T09:20:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 evidence_context: educational
 published: "2026"
@@ -24,18 +24,22 @@ ai_assist:
     role: drafting
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Stone, Zhang and Utter ask a question that most AI-in-physics studies skip: if the model can now answer the test, does the student use it any differently? GPT-5 cleared 84% of the Test of Understanding Graphs in Kinematics items on average, against 43% for the earlier GPT-4 baseline, with 15 of 26 items perfect across 60 trials each. Yet the 134 student dialogues coded from a 43-student discussion section were dominated by recipe requests and answer checks: recipe-seeking and confirmation together accounted for more than three-quarters of coded phrases. The end-of-term assignment, graded and carrying a [[rubrics|rubric]] that demanded at least three iterative exchanges, flipped that distribution, with think-aloud and explanation requests rising from 0% to 25% and causal reasoning from 4% to 12%. The paper's conclusion is about framing, not capability: accuracy made a peer-like role possible, but only the assignment design made students occupy it.
+> **Synthesis:** Stone, Zhang, and Utter (2026) ask a question that most AI-in-physics studies skip: if the model can now answer the test, does the student use it any differently? GPT-5 cleared 84% of the Test of Understanding Graphs in Kinematics items on average, against 43% for the earlier GPT-4 baseline, with many items answered perfectly in every trial. Yet the 134 student dialogues coded from a 43-student discussion section were dominated by recipe requests and answer checks: recipe-seeking and confirmation together accounted for more than three-quarters of coded phrases. The end-of-term assignment, graded and carrying a [[rubrics|rubric]] that demanded at least three iterative exchanges, flipped that distribution, with think-aloud and explanation requests rising from zero to a quarter of phrases and causal reasoning also rising. The paper's conclusion is about framing, not capability: accuracy made a peer-like role possible, but only the assignment design made students occupy it.
 
 ## Key Findings
 
-1. **GPT-5 is far more accurate on the TUG-K than GPT-4.** Each of the 26 items was presented 60 times in a fresh session with memory disabled; average item correctness rose from 43% under the earlier model to 84%, a large gain, and fifteen items were answered perfectly in every trial.
+1. **GPT-5 is far more accurate on the TUG-K than GPT-4.** Each item was presented dozens of times in a fresh session with memory disabled; average item correctness rose from 43% under the earlier model to 84%, and fifteen items were answered perfectly in every trial.
 2. **One item got worse, for an instructive reason.** Item 14 fell from 81.6% to 40% correct. The authors trace the error to the model misreading the graphical answer options rather than to the physics, which is the same failure mode reported for GPT-4 in the study this one replicates.
 3. **Early-term dialogue was answer-making.** Across 134 screenshots from three graphing topics — kinematics graphs, projectile motion and Hooke's Law — 52% of coded phrases sought a recipe ("Give me the steps", "Walk me through"), 26% sought confirmation of an answer, 11% asked what to prioritize, 7% asked how quantities relate, and 4% used if-then causal reasoning.
-4. **The graded final assignment reversed the mix.** Seeking recipes fell to 22% and confirmation to 16%, while relating and comparing rose to 15%, causal reasoning to 12%, and a new category — think-aloud framing, summarizing the problem and asking about physical meaning — appeared at 25%, up from zero.
+4. **The graded final assignment reversed the mix.** Seeking recipes fell to 22% and confirmation to 16%, while relating and comparing, causal reasoning, and a new category — think-aloud framing — all rose.
 5. **The think-aloud exchanges resemble classroom dialogue.** Students began writing their own framing, assumption or partial idea and then asked the model to check it, producing initiation-response-feedback sequences that cannot arise when the prompt is a pasted problem statement. The authors treat this as the clearest linguistic evidence of sensemaking rather than answer-seeking.
 6. **Accuracy and framing were both necessary and neither was sufficient.** The paper's own account is that GPT-5 being accurate made a peer-like role viable, while practice, a graded rubric, an explicit warning against pasting prompts, and a requirement to show three iterative exchanges made students adopt it.
 
@@ -68,4 +72,4 @@ One section, 43 students, one institution, one term, one model version, and a se
 
 ## Citation
 
-Stone, A., Zhang, R., & Utter, B. (2026). [*AI is ready, but are the students. From answer-making to sense-making*](https://arxiv.org/abs/2611.13404). arXiv:2611.13404 [physics.ed-ph]. https://doi.org/10.48550/arXiv.2611.13404.
+Stone, A., Zhang, R., & Utter, B. (2026). [*AI is ready, but are the students. From answer-making to sense-making*](https://arxiv.org/abs/2611.13404). arXiv:2611.13404 [physics.ed-ph].

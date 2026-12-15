@@ -1,7 +1,7 @@
 ---
 title: "Verification-confidence tension in first-year student reports of generative AI use in a permitted higher education assessment"
 created: "2026-12-01T09:25:09-05:00"
-updated: "2026-12-01T09:30:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2026"
 doi: "10.1007/s44217-026-02277-0"
@@ -26,19 +26,23 @@ ai_assist:
     role: drafting
     date: "2026-12-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Elkhodr, Azra and Gide asked what first-year ICT students say they did with [[generative-ai|generative AI]] during a supervised [[assessment|assessment]] run under an explicit "AI Collaboration" permission, where the task required citing an assigned scholarly article. A 12-item reflection taken immediately after the task produced 167 structured responses and 163 usable open comments. Reported practice looked disciplined on paper: 80.8% selected a revision-oriented strategy and 73.0% selected a higher-frequency source-checking option. Yet 77.8% also named verification accuracy as their biggest difficulty and 51.5% asked for verification guidance, which the authors label a cohort-level [[academic-integrity|verification]]–confidence tension — not evidence that the same students both verified often and distrusted their verification, since the data were never cross-tabulated by respondent. The pattern is best read as [[self-report-measures|declared practice]] inside a scaffolded, permission-rich task, and the paper is unusually explicit that it collected no prompt logs, grades or output-quality measures at all.
+> **Synthesis:** Elkhodr, Azra, and Gide asked what first-year ICT students say they did with [[generative-ai|generative AI]] during a supervised [[assessment|assessment]] run under an explicit "AI Collaboration" permission, where the task required citing an assigned scholarly article. A reflection taken immediately after the task produced structured responses and open comments. Reported practice looked disciplined on paper: 80.8% selected a revision-oriented strategy and 73.0% selected a higher-frequency source-checking option. Yet 77.8% also named verification accuracy as their biggest difficulty and 51.5% asked for verification guidance, which the authors label a cohort-level [[academic-integrity|verification]]–confidence tension — not evidence that the same students both verified often and distrusted their verification, since the data were never cross-tabulated by respondent. The pattern is best read as [[self-report-measures|declared practice]] inside a scaffolded, permission-rich task, and the paper is unusually explicit that it collected no prompt logs, grades or output-quality measures at all.
 
 ## Key Findings
-1. **Interaction was bounded, not minimal.** The 4–8 prompt band was the modal category at 55.1% (n = 92), with 15.0% using one to three prompts and 4.8% using 15 or more.
-2. **Most students reported revising rather than accepting output.** 80.8% chose verification-rewrite after checking the article (37.7%) or follow-up questioning and iterative refinement (43.1%); surface-level handling accounted for 14.4%.
+1. **Interaction was bounded, not minimal.** The 4–8 prompt band was the modal category at 55.1%; about one in seven students used one to three prompts, and fewer than one in twenty used 15 or more.
+2. **Most students reported revising rather than accepting output.** 80.8% chose verification-rewrite after checking the article or follow-up questioning and iterative refinement; surface-level handling accounted for 14.4%.
 3. **Reported source-checking was frequent.** 73.0% selected one of the two higher-frequency options, 15.6% checked main points two or three times, and 5.4% reported minimal verification.
 4. **Verification accuracy was the top difficulty.** It was selected by 77.8%, ahead of maintaining an authentic writing style at 64.7% and producing useful prompts at 50.9%.
 5. **Verification guidance was the top requested support.** It was named by 51.5%, and the open responses sorted into policy clarity (44.8%), practical training (35.0%) and support infrastructure (20.2%).
-6. **The recommendations section needed the most rewriting.** It was chosen by 31.1%, ahead of the article summary at 24.6% and the [[usability-research|usability]] analysis at 19.2%.
+6. **The recommendations section needed the most rewriting.** It was chosen by 31.1%, ahead of the article summary and the [[usability-research|usability]] analysis.
 7. **English writing confidence was a common self-reported driver.** 46.7% named it as an influence on their AI use, second only to time available (73.1%).
 
 ## The task students were reporting on

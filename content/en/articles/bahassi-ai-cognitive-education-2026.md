@@ -1,7 +1,7 @@
 ---
 title: "From Artificial Intelligence to Cognitive Education: A Cross-Dimensional Analysis of Technologies, Applications, and Educational Systems"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T16:20:00-05:00"
+updated: "2026-12-15T17:21:00-05:00"
 type: article
 published: "2026-11-13"
 doi: "10.3390/info17111146"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Bahassi, Azmi and Khiat review how AI-based education might move toward what they call cognitive education, organizing the literature around educational applications, enabling technologies and intelligent educational systems. A narrative review searched Scopus and Web of Science in March 2026 and retained 94 articles after screening 9698 records; study-level coding and document-level co-occurrences describe which application–technology pairings appear in that corpus. The authors then propose six functional orientations and examine six cognitive capabilities using an interpretive [[rubrics|rubric]] applied to selected platforms. They conclude that learning, adaptation and basic interaction are already established in many systems, while context awareness, perception and explicit reasoning remain emerging, and that none of the platforms examined met their proposed cognition criterion. The paper presents cognitive education as a conceptual research direction requiring empirical validation, not as a demonstrated new paradigm.
+> **Synthesis:** Bahassi, Azmi, and Khiat review how AI-based education might move toward what they call cognitive education, organizing the literature around educational applications, enabling technologies and intelligent educational systems. A narrative review searched Scopus and Web of Science in March 2026 and retained 94 articles after screening 9698 records; study-level coding and document-level co-occurrences describe which application–technology pairings appear in that corpus. The authors then propose six functional orientations and examine six cognitive capabilities using an interpretive [[rubrics|rubric]] applied to selected platforms. They conclude that learning, adaptation and basic interaction are already established in many systems, while context awareness, perception and explicit reasoning remain emerging, and that none of the platforms examined met their proposed cognition criterion. The paper presents cognitive education as a conceptual research direction requiring empirical validation, not as a demonstrated new paradigm.
 
 ## Key Findings
 1. **Three dimensions structure the review.** Educational applications, [[ai-technologies|AI technologies]] and the systems or platforms that implement them are analyzed together rather than in isolation.
@@ -68,4 +72,4 @@ The cross-dimensional framework has four layers: AI-supported educational functi
 - Cognitive education remains an emerging, not yet clearly defined concept, and the proposed framework has not been empirically validated.
 
 ## Citation
-Bahassi H, Azmi M and Khiat A (2026) From Artificial Intelligence to Cognitive Education: A Cross-Dimensional Analysis of Technologies, Applications, and Educational Systems. Information 17:1146. https://doi.org/10.3390/info17111146
+Bahassi H, Azmi M, and Khiat A (2026) [From Artificial Intelligence to Cognitive Education: A Cross-Dimensional Analysis of Technologies, Applications, and Educational Systems](https://doi.org/10.3390/info17111146). Information 17:1146.
