@@ -1,7 +1,7 @@
 ---
 title: "‘It’s here and we can’t fight it’: engineering faculty perceptions of generative AI, student use, and the future of engineering education"
 created: "2026-11-27T05:38:00-05:00"
-updated: "2026-11-27T05:38:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-08-27"
 doi: "10.3389/feduc.2026.1880863"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Saravanan, Meissner and Glenn (2026) ran three focus groups with 16 [[engineering-education|engineering]] faculty at one research-intensive university in the United States. The dominant stance was reluctant engagement: faculty accommodated [[generative-ai|generative AI]] because they saw it as unavoidable, not because they endorsed it. They doubted the reliability of outputs, feared that students were offloading the very thinking that engineering coursework is meant to develop, and described homework losing its diagnostic value. They also reported conflict inside student teams and the emotional cost of managing unclear [[educational-policy-ai|institutional policy]]. Looking ahead, they expected curricular redesign and reasserted the value of in-person, experiential and mentorship-based learning. The paper calls for governance, [[educational-development|professional development]] and assessment redesign.
+> **Synthesis:** Saravanan, Meissner, and Glenn (2026) ran three focus groups with 16 [[engineering-education|engineering]] faculty at one research-intensive university in the United States. The dominant stance was reluctant engagement: faculty accommodated [[generative-ai|generative AI]] because they saw it as unavoidable, not because they endorsed it. They doubted the reliability of outputs, feared that students were offloading the very thinking that engineering coursework is meant to develop, and described homework losing its diagnostic value. They also reported conflict inside student teams and the emotional cost of managing unclear [[educational-policy-ai|institutional policy]]. Looking ahead, they expected curricular redesign and reasserted the value of in-person, experiential and mentorship-based learning. The paper calls for governance, [[educational-development|professional development]] and assessment redesign.
 
 ## Key Findings
 

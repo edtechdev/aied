@@ -1,7 +1,7 @@
 ---
 title: "\"I never knew what Provena did\": Student Perceptions and Mental Models of Authorship Tracking in CS1"
 created: "2026-12-01T09:25:09-05:00"
-updated: "2026-12-01T09:55:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/tran-provena-authorship-tracking-cs1-2026.md']
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Tran, Brown and Price surveyed a 158-student introductory [[cs-education|Python course]] for non-CS engineering majors about Provena, a VS Code extension that records keystrokes and file events so an instructor can replay how a submission was produced. Their thematic analysis of open-ended responses finds that students held partial and varied mental models of the tool even after it was introduced, and reacted to what they believed it recorded rather than what it recorded. Most did not mind being watched — only 18% often thought about monitoring and 22% felt pressure — but half worried the tool would misread ordinary coding habits as suspicious, which was the highest concern of any item. The paper's argument is that the [[academic-integrity|integrity]] effect of authorship tracking depends less on the [[ai-detection|detection]] it performs than on the model students hold of it, making instructor framing a design decision rather than a communication afterthought.
+> **Synthesis:** Tran, Brown, and Price surveyed a 158-student introductory [[cs-education|Python course]] for non-CS engineering majors about Provena, a VS Code extension that records keystrokes and file events so an instructor can replay how a submission was produced. Their thematic analysis of open-ended responses finds that students held partial and varied mental models of the tool even after it was introduced, and reacted to what they believed it recorded rather than what it recorded. Most did not mind being watched — only 18% often thought about monitoring and 22% felt pressure — but half worried the tool would misread ordinary coding habits as suspicious, which was the highest concern of any item. The paper's argument is that the [[academic-integrity|integrity]] effect of authorship tracking depends less on the [[ai-detection|detection]] it performs than on the model students hold of it, making instructor framing a design decision rather than a communication afterthought.
 
 ## Key Findings
 1. **Students understood the goal better than the mechanism.** 66% agreed they understood why Provena was required, but only 56% agreed they understood what data it collects.

@@ -2,7 +2,7 @@
 connected_resources: [clarity, writing-rhetoric-studies-in-the-loop]
 title: Writing
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -170,7 +170,7 @@ The general case is above. Four pages now carry the genres that have enough evid
 
 Write the sentence the assignment is supposed to make true: *this assignment certifies that a student can* ___. If the blank is "produce grammatically clean prose," a model can fill it and the assignment is measuring access to a tool. If the blank is "select evidence and warrant a claim," no model can, and the design question becomes how to make that visible.
 
-- **Separate ideation from expression when reasoning is the target.** Webb-Davies, Ratner and Bassett ([[webb-davies-voice-first-written-assessment-2026|Webb-Davies, Ratner and Bassett (2026)]]) propose an ungraded, observed capture of reasoning — speech, notes or a map — before a graded submission written at home with AI permitted, on the argument that prose production and disciplinary reasoning are separable constructs.
+- **Separate ideation from expression when reasoning is the target.** Webb-Davies, Ratner and Bassett ([[webb-davies-voice-first-written-assessment-2026|Webb-Davies, Ratner, and Bassett (2026)]]) propose an ungraded, observed capture of reasoning — speech, notes or a map — before a graded submission written at home with AI permitted, on the argument that prose production and disciplinary reasoning are separable constructs.
 - **Grade two drafts and the note between them when revision is the target.** Two drafts plus a revision memo make the reconciliation visible, which a single polished submission cannot (Almashour et al. (2026)).
 - **Use the genre's own documents when convention is the target.** Audience adaptation is where the tool performs: documentation rewritten for managers was rated far better for managers and worse for technical readers, and the two adaptations were indistinguishable on readability metrics ([[chatgpt-software-documentation-audience-2025|Bala et al. (2025)]]). Set the two-audience rewrite as an exercise and grade the fact-check, not the polish.
 

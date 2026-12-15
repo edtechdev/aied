@@ -1,7 +1,7 @@
 ---
 title: "Harnessing generative AI to assess clinical reasoning: a cognitive model approach to multiple-choice question generation"
 created: "2026-12-13T10:20:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 doi: "10.1186/s12909-026-11022-y"
 source_url: "https://doi.org/10.1186/s12909-026-11022-y"
@@ -35,7 +35,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Pugh, Guo and Alves (2026) tested whether a [[generative-ai|generative model]] writes better clinical-reasoning questions when it is asked to lay out a differential diagnosis first. They compared questions built that way with questions from a plain prompt and with existing questions from a national licensing bank. The cognitive-model questions matched human ones on overall quality and were judged more often to test application rather than recall. Human writers kept the advantage on the two things that decide fairness — one unambiguously correct answer and plausible wrong options — and their items held together better as a test. Expert review discarded a third of the generated questions, so the workable arrangement is a division of labor: models draft at volume, experts decide what survives. The work was done inside a single licensing body, on one voluntary preparatory exam, so the pass rate for generated items reflects that program's standards and reviewers.
+> **Synthesis:** Pugh, Guo, and Alves (2026) tested whether a [[generative-ai|generative model]] writes better clinical-reasoning questions when it is asked to lay out a differential diagnosis first. They compared questions built that way with questions from a plain prompt and with existing questions from a national licensing bank. The cognitive-model questions matched human ones on overall quality and were judged more often to test application rather than recall. Human writers kept the advantage on the two things that decide fairness — one unambiguously correct answer and plausible wrong options — and their items held together better as a test. Expert review discarded a third of the generated questions, so the workable arrangement is a division of labor: models draft at volume, experts decide what survives. The work was done inside a single licensing body, on one voluntary preparatory exam, so the pass rate for generated items reflects that program's standards and reviewers.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Faculty Development and Pre-Faculty Development in Japan: A Dual-Track Analysis of Institutional Practices and Challenges"
 created: "2026-11-16T10:20:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Jiang, Y.", "Wang, L.", "Taguchi, M."]
 published: "2026-10-31"
@@ -28,7 +28,7 @@ ai_assist:
 reviewed_by: [editor]
 page_kind: [synthesis]
 ---
-> **Synthesis:** Jiang, Wang and Taguchi (2026) read two Japanese staff-development tracks side by side: in-service faculty development (FD) and pre-faculty development (pre-FD), a term coined in Japanese [[higher-ed|higher education]] for the pre-service teaching preparation of [[graduate-education|doctoral students]] and postdoctoral researchers. The asymmetry between them is the story. FD became a legal mandate for graduate courses in 2007 and undergraduate courses in 2008; pre-FD has been a best-effort obligation since 2019. Using the Scholarship of Teaching and Learning as an analytical lens, the review traces how a mandated organizational shell outgrew the professional core that would give it substance. Coverage rose and then slipped: dedicated FD centers reached most universities by 2016 and had slipped to under four in five by 2023. Participation by full-time faculty also grew, while the collegial formats that carry developmental substance did not spread. Pre-FD is thinner still, with only a small fraction of universities offering sustained, hands-on training. The authors argue that both tracks hit the same ceiling — the absence of a continuing professional role in [[educational-development|academic development]] — and propose joining them through shared centers, teaching-assistant reform and a SoTL frame.
+> **Synthesis:** Jiang, Wang, and Taguchi (2026) read two Japanese staff-development tracks side by side: in-service faculty development (FD) and pre-faculty development (pre-FD), a term coined in Japanese [[higher-ed|higher education]] for the pre-service teaching preparation of [[graduate-education|doctoral students]] and postdoctoral researchers. The asymmetry between them is the story. FD became a legal mandate for graduate courses in 2007 and undergraduate courses in 2008; pre-FD has been a best-effort obligation since 2019. Using the Scholarship of Teaching and Learning as an analytical lens, the review traces how a mandated organizational shell outgrew the professional core that would give it substance. Coverage rose and then slipped: dedicated FD centers reached most universities by 2016 and had slipped to under four in five by 2023. Participation by full-time faculty also grew, while the collegial formats that carry developmental substance did not spread. Pre-FD is thinner still, with only a small fraction of universities offering sustained, hands-on training. The authors argue that both tracks hit the same ceiling — the absence of a continuing professional role in [[educational-development|academic development]] — and propose joining them through shared centers, teaching-assistant reform and a SoTL frame.
 
 *No primary data: the authors conducted no fieldwork, interviews or program evaluation of their own; every prevalence figure below is drawn from MEXT national surveys and published Japanese-language studies that the review re-reads.*
 

@@ -1,7 +1,7 @@
 ---
 title: Physics Education
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [socratic-method]
@@ -102,7 +102,7 @@ A 2026 [[meta-analysis-systematic-review|PRISMA]] review of 11 empirical studies
 
 - **Physics benchmarks can be [[curriculum-design|curriculum]]-grounded and non-English.** [[physicsmate-bengali-secondary-physics-benchmark-2026|Jahin et al. (2026)]] built 1,834 Bengali questions from the national Grade 9-10 physics textbook and a 1,760-node [[knowledge-graph|knowledge graph]]; one fixed [[llm-training-and-fine-tuning|fine-tuning]] recipe gained 5.5, 15.0 and 23.3 points at 0.6B, 1.7B and 4B parameters.
 
-**Textbook structure is a curricular variable, not a backdrop.** [[liang-quantum-education-textbooks-2026|Liang, Poot, Schuck and Heusler (2026)]] coded 36 university quantum mechanics textbooks and found identical topics occupying different curricular roles; the wave-first/spin-first binary resolves into five entry-point archetypes, with 10 of 14 advanced texts axiom-first. The undergraduate-to-graduate transition therefore changes how the theory is organized, not only how hard it is.
+**Textbook structure is a curricular variable, not a backdrop.** [[liang-quantum-education-textbooks-2026|Liang, Poot, Schuck, and Heusler (2026)]] coded 36 university quantum mechanics textbooks and found identical topics occupying different curricular roles; the wave-first/spin-first binary resolves into five entry-point archetypes, with 10 of 14 advanced texts axiom-first. The undergraduate-to-graduate transition therefore changes how the theory is organized, not only how hard it is.
 
 **Board writing is a measurable instructional signal.** [[hirschenberger-lecture-board-readability-2026|Hirschenberger, Segal and Ben Zion (2026)]] treat the lecture board itself as data: 2,645 frames from 56 archived physics and applied-mathematics courses taught by 18 lecturers, each scored 50 times by a [[multimodal|vision-language model]] on readability, organization and visual elements. Course-level readability tracked student-rated clarity (r = .434) and organization (r = .455) and was the only predictor left after controlling for class size, mean grade and study year, but it never reached significance for interest and held with only one image per lecture. Two cautions follow. The measure tracks perceived clarity rather than learning, so it belongs beside [[student-experience|perception]] evidence rather than replacing it; and measurement ease is not pedagogical relevance — visual richness was the dimension raters and models agreed on most, and the one least related to how clearly students experienced the teaching.
 

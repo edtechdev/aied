@@ -1,7 +1,7 @@
 ---
 title: "How Do I Teach Students to Verify AI Output?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-29T01:05:00-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 connected_faqs: [incorporating-ai-literacy, study-with-ai, reducing-over-reliance, asynchronous-online-courses-ai]
 weight: 65
 type: faq
@@ -84,7 +84,7 @@ The rubric draws on materials a construction task already generates, so the same
 
 Three decisions keep this from becoming surveillance. Grade the check against adjudicated quality rather than effort, or you build an incentive to perform checking. State provenance, as Venetsanos requires: students need to know which parts of the feedback they receive were machine-verified, which were judged evaluatively, and that human judgment has primacy, because they cannot weigh feedback they cannot situate. And keep enforcement off detection tools. [[bassett-ai-detectors-education-2026|Bassett et al. (2026)]] argue that [[ai-detection|AI detection]] should not be used in education at all: its estimates are probabilistic and cannot be independently verified because real-world text origin is unknown, its scores do not meet the balance-of-probabilities standard integrity investigations require, and the human-versus-AI dichotomy is meaningless for work created with, rather than by, AI. Their conclusion is that detection "does not safeguard [[academic-integrity|academic integrity]]; it undermines it." Surveillance regimes foster suspicion and erode student [[trust|trust]]. Keep the two senses of detection apart. Detecting AI-generated text has no defensible evidentiary role here; teaching students to detect errors in AI output is the whole exercise.
 
-The separation is architectural, and worth telling students about. [[vetting-dual-llm-safety-education|Li, Zhang and Botelho (2026)]] check output with a second model rather than embedding the check in the generator. A student who sees why can see why "the tool said it was right" is not a verification argument.
+The separation is architectural, and worth telling students about. [[vetting-dual-llm-safety-education|Li, Zhang, and Botelho (2026)]] check output with a second model rather than embedding the check in the generator. A student who sees why can see why "the tool said it was right" is not a verification argument.
 
 ## If you are designing the course rather than teaching it
 
@@ -92,7 +92,7 @@ Three findings above belong in the course build, where an instructor working alo
 
 The first is a diagnostic. Run a seeded-error task: twenty items, eight with a domain-level error. It tells you whether students can discriminate at all, before you spend a term teaching a criterion they cannot use. A class that misses the seeded errors needs content review, whatever the syllabus says about critical use.
 
-The second is placement of the warning. [[chatgpt-inoculation-training-verification-2026|Vu, Cummings and Park (2026)]] showed a generic forewarning message immediately before two tasks to 100 US-based students, 40 domestic and 60 international EFL. Inoculated students were significantly more likely to verify the academic-source-summary task (M = 0.34 versus 0.18), while [[self-report-measures|self-reported]] verification intentions did not move. The effect was also task-dependent: it appeared for the source-summary task but not uniformly for a mathematics quiz on exponentiation and large-number multiplication. Put the warning at the point of use, per task type, rather than once in the syllabus or the orientation module.
+The second is placement of the warning. [[chatgpt-inoculation-training-verification-2026|Vu, Cummings, and Park (2026)]] showed a generic forewarning message immediately before two tasks to 100 US-based students, 40 domestic and 60 international EFL. Inoculated students were significantly more likely to verify the academic-source-summary task (M = 0.34 versus 0.18), while [[self-report-measures|self-reported]] verification intentions did not move. The effect was also task-dependent: it appeared for the source-summary task but not uniformly for a mathematics quiz on exponentiation and large-number multiplication. Put the warning at the point of use, per task type, rather than once in the syllabus or the orientation module.
 
 The third is scheduling. A syllabus that leaves verification unscheduled says it is optional, and time pressure is a documented reason students skip checks. Verification that lives inside the task, with a marked artifact attached, happens. Verification that lives in a policy paragraph does not.
 

@@ -2,7 +2,7 @@
 title: "Adult learners' perspectives of AI applications in supporting andragogy"
 doi: "10.1007/s11423-026-10621-2"
 created: "2026-08-23T10:00:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [agency, ai-education]
 pedagogy: [self-directed-learning]
@@ -16,7 +16,7 @@ audience: [instructional designers, instructors]
 page_kind: [framework]
 ---
 
-> **Synthesis:** Kim, Lin, Yu and Detrick (2026) interview 20 [[adult-learning|adult learners]] to understand how AI applications can support andragogy — adult learning theory's emphasis on involvement, experience, problem-centeredness, and relevance. Through scenario storyboards and paper prototypes, they find that learners regard AI as a **collaborative learning agent** — a reflective partner they learn *from and with* — rather than an answer-giving oracle. Three design principles emerge for [[ai-technologies|AI systems]] that support andragogy: [[human-in-the-loop-ai|human-in-the-loop]] (shared mental models and human-AI co-creation), [[affective-computing|emotional design]] (calibrating AI reliance and empathetic communication), and adaptability (continuous adaptation and interoperability).
+> **Synthesis:** Kim, Lin, Yu, and Detrick (2026) interview 20 [[adult-learning|adult learners]] to understand how AI applications can support andragogy — adult learning theory's emphasis on involvement, experience, problem-centeredness, and relevance. Through scenario storyboards and paper prototypes, they find that learners regard AI as a **collaborative learning agent** — a reflective partner they learn *from and with* — rather than an answer-giving oracle. Three design principles emerge for [[ai-technologies|AI systems]] that support andragogy: [[human-in-the-loop-ai|human-in-the-loop]] (shared mental models and human-AI co-creation), [[affective-computing|emotional design]] (calibrating AI reliance and empathetic communication), and adaptability (continuous adaptation and interoperability).
 
 ## Core Finding
 

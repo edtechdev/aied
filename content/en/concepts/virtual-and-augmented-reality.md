@@ -1,7 +1,7 @@
 ---
 title: Virtual and Augmented Reality
 created: "2026-09-13T09:52:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 pedagogy: [embodied-learning, professional-training]
 technology: [generative-ai, multimodal, simulation]
@@ -34,7 +34,7 @@ Virtual and augmented reality is a **modality**, not a model: it is the layer th
 
 AI now shapes this modality from both ends. It **authors** immersive content, because [[generative-ai|generative AI]] converts a structured natural-language prompt into a runnable AR or VR artifact, collapsing the specialist programming skill that used to gate production. And it **inhabits** the environment, as [[agentic-ai|agents]], [[pedagogical-agent|pedagogical agents]] and [[rag|retrieved domain knowledge]] supply guidance inside it — hands-free, in real time, grounded in sources the learner cannot consult while wearing a headset.
 
-[[shao-ai-vr-flipped-classroom-efl-2026|Shao, Tang and Ju (2026)]] test an AI-VR enhanced flipped classroom with young [[language-learning|EFL learners]] and report gains in English achievement, [[metacognition|metacognitive]] [[self-regulated-learning|self-regulation]] and [[motivation|motivation]], with technological literacy moderating how much learners gained from the immersive component.
+[[shao-ai-vr-flipped-classroom-efl-2026|Shao, Tang, and Ju (2026)]] test an AI-VR enhanced flipped classroom with young [[language-learning|EFL learners]] and report gains in English achievement, [[metacognition|metacognitive]] [[self-regulated-learning|self-regulation]] and [[motivation|motivation]], with technological literacy moderating how much learners gained from the immersive component.
 
 ## What the modality adds
 

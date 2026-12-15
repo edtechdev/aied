@@ -1,7 +1,7 @@
 ---
 title: "Examining Student Use of Generative AI Through User-Input Data in an Engineering Statics Course"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Wyszynski, J.", "Barry, M.", "Dosse, L. A."]
 published: "2026-09-30"
@@ -30,7 +30,7 @@ ai_assist:
 reviewed_by: [editor]
 evidence_context: educational
 ---
-> **Synthesis:** Wyszynski, Barry and Dosse (2026) did something rare in the [[generative-ai|generative AI]] literature: instead of asking students what they do, they read what students actually typed. Across three sections of a 215-student Statics and Mechanics of Materials course, every prompt to Ace — the ChatGPT-backed assistant embedded in the Top Hat textbook — was logged, timestamped and anonymized. Nearly all of the 215 students used it at least once, and the coded prompts show the tool was overwhelmingly a study aid: questions about method and concept account for well over half, while prompts that simply pasted a homework problem in were rare, and under one in fifty of the more than 5,000 prompts were clearly solution-seeking. Usage clustered on Sunday and Monday and in a bimodal daily pattern peaking in the evening and again in the small hours — the hours when office hours are closed. The intervention test is a clean null: an ethical-use module that every student passed at 100% correctness, with or without an additional lecture on using Ace well, produced no detectable difference in the proportion of students seeking solutions. Knowing the rule and following it are different outcomes, and this study measures both.
+> **Synthesis:** Wyszynski, Barry, and Dosse (2026) did something rare in the [[generative-ai|generative AI]] literature: instead of asking students what they do, they read what students actually typed. Across three sections of a 215-student Statics and Mechanics of Materials course, every prompt to Ace — the ChatGPT-backed assistant embedded in the Top Hat textbook — was logged, timestamped and anonymized. Nearly all of the 215 students used it at least once, and the coded prompts show the tool was overwhelmingly a study aid: questions about method and concept account for well over half, while prompts that simply pasted a homework problem in were rare, and under one in fifty of the more than 5,000 prompts were clearly solution-seeking. Usage clustered on Sunday and Monday and in a bimodal daily pattern peaking in the evening and again in the small hours — the hours when office hours are closed. The intervention test is a clean null: an ethical-use module that every student passed at 100% correctness, with or without an additional lecture on using Ace well, produced no detectable difference in the proportion of students seeking solutions. Knowing the rule and following it are different outcomes, and this study measures both.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Enacted Diagnostic-Interventive Activities of Pre-Service Computer Science Teachers in a Debugging Simulation"
 created: "2026-12-03T09:16:00-05:00"
-updated: "2026-12-03T09:16:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-12-01"
 sources: ['raw/papers/kempf-preservice-cs-teachers-debugging-simulation-2026.md']
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Kempf, Jaschke and Jacobs built a [[virtual-and-augmented-reality|virtual reality]] simulation in which pre-service computer science teachers hold spoken debugging conversations with [[simulating-students|GenAI-simulated students]] that can talk in real time, edit and run Python code. Twelve pre-service teachers in [[cs-education|computer science education]] worked through three debugging scenarios each, and 1,009 coded activities across 36 scenarios showed a predominantly interventive repertoire: 62.9% of codings were interventions, with intervention implementation alone at 45.6%, against 37.1% diagnostic activity. Conversations almost always opened with a diagnostic question, but its share fell from 45.0% to 5.6% across the scenario, and half the scenarios ended without any check of whether the intervention worked. The study uses a simulation to make [[teacher-role|diagnostic teaching]] visible, and it finds the gap between what teachers report and what they enact.
+> **Synthesis:** Kempf, Jaschke, and Jacobs built a [[virtual-and-augmented-reality|virtual reality]] simulation in which pre-service computer science teachers hold spoken debugging conversations with [[simulating-students|GenAI-simulated students]] that can talk in real time, edit and run Python code. Twelve pre-service teachers in [[cs-education|computer science education]] worked through three debugging scenarios each, and 1,009 coded activities across 36 scenarios showed a predominantly interventive repertoire: 62.9% of codings were interventions, with intervention implementation alone at 45.6%, against 37.1% diagnostic activity. Conversations almost always opened with a diagnostic question, but its share fell from 45.0% to 5.6% across the scenario, and half the scenarios ended without any check of whether the intervention worked. The study uses a simulation to make [[teacher-role|diagnostic teaching]] visible, and it finds the gap between what teachers report and what they enact.
 
 ## Key Findings
 1. **Intervention dominated diagnosis.** Of 1,009 codings, 62.9% were interventive activities and 37.1% diagnostic; intervention implementation alone accounted for 45.6% (460 codings).

@@ -2,7 +2,7 @@
 title: "Utilizing generative AI to promote high school students' personal relevance to math and interest in the math class: An intervention"
 doi: "10.31234/osf.io/srxga_v1"
 created: "2026-09-18T12:35:00-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [motivation, student-engagement, self-efficacy]
 technology: [generative-ai, conversational-ai, pedagogical-agent]
@@ -17,7 +17,7 @@ sources: ['raw/papers/genai-math-relevance-intervention-2026.md']
 confidence: high
 ---
 
-> **Synthesis:** Guo, Fryer and Shum test whether semi-structured dialogue with [[generative-ai|generative AI]] can lift 218 Chinese second-year high school students' relevance as identification with math, the most personal of the three relevance types in Priniski and colleagues' framework, and whether any gain carries over into interest in the math class. Three intact classes of a medical vocational high school, taught by the same [[teacher-role|teacher]], became an individualized AI condition (E1, n=70) where each student asked a Chinese chatbot five researcher-written questions about math and their ideal career, life purpose or long-term interest; a collective AI condition (E2, n=73) where the researcher ran the same dialogue on a classroom computer and the class voted on which parts to pursue; and a control group (C, n=75) that watched a documentary on great mathematicians. Contrary to the [[personalized-learning|personalization]] hypothesis, only the less individualized collective condition worked: it raised relevance as identification immediately with a medium-sized gain, and, through that gain, predicted relevance to a specific math lesson one week later. Interest in the math class barely moved, which the authors attribute to a single one-hour session. Interviews explain the surprise: individually generated identity links felt abstract and unusable, while the collective dialogue tied math to proximal concerns such as time management and to cross-domain applicability.
+> **Synthesis:** Guo, Fryer, and Shum test whether semi-structured dialogue with [[generative-ai|generative AI]] can lift 218 Chinese second-year high school students' relevance as identification with math, the most personal of the three relevance types in Priniski and colleagues' framework, and whether any gain carries over into interest in the math class. Three intact classes of a medical vocational high school, taught by the same [[teacher-role|teacher]], became an individualized AI condition (E1, n=70) where each student asked a Chinese chatbot five researcher-written questions about math and their ideal career, life purpose or long-term interest; a collective AI condition (E2, n=73) where the researcher ran the same dialogue on a classroom computer and the class voted on which parts to pursue; and a control group (C, n=75) that watched a documentary on great mathematicians. Contrary to the [[personalized-learning|personalization]] hypothesis, only the less individualized collective condition worked: it raised relevance as identification immediately with a medium-sized gain, and, through that gain, predicted relevance to a specific math lesson one week later. Interest in the math class barely moved, which the authors attribute to a single one-hour session. Interviews explain the surprise: individually generated identity links felt abstract and unusable, while the collective dialogue tied math to proximal concerns such as time management and to cross-domain applicability.
 
 ## Key Findings
 

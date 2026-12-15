@@ -2,7 +2,7 @@
 connected_resources: [teacherserver]
 title: Automated Question Generation
 created: "2026-05-08T10:44:35-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 technology: [adaptive-learning, educational-nlp, generative-ai, llm, personalized-learning]
 assessment: [assessment, automated-assessment, automated-question-generation, educational-measurement, formative-assessment]
@@ -62,7 +62,7 @@ The research illustrates several approaches:
 - **RAG-based, human-in-the-loop systems:** [[code-gen|CODE-GEN]] combines [[rag|retrieval-augmented generation]] with [[human-in-the-loop-ai|human-in-the-loop]] review for generating [[automated-assessment|multiple-choice assessments]].
 - **Transcript-to-item pipelines:** [[cassano-llm-mcq-video-transcripts-2026|Cassano et al. (2026)]] segment video transcripts by topic, extract and classify concepts as Essential, Supporting or Organizational, and generate one multiple-choice question per essential concept with GPT-4o. The prompt embeds the Item-Writing Flaws checklist, making it a generation constraint rather than a filter applied afterwards.
 - **[[benchmark|Benchmarks]] and evaluation:** [[nsmq-riddles-science-math-benchmark|NSMQ Riddles]] provides a benchmark of scientific/mathematical riddles for evaluating question-generation and reasoning systems.
-- **Conditioned on the individual submission:** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam, Datta and Chowdhury (2026)]] generate items from one student's own assignment rather than from a topic, textbook or item bank, with Bloom's level as a sequencing constraint and a lecturer review gate before the questions are asked. The student-specific anchor is what separates this from [[knowledge-tracing|knowledge tracing]] and misconception-bound approaches: the item is tied to work the student actually produced. Item quality is a separate claim, and this study does not test it.
+- **Conditioned on the individual submission:** [[islam-personalized-viva-questions-blooms-taxonomy-2026|Islam, Datta, and Chowdhury (2026)]] generate items from one student's own assignment rather than from a topic, textbook or item bank, with Bloom's level as a sequencing constraint and a lecturer review gate before the questions are asked. The student-specific anchor is what separates this from [[knowledge-tracing|knowledge tracing]] and misconception-bound approaches: the item is tied to work the student actually produced. Item quality is a separate claim, and this study does not test it.
 
 ## Validation and quality
 
@@ -92,7 +92,7 @@ The largest field test of iterative refinement points the other way: across 91 [
 - **Auto-labeling cognitive level does not transfer to generated items.** A Bloom taxonomy classifier trained on a curated item bank collapsed on AI-generated questions. Its macro F1 fell from 0.88 in distribution to 0.48 and 0.20 out of it. Generated items average far more words (18.2 versus 9.3) and share only a median 10.5% of their Bloom trigger verbs with the curated corpus, against 35.1% for a closer set. Retraining on labeled out-of-distribution data was the largest single gain, at a threshold of roughly N > 1,000 labeled samples ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]).
 - Gemini-2.5-flash generated 1,260 semantic distractors for 315 Python data-science Parsons problems, and 750 (59.52%) passed every inclusion check: just over half compiled, while 90.78% of those that compiled also changed the program's output ([[zou-semantic-distractors-parsons-problems-2026|Zou, 2026]]).
 
-**Stating the reasoning before writing the item changes what the item measures.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo and Alves (2026)]] had a model draft a differential-diagnosis cognitive model first and write the question second, then compared 50 such items with 50 prompt-only and 50 human items rated by seven blinded experts. Hybrid items matched human items on overall quality and were more often judged to test application, but human items more often had one unambiguously correct answer (0.89 against 0.81) and plausible distractors (0.87 against 0.80), and 66 of the 100 generated items survived review and revision.
+**Stating the reasoning before writing the item changes what the item measures.** [[pugh-cognitive-model-mcq-clinical-reasoning-2026|Pugh, Guo, and Alves (2026)]] had a model draft a differential-diagnosis cognitive model first and write the question second, then compared 50 such items with 50 prompt-only and 50 human items rated by seven blinded experts. Hybrid items matched human items on overall quality and were more often judged to test application, but human items more often had one unambiguously correct answer (0.89 against 0.81) and plausible distractors (0.87 against 0.80), and 66 of the 100 generated items survived review and revision.
 
 ## Role in adaptive and personalized learning
 

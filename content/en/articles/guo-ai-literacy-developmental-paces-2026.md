@@ -2,7 +2,7 @@
 title: "Demystifying AI Literacy Across Developmental Stages: An Integrative Review and the PACES Framework"
 doi: "10.1016/j.caeai.2026.100693"
 created: "2026-11-13T00:45:00-05:00"
-updated: "2026-11-13T10:45:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/guo-ai-literacy-developmental-paces-2026.md']
 source_depth: full text
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 verified: [citation, numbers]
 ---
-> **Synthesis:** Guo, Ali and Wong read 118 studies of [[ai-literacy|AI literacy]] in [[k-12|K–12]] and conclude that much of the disagreement about the term is a disagreement about the learner: a framework for a second grader and one for a senior differ in kind, not in difficulty. They sort the field into nine categories and thirty-five subcategories, trace three shifts in framework building, and turn the result into PACES, developmental considerations staged across four school bands. Their audit of validated measures finds coverage clustered in secondary schooling and nothing capturing the process of working with AI.
+> **Synthesis:** Guo, Ali, and Wong read 118 studies of [[ai-literacy|AI literacy]] in [[k-12|K–12]] and conclude that much of the disagreement about the term is a disagreement about the learner: a framework for a second grader and one for a senior differ in kind, not in difficulty. They sort the field into nine categories and thirty-five subcategories, trace three shifts in framework building, and turn the result into PACES, developmental considerations staged across four school bands. Their audit of validated measures finds coverage clustered in secondary schooling and nothing capturing the process of working with AI.
 
 ## Key Findings
 

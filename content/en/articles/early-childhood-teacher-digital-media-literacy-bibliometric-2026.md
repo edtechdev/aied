@@ -1,7 +1,7 @@
 ---
 title: "Digital and media literacy of pre-service early childhood teachers in the context of digital education: a bibliometric analysis of research trends"
 created: "2026-11-13T09:18:00-05:00"
-updated: "2026-12-10T07:18:37-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [bibliometric]
@@ -32,7 +32,7 @@ verified: [citation, numbers, links]
 foundations: [ai-literacy, information-and-media-literacy, teacher-ai-competency, curriculum-design]
 ---
 
-> **Synthesis:** Janegizova, Mankesh and Taubaeva (2026) analyzed 86 publications from 2012 to 2025, drawn from Scopus and the Web of Science Core Collection, to map how research on the digital and [[information-and-media-literacy|media literacy]] of pre-service [[early-childhood-elementary-ai-education|early childhood]] teachers is organized. Using Bibliometrix/Biblioshiny, keyword co-occurrence and thematic mapping, they find a field centered on digital competence and early childhood education, with media literacy attached but weakly integrated and [[ai-literacy|AI literacy]] present yet too sparse to form a cluster of its own. The paper's contribution beyond the map is a proposed Conceptual Continuity Model that treats digital competence, media literacy and AI literacy as complementary dimensions of [[teacher-ai-competency|professional digital judgment]] exercised in decisions about a child's digital experience — a proposition the authors say their data cannot test.
+> **Synthesis:** Janegizova, Mankesh, and Taubaeva (2026) analyzed 86 publications from 2012 to 2025, drawn from Scopus and the Web of Science Core Collection, to map how research on the digital and [[information-and-media-literacy|media literacy]] of pre-service [[early-childhood-elementary-ai-education|early childhood]] teachers is organized. Using Bibliometrix/Biblioshiny, keyword co-occurrence and thematic mapping, they find a field centered on digital competence and early childhood education, with media literacy attached but weakly integrated and [[ai-literacy|AI literacy]] present yet too sparse to form a cluster of its own. The paper's contribution beyond the map is a proposed Conceptual Continuity Model that treats digital competence, media literacy and AI literacy as complementary dimensions of [[teacher-ai-competency|professional digital judgment]] exercised in decisions about a child's digital experience — a proposition the authors say their data cannot test.
 
 ## Key Findings
 

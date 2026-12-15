@@ -1,7 +1,7 @@
 ---
 title: Differential Effects Across Learner Groups
 created: "2026-09-19T06:20:00-04:00"
-updated: "2026-12-15T08:15:00-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 ethics: [equity-in-ai-education, inclusive-learning, digital-divide, accessibility, neurodiversity, multilingual-learning, bias-mitigation, culturally-relevant-pedagogy]
 technology: [personalized-learning]
@@ -55,7 +55,7 @@ It is deliberately not a duplicate of its neighbours. [[equity-in-ai-education|E
 The size of a learner-group gap depends on which engagement dimension was measured. Three latent personality profiles drawn from 412 students ordered identically on cognitive, behavioral and affective [[student-engagement|engagement]], yet the distance between the extremes was widest on behavior (−1.32 to 0.39 standardized means, omnibus χ² = 211.70) and narrowest on cognition (−0.91 to 0.29, χ² = 75.99). A subgroup contrast therefore looks large or moderate depending on the instrument chosen, which makes gap sizes incomparable across studies that operationalized engagement differently, and makes the dimension part of the claim rather than a detail of the analysis ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
 
 
-**Demographic attributes are usually simulated.** Real learner demographics are rarely attached to model inputs, so audits supply personas instead. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto and Hovy (2026)]] ran six instruction-tuned models across three educational tasks under model-default, explicit-persona, and implicit-history conditions — 192,480 inference calls — and found that both explicit personas and *implicit* conversation histories move model behavior. Their distinction is worth keeping: awareness of learner differences can be desirable (adjusting feedback for a learner's first language), while the same sensitivity is a harm when it shifts the judgment of identical work.
+**Demographic attributes are usually simulated.** Real learner demographics are rarely attached to model inputs, so audits supply personas instead. [[demographic-signals-llm-student-assessment-2026|Rooein, Benedetto, and Hovy (2026)]] ran six instruction-tuned models across three educational tasks under model-default, explicit-persona, and implicit-history conditions — 192,480 inference calls — and found that both explicit personas and *implicit* conversation histories move model behavior. Their distinction is worth keeping: awareness of learner differences can be desirable (adjusting feedback for a learner's first language), while the same sensitivity is a harm when it shifts the judgment of identical work.
 
 **Real-learner audits exist, and they can support intersectional claims.** [[stinar-fairness-unmodeled-reading-skills-adaptive-learning-2026|Stinar et al. (2026)]] analyzed two years of MATHia logs from 8,549 students and found evidence that simulated-persona audits cannot supply: an emerging-reader base-rate gap of .1007 within female students in 2021–2022, differences reaching .0926 within Hispanic students in 2022–2023, and 8 of 12 race-by-reading-group statistics significant among non-emerging readers against only 1 of 12 among emerging readers.
 
@@ -79,10 +79,10 @@ Disability is the deepest strand, and the one where the reporting is strongest.
 
 By article count this is the largest strand, and it splits cleanly into tool effects and tool harms.
 
-- **Tool effects are promising and noisy.** [[robot-assisted-language-learning-meta-analysis-2026|Wang, Zhang and Zou (2026)]] meta-analyzed 11 studies (17 effect sizes, N = 595) of robot-assisted [[language-learning|language learning]] and found a positive overall effect (g = 0.83, 95% CI [0.46, 1.21]) with high heterogeneity (I² = 84.4%); of six moderators tested, only robot-learner interaction type was significant. An evidence base this size supports a provisional [[benchmark|benchmark]], not a procurement decision.
+- **Tool effects are promising and noisy.** [[robot-assisted-language-learning-meta-analysis-2026|Wang, Zhang, and Zou (2026)]] meta-analyzed 11 studies (17 effect sizes, N = 595) of robot-assisted [[language-learning|language learning]] and found a positive overall effect (g = 0.83, 95% CI [0.46, 1.21]) with high heterogeneity (I² = 84.4%); of six moderators tested, only robot-learner interaction type was significant. An evidence base this size supports a provisional [[benchmark|benchmark]], not a procurement decision.
 - **The infrastructure itself is uneven before any tool is used.** [[structural-silence-underrepresented-language-ai-2026|Roy and Roy (2026)]] document the gap in web content with Bengali as the case: under 0.5% of global web content against roughly 49.5% for English, despite Bengali speakers being nearly 4% of the world's population.
 - **Language of instruction changes outcomes across 294 higher-education students.** The same review reports that foreign-language content yielded lower outcomes than native-language instruction, and that bilingual [[cs-education|programming]] instruction outperformed English-only instruction.
-- **Detectors penalize second-language writers.** [[hadra-ai-detector-accuracy-efl-2026|Hadra, Cambridge and Mesbah (2026)]] tested Turnitin and Originality against 192 texts: one detector classified 48 of 48 professionally authored texts correctly but misclassified four of 48 EFL student texts (91.6%). The asymmetry is the point — the error lands on the group whose writing is already being scrutinized.
+- **Detectors penalize second-language writers.** [[hadra-ai-detector-accuracy-efl-2026|Hadra, Cambridge, and Mesbah (2026)]] tested Turnitin and Originality against 192 texts: one detector classified 48 of 48 professionally authored texts correctly but misclassified four of 48 EFL student texts (91.6%). The asymmetry is the point — the error lands on the group whose writing is already being scrutinized.
 
 ## Gender
 

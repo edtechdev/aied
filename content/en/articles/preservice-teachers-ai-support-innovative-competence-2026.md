@@ -1,7 +1,7 @@
 ---
 title: "Pre-Service Teachers' Perceptions of AI Technological Support and School-Based Intelligent Environment Support: Model-Based Indirect Associations with Innovative Competence via AI Self-Efficacy and Self-Regulated Learning"
 created: "2026-09-30T12:23:02-04:00"
-updated: "2026-09-30T14:30:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16081378.md']
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Liu, Zhang and Du surveyed 3,003 pre-service teachers across 12 provinces in mainland China in one cross-sectional wave and asked whether two kinds of perceived AI support — [[ai-technologies|AI technological support]] and perceived school-based intelligent environment support — were associated with innovative competence, and whether AI [[self-efficacy|self-efficacy]] and [[self-regulated-learning|self-regulated learning]] carried model-based indirect associations. Both supports showed positive associations with innovative competence (standardized paths 0.128 and 0.251), and both mediators showed significant bootstrap indirect associations. The patterns differed by support type: AI technological support rose across middle-to-upper quantiles of innovative competence, while school-based intelligent environment support followed an inverted U shape, strongest at low-to-middle quantiles. Because all five variables were measured in one survey period, no causal direction is established.
+> **Synthesis:** Liu, Zhang, and Du surveyed 3,003 pre-service teachers across 12 provinces in mainland China in one cross-sectional wave and asked whether two kinds of perceived AI support — [[ai-technologies|AI technological support]] and perceived school-based intelligent environment support — were associated with innovative competence, and whether AI [[self-efficacy|self-efficacy]] and [[self-regulated-learning|self-regulated learning]] carried model-based indirect associations. Both supports showed positive associations with innovative competence (standardized paths 0.128 and 0.251), and both mediators showed significant bootstrap indirect associations. The patterns differed by support type: AI technological support rose across middle-to-upper quantiles of innovative competence, while school-based intelligent environment support followed an inverted U shape, strongest at low-to-middle quantiles. Because all five variables were measured in one survey period, no causal direction is established.
 
 ## Key Findings
 

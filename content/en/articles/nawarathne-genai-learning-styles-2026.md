@@ -1,7 +1,7 @@
 ---
 title: "Integrating Generative Artificial Intelligence with Learning Style Models: Opportunities, Challenges, and Future Directions"
 created: "2026-11-23T09:00:00-05:00"
-updated: "2026-11-23T09:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Malithi Nawarathne", "Prasanna Haddela", "Nuwan Kodagoda"]
 venue: "arXiv preprint"
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
 
-> **Synthesis:** Nawarathne, Haddela and Kodagoda (2026) review how [[generative-ai|generative AI]] can be integrated with four established [[learning-theories|learning style models]] — VARK, Kolb, Felder-Silverman, and Honey & Mumford — to support [[student-engagement|learner engagement]] in large online classes. Following PRISMA 2020, they searched Scopus, IEEE Xplore and Google Scholar for studies published between 2015 and 2026 and included 41 that met their eligibility criteria. The review maps generative AI capabilities onto each model's preferences, synthesizes existing implementations, and proposes pathways for research and practice. Its central argument is that the technology's value lies not in matching a fixed style but in [[multimodal|multimodal]] flexibility: offering the same content in several formats at once lets students select what works for their context, avoiding the rigidity of earlier adaptive systems. The authors also caution against treating styles as fixed traits, noting the longstanding criticism that learning style theories lack robust empirical evidence.
+> **Synthesis:** Nawarathne, Haddela, and Kodagoda (2026) review how [[generative-ai|generative AI]] can be integrated with four established [[learning-theories|learning style models]] — VARK, Kolb, Felder-Silverman, and Honey & Mumford — to support [[student-engagement|learner engagement]] in large online classes. Following PRISMA 2020, they searched Scopus, IEEE Xplore and Google Scholar for studies published between 2015 and 2026 and included 41 that met their eligibility criteria. The review maps generative AI capabilities onto each model's preferences, synthesizes existing implementations, and proposes pathways for research and practice. Its central argument is that the technology's value lies not in matching a fixed style but in [[multimodal|multimodal]] flexibility: offering the same content in several formats at once lets students select what works for their context, avoiding the rigidity of earlier adaptive systems. The authors also caution against treating styles as fixed traits, noting the longstanding criticism that learning style theories lack robust empirical evidence.
 
 *PRISMA 2020 [[meta-analysis-systematic-review|systematic review]] of 41 studies published between 2015 and 2026, spanning four learning style models and large online classes.*
 

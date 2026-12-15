@@ -1,7 +1,7 @@
 ---
 title: "The 3D4E strategic approach: Can GAI improve visual thinking skills in STEM high schools?"
 created: "2026-12-03T21:51:41-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 doi: "10.1007/s10639-026-14093-y"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Abouelenein et al. (2026) followed sixty Grade 10 students at one Egyptian STEM [[secondary-education|high school]] through twelve weeks of building visual products with Microsoft Copilot, Canva and Tinkercad inside a five-phase instructional model, and found they finished well ahead of a comparison class on both a cognitive test and an observation rubric. The design is a quasi-experiment with a same-school control, so it shows what a structured, tool-rich unit can look like rather than what [[generative-ai|generative AI]] contributes on its own. The reported effect sizes sit at the edge of what classroom data can produce, and the whole-brain framing is a contested [[metaphors-and-analogies|metaphor]]. The [[pedagogical-patterns|instructional sequence]] is the transferable part.
+> **Synthesis:** Abouelenein et al. (2026) followed sixty Grade 10 students at one Egyptian STEM [[secondary-education|high school]] through twelve weeks of building visual products with Microsoft Copilot, Canva, and Tinkercad inside a five-phase instructional model, and found they finished well ahead of a comparison class on both a cognitive test and an observation rubric. The design is a quasi-experiment with a same-school control, so it shows what a structured, tool-rich unit can look like rather than what [[generative-ai|generative AI]] contributes on its own. The reported effect sizes sit at the edge of what classroom data can produce, and the whole-brain framing is a contested [[metaphors-and-analogies|metaphor]]. The [[pedagogical-patterns|instructional sequence]] is the transferable part.
 
 ## Key Findings
 

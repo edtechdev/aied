@@ -1,7 +1,7 @@
 ---
 title: "Outdoor education and artificial intelligence: an integrated pedagogical framework for personalized, situated, and sustainable learning"
 created: "2026-11-30T06:24:38-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Peluso Cassese, G.", "Savarese, W.", "Morsanuto, S."]
 published: "2026"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Peluso Cassese, Savarese and Morsanuto (2026) run a preliminary [[meta-analysis-systematic-review|systematic review]] of artificial intelligence in outdoor education and use it to propose an integrated pedagogical framework for settings from [[early-childhood-elementary-ai-education|early childhood]] to [[secondary-education|secondary school]]. Sixty records were identified, 51 remained after duplicates, 24 full texts were assessed and 12 studies were included. Those studies document AI in assisted classification, data quality, personalization, hypothesis generation and documentation, but the authors conclude there is no robust evidence of improved learning outcomes, and they name over-reliance, reduced direct observation, dataset bias, opacity and diminished learner agency as the recurring risks. Their answer is a six-phase cycle in which observation and hypothesis precede any AI use and every output is validated against the field.
+> **Synthesis:** Peluso Cassese, Savarese, and Morsanuto (2026) run a preliminary [[meta-analysis-systematic-review|systematic review]] of artificial intelligence in outdoor education and use it to propose an integrated pedagogical framework for settings from [[early-childhood-elementary-ai-education|early childhood]] to [[secondary-education|secondary school]]. Sixty records were identified, 51 remained after duplicates, 24 full texts were assessed and 12 studies were included. Those studies document AI in assisted classification, data quality, personalization, hypothesis generation and documentation, but the authors conclude there is no robust evidence of improved learning outcomes, and they name over-reliance, reduced direct observation, dataset bias, opacity and diminished learner agency as the recurring risks. Their answer is a six-phase cycle in which observation and hypothesis precede any AI use and every output is validated against the field.
 
 *(Conceptual paper: no primary data. The evidence comes from twelve published studies the authors reviewed, not from data they collected; the framework and the evaluation program that would test it are proposed, not run.)*
 

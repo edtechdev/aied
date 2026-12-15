@@ -1,7 +1,7 @@
 ---
 title: "The human in the loop: a conceptual framework for understanding humanness in AI-integrated higher education"
 created: "2026-11-16T09:11:00-05:00"
-updated: "2026-11-16T09:11:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Cheeseman, V. H.", "Ndorley, J. S.", "Cai, B."]
 published: "2026-11-13"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Cheeseman, Ndorley and Cai ask what happens to educators' sense of being human in their work when AI takes over parts of it, and answer with a four-dynamic framework and eight propositions rather than findings. Drawing on Haslam's dual-dimension model of humanness, sociomateriality and professional identity theory, they propose that AI pressure pushes educators to articulate an indispensable human core, to navigate identity disruption, to reclaim humanness through intensified relationality, and to live with "productive ambivalence" — holding positive and negative appraisals at once rather than resolving them. The framework's useful move is analytical: the [[teacher-role|teacher role]] is renegotiated through identity work, not through task substitution, and the cost of relational work lands on institutions rather than on individual educators' coping.
+> **Synthesis:** Cheeseman, Ndorley, and Cai ask what happens to educators' sense of being human in their work when AI takes over parts of it, and answer with a four-dynamic framework and eight propositions rather than findings. Drawing on Haslam's dual-dimension model of humanness, sociomateriality and professional identity theory, they propose that AI pressure pushes educators to articulate an indispensable human core, to navigate identity disruption, to reclaim humanness through intensified relationality, and to live with "productive ambivalence" — holding positive and negative appraisals at once rather than resolving them. The framework's useful move is analytical: the [[teacher-role|teacher role]] is renegotiated through identity work, not through task substitution, and the cost of relational work lands on institutions rather than on individual educators' coping.
 
 ## Key Findings
 

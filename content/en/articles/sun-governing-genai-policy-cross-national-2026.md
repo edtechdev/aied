@@ -2,7 +2,7 @@
 title: "Governing Generative AI in Higher Education: A Cross-National Analysis of Policy Framing and Student Maneuvering"
 doi: "10.3390/educsci16101704"
 created: "2026-10-18T09:07:53-04:00"
-updated: "2026-10-18T09:07:53-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_educsci16101704.md']
 confidence: high
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Sun, Møller and Dohn (2026) combine aspect-based [[affective-computing|sentiment analysis]] of [[generative-ai|GenAI]] policy documents from 36 universities in Denmark, the United Kingdom, the United States and the Netherlands with eight interviews with graduate students at one of the four. Using [[mixed-methods-research|convergent mixed methods]] with [[quantitative-research|quantitative]] priority, they find teaching-related statements carry significantly positive sentiment and GenAI- and [[ethics|ethics]]-related statements significantly negative, while student- and assessment-related statements do not differ from a neutral baseline. Neither country nor the dimension-by-country interaction is statistically significant. The interviews show students reading this differentiated guidance as vague and situational, relying on personal judgment, peer norms and perceived instructor expectations and responding through supportive use, avoidance, non-disclosure or an anticipated professional-versus-academic tension.
+> **Synthesis:** Sun, Møller, and Dohn (2026) combine aspect-based [[affective-computing|sentiment analysis]] of [[generative-ai|GenAI]] policy documents from 36 universities in Denmark, the United Kingdom, the United States and the Netherlands with eight interviews with graduate students at one of the four. Using [[mixed-methods-research|convergent mixed methods]] with [[quantitative-research|quantitative]] priority, they find teaching-related statements carry significantly positive sentiment and GenAI- and [[ethics|ethics]]-related statements significantly negative, while student- and assessment-related statements do not differ from a neutral baseline. Neither country nor the dimension-by-country interaction is statistically significant. The interviews show students reading this differentiated guidance as vague and situational, relying on personal judgment, peer norms and perceived instructor expectations and responding through supportive use, avoidance, non-disclosure or an anticipated professional-versus-academic tension.
 
 ## Key Findings
 

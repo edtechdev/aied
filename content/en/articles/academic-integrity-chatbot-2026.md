@@ -2,7 +2,7 @@
 title: "Preliminary evaluation of an AI-powered chatbot for academic integrity support in higher education"
 published: "2026-11-02"
 created: "2026-11-03T09:20:00-05:00"
-updated: "2026-11-03T09:20:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/academic-integrity-chatbot-2026.md']
 source_url: "https://doi.org/10.1007/s44217-026-02381-1"
@@ -24,7 +24,7 @@ assessment: [assessment-validity, academic-integrity]
 ethics: [ai-use-disclosure]
 ---
 
-> **Synthesis:** Huynh, Huynh, Shaker and Al Abadi put 84 academic-integrity scenarios to A-Integrity Buddy, a [[conversational-ai|chatbot]] built to give policy-aligned guidance inside one Australian university, and had three institution-based experts rate each first response for policy alignment and adequacy. The mean rating was 4.56 out of 5 (95% bootstrap interval [4.45, 4.65]), and the ordinally weighted [[assessment-validity|Gwet's AC2]] was 0.911, but exact three-rater agreement held for only 39.3% of scenarios — the coefficient reflects near-agreement inside the top categories rather than uniform judgment. The authors call the result an internal formative benchmark, because the same panel had helped write the scenarios and because a single fixed response per scenario was rated.
+> **Synthesis:** Huynh, Huynh, Shaker, and Al Abadi put 84 academic-integrity scenarios to A-Integrity Buddy, a [[conversational-ai|chatbot]] built to give policy-aligned guidance inside one Australian university, and had three institution-based experts rate each first response for policy alignment and adequacy. The mean rating was 4.56 out of 5 (95% bootstrap interval [4.45, 4.65]), and the ordinally weighted [[assessment-validity|Gwet's AC2]] was 0.911, but exact three-rater agreement held for only 39.3% of scenarios — the coefficient reflects near-agreement inside the top categories rather than uniform judgment. The authors call the result an internal formative benchmark, because the same panel had helped write the scenarios and because a single fixed response per scenario was rated.
 
 ## Key Findings
 

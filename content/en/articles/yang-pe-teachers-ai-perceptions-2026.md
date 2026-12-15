@@ -1,7 +1,7 @@
 ---
 title: "A qualitative study of physical education teachers' perceptions of artificial intelligence and influencing factors based on social cognitive theory"
 created: "2026-11-13T07:50:21-05:00"
-updated: "2026-11-13T10:45:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 doi: "10.1186/s40359-026-04295-x"
@@ -30,7 +30,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Yang, Chen and Rao interviewed [[higher-ed|university]] physical education teachers about how they read AI in their teaching, and the answers divide along a line that is not technical skill. The teachers [[trust|trust]] AI with plans, materials and administrative work, and they doubt it can see a hip rotation, correct a landing or pass on tacit knowledge through demonstration. Because that [[embodied-learning|embodied]] core is what they take physical education to be, resistance sits in the discipline and in resource decisions rather than in a training deficit.
+> **Synthesis:** Yang, Chen, and Rao interviewed [[higher-ed|university]] physical education teachers about how they read AI in their teaching, and the answers divide along a line that is not technical skill. The teachers [[trust|trust]] AI with plans, materials and administrative work, and they doubt it can see a hip rotation, correct a landing or pass on tacit knowledge through demonstration. Because that [[embodied-learning|embodied]] core is what they take physical education to be, resistance sits in the discipline and in resource decisions rather than in a training deficit.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "AI Use, Work-Life Balance, and Innovative Work Behavior as Predictors of Teacher Performance: The Mediating Role of Organizational Citizenship Behavior"
 created: "2026-10-26T10:37:00-04:00"
-updated: "2026-10-26T10:37:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 doi: "10.12973/eu-jer.16.1.1"
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Sherly, Efendi, Romy and Sudirman (2027) surveyed 200 teachers in North Sumatra Province, Indonesia, and found that [[ai-education|artificial intelligence]] use had no reliable direct effect on teacher performance, while work-life balance and innovative work behavior both did, with [[teacher-role|organizational citizenship behavior]] carrying the effect of AI indirectly. The result is read through [[change-management|sociotechnical systems theory]]: a tool changes what teachers do only once it is absorbed into the social and behavioral fabric of a school. The study is correlational and rests on [[self-report-measures|self-report measures]], so it explains the mechanism rather than proving that deploying AI improves instruction.
+> **Synthesis:** Sherly, Efendi, Romy, and Sudirman (2027) surveyed 200 teachers in North Sumatra Province, Indonesia, and found that [[ai-education|artificial intelligence]] use had no reliable direct effect on teacher performance, while work-life balance and innovative work behavior both did, with [[teacher-role|organizational citizenship behavior]] carrying the effect of AI indirectly. The result is read through [[change-management|sociotechnical systems theory]]: a tool changes what teachers do only once it is absorbed into the social and behavioral fabric of a school. The study is correlational and rests on [[self-report-measures|self-report measures]], so it explains the mechanism rather than proving that deploying AI improves instruction.
 
 ## Key Findings
 

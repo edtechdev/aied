@@ -1,7 +1,7 @@
 ---
 title: "Clarifying Prompt Engineering for Direct User Interactions with Generative AI: An Integrative Review of Prompting Logics and the GRIP Framework"
 created: "2026-11-28T13:09:22-05:00"
-updated: "2026-11-28T13:20:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 technology: [prompt-engineering, generative-ai, llm]
 methods: [meta-analysis-systematic-review]
@@ -25,7 +25,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Ali, Muneeb and Wong (2026) ask what [[prompt-engineering|prompt engineering]] can reasonably mean for the people who type into a chat box — students, teachers, clinicians — rather than for the engineers who adapt models. Their integrative review screened 4,791 records down to 108 studies and distilled 30 prompting logics, grouped into zero-shot, few-shot and chain-of-thought families plus a smaller set of specialized logics. The argument is that this literature reads better as a small set of related logics with overlapping uses than as an ever-growing inventory of named methods, and that which logic helps depends on whether the user's goal is already specified or still being worked out. The authors' GRIP framework (Goal-Responsive Interactions and Prompting) pairs flexible goals with partner-like, iterative exchanges and specified goals with tool-like, structured prompts, and names attention marking as the practice that makes targeted revision possible.
+> **Synthesis:** Ali, Muneeb, and Wong (2026) ask what [[prompt-engineering|prompt engineering]] can reasonably mean for the people who type into a chat box — students, teachers, clinicians — rather than for the engineers who adapt models. Their integrative review screened 4,791 records down to 108 studies and distilled 30 prompting logics, grouped into zero-shot, few-shot and chain-of-thought families plus a smaller set of specialized logics. The argument is that this literature reads better as a small set of related logics with overlapping uses than as an ever-growing inventory of named methods, and that which logic helps depends on whether the user's goal is already specified or still being worked out. The authors' GRIP framework (Goal-Responsive Interactions and Prompting) pairs flexible goals with partner-like, iterative exchanges and specified goals with tool-like, structured prompts, and names attention marking as the practice that makes targeted revision possible.
 
 ## Key Findings
 1. **The vocabulary is smaller than it looks.** Thirty logics cover what the literature describes with dozens of names: 15 zero-shot, 5 few-shot, 4 chain-of-thought, 2 chain-of-thought add-ons and 4 specialized forms.

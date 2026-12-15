@@ -1,7 +1,7 @@
 ---
 title: "A Meta-Analysis of AI-Assisted Self-Regulated Learning"
 created: "2026-11-07T10:06:57-05:00"
-updated: "2026-11-14T11:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 published: "2026"
 type: article
 pedagogy: [self-regulated-learning, metacognition, scaffolding, help-seeking]
@@ -31,7 +31,7 @@ ai_assist:
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Zhang, Li, Xu, Cheng and West (2026) pool 34 experiments and quasi-experiments into 91 effect sizes on how AI-based teaching affects [[self-regulated-learning|self-regulated learning]] and its parts. The average gain is moderate to large, but the studies disagree widely. Gains are positive for resource management, [[metacognition|metacognition]] and cognitive strategies, and largest where the tool taught rather than displayed data: [[intelligent-tutoring|tutoring]] and [[adaptive-learning|adaptive]] systems beat [[conversational-ai|conversational AI]], which beat [[llm|LLM]] tools and [[learning-analytics|dashboards]], while [[feedback|feedback]] and [[scaffolding|scaffolding]] roles beat monitoring. Discipline, length and measurement did not change results. Design, not the presence of AI, drives the gain, the authors conclude, and they call for [[human-ai-collaboration|human-AI collaboration]] that hands regulation back to the learner. The contrasts are exploratory.
+> **Synthesis:** Zhang, Li, Xu, Cheng, and West (2026) pool 34 experiments and quasi-experiments into 91 effect sizes on how AI-based teaching affects [[self-regulated-learning|self-regulated learning]] and its parts. The average gain is moderate to large, but the studies disagree widely. Gains are positive for resource management, [[metacognition|metacognition]] and cognitive strategies, and largest where the tool taught rather than displayed data: [[intelligent-tutoring|tutoring]] and [[adaptive-learning|adaptive]] systems beat [[conversational-ai|conversational AI]], which beat [[llm|LLM]] tools and [[learning-analytics|dashboards]], while [[feedback|feedback]] and [[scaffolding|scaffolding]] roles beat monitoring. Discipline, length and measurement did not change results. Design, not the presence of AI, drives the gain, the authors conclude, and they call for [[human-ai-collaboration|human-AI collaboration]] that hands regulation back to the learner. The contrasts are exploratory.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "GenAI dependence and graduate students' research creativity: the roles of critical thinking and human-AI collaboration quality"
 created: "2026-09-30T11:00:37-04:00"
-updated: "2026-09-30T12:30:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_fpsyg.2026.1896963.md']
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Yin, Wu, Liu and Li collected questionnaire data from 1,157 graduate students in China through online convenience sampling and used structural equation modeling plus PROCESS Model 6 with 5,000 bootstrap resamples to relate [[generative-ai|GenAI]] dependence to self-reported research [[creativity|creativity]]. They split dependence into functional (task-oriented, instrumental) and existential (deeper psychological reliance) forms, and tested [[critical-thinking|critical thinking]] and [[human-ai-collaboration|human–AI collaboration]] quality as serial mediators. Both forms were positively associated with research creativity, but the total association was far stronger for functional dependence than for existential dependence, and the pathway through critical thinking carried about 85% of the functional form's indirect effect. The design is cross-sectional, so the authors report every path as a statistical association rather than a causal effect.
+> **Synthesis:** Yin, Wu, Liu, and Li collected questionnaire data from 1,157 graduate students in China through online convenience sampling and used structural equation modeling plus PROCESS Model 6 with 5,000 bootstrap resamples to relate [[generative-ai|GenAI]] dependence to self-reported research [[creativity|creativity]]. They split dependence into functional (task-oriented, instrumental) and existential (deeper psychological reliance) forms, and tested [[critical-thinking|critical thinking]] and [[human-ai-collaboration|human–AI collaboration]] quality as serial mediators. Both forms were positively associated with research creativity, but the total association was far stronger for functional dependence than for existential dependence, and the pathway through critical thinking carried about 85% of the functional form's indirect effect. The design is cross-sectional, so the authors report every path as a statistical association rather than a causal effect.
 
 ## Key Findings
 

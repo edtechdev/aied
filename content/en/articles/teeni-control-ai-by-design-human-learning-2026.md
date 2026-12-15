@@ -1,7 +1,7 @@
 ---
 title: "What it takes to control AI by design: human learning"
 created: "2026-11-21T12:10:00-05:00"
-updated: "2026-11-21T12:10:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 published: "2026"
 type: article
 authors: ["Te'eni, D.", "Yahav, I.", "Schwartz, D."]
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers, links, quotes]
 ---
 
-> **Synthesis:** Te'eni, Yahav and Schwartz argue that meaningful human control over AI is a design problem, not a supervision habit. Drawing on systems theory, they set out a framework in which a human–AI system has a client, a system manager and a designer, and runs in a stable mode, where the machine decides and the human oversees, or an adaptive mode, where the two learn from each other through linked feedback loops. Control, on their account, is not a single lever but a set of control-feedback loops, one per system level and mode, all of which must align with the values of the level above. They demonstrate the framework on Fusion, a human–AI system that classifies forum messages as cybersecurity threats. In adaptive mode the expert passes insights to the model and receives the model's reasoning back, and in stable mode the model classifies autonomously and hands control back when confidence falls. The study is a design framework with a working demonstration rather than a measured evaluation, so what it establishes is a way to think about keeping humans in control and keeping them learning.
+> **Synthesis:** Te'eni, Yahav, and Schwartz argue that meaningful human control over AI is a design problem, not a supervision habit. Drawing on systems theory, they set out a framework in which a human–AI system has a client, a system manager and a designer, and runs in a stable mode, where the machine decides and the human oversees, or an adaptive mode, where the two learn from each other through linked feedback loops. Control, on their account, is not a single lever but a set of control-feedback loops, one per system level and mode, all of which must align with the values of the level above. They demonstrate the framework on Fusion, a human–AI system that classifies forum messages as cybersecurity threats. In adaptive mode the expert passes insights to the model and receives the model's reasoning back, and in stable mode the model classifies autonomously and hands control back when confidence falls. The study is a design framework with a working demonstration rather than a measured evaluation, so what it establishes is a way to think about keeping humans in control and keeping them learning.
 
 ## Key Findings
 

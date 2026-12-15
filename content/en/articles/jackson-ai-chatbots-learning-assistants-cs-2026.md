@@ -1,7 +1,7 @@
 ---
 title: "Developing AI-Powered Chatbots as Learning Assistants to Enhance Undergraduate Computer Science and Engineering Education"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Jackson, T.", "Mware, N.", "Jiang, H."]
 published: "2026-09-30"
@@ -29,7 +29,7 @@ ai_assist:
 reviewed_by: [editor]
 evidence_context: educational
 ---
-> **Synthesis:** Jackson, Mware and Jiang (2026) built two versions of a course [[conversational-ai|chatbot]] whose defining design decision was to refuse to answer the question. One implementation used the Rasa framework with hand-authored intents and dialogue flows; the other used OpenAI's GPT models with a system prompt engineered to withhold complete solutions and respond with hints, step-by-step explanations, [[socratic-method|Socratic]] prompts and reflective questions instead. The GPT version won on conversational flexibility and was deployed as an optional, ungraded assistant in an introductory C++ course at Benedict College and then extended to an assembly language course and a freshman [[higher-ed|college]] experience course. The evaluation is modest and the paper is honest about it: 21 survey submissions collected at the end of chatbot conversations, with means between 3.86 and 4.62 out of 5, plus informal interviews and side-by-side test cases comparing the customized bot with default ChatGPT on the same prompts. The finding worth keeping is the design tension the authors document rather than resolve — students rated the guided approach highly, but a subset wanted the direct answers every other tool gives them, and the reflective-question item was the weakest and most variable on the survey.
+> **Synthesis:** Jackson, Mware, and Jiang (2026) built two versions of a course [[conversational-ai|chatbot]] whose defining design decision was to refuse to answer the question. One implementation used the Rasa framework with hand-authored intents and dialogue flows; the other used OpenAI's GPT models with a system prompt engineered to withhold complete solutions and respond with hints, step-by-step explanations, [[socratic-method|Socratic]] prompts and reflective questions instead. The GPT version won on conversational flexibility and was deployed as an optional, ungraded assistant in an introductory C++ course at Benedict College and then extended to an assembly language course and a freshman [[higher-ed|college]] experience course. The evaluation is modest and the paper is honest about it: 21 survey submissions collected at the end of chatbot conversations, with means between 3.86 and 4.62 out of 5, plus informal interviews and side-by-side test cases comparing the customized bot with default ChatGPT on the same prompts. The finding worth keeping is the design tension the authors document rather than resolve — students rated the guided approach highly, but a subset wanted the direct answers every other tool gives them, and the reflective-question item was the weakest and most variable on the survey.
 
 ## Key Findings
 

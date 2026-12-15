@@ -1,7 +1,7 @@
 ---
 title: "AI-powered conversational interfaces in higher education: an experimental comparison of chatbots and traditional websites for information seeking"
 created: "2026-11-19T10:16:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 evidence_context: educational
 source_url: "https://doi.org/10.3390/educsci16111966"
@@ -25,7 +25,7 @@ confidence: medium
 page_kind: [evaluation]
 ---
 
-> **Synthesis:** Goebert, Johnson and Chung (2026) randomly assigned 299 adults aged 18–25 to find five pieces of [[higher-ed|university]] program information through either a traditional website or a [[conversational-ai|conversational interface]] grounded only in the program's PDFs. The chatbot won on speed, accuracy and every rating of ease and usefulness — but it lost the one question that needed a person: who to contact about a course override. The boundary the study draws is the useful part: a grounded assistant answers what the documents contain, and stops where the answer is a name.
+> **Synthesis:** Goebert, Johnson, and Chung (2026) randomly assigned 299 adults aged 18–25 to find five pieces of [[higher-ed|university]] program information through either a traditional website or a [[conversational-ai|conversational interface]] grounded only in the program's PDFs. The chatbot won on speed, accuracy and every rating of ease and usefulness — but it lost the one question that needed a person: who to contact about a course override. The boundary the study draws is the useful part: a grounded assistant answers what the documents contain, and stops where the answer is a name.
 
 ## Key Findings
 

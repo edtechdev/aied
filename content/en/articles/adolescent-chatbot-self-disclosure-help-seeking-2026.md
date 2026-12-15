@@ -2,7 +2,7 @@
 title: "Turn to chatbots for sharing feelings or seeking solutions? Differential associations of preferences for chatbot-mediated self-disclosure and instrumental help-seeking with adolescent interpersonal behaviors in the United States and Hong Kong"
 doi: "10.31234/osf.io/qm6bg_v1"
 created: "2026-09-18T13:40:00-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 technology: [conversational-ai, llm]
 ethics: [privacy, trust]
@@ -16,7 +16,7 @@ sources: ['raw/papers/adolescent-chatbot-self-disclosure-help-seeking-2026.md']
 confidence: high
 ---
 
-> **Synthesis:** Hu, Habibi Asgarabad, Jen and Cheung ask whether *what* adolescents talk to AI chatbots about matters more than how much they use them. From an open-ended item, they sort 2,023 adolescents (1,276 in the United States, 747 in Hong Kong, mean age 15.52) into an instrumental [[help-seeking|help-seeking]] orientation — asking for problem-solving guidance or facts — or a self-disclosure orientation about feelings, personal experience and relationships, with a third group preferring to say nothing. Instrumental [[help-seeking|help-seeking]] behaved the same way in both places: it related to more adaptive coping and, through it, to more prosocial behavior and less bullying. Self-disclosure diverged. In Hong Kong it tracked higher adaptive coping, more prosocial behavior and less bullying; in the United States it tracked more maladaptive coping and, through that, more bullying, reversing the direction of the association between the two sites. The takeaway is that "chatbot use" is not one behavior: tool-like question asking looks benign to beneficial in both contexts, whereas emotional disclosure is where culture, platform design and expectations can change the sign of the association.
+> **Synthesis:** Hu, Habibi Asgarabad, Jen, and Cheung ask whether *what* adolescents talk to AI chatbots about matters more than how much they use them. From an open-ended item, they sort 2,023 adolescents (1,276 in the United States, 747 in Hong Kong, mean age 15.52) into an instrumental [[help-seeking|help-seeking]] orientation — asking for problem-solving guidance or facts — or a self-disclosure orientation about feelings, personal experience and relationships, with a third group preferring to say nothing. Instrumental [[help-seeking|help-seeking]] behaved the same way in both places: it related to more adaptive coping and, through it, to more prosocial behavior and less bullying. Self-disclosure diverged. In Hong Kong it tracked higher adaptive coping, more prosocial behavior and less bullying; in the United States it tracked more maladaptive coping and, through that, more bullying, reversing the direction of the association between the two sites. The takeaway is that "chatbot use" is not one behavior: tool-like question asking looks benign to beneficial in both contexts, whereas emotional disclosure is where culture, platform design and expectations can change the sign of the association.
 
 ## Key Findings
 

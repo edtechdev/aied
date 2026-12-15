@@ -1,7 +1,7 @@
 ---
 title: "Beyond Access: Engagement with Conversational AI-Assisted Feedback Shapes Cognitive Load in Digital Game-Based Learning"
 created: "2026-10-26T10:15:31-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-10-11"
 doi: "10.1016/j.chb.2026.109217"
@@ -26,7 +26,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Wenzel, Geiger and Liening (2026) ran a five-week longitudinal field study inside a business simulation game with 234 students and 1,147 weekly observations, separating **access** to [[conversational-ai|conversational AI]] feedback from **actual engagement** with it. The distinction turned out to be the finding. Merely providing access moved nothing: **extraneous** and **germane** cognitive load differed by nothing measurable between the groups. But among students who actually used the chatbot regularly, **germane load was significantly higher** than among students with access who did not use it, and higher than in the control group — while **extraneous load was not reduced at all** by either access or engagement. Conversational [[ai-feedback-quality|AI feedback]] made learners work harder on the material without making the environment easier. That is a better outcome than the usual marketing claim and a different one.
+> **Synthesis:** Wenzel, Geiger, and Liening (2026) ran a five-week longitudinal field study inside a business simulation game with 234 students and 1,147 weekly observations, separating **access** to [[conversational-ai|conversational AI]] feedback from **actual engagement** with it. The distinction turned out to be the finding. Merely providing access moved nothing: **extraneous** and **germane** cognitive load differed by nothing measurable between the groups. But among students who actually used the chatbot regularly, **germane load was significantly higher** than among students with access who did not use it, and higher than in the control group — while **extraneous load was not reduced at all** by either access or engagement. Conversational [[ai-feedback-quality|AI feedback]] made learners work harder on the material without making the environment easier. That is a better outcome than the usual marketing claim and a different one.
 
 ## Study Design
 

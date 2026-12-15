@@ -2,7 +2,7 @@
 title: "Analyzing embodied learning in classroom settings: A human-in-the-loop AI approach for multimodal learning analytics"
 doi: "10.1016/j.learninstruc.2025.102274"
 created: "2026-10-23T22:28:31-04:00"
-updated: "2026-10-23T22:28:31-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [embodied-learning, self-regulated-learning, collaborative-learning, metacognition]
@@ -26,7 +26,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Fonteles and colleagues (2026) build a [[human-in-the-loop-ai|human-in-the-loop]] pipeline that turns classroom video, speech, motion and simulation logs into timed labels for [[self-regulated-learning|self-regulated learning]] and socially shared regulation, tested on two enactment sessions of a [[virtual-and-augmented-reality|mixed-reality]] photosynthesis simulation in a fourth-grade classroom. Deep-learning models handle each modality; a late-fusion [[llm|LLM]] then segments the timeline into Planning, Enacting, Monitoring, Reflecting or Interacting and writes a justification a researcher can check. From 40 min of video on four focal students it produced 470 segments, 453 after discarding malformed ones. Against 75 human-validated segments the labels agreed about three times in four, but that average conceals the most useful result: Enacting and Interacting were almost always right while Planning was wrong more often than right. [[multimodal|Multimodal]] [[learning-analytics|learning analytics]] of regulation is thus dependable for frequent, visible actions and unreliable for the rare, inferred ones theory cares about.
+> **Synthesis:** Fonteles and colleagues (2026) build a [[human-in-the-loop-ai|human-in-the-loop]] pipeline that turns classroom video, speech, motion and simulation logs into timed labels for [[self-regulated-learning|self-regulated learning]] and socially shared regulation, tested on two enactment sessions of a [[virtual-and-augmented-reality|mixed-reality]] photosynthesis simulation in a fourth-grade classroom. Deep-learning models handle each modality; a late-fusion [[llm|LLM]] then segments the timeline into Planning, Enacting, Monitoring, Reflecting, or Interacting and writes a justification a researcher can check. From 40 min of video on four focal students it produced 470 segments, 453 after discarding malformed ones. Against 75 human-validated segments the labels agreed about three times in four, but that average conceals the most useful result: Enacting and Interacting were almost always right while Planning was wrong more often than right. [[multimodal|Multimodal]] [[learning-analytics|learning analytics]] of regulation is thus dependable for frequent, visible actions and unreliable for the rare, inferred ones theory cares about.
 
 ## Key Findings
 

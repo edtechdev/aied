@@ -2,7 +2,7 @@
 title: "Is a random human peer better than a highly supportive chatbot in reducing loneliness over time?"
 doi: "10.1016/j.jesp.2026.104911"
 created: "2026-11-02T03:55:38-05:00"
-updated: "2026-11-02T04:10:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [experiment]
@@ -22,7 +22,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Li, Folk, Singh, Ungar and Dunn ran a preregistered two-week experiment with 296 first-year university students (275 analyzed) during their first semester, comparing three daily text-based activities on Discord: conversations with a chatbot designed around relationship-science principles of active listening and validation, conversations with a randomly assigned human peer, and a one-sentence daily journal as an active control. The human peer reduced [[well-being|loneliness]] and the chatbot did not: post-study loneliness was significantly lower after texting a human than after the journal or the chatbot, and the chatbot condition was statistically indistinguishable from [[reflection|journaling]]. The authors' explanation is not that the bot lacked empathy — a GPT-rated content analysis found the chatbot expressed *more* empathy than either humans or participants — but that [[social-emotional-learning|connection]] rests on reciprocity: participants expressed less empathy to the bot, and the design that simulated care could not supply the mutual responsiveness that makes support feel chosen. For institutions considering [[conversational-ai|chatbots]] as scalable [[student-support-and-success|student support]], the study sets a control-condition bar that most claims about AI companionship have not yet cleared.
+> **Synthesis:** Li, Folk, Singh, Ungar, and Dunn ran a preregistered two-week experiment with 296 first-year university students (275 analyzed) during their first semester, comparing three daily text-based activities on Discord: conversations with a chatbot designed around relationship-science principles of active listening and validation, conversations with a randomly assigned human peer, and a one-sentence daily journal as an active control. The human peer reduced [[well-being|loneliness]] and the chatbot did not: post-study loneliness was significantly lower after texting a human than after the journal or the chatbot, and the chatbot condition was statistically indistinguishable from [[reflection|journaling]]. The authors' explanation is not that the bot lacked empathy — a GPT-rated content analysis found the chatbot expressed *more* empathy than either humans or participants — but that [[social-emotional-learning|connection]] rests on reciprocity: participants expressed less empathy to the bot, and the design that simulated care could not supply the mutual responsiveness that makes support feel chosen. For institutions considering [[conversational-ai|chatbots]] as scalable [[student-support-and-success|student support]], the study sets a control-condition bar that most claims about AI companionship have not yet cleared.
 
 ## The Design
 

@@ -1,7 +1,7 @@
 ---
 title: "Contextualizing AI-Supported Emotion Regulation Through Sport and Exercise in Higher Education: A Conceptual Reframing"
 created: "2026-09-30T13:47:09-04:00"
-updated: "2026-09-30T13:47:09-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16071173.md']
 confidence: high
@@ -24,7 +24,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Zhang, Hadier, Liu and Guo advance a conceptual reframing rather than an empirical study: the paper collects no participant data and tests no intervention. Using the five Stanford AI Index Reports (2021–2025, 1813 pages) as a bound AI discourse corpus, the authors ran BERTopic over paragraph-level segments and read the resulting topic structure alongside sport and exercise psychology. They describe a three-layer discourse — a technology core, an application-expansion layer, and an [[ethics|ethics]]-and-governance layer — in which health and education are visible but sport, exercise, and campus ecology appear only diffusely. From that reading they propose a human–technology–environment framework for AI-supported [[self-regulated-learning|emotion regulation]] in [[higher-ed|higher education]]. The framework is a set of design principles awaiting empirical testing; the corpus cannot show that any AI-supported exercise intervention improves student outcomes.
+> **Synthesis:** Zhang, Hadier, Liu, and Guo advance a conceptual reframing rather than an empirical study: the paper collects no participant data and tests no intervention. Using the five Stanford AI Index Reports (2021–2025, 1813 pages) as a bound AI discourse corpus, the authors ran BERTopic over paragraph-level segments and read the resulting topic structure alongside sport and exercise psychology. They describe a three-layer discourse — a technology core, an application-expansion layer, and an [[ethics|ethics]]-and-governance layer — in which health and education are visible but sport, exercise, and campus ecology appear only diffusely. From that reading they propose a human–technology–environment framework for AI-supported [[self-regulated-learning|emotion regulation]] in [[higher-ed|higher education]]. The framework is a set of design principles awaiting empirical testing; the corpus cannot show that any AI-supported exercise intervention improves student outcomes.
 
 ## Key Findings
 

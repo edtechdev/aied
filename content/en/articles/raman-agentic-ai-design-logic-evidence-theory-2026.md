@@ -1,7 +1,7 @@
 ---
 title: "Agentic AI in education: design logic, evidence quality, and theoretical foundations"
 created: "2026-11-24T01:05:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 venue: "Frontiers in Education, 11"
@@ -26,7 +26,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Raman, Tang and Nedungadi code 170 primary studies of [[agentic-ai|agentic AI]] in education, published between 2022 and 2026 and retrieved from a single Scopus search, against the ADO-TCM framework. The corpus is weighted toward [[higher-ed|higher education]] and toward language and STEM teaching. What they describe is a field building capable systems without a theory of learning: most papers engage no learning theory in title or abstract, many never state whether the agent acts autonomously, and most provide only weak evidence by the authors' own test. The constructive half of the review is a set of propositions about what agent initiative does to [[agency|learner agency]] — scaffolding anticipation, autonomy load and distributed autonomy — offered as proposals for future testing rather than as findings.
+> **Synthesis:** Raman, Tang, and Nedungadi code 170 primary studies of [[agentic-ai|agentic AI]] in education, published between 2022 and 2026 and retrieved from a single Scopus search, against the ADO-TCM framework. The corpus is weighted toward [[higher-ed|higher education]] and toward language and STEM teaching. What they describe is a field building capable systems without a theory of learning: most papers engage no learning theory in title or abstract, many never state whether the agent acts autonomously, and most provide only weak evidence by the authors' own test. The constructive half of the review is a set of propositions about what agent initiative does to [[agency|learner agency]] — scaffolding anticipation, autonomy load and distributed autonomy — offered as proposals for future testing rather than as findings.
 
 ## Key Findings
 

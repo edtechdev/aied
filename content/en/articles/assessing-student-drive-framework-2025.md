@@ -2,7 +2,7 @@
 title: "Assessing students' DRIVE: A framework to evaluate learning through interactions with generative AI"
 doi: "10.1016/j.caeai.2025.100497"
 created: "2026-08-24T05:31:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, learning-analytics]
@@ -13,7 +13,7 @@ sources: ['raw/papers/assessing-student-drive-framework-2025.md']
 confidence: medium
 ---
 
-> **Synthesis:** Oliveira, Zednik, Bombaerts, Sadowski and Conijn (2025) propose DRIVE (Directive Reasoning Interaction and Visible Expertise), a conceptual framework and practice-oriented taxonomy for [[assessment|evaluating]] student learning from their interactions with [[generative-ai|generative AI]] [[conversational-ai|chatbots]] in authentic, high-stakes classroom writing. Because the final essay is an increasingly ambiguous signal of learning when GenAI can produce indistinguishable text, the framework shifts assessment focus from the final product to the observable learning process — specifically how students steer the dialogue (Directive Reasoning Interaction, DRI) and how they make acquired course knowledge visible within it (Visible Expertise, VE). In a multi-methods analysis of 1,450 annotated GenAI interactions from 70 graded essays across three [[stem-education|STEM]] philosophy and [[ethics|ethics]] courses, process-focused interaction-quality scores correlated strongly with traditional essay scores, validating the approach, and the taxonomy revealed distinct interaction profiles — a "targeted improvement partnership" behind high essay scores, a "collaborative intellectual partnership" behind high interaction scores, and "basic information retrieval"/"passive task delegation" profiles behind below-average performance. The findings demonstrate how the choice of assessment method (output vs. process focus) shapes and rewards different types of [[student-engagement|student engagement]] with AI.
+> **Synthesis:** Oliveira, Zednik, Bombaerts, Sadowski, and Conijn (2025) propose DRIVE (Directive Reasoning Interaction and Visible Expertise), a conceptual framework and practice-oriented taxonomy for [[assessment|evaluating]] student learning from their interactions with [[generative-ai|generative AI]] [[conversational-ai|chatbots]] in authentic, high-stakes classroom writing. Because the final essay is an increasingly ambiguous signal of learning when GenAI can produce indistinguishable text, the framework shifts assessment focus from the final product to the observable learning process — specifically how students steer the dialogue (Directive Reasoning Interaction, DRI) and how they make acquired course knowledge visible within it (Visible Expertise, VE). In a multi-methods analysis of 1,450 annotated GenAI interactions from 70 graded essays across three [[stem-education|STEM]] philosophy and [[ethics|ethics]] courses, process-focused interaction-quality scores correlated strongly with traditional essay scores, validating the approach, and the taxonomy revealed distinct interaction profiles — a "targeted improvement partnership" behind high essay scores, a "collaborative intellectual partnership" behind high interaction scores, and "basic information retrieval"/"passive task delegation" profiles behind below-average performance. The findings demonstrate how the choice of assessment method (output vs. process focus) shapes and rewards different types of [[student-engagement|student engagement]] with AI.
 
 ## Key Findings
 

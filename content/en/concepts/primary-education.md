@@ -1,7 +1,7 @@
 ---
 title: Primary Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -107,7 +107,7 @@ What counts as evidence is thinner than what is taught. Surveys appeared in 19 o
 
 Reception and learning also call for different questions. In Taiwan, [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang, and Wu]] found that students aged 9–12 rated an elementary AI guidebook more favorably than older students rated a different edition after about 30 minutes of use. Age, edition, and teacher guidance varied together. A school can use those ratings to choose activities to pilot, then check what children can do independently.
 
-A systematic map of elementary science research arrives at the same problem from a different corpus. Across 103 Scopus-indexed publications from 2023 to early 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita and Putra (2026)]] found outcomes broadening into affective and [[regulation|regulatory]] territory while epistemic outcomes stayed thin. Few studies asked whether children could separate observation from inference or judge the limits of an AI-generated claim. Their [[assessment|assessment]] warning is specific to this band: upper elementary performance tasks yield partial explanations, drawings, and gestures, and a scorer that marks a developmentally productive answer as wrong removes the [[formative-assessment|formative]] value. Contributors to both literatures concentrate in China, the United States, and Hong Kong, and the primary review adds a gender gap, with boys reporting more confidence and readiness (Dai et al., 2020, as reported in Yim and Su).
+A systematic map of elementary science research arrives at the same problem from a different corpus. Across 103 Scopus-indexed publications from 2023 to early 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita, and Putra (2026)]] found outcomes broadening into affective and [[regulation|regulatory]] territory while epistemic outcomes stayed thin. Few studies asked whether children could separate observation from inference or judge the limits of an AI-generated claim. Their [[assessment|assessment]] warning is specific to this band: upper elementary performance tasks yield partial explanations, drawings, and gestures, and a scorer that marks a developmentally productive answer as wrong removes the [[formative-assessment|formative]] value. Contributors to both literatures concentrate in China, the United States, and Hong Kong, and the primary review adds a gender gap, with boys reporting more confidence and readiness (Dai et al., 2020, as reported in Yim and Su).
 
 ## Design decisions that matter at this level
 

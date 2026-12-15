@@ -1,7 +1,7 @@
 ---
 title: "The Role Of Artificial Intelligence In Supporting Teachers For Personalized E-Learning: Opportunities And Challenges"
 created: "2026-11-23T11:30:00-05:00"
-updated: "2026-11-23T11:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-11-23"
 sources: ['raw/papers/chelliq-ai-personalized-elearning-teachers-2026.md']
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Chelliq, Anoir and Khaldi (2026) propose a conceptual framework for AI-supported [[personalized-learning|personalized e-learning]] organized around the [[teacher-role|teacher]] rather than the algorithm. Its five layers — learner, [[student-modeling|data and learner model]], artificial intelligence, teacher decision support and personalized learning activity — place explicit human validation between what an AI recommends and what is taught, and an iterative cycle updates the learner model as new evidence arrives. The authors are direct about the genre: this is a "conceptual and analytical approach" whose purpose is to clarify relationships between components and provide a basis for later implementation and empirical evaluation. It reports no new data. Every figure in it belongs to another study, presented descriptively and deliberately not combined into one estimate. What the framework contributes is a division of labor — AI handles pattern detection, prediction and content preparation while teachers retain interpretation, [[pedagogy|pedagogical]] judgment and the final decision — and a warning that computational plausibility is not educational appropriateness.
+> **Synthesis:** Chelliq, Anoir, and Khaldi (2026) propose a conceptual framework for AI-supported [[personalized-learning|personalized e-learning]] organized around the [[teacher-role|teacher]] rather than the algorithm. Its five layers — learner, [[student-modeling|data and learner model]], artificial intelligence, teacher decision support and personalized learning activity — place explicit human validation between what an AI recommends and what is taught, and an iterative cycle updates the learner model as new evidence arrives. The authors are direct about the genre: this is a "conceptual and analytical approach" whose purpose is to clarify relationships between components and provide a basis for later implementation and empirical evaluation. It reports no new data. Every figure in it belongs to another study, presented descriptively and deliberately not combined into one estimate. What the framework contributes is a division of labor — AI handles pattern detection, prediction and content preparation while teachers retain interpretation, [[pedagogy|pedagogical]] judgment and the final decision — and a warning that computational plausibility is not educational appropriateness.
 
 *A conceptual framework, not an empirical study: there is no experiment, sample, instrument or result, and every [[quantitative-research|quantitative]] figure is attributed to a cited publication rather than measured by the authors.*
 

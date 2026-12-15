@@ -1,7 +1,7 @@
 ---
 title: "What do we know about AI literacy? An ADO-TCM systematic review and future research agenda"
 created: "2026-12-02T13:46:44-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai]
@@ -27,7 +27,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Tram and Nguyen (2027) reviewed the [[ai-literacy|AI literacy]] literature from Scopus, Web of Science, EBSCO, IEEE Xplore and ACM Digital Library through the SPAR-4-SLR protocol; the paper appeared online ahead of the 2027 volume. Their analytical frame is ADO-TCM: antecedents, decisions and outcomes, read through theories, contexts and methods. It yields six components — AI knowledge, evaluative competence, [[problem-solving]] competence, collaborative competence, [[agency|autonomous agency]] and [[ethics|AI ethics]] — and three theoretical shelves: learner attitudes toward AI, [[curriculum-design|curriculum]] integration, and educator competence. The unsettling result is methodological. Surveys supplied about half of data collection and interviews came second, so much of the field's claims about what learners know rest on what learners say about themselves.
+> **Synthesis:** Tram and Nguyen (2027) reviewed the [[ai-literacy|AI literacy]] literature from Scopus, Web of Science, EBSCO, IEEE Xplore, and ACM Digital Library through the SPAR-4-SLR protocol; the paper appeared online ahead of the 2027 volume. Their analytical frame is ADO-TCM: antecedents, decisions and outcomes, read through theories, contexts and methods. It yields six components — AI knowledge, evaluative competence, [[problem-solving]] competence, collaborative competence, [[agency|autonomous agency]] and [[ethics|AI ethics]] — and three theoretical shelves: learner attitudes toward AI, [[curriculum-design|curriculum]] integration, and educator competence. The unsettling result is methodological. Surveys supplied about half of data collection and interviews came second, so much of the field's claims about what learners know rest on what learners say about themselves.
 
 ## Key Findings
 

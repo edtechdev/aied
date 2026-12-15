@@ -1,7 +1,7 @@
 ---
 title: "Social Presence Literacy in the Age of AI: A Framework for Human-Centered Teaching"
 created: "2026-11-21T02:35:00-05:00"
-updated: "2026-11-21T03:15:06-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 discipline: [learning sciences]
@@ -29,7 +29,7 @@ connected_concepts: [online-teaching-and-learning, student-engagement, social-em
 connected_articles: []
 ---
 
-> **Synthesis:** Dyer, Larson and Aroz ask what is lost when [[generative-ai|generative AI]] is folded into asynchronous [[online-teaching-and-learning|online teaching]] for efficiency's sake. Their conceptual, practice-informed synthesis identifies three relational risks that compound one another: task automation displacing meaningful engagement, diminished [[empathy|empathy]] and emotional attunement, and a broader drift from human-centered teaching toward speed and convenience. Against these they propose [[community-of-inquiry|Social Presence Literacy]] — an educator's capacity to recognize, intentionally foster and evaluate the relational dimensions of teaching in AI-mediated environments — and a five-step decision-making framework that turns it into evaluate, identify, adjust, test, refine. The paper is explicit that the extension is conceptual and has not been empirically validated.
+> **Synthesis:** Dyer, Larson, and Aroz ask what is lost when [[generative-ai|generative AI]] is folded into asynchronous [[online-teaching-and-learning|online teaching]] for efficiency's sake. Their conceptual, practice-informed synthesis identifies three relational risks that compound one another: task automation displacing meaningful engagement, diminished [[empathy|empathy]] and emotional attunement, and a broader drift from human-centered teaching toward speed and convenience. Against these they propose [[community-of-inquiry|Social Presence Literacy]] — an educator's capacity to recognize, intentionally foster and evaluate the relational dimensions of teaching in AI-mediated environments — and a five-step decision-making framework that turns it into evaluate, identify, adjust, test, refine. The paper is explicit that the extension is conceptual and has not been empirically validated.
 
 ## Key Findings
 

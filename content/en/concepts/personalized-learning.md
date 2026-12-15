@@ -1,7 +1,7 @@
 ---
 title: Personalized Learning
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding]
@@ -109,7 +109,7 @@ Each learner's entry difficulty is set to the level whose predicted probability 
 
 The preference a personalization system reads may be one it produced. Across two laboratory experiments with 61 [[engineering-education|engineering]] students, preference for similar recommendations tracked what participants had been served: median 4.5 in the accuracy-free cohort against 6.0 in both accurately ranked ones. Asking the preference question before rather than after the task moved it too, 3.0 against 6.0 in cohorts of 15 and 16. A [[recommender-systems-and-learning-paths|recommender]] that adapts to stated preference is partly fitting the exposure it created ([[songer-choice-diversity-educational-recommender-systems-2024|Songer and Yamamoto, 2024]]).
 
-**Generative AI reopens the learning-styles question without settling it.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela and Kodagoda (2026)]] reviewed 41 studies mapping Generative AI onto VARK, Kolb, Felder-Silverman and Honey & Mumford, and found the value lies in multimodal flexibility — the same content in several formats at once — rather than in matching a fixed style preference. The review also records the longstanding criticism that learning-style theories lack robust empirical evidence.
+**Generative AI reopens the learning-styles question without settling it.** [[nawarathne-genai-learning-styles-2026|Nawarathne, Haddela, and Kodagoda (2026)]] reviewed 41 studies mapping Generative AI onto VARK, Kolb, Felder-Silverman and Honey & Mumford, and found the value lies in multimodal flexibility — the same content in several formats at once — rather than in matching a fixed style preference. The review also records the longstanding criticism that learning-style theories lack robust empirical evidence.
 ## How strong is the evidence
 
 The only pooled estimate available here comes from a [[meta-analysis-systematic-review|meta-analysis]] of four controlled studies covering 420 students, all in computing and engineering higher education ([[govea-sotomayor-personalized-learning-meta-analysis-2026|Govea Sotomayor & García Ortiz, 2026]]). The random-effects pooled effect is large, *g* = 1.01 (95% CI 0.33–1.68), and that number should be read as a caution rather than a headline. With four studies, the Hartung-Knapp adjustment widens the interval to −0.10 to 2.11 (*p* = .063), which includes no effect.

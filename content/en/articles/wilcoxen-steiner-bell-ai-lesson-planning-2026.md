@@ -1,7 +1,7 @@
 ---
 title: "Integrating AI in Lesson Planning: Critical Reflection and Thoughtful Implementation"
 created: "2026-11-10T19:39:31-05:00"
-updated: "2026-11-10T22:05:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/wilcoxen-steiner-bell-ai-lesson-planning-2026.md']
 source_url: "https://openprairie.sdstate.edu/ijrpld/2"
@@ -27,7 +27,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wilcoxen, Steiner and Bell (2026) studied 26 beginning teachers in a university induction program who used [[generative-ai|generative AI]] to draft lesson plans, then documented every revision they made and taught a 20-minute version in a simulated classroom. Across 88 qualitative artifacts and 26 open-ended responses, they found that AI produced a usable procedural baseline — topics, objectives, activity lists — but systematically missed contextual and relational complexity. Teachers acted as [[teacher-ai-competency|pedagogical mediators]]: they swapped worksheets for movement-based tasks, rewrote language to match reading levels, added modeling and think-alouds, turned objectives into "I can" statements, re-sequenced lessons around classroom logistics, and built in relationship moves the plan never contained. The study is a small qualitative analysis, but it gives a concrete map of where AI lesson plans fail and what pedagogical judgment teachers supply.
+> **Synthesis:** Wilcoxen, Steiner, and Bell (2026) studied 26 beginning teachers in a university induction program who used [[generative-ai|generative AI]] to draft lesson plans, then documented every revision they made and taught a 20-minute version in a simulated classroom. Across 88 qualitative artifacts and 26 open-ended responses, they found that AI produced a usable procedural baseline — topics, objectives, activity lists — but systematically missed contextual and relational complexity. Teachers acted as [[teacher-ai-competency|pedagogical mediators]]: they swapped worksheets for movement-based tasks, rewrote language to match reading levels, added modeling and think-alouds, turned objectives into "I can" statements, re-sequenced lessons around classroom logistics, and built in relationship moves the plan never contained. The study is a small qualitative analysis, but it gives a concrete map of where AI lesson plans fail and what pedagogical judgment teachers supply.
 
 ## Key Findings
 

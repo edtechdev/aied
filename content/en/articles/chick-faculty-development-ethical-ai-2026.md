@@ -2,7 +2,7 @@
 title: "From fear to innovation: A case study of transformative faculty development for ethical AI integration in higher education"
 doi: "10.1007/s40979-026-00225-x"
 created: "2026-09-18T10:15:00-04:00"
-updated: "2026-09-19T02:35:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role, teacher-ai-competency]
 pedagogy: [anxiety-and-stress, community-of-inquiry, professional-training, self-efficacy]
@@ -19,7 +19,7 @@ sources: ['raw/papers/chick-faculty-development-ethical-ai-2026.md']
 confidence: high
 ---
 
-> **Synthesis:** Chick, Morello and Staffey document a six-week faculty institute at the University of Bridgeport in Summer 2025 that took ten instructors and staff from Education, Health Sciences, Business, Sport Management, Traditional Chinese Medicine and Social Sciences through [[universal-design-for-learning|Universal Design for Learning]], [[bloom-taxonomy|Bloom's Taxonomy]] and [[design-thinking|design thinking]] as lenses for [[generative-ai|generative AI]] integration. [[self-report-measures|Surveys and reflections]] and ten capstone redesigns show a cohort that entered with low [[ai-literacy|AI fluency]] and left with 60% reporting high confidence in guiding [[student-ai-interaction|student AI use]] and 90% reporting positive perceptions. The authors name four themes, fear shifting to curiosity, a desire for ethical clarity, [[inclusive-learning|inclusive design]] as an [[equity-in-ai-education|equity]] amplifier, and faculty moving from gatekeepers to guides, and propose "symbiotic pedagogy" as the framework their participants actually built. Their conclusion is that resistance was never the problem: the barriers surviving the institute are institutional, a policy vacuum, unequal tool access, unrecognized time, and [[assessment|assessment]] systems built for pre-AI work.
+> **Synthesis:** Chick, Morello, and Staffey document a six-week faculty institute at the University of Bridgeport in Summer 2025 that took ten instructors and staff from Education, Health Sciences, Business, Sport Management, Traditional Chinese Medicine and Social Sciences through [[universal-design-for-learning|Universal Design for Learning]], [[bloom-taxonomy|Bloom's Taxonomy]] and [[design-thinking|design thinking]] as lenses for [[generative-ai|generative AI]] integration. [[self-report-measures|Surveys and reflections]] and ten capstone redesigns show a cohort that entered with low [[ai-literacy|AI fluency]] and left with 60% reporting high confidence in guiding [[student-ai-interaction|student AI use]] and 90% reporting positive perceptions. The authors name four themes, fear shifting to curiosity, a desire for ethical clarity, [[inclusive-learning|inclusive design]] as an [[equity-in-ai-education|equity]] amplifier, and faculty moving from gatekeepers to guides, and propose "symbiotic pedagogy" as the framework their participants actually built. Their conclusion is that resistance was never the problem: the barriers surviving the institute are institutional, a policy vacuum, unequal tool access, unrecognized time, and [[assessment|assessment]] systems built for pre-AI work.
 
 ## Key Findings
 

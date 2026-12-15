@@ -1,7 +1,7 @@
 ---
 title: "The ChatGPT source cue shapes answer acceptance in a reasoning task"
 created: "2026-10-25T08:30:00-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 doi: "10.3389/fpsyg.2026.1923236"
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Fabio, Rantuccio and Bruno (2026) tested whether a *source label* changes how people judge supplied answers. In a within-subjects study, 103 participants judged 30 pre-generated answers — reflective-correct, intuitive-incorrect, and arithmetic control-correct — under either a "[[generative-ai|ChatGPT]]" or a generic "Computer" attribution, with parallel batteries assigned to labels in randomized order. Acceptance was higher under ChatGPT overall (68.0% versus 63.4%), but the trial-level model located the effect in the arithmetic controls; inside the two Cognitive Reflection Test categories the labels made no reliable difference. Signal-detection analysis found no gap in sensitivity or criterion, so the label shifted endorsement without improving the ability to tell right answers from wrong. The study is about [[evaluative-judgment|evaluative judgment]] rather than classroom learning: an AI source cue can raise acceptance further than the ability to verify it.
+> **Synthesis:** Fabio, Rantuccio, and Bruno (2026) tested whether a *source label* changes how people judge supplied answers. In a within-subjects study, 103 participants judged 30 pre-generated answers — reflective-correct, intuitive-incorrect, and arithmetic control-correct — under either a "[[generative-ai|ChatGPT]]" or a generic "Computer" attribution, with parallel batteries assigned to labels in randomized order. Acceptance was higher under ChatGPT overall (68.0% versus 63.4%), but the trial-level model located the effect in the arithmetic controls; inside the two Cognitive Reflection Test categories the labels made no reliable difference. Signal-detection analysis found no gap in sensitivity or criterion, so the label shifted endorsement without improving the ability to tell right answers from wrong. The study is about [[evaluative-judgment|evaluative judgment]] rather than classroom learning: an AI source cue can raise acceptance further than the ability to verify it.
 
 ## Key Findings
 

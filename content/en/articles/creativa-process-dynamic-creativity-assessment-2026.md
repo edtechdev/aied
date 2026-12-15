@@ -1,7 +1,7 @@
 ---
 title: "CREATIVA: A Preliminary Report on a Process-Dynamic Creativity Assessment System Powered by Large Language Models"
 created: "2026-09-18T14:20:00-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [creativity, project-based-learning]
 technology: [llm, generative-ai, learning-analytics, conversational-ai]
@@ -15,7 +15,7 @@ sources: ['raw/papers/creativa-process-dynamic-creativity-assessment-2026.md']
 confidence: high
 ---
 
-> **Synthesis:** Wang, Zhang, Li, Wang, Wu, Qian, Zhou and Guo, at the Shanghai Institute of AI for Education at East China Normal University, report CREATIVA, an [[llm|large language model]]-powered system that treats [[creativity|creativity]] as a process rather than a product. Instead of scoring a final answer, CREATIVA embeds participants in a [[multimodal|multimodal]] scenario and walks them through four Creative Problem Solving stages — Problem Discovery, Problem Identification, Solution Generation and Solution Refinement — capturing fluency, originality, flexibility, appropriateness, feasibility, effectiveness and relevance while [[scaffolding|adaptive AI scaffolding]] shifts its role between information provider, task guide, critical partner and evaluator. Grounded in Vygotsky's [[sociocultural-learning|Zone of Proximal Development]], Corazza's dynamic definition of creativity and Dumas and colleagues' Zone of Proximal Creativity, the design aims to measure responsiveness to support, not only current performance. The preliminary evidence is modest but coherent: 29 [[higher-ed|undergraduates]], twelve scored dimensions with inter-rater alpha from .80 to .94, and modest but significant correlations with the Alternative Uses Task and Realistic Presented Problems. Pilots in elementary, junior and senior high school suggest the system may surface developmental potential that static [[assessment|assessment]] leaves invisible.
+> **Synthesis:** Wang, Zhang, Li, Wang, Wu, Qian, Zhou, and Guo, at the Shanghai Institute of AI for Education at East China Normal University, report CREATIVA, an [[llm|large language model]]-powered system that treats [[creativity|creativity]] as a process rather than a product. Instead of scoring a final answer, CREATIVA embeds participants in a [[multimodal|multimodal]] scenario and walks them through four Creative Problem Solving stages — Problem Discovery, Problem Identification, Solution Generation and Solution Refinement — capturing fluency, originality, flexibility, appropriateness, feasibility, effectiveness and relevance while [[scaffolding|adaptive AI scaffolding]] shifts its role between information provider, task guide, critical partner and evaluator. Grounded in Vygotsky's [[sociocultural-learning|Zone of Proximal Development]], Corazza's dynamic definition of creativity and Dumas and colleagues' Zone of Proximal Creativity, the design aims to measure responsiveness to support, not only current performance. The preliminary evidence is modest but coherent: 29 [[higher-ed|undergraduates]], twelve scored dimensions with inter-rater alpha from .80 to .94, and modest but significant correlations with the Alternative Uses Task and Realistic Presented Problems. Pilots in elementary, junior and senior high school suggest the system may surface developmental potential that static [[assessment|assessment]] leaves invisible.
 
 ## Key Findings
 

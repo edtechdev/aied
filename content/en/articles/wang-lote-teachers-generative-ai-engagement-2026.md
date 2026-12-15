@@ -1,7 +1,7 @@
 ---
 title: "University LOTE Teachers’ Engagement with Generative AI: A Qualitative and Configurational Study"
 created: "2026-11-21T08:12:00-05:00"
-updated: "2026-11-21T08:12:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 discipline: [language learning]
@@ -30,7 +30,7 @@ connected_concepts: [generative-ai, language-learning, multilingual-learning, se
 connected_articles: []
 ---
 
-> **Synthesis:** Wang, Ding and Liu ask how university teachers of [[language-learning|languages other than English]] engage with [[generative-ai|generative AI]] when the underlying models are trained predominantly on English and a few high-resource languages. They interviewed 18 LOTE teachers at three [[higher-ed|universities]] in China's Yangtze River Delta — nine teaching high-resource languages such as French, German, Portuguese, Japanese and Russian, nine teaching low-resource languages such as Serbian, Greek, Swahili, Thai, Hebrew, Persian, Korean and Arabic — and analyzed the transcripts with procedural grounded theory before subjecting the same cases to fuzzy-set Qualitative Comparative Analysis. The grounded-theory stage yielded six conditions: belief in success, task value, relative cost, social support, [[technology-acceptance-model|perceived ease of use]] and perceived usefulness. The configurational stage produced four high-engagement pathways in two solution families, which the authors read as equifinality rather than a single adoption recipe. Where tools were mature, engagement was mainly behavioral; where they were deficient, engagement became sustained cognitive and affective effort, called adaptive labor. The sample is small, geographically concentrated and cross-sectional, and no single condition proved necessary for high engagement.
+> **Synthesis:** Wang, Ding, and Liu ask how university teachers of [[language-learning|languages other than English]] engage with [[generative-ai|generative AI]] when the underlying models are trained predominantly on English and a few high-resource languages. They interviewed 18 LOTE teachers at three [[higher-ed|universities]] in China's Yangtze River Delta — nine teaching high-resource languages such as French, German, Portuguese, Japanese and Russian, nine teaching low-resource languages such as Serbian, Greek, Swahili, Thai, Hebrew, Persian, Korean and Arabic — and analyzed the transcripts with procedural grounded theory before subjecting the same cases to fuzzy-set Qualitative Comparative Analysis. The grounded-theory stage yielded six conditions: belief in success, task value, relative cost, social support, [[technology-acceptance-model|perceived ease of use]] and perceived usefulness. The configurational stage produced four high-engagement pathways in two solution families, which the authors read as equifinality rather than a single adoption recipe. Where tools were mature, engagement was mainly behavioral; where they were deficient, engagement became sustained cognitive and affective effort, called adaptive labor. The sample is small, geographically concentrated and cross-sectional, and no single condition proved necessary for high engagement.
 
 ## Key Findings
 

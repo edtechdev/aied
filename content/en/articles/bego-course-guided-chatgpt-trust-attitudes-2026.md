@@ -1,7 +1,7 @@
 ---
 title: "The Influence of Course-Guided ChatGPT Experiences on Engineering Students’ Trust and Attitudes Toward ChatGPT"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Bego, C. R.", "Thompson, A. K.", "Danovitch, J.", "Hicks, T."]
 published: "2026-07-31"
@@ -30,7 +30,7 @@ ai_assist:
 reviewed_by: [editor]
 evidence_context: educational
 ---
-> **Synthesis:** Bego, Thompson, Danovitch and Hicks (2026) surveyed 288 first-year engineering students at the University of Louisville before and after a set of ChatGPT integrations built into their introductory engineering course in Fall 2023. The intervention was deliberately double-edged: an in-class lesson in week 5 had students watch ChatGPT fail at large-digit multiplication and invent references, then verify the output with a calculator and a search engine, and two team projects required them to use ChatGPT for brainstorming and for writing code while documenting and testing what it produced. What moved was [[trust-calibration|trust calibration]], not enthusiasm. Students' trust that ChatGPT would answer prompts it handles well rose slightly, their trust that it would answer prompts it handles badly fell sharply, and the gap between the two widened markedly over the semester. What did not move was general [[trust|attitudes]] toward ChatGPT, which stayed where prior experience had put them. The authors' reading is the useful one for teaching: a course can teach students to discriminate between the prompts a model can and cannot handle without changing whether they like the tool.
+> **Synthesis:** Bego, Thompson, Danovitch, and Hicks (2026) surveyed 288 first-year engineering students at the University of Louisville before and after a set of ChatGPT integrations built into their introductory engineering course in Fall 2023. The intervention was deliberately double-edged: an in-class lesson in week 5 had students watch ChatGPT fail at large-digit multiplication and invent references, then verify the output with a calculator and a search engine, and two team projects required them to use ChatGPT for brainstorming and for writing code while documenting and testing what it produced. What moved was [[trust-calibration|trust calibration]], not enthusiasm. Students' trust that ChatGPT would answer prompts it handles well rose slightly, their trust that it would answer prompts it handles badly fell sharply, and the gap between the two widened markedly over the semester. What did not move was general [[trust|attitudes]] toward ChatGPT, which stayed where prior experience had put them. The authors' reading is the useful one for teaching: a course can teach students to discriminate between the prompts a model can and cannot handle without changing whether they like the tool.
 
 ## Key Findings
 

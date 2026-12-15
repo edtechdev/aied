@@ -1,7 +1,7 @@
 ---
 title: "Towards the Pedagogical Steering of Large Language Models for Tutoring: A Case Study with Modeling Productive Failure"
 created: "2026-08-23T08:05:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [productive-failure, socratic-method]
 technology: [generative-ai, human-in-the-loop-ai, intelligent-tutoring, llm]
@@ -14,7 +14,7 @@ audience: [instructional designers, researchers]
 page_kind: [evaluation]
 ---
 
-> **Synthesis:** Puech, Macina, Chatain, Sachan and Kapur (2025) introduce **[[pedagogy|Pedagogical]] Steering** — the problem of getting [[llm|LLM]]-based tutors to follow effective [[teacher-role|teaching]] strategies rather than behaving as answer-giving assistants — and present **StratL**, an algorithm that steers an LLM through a predefined multi-turn tutoring plan represented as a transition graph. In a case study, they engineer an LLM tutor for high school math that follows [[productive-failure|productive failure]] pedagogy, withholding solutions and eliciting multiple solution attempts. A field study with 17 Singaporean students showed StratL significantly increased fidelity to the PF strategy, though the PF tutor was perceived as less "helpful" than a baseline — the central tension between [[learning-gains|learning effectiveness]] and user satisfaction.
+> **Synthesis:** Puech, Macina, Chatain, Sachan, and Kapur (2025) introduce **[[pedagogy|Pedagogical]] Steering** — the problem of getting [[llm|LLM]]-based tutors to follow effective [[teacher-role|teaching]] strategies rather than behaving as answer-giving assistants — and present **StratL**, an algorithm that steers an LLM through a predefined multi-turn tutoring plan represented as a transition graph. In a case study, they engineer an LLM tutor for high school math that follows [[productive-failure|productive failure]] pedagogy, withholding solutions and eliciting multiple solution attempts. A field study with 17 Singaporean students showed StratL significantly increased fidelity to the PF strategy, though the PF tutor was perceived as less "helpful" than a baseline — the central tension between [[learning-gains|learning effectiveness]] and user satisfaction.
 
 ## The Pedagogical Steering problem
 

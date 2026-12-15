@@ -1,7 +1,7 @@
 ---
 title: "Wording Matters: Understanding How GenAI Policy Rules Shape Teachers' and Students' Workflows and Perceptions"
 created: "2026-11-10T18:19:20-05:00"
-updated: "2026-11-10T18:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [policy analysis, interviews]
@@ -28,7 +28,7 @@ institutions: [educational-policy-ai, governance]
 ethics: [ai-use-disclosure, trust]
 ---
 
-> **Synthesis:** Mehreen, Yuan, Nithyanand and Hoque read 694 [[generative-ai|GenAI]] policy documents from 101 U.S. [[higher-ed|universities]] into nine recurring rules, then interviewed 20 students and 20 faculty about those rules. Each rule appears in materials from at least 77 institutions, but they are spread across central offices, teaching centers and disciplinary units — a median of six policies from four sources per institution — so knowing the rule is not knowing what compliance looks like. The sharpest finding is about [[framing-ai-use-for-students|wording]]: a rule treating passing off AI-generated content as [[academic-integrity|academic dishonesty]] was tied to concealment, while holding students accountable for inaccurate or biased output was tied to ownership and transparency. Students described uncertainty, fear of penalties and stigma; [[teacher-role|instructors]] absorbed approval work, interpretation and an enforcement problem they could not verify. As [[qualitative-research|qualitative]] interviews plus document analysis, the [[governance|governance]] contribution is a map of reported workflows, not an [[educational-policy-ai|effect of policy]] on outcomes.
+> **Synthesis:** Mehreen, Yuan, Nithyanand, and Hoque read 694 [[generative-ai|GenAI]] policy documents from 101 U.S. [[higher-ed|universities]] into nine recurring rules, then interviewed 20 students and 20 faculty about those rules. Each rule appears in materials from at least 77 institutions, but they are spread across central offices, teaching centers and disciplinary units — a median of six policies from four sources per institution — so knowing the rule is not knowing what compliance looks like. The sharpest finding is about [[framing-ai-use-for-students|wording]]: a rule treating passing off AI-generated content as [[academic-integrity|academic dishonesty]] was tied to concealment, while holding students accountable for inaccurate or biased output was tied to ownership and transparency. Students described uncertainty, fear of penalties and stigma; [[teacher-role|instructors]] absorbed approval work, interpretation and an enforcement problem they could not verify. As [[qualitative-research|qualitative]] interviews plus document analysis, the [[governance|governance]] contribution is a map of reported workflows, not an [[educational-policy-ai|effect of policy]] on outcomes.
 
 ## Key Findings
 

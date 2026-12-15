@@ -2,7 +2,7 @@
 title: "Generative artificial intelligence as an enabler of student feedback engagement: a framework"
 doi: "10.1080/07294360.2025.2476513"
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading, teacher-role]
 pedagogy: [metacognition, self-regulated-learning, student-engagement]
@@ -16,7 +16,7 @@ confidence: high
 page_kind: [framework]
 ---
 
-> **Synthesis:** A conceptual framework paper from feedback-literacy leaders Boud, Dawson and Yan arguing that [[generative-ai|GenAI]] can be an *enabler* of student [[feedback|feedback]] [[student-engagement|engagement]] — but only when positively aligned with students' [[feedback-literacy|feedback literacy]]. Analyzing feedback across three stages (eliciting, processing, enacting), it proposes a **cyclical [[self-regulated-learning|self-regulation]] feedback model** (feedback forethought → feedback control → feedback retrospect) grounded in an ecological perspective, as a pathway for students to productively engage with GenAI feedback while mitigating [[cognitive-offloading|over-reliance]] and [[academic-integrity|academic integrity]] risks.
+> **Synthesis:** A conceptual framework paper from feedback-literacy leaders Boud, Dawson, and Yan arguing that [[generative-ai|GenAI]] can be an *enabler* of student [[feedback|feedback]] [[student-engagement|engagement]] — but only when positively aligned with students' [[feedback-literacy|feedback literacy]]. Analyzing feedback across three stages (eliciting, processing, enacting), it proposes a **cyclical [[self-regulated-learning|self-regulation]] feedback model** (feedback forethought → feedback control → feedback retrospect) grounded in an ecological perspective, as a pathway for students to productively engage with GenAI feedback while mitigating [[cognitive-offloading|over-reliance]] and [[academic-integrity|academic integrity]] risks.
 
 ## The framework
 

@@ -1,7 +1,7 @@
 ---
 title: "Can artificial intelligence promote metacognition? Evidence from a three-level meta-analysis"
 created: "2026-09-18T14:40:00-04:00"
-updated: "2026-09-24T12:26:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [metacognition, self-regulated-learning]
 foundations: [cognitive-offloading]
@@ -14,7 +14,7 @@ sources: ['raw/papers/ai-metacognition-three-level-meta-analysis-2026.md']
 confidence: high
 ---
 
-> **Synthesis:** Xiuya Li, Xiaowen Liu, Heya Lei and Haibo Yang (Tianjin Normal University) pool 54 (quasi-)experimental studies (k = 121 effect sizes, N = 7,431 [[learners|learners]]) in a three-level meta-analysis of [[generative-ai|AI]] interventions on [[metacognition|metacognition]]. The pooled effect is large and positive, with 107 of 121 effects pointing the same way. Only three of fifteen tested moderators survive: the control condition (largest against [[teacher-role|teacher]] or peer guidance), duration (effects grow from under a week to 15-20 weeks), and [[self-report-measures|measurement source]] (large for self-report, moderate for behavioral observation, and near zero for accuracy ratings). Boundary conditions matter more than the headline: the effect is real, strengthens with exposure, and thins out as the outcome moves from what learners believe about their [[self-regulated-learning|self-regulation]] toward how accurately they monitor themselves.
+> **Synthesis:** Xiuya Li, Xiaowen Liu, Heya Lei, and Haibo Yang (Tianjin Normal University) pool 54 (quasi-)experimental studies (k = 121 effect sizes, N = 7,431 [[learners|learners]]) in a three-level meta-analysis of [[generative-ai|AI]] interventions on [[metacognition|metacognition]]. The pooled effect is large and positive, with 107 of 121 effects pointing the same way. Only three of fifteen tested moderators survive: the control condition (largest against [[teacher-role|teacher]] or peer guidance), duration (effects grow from under a week to 15-20 weeks), and [[self-report-measures|measurement source]] (large for self-report, moderate for behavioral observation, and near zero for accuracy ratings). Boundary conditions matter more than the headline: the effect is real, strengthens with exposure, and thins out as the outcome moves from what learners believe about their [[self-regulated-learning|self-regulation]] toward how accurately they monitor themselves.
 
 ## Key Findings
 

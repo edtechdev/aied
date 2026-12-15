@@ -1,7 +1,7 @@
 ---
 title: AI-Assisted Educational Research
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -82,7 +82,7 @@ Favorable assessment did not imply fitness for delegation. Among 118 LLM papers 
 
 From these patterns the authors derive PRISMA-LLM, a three-layer framework whose five implementation levels are disclosure tiers rather than risk tiers. It is a proposal offered for testing, not an official extension endorsed by the PRISMA Executive. Paper-level silence, they caution, is not proof that validation is absent — it may live in a product report, a protocol, or a repository.
 
-**A regulatory lens on the same automation.** [[zhang-executor-partner-genai-systematic-review-2026|Zhang, Wang and Maeda (2026)]] ask not what GenAI does in a review but who regulates the work. Treating a systematic review as a regulated learning system, they map review activities onto forethought, performance and reflection, then distinguish three roles: GenAI as a delegated executor inside human-defined structures, as a co-regulatory influence on the reviewer's decisions, and as a partner in socially shared regulation. Applying the framework to 60 GenAI-assisted evidence syntheses, they found reported use overwhelmingly in the executor role, with episodic co-regulation and little evidence of shared regulation. That is consistent with the tool-level pattern above, where automation concentrates in screening and extraction, and it adds a diagnostic: a step can be procedurally useful while leaving the reviewer's monitoring, judgment and adaptation untouched.
+**A regulatory lens on the same automation.** [[zhang-executor-partner-genai-systematic-review-2026|Zhang, Wang, and Maeda (2026)]] ask not what GenAI does in a review but who regulates the work. Treating a systematic review as a regulated learning system, they map review activities onto forethought, performance and reflection, then distinguish three roles: GenAI as a delegated executor inside human-defined structures, as a co-regulatory influence on the reviewer's decisions, and as a partner in socially shared regulation. Applying the framework to 60 GenAI-assisted evidence syntheses, they found reported use overwhelmingly in the executor role, with episodic co-regulation and little evidence of shared regulation. That is consistent with the tool-level pattern above, where automation concentrates in screening and extraction, and it adds a diagnostic: a step can be procedurally useful while leaving the reviewer's monitoring, judgment and adaptation untouched.
 
 ## Qualitative coding and analysis
 
@@ -114,7 +114,7 @@ Prompting ChatGPT-4o and Copilot produced identical labels for 33.3% (7 of 21) o
 
 ## Data analysis and the epistemic stakes
 
-[[ai-methodologies-science-education-research-2026|Martin, Rost, Koenen and Graulich (2026)]] press the field's knowledge production itself, and their article is the spine of the argument. Grounded in Hasok Chang's (2004) account of epistemic iteration — successive stages of knowledge that build on one another toward epistemic aims — they draw a parallel with the roughly 150-year development of the thermometer and argue the field may now be inside a comparable iteration.
+[[ai-methodologies-science-education-research-2026|Martin, Rost, Koenen, and Graulich (2026)]] press the field's knowledge production itself, and their article is the spine of the argument. Grounded in Hasok Chang's (2004) account of epistemic iteration — successive stages of knowledge that build on one another toward epistemic aims — they draw a parallel with the roughly 150-year development of the thermometer and argue the field may now be inside a comparable iteration.
 
 Their central worry is epistemic rather than technical. Chang's nomic-measurement problem holds that measuring a quantity requires a law relating it to something observable, yet that law cannot be tested empirically without already knowing the quantity. AI-derived [[educational-measurement|measurement]] functions, which emerge from training data and optimization rather than from the researcher, may intensify rather than resolve this, because they can look precise and predictive while remaining opaque.
 
@@ -156,7 +156,7 @@ The clearest use is evaluating a tutor over time. [[educlaw-bench-pedagogical-ll
 
 Fidelity is the precondition, and it is measurable. [[beagle-grounded-learner-emulation-2026|Wang et al. (2026)]] report behavioral divergence from real student traces of DKL = 0.31 against 0.53 for the best baseline, and in a 71-rater Turing test its traces were statistically indistinguishable from real student data (52.8% accuracy, d′ = 0.15). The failure to avoid is competency bias: prompted models solve the task too well to stand in for novices.
 
-The belief state is the part that is easy to fake. [[llm-student-simulation-misconception-faithfulness|Do, Sonkar and Sachan (2026)]] showed that across seven models from 4B to 120B parameters, simulators abandoned an assigned [[misconceptions|misconception]] and re-solved from internal knowledge at near-uniform rates under targeted, misaligned, and generic feedback. They quantify this with a Selective Flip Score and lift faithfulness by up to +0.56 through training, which is the point: [[prompt-engineering|prompting]] a persona does not build a learner.
+The belief state is the part that is easy to fake. [[llm-student-simulation-misconception-faithfulness|Do, Sonkar, and Sachan (2026)]] showed that across seven models from 4B to 120B parameters, simulators abandoned an assigned [[misconceptions|misconception]] and re-solved from internal knowledge at near-uniform rates under targeted, misaligned, and generic feedback. They quantify this with a Selective Flip Score and lift faithfulness by up to +0.56 through training, which is the point: [[prompt-engineering|prompting]] a persona does not build a learner.
 
 Simulated learners also serve as a controlled test bed for evaluation instruments themselves. [[llm-judged-helpfulness-pedagogy-signal|Fan et al. (2026)]] paired each of three tutor bases with one fixed weak simulated learner under a pre-registered protocol and found that general-purpose helpfulness rubrics carry little [[pedagogy|pedagogical]] signal, with seven policies spanning 2.3 points of judged pedagogy inside a 0.25-point band of judged helpfulness. Answer-revealing turns were followed by less independent student work on every base.
 

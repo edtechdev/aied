@@ -1,7 +1,7 @@
 ---
 title: "Learner engagement across AI discrepancy profiles: the role of AI self-efficacy"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Huang, L.", "Guo, Y.", "Xiao, Y.", "Luo, Y.", "Long, L.", "Chen, M."]
 published: "2026"
@@ -33,7 +33,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Huang et al. (2026) ask whether students engage differently with a [[generative-ai|generative AI]] tutor that is wrong in different ways. Two hundred forty [[higher-ed|undergraduates]] each completed three short tasks about Nikola Tesla, Marie Curie and Alan Turing against a [[llm|DeepSeek model]], in three conditions: an accurate response, a subtle factual [[hallucination-risk|hallucination]], and an obvious factual hallucination accompanied by an adjacent correct statement. Transcript coding and a post-task questionnaire measured behavioral, cognitive, agentic and emotional [[student-engagement|engagement]]. The obvious condition drew the most activity and the most correction while producing the least enjoyment; the subtle condition produced the most elaboration. Pre-task [[self-efficacy|AI interaction self-efficacy]] moderated several outcomes, but only a few survived sensitivity analysis, so efficacy reads as a boundary condition rather than a general enhancer. All three conditions shared the same platform, topic and factual rule, so the comparison turns on how the error appeared. The design cannot separate noticeability from implausibility, and the study measured engagement rather than learning.
+> **Synthesis:** Huang et al. (2026) ask whether students engage differently with a [[generative-ai|generative AI]] tutor that is wrong in different ways. Two hundred forty [[higher-ed|undergraduates]] each completed three short tasks about Nikola Tesla, Marie Curie, and Alan Turing against a [[llm|DeepSeek model]], in three conditions: an accurate response, a subtle factual [[hallucination-risk|hallucination]], and an obvious factual hallucination accompanied by an adjacent correct statement. Transcript coding and a post-task questionnaire measured behavioral, cognitive, agentic and emotional [[student-engagement|engagement]]. The obvious condition drew the most activity and the most correction while producing the least enjoyment; the subtle condition produced the most elaboration. Pre-task [[self-efficacy|AI interaction self-efficacy]] moderated several outcomes, but only a few survived sensitivity analysis, so efficacy reads as a boundary condition rather than a general enhancer. All three conditions shared the same platform, topic and factual rule, so the comparison turns on how the error appeared. The design cannot separate noticeability from implausibility, and the study measured engagement rather than learning.
 
 ## Key Findings
 

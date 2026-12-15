@@ -2,7 +2,7 @@
 title: "Teachers’ basic psychological need satisfactions and their intentions to use generative artificial intelligence: the mediating role of engagement in professional development"
 published: "2026-11-02"
 created: "2026-11-04T09:20:30-05:00"
-updated: "2026-12-10T07:18:37-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [motivation, self-determination-theory, student-engagement]
 foundations: [teacher-role, teacher-ai-competency, educational-development]
@@ -30,7 +30,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Yuan, Yang, Zhao and Li surveyed 146 teachers who had just finished MindMate, a [[conversational-ai|conversational AI]] module the research team built inside an educational platform, and modeled the three needs of [[self-determination-theory|self-determination theory]] — competence, autonomy and relatedness in using [[generative-ai|generative AI]] — as predictors of [[motivation|intrinsic motivation]], with engagement in [[educational-development|professional development]] mediating the route to intention. Only competence predicted motivation. Motivation then drove engagement and intention strongly, engagement carried part of that effect, and the model explained about half the variance in intention. The authors read the two nulls as a question of what becomes salient when autonomy is already plentiful, and warn that the sample leaves them inconclusive.
+> **Synthesis:** Yuan, Yang, Zhao, and Li surveyed 146 teachers who had just finished MindMate, a [[conversational-ai|conversational AI]] module the research team built inside an educational platform, and modeled the three needs of [[self-determination-theory|self-determination theory]] — competence, autonomy and relatedness in using [[generative-ai|generative AI]] — as predictors of [[motivation|intrinsic motivation]], with engagement in [[educational-development|professional development]] mediating the route to intention. Only competence predicted motivation. Motivation then drove engagement and intention strongly, engagement carried part of that effect, and the model explained about half the variance in intention. The authors read the two nulls as a question of what becomes salient when autonomy is already plentiful, and warn that the sample leaves them inconclusive.
 
 ## Key Findings
 

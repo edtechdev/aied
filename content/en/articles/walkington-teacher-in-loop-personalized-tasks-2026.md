@@ -2,7 +2,7 @@
 title: "Should there be a teacher in-the-loop? A study of generative AI-personalized tasks middle school"
 published: "2026-10-23"
 created: "2026-11-03T09:27:09-05:00"
-updated: "2026-11-03T09:50:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/walkington-teacher-in-loop-personalized-tasks-2026.md']
 source_url: "https://doi.org/10.1007/s11423-026-10756-2"
@@ -26,7 +26,7 @@ foundations: [teacher-role, teacher-ai-competency]
 methods: [qualitative-research]
 ---
 
-> **Synthesis:** Walkington, Feng, Pruitt-Britton, Beauchamp and Lan watched 7 [[k-12|middle school]] mathematics teachers use [[generative-ai|ChatGPT]] to rewrite 143 [[curriculum-design|curriculum]] problems as [[personalized-learning|context-personalized tasks]] for their seventh graders, and analyzed the 558 prompts they wrote, the students' ratings, and three open-ended feedback questions (454, 449 and 446 responses). Personalization with a [[human-in-the-loop-ai|teacher in the loop]] happened at a broad grain size — a popular-culture topic area rather than a specific reference the student would recognize — while students asked for finer-grained, specific references. Teachers averaged just under four prompts and about four minutes per problem, and their [[prompt-engineering|prompting]] was largely [[teacher-ai-competency|epistemic monitoring]]: fixing realism, age-appropriateness, readability and math structure, and catching inappropriate or biased outputs.
+> **Synthesis:** Walkington, Feng, Pruitt-Britton, Beauchamp, and Lan watched 7 [[k-12|middle school]] mathematics teachers use [[generative-ai|ChatGPT]] to rewrite 143 [[curriculum-design|curriculum]] problems as [[personalized-learning|context-personalized tasks]] for their seventh graders, and analyzed the 558 prompts they wrote, the students' ratings, and three open-ended feedback questions (454, 449 and 446 responses). Personalization with a [[human-in-the-loop-ai|teacher in the loop]] happened at a broad grain size — a popular-culture topic area rather than a specific reference the student would recognize — while students asked for finer-grained, specific references. Teachers averaged just under four prompts and about four minutes per problem, and their [[prompt-engineering|prompting]] was largely [[teacher-ai-competency|epistemic monitoring]]: fixing realism, age-appropriateness, readability and math structure, and catching inappropriate or biased outputs.
 
 ## Key Findings
 

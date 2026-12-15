@@ -1,7 +1,7 @@
 ---
 title: "GenAI Use and GenAI-Assisted Learning Procrastination in University Students: The Roles of Planned Behavior Constructs and Learning GenAI Anxiety"
 created: "2026-09-30T13:46:53-04:00"
-updated: "2026-09-30T13:46:53-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16071256.md']
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Li, Huang and Cui surveyed 1243 undergraduates at three "Project 985" universities in Beijing with a cross-sectional questionnaire (5–9 March 2026) and tested a [[theory-of-planned-behavior|Theory of Planned Behavior]]] extension in which students' use of GenAI (SUG) is linked to GenAI-assisted learning procrastination (GALP) through behavioral attitude, subjective norm, perceived behavioral control and behavioral intention, with learning GenAI anxiety (LGA) moderating the intention–procrastination link. Every hypothesized direct path was significant: heavier GenAI use went with less GenAI-assisted procrastination and with stronger attitudes, norms, control and intention, and the model explained roughly seven-tenths of the variance in GALP. The distinguishing construct is GALP itself: unnecessary delay in initiating or completing GenAI-supported learning despite a genuine intention to use it — an intention–behavior gap, not general academic procrastination and not deliberate non-use. The most important qualification is the cross-sectional design, which supports conditional associations rather than causal evidence.
+> **Synthesis:** Li, Huang, and Cui surveyed 1243 undergraduates at three "Project 985" universities in Beijing with a cross-sectional questionnaire (5–9 March 2026) and tested a [[theory-of-planned-behavior|Theory of Planned Behavior]]] extension in which students' use of GenAI (SUG) is linked to GenAI-assisted learning procrastination (GALP) through behavioral attitude, subjective norm, perceived behavioral control and behavioral intention, with learning GenAI anxiety (LGA) moderating the intention–procrastination link. Every hypothesized direct path was significant: heavier GenAI use went with less GenAI-assisted procrastination and with stronger attitudes, norms, control and intention, and the model explained roughly seven-tenths of the variance in GALP. The distinguishing construct is GALP itself: unnecessary delay in initiating or completing GenAI-supported learning despite a genuine intention to use it — an intention–behavior gap, not general academic procrastination and not deliberate non-use. The most important qualification is the cross-sectional design, which supports conditional associations rather than causal evidence.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Learning Through Simulation: Counselor Trainees' Interactions with ChatGPT as a Client"
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-11-17T06:20:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Akkurt, M.", "Maurya, R.", "Brown, T."]
 published: "2025"
@@ -25,7 +25,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Akkurt, Maurya and Brown (2025) asked counselor trainees to practice with GPT-4o prompted to behave as a client, then coded the session transcripts and ran a focus group with the four trainees who completed the study. The simulator gave them something a peer role-play rarely does: a psychologically safe place to be clumsy, which lowered performance anxiety and built confidence before the first real client. The limits were equally clear and all on the realism side — a client who agrees too readily, no emotional nuance in the text, and cultural neutrality that erases exactly the dynamics counseling training works hardest to develop.
+> **Synthesis:** Akkurt, Maurya, and Brown (2025) asked counselor trainees to practice with GPT-4o prompted to behave as a client, then coded the session transcripts and ran a focus group with the four trainees who completed the study. The simulator gave them something a peer role-play rarely does: a psychologically safe place to be clumsy, which lowered performance anxiety and built confidence before the first real client. The limits were equally clear and all on the realism side — a client who agrees too readily, no emotional nuance in the text, and cultural neutrality that erases exactly the dynamics counseling training works hardest to develop.
 
 ## Key Findings
 

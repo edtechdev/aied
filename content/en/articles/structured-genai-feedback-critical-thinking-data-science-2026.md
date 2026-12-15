@@ -1,7 +1,7 @@
 ---
 title: "Effects of structured generative AI feedback on data science students' critical thinking"
 created: "2026-11-12T09:30:00-05:00"
-updated: "2026-11-14T11:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [quasi-experiment]
@@ -31,7 +31,7 @@ assessment: [ai-feedback-quality, feedback, learning-gains, automated-assessment
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Yin, Tao, Wu, Wang and Niu ran a three-month [[quantitative-research|quasi-experiment]] in an undergraduate [[statistics-and-data-science-education|data science analytics]] course in Guangdong, China, with 167 students in two intact classes. One class worked through a four-phase structured [[generative-ai|AI]] [[feedback|feedback]] cycle built on Bloom's revised taxonomy and Vygotsky's [[sociocultural-learning|zone of proximal development]]; the other received written instructor comments on the same three analysis tasks. After matching on background and baseline scores, the AI class finished well ahead on a five-dimension [[critical-thinking|critical thinking]] assessment, gaining on four dimensions and not on formal deduction. It also scored higher on every task and on two of three [[student-engagement|engagement]] measures. Because each condition ran in one class, the design cannot separate the four-phase structure from the provider, the medium or the amount of feedback.
+> **Synthesis:** Yin, Tao, Wu, Wang, and Niu ran a three-month [[quantitative-research|quasi-experiment]] in an undergraduate [[statistics-and-data-science-education|data science analytics]] course in Guangdong, China, with 167 students in two intact classes. One class worked through a four-phase structured [[generative-ai|AI]] [[feedback|feedback]] cycle built on Bloom's revised taxonomy and Vygotsky's [[sociocultural-learning|zone of proximal development]]; the other received written instructor comments on the same three analysis tasks. After matching on background and baseline scores, the AI class finished well ahead on a five-dimension [[critical-thinking|critical thinking]] assessment, gaining on four dimensions and not on formal deduction. It also scored higher on every task and on two of three [[student-engagement|engagement]] measures. Because each condition ran in one class, the design cannot separate the four-phase structure from the provider, the medium or the amount of feedback.
 
 ## Key Findings
 

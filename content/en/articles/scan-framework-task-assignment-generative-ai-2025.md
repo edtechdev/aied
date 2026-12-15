@@ -1,7 +1,7 @@
 ---
 title: "SCAN: A Decision-Making Framework for Task Assignment with Generative AI"
 created: "2026-09-18T12:05:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [cognitive-offloading, human-ai-collaboration]
 pedagogy: [lifelong-learning, metacognition, professional-training, scaffolding, self-regulated-learning, sociocultural-learning]
@@ -15,7 +15,7 @@ sources: ['raw/papers/scan-framework-task-assignment-generative-ai-2025.md']
 confidence: high
 ---
 
-> **Synthesis:** Tsim and Gutoreva propose SCAN, a human-centric decision-making framework that tells a learner how to assign a task to [[generative-ai|generative AI]]. It takes Vygotsky's [[sociocultural-learning|Zone of Proximal Development]] and Flavell's [[metacognition|metacognition]] and adds a fourth zone, "known to GenAI", the general knowledge a model holds about a task regardless of who is asking. Intersecting that zone with the learner's three development zones yields SCAN's core components: Substitute, Complement, Aid and Non-negotiable. The authors then work the framework through two settings, knowledge workers under a supervisor model and students running a [[self-regulated-learning|self-regulated]] metacognitive loop, and link it to [[cognitive-offloading|cognitive offloading]], [[ai-sycophancy|sycophancy]], the automation–augmentation–collaboration triad, and upskilling versus deskilling. Its most usable contribution is a decision table: proneness to offloading and sycophancy is high in Substitute, medium in Aid and low in Complement, because task-specific [[prior-knowledge|knowledge]] is what lets a learner monitor and challenge the model. It matters because it converts a vague worry about over-reliance into an assignable, per-task judgment, and it gives upskilling a direction of travel (S→A→C) that learners and instructors can observe.
+> **Synthesis:** Tsim and Gutoreva propose SCAN, a human-centric decision-making framework that tells a learner how to assign a task to [[generative-ai|generative AI]]. It takes Vygotsky's [[sociocultural-learning|Zone of Proximal Development]] and Flavell's [[metacognition|metacognition]] and adds a fourth zone, "known to GenAI", the general knowledge a model holds about a task regardless of who is asking. Intersecting that zone with the learner's three development zones yields SCAN's core components: Substitute, Complement, Aid, and Non-negotiable. The authors then work the framework through two settings, knowledge workers under a supervisor model and students running a [[self-regulated-learning|self-regulated]] metacognitive loop, and link it to [[cognitive-offloading|cognitive offloading]], [[ai-sycophancy|sycophancy]], the automation–augmentation–collaboration triad, and upskilling versus deskilling. Its most usable contribution is a decision table: proneness to offloading and sycophancy is high in Substitute, medium in Aid and low in Complement, because task-specific [[prior-knowledge|knowledge]] is what lets a learner monitor and challenge the model. It matters because it converts a vague worry about over-reliance into an assignable, per-task judgment, and it gives upskilling a direction of travel (S→A→C) that learners and instructors can observe.
 
 ## Key Findings
 

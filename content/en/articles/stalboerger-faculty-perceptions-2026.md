@@ -1,7 +1,7 @@
 ---
 title: "Teaching in the Age of AI: Exploring Faculty Perceptions and Practices"
 created: "2026-11-08T09:30:00-05:00"
-updated: "2026-11-08T09:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [longitudinal study, interviews]
@@ -28,7 +28,7 @@ ethics: [ethics]
 assessment: [academic-integrity]
 ---
 
-> **Synthesis:** Stalboerger, Marshall, Manning and Hong interviewed 22 full-time faculty members in one college of education at a large public R1 university in the Southeastern United States in Fall 2024, then re-interviewed 12 of them (54.5% retention rate) in Fall 2025 and compared each person's two accounts. The modal movement was from conceptual exploration to practical integration, from cautious curiosity to conditional confidence, and from monitoring student use to guiding responsible use — but two participants became more critical of AI over the year and one reported no meaningful change. The within-person design is what makes the page worth reading: acceptance can move backward as faculty learn more.
+> **Synthesis:** Stalboerger, Marshall, Manning, and Hong interviewed 22 full-time faculty members in one college of education at a large public R1 university in the Southeastern United States in Fall 2024, then re-interviewed 12 of them (54.5% retention rate) in Fall 2025 and compared each person's two accounts. The modal movement was from conceptual exploration to practical integration, from cautious curiosity to conditional confidence, and from monitoring student use to guiding responsible use — but two participants became more critical of AI over the year and one reported no meaningful change. The within-person design is what makes the page worth reading: acceptance can move backward as faculty learn more.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Effectiveness of an AI-Based Adaptive Assessment System for Conceptual Mastery in Grade 8 Mathematics: Protocol for a Cluster-Randomised Trial with Simulation-Based Design Checks"
 created: "2026-11-21T08:22:09-05:00"
-updated: "2026-11-21T08:22:09-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 discipline: [math education]
@@ -30,7 +30,7 @@ connected_concepts: [adaptive-learning, knowledge-tracing, student-modeling, for
 connected_articles: []
 ---
 
-> **Synthesis:** Ayasrah, Hasan and Alasem ask whether adaptive selection of assessment tasks, combined with diagnostic, misconception-specific [[feedback|feedback]], improves Grade 8 students' conceptual mastery in [[math-education|mathematics]] beyond what equal time on conventional digital practice achieves. The paper is a protocol: it specifies a two-arm cluster-randomized trial in [[k-12|schools]] following the Cambridge Lower Secondary Mathematics framework, where Grade 8 mathematics teachers are randomized within schools to AIMAS-8 or to an active control using the same item bank in fixed order with worked solutions. Both arms receive twelve 30-minute sessions on linear relationships; the primary outcome is an independently written conceptual mastery test at week 7, with transfer, retention at week 11 and baseline moderation as secondary outcomes. No participant data have been collected, so there are no results about learning. What the paper reports instead are pre-trial computational design checks: a cluster-based sample-size calculation, simulations of the [[student-modeling|learner model]] and selection policy, and a Monte Carlo evaluation of the planned analysis. Those simulations found that adaptive selection classified mastery no better than a fixed sequence and reduced [[curriculum-design|curriculum]] coverage, which led to a coverage safeguard. Every figure reported here is a design parameter or a simulation assumption, never a finding.
+> **Synthesis:** Ayasrah, Hasan, and Alasem ask whether adaptive selection of assessment tasks, combined with diagnostic, misconception-specific [[feedback|feedback]], improves Grade 8 students' conceptual mastery in [[math-education|mathematics]] beyond what equal time on conventional digital practice achieves. The paper is a protocol: it specifies a two-arm cluster-randomized trial in [[k-12|schools]] following the Cambridge Lower Secondary Mathematics framework, where Grade 8 mathematics teachers are randomized within schools to AIMAS-8 or to an active control using the same item bank in fixed order with worked solutions. Both arms receive twelve 30-minute sessions on linear relationships; the primary outcome is an independently written conceptual mastery test at week 7, with transfer, retention at week 11 and baseline moderation as secondary outcomes. No participant data have been collected, so there are no results about learning. What the paper reports instead are pre-trial computational design checks: a cluster-based sample-size calculation, simulations of the [[student-modeling|learner model]] and selection policy, and a Monte Carlo evaluation of the planned analysis. Those simulations found that adaptive selection classified mastery no better than a fixed sequence and reduced [[curriculum-design|curriculum]] coverage, which led to a coverage safeguard. Every figure reported here is a design parameter or a simulation assumption, never a finding.
 
 ## Key Findings
 

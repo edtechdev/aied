@@ -1,7 +1,7 @@
 ---
 title: Self-Efficacy
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 source_updated: "2026-12-09T13:50:00-05:00"
 type: concept
 foundations: [ai-literacy]
@@ -88,7 +88,7 @@ Self-efficacy connects to [[motivation|motivation]], [[self-regulated-learning|s
 
 - **"Low writing confidence shows up as a request for help."** It shows up as a request for prose. In an instrumented essay study, the Self-Efficacy for Writing Scale predicted total queries negatively (**-0.258**, SE **0.075**, p < 0.001), and the association ran through Translating (**-0.949**) and Reviewing (**-0.588**) rather than Planning (**-0.204**) or whole-essay delegation (**-0.016**). Students who doubted their writing asked the model to produce and correct text; they did not ask it what to argue. [[jelson-students-chatgpt-essay-writing-2026|Self-efficacy predicted reliance, and the reliance took a specific shape]].
 
-**Confidence does not protect a learner from trusting a tool too much.** Among 300 university students, [[kim-overtrust-ai-literacy-2026|Kim, Kim and Zhang (2026)]] found academic self-efficacy associated with AI [[trust-calibration|overtrust]] (r = 0.230) and predicting it at B = 0.3901 (95% CI [0.2190, 0.5612]) in a serial mediation model, reversing the authors' hypothesis. The productive version of confidence is confidence about one's own judgment, which is what a high overtrust score says is missing.
+**Confidence does not protect a learner from trusting a tool too much.** Among 300 university students, [[kim-overtrust-ai-literacy-2026|Kim, Kim, and Zhang (2026)]] found academic self-efficacy associated with AI [[trust-calibration|overtrust]] (r = 0.230) and predicting it at B = 0.3901 (95% CI [0.2190, 0.5612]) in a serial mediation model, reversing the authors' hypothesis. The productive version of confidence is confidence about one's own judgment, which is what a high overtrust score says is missing.
 
 - **Confidence reaches adoption partly through literacy.** [[isbulan-ai-self-efficacy-acceptance-literacy-2026|İşbulan et al. (2026)]] tested a sequence on 622 undergraduates in Türkiye. AI self-efficacy predicted AI acceptance (B = 0.43, R² = 0.29), and [[ai-literacy|AI literacy]] carried part of that link (indirect B = 0.15, 95% CI [0.12, 0.19]) without absorbing it all. Confidence also has to be accounted for as a predictor of uptake, not only of capability. The design is cross-sectional with no demographic controls, so direction and mediated share are associations rather than effects.
 

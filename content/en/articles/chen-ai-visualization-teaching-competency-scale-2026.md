@@ -2,7 +2,7 @@
 title: "Development and validation of the AI-empowered visualization teaching competency scale"
 published: "2026-10-21"
 created: "2026-10-28T12:21:37-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [teacher-ai-competency]
 pedagogy: [professional-training, tpack]
@@ -27,7 +27,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Chen, Qiao, Luo, Chen and Zhang built and validated an instrument for a construct they argue existing frameworks miss: teachers' capacity to use AI to generate, judge and act on [[visualization|visual representations]] of instructional content. Drawing on [[tpack|AI-TPACK]], visual and [[statistics-and-data-science-education|data literacy]], cognitive load theory and [[self-efficacy|self-efficacy]] theory, they defined five dimensions and drafted 36 items from 12 [[teacher-role|teacher]] interviews, which five experts trimmed to 31. A convenience sample from five western Chinese provinces returned 566 valid questionnaires out of 591. Splitting the sample in half produced five clean factors on one half that the other half confirmed at acceptable fit, with high internal consistency on every subscale and on the full scale. Strict invariance held across gender, school type and teaching stage, so the instrument behaves the same way in each. It measures what teachers report they can do, in one region, without retest or observation of practice.
+> **Synthesis:** Chen, Qiao, Luo, Chen, and Zhang built and validated an instrument for a construct they argue existing frameworks miss: teachers' capacity to use AI to generate, judge and act on [[visualization|visual representations]] of instructional content. Drawing on [[tpack|AI-TPACK]], visual and [[statistics-and-data-science-education|data literacy]], cognitive load theory and [[self-efficacy|self-efficacy]] theory, they defined five dimensions and drafted 36 items from 12 [[teacher-role|teacher]] interviews, which five experts trimmed to 31. A convenience sample from five western Chinese provinces returned 566 valid questionnaires out of 591. Splitting the sample in half produced five clean factors on one half that the other half confirmed at acceptable fit, with high internal consistency on every subscale and on the full scale. Strict invariance held across gender, school type and teaching stage, so the instrument behaves the same way in each. It measures what teachers report they can do, in one region, without retest or observation of practice.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Motivational gain trumps cognitive offloading: a MASEM study on the net positive effect of AI use on critical thinking"
 created: "2026-11-19T10:10:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 evidence_context: educational
 source_url: "https://doi.org/10.1186/s40561-026-00477-7"
@@ -26,7 +26,7 @@ confidence: medium
 page_kind: [synthesis]
 ---
 
-> **Synthesis:** Pooling 31 studies of 16,357 learners, Wang, Guo and Gong (2026) found that AI use helps [[critical-thinking|critical thinking]] and harms it at the same time, through two mechanisms of roughly equal strength: students who use AI to avoid thinking lose ground, while students whose [[motivation|motivation]] to learn rises gain it. The two effects nearly cancel, so a study that measures only the final outcome finds nothing — which is exactly what their synthesis found. Whether AI use helps therefore depends on what the course does about dependence and motivation, not on the tool.
+> **Synthesis:** Pooling 31 studies of 16,357 learners, Wang, Guo, and Gong (2026) found that AI use helps [[critical-thinking|critical thinking]] and harms it at the same time, through two mechanisms of roughly equal strength: students who use AI to avoid thinking lose ground, while students whose [[motivation|motivation]] to learn rises gain it. The two effects nearly cancel, so a study that measures only the final outcome finds nothing — which is exactly what their synthesis found. Whether AI use helps therefore depends on what the course does about dependence and motivation, not on the tool.
 
 ## Key Findings
 

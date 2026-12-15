@@ -1,7 +1,7 @@
 ---
 title: "Exploring the Impact of Generative AI on Curriculum Design and Instruction: A Study With Preservice Teachers"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Gold, L. A.", "Winn, V.", "Marshall Arnold, J."]
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Gold, Winn and Marshall Arnold (2026) report an interpretive study of preservice teachers in the senior methods block at the University of Dayton who attended a 90-minute seminar on using [[generative-ai|GenAI]] for lesson planning, co-taught by four methods faculty in science, social studies, mathematics and literacy. Data came from a presurvey, an exit ticket, prompt histories and an end-of-semester survey, with most of the cohort still responding at the end after a semester of field work. The authors describe a shift from seeing the tool as a lesson-planning shortcut to seeing it as support for differentiation, assessment and parent communication. The number of participants reporting no or limited GenAI use fell sharply, and most refined prompts across multiple rounds per lesson. The paper's claim is that structured [[professional-training|professional development]] raises [[ai-literacy|GenAI literacy]] and confidence, and that [[teacher-ai-competency|teacher preparation]] should therefore teach the tool rather than leave it to chance.
+> **Synthesis:** Gold, Winn, and Marshall Arnold (2026) report an interpretive study of preservice teachers in the senior methods block at the University of Dayton who attended a 90-minute seminar on using [[generative-ai|GenAI]] for lesson planning, co-taught by four methods faculty in science, social studies, mathematics and literacy. Data came from a presurvey, an exit ticket, prompt histories and an end-of-semester survey, with most of the cohort still responding at the end after a semester of field work. The authors describe a shift from seeing the tool as a lesson-planning shortcut to seeing it as support for differentiation, assessment and parent communication. The number of participants reporting no or limited GenAI use fell sharply, and most refined prompts across multiple rounds per lesson. The paper's claim is that structured [[professional-training|professional development]] raises [[ai-literacy|GenAI literacy]] and confidence, and that [[teacher-ai-competency|teacher preparation]] should therefore teach the tool rather than leave it to chance.
 
 ## Key Findings
 

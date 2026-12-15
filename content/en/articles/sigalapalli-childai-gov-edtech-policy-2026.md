@@ -1,7 +1,7 @@
 ---
 title: "ChildAI-Gov: An Evidence-Linked AI System for Assessing EdTech Policies Against Children’s Digital Rights"
 created: "2026-11-23T09:00:00-05:00"
-updated: "2026-11-23T09:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 published: "2026"
 type: article
 authors: ["Naveen Sigalapalli", "Huizhi Liang", "Clara Crivellaro"]
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
 
-> **Synthesis:** Sigalapalli, Liang and Crivellaro (2026) present ChildAI-Gov, an [[explainable-ai|explainable AI]] system that reads an education-technology tool's [[privacy|privacy]] or [[educational-policy-ai|AI policy]] and scores it against children's digital rights. The system combines a [[llm|language-model]] judgment with a deterministic rule check across five dimensions — safety, privacy, transparency, autonomy and [[equity-in-ai-education|non-discrimination]] — and uses [[rag|retrieval-augmented generation]] to ground every score in provisions retrieved from a curated knowledge base covering the EU AI Act, UNICEF guidance, the UK Age Appropriate Design Code and the Online Safety Act. The authors also construct AIPolicy-EdTech, a dataset of 57 real EdTech policies. On it, no policy was fully compliant: 33 were non-compliant and 24 partially compliant, with Child Rights Impact Scores from 31.0 to 60.9. Grounding made scoring stricter while preserving rankings, and an ungrounded language-model-only baseline was far more lenient, passing 25 of 57 policies where ChildAI-Gov passed none. The authors are explicit that the system assesses documented commitments, not observed behavior or legal compliance.
+> **Synthesis:** Sigalapalli, Liang, and Crivellaro (2026) present ChildAI-Gov, an [[explainable-ai|explainable AI]] system that reads an education-technology tool's [[privacy|privacy]] or [[educational-policy-ai|AI policy]] and scores it against children's digital rights. The system combines a [[llm|language-model]] judgment with a deterministic rule check across five dimensions — safety, privacy, transparency, autonomy and [[equity-in-ai-education|non-discrimination]] — and uses [[rag|retrieval-augmented generation]] to ground every score in provisions retrieved from a curated knowledge base covering the EU AI Act, UNICEF guidance, the UK Age Appropriate Design Code and the Online Safety Act. The authors also construct AIPolicy-EdTech, a dataset of 57 real EdTech policies. On it, no policy was fully compliant: 33 were non-compliant and 24 partially compliant, with Child Rights Impact Scores from 31.0 to 60.9. Grounding made scoring stricter while preserving rankings, and an ungrounded language-model-only baseline was far more lenient, passing 25 of 57 policies where ChildAI-Gov passed none. The authors are explicit that the system assesses documented commitments, not observed behavior or legal compliance.
 
 *System-development study on a purposively constructed dataset of 57 English-language policies; the evaluation is policy-level screening of documented commitments, not a determination of legal compliance or observed behavior.*
 

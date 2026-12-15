@@ -1,7 +1,7 @@
 ---
 title: "Promoting deeper thinking through artificial intelligence supported argumentation in Saudi English classrooms"
 created: "2026-11-30T07:40:38-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Ahmed, S. N.", "Rehman, S. u.", "Hamid, S."]
 published: "2026"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Ahmed, Rehman and Hamid (2026) followed fifty-four male Foundation Year students at a Saudi public [[higher-ed|university]], placed at CEFR A2 to B1, through fifteen weeks of arguing in [[language-learning|English]] with two [[conversational-ai|chatbots]] and writing weekly reflections on their reasoning. No comparison condition was used: the same students were rated on a four-point spoken-argumentation [[rubrics|rubric]] at week 1, week 4 and the end of the semester. Claim clarity rose across the three ratings and rebuttal quality with it, while logical organization fell and use of evidence did not move. The study shows most clearly that chatbot scaffolding changes how students talk through an argument, and least clearly that it changes how they think.
+> **Synthesis:** Ahmed, Rehman, and Hamid (2026) followed fifty-four male Foundation Year students at a Saudi public [[higher-ed|university]], placed at CEFR A2 to B1, through fifteen weeks of arguing in [[language-learning|English]] with two [[conversational-ai|chatbots]] and writing weekly reflections on their reasoning. No comparison condition was used: the same students were rated on a four-point spoken-argumentation [[rubrics|rubric]] at week 1, week 4 and the end of the semester. Claim clarity rose across the three ratings and rebuttal quality with it, while logical organization fell and use of evidence did not move. The study shows most clearly that chatbot scaffolding changes how students talk through an argument, and least clearly that it changes how they think.
 
 Foundation Year programs in the Gulf exist to move students across a language threshold quickly, and the exam-oriented teaching that does it leaves academic argumentation to chance: learners arrive at undergraduate study able to produce correct sentences and unable to hold a claim against a counterargument. Chatbot tutors that generate counterarguments on demand look like a direct remedy, but the evidence for them comes almost entirely from native-English undergraduates in Western universities. Whether the same [[scaffolding|scaffolding]] works for A2 to B1 learners in a Saudi classroom across a full semester, and whether any gain reflects reasoning rather than rehearsal, is what this study set out to test.
 

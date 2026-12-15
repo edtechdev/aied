@@ -1,7 +1,7 @@
 ---
 title: "Exploring prompt literacy in allied health professions education: an explanatory sequential mixed-methods study of student and educator perspectives"
 created: "2026-11-16T10:20:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Ago, J. L.", "Kwao, R. K.", "Quranchie, D."]
 published: "2026-11-13"
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Ago, Kwao and Quranchie (2026) found that at one public [[higher-ed|university]] in Ghana, [[generative-ai|GenAI]] is already part of how allied health students study, and almost nobody taught them how to use it. Of 417 surveyed [[undergraduate-education|undergraduates]], 76.3% reported no prior training in [[ai-literacy|responsible AI use]], and 40.8% said the guidance they got from academic staff was inadequate. The authors integrated that survey, coded open-ended responses, and interviews with students and academic staff into four explanatory categories. Students who could prompt used the exchange as task design, setting the level, format and sequence of an explanation or a self-test. Students who could not prompt got fluent answers with little basis for auditing them, which is the study's central concept: a prompt-verification paradox, in which AI is most attractive exactly where the learner's [[prior-knowledge|prior knowledge]] is thinnest and their capacity to catch an error is lowest. [[prompt-engineering|Prompt engineering]] is the smaller half of what participants needed.
+> **Synthesis:** Ago, Kwao, and Quranchie (2026) found that at one public [[higher-ed|university]] in Ghana, [[generative-ai|GenAI]] is already part of how allied health students study, and almost nobody taught them how to use it. Of 417 surveyed [[undergraduate-education|undergraduates]], 76.3% reported no prior training in [[ai-literacy|responsible AI use]], and 40.8% said the guidance they got from academic staff was inadequate. The authors integrated that survey, coded open-ended responses, and interviews with students and academic staff into four explanatory categories. Students who could prompt used the exchange as task design, setting the level, format and sequence of an explanation or a self-test. Students who could not prompt got fluent answers with little basis for auditing them, which is the study's central concept: a prompt-verification paradox, in which AI is most attractive exactly where the learner's [[prior-knowledge|prior knowledge]] is thinnest and their capacity to catch an error is lowest. [[prompt-engineering|Prompt engineering]] is the smaller half of what participants needed.
 
 ## Key Findings
 

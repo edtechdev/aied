@@ -1,7 +1,7 @@
 ---
 title: "Perceived AI empowerment and threat in relation to university students' dependence on GenAI: the indirect role of trust in AI"
 created: "2026-09-30T10:34:02-04:00"
-updated: "2026-09-30T10:34:02-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_fpsyg.2026.1940317.md']
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Zhu, Ma, Zhang and Liu tested a dual-appraisal model of [[generative-ai|GenAI]] dependence in a cross-sectional survey of 360 GenAI-experienced university students in China, drawing on cognitive appraisal theory and trust theory. The model linked perceived AI empowerment and perceived AI threat to GenAI dependence directly and indirectly through [[trust|trust in AI]], estimated with structural equation modeling and 5,000-resample bootstrap confidence intervals. Empowerment was positively associated with trust and dependence; threat was negatively associated with both; trust was positively associated with dependence and carried significant indirect associations in both pathways, so both direct and indirect associations were significant (partial mediation). Because the design is cross-sectional and single-source self-report, the paper states that no temporal order or causal direction is established — the results are associations only.
+> **Synthesis:** Zhu, Ma, Zhang, and Liu tested a dual-appraisal model of [[generative-ai|GenAI]] dependence in a cross-sectional survey of 360 GenAI-experienced university students in China, drawing on cognitive appraisal theory and trust theory. The model linked perceived AI empowerment and perceived AI threat to GenAI dependence directly and indirectly through [[trust|trust in AI]], estimated with structural equation modeling and 5,000-resample bootstrap confidence intervals. Empowerment was positively associated with trust and dependence; threat was negatively associated with both; trust was positively associated with dependence and carried significant indirect associations in both pathways, so both direct and indirect associations were significant (partial mediation). Because the design is cross-sectional and single-source self-report, the paper states that no temporal order or causal direction is established — the results are associations only.
 
 ## Key Findings
 

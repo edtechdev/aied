@@ -1,7 +1,7 @@
 ---
 title: "Teachers' AI Belief Profiles and Their Associations with AI Use, Pedagogical Applications, and Barriers: A Person-Centered Analysis of TALIS 2024"
 created: "2026-09-30T12:56:30-04:00"
-updated: "2026-09-30T15:20:47-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16101762.md']
 confidence: high
@@ -27,7 +27,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Fang and Jin ran a person-centered [[latent-profile-analysis|latent profile analysis]] on 40,680 lower-secondary teachers in 49 education systems from TALIS 2024, using ten items that measured perceived AI utility and perceived AI risk as two separable dimensions rather than one attitude. After assessing cross-system measurement comparability with fixed alignment, four profiles were retained: Indifferent, Skeptical, Measured Endorsement and Risk-Aware Strong Endorsement, with Measured Endorsement holding just over half the sample and Indifferent the smallest share. Reported AI use ran from about one teacher in eight in the Indifferent Profile to about three in four in the Risk-Aware Strong Endorsement Profile, which also reported the highest proportion of every one of the eight [[pedagogy|pedagogical]] applications. The key qualification is design: TALIS 2024 is cross-sectional and all measures are self-reports, so the associations are concurrent, no causal direction is established, and the profiles are belief configurations rather than fixed [[teacher-role|teacher]] types.
+> **Synthesis:** Fang and Jin ran a person-centered [[latent-profile-analysis|latent profile analysis]] on 40,680 lower-secondary teachers in 49 education systems from TALIS 2024, using ten items that measured perceived AI utility and perceived AI risk as two separable dimensions rather than one attitude. After assessing cross-system measurement comparability with fixed alignment, four profiles were retained: Indifferent, Skeptical, Measured Endorsement, and Risk-Aware Strong Endorsement, with Measured Endorsement holding just over half the sample and Indifferent the smallest share. Reported AI use ran from about one teacher in eight in the Indifferent Profile to about three in four in the Risk-Aware Strong Endorsement Profile, which also reported the highest proportion of every one of the eight [[pedagogy|pedagogical]] applications. The key qualification is design: TALIS 2024 is cross-sectional and all measures are self-reports, so the associations are concurrent, no causal direction is established, and the profiles are belief configurations rather than fixed [[teacher-role|teacher]] types.
 
 ## Key Findings
 

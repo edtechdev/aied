@@ -1,7 +1,7 @@
 ---
 title: "Assessing the process, not the product: the PACE framework for generative AI in higher education"
 created: "2026-11-17T09:29:14-05:00"
-updated: "2026-11-17T09:40:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Francis, N. J.", "Rutherford, S. M.", "Smith, D. P."]
 published: "2026"
@@ -26,7 +26,7 @@ ai_assist:
     role: drafting
 ---
 
-> **Synthesis:** Francis, Rutherford and Smith argue that [[generative-ai|generative AI]] has broken the inference most [[summative-assessment|summative assessment]] rests on: that a good product was made by a student who did the learning. Detection cannot restore it, they argue, because detectors are unreliable and inequitable, and permission frameworks specify what use is allowed without saying how well it was done. Their alternative is PACE, Process-Anchored Competency Evaluation: a five-domain pathway (critical sensemaking, strategic verification, directed co-creation, iterative refinement, metacognitive engagement) crossed with a four-level scale of [[agency|human agency]] (deferring, checking, directing, critiquing), and all of it aimed at the student's [[evaluative-judgment|evaluative judgment]]. Process and product are marked separately, and integrity rests on cognitive friction, a design in which faking the evidence costs more than doing the work. The paper reports no student data; its four validation claims are stated as an agenda.
+> **Synthesis:** Francis, Rutherford, and Smith argue that [[generative-ai|generative AI]] has broken the inference most [[summative-assessment|summative assessment]] rests on: that a good product was made by a student who did the learning. Detection cannot restore it, they argue, because detectors are unreliable and inequitable, and permission frameworks specify what use is allowed without saying how well it was done. Their alternative is PACE, Process-Anchored Competency Evaluation: a five-domain pathway (critical sensemaking, strategic verification, directed co-creation, iterative refinement, metacognitive engagement) crossed with a four-level scale of [[agency|human agency]] (deferring, checking, directing, critiquing), and all of it aimed at the student's [[evaluative-judgment|evaluative judgment]]. Process and product are marked separately, and integrity rests on cognitive friction, a design in which faking the evidence costs more than doing the work. The paper reports no student data; its four validation claims are stated as an agenda.
 
 ## Key Findings
 

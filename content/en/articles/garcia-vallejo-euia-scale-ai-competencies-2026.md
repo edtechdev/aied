@@ -1,7 +1,7 @@
 ---
 title: "The EUIA scale for fostering learners’ AI competencies through assessment"
 created: "2026-12-07T04:20:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["García Vallejo, M. C."]
 published: "2026-03"
@@ -31,7 +31,7 @@ ai_assist:
 evidence_context: educational
 ---
 
-> **Synthesis:** García Vallejo (2026) asks how an [[assessment|assessment]] should change when students are allowed to use [[generative-ai|generative AI]], and answers with the EUIA scale: a set of non-sequential roles for AI in assessment — no AI, editor and language assistant, digital assistant, partner and collaborator, and creator of added value — each paired with assignment instructions, example task types and the [[ai-literacy|AI literacy]] and competency it is meant to develop. The author distinguishes AI literacy from AI competency, links the levels to UNESCO, INTEF, Jisc and Paradox Learning frameworks, and piloted the scale with teaching and research staff in a one-ECTS module at the [[higher-ed|University of Las Palmas]]. The evaluation is perception data: participants who completed the end-of-module survey named the scale the most valuable content they had met. Participants found the digital-assistant and partner levels most usable, saw the creator level as aspirational, and reported that the editor and digital-assistant roles overlapped in practice. The framework is closer to [[authentic-assessment|authentic assessment]] than a compliance checklist, and its higher levels depend on [[self-assessment|self-assessment]], but it remains a design vocabulary rather than evidence that the levels improve learning.
+> **Synthesis:** García Vallejo (2026) asks how an [[assessment|assessment]] should change when students are allowed to use [[generative-ai|generative AI]], and answers with the EUIA scale: a set of non-sequential roles for AI in assessment — no AI, editor and language assistant, digital assistant, partner and collaborator, and creator of added value — each paired with assignment instructions, example task types and the [[ai-literacy|AI literacy]] and competency it is meant to develop. The author distinguishes AI literacy from AI competency, links the levels to UNESCO, INTEF, Jisc, and Paradox Learning frameworks, and piloted the scale with teaching and research staff in a one-ECTS module at the [[higher-ed|University of Las Palmas]]. The evaluation is perception data: participants who completed the end-of-module survey named the scale the most valuable content they had met. Participants found the digital-assistant and partner levels most usable, saw the creator level as aspirational, and reported that the editor and digital-assistant roles overlapped in practice. The framework is closer to [[authentic-assessment|authentic assessment]] than a compliance checklist, and its higher levels depend on [[self-assessment|self-assessment]], but it remains a design vocabulary rather than evidence that the levels improve learning.
 
 ## Key Findings
 

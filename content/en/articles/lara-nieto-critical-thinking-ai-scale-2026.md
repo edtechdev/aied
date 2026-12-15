@@ -1,7 +1,7 @@
 ---
 title: "Assessing Self-Perceived Critical Thinking in AI-Mediated Academic Tasks: Development and Initial Psychometric Evidence for the Critical Thinking with AI Scale for Students (CTAI-S)"
 created: "2026-11-21T08:25:00-05:00"
-updated: "2026-11-21T08:25:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 discipline: [learning sciences]
@@ -30,7 +30,7 @@ connected_concepts: [critical-thinking, generative-ai, self-report-measures, ass
 connected_articles: []
 ---
 
-> **Synthesis:** Lara Nieto-Márquez, Madrigal-Cerezo, Ramos-Marcos, Rueda-Díaz, García Martín and López-Muñoz set out to measure something existing instruments do not: students' own account of the [[critical-thinking|critical-thinking]] processes they activate when they work with AI. They built the 14-item Critical Thinking with AI Scale for Students (CTAI-S) from published critical-thinking questionnaires, had it reviewed by a three-member panel, and administered it to 271 [[higher-ed|university]] students at one private Spanish university; one item was dropped after psychometric screening. Parallel analysis favored a single factor, total-score reliability was high, and ordinal confirmatory models fitted best when three theoretically proposed domains were allowed to correlate, though robust fit indices were less favorable and the domains overlapped heavily. Students agreed with the statements above the scale midpoint overall, with Reflective Judgment and Self-Regulation highest and Problem Analysis lowest; nearly all had used AI for academic work, ChatGPT dominated, and verification was spontaneously mentioned by about one respondent in ten. The authors state plainly that the scale measures perceived rather than demonstrated thinking and that dimensional or diagnostic use awaits independent validation.
+> **Synthesis:** Lara Nieto-Márquez, Madrigal-Cerezo, Ramos-Marcos, Rueda-Díaz, García Martín, and López-Muñoz set out to measure something existing instruments do not: students' own account of the [[critical-thinking|critical-thinking]] processes they activate when they work with AI. They built the 14-item Critical Thinking with AI Scale for Students (CTAI-S) from published critical-thinking questionnaires, had it reviewed by a three-member panel, and administered it to 271 [[higher-ed|university]] students at one private Spanish university; one item was dropped after psychometric screening. Parallel analysis favored a single factor, total-score reliability was high, and ordinal confirmatory models fitted best when three theoretically proposed domains were allowed to correlate, though robust fit indices were less favorable and the domains overlapped heavily. Students agreed with the statements above the scale midpoint overall, with Reflective Judgment and Self-Regulation highest and Problem Analysis lowest; nearly all had used AI for academic work, ChatGPT dominated, and verification was spontaneously mentioned by about one respondent in ten. The authors state plainly that the scale measures perceived rather than demonstrated thinking and that dimensional or diagnostic use awaits independent validation.
 
 ## Key Findings
 

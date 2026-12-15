@@ -1,7 +1,7 @@
 ---
 title: "Standard-Anchored Delegation in Teachers’ Use of Generative AI"
 created: "2026-11-23T09:00:00-05:00"
-updated: "2026-11-23T09:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Muhammad Saleh Farooq", "Muhammad Ahmad Khan", "Muhammad Jon Raza"]
 venue: "arXiv preprint"
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
 
-> **Synthesis:** Farooq, Khan and Raza (2026) ask how teachers divide educational work with [[generative-ai|generative AI]] when they remain accountable for the result. In Punjab, Pakistan, they interviewed 13 teachers from government, private, NGO and vocational institutions, four administrators and one student, and coded each teacher's position on twelve educational tasks. Teachers delegated production and kept the standards: nine accepted AI drafts or substantial assistance with lesson planning, none accepted AI-drafted learning objectives, and eleven kept encouragement and emotional support for themselves. The pattern the authors call standard-anchored delegation holds that a teacher hands over a component when a standard outside the model, such as a textbook or rubric, defines a correct output and the teacher can apply that standard to the result. Having a standard was necessary but not sufficient: government-school teachers refused AI marking of quizzes that had answer keys because they expected students to look for evidence of the teacher's effort. Checking depended on subject knowledge and on time that institutions allocated unevenly, and participants read [[ai-use-disclosure|disclosure of AI use]] as a statement about whether the teacher had reviewed the work.
+> **Synthesis:** Farooq, Khan, and Raza (2026) ask how teachers divide educational work with [[generative-ai|generative AI]] when they remain accountable for the result. In Punjab, Pakistan, they interviewed 13 teachers from government, private, NGO and vocational institutions, four administrators and one student, and coded each teacher's position on twelve educational tasks. Teachers delegated production and kept the standards: nine accepted AI drafts or substantial assistance with lesson planning, none accepted AI-drafted learning objectives, and eleven kept encouragement and emotional support for themselves. The pattern the authors call standard-anchored delegation holds that a teacher hands over a component when a standard outside the model, such as a textbook or rubric, defines a correct output and the teacher can apply that standard to the result. Having a standard was necessary but not sufficient: government-school teachers refused AI marking of quizzes that had answer keys because they expected students to look for evidence of the teacher's effort. Checking depended on subject knowledge and on time that institutions allocated unevenly, and participants read [[ai-use-disclosure|disclosure of AI use]] as a statement about whether the teacher had reviewed the work.
 
 *Qualitatively driven [[mixed-methods-research|mixed-methods]] study; the task codes describe what participants reported doing or said they would do, not observed practice, and student perspectives come from one participant.*
 

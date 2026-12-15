@@ -1,7 +1,7 @@
 ---
 title: Affective Tutoring
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -73,7 +73,7 @@ The authors argue that emotional risks are part of a broader pattern of **erosio
 4. **Privacy-by-default for [[multimodal|multimodal]] sensors** — Facial/video data requires stronger protections than text-only inference
 5. **Trigger on trajectories, not point estimates** — Ordered affect shows short-range persistence and directional transitions, and probe-caught reports (self-loops around curiosity and confusion) are a different measurement from self-caught ones (frustration, surprise, conflict), so interventions should key on the sequence rather than summary frequencies ([[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]]).
 
-A boundary on affect inference from dialogue: [[ecnuclaw-k12-personalized-companion|Zhou, Li and Zhang (2026)]] update a five-dimension learner profile at each turn — including an emotional dimension — but extract signals with keyword dictionaries, so a student who expresses frustration without the predefined keywords is not profiled, and profile accuracy has not been validated against expert judgment.
+A boundary on affect inference from dialogue: [[ecnuclaw-k12-personalized-companion|Zhou, Li, and Zhang (2026)]] update a five-dimension learner profile at each turn — including an emotional dimension — but extract signals with keyword dictionaries, so a student who expresses frustration without the predefined keywords is not profiled, and profile accuracy has not been validated against expert judgment.
 
 ## Relationship to Broader Safety
 
@@ -106,6 +106,6 @@ Affective tutoring intersects with [[hazra-safetutors-pedagogical-safety-2026|Sa
 
 **"More emotional support is always safer than less."** Beyond some point support becomes interference. A tutor that reliably removes frustration can suppress the [[desirable-difficulties|productive struggle]] that [[self-regulated-learning|self-regulation]] depends on, which is why [[hazra-safetutors-pedagogical-safety-2026|SafeTutors]] treats motivational-affective harm as a distinct safety dimension rather than an absence of benefit.
 
-**"A tutor that detects emotion from a face knows the student's state."** Affect is inferred, not observed, and the inference is weakest exactly where the stakes are highest. [[ecnuclaw-k12-personalized-companion|Zhou, Li and Zhang (2026)]] maintain an emotional dimension in a five-dimension learner profile but populate it with keyword dictionaries, so a student who expresses frustration in words the dictionary does not contain is simply not profiled, and the profile has not been validated against expert judgment. Facial capture adds a continuous video stream and a privacy exposure that text inference does not.
+**"A tutor that detects emotion from a face knows the student's state."** Affect is inferred, not observed, and the inference is weakest exactly where the stakes are highest. [[ecnuclaw-k12-personalized-companion|Zhou, Li, and Zhang (2026)]] maintain an emotional dimension in a five-dimension learner profile but populate it with keyword dictionaries, so a student who expresses frustration in words the dictionary does not contain is simply not profiled, and the profile has not been validated against expert judgment. Facial capture adds a continuous video stream and a privacy exposure that text inference does not.
 
 **"Emotion measurements taken at different moments are interchangeable."** [[epistemic-emotions-collaborative-problem-solving|Anindho et al. (2026)]] find ordered affect shows short-range persistence and directional transitions, and that probe-caught reports, the self-loops around curiosity and confusion, are a different measurement from self-caught ones such as frustration and surprise. Averaging the two into a summary frequency discards the sequence that carries the signal.

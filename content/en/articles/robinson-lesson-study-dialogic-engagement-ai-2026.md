@@ -1,7 +1,7 @@
 ---
 title: "Exploring Mathematics Teacher Educators' Lesson Study Experiences in Supporting Pre-Service Teachers' Dialogic Engagement With AI"
 created: "2026-09-25T21:06:17-04:00"
-updated: "2026-09-25T21:52:24-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70321"
@@ -24,7 +24,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Robinson, Erbilgin, Johnson, Hashem and Gningue (2026) report a [[qualitative-research|qualitative]] study at one [[teacher-education|teacher education]] institution in the United Arab Emirates in which five teacher educators used lesson study to design AI-supported mathematics lessons for pre-service teachers (PSTs). Two research lessons were taught, one in a secondary and one in a primary mathematics course, reaching 36 PSTs (12 secondary, 24 primary), with ChatGPT (version GPT-4o) used for iterative task generation and refinement. Thematic analysis of observation notes, PST work, interviews and the educators' [[reflection|reflections]] yielded three educator themes (developing [[pedagogy|pedagogical]] knowledge for AI integration, ethical and critical positioning of AI, shifts in pedagogical confidence and design) and three PST themes (use of AI for educational purposes, AI as a dialogic partner in building conceptual tasks, increased [[prompt-engineering|prompt engineering]] skill). Of 26 analyzable prompts drawn from 15 worksheets, 16 incorporated conceptual task features. The authors argue that prompt engineering operated as pedagogical rather than technical thinking.
+> **Synthesis:** Robinson, Erbilgin, Johnson, Hashem, and Gningue (2026) report a [[qualitative-research|qualitative]] study at one [[teacher-education|teacher education]] institution in the United Arab Emirates in which five teacher educators used lesson study to design AI-supported mathematics lessons for pre-service teachers (PSTs). Two research lessons were taught, one in a secondary and one in a primary mathematics course, reaching 36 PSTs (12 secondary, 24 primary), with ChatGPT (version GPT-4o) used for iterative task generation and refinement. Thematic analysis of observation notes, PST work, interviews and the educators' [[reflection|reflections]] yielded three educator themes (developing [[pedagogy|pedagogical]] knowledge for AI integration, ethical and critical positioning of AI, shifts in pedagogical confidence and design) and three PST themes (use of AI for educational purposes, AI as a dialogic partner in building conceptual tasks, increased [[prompt-engineering|prompt engineering]] skill). Of 26 analyzable prompts drawn from 15 worksheets, 16 incorporated conceptual task features. The authors argue that prompt engineering operated as pedagogical rather than technical thinking.
 
 ## Key Findings
 

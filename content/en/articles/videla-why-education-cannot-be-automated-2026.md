@@ -1,7 +1,7 @@
 ---
 title: "Why Education Cannot Be Automated: Enactive Pedagogy, AI, and the Crisis of Meaning"
 created: "2026-11-21T13:00:00-05:00"
-updated: "2026-11-21T13:00:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 published: "2026"
 type: article
 authors: ["Ronnie Videla", "Wendy Ross", "May Britt Aros"]
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
 
-> **Synthesis:** Videla, Ross and Aros (2026) argue that the challenge [[generative-ai|artificial intelligence]] poses to education is a [[philosophy-of-ai-in-education|philosophical and onto-epistemological]] problem rather than a technical one. AI fits contemporary schooling so readily, they contend, because it extends a cognitivist and instructional model that treats learning as information processing, teaching as transmission, and educational quality as optimization. Drawing on [[embodied-learning|enactivism]] and [[situated-learning|situated action]], the authors relocate learning in embodied participation, structural coupling, and participatory sense-making, and conclude that educational automation is an ontological illusion: the risk is not that teachers are replaced but that education is progressively redefined around whatever computational systems can represent, predict, and optimize. Against [[adaptive-learning|adaptive learning]] platforms and [[llm|large language model]] tutors they propose AI for Embodiment, an orientation in which technology expands perception, coordination, and [[agency|human agency]] rather than substituting for them; against [[automated-assessment|automated assessment]] that rewards correct responses, they defend the productive friction that opaque systems erode and the [[automation-bias|automation bias]] that follows from it.
+> **Synthesis:** Videla, Ross, and Aros (2026) argue that the challenge [[generative-ai|artificial intelligence]] poses to education is a [[philosophy-of-ai-in-education|philosophical and onto-epistemological]] problem rather than a technical one. AI fits contemporary schooling so readily, they contend, because it extends a cognitivist and instructional model that treats learning as information processing, teaching as transmission, and educational quality as optimization. Drawing on [[embodied-learning|enactivism]] and [[situated-learning|situated action]], the authors relocate learning in embodied participation, structural coupling, and participatory sense-making, and conclude that educational automation is an ontological illusion: the risk is not that teachers are replaced but that education is progressively redefined around whatever computational systems can represent, predict, and optimize. Against [[adaptive-learning|adaptive learning]] platforms and [[llm|large language model]] tutors they propose AI for Embodiment, an orientation in which technology expands perception, coordination, and [[agency|human agency]] rather than substituting for them; against [[automated-assessment|automated assessment]] that rewards correct responses, they defend the productive friction that opaque systems erode and the [[automation-bias|automation bias]] that follows from it.
 
 *Conceptual position paper: the authors report no study and no data of their own. The opening teacher vignette and the two STEAM design projects are illustrative, and figures cited from other work are attributed to the studies that produced them.*
 

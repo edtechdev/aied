@@ -1,7 +1,7 @@
 ---
 title: "Who Gives Feedback Matters: Student Biases Towards Human and AI-Generated Formative Feedback"
 created: "2026-09-26T08:11:48-04:00"
-updated: "2026-09-26T08:24:36-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/nazaretsky-feedback-source-bias-2025.md']
 confidence: high
@@ -25,7 +25,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Nazaretsky, Mejia-Domenzain, Swamy, Frej and Käser ask a narrow question with a practical consequence: does telling students who wrote their [[feedback|feedback]] change how they rate it? At EPFL, 472 students across six courses rated two variants of feedback on their own coursework, one from the teaching team and one generated with GPT-4.0, first without knowing the source and then again after it was revealed. Most could not reliably tell them apart: 287 out of 472 guessed correctly. In blind conditions the two variants scored almost the same. Once the label was disclosed, students lowered their ratings of the [[ai-feedback-quality|AI feedback]] and raised their ratings of the human feedback, with the fall statistically significant for Genuineness (authentic, sincere) but not for Objectivity or Usefulness. On credibility, human providers were rated well above AI, a medium-sized gap on the same scale. The bias the study documents attaches to the source, not to the text, which the authors kept deliberately comparable.
+> **Synthesis:** Nazaretsky, Mejia-Domenzain, Swamy, Frej, and Käser ask a narrow question with a practical consequence: does telling students who wrote their [[feedback|feedback]] change how they rate it? At EPFL, 472 students across six courses rated two variants of feedback on their own coursework, one from the teaching team and one generated with GPT-4.0, first without knowing the source and then again after it was revealed. Most could not reliably tell them apart: 287 out of 472 guessed correctly. In blind conditions the two variants scored almost the same. Once the label was disclosed, students lowered their ratings of the [[ai-feedback-quality|AI feedback]] and raised their ratings of the human feedback, with the fall statistically significant for Genuineness (authentic, sincere) but not for Objectivity or Usefulness. On credibility, human providers were rated well above AI, a medium-sized gap on the same scale. The bias the study documents attaches to the source, not to the text, which the authors kept deliberately comparable.
 
 ## Key Findings
 

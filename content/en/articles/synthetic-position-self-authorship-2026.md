@@ -1,7 +1,7 @@
 ---
 title: "The synthetic position: generative artificial intelligence and the suspension of self-authorship in emerging adulthood"
 created: "2026-09-30T11:00:37-04:00"
-updated: "2026-09-30T14:00:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_fpsyg.2026.1922087.md']
 confidence: high
@@ -25,7 +25,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Du, Zhou, Zhou, Wang and Cao (2026) offer a conceptual analysis, not an empirical study, arguing that when a [[llm|large language model]] is enlisted for self-formative dialogue it enters the self as a *synthetic position*. Working within Dialogical Self Theory — the self as a society of I-positions integrated by a meta-position and a promoter position — they describe that position as protean, frictionless, simulated in its counter-positioning, and authored elsewhere, four properties they claim are jointly and reliably present to an extent that is only ever partial in a human other. When habitually enlisted, they argue, it absorbs the integrative authorship the theory assigns to the promoter function, a process they name synthetic promotion, leaving *authorial suspension*: a self densely voiced yet un-authored. The most important qualification is structural — they predict the outcome turns on the location the synthetic position is permitted to occupy, not on volume of use, so population studies that index use alone should record a washed-out average effect even where the mechanism operates.
+> **Synthesis:** Du, Zhou, Zhou, Wang, and Cao (2026) offer a conceptual analysis, not an empirical study, arguing that when a [[llm|large language model]] is enlisted for self-formative dialogue it enters the self as a *synthetic position*. Working within Dialogical Self Theory — the self as a society of I-positions integrated by a meta-position and a promoter position — they describe that position as protean, frictionless, simulated in its counter-positioning, and authored elsewhere, four properties they claim are jointly and reliably present to an extent that is only ever partial in a human other. When habitually enlisted, they argue, it absorbs the integrative authorship the theory assigns to the promoter function, a process they name synthetic promotion, leaving *authorial suspension*: a self densely voiced yet un-authored. The most important qualification is structural — they predict the outcome turns on the location the synthetic position is permitted to occupy, not on volume of use, so population studies that index use alone should record a washed-out average effect even where the mechanism operates.
 
 ## Key Findings
 

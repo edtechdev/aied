@@ -1,7 +1,7 @@
 ---
 title: "How Should I Handle AI in Group and Collaborative Assignments?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-26T04:20:00-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: faq
 connected_faqs: [ai-help-hurt-collaborative-learning, course-ai-policy, asynchronous-online-courses-ai]
 weight: 60
@@ -77,7 +77,7 @@ Ask for the negative as well as the positive. A statement that records what the 
 
 Grade the reasoning, not the compliance. Two marks on the process line for a statement that names a real disagreement and resolves it beats five marks for a list of tools.
 
-Do not assume the document reflects a shared understanding. [[genai-group-writing-strategies-2026|Korchak, Costley and Fanguy (2026)]] interviewed 10 postgraduate students in a scientific writing course where groups used GenAI through pre-planned strategies or open, individually driven interactions coordinated in shared documents. Their most pointed observation: students' accounts sometimes contradicted their own [[reflection|written reflections]], and one student denied having a group strategy while describing one in writing. A strategy that is not equally visible to every member is not reliably visible to you either.
+Do not assume the document reflects a shared understanding. [[genai-group-writing-strategies-2026|Korchak, Costley, and Fanguy (2026)]] interviewed 10 postgraduate students in a scientific writing course where groups used GenAI through pre-planned strategies or open, individually driven interactions coordinated in shared documents. Their most pointed observation: students' accounts sometimes contradicted their own [[reflection|written reflections]], and one student denied having a group strategy while describing one in writing. A strategy that is not equally visible to every member is not reliably visible to you either.
 
 ## Sequence the work so it cannot be divided
 

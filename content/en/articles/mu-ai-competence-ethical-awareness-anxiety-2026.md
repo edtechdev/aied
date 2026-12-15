@@ -2,7 +2,7 @@
 title: "Modeling the Relationships Between University Students' AI Competence, AI Ethical Awareness, and AI Anxiety: A Dual-Stage PLS-SEM and ANN Analysis"
 doi: "10.1016/j.caeai.2026.100687"
 created: "2026-10-08T10:20:00-04:00"
-updated: "2026-10-09T00:49:28-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, self-efficacy, motivation]
@@ -24,7 +24,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Mu, Wu, Xie and Wu surveyed 584 undergraduates — 245 in [[cs-education|computer science]] and 339 in law — at a law-dominant university in western China that offers no [[ai-literacy|AI literacy]] [[curriculum-design|curriculum]], so whatever AI competence and ethical awareness these students have came from self-study. In a two-stage analysis, partial least squares structural equation modeling found no direct route from AI competence to [[anxiety-and-stress|AI anxiety]]; competence instead raised AI ethical awareness strongly, and ethical awareness in turn raised anxiety. That indirect path was the only one competence had, the pattern the authors classify as indirect-only mediation. The authors had hypothesized the opposite sign for the ethics-to-anxiety path, so the finding that ethical awareness magnifies anxiety rather than buffering it is the study's central result, and they read it as awakening without a coping framework: students recognize algorithmic transparency, privacy and misuse as problems and nobody teaches them how those problems are answered in practice. An artificial [[machine-learning|neural network]] on the same constructs put transparency first among predictors for both learning and job-replacement anxiety, and a multi-group test found no path difference between the law and computer science students.
+> **Synthesis:** Mu, Wu, Xie, and Wu surveyed 584 undergraduates — 245 in [[cs-education|computer science]] and 339 in law — at a law-dominant university in western China that offers no [[ai-literacy|AI literacy]] [[curriculum-design|curriculum]], so whatever AI competence and ethical awareness these students have came from self-study. In a two-stage analysis, partial least squares structural equation modeling found no direct route from AI competence to [[anxiety-and-stress|AI anxiety]]; competence instead raised AI ethical awareness strongly, and ethical awareness in turn raised anxiety. That indirect path was the only one competence had, the pattern the authors classify as indirect-only mediation. The authors had hypothesized the opposite sign for the ethics-to-anxiety path, so the finding that ethical awareness magnifies anxiety rather than buffering it is the study's central result, and they read it as awakening without a coping framework: students recognize algorithmic transparency, privacy and misuse as problems and nobody teaches them how those problems are answered in practice. An artificial [[machine-learning|neural network]] on the same constructs put transparency first among predictors for both learning and job-replacement anxiety, and a multi-group test found no path difference between the law and computer science students.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Reimagining mathematics education through intelligent tutoring: evidence, opportunities, and implementation challenges"
 created: "2026-09-30T11:12:50-04:00"
-updated: "2026-09-30T11:12:50-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_feduc.2026.1943906.md']
 confidence: high
@@ -27,7 +27,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Ogunsakin, Ayanwale, Falebita and Felemu conducted a structured narrative review of 20 publications, drawn from Scopus, IEEE Xplore, ScienceDirect, SpringerLink and Taylor & Francis Online and focused on January 2020 to April 2026, on how AI-powered [[intelligent-tutoring|intelligent tutoring]] systems and [[adaptive-learning|adaptive learning]] [[edtech-platform|platforms]] support [[math-education|mathematics education]]. The review was organized around five domains — personalized and adaptive instruction, real-time [[feedback|feedback]], [[student-engagement|learner engagement]], mathematical [[problem-solving|problem-solving]] and [[teacher-role|teacher]] support — and interpreted through connectivism, with adaptive instruction as a complementary explanatory mechanism. It concludes that these systems can support mathematics learning when valid [[student-modeling|learner modeling]] is combined with adaptive tasks, diagnostic feedback, appropriately calibrated [[scaffolding|scaffolding]] and meaningful teacher mediation. The decisive qualification is methodological: with incomplete retrieval records, no pooled effect sizes and methodologically heterogeneous sources, the authors present conditional, context-sensitive conclusions rather than an estimate of how much these systems improve learning.
+> **Synthesis:** Ogunsakin, Ayanwale, Falebita, and Felemu conducted a structured narrative review of 20 publications, drawn from Scopus, IEEE Xplore, ScienceDirect, SpringerLink and Taylor & Francis Online and focused on January 2020 to April 2026, on how AI-powered [[intelligent-tutoring|intelligent tutoring]] systems and [[adaptive-learning|adaptive learning]] [[edtech-platform|platforms]] support [[math-education|mathematics education]]. The review was organized around five domains — personalized and adaptive instruction, real-time [[feedback|feedback]], [[student-engagement|learner engagement]], mathematical [[problem-solving|problem-solving]] and [[teacher-role|teacher]] support — and interpreted through connectivism, with adaptive instruction as a complementary explanatory mechanism. It concludes that these systems can support mathematics learning when valid [[student-modeling|learner modeling]] is combined with adaptive tasks, diagnostic feedback, appropriately calibrated [[scaffolding|scaffolding]] and meaningful teacher mediation. The decisive qualification is methodological: with incomplete retrieval records, no pooled effect sizes and methodologically heterogeneous sources, the authors present conditional, context-sensitive conclusions rather than an estimate of how much these systems improve learning.
 
 ## Key Findings
 

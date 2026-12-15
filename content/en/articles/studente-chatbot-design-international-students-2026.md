@@ -1,7 +1,7 @@
 ---
 title: "Design guidelines for educational chatbots: supporting international students’ acculturation in higher education"
 created: "2026-11-27T05:36:00-05:00"
-updated: "2026-11-27T05:36:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-08-18"
 doi: "10.3389/feduc.2026.1894156"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Studente, Garivaldis and Sargent (2026) followed 45 international [[graduate-education|postgraduate]] students in the United Kingdom across their first six months, then interviewed 19 of them about a chatbot prototype. Acculturative stress rose over that period, and a reduced [[belonging|sense of belonging]] tracked higher stress at every measurement point. The stressors changed character: forming friendships dominated the first month, and academic work came to the fore later. Interviewees said they would have welcomed peer contact before term began, and judged features such as buddy-up matching, Q&A and group-assessment spaces useful for building community. The paper turns these findings into design guidelines organized around social, academic and institutional belonging. It argues that chatbot technology should connect people to people as a complement to, not a replacement for, existing [[higher-ed|university]] services.
+> **Synthesis:** Studente, Garivaldis, and Sargent (2026) followed 45 international [[graduate-education|postgraduate]] students in the United Kingdom across their first six months, then interviewed 19 of them about a chatbot prototype. Acculturative stress rose over that period, and a reduced [[belonging|sense of belonging]] tracked higher stress at every measurement point. The stressors changed character: forming friendships dominated the first month, and academic work came to the fore later. Interviewees said they would have welcomed peer contact before term began, and judged features such as buddy-up matching, Q&A and group-assessment spaces useful for building community. The paper turns these findings into design guidelines organized around social, academic and institutional belonging. It argues that chatbot technology should connect people to people as a complement to, not a replacement for, existing [[higher-ed|university]] services.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: Psychology Education
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-12-15T13:38:30-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -54,7 +54,7 @@ Assessment generation is the second strand. [[baudin-ai-generated-mcq-psychology
 
 Statistics is the third, and the best-evidenced intervention. [[ai-tutor-statistical-programming-adoption-2026|Préau and colleagues]] deployed a purpose-built "R-Tutor" inside a semester-long R programming course for psychology undergraduates at Tübingen, in a preregistered [[longitudinal-research|longitudinal design]], with the tutor prompted to guide rather than to answer.
 
-**A verification-focused redesign in an undergraduate course.** Toffolo, Vaassens and Hargis (2026) redesigned two assignments in a third-year psychology course so students generated a scholarly text, checked its sources against course readings and reflected on their use. Among 51 students, self-reported GenAI literacy rose from 79.88 to 93.76 and critical evaluation from 19.27 to 23.45, with larger total gains for less experienced users; the uncontrolled pre–post design cannot show causal or durable effects ([[toffolo-critical-ai-engagement-sotl-2026|Toffolo et al. (2026)]]).
+**A verification-focused redesign in an undergraduate course.** Toffolo, Vaassens, and Hargis (2026) redesigned two assignments in a third-year psychology course so students generated a scholarly text, checked its sources against course readings and reflected on their use. Among 51 students, self-reported GenAI literacy rose from 79.88 to 93.76 and critical evaluation from 19.27 to 23.45, with larger total gains for less experienced users; the uncontrolled pre–post design cannot show causal or durable effects ([[toffolo-critical-ai-engagement-sotl-2026|Toffolo et al. (2026)]]).
 
 One edited volume takes the same question course by course rather than study by study. [[integrating-generative-ai-in-psychology-courses|Integrating Generative AI in Psychology Courses]] gathers twenty-one accounts from the Society for the Teaching of Psychology, organized by the course an instructor is about to teach: foundational and cross-cutting, clinical and counseling, and [[research-methods-aied|research methods]] with statistics. Its chapters are practitioner reports rather than studies, and they are unevenly evidenced, but they supply what the experimental literature here cannot, namely designs that ran in particular classrooms. Three commitments recur across them: stage access so students have something to judge the tool against, require verification and make it visible, and treat the instructor's judgment about when not to use the tool as the intended outcome.
 
@@ -68,7 +68,7 @@ Clinical psychology is where AI enters as a professional question rather than a 
 
 A second simulated-client study moves from anxiety to assessment. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez and González-Martín (2026)]] had 21 final-year students interview an [[llm|LLM]] patient and score the Columbia screen: confidence rose, but 38.1% placed the patient below the high-risk category, and transcript coding split the errors between questions never asked and disclosures later retracted.
 
-**Supervisor feedback can be scaled with a fine-tuned open model.** Li, Xie and Lan (2026) trained a resistance-aware feedback supervisor on expert-annotated counselor responses and tested it in a randomized three-group trial with practicing counselors; full structured feedback improved all four supervisor-rated practice dimensions, while a score alone did not ([[li-resistance-feedback-counselor-training-2026|Li et al. (2026)]]). The trial tests continuing professional training rather than pre-service coursework, and its outcomes are supervisor ratings of written responses rather than client outcomes.
+**Supervisor feedback can be scaled with a fine-tuned open model.** Li, Xie, and Lan (2026) trained a resistance-aware feedback supervisor on expert-annotated counselor responses and tested it in a randomized three-group trial with practicing counselors; full structured feedback improved all four supervisor-rated practice dimensions, while a score alone did not ([[li-resistance-feedback-counselor-training-2026|Li et al. (2026)]]). The trial tests continuing professional training rather than pre-service coursework, and its outcomes are supervisor ratings of written responses rather than client outcomes.
 
 ## What psychology students know, believe and do
 

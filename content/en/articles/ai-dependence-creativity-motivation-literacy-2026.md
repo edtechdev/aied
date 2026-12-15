@@ -1,7 +1,7 @@
 ---
 title: "AI Dependence and Self-Reported Creativity Among Chinese College Students: The Roles of Motivation for AI Use and Perceived AI Literacy"
 created: "2026-09-30T12:05:55-04:00"
-updated: "2026-09-30T12:05:55-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16091712.md']
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Hou, Huang, Wang, Yao, Zhang and Zhao surveyed 5,764 students at 37 Chinese universities and fitted a moderated parallel mediation model relating AI dependence to [[creativity|creativity]]. Four motivations for AI use — escape, social, instrumental and entertainment — served as parallel mediators, and perceived [[ai-literacy|AI literacy]] moderated the first-stage paths and the direct path. AI dependence was associated with lower self-reported creativity, and the association weakened only slightly once the four motivations entered the model, so the motivations carried part rather than all of the link. The indirect pathways diverged in sign: escape and social [[motivation|motivation]] carried negative indirect associations, while instrumental and entertainment motivation carried positive ones. Creativity here is self-reported rather than measured, and the design is cross-sectional, so every path is a statistical association, not a demonstrated mechanism.
+> **Synthesis:** Hou, Huang, Wang, Yao, Zhang, and Zhao surveyed 5,764 students at 37 Chinese universities and fitted a moderated parallel mediation model relating AI dependence to [[creativity|creativity]]. Four motivations for AI use — escape, social, instrumental and entertainment — served as parallel mediators, and perceived [[ai-literacy|AI literacy]] moderated the first-stage paths and the direct path. AI dependence was associated with lower self-reported creativity, and the association weakened only slightly once the four motivations entered the model, so the motivations carried part rather than all of the link. The indirect pathways diverged in sign: escape and social [[motivation|motivation]] carried negative indirect associations, while instrumental and entertainment motivation carried positive ones. Creativity here is self-reported rather than measured, and the design is cross-sectional, so every path is a statistical association, not a demonstrated mechanism.
 
 ## Key Findings
 

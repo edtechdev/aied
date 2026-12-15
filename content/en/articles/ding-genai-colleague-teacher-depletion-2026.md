@@ -1,7 +1,7 @@
 ---
 title: "When Generative Artificial Intelligence Becomes a Colleague: Dual Pathways of Empowerment and Depletion in University Design Teachers' Work Behaviors"
 created: "2026-11-13T07:45:00-05:00"
-updated: "2026-11-13T10:45:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: 2026-02-09
 doi: "10.3390/su18041775"
@@ -31,7 +31,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Ding, Hu, Kim and Chen surveyed [[higher-ed|university]] design teachers in mainland China and found that [[generative-ai|generative AI]] acts on their work through two paths at once. Use raises teaching [[self-efficacy|self-efficacy]] and [[well-being|well-being]], which carry teachers toward experimentation and engagement, and it raises [[anxiety-and-stress|AI anxiety]] and job stress, which carry them toward withdrawal. Which path dominates depends on whether teachers read the institution as backing them or as having broken a promise; that makes support part of the intervention.
+> **Synthesis:** Ding, Hu, Kim, and Chen surveyed [[higher-ed|university]] design teachers in mainland China and found that [[generative-ai|generative AI]] acts on their work through two paths at once. Use raises teaching [[self-efficacy|self-efficacy]] and [[well-being|well-being]], which carry teachers toward experimentation and engagement, and it raises [[anxiety-and-stress|AI anxiety]] and job stress, which carry them toward withdrawal. Which path dominates depends on whether teachers read the institution as backing them or as having broken a promise; that makes support part of the intervention.
 
 ## Key Findings
 

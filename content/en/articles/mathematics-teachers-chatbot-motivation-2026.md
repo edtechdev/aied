@@ -2,7 +2,7 @@
 title: "Talking mathematics with AI: Understanding teachers' motivation for utilizing chatbots"
 doi: "10.1016/j.caeo.2026.100359"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [teacher-role]
 pedagogy: [motivation]
@@ -15,7 +15,7 @@ confidence: high
 level: [secondary]
 ---
 
-> **Synthesis:** Weinhandl and colleagues (2026) examine what motivates Austrian secondary [[math-education|math education]] teachers to use AI chatbots for [[teacher-role|teaching]], within the Unified Theory of Acceptance and Use of Technology ([[technology-acceptance-model|UTAUT]]) framework. A digital questionnaire study yielded usable data from 448 of the 625 teachers who started (retaining those who answered most items), measured on five-point Likert scales through a modified, German-translated UTAUT instrument validated by forward–backward translation, expert and teacher review, piloting with 25 teachers, confirmatory factor analysis and reliability checks. Structural equation modeling compared seven candidate models and selected the original UTAUT predictors plus Perceived Risk, and the chosen model fitted acceptably. Performance Expectancy, Effort Expectancy and Social Influence each predicted Behavioral Intention, with Performance Expectancy strongest and Social Influence ahead of Effort Expectancy; Behavioral Intention and Facilitating Conditions predicted actual Use Behavior; Perceived Risk predicted neither. Age and teaching experience did not moderate the model, but gender moderated the link from intention to use. The authors conclude that demonstrable instructional gains matter most, and that pragmatic factors outweigh perceived risk for this group.
+> **Synthesis:** Weinhandl and colleagues (2026) examine what motivates Austrian secondary [[math-education|math education]] teachers to use AI chatbots for [[teacher-role|teaching]], within the Unified Theory of Acceptance and Use of Technology ([[technology-acceptance-model|UTAUT]]) framework. A digital questionnaire study yielded usable data from 448 of the 625 teachers who started (retaining those who answered most items), measured on five-point Likert scales through a modified, German-translated UTAUT instrument validated by forward–backward translation, expert and teacher review, piloting with 25 teachers, confirmatory factor analysis and reliability checks. Structural equation modeling compared seven candidate models and selected the original UTAUT predictors plus Perceived Risk, and the chosen model fitted acceptably. Performance Expectancy, Effort Expectancy, and Social Influence each predicted Behavioral Intention, with Performance Expectancy strongest and Social Influence ahead of Effort Expectancy; Behavioral Intention and Facilitating Conditions predicted actual Use Behavior; Perceived Risk predicted neither. Age and teaching experience did not moderate the model, but gender moderated the link from intention to use. The authors conclude that demonstrable instructional gains matter most, and that pragmatic factors outweigh perceived risk for this group.
 
 ## Key Findings
 

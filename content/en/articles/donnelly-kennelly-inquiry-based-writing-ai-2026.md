@@ -1,7 +1,7 @@
 ---
 title: "An inquiry-based model to support writing instruction in the context of generative AI"
 created: "2026-12-07T04:28:00-05:00"
-updated: "2026-12-15T05:55:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Donnelly, R.", "Kennelly, I."]
 published: "2026-09"
@@ -33,7 +33,7 @@ ai_assist:
 evidence_context: educational
 ---
 
-> **Synthesis:** Donnelly and Kennelly (2026) argue that if students can generate a finished essay, writing instruction needs to make the process visible. They propose a four-stage Inquiry and Academic Writing (IAW) model — Discover and Plan, Develop and Revise, Reflect and Connect, and Share Learning — and tested it with educators in [[business-education|Business]] and [[teacher-education|Education]] across two Irish [[higher-ed|higher-education]] institutions. The model draws on [[inquiry-based-learning|inquiry-based learning]], Laurillard's Conversational Framework, the SMAR model and [[tpack|TPACK]], and treats writing as a sequence of milestones rather than a single artifact. Educators saw it as a way to make expectations transparent, support assessment literacy and open conversations about [[assessment|assessment]] and [[generative-ai|generative AI]] beyond risk. They also raised serious implementation concerns: time, workload, a crowded semester and the difficulty of giving [[feedback|feedback]] at every stage. The study is an exploratory [[qualitative-research|qualitative]] case, not an outcome trial, and its contribution is the model plus the conditions educators say it needs.
+> **Synthesis:** Donnelly and Kennelly (2026) argue that if students can generate a finished essay, writing instruction needs to make the process visible. They propose a four-stage Inquiry and Academic Writing (IAW) model — Discover and Plan, Develop, and Revise, Reflect and Connect, and Share Learning — and tested it with educators in [[business-education|Business]] and [[teacher-education|Education]] across two Irish [[higher-ed|higher-education]] institutions. The model draws on [[inquiry-based-learning|inquiry-based learning]], Laurillard's Conversational Framework, the SMAR model and [[tpack|TPACK]], and treats writing as a sequence of milestones rather than a single artifact. Educators saw it as a way to make expectations transparent, support assessment literacy and open conversations about [[assessment|assessment]] and [[generative-ai|generative AI]] beyond risk. They also raised serious implementation concerns: time, workload, a crowded semester and the difficulty of giving [[feedback|feedback]] at every stage. The study is an exploratory [[qualitative-research|qualitative]] case, not an outcome trial, and its contribution is the model plus the conditions educators say it needs.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "The double-edged sword effect of AI technological disruption awareness on design innovation competence: the mediating role of regulatory focus and the moderating role of AI critical thinking"
 published: "2026-10-20"
 created: "2026-10-28T12:21:37-04:00"
-updated: "2026-10-28T12:21:37-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-education, learner-identity]
 pedagogy: [creativity, motivation]
@@ -27,7 +27,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Wang, Hou, Luo, Du and Yuan (2026) asked whether design students' awareness that AI may replace parts of design work helps or damages their innovation competence, and whether regulatory focus carries the association while AI critical thinking sets its strength. 568 [[design-education|design students]] at Chinese universities answered a 28-item questionnaire in one wave in early 2026 through convenience and snowball sampling, and the authors fitted a moderated dual-path model. Awareness was positively associated with competence, and the two indirect paths nearly offset each other: a small positive route through promotion focus and an almost identical negative route through prevention focus, summing to nearly nothing, with an interval that straddled zero. Critical thinking strengthened the promotion path and, unexpectedly, the prevention path too, reversing that slope from negative to positive. The ordering is theoretical, not observed: the double-edged sword names two offsetting correlations, not a mechanism.
+> **Synthesis:** Wang, Hou, Luo, Du, and Yuan (2026) asked whether design students' awareness that AI may replace parts of design work helps or damages their innovation competence, and whether regulatory focus carries the association while AI critical thinking sets its strength. 568 [[design-education|design students]] at Chinese universities answered a 28-item questionnaire in one wave in early 2026 through convenience and snowball sampling, and the authors fitted a moderated dual-path model. Awareness was positively associated with competence, and the two indirect paths nearly offset each other: a small positive route through promotion focus and an almost identical negative route through prevention focus, summing to nearly nothing, with an interval that straddled zero. Critical thinking strengthened the promotion path and, unexpectedly, the prevention path too, reversing that slope from negative to positive. The ordering is theoretical, not observed: the double-edged sword names two offsetting correlations, not a mechanism.
 
 ## Key Findings
 

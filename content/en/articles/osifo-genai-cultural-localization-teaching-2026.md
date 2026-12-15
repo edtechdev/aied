@@ -1,7 +1,7 @@
 ---
 title: "GenAI accelerates surface localization but not deeper culturally responsive teaching in UAE higher education"
 created: "2026-11-27T05:39:00-05:00"
-updated: "2026-11-27T05:39:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-10-08"
 doi: "10.3389/feduc.2026.1948937"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Osifo, Aydogan and Izmir (2026) interviewed 20 faculty at five universities in the United Arab Emirates about how they use [[generative-ai|generative AI]] for [[culturally-relevant-pedagogy|culturally responsive teaching]]. Faculty described real gains in localizing examples, language and materials, but also said that faster localization does not by itself produce deeper responsiveness. Whether it does depends on examining bias, representation and whose knowledge is treated as authoritative. Four themes emerged: [[pedagogy|pedagogical]] strategies, faculty sensemaking, cultural and relational benefits, and institutional, ethical and cultural risks. The authors extend Gay's framework with cultural-technological judgment and call for locally grounded guidance, faculty development and vetted case resources.
+> **Synthesis:** Osifo, Aydogan, and Izmir (2026) interviewed 20 faculty at five universities in the United Arab Emirates about how they use [[generative-ai|generative AI]] for [[culturally-relevant-pedagogy|culturally responsive teaching]]. Faculty described real gains in localizing examples, language and materials, but also said that faster localization does not by itself produce deeper responsiveness. Whether it does depends on examining bias, representation and whose knowledge is treated as authoritative. Four themes emerged: [[pedagogy|pedagogical]] strategies, faculty sensemaking, cultural and relational benefits, and institutional, ethical and cultural risks. The authors extend Gay's framework with cultural-technological judgment and call for locally grounded guidance, faculty development and vetted case resources.
 
 ## Key Findings
 

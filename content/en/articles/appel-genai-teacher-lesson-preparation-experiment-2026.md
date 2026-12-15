@@ -1,7 +1,7 @@
 ---
 title: "Can AI help teachers? Experimental evidence on the effects of generative AI use and AI training on teachers' lesson preparation"
 created: "2026-10-25T09:59:50-04:00"
-updated: "2026-10-25T10:05:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026"
 doi: "10.1016/j.caeo.2026.100427"
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Appel, Fervers and Piepenburg (2026) ran a preregistered [[rct]] with 204 teachers to test whether [[generative-ai|ChatGPT]] actually helps with [[teacher-role|lesson preparation]] and whether training improves the help. Teachers were randomized to no ChatGPT, ChatGPT, or ChatGPT preceded by AI training, then completed four incentivized preparation tasks: an introductory quiz, a course mail, an extension of a textbook exercise, and text and transfer questions. Two outcomes were measured — quality of the materials under blinded expert ratings on weighted criteria, and total preparation time. GenAI improved quality and cut preparation time by 34%. Training did **not** further improve quality but produced an **additional 21% reduction** in time, because trained teachers wrote longer, more detailed prompts that needed fewer refinement iterations while untrained teachers iterated more from shorter prompts. Both strategies ended at the same output quality. The headline is that [[prompt-engineering|prompting training]] buys time, not better materials.
+> **Synthesis:** Appel, Fervers, and Piepenburg (2026) ran a preregistered [[rct]] with 204 teachers to test whether [[generative-ai|ChatGPT]] actually helps with [[teacher-role|lesson preparation]] and whether training improves the help. Teachers were randomized to no ChatGPT, ChatGPT, or ChatGPT preceded by AI training, then completed four incentivized preparation tasks: an introductory quiz, a course mail, an extension of a textbook exercise, and text and transfer questions. Two outcomes were measured — quality of the materials under blinded expert ratings on weighted criteria, and total preparation time. GenAI improved quality and cut preparation time by 34%. Training did **not** further improve quality but produced an **additional 21% reduction** in time, because trained teachers wrote longer, more detailed prompts that needed fewer refinement iterations while untrained teachers iterated more from shorter prompts. Both strategies ended at the same output quality. The headline is that [[prompt-engineering|prompting training]] buys time, not better materials.
 
 ## Key Findings
 

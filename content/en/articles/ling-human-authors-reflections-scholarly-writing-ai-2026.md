@@ -1,7 +1,7 @@
 ---
 title: "Human authors’ reflections on scholarly writing using AI"
 created: "2026-11-30T07:21:48-05:00"
-updated: "2026-11-30T07:21:48-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Ling, G. C.", "Zhang, L.", "Vanniasinkam, T."]
 published: "2026"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Ling, Zhang and Vanniasinkam wanted a first-hand answer to a question their field mostly argues about second-hand: what does [[generative-ai|generative AI]] actually contribute to a scholarly article? They prompted ChatGPT (GPT-5.5) through a staged sequence to draft a paper on AI as a cognitive partner in microbiology education, and an initial draft arrived within 10 minutes. The three authors then reviewed it individually and together for accuracy, relevance, evidence and scholarly rigor, and wrote up five [[reflection|reflections]] on the result. The draft's value lay in structure and ideation; its failures were depth, [[critical-thinking|critical evaluation]] of the literature and referencing. No participants were recruited and nothing was measured: this is a documented account of the authors' own [[human-ai-collaboration|collaboration]] with a model.
+> **Synthesis:** Ling, Zhang, and Vanniasinkam wanted a first-hand answer to a question their field mostly argues about second-hand: what does [[generative-ai|generative AI]] actually contribute to a scholarly article? They prompted ChatGPT (GPT-5.5) through a staged sequence to draft a paper on AI as a cognitive partner in microbiology education, and an initial draft arrived within 10 minutes. The three authors then reviewed it individually and together for accuracy, relevance, evidence and scholarly rigor, and wrote up five [[reflection|reflections]] on the result. The draft's value lay in structure and ideation; its failures were depth, [[critical-thinking|critical evaluation]] of the literature and referencing. No participants were recruited and nothing was measured: this is a documented account of the authors' own [[human-ai-collaboration|collaboration]] with a model.
 
 *(Reflection piece: no primary data. No participants were recruited and no outcome was measured; everything below is the authors' account of their own writing process.)*
 

@@ -1,7 +1,7 @@
 ---
 title: A didactical-driven teacher assistant for a dimensional modeling course
 created: "2026-07-28T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [pedagogy, scaffolding]
 technology: [intelligent-tutoring, llm, rag]
@@ -14,7 +14,7 @@ audience: [instructors, instructional designers]
 page_kind: [framework]
 ---
 
-> **Synthesis:** Brisson, Segarra and Smits present a didactically-driven [[llm|LLM]] [[teacher-role|teacher]] assistant for a university dimensional modeling (data warehousing) course. Unlike most educational [[conversational-ai|chatbots]] that delegate [[pedagogy|pedagogical]] decisions implicitly to the LLM, their system makes content selection and didactic structuring explicit and traceable: tutoring strategy is encoded in an external didactic layer that the LLM executes, so tutoring behavior can be evaluated and reproduced. The design responds directly to the opacity critique raised in [[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]] and complements retrieval-grounded designs such as [[retrieval-augmented-tutoring-algorithm-kite|Jain et al. (2026)]] and safety-layered tutors like [[eduguard-safe-rag-llm-tutor|Hossain et al. (2026)]]. As an instructor-facing [[pedagogical-agent|pedagogical agent]] it sits alongside [[teachingcoach-chatbot-instructor-guidance|Isabel Molnar et al. (2026)]], and its explicit didactic structuring exemplifies principled [[learning-design|learning design]] applied to LLM tutoring in [[cs-education|CS education]].
+> **Synthesis:** Brisson, Segarra, and Smits present a didactically-driven [[llm|LLM]] [[teacher-role|teacher]] assistant for a university dimensional modeling (data warehousing) course. Unlike most educational [[conversational-ai|chatbots]] that delegate [[pedagogy|pedagogical]] decisions implicitly to the LLM, their system makes content selection and didactic structuring explicit and traceable: tutoring strategy is encoded in an external didactic layer that the LLM executes, so tutoring behavior can be evaluated and reproduced. The design responds directly to the opacity critique raised in [[rethinking-scaffolding-llm-tutors|Neagu et al. (2026)]] and complements retrieval-grounded designs such as [[retrieval-augmented-tutoring-algorithm-kite|Jain et al. (2026)]] and safety-layered tutors like [[eduguard-safe-rag-llm-tutor|Hossain et al. (2026)]]. As an instructor-facing [[pedagogical-agent|pedagogical agent]] it sits alongside [[teachingcoach-chatbot-instructor-guidance|Isabel Molnar et al. (2026)]], and its explicit didactic structuring exemplifies principled [[learning-design|learning design]] applied to LLM tutoring in [[cs-education|CS education]].
 
 ## What this means for practice
 

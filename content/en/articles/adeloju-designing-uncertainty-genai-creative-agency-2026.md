@@ -1,7 +1,7 @@
 ---
 title: "Designing in Uncertainty: GenAI and Creative Agency in a Graduate Seminar"
 created: "2026-11-08T08:10:57-05:00"
-updated: "2026-11-08T08:39:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [framework]
 research_method: [case study]
@@ -26,7 +26,7 @@ technology: [generative-ai, vibe-coding]
 ethics: [ai-use-disclosure]
 ---
 
-> **Synthesis:** Adeloju, Mishra, McCaleb and Oster (2026) report a 14-week graduate seminar, *Education By Design*, that treated [[generative-ai|GenAI]] not as a tool to be regulated but as a creative partner in [[design-thinking|design work]], organized through the Five Spaces of Design in Education framework — Artifacts, Processes, Experiences, Systems and Culture. The course's distinctive move was compositional: 25 students including high schoolers, master's and doctoral students and university faculty worked as equals in one public space, with no restrictions on GenAI use provided it was disclosed and cited. Assignments were layered at micro (weekly reflections, a recurring "Good and Bad Designs" observation task, eight student-made session documentaries), meso (six satirical AI commercials, twelve theory explainer reels, a Vice Provost's distributed-learning challenge that produced a 23-page proposal) and macro scale (a semester-long individual [[vibe-coding|vibe-coded]] project presented at a student-organized public "AI Carnival"). This is a practitioner report, not a study: the evidence is selected student [[reflection|reflection]] quotes and instructor documentation, with no comparison group, no outcome measures and no coded dataset, so it supports a design model rather than a claim about learning gains.
+> **Synthesis:** Adeloju, Mishra, McCaleb, and Oster (2026) report a 14-week graduate seminar, *Education By Design*, that treated [[generative-ai|GenAI]] not as a tool to be regulated but as a creative partner in [[design-thinking|design work]], organized through the Five Spaces of Design in Education framework — Artifacts, Processes, Experiences, Systems and Culture. The course's distinctive move was compositional: 25 students including high schoolers, master's and doctoral students and university faculty worked as equals in one public space, with no restrictions on GenAI use provided it was disclosed and cited. Assignments were layered at micro (weekly reflections, a recurring "Good and Bad Designs" observation task, eight student-made session documentaries), meso (six satirical AI commercials, twelve theory explainer reels, a Vice Provost's distributed-learning challenge that produced a 23-page proposal) and macro scale (a semester-long individual [[vibe-coding|vibe-coded]] project presented at a student-organized public "AI Carnival"). This is a practitioner report, not a study: the evidence is selected student [[reflection|reflection]] quotes and instructor documentation, with no comparison group, no outcome measures and no coded dataset, so it supports a design model rather than a claim about learning gains.
 
 ## Key Findings
 

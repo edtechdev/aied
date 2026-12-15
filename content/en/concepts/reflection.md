@@ -1,7 +1,7 @@
 ---
 title: Reflection
 created: "2026-11-04T09:37:20-05:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [reflection, metacognition, self-regulated-learning, scaffolding]
@@ -74,7 +74,7 @@ The practical consequence of keeping them apart is that each names a different t
 
 ## What reflection costs, and what it buys
 
-The sharpest experimental test is a preregistered between-subjects study with 302 US adults learning introductory Python. [[structured-reflection-ai-explanatory-feedback-2026|Asher, Gold and Carvalho (2026)]] compared a video crash course, practice with personalized [[ai-feedback-quality|AI feedback]], and the same feedback paired with self-explanation prompts.
+The sharpest experimental test is a preregistered between-subjects study with 302 US adults learning introductory Python. [[structured-reflection-ai-explanatory-feedback-2026|Asher, Gold, and Carvalho (2026)]] compared a video crash course, practice with personalized [[ai-feedback-quality|AI feedback]], and the same feedback paired with self-explanation prompts.
 
 Reflection lost on nearly every measure. It roughly doubled time spent with feedback, 4.1 versus 2.1 minutes (t(267) = 11.30, p < .001), and cut practice volume by 40%, 2.0 versus 3.4 problems (t(267) = 8.20, p < .001). Each problem yielded the same learning gain with or without the prompts (Reflection × problem number OR = 1.03, z = 0.23, p = .486), so the practice arm finished with higher mastery, 79% versus 65% (d = .41).
 
@@ -84,7 +84,7 @@ The design lesson is not that reflection is useless. It is that a reflection pro
 
 Authenticity is the live problem. [[5p-reflection-model-genai-2026|Kadel et al. (2026)]] argue that the classical models have no strategy for a world where a reflection can be generated, and propose a GenAI-aware five-part structure: Purpose, Process, Product, Pitfalls, Plan. Its operational move is to require the documented trail — the prompts used, the iterations, the validation steps — rather than the polished final text, which is a "process over product" answer to the authorship question.
 
-Others locate reflection inside the assessment machinery. [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha and Hidayat (2026)]] make structured reflection a live input that recalibrates the next feedback cycle instead of a post-hoc add-on. [[pedlow-genai-selfassessment-2026|Pedlow and Maldon (2026)]] embed guided reflection inside pre- and post-semester [[self-assessment|self-assessment]] as a route to [[academic-integrity|integrity]] and ethical confidence with GenAI.
+Others locate reflection inside the assessment machinery. [[aaiwa-ai-authentic-assessment-metacognition-2026|Oktoma, Nugraha, and Hidayat (2026)]] make structured reflection a live input that recalibrates the next feedback cycle instead of a post-hoc add-on. [[pedlow-genai-selfassessment-2026|Pedlow and Maldon (2026)]] embed guided reflection inside pre- and post-semester [[self-assessment|self-assessment]] as a route to [[academic-integrity|integrity]] and ethical confidence with GenAI.
 
 The most useful caution comes from [[ai-cognitive-partner-reflective-thought-2026|Dalsgaard and Prilop (2026)]], whose year-long study across eight Danish [[k-12|upper secondary schools]] (59 teachers, 48 students) found four GenAI practices — explanation, creation, inspiration, improvement — expanding into eleven processes, each of which can either support reflective thought or replace it.
 
@@ -160,7 +160,7 @@ A starter prompt that survives most of the failure modes above: *(1) What did yo
 - **Grade what you can defend.** Specificity, evidence of a decision, revision reasoning and honesty about what went wrong are gradeable. Sincerity is not, and a fluent model can imitate the surface of all of it.
 - **Pair the artifact with something expensive to delegate.** A short verbal defense, a live revision, or a decision that has consequences — the Prober system's reflective gate and Issa and Hall's per-member verification meetings are two working patterns.
 - **Watch what grading does to the act.** When self-reflection is graded it risks becoming performative, so state what the reflection is *not* assessed for and keep at least some reflection ungraded.
-- [[this-is-how-we-ai-teaching-guide-2026|Hanshaw, Brewer and Hunt (2026)]] weight a course 60% product, 20% process documentation and 20% reflection on AI use, so the journey is graded alongside the destination.
+- [[this-is-how-we-ai-teaching-guide-2026|Hanshaw, Brewer, and Hunt (2026)]] weight a course 60% product, 20% process documentation and 20% reflection on AI use, so the journey is graded alongside the destination.
 - **Never treat a score as proof of thinking.** Depth classifiers estimate how reflective a text reads, which is a property a fluent second draft can manufacture.
 
 ### Sustaining the routine

@@ -1,7 +1,7 @@
 ---
 title: "The AI literacy continuum: a developmental framework across generative, agentic, and prospective post-agentic contexts"
 created: "2026-12-01T09:25:09-05:00"
-updated: "2026-12-09T12:20:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Zhang, M.", "Vate-U-Lan, P.", "Sriwisathiyakun, K."]
 published: "2026"
@@ -29,7 +29,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Zhang, Vate-U-Lan and Sriwisathiyakun (2026) propose that AI literacy be treated as a developmental continuum of demands rather than a fixed inventory of competencies. Working through an abductive conceptual synthesis, they relate a technology-role trajectory — AI as tool, agent and sociotechnical system — to [[theories-and-frameworks|AI literacy frameworks]], empirical studies and policy documents, and derive two organizing dimensions: Cognitive Depth, from conceptual understanding to systems-level reasoning, and Socio-ethical Scope, from individual conduct to institutional and civic [[governance|governance]]. The resulting zones are Generative Literacy (current), Agentic Literacy (emerging) and Post-Agentic Literacy, presented as a prospective horizon rather than a settled era. The paper cites 33 unique works, summarizes 15 in its first table and maps five influential frameworks against the zones, finding substantial coverage of generative literacy and thin explicit treatment of delegated action and distributed accountability. Four propositions and five research priorities are offered for testing. For [[ai-literacy]], the contribution is an era-sensitive vocabulary; for [[agentic-ai]], it names oversight, delegation and monitoring as literacy demands rather than technical features.
+> **Synthesis:** Zhang, Vate-U-Lan, and Sriwisathiyakun (2026) propose that AI literacy be treated as a developmental continuum of demands rather than a fixed inventory of competencies. Working through an abductive conceptual synthesis, they relate a technology-role trajectory — AI as tool, agent and sociotechnical system — to [[theories-and-frameworks|AI literacy frameworks]], empirical studies and policy documents, and derive two organizing dimensions: Cognitive Depth, from conceptual understanding to systems-level reasoning, and Socio-ethical Scope, from individual conduct to institutional and civic [[governance|governance]]. The resulting zones are Generative Literacy (current), Agentic Literacy (emerging) and Post-Agentic Literacy, presented as a prospective horizon rather than a settled era. The paper cites 33 unique works, summarizes 15 in its first table and maps five influential frameworks against the zones, finding substantial coverage of generative literacy and thin explicit treatment of delegated action and distributed accountability. Four propositions and five research priorities are offered for testing. For [[ai-literacy]], the contribution is an era-sensitive vocabulary; for [[agentic-ai]], it names oversight, delegation and monitoring as literacy demands rather than technical features.
 
 ## Key Findings
 

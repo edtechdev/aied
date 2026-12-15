@@ -1,7 +1,7 @@
 ---
 title: "Make or Take: How Students Navigate Self-Created and Instructor-Provided Cheat Sheets"
 created: "2026-07-28T04:33:04-04:00"
-updated: "2026-10-28T00:58:16-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [metacognition, self-regulated-learning]
 assessment: [assessment]
@@ -13,7 +13,7 @@ discipline: [cs education]
 audience: [instructors, assessment designers]
 ---
 
-> **Synthesis:** Chen, Sakhnini and Istead run a three-wave longitudinal study in a senior software-requirements course where students could use instructor-provided or self-created cheat sheets in exams. Choices were shaped by trust in instructor expertise, desire for [[personalized-learning|personalization]], and preparation efficiency, and shifted over time. The make-vs-take decision is fundamentally a [[metacognition|metacognition]] and [[self-regulated-learning|self-regulated learning]] question — creating a cheat sheet is itself a generative study strategy — with direct implications for exam design in [[authentic-assessment|authentic assessment]], for optimizing preparation such as [[adaptive-pretesting-retention|Akgun et al. (2026)]], and for cognitive-structure views of exams like [[learnopt-exam-cognitive-structure|Bose et al. (2026)]]. It also frames the trade-off AI raises: offloading artifact creation versus learning through creation, cf. [[cognitive-offloading-speedup-illusion|Yu et al. (2026)]].
+> **Synthesis:** Chen, Sakhnini, and Istead run a three-wave longitudinal study in a senior software-requirements course where students could use instructor-provided or self-created cheat sheets in exams. Choices were shaped by trust in instructor expertise, desire for [[personalized-learning|personalization]], and preparation efficiency, and shifted over time. The make-vs-take decision is fundamentally a [[metacognition|metacognition]] and [[self-regulated-learning|self-regulated learning]] question — creating a cheat sheet is itself a generative study strategy — with direct implications for exam design in [[authentic-assessment|authentic assessment]], for optimizing preparation such as [[adaptive-pretesting-retention|Akgun et al. (2026)]], and for cognitive-structure views of exams like [[learnopt-exam-cognitive-structure|Bose et al. (2026)]]. It also frames the trade-off AI raises: offloading artifact creation versus learning through creation, cf. [[cognitive-offloading-speedup-illusion|Yu et al. (2026)]].
 
 ## Key Findings
 

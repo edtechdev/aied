@@ -1,7 +1,7 @@
 ---
 title: "How Do I Design Faculty Development for AI That Actually Changes Practice?"
 created: "2026-09-16T15:58:20-04:00"
-updated: "2026-11-20T08:06:12-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 connected_faqs: [faculty-ai-competencies, top-10-findings-ai-education-instructors]
 connected_podcasts: [orchestrators-not-sages]
 connected_videos: [educators-ai-evolution]
@@ -86,7 +86,7 @@ Budget past the single day. In that same program, pre-service teachers gained si
 
 ## Build cohorts, then differentiate inside them
 
-Run one universal workshop and you will spend most of it serving the median participant, who does not exist. [[sutedjo-faculty-genai-tpack-21-2026|Sutedjo, Chowdhury and Liu (2026)]] found among 127 respondents that self-perceived pedagogical content knowledge was high (M = 4.70) and content knowledge near ceiling (M = 5.15), while technological pedagogical knowledge (M = 2.62), technological content knowledge (M = 2.75) and holistic TPACK (M = 2.55) were markedly lower. Content knowledge showed no significant correlation with any technology-integrated domain (r = .11-.15), so subject-matter mastery does not carry over.
+Run one universal workshop and you will spend most of it serving the median participant, who does not exist. [[sutedjo-faculty-genai-tpack-21-2026|Sutedjo, Chowdhury, and Liu (2026)]] found among 127 respondents that self-perceived pedagogical content knowledge was high (M = 4.70) and content knowledge near ceiling (M = 5.15), while technological pedagogical knowledge (M = 2.62), technological content knowledge (M = 2.75) and holistic TPACK (M = 2.55) were markedly lower. Content knowledge showed no significant correlation with any technology-integrated domain (r = .11-.15), so subject-matter mastery does not carry over.
 
 Those three low domains correlated r = .81-.91 with each other, which plausibly means one capacity for teaching with these tools rather than three separate skills. Teach it as a shared foundation and you save two sessions.
 
@@ -112,7 +112,7 @@ If those conditions are yours, a better workshop will not fix them, and saying s
 
 ## Report artifacts at a delay
 
-The institutional scaffold worth aligning to is [[crompton-faculty-technology-integration-standards-2026|Crompton, Burke and Nickel (2026)]], whose [[design-based-research|design-based research]] across two macro cycles and 114 participants (faculty from 28 U.S. institutions and 11 countries, plus centers-for-teaching directors and accreditation coordinators) produced six standards spanning the whole academic role: Instructor, Coordinator, Leader, Researcher, Learner and Contributor. Existing frameworks and educator standards target [[k-12]] teachers or address only teaching, so a center that maps its offer onto these can be mapped onto appraisal and accreditation, which is also the argument that survives a budget review.
+The institutional scaffold worth aligning to is [[crompton-faculty-technology-integration-standards-2026|Crompton, Burke, and Nickel (2026)]], whose [[design-based-research|design-based research]] across two macro cycles and 114 participants (faculty from 28 U.S. institutions and 11 countries, plus centers-for-teaching directors and accreditation coordinators) produced six standards spanning the whole academic role: Instructor, Coordinator, Leader, Researcher, Learner and Contributor. Existing frameworks and educator standards target [[k-12]] teachers or address only teaching, so a center that maps its offer onto these can be mapped onto appraisal and accreditation, which is also the argument that survives a budget review.
 
 Then be careful how you evaluate, because most of this literature measures [[self-report-measures|self-reported]] impressions. Bi et al. measured self-reported readiness rather than enacted teaching, and its groups formed by voluntary sign-up rather than randomization, so the results are associations. [[ai-teaching-innovation-ai-tpack-2026|Bai and Hsieh]] is cross-sectional, self-selected, drawn from eight universities in one country, and measured every construct from the same respondents at one time. [[sutedjo-faculty-genai-tpack-21-2026|Sutedjo and colleagues]] cannot establish direction of causation, which matters because their strongest claim, that technological knowledge acts as a gateway, is what a cross-sectional design cannot settle. [[genai-pd-ai-pck-learning-gain-2026|Talebzadeh]] reports very large effects without randomization, follow-up or discipline-level breakdown, so *d* = 2.36 reads as short-term. [[laidlaw-genai-identity-crisis-faculty-2026|Laidlaw]] is autoethnographic, and [[ai-emotional-intelligence-teacher-development-2026|Aponte et al.]] state that their framework is conceptual.
 

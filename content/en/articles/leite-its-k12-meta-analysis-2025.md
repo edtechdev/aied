@@ -1,7 +1,7 @@
 ---
 title: "Do intelligent tutoring systems benefit K-12 students? A meta-analysis and evaluation of heterogeneity of treatment effects in the U.S."
 created: "2026-11-08T08:10:57-05:00"
-updated: "2026-11-08T08:22:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [literature review]
@@ -27,7 +27,7 @@ methods: [meta-analysis-systematic-review, rct]
 ethics: [equity-in-ai-education, differential-effects-across-learner-groups]
 ---
 
-> **Synthesis:** Leite, Zhang, Rana, Hao, Hatch, Kong and Kuang (2025) pooled 18 experimental studies, 77 effect sizes and 11 [[intelligent-tutoring|intelligent tutoring systems]] conducted in U.S. [[k-12|K-12]] schools, and found a modest but reliable positive effect on [[learning-gains|achievement]] — smaller than most earlier [[meta-analysis-systematic-review|meta-analyses]] because this review restricted itself to experimental designs in one national system. The headline contribution is not the average but the heterogeneity: effects were stable across elementary and middle school and across low-achieving, English-learner and low-income populations, yet fell by roughly half in studies that included **rural** schools and shrank to nothing in implementations lasting longer than six months. A MetaForest analysis ranked **worked-out examples** as the single most important moderator, with on-demand hints also significant while just-in-time hints were not — evidence for student-controlled support over system-triggered interruption. Only 8 of the 18 studies reported differential attrition at all, and just five met What Works Clearinghouse standards without reservations, so the authors read the corpus as a reporting problem as much as an evidence problem.
+> **Synthesis:** Leite, Zhang, Rana, Hao, Hatch, Kong, and Kuang (2025) pooled 18 experimental studies, 77 effect sizes and 11 [[intelligent-tutoring|intelligent tutoring systems]] conducted in U.S. [[k-12|K-12]] schools, and found a modest but reliable positive effect on [[learning-gains|achievement]] — smaller than most earlier [[meta-analysis-systematic-review|meta-analyses]] because this review restricted itself to experimental designs in one national system. The headline contribution is not the average but the heterogeneity: effects were stable across elementary and middle school and across low-achieving, English-learner and low-income populations, yet fell by roughly half in studies that included **rural** schools and shrank to nothing in implementations lasting longer than six months. A MetaForest analysis ranked **worked-out examples** as the single most important moderator, with on-demand hints also significant while just-in-time hints were not — evidence for student-controlled support over system-triggered interruption. Only 8 of the 18 studies reported differential attrition at all, and just five met What Works Clearinghouse standards without reservations, so the authors read the corpus as a reporting problem as much as an evidence problem.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "AI literacy facets in creative higher education: associations with learning performance and academic well-being"
 published: "2026-10-30"
 created: "2026-11-02T09:12:23-05:00"
-updated: "2026-11-02T10:15:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/liang-ai-literacy-facets-creative-higher-education-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1959457"
@@ -27,7 +27,7 @@ ethics: [ethics]
 methods: [quantitative-research]
 ---
 
-> **Synthesis:** Liang, Liu, Wang and Zhang (2026) treat [[ai-literacy|AI literacy]] as six functionally different facets — knowledge, awareness of affordances and limitations, operational ability, critical reflection, ethical awareness, and emotional adaptability — and ask which facet carries which outcome. In a cross-sectional survey of 475 design students across Europe, Asia, and Australia, analyzed with PLS-SEM, AI knowledge sits upstream of the other facets, while perceived [[learning-gains|learning performance]] runs through a "recognize–reflect–produce" chain of awareness, reflection, and tool use. The distinctive result concerns [[ethics|ethical awareness]]: it predicted [[well-being|academic well-being]] but not learning performance. For [[design-education|design education]], the study argues that [[creativity|creative]] studio work with [[generative-ai|generative AI]] needs reflective and ethical [[scaffolding|scaffolding]], not tool training alone. The authors read the split as evidence that ethics operates through normative clarity — authorship, fairness, bias, and disclosure — rather than as a direct performance lever, and they recommend knowledge-first sequencing, process documentation, and clearer AI-use norms for studio teaching.
+> **Synthesis:** Liang, Liu, Wang, and Zhang (2026) treat [[ai-literacy|AI literacy]] as six functionally different facets — knowledge, awareness of affordances and limitations, operational ability, critical reflection, ethical awareness, and emotional adaptability — and ask which facet carries which outcome. In a cross-sectional survey of 475 design students across Europe, Asia, and Australia, analyzed with PLS-SEM, AI knowledge sits upstream of the other facets, while perceived [[learning-gains|learning performance]] runs through a "recognize–reflect–produce" chain of awareness, reflection, and tool use. The distinctive result concerns [[ethics|ethical awareness]]: it predicted [[well-being|academic well-being]] but not learning performance. For [[design-education|design education]], the study argues that [[creativity|creative]] studio work with [[generative-ai|generative AI]] needs reflective and ethical [[scaffolding|scaffolding]], not tool training alone. The authors read the split as evidence that ethics operates through normative clarity — authorship, fairness, bias, and disclosure — rather than as a direct performance lever, and they recommend knowledge-first sequencing, process documentation, and clearer AI-use norms for studio teaching.
 
 ## Key Findings
 

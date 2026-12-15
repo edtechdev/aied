@@ -1,7 +1,7 @@
 ---
 title: "Toward a framework of “Synthetic Credentialism”: AI-Generated competence signals and the crisis of academic certification"
 created: "2026-11-18T05:23:03-05:00"
-updated: "2026-11-18T05:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [framework]
 research_method: [theoretical analysis]
@@ -25,7 +25,7 @@ ai_assist:
 source_depth: full text
 verified: [citation, numbers, links]
 ---
-> **Synthesis:** Meng, Zhang and Li (2026) name Synthetic Credentialism: the systemic condition in which AI-generated or AI-assisted academic outputs enable the acquisition of credentials that no longer reliably signal the competences they purport to certify. The move is analytic, not empirical. Instead of asking how to catch a student using a chatbot, the authors ask whether an institution can still attribute demonstrated performance to the person receiving the credential, and they treat [[academic-integrity|academic integrity]] enforcement as a symptom of that attribution problem rather than its solution. The framework has three dimensions — Signal Decoupling, Verification Collapse and Normative Ambiguity — assembled from signaling theory, institutional sociology and credentialism studies. It is a framework paper: no data, no sample, no instrument, no case series. Every empirical claim is borrowed or asserted, and the dimensions are offered as a research agenda, not a finding.
+> **Synthesis:** Meng, Zhang, and Li (2026) name Synthetic Credentialism: the systemic condition in which AI-generated or AI-assisted academic outputs enable the acquisition of credentials that no longer reliably signal the competences they purport to certify. The move is analytic, not empirical. Instead of asking how to catch a student using a chatbot, the authors ask whether an institution can still attribute demonstrated performance to the person receiving the credential, and they treat [[academic-integrity|academic integrity]] enforcement as a symptom of that attribution problem rather than its solution. The framework has three dimensions — Signal Decoupling, Verification Collapse and Normative Ambiguity — assembled from signaling theory, institutional sociology and credentialism studies. It is a framework paper: no data, no sample, no instrument, no case series. Every empirical claim is borrowed or asserted, and the dimensions are offered as a research agenda, not a finding.
 
 *This page summarizes a conceptual paper. It reports no new data: there is no methods section, sample, instrument or result, and every empirical claim in it is cited from other work or asserted.*
 

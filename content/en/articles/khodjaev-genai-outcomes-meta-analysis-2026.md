@@ -2,7 +2,7 @@
 title: "A meta-analysis of the effects of generative artificial intelligence on learning, cognitive, and linguistic outcomes"
 published: "2026-10-21"
 created: "2026-10-28T12:16:14-04:00"
-updated: "2026-10-28T12:16:14-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-education, interpreting-and-applying-aied-research]
 pedagogy: [learning-theories, transfer-of-learning]
@@ -26,7 +26,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Khodjaev, Masalimova, Chistyakov and Ay (2026) pooled 68 effect sizes from 58 studies in a three-level random-effects model and reported a large average advantage for [[generative-ai|generative AI]] over non-AI comparison conditions. The average is not the finding to take away. Effects varied enormously between studies, the range of plausible effects for a new study includes zero, three of seven moderators looked significant before correction for multiple comparisons and none survived it, and bias-correction methods pulled the estimate down to roughly a third of the headline figure. It establishes a positive average in a corpus that is short, higher-education and benchmarked against business-as-usual teaching, not the effect an instructor should expect.
+> **Synthesis:** Khodjaev, Masalimova, Chistyakov, and Ay (2026) pooled 68 effect sizes from 58 studies in a three-level random-effects model and reported a large average advantage for [[generative-ai|generative AI]] over non-AI comparison conditions. The average is not the finding to take away. Effects varied enormously between studies, the range of plausible effects for a new study includes zero, three of seven moderators looked significant before correction for multiple comparisons and none survived it, and bias-correction methods pulled the estimate down to roughly a third of the headline figure. It establishes a positive average in a corpus that is short, higher-education and benchmarked against business-as-usual teaching, not the effect an instructor should expect.
 
 ## Key Findings
 1. GenAI-supported instruction produced a large positive average across 68 effect sizes from 58 studies and 6,941 participants.

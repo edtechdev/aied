@@ -2,7 +2,7 @@
 title: "Designing for AI literacy: psychological mechanisms and self-determination"
 doi: "10.3389/fpsyg.2026.1937845"
 created: "2026-09-23T13:05:00-04:00"
-updated: "2026-09-23T13:05:00-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [self-determination-theory, motivation]
@@ -25,7 +25,7 @@ reviewed_by: [editor]
 
 ---
 
-> **Synthesis:** Yu, Lin and Chen (2026) ran a randomized 2 × 2 experiment with 320 university students to test how instructional approach (skills-based versus thinking-based) and task type (structured versus open-ended) shape [[ai-literacy|AI literacy]] performance, and whether autonomy, competence, and relatedness explain the effect. Performance was scored with an objective [[rubrics|rubric]] on an AIGC image-generation task, while autonomy, competence, and relatedness were measured by self-report after completion. Thinking-based instruction beat skills-based instruction under both task conditions, and by a wider margin on open-ended tasks. The structural model showed that the two design choices travel through different routes: instruction worked indirectly through autonomy and competence, while task openness worked mainly through autonomy. Competence was the strongest psychological predictor of performance, and relatedness had no independent effect. A configurational analysis found three separate routes to high performance, so the study argues for alignment between instructional emphasis, task openness, and the psychological needs a design actually supports, rather than one preferred method.
+> **Synthesis:** Yu, Lin, and Chen (2026) ran a randomized 2 × 2 experiment with 320 university students to test how instructional approach (skills-based versus thinking-based) and task type (structured versus open-ended) shape [[ai-literacy|AI literacy]] performance, and whether autonomy, competence, and relatedness explain the effect. Performance was scored with an objective [[rubrics|rubric]] on an AIGC image-generation task, while autonomy, competence, and relatedness were measured by self-report after completion. Thinking-based instruction beat skills-based instruction under both task conditions, and by a wider margin on open-ended tasks. The structural model showed that the two design choices travel through different routes: instruction worked indirectly through autonomy and competence, while task openness worked mainly through autonomy. Competence was the strongest psychological predictor of performance, and relatedness had no independent effect. A configurational analysis found three separate routes to high performance, so the study argues for alignment between instructional emphasis, task openness, and the psychological needs a design actually supports, rather than one preferred method.
 
 ## Key Findings
 

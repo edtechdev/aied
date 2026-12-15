@@ -1,7 +1,7 @@
 ---
 title: "LLM Role Configurations in Preservice Teacher Collaborative Inquiry: Differences in AI Literacy, Cognitive Load, and Discussion Dynamics"
 created: "2026-11-20T09:15:00-05:00"
-updated: "2026-11-20T09:15:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 pedagogy: [collaborative-learning, community-of-inquiry]
 technology: [llm, conversational-ai]
@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Xu, Lu and Yang (2026) ask a design question that most of the [[ai-literacy|AI literacy]] literature answers with presence or absence: given the same model, does the *role* it is assigned change what [[teacher-education|preservice teachers]] learn and how they talk? They ran a quasi-experiment with 210 third-year biological sciences majors in four intact classes at a [[higher-ed|university]] in western China, assigning each class to No-LLM, a General [[llm|LLM]] with no system prompt, a Supportive LLM prompted to supply perspectives and information, or a Challenging LLM prompted to raise counterarguments, all on DeepSeek-V3. AI literacy and cognitive load were self-reported before and after three 40-minute online discussions, and 6,164 chat messages were coded against the [[community-of-inquiry|Community of Inquiry]] framework and analyzed with [[network-analysis|Ordered Network Analysis]]. Supportive produced the highest adjusted AI literacy and the lowest mental load and effort, while Challenging produced the densest idea integration and facilitation at the highest cost in mental effort. The General condition, the everyday default, was weakest on nearly every measure and the only class whose AI ethics score fell.
+> **Synthesis:** Xu, Lu, and Yang (2026) ask a design question that most of the [[ai-literacy|AI literacy]] literature answers with presence or absence: given the same model, does the *role* it is assigned change what [[teacher-education|preservice teachers]] learn and how they talk? They ran a quasi-experiment with 210 third-year biological sciences majors in four intact classes at a [[higher-ed|university]] in western China, assigning each class to No-LLM, a General [[llm|LLM]] with no system prompt, a Supportive LLM prompted to supply perspectives and information, or a Challenging LLM prompted to raise counterarguments, all on DeepSeek-V3. AI literacy and cognitive load were self-reported before and after three 40-minute online discussions, and 6,164 chat messages were coded against the [[community-of-inquiry|Community of Inquiry]] framework and analyzed with [[network-analysis|Ordered Network Analysis]]. Supportive produced the highest adjusted AI literacy and the lowest mental load and effort, while Challenging produced the densest idea integration and facilitation at the highest cost in mental effort. The General condition, the everyday default, was weakest on nearly every measure and the only class whose AI ethics score fell.
 
 ## Key Findings
 

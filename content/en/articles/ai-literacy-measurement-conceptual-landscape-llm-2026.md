@@ -2,7 +2,7 @@
 title: "Clarifying the conceptual landscape in AI literacy measurement: A large language model based approach"
 doi: "10.31234/osf.io/hz4ak_v2"
 created: "2026-09-18T12:05:00-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 foundations: [ai-literacy]
 assessment: [assessment, educational-measurement, psychometrically-aware-ai, assessment-validity]
@@ -17,7 +17,7 @@ sources: ['raw/papers/ai-literacy-measurement-conceptual-landscape-llm-2026.md']
 confidence: high
 ---
 
-> **Synthesis:** He, Zhang, Wang and Ji make a problem every AI literacy researcher faces measurable: instruments carrying the same labels measure different things, and instruments with different labels measure the same thing. Rather than review the scales by hand, they embed 12 [[self-report-measures|self-report]] instruments, 55 unique constructs and 272 items into a shared semantic space using sentence embeddings, following Wulff and Mata's (2025) semantic-incommensurability method. A dense cognitive-technical core appears across all instruments while affective, motivational and collaborative constructs scatter thinly at the periphery, and a screening pass flags twelve candidate jangle pairs and two candidate jingle pairs. Their reference standard is that embeddings can only be trusted if they recover known psychometrics, and they do: model-implied internal consistency tracks reported Cronbach's alpha closely. The takeaway is a diagnostic, not a verdict: when choosing an [[ai-literacy|AI literacy]] measure, check whether its construct distinctions survive at item level; when building one, keep [[assessment-validity|content validity]] and label-to-item alignment explicit before collecting data.
+> **Synthesis:** He, Zhang, Wang, and Ji make a problem every AI literacy researcher faces measurable: instruments carrying the same labels measure different things, and instruments with different labels measure the same thing. Rather than review the scales by hand, they embed 12 [[self-report-measures|self-report]] instruments, 55 unique constructs and 272 items into a shared semantic space using sentence embeddings, following Wulff and Mata's (2025) semantic-incommensurability method. A dense cognitive-technical core appears across all instruments while affective, motivational and collaborative constructs scatter thinly at the periphery, and a screening pass flags twelve candidate jangle pairs and two candidate jingle pairs. Their reference standard is that embeddings can only be trusted if they recover known psychometrics, and they do: model-implied internal consistency tracks reported Cronbach's alpha closely. The takeaway is a diagnostic, not a verdict: when choosing an [[ai-literacy|AI literacy]] measure, check whether its construct distinctions survive at item level; when building one, keep [[assessment-validity|content validity]] and label-to-item alignment explicit before collecting data.
 
 ## Key Findings
 

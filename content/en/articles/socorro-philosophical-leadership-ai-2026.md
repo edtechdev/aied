@@ -1,7 +1,7 @@
 ---
 title: "Philosophical leadership in education: Rethinking pedagogy in an AI-driven world"
 created: "2026-11-13T07:21:57-05:00"
-updated: "2026-11-13T10:45:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: 2026-03-20
 doi: "10.1016/j.ssaho.2026.102699"
@@ -32,7 +32,7 @@ ai_assist:
 verified: [citation]
 ---
 
-> **Synthesis:** Socorro Márquez, Reyes Ortiz and Torrez Meruvia synthesize the literature on AI and education into a role claim: the educator facing AI is less a tool user than a [[philosophy-of-ai-in-education|philosophical leader]], and the role has three dimensions — ethical judgment about whether a use is worth making, [[pedagogy|pedagogical]] guidance that keeps the learner doing the thinking, and policy translation that turns [[governance|governance]] language into classroom rules. The argument is teleological rather than empirical: AI supplies content and speed but no ethical discernment, so the value of an AI-mediated activity depends on an educator who can say what it is for. Its contribution to practice is a three-phase lesson template and a case for building the role through coaching and mentoring, not one-off training.
+> **Synthesis:** Socorro Márquez, Reyes Ortiz, and Torrez Meruvia synthesize the literature on AI and education into a role claim: the educator facing AI is less a tool user than a [[philosophy-of-ai-in-education|philosophical leader]], and the role has three dimensions — ethical judgment about whether a use is worth making, [[pedagogy|pedagogical]] guidance that keeps the learner doing the thinking, and policy translation that turns [[governance|governance]] language into classroom rules. The argument is teleological rather than empirical: AI supplies content and speed but no ethical discernment, so the value of an AI-mediated activity depends on an educator who can say what it is for. Its contribution to practice is a three-phase lesson template and a case for building the role through coaching and mentoring, not one-off training.
 
 ## Key Findings
 

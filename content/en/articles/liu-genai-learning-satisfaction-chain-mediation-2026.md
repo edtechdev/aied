@@ -1,7 +1,7 @@
 ---
 title: "How generative artificial intelligence affects college students' learning satisfaction: an analysis based on the chain mediation model"
 created: "2026-12-02T12:30:00-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 published: "2026-11-26"
 authors: ["Ruidi Liu", "Yongqing Liu", "Yong Niu"]
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Liu, Liu and Niu surveyed 1,828 students at nine provincial [[undergraduate-education|undergraduate]] universities in Northeast China to test whether the link between GenAI adoption orientation and learning satisfaction runs through AI risk avoidance and self-regulated learning ability. The direct path was null; the total effect ran through three indirect paths, with the largest share through risk avoidance, then [[self-regulated-learning|self-regulated learning ability]], and a smaller serial chain through both. Because every construct was self-reported in a single cross-section, the ordering is theorized rather than observed: the data cannot show that adopting GenAI raises risk awareness, nor that risk awareness raises satisfaction.
+> **Synthesis:** Liu, Liu, and Niu surveyed 1,828 students at nine provincial [[undergraduate-education|undergraduate]] universities in Northeast China to test whether the link between GenAI adoption orientation and learning satisfaction runs through AI risk avoidance and self-regulated learning ability. The direct path was null; the total effect ran through three indirect paths, with the largest share through risk avoidance, then [[self-regulated-learning|self-regulated learning ability]], and a smaller serial chain through both. Because every construct was self-reported in a single cross-section, the ordering is theorized rather than observed: the data cannot show that adopting GenAI raises risk awareness, nor that risk awareness raises satisfaction.
 
 ## Key Findings
 

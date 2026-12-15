@@ -2,7 +2,7 @@
 title: "A metacognitive approach to learning and performance in human-AI interaction"
 published: "2026-10-30"
 created: "2026-11-03T04:09:19-05:00"
-updated: "2026-11-03T09:20:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 sources: ['raw/papers/fan-metacognitive-human-ai-interaction-2026.md']
 source_url: "https://doi.org/10.1038/s44271-026-00548-y"
@@ -24,7 +24,7 @@ technology: [generative-ai]
 ethics: [ai-sycophancy, trust-calibration, explainable-ai]
 ---
 
-> **Synthesis:** Fan, Yan, Molenaar, Greiff and Gašević argue that [[generative-ai|generative AI]] breaks an assumption that learning research has relied on: that better task performance is evidence of learning. Their SYNC model ("Synergetic Notion of Human-AI skills and Knowledge Construction") separates performance from durable learning into two axes, then asks where a learner sits and what would move them. The diagnostic distinction is between [[cognitive-offloading|cognitive offloading]], which remains under metacognitive control, and *metacognitive* offloading, in which learners hand over planning, monitoring, evaluation and judgment calibration themselves. The remedy they name — inside [[human-ai-collaboration|human–AI interaction]] designed for it — is metacognitive onloading: [[scaffolding|scaffolding]] that makes the learner, not the AI, responsible for goals, difficulty anticipation, monitoring and strategy judgment. Four quadrants follow — floundering, effortful learning, autopilot performance and synergetic mastery — and four autopilot-performance pitfalls each get a design response: desirable frictions for fluency, engineered dissent for [[ai-sycophancy|pandering]], balanced aid for coherence, and contextualized verification for transparency. The authors describe the framework as conceptual and untested, and note that no validated measures yet exist for its two central constructs.
+> **Synthesis:** Fan, Yan, Molenaar, Greiff, and Gašević argue that [[generative-ai|generative AI]] breaks an assumption that learning research has relied on: that better task performance is evidence of learning. Their SYNC model ("Synergetic Notion of Human-AI skills and Knowledge Construction") separates performance from durable learning into two axes, then asks where a learner sits and what would move them. The diagnostic distinction is between [[cognitive-offloading|cognitive offloading]], which remains under metacognitive control, and *metacognitive* offloading, in which learners hand over planning, monitoring, evaluation and judgment calibration themselves. The remedy they name — inside [[human-ai-collaboration|human–AI interaction]] designed for it — is metacognitive onloading: [[scaffolding|scaffolding]] that makes the learner, not the AI, responsible for goals, difficulty anticipation, monitoring and strategy judgment. Four quadrants follow — floundering, effortful learning, autopilot performance and synergetic mastery — and four autopilot-performance pitfalls each get a design response: desirable frictions for fluency, engineered dissent for [[ai-sycophancy|pandering]], balanced aid for coherence, and contextualized verification for transparency. The authors describe the framework as conceptual and untested, and note that no validated measures yet exist for its two central constructs.
 
 *This page summarizes a Perspective article. The paper reports no study and no original data; the figures and findings it cites belong to the studies in its reference list, and its quadrants and trajectories are explicitly hypothetical.*
 

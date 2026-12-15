@@ -1,7 +1,7 @@
 ---
 title: "Structured AI-tutoring for Computer Architecture Courses"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-12-15T15:30:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 authors: ["Cruz, A.", "Yatawara, A.", "Mishra, M.", "Wang, J."]
 published: "2026-09-30"
@@ -30,7 +30,7 @@ ai_assist:
 reviewed_by: [editor]
 evidence_context: educational
 ---
-> **Synthesis:** Cruz, Yatawara, Mishra and Wang (2026) describe a grant-supported deployment of instructor-authored [[conversational-ai|chatbot]] tutors across three sections of two [[undergraduate-education|undergraduate]] computer architecture courses at a Hispanic-Serving Institution, and report how students' attitudes toward the tutor moved across a semester. The design is the contribution: a system prompt fixes the tutor's persona, forces alternating turns in which the student must articulate reasoning, withholds direct answers, and withdraws [[scaffolding|support]] as the session proceeds, all built on Vygotsky's [[sociocultural-learning|Zone of Proximal Development]] and revised through the ADDIE [[learning-design|instructional design]] cycle. The evidence is thinner than the design: forty consenting students answered a ten-item attitudinal survey at the start, middle and end of the semester, and pooled ordinal logistic regressions show rising agreement that the tutor encouraged [[critical-thinking|critical thinking]] and independent [[problem-solving|problem solving]], and that its [[feedback|feedback]] matched the instructor's. But responses fell from 33 at the first timepoint to as few as 8 at the third, there was no comparison condition and no measure of learning, so the paper is best read as a [[worked-examples|worked example]] of [[teacher-ai-competency|instructor-mediated]] [[prompt-engineering|prompt design]] rather than as evidence that the tutor improved anything.
+> **Synthesis:** Cruz, Yatawara, Mishra, and Wang (2026) describe a grant-supported deployment of instructor-authored [[conversational-ai|chatbot]] tutors across three sections of two [[undergraduate-education|undergraduate]] computer architecture courses at a Hispanic-Serving Institution, and report how students' attitudes toward the tutor moved across a semester. The design is the contribution: a system prompt fixes the tutor's persona, forces alternating turns in which the student must articulate reasoning, withholds direct answers, and withdraws [[scaffolding|support]] as the session proceeds, all built on Vygotsky's [[sociocultural-learning|Zone of Proximal Development]] and revised through the ADDIE [[learning-design|instructional design]] cycle. The evidence is thinner than the design: forty consenting students answered a ten-item attitudinal survey at the start, middle and end of the semester, and pooled ordinal logistic regressions show rising agreement that the tutor encouraged [[critical-thinking|critical thinking]] and independent [[problem-solving|problem solving]], and that its [[feedback|feedback]] matched the instructor's. But responses fell from 33 at the first timepoint to as few as 8 at the third, there was no comparison condition and no measure of learning, so the paper is best read as a [[worked-examples|worked example]] of [[teacher-ai-competency|instructor-mediated]] [[prompt-engineering|prompt design]] rather than as evidence that the tutor improved anything.
 
 ## Key Findings
 

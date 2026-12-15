@@ -1,7 +1,7 @@
 ---
 title: Teaching
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-15T08:33:13-05:00"
+updated: "2026-12-15T17:05:00-05:00"
 type: concept
 foundations: [ai-literacy, educational-development, learning-design, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -117,7 +117,7 @@ So encouragement matters most where report use can still grow.
 
 - Lan and Chen (2026) propose judging teacher authorship by provenance: an agent counts as a teacher's twin only if its authority traces to one named teacher who retains responsibility, has translated judgment into an inspectable specification, and extends capacity without relocating authorship, whereas platform defaults yield a proxy, not a twin ([[lan-pedagogical-ai-agents-instructional-proxies-2026|Lan & Chen, 2026]]).
 
-**Delegation is standard-anchored.** [[farooq-standard-anchored-delegation-teachers-2026|Farooq, Khan and Raza (2026)]] interviewed 13 teachers in Punjab, Pakistan, and found they handed a task component to generative AI when an external standard — a textbook, syllabus or rubric — defined a correct output they could apply to the result; none accepted AI-drafted learning objectives. Having a standard was not always enough: several government-school teachers still declined AI marking when answer keys existed.
+**Delegation is standard-anchored.** [[farooq-standard-anchored-delegation-teachers-2026|Farooq, Khan, and Raza (2026)]] interviewed 13 teachers in Punjab, Pakistan, and found they handed a task component to generative AI when an external standard — a textbook, syllabus or rubric — defined a correct output they could apply to the result; none accepted AI-drafted learning objectives. Having a standard was not always enough: several government-school teachers still declined AI marking when answer keys existed.
 
 ### The orchestration metaphor
 
@@ -166,7 +166,7 @@ Two years of tracking 74 [[k-12|K-12]] teachers in one AI-focused professional l
 
 What a tool can generate becomes what the subject visibly is. Comparing generated and human-authored material across two tasks, [[tan-llm-homogenization-teaching-2026|Tan et al. (2026)]] find generated output collapses onto the modal routine of its training corpus — computation problems in math, correction-only comments in writing — and stays there after diversity prompting and [[llm-training-and-fine-tuning|post-training]]. Their argument about the profession follows from that distribution: as generated material fills curricula, the routines that are easiest to automate become more recognizable as teaching, while the judgment needed for more ambitious instruction has fewer occasions to be exercised, which is one concrete mechanism behind [[deskilling|deskilling]]. It also reframes the adaptation question above: the teacher work worth protecting is not the routine a model reproduces well but the decision to depart from it.
 
-- **Teachers do not arrive with one stance:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook and Han (2027)]] interviewed 30 teachers at one Australian university and found their orientations split roughly two-to-one toward teacher-focused uses of GenAI in assessment: securing it against misuse, saving preparation time, or avoiding it. Adoption advice that assumes a single willing stance addresses about a third of the room.
+- **Teachers do not arrive with one stance:** [[ellis-university-teacher-orientations-genai-2027|Ellis, Cook, and Han (2027)]] interviewed 30 teachers at one Australian university and found their orientations split roughly two-to-one toward teacher-focused uses of GenAI in assessment: securing it against misuse, saving preparation time, or avoiding it. Adoption advice that assumes a single willing stance addresses about a third of the room.
 
 A diagnostic can be built to expect the teacher to push back: ETQ-AI pairs each of its 50 misconception items with a dialogic layer carrying meta-analytic evidence, so the teacher's judgment rather than the AI's verdict settles the item ([[etq-ai-conversational-teacher-training-2026|Miranda & Calvani, 2026]]).
 
@@ -260,6 +260,6 @@ Epistemic authority in AI-assisted planning is negotiated episode by episode rat
 
 **"Teacher AI competence means learning the tools."** Tool fluency is the weakest predictor available. In [[ai-teaching-innovation-ai-tpack-2026|Bai and Hsieh's (2026)]] SEM of 898 Chinese university teachers, GenAI-supported teaching innovation depended *less* on isolated AI technological knowledge and *more* on pedagogically and disciplinarily embedded AI competence together with professional identity, both of which partially mediated the outcome. A workshop on features that does not touch pedagogy or disciplinary identity is aimed at the wrong variable — which is why [[laidlaw-genai-identity-crisis-faculty-2026|Laidlaw et al.]] frame faculty GenAI response as an identity question rather than a skills gap.
 
-**"Teachers are already co-designers of AI, so the transition is underway."** The aspiration is real; the description is not yet. [[wang-teacher-ai-co-design-review-2026|Wang, Liu and Islam's (2026)]] systematic review of teacher–AI co-design of learning tasks finds the co-designer stance **remains uneven**, with the dominant mode still AI as assistant or content generator. Reading that review as evidence of an accomplished shift would hide the gap between the teachers a page like this recommends and the teachers most institutions actually have.
+**"Teachers are already co-designers of AI, so the transition is underway."** The aspiration is real; the description is not yet. [[wang-teacher-ai-co-design-review-2026|Wang, Liu, and Islam's (2026)]] systematic review of teacher–AI co-design of learning tasks finds the co-designer stance **remains uneven**, with the dominant mode still AI as assistant or content generator. Reading that review as evidence of an accomplished shift would hide the gap between the teachers a page like this recommends and the teachers most institutions actually have.
 
 **"How a teacher delegates to a chatbot barely matters, since the model does the work."** The delegation pattern is the intervention. In children's STEAM arts lesson planning, [[luo-tahir-chatgpt-steam-lesson-planning-2026|Luo and Tahir (2025)]] found experimentally that filling content gaps in a *self-outlined* lesson preserved teacher design autonomy while still raising expert-rated plan quality (median 20.5 vs 17.6, p = .002, large effect), outperforming the alternative of letting the model supply the outline. Same model, same task, different division of labor, materially different result.

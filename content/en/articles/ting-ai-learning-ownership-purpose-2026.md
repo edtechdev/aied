@@ -2,7 +2,7 @@
 title: "\"What Am I Really Doing with My Own Brain?\": College students on learning, ownership, and AI"
 doi: "10.3390/jintelligence14110273"
 created: "2026-11-02T03:05:00-05:00"
-updated: "2026-11-02T03:05:00-05:00"
+updated: "2026-12-15T17:06:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [interviews, thematic analysis]
@@ -23,7 +23,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Ting, Liang, Tankersley, Lindgren, Ingram, Dallavalle, Lund and Liang interviewed 14 undergraduates at a Northeastern liberal arts college in summer 2025 about where they draw the line between using [[generative-ai|generative AI]] to support their thinking and letting it replace thinking they believe they should still be doing themselves. The line turned out not to be about use versus avoidance: students accepted AI for organizing, translating, summarizing, generating practice material and giving [[feedback|feedback]], and drew it instead at having the tool produce work they felt they had not done. Their reasons for holding that line were heterogeneous — developing [[transfer-of-learning|skills]], thinking independently, [[evaluative-judgment|judgment]] they could trust without the tool, [[learner-identity|ownership and pride]], and moral concern — and the authors argue these reasons should not be collapsed into one motive. [[self-determination-theory|Purpose]] entered fewer decisions than expected: some students connected an AI choice to a purpose or future professional identity, while others with a clear purpose made no such connection. What students valued most consistently was staying the one directing and judging the work — a distinction the paper aligns with dependent versus autonomous [[cognitive-offloading|offloading]] — but deadlines, workload, grades and peer comparison regularly overrode it.
+> **Synthesis:** Ting, Liang, Tankersley, Lindgren, Ingram, Dallavalle, Lund, and Liang interviewed 14 undergraduates at a Northeastern liberal arts college in summer 2025 about where they draw the line between using [[generative-ai|generative AI]] to support their thinking and letting it replace thinking they believe they should still be doing themselves. The line turned out not to be about use versus avoidance: students accepted AI for organizing, translating, summarizing, generating practice material and giving [[feedback|feedback]], and drew it instead at having the tool produce work they felt they had not done. Their reasons for holding that line were heterogeneous — developing [[transfer-of-learning|skills]], thinking independently, [[evaluative-judgment|judgment]] they could trust without the tool, [[learner-identity|ownership and pride]], and moral concern — and the authors argue these reasons should not be collapsed into one motive. [[self-determination-theory|Purpose]] entered fewer decisions than expected: some students connected an AI choice to a purpose or future professional identity, while others with a clear purpose made no such connection. What students valued most consistently was staying the one directing and judging the work — a distinction the paper aligns with dependent versus autonomous [[cognitive-offloading|offloading]] — but deadlines, workload, grades and peer comparison regularly overrode it.
 
 ## Key Findings
 
