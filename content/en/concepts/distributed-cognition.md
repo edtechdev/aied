@@ -1,14 +1,14 @@
 ---
 title: Distributed Cognition
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-15T07:57:47-05:00"
+updated: "2026-12-15T13:09:30-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
-connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026]
+connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026, grechkosei-cognitive-offloading-llms-2027]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -45,6 +45,8 @@ Generative and interactive AI systems redistribute cognitive work in ways earlie
 - **Transactive memory gives the distribution a measured mechanism.** Among 891 [[higher-ed|college students]] in the United States and Türkiye, neither self-appraised thinking ability nor confidence in the AI partnership predicted [[critical-thinking|critical thinking]] directly. Both worked through accumulated GenAI experience, which mattered only via specialization and coordination of labor (b = 0.636) and reflective transformation of output (b = 0.367) ([[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun & Toker, 2026]]). Those two mediators then predicted critical thinking (b = 0.230 and 0.175) with no direct path left, so what a human-AI system thinks with is the arrangement of the work, not the amount of use.
 
 - **Extended cognition as a design choice, not a tool property.** [[rivera-novoa-genai-extended-cognition-2026|Rivera-Novoa and Duarte Arias (2026)]] argue that generative AI is substitutive by default because it performs the cognitive task, but the same system becomes complementary when it critiques a draft or supplies [[feedback|feedback]] the learner must evaluate. Their extended-mind frame makes the unit of analysis the artifact plus its use, which is the normative version of the distribution question.
+
+**LLMs as a limiting case of the extended mind.** Grechkosei (2027) argues that LLMs meet the availability, access and endorsement conditions of an extended cognitive resource but diverge from Clark and Chalmers's notebook: their content is generated at query time rather than endorsed in advance, and they may perform the inferential step themselves ([[grechkosei-cognitive-offloading-llms-2027|Grechkosei (2027)]]). Whether that makes LLMs a qualitative break or one more coupled resource remains an interpretive question; the paper treats replacement uses, where the task is handed over, as the sharper test of the user's own reasoning.
 
 ## Distributed cognition and related perspectives
 
