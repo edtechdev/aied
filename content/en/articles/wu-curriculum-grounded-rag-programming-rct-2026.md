@@ -1,7 +1,7 @@
 ---
 title: "Curriculum-grounded retrieval-augmented generation in programming education: Response quality, student perceptions, and performance in a randomized controlled trial"
 created: "2026-12-02T07:33:00-05:00"
-updated: "2026-12-02T07:33:00-05:00"
+updated: "2026-12-15T13:38:30-05:00"
 type: article
 authors: ["Wu, T.-T.", "Lee, H.-Y."]
 published: "2026"
@@ -15,6 +15,7 @@ evidence_context: educational
 research_method: [experiment]
 page_kind: [synthesis]
 level: [higher ed]
+discipline: [cs education]
 audience: [researchers, curriculum designers, educational technology developers, instructors]
 foundations: [curriculum-design, cognitive-offloading]
 pedagogy: [prior-knowledge, student-ai-interaction]
@@ -29,9 +30,13 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Wu and Lee randomized 106 first-year undergraduates in an introductory Python course at a Taiwanese public [[higher-ed|university]], 53 to a curriculum-grounded [[conversational-ai|chatbot]] and 53 to a standard [[llm|large language model]] chatbot sharing model, messaging interface and [[pedagogy|pedagogical]] prompt. The treatment bundled five features — retrieval over course materials, source citation, curricular constraints, a structured response format, and uncertainty signaling — so the trial estimates the bundle, not any part of it. Across 120 sampled query-response pairs, out-of-scope constructs fell from 38% to 7% of those presented, expert-rated [[curriculum-design|curriculum alignment]] rose from 2.73 to 4.42, and grounded students submitted projects 6.14 h sooner and passed 82.68% of tests against 71.35%.
+> **Synthesis:** Wu and Lee randomized first-year undergraduates in an introductory [[cs-education|Python course]] at a Taiwanese public [[higher-ed|university]] to a curriculum-grounded [[conversational-ai|chatbot]] or a standard [[llm|large language model]] chatbot that shared the model, messaging interface and [[pedagogy|pedagogical]] prompt. The treatment bundled retrieval over course materials, source citation, curricular constraints, a structured response format and uncertainty signaling, so the trial estimates the bundle rather than any one feature. On sampled query-response pairs, out-of-scope constructs fell from 38% to 7% and expert-rated [[curriculum-design|curriculum alignment]] rose; grounded students also submitted projects sooner and passed more tests. The study shows what grounding a course chatbot can buy when the alternative is an equally fluent general model, though the authors attribute no gain to a single feature.
 
 Most work on [[rag|retrieval-augmented generation]] treats retrieval as a remedy for [[hallucination-risk|hallucination]]: the model states something false, and evidence corrects it. Wu and Lee name a second failure. A response can be entirely accurate and still be unusable by a beginner, because it introduces functions, modules and solution strategies the course has not taught. They call this response dispersion — constructs or approaches beyond the curriculum covered at the time of the query, regardless of factual correctness — and measure it as the proportion of distinct constructs that fall outside the materials available through that week. That reframes what an evaluation must check, and sets the trial's limit.
 

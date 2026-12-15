@@ -83,6 +83,11 @@ Frontmatter, then the `> **Synthesis:**` blockquote, then these headings with th
   string, so `## What the sequence adds, and what it does not` in place of `## What this means for
   practice` fails as `missing section: What this means for practice` while the section exists and
   reads correctly. Put the framing in the prose under the canonical heading.
+- **Do not start a prose H2 with `What this means for…`.** `audit-article-sections.py` treats any
+  heading beginning that way as an older practice-type heading and reports a cleanup note even when
+  the canonical `## What this means for practice` is also present. Title prose sections by their topic
+  (`The educational picture for secondary schools and families`, `What the design can and cannot tell
+  us`) and reserve `What this means for` for the canonical practice section.
 - No H1 in the body (the title lives in frontmatter), no wikilinks inside headings, one blank line
   between bullet items and around blockquotes.
 - Body budget is 750-2,000 words, frontmatter end to `## Citation`; the breakdown lives in
@@ -107,6 +112,15 @@ Frontmatter, then the `> **Synthesis:**` blockquote, then these headings with th
   finished TOPICAL screen still fails `check-concept-screen.py` on `1 concept candidate(s) with no
   recorded decision`. Screen the methods and level facets too, and dismiss them with a design-level
   reason (the method the page already documents versus what this study adds), not a topical one.
+- **`evidence_context` records where the evidence was collected, not what the page is about.**
+  Every new article must carry one: `educational` for a study of educational populations, activities,
+  settings or learning outcomes; `non_educational` for evidence from another setting or a technical
+  evaluation whose classroom implications are extrapolated; `mixed` when the paper contains both
+  educational and non-educational investigations. A conceptual or theoretical paper with no data uses
+  `non_educational` when its argument is about general cognition or work and only its implications are
+  educational; a conceptual paper whose subject is an educational institution, process or policy can
+  use `educational`. `check-evidence-context.py` fails an omission on a new page (and rejects the field
+  on concept, FAQ and resource pages).
 
 ## The check order that catches both, before the commit
 

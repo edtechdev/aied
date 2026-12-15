@@ -40,10 +40,13 @@ adjective "psychological".
 
 ## The facet blind spot
 
-The `discipline:` enum in `src/content.config.ts` has no value for psychology or social science, so a
-study of psychology students is filed under whatever it actually studies — `writing education`,
-`learning sciences`, `assessment`. Never answer a discipline-coverage question by filtering the
-`discipline:` facet, and never conclude a discipline is absent because its facade has no value.
+The `discipline:` enum in `src/content.config.ts` now includes psychology education and the other
+discipline pages, but articles frequently omit the field or name only a broad subject, so a study of
+a psychology course may be filed under `writing education` or `learning sciences` instead. Never
+conclude a discipline page was considered because the facet is absent or because the gate passed:
+the screen gate can only see `discipline:` values and inline links. Grep the article for the
+discipline's own course, population or training language and check the concept-screen entry; when
+the page was omitted, add the field and screen the page.
 
 ## Course-level versus sampled
 

@@ -1,7 +1,7 @@
 ---
 title: "Lesson Study for Generative AI Integration Indonesia : Effects on Teachers' Artificial Intelligence Literacy, Instructional Innovation, and Professional Self-Efficacy"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T13:43:00-05:00"
 type: article
 authors: ["Suryanto, H.", "Zaman, A. Q.", "Juwariah, S."]
 published: "2026"
@@ -14,6 +14,7 @@ assessment: [self-report-measures]
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-efficacy, collaborative-learning]
 level: [primary education, secondary]
+discipline: [teacher education]
 audience: [researchers, instructors, administrators]
 research_method: [survey]
 page_kind: [evaluation]

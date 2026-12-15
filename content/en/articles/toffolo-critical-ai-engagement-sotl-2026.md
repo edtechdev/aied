@@ -1,7 +1,7 @@
 ---
 title: "Designing for Critical AI Engagement: A Scholarship of Teaching and Learning Study of Generative AI Integration in Higher Education"
 created: "2026-12-15T13:19:58-05:00"
-updated: "2026-12-15T13:19:58-05:00"
+updated: "2026-12-15T13:32:59-05:00"
 published: "2026-12-14"
 type: article
 evidence_context: educational
@@ -16,6 +16,7 @@ page_kind: [evaluation]
 research_method: [quasi-experiment, thematic analysis]
 audience: [instructors, curriculum designers, assessment designers, researchers]
 level: [higher ed, undergraduate]
+discipline: [psychology education]
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [self-regulated-learning, scaffolding]
 technology: [generative-ai, llm]
@@ -26,9 +27,13 @@ ai_assist:
     role: drafting
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Toffolo, Vaassens and Hargis (2026) redesigned two writing assignments in an eight-week third-year psychology course so students evaluate and verify [[generative-ai|GenAI]] output rather than avoiding it. In a concurrent [[mixed-methods-research|mixed-methods]] pre–post study of 51 students, self-reported [[ai-literacy|GenAI literacy]] rose after the assignments, with a large gain on [[critical-thinking|critical evaluation]]; a smaller qualitative sample of 61 reflections emphasized source verification, intentional assistive use and risks to cognitive skills. The study is built on [[self-regulated-learning|self-regulated learning]] and [[scaffolding|scaffolding]]: students compare AI-generated text with course literature, check sources and reflect on their process. Because there was no control group and outcomes rely on a self-report scale adapted from ChatGPT to GenAI, the gains are associations with the assignments rather than evidence of durable critical thinking, and the authors frame the design as promising rather than proven.
+> **Synthesis:** Toffolo, Vaassens and Hargis (2026) redesigned two writing assignments in an eight-week third-year [[psychology-education|psychology course]] so students evaluate and verify [[generative-ai|GenAI]] output rather than avoiding it. In a concurrent [[mixed-methods-research|mixed-methods]] pre–post study of 51 students, self-reported [[ai-literacy|GenAI literacy]] rose after the assignments, with a large gain on [[critical-thinking|critical evaluation]]; a smaller qualitative sample of 61 reflections emphasized source verification, intentional assistive use and risks to cognitive skills. The study is built on [[self-regulated-learning|self-regulated learning]] and [[scaffolding|scaffolding]]: students compare AI-generated text with course literature, check sources and reflect on their process. Because there was no control group and outcomes rely on a self-report scale adapted from ChatGPT to GenAI, the gains are associations with the assignments rather than evidence of durable critical thinking, and the authors frame the design as promising rather than proven.
 
 ## Key Findings
 
