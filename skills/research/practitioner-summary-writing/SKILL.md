@@ -17,16 +17,31 @@ Applies whenever a source is turned into a page or briefing someone reads to dec
 article pages, digest entries, answer write-ups. Heading strings and facet enums belong to
 `wiki-article-page-skeleton`; this skill covers what makes the prose usable.
 
-## The opening sentence names the authors
+## What the page is for
 
-A synthesis starts by saying who did the study: "Beauchamp, Walkington, and Pruitt-Britton
-watched...", "Cervera (2026) asks...", "Tan and colleagues find...". This is the reader's
-first handle on whose claim it is, and the one fact that identifies the page. A synthesis
-that opens "In an asynchronous statistics course..." has buried it. Take the names from
-the Citation's author list: both surnames for two authors, first author + "and colleagues"
-for three or more. Never open with "the authors" or an impersonal finding alone.
-`tooling/scripts/check-article-style.py --changed` fails a page whose first sentence names
-none of the citation's authors.
+The reader is an educational practitioner — a teacher, instructional designer, principal, or
+district leader — trying to decide how AI can help or hurt student learning and under what
+conditions. It is not an encyclopedia entry, not a Wikipedia article, not a blog post or a
+marketing page. Every section should move toward "what does this mean for a classroom or
+program, and when does it hold?" Detail that does not change a decision (sample sizes, model
+specs, dozens of coefficients, study counts) is archive material, not page material.
+
+Rewrite from the source itself — the PDF, or the `raw/papers/` extraction, read again — not
+from the previous draft. The earlier page may be wrong; the source is the authority.
+
+## Open with the authors in APA style
+
+A synthesis begins with the study's authors in APA in-text form — surnames only, year close
+where it reads naturally:
+
+- two authors: "Campos and Singleton (2026) fielded...";
+- three or more: "Campos et al. (2026) link..." or "Kaya and colleagues (2026) find...";
+- one author: "Cervera (2026) asks...".
+
+Never given names ("Christopher Campos, Eric Chyn, Ryan Lee and John Singleton" is a
+bibliography, not a sentence), never "the authors" alone, never an impersonal finding with no
+attribution. `check-article-style.py --changed` fails a page whose first sentence names none
+of the citation's authors.
 
 ## The five failures that pass every gate
 
@@ -56,33 +71,43 @@ five defects ship green:
 4. **Length as padding.** Target 750-1,000 words of body; 1,400+ reads as padding even when every
    section is on-topic. Supporting detail belongs on the concept pages the article feeds, not in the
    article.
-5. **A number dump that passes the plain-language gate.** A Synthesis and Key Findings block can
-   carry no β, d, p, CI or M/SD and still be a table flattened into prose: "5.35 points on the
-   60-point AI literacy scale, 10.235 on the physics scale... 47.62% of moves... 99.4% in one
-   study". The gate regex reads symbols, not density, so this ships green.
+5. **Numbers a practitioner cannot use.** A Synthesis and Key Findings block can carry no β, d,
+   p, CI or M/SD and still be a results table flattened into prose: "5.35 points on the 60-point
+   AI literacy scale, 10.235 on the physics scale, 47.62% of moves, 99.4% in one study". The gate
+   regex reads symbols, not usefulness. The test for each number is not "is it in the paper?" but
+   "does a teacher, coach or dean do something differently because of it?" Most study numbers fail
+   that test: sample sizes, response rates, number of states or studies, standard deviations,
+   percentage points, subscale means, internal-consistency coefficients, exact percentages that
+   only mean "most". Those belong in `raw/papers/<slug>.md` or at most one crowded sentence in the
+   body; they are not the summary.
 
-   Numeric budget for an article page (corpus median body density is ~3 per 100 words):
-   - **Synthesis (150-220 words):** at most about three numbers, and only where the scale is
-     the point (e.g. sample size, one headline effect). A synthesis with ten numbers has turned
-     into a results table; the gate fails above 8 and warns above 4.
-   - **Key Findings (5-7 items of 25-35 words):** each item is one claim in words; at most one or
-     two numbers that decide it. Median is 2 numbers per item across the corpus; the gate fails
-     an average above 4.0 and warns above 2.5.
-   - **Body prose:** about 3 numbers per 100 words, with at most one dense results paragraph per
-     section. The gate fails above 8 per 100 words and warns above 6.
-   - **Where the numbers belong:** standard deviations, test statistics, p-values, confidence
-     intervals and effect sizes go in the prose section that reports that comparison and in
-     Limitations — never the Synthesis, Key Findings, or a practice bullet. If a number does not
-     change what a reader concludes or does, cut it; the full detail stays in `raw/papers/`.
-   - `tooling/scripts/check-article-style.py --changed` enforces all of the above.
+   Practitioner-first budget (corpus median body density is ~3 per 100 words):
+   - **Synthesis (150-220 words):** one or two numbers at most, only when the number itself is
+     the finding ("a few dollars per student", "only in middle schools"). If a number needs a unit
+     the reader must decode, cut it or translate it into words ("modest gains").
+   - **Key Findings (5-7 items of 25-35 words):** at most one number per item, usually zero.
+     State what changed for students or teachers in plain terms: "Test scores rose modestly,
+     mostly in middle school."
+   - **Body prose:** most paragraphs carry no numbers; a results paragraph may carry a few where
+     the comparison genuinely needs them, in the section that reports that comparison. The gate
+     warns above 6 per 100 words and fails above 8; do not write to the cap.
+   - **Where the rest goes:** coefficients, test statistics, p-values, confidence intervals,
+     effect sizes and sample details go in Limitations or the raw source — never the Synthesis,
+     Key Findings or a practice bullet.
+   - `tooling/scripts/check-article-style.py --changed` enforces the opening sentence, the
+     citation link and an upper bound on density (synthesis >8, Key Findings average >4.0, body
+     >8 per 100 words fails; half those values warn). It cannot see whether a number is useful;
+     that judgement is yours, and the default should be to cut.
 
 ## Order that produces this shape
 
-1. Read the source's own title, then paste it into `title:` and the citation before writing anything.
-   Open the synthesis with the authors' names in its first sentence.
-2. Draft Key Findings first, from the abstract and results, in plain language. If a finding cannot be
-   stated without a statistic, it is not yet understood well enough to summarize. Keep one or two
-   numbers per item at most.
+1. Read the source PDF (or the `raw/papers/` extraction) itself, not only the abstract or the old
+   draft. Paste the source's own title into `title:` and the citation before writing anything. Open
+   the synthesis in APA style — `Campos et al. (2026) ...` or `Campos and Singleton (2026) ...` —
+   surnames only, never given names.
+2. Draft Key Findings first from the source's results, in plain language. If a finding cannot be
+   stated without a statistic, it is not yet understood well enough to summarize. One number per
+   item at most, usually none.
 3. Write 3-4 body sections: what was tested, how, what the numbers showed, what they do not show. This
    is where coefficients, sample sizes and effect sizes go.
 4. Write practice bullets by asking "who acts on this?" per finding, one audience label each.

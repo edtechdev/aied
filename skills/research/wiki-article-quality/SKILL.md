@@ -150,7 +150,7 @@ If the raw record has no title, use the first `[..](https://…)` text in `## Ci
 
 Every `content/en/articles/<slug>.md` body follows this order:
 
-1. `> **Synthesis:**` blockquote (the summary a reader sees first), **opening sentence names the authors** — "Beauchamp, Walkington, and Pruitt-Britton watched...", "Tan and colleagues find..." — and carrying only a few numbers
+1. `> **Synthesis:**` blockquote (the summary a reader sees first), **opening sentence names the authors APA in-text style** — "Campos et al. (2026) ...", "Campos and Singleton (2026) ...", "Cervera (2026) ..." — surnames only, never given names, and carrying only one or two numbers
 2. `## Key Findings` — contiguous numbered list, 5-7 items
 3. 3-4 `##` prose sections
 4. `## What this means for practice`
@@ -258,10 +258,7 @@ which any shape gate saw:
 - **Limitations were written as prose paragraphs** rather than the required 2-6 bullets (29 pages in
   one batch; the section audit only reports this as a cleanup item, so it passed silent).
 
-**Fix pattern.** Rewrite the synthesis to open with the authors' names and state the finding in
-words; keep at most a handful of numbers. Rewrite Key Findings as 5-7 claims of 25-35 words with at
-most one or two numbers each; move the full statistics to the prose section that reports the
-comparison, or cut them (the raw source keeps everything). Wrap the citation title in
+**Fix pattern.** Rewrite the synthesis to open with the authors in APA in-text style (surnames only: "Campos et al. (2026) ...") and state the finding in words; keep at most a handful of numbers, each one a practitioner can act on. Rewrite Key Findings as 5-7 claims of 25-35 words with at most one number each; move the full statistics to the prose section that reports the comparison, or cut them (the raw source keeps everything). Wrap the citation title in
 `[*Title*](url)` and drop any trailing duplicate DOI. Convert prose Limitations to bullets.
 
 **Gate.** `python3 tooling/scripts/check-article-style.py --changed` (also in `run-gates.py`) fails:
@@ -277,7 +274,9 @@ or a practice bullet. See `practitioner-summary-writing`.
 
 This is also why the ingest cron must load `practitioner-summary-writing` and
 `wiki-article-page-skeleton` alongside `wiki-article-quality`: the first two carry the prose rules
-(author opening, numeric budget, audience labels) that the shape skill only references.
+(author opening, numeric budget, audience labels) that the shape skill only references. For a
+whole date-window review (not one page), the full check list and commands live in
+`wiki-recent-article-audit`.
 
 ## Trimming an over-budget page (procedure that works)
 
@@ -335,13 +334,15 @@ saved sources with unrelated articles, and half of them could not be recovered. 
   with a robot check. Do not fight it: record the page in `AIED-BACKLOG.md` so the PDF can be supplied, and leave a
   marker in the source file rather than a wrong paper.
 
-### The section set is fixed — copy it, never compose it
+### The section set that is actually enforced
 
-`audit-article-sections.py` requires an article page to carry **`## Key Findings`**,
-**`## Method and Evidence`**, **`## What this means for practice`**, **`## Limitations`** and
-**`## Citation`** (Citation last). These names are not a style preference: the section audit
-fails the page on any of them missing, and it fails on the *missing* one while staying silent
-about an extra heading that reads plausibly. A brief to a writer that invents a heading —
-"What this means for practice" became "Why It Matters for Educators" once — produces a page that
-passes every other gate and then fails the audit alone. Copy the five names from this skill or
-from an existing page; when a brief has to name them, paste them rather than paraphrasing.
+`audit-article-sections.py` requires an article page to carry **`## What this means for practice`**
+and **`## Limitations`**, each once, with practice immediately before Limitations and
+**`## Citation`** last; practice 3-5 bullets, Limitations 2-6. It does NOT require a
+`## Method and Evidence` heading, does not count Key Findings and does not care whether they are
+numbered — the contract's `## Key Findings` (5-7 contiguous numbered claims) is checked by the
+shape probe in `wiki-recent-article-audit`, and the body sections are 3-4 free-titled prose
+sections. Do not add a heading to satisfy a gate that is not there. The two fixed heading strings
+are not a style preference: a brief that renames one ("What this means for practice" became "Why
+It Matters for Educators" once) produces a page that passes every other gate and fails the audit
+alone, so copy them verbatim from this skill or from an existing page.

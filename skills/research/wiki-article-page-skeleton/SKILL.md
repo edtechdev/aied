@@ -31,10 +31,11 @@ coefficients. Each of those shipped and had to be rewritten:
   `## Citation` line. A page titled "Note-taking beat an LLM on reading comprehension" when the paper
   is "Effects of LLM use and note-taking on reading comprehension and memory" breaks the one link
   between the page and the thing it summarizes.
-- **The synthesis opens by naming the authors.** Its first sentence says who did the study —
-  `Beauchamp, Walkington, and Pruitt-Britton watched...`, `Cervera (2026) asks...`,
-  `Tan and colleagues find...`. A page that opens "In an asynchronous statistics course..." has no
-  attribution in the one paragraph most readers read. `check-article-style.py --changed` fails it.
+- **The synthesis opens by naming the authors in APA style.** Its first sentence says who did the
+  study with surnames and a year — `Campos et al. (2026) present...`, `Cervera (2026) asks...`,
+  `Campos and Singleton (2026) fielded...` — never given names. A page that opens "In an
+  asynchronous statistics course..." has no attribution in the one paragraph most readers read.
+  `check-article-style.py --changed` fails it.
 - **A summary is not a table flattened into prose.** Synthesis ~3 numbers; each Key Findings item
   1-2 numbers (average under 2.5); body ~3 numbers per 100 words. `check-article-style.py` warns
   above 4 synthesis numbers / 2.5 per finding / 6 per 100 words and fails above 8 / 4.0 / 8.

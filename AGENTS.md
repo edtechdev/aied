@@ -17,10 +17,11 @@
    "the knowledge base". `tooling/scripts/check-self-reference.py` enforces it.
 6. **`created` cannot postdate the commit that added the page.** The journal sorts on it.
    `tooling/scripts/check-created-dates.py` enforces it; use the adding commit's time when unsure.
-7. **The synthesis opens by naming the authors.** Its first sentence names who did the study —
-   `Beauchamp, Walkington, and Pruitt-Britton watched...`, `Cervera (2026) asks...`,
-   `Tan and colleagues find...` — not "the authors", not an impersonal finding alone.
-   `tooling/scripts/check-article-style.py --changed` enforces it.
+7. **The synthesis opens with the authors in APA in-text style.** Its first sentence names who
+   did the study with surnames and a year — `Campos et al. (2026) ...`, `Cervera (2026) asks...`,
+   `Campos and Singleton (2026) fielded...` — never given names, never "the authors" alone, never
+   an impersonal finding with no attribution. `tooling/scripts/check-article-style.py --changed`
+   enforces it.
 8. **The citation hyperlinks the title to the source.** No bare DOI or URL printed after the venue;
    wrap the title: `[*Title*](url)`. If the source has no public landing page, say so in the venue
    line instead of leaving a loose link. `check-article-style.py` fails an unlinked URL.
