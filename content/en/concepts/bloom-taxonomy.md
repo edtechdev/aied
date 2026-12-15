@@ -1,7 +1,7 @@
 ---
 title: Bloom's Taxonomy
 created: "2026-11-21T04:00:00-05:00"
-updated: "2026-11-26T03:25:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 research_method: [literature review]
 confidence: high
@@ -20,21 +20,27 @@ ai_assist:
     role: revision
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [learning-theories, critical-thinking, metacognition, icap-framework, tpack, mastery-learning, scaffolding, inquiry-based-learning, automated-question-generation, automated-assessment, educational-measurement, assessment-validity, formative-assessment, generative-ai, llm, machine-learning, cognitive-offloading, higher-ed, k-12, curriculum-design]
 connected_articles: [austin-bloom-taxonomy-generative-ai-2026, bloom-classifier-ai-assisted-questions-2026, bloom-taxonomy-llm-item-classification-2026, cross-dataset-bloom-question-classification, bloom-aligned-educational-control-llms, llm-educational-question-cognitive-depth, stewart-tag-question-categorization-competency-2026, luo-ibl-patterns-llm-bloom-2026, student-llm-use-ai-question-difficulty-data-science-2026, student-cognitive-offloading-ai-higher-ed-2026]
 
 ---
 
-> **Synthesis:** Bloom's Taxonomy is doing two different jobs in [[ai-education|AI in education]], and conflating them causes most of the field's arguments about it. As a **classification instrument** it codes the cognitive level of items and of machine output, and a growing body of work shows those codes are fragile: classifiers trained on human-curated item banks collapse on AI-generated questions, intended levels explain almost none of an item's empirical difficulty, and AI-vs-faculty agreement is at best moderate. As a **design and sequencing framework** it orders cognitive demand, and here [[generative-ai|generative AI]] has prompted a revision rather than a retirement — artifact-first recursion, inverted orders and frameworks that measure whether assistance scaffolds or shortcuts. The taxonomy is better treated as a shared vocabulary whose labels need validating than as a ladder whose rungs predict learning.
+> **Bloom's Taxonomy** — a classification of educational objectives arranged by the kind of thinking they require, from remembering facts through creating original work. Educators use it to describe cognitive demand and to sequence learning tasks and assessments.
+
+> **Synthesis:** Bloom's Taxonomy is doing two different jobs in [[ai-education|AI in education]], and conflating them causes most of the field's arguments about it. As a **classification instrument** it codes the cognitive level of items and of machine output, and a growing body of work shows those codes are fragile: classifiers trained on human-curated item banks collapse on [[automated-question-generation|AI-generated questions]], intended levels explain almost none of an item's empirical difficulty, and AI-vs-faculty agreement is at best moderate. As a **design and sequencing framework** it orders cognitive demand, and here [[generative-ai|generative AI]] has prompted a revision rather than a retirement — artifact-first recursion, inverted orders and frameworks that measure whether assistance scaffolds or shortcuts. The taxonomy is better treated as a shared vocabulary whose labels need validating than as a ladder whose rungs predict learning.
 
 ## Questions to Consider
 
 - When you label a question "analyze" or "evaluate", what evidence do you have that a student answering it actually does that cognitive work?
 - If a classifier can tag an item's Bloom level, does that tell you anything about how hard the item is, or only about how it is worded?
 - A student submits a fluent essay produced with AI. Which Bloom level does the artifact evidence, and which does the process?
-- Is "higher-order thinking" always the target, or does foundational fluency sometimes need the lower rungs first?
-- Who checks the AI's output against the level the task was designed to elicit — the student, the instructor, or the system?
+- Is "[[critical-thinking|higher-order thinking]]" always the target, or does foundational fluency sometimes need the lower rungs first?
+- Who checks the AI's output against the level the task was designed to elicit — the student, the [[teacher-role|instructor]], or the system?
 
 ## Introduction
 
@@ -46,17 +52,17 @@ The construct's usefulness in this field comes from being a *shared vocabulary*.
 
 The first job is instrumental. Researchers and systems use the taxonomy to code items and outputs at scale: an assessment bank tagged by level, a model's questions sorted by the level they appear to demand, a student's delegated work classified by the cognitive operation handed over. This is the job that has been tested hardest, and the results are sobering.
 
-The second job is architectural. The taxonomy orders what learners are asked to do, and so it shapes [[curriculum-design|curriculum]], task sequences and [[rubrics|rubrics]]. Here the question is not whether the labels are accurate but whether the ordering is right — and whether it still holds when a machine can produce the artifact at the top of the order. The two jobs fail differently: a classification instrument fails when its labels do not survive contact with real items; a design framework fails when its sequence no longer describes how learning happens.
+The second job is architectural. The taxonomy orders what [[learners|learners]] are asked to do, and so it shapes [[curriculum-design|curriculum]], task sequences and [[rubrics|rubrics]]. Here the question is not whether the labels are accurate but whether the ordering is right — and whether it still holds when a machine can produce the artifact at the top of the order. The two jobs fail differently: a classification instrument fails when its labels do not survive contact with real items; a design framework fails when its sequence no longer describes how learning happens.
 
 ## Bloom as a classification instrument in AIED
 
-Automatic Bloom classification is a settled subfield with a live generalization problem. Models trained on curated, human-written item banks do well in distribution and poorly elsewhere. A classifier scoring a macro F1 of 0.88 on its own bank fell to 0.48 and 0.20 on two sets of AI-generated questions. The authors traced the loss to the near-absence of explicit Bloom trigger verbs in generated text rather than to model size: generated items averaged far more words (18.2 versus 9.3) and shared only a median 10.5% of their trigger verbs with the curated corpus ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]). Cross-dataset work tells the same story: supervised machine-learning and deep-learning models degraded substantially on unseen datasets, while [[llm|LLMs]] given in-context examples and course-specific action verbs held steady ([[cross-dataset-bloom-question-classification|Cross-dataset Bloom classification, 2026]]).
+Automatic Bloom classification is a settled subfield with a live generalization problem. Models trained on curated, human-written item banks do well in distribution and poorly elsewhere. A classifier scoring a macro F1 of 0.88 on its own bank fell to 0.48 and 0.20 on two sets of AI-generated questions. The authors traced the loss to the near-absence of explicit Bloom trigger verbs in generated text rather than to model size: generated items averaged far more words (18.2 versus 9.3) and shared only a median 10.5% of their trigger verbs with the curated corpus ([[bloom-classifier-ai-assisted-questions-2026|Castanares et al., 2026]]). Cross-dataset work tells the same story: supervised [[machine-learning|machine-learning]] and deep-learning models degraded substantially on unseen datasets, while [[llm|LLMs]] given in-context examples and course-specific action verbs held steady ([[cross-dataset-bloom-question-classification|Cross-dataset Bloom classification, 2026]]).
 
-Agreement with people is also limited. A curricular-mapping tool applied to 62 pharmacotherapy questions reached 59.7% agreement with faculty tags on Bloom's Taxonomy (Cohen's κ = 0.57) — the strongest of the four competency frameworks tested, and still only moderate ([[stewart-tag-question-categorization-competency-2026|Stewart et al., 2026]]). An LLM classifying 265 mathematics items agreed with expert coders only fairly (κ = .22) and pulled items toward the Apply/Analyze band ([[bloom-taxonomy-llm-item-classification-2026|Altaweel & Moussa, 2026]]).
+Agreement with people is also limited. A curricular-mapping tool applied to 62 pharmacotherapy questions reached 59.7% agreement with faculty tags on Bloom's Taxonomy (Cohen's κ = 0.57) — the strongest of the four competency frameworks tested, and still only moderate ([[stewart-tag-question-categorization-competency-2026|Stewart et al., 2026]]). An LLM classifying 265 [[math-education|mathematics]] items agreed with expert coders only fairly (κ = .22) and pulled items toward the Apply/Analyze band ([[bloom-taxonomy-llm-item-classification-2026|Altaweel & Moussa, 2026]]).
 
 ## What a level label does and does not predict
 
-The sharpest finding is that an intended Bloom level tells you almost nothing about how an item behaves. Across 265 four-option mathematics items from centralized examinations, intended level explained under 5% of the variance in empirical difficulty (ε² = .043) and none of the variance in discrimination, while an LLM's classification agreed with experts only fairly ([[bloom-taxonomy-llm-item-classification-2026|Altaweel & Moussa, 2026]]). The pattern repeats on the generation side: in a 10-week data science classroom study, the generated difficulty label correlated with its own co-generated Bloom level almost perfectly but with empirical difficulty not at all ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]). Labels track the wording a model was asked for, not the thinking a learner must do.
+The sharpest finding is that an intended Bloom level tells you almost nothing about how an item behaves. Across 265 four-option mathematics items from centralized [[summative-assessment|examinations]], intended level explained under 5% of the variance in empirical difficulty (ε² = .043) and none of the variance in discrimination, while an LLM's classification agreed with experts only fairly ([[bloom-taxonomy-llm-item-classification-2026|Altaweel & Moussa, 2026]]). The pattern repeats on the generation side: in a 10-week data science classroom study, the generated difficulty label correlated with its own co-generated Bloom level almost perfectly but with empirical difficulty not at all ([[student-llm-use-ai-question-difficulty-data-science-2026|An & Wang, 2026]]). Labels track the wording a model was asked for, not the thinking a learner must do.
 
 This is why the taxonomy belongs beside [[educational-measurement|educational measurement]] and [[assessment-validity|validity]] rather than inside them. A Bloom code is a claim about intended cognitive demand; whether that claim holds is a measurement question, and the evidence says it usually does not.
 

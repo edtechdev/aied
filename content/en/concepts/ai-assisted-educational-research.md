@@ -1,7 +1,7 @@
 ---
 title: AI-Assisted Educational Research
 created: "2026-10-05T10:45:00-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-literacy, human-ai-collaboration]
 technology: [generative-ai, llm, human-in-the-loop-ai, simulating-students, simulation]
@@ -21,9 +21,15 @@ ai_assist:
     role: drafting
     date: "2026-10-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [research-methods-aied, ai-ed-evaluation, interpreting-and-applying-aied-research, limitations-in-aied-research, meta-analysis-systematic-review, qualitative-research, quantitative-research, mixed-methods-research, benchmark, educational-measurement, assessment-validity, learning-gains, simulating-students, simulation, student-modeling, knowledge-tracing, generative-ai, llm, human-in-the-loop-ai, ai-literacy, academic-integrity, ai-use-disclosure, hallucination-risk, trust, higher-ed, educational-development]
 connected_articles: [ai-methodologies-science-education-research-2026, scaffolding-systematic-reviews-2026, dai-chan-responsible-genai-research-ai-literacy-2026, citation-errors-hallucinations-computing-education-2026, prisma-llm-ai-assisted-systematic-reviews-2026, genai-academic-search-workshop, persistent-ai-agents-academic-research, ai-assisted-writing-research-teams, educlaw-bench-pedagogical-llm-agents-2026, beagle-grounded-learner-emulation-2026, llm-student-simulation-misconception-faithfulness, llm-judged-helpfulness-pedagogy-signal]
 ---
+
+> **AI-Assisted Educational Research** — the use of AI tools to support any stage of educational scholarship, including finding sources, reviewing records, interpreting data, and preparing a paper. It also examines what these tools do to the credibility and authorship of the resulting knowledge.
 
 > **Synthesis:** AI-assisted educational research is the use of AI as an instrument of the field's own scholarly work — searching and retrieving literature, screening records for reviews, coding qualitative data, analyzing data, drafting and editing manuscripts, and the reflection that asks what those tools do to the knowledge produced. It is distinct from research *on* [[ai-education|AI in education]]: the designs used to study whether AI helps learners belong to [[research-methods-aied|research methods]], the appraisal of AI systems belongs to [[ai-ed-evaluation|AI ed evaluation]], and the reading of a single AIED study belongs to [[interpreting-and-applying-aied-research|interpreting and applying AIEd research]]. The subject is the researcher's own workflow and the practitioner-researcher's inquiry: the scholarship of teaching and learning and classroom research, and the epistemic stakes when automation enters either one. Its evidence is thin and recent: a framework proposal, one review team's reflective account, a small focus-group study, two bibliometric studies, a workshop report, and single-investigator case studies. It describes a direction of travel rather than established practice, and the practitioner-research strand is the thinnest of all.
 
@@ -34,7 +40,7 @@ connected_articles: [ai-methodologies-science-education-research-2026, scaffoldi
 - When a model summarizes sources you have not read, what part of the scholarly work have you stopped doing?
 - A simulated learner can test a tutor across many profiles. What would you check before believing its verdict about real students?
 - Practitioner inquiry is usually local and small. Should its evidence meet the bar of a funded trial, or be weighed differently because the setting is the point?
-- If AI helped draft a paper, what should readers be told, and where should that disclosure live?
+- If AI helped draft a paper, what should readers be told, and where should that [[ai-use-disclosure|disclosure]] live?
 
 ## Introduction
 
@@ -46,13 +52,13 @@ The scope runs from literature search through screening, coding, analysis, and w
 
 ## How AI enters the research workflow
 
-Accounts of use are more consistent than the evidence for effect. [[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan (2026)]] interviewed 28 postgraduate research students in seven focus groups at one institution and found that 27 of the 28 used [[generative-ai|generative AI]] somewhere in their research: ideation, [[meta-analysis-systematic-review|literature review]], explanation, data processing, programming, [[writing-education|academic writing]], editing, and translation.
+Accounts of use are more consistent than the evidence for effect. [[dai-chan-responsible-genai-research-ai-literacy-2026|Dai and Chan (2026)]] interviewed 28 [[higher-ed|postgraduate]] research students in seven focus groups at one institution and found that 27 of the 28 used [[generative-ai|generative AI]] somewhere in their research: ideation, [[meta-analysis-systematic-review|literature review]], explanation, data processing, programming, [[writing-education|academic writing]], editing, and translation.
 
 Their participants were calibrated rather than credulous. They matched tools to tasks by perceived stakes and intellectual demands, used AI more heavily in low-stakes procedural work, and stayed cautious where the scholarly contribution was central. They also kept [[human-in-the-loop-ai|human oversight]] throughout, treating the model as an assistant that could be "misleading" or "totally wrong."
 
-The policy finding is the practical one. Existing institutional guidance addressed teaching, learning, and assessment, and participants experienced it as abstract and misaligned with research practice. The authors propose researcher-oriented guidelines, built on a four-dimensional [[ai-literacy|AI literacy]] framework, as a developmental scaffold rather than a rulebook.
+The [[educational-policy-ai|policy]] finding is the practical one. Existing institutional guidance addressed teaching, learning, and assessment, and participants experienced it as abstract and misaligned with research practice. The authors propose researcher-oriented guidelines, built on a four-dimensional [[ai-literacy|AI literacy]] framework, as a developmental scaffold rather than a rulebook.
 
-The study covers a single institution, a self-selected group of 28, and [[self-report-measures|self-reported]] accounts; students may have under-reported use for integrity reasons. It describes how a capable group uses these tools, not what the use produces.
+The study covers a single institution, a self-selected group of 28, and [[self-report-measures|self-reported]] accounts; students may have under-reported use for [[academic-integrity|integrity]] reasons. It describes how a capable group uses these tools, not what the use produces.
 
 ## Literature search and retrieval
 
@@ -60,7 +66,7 @@ A workshop report maps an agenda rather than measuring it. The CHIIR 2026 Worksh
 
 One lightning talk tested how models reconstruct scholars. Against OpenAlex and Google Scholar ground truth for 1,596 seed authors across 10 disciplines and 8 global regions, highly cited researchers were reconstructed at approximately twice the rate of lower-cited peers, testing DeepSeek R1, Llama 4 Scout, and Mixtral 8×7B.
 
-A [[librarians|librarian]] reported a "trust gap": students often over-trusted generative search while faculty distrusted it, and single-session workshops were judged insufficient for durable literacy. The design thread participants returned to most was "friction" — keeping users engaged with the critical, sometimes uncomfortable work from which learning comes.
+A [[librarians|librarian]] reported a "[[trust|trust]] gap": students often over-trusted generative search while faculty distrusted it, and single-session workshops were judged insufficient for durable literacy. The design thread participants returned to most was "friction" — keeping users engaged with the critical, sometimes uncomfortable work from which learning comes.
 
 The report covers a single, self-selected event and largely records opinions, design principles, and research questions. Its figures belong to individual talks rather than to the workshop, and nothing in it shows that AI academic search improves or harms learning.
 
@@ -88,13 +94,13 @@ Their framework also supplies the check that matters here: [[explainable-ai|expl
 
 Quantified evidence that automation can match human coding, rather than merely assist it, comes from conversation analysis. [[ravi-llm-conversation-threads-collaborative-learning-2026|Ravi et al. (2026)]] benchmarked LLM threading of small-group transcripts and then tested whether explicit thread labels scaffold downstream coding with the ABCDE relational scheme: adding LLM-generated thread labels to an all-at-once prompt raised Cohen's kappa for coding elicitation moves from 0.0502 to 0.6325, and LLM threading cost under \$1 per transcript against roughly \$25 for human threads. Discourse structure, not raw model capability, carried the gain.
 
-[[hur-computational-analysis-teacher-group-interactions-2026|Hur et al. (2026)]] offer a stage-leadership typology that classifies each of three analysis stages — exploration, interpretation, and confirmation — as primarily human- or computer-led. In a worked case study of 15 high-school mathematics classroom videos, a pose-based detector running computer-led exploration surfaced 317 teacher–group interaction events, with the significant findings concentrated in the keypoints that the detection heuristic itself privileged.
+[[hur-computational-analysis-teacher-group-interactions-2026|Hur et al. (2026)]] offer a stage-leadership typology that classifies each of three analysis stages — exploration, interpretation, and confirmation — as primarily human- or computer-led. In a worked case study of 15 [[secondary-education|high-school]] [[math-education|mathematics]] classroom videos, a pose-based detector running computer-led exploration surfaced 317 teacher–group interaction events, with the significant findings concentrated in the keypoints that the detection heuristic itself privileged.
 LLM transcript indicators agreed with humans most on objective constructs (κ = .778 for explicit questions, .722 for discussing math) and least on subjective ones (κ = .562 for need help, .531 for might be confused). The authors cite Barany et al. (2024), whose comparison of four codebook workflows found that alternating human and AI agency produced the highest-quality codebooks, framing stage leadership as a nameable analytic choice rather than an unexamined default.
 
-[[ober-prompt-engineering-interview-transcripts-2026|Ober et al. (2026)]] combine grounded human coding, SentenceBERT embeddings, and Affinity Propagation clustering into a replicable, human-driven pipeline for analyzing interview transcripts. On six focus groups with 13 U.S. middle and high school teachers, the pipeline produced 78 first-level and 32 H-clusters for communication and 79 and 32 for digital literacy, of which human review kept 14 and 16 meaningful clusters.
+[[ober-prompt-engineering-interview-transcripts-2026|Ober et al. (2026)]] combine grounded human coding, SentenceBERT embeddings, and Affinity Propagation clustering into a replicable, human-driven pipeline for analyzing interview transcripts. On six focus groups with 13 U.S. [[k-12|middle and high school]] teachers, the pipeline produced 78 first-level and 32 H-clusters for communication and 79 and 32 for digital literacy, of which human review kept 14 and 16 meaningful clusters.
 Prompting ChatGPT-4o and Copilot produced identical labels for 33.3% (7 of 21) of the communication clusters and 43.8% (7 of 16) of the digital literacy ones, with average cosine similarities between 0.835 and 0.880. The data-derived codes were then mapped into a refined Version 2 codebook, which added a "teaching" category and made social and contextual dimensions explicit, and human review of every label found no clear [[hallucination-risk|hallucinations]].
 
-[[potter-participatory-design-writing-analytics-2026|Potter et al. (2026)]] demonstrate an end-to-end hybrid inductive thematic analysis in which GPT-4o generated initial codes and preliminary themes inside a secure [[rag|retrieval-augmented]] platform while researchers retained final interpretive authority. Across focus groups with nine college writing instructors, three core researchers independently re-coded the transcripts, two external validators reviewed the full data, and the team consolidated four themes — improving metric and feedback clarity, instructor customization and flexibility, integration with existing tools, and interface improvements — each mapped to a concrete WAT-C design revision. The model occasionally excluded or reworded quotations but fabricated none, and the workflow redistributed rather than removed researcher labor: verification, contextualization, and triangulation added review layers instead of saving time.
+[[potter-participatory-design-writing-analytics-2026|Potter et al. (2026)]] demonstrate an end-to-end hybrid inductive thematic analysis in which GPT-4o generated initial codes and preliminary themes inside a secure [[rag|retrieval-augmented]] platform while researchers retained final interpretive authority. Across focus groups with nine college writing instructors, three core researchers independently re-coded the transcripts, two external validators reviewed the full data, and the team consolidated four themes — improving metric and [[feedback|feedback]] clarity, instructor customization and flexibility, integration with existing tools, and interface improvements — each mapped to a concrete WAT-C design revision. The model occasionally excluded or reworded quotations but fabricated none, and the workflow redistributed rather than removed researcher labor: verification, contextualization, and triangulation added review layers instead of saving time.
 
 [[zambrano-llm-human-ai-codebook-development-2026|Zambrano et al. (2026)]] compare four theory-injection strategies for LLM codebook construction — Atheoretical, Theory Named, Full References Given, and Papers Provided — across 12 codebooks rated by 5 raters on 7 dimensions. Naming the theory without supplying its papers beat giving full texts on usefulness (4.40 versus 3.20 for Full References Given) and concreteness (3.80 versus 2.40 for Papers Provided), while full papers won only theoretical alignment (4.60 versus 3.60) and reproduced the four model stages despite instructions to avoid them. Human refinement remained essential in both studies: two coders merged overlapping GPT proposals, and the final codebooks settled at 11 and 15 constructs, so the workflow was collaboration, not delegation.
 
@@ -110,7 +116,7 @@ Prompting ChatGPT-4o and Copilot produced identical labels for 33.3% (7 of 21) o
 
 [[ai-methodologies-science-education-research-2026|Martin, Rost, Koenen and Graulich (2026)]] press the field's knowledge production itself, and their article is the spine of the argument. Grounded in Hasok Chang's (2004) account of epistemic iteration — successive stages of knowledge that build on one another toward epistemic aims — they draw a parallel with the roughly 150-year development of the thermometer and argue the field may now be inside a comparable iteration.
 
-Their central worry is epistemic rather than technical. Chang's nomic-measurement problem holds that measuring a quantity requires a law relating it to something observable, yet that law cannot be tested empirically without already knowing the quantity. AI-derived measurement functions, which emerge from training data and optimization rather than from the researcher, may intensify rather than resolve this, because they can look precise and predictive while remaining opaque.
+Their central worry is epistemic rather than technical. Chang's nomic-measurement problem holds that measuring a quantity requires a law relating it to something observable, yet that law cannot be tested empirically without already knowing the quantity. AI-derived [[educational-measurement|measurement]] functions, which emerge from training data and optimization rather than from the researcher, may intensify rather than resolve this, because they can look precise and predictive while remaining opaque.
 
 The framework has seven phases: problem framing; instrumentation and measurement; experimentation and evidence-based inference; comparisons and replication; building norms and consensus; implementation and its consequences; and continuous refinement. The authors present these as analytical dimensions that may repeat, overlap, or be absent, not as a validated sequence.
 
@@ -134,11 +140,11 @@ Impact did not obviously suffer. About 7.34% of AI-assisted PLoS papers and 7.40
 
 ## Persistent agents in the research environment
 
-Beyond single prompts, persistent agents are being embedded in the research workspace itself. [[persistent-ai-agents-academic-research|Alzahrani (2026)]] reports a 115-day, single-investigator case study of an agent with durable memory, local files, external tools, scheduled routines, and delegated roles, running in one physician-scientist's workspace.
+Beyond single prompts, persistent [[agentic-ai|agents]] are being embedded in the research workspace itself. [[persistent-ai-agents-academic-research|Alzahrani (2026)]] reports a 115-day, single-investigator case study of an agent with durable memory, local files, external tools, scheduled routines, and delegated roles, running in one physician-scientist's workspace.
 
 The descriptive outcomes are large. Recoverable main-agent telemetry held 75,671 de-duplicated records across 96 active days, an active-day fraction of 0.835; the workspace held 502 memory-related files, 17 configured agent directories, and 57 skill files. A strict 25-day May subset held 627 model-completed events and 73,950,305 recorded tokens, of which 82.9% were cache reads, with approximately US\$1,961 in observed system spending.
 
-The study's main contribution is a measurement frame — PARE-M — built because the outcomes a persistent agent is meant to support, such as governance and cost per artifact, are invisible to episodic [[benchmark|benchmarks]]. Its central negative finding is that aggregate interaction volume did not demonstrate reduced human input: as memory and procedures accumulated, the scope of delegated work expanded, so the strongest pattern is capacity expansion rather than proven labor substitution.
+The study's main contribution is a measurement frame — PARE-M — built because the outcomes a persistent agent is meant to support, such as [[governance|governance]] and cost per artifact, are invisible to episodic [[benchmark|benchmarks]]. Its central negative finding is that aggregate interaction volume did not demonstrate reduced human input: as memory and procedures accumulated, the scope of delegated work expanded, so the strongest pattern is capacity expansion rather than proven labor substitution.
 
 The limitations are the ones a single self-observed case invites. One researcher was user, designer, data source, analyst, and beneficiary, with no control group, no baseline period, and no independent coder for the governance events.
 
@@ -165,6 +171,15 @@ The nearest evidence is adjacent rather than on point. The postgraduate students
 The honest statement is therefore a gap rather than a finding. AI-assisted practitioner inquiry is plausibly widespread and almost undocumented; presenting the review-automation and bibliometric evidence as if it settled how a lecturer should use AI to study their own teaching would be overreaching.
 
 What can be carried across is a disposition rather than a result: name the AI's role in the methods, keep interpretive decisions human, and report what was and was not verified.
+
+## Implications for Practice
+
+- Researchers can assign automation to procedural steps such as abstract screening while keeping extraction, reconciliation, and synthesis as human interpretive work.
+- Authors can verify every cited work by hand when generative AI assisted the writing, since fabricated references can hide in plausible metadata and reviewers cannot audit every entry.
+- Methodologists can report the AI's role and the verification performed, including which screening decisions and codes a person checked, rather than citing a tool as a black box.
+- Researchers using simulated learners can test their fidelity on known misconceptions before trusting a verdict, because a fluent persona is not a faithful learner.
+- Qualitative researchers can audit whether automated coding tracks meaning or keywords by comparing a sample against explainable model output and independent human coding.
+- Research leaders can judge persistent agents by verified artifacts and cost per artifact rather than interaction volume, since more activity can mean expanded capacity, not saved labor.
 
 ## What the evidence does not yet establish
 

@@ -1,7 +1,7 @@
 ---
 title: Social-Emotional Learning
 created: "2026-08-13T18:30:57-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-literacy, teacher-ai-competency]
 pedagogy: [self-regulated-learning, well-being]
@@ -14,9 +14,14 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [anxiety-and-stress, ai-literacy, affective-computing, well-being, self-regulated-learning, self-efficacy, motivation, agency, collaborative-learning, ethics, teacher-ai-competency, teacher-role, scaffolding, educational-development, student-experience, learning-gains, higher-ed]
 connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrative-review-2026, mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, teacher-education-ai-literacy-sdt-2026, student-dependency-on-ai-literacy-self-efficacy-2026, self-efficacy-tutoring-learning, shame-guilt-ai-regulation-computing-education, substitution-to-scaffolding-ai-harm-cycle-2026, ai-chatbot-collective-efficacy-collaborative-learning, kar-mathbuddy-affective-math-tutoring-2025, ai-campus-wellbeing-tools, policy-deficit-ai-sel-2026, human-ai-complementarity-social-emotional-learning-2026, parlant-emotional-micro-interventions-2026, shastry-gray-empathy-offloading-2026, sycophantic-ai-social-interaction-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Social-emotional learning (SEL)** — the process of developing the competencies that enable individuals to synchronize thoughts, emotions, and actions to foster positive interactions with oneself and others: self-awareness, self-management, social awareness, relationship skills, and responsible decision-making (the CASEL framework). In AI in education, SEL is increasingly recognized as critical because the rapid integration of [[generative-ai|generative AI]] into learning raises questions about students' [[well-being|well-being]], sociability, empathy, and trust — and because technical AI literacy alone is insufficient for navigating AI-mediated learning environments.
+> **Social-emotional learning (SEL)** — the process of developing the competencies that enable individuals to synchronize thoughts, emotions, and actions to foster positive interactions with oneself and others: self-awareness, self-management, social awareness, relationship skills, and responsible decision-making (the CASEL framework). In AI in education, SEL is increasingly recognized as critical because the rapid integration of [[generative-ai|generative AI]] into learning raises questions about students' [[well-being|well-being]], sociability, empathy, and [[trust|trust]] — and because technical AI literacy alone is insufficient for navigating AI-mediated learning environments.
 
 ## Questions to Consider
 
@@ -28,16 +33,16 @@ connected_articles: [liu-genai-sel-mapping-review-2026, sec-ai-literacy-narrativ
 
 ## Introduction
 
-Social-emotional learning is closely related to, but distinct from, emotional intelligence (EI): SEL/SEC (social-emotional competencies) encompasses the ability to synchronize thoughts, emotions, and actions for positive interactions, while EI is an individual's capacity to process emotional information (conceptualized through ability models — reasoning and [[problem-solving|problem-solving]] — or trait models — emotional dispositions and behaviors). In the AI era, SEL matters because AI can reshape learning in ways that affect students' relational and emotional development, and because educators need both technological skill and emotional intelligence to support learners effectively.
+Social-emotional learning is closely related to, but distinct from, emotional intelligence (EI): SEL/SEC (social-emotional competencies) encompasses the ability to synchronize thoughts, emotions, and actions for positive interactions, while EI is an individual's capacity to process emotional information (conceptualized through ability models — reasoning and [[problem-solving|problem-solving]] — or trait models — emotional dispositions and behaviors). In the AI era, SEL matters because AI can reshape learning in ways that affect students' relational and emotional development, and because educators need both technological skill and emotional intelligence to support [[learners|learners]] effectively.
 
 ### How SEL appears in the research
 
-- **Empathy is the affective edge of SEL, and the hardest to assess.** [[empathy]] covers the evidence on teaching and measuring it: role-play, VR and LLM dialogue all raise self-report scores, observer ratings hold together, and computer-vision proxies invert on smiling. Read that evidence before treating an empathy gain as evidence that a program worked.
+- **Empathy is the affective edge of SEL, and the hardest to assess.** [[empathy]] covers the evidence on teaching and measuring it: role-play, VR and [[llm|LLM]] dialogue all raise [[self-report-measures|self-report]] scores, observer ratings hold together, and computer-vision proxies invert on smiling. Read that evidence before treating an empathy gain as evidence that a program worked.
 - **Integrating SEC into AI literacy:** [[sec-ai-literacy-narrative-review-2026|The narrative review by Palmquist et al.]] proposes an integrated framework that combines AI literacy with social-emotional competencies, arguing that technical proficiency alone is insufficient — educators and students need both technological and emotional intelligence to navigate AI-mediated learning environments, fostering [[personalized-learning|personalized learning]], collaboration, and ethical [[student-engagement|engagement]].
 
 - **Teachers and relational practice:** Research on [[the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl|AI literacy frameworks]] and [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|teacher-student trust]] emphasizes that SEL supports the relational dimensions of learning (teacher-student and student-student relationships), which AI must complement rather than replace.
 
-- **What a [[pedagogical-agent|pedagogical agent]] can and cannot carry in SEL.** Across 108 blind-rated observations, a generative-AI pedagogical agent was more consistent than educators at maintaining respectful tone and routine procedural scaffolding, while educators outperformed it at guiding reflection and promoting social-emotional knowledge — supporting a division of labor, not substitution ([[human-ai-complementarity-social-emotional-learning-2026|Raave et al., 2026]]).
+- **What a [[pedagogical-agent|pedagogical agent]] can and cannot carry in SEL.** Across 108 blind-rated observations, a generative-AI pedagogical agent was more consistent than educators at maintaining respectful tone and routine procedural scaffolding, while educators outperformed it at guiding [[reflection|reflection]] and promoting social-emotional knowledge — supporting a division of labor, not substitution ([[human-ai-complementarity-social-emotional-learning-2026|Raave et al., 2026]]).
 
 - **Well-being and AI's affective impact:** Research examines how the increasing use of generative AI affects students' socio-emotional skills, well-being, sociability, and sense of trust and empathy — concerns that motivated the OECD's call for AI literacy grounded in humanistic, social, and emotional values.
 
@@ -63,7 +68,7 @@ Emotional regulation is a key SEL competency with direct learning consequences, 
 ### Shame, guilt, and emotional responses to AI use
 Emotions regulate *how* students make AI use visible. [[shame-guilt-ai-regulation-computing-education|"Stuck in a Spiral"]] (19 computing students) found that shame and guilt act as social regulators of AI use, driving hiding behaviors and selective disclosure and creating cycles of reduced agency. [[ai-anxiety-strategic-regulation-writing-2026|AI anxiety]] can be transformed into strategic regulation of AI as a learning resource. These connect SEL's social awareness and self-management to [[academic-integrity|academic integrity]] and responsible AI use.
 
-### Trust and [[belonging|belonging]]
+### Trust and belonging
 SEL supports relational learning and social cohesion. [[finkelstein-principled-ai-education-2025|Principled AI education]] and [[ai-chatbot-collective-efficacy-collaborative-learning|AI chatbots for collaborative learning]] connect to **belonging** and collective efficacy — the shared belief in a team's ability to accomplish tasks. The Brookings premortem emphasizes that overreliance on AI threatens social-emotional well-being, teacher-peer relationships, and student [[privacy|privacy]]/safety — dimensions of belonging and connectedness. [[mind-the-trust-gap-teacher-student-views-control-agency-k12-classroom-ai|Teacher-student trust]] is central to whether AI is perceived as supportive.
 
 There is a sharper edge to belonging here: empathy sought from AI can be penalized. [[shastry-gray-empathy-offloading-2026|Shastry and Gray (2026)]] had participants read about a distressed student who went to a [[conversational-ai|chatbot]], a friend, a therapist, or no one. In the chatbot condition participants privately reported the least willingness to offload, then used the most indifference words about that student and rated them as stranger and more desperate. Peer judgment of the AI-seeking route compounds the hiding documented above, which is why disclosure norms belong in SEL design rather than in integrity policy alone.
@@ -73,7 +78,7 @@ There is a sharper edge to belonging here: empathy sought from AI can be penaliz
 ### Persistence, mindset, and productive struggle
 SEL overlaps with the effortful dimension of learning. [[framing-5-percent-problem-teachers-persistence|Framing the 5% problem]] identifies low [[student-support-and-success|student persistence]] as a recurring challenge in educational technology, shaped by motivation/buy-in, cognitive roadblocks, resilience under challenge, and connection. [[substitution-to-scaffolding-ai-harm-cycle-2026|Favero et al.]] warn that AI that substitutes for effort erodes the very capacities education builds — aligning with [[metacognition|metacognition]] and the value of productive struggle over [[cognitive-offloading|over-reliance]].
 
-## Implications for instructors and instructional design
+## Implications for Practice
 
 - **Treat SEL as a first-class design goal, not an add-on.** Integrate social-emotional competencies into [[ai-literacy|AI literacy]] curricula (per [[sec-ai-literacy-narrative-review-2026|Palmquist et al.]]), so students learn not just *how* to use AI but *when* and *why* — with attention to their own emotions, effort, and relationships.
 - **Design for self-efficacy and agency.** Because skill-based AI literacy can *increase* dependency while [[self-efficacy|self-efficacy]] and effort regulation protect against it, instruction should deliberately build students' confidence and self-management alongside technical skill — e.g., scaffolded practice, low-stakes successes, and prompts that require students to verify and own AI output.
@@ -93,7 +98,7 @@ SEL overlaps with the effortful dimension of learning. [[framing-5-percent-probl
 
 ### Connections to related concepts
 
-SEL connects to [[ai-literacy|AI literacy]] (as a complement that makes AI literacy relational and ethical), [[affective-computing|affective computing]] and [[well-being|well-being]] (the affective dimensions of AI), [[self-regulated-learning|self-regulated learning]] (self-management and effort regulation), [[self-efficacy|self-efficacy]] and [[motivation|motivation]] (learner beliefs that moderate [[student-ai-interaction|AI interaction]]), [[agency|agency]] (protecting learner control against dependency), [[ethics|ethics]] (responsible decision-making), [[teacher-ai-competency|teacher AI competency]] (educators' capacity to support SEL), [[student-experience|student experience]] (well-being and belonging), and [[learning-gains|learning gains]] (the evidence that SEL supports achievement). It relates to [[higher-ed|higher education]] and [[k-12]] as the settings where SEL-infused AI literacy is cultivated.
+SEL connects to [[ai-literacy|AI literacy]] (as a complement that makes AI literacy relational and ethical), [[affective-computing|affective computing]] and [[well-being|well-being]] (the affective dimensions of AI), and [[self-regulated-learning|self-regulated learning]] (self-management and effort regulation). It also connects to [[self-efficacy|self-efficacy]] and [[motivation|motivation]] (learner beliefs that moderate [[student-ai-interaction|AI interaction]]), [[agency|agency]] (protecting learner control against dependency), [[ethics|ethics]] (responsible decision-making), [[teacher-ai-competency|teacher AI competency]] (educators' capacity to support SEL), [[student-experience|student experience]] (well-being and belonging), and [[learning-gains|learning gains]] (the evidence that SEL supports achievement). It relates to [[higher-ed|higher education]] and [[k-12]] as the settings where SEL-infused AI literacy is cultivated.
 
 ## Common Misconceptions
 

@@ -1,7 +1,7 @@
 ---
 title: "Libraries"
 created: "2026-11-05T03:32:52-05:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [information-and-media-literacy, ai-literacy]
 technology: [generative-ai, llm, recommender-systems-and-learning-paths, knowledge-graph]
@@ -23,6 +23,10 @@ ai_assist:
     role: revision
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 connected_concepts: [information-and-media-literacy, librarians, ai-literacy, digital-divide, governance, generative-ai, higher-ed]
 connected_articles: [kolawole-ai-library-employment-competencies-review-2026, ogungbo-ai-library-services-integrative-review-2026, ayinde-ai-academic-libraries-systematic-review-2026, mirza-arif-ai-literacy-information-literacy-review-2026, jabeen-lux-ai-information-literacy-scientometric-2026, lund-ai-information-seeking-chatbots-libraries-2026, huang-genai-academic-information-resources-2026, dada-librarians-information-literacy-ai-nigeria-2026]
@@ -35,7 +39,7 @@ connected_articles: [kolawole-ai-library-employment-competencies-review-2026, og
 - A reference desk once answered the factual question. When a [[conversational-ai|chatbot]] answers it in seconds, what is the service for — and what should the staff who ran it be doing instead?
 - The systematic reviews find AI adoption concentrated in reference and cataloguing while funding is the most-cited barrier. Is the binding constraint money, staff skill, or the absence of a decision about what the library is for?
 - Library systems see the whole population a course-level tool never does: borrowers, non-borrowers, community members. Does that make the library the right place to host public AI access, or the wrong place to concentrate surveillance?
-- [[ai-literacy|AI literacy]] and information literacy are both taught by librarians and both lack a settled assessment. Should a library merge them into one program, or keep the frameworks distinct?
+- [[ai-literacy|AI literacy]] and information literacy are both taught by librarians and both lack a settled [[assessment|assessment]]. Should a library merge them into one program, or keep the frameworks distinct?
 
 ## Introduction
 
@@ -47,13 +51,13 @@ The subject is deliberately distinct from [[librarians|librarians]], which cover
 
 A [[meta-analysis-systematic-review|systematic review]] of 29 studies published between 2020 and 2024 organizes AI adoption into six dimensions — technical services, reference and information services, administrative services and circulation, collection development, information literacy and user education, and [[educational-development|professional development]] and collaboration — and finds the center of gravity in reference: AI for answering directional and ready-reference questions appears in 34.48% of the reviewed studies, with cataloguing and chat-transcribed reference next at 27.58% each ([[ayinde-ai-academic-libraries-systematic-review-2026|Ayinde, Ebiefung and Oladokun, 2026]]). The same review records what the adoption literature usually softens: funding is named as a critical barrier in 48.28% of studies, technical skill gaps and poor data quality in 58.62%, and fear of job loss in 13.79%.
 
-The distribution matters because it describes a library automating the parts of its work that were already transactional — the directional question, the catalogue record, the chat transcript — while the judgment-heavy work remains human. That is consistent with the instructional evidence: an embedded librarian consulted when a recommender was least confident handled mostly source-evaluation questions, not lookup questions ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
+The distribution matters because it describes a library automating the parts of its work that were already transactional — the directional question, the catalogue record, the chat transcript — while the judgment-heavy work remains human. That is consistent with the instructional evidence: an embedded librarian consulted when a [[recommender-systems-and-learning-paths|recommender]] was least confident handled mostly source-evaluation questions, not lookup questions ([[ai-assisted-seminar-learning-information-literacy-2026|Huang, 2026]]).
 
 A decade-long integrative review of openly accessible publications traces that movement as a shift from task-specific automation toward conversational assistance and accountable services. [[ogungbo-ai-library-services-integrative-review-2026|Ogungbo (2026)]] reports five tendencies: a widening set of applications, rising expectations of conversational help, stronger demand for AI literacy among staff and users, uneven access across regions and institutions, and growing scrutiny of reliability. The outcome evidence behind those tendencies is thin — most of it rests on a handful of small service evaluations — and the review is integrative, claiming no new database export or citation network.
 
 ## The search layer moves
 
-The library's discovery system is no longer the only route to the record. In a survey of 236 US university students, search engines remained dominant for academic retrieval, but generative AI had become a significant source, with younger and international students more likely to use it and heavy users more satisfied with the answers ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Behavioral data complicate the [[self-report-measures|self-report]]: at one Chinese university, nine years of loan records covering 3.2 million transactions showed no level or trend change at the January 2023 generative-AI breakpoint, even though a parallel survey of 368 students found substitutive AI use weakly associated with reduced intention to keep using print ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). The honest reading is that displacement is real in stated preference and uneven in behavior, which is exactly the kind of gap a library is positioned to measure and a course is not.
+The library's discovery system is no longer the only route to the record. In a survey of 236 US [[higher-ed|university]] students, search engines remained dominant for academic retrieval, but generative AI had become a significant source, with younger and international students more likely to use it and heavy users more satisfied with the answers ([[lund-ai-information-seeking-chatbots-libraries-2026|Lund et al., 2026]]). Behavioral data complicate the [[self-report-measures|self-report]]: at one Chinese university, nine years of loan records covering 3.2 million transactions showed no level or trend change at the January 2023 generative-AI breakpoint, even though a parallel survey of 368 students found substitutive AI use weakly associated with reduced intention to keep using print ([[huang-genai-academic-information-resources-2026|Huang et al., 2026]]). The honest reading is that displacement is real in stated preference and uneven in behavior, which is exactly the kind of gap a library is positioned to measure and a course is not.
 
 ## Instruction, staffing and the research base
 
@@ -63,7 +67,7 @@ Staff capacity is the recurring constraint in the survey work: 412 academic libr
 
 Staffing is where the reviews disagree with the displacement narrative. [[kolawole-ai-library-employment-competencies-review-2026|Kolawole and Osuagwu (2026)]] ran a PRISMA search that narrowed 1,684 records to 42 studies and found role transformation rather than replacement: dedicated AI librarian posts, AI duties absorbed into reference, instruction, metadata and management work, and five recurring competency clusters led by AI and [[statistics-and-data-science-education|data literacy]] and [[critical-thinking|critical evaluation]] of machine output. Their training finding is the practical one — the literature expects [[professional-training|reskilling]] while reporting little structured support for it.
 
-That literature counts reskilling as available or absent; a single-institution commentary asks who is inside it. Murph argues that programs for library staff mean administrators and [[librarians|librarians]], while the support staff and work-study student employees who handle much of the work the tools now reach are left outside — students who are employees under the amended 1938 Fair Labor Standards Act and on whose low-wage hours the library depends. Supervisors who ask those least able to refuse to try an AI tool turn adoption into a test run on the people with the least standing, which makes the training gap a question of who counts as staff before it is a question of hours ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
+That literature counts reskilling as available or absent; a single-institution commentary asks who is inside it. Murph argues that programs for library staff mean [[administrator|administrators]] and [[librarians|librarians]], while the support staff and work-study student employees who handle much of the work the tools now reach are left outside — students who are employees under the amended 1938 Fair Labor Standards Act and on whose low-wage hours the library depends. Supervisors who ask those least able to refuse to try an AI tool turn adoption into a test run on the people with the least standing, which makes the training gap a question of who counts as staff before it is a question of hours ([[murph-ai-labor-academic-libraries-2025|Murph, 2025]]).
 
 ## Public access as an AI question
 

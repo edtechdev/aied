@@ -1,7 +1,7 @@
 ---
 title: Problem-Based Learning
 created: "2026-08-20T06:55:00-04:00"
-updated: "2026-11-29T09:15:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [critical-thinking]
 pedagogy: [active-learning, collaborative-learning, scaffolding]
@@ -18,6 +18,11 @@ ai_assist:
     role: revision
     date: "2026-11-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 > **Problem-based learning (PBL)** — a learner-centered pedagogy in which students acquire knowledge and skills by working to understand and resolve a realistic, often ill-structured problem, with a facilitator guiding inquiry rather than delivering instruction. In the AI era, PBL's structural features — problem-driven inquiry, [[collaborative-learning|collaborative knowledge construction]], facilitation over instruction, and [[reflection|metacognitive reflection]] — have emerged as the same conditions under which [[generative-ai|generative AI]] integration becomes educationally productive rather than substitutive.
@@ -45,10 +50,10 @@ PBL originated in medical education (McMaster University, 1960s) and has since s
 - **AI raises the ceiling on problem complexity.** The same argument holds that AI expands what category of problem PBL can engage, making "wicked problems" and complex real-world cases accessible to students who previously could not reach them.
 - **The artifact-as-proxy problem.** AI severs the link between a submitted artifact and the [[student-engagement|engagement]] that produced it — a problem PBL is well positioned to address because it assesses the *process* and demonstrated understanding, not just the product. This connects PBL to [[authentic-assessment|authentic]] and [[process-oriented-assessment|process-based assessment]] and to the [[cognitive-offloading|over-reliance]] literature.
 
-The three-level meta-analysis that pools GenAI-supported PBL with project-based learning keeps product and solution performance in a separate model precisely because it measures human-AI collaborative output rather than internalized learning, and that estimate is the largest the reviewers report (g = 1.958) while resting on only six studies and carrying an approximate 95% prediction interval of [−0.740, 4.656] that crosses zero — the [[quantitative-research|quantitative]] form of the artifact-as-proxy caution above ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. 2026]]).
+The three-level meta-analysis that pools GenAI-supported PBL with project-based learning keeps product and solution performance in a separate model precisely because it measures human-AI collaborative output rather than internalized learning. That estimate is the largest the reviewers report (g = 1.958) while resting on only six studies and carrying an approximate 95% prediction interval of [−0.740, 4.656] that crosses zero — the [[quantitative-research|quantitative]] form of the artifact-as-proxy caution above ([[chen-pbl-pjbl-genai-meta-analysis-2026|Chen et al. 2026]]).
 - **ChatGPT as [[scaffolding|adaptive scaffolding]].** [[ai-enhanced-pbl-chatgpt-scaffolding-2026|La Sunra et al. (2026)]] show ChatGPT integrated as adaptive scaffolding within an AI-enhanced PBL framework to improve [[critical-thinking|critical thinking]] and [[personalized-learning|personalized learning]] in K-12 (120 eighth graders). This treats AI as a within-PBL support rather than an answer machine.
 - **A controversy-injecting agent can counter groupthink.** A genAI agent voiced at three set points in an interprofessional PBL session introduced controversial perspectives, and students reported that refuting it gave them a socially permissible way to speak up, with the disagreement stimulating reflection even when they rejected the agent's responses ([[genai-counter-learner-groupthink-2025|Wiss et al. (2025)]]).
-- **Quasi-experimental evidence from pre-service teacher preparation.** [[chen-osman-preservice-physics-tpack-ctd-pbl-2026|Chen and Osman (2026)]] compared an eight-week AI-supported CTD-PBL module with conventional instruction for 130 third-year pre-service [[physics-education|physics]] teachers (65 per condition), with DeepSeek used through task-specific prompt templates as a bounded scaffold — lesson-idea generation, resource organization, explanation comparison, peer-feedback prompts and revision planning — and every AI output required to pass verification against content accuracy, pedagogical appropriateness, feasibility and [[ethics|ethics]] before entering an instructional artifact. The module group reported higher post-test [[tpack|TPACK]] (M = 4.04 vs. 3.40, d = 1.02) and higher perceived [[problem-solving|collaborative problem solving]] (M = 3.62 vs. 3.05, d = 0.88), and the largest interaction effects fell on shared knowledge building and social regulation — precisely the collaborative process dimensions the structural argument above predicts AI should strengthen rather than shortcut. The authors are explicit that AI was not isolated as an independent variable: the differential change attaches to the whole condition of problem-based tasks, structured collaboration, [[teacher-role|instructor]] scaffolding, [[peer-assessment|peer feedback]] and reflective revision, and both outcomes were [[self-report-measures|self-reported]] perceptions rather than observed practice.
+- **Quasi-experimental evidence from pre-service teacher preparation.** [[chen-osman-preservice-physics-tpack-ctd-pbl-2026|Chen and Osman (2026)]] compared an eight-week AI-supported CTD-PBL module with conventional instruction for 130 third-year pre-service [[physics-education|physics]] teachers (65 per condition), with DeepSeek used through task-specific prompt templates as a bounded scaffold — lesson-idea generation, resource organization, explanation comparison, peer-[[feedback|feedback]] prompts and revision planning. Every AI output required to pass verification against content accuracy, pedagogical appropriateness, feasibility and [[ethics|ethics]] before entering an instructional artifact. The module group reported higher post-test [[tpack|TPACK]] (M = 4.04 vs. 3.40, d = 1.02) and higher perceived [[problem-solving|collaborative problem solving]] (M = 3.62 vs. 3.05, d = 0.88), and the largest interaction effects fell on shared knowledge building and social regulation — precisely the collaborative process dimensions the structural argument above predicts AI should strengthen rather than shortcut. The authors are explicit that AI was not isolated as an independent variable: the differential change attaches to the whole condition of problem-based tasks, structured collaboration, [[teacher-role|instructor]] scaffolding, [[peer-assessment|peer feedback]] and reflective revision, and both outcomes were [[self-report-measures|self-reported]] perceptions rather than observed practice.
 - **Responsible-use frameworks.** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]] advance the neuroscience-informed **LEARN** framework ([[lifelong-learning|Lifelong Learning]], Engagement, Active Processing, Reflection, Neuro-based Design) for ethically grounding generative AI use within PBL, countering [[cognitive-offloading|cognitive offloading]] and integrity erosion.
 - **Domain implementations.** PBL frameworks for [[engineering-education|biomedical engineering]] use GenAI for summarization and coding support with replication packages ([[pbl-biomedical-engineering-genai-2026|Nnamdi et al. 2026]]); AI-supported PBL enhances [[computational-thinking|computational thinking]] in [[educational-robotics|robotics]] ([[ai-pbl-computational-thinking-2026|AI-supported PBL for computational thinking]]); and genAI-enabled virtual patients support medical history-taking tutorials ([[genai-simulate-patient-history-pbl-2026|Mool et al. 2026]]).
 - **Evidence synthesis.** [[educators-engagement-ai-pbl-review-2026|Amdan et al. (2026)]] [[meta-analysis-systematic-review|systematically review]] 50 studies (2015–2024) on educators' engagement with AI in PBL within a [[human-ai-collaboration|human-computer interaction]] framework.
@@ -73,6 +78,20 @@ Because PBL foregrounds process, collaboration, and demonstrated understanding o
 ### Productive failure and PBL
 
 [[productive-failure|Productive failure (PF)]] shares PBL's [[constructivist|constructivism]] core — [[learners|learners]] engage problems before instruction — but differs in structure: PF deliberately withholds instruction and scaffolds until *after* learners struggle to generate solutions, whereas PBL embeds facilitation throughout. The AI-era PF literature directly informs how AI should behave inside problem-based settings: [[kim-ai-productive-failure-adult-2026|Kim et al. (2026)]] show AI should preserve [[desirable-difficulties|productive struggle]] with non-directive support across PF phases; [[puech-pedagogical-steering-llm-productive-failure-2025|Puech et al. (2025)]] demonstrate [[llm|LLM]] [[intelligent-tutoring|tutors]] can be steered to withhold answers and elicit multiple solution attempts; and [[rhaimi-productivemath-2025|ProductiveMath]] uses AI to help design high-quality PF/PBL-style problems. The design question — when AI should give a problem, a hint, or an answer — is shared across both [[pedagogy|pedagogies]].
+
+## Implications for Practice
+
+Instructors can set the evaluation criteria before students open the AI and withdraw the tool for the final selection, so that choosing among candidate solutions becomes the assessed task rather than the generation of one.
+
+Instructors can give a facilitator explicit responsibility for group dynamics and critical thinking when an AI carries the content delivery, since those were the outcomes that did not match the AI-mediated condition in the pharmacology trial.
+
+Instructional designers can bound the assistant with task-specific templates and a verification step, so that generated lesson ideas, resources or explanations must pass accuracy, pedagogical fit and feasibility checks before entering an artifact.
+
+Assessment designers can score the inquiry record, the prompts, revisions and successive attempts, rather than only the submitted product, because a polished artifact no longer shows the effort that produced it.
+
+Curriculum designers can write shared knowledge-building and social regulation tasks into the group sequence, since the pre-service physics study found its largest effects on those process dimensions.
+
+Faculty developers can train facilitators to judge when the assistant should offer a problem, a hint or an answer, drawing on the productive-failure findings that non-directive support preserved productive struggle.
 
 ## Common Misconceptions
 

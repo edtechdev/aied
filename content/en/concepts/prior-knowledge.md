@@ -1,7 +1,7 @@
 ---
 title: Prior Knowledge
 created: "2026-08-22T01:20:00-04:00"
-updated: "2026-11-28T16:25:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [constructivist, learning-theories, metacognition, prior-knowledge, scaffolding]
@@ -12,6 +12,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 connected_concepts: [learners, constructivist, personalized-learning, student-modeling, misconceptions, icap-framework, knowledge-tracing, scaffolding, self-regulated-learning, transfer-of-learning, metacognition, cognitive-offloading, desirable-difficulties, learning-theories, productive-failure, retrieval-spacing-interleaving]
 connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-generative-learning, nie-personavlm-long-term-personalization-2026, lodge-loble-cognitive-offloading-2026, cognitive-offloading-llm-synthesis-writing, bridging-instructional-design-framework-math, knowledge-building-tutor-learning-2026, rachatasumrit-example-problem-ratio-2026, adaptive-intelligent-tutoring-primary-mathematics-2026]
@@ -30,14 +34,14 @@ connected_articles: [agentic-ai-pedagogical-best-practice-2026, genai-mindtool-g
 
 ## Introduction
 
-Prior knowledge activation is one of the most robust findings in [[learning-sciences|the learning sciences]]: learners do not absorb new material in a vacuum but map it onto existing schemas, and the quality of that mapping determines retention and [[transfer-of-learning|transfer]]. The concept underpins Ausubel's advance organizers, activation of prior knowledge before new instruction, retrieval practice as a form of activating and strengthening what is known, and diagnostic [[assessment|assessment]] of what learners already know. In the AI era, prior knowledge has taken on new urgency because [[generative-ai|generative AI]] can either *support* activation ([[prompt-engineering|prompting]] learners to recall and connect what they know) or *bypass* it entirely (instantly supplying an answer or pre-fetched content that the learner never had to retrieve or integrate).
+Prior knowledge activation is one of the most robust findings in [[learning-sciences|the learning sciences]]: [[learners|learners]] do not absorb new material in a vacuum but map it onto existing schemas, and the quality of that mapping determines retention and [[transfer-of-learning|transfer]]. The concept underpins Ausubel's advance organizers, activation of prior knowledge before new instruction, retrieval practice as a form of activating and strengthening what is known, and diagnostic [[assessment|assessment]] of what learners already know. In the AI era, prior knowledge has taken on new urgency because [[generative-ai|generative AI]] can either *support* activation ([[prompt-engineering|prompting]] learners to recall and connect what they know) or *bypass* it entirely (instantly supplying an answer or pre-fetched content that the learner never had to retrieve or integrate).
 
 ## The role of prior knowledge
 
 - **It is the strongest predictor of learning.** Decades of [[research-methods-aied|research]] show that what a learner already knows correlates with [[learning-gains|learning outcomes]] more strongly than almost any other factor, because new information is encoded relative to existing mental models. AI systems that adapt to each learner's prior-knowledge state therefore hold particular promise for efficiency and [[transfer-of-learning|transfer]].
-- **How much stronger, in one randomized comparison.** Two otherwise identical second-grade mathematics tutors, differing only in whether task selection followed a Bayesian knowledge-tracing mastery estimate, produced no difference in posttest scores. Prior knowledge predicted those scores at η²p = .63 (F(1, 124) = 206.99, p < .001) while the adaptive sequence accounted for η²p = .00 ([[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley, Berner and Schmalfeldt (2026)]]). Adaptation rearranges the order of practice; what the learner brought to it still carried the outcome.
+- **How much stronger, in one randomized comparison.** Two otherwise identical second-grade [[math-education|mathematics]] [[intelligent-tutoring|tutors]], differing only in whether task selection followed a Bayesian knowledge-tracing mastery estimate, produced no difference in posttest scores. Prior knowledge predicted those scores at η²p = .63 (F(1, 124) = 206.99, p < .001) while the adaptive sequence accounted for η²p = .00 ([[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley, Berner and Schmalfeldt (2026)]]). Adaptation rearranges the order of practice; what the learner brought to it still carried the outcome.
 - **Activation matters, not just possession.** Having prior knowledge is not enough — it must be actively retrieved and connected to the new material. This is why "activating prior knowledge" is a standard [[pedagogy|instructional]] move, and why retrieval practice (recalling what you know before adding to it) improves learning beyond simple re-exposure.
-- **It does not always predict who does the work that drives learning.** In a five-day [[learning-by-teaching|learning by teaching]] study with 23 middle-school tutors, prior test scores did not predict the share of knowledge-building responses a tutor produced, and low-prior tutors who built knowledge finished statistically level with high-prior peers ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
+- **It does not always predict who does the work that drives learning.** In a five-day [[learning-by-teaching|learning by teaching]] study with 23 [[k-12|middle-school]] tutors, prior test scores did not predict the share of knowledge-building responses a tutor produced, and low-prior tutors who built knowledge finished statistically level with high-prior peers ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
 - **It shapes interpretation.** Learners interpret new information through what they already believe. When those beliefs are wrong ([[misconceptions|misconceptions]]), prior knowledge can *interfere* with learning, which is why instruction must surface and address misconceptions rather than assume a neutral starting point.
 - **It drives student modeling.** To personalize, an AI system must estimate the learner's prior-knowledge state — the basis of [[knowledge-tracing|knowledge tracing]], student modeling, and adaptive [[scaffolding|scaffolding]]. The quality of these estimates determines whether adaptation is genuinely helpful or misleading.
 - **Knowledge content determines which process practice recruits.** Whether learning hinges on memory or on induction is set by the prior-knowledge structure of the target. [[rachatasumrit-example-problem-ratio-2026|Rachatasumrit, Koedinger & Carvalho (2025)]] follow the KLI framework in distinguishing knowledge components with constant conditions and responses (facts, acquired through memory and retrieval practice) from those with variable conditions and responses (skills, acquired through induction and generalization to novel inputs). That distinction is why the optimal mix of [[worked-examples|worked examples]] and practice differs for fact content versus skill content.
@@ -55,7 +59,7 @@ Generative AI has made prior knowledge a central design consideration rather tha
 - **Prior knowledge was the one learner characteristic that moderated adaptive support.** Learners who already knew the content gained more (g = .74, 95% CI [.42, 1.05]) than those who did not (g = .63 [.46, .80]), and both benefited, which fits [[adaptive-learning|adaptivity]] withdrawing redundant help rather than an expertise reversal ([[gao-adaptive-support-collaborative-learning-meta-2026|Gao et al., 2026]]).
 - **A framework that starts from the gap.** [[bridging-instructional-design-framework-math|A bridging instructional-design framework]] for mathematics treats the missing pedagogical criteria, not the missing tools, as the problem, and sequences digital resources against the prior knowledge each is meant to build on.
 
-## Implications for designing AI in education
+## Implications for Practice
 
 1. **Activate before you supply.** Design AI interactions to prompt learners to retrieve and articulate what they already know before providing new content or answers — preserving retrieval practice rather than bypassing it.
 2. **Model the learner's prior-knowledge state.** Build student modeling and adaptation on estimated prior knowledge (and its misconceptions), not on assumed uniformity, to make personalization genuinely responsive.

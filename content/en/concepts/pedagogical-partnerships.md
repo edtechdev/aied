@@ -1,7 +1,7 @@
 ---
 title: "Pedagogical Partnerships"
 created: "2026-08-31T09:45:00-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [agency, curriculum-design, learning-design, teacher-role]
 pedagogy: [collaborative-learning, pedagogical-partnerships, pedagogy, student-engagement]
@@ -12,6 +12,11 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogy, collaborative-learning, agency, self-directed-learning, curriculum-design, learning-design, assessment, authentic-assessment, teacher-role, student-engagement, student-experience, educational-policy-ai, governance, equity-in-ai-education, inclusive-learning, human-ai-collaboration, student-ai-interaction, generative-ai]
 connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-custom-gpts-sap-2026, williams-ingle-assessment-co-creation-ai-2025, matthews-five-guiding-principles-ai-sap-trust-2025, chang-co-designing-ai-youth-relational-privacy-2025, fawns-entangled-pedagogy-genai-students-2026, anastasia-shared-agency-partnership-framework-2026, maybee-disruptive-partnerships-sap-2025, student-centered-genai-responsible-framework-2026, zangari-student-created-ai-agents-codesigned-instruction-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **[[pedagogy|Pedagogical]] partnerships** (also known as **students as partners** or **SaP**) — a relationship-centered approach to teaching and learning in which students and educators work together as collaborators to co-create curriculum, teaching activities, [[assessment|assessment]], [[open-education|open educational resources]], and educational policies, rather than treating students as passive recipients of faculty-designed instruction. Rooted in values of **respect, reciprocity, and responsibility** (Cook-Sather et al., 2014), pedagogical partnership repositions students as co-creators of knowledge and educational innovation and challenges traditional top-down power dynamics in education. In the AI era, partnership has become a key counter-narrative to deficit views of students as AI cheaters or victims — positioning students as partners in co-designing AI policy, tools, and practice.
@@ -19,7 +24,7 @@ connected_articles: [guided-inquiry-genai-course-policy-2026, lo-co-creating-cus
 ## Questions to Consider
 
 - When you design a course, assignment, or policy, who typically makes the decisions — and whose perspective is left out? What would change if the people most affected by those decisions were genuine collaborators rather than recipients?
-- A common assumption is that students lack the expertise to contribute to teaching design. Yet partnership [[research-methods-aied|research]] argues students are experts in their own experience as learners. Where is the line between a student's legitimate experiential expertise and the faculty member's disciplinary expertise?
+- A common assumption is that students lack the expertise to contribute to teaching design. Yet partnership [[research-methods-aied|research]] argues students are experts in their own experience as [[learners|learners]]. Where is the line between a student's legitimate experiential expertise and the faculty member's disciplinary expertise?
 - The word "partnership" can paper over real power differences — a student asked to "co-design" a course still depends on the instructor for grades and references. What conditions make a partnership genuine rather than performative?
 - In the age of generative AI, students are often framed as either cheaters or victims. How might reframing them as partners in designing AI use and policy change both the tools built and the conversations educators have with students?
 - Partnership can extend to whole classes, small groups, or individuals. Which form is most equitable, and what practical and resource constraints limit broader participation?
@@ -66,7 +71,7 @@ These strands share a core claim: that the people who will live with [[ai-educat
 Pedagogical partnership is related to but distinct from several neighboring concepts:
 
 - **[[agency|Learner agency]] and [[self-directed-learning|self-directed learning]]:** Partnership supports learner agency by giving students a voice in what and how they learn, and it overlaps with self-directed learning. However, partnership is fundamentally *relational* — agency and direction emerge through the instructor–student relationship rather than in isolation. Some frameworks conceptualize this as "shared agency" that exists in the relationship between student and instructor, not within either party alone.
-- Anastasia (2026) names the eight conditions such a partnership requires — instructor presence, trust, psychological safety, dialogue, voice and choice, meaningful feedback, reflection, and shared responsibility — and argues that choice alone does not create autonomy: students may be handed options while lacking the information, confidence, or psychological safety to exercise them ([[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]).
+- Anastasia (2026) names the eight conditions such a partnership requires — instructor presence, trust, psychological safety, dialogue, voice and choice, meaningful [[feedback|feedback]], [[reflection|reflection]], and shared responsibility — and argues that choice alone does not create autonomy: students may be handed options while lacking the information, confidence, or psychological safety to exercise them ([[anastasia-shared-agency-partnership-framework-2026|Anastasia (2026)]]).
 - **[[collaborative-learning|collaborative learning]]:** Both involve working together, but collaborative learning typically refers to students learning *with each other* within a designed activity, whereas pedagogical partnership centers students and staff collaborating on the *design* of education itself.
 - **[[student-engagement|student engagement]]:** Partnership is a deep form of engagement, but engagement describes a student's involvement in learning while partnership describes a changed power relationship in which students share responsibility for shaping that learning.
 - **[[teacher-role|teacher role]]:** Partnership redefines the teacher's role from sole authority and gatekeeper of knowledge to co-designer and intellectual guide, without diminishing faculty expertise.
@@ -84,7 +89,7 @@ Pedagogical partnership is related to but distinct from several neighboring conc
 - How partnership relates to decolonizing, critical, and [[critical-pedagogy|critical pedagogies]] that challenge traditional hierarchies and center multiple ways of knowing.
 - **Mentoring can run in both directions.** In a 20-fellow, 15-intern program across 14 Columbia departments, interns taught faculty AI tools while faculty taught disciplinary standards, most pairs settling into a Translator model ([[learning-by-collaborating-ai-research-mentorship-2026|Zheng (2026)]]).
 
-## Practical implications
+## Implications for Practice
 
 For educators and institutions seeking to adopt pedagogical partnership, the research suggests:
 

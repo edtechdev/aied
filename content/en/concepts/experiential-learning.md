@@ -1,7 +1,7 @@
 ---
 title: Experiential Learning
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-12-04T12:18:03-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 pedagogy: [active-learning, embodied-learning, experiential-learning, project-based-learning]
 level: [higher ed]
@@ -9,9 +9,14 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [active-learning, project-based-learning, embodied-learning, simulation, educational-robotics, higher-ed, learning-theories, pedagogy, virtual-and-augmented-reality, reflection]
 connected_articles: [zwolinski-teaching-empathy-real-virtual-ai-2026, genai-counter-learner-groupthink-2025, workforce-readiness-smart-manufacturing-wrl-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, genai-cybersecurity-ocr-multimodal-instruction-2025, bots-blocks-project-based-robotics-education-2026, edusim-llm-robotic-simulation-education-2026, white-wu-robotics-ai-education-2026, ai-lms-middle-school-longitudinal, li-ai-science-situated-learning-teachers-2025, ai-personas-fieldwork-experiential-learning-2026, hands-on-learning-necessity-age-of-ai-review-2026, shi-genai-experiential-learning-management-education-2026, gelli-experiential-language-learning-2026, li-ahmad-ai-virtual-lab-flipped-physics-2026, metacognitive-awareness-experiential-vs-instructional, yusuf-service-learning-mapping-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Experiential learning** — learning through direct experience, reflection, and the application of knowledge in authentic or hands-on contexts ("learning by doing"). Drawing on Kolb's experiential learning cycle (concrete experience, reflective observation, abstract conceptualization, active experimentation), experiential approaches emphasize that learners learn most deeply when they act, observe the results, and reflect. In [[ai-education|AI education]], experiential learning includes hands-on labs, project-based work, [[educational-robotics|robotics]], [[simulation|simulations]], and real-world [[problem-solving|problem solving]].
+> **Experiential learning** — learning through direct experience, [[reflection|reflection]], and the application of knowledge in authentic or hands-on contexts ("learning by doing"). Drawing on Kolb's experiential learning cycle (concrete experience, reflective observation, abstract conceptualization, active experimentation), experiential approaches emphasize that [[learners|learners]] learn most deeply when they act, observe the results, and reflect. In [[ai-education|AI education]], experiential learning includes hands-on labs, project-based work, [[educational-robotics|robotics]], [[simulation|simulations]], and real-world [[problem-solving|problem solving]].
 
 ## Questions to Consider
 
@@ -43,7 +48,7 @@ A thematic review of 32 peer-reviewed studies of hands-on learning in AI-support
 ([[hands-on-learning-necessity-age-of-ai-review-2026|Yu, Liu & Zhu, 2026]]) argues that AI reorganizes rather than replaces
 experiential learning, and draws a distinction that other sources tend to collapse: *Embodied Hands-on*, which
 depends on bodily action, tools, and materials, and *Cognitive Hands-on*, which develops through continued operation, judgment,
-and adjustment of AI-generated outputs. Both run the same action–feedback–reflection–refinement cycle, but they draw feedback from
+and adjustment of AI-generated outputs. Both run the same action–[[feedback|feedback]]–reflection–refinement cycle, but they draw feedback from
 different sources — real-world material resistance in the first case, language and visual outcomes in the second — so they should
 not be treated as equivalent or as substitutes. The review's caution is that generation efficiency can compress the exploratory
 phase: several included studies report reduced exploratory sketching and gradual trial-and-error, so more iterations enabled by AI
@@ -51,7 +56,7 @@ need not mean greater iterative depth, and students can miss the failure and mat
 educative. Consistent with this, [[prompt-engineering|prompting]] alone did not raise [[creativity|creativity]] in the reviewed work, whereas multi-step operations
 (generate, modify, select) did — again locating the learning in the learner's judgment rather than in the generation.
 
-The ordering holds where the construct is empathy: across three ways of teaching it to master's students, real role-play with wheelchairs and aging suits produced the largest pre–post gain, VR came next, and a purely dialogic ChatGPT persona exercise came last ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński et al. (2026)]]). Exposure time fell in the same order, which the authors concede leaves the comparison confounded.
+The ordering holds where the construct is [[empathy|empathy]]: across three ways of teaching it to master's students, real role-play with wheelchairs and aging suits produced the largest pre–post gain, VR came next, and a purely dialogic ChatGPT persona exercise came last ([[zwolinski-teaching-empathy-real-virtual-ai-2026|Zwoliński et al. (2026)]]). Exposure time fell in the same order, which the authors concede leaves the comparison confounded.
 
 Experiential learning connects to [[active-learning|active learning]], [[project-based-learning|project-based learning]], [[embodied-learning|embodied learning]], [[simulation|simulation]], [[educational-robotics|educational robotics]], and [[higher-ed|higher education]] professional preparation.
 
@@ -64,7 +69,7 @@ Across 26 community-engaged studies, AI concentrated in preparation (18) and act
 **For instructors**
 
 - Structure the cycle rather than the activity: doing, then reflecting, then conceptualising, then testing in a new situation. A session that stops after the doing has produced familiarity, not learning.
-- Add the practical component where the concept is abstract and remove it where the practical has become the entire course. Hands-on is a means with a cost in time and a benefit in transfer, and the ratio is a design decision.
+- Add the practical component where the concept is abstract and remove it where the practical has become the entire course. Hands-on is a means with a cost in time and a benefit in [[transfer-of-learning|transfer]], and the ratio is a design decision.
 - Reserve AI for the reflection stage, where a learner is making sense of what happened.
 
 **For developers**

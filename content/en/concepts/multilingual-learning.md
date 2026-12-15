@@ -2,7 +2,7 @@
 connected_resources: [mglearn]
 title: Multilingual Learning
 created: "2026-08-19T09:55:00-04:00"
-updated: "2026-12-13T10:20:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 technology: [llm]
 ethics: [culturally-relevant-pedagogy, digital-divide, equity-in-ai-education, global-south, inclusive-learning, multilingual-learning]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-29"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 
 ---
@@ -51,23 +55,23 @@ Multilingual learning is a core equity dimension of [[ai-education|AI in educati
 
 Multilingual AI must go beyond translation to reflect [[culturally-relevant-pedagogy|culturally relevant pedagogy]] — generating content that is linguistically and contextually appropriate. Studies of [[llm-cultural-relevance-k12|LLM cultural relevance in K-12]] and [[scaffolding-critical-engagement-genai-minority-students|critical engagement with GenAI among minority students]] show that linguistic and cultural alignment shapes whether students actually benefit. Unaddressed, monolingual bias in AI deepens the [[digital-divide|digital divide]] and undermines [[equity-in-ai-education|Equity]] across the [[global-south|Global South]].
 
-An audit of the education-related AI principles of 28 Australian universities found that none of the 28 addresses students from non-English-speaking backgrounds. The only mentions of language were a permitted use at Edith Cowan and a prohibition on AI translation at Bond, which leaves the question to individual courses rather than to institutional principle ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
+An audit of the education-related AI principles of 28 Australian [[higher-ed|universities]] found that none of the 28 addresses students from non-English-speaking backgrounds. The only mentions of language were a permitted use at Edith Cowan and a prohibition on AI translation at Bond, which leaves the question to individual courses rather than to institutional principle ([[gu-cultural-sensitivity-ai-principles-2026|Gu, 2026]]).
 
-Translanguaging is an affordance generative [[conversational-ai|chatbots]] add that earlier language tools lacked. In a [[meta-analysis-systematic-review|systematic review]] of 24 studies, learners asked for contextualized phrases and explanations in their own language as a bridge into the target language — a use the reviewers classify as a new sub-affordance rather than a repackaged one ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
+Translanguaging is an affordance generative [[conversational-ai|chatbots]] add that earlier language tools lacked. In a [[meta-analysis-systematic-review|systematic review]] of 24 studies, learners asked for contextualized phrases and explanations in their own language as a bridge into the [[language-learning|target language]] — a use the reviewers classify as a new sub-affordance rather than a repackaged one ([[genai-chatbots-language-learning-affordances-review-2026|Lopez & Arabadzhy (2026)]]).
 
-The language cost of tool onboarding is measurable: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] found English learners spent significantly longer on a scaffolded agent-building tutorial than native speakers, while the open-ended design task showed no difference.
+The language cost of tool onboarding is measurable: [[zangari-student-created-ai-agents-codesigned-instruction-2026|Zangari et al. (2026)]] found English learners spent significantly longer on a scaffolded [[agentic-ai|agent]]-building tutorial than native speakers, while the open-ended design task showed no difference.
 
 English dominates even where four languages are in daily use. Among 42 students in Curaçao and Aruba, two thirds named English as their preferred language for AI, and only the GPT sessions shifted toward Papiamentu as the conversation turned local ([[bush-quadrilingual-code-switching-conversational-ai-2026|Bush et al. (2026)]]).
 
-**Unsupported languages are a structural wall, not a prompting problem.** In interviews with 30 K-12 teachers across South Africa, Taiwan and the United States, eight could not get usable Sepedi, Sesotho or Afrikaans output, and a Taiwanese teacher could not get either of two local languages at all ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). The authors call the gap between a model's default cultural repertoire and a classroom's demands **cultural distance** and grade it by the effort a teacher spends and whether that effort yields a usable output. Minor edits mark low distance, sustained re-prompting marks mid distance, and missing languages, undigitized knowledge and content filters mark high distance, which no teacher effort closes. Distance attaches to a task rather than to a tool or a culture, so the same teacher sat at several levels.
+**Unsupported languages are a structural wall, not a prompting problem.** In interviews with 30 [[k-12|K-12]] [[teacher-role|teachers]] across South Africa, Taiwan and the United States, eight could not get usable Sepedi, Sesotho or Afrikaans output, and a Taiwanese teacher could not get either of two local languages at all ([[xiao-k12-teachers-genai-cultural-distance-2026|Xiao et al. (2026)]]). The authors call the gap between a model's default cultural repertoire and a classroom's demands **cultural distance** and grade it by the effort a teacher spends and whether that effort yields a usable output. Minor edits mark low distance, sustained re-prompting marks mid distance, and missing languages, undigitized knowledge and content filters mark high distance, which no teacher effort closes. Distance attaches to a task rather than to a tool or a culture, so the same teacher sat at several levels.
 
 ## Assessment bias
 
 Multilingual concerns also affect [[automated-assessment|automated assessment]]: [[ai-scoring-language-bias-physics|AI scoring can exhibit language bias]] (e.g., in [[physics-education|physics]]), penalizing non-native speakers. Ensuring assessment tools are fair across languages is part of [[assessment-validity|assessment validity]].
 
-LLM-based comparative judgment is a case where bias tracked the human baseline rather than the model: scores for Grades 3–6 informational writing converged with researcher [[rubrics|rubrics]] (r = .59–.73) and showed predictive-bias patterns for multilingual learners similar to human scoring, with no evidence that greater model capability or cost improved validity ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed (2026)]]).
+LLM-based comparative judgment is a case where bias tracked the human baseline rather than the model: scores for Grades 3–6 informational [[writing-education|writing]] converged with researcher [[rubrics|rubrics]] (r = .59–.73) and showed predictive-bias patterns for multilingual learners similar to human scoring, with no evidence that greater model capability or cost improved validity ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed (2026)]]).
 
-## Implications for instructors in multilingual contexts
+## Implications for Practice
 
 - **Extend AI to learners' own languages, not just English.** Fine-tune or configure models for low-resource and non-dominant languages ([[multilingual-adaptive-learning-nigeria-2026|Nigerian Pidgin platform]]) rather than forcing English-only tools; pair AI with [[rag|RAG]] and local corpora where possible.
 - **Guard assessment against language bias.** [[ai-scoring-language-bias-physics|AI scoring]] can penalize non-native speakers — use language-aware or human-moderated evaluation to protect [[assessment-validity|assessment validity]] and [[equity-in-ai-education|fairness]].

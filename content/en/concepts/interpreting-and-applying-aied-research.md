@@ -1,7 +1,7 @@
 ---
 title: Interpreting and Applying AIEd Research
 created: "2026-09-19T05:41:27-04:00"
-updated: "2026-11-30T07:52:09-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 connected_podcasts: [performance-illusion]
 connected_videos: [applying-aied-research]
@@ -18,15 +18,20 @@ connected_resources: [meet2learn]
 reviewed_by: [editor]
 connected_concepts: [limitations-in-aied-research, learning-design, ai-ed-evaluation, educational-measurement, assessment-validity, self-report-measures, learning-gains, differential-effects-across-learner-groups, research-methods-aied, ai-assisted-educational-research, meta-analysis-systematic-review, quantitative-research, benchmark, rct, intelligent-tutoring, cognitive-offloading, ai-use-disclosure, theory-development-aied]
 connected_articles: [oneill-presumed-effective-meta-analysis-2026, bartos-ai-learning-meta-meta-analysis-2026, weidlich-chatgpt-effect-search-cause-2025, ai-supported-instruction-stem-meta-analysis-2026, know-when-to-trust-ai-scoring-reliability-2026, verification-quality-reliance-calibration-genai-2026, citation-errors-hallucinations-computing-education-2026, stanford-evidence-base-ai-k12-2026, ai-tutoring-micro-rct-gcse-science-2026, chick-faculty-development-ethical-ai-2026, ai-tutoring-quality-k12-methodologies-2026, ai-assisted-assessment-instruction-higher-ed-2026, instruction-partners-ai-in-action-learning-tour-2026, ai-higher-ed-service-delivery-systematic-review-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Interpreting and applying AIEd research** — how to decide whether an AI-in-education finding is worth acting on, whether you teach, run a program, design a course, or build software. You do not need statistics. Start with the question a practitioner actually has — *should I do this?* — then work through the few things that answer it, keeping the technical detail in a later section for anyone who wants or needs it. The short version: a finding is worth acting on when you know what was compared, what was measured, who was studied, and whether the tool still exists in the form that was studied. Most claims that reach instructors, administrators and developers fail one of those four.
+> **Interpreting and applying AIEd research** — how to decide whether an AI-in-education finding is worth acting on, whether you teach, run a program, design a course, or build software. You do not need statistics. Start with the question a practitioner actually has — *should I do this?* — then work through the few things that answer it, keeping the technical detail in a later section for anyone who wants or needs it. The short version: a finding is worth acting on when you know what was compared, what was measured, who was studied, and whether the tool still exists in the form that was studied. Most claims that reach [[teacher-role|instructors]], administrators and developers fail one of those four.
 
 ## Questions to Consider
 
 - A vendor, a news story, or a colleague says an AI tool improved learning. What is the one thing you would want to see before trying it in your own course — and would you know where to look for it?
 - Newer summaries carry both a **What this means for practice** section and a **Limitations** section. Reading the two together, what does each tell you that the other does not?
-- Students practice with an AI tool and do better on the practice work, then do worse on the [[summative-assessment|closed-book exam]]. Which number is the learning outcome your course cares about — and would your current assessments catch the difference?
+- Students practice with an AI tool and do better on the practice work, then do worse on the [[summative-assessment|closed-book exam]]. Which number is the learning outcome your course cares about — and would your current [[assessment|assessments]] catch the difference?
 - A study promises a big improvement, but it followed 30 students in one course at one institution, and the version of the tool studied is no longer the version anyone uses. Which of those two facts worries you more, and why?
 - Many AI tools increase how much students use them without increasing how much they learn. If you had to choose between a tool that raises engagement and one that raises unassisted performance, what evidence would settle it?
 - You are asked to approve or buy a tool on the strength of the vendor's own effectiveness numbers. What would you want disclosed about how those numbers were produced?
@@ -111,13 +116,13 @@ The same checks invert into design requirements, and the evaluation literature c
 - **Measure the unsupported condition.** If your outcome is learning, include a task completed without the tool; assisted performance alone will mislead you as much as it misleads your buyers.
 - **Report how your automated judgments were validated** — the gold standard, the calibration target, who adjudicated disagreements — and report it as reliability rather than quality.
 - **Name the version and the date** in any effectiveness claim, because your next release invalidates it.
-- **Show the counterweights:** cost per student, [[accessibility|accessibility]], data handling, and what happens to learners on the free tier. See [[ai-use-disclosure|AI Use Disclosure]], [[privacy|privacy]] and [[governance|governance]].
+- **Show the counterweights:** cost per student, [[accessibility|accessibility]], data handling, and what happens to [[learners|learners]] on the free tier. See [[ai-use-disclosure|AI Use Disclosure]], [[privacy|privacy]] and [[governance|governance]].
 
 ## For readers who want the evidence
 
 The checks above are not folk wisdom; they come from documented failures in this literature. The detail is kept for anyone reviewing a paper, defending a decision, or arguing that a tool should be evaluated properly.
 
-**The validity failures have a distribution, not just a presence.** In [[oneill-presumed-effective-meta-analysis-2026|O'Neill's (2026)]] 46 audited studies, dependent-variable mismatch was the most common problem (n = 15) — the measure did not capture what the claim asserted — followed by independent-variable mismatch (n = 11), experimental design problems (n = 7), data extraction problems (n = 6), absence of a control group (n = 6) and nonrandom group assignment (n = 6). Of the 14 meta-analyses, twelve treated multiple effect sizes drawn from the same primary study as independent, which inflates the apparent evidence base.
+**The validity failures have a distribution, not just a presence.** In [[oneill-presumed-effective-meta-analysis-2026|O'Neill's (2026)]] 46 audited studies, dependent-variable mismatch was the most common problem (n = 15) — the measure did not capture what the claim asserted. It was followed by independent-variable mismatch (n = 11), experimental design problems (n = 7), data extraction problems (n = 6), absence of a control group (n = 6) and nonrandom group assignment (n = 6). Of the 14 meta-analyses, twelve treated multiple effect sizes drawn from the same primary study as independent, which inflates the apparent evidence base.
 
 **Subgroup claims are usually undecidable in the studies that make them.** The [[ai-tutoring-micro-rct-gcse-science-2026|GCSE science micro-RCT]] reports a treatment-by-status interaction of **0.57 marks (95% CI -2.25 to 3.39)**, with stratified estimates of **g = 0.28 (95% CI -0.04 to 0.59)** for one group and **g = 0.35 (95% CI 0.18 to 0.52)** for the other. An interval crossing zero is not an [[equity-in-ai-education|equity]] finding; it is a question for a local pilot.
 
@@ -142,6 +147,15 @@ The checks above are not folk wisdom; they come from documented failures in this
 7. Cost it: licenses, tiers, staff time, data rules.
 8. Pilot small with an unassisted measure, then decide.
 9. Diary a review date a year out, and be ready to retire the claim.
+
+## Implications for Practice
+
+- Administrators can require a named comparison condition before approving a pilot, since weakly specified treatments produced the largest apparent effects in the reviewed meta-analyses.
+- Instructors can name the outcome students must reach without the tool before adopting it, because practice grades earned with a chatbot present rose while closed-book scores fell.
+- Faculty developers can judge a proposed change by one unsupported piece of student work rather than by a confidence survey, since people rate their own AI skill well above what performance measures show.
+- Researchers can ask whether a synthesis appraised its included studies before quoting a pooled figure, because one review counted a quasi-experiment equally with a trial.
+- Policymakers can make an independent causal study covering priority student groups a condition of adoption, since most student-facing products in one audit lacked any independent review of achievement.
+- Teacher educators can have practitioners read a confidence interval alongside an effect size, since an interval that spans zero leaves the finding open to chance.
 
 ## Common Misconceptions
 

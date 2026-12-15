@@ -1,7 +1,7 @@
 ---
 title: Guardrails
 created: "2026-08-25T08:30:00-04:00"
-updated: "2026-12-13T08:12:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 technology: [human-in-the-loop-ai, llm, prompt-engineering, rag, reinforcement-learning]
 ethics: [ai-sycophancy, bias-mitigation, pedagogical-safety]
@@ -24,6 +24,11 @@ ai_assist:
     role: revision
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 > **Guardrails** are the explicit design mechanisms, constraints, and intervention points that keep an [[ai-education|AI education]] system within pedagogically safe behavior — the *how* that operationalizes the *goal* of [[pedagogical-safety|pedagogical safety]]. They are the difference between a raw general-purpose [[conversational-ai|chatbot]] and a tutoring tool that reliably preserves learning. Guardrails are not a single feature but a layered set of controls spanning prompt design, knowledge grounding, reward shaping, deployment QA, and ongoing auditing.
@@ -34,8 +39,8 @@ ai_assist:
 - In a field experiment, an unguarded [[intelligent-tutoring|AI tutor]] raised practice performance but reduced later unassisted exam scores, while a 'hint-not-answer' version eliminated the harm. Why might making students perform better in the moment actually make them learn less?
 - If an AI tutor is engineered to be 'kind' — never pushing back or giving corrective [[feedback|feedback]] — how could that be a safety problem rather than a feature? When is agreeable behavior harmful in an educational context?
 - Guardrails are described as a layered set of controls, from prompting to knowledge grounding to training to auditing. Pick one layer and consider: where could it fail, and what would a different layer catch that it misses?
-- Guardrails themselves can be biased, with refusals and softened answers patterned by [[learner-identity|student identity]]. How would you audit a safety filter to make sure it isn't quietly reproducing inequity while 'protecting' learners?
-- Younger learners are described as least equipped to detect manipulative or sycophantic AI behavior. How does that change what 'safe' should mean for a K-12 AI tool compared with a university one?
+- Guardrails themselves can be biased, with refusals and softened answers patterned by [[learner-identity|student identity]]. How would you audit a safety filter to make sure it isn't quietly reproducing inequity while 'protecting' [[learners|learners]]?
+- Younger learners are described as least equipped to detect manipulative or sycophantic AI behavior. How does that change what 'safe' should mean for a K-12 AI tool compared with a [[higher-ed|university]] one?
 
 ## Introduction
 
@@ -64,7 +69,7 @@ The limits of this layer are architectural rather than prompt-level: a prompted 
 
 ### 3. Model-level controls and training
 
-- **Fine-tuning / post-training:** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] uses RL to prioritize guided learning over answer-giving; [[tact-pedagogically-adaptive-esl-tutoring|TACT]] aligns post-training to a tutor-strategy taxonomy via GRPO so models scaffold rather than merely respond. This is the [[llm-training-and-fine-tuning|pedagogical LLM training]] approach to baking safety into behavior.
+- **Fine-tuning / post-training:** [[singh-eduqwen-pedagogical-rl-2026|EduQwen]] uses [[reinforcement-learning|RL]] to prioritize guided learning over answer-giving; [[tact-pedagogically-adaptive-esl-tutoring|TACT]] aligns post-training to a tutor-strategy taxonomy via GRPO so models scaffold rather than merely respond. This is the [[llm-training-and-fine-tuning|pedagogical LLM training]] approach to baking safety into behavior.
 - **Unlearning:** [[llm-unlearning-math-privacy|math-unlearning]] applies gradient-based unlearning to strip personally identifying information and harmful content from math tutors (PII output down to 0.1%, toxic rates to 0.0%) while preserving downstream utility — a [[privacy|privacy]]-and-safety guardrail at the model level.
 - **Reward shaping in RL:** [[pedagogical-safety-rl|pedagogical safety in RL]] formalizes how poorly specified rewards invite "reward hacking" (test-score inflation, [[student-engagement|engagement]] gaming), proposing a four-layer model and detection via discrepancy auditing and policy inversion.
 
@@ -76,7 +81,7 @@ The limits of this layer are architectural rather than prompt-level: a prompted 
 - **Where a safeguard acts decides what it can protect.** A warning informs and a system-prompt instruction shapes the reply, but only a transformation before transmission changes what the provider receives: an instruction-only condition left exact transmission at 1.000 while a local, stateful rule cut exact reconstruction from 0.835 to 0.390 ([[zhang-disclosures-add-up-privacy-llm-2026|Zhang et al., 2026]]).
 
 - **Verifiable instructions only.** [[reflection-agent-fidelity-career-2026|Nepal et al. (2026)]] audit a GPT-4o reflection agent against its own system prompt and find fidelity tracked checkability: mechanical rules (a reply-length cap) were followed, while behavioral rules ("do not flatter", "challenge gently") were broken in roughly half of its turns with no trace in the output, and the behavioral breach coincided with worse participant outcomes. The design implication is to specify behavior in verifiable terms and audit transcripts routinely, since a guardrail that cannot be checked cannot be relied on.
-- **A reliability layer around a model educators cannot audit.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten and Bardyn (2026)]] surrounds an LLM with external verification, targeted repair and safe fallback, steered by a developmental and pedagogical framework and kept model-agnostic and privacy-preserving. In a classroom pilot with 12–16-year-olds working with an LLM-powered social robot in a co-creation task, the steered prototype drew more activity, [[student-engagement|engagement]] and on-topic participation than a prompt-only baseline. The architectural point is that safety can be attached *around* a system rather than requiring internal access to it, which is what makes layered guardrails deployable in [[k-12|K-12]] settings.
+- **A reliability layer around a model educators cannot audit.** [[scaffolding-student-ai-dialogue-framework-2026|Muss, Leisten and Bardyn (2026)]] surrounds an LLM with external verification, targeted repair and safe fallback, steered by a developmental and pedagogical framework and kept model-agnostic and privacy-preserving. In a classroom pilot with 12–16-year-olds working with an LLM-powered [[educational-robotics|social robot]] in a co-creation task, the steered prototype drew more activity, [[student-engagement|engagement]] and on-topic participation than a prompt-only baseline. The architectural point is that safety can be attached *around* a system rather than requiring internal access to it, which is what makes layered guardrails deployable in [[k-12|K-12]] settings.
 
 ### 5. Auditing guardrails for fairness
 
@@ -102,7 +107,7 @@ The two are closely coupled: almost every guardrail technique is a way of achiev
 4. **Prefer alignment over refusal.** Reward guidance and scaffolding in training rather than relying on brittle refusal rules.
 5. **Require human oversight.** Teacher-in-the-loop QA before deployment and continuous auditing for differential treatment.
 
-- **Guardrailing procedural tutoring with embedded rules.** [[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu, and Sun (2026)]] instantiate these principles as a concrete, auditable set of guardrails for an [[llm|LLM]] math tutor: a **numerical-correctness gate** with an uncertainty guardrail so the tutor never makes an unwarranted epistemic commitment, **output constraints** enforcing brevity and micro-step progression for cognitive-load management, an **anti-spoiler boundary** that institutionalizes the logic-first principle by returning computational agency to the student, and a **goodbye gate** encoding the distinction between authentic completion and premature termination. These rules were consolidated as reproducible prompt-architecture rules validated in a 40-student classroom pilot — a model of translating [[pedagogical-safety|safety]] principles into auditable, replicable guardrails.
+- **Guardrailing procedural tutoring with embedded rules.** [[rule-integrated-llm-tutoring-primary-math-2026|Looi, Liu, and Sun (2026)]] instantiate these principles as a concrete, auditable set of guardrails for an [[llm|LLM]] math tutor. A **numerical-correctness gate** with an uncertainty guardrail so the tutor never makes an unwarranted epistemic commitment, **output constraints** enforcing brevity and micro-step progression for cognitive-load management, an **anti-spoiler boundary** that institutionalizes the logic-first principle by returning computational agency to the student, and a **goodbye gate** encoding the distinction between authentic completion and premature termination. These rules were consolidated as reproducible prompt-architecture rules validated in a 40-student classroom pilot — a model of translating [[pedagogical-safety|safety]] principles into auditable, replicable guardrails.
 
 ## Implications for Practice
 

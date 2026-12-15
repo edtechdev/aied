@@ -1,7 +1,7 @@
 ---
 title: Social Norms of AI Use
 created: "2026-09-23T09:54:12-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 connected_faqs: [course-ai-policy, reduce-ai-cheating, should-we-use-ai-detectors]
 type: concept
 foundations: [framing-ai-use-for-students, learner-identity]
@@ -23,11 +23,15 @@ ai_assist:
     role: revision
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [academic-integrity, ai-use-disclosure, framing-ai-use-for-students, reducing-ai-misuse, learner-identity, ai-detection, remote-proctoring, trust, equity-in-ai-education, help-seeking, group-work, student-experience, anxiety-and-stress, governance, ethics]
 connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-regulation-computing-education, chirikov-regulate-ai-syllabi-2026, vassallo-ai-guilt-complex-faculty-2026, agarwal-ethical-values-norms-aied-2026, conijn-fear-big-brother-proctored-exams-2022, harerimana-remote-proctoring-nursing-scoping-2026, mohamed-temimi-assessment-imperfect-information-disclosure-2026, teichmann-detecting-undetectable-misconduct-2026, sobo-cheating-competing-ai-marketing-literacy-2025, chen-zou-genai-group-assessment-agency-2026, reddit-genai-education-discourse-analysis-2026, qu-wang-disclose-or-not-genai-2026]
 ---
 
-> **Social norms of AI use** — the informal, locally enforced rules that decide when learners and instructors may use generative AI, how openly they can admit to it, and what counts as [[academic-integrity|cheating]] in practice rather than in policy. The research is thin on norms as a topic and thick on the mechanisms that produce them. Learners cannot reliably infer each other's AI use: the median correlation between a perceiver's estimates and their own [[self-report-measures|self-reported]] usage profile was r = .73 at both waves, and rank accuracy for the *kind* of AI use was r = .34 at the second wave. [[shame-guilt-ai-regulation-computing-education|Shame and guilt regulate visibility rather than use]], producing hiding and selective disclosure instead of behavior change. Disciplinary norms diverge sharply: AI-integrated assignments appeared in 27% of business syllabi and 5% of humanities syllabi across 31,000 courses. And the formal [[ethics|ethics]] literature routes the fewest and least actionable norms to end users, meaning the people subject to classroom norms are largely absent from the documents that discuss them.
+> **Social norms of AI use** — the informal, locally enforced rules that decide when [[learners|learners]] and [[teacher-role|instructors]] may use generative AI, how openly they can admit to it, and what counts as [[academic-integrity|cheating]] in practice rather than in policy. The research is thin on norms as a topic and thick on the mechanisms that produce them. Learners cannot reliably infer each other's AI use: the median correlation between a perceiver's estimates and their own [[self-report-measures|self-reported]] usage profile was r = .73 at both waves, and rank accuracy for the *kind* of AI use was r = .34 at the second wave. [[shame-guilt-ai-regulation-computing-education|Shame and guilt regulate visibility rather than use]], producing hiding and selective disclosure instead of behavior change. Disciplinary norms diverge sharply: AI-integrated assignments appeared in 27% of business syllabi and 5% of [[humanities-education|humanities]] syllabi across 31,000 courses. And the formal [[ethics|ethics]] literature routes the fewest and least actionable norms to end users, meaning the people subject to classroom norms are largely absent from the documents that discuss them.
 
 ## Questions to Consider
 
@@ -41,7 +45,7 @@ connected_articles: [student-perception-ai-use-collaboration, shame-guilt-ai-reg
 
 ## Introduction
 
-Formal [[regulation|regulation]] of [[ai-education|AI in education]] arrives as policy: acceptable-use statements, syllabi clauses, [[ai-detection|detection]] procedures, [[remote-proctoring|proctoring]] systems, honor codes. Everything students actually experience, though, sits underneath that layer. A classmate who never mentions using ChatGPT, an instructor who says "I don't care how you write it" and then bans it in the syllabus, a study group that has quietly settled on what is fair, a department where everyone assumes the grading curve has already shifted. These are norms: shared expectations about acceptable behavior, enforced by approval, disapproval, and the risk of being seen.
+Formal [[regulation|regulation]] of [[ai-education|AI in education]] arrives as [[educational-policy-ai|policy]]: acceptable-use statements, syllabi clauses, [[ai-detection|detection]] procedures, [[remote-proctoring|proctoring]] systems, honor codes. Everything students actually experience, though, sits underneath that layer. A classmate who never mentions using ChatGPT, an instructor who says "I don't care how you write it" and then bans it in the syllabus, a study group that has quietly settled on what is fair, a department where everyone assumes the grading curve has already shifted. These are norms: shared expectations about acceptable behavior, enforced by approval, disapproval, and the risk of being seen.
 
 The evidence base has a great deal to say about that layer. It is worth separating carefully, because "hidden [[curriculum-design|curriculum]]" is often used loosely to mean anything unofficial. Here the subject is narrower: the operative rules about AI use, how they form, how they are enforced, and how weak the connection is between them and the written rules. Almost no study measures norms directly, which is itself a finding. What it has is repeated evidence about the mechanisms: inference, disclosure, emotion, and the disciplinary variation that shapes what any local norm can become.
 
@@ -75,7 +79,7 @@ The classroom layer can also contradict the document layer in the same course. [
 
 ## Formal ethics, lived norms
 
-The professional literature on AI ethics and the classroom norm it is supposed to reach are drifting apart, and the gap is documented. [[agarwal-ethical-values-norms-aied-2026|A systematic review of ethical values and norms]] extracted norms from 15 articles and mapped them onto four stakeholder sets from Smuha (2022). Developers received the most norms, followed by educational institutes and regulators. End users received the fewest and the least actionable, with no norms addressing students directly on non-discrimination, data stewardship, or educational aptness, and student voices essentially absent from the material.
+The professional literature on AI ethics and the classroom norm it is supposed to reach are drifting apart, and the gap is documented. [[agarwal-ethical-values-norms-aied-2026|A systematic review of ethical values and norms]] extracted norms from 15 articles and mapped them onto four [[stakeholders|stakeholder]] sets from Smuha (2022). Developers received the most norms, followed by educational institutes and regulators. End users received the fewest and the least actionable, with no norms addressing students directly on non-discrimination, data stewardship, or educational aptness, and student voices essentially absent from the material.
 
 The result is a literature that specifies obligations for the people building and procuring AI, and leaves the people living with it in the classroom to work out their own rules. That is a plausible explanation for why the norms students describe, as in the shame and guilt study, are so often about visibility and reputation rather than about the values the ethics documents name. The two systems are regulating different things.
 
@@ -90,7 +94,7 @@ Two further studies explain why surveillance is a poor tool for norm-setting. [[
 The cost of that substitution shows up in where faculty and students actually talk. Across 253,222 AI-related records from 26 education subreddits, a third of all faculty–student threads were detection or enforcement disputes, students opened 68.4% of them, and negativity predicted engagement (ρ = −0.72) — adversarial conflict, not deliberation, is the highest-volume form of cross-role contact about [[generative-ai|GenAI]] ([[reddit-genai-education-discourse-analysis-2026|Yüce et al. (2026)]]).
 
 ## Implications for Practice
-- **Make use visible instead of inferring it.** Students cannot judge each other accurately, and repeated collaboration does not fix it. Lightweight shared records of AI-supported work, annotations, or prompt histories give a group something factual to reason about.
+- **Make use visible instead of inferring it.** Students cannot judge each other accurately, and repeated [[collaborative-learning|collaboration]] does not fix it. Lightweight shared records of AI-supported work, annotations, or prompt histories give a group something factual to reason about.
 - **Expect the spoken norm to beat the written one.** If what is said in class contradicts the syllabus, students will follow the classroom. Alignment between the two is worth more than a stricter clause.
 - **Treat disclosure as a design problem, not a virtue problem.** Disclosure becomes likely when reporting is safer or more valuable than hiding. That means making disclosed use legible in the assessment itself, rather than asking for honesty as a character trait.
 - **Respect disciplinary variation.** A 27% to 5% spread across departments is not inconsistency to be normalized away, it is different judgments about what the credential certifies. Institution-wide mandates tend to be written for a discipline that does not exist.

@@ -1,7 +1,7 @@
 ---
 title: Philosophy of AI in Education
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-02T10:20:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -12,9 +12,14 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [learning-theories, theory-development-aied, distributed-cognition, ethics, agency, embodied-learning, critical-pedagogy, human-ai-collaboration, critical-thinking, ai-education, chemistry-education, critiques-of-ai-in-education]
 connected_articles: [genai-chinese-higher-education-integrity-2026, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, videla-embodied-ai-education-choreography, voicu-ai-interpretive-cognition-ssh-2026, learning-with-machines-toward-a-theory-of-epistemic-co-agency, avraamidou-ai-colonization-science-education, generative-ai-mediational-agent-sociocultural-2026, young-people-learning-generative-ai-rapid-review-2026, philosophy-experimentation-ai-chemistry-2026, strydom-human-gai-paradigms-2026, daoism-ai-education-philosophy-2026, genai-higher-ed-agency-responsibility-discourse-2026, wang-jin-anthropocentrism-learnification-ai-education-2026, khan-machines-emotional-labor-education-2026, videla-why-education-cannot-be-automated-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Philosophy of AI in Education** — the branch of educational philosophy that examines the fundamental conceptual questions raised by artificial intelligence in [[teacher-role|teaching]] and learning: What is the nature of knowledge and thinking when machines participate in them? What is the learner when cognition is distributed across human and artificial systems? What forms of [[agency|agency]], responsibility, and personhood apply to AI, and what does education owe learners in an AI-mediated world? Distinct from (but connected to) [[learning-theories|learning theories]], which catalogs theories of *how learning happens*, the philosophy of AI in education asks the deeper questions of *what learning, mind, and the learner fundamentally are* under AI-mediated conditions.
+> **Philosophy of AI in Education** — the branch of educational philosophy that examines the fundamental conceptual questions raised by artificial intelligence in [[teacher-role|teaching]] and learning: What is the nature of knowledge and thinking when machines participate in them? What is the learner when cognition is distributed across human and artificial systems? What forms of [[agency|agency]], responsibility, and personhood apply to AI, and what does education owe [[learners|learners]] in an AI-mediated world? Distinct from (but connected to) [[learning-theories|learning theories]], which catalogs theories of *how learning happens*, the philosophy of AI in education asks the deeper questions of *what learning, mind, and the learner fundamentally are* under AI-mediated conditions.
 
 ## Questions to Consider
 
@@ -44,7 +49,7 @@ This is a concept page for the philosophical and theoretical foundations of [[ai
 - **'Human-centered' as an anthropocentric discourse, not a neutral ethic.** [[wang-jin-anthropocentrism-learnification-ai-education-2026|Wang & Jin (2026)]] read UNESCO, OECD and Montréal Declaration documents to argue that human-centered AIED inherits Enlightenment humanism's exclusions, that transhumanism preserves them, and that the label can legitimize commercial infrastructure.
 
 - **Epistemological grounding for how people engage AI.** [[strydom-human-gai-paradigms-2026|Strydom (2026)]] derives seven human–generative-AI engagement paradigms from Schommer's five dimensions of personal epistemological belief (source, certainty, organization, control, and speed of knowledge) and argues they are enacted rather than possessed — so shifting how learners engage AI requires changing the socio-technical environment, not their beliefs.
-- **Whose philosophy? Pluralism in the field's conceptual foundations.** Xie (2026) argues that the field's philosophical debate is over-determined by a single Western architecture — [[agency|epistemic agency]] as a property of discrete subjects, knowledge framed representationally and calculatively, and the human–AI relation located within subject–object dualism — so that its limits become the limits of the field's collective imagination. As a comparative counterweight he reconstructs Daoist concepts — "Dao nature" (道性), self-cultivation (修道) and the "Zhenren" (真人) — not as "Eastern content" added to an unchanged frame but as resources that reshape the conceptual foundations through which AI itself is understood, applying them to knowledge (epistemic monoculture and synthetic misinformation), knowing (offloading that degrades [[critical-thinking|critical thought]]) and impact (environmental costs and Global North–South asymmetries).([[daoism-ai-education-philosophy-2026|Xie, 2026]])
+- **Whose philosophy? Pluralism in the field's conceptual foundations.** Xie (2026) argues that the field's philosophical debate is over-determined by a single Western architecture — [[agency|epistemic agency]] as a property of discrete subjects, knowledge framed representationally and calculatively, and the human–AI relation located within subject–object dualism — so that its limits become the limits of the field's collective imagination. As a comparative counterweight he reconstructs Daoist concepts — "Dao nature" (道性), self-cultivation (修道) and the "Zhenren" (真人) — not as "Eastern content" added to an unchanged frame but as resources that reshape the conceptual foundations through which AI itself is understood. He applies them to knowledge (epistemic monoculture and synthetic misinformation), knowing (offloading that degrades [[critical-thinking|critical thought]]) and impact (environmental costs and Global North–South asymmetries).([[daoism-ai-education-philosophy-2026|Xie, 2026]])
 
 - **Agency without answerability.** A discourse analysis of 366 GenAI higher-education abstracts finds [[generative-ai|AI]] named 2,050 times and entering 447 strict actor–predicate associations, the field's most frequent actor. Yet action predicates dominate them (78.7%) and no sentence makes a system responsible: of 166 obligation expressions, none assigned responsibility to a system, and the single clause linking AI to accountability says AI is not accountable. [[genai-higher-ed-agency-responsibility-discourse-2026|Poudyal (2026)]] reads this as functional agency recognized in language without the relational responsibility that would attach it to anyone.
 **Neither tool nor collaborator: the mediational agent.** [[generative-ai-mediational-agent-sociocultural-2026|Warschauer, Tate and Ritchie (2026)]] argue that calling generative AI a mere tool understates its interactional influence while calling it a collaborator wrongly grants it intentionality and accountability, and propose the *mediational agent* — a responsive, non-accountable system whose novelty is participation rather than intelligence.
@@ -61,7 +66,7 @@ Philosophy of AI in education and [[theory-development-aied|theory development i
 
 **For instructors**
 
-- Decide, before you adopt a tool, what you are willing to count as the student's own achievement. If a polished submission produced by the system would satisfy your assessment, you have answered "nothing" — and no later [[rubrics|rubric]] change recovers the question.
+- Decide, before you adopt a tool, what you are willing to count as the student's own [[learning-gains|achievement]]. If a polished submission produced by the system would satisfy your assessment, you have answered "nothing" — and no later [[rubrics|rubric]] change recovers the question.
 - Treat the foreclosing argument seriously when designing tasks: if GenAI that supplies the work forecloses thinking rather than merely offloading it, then "use it responsibly" is not a sufficient safeguard, because the surrounding field rewards the output. Design tasks whose evidence of thinking is produced before the tool is available.
 - Ask whose conception of learning your course encodes. Adopting a framework uncritically imports its assumptions about what a learner is, and those assumptions are contestable.
 

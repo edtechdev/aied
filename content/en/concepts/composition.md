@@ -1,7 +1,7 @@
 ---
 title: "Composition"
 created: "2026-12-11T14:30:00-05:00"
-updated: "2026-12-12T04:07:28-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -19,13 +19,18 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
-> **Composition** — the general-education writing course where students learn to invent arguments, draft, revise, and reflect on their own process, and the writing course most exposed to [[generative-ai|generative AI]] because its assignments are prose a model can produce in seconds. Its object is the writer's process rather than the finished document, which is why the evidence turns on which stage of that process an assignment asks the student to own.
+> **Composition** — the general-education [[writing-education|writing course]] where students learn to invent arguments, draft, revise, and reflect on their own process, and the writing course most exposed to [[generative-ai|generative AI]] because its assignments are prose a model can produce in seconds. Its object is the writer's process rather than the finished document, which is why the evidence turns on which stage of that process an assignment asks the student to own.
 
 ## Questions to Consider
 
-- In a first-year writing course, which stage of the process is the course actually teaching — invention, drafting, revision, or reflection?
+- In a first-year writing course, which stage of the process is the course actually teaching — invention, drafting, revision, or [[reflection|reflection]]?
 - If students use a different tool at each stage, what does the course teach about choosing between them?
 - Does a polished draft still evidence the thinking the course certifies?
 - What happens to a writing course when the requirement to use AI is lifted and use becomes optional?
@@ -33,7 +38,7 @@ ai_assist:
 
 ## Introduction
 
-Composition is the general-education writing course: the one most students take in their first year, where they learn to invent arguments, draft, revise, and reflect on their own process. It is the largest writing-teaching enterprise in higher education and the one most exposed to [[generative-ai|generative AI]], because its assignments are prose that a model can produce in seconds.
+Composition is the general-education writing course: the one most students take in their first year, where they learn to invent arguments, draft, revise, and reflect on their own process. It is the largest writing-teaching enterprise in [[higher-ed|higher education]] and the one most exposed to [[generative-ai|generative AI]], because its assignments are prose that a model can produce in seconds.
 
 What distinguishes composition from the neighbouring pages is its object. [[technical-and-professional-writing|Technical and professional writing]] teaches documents judged on accuracy and convention; [[creative-writing|creative writing]] teaches craft in fiction and poetry; [[speaking-and-presentation|speaking and presentation]] teaches the spoken channel. Composition teaches the writer's process, and it grades the trace of that process in a draft. That is why the evidence here keeps returning to stages — invention, drafting, revision — rather than to the finished text.
 
@@ -43,13 +48,13 @@ The studies below are recent and unusually concrete. They disagree about whether
 
 **Students spread the work across tools, one per stage.** [[genai-first-year-writing-framework-2024|Cummings, Monroe and Watkins (2024)]] describe a year of teaching in which three writing faculty assigned different tools at different stages: a research assistant for finding sources, a counterargument generator for invention, an editing tool for revision. Students credited the tools most at invention and research, where a blank page is the obstacle. The interface decided adoption as much as model quality did, and when the requirement was lifted, most students stopped — fewer than a quarter kept using the assigned tools in later sections.
 
-**Iteration, not volume, separated the strong users.** [[writing-with-ai-college-students-2024|Wang, Aguilar, Bankard, Bui and Nye (2024)]] had 47 undergraduates produce a cover letter with ChatGPT and then analyze their own transcripts. Most prompted once: 55% sent a single request, and only 32% supplied anything beyond a basic instruction. What students valued was transposition — the model turning their experience into professional register, praised by 66% for template generation and 68% for personal touches. What they rejected was voice: 51% said the draft lacked their voice, 47% that it did not fit the position, and 77% said they would add their own stories. The paper's title claims students learned from the experience; nothing in the design measures learning.
+**Iteration, not volume, separated the strong users.** [[writing-with-ai-college-students-2024|Wang, Aguilar, Bankard, Bui and Nye (2024)]] had 47 [[undergraduate-education|undergraduates]] produce a cover letter with ChatGPT and then analyze their own transcripts. Most prompted once: 55% sent a single request, and only 32% supplied anything beyond a basic instruction. What students valued was transposition — the model turning their experience into professional register, praised by 66% for template generation and 68% for personal touches. What they rejected was voice: 51% said the draft lacked their voice, 47% that it did not fit the position, and 77% said they would add their own stories. The paper's title claims students learned from the experience; nothing in the design measures learning.
 
 **Teachers gave up invention and line editing, and kept the middle.** [[digital-dialectic-writing-pedagogy-2025|Shultz Colby (2025)]] surveyed 24 writing teachers about their practice. Sorted by stage, the pattern is conservative: 13 mentioned using AI for invention, 8 for sentence-level editing, but only 4 for drafting and 4 for whole-draft revision. Seven worried about uncritical acceptance, and 6 raised [[academic-integrity|plagiarism]]. The teachers who used AI ethically did so by testing the tool's affordances before assigning it, which was the least common move (5 mentions) and the most transferable.
 
 **The professional case is a negotiation, not a substitution.** [[multilingual-writers-genai-writing-2026|Zhang-Wu (2026)]] follows one [[multilingual-learning|multilingual]] writer through a US internship, where she assembled a four-tool pipeline — ChatGPT for drafting, QuillBot for paraphrase, Notion AI for notes, and GPTZero, which she used to check how machine-like her own prose looked. Emails that took 15 to 20 minutes before took minutes. She also ran more than 20 rounds of negotiation with herself and her supervisor about what was hers to send, and by the end said she would not use AI for reports or meeting notes again. The paper calls her continuously agentive; her own closing statement is the better evidence.
 
-**Across 34 classroom studies, the gain is at the error level and the loss is at the thinking level.** [[llm-formative-feedback-writing-review-2026|Jiao and Wang (2026)]] screened 1,401 records down to 34 studies, 29 of them at university level and 23 using a GPT-family model. Fourteen measured writing performance and only three examined feedback quality directly. The pattern they draw from Hattie and Timperley's framework is that AI [[feedback|feedback]] acts where a correction is local — error, structure, surface — while teacher feedback retains the advantage on feed-forward and [[self-regulated-learning|self-regulation]]. Deeper learning appeared under teacher-mediated hybrid designs rather than autonomous use. Feedback literacy was rarely an explicit objective in any study.
+**Across 34 classroom studies, the gain is at the error level and the loss is at the thinking level.** [[llm-formative-feedback-writing-review-2026|Jiao and Wang (2026)]] screened 1,401 records down to 34 studies, 29 of them at university level and 23 using a GPT-family model. Fourteen measured writing performance and only three examined [[ai-feedback-quality|feedback quality]] directly. The pattern they draw from Hattie and Timperley's framework is that AI [[feedback|feedback]] acts where a correction is local — error, structure, surface — while teacher feedback retains the advantage on feed-forward and [[self-regulated-learning|self-regulation]]. Deeper learning appeared under teacher-mediated hybrid designs rather than autonomous use. [[feedback-literacy|Feedback literacy]] was rarely an explicit objective in any study.
 
 ## Why the stage, not the tool, is the unit of design
 

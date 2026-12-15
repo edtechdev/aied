@@ -1,7 +1,7 @@
 ---
 title: "AI in Education"
 created: "2026-08-09T10:44:35-04:00"
-updated: "2026-12-11T21:48:23-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-education, ai-literacy, teacher-role]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -19,7 +19,11 @@ connected_articles: [rismanchian-ai-education-four-decades-aixed-2026, mishra-co
 connected_notebooks:
   - title: "AI in Education"
     url: https://notebooklm.link.google/YWqTAVViBwzo
-
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **AI in Education (AIED)** — the broad, interdisciplinary field that applies artificial intelligence to teaching and learning, and studies its design, use, evaluation, and consequences. As the field's umbrella concept, AI in education encompasses **AI for education** (using AI to improve instruction and assessment) and **education about AI** ([[ai-literacy-development|developing AI literacy]] and critical understanding). It sits at the intersection of instructional technology, the [[learning-sciences|learning sciences]] — the empirical research field that asks whether a learner changed rather than only whether a tool performed — computer science, [[educational-policy-ai|educational policy]], [[ethics|ethics]], and [[equity-in-ai-education|equity]]. It is an introduction to the field and a map to every concept within it.
@@ -30,7 +34,7 @@ connected_notebooks:
 - The field's history is framed as a recurring tension between control and learner agency. As you watch AI tools being adopted, where do you notice that same tension playing out today?
 - AI in education sits at the intersection of technology, learning science, policy, ethics, and equity. Which of those lenses do you naturally apply when evaluating an AI tool — and which are you likely to forget?
 - The field divides into strands: pedagogy, learning theories, technologies, disciplines, assessment, feedback, stakeholders, and governance. If you were mapping your own use of AI, which strand would you find yourself in?
-- AIED includes teaching students to use AI critically as a goal in itself. In your context, is AI treated more as a subject to be taught or a tool to be used — and does that balance reflect what learners actually need?
+- AIED includes teaching students to use AI critically as a goal in itself. In your context, is AI treated more as a subject to be taught or a tool to be used — and does that balance reflect what [[learners|learners]] actually need?
 - Students may learn AI literacy by using AI critically, not just by learning about AI. How might hands-on, critical use build understanding that passive instruction cannot?
 
 ## Introduction
@@ -140,7 +144,7 @@ AI in education changes the roles of every stakeholder. The [[stakeholders|Stake
 
 ## Institutions and policy
 
-The institutional layer is where AI decisions are actually made and defended: [[administrator|administrators]] and institutional leaders, [[educational-policy-ai|educational AI policy]], [[governance|AI governance]], [[change-management|change management]] as the work of making an adoption stick, [[regulation|AI regulation]], and the procurement and platform questions that follow from [[technology-acceptance-model|technology adoption]], [[open-source|open source]], and [[edtech-platform|edtech platforms]], alongside [[lifelong-learning|professional and lifelong learning]] and [[professional-training|professional training]].
+The institutional layer is where AI decisions are actually made and defended. It covers [[administrator|administrators]] and institutional leaders, [[educational-policy-ai|educational AI policy]], [[governance|AI governance]], [[change-management|change management]] as the work of making an adoption stick, [[regulation|AI regulation]], and the procurement and platform questions that follow from [[technology-acceptance-model|technology adoption]], [[open-source|open source]], and [[edtech-platform|edtech platforms]], alongside [[lifelong-learning|professional and lifelong learning]] and [[professional-training|professional training]].
 
 ## Equity, ethics, and responsible use
 
@@ -169,6 +173,15 @@ The field is in rapid evolution — from early intelligent tutoring systems to L
 ## Connections
 
 AI in education connects to every other concept in the field, since each of them describes a part of it. It is a useful starting point for navigating the full set of concepts.
+
+## Implications for Practice
+
+- Curriculum designers can sequence AI use by level, keeping the teacher between secondary students and the tool while giving graduate learners an accountable human partner and supervisor support.
+- Instructors can design tasks in which students compare AI output with their own reasoning, since gains fade where the tool produces the work instead.
+- Administrators can judge a tool by whether it moves persistence and completion rather than task completion alone, and ask which program and level a finding describes.
+- Policymakers can require evidence from the relevant discipline and level before scaling a tool, because findings from one strand do not transfer across levels or subjects.
+- Faculty developers can build teachers' capacity to explain AI recommendations in curricular language, since domain-driven explanations earn more trust than feature-importance output.
+- Teacher educators can pair hands-on critical use with instruction about AI, since the two dimensions of the field enrich each other.
 
 ## Common Misconceptions
 

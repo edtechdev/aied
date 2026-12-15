@@ -1,7 +1,7 @@
 ---
 title: Learning by Teaching
 created: "2026-08-14T10:45:34-04:00"
-updated: "2026-12-08T14:58:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 pedagogy: [active-learning, learning-by-teaching, scaffolding, self-regulated-learning]
 technology: [generative-ai, intelligent-tutoring]
@@ -11,9 +11,14 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [pedagogical-patterns, generative-ai, active-learning, constructivist, scaffolding, self-regulated-learning, metacognition, desirable-difficulties, cognitive-offloading, cs-education, collaborative-learning, intelligent-tutoring, pedagogical-agent, pedagogy]
 connected_articles: [chatgpt-teachable-agent-programming-lbt-2024, explique-teachable-agent-algorithms-546-students-2026, prompting-teachability-novice-personas-lbt-2026, socrates-students-instructors-llms-lbt-2025, teaching-ai-vocabulary-lbt-llms-2026, knowloop-confusion-to-consolidation-2026, simulating-novice-students-machine-unlearning-2026, simulating-students-java-programming-errors-llms, knowledge-building-tutor-learning-2026, jin-neurodivergent-teachers-llm-robot-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Learning by teaching (LbT)** — the instructional framework, grounded in the protégé effect, in which students deepen their understanding by explaining material to a peer, tutee, or agent. Decades of work in LbT and peer tutoring show that explaining concepts, anticipating misunderstandings, and responding to questions consolidate understanding and support transfer. In the AI era, **teachable agents** — and increasingly **LLMs configured as novice tutees** — operationalize LbT at scale, positioning students as instructors who must explain, correct, and fill gaps.
+> **Learning by teaching (LbT)** — the instructional framework, grounded in the protégé effect, in which students deepen their understanding by explaining material to a peer, tutee, or agent. Decades of work in LbT and peer tutoring show that explaining concepts, anticipating misunderstandings, and responding to questions consolidate understanding and support [[transfer-of-learning|transfer]]. In the AI era, **teachable agents** — and increasingly **LLMs configured as novice tutees** — operationalize LbT at scale, positioning students as instructors who must explain, correct, and fill gaps.
 
 ## Questions to Consider
 
@@ -60,24 +65,24 @@ A central design challenge for LLM-based teachable agents is that LLMs are train
 Two further affordances recur across the evidence:
 
 - **Questions identify knowledge gaps.** LbT systems use learner-generated questions to expose gaps and reinforce comprehension, and [[teaching-ai-vocabulary-lbt-llms-2026|LLM-generated questions]] replace rigid template-based generators.
-- **Teach-back surfaces what clarification misses.** In a 22-participant post-lecture review system, a Peer agent's reflective teach-back consistently exposed gaps between what learners believed they understood and what they could articulate, which lecture-grounded clarification alone had not revealed ([[knowloop-confusion-to-consolidation-2026|Fang & Reidsma (2026)]]).
+- **Teach-back surfaces what clarification misses.** In a 22-participant post-lecture review system, a Peer agent's reflective teach-back consistently exposed gaps between what [[learners|learners]] believed they understood and what they could articulate, which lecture-grounded clarification alone had not revealed ([[knowloop-confusion-to-consolidation-2026|Fang & Reidsma (2026)]]).
 - **LbT [[scaffolding|scaffolds]] self-[[regulation|regulation]].** Teaching a [[conversational-ai|conversational agent]] fosters [[self-efficacy|self-efficacy]] and the implementation of self-regulated learning strategies, and connects LbT to [[desirable-difficulties|desirable difficulties]] — the effortful act of explaining and correcting is itself a productive struggle that AI's friction-removal would otherwise erase.
-- **What predicts tutor learning is knowledge-building, not [[prior-knowledge|prior knowledge]].** Across 23 middle-school tutors, the share of responses that built knowledge rather than restated it predicted conceptual post-test scores (β = .138, p < 0.05) while prior test scores did not predict who produced them, and low-prior tutors who built knowledge finished level with high-prior peers ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
+- **What predicts tutor learning is knowledge-building, not [[prior-knowledge|prior knowledge]].** Across 23 [[k-12|middle-school]] tutors, the share of responses that built knowledge rather than restated it predicted conceptual post-test scores (β = .138, p < 0.05) while prior test scores did not predict who produced them, and low-prior tutors who built knowledge finished level with high-prior peers ([[knowledge-building-tutor-learning-2026|Ameen et al., 2026]]).
 
 ## Why It Matters in AI Education
 
 Learning by teaching is the constructive, [[active-learning|active learning]] counterpoint to the dominant LLM-as-tutor pattern. Where a tutor gives answers (and risks [[cognitive-offloading|Over-Reliance]]), an LbT setup makes the student the teacher, forcing explanation, gap-detection, and knowledge construction. This positions LbT as a key strategy for turning [[generative-ai|generative AI]] from a crutch into a tool for deeper learning, and connects to [[desirable-difficulties|desirable difficulties]], [[active-learning|active learning]], and [[constructivist|constructivism]] [[pedagogy|pedagogy]].
 
-**The tutee need not be on a screen.** A small user study found that neurodivergent young adults with IDD taught an LLM-powered robot dog by testing its capabilities, breaking commands into steps, and pointing to environmental cues; neurotypical participants mostly issued target commands ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). The setting was a mock home rather than a classroom, so the result is a design hypothesis for embodied teachable agents, not evidence of learning gains.
+**The tutee need not be on a screen.** A small user study found that [[neurodiversity|neurodivergent]] young adults with IDD taught an LLM-powered [[educational-robotics|robot dog]] by testing its capabilities, breaking commands into steps, and pointing to environmental cues; neurotypical participants mostly issued target commands ([[jin-neurodivergent-teachers-llm-robot-2026|Jin et al., 2026]]). The setting was a mock home rather than a classroom, so the result is a design hypothesis for [[embodied-learning|embodied]] teachable agents, not evidence of [[learning-gains|learning gains]].
 
-## Putting Learning by Teaching into Practice
+## Implications for Practice
 
 ### Design patterns for an AI tutee
 
 The [[research-methods-aied|research]] above converges on a few reusable patterns for turning a default-expert LLM into a productive tutee:
 
 - **Constraint-based novice prompts (most reliable).** Rather than asking the model to "pretend to be a confused student," explicitly force fallibility and a teaching loop, e.g.: *"You are a novice student learning about [concept]. Ask me to teach it to you. Ask clarifying questions and deliberately get 2–3 things wrong during our conversation. Never state the correct answer yourself — wait for me to explain, then tell me whether I made sense."*
-- **The reverse-teaching guard.** Add a rule that the tutee must *decline* to explain the answer back when the student tries to flip the roles: *"If I ask you to solve the problem or explain the concept, remind me that I'm the teacher and ask me to explain it instead."* Explique shows this resistance is what preserves the LbT interaction.
+- **The reverse-teaching guard.** Add a rule that the tutee must *decline* to explain the answer back when the student tries to flip the roles. *"If I ask you to solve the problem or explain the concept, remind me that I'm the teacher and ask me to explain it instead."* Explique shows this resistance is what preserves the LbT interaction.
 - **Engineered knowledge gaps.** Structure the task so the model *cannot* answer without information only the student holds — the student's knowledge becomes genuinely necessary, not optional. This converts the interaction from optional chat into required teaching.
 - **An external success criterion.** Give the teaching a real consequence — a gatekeeper quiz that unlocks only after the student teaches successfully (Explique), or a code-judging platform the student must make the agent's output pass (Chen). Accountability is what sustains genuine effort and prevents the whole exercise becoming a checkbox.
 

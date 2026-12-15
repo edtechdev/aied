@@ -1,7 +1,7 @@
 ---
 title: "Reading Education"
 created: "2026-11-05T02:16:00-05:00"
-updated: "2026-12-06T01:53:31-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [scaffolding, motivation, cognitive-psychology]
@@ -22,11 +22,15 @@ ai_assist:
     role: revision
     date: "2026-12-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [ai-education, language-learning, writing-education, english-education, educational-nlp, assessment, motivation, scaffolding, neurodiversity, accessibility, generative-ai]
 connected_articles: [air-scale-motivations-ai-reading-2026, almirabi-ai-reading-assessment-motivation-2026, genai-differentiated-eap-reading-materials-2026, llm-children-reading-story-generation, text-simplification-its, clara-developmental-appropriateness-children-stories-2026, bird-multimodal-educational-literature-2026, clark-ai-generated-language-readability-2026, sidorkin-ai-generated-course-readings-2026, airri-machine-resistant-reading-interface-2026, chatgpt-feedback-orientation-chinese-reading-2026, dabaghi-ai-dyslexia-education-review-2026, kreijkes-llm-note-taking-reading-comprehension-2026, afonso-reading-with-ai-northern-ireland-2026, robledo-ai-tutoring-foundational-literacy-2026]
 ---
 
-> **Reading education** — the teaching and assessment of reading: comprehension, fluency, vocabulary and the motivation to read, together with the design of texts at the right difficulty for a reader. In [[ai-education|AI in education]] the literature runs along four lines: tools that support readers while they read, tools that assess reading, tools that adapt or generate text for a reader's level, and the measurement question underneath all three — what makes a text hard, and whether **readability** captures it. Reading is a domain in its own right, distinct from [[language-learning|language learning]] (acquiring another language), [[english-education|English education]] (EAP/EFL/ESL, which carries its own reading-and-readability strand) and [[writing-education|writing education]] (composing text): it is about the reader's encounter with text. The evidence is promising but uneven — several pilots, a handful of validated instruments, and few controlled comparisons. Where only a small study exists, the evidence is reported as such.
+> **Reading education** — the teaching and assessment of reading: comprehension, fluency, vocabulary and the motivation to read, together with the design of texts at the right difficulty for a reader. In [[ai-education|AI in education]] the literature runs along four lines: tools that support readers while they read, tools that assess reading, tools that adapt or generate text for a reader's level, and the [[educational-measurement|measurement]] question underneath all three — what makes a text hard, and whether **readability** captures it. Reading is a domain in its own right, distinct from [[language-learning|language learning]] (acquiring another language), [[english-education|English education]] (EAP/EFL/ESL, which carries its own reading-and-readability strand) and [[writing-education|writing education]] (composing text): it is about the reader's encounter with text. The evidence is promising but uneven — several pilots, a handful of validated instruments, and few controlled comparisons. Where only a small study exists, the evidence is reported as such.
 
 ## Questions to Consider
 
@@ -49,7 +53,7 @@ Four lines of work appear:
 
 ## Supporting Readers While They Read
 
-Reading with [[generative-ai|generative AI]] produces inconsistent comprehension results — gains in one study, no [[transfer-of-learning|knowledge transfer]] in another — and the AIR instrument was built on the hypothesis that the variance lies in why readers reach for the tool. Brann, Etgar and Sidi developed and validated a 21-item scale with four motives: Task-oriented, Feel-good, Translation, and Low-effort ([[air-scale-motivations-ai-reading-2026|Brann et al., 2026]]). Their evidence comes from 425 British higher-education students in the exploratory sample and 414 in the confirmatory one, with fit indices at CFI .95 and RMSEA .056. The distinction matters for practice: a reader using the tool to finish a task is in a different posture from one using it to avoid effort, and Low-effort is the motive the authors flag as the one to watch for shallow processing.
+Reading with [[generative-ai|generative AI]] produces inconsistent comprehension results — gains in one study, no [[transfer-of-learning|knowledge transfer]] in another — and the AIR instrument was built on the hypothesis that the variance lies in why readers reach for the tool. Brann, Etgar and Sidi developed and validated a 21-item scale with four motives: Task-oriented, Feel-good, Translation, and Low-effort ([[air-scale-motivations-ai-reading-2026|Brann et al., 2026]]). Their evidence comes from 425 British [[higher-ed|higher-education]] students in the exploratory sample and 414 in the confirmatory one, with fit indices at CFI .95 and RMSEA .056. The distinction matters for practice: a reader using the tool to finish a task is in a different posture from one using it to avoid effort, and Low-effort is the motive the authors flag as the one to watch for shallow processing.
 
 That is a measurement result, not an outcome study, and the distinction matters. No [[rct|controlled trial]] of a reading companion yet shows durable comprehension gains.
 
@@ -67,14 +71,14 @@ Two further studies widen the gap. Bird fuses transformer classification with co
 
 The practical consequence is that a grade-level score is a weak guarantee about any text, and a particularly weak guarantee about AI-written text.
 
-Target-audience perception is now measurable directly. [[thome-perceived-text-complexity-student-profiles-2025|Thome et al., 2025]] collected a 3,954-annotation dataset from 193 German high-school students rating sentences from career-guidance study guides and Wikipedia, and found the readers disagreed with the formula: 72.8% of annotations were very easy or easy despite the sample's low Flesch-Reading-Ease scores. SHAP analysis of a profile-based model showed reader traits driving that perception — language spoken at home the most influential person feature (0.09), ahead of gender (0.08) and self-estimated German skill (0.07) — so a grade-level score misses not only the text's processing demands but also whose reading experience it is measuring.
+Target-audience perception is now measurable directly. [[thome-perceived-text-complexity-student-profiles-2025|Thome et al., 2025]] collected a 3,954-annotation dataset from 193 German [[secondary-education|high-school]] students rating sentences from career-guidance study guides and Wikipedia, and found the readers disagreed with the formula: 72.8% of annotations were very easy or easy despite the sample's low Flesch-Reading-Ease scores. SHAP analysis of a profile-based model showed reader traits driving that perception — language spoken at home the most influential person feature (0.09), ahead of gender (0.08) and self-estimated German skill (0.07) — so a grade-level score misses not only the text's processing demands but also whose reading experience it is measuring.
 
 ## Adapting and Generating Text
 
 The largest cluster of studies generates or rewrites text for a reader. Three approaches differ in what they control:
 
 - **Level-controlled generation.** [[llm-training-and-fine-tuning|Fine-tuning]] three 8B models on an expert-designed children's reading [[curriculum-design|curriculum]] and stories from GPT-4o and Llama 3.3 70B outperformed both larger zero-shot models on difficulty-related metrics, with negligible safety issues ([[llm-children-reading-story-generation|Li et al., 2026]]).
-- **Differentiated materials.** A role-prompted GenAI workflow for [[english-education|EAP]] reading materials improved outcomes mainly by adding proficiency-specific support layers — glosses, sentence unpacking, rhetorical cues, critical prompts — rather than by changing passage-level complexity, with the largest effect among high-proficiency learners (d = 1.40) ([[genai-differentiated-eap-reading-materials-2026|Gao, 2026]]).
+- **Differentiated materials.** A role-prompted GenAI workflow for [[english-education|EAP]] reading materials improved outcomes mainly by adding proficiency-specific support layers — glosses, sentence unpacking, rhetorical cues, critical prompts — rather than by changing passage-level complexity, with the largest effect among high-proficiency [[learners|learners]] (d = 1.40) ([[genai-differentiated-eap-reading-materials-2026|Gao, 2026]]).
 - **Tailored course readings.** A graduate course replaced its textbook with on-demand readings tailored to interest and comprehension level; 24 students rated them useful and 75% agreed they learned more, while the artifact analysis found missing traceability and inconsistent citation ([[sidorkin-ai-generated-course-readings-2026|Sidorkin, 2026]]).
 
 Simplification is the fourth variant, and its bottleneck is evaluation rather than generation. MuTSE pairs a prompt-by-model generation pipeline with a tiered semantic-alignment engine so that simplifications can be compared and scored on pedagogically meaningful criteria instead of a single readability number ([[text-simplification-its|Roscan et al., 2026]]).
@@ -85,17 +89,31 @@ Reading is also an access question. AIRRI renders assignment material as perturb
 
 For learners with dyslexia, a [[meta-analysis-systematic-review|PRISMA]]-guided review of 72 studies from 2018 to 2024 finds AI used for detection, [[assistive-technology|assistive support]] and [[personalized-learning|personalized learning]], but with a fragmented evidence base and little experimental validation; generative AI is minimally represented ([[dabaghi-ai-dyslexia-education-review-2026|Dabaghi et al., 2026]]). Reading difficulty is where [[neurodiversity|neurodiversity]] and [[accessibility|accessibility]] meet the general reading agenda, not a separate topic.
 
+## Implications for Practice
+
+Instructors can ask a reader why they reached for the assistant before judging its output, since the validated scale separates task-oriented use from a low-effort motive the authors flag for shallow processing.
+
+Instructors can pair the assistant with note-taking instead of replacing notes with dialogue, because note-taking alone beat the chatbot on retention and comprehension, and some students copied its wording into their notes.
+
+Curriculum designers can add support layers such as glosses and sentence unpacking around a passage rather than lowering its level, since the differentiation study located its gains in those supports.
+
+Assessment designers can require that passage source, delivery mode and proctoring stay fixed before reading a score change as learning, because those conditions were varied together in the reading-assessment case.
+
+Teacher educators can ask candidates to test difficulty with readers from the intended population rather than a readability formula, because students rated texts easy where the formula predicted difficulty.
+
+Faculty developers can check that an early-literacy tool teaches sound-symbol mapping in a validated sequence and uses decodable text, since general reading tools and benchmarks rarely test that.
+
 ## What the Evidence Does and Does Not Show
 
 The strand is measurement-rich and outcome-poor. There are validated instruments (AIR), validated difficulty models (CLARA, Bird), and a growing set of generation and simplification tools. There are very few controlled studies that connect a reading intervention to comprehension gains, and several of the assessment studies confound passage source with delivery or proctoring. Sample sizes are small: 53 students in the reading-assessment case, 24 in the tailored-readings study, 200 seventh-graders in the largest quasi-experiment outside the 2026 Northern Ireland evaluation. The evidence documents a design space, not an established effect.
 
-Early-elementary fluency is the exception so far: in one school, first and second graders who logged at least 10 minutes a week for 6 weeks outgained low-dosage peers (g = 0.56), a dosage contrast rather than a trial ([[burns-ai-tutor-reading-growth-2026|Burns and Morton (2026)]]).
+[[primary-education|Early-elementary]] fluency is the exception so far: in one [[k-12|school]], first and second graders who logged at least 10 minutes a week for 6 weeks outgained low-dosage peers (g = 0.56), a dosage contrast rather than a trial ([[burns-ai-tutor-reading-growth-2026|Burns and Morton (2026)]]).
 
-The largest test of an AI reading tutor so far is a dose-response, not a trial. In Northern Ireland, 5,004 pupils in P3, P5, P7 and Year 8 used Amira Learning across 114 schools. Improvement on the platform's own reading measure rose from an effect size of 0.06 below 10 minutes a week to 0.45 at 30 minutes or more. A matched comparison of 778 pairs put the top-tier difference at 0.25. Only 7.03% of pupils reached the intended dose, and every measure came from inside the platform, so the curve describes practice on Amira's tasks as much as reading growth ([[afonso-reading-with-ai-northern-ireland-2026|Afonso and Alexander, 2026]]).
+The largest test of an [[intelligent-tutoring|AI reading tutor]] so far is a dose-response, not a trial. In Northern Ireland, 5,004 pupils in P3, P5, P7 and Year 8 used Amira Learning across 114 schools. Improvement on the platform's own reading measure rose from an effect size of 0.06 below 10 minutes a week to 0.45 at 30 minutes or more. A matched comparison of 778 pairs put the top-tier difference at 0.25. Only 7.03% of pupils reached the intended dose, and every measure came from inside the platform, so the curve describes practice on Amira's tasks as much as reading growth ([[afonso-reading-with-ai-northern-ireland-2026|Afonso and Alexander, 2026]]).
 
-[[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes and colleagues (2026)]] tested whether a chatbot helps readers in a pre-registered experiment with 344 Year 10 students across seven English secondary schools. Each student read two history passages with an LLM, with note-taking, or with both; three days later, note-taking alone beat the LLM on literal retention (d = 0.44), comprehension (d = 0.38) and free recall (d = 0.21). LLM + Notes recovered some ground on the first two but not on free recall (beta = -0.08, p = .854). Students rated the LLM easier, more helpful and more enjoyable while scoring lower, and 25.63% of those in the combined condition copied more than 70% of its wording into their notes.
+[[kreijkes-llm-note-taking-reading-comprehension-2026|Kreijkes and colleagues (2026)]] tested whether a [[conversational-ai|chatbot]] helps readers in a pre-registered experiment with 344 Year 10 students across seven English secondary schools. Each student read two history passages with an LLM, with note-taking, or with both; three days later, note-taking alone beat the LLM on literal retention (d = 0.44), comprehension (d = 0.38) and free recall (d = 0.21). LLM + Notes recovered some ground on the first two but not on free recall (beta = -0.08, p = .854). Students rated the LLM easier, more helpful and more enjoyable while scoring lower, and 25.63% of those in the combined condition copied more than 70% of its wording into their notes.
 
-**Early foundational literacy is a different design problem.** A 2026 Fab AI guide argues that an AI reading tutor must know the target language's sound–symbol mapping, introduce sounds in a validated sequence and supply decodable text — capabilities that general reading tools and existing AI tutoring benchmarks largely do not test ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo and Davidson, 2026]]).
+**Early foundational literacy is a different design problem.** A 2026 Fab AI guide argues that an AI reading tutor must know the target language's sound–symbol mapping, introduce sounds in a validated sequence and supply decodable text — capabilities that general reading tools and existing AI tutoring [[benchmark|benchmarks]] largely do not test ([[robledo-ai-tutoring-foundational-literacy-2026|Robledo and Davidson, 2026]]).
 
 ## Common Misconceptions
 

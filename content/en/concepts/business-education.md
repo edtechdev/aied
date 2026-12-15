@@ -1,7 +1,7 @@
 ---
 title: Business Education
 created: "2026-08-20T09:05:00-04:00"
-updated: "2026-12-09T17:35:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
@@ -10,6 +10,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-11-30"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 type: concept
 foundations: [ai-education, curriculum-design]
@@ -44,7 +48,7 @@ AI in business education is a growing [[discipline-specific-aied|discipline-spec
 - **A decade of research.** [[espino-ai-business-education-review-2026|Espino & Espino (2026)]] bibliometrically mapped 213 articles (2015–2024) on AI in business education, identifying four clusters: AI-driven business education transformation, innovative digital pedagogies, AI-enhanced [[personalized-learning|personalization]], and business education aligned with the digital economy — with persistent gaps in curriculum coherence, educator readiness, and assessment validity.
 - **Constructive alignment.** [[zhou-constructive-alignment-genai-business-2026|Zhou et al. (2026)]] analyzed 17 cases of GenAI adoption at a UK business school, finding the balance between pedagogical benefits and risks was shaped by the **degree of curriculum integration** — constructive integration produced better outcomes.
 - **Student insights on curricula.** [[rook-plumb-genai-curricula-student-insights-2026|Rook & Plumb (2026)]] drew on 166 undergraduate business students in a capstone unit, finding strong support for integrating GenAI into curricula with three priority areas: understanding/optimizing GenAI functionality, exploring applications across contexts, and navigating ethical/legal dimensions.
-- Educator readiness has been counted, not described. Asked how ChatGPT had entered their work, 43 of the 205 academic staff at one UK management school reported using it for case and lecture preparation, question writing, summarizing and feedback. They kept interpretation, contextualization and the final output, and traced the risk to judgment rather than to the quality of what it produced ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang and Christopoulou, 2026]]). The 21% response rate and self-selected sample make this an account of how business faculty interpret the tool, not a measure of how much of the discipline's teaching work has moved.
+- Educator readiness has been counted, not described. Asked how ChatGPT had entered their work, 43 of the 205 academic staff at one UK management school reported using it for case and lecture preparation, question writing, summarizing and [[feedback|feedback]]. They kept interpretation, contextualization and the final output, and traced the risk to judgment rather than to the quality of what it produced ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang and Christopoulou, 2026]]). The 21% response rate and self-selected sample make this an account of how business faculty interpret the tool, not a measure of how much of the discipline's teaching work has moved.
 
 - **From memorization to judgment under ambiguity.** [[shi-genai-experiential-learning-management-education-2026|Shi, Dai & Zhang (2026)]] propose three generative-AI mechanisms for management courses — decomposing classic theories into assumptions and boundary conditions against real filings, tracking emerging cases between textbook editions, and a simulation whose AI role generates disruptive events and cascading consequences.
 - **Practical wisdom as the organizing aim.** [[heron-meekins-phronesis-hermeneutic-business-ai-2026|Heron and Meekins (2026)]] argue that AI intensifies business education's habit of treating information production as evidence of understanding, and propose REVEAL — research, examine, viewpoint, engage, align, learn — as a hermeneutic heuristic that keeps judgment and accountability with the learner while treating AI as a provisional interlocutor.
@@ -59,7 +63,7 @@ AI in business education is a growing [[discipline-specific-aied|discipline-spec
 - **A business-education alternative grades the process, not the topic.** In a first-year Business Analyst degree apprenticeship, marking required documented iteration and peer [[collaborative-learning|collaboration]], and students who used GenAI contested its counterarguments rather than submitting them ([[alam-process-oriented-collaborative-essays-2026|Alam & Jackson, 2026]]).
 - **Teaching AI as a first-class process-design element.** [[ai-decision-checkpoints-bpm-education-2026|Jalali (2026)]] places an AI-decision checkpoint in each BPM lifecycle phase across six modules of a 152-student course, so students build a working LLM intake agent and then discover at a checkpoint that the actual bottleneck is a two-person fraud-investigation queue.
 
-- **Accounting education has its own adoption curve, measured against practice.** Among 345 Kuwaiti stakeholders, audit practitioners rated graduates' technical competency well below the way accounting educators rated it (d = 0.91). Students also reported far less confidence in their own AI readiness than their instructors did (2.78 against 3.42). A structural model on the same 2021 survey found AI's link to perceived educational quality ran through institutional technological readiness rather than directly ([[alrashed-socio-technical-educational-excellence-validation-2026|Alrashed & Alrashed, 2026]]). The 31.4 percent assessment-accuracy figure it reports for Jidoka-style quality gates comes from the model, not a controlled comparison.
+- **Accounting education has its own adoption curve, measured against practice.** Among 345 Kuwaiti [[stakeholders|stakeholders]], audit practitioners rated graduates' technical competency well below the way accounting educators rated it (d = 0.91). Students also reported far less confidence in their own AI readiness than their instructors did (2.78 against 3.42). A structural model on the same 2021 survey found AI's link to perceived educational quality ran through institutional technological readiness rather than directly ([[alrashed-socio-technical-educational-excellence-validation-2026|Alrashed & Alrashed, 2026]]). The 31.4 percent assessment-accuracy figure it reports for Jidoka-style quality gates comes from the model, not a controlled comparison.
 
 ## Economics and management education
 
@@ -71,7 +75,7 @@ Business schools sit close to the labor market their graduates enter, so when ge
 
 Case studies and simulations are the teaching formats closest to this literature, but the management evidence does not isolate a case-based intervention; see [[case-based-learning|case-based learning]] for the pedagogy and its limits.
 
-## Implications for business instructors
+## Implications for Practice
 
 - **Integrate AI curriculum-driven and student-informed.** [[drummond-genai-business-schools-framework-2026|Student-informed frameworks]] and [[rook-plumb-genai-curricula-student-insights-2026|student insights]] show students want GenAI skills for careers and to use AI without unintentional misconduct — design programs that weave AI literacy, ethical judgment, and authentic application through degree structures.
 - **Align curriculum constructively.** [[zhou-constructive-alignment-genai-business-2026|Constructive alignment research]] finds the degree of curriculum integration shapes whether GenAI benefits or risks dominate — integrate, don't append.

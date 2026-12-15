@@ -1,7 +1,7 @@
 ---
 title: Mindset
 created: "2026-11-28T14:43:27-05:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [learner-identity]
 audience: [instructors, learners, faculty developers]
@@ -15,6 +15,11 @@ ai_assist:
     role: drafting
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 > **Mindset** — in the sense used here, a student's or [[teacher-role|teacher]]'s belief about whether ability in a domain is fixed or developable. A growth mindset treats competence as learnable through strategy, effort and feedback; a fixed mindset treats it as a stable trait that difficulty reveals. What makes the construct useful is not the belief itself but what it does when a person meets an obstacle: a growth mindset keeps the obstacle informative, a fixed one turns it into a verdict.
@@ -45,7 +50,7 @@ Three patterns appear, and none of them is a clean intervention result.
 
 **It can buffer an AI-specific threat.** [[ai-employment-threat-career-anxiety-2026|Chen's (2026) survey of Chinese undergraduates]] found that perceiving AI as a threat to one's future career went with lower perceived employability, and that this association essentially disappeared for students reporting a stronger growth mindset. The study is cross-sectional and [[self-report-measures|self-reported]], so it shows a pattern rather than a lever, but it identifies the students who need the most support: high threat, low perceived employability, weaker growth belief.
 
-**It often does not moderate what advocates expect.** [[ai-literacy-graduate-employability-2026|A study of AI literacy and employability]] hypothesized that growth mindset would strengthen the path from [[ai-literacy|AI literacy]] to [[career-development-and-readiness|career adaptability]], and found no moderation at all. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|A randomized comparison of an AI tutor against active learning]] found engagement and motivation higher in the AI condition while enjoyment and growth mindset did not differ between groups. A tool can raise learning and engagement without touching the belief.
+**It often does not moderate what advocates expect.** [[ai-literacy-graduate-employability-2026|A study of AI literacy and employability]] hypothesized that growth mindset would strengthen the path from [[ai-literacy|AI literacy]] to [[career-development-and-readiness|career adaptability]], and found no moderation at all. [[kestin-ai-tutoring-outperforms-active-learning-rct-2025|A randomized comparison of an AI tutor against active learning]] found [[student-engagement|engagement]] and motivation higher in the AI condition while enjoyment and growth mindset did not differ between groups. A tool can raise learning and engagement without touching the belief.
 
 **It appears as a design ingredient rather than a measured outcome.** [[levonian-safe-relevant-generative-chats-math-its-2025|A middle-school maths tutor]] opened with a short, system-initiated growth-mindset conversation before practice began, capped at eight turns. [[ada-female-coded-chatbot-gender-stereotypes-2026|A study of a female-coded chatbot]] encoded growth-mindset language into the system prompt as one of several role-model mechanisms, and [[suartama-cafe-ai-pedagogy-technology-ai-literacy-2026|the CAFE-AI framework]] pairs AI literacy with growth mindset as a joint program goal. [[tran-preservice-genai-lesson-planning-mindset-2026|A preservice teacher study]] included growth-mindset content in a two-hour [[educational-development|professional development]] session alongside [[pedagogy]] and [[ethics]].
 
@@ -61,7 +66,7 @@ The evidence supports a modest, design-level approach. Since the belief shows up
 
 AI can serve that aim or undermine it. It serves it when it gives a student a fast, low-stakes way to see that a different approach works, and when it makes revision cheaper than starting over. It undermines it when the tool's competence removes the middle of the task, leaving students with only an accept-or-reject judgment about a product they did not build. The distinction is designable: ask for the reasoning before the answer, require a revision log, or grade the process rather than the artifact.
 
-## Practical guidance
+## Implications for Practice
 
 - **Target interpretation, not encouragement.** When a student struggles, name what the struggle is evidence about — the strategy, the [[prior-knowledge|prior knowledge]], the task wording — and not about their aptitude.
 - **Make revision normal and cheap.** A course where second attempts are routine teaches malleability through its [[assessment|assessment design]], whatever it says about mindset.

@@ -1,7 +1,7 @@
 ---
 title: "Speaking and Presentation"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-12T04:07:28-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 > **Speaking and presentation** — the teaching of spoken communication: public speaking in general education, presentations and posters inside the disciplines, seminars and [[oral-assessment|viva examinations]] at the end. What these share is a performance the student cannot edit after the fact, and AI now enters that space as rehearsal partner, as scorer of a recording, and as participant, roles with very different evidence behind them.
@@ -27,7 +32,7 @@ ai_assist:
 
 - When a student rehearses a talk with an AI listener, what exactly transfers to the room?
 - Should a course grade the slides, the delivery or the argument — and which of those can a model judge?
-- If an AI moderator runs a class debate competently, what does the instructor's role become?
+- If an AI moderator runs a class debate competently, what does the [[teacher-role|instructor's]] role become?
 - Does lower anxiety about speaking mean more speaking, or only more comfortable avoidance?
 - Which speaking skills in your course would a student lose if the rehearsal partner did the noticing?
 
@@ -45,15 +50,15 @@ Three neighbouring pages hold adjacent material. [[oral-assessment|Oral assessme
 
 **Practice systems retain students who need them most.** [[zou-continuance-intention-speaking-practice-ai-2026|Zou and colleagues (2026)]] surveyed 245 Chinese international students in the UK and interviewed 16 of them. Satisfaction and [[technology-acceptance-model|perceived usefulness]] predicted continued use, as expected. So did three acculturative stressors — academic stress, language insufficiency and social isolation — which is the finding that matters for teaching: retention tracks unmet need, so a popular speaking app is not evidence that it works.
 
-**AI coaches can score delivery, and the scoring is the strong part.** A [[automated-presentation-coaching|survey of automated presentation coaching]] organizes the field along five dimensions: segmental pronunciation, lexical stress, suprasegmental prosody, pacing, and content faithfulness. It finds the first four well served and the last two thin, with pacing and content feedback the standing gaps. [[multimodal-affective-its-presentation|Suen and Hung (2026)]] push furthest on delivery, scoring on-camera presentations on a seven-dimension behaviorally anchored scale from facial, vocal, textual and oculomotor signals. With 204 adult learners across 30 days they report effects from 0.39 to 0.90 SD on all seven dimensions, which is among the stronger results in this literature.
+**AI coaches can score delivery, and the scoring is the strong part.** A [[automated-presentation-coaching|survey of automated presentation coaching]] organizes the field along five dimensions: segmental pronunciation, lexical stress, suprasegmental prosody, pacing, and content faithfulness. It finds the first four well served and the last two thin, with pacing and content [[feedback|feedback]] the standing gaps. [[multimodal-affective-its-presentation|Suen and Hung (2026)]] push furthest on delivery, scoring on-camera presentations on a seven-dimension behaviorally anchored scale from facial, vocal, textual and oculomotor signals. With 204 [[adult-learning|adult learners]] across 30 days they report effects from 0.39 to 0.90 SD on all seven dimensions, which is among the stronger results in this literature.
 
-**Language classrooms carry most of the practice evidence.** [[sutama-chatgpt-eportfolio-speaking-2026|Sutama and colleagues (2026)]] paired ChatGPT with e-[[eportfolio|portfolio assessment]] for 60 first-semester vocational English students and measured speaking performance alongside [[feedback-literacy]], which is the combination the coaching literature says is missing: a score plus the ability to act on it. [[ai-supported-oral-assessment-tvet-2026|AkoVoice]] takes the opposite design position in a technical college, keeping the model in the role of evidence-surfacer rather than judge across four automotive classes and one engineering class.
+**Language classrooms carry most of the practice evidence.** [[sutama-chatgpt-eportfolio-speaking-2026|Sutama and colleagues (2026)]] paired [[generative-ai|ChatGPT]] with e-[[eportfolio|portfolio assessment]] for 60 first-semester vocational English students and measured speaking performance alongside [[feedback-literacy]], which is the combination the coaching literature says is missing: a score plus the ability to act on it. [[ai-supported-oral-assessment-tvet-2026|AkoVoice]] takes the opposite design position in a technical [[higher-ed|college]], keeping the model in the role of evidence-surfacer rather than judge across four automotive classes and one engineering class.
 
 **Slides are the part of a presentation a model already reads well.** [[aissa-slides-analysis|AISSA]] applies a model to deck structure and rubric alignment, returning dashboard feedback at a scale no instructor can match. The target is real: slide design is where presentation feedback is most often skipped, and it is also the part of a talk a model can assess without hearing anything.
 
 **AI moderators are accepted, and acceptance is not the criterion.** [[kuhail-great-debaters-ai-facilitators-2026|Kuhail and colleagues (2026)]] ran 32 debate sessions with 32 STEM students under four moderator conditions, human and bot in both orders. Students rated AI moderation no differently from [[human-in-the-loop-ai|human moderation]] on effectiveness, enjoyment, satisfaction, perceived utility or intention to use. What differed was the route to reuse: under AI moderation, perceived utility drove intention, while under human moderation satisfaction mattered more. A null on preference is a finding about tolerance, not about learning.
 
-**A speech course can teach AI literacy without displacing speech.** [[petricini-ai-literacy-communication-equity-2026|Petricini and Cruz (2026)]] embedded ten low-stakes activities across weeks 2 to 11 of an asynchronous section of CAS 100A Effective Speech, with 133 usable responses from 200 students across four sections. Interest in the course rose, the value placed on learning AI held steady at a high level, and [[anxiety-and-stress|anxiety about using AI]] fell. Perceived competence also fell, which the authors read as productive recalibration rather than loss.
+**A speech course can teach AI literacy without displacing speech.** [[petricini-ai-literacy-communication-equity-2026|Petricini and Cruz (2026)]] embedded ten low-stakes activities across weeks 2 to 11 of an asynchronous section of CAS 100A Effective Speech, with 133 usable responses from 200 students across four sections. Interest in the course rose, the value placed on [[ai-literacy|learning AI]] held steady at a high level, and [[anxiety-and-stress|anxiety about using AI]] fell. Perceived competence also fell, which the authors read as productive recalibration rather than loss.
 
 ## Why the spoken channel rewards a different kind of feedback
 
@@ -67,7 +72,7 @@ Anxiety is the third thread, and it is not a proxy for competence. Lower anxiety
 
 ## Where the evidence is thin
 
-Almost nothing here observes a real audience. The rehearsal studies measure intentions and self-report; the coaching studies measure scored recordings, not later performance in a room; the moderation study measures ratings of a session. Speaking is the one communication skill where the outcome of interest — how a person does in front of people — is expensive to capture, and the field has largely not paid that cost.
+Almost nothing here observes a real audience. The rehearsal studies measure intentions and [[self-report-measures|self-report]]; the coaching studies measure scored recordings, not later performance in a room; the moderation study measures ratings of a session. Speaking is the one communication skill where the outcome of interest — how a person does in front of people — is expensive to capture, and the field has largely not paid that cost.
 
 The classroom evidence is also thin on transfer. One speech course, one instructor, four sections. The presentation-coaching survey finds content-level feedback rare across the whole field. And no study here follows a student from a coached rehearsal into a graded presentation and then into a professional setting.
 
@@ -75,7 +80,7 @@ The classroom evidence is also thin on transfer. One speech course, one instruct
 
 - **Speech instructors.** Teach the rubric before the recording. Students who understand which dimension a score names can act on feedback; the rest read a number as a verdict.
 - **Discipline instructors.** Put content faithfulness in your presentation rubric explicitly. It is the dimension no current tool scores well, and the one your course is actually about.
-- **Course designers.** Use an AI listener for frequency, not for judgment. Rehearsal volume is what the evidence supports; the assessment of whether a talk worked stays with a person.
+- **Course designers.** Use an AI listener for frequency, not for judgment. Rehearsal volume is what the evidence supports; the [[assessment|assessment]] of whether a talk worked stays with a person.
 - **Program directors.** Check whether your speaking requirement is assessed once, at the end. The coaching evidence suggests value comes from repeated practice with named feedback, which a single graded presentation cannot supply.
 
 ## Common Misconceptions

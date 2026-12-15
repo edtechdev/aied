@@ -1,7 +1,7 @@
 ---
 title: Cognitive Load Theory
 created: "2026-12-11T11:40:00-05:00"
-updated: "2026-12-13T11:40:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 source_updated: "2026-12-11T11:40:00-05:00"
 type: concept
 foundations: [cognitive-offloading]
@@ -22,9 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
-> **Cognitive load theory** — an account of instruction built on one constraint: working memory holds only a few novel elements at a time, while long-term memory holds schemas that let an expert treat many elements as one. Instruction that overloads working memory prevents the schema construction it is trying to cause. The theory matters in AI education because it separates two things a tool can do at once: remove work that was in the way, and remove the work that was the point.
+> **Cognitive load theory** — an account of instruction built on one constraint: working memory holds only a few novel elements at a time, while long-term memory holds schemas that let an expert treat many elements as one. Instruction that overloads working memory prevents the schema construction it is trying to cause. The theory matters in [[ai-education|AI education]] because it separates two things a tool can do at once: remove work that was in the way, and remove the work that was the point.
 
 > **A caution about the evidence base.** Cognitive load theory has been criticized on conceptual and methodological grounds. Its three load types cannot be told apart before instruction, which lets any result be explained after the fact, and its additivity and measurement assumptions are unsupported. Most studies measure load with a single self-rating. The laboratory tasks behind the theory are brief, and several of their findings shrink or reverse in classrooms ([Holton, 2009](https://edtechdev.wordpress.com/2009/11/16/cognitive-load-theory-failure/)).
 
@@ -56,15 +61,15 @@ The familiar taxonomy separates intrinsic load, set by element interactivity rel
 
 That taxonomy has been revised. A 2019 restatement by Sweller and colleagues dropped germane load as an independent source and treated it as the working-memory resources a learner allocates to intrinsic processing. Many empirical papers, including the two below, still report three separate measures, and the difference matters when reading them: a rise in "germane load" can mean the learner is working harder on the material, not that a third kind of load appeared.
 
-The theory's sharpest prediction is the expertise reversal effect: guidance that helps a novice can impede someone who already has the schema, because the guidance is now redundant and must be processed anyway. It is a prediction about instruction, not about learners, and it is testable with a tool in the loop.
+The theory's sharpest prediction is the expertise reversal effect: guidance that helps a novice can impede someone who already has the schema, because the guidance is now redundant and must be processed anyway. It is a prediction about instruction, not about [[learners|learners]], and it is testable with a tool in the loop.
 
 ## What generative AI does to each load
 
-[[wu-genai-use-patterns-knowledge-organization-2026|Wu and colleagues (2026)]] asked 1,157 Chinese university students about one recent course task and split the division of labor two ways. Substitutive use handed the core analysis, reasoning or content generation to the tool; augmentative use drew on explanations, hints and feedback while the student continued the task. Both lowered perceived overload (β = −0.159 and −0.252) and extraneous load (β = −0.223 and −0.227). Past that point they diverged sharply.
+[[wu-genai-use-patterns-knowledge-organization-2026|Wu and colleagues (2026)]] asked 1,157 Chinese [[higher-ed|university]] students about one recent course task and split the division of labor two ways. Substitutive use handed the core analysis, reasoning or content generation to the tool; augmentative use drew on explanations, hints and feedback while the student continued the task. Both lowered perceived overload (β = −0.159 and −0.252) and extraneous load (β = −0.223 and −0.227). Past that point they diverged sharply.
 
 Substitution predicted *less* effort spent understanding and integrating the material (β = −0.228); augmentation predicted more (β = 0.303). That effort was the strongest predictor of how organized students found their knowledge afterwards (β = 0.533, with 38.9% of the variance explained), and the mediated routes followed the same split: −0.121 through investment for substitution against 0.162 for augmentation. Relieving load and doing the cognitive work are two outcomes, and a tool can deliver the first while removing the second.
 
-[[wenzel-conversational-ai-feedback-cognitive-load-game-2026|Wenzel, Geiger and Liening (2026)]] separated access from use in a five-week business simulation with 234 students and 1,147 weekly observations. Merely providing conversational AI feedback moved neither extraneous load (β = .071, p = .481) nor germane load (β = .019, p = .807). Students who used it regularly reported higher germane load than non-users (β = −.468, p < .001) and controls (β = −.253, p = .028), while extraneous load was never reduced by access or by use.
+[[wenzel-conversational-ai-feedback-cognitive-load-game-2026|Wenzel, Geiger and Liening (2026)]] separated access from use in a five-week business simulation with 234 students and 1,147 weekly observations. Merely providing [[conversational-ai|conversational AI]] feedback moved neither extraneous load (β = .071, p = .481) nor germane load (β = .019, p = .807). Students who used it regularly reported higher germane load than non-users (β = −.468, p < .001) and controls (β = −.253, p = .028), while extraneous load was never reduced by access or by use.
 
 The pattern inside that study is the theoretically interesting one. Intrinsic load drove extraneous load (β = .647), [[metacognition|metacognitive self-regulation]] drove germane load (β = .363), and extraneous load was negatively associated with germane load (β = −.178), which is what the theory specifies. Both loads also declined across the five weeks (extraneous β = −.388), a novelty effect visible on a cognitive measure rather than an engagement one.
 
@@ -74,7 +79,7 @@ The pattern inside that study is the theoretically interesting one. Intrinsic lo
 
 The other experiments bound the effect. Harder tasks raised intrinsic load and hurt novices roughly twice as much, without by itself reversing the value of support. Personalized account access helped weaker learners and did not harm stronger ones. Diminishing benefit as expertise grows is not the same as reversal, and only the guidance condition reached the second case.
 
-[[hahn-ai-worked-examples-physics-undergraduate-2026|Hahn and colleagues (2026)]] tested the delivery question directly. Eighty-six undergraduates in nine recitation groups worked a Gauss's law problem with a chatbot-delivered intelligent worked example, a matched static worked example, or a lecture script. All three improved and the conditions did not separate. Four weeks later, in a reduced and selectively self-selected sample, the static example outperformed the script and the two worked-example conditions still did not differ. In free-choice homework, 62–71% of students used only the static example and at most 8% used only the chatbot.
+[[hahn-ai-worked-examples-physics-undergraduate-2026|Hahn and colleagues (2026)]] tested the delivery question directly. Eighty-six [[undergraduate-education|undergraduates]] in nine recitation groups worked a Gauss's law problem with a chatbot-delivered intelligent worked example, a matched static worked example, or a lecture script. All three improved and the conditions did not separate. Four weeks later, in a reduced and selectively self-selected sample, the static example outperformed the script and the two worked-example conditions still did not differ. In free-choice homework, 62–71% of students used only the static example and at most 8% used only the chatbot.
 
 A quasi-experiment with 86 senior [[secondary-education|high school]] students in Ghana fits the same pattern: a generative scaffold built to prompt and question rather than solve raised geometry proof scores against a control, and the gain held after adjusting for baseline ([[genai-cognitive-scaffold-geometric-reasoning-2026|Boateng et al., 2026]]). [[visualization|Visualization]] alone did not build proof skill, so the scaffold supplied guidance rather than display.
 
@@ -82,15 +87,15 @@ Designing for load, in other words, does not require the newest delivery mechani
 
 ## Designing for load with AI
 
-The clearest positive case is a tool built to prompt rather than solve. In a quasi-experimental study of 86 Ghanaian senior high school students, a generative AI scaffold that generated representations and asked justifying questions raised geometry reasoning and proof scores from 12.37 to 21.74, against a much smaller control gain, and the advantage held under ANCOVA. The tool carried the representational load while leaving the argument to the student.
+The clearest positive case is a tool built to prompt rather than solve. In a quasi-experimental study of 86 Ghanaian senior high school students, a [[generative-ai|generative AI]] scaffold that generated representations and asked justifying questions raised geometry reasoning and proof scores from 12.37 to 21.74, against a much smaller control gain, and the advantage held under ANCOVA. The tool carried the representational load while leaving the argument to the student.
 
 The design rule that follows is narrow and testable. Remove extraneous load — unclear instructions, split attention, redundant explanation, the search for a lost file. Protect the processing that builds the schema, even when a tool could do it faster. Calibrate to expertise, because the same guidance is a scaffold for one student and a tax on another.
 
-[[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier's (2025)]] account of self-paced AI environments adds the regulatory version of the same point: the learners who struggle in self-paced formats differ in [[self-regulated-learning|planning and monitoring]], not only in motivation, so the scaffolding has to target regulation rather than content delivery.
+[[englmeier-ai-scaffolding-self-paced-learning-2025|Englmeier's (2025)]] account of self-paced AI environments adds the regulatory version of the same point: the learners who struggle in self-paced formats differ in [[self-regulated-learning|planning and monitoring]], not only in [[motivation|motivation]], so the scaffolding has to target regulation rather than content delivery.
 
 ## Where the theory is contested
 
-**Measurement.** Load is usually self-reported, and the three categories are hard to separate in practice. Yusuf's authors argue for measuring them separately precisely because they behaved differently: extraneous load tracked whether support had become redundant, while intrinsic load tracked task demands. A single "difficulty" rating would have conflated the two.
+**Measurement.** Load is usually [[self-report-measures|self-reported]], and the three categories are hard to separate in practice. Yusuf's authors argue for measuring them separately precisely because they behaved differently: extraneous load tracked whether support had become redundant, while intrinsic load tracked task demands. A single "difficulty" rating would have conflated the two.
 
 **Construct status.** Germane load's demotion in 2019 removed one of the theory's three headline categories from the architecture. Studies that still report it are not necessarily wrong, but a reader should check which version of the theory a paper is using before comparing coefficients.
 
@@ -100,7 +105,7 @@ The design rule that follows is narrow and testable. Remove extraneous load — 
 
 **Time.** [[critical-thinking-paradox-genai-learning-2026|Lin and Al-Hada (2026)]] name *cognitive debt*: a possible cumulative reduction in unaided performance that outlasts the assisted episode. Single-session load measures cannot see it, and the construct is the main reason to treat a comfortable session as weak evidence of learning.
 
-**A randomized trial finds the load reduction when help is optional and anchored to the assigned text.** [[cognitive-load-genai-reading-rct-2027|Veng and Rutherford (2026)]] gave 92 English language learners optional access to a chatbot while reading statistics texts, against an active control that answered the same pop-up load surveys and a business-as-usual group. Comprehension rose above both, and only the extraneous-load pathway carried a significant indirect effect: extraneous load fell, germane load rose, and intrinsic load did not move. The design is the difference: access was optional and anchored to the assigned text, so help arrived where the reading stalled rather than replacing the reading itself.
+**A randomized trial finds the load reduction when help is optional and anchored to the assigned text.** [[cognitive-load-genai-reading-rct-2027|Veng and Rutherford (2026)]] gave 92 [[language-learning|English language learners]] optional access to a chatbot while reading statistics texts, against an active control that answered the same pop-up load surveys and a business-as-usual group. Comprehension rose above both, and only the extraneous-load pathway carried a significant indirect effect: extraneous load fell, germane load rose, and intrinsic load did not move. The design is the difference: access was optional and anchored to the assigned text, so help arrived where the reading stalled rather than replacing the reading itself.
 ## Implications for Practice
 
 - **Write the load budget before choosing the tool.** Name which processing the task is meant to build, then decide what the tool may do. If the task is to construct an argument, a tool that produces one has removed the task.

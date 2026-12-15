@@ -1,7 +1,7 @@
 ---
 title: SAMR Model
 created: "2026-09-10T09:50:00-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [educational-development, learning-design, teacher-ai-competency]
 technology: [ai-technologies, technology-acceptance-model]
@@ -13,6 +13,11 @@ reviewed_by: [editor]
 pedagogy: [tpack]
 connected_concepts: [ai-education, tpack, technology-acceptance-model, icap-framework, ai-technologies, teacher-ai-competency, educational-development, learning-design, k-12, higher-ed, generative-ai]
 connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, thermomix-genai-education-analogy-2026, rewriting-curriculum-genai-pedagogy-2026, crompton-faculty-technology-integration-standards-2026, elsayed-pedagogical-symbiosis-posthuman-learner, reclaiming-epistemic-agency-co-agency-2026, genai-use-changing-institutional-policy-physics-2026, jita-ai-mathematics-classrooms-inclusion-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **The SAMR model** — a technology-integration framework developed by Ruben Puentedura that classifies the extent to which a technology transforms learning along four levels: **Substitution, Augmentation, Modification, and Redefinition**. The lower two levels (Substitution, Augmentation) *enhance* an existing task — the technology does what was done before, better or more conveniently; the upper two (Modification, Redefinition) *transform* it — the task itself changes to something not previously possible. In [[ai-education|AI in education]], SAMR is the standard lens for asking whether [[generative-ai|generative AI]] is being used to incrementally improve existing practice or to reconceptualize learning, and it sits alongside [[tpack|TPACK]] as a way of describing how teachers integrate technology rather than why they accept it.
@@ -27,7 +32,7 @@ connected_articles: [alsheikh-mapping-ai-integration-higher-education-2026, ther
 
 ## Introduction
 
-SAMR describes the depth of technological transformation of learning tasks. Its four levels form an ascending scale from enhancement to transformation: **Substitution** (the tool replaces another with no functional change — a chatbot in place of a search engine), **Augmentation** (the tool replaces and improves — a word processor's spell-check over a typewriter), **Modification** (the task is significantly redesigned — students collaborate in real time on a shared AI-generated draft), and **Redefinition** (new tasks previously inconceivable become possible — learners co-create with a generative model in ways that have no non-AI analogue). The model is widely used in [[ai-technologies|educational technology]] [[research-methods-aied|research]] and [[educational-development|teacher professional development]] as a vocabulary for planning and evaluating technology integration, and it is a standard companion to [[tpack|TPACK]] and to [[technology-acceptance-model|technology-adoption]] frameworks — though it answers a different question than either.
+SAMR describes the depth of technological transformation of learning tasks. Its four levels form an ascending scale from enhancement to transformation: **Substitution** (the tool replaces another with no functional change — a chatbot in place of a search engine) and **Augmentation** (the tool replaces and improves — a word processor's spell-check over a typewriter). **Modification** (the task is significantly redesigned — students collaborate in real time on a shared AI-generated draft) and **Redefinition** (new tasks previously inconceivable become possible — learners co-create with a generative model in ways that have no non-AI analogue). The model is widely used in [[ai-technologies|educational technology]] [[research-methods-aied|research]] and [[educational-development|teacher professional development]] as a vocabulary for planning and evaluating technology integration, and it is a standard companion to [[tpack|TPACK]] and to [[technology-acceptance-model|technology-adoption]] frameworks — though it answers a different question than either.
 
 ## What the four levels mean
 
@@ -43,7 +48,7 @@ SAMR is frequently paired with the [[icap-framework|ICAP framework]] because the
 - **SAMR and TPACK anchor teacher-technology integration standards.** [[crompton-faculty-technology-integration-standards-2026|Crompton et al. (2026)]] situate their six faculty technology standards against existing frameworks — [[tpack|TPACK]], RAT, SAMR, SETI — and standards (ISTE, UNESCO, DigCompEdu), most of which target [[k-12]] educators or only the [[teacher-role|teaching]] portion of faculty roles, leaving a gap in higher-education faculty development.
 - **SAMR is a target of the posthumanist critique.** [[elsayed-pedagogical-symbiosis-posthuman-learner|Elsayed (2026)]] critiques TPACK, SAMR, and [[ai-literacy|AI literacy]] models for sharing a humanist ontology that presumes a bounded learner whose cognition is fundamentally unchanged by technological mediation, arguing these instrumentalist frameworks cannot address AI's constitutive role in cognition.
 - **A framework for integration, not a framework for power.** [[reclaiming-epistemic-agency-co-agency-2026|Poudyal (2026)]] evaluates SAMR alongside TPACK and other integration frameworks and finds none address equitable power, data ownership, or accountability, motivating an alternative ecological co-agency framework.
-- **Student use maps to SAMR as well, and feedback spans every level.** Coding the GenAI declarations of 31–36 students in a [[physics-education|physics]] unit placed learning at substitution–augmentation, formatting at substitution, and task-doing at modification–redefinition, while feedback — checking, clarifying, verifying — appeared at all four levels ([[genai-use-changing-institutional-policy-physics-2026|Quince and Faulconer (2026)]]).
+- **Student use maps to SAMR as well, and feedback spans every level.** Coding the GenAI declarations of 31–36 students in a [[physics-education|physics]] unit placed learning at substitution–augmentation, formatting at substitution, and task-doing at modification–redefinition, while [[feedback|feedback]] — checking, clarifying, verifying — appeared at all four levels ([[genai-use-changing-institutional-policy-physics-2026|Quince and Faulconer (2026)]]).
 - **Depth and inclusion are separate axes.** [[jita-ai-mathematics-classrooms-inclusion-2026|Jita, Jita & Omoniyi (2026)]] pair SAMR with [[universal-design-for-learning|UDL]] across 38 sources and argue that Redefinition-level tasks can still exclude students whose language, device, or connectivity does not fit the design.
 
 ## SAMR, TPACK, and technology adoption: how they differ
@@ -54,9 +59,9 @@ Three frameworks are frequently conflated but answer distinct questions:
 - **[[tpack|TPACK]]** describes the *knowledge* a teacher needs to integrate technology effectively — the interplay of technological, pedagogical, and content knowledge, extended in the AI era to AI-TPACK/GenAI-TPACK.
 - **SAMR** classifies *how deeply* a technology transforms a learning task, from enhancement to redefinition.
 
-SAMR is best understood as an integration-depth lens used in planning and evaluation, complementing adoption theory (which explains uptake) and TPACK (which explains teacher capability). In the AI era, it is most productively used to ask whether generative AI is being applied to enhance existing tasks or to enable genuinely new ones — a distinction that runs throughout the assessment and curriculum research.
+SAMR is best understood as an integration-depth lens used in planning and evaluation, complementing adoption theory (which explains uptake) and TPACK (which explains teacher capability). In the AI era, it is most productively used to ask whether generative AI is being applied to enhance existing tasks or to enable genuinely new ones — a distinction that runs throughout the [[assessment|assessment]] and curriculum research.
 
-## Implications for practice
+## Implications for Practice
 
 - **Use SAMR to ask the depth question, not to prescribe transformation.** Enhancement is not inherently inferior; many routine AI uses are legitimate Substitutions. The model is diagnostic, clarifying what a given use actually changes.
 - **Pair it with ICAP.** SAMR describes what the *task* becomes; ICAP describes how the learner *engages*. Used together they distinguish surface substitution from deep interactive co-construction.

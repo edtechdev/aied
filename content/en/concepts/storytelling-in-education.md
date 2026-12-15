@@ -1,7 +1,7 @@
 ---
 title: Storytelling in Education
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-11-30T07:23:40-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 pedagogy: [creativity, motivation, storytelling-in-education, student-engagement]
 technology: [educational-robotics]
@@ -11,9 +11,14 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [student-engagement, motivation, creativity, educational-robotics, language-learning, social-emotional-learning]
 connected_articles: [motibo-digital-storytelling-robots-motivation-2026, robobuddy-llm-social-robots-classroom-2025, icub-humanoid-storytelling-llm-hri-2025, remind-robot-mediated-roleplay-antibullying-2026, white-wu-robotics-ai-education-2026, ai-generated-interactive-fiction-education-2026, konca-preschool-genai-storytelling-ai-literacy-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Storytelling in education** — the use of narrative as a [[pedagogy|pedagogical]] tool to engage learners, convey meaning, and support knowledge construction, creativity, and emotional connection. Storytelling is a natural and motivating way for learners to make sense of the world, and it is increasingly combined with technology — including AI and [[educational-robotics|social robots]] — to create interactive, adaptive narrative experiences. Digital and robot-mediated storytelling can add interactivity, [[personalized-learning|personalization]], and embodiment that conventional (paper-based or slide-based) storytelling lacks.
+> **Storytelling in education** — the use of narrative as a [[pedagogy|pedagogical]] tool to engage [[learners|learners]], convey meaning, and support knowledge construction, creativity, and emotional connection. Storytelling is a natural and motivating way for learners to make sense of the world, and it is increasingly combined with technology — including AI and [[educational-robotics|social robots]] — to create interactive, adaptive narrative experiences. Digital and robot-mediated storytelling can add interactivity, [[personalized-learning|personalization]], and embodiment that conventional (paper-based or slide-based) storytelling lacks.
 
 ## Questions to Consider
 
@@ -29,7 +34,7 @@ Storytelling is grounded in [[motivation|motivation]], [[student-engagement|stud
 
 ## How storytelling appears in the research
 
-- **Robot-mediated storytelling:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] uses a human-like interactive digital storytelling robot, finding significant gains in behavioral and cognitive engagement over paper and PowerPoint methods; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] lets teachers create LLM-powered scenario-based storytelling activities from [[curriculum-design|curriculum]] content.
+- **Robot-mediated storytelling:** [[motibo-digital-storytelling-robots-motivation-2026|MotiBo]] uses a human-like interactive digital storytelling robot, finding significant gains in behavioral and cognitive engagement over paper and PowerPoint methods; [[robobuddy-llm-social-robots-classroom-2025|RoboBuddy]] lets [[teacher-role|teachers]] create LLM-powered scenario-based storytelling activities from [[curriculum-design|curriculum]] content.
 - **Engagement gains have a size, and motivation did not follow.** MotiBo finished 27.06% and 30.00% ahead of paper and PowerPoint on behavioral and cognitive engagement (both p < .05), while intrinsic motivation rose 20.21% without reaching significance (p = .07). Engagement moved, motivation did not clear its threshold, and the five-day quasi-experiment measured no learning outcome ([[motibo-digital-storytelling-robots-motivation-2026|Fung & Lui, 2026]]).
 - **Co-creative narrative HRI:** [[icub-humanoid-storytelling-llm-hri-2025|The iCub narrative study]] explores human-robot co-creation of stories, integrating generative models for contextually appropriate interaction.
 - **Narrative and creativity:** Storytelling supports [[creativity|creativity]] and [[language-learning|language]] development, and is used to enhance motivation and engagement in [[k-12]] settings.
@@ -40,6 +45,15 @@ Storytelling is grounded in [[motivation|motivation]], [[student-engagement|stud
 - **The story is the evaluative frame, not just the destination for the output.** In a Turkish preschool, 22 children built picture books with a teacher who wrote every image prompt. Their judgments of the generated images were about story fit — which of four candidates the class would keep, whether an extra object "like a pilot" belonged, whether an image was ugly because a requested flower was missing — set alongside plausibility judgments such as "a butterfly with glasses cannot be" ([[konca-preschool-genai-storytelling-ai-literacy-2026|Konca & Yigit-Gencten, 2026]]). Storytelling gave the class a reason to inspect outputs feature by feature, which is what made their reasoning about the tool visible at all.
 
 Storytelling connects to [[student-engagement|student engagement]], [[motivation|motivation]], [[creativity|creativity]], [[educational-robotics|educational robotics]], [[language-learning|language learning]], [[social-emotional-learning|social-emotional learning]], and [[educational-robotics|educational robotics]].
+
+## Implications for Practice
+
+- Instructors can let a suggestion tool supply details while keeping the choice of sequence and emphasis with the student, since sentence-level authorship survived co-creation but narrative structure did not.
+- Instructional designers can check the structure and coherence of generated stories rather than their polish or length, where generated fiction scored weakest.
+- Curriculum designers can make the story itself the test, asking learners to judge whether an image or plot turn fits the narrative, which gives them a reason to inspect an output closely.
+- Faculty developers can show teachers the authorship-preserving routes of oral narration, drawing, and dictation before defaulting to generated text for students who struggle to write.
+- Administrators can ask for a learning measure beyond engagement before buying a robot storyteller, because the engagement gains reported so far came without one.
+- Researchers can report narrativity and comprehension alongside engagement, and treat a non-significant motivation result as part of the finding.
 
 ## Common Misconceptions
 

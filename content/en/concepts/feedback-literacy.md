@@ -1,7 +1,7 @@
 ---
 title: Feedback Literacy
 created: "2026-08-15T19:02:13-04:00"
-updated: "2026-12-13T08:05:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 connected_faqs: [writing-instruction-ai-best-practices, ai-feedback-at-scale]
 connected_podcasts: [correct-answer-trap]
@@ -23,6 +23,11 @@ ai_assist:
     role: revision
     date: "2026-12-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 > **Feedback literacy** — the capabilities and dispositions students need to understand, evaluate, and act on feedback to improve their learning. It is the learner-side counterpart to feedback provision: whereas [[ai-feedback-quality|AI feedback quality]] and [[feedback|Feedback Loop]] concern the quality and mechanics of the feedback system, feedback literacy concerns the learner's capacity to seek, make sense of, judge, and use feedback productively.
@@ -55,7 +60,7 @@ Feedback literacy is widely framed as a set of interrelated capabilities — the
 
 - **Feedback literacy as a moderator of AI feedback value:** [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]] show that feedback literacy moderates the link between ChatGPT acceptance and [[self-regulated-learning|self-regulated learning]]: students with stronger literacy perceive greater SRL benefit from AI feedback, while weaker-literacy students show minimal or even negative ([[cognitive-offloading|Over-Reliance]]) effects. Feedback literacy is a boundary condition for whether students can "make sense of" AI feedback.
 
-- **The AI-versus-human comparison can flip with literacy.** Against a fixed human baseline, learners with weaker literacy gained more from AI feedback than from educator-written comments, while the conditions were equivalent at average literacy ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Both literacy interactions were negative: B = -2.72, SE = 1.09, p = .013 for immediate answer-plus-explanation and B = -2.10, SE = 0.96, p = .029 for hint-first layering. That runs opposite to [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], who find stronger literacy predicting more benefit from AI. The two are compatible once the comparison is named: Mendoza measures benefit from AI alone, Cao measures AI against a human alternative. Reliability was modest (11 items, α = .62), so the interactions are indicative.
+- **The AI-versus-human comparison can flip with literacy.** Against a fixed human baseline, [[learners|learners]] with weaker literacy gained more from AI feedback than from educator-written comments, while the conditions were equivalent at average literacy ([[cao-one-layer-two-layer-ai-feedback-2026|Cao et al. (2026)]]). Both literacy interactions were negative: B = -2.72, SE = 1.09, p = .013 for immediate answer-plus-explanation and B = -2.10, SE = 0.96, p = .029 for hint-first layering. That runs opposite to [[mendoza-ai-feedback-feedback-literacy-srl|Mendoza et al. (2026)]], who find stronger literacy predicting more benefit from AI. The two are compatible once the comparison is named: Mendoza measures benefit from AI alone, Cao measures AI against a human alternative. Reliability was modest (11 items, α = .62), so the interactions are indicative.
 
 - **Feedback literacy as the pathway from GenAI use to critical thinking:** in 421 Chinese [[undergraduate-education|undergraduates]], GenAI use's association with [[self-report-measures|self-reported]] critical thinking ran almost entirely through GenAI feedback literacy (β=0.185, 71.98% of the total effect), and that pathway strengthened as reflective thinking rose (index of moderated mediation = 0.030) ([[yan-genai-use-critical-thinking-feedback-literacy-2026|Yan et al. (2026)]]).
 
@@ -94,13 +99,27 @@ AI changes feedback in two directions that both raise the stakes of feedback lit
 
 ## Connections to related concepts
 
-Feedback literacy connects to [[ai-feedback-quality|AI feedback quality]] and [[feedback|Feedback Loop]] (the provision side it complements), [[formative-assessment|formative assessment]] (the assessment cycle it feeds), and [[self-regulated-learning|self-regulated learning]] (the [[self-assessment|self-assessment]] and adaptation it supports). It is a subset of [[ai-literacy|AI literacy]] when applied to AI-generated feedback, intersects with [[peer-assessment|peer assessment]] in collaborative contexts, and is particularly consequential for [[writing-education|writing education]]. It also connects to [[metacognition|metacognition]] and [[trust-calibration|trust calibration]] — the ability to judge whether feedback is trustworthy.
+Feedback literacy connects to [[ai-feedback-quality|AI feedback quality]] and [[feedback|Feedback Loop]] (the provision side it complements), [[formative-assessment|formative assessment]] (the assessment cycle it feeds), and [[self-regulated-learning|self-regulated learning]] (the [[self-assessment|self-assessment]] and adaptation it supports). It is a subset of [[ai-literacy|AI literacy]] when applied to AI-generated feedback, intersects with [[peer-assessment|peer assessment]] in [[collaborative-learning|collaborative]] contexts, and is particularly consequential for [[writing-education|writing education]]. It also connects to [[metacognition|metacognition]] and [[trust-calibration|trust calibration]] — the ability to judge whether feedback is trustworthy.
 
-Acting on feedback is not the same as improving the artifact. Among 22 pre-service mathematics teachers, selective acceptance of AI and peer feedback was the norm (32 of 44 episodes), yet only five improved their designed-task quality — a translation gap the authors attribute to [[evaluative-judgment|evaluative judgment]] rather than uptake ([[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]).
+Acting on feedback is not the same as improving the artifact. Among 22 pre-service [[math-education|mathematics]] teachers, selective acceptance of AI and peer feedback was the norm (32 of 44 episodes), yet only five improved their designed-task quality — a translation gap the authors attribute to [[evaluative-judgment|evaluative judgment]] rather than uptake ([[ai-peer-feedback-stem-teacher-education-2026|Oh, 2026]]).
 
 [[wang-student-ai-collaboration-peer-feedback-2026|Wang and Guo (2026)]] treat feedback literacy as developable through practice: EFL peer reviewers who worked dialogically with generative AI to generate comments improved their own capacity to judge and use feedback, not merely the comments they delivered.
 
-**Feedback literacy has to cover a machine source as well as a human one.** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] ask students to assess peer feedback and chatbot feedback on the same draft in the same reflection, which makes the comparison itself the learning task. Their students downgraded the chatbot's authority relative to an instructor's, and the authors read that downgrading as literacy rather than as reluctance.
+**Feedback literacy has to cover a machine source as well as a human one.** [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] ask students to assess peer feedback and [[conversational-ai|chatbot]] feedback on the same draft in the same [[reflection|reflection]], which makes the comparison itself the learning task. Their students downgraded the chatbot's authority relative to an instructor's, and the authors read that downgrading as literacy rather than as reluctance.
+
+## Implications for Practice
+
+Instructors can distribute a short interpretation sheet before students revise on their own, so they parse the comments before trying to act on them.
+
+Assessment designers can build an assignment in which students critique AI-generated work samples against a rubric across a quality spectrum, so evaluating AI comments becomes part of the assessed task rather than a separate lesson.
+
+Curriculum designers can teach probing as a distinct skill, asking students to request reasons, challenge a recommendation and present counter-evidence.
+
+Faculty developers can set a turnaround expectation for staff comments, since silent or vague remarks send students to unverified sources for guidance.
+
+Researchers can treat feedback literacy as a developing outcome rather than a fixed entry characteristic, since it predicts later engagement and the reverse path is similar in strength.
+
+Instructors can have peer reviewers compare chatbot and peer comments on the same draft, making the comparison itself the object of reflection.
 
 ## Common Misconceptions
 

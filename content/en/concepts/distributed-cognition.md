@@ -1,7 +1,7 @@
 ---
 title: Distributed Cognition
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [agency, cognitive-offloading, human-ai-collaboration]
 pedagogy: [distributed-cognition, embodied-learning, learning-theories, metacognition, situated-learning]
@@ -9,9 +9,14 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [learning-theories, cognitive-offloading, embodied-learning, situated-learning, human-ai-collaboration, agency, metacognition, self-regulated-learning, constructivist, collaborative-learning, ai-education]
 connected_articles: [hao-human-ai-collaborative-problem-solving-cognition, niari-ai-pedagogical-mediator-collaborative-learning, ai-cognitive-partner-co-regulation-learning, ensemble-cognition-philosophy-ai-education, elsayed-pedagogical-symbiosis-posthuman-learner, fowlin-operationalizing-learning-principles-ai, cognitive-commons-ai-expertise-regeneration, choi-teacher-ai-interaction-lesson-design-2026, xu-genai-collaborative-space-2026, cognitive-distribution-student-genai-interaction-2026, akgun-toker-genai-critical-thinking-transactive-memory-2026, schlauch-sociomaterial-literacy-postdigital-design-2026, rivera-novoa-genai-extended-cognition-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Distributed Cognition** — the theoretical perspective that cognition is not confined to an individual mind but is distributed across people, tools, artifacts, and environments. In AI-in-education [[research-methods-aied|research]], this framework has become central for understanding [[human-ai-collaboration|human–AI collaboration]]: rather than viewing AI as a neutral tool that supports an otherwise self-contained learner, distributed cognition treats thinking as emerging from the interplay between learners, AI systems, peers, and their shared context. It reframes questions of [[agency|agency]], responsibility, and [[learning-gains|learning outcomes]] in terms of how cognitive work is apportioned across a human–AI system.
+> **Distributed Cognition** — the theoretical perspective that cognition is not confined to an individual mind but is distributed across people, tools, artifacts, and environments. In AI-in-education [[research-methods-aied|research]], this framework has become central for understanding [[human-ai-collaboration|human–AI collaboration]]: rather than viewing AI as a neutral tool that supports an otherwise self-contained learner, distributed cognition treats thinking as emerging from the interplay between [[learners|learners]], AI systems, peers, and their shared context. It reframes questions of [[agency|agency]], responsibility, and [[learning-gains|learning outcomes]] in terms of how cognitive work is apportioned across a human–AI system.
 
 ## Questions to Consider
 
@@ -35,11 +40,11 @@ Generative and interactive AI systems redistribute cognitive work in ways earlie
 - **The efficiency–regulation tension.** Empirical work shows a trade-off: human–AI systems that distribute reasoning most efficiently (e.g., via delegated reasoning) achieve higher task performance but may reduce learners' self-regulatory [[student-engagement|engagement]].([[hao-human-ai-collaborative-problem-solving-cognition|Hao et al., 2026]]) This is the empirical face of the [[cognitive-offloading|cognitive offloading]] and [[cognitive-offloading|over-reliance]] risks.
 - **Mediation in collaboration.** AI can act as a *[[pedagogy|pedagogical]] mediator* that orchestrates interaction, epistemic sense-making, and regulatory processes in [[collaborative-learning|collaborative learning]], redistributing agency, authority, and responsibility across human and non-human actors.([[niari-ai-pedagogical-mediator-collaborative-learning|Niari, 2026]])
 - **Access configuration distributes cognition within the group.** [[xu-genai-collaborative-space-2026|Xu et al. (2026)]] show that *how* a team shares GenAI determines the distribution of cognition: synchronous work on a single shared interface sustains a common cognitive model (collective prompts, shared external memory), whereas asynchronous private use fragments it, with outputs selectively re-labeled before sharing. GenAI thereby functions as both a distributed cognitive participant and an interactive collaborative space whose permeability must be designed (shared context flows in, private insights do not auto-flow back).
-- **Teachers too experience AI-dominant versus complementary distribution.** The same efficiency–regulation logic applies to the [[teacher-role|teacher]] side of lesson design: [[choi-teacher-ai-interaction-lesson-design-2026|Choi et al. (2026)]] found that novice teachers delegate a large share of instructional-design cognitive load to the AI system (an AI-dominant distribution, largely accepting responses), whereas experienced, AI-proficient teachers reach a complementary distribution in which pedagogical expertise and AI's computational support mutually reinforce. Because [[generative-ai|GenAI]] generates and co-constructs rather than merely stores information, they frame this as *participatory shared cognition*, not mere tool use.
+- **Teachers too experience AI-dominant versus complementary distribution.** The same efficiency–regulation logic applies to the [[teacher-role|teacher]] side of lesson design: [[choi-teacher-ai-interaction-lesson-design-2026|Choi et al. (2026)]] found that novice teachers delegate a large share of instructional-design [[cognitive-load-theory|cognitive load]] to the AI system (an AI-dominant distribution, largely accepting responses), whereas experienced, AI-proficient teachers reach a complementary distribution in which pedagogical expertise and AI's computational support mutually reinforce. Because [[generative-ai|GenAI]] generates and co-constructs rather than merely stores information, they frame this as *participatory shared cognition*, not mere tool use.
 - **Interaction types, not outcomes, as the unit.** [[cognitive-distribution-student-genai-interaction-2026|Willcox, Lane and Arikan (2026)]] built the **Cognitive Distribution Framework** from 53 logs of [[self-directed-learning|self-directed]] ChatGPT use: five interaction types (extension, outsourcing, alignment, transformation, decoupling) and four user roles, so the same student can offload in one exchange and co-think in the next.
-- **Transactive memory gives the distribution a measured mechanism.** Among 891 college students in the United States and Türkiye, neither self-appraised thinking ability nor confidence in the AI partnership predicted [[critical-thinking|critical thinking]] directly. Both worked through accumulated GenAI experience, which mattered only via specialization and coordination of labor (b = 0.636) and reflective transformation of output (b = 0.367) ([[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun & Toker, 2026]]). Those two mediators then predicted critical thinking (b = 0.230 and 0.175) with no direct path left, so what a human-AI system thinks with is the arrangement of the work, not the amount of use.
+- **Transactive memory gives the distribution a measured mechanism.** Among 891 [[higher-ed|college students]] in the United States and Türkiye, neither self-appraised thinking ability nor confidence in the AI partnership predicted [[critical-thinking|critical thinking]] directly. Both worked through accumulated GenAI experience, which mattered only via specialization and coordination of labor (b = 0.636) and reflective transformation of output (b = 0.367) ([[akgun-toker-genai-critical-thinking-transactive-memory-2026|Akgun & Toker, 2026]]). Those two mediators then predicted critical thinking (b = 0.230 and 0.175) with no direct path left, so what a human-AI system thinks with is the arrangement of the work, not the amount of use.
 
-- **Extended cognition as a design choice, not a tool property.** [[rivera-novoa-genai-extended-cognition-2026|Rivera-Novoa and Duarte Arias (2026)]] argue that generative AI is substitutive by default because it performs the cognitive task, but the same system becomes complementary when it critiques a draft or supplies feedback the learner must evaluate. Their extended-mind frame makes the unit of analysis the artifact plus its use, which is the normative version of the distribution question.
+- **Extended cognition as a design choice, not a tool property.** [[rivera-novoa-genai-extended-cognition-2026|Rivera-Novoa and Duarte Arias (2026)]] argue that generative AI is substitutive by default because it performs the cognitive task, but the same system becomes complementary when it critiques a draft or supplies [[feedback|feedback]] the learner must evaluate. Their extended-mind frame makes the unit of analysis the artifact plus its use, which is the normative version of the distribution question.
 
 ## Distributed cognition and related perspectives
 
@@ -52,7 +57,7 @@ Distributed cognition sits alongside neighboring theoretical traditions, which o
 
 ## Whose cognition? The unit-of-analysis problem
 
-[[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch (2026)]] pushes that unit-of-analysis question harder than most work in this tradition. His claim is that literacy is not an individual possession but something enacted with materials and machines, which makes the individual learner the wrong unit of analysis. A competence framework centered on the person therefore cannot register infrastructural or nonhuman contributions, so the field keeps naming distribution and then resolving it back onto the learner. The equity edge is his difficulty argument: reflexivity depends on lived experience and relations of power, so students whose language or writing practices sit furthest from the encoded norm carry the largest cost. The argument is theoretical and reports no dataset, and its design orientations remain untested proposals.
+[[schlauch-sociomaterial-literacy-postdigital-design-2026|Schlauch (2026)]] pushes that unit-of-analysis question harder than most work in this tradition. His claim is that literacy is not an individual possession but something enacted with materials and machines, which makes the individual learner the wrong unit of analysis. A competence framework centered on the person therefore cannot register infrastructural or nonhuman contributions, so the field keeps naming distribution and then resolving it back onto the learner. The [[equity-in-ai-education|equity]] edge is his difficulty argument: reflexivity depends on lived experience and relations of power, so students whose language or writing practices sit furthest from the encoded norm carry the largest cost. The argument is theoretical and reports no dataset, and its design orientations remain untested proposals.
 
 ## Why it matters for AI design and evaluation
 
@@ -61,6 +66,20 @@ Distributed cognition provides both a design lens and an evaluation lens. For de
 Fowlin et al. (2026) operationalize that apportionment as a two-phase sequence: build core competencies without AI first, then introduce AI as a cognitive partner whose suggestions students critically evaluate, to prevent automation-related [[deskilling|deskilling]] ([[fowlin-operationalizing-learning-principles-ai|Fowlin et al. (2026)]]).
 
 **Internalized vs. distributed mastery.** The Cognitive Commons framework ([[cognitive-commons-ai-expertise-regeneration|Lovett 2026]]) distinguishes Internalized Mastery (deep domain knowledge in individual minds) from Distributed Mastery (orchestrating human–AI systems) and argues the latter depends on the former via a "Validation Tether": effective oversight of distributed/AI systems presupposes the internalized expertise those systems may undermine. This sharpens the DCog design question — the distribution of cognition must not come at the cost of the expertise that validates it.
+
+## Implications for Practice
+
+- Instructional designers can choose whether AI performs the task or critiques a learner's draft, because the default configuration substitutes for cognition rather than complementing it.
+
+- Instructors can have teams work synchronously on one shared interface when a common cognitive model matters, and make explicit which contributions stay private.
+
+- Program leads can require a sequence in which core competence is built without AI before the tool enters as a partner whose suggestions are evaluated.
+
+- Assessment designers can review interaction logs and the division of labor rather than usage volume, so specialization and reflective transformation carry the evidence.
+
+- Faculty developers can help teachers move from delegating most instructional design to the system toward a complementary distribution that uses their pedagogical expertise and AI's computational support together.
+
+- Researchers can code the form of distributed work in each exchange, such as extension, outsourcing, or transformation, instead of treating tool use as a single behavior.
 
 ## Common Misconceptions
 

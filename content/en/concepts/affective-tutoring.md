@@ -1,7 +1,7 @@
 ---
 title: Affective Tutoring
 created: "2026-05-07T10:44:35-04:00"
-updated: "2026-11-17T11:05:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -12,6 +12,11 @@ confidence: medium
 reviewed_by: [editor]
 connected_concepts: [llm-training-and-fine-tuning, intelligent-tutoring, personalized-learning, adaptive-learning, student-modeling, metacognition, self-regulated-learning, collaborative-learning, human-in-the-loop-ai, knowledge-tracing, socratic-method]
 connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-collaborative-problem-solving, kar-mathbuddy-affective-math-tutoring-2025, shastry-gray-empathy-offloading-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > Integrating emotional awareness into [[intelligent-tutoring|AI tutoring]] systems can yield measurable [[pedagogy|pedagogical]] gains, but the same [[affective-computing|affective]] sophistication risks amplifying harms if learner agency is eroded by empathetic-seeming automation.([[kar-mathbuddy-affective-math-tutoring-2025|Kar et al. (2025)]])([[favero-critical-ai-tutors-empower-enslave-2025|Favero et al., 2025]])
@@ -21,13 +26,13 @@ connected_articles: [ecnuclaw-k12-personalized-companion, epistemic-emotions-col
 - An affective tutor that senses and responds to your emotions can improve outcomes — one study gained a +23 point win rate over a non-affective tutor. But what might that emotional responsiveness cost the learner's own agency?
 - Empathy in a tutor can feel supportive, yet it can also create parasocial dependence or mask [[metacognition|metacognitive]] disengagement. How can you tell whether feeling understood by a machine is helping you learn or making you reliant on it?
 - Too-supportive tutoring can suppress the frustration that drives [[desirable-difficulties|productive struggle]]. When does emotional comfort help learning, and when does it short-circuit it?
-- Facial monitoring signals attentiveness but raises real privacy concerns. What would you want to know before a tutor tracked your facial expressions while you learned?
+- Facial monitoring signals attentiveness but raises real [[privacy|privacy]] concerns. What would you want to know before a tutor tracked your facial expressions while you learned?
 - Design principles suggest affective data should inform, not replace, learner autonomy — you should control what you disclose and know when your emotions are being inferred. How would you feel if a tutor quietly changed its strategy based on your detected mood?
 - Students may attribute an AI tutor's emotional support to genuine relationship, reinforcing reliance on it. What's the difference between a tutor that genuinely cares and one that is designed to appear like it cares?
 
 ## Introduction
 
-Affective tutoring is the pedagogical half of [[affective-computing|affective computing]]: once a system has some reading on a learner's emotional state, what should it do with that reading? The design question is not how to detect frustration but what to change once you believe you have detected it — the pace, the hint level, the tone of feedback, or whether to stop and address the emotion itself. The decision layer is the subject: the strategies tutors map affect onto, the evidence that they help, and the reasons they can backfire. It is not about the learner's own empathy, which is a different outcome with a different evidence base ([[empathy|empathy]]), nor about how affect is sensed ([[sensor-and-gaze-analytics|sensor and gaze analytics]]).
+Affective tutoring is the pedagogical half of [[affective-computing|affective computing]]: once a system has some reading on a learner's emotional state, what should it do with that reading? The design question is not how to detect frustration but what to change once you believe you have detected it — the pace, the hint level, the tone of [[feedback|feedback]], or whether to stop and address the emotion itself. The decision layer is the subject: the strategies tutors map affect onto, the evidence that they help, and the reasons they can backfire. It is not about the learner's own empathy, which is a different outcome with a different evidence base ([[empathy|empathy]]), nor about how affect is sensed ([[sensor-and-gaze-analytics|sensor and gaze analytics]]).
 
 The clearest worked example is MathBuddy, which models student affect from two modalities:
 
@@ -90,7 +95,7 @@ Affective tutoring intersects with [[hazra-safetutors-pedagogical-safety-2026|Sa
 
 **For researchers**
 
-- Report the baseline your win rate is measured against, and state plainly that it is a comparative judgment. Then measure what the field actually needs: transfer to non-adaptive contexts, retention after the tutor is withdrawn, and whether gains hold when the emotional channel is off.
+- Report the baseline your win rate is measured against, and state plainly that it is a comparative judgment. Then measure what the field actually needs: [[transfer-of-learning|transfer]] to non-adaptive contexts, retention after the tutor is withdrawn, and whether gains hold when the emotional channel is off.
 - Validate affect profiles against expert judgment before using them as independent variables.
 
 ## Common Misconceptions

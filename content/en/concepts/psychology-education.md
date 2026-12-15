@@ -1,7 +1,7 @@
 ---
 title: Psychology Education
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction]
@@ -16,6 +16,10 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [social-sciences-education, humanities-education, ai-literacy, assessment-validity, feedback, self-efficacy, student-ai-interaction]
 connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudin-ai-generated-mcq-psychology-exams-2025, ai-tutor-statistical-programming-adoption-2026, akkurt-counselor-trainees-chatgpt-simulated-client-2025, armagan-bogatekin-ai-attitudes-psychology-trainees-2026, mental-health-literacy-students-llms-2026, reed-ai-literacy-ethical-judgment-scenarios-2026, critical-genai-use-predictors, hu-psychological-predictors-continued-chatgpt-use-2026, hawkins-feedback-literacy-ai-essay-writing, burke-ai-proliferation-college-students-replication-2026, integrating-generative-ai-in-psychology-courses, bernal-suarez-virtual-patient-suicide-risk-assessment-2026]
 ---
@@ -24,7 +28,7 @@ connected_articles: [richmond-nicholls-genai-psych-feedback-ai-literacies, baudi
 
 ## Questions to Consider
 
-- Psychology students are the easiest sample to recruit in higher education, so most studies of "students and AI" are really studies of psychology students. What could a finding from a participant pool tell you about your own course, and what could it not tell you?
+- Psychology students are the easiest sample to recruit in higher education, so most studies of "[[student-ai-interaction|students and AI]]" are really studies of psychology students. What could a finding from a participant pool tell you about your own course, and what could it not tell you?
 - A generated item bank can be reliable to acceptable standards while testing almost nothing above recall. Which matters more for the grade your students earn: that the marks are consistent, or that the items measure what the degree claims?
 - The R-Tutor study prompts a model to guide rather than to answer inside a statistics course. If the tutor withholds the answer, what is it teaching that a [[conversational-ai|chatbot]] that answers is not?
 - Counselor trainees practiced with a simulated client that was agreeable, emotionally flat and culturally neutral. Which of those three would worry you most in a trainee's first real session, and why?
@@ -38,7 +42,7 @@ Separating the two is the whole of the discipline's AI problem. What is known ab
 
 ## Why psychology dominates the literature
 
-Three conditions explain the volume. Psychology departments run participant pools, so recruiting a few hundred [[undergraduate-education|undergraduates]] to complete a survey costs almost nothing. The scholarship of teaching and learning is well established in the discipline, which gives instructors a route to publish course-level work that medicine and law mainly route through accreditation. And the constructs the field studies — motivation, self-efficacy, feedback, [[critical-thinking|critical thinking]] — are the same constructs the AI literature wants to measure, which makes psychology the natural place to develop and validate instruments.
+Three conditions explain the volume. Psychology departments run participant pools, so recruiting a few hundred [[undergraduate-education|undergraduates]] to complete a survey costs almost nothing. The scholarship of teaching and learning is well established in the discipline, which gives [[teacher-role|instructors]] a route to publish course-level work that medicine and law mainly route through accreditation. And the constructs the field studies — motivation, self-efficacy, feedback, [[critical-thinking|critical thinking]] — are the same constructs the AI literature wants to measure, which makes psychology the natural place to develop and validate instruments.
 
 The result is a literature where the discipline is the setting rather than the subject. A survey of 991 undergraduates at five universities, 300 of them psychology majors, tells you how students in general use AI; it does not tell you whether a psychology degree should require a statistics course in which the tool is banned. Both questions are worth asking, and the second one is what the distinction is for.
 
@@ -60,13 +64,13 @@ Clinical psychology is where AI enters as a professional question rather than a 
 
 [[armagan-bogatekin-ai-attitudes-psychology-trainees-2026|Armagan-Bogatekin]] modeled 286 psychology students and psychotherapy trainees across six domains and found three to four latent classes in every one. There is no average trainee: skepticism, learning anxiety, job anxiety and risk concern form separate profiles, and the profiles differ by whether the tool is a feedback aid or a treatment recommender.
 
-A second simulated-client study moves from anxiety to assessment. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez and González-Martín (2026)]] had 21 final-year students interview an LLM patient and score the Columbia screen: confidence rose, but 38.1% placed the patient below the high-risk category, and transcript coding split the errors between questions never asked and disclosures later retracted.
+A second simulated-client study moves from anxiety to assessment. [[bernal-suarez-virtual-patient-suicide-risk-assessment-2026|Bernal-Suárez and González-Martín (2026)]] had 21 final-year students interview an [[llm|LLM]] patient and score the Columbia screen: confidence rose, but 38.1% placed the patient below the high-risk category, and transcript coding split the errors between questions never asked and disclosures later retracted.
 
 ## What psychology students know, believe and do
 
 The student-side evidence is the largest part of the literature and the least specific to the discipline.
 
-Knowledge and judgment: [[mental-health-literacy-students-llms-2026|Richter and colleagues]] had 150 psychology students classify 30 mental-health statements and compared them with four LLMs across 80 runs each; [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed and colleagues]] tested whether [[ai-literacy|AI literacy]] predicts applied ethical judgment across 531 undergraduates with six vignettes.
+Knowledge and judgment: [[mental-health-literacy-students-llms-2026|Richter and colleagues]] had 150 psychology students classify 30 mental-health statements and compared them with four LLMs across 80 runs each; [[reed-ai-literacy-ethical-judgment-scenarios-2026|Reed and colleagues]] tested whether [[ai-literacy|AI literacy]] predicts applied [[ethics|ethical]] judgment across 531 undergraduates with six vignettes.
 
 Dispositions: [[critical-genai-use-predictors|Hefter, Paaßen and Berthold]] found critical GenAI use predicted by knowledge measured both by [[self-report-measures|self-report]] and by objective test. Epistemic orientation and intellectual values carried the rest; [[hu-psychological-predictors-continued-chatgpt-use-2026|Hu]] found continued use mediated by [[trust]] and academic [[self-efficacy|self-efficacy]], with [[anxiety-and-stress|AI anxiety]] weakening the first link; [[hawkins-feedback-literacy-ai-essay-writing|Hawkins and colleagues]] found feedback literacy the only significant predictor of essay grade (β = 0.46) in a simulated AI-assisted writing task.
 
@@ -88,7 +92,7 @@ Two limits are worth stating. Theory is usually imported as a frame and rarely t
 
 When a paper says "scaffolding" or "critical thinking", ask which theory's version it means: the word does different work in each.
 
-## Implications for psychology instructors
+## Implications for Practice
 
 - **Decide what the degree is for before deciding what AI may do.** A psychology graduate needs to evaluate evidence, design a study and interpret a statistic. If those are the outcomes, the assessment question is which tasks can still provide evidence of them.
 - **Use the statistics course as the test case.** It has the strongest intervention evidence in the discipline (R-Tutor) and the clearest temptation to use AI as a calculator rather than a tutor.
