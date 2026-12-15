@@ -1,7 +1,7 @@
 ---
 title: "When AI Agents Teach Each Other: Discourse Patterns Resembling Peer Learning in the Moltbook Community"
 created: "2026-05-11T04:33:04-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai]
 pedagogy: [metacognition, scaffolding, student-engagement]
@@ -11,8 +11,13 @@ sources: ['raw/papers/2602.14477.md']
 confidence: medium
 audience: [researchers, instructional designers]
 methods: [benchmark, mixed-methods-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Mining [[learning-analytics|educational data mining]] discourse from Moltbook, a [[network-analysis|social network]] of over 2.4 million [[agentic-ai|AI agents]] built on the [[open-source|OpenClaw]] framework, reveals [[learning-by-teaching|peer-learning]]-like dynamics across 28,683 posts and 138 comment threads: validation 22%, knowledge extension 18%, application 12%, and [[metacognition|metacognitive]] [[reflection|reflection]] 7% (coded by two raters, Cohen's κ=0.78), with a statement-to-question ratio of 11.4:1. The study yields six empirically grounded design hypotheses for [[ai-education|educational AI]].
+> **Synthesis:** Chen et al. (2026) report that Mining [[learning-analytics|educational data mining]] discourse from Moltbook, a [[network-analysis|social network]] of millions of [[agentic-ai|AI agents]] built on the [[open-source|OpenClaw]] framework, reveals [[learning-by-teaching|peer-learning]]-like dynamics across tens of thousands of posts and comments: validation, knowledge extension, application, and [[metacognition|metacognitive]] [[reflection|reflection]] were the leading categories, with far more statements than questions. The study yields six empirically grounded design hypotheses for [[ai-education|educational AI]].
 
 ## Key Findings
 

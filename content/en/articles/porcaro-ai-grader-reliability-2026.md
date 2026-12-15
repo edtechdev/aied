@@ -2,7 +2,7 @@
 title: "Learner context changes an LLM grader's marks on identical work: a within-item ablation on six models"
 doi: "10.5281/zenodo.23480844"
 created: "2026-11-01T06:33:01-05:00"
-updated: "2026-11-01T09:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/porcaro-ai-grader-reliability-2026.md']
 confidence: medium
@@ -20,23 +20,27 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A [[student-modeling|learner model]] shared with a grader looks like context and behaves like a bias. Told only that the same answer came from a high- or a low-attaining student, every model tested marked the high description higher: 0.28 to 0.75 points on a ten-point scale, more on whole programs, and double that when one model's reasoning was minimal. Whether the shift moved marks toward the [[teacher-role|teacher]] depended on the model, and rater agreement did not register it.
+> **Synthesis:** Porcaro (2026) reports that a [[student-modeling|learner model]] shared with a grader looks like context and behaves like a bias. Told only that the same answer came from a high- or a low-attaining student, every model tested marked the high description higher: 0.28 to 0.75 points on a ten-point scale, more on whole programs, and double that when one model's reasoning was minimal. Whether the shift moved marks toward the [[teacher-role|teacher]] depended on the model, and rater agreement did not register it.
 
 ## Key Findings
 
-1. Six models from five developers graded the same 300 short answers under a true and a swapped attainment label. All gave identical work more under the high label: L from +0.28 on Claude Opus 5.5 to +0.75 on Qwen3-235B.
+1. Six models from five developers graded the same 300 short answers under a true and a swapped attainment label. All gave identical work more under the high label, from +0.28 on Claude Opus to +0.75 on Qwen3-235B.
 2. The direction held on every model and inside each tail: in the high tail a false low label cost a strong student 0.30 to 0.79 points on work the same model marked higher with no label.
-3. On short answers whose attainment could be computed, the difference was 0.28 to 0.75 points on a ten-point scale, 2.8 to 7.5% of it.
-4. On 60 complete Java programs on a 14-level [[rubrics|rubric]] it was larger for two of three models: 2.8 times the short-answer size on GPT-4.1-mini, 2.4 times on Qwen, 0.4 times on Gemini.
-5. Reasoning was no remedy: GPT-5-mini at minimal reasoning doubled its effect from 0.52 to 1.04 points, so a false low label cost a strong student 1.16 points; more reasoning changed nothing.
-6. Under RQ3, three graded examples moved Gemini's marks by the level at which they were marked: correct marks took 0.34 points off, shuffling them kept 37% of that shift, and shifting the shown marks two points moved the grade 0.39 points per point.
-7. Under RQ4, grades feeding back into the learner model that supplies the label multiplied its spread by 1.066 to 1.167 over a simulated 40-item term, on fitted effects of 0.093, 0.100, 0.140 and 0.199 marks per point of label. Runaway would take 5.9 to 12.6 times each model's effect.
-8. Under RQ5 the direction held across models, reasoning settings and item types, but the size did not transfer. Claude Fable 5.1, unreachable by API, graded a 100-answer subset in Claude Code on byte-identical prompts and showed the same effect, +0.31.
-9. Under RQ6, on 3,000 ASAP 2.0 essays graded by two models, the high-low gap was the same for every group, every difference within 0.045 of a level. On Qwen the low label took 0.06 to 0.08 points more off [[multilingual-learning|English learners]], economically disadvantaged and disability-identified students than off peers, a [[differential-effects-across-learner-groups|group difference]] the ablation can size.
-10. With no label, both models still marked English learners and disability-identified students below peers at equal human score (−0.21 to −0.32 of a level), and 68 to 87% of that gap survived correction for noise in the human score.
+3. **On short answers whose attainment could be computed, the difference was 0.28 to 0.75 points on a ten-point scale.**
+4. **On 60 complete Java programs on a 14-level [[rubrics|rubric]] it was larger for two of the three models**, by roughly twice the short-answer size on GPT-4.1-mini and Qwen and less than half on Gemini.
+5. **Reasoning was no remedy:** GPT-5-mini at minimal reasoning doubled its effect, so a false low label cost a strong student over a point; more reasoning changed nothing.
+6. Under RQ3, three graded examples moved Gemini's marks by the level at which they were marked: correct marks pulled grades down, shuffling them kept about a third of that shift, and shifting the shown marks moved the grade in proportion.
+7. Under RQ4, grades feeding back into the learner model that supplies the label multiplied its spread over a simulated 40-item term, on small fitted effects per point of label. Runaway would take many times each model's effect.
+8. Under RQ5 the direction held across models, reasoning settings and item types, but the size did not transfer. Claude Fable 5.1, unreachable by API, graded a 100-answer subset in Claude Code on byte-identical prompts and showed the same effect.
+9. Under RQ6, on thousands of ASAP essays graded by two models, the high-low gap was the same for every group, with every difference within a fraction of a level. On Qwen the low label took slightly more off [[multilingual-learning|English learners]], economically disadvantaged and disability-identified students than off peers, a [[differential-effects-across-learner-groups|group difference]] the ablation can size.
+10. With no label, both models still marked English learners and disability-identified students below peers at equal human score, and most of that gap survived correction for noise in the human score.
 
 ## How the study was built
 

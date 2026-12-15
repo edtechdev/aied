@@ -2,7 +2,7 @@
 title: "Agentic AI in education: State of the art and future directions"
 doi: "10.1109/ACCESS.2025.3620473"
 created: "2026-09-04T14:03:07-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai]
 technology: [generative-ai, human-in-the-loop-ai, intelligent-tutoring, llm]
@@ -13,9 +13,14 @@ confidence: high
 audience: [researchers, instructors, instructional designers]
 level: [higher ed]
 institutions: [governance]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|narrative synthesis]] (2015–2025) of [[agentic-ai|agentic AI]] in education provides a definitional and conceptual scaffold for a fragmented field. It **operationalizes "agentic"** via a six-criterion checklist ([[agency|autonomy]], reasoning, memory, planning, goal-directed action, learning/adaptation) requiring at least four criteria to qualify — excluding reactive [[conversational-ai|chatbots]] — and organizes the space along three axes: **pedagogical role, autonomy level (reactive → adaptive → proactive → collaborative), and embodiment** (text-based, avatar/graphical, embodied/robotic). It reviews benefits ([[personalized-learning|personalization]], [[motivation|motivation]], [[teacher-role|teacher]] assistance) against challenges ([[cognitive-offloading|over-scaffolding]], opacity, [[bias-mitigation|bias]], equity) and charts future directions toward pedagogically-aware, interoperable, explainable, and ethically governed agents — arguing agentic AI should be a human-AI [[human-ai-collaboration|co-teaching]] partner, not a teacher replacement.
+> **Synthesis:** Kostopoulos et al. (2025) report that this [[meta-analysis-systematic-review|narrative synthesis]] (2015–2025) of [[agentic-ai|agentic AI]] in education provides a definitional and conceptual scaffold for a fragmented field. It **operationalizes "agentic"** via a six-criterion checklist ([[agency|autonomy]], reasoning, memory, planning, goal-directed action, learning/adaptation) requiring at least four criteria to qualify — excluding reactive [[conversational-ai|chatbots]] — and organizes the space along three axes: **pedagogical role, autonomy level (reactive → adaptive → proactive → collaborative), and embodiment** (text-based, avatar/graphical, embodied/robotic). It reviews benefits ([[personalized-learning|personalization]], [[motivation|motivation]], [[teacher-role|teacher]] assistance) against challenges ([[cognitive-offloading|over-scaffolding]], opacity, [[bias-mitigation|bias]], equity) and charts future directions toward pedagogically-aware, interoperable, explainable, and ethically governed agents — arguing agentic AI should be a human-AI [[human-ai-collaboration|co-teaching]] partner, not a teacher replacement.
 
 ## Core Contribution: An Operational Definition of Agentic AI
 

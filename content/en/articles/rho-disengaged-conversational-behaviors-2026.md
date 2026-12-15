@@ -2,7 +2,7 @@
 title: Disengaged Conversational Behaviors and Learning in Student-AI Dialogues for Mathematical Problem Solving
 doi: "10.1016/j.compedu.2026.105766"
 created: "2026-10-11T07:41:34-04:00"
-updated: "2026-10-28T01:06:31-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [student-engagement, metacognition, self-regulated-learning]
@@ -20,9 +20,13 @@ ai_assist:
     role: drafting
     date: "2026-10-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Task-based disengagement (gaming the system, hint abuse, off-task clicking) is well documented in [[intelligent-tutoring|intelligent tutoring]] research, but this study opens a newer territory: *conversational* disengagement in [[student-ai-interaction|student-AI dialogue]] — mocking the agent, deliberately answering wrong, ghosting it, mirroring its text back, withholding responses, or emitting noise. Using an AI-powered teachable agent (GPT-4-Turbo, [[rag|RAG]] with a [[knowledge-graph|knowledge graph]], positioned as a struggling middle-school student asking for help) embedded in Math Nation's Algebra and Geometry lessons, the authors coded 5,522 utterances from 246 middle-school students into six disengagement categories versus engagement. Coding used a [[human-in-the-loop-ai|human-in-the-loop]] LLaMA 3 classifier trained on 1,682 human-annotated utterances, with substantial agreement between model and human labels. The prevalence-based headline — False Answering and Mocking associate *positively* with post-test scores — is reported honestly as tentative: it did not replicate in the human-annotated sensitivity analysis, Mocking was 0.3% of utterances from 15 students, and the authors explicitly decline to claim that wrong answers promote learning. The stronger finding is sequential: modeled with cumulative incidence functions and turn-by-turn transition clustering, the highest-performing cluster combined moderate disengagement with strong recovery-to-engagement pathways, while the lowest-performing cluster stayed caught in its own states without recovering. Withholding was the one disengagement type that persisted rather than resolving. The framing conclusion: a disengaged *turn* is an interactional move, not a stable state — whether it harms learning depends on what follows it.
+> **Synthesis:** Rho et al. (2026) report that task-based disengagement (gaming the system, hint abuse, off-task clicking) is well documented in [[intelligent-tutoring|intelligent tutoring]] research, but this study opens a newer territory: *conversational* disengagement in [[student-ai-interaction|student-AI dialogue]] — mocking the agent, deliberately answering wrong, ghosting it, mirroring its text back, withholding responses, or emitting noise. Using an AI-powered teachable agent (a GPT-4-Turbo system with [[rag|RAG]] and a [[knowledge-graph|knowledge graph]], positioned as a struggling middle-school student asking for help) embedded in Math Nation's Algebra and Geometry lessons, the authors coded thousands of utterances from several hundred middle-school students into six disengagement categories versus engagement. Coding used a [[human-in-the-loop-ai|human-in-the-loop]] LLaMA 3 classifier trained on human-annotated utterances, with substantial agreement between model and human labels. The prevalence-based headline — False Answering and Mocking associate *positively* with post-test scores — is reported honestly as tentative: it did not replicate in the human-annotated sensitivity analysis, Mocking was a tiny fraction of utterances from a handful of students, and the authors explicitly decline to claim that wrong answers promote learning. The stronger finding is sequential: modeled with cumulative incidence functions and turn-by-turn transition clustering, the highest-performing cluster combined moderate disengagement with strong recovery-to-engagement pathways, while the lowest-performing cluster stayed caught in its own states without recovering. Withholding was the one disengagement type that persisted rather than resolving. The framing conclusion: a disengaged *turn* is an interactional move, not a stable state — whether it harms learning depends on what follows it.
 
 ## Key contributions
 

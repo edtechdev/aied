@@ -2,7 +2,7 @@
 title: Rethinking Diagnostic Assessment Through Culturally Embedded AI for Meaningful Learning
 doi: "10.11114/jets.v15i1.9159"
 created: "2026-10-15T09:15:00-04:00"
-updated: "2026-10-15T09:15:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/culturally-embedded-ai-diagnostic-assessment-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This [[quantitative-research|quantitative]] quasi-experiment develops and validates the **Meaningful Diagnostic Assessment Framework (MDAF)**, which combines culturally contextualized open-ended [[math-education|mathematics]] tasks, AI-based response analysis, and [[pedagogy|pedagogical]] interpretation to generate meaningful evidence of learning. Across 178 [[k-12|junior high]] school students in Indonesia, the framework was associated with stronger symbolic mathematical performance and greater [[student-engagement|student engagement]], and students' perception of cultural embeddedness partly explained both links. AI-generated diagnostic profiles agreed strongly with expert evaluations on overall performance and on symbol interpretation. The authors argue that AI's value in [[assessment|assessment]] lies not in automating scoring but in transforming student responses into [[automated-assessment|interpretable evidence]] that supports [[adaptive-learning|adaptive instruction]] — a shift from "assessment as measurement" to "assessment as the generation of meaningful learning evidence." MDAF positions [[culturally-relevant-pedagogy|culturally embedded]] tasks as an epistemic bridge between students' lived experience and abstract mathematical reasoning.
+> **Synthesis:** Anggara (2026) reports that this [[quantitative-research|quantitative]] quasi-experiment develops and validates the **Meaningful Diagnostic Assessment Framework (MDAF)**, which combines culturally contextualized open-ended [[math-education|mathematics]] tasks, AI-based response analysis, and [[pedagogy|pedagogical]] interpretation to generate meaningful evidence of learning. Across 178 [[k-12|junior high]] school students in Indonesia, the framework was associated with stronger symbolic mathematical performance and greater [[student-engagement|student engagement]], and students' perception of cultural embeddedness partly explained both links. AI-generated diagnostic profiles agreed strongly with expert evaluations on overall performance and on symbol interpretation. The authors argue that AI's value in [[assessment|assessment]] lies not in automating scoring but in transforming student responses into [[automated-assessment|interpretable evidence]] that supports [[adaptive-learning|adaptive instruction]] — a shift from "assessment as measurement" to "assessment as the generation of meaningful learning evidence." MDAF positions [[culturally-relevant-pedagogy|culturally embedded]] tasks as an epistemic bridge between students' lived experience and abstract mathematical reasoning.
 
 ## Key Findings
 1. The MDAF showed good empirical fit to the data, supporting a coherent structure linking cultural context, AI-supported diagnosis, and learning evidence.

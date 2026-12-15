@@ -1,7 +1,7 @@
 ---
 title: "Bridging implementation gaps: The critical role of institutional ecosystems in AI integration for nursing education"
 created: "2026-10-31T14:56:30-04:00"
-updated: "2026-10-31T15:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 source_url: "https://doi.org/10.1177/23779608261476555"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-10-31"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** A published letter to the editor responding to [[rony-nursing-educators-ai-tpack-2025|Rony et al. (2025)]], this piece grants that study's [[tpack|TPACK]] framing and argues it stops one level too low: where Rony and colleagues reported what nursing educators in Bangladesh said, Shankar asks what institutions should do. "No training" and tools handed over "without a manual" become an implementation-infrastructure gap rather than a skills deficit, and four moves follow: a readiness checklist built on the Consolidated Framework for Implementation Research, an oversight committee with a register of approved tools, a warning about a two-tiered system, and consortium licensing.
+> **Synthesis:** Shankar (2026) reports that a published letter to the editor responding to [[rony-nursing-educators-ai-tpack-2025|Rony et al. (2025)]], this piece grants that study's [[tpack|TPACK]] framing and argues it stops one level too low: where Rony and colleagues reported what nursing educators in Bangladesh said, Shankar asks what institutions should do. "No training" and tools handed over "without a manual" become an implementation-infrastructure gap rather than a skills deficit, and four moves follow: a readiness checklist built on the Consolidated Framework for Implementation Research, an oversight committee with a register of approved tools, a warning about a two-tiered system, and consortium licensing.
 
 *This is a three-page letter, not a study: no data, no results. Its checklist, committee, and [[equity-in-ai-education|equity]] measures are recommendations, supported only by the literature it cites.*
 

@@ -2,7 +2,7 @@
 title: "Effectiveness of GenAI in enhancing writing performance: a meta-analysis"
 doi: "10.1186/s40862-026-00444-2"
 created: "2026-09-25T11:42:38-04:00"
-updated: "2026-09-25T12:56:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/genai-writing-performance-meta-analysis-2026.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|meta-analysis]] pooled [[generative-ai|GenAI]]-supported instruction's effects on second-language [[writing-education|writing]] across 11 study-level effects drawn from 31 eligible studies published between 2023 and 2026. The primary random-effects model gave a large pooled advantage, but heterogeneity was high enough that the author frames the result as implementation-contingent rather than universal. Bias diagnostics came back non-significant and a dependence-aware model still favored AI, though with a smaller estimate. The only robust [[research-methods-aied|moderator]] in [[meta-analysis-systematic-review|meta-regression]] was risk-of-bias classification: methodological quality, not pedagogy, explained most of the variance.
+> **Synthesis:** Teng (2026) reports that this [[meta-analysis-systematic-review|meta-analysis]] pooled [[generative-ai|GenAI]]-supported instruction's effects on second-language [[writing-education|writing]] across 11 study-level effects drawn from 31 eligible studies published between 2023 and 2026. The primary random-effects model gave a large pooled advantage, but heterogeneity was high enough that the author frames the result as implementation-contingent rather than universal. Bias diagnostics came back non-significant and a dependence-aware model still favored AI, though with a smaller estimate. The only robust [[research-methods-aied|moderator]] in [[meta-analysis-systematic-review|meta-regression]] was risk-of-bias classification: methodological quality, not pedagogy, explained most of the variance.
 
 ## Key Findings
 1. Primary random-effects synthesis across 11 study-level effects found a large average advantage for AI-enhanced writing instruction over comparison conditions, with an interval that stayed clearly positive.

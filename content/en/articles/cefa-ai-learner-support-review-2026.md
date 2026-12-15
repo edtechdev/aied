@@ -1,7 +1,7 @@
 ---
 title: "Who is AI supporting? A systematic review of AI-enabled learner support in higher education"
 created: "2026-11-07T10:06:57-05:00"
-updated: "2026-11-07T14:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 published: "2026"
 type: article
 page_kind: [synthesis]
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [human-ai-collaboration]
 pedagogy: [student-support-and-success, online-teaching-and-learning, help-seeking]
@@ -31,11 +35,11 @@ ethics: [equity-in-ai-education, privacy, neurodiversity]
 
 ## Key Findings
 
-1. **A 61-study corpus with no time limit.** The final search, run on June 12, 2025 in Education Source, Scopus, and Web of Science and repeated on July 9 after adding "predictive," identified 1,449 records; screening, including 39 duplicates merged by Rayyan, left 61 studies published between 2010 and 2025 for this [[meta-analysis-systematic-review|systematic review]].
+1. **A corpus with no time limit.** The final search, run in June 2025 in Education Source, Scopus, and Web of Science and repeated in July after adding "predictive," identified 1,449 records; screening, including duplicates merged by Rayyan, left 61 studies published between 2010 and 2025 for this [[meta-analysis-systematic-review|systematic review]].
 2. **Two application types carry the field.** Adaptive systems and personalization accounted for 41 uses and profiling and prediction for 30, against one use each for [[intelligent-tutoring|intelligent tutoring systems]] and assessment and evaluation.
 3. **Support and measurement absorb the activity.** AI use concentrated in the ongoing learner support phase, followed by measurement, intake, and intervention; no AI-driven intervention appeared in the learner transition phase.
-4. **Chatbots front-load the contact.** Within adaptive systems, chatbots appeared 7 times at intake, 11 during intervention, and 8 in ongoing support, followed by recommender systems with 8 uses across the same three phases.
-5. **Benefits concern reach and tailoring.** 55 studies reported positive experiences, and tailored support was the most cited benefit (24), ahead of early intervention (14) and a quick or effective solution (14).
+4. **Chatbots front-load the contact.** Within adaptive systems, chatbots appeared across intake, intervention, and ongoing support, followed by recommender systems with a similar spread across the same three phases.
+5. **Benefits concern reach and tailoring.** 55 studies reported positive experiences, and tailored support was the most cited benefit, ahead of early intervention and a quick or effective solution.
 6. **Diversity is nearly absent.** Only two of the 61 studies explicitly referenced a [[differential-effects-across-learner-groups|student subgroup]], and only one proposed a support model centered on a disadvantaged student group.
 7. **Accuracy depends on the task, not the model label.** ChatGPT-3.5 matched 95.48% of previously unanswered learner questions when given FAQs and their answers, but only 54.24% when asked to generate full responses from the same corpus, while Copilot answered 64.97% correctly from the open web.
 

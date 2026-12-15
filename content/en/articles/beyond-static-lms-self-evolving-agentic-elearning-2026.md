@@ -2,7 +2,7 @@
 title: "Beyond the Static LMS: A Conceptual Framework for Self-Evolving Agentic E-Learning Systems"
 doi: "10.35542/osf.io/27upe_v1"
 created: "2026-09-24T03:02:00-04:00"
-updated: "2026-09-24T03:02:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/beyond-static-lms-self-evolving-agentic-elearning-2026.md']
 confidence: medium
@@ -11,6 +11,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash
     role: drafting
     date: "2026-09-24"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 reviewed_by: [editor]
 foundations: [agentic-ai, human-ai-collaboration, learning-design, theories-and-frameworks, teacher-role, ai-literacy]
@@ -24,7 +28,7 @@ level: [higher ed]
 page_kind: [framework]
 ---
 
-> **Synthesis:** This conceptual paper argues that the defining limit of the [[edtech-platform|learning management system]] is not its feature list but the design-time logic that fixes its capability repertoire, so that even [[open-source|open source]] platforms and adaptive engines change only when developers, administrators or teachers act. The author proposes the Self-Evolving Agentic Learning System (SEALS), an institutionally governed system that senses learning conditions, reasons over [[pedagogy|pedagogical]] goals and constraints, composes or develops capabilities, evaluates their consequences and selectively retains, modifies or retires adaptations. Its architecture combines six interacting planes, four nested evolution loops, a stable core with an adaptive periphery, a bounded capability-evolution lifecycle, an autonomy ladder running from static delivery to co-evolving systems, and seven propositions for future empirical work. Its leading construct is capability personalization: an environment may change what it is able to do for a learner, not only the content it delivers, while [[guardrails|bounded organicity]] keeps that evolution evidence-bearing, reversible and answerable to people.
+> **Synthesis:** Cheung (2026) argues that the defining limit of the [[edtech-platform|learning management system]] is not its feature list but the design-time logic that fixes its capability repertoire, so that even [[open-source|open source]] platforms and adaptive engines change only when developers, administrators or teachers act. The author proposes the Self-Evolving Agentic Learning System (SEALS), an institutionally governed system that senses learning conditions, reasons over [[pedagogy|pedagogical]] goals and constraints, composes or develops capabilities, evaluates their consequences and selectively retains, modifies or retires adaptations. Its architecture combines six interacting planes, four nested evolution loops, a stable core with an adaptive periphery, a bounded capability-evolution lifecycle, an autonomy ladder running from static delivery to co-evolving systems, and seven propositions for future empirical work. Its leading construct is capability personalization: an environment may change what it is able to do for a learner, not only the content it delivers, while [[guardrails|bounded organicity]] keeps that evolution evidence-bearing, reversible and answerable to people.
 
 ## Key Findings
 

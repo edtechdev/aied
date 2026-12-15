@@ -1,7 +1,7 @@
 ---
 title: "ANVIL: Analogies and Videos for Lecturers"
 created: "2026-05-21T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [learning-design, teacher-role]
 technology: [generative-ai, llm, multimodal, visualization]
@@ -12,6 +12,11 @@ audience: [instructors]
 level: [higher ed]
 sources: ['raw/papers/2605.16295.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Noviello, Birillo, and Migut (2026) present ANVIL, an end-to-end [[multimodal|multimodal]] generation pipeline for educational content — one of the first systems to automate the full journey from concept definition to rendered instructional animation. The four-stage pipeline ([[metaphors-and-analogies|analogy generation]], screenplay compilation, animation code generation with automated repair) represents a significant advance in AI-generated [[learning-design|learning design]] materials.
@@ -27,11 +32,10 @@ The positive educator response to perceived value and [[usability-research|usabi
 ## Key Findings
 
 1. ANVIL automates the full pipeline from a CS concept definition to a rendered, executable manim animation through intermediate representations (analogy, visual elements, screenplay), with a bounded agentic diagnose–repair–verify loop (capped at 3 iterations) that recovered all 50 end-to-end runs in the robustness analysis — 76% succeeded without any repair, and without the repair agent 24% of runs would have failed to render.
-2. In a [[rubrics|rubric]]-based evaluation with 11 CS/SE educators across five institutions, analogies were rated highly (median Target Concept Coverage and Mapping Strength of 3–4 on a 4-point scale for most topics) and animations were typically faithful to their textual analogies, while expert agreement was concentrated on adequacy (Gwet's AC1 of 0.77 TCC, 0.75 ATA, 0.71 MS) with disagreement mostly between adjacent high scores.
+2. In a [[rubrics|rubric]]-based evaluation with CS/SE educators across five institutions, analogies were rated highly on target-concept coverage and mapping strength for most topics, and animations were typically faithful to their textual analogies, while expert agreement was concentrated on adequacy (Gwet's AC1 moderate to good) with disagreement mostly between adjacent high scores.
 3. An LLM-based analogy evaluator validated against expert judgments achieved strong agreement on collapsed adequacy labels (α = 1.00 TCC, 0.81 MS) and found that 88% of analogies met the TCC threshold and 92% met the MS threshold, supporting scalable candidate filtering.
 4. A VLM-based screenplay-to-video fidelity proxy showed that videos more consistently preserved intended scene structure (94% met threshold) and element fidelity (88%) than fine-grained action dynamics (52%), identifying action execution and ordering as the primary failure mode.
 5. Focus groups with 9 educators surfaced four themes: ANVIL functions as a creative collaborator rather than a content replacement; adoption requires instructor control and low-effort customization; visualizations risk pedagogical mismatch (e.g., the Stack-as-pancakes animation weakening the salience of restricted access); and the tool is best suited to supplementary or asynchronous learning with modular use.
-
 ## System Architecture
 
 ANVIL is built as a staged, intermediate-representation pipeline designed to keep humans in the loop at the point where errors are cheapest to catch. The **Textual Layer** frames analogy generation as a source–target domain mapping problem: given a concept definition (the target domain), an LLM proposes a familiar scenario (the source domain) and constructs an explicit property-by-property mapping, grounded in Structure-Mapping Theory and constrained by a coverage requirement that every property in the definition receives a corresponding source-domain property. The **Screenplay Layer** exists because direct analogy-to-manim conversion proved unreliable, producing object overlap and inconsistent narrative structure. It decomposes the analogy into concrete visual elements (each encoded with a name, role, actions, and a manim class template, optionally reusing a curated catalog of SVG assets) and compiles a natural-language, scene-level screenplay specifying element placement, actions, state changes, and on-screen text. The **Code Layer** then combines elements and screenplay into a self-contained manim program using a fixed template with reusable utility functions.

@@ -1,7 +1,7 @@
 ---
 title: "ParaTutor: Coordinating Parent-Child Math Tutoring through Role-Separated LLM Scaffolding"
 created: "2026-06-17T04:33:04-04:00"
-updated: "2026-10-16T13:16:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [intelligent-tutoring, llm, personalized-learning]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2606.18030.md']
 confidence: high
 discipline: [math education]
 audience: [instructional designers, instructors]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** - Effective parent–child tutoring depends on preserving distinct, asymmetric roles: [[parents-and-families|parents]] guide the learning process while children remain actively engaged in understanding and reasoning.
+> **Synthesis:** Luo et al. (2026) report that - Effective parent–child tutoring depends on preserving distinct, asymmetric roles: [[parents-and-families|parents]] guide the learning process while children remain actively engaged in understanding and reasoning.
 > - Recurring challenges include parents struggling to understand problem structure, lacking sufficient knowledge to provide support, and encountering communication difficulties that disrupt shared understanding.
 > - Generic [[llm|LLM]] assistance tends to reduce the parent's tutoring role; ParaTutor better preserves parent-led support and sustains children's participation in reasoning through role-separated [[scaffolding|scaffolding]].
 > - In multi-user learning, the value of LLM support depends not only on model capability but on how support is distributed across users with different roles.

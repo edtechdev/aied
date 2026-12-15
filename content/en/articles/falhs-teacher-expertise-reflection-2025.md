@@ -2,7 +2,7 @@
 title: How expertise levels shape preferences and reflection needs — towards AI reflection systems for teacher empowerment
 doi: "10.1007/978-3-032-03873-9_11"
 created: "2026-10-10T19:42:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 technology: [learning-analytics]
@@ -18,9 +18,13 @@ ai_assist:
     role: drafting
     date: "2026-10-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This survey of 100 US K–12 teachers (57 with eight or more years of experience) asks how [[teacher-role|teacher]] reflection practices and [[learning-analytics|analytics]] preferences vary by experience — the design question being whether AI reflection systems built on teacher and student data should be one-size-fits-all or expertise-adapted. The answer is strongly expertise-dependent. Less experienced teachers cite lack of time as a top reflection obstacle almost three times as often as experienced teachers, while experienced teachers more often report difficulty tracking student performance and take more motivation from informal feedback. On analytics, experienced teachers want evidence on improved learning after helping a student and on their own [[pedagogy|teaching methods]], while less experienced teachers want student disengagement and emotion analytics — immediate, concrete data on specific classroom issues. Less experienced teachers need structured, prompt-like guidance plus engagement and affect analytics; experienced teachers need flexible, longitudinal analysis, so the complexity and concreteness of AI recommendations should be *tuned to experience level*, addressing the common one-size-fits-all failure of teacher [[visualization|dashboards]].
+> **Synthesis:** Falhs et al. (2025) of 100 US K–12 teachers (57 with eight or more years of experience) asks how [[teacher-role|teacher]] reflection practices and [[learning-analytics|analytics]] preferences vary by experience — the design question being whether AI reflection systems built on teacher and student data should be one-size-fits-all or expertise-adapted. The answer is strongly expertise-dependent. Less experienced teachers cite lack of time as a top reflection obstacle almost three times as often as experienced teachers, while experienced teachers more often report difficulty tracking student performance and take more motivation from informal feedback. On analytics, experienced teachers want evidence on improved learning after helping a student and on their own [[pedagogy|teaching methods]], while less experienced teachers want student disengagement and emotion analytics — immediate, concrete data on specific classroom issues. Less experienced teachers need structured, prompt-like guidance plus engagement and affect analytics; experienced teachers need flexible, longitudinal analysis, so the complexity and concreteness of AI recommendations should be *tuned to experience level*, addressing the common one-size-fits-all failure of teacher [[visualization|dashboards]].
 
 The mechanism the authors propose for the time obstacle: novice teachers may lack the routines for translating didactic knowledge into practice, making reflection feel time-consuming, so automated monitoring + actionable insights offer both systematic reflection opportunities and time savings. The survey design is disciplined: median split at nine years (Berliner), top-three ranking items, binomial tests (chosen for power over rank comparison), and an ad-hoc power analysis confirming the sample was large enough to detect a moderate choice-behavior difference. The findings align with expert–novice vision research (experts select relevant information and interpret deeply; novices fixate on classroom-interaction details). The honest framing: [[self-report-measures|self-report measures]], a formative step toward a broader user-centered [[design-thinking|design process]], and the noted need for [[ai-literacy|AI literacy]] so teachers can use the analytics effectively.
 

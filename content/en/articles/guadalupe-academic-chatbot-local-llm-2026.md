@@ -2,7 +2,7 @@
 title: "An academic chatbot with hybrid retrieval and local large language models"
 doi: "10.37815/rte.v38nE1.1595"
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-11-12T11:55:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 sources: ['raw/papers/guadalupe-academic-chatbot-local-llm-2026.md']
@@ -22,20 +22,24 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** University staff spend much of their day answering questions whose answers already sit in academic bylaws and enrollment manuals. Guadalupe, Topón, and Iza build a [[rag|retrieval-augmented generation]] assistant for that document base at Universidad Indoamérica in Quito, answering in Spanish and running ingestion, embeddings, retrieval, and a 14-billion-parameter [[llm|local language model]] on institutional hardware so that no document, query, or answer leaves the premises. Structure-aware chunking meets reciprocal rank fusion, and the deployed system is judged by RAGAS, a latency target, and a nineteen-person questionnaire. The aggregate score clears its bar on short documents, yet answer relevancy misses in all three sets, the long bylaw falls below the global threshold, and p95 latency exceeds five seconds. The accounting is the contribution: the remaining failures belong to chunking, prompt verbosity, and GPU capacity, not to locality.
+> **Synthesis:** Guadalupe and Topón (2026) report that University staff spend much of their day answering questions whose answers already sit in academic bylaws and enrollment manuals. Guadalupe, Topón, and Iza build a [[rag|retrieval-augmented generation]] assistant for that document base at Universidad Indoamérica in Quito, answering in Spanish and running ingestion, embeddings, retrieval, and a 14-billion-parameter [[llm|local language model]] on institutional hardware so that no document, query, or answer leaves the premises. Structure-aware chunking meets reciprocal rank fusion, and the deployed system is judged by RAGAS, a latency target, and a nineteen-person questionnaire. The aggregate score clears its bar on short documents, yet answer relevancy misses in all three sets, the long bylaw falls below the global threshold, and p95 latency exceeds five seconds. The accounting is the contribution: the remaining failures belong to chunking, prompt verbosity, and GPU capacity, not to locality.
 
 ## Key Findings
 
-1. **The local pipeline cleared the aggregate quality bar but not the conjunctive one.** On eight corpus-wide questions it reached a global RAGAS score of 0.90 against a 0.74 threshold, with faithfulness of 0.97 and context precision and recall both at 1.00. Answer relevancy was 0.64 against its 0.75 bar and stayed below it in all three sets.
-2. **Structure-aware ingestion fixed the unit of retrieval before any retriever tuning.** Layout-aware conversion produced structured Markdown, and chunking followed the header hierarchy at roughly 512 tokens rather than a fixed window, keeping provisions intact. Five documents of 6 to 26 pages yielded 106 chunks, from 9 for the 8-page assistantship instructions to 42 for the 26-page credit-recognition bylaws.
-3. **Fusion's interpretable gain was faithfulness, not the global score.** Over an independent ten-question set, hybrid retrieval scored 0.82 globally against 0.80 for dense-only and 0.27 for lexical-only, a 0.02 difference the authors call inconclusive. Faithfulness rose from 0.78 with dense retrieval alone to 0.89 with fusion.
-4. **The deployed lexical signal could not stand alone.** Conjunctive full-text search returned no chunk for 8 of the 10 natural-language questions, leaving lexical-only retrieval at 0.27 globally, with context precision and recall both at 0.20. The authors limit the claim: this describes an implementation without inverse-frequency weighting, not a well-specified BM25 baseline.
-5. **Quality degraded sharply on the long, cross-referenced bylaw.** The 26-page credit-recognition document scored 0.69 globally, below the 0.74 threshold, with faithfulness of 0.62 and context recall of 0.70. Its per-question standard deviation was 0.21 against 0.02 for the corpus-wide set, so its aggregate is indicative rather than precise.
-6. **Median latency met the target; the tail did not, and generation owned the time.** End-to-end median latency was 3.57 seconds against a 5-second p95 target, but p95 reached 6.47 seconds, 29% above it, with a 7.38-second maximum. Local generation took approximately 96% of end-to-end time; hybrid retrieval contributed a median of 0.15 seconds and a p95 of 0.19 seconds.
-7. **Users rated the system favorably but trusted its factuality less than the judge did.** Nineteen participants placed the global perception index at 3.64 out of 5, and 73.7% fell in the two favorable satisfaction categories. Only 57.9% agreed that the system does not fabricate information, a mean of 3.68 on the five-point scale, far more severe than the 0.97 faithfulness the judge assigned.
+1. **The local pipeline cleared the aggregate quality bar but not the conjunctive one.** On the corpus-wide question set it exceeded the global score threshold, with near-perfect faithfulness and context precision and recall; answer relevancy fell below its bar and stayed below it in all three sets.
+2. **Structure-aware ingestion fixed the unit of retrieval before any retriever tuning.** Layout-aware conversion produced structured Markdown, and chunking followed the header hierarchy rather than a fixed window, keeping provisions intact. Documents of very different lengths yielded uneven chunk counts, from a handful for the shortest to dozens for the longest.
+3. **Fusion's interpretable gain was faithfulness, not the global score.** Over an independent question set, hybrid retrieval scored close to dense-only and far above lexical-only, a difference the authors call inconclusive. Faithfulness rose with fusion.
+4. **The deployed lexical signal could not stand alone.** Conjunctive full-text search returned no chunk for most natural-language questions, leaving lexical-only retrieval far behind, with low context precision and recall. The authors limit the claim: this describes an implementation without inverse-frequency weighting, not a well-specified BM25 baseline.
+5. **Quality degraded sharply on the long, cross-referenced bylaw.** The longest document scored below the global threshold, with weaker faithfulness and context recall. Its per-question standard deviation was far larger than the corpus-wide set, so its aggregate is indicative rather than precise.
+6. **Median latency met the target; the tail did not, and generation owned the time.** End-to-end median latency was a few seconds against a five-second p95 target, but p95 exceeded it, with a several-second maximum. Local generation took nearly all of end-to-end time; hybrid retrieval contributed a fraction of a second.
+7. **Users rated the system favorably but trusted its factuality less than the judge did.** Participants placed the global perception index above the midpoint, and nearly three-quarters fell in the two favorable satisfaction categories. Only a slight majority agreed that the system does not fabricate information, far more severe than the near-perfect faithfulness the judge assigned.
 
 ## A local stack sized for one institution
 
@@ -77,4 +81,4 @@ Twenty-two people responded, nineteen consented, and the sample was twelve prosp
 
 ## Citation
 
-Guadalupe, J., Topón, B., & Iza, C. (2026). [*An academic chatbot with hybrid retrieval and local large language models*](https://doi.org/10.37815/rte.v38nE1.1595). *Revista Tecnológica ESPOL*, 38(E1), 50–70. https://doi.org/10.37815/rte.v38nE1.1595
+Guadalupe, J., Topón, B., & Iza, C. (2026). [*An academic chatbot with hybrid retrieval and local large language models*](https://doi.org/10.37815/rte.v38nE1.1595). *Revista Tecnológica ESPOL*, 38(E1), 50–70.

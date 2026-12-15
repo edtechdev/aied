@@ -1,7 +1,7 @@
 ---
 title: "Navigating the skill diversity frontier: How skill complexity explains worker resilience"
 created: "2026-08-09T07:09:19-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 technology: [learning-analytics, llm]
@@ -12,9 +12,14 @@ confidence: high
 audience: [policymakers, researchers]
 level: [adult learning]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Using LinkedIn data on 2.4 million U.S. workers and 16,753 distinct skills, this paper introduces three complementary measures of skill complexity — specialization, diversity, and the diversity frontier — and demonstrates that workers near the frontier are significantly more likely to acquire new skills, receive promotions, and transition into occupations with lower automation exposure. The findings distinguish productive capital (specialization) from adaptive capital (diversity) and provide a data-driven framework for understanding [[professional-training|workforce resilience]] in the era of [[ai-education|AI-driven labor market transformation]].
+> **Synthesis:** Carpanelli and Duszynski (2026) report that using LinkedIn data on 2.4 million U.S. workers and 16,753 distinct skills, this paper introduces three complementary measures of skill complexity — specialization, diversity, and the diversity frontier — and demonstrates that workers near the frontier are significantly more likely to acquire new skills, receive promotions, and transition into occupations with lower automation exposure. The findings distinguish productive capital (specialization) from adaptive capital (diversity) and provide a data-driven framework for understanding [[professional-training|workforce resilience]] in the era of [[ai-education|AI-driven labor market transformation]].
 
 ## Key Findings
 

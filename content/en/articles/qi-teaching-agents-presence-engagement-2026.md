@@ -1,7 +1,7 @@
 ---
 title: "Designing Teaching Agents for Human-AI Collaborative Classrooms: A Design-Based Study of Students' Sense of Presence and Learning Engagement"
 created: "2026-11-11T07:41:29-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Students in a 10-week educational technology course felt more present once a digital human teaching agent, built from the instructor's own image and voice, was woven into instruction — but their measured engagement barely moved. Across three successive versions of the design — gesture-supported presentation, teacher-mediated live question answering, then an anonymous phone-based question channel — the only reliable step in presence came with the last addition. The authors place the value of the agent in [[teacher-role|teacher orchestration]] rather than agent capability: it worked when the teacher timed its gestures, vetted its answers and folded private questions back into shared explanation. Presence is easier to shift than participation, and the study cannot separate which feature did the shifting.
+> **Synthesis:** Qi et al. (2026) report that students in a 10-week educational technology course felt more present once a digital human teaching agent, built from the instructor's own image and voice, was woven into instruction — but their measured engagement barely moved. Across three successive versions of the design — gesture-supported presentation, teacher-mediated live question answering, then an anonymous phone-based question channel — the only reliable step in presence came with the last addition. The authors place the value of the agent in [[teacher-role|teacher orchestration]] rather than agent capability: it worked when the teacher timed its gestures, vetted its answers and folded private questions back into shared explanation. Presence is easier to shift than participation, and the study cannot separate which feature did the shifting.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "From digital transformation to intelligent classrooms: artificial intelligence, adaptive leadership, and service delivery in global higher education—a systematic literature review"
 created: "2026-09-27T07:20:58-04:00"
-updated: "2026-10-01T20:36:14-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ai-higher-ed-service-delivery-systematic-review-2026.md']
 confidence: high
@@ -23,6 +23,10 @@ ai_assist:
     role: drafting
     date: "2026-09-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
@@ -30,12 +34,11 @@ reviewed_by: [editor]
 
 ## Key Findings
 1. Of 155 included studies, AI integration in higher education and digital infrastructure readiness were rated high certainty, adaptive leadership moderate, AI-enabled service delivery outcomes moderate to high, and ethical governance and sustainability low.
-2. [[learning-analytics|Learning analytics]] was the most common AI application, appearing in 46 studies (29.7%), ahead of [[conversational-ai|chatbots]] and virtual assistants at 31 (20.0%) and predictive analytics at 29 (18.7%).
-3. Adaptive leadership was the most studied leadership model at 61 studies (39.4%), against distributed leadership at 44 (28.4%), transformational leadership at 32 (20.6%) and centralised leadership at 18 (11.6%), noted for fast implementation but limited flexibility.
-4. Coverage is geographically narrow: North America contributed 48 studies (31.0%), Europe 42 (27.1%) and Asia 38 (24.5%), while Africa contributed 15 (9.7%), South America 7 (4.5%) and Oceania 5 (3.2%).
-5. Infrastructure readiness split across the corpus: high readiness in 59 studies (38.1%), moderate in 53 (34.2%) and low in 43 (27.7%), where low readiness was tied to limited AI adoption and fragmented systems.
-6. Reporting skew is visible in the review's own bias assessment: 117 studies (75.5%) reported successful implementation outcomes, 124 (80.0%) covered short-term impact only, and just 23 (14.8%) reported on [[ethics|ethics]], [[equity-in-ai-education|equity]] or governance failures.
-
+2. [[learning-analytics|Learning analytics]] was the most common AI application, ahead of [[conversational-ai|chatbots]] and virtual assistants and predictive analytics.
+3. Adaptive leadership was the most studied leadership model, ahead of distributed, transformational, and centralised leadership, noted for fast implementation but limited flexibility.
+4. Coverage is geographically narrow: North America, Europe, and Asia contributed most studies, while Africa, South America, and Oceania were represented far less.
+5. Infrastructure readiness split across the corpus: high, moderate, and low in substantial shares, where low readiness was tied to limited AI adoption and fragmented systems.
+6. Reporting skew is visible in the review's own bias assessment: most studies reported successful implementation outcomes and short-term impact only, while few reported on [[ethics|ethics]], [[equity-in-ai-education|equity]], or governance failures.
 ## How the review was done
 The study is a [[meta-analysis-systematic-review|systematic literature review]] conducted following PRISMA guidelines. Peer-reviewed studies published in English between 2019 and 2024 were retrieved from Scopus, Web of Science, IEEE Xplore, SpringerLink, ScienceDirect, and Google Scholar, selected for relevance to AI, adaptive leadership, infrastructure readiness, and service delivery in higher education. Following eligibility assessment, 155 studies met all inclusion criteria. Data were extracted using a structured framework and analyzed through thematic synthesis. Quality was graded with adapted CASP and JBI-informed criteria: 76 studies (49.0%) carried low risk of bias, 56 (36.1%) moderate and 23 (14.9%) high. The synthesis is grounded in an integrated conceptual framework drawing on the Technology-Organization-Environment (TOE) framework, Socio-Technical Systems theory, and [[theories-and-frameworks|Adaptive Leadership theory]].
 

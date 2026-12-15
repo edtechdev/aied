@@ -1,7 +1,7 @@
 ---
 title: "AI Technology Readiness, Trust, and Supervisor Academic Support in Relation to Graduate Students’ Research Self-Efficacy"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-11-15T06:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/luo-ai-readiness-graduate-research-self-efficacy-2026.md']
 source_url: "https://doi.org/10.3390/bs16081313"
@@ -26,9 +26,13 @@ ai_assist:
     role: drafting
     date: "2026-11-15"
     agent: Hermes-Agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A cross-sectional survey of 425 master's students at 19 Chinese universities, all of whom reported using AI regularly in their research, tested whether AI technology readiness raises [[self-efficacy|research self-efficacy]] directly or through AI trust and supervisor academic support. Analyzed with partial least squares structural equation modeling, the direct readiness paths were not significant, but both indirect routes were: readiness facilitators predicted self-efficacy through perceived supervisor support and through [[trust|AI trust]]. Supervisor support was the strongest direct correlate of research self-efficacy. Contrary to the [[technology-acceptance-model|TRI]] assumption that inhibitors suppress adoption, readiness inhibitors were positively associated with AI trust, which the authors read as critical scrutiny rather than technophobia. No path differed significantly between the humanities/social sciences and science/engineering/medicine groupings.
+> **Synthesis:** Luo et al. (2026) report that a cross-sectional survey of 425 master's students at 19 Chinese universities, all of whom reported using AI regularly in their research, tested whether AI technology readiness raises [[self-efficacy|research self-efficacy]] directly or through AI trust and supervisor academic support. Analyzed with partial least squares structural equation modeling, the direct readiness paths were not significant, but both indirect routes were: readiness facilitators predicted self-efficacy through perceived supervisor support and through [[trust|AI trust]]. Supervisor support was the strongest direct correlate of research self-efficacy. Contrary to the [[technology-acceptance-model|TRI]] assumption that inhibitors suppress adoption, readiness inhibitors were positively associated with AI trust, which the authors read as critical scrutiny rather than technophobia. No path differed significantly between the humanities/social sciences and science/engineering/medicine groupings.
 
 ## Key Findings
 

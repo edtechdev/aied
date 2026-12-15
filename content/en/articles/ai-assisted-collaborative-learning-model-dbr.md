@@ -1,7 +1,7 @@
 ---
 title: "Design-based research for developing an AI-assisted collaborative learning model to enhance critical thinking and problem-solving skills in higher education"
 created: "2026-08-11T06:15:03-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [critical-thinking]
 pedagogy: [collaborative-learning, problem-solving]
@@ -11,9 +11,14 @@ sources: ['raw/papers/jel-ai-collab-dbr.md']
 confidence: high
 audience: [instructional designers, instructors, faculty developers]
 methods: [design-based-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[design-based-research|Design-Based Research]] (DBR) study develops and evaluates an **AI-Assisted [[collaborative-learning|Collaborative Learning]] (AACL) Model** — an eight-week intervention with Indonesian undergraduates working in groups of four to five on authentic [[problem-based-learning|problem-based tasks]]. The model positions [[generative-ai|generative AI]] as an "intelligent learning partner" that supports idea generation, analysis, reflection, and collaborative decision-making while students remain the primary decision-makers. Results show substantial [[learning-gains|learning gains]]: [[critical-thinking|critical thinking]] rose 24.1% (68.21 → 84.63) and [[problem-solving|problem-solving]] rose from 70.14 to 88.72, alongside highly positive student perceptions.
+> **Synthesis:** Putra and Wijanarko (2026) report that this [[design-based-research|Design-Based Research]] (DBR) study develops and evaluates an **AI-Assisted [[collaborative-learning|Collaborative Learning]] (AACL) Model** — an eight-week intervention with Indonesian undergraduates working in groups of four to five on authentic [[problem-based-learning|problem-based tasks]]. The model positions [[generative-ai|generative AI]] as an "intelligent learning partner" that supports idea generation, analysis, reflection, and collaborative decision-making while students remain the primary decision-makers. Results show substantial [[learning-gains|learning gains]]: [[critical-thinking|critical thinking]] rose 24.1% (68.21 → 84.63) and [[problem-solving|problem-solving]] rose from 70.14 to 88.72, alongside highly positive student perceptions.
 
 ## Key Findings
 

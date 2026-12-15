@@ -1,7 +1,7 @@
 ---
 title: "Data Comics for Education: Evaluating Effectiveness, Benefits, and the Ethics of AI-Assisted Creation"
 created: "2026-07-03T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [active-learning, scaffolding]
@@ -13,9 +13,14 @@ level: [higher ed, k 12]
 sources: ['raw/papers/2607.02361.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Data comics combine sequential visual narratives with data [[visualization|visualization]] to improve [[student-engagement|student engagement]] with [[generative-ai|generative AI]] in educational settings. This paper evaluates the effectiveness of AI-assisted creation of data comics, finding that they significantly enhance student engagement and comprehension compared to traditional visualization formats. The study also examines [[ethics|ethical]] dimensions including authorship attribution of AI-produced content, accuracy of generated visuals, and the risk of misleading representations. These findings have direct implications for [[k-12]] education, where [[active-learning|active learning]] approaches benefit from engaging visual materials.
+> **Synthesis:** Shan et al. (2026) report that Data comics combine sequential visual narratives with data [[visualization|visualization]] to improve [[student-engagement|student engagement]] with [[generative-ai|generative AI]] in educational settings. This paper evaluates the effectiveness of AI-assisted creation of data comics, finding that they significantly enhance student engagement and comprehension compared to traditional visualization formats. The study also examines [[ethics|ethical]] dimensions including authorship attribution of AI-produced content, accuracy of generated visuals, and the risk of misleading representations. These findings have direct implications for [[k-12]] education, where [[active-learning|active learning]] approaches benefit from engaging visual materials.
 
 ## Key Findings
 

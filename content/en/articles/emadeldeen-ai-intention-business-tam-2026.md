@@ -1,7 +1,7 @@
 ---
 title: "Students’ intention to use artificial intelligence in business courses: an extended TAM approach in a developing economy"
 created: "2026-11-26T12:55:00-05:00"
-updated: "2026-11-26T12:55:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-08"
 doi: "10.3389/feduc.2026.1893741"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** A survey of 521 undergraduate business students at private universities in Cairo, Egypt, tests an extended [[technology-acceptance-model]] in which job relevance, self-efficacy, perceived resources, and anxiety feed perceived usefulness and perceived ease of use, which then shape attitude and behavioral intention to use AI. Usefulness and ease of use remain the central drivers of attitude, but the added antecedents matter too: confidence in one's own ability, the fit of AI with future work, and available resources and institutional support all strengthen those perceptions. Contrary to expectations, anxiety is linked to slightly higher perceived ease of use and shows no reliable indirect path to intention. Attitude is the strongest route to intention, with usefulness next. In a developing economy, the authors conclude, institutional support and access to technological resources are decisive for adoption, while anxiety plays a weaker, context-dependent role.
+> **Synthesis:** EmadEldeen et al. (2026) report that a survey of 521 undergraduate business students at private universities in Cairo, Egypt, tests an extended [[technology-acceptance-model]] in which job relevance, self-efficacy, perceived resources, and anxiety feed perceived usefulness and perceived ease of use, which then shape attitude and behavioral intention to use AI. Usefulness and ease of use remain the central drivers of attitude, but the added antecedents matter too: confidence in one's own ability, the fit of AI with future work, and available resources and institutional support all strengthen those perceptions. Contrary to expectations, anxiety is linked to slightly higher perceived ease of use and shows no reliable indirect path to intention. Attitude is the strongest route to intention, with usefulness next. In a developing economy, the authors conclude, institutional support and access to technological resources are decisive for adoption, while anxiety plays a weaker, context-dependent role.
 
 ## Key Findings
 1. **Usefulness and ease of use still drive attitudes.** Students who see AI as useful and easy to use form more positive attitudes toward it, and attitude is the strongest route to intention.
@@ -75,4 +79,4 @@ Its indirect routes were not significant — anxiety to ease of use to usefulnes
 
 ## Citation
 
-EmadEldeen R, Elbayuomi AF, Farghaly M, El-Deeb MS and Basuony MAK (2026) Students’ intention to use artificial intelligence in business courses: an extended TAM approach in a developing economy. Front. Educ. 11:1893741. doi: 10.3389/feduc.2026.1893741
+EmadEldeen R, Elbayuomi AF, Farghaly M, El-Deeb MS and Basuony MAK (2026) [Students’ intention to use artificial intelligence in business courses: an extended TAM approach in a developing economy](https://doi.org/10.3389/feduc.2026.1893741). Front. Educ. 11:1893741.

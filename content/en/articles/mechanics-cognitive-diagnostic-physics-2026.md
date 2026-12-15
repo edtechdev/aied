@@ -2,7 +2,7 @@
 title: "Mechanics Cognitive Diagnostic: Testing Fine-Grained Learning Objectives in Introductory Physics"
 type: article
 created: "2026-09-17T09:40:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 technology: [adaptive-learning, cognitive-diagnosis]
 assessment: [assessment-validity, automated-assessment, educational-measurement, formative-assessment, item-response-theory]
 sources: ['raw/papers/mechanics-cognitive-diagnostic-physics-2026.md']
@@ -10,9 +10,14 @@ confidence: high
 level: [higher ed]
 audience: [assessment designers, instructors, researchers]
 discipline: [physics education, stem education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Le and colleagues build the Mechanics [[cognitive-diagnosis|Cognitive Diagnostic]] (MCD-v2), a cognitive-diagnostic computerized adaptive test that reports student mastery of fine-grained learning objectives during instruction, and test whether the [[physics-education|physics]] assessments courses already administer can supply its item bank. Working from research-based assessments (RBAs) — the 30-item Force Concept Inventory, the 47-item Force and Motion Conceptual Evaluation and the 25-item Energy and Momentum Conceptual Survey — they defined 14 learning objectives from OpenStax textbooks and AP Physics standards under evidence-centered design, mapped items to objectives with a Q-matrix, and refined that mapping with the DINA cognitive-diagnostic model on 24,394 posttest responses drawn from 807 courses at 79 institutions. The FCI and EMCS fit the model well, the FMCE only marginally, and classification accuracy met or exceeded low-stakes [[formative-assessment|formative]] [[benchmark|benchmarks]] for 19 of the 22 objective–assessment combinations that had data. The result is a working 14-objective item bank assembled from instruments courses already use, plus a precise account of where the evidence is weakest — three nested energy objectives that share most of their items and violate the DINA model's independence assumption — and a roadmap to a 35-objective diagnostic covering a full semester at roughly two objectives per week.
+> **Synthesis:** Le and colleagues build the Mechanics [[cognitive-diagnosis|Cognitive Diagnostic]] (MCD-v2), a cognitive-diagnostic computerized adaptive test that reports student mastery of fine-grained learning objectives during instruction, and test whether the [[physics-education|physics]] assessments courses already administer can supply its item bank. Working from research-based assessments — the Force Concept Inventory, the Force and Motion Conceptual Evaluation and the Energy and Momentum Conceptual Survey — they defined learning objectives from OpenStax textbooks and AP Physics standards under evidence-centered design, mapped items to objectives with a Q-matrix, and refined that mapping with the DINA cognitive-diagnostic model on tens of thousands of posttest responses drawn from hundreds of courses at dozens of institutions. The FCI and EMCS fit the model well, the FMCE only marginally, and classification accuracy met or exceeded low-stakes [[formative-assessment|formative]] [[benchmark|benchmarks]] for most objective–assessment combinations that had data. The result is a working item bank assembled from instruments courses already use, plus a precise account of where the evidence is weakest — nested energy objectives that share most of their items and violate the DINA model's independence assumption — and a roadmap to a diagnostic covering a full semester at roughly two objectives per week.
 
 ## From Retrospective Inventories to In-Instruction Diagnosis
 
@@ -31,14 +36,13 @@ Coding was done by three researchers with physics and physics-education backgrou
 Data came from the LASSO platform, which administers RBAs online, scores them and returns results to instructors. From 69,449 responses the authors removed completions under five minutes and retained each student's first attempt on the most recent posttest, leaving 24,394 posttest responses — 15,371 FCI, 7,033 FMCE and 1,990 EMCS — from 315 algebra-based, 460 calculus-based and 32 other courses across 79 institutions. FCI item 29 was excluded for poor psychometric performance, consistent with prior factor analyses. Three-parameter logistic [[item-response-theory|IRT]] models were also fitted with the `mirt` package, but only to document item statistics for replication; DINA remains the measurement model. Model fit was assessed with RMSEA² (≤ 0.05 indicating good fit) and SRMSR (≤ 0.07), and per-objective classification accuracy was judged against cognitive-diagnostic benchmarks of ≥ 0.9 good and ≥ 0.8 acceptable for low-stakes formative use.
 
 ## Key Findings
-
-1. Content-expert coding was largely confirmed by the data: across the three assessments only 104 of 754 possible item–objective codings (14 percent) were even suggested for revision by DINA, and the coders adopted 20 of them, changing just 2.7 percent of all codings. Adoption was uneven — 13 percent of suggestions for the FCI, 14 percent for the FMCE and 33 percent for the EMCS.
+1. Content-expert coding was largely confirmed by the data: across the three assessments only a small fraction of possible item–objective codings were even suggested for revision by DINA, and the coders adopted a subset of them. Adoption was uneven across the FCI, FMCE, and EMCS.
 2. The one documented example of a data-driven correction is instructive: FCI item 1 (comparing fall times for balls of different mass) was initially mapped to Free Fall alone, and DINA flagged Newton's Second Law as additionally required — a change the coders adopted once they agreed that rejecting the "heavier falls faster" expectation requires recognizing that gravitational force scales with mass while acceleration does not.
-3. Coverage was broad but uneven: FCI items mapped to 7 of the 14 objectives, FMCE items to 8, and EMCS items to 7. Across all three, Newton's Second Law (36 items) and 1D Kinematics (33) were best covered, followed by Free-Body Diagrams (18), Vectors (16) and Newton's Third Law (15), while energy and momentum objectives drew 6–14 items each, largely from the EMCS.
-4. Most items are diagnostically simple: 38 items (38 percent) assessed a single objective, 39 (39 percent) assessed two, 20 (20 percent) assessed three, and only four items required four or more. The EMCS supplied all of the most complex items — two requiring four objectives, one requiring five and one requiring six — complexity absent from the FCI and FMCE.
+3. Coverage was broad but uneven across the FCI, FMCE, and EMCS. Across all three, Newton's Second Law and 1D Kinematics were best covered, followed by Free-Body Diagrams, Vectors, and Newton's Third Law, while energy and momentum objectives drew fewer items each, largely from the EMCS.
+4. Most items are diagnostically simple: many assessed a single objective, many two, some three, and only a few required four or more. The EMCS supplied all of the most complex items — some requiring four, five, or six objectives — complexity absent from the FCI and FMCE.
 5. Model fit was good for the FCI and the EMCS but only marginal for the FMCE, which fell outside both criteria, and the finer objective structure fitted better than MCD-v1's four broad skills on every assessment — the FMCE remaining the weakest instrument under both.
-6. Classification accuracy was adequate or better for 19 of the 22 objective–assessment combinations with data, 13 of them clear of the good threshold, and the three exceptions were all EMCS energy objectives — potential, kinetic and conserved energy — while the EMCS momentum objectives on the same instrument reached acceptable-to-good accuracy.
-7. The combined bank covers all 14 objectives with at least six items each, meeting the four-to-six-items-per-attribute minimum that [[simulation|simulation]] work associates with stable DINA estimation, and it mixes single-objective items (precise targeting of isolated mastery) with multi-objective items (evidence about knowledge integration) more richly than any single RBA.
+6. Classification accuracy was adequate or better for most objective–assessment combinations with data, many clear of the good threshold, and the exceptions were all EMCS energy objectives — potential, kinetic, and conserved energy — while the EMCS momentum objectives on the same instrument reached acceptable-to-good accuracy.
+7. The combined bank covers all fourteen objectives with enough items each, meeting the minimum that [[simulation|simulation]] work associates with stable DINA estimation, and it mixes single-objective items (precise targeting of isolated mastery) with multi-objective items (evidence about knowledge integration) more richly than any single RBA.
 
 ## Why the FMCE and the Energy Objectives Underperform
 

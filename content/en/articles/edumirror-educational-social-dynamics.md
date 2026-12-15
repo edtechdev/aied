@@ -1,7 +1,7 @@
 ---
 title: "EduMirror: Modeling Educational Social Dynamics with Value-driven Multi-agent Simulation"
 created: "2026-06-10T12:17:35-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,22 +13,27 @@ level: [k 12, higher ed]
 confidence: high
 page_kind: [framework]
 sources: ['raw/papers/2606.07948.md']
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** EduMirror introduces a [[agentic-ai|multi-agent]] simulator for educational social dynamics, addressing the dilemma that observational studies lack causal power while controlled experiments face [[ethics|ethical]] constraints. The simulator features value-driven agents grounded in psychological needs and social value orientation, with a dual-track measurement protocol quantifying both observable behaviors and latent psychological states. Validation through case studies on school bullying and group cooperation, plus broader evaluations across diverse educational scenarios, shows the simulator generates realistic, theory-consistent dynamics measurable by empirical criteria. This enables structured in silico educational [[research-methods-aied|research]] for hypothesis testing and counterfactual intervention analysis. The approach connects to [[student-modeling|student modeling]] by modeling latent psychological states and to [[learning-analytics|learning analytics]] by providing a sandbox for testing interventions before deployment in real classrooms.
+> **Synthesis:** Lin et al. (2026) report that EduMirror introduces a [[agentic-ai|multi-agent]] simulator for educational social dynamics, addressing the dilemma that observational studies lack causal power while controlled experiments face [[ethics|ethical]] constraints. The simulator features value-driven agents grounded in psychological needs and social value orientation, with a dual-track measurement protocol quantifying both observable behaviors and latent psychological states. Validation through case studies on school bullying and group cooperation, plus broader evaluations across diverse educational scenarios, shows the simulator generates realistic, theory-consistent dynamics measurable by empirical criteria. This enables structured in silico educational [[research-methods-aied|research]] for hypothesis testing and counterfactual intervention analysis. The approach connects to [[student-modeling|student modeling]] by modeling latent psychological states and to [[learning-analytics|learning analytics]] by providing a sandbox for testing interventions before deployment in real classrooms.
 
 EduMirror is a multi-agent simulation framework for the scientific study of educational social dynamics, presented at the 43rd International Conference on [[machine-learning|Machine Learning]] by Lin, Yu, Zeng and Zhong (Beijing Normal University and HKUST Guangzhou). The authors frame the problem as a dilemma: observational studies capture only static correlations and are prone to response bias, while controlled experiments such as randomized controlled trials are ethically constrained because withholding necessary interventions violates ethical standards. Their answer is an in silico [[simulation|simulation]] environment built on Concordia and orchestrated by an LLM-driven Game Master, in which agents interact in natural language across a library of 20 pre-designed scenarios spanning four themes and eight virtual environments. Evaluated across seventeen scenarios, two case studies (bullying; peer cooperation and competition), human realism judgments, and five baseline agent architectures, the authors report dynamics they characterize as realistic, theory-consistent, and measurable by empirical criteria.
 
 
 ## Key Findings
 
-1. EduMirror ships 20 pre-designed scenarios across four themes — Peer & Group Dynamics (7), Individual Social Cognition (5), Classroom Culture (3), Home-School Dynamics (5) — instantiated in eight virtual environments, including the classroom, dormitory, playground, cafeteria, home, [[teacher-role|teacher]]'s office, gymnasium, and library.
-2. The Individual Value System covers five need categories (Safety, [[well-being|Mental Health]], Self-Esteem, Social Belonging, Meaning and Growth) with 13 sub-dimensions scored on a 0–10 Likert scale; the Social Value System assigns a stable target orientation (Altruistic, Prosocial, Individualistic, Competitive) and computes a continuous orientation signal θt in [0, π/2].
+1. EduMirror ships 20 pre-designed scenarios across four themes — peer and group dynamics, individual social cognition, classroom culture, and home–school dynamics — instantiated in eight virtual environments, including the classroom, dormitory, playground, cafeteria, home, [[teacher-role|teacher]]'s office, gymnasium, and library.
+2. The Individual Value System covers five need categories (Safety, [[well-being|Mental Health]], Self-Esteem, Social Belonging, Meaning and Growth) with sub-dimensions scored on a Likert scale; the Social Value System assigns a stable target orientation (Altruistic, Prosocial, Individualistic, Competitive) and computes a continuous orientation signal.
 3. Measurement splits into two tracks: an LLM Rater scores observable behaviors from completed traces, while an LLM Surveyor is applied post-hoc to logged internal states to administer psychometric [[self-report-measures|questionnaires]], so probing does not interfere with ongoing interaction.
-4. Across seventeen evaluated scenarios, EduMirror achieved the highest average win rate under LLM-based post-hoc evaluation, and in a [[early-childhood-elementary-ai-education|kindergarten]] scalability test it scored highest at every group size: 4.80 at 5 agents, 4.18 at 15 agents, and 4.03 at 30 agents across Naturalness, Coherence, Plausibility, and Developmental Typicality.
-5. In the bullying case study, higher initial psychological values produced resilience while lower values increased volatility and accelerated victimization, and RSES scores gathered by the LLM Surveyor tracked that deterioration; across 20 bullying scenarios, intervention effectiveness increased from neglect to authoritative-punitive to supportive-individual to supportive-cooperative, the last improving all need dimensions.
+4. Across seventeen evaluated scenarios, EduMirror achieved the highest average win rate under LLM-based post-hoc evaluation, and in a [[early-childhood-elementary-ai-education|kindergarten]] scalability test it scored highest at every group size, across Naturalness, Coherence, Plausibility, and Developmental Typicality.
+5. In the bullying case study, higher initial psychological values produced resilience while lower values increased volatility and accelerated victimization, and RSES scores gathered by the LLM Surveyor tracked that deterioration; across the bullying scenarios, intervention effectiveness increased from neglect to authoritative-punitive to supportive-individual to supportive-cooperative, the last improving all need dimensions.
 6. In the peer interaction case study, ablating SVO weakened the distinction between personality profiles, and a slider-based SVO questionnaire closely matched agents' internal representations; Team Competition and Pre-Education produced the most stable competition outcomes, while the no-intervention control fluctuated most.
-7. Human realism checks were favorable but small: against ten real bullying cases, 152 valid survey responses struggled to separate real from simulated (six groups below 30% accuracy; more than 10% chose "difficult to distinguish," peaking at 52.63% in Group 6), and a second study with 21 participants placed 14 of 20 sampled interaction cases in a high-consensus category (average agreement 89.2%) against 6 moderate (57.7%).
+7. Human realism checks were favorable but small: against real bullying cases, survey responses struggled to separate real from simulated, and a second study placed most sampled interaction cases in a high-consensus category.
 
 ## A value-driven cognitive architecture for educational agents
 

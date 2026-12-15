@@ -1,7 +1,7 @@
 ---
 title: "Making AI-generated feedback matter: From provision to student enactment"
 created: "2026-08-13T09:28:20-04:00"
-updated: "2026-09-21T11:30:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [self-regulated-learning]
@@ -12,9 +12,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/2608.11625.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Alsaiari et al. (2026) report a large-scale quasi-experimental sequential cohort study (13,037 students; 51,296 student-authored resources; 70 course offerings) comparing three AI-mediated feedback workflows implemented in the RiPPLE platform. Students in the **Enacted Feedback** condition — prompted to select feedback suggestions, evaluate their relevance, and engage in targeted AI dialogue anchored to those selections — showed significantly higher uptake of AI-generated feedback (26.2% estimated probability) than **Directed Feedback** (14.1%) or **[[self-directed-learning|Self-Directed]] Feedback** (0.1%), along with higher [[self-assessment|self-assessment]] confidence and submitted-work quality. The finding positions **student enactment**, not comment quality, as the decisive variable in [[ai-feedback-quality|AI feedback]], connecting to [[feedback|Feedback Loop]], [[feedback-literacy|feedback literacy]], [[self-regulated-learning|self-regulated learning]], and [[human-ai-collaboration|human AI collaboration]] [[research-methods-aied|research]].
+> **Synthesis:** Alsaiari et al. (2026) report a large-scale quasi-experimental sequential cohort study of 13,037 students comparing three AI-mediated feedback workflows implemented in the RiPPLE platform. Students in the **Enacted Feedback** condition — prompted to select feedback suggestions, evaluate their relevance, and engage in targeted AI dialogue anchored to those selections — showed substantially higher uptake of AI-generated feedback than **Directed Feedback** or **[[self-directed-learning|Self-Directed]] Feedback**, along with higher [[self-assessment|self-assessment]] confidence and submitted-work quality. The finding positions **student enactment**, not comment quality, as the decisive variable in [[ai-feedback-quality|AI feedback]], connecting to [[feedback|Feedback Loop]], [[feedback-literacy|feedback literacy]], [[self-regulated-learning|self-regulated learning]], and [[human-ai-collaboration|human AI collaboration]] [[research-methods-aied|research]].
 
 ## From Provision to Enactment
 

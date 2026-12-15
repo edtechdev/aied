@@ -2,7 +2,7 @@
 title: "Trust and interaction design in AI-enabled systems: a systematic literature review"
 doi: "10.3389/fpsyg.2026.1932655"
 created: "2026-09-23T12:50:00-04:00"
-updated: "2026-09-23T13:40:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration, limitations-in-aied-research]
 technology: [conversational-ai, generative-ai, technology-acceptance-model]
@@ -21,11 +21,15 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 
 ---
 
-> **Synthesis:** Abramson, Sora-Cardenas, Nandakumar, Bruce, Gopinath, Zangari, and Feijóo-García (2026) systematically review how user [[trust|trust]] in AI-enabled systems is defined, measured, and shaped by interaction design. Screening 1,565 articles published between January 2023 and June 2025 across IEEE Xplore, ACM Digital Library, Scopus, and Web of Science, they included 33 empirical studies. The corpus is institutionally and disciplinarily diverse but conceptually fragmented: 21 studies (63.64%) reported a trust definition drawn from nine different sources, and 24 (72.73%) measured trust through self-report alone. Inductive coding produced nine design factors, led by explainability (20 studies) and anthropomorphism (5), and these map onto Crampton Smith's semantics, visual, physical embodiment, and time dimensions. The authors argue for targeting [[trust-calibration|calibrated trust]] rather than higher trust, and for real rather than simulated systems, longer-term designs, and more diverse participants. Fragmentation, rather than an absence of findings, is their main diagnosis, and shared constructs and measurements would let the field build cumulative design guidance for trustworthy AI, including [[intelligent-tutoring|AI tutors]].
+> **Synthesis:** Abramson, Sora-Cardenas, Nandakumar, Bruce, Gopinath, Zangari, and Feijóo-García (2026) systematically review how user [[trust|trust]] in AI-enabled systems is defined, measured, and shaped by interaction design. Screening a large recent corpus across four major databases, they included 33 empirical studies. The corpus is institutionally and disciplinarily diverse but conceptually fragmented: most studies reported a trust definition drawn from several different sources, and most measured trust through self-report alone. Inductive coding produced nine design factors, led by explainability and anthropomorphism, and these map onto Crampton Smith's semantics, visual, physical embodiment, and time dimensions. The authors argue for targeting [[trust-calibration|calibrated trust]] rather than higher trust, and for real rather than simulated systems, longer-term designs, and more diverse participants. Fragmentation, rather than an absence of findings, is their main diagnosis, and shared constructs and measurements would let the field build cumulative design guidance for trustworthy AI, including [[intelligent-tutoring|AI tutors]].
 
 ## Key Findings
 

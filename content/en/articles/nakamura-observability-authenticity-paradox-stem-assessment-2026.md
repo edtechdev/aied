@@ -1,7 +1,7 @@
 ---
 title: "Learning on the record: the observability–authenticity paradox in AI-era STEM assessment"
 created: "2026-11-14T05:48:00-05:00"
-updated: "2026-11-14T05:48:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11"
 discipline: [science education, stem education]
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 connected_concepts: [assessment-validity, process-oriented-assessment, formative-assessment, productive-failure, help-seeking, learning-analytics, privacy, summative-assessment]
 connected_articles: [thapa-lewis-process-oriented-assessment-2026, roe-assessment-twins-2026, crediting-assisted-work-inflates-mastery-2026, black-box-assessment-winstone-2026, jin-genai-learning-analytics-feedback-literacy]
@@ -84,4 +88,4 @@ In a density unit, if every exchange counted, students would stop voicing the mi
 
 ## Citation
 
-Nakamura, D. (2026). Learning on the record: the observability–authenticity paradox in AI-era STEM assessment. *International Journal of STEM Education, 13*, 68. https://doi.org/10.1186/s40594-026-00659-2
+Nakamura, D. (2026). [Learning on the record: the observability–authenticity paradox in AI-era STEM assessment](https://doi.org/10.1186/s40594-026-00659-2). *International Journal of STEM Education, 13*, 68.

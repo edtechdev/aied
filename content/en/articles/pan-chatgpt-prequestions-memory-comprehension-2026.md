@@ -1,7 +1,7 @@
 ---
 title: "Using ChatGPT-Generated Prequestions to Improve Memory and Text Comprehension"
 created: "2026-11-12T20:12:17-05:00"
-updated: "2026-11-13T00:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/pan-chatgpt-prequestions-memory-comprehension-2026.md']
 source_url: "https://doi.org/10.1037/mac0000254"
@@ -25,12 +25,16 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 connected_concepts: [retrieval-spacing-interleaving, metacognition, reading-education, learning-design]
 connected_articles: [kreijkes-llm-note-taking-reading-comprehension-2026, gardella-copilot-fast-forgettable-2026, hall-ai-validation-thought-2026]
 ---
 
-> **Synthesis:** Prequestioning — guessing at answers to questions about a text you have not read, then reading to find out — is a well-established way to improve comprehension, but it depends on practice questions that instructors rarely supply. Pan and colleagues tested whether [[generative-ai|generative AI]] could remove that bottleneck. Across four experiments, adults answered two ChatGPT-written questions before reading a short passage and were tested afterward. The generated questions worked about as well as human-written ones, beat reading alone and beat studying an AI-written outline, and a one-line prompt was enough to produce them. The technique is narrow but genuinely useful: it fixes a supply problem for a method that already had good evidence behind it.
+> **Synthesis:** Pan et al. (2026) report that Prequestioning — guessing at answers to questions about a text you have not read, then reading to find out — is a well-established way to improve comprehension, but it depends on practice questions that instructors rarely supply. Pan and colleagues tested whether [[generative-ai|generative AI]] could remove that bottleneck. Across four experiments, adults answered two ChatGPT-written questions before reading a short passage and were tested afterward. The generated questions worked about as well as human-written ones, beat reading alone and beat studying an AI-written outline, and a one-line prompt was enough to produce them. The technique is narrow but genuinely useful: it fixes a supply problem for a method that already had good evidence behind it.
 
 ## Key Findings
 
@@ -79,4 +83,4 @@ The paper proposes two sources of benefit: the guess itself, which may create a 
 
 ## Citation
 
-Pan, S. C., Schweppe, J., Teo, A. Z. J., Indrajaya, A., & Wenzel, N. (2026). Using ChatGPT-Generated Prequestions to Improve Memory and Text Comprehension. *Journal of Applied Research in Memory and Cognition, 15*(3), 461–478. https://doi.org/10.1037/mac0000254
+Pan, S. C., Schweppe, J., Teo, A. Z. J., Indrajaya, A., & Wenzel, N. (2026). [Using ChatGPT-Generated Prequestions to Improve Memory and Text Comprehension](https://doi.org/10.1037/mac0000254). *Journal of Applied Research in Memory and Cognition, 15*(3), 461–478.

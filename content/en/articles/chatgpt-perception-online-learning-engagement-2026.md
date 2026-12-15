@@ -2,7 +2,7 @@
 title: "How does students' perception of ChatGPT shape online learning engagement and performance?"
 doi: "10.1016/j.caeai.2025.100459"
 created: "2026-08-20T04:40:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [online-teaching-and-learning, student-engagement]
 technology: [conversational-ai, generative-ai]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/chatgpt-perception-online-learning-engagement-2026.md']
 confidence: high
 audience: [instructors, administrators]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This SEM-based study tested whether students' perception of ChatGPT (knowledge, willingness to use, and concerns) shapes [[online-teaching-and-learning|online learning]] [[student-engagement|engagement]] across behavioral, emotional, and cognitive dimensions, and whether engagement in turn drives [[learning-gains|academic performance]]. Using survey data from 305 graduate students in Iran, the authors found that ChatGPT perception accounts for 19.2% of variance in engagement, while perception plus engagement together explain 40.4% of variance in academic performance. Online learning engagement significantly mediates the perception→performance link, underscoring its pivotal role in translating AI adoption into academic gains.
+> **Synthesis:** Mehrvarz et al. (2025) tested whether students' perception of ChatGPT (knowledge, willingness to use, and concerns) shapes [[online-teaching-and-learning|online learning]] [[student-engagement|engagement]] across behavioral, emotional, and cognitive dimensions, and whether engagement in turn drives [[learning-gains|academic performance]]. Using survey data from 305 graduate students in Iran, the authors found that ChatGPT perception accounts for 19.2% of variance in engagement, while perception plus engagement together explain 40.4% of variance in academic performance. Online learning engagement significantly mediates the perception→performance link, underscoring its pivotal role in translating AI adoption into academic gains.
 
 ## Key Findings
 

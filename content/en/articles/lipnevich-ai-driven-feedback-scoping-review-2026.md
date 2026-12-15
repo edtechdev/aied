@@ -1,7 +1,7 @@
 ---
 title: "Mapping the landscape of AI-driven feedback in education: a scoping review"
 created: "2026-12-03T21:51:41-05:00"
-updated: "2026-12-03T21:51:41-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.3389/feduc.2026.1799346"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-12-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** A PRISMA [[meta-analysis-systematic-review|scoping review]] of 104 empirical studies published between 2008 and 2024, narrowed from more than 32,000 deduplicated records with the help of AI-assisted screening. It maps who studied [[feedback|AI-driven feedback]], with which tools, in which countries, and at which educational levels, then asks what those studies actually found. The verdict splits. Learners and instructors rate [[ai-feedback-quality|AI feedback]] favorably and often cannot distinguish it from teacher feedback; the studies that measured learning tell a narrower story, with teacher feedback frequently remaining superior and hybrid arrangements pairing AI with [[human-in-the-loop-ai|human oversight]] consistently outperforming AI working alone. The authors call the result a historical snapshot.
+> **Synthesis:** Lipnevich et al. (2026) report that a PRISMA [[meta-analysis-systematic-review|scoping review]] of 104 empirical studies published between 2008 and 2024, narrowed from more than 32,000 deduplicated records with the help of AI-assisted screening. It maps who studied [[feedback|AI-driven feedback]], with which tools, in which countries, and at which educational levels, then asks what those studies actually found. The verdict splits. Learners and instructors rate [[ai-feedback-quality|AI feedback]] favorably and often cannot distinguish it from teacher feedback; the studies that measured learning tell a narrower story, with teacher feedback frequently remaining superior and hybrid arrangements pairing AI with [[human-in-the-loop-ai|human oversight]] consistently outperforming AI working alone. The authors call the result a historical snapshot.
 
 ## Key Findings
 

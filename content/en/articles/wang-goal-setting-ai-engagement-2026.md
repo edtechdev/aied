@@ -2,7 +2,7 @@
 title: "Explaining learning engagement in AI-assisted learning through teacher support and achievement goals: insights from goal-setting theory"
 doi: "10.1057/s41599-026-07636-8"
 created: "2026-08-25T12:40:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 pedagogy: [motivation, self-regulated-learning, student-engagement]
@@ -13,9 +13,14 @@ level: [higher ed]
 sources: ['raw/papers/wang-goal-setting-ai-engagement-2026.md']
 confidence: high
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Explaining learning engagement in AI-assisted learning** — a structural equation modeling study of **758 Chinese university students** in AI-assisted English learning. Guided by **goal-setting theory**, Wang & Wang (2026) show how **teacher support** drives [[student-engagement|learning engagement]] through four achievement [[motivation|goal orientations]], extending goal-setting theory to AI contexts.
+> **Synthesis:** Wang (2026) reports that **Explaining learning engagement in AI-assisted learning** — a structural equation modeling study of **758 Chinese university students** in AI-assisted English learning. Guided by **goal-setting theory**, Wang & Wang (2026) show how **teacher support** drives [[student-engagement|learning engagement]] through four achievement [[motivation|goal orientations]], extending goal-setting theory to AI contexts.
 
 Wang & Wang (2026) address an under-explored question: not just *whether* AI helps [[language-learning|language learning]], but the **psychological mechanisms** that drive students' engagement in AI-assisted environments. The study integrates teacher support, [[motivation|achievement goals]], and engagement into one framework, and tests which goal orientations mediate the teacher-support → engagement link.
 

@@ -1,7 +1,7 @@
 ---
 title: "The Impact of Unscaffolded GenAI Use on Pre-Service Teachers' AI Readiness, Self-Regulated Learning, Critical Thinking, and Instructional Design Performance: A Quasi-Experimental Study"
 created: "2026-09-30T12:34:11-04:00"
-updated: "2026-09-30T12:34:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.3390_bs16071114.md']
 confidence: high
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This quasi-experiment compared two intact sophomore classes of pre-service chemistry teachers (26 each, N = 52) in an 11-week *Chemistry [[learning-design|Instructional Design]]* course at a normal university in Chongqing, China. One class was permitted to use [[generative-ai|generative AI]] while completing reflection questions, developing design ideas and drafting lesson plans, with no prompt templates, GenAI training or other [[scaffolding|scaffolding]]; the other class completed the same in-class tasks without GenAI. Outcomes were instructional design performance ([[rubrics|rubric]]-scored lesson plans), AI readiness, [[self-regulated-learning|self-regulated learning]] and [[critical-thinking|critical thinking]], analyzed with pretest-adjusted ANCOVA and within-group paired t-tests. After controlling for pretest scores, the groups did not differ in AI readiness, SRL or critical thinking, but the control group scored higher on instructional design performance, with a substantial effect; both groups improved in design performance and AI readiness, and neither improved in SRL or critical thinking. The most important qualification is the design itself: groups were existing classes, not randomly assigned, so the study cannot establish causal direction.
+> **Synthesis:** Zhang et al. (2026) report that this quasi-experiment compared two intact sophomore classes of pre-service chemistry teachers (26 each, N = 52) in an 11-week *Chemistry [[learning-design|Instructional Design]]* course at a normal university in Chongqing, China. One class was permitted to use [[generative-ai|generative AI]] while completing reflection questions, developing design ideas and drafting lesson plans, with no prompt templates, GenAI training or other [[scaffolding|scaffolding]]; the other class completed the same in-class tasks without GenAI. Outcomes were instructional design performance ([[rubrics|rubric]]-scored lesson plans), AI readiness, [[self-regulated-learning|self-regulated learning]] and [[critical-thinking|critical thinking]], analyzed with pretest-adjusted ANCOVA and within-group paired t-tests. After controlling for pretest scores, the groups did not differ in AI readiness, SRL or critical thinking, but the control group scored higher on instructional design performance, with a substantial effect; both groups improved in design performance and AI readiness, and neither improved in SRL or critical thinking. The most important qualification is the design itself: groups were existing classes, not randomly assigned, so the study cannot establish causal direction.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "The Impact of Digital and Artificial Intelligence Technologies on the Improvement of Foreign Language Listening, Speaking, Reading and Writing Skills: A Meta-Analysis"
 created: "2026-09-25T20:37:53-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70325"
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This meta-analysis pools 40 quasi-experimental and experimental studies published between 2014 and 2025, covering 3367 participants, to estimate the effect of digital and [[ai-technologies|AI technologies]] on foreign language [[language-learning|language learning]]. Using a random-effects model, the pooled effect is large and positive, just under one standard deviation. The authors organize eight moderators with the Technology-Organization-Environment framework. Only three show significant between-group differences: [[research-methods-aied|research design]], intervention duration and the number of technologies used. Language skill type, educational level, sample size, learning setting and technology type show no significant differences. Heterogeneity is high and well above the threshold the authors set for substantial variation, which is why the random-effects estimate is the reported one, and publication-bias checks support the pooled figure. The authors conclude that effectiveness cannot be attributed to a technology label or a skill category, and that longer or more tool-heavy interventions are not automatically better.
+> **Synthesis:** Chen et al. (2026) pool 40 quasi-experimental and experimental studies published between 2014 and 2025, covering 3367 participants, to estimate the effect of digital and [[ai-technologies|AI technologies]] on foreign language [[language-learning|language learning]]. Using a random-effects model, the pooled effect is large and positive, just under one standard deviation. The authors organize eight moderators with the Technology-Organization-Environment framework. Only three show significant between-group differences: [[research-methods-aied|research design]], intervention duration and the number of technologies used. Language skill type, educational level, sample size, learning setting and technology type show no significant differences. Heterogeneity is high and well above the threshold the authors set for substantial variation, which is why the random-effects estimate is the reported one, and publication-bias checks support the pooled figure. The authors conclude that effectiveness cannot be attributed to a technology label or a skill category, and that longer or more tool-heavy interventions are not automatically better.
 
 ## Key Findings
 

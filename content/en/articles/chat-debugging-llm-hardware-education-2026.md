@@ -1,7 +1,7 @@
 ---
 title: "WIP: Chat-Debugging: Large Language Model as a Hardware Debugging Assistant"
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [llm]
@@ -12,9 +12,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/2608.02420.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Work-in-progress exploring LLMs as debugging assistants for physical hardware lab courses. Proposes 'Chat-Debugging' where students interact with an LLM to diagnose circuit faults. Aims to reduce frustration and improve debugging skill development. Initial prototype tested in an undergraduate hardware course; preliminary results suggest LLM assistance helps students identify faults faster and provides just-in-time scaffolding without giving away solutions. [[llm|LLM]], [[scaffolding|scaffolding]], [[cs-education|CS education]], [[stem-education|STEM education]], and [[student-experience|student experience]].
+> **Synthesis:** Ash and Hu (2026) report that Work-in-progress exploring LLMs as debugging assistants for physical hardware lab courses. Proposes 'Chat-Debugging' where students interact with an LLM to diagnose circuit faults. Aims to reduce frustration and improve debugging skill development. Initial prototype tested in an undergraduate hardware course; preliminary results suggest LLM assistance helps students identify faults faster and provides just-in-time scaffolding without giving away solutions. [[llm|LLM]], [[scaffolding|scaffolding]], [[cs-education|CS education]], [[stem-education|STEM education]], and [[student-experience|student experience]].
 Work-in-progress exploring LLMs as debugging assistants for physical hardware lab courses. Proposes 'Chat-Debugging' where students interact with an LLM to diagnose circuit faults. Aims to reduce frustration and improve debugging skill development. Initial prototype tested in an undergraduate hardware course; preliminary results suggest LLM assistance helps students identify faults faster and provides just-in-time scaffolding without giving away solutions.
 
 ## What this means for practice

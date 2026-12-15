@@ -2,7 +2,7 @@
 title: "How does generative AI support inquiry-based learning? A systematic review"
 doi: "10.12688/f1000research.192825.1"
 created: "2026-11-01T09:08:21-05:00"
-updated: "2026-11-01T09:08:21-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/yahya-generative-ai-inquiry-based-learning-review-2026.md']
 confidence: medium
@@ -22,20 +22,23 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
 > **Synthesis:** Yahya and colleagues coded 66 empirical studies of [[generative-ai|generative AI]] in [[inquiry-based-learning|inquiry-based learning]] against the five phases of Pedaste and colleagues. The map is lopsided: GenAI appears most often during investigation, reached as an information source through an unmodified [[conversational-ai|chatbot]], and least often during orientation, where learners frame the question. Thirty-two studies reported perceptions and eight measured inquiry skills. The review is version 1 and awaiting peer review, so the counts are the authors' own coding, not a referee-checked verdict.
 
 ## Key Findings
-1. Scopus was searched on 6 October 2026 and returned 267 records. Screening excluded 157 at title and abstract, 110 reports were sought, 89 were assessed in full text, 21 could not be retrieved and 66 studies were included, each reported in a single article.
-2. GenAI support was reported most often in investigation (45 studies), then conclusion (29), discussion (28) and conceptualization (27); orientation came last (20). Eleven studies covered all five phases, 19 covered one only and nine named none.
-3. Science supplied 31 studies and language and literacy 11, so more than half the corpus came from outside science. Undergraduates (20) and pre-service teachers (14) together accounted for about half the studies, school levels for 22, and no study addressed [[early-childhood-elementary-ai-education|early childhood]].
-4. ChatGPT or another OpenAI GPT model appeared in 47 studies, and 44 used a general-purpose chatbot unmodified. The most common [[pedagogy|pedagogical]] role was information source (40 studies), ahead of inquiry-process scaffold (22) and feedback provider (20).
-5. User perceptions were the most reported outcome domain (32 studies), followed by affective outcomes (25); 19 studies each reported cognitive outcomes and [[critical-thinking|higher-order thinking]], and only 8 measured inquiry skills, of which 4 had a comparison condition.
-6. Thirty-three studies reported positive outcomes, 21 mixed, one negative and 11 descriptive only. Thirteen of the 14 comparisons with instruction without AI were positive, while comparisons between GenAI designs split five positive and five mixed.
+1. Scopus was searched in October 2026 and returned hundreds of records. Screening excluded many at title and abstract, reports were sought and assessed in full text, some could not be retrieved, and the final set of included studies was reported one article each.
+2. GenAI support was reported most often in investigation, then conclusion, discussion, and conceptualization; orientation came last. A minority of studies covered all five phases, many covered one only, and some named none.
+3. Science supplied many studies and language and literacy a smaller number, so more than half the corpus came from outside science. Undergraduates and pre-service teachers together accounted for about half the studies, school levels for a share, and no study addressed [[early-childhood-elementary-ai-education|early childhood]].
+4. ChatGPT or another OpenAI GPT model appeared in many studies, and many used a general-purpose chatbot unmodified. The most common [[pedagogy|pedagogical]] role was information source, ahead of inquiry-process scaffold and feedback provider.
+5. User perceptions were the most reported outcome domain, followed by affective outcomes; equal numbers reported cognitive outcomes and [[critical-thinking|higher-order thinking]], and only a few measured inquiry skills, of which few had a comparison condition.
+6. A majority of studies reported positive outcomes, with the rest mixed, one negative, and several descriptive only. Most comparisons with instruction without AI were positive, while comparisons between GenAI designs split between positive and mixed.
 7. The authors did not appraise study quality, did not assess reporting bias and did not rate the certainty of evidence, so the directions above are the study authors' claims rather than an effectiveness verdict.
-
 ## How the review was built
 
 The protocol was not registered, but reporting follows [[meta-analysis-systematic-review|PRISMA]] 2020 with a completed checklist deposited as extended data. Eligibility required a large language or [[multimodal|multimodal]] generative model, an explicitly described inquiry approach (guided or open inquiry, 5E or 7E, historical or scientific inquiry, or GenAI used to plan inquiry lessons), and a primary empirical study in an English-language journal from 2022 onward. No comparison group was required and outcomes were not an eligibility criterion, because the aim was mapping rather than effect estimation. Scopus was the single source, chosen for breadth; conference papers, book chapters, theses and preprints were excluded, and 21 of the 110 reports sought could not be retrieved.

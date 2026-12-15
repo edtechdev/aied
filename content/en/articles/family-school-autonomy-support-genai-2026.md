@@ -13,10 +13,15 @@ audience: [instructors, researchers, administrators]
 level: [k 12, primary education, preschool]
 page_kind: [framework]
 created: "2026-09-13T08:04:43-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This mini review argues that the question of children's [[generative-ai|generative AI]] use is the wrong frame, and that the productive question is whether the adults around them support autonomy rather than control. Organizing a scattered literature through [[self-determination-theory|self-determination theory]], the authors distinguish dependent from autonomous [[cognitive-offloading|cognitive offloading]], map the psychological pathways from AI use to learning engagement and to [[academic-integrity|academic integrity]], and set out a developmental research agenda. Their central analytical move is to treat the family-school coordination that most guidance assumes as an untested hypothesis: two literatures on non-overlapping samples have never been tested together, and the review specifies three competing models — additive, synergistic and compensatory — that would discriminate between them.
+> **Synthesis:** Fan and Li (2026) argue that the question of children's [[generative-ai|generative AI]] use is the wrong frame, and that the productive question is whether the adults around them support autonomy rather than control. Organizing a scattered literature through [[self-determination-theory|self-determination theory]], the authors distinguish dependent from autonomous [[cognitive-offloading|cognitive offloading]], map the psychological pathways from AI use to learning engagement and to [[academic-integrity|academic integrity]], and set out a developmental research agenda. Their central analytical move is to treat the family-school coordination that most guidance assumes as an untested hypothesis: two literatures on non-overlapping samples have never been tested together, and the review specifies three competing models — additive, synergistic and compensatory — that would discriminate between them.
 
 ## Key Findings
 1. GenAI use is multidimensional rather than a single behavior, and the review proposes that its learning consequences depend on whether offloading is dependent (core thinking delegated) or autonomous (AI [[scaffolding|scaffolds]] while the learner keeps [[agency|epistemic agency]]). A three-wave study of 589 university students and early-career knowledge workers found dependent offloading associated with transferred agency, lower [[motivation|intrinsic motivation]] and poorer perceived cognitive outcomes, while autonomous offloading showed the opposite pattern — with immediate performance benefits identical in both cases, making maladaptive use hard to detect in the moment.

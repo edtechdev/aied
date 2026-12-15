@@ -1,7 +1,7 @@
 ---
 title: "Generative Artificial Intelligence in University Institutional Communication: A Systematic Review of Digital Practices, Transparency, Governance, and Stakeholder Trust (2022-2026)"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T16:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-16"
 doi: "10.3390/info17111156"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -71,4 +75,4 @@ The two studies coded as directly examining stakeholder trust differed substanti
 - Several primary studies had unresolved source-level problems, including conflicting generator descriptions, very low or negative composite alphas, and inconsistent platform subtotals.
 
 ## Citation
-Rodriguez-Mendoza OB, Medina-Collana JT, Rodriguez-Taranco OJ, Ancieta-Dextre CA, Carranza-Noriega RMC, Ancieta-Gonzales DV and Guerrero-Roldán FA (2026) Generative Artificial Intelligence in University Institutional Communication: A Systematic Review of Digital Practices, Transparency, Governance, and Stakeholder Trust (2022-2026). Information 17:1156. https://doi.org/10.3390/info17111156
+Rodriguez-Mendoza OB, Medina-Collana JT, Rodriguez-Taranco OJ, Ancieta-Dextre CA, Carranza-Noriega RMC, Ancieta-Gonzales DV and Guerrero-Roldán FA (2026) [Generative Artificial Intelligence in University Institutional Communication: A Systematic Review of Digital Practices, Transparency, Governance, and Stakeholder Trust (2022-2026)](https://doi.org/10.3390/info17111156). Information 17:1156.

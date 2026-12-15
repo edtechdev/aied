@@ -1,7 +1,7 @@
 ---
 title: "DiagramIR: An automatic pipeline for educational math diagram evaluation"
 created: "2026-08-21T08:00:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [educational-nlp, generative-ai, llm, multimodal, visualization]
 assessment: [automated-assessment]
@@ -12,9 +12,14 @@ level: [k 12]
 page_kind: [evaluation]
 sources: [raw/papers/2511.08283.md]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Back-translating generated diagrams into an intermediate representation (IR) enables scalable, low-cost automatic evaluation that beats LLM-as-a-Judge on agreement with human raters.** Most [[llm|LLM]]-based learning tools are text-only, limiting their use in visual domains like [[math-education|mathematics]] where diagrams and spatial reasoning matter. Recent work lets LLMs generate code (LaTeX TikZ) that compiles to educational figures, but evaluating whether those figures are mathematically and visually sound remains a bottleneck. DiagramIR solves this by translating TikZ code into a schema-constrained IR and running deterministic rule-based checks (fully in frame, elements scaled/readable, labels matched, no problematic overlap, angles/lengths match). Across 398 real [[teacher-role|teacher]]-generated diagram instances, this back-translation pipeline achieves higher agreement with human raters (Cohen's κ ≈ 0.48–0.56) than LLM-as-a-Judge (κ ≈ 0.39–0.47), and lets a small model like GPT-4.1-Mini perform comparably to GPT-5 at **10× lower inference cost** — important for accessible, scalable, [[equity-in-ai-education|equitable]] education technology.
+> **Synthesis:** Kumar et al. (2025) report that **Back-translating generated diagrams into an intermediate representation (IR) enables scalable, low-cost automatic evaluation that beats LLM-as-a-Judge on agreement with human raters.** Most [[llm|LLM]]-based learning tools are text-only, limiting their use in visual domains like [[math-education|mathematics]] where diagrams and spatial reasoning matter. Recent work lets LLMs generate code (LaTeX TikZ) that compiles to educational figures, but evaluating whether those figures are mathematically and visually sound remains a bottleneck. DiagramIR solves this by translating TikZ code into a schema-constrained IR and running deterministic rule-based checks (fully in frame, elements scaled/readable, labels matched, no problematic overlap, angles/lengths match). Across a large set of real [[teacher-role|teacher]]-generated diagram instances, this back-translation pipeline achieves higher agreement with human raters than LLM-as-a-Judge, and lets a small model like GPT-4.1-Mini perform comparably to a frontier model at **far lower inference cost** — important for accessible, scalable, [[equity-in-ai-education|equitable]] education technology.
 
 ## Key Findings
 

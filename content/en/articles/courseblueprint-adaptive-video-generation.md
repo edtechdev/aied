@@ -1,7 +1,7 @@
 ---
 title: "CourseBlueprint: A Structured Pipeline for Adaptive Pedagogical Video Generation Grounded in Course Corpora"
 created: "2026-06-23T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [generative-ai, llm, personalized-learning]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2606.20608.md']
 confidence: medium
 discipline: [engineering education]
 page_kind: [implementation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Islam et al. (2026) address a core limitation of generative text-to-video for education: while visually fluent, such systems lack [[pedagogy|pedagogical]] content knowledge (PCK). CourseBlueprint provides a structured pipeline producing adaptive pedagogical videos grounded in a course corpus (undergraduate biomedical-imaging course BMED 2300, 23 lectures, 1,116 slides). The pipeline includes four components with typed intermediate representations and validation: a scaffolding module with prerequisite concept graphs, an adaptive controller assigning style specifications per learner persona, an [[student-engagement|engagement]] generator using a fixed rhetorical contract (hook→retrieval→core→analogy→forward contract), and a deterministic slide-image override mechanism. Ablation results show removing the engagement contract crashes the engagement score from 5.00 to 1.20. The slide override converts a 0/9 corpus-grounding failure into 9/10 successful matches. This work demonstrates that [[generative-ai|generative AI]] for education needs explicit pedagogical structure — not just fluency — and connects to [[scaffolding|scaffolding]], [[personalized-learning|personalized learning]], and [[generative-ai|generative AI]] [[research-methods-aied|research]] in [[higher-ed|higher education]].
+> **Synthesis:** Islam et al. (2026) address a core limitation of generative text-to-video for education: while visually fluent, such systems lack [[pedagogy|pedagogical]] content knowledge (PCK). CourseBlueprint provides a structured pipeline producing adaptive pedagogical videos grounded in a course corpus for an undergraduate biomedical-imaging course. The pipeline includes four components with typed intermediate representations and validation: a scaffolding module with prerequisite concept graphs, an adaptive controller assigning style specifications per learner persona, an [[student-engagement|engagement]] generator using a fixed rhetorical contract (hook→retrieval→core→analogy→forward contract), and a deterministic slide-image override mechanism. Ablation results show removing the engagement contract sharply lowers the engagement score, and the slide override converts a complete corpus-grounding failure into most successful matches. This work demonstrates that [[generative-ai|generative AI]] for education needs explicit pedagogical structure — not just fluency — and connects to [[scaffolding|scaffolding]], [[personalized-learning|personalized learning]], and [[generative-ai|generative AI]] [[research-methods-aied|research]] in [[higher-ed|higher education]].
 
 ## What this means for practice
 

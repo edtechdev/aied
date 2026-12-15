@@ -1,7 +1,7 @@
 ---
 title: Exploring Fraction Comprehension and Interest in Elementary Education Through AI-Powered Personalized Learning
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [adaptive-learning, generative-ai, personalized-learning]
 methods: [mixed-methods-research]
@@ -12,9 +12,14 @@ level: [primary education, k 12]
 sources: ['raw/papers/2608.04892.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Examines AI-powered personalized learning in elementary fraction instruction through a [[meta-analysis-systematic-review|systematic review]], [[quantitative-research|quantitative]] study (N=120), and [[qualitative-research|qualitative]] [[teacher-role|teacher]] interviews. Found that AI-adaptive platforms significantly improved fraction comprehension for students with math learning difficulties compared to traditional instruction. AI personalization increased student interest and [[student-engagement|engagement]]. Teachers reported AI tools helped differentiate instruction but required [[educational-development|professional development]] for effective integration. [[adaptive-learning|Adaptive learning]], [[personalized-learning|personalized learning]], [[k-12]], [[math-education|math education]], and [[generative-ai|generative AI]].
+> **Synthesis:** Holman (2024) examines AI-powered personalized learning in elementary fraction instruction through a [[meta-analysis-systematic-review|systematic review]], [[quantitative-research|quantitative]] study (N=120), and [[qualitative-research|qualitative]] [[teacher-role|teacher]] interviews. Found that AI-adaptive platforms significantly improved fraction comprehension for students with math learning difficulties compared to traditional instruction. AI personalization increased student interest and [[student-engagement|engagement]]. Teachers reported AI tools helped differentiate instruction but required [[educational-development|professional development]] for effective integration. [[adaptive-learning|Adaptive learning]], [[personalized-learning|personalized learning]], [[k-12]], [[math-education|math education]], and [[generative-ai|generative AI]].
 Examines AI-powered personalized [[learning-gains|learning]] in elementary fraction instruction through a systematic review, quantitative study (N=120), and qualitative teacher interviews. Found that AI-adaptive platforms significantly improved fraction comprehension for students with math learning difficulties compared to traditional instruction. AI personalization increased student interest and engagement. Teachers reported AI tools helped differentiate instruction but required professional development for effective integration.
 
 ## What this means for practice

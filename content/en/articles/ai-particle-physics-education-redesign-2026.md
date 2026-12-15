@@ -1,7 +1,7 @@
 ---
 title: "AI in Particle Physics Education: Research Problems and Foundational Skills"
 created: "2026-09-11T09:20:00-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading, curriculum-design]
 pedagogy: [problem-solving, transfer-of-learning]
@@ -13,9 +13,14 @@ research_method: [case study, survey]
 discipline: [physics education]
 audience: [instructors, researchers, curriculum designers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[generative-ai|generative AI]] can now produce correct solutions to standard [[physics-education|physics education]] homework, severing the link between a submitted answer and a student's independent capability. Reporting on a redesign of the introductory nuclear and particle physics course (KT1) at Ruhr University Bochum, Mikhasenko et al. permitted AI alongside traditional tools on unusually difficult, [[research-methods-aied|research]]-shaped assignments, and found that most of the 42 enrolled students stayed engaged and produced ambitious work — yet the course did not reliably secure its foundational objective. A mid-semester survey showed frequent [[llm|LLM]] use, low [[self-report-measures|self-reported]] preparedness for the required computer fluency, and divided attitudes toward prompts-resistant tasks, while an unaided written examination (mean 20.6 out of 80, only two students reaching 40) gave a confounded but serious warning about [[transfer-of-learning|transfer of learning]] to independent performance. The authors conclude that assisted performance and independently retrievable knowledge are distinct achievements, and recompute [[assessment|assessment]] priorities around unaided [[problem-solving|problem-solving]] and early [[ai-literacy|AI literacy]].
+> **Synthesis:** Mikhasenko et al. (2026) report that [[generative-ai|generative AI]] can now produce correct solutions to standard [[physics-education|physics education]] homework, severing the link between a submitted answer and a student's independent capability. Reporting on a redesign of the introductory nuclear and particle physics course (KT1) at Ruhr University Bochum, Mikhasenko et al. permitted AI alongside traditional tools on unusually difficult, [[research-methods-aied|research]]-shaped assignments, and found that most of the 42 enrolled students stayed engaged and produced ambitious work — yet the course did not reliably secure its foundational objective. A mid-semester survey showed frequent [[llm|LLM]] use, low [[self-report-measures|self-reported]] preparedness for the required computer fluency, and divided attitudes toward prompts-resistant tasks, while an unaided written examination (mean 20.6 out of 80, only two students reaching 40) gave a confounded but serious warning about [[transfer-of-learning|transfer of learning]] to independent performance. The authors conclude that assisted performance and independently retrievable knowledge are distinct achievements, and recompute [[assessment|assessment]] priorities around unaided [[problem-solving|problem-solving]] and early [[ai-literacy|AI literacy]].
 
 ## Why Generative AI Breaks Standard Physics Homework
 

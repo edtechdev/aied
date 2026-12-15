@@ -1,7 +1,7 @@
 ---
 title: "What Makes Something Hard(er)? Explaining Question Difficulty in Natural Language"
 created: "2026-10-05T08:15:00-04:00"
-updated: "2026-10-05T08:15:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/2610.01627.md']
 confidence: medium
@@ -18,10 +18,14 @@ ai_assist:
     role: drafting
     date: "2026-10-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Difficulty decides whether a benchmark question can still tell two models apart, yet most methods return only a number. This paper tries to return an explanation instead. The authors estimate each item's difficulty with a one-parameter [[item-response-theory|IRT]] (Rasch) model fitted to the responses of a large pool of [[llm|LLMs]], then prompt Gemini-3.1-pro-preview to propose natural-language hypotheses about why one question is harder than another, cut the candidates down with L1-regularized regression on held-out questions, and score the survivors against black-box difficulty predictors. Across three [[benchmark|benchmarks]] — GSM8K, BBH-structured, and WinoGrande — the selected hypotheses predict the difficulty of unseen questions about as well as fine-tuned encoders and few-shot frontier judges, and add signal those predictors miss when supplied as extra features. A closing causal analysis edits questions toward or away from a hypothesis and finds measured accuracy moves in the expected direction. It is an LLM-evaluation and psychometrics study: every difficulty value is estimated from model responses, so it says nothing about how hard these items are for human learners.
+> **Synthesis:** Cui et al. (2026) report that Difficulty decides whether a benchmark question can still tell two models apart, yet most methods return only a number. This paper tries to return an explanation instead. The authors estimate each item's difficulty with a one-parameter [[item-response-theory|IRT]] (Rasch) model fitted to the responses of a large pool of [[llm|LLMs]], then prompt Gemini-3.1-pro-preview to propose natural-language hypotheses about why one question is harder than another, cut the candidates down with L1-regularized regression on held-out questions, and score the survivors against black-box difficulty predictors. Across three [[benchmark|benchmarks]] — GSM8K, BBH-structured, and WinoGrande — the selected hypotheses predict the difficulty of unseen questions about as well as fine-tuned encoders and few-shot frontier judges, and add signal those predictors miss when supplied as extra features. A closing causal analysis edits questions toward or away from a hypothesis and finds measured accuracy moves in the expected direction. It is an LLM-evaluation and psychometrics study: every difficulty value is estimated from model responses, so it says nothing about how hard these items are for human learners.
 
 ## Key Findings
 

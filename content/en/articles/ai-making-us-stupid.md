@@ -2,7 +2,7 @@
 title: "Is AI making us stupid"
 doi: "10.1016/j.tics.2026.06.004"
 created: "2026-07-19T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning]
@@ -14,9 +14,14 @@ level: [higher ed]
 sources: ['raw/papers/cell-2026-ai-making-us-stupid.md']
 confidence: high
 page_kind: [synthesis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A 3-page **perspective** (opinion/review, not an empirical study) addressing whether AI use erodes human cognition. The authors' answer: **not inherently — but the risk is real and follows the [[cognitive-psychology|cognitive psychology]] principle of *[[cognitive-offloading|cognitive offloading]]*.** When people delegate reasoning, writing, memory, or [[problem-solving|problem-solving]] to AI, they forgo the mental practice that builds and maintains those capacities. The threat is **use-dependent**, not intrinsic to the technology: AI that *augments* thinking preserves the underlying processes; AI that *replaces* them outsources exactly the practice that builds expertise.
+> **Synthesis:** Cash et al. (2026) report that a 3-page **perspective** (opinion/review, not an empirical study) addressing whether AI use erodes human cognition. The authors' answer: **not inherently — but the risk is real and follows the [[cognitive-psychology|cognitive psychology]] principle of *[[cognitive-offloading|cognitive offloading]]*.** When people delegate reasoning, writing, memory, or [[problem-solving|problem-solving]] to AI, they forgo the mental practice that builds and maintains those capacities. The threat is **use-dependent**, not intrinsic to the technology: AI that *augments* thinking preserves the underlying processes; AI that *replaces* them outsources exactly the practice that builds expertise.
 
 ## Core distinction: skills vs. basic cognitive abilities
 

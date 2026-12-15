@@ -1,7 +1,7 @@
 ---
 title: "Agentic University: Collaborative Agents for Personalized Learning"
 created: "2026-10-30T10:05:00-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Fan, J.", "Zhou, T.", "Zhou, Y.", "He, Z.", "Zhou, Y.", "Wu, K.", "Zheng, X.", "Wang, X.", "Wang, Y.", "Li, Z.", "Liu, S.", "E, W.", "Qian, C."]
 published: "2026-10-29"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Fan and colleagues (2026) argue that personalized tutoring and generated materials are only part of what a learner needs, because a capability develops only when goals, activities and [[assessment|assessment]] form a coherent program that the learner can revise. Their system, Agentic University, is an organization of specialized agents plus a "Human Node" in which the learner is a member rather than a customer, and the artifact that persists is a Capability Program linking personal goals to [[multimodal|multimodal]] activities and layered assessment evidence. Three studies support it: an LLM-judged comparison against three baselines on 96 simulated learner cases, an evidence-conditioned revision benchmark of 128 matched case pairs, and a randomized 32-learner study against the strongest baseline. The learning-outcome result is the headline, and it comes from an objective 50-point test rather than [[self-report-measures|self-report]]. Confidence stays low because the case-count studies were scored by a [[llm|language model]].
@@ -33,10 +37,10 @@ ai_assist:
 ## Key Findings
 
 1. **The formative study identified four failures that a tutoring tool does not address.** Seven purposively sampled participants, five primary learners plus one technical practitioner and one data structures instructor, described learner context that was fragmented and sometimes inaccurate, learning routes with gaps in action and completion criteria, capability judgments that depended on which task and support happened to be available, and difficulty interpretation that never fed forward into the next choice. The interviews ran 40 to 60 minutes each and were coded into four themes.
-2. **Program structure, not [[personalized-learning|personalization]], was where the gain concentrated.** Against GenMentor, the closest system-level baseline, AU scored about 19 points higher on [[assessment-validity|Assessment Validity]] on a 100-point scale, about 10 higher on Program Quality and about 6 higher on Capability Coverage, all surviving correction for multiple comparisons across 96 simulated learner-goal cases. Learner Personalization was the one outcome that did not separate: the two systems finished within about a point of each other, a gap that could have been zero.
+2. **Program structure, not [[personalized-learning|personalization]], was where the gain concentrated.** Against GenMentor, the closest system-level baseline, AU scored about 19 points higher on [[assessment-validity|Assessment Validity]] on a 100-point scale, higher on Program Quality and Capability Coverage, all surviving correction for multiple comparisons across simulated learner-goal cases. Learner Personalization was the one outcome that did not separate.
 3. **The submetrics locate the advantage in task design.** AU exceeded GenMentor by about 24 points on Applied Practice Validity, 22 on Integrated Transfer Validity and 27 on Success Criteria Clarity. The comparison is between output structures rather than content quality: the baselines emitted plan text or per-session documents and quizzes, while AU linked teaching materials, assessments, practice tasks and integrative projects across capability, stage and program levels.
-4. **Evidence-conditioned revision improved programs more, and both systems aligned revisions to the evidence.** Across 128 matched case pairs, AU scored about 8 points higher on Program Improvement, 6 on Revision Decision Appropriateness and 2 on Post-Revision Path Coherence, with every difference reliably above zero. Evidence-Revision Alignment was effectively tied, so the difference is in what the systems did with the same evidence rather than in how faithfully they cited it.
-5. **The learner study found a larger knowledge gain from an objective test.** Thirty-two learners aged 18 to 30, 16 per group, pursuing the same researcher-assigned goal, rose from about 22 to 34 on a 50-point Objective Capability test under AU and from about 25 to 30 under GenMentor. Mean gains were about 12 points against 6, a significant difference with a medium-to-large effect size. [[self-efficacy|Self-efficacy]] and [[metacognition|metacognition]] gains pointed the same way without reaching significance.
+4. **Evidence-conditioned revision improved programs more, and both systems aligned revisions to the evidence.** Across matched case pairs, AU scored higher on Program Improvement, Revision Decision Appropriateness and Post-Revision Path Coherence, with every difference reliably above zero. Evidence-Revision Alignment was effectively tied, so the difference is in what the systems did with the same evidence rather than in how faithfully they cited it.
+5. **The learner study found a larger knowledge gain from an objective test.** Learners pursuing the same researcher-assigned goal rose on an Objective Capability test under AU by more than twice as much as under GenMentor, with a significant difference and a medium-to-large effect size. [[self-efficacy|Self-efficacy]] and [[metacognition|metacognition]] gains pointed the same way without reaching significance.
 6. **Only one experience measure separated the groups after correction.** Cognitive Support was about 78 against 66 on a 100-point scale, a difference that held after correction for multiple comparisons. Instructional Alignment, [[agency|Learner Agency]] and Engagement, and Learning Efficiency all had higher means under AU but did not survive that correction.
 7. **Learner agency tracked metacognitive growth inside AU and not in the baseline.** Among AU participants, stronger reported Learner Agency and Engagement went with a larger pre-post metacognition gain, while GenMentor showed no such relationship. The authors label it exploratory, and the six AU interviews do describe choosing between video and text, replaying a difficult section and revising submitted work after feedback.
 

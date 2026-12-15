@@ -2,7 +2,7 @@
 title: "AI-based personalized learning and academic performance in computing and engineering higher education: a systematic review and meta-analysis of controlled studies"
 doi: "10.3389/feduc.2026.1970736"
 created: "2026-11-04T14:09:25-05:00"
-updated: "2026-11-04T16:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/govea-sotomayor-personalized-learning-meta-analysis-2026.md']
 confidence: high
@@ -21,22 +21,26 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A PRISMA 2020 [[meta-analysis-systematic-review|systematic review and meta-analysis]] pooled four controlled studies (420 students) of [[personalized-learning|AI-based personalized learning]] in [[cs-education|computing]] and [[engineering-education|engineering]] courses. Across those studies the random-effects pooled estimate is large, Hedges' *g* = 1.01 (95% CI 0.33–1.68), but heterogeneity is substantial (I² = 88.8%, τ² = 0.41). Under the Hartung-Knapp small-sample adjustment the interval widens to −0.10–2.11 and includes no effect, the 95% prediction interval (−0.42–2.43) also includes no effect, two of the four studies were at serious risk of bias, and GRADE certainty is very low. The pooled number summarizes a highly variable set of findings; it does not describe what a given course should expect.
+> **Synthesis:** Govea Sotomayor and García Ortiz (2026) report that a PRISMA 2020 [[meta-analysis-systematic-review|systematic review and meta-analysis]] pooled four controlled studies with a few hundred students of [[personalized-learning|AI-based personalized learning]] in [[cs-education|computing]] and [[engineering-education|engineering]] courses. Across those studies the random-effects pooled estimate is large, but heterogeneity is substantial: the study effects vary widely enough that the average masks real differences in what each intervention bundled. Under the Hartung-Knapp small-sample adjustment the interval widens and includes no effect; the prediction interval also includes no effect, two of the four studies were at serious risk of bias, and GRADE certainty is very low. The authors treat the pooled value as a likely upper bound rather than a dependable expectation, noting that several comparison conditions added non-AI resources alongside the AI component. The pooled number summarizes a highly variable set of findings; it does not describe what a given course should expect.
 
 ## Key Findings
 
-1. The search of Scopus and Web of Science retrieved 100 records (79 and 21 respectively); 16 duplicates left 84 unique records, 73 were excluded at title and abstract, 11 full texts were assessed, and 7 were excluded, leaving four included studies — all in computing and engineering courses.
-2. The four studies enrolled 420 students (AI groups *n* = 208; comparator groups *n* = 212) and were published in 2024 and 2025 in Egypt, China (two studies) and Morocco.
-3. Design quality was uneven: one cluster-randomized study (27 groups of two or three students, 13 AI and 14 control), one study that described allocation as random without reporting the procedure, one non-randomized concurrent control, and one historical control compared against a cohort from the previous academic year.
-4. The random-effects model (REML) gave a pooled Hedges' *g* = 1.01 (95% CI 0.33–1.68; *z* = 2.93, *p* = .003); with the Hartung-Knapp adjustment the point estimate was unchanged but the interval widened to −0.10–2.11 (*t*(3) = 2.89, *p* = .063).
-5. Heterogeneity was substantial, *Q*(3) = 25.20, *p* < .001; I² = 88.8% (95% CI 63.2–99.3); τ² = 0.41 (95% CI 0.09–6.87); τ = 0.64. The 95% prediction interval was −0.42–2.43.
-6. Study-level effects ran from *g* = 0.20 (95% CI −0.55–0.96; Ouyang et al., analyzed at group level) to *g* = 1.60 (95% CI 1.19–2.01; Atta et al.), with El Fathi et al. at 1.54 (95% CI 1.14–1.95) and Zhou et al. at 0.53 (95% CI 0.18–0.89).
-7. Leave-one-out estimates ranged from *g* = 0.80 (omitting Atta et al.) to *g* = 1.22 (omitting Ouyang et al.), and restricting the analysis to the two studies not at serious risk of bias gave *g* = 0.91 (95% CI −0.40–2.22).
-8. Two studies were at serious risk of bias and carried 53% of the weight; the others were at moderate risk or had some concerns. Formal tests of small-study effects were not performed because fewer than 10 studies were pooled, and the funnel plot is descriptive only.
-9. GRADE certainty was rated very low: down two levels for risk of bias, one for inconsistency (I² = 89%, estimates 0.20 to 1.60 with non-overlapping intervals) and one for imprecision.
+1. The search of Scopus and Web of Science retrieved records that were deduplicated, screened by title and abstract, and assessed in full; four studies in computing and engineering courses met eligibility.
+2. The four studies enrolled 420 students in roughly equal AI and comparator groups and were conducted in Egypt, China, and Morocco.
+3. Design quality was uneven: one cluster-randomized study assigned small groups, one described allocation as random without reporting the procedure, one used a non-randomized concurrent control, and one used a historical control from the previous academic year.
+4. The random-effects model gave a large pooled Hedges' *g*, but with the Hartung-Knapp adjustment the interval widened to include no effect.
+5. Heterogeneity was substantial, and the prediction interval included no effect.
+6. Study-level effects ranged from small and nonsignificant to large, with the cleanest randomized comparison producing the smallest effect.
+7. Leave-one-out estimates varied, and restricting the analysis to the two studies not at serious risk of bias still gave an interval that included no effect.
+8. Two studies were at serious risk of bias and carried over half the weight; the others were at moderate risk or had some concerns. Small-study effects could not be tested because fewer than ten studies were pooled, and the funnel plot is descriptive only.
+9. GRADE certainty was rated very low, downgraded for risk of bias, inconsistency, and imprecision.
 
 ## What the four studies actually compared
 

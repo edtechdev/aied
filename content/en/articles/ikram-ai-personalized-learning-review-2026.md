@@ -2,7 +2,7 @@
 title: "Artificial intelligence in education: a systematic review of personalized learning trends and future directions"
 doi: "10.3389/feduc.2026.1782626"
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 technology: [adaptive-learning, generative-ai, personalized-learning]
@@ -12,9 +12,14 @@ audience: [researchers, instructors]
 level: [higher ed]
 page_kind: [synthesis, framework]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Ikram, Hanefar, Saleem, and Zulfiqar (2026) conducted a PRISMA-guided [[meta-analysis-systematic-review|systematic review]] with a meta-literature component, drawing on 31 Scopus-indexed peer-reviewed articles (2013–2025) on [[ai-education|AI in education]] and [[personalized-learning|personalized learning]]. The review traces the field's evolution from 1970s–1980s rule-based [[intelligent-tutoring|intelligent tutoring systems]] and the 1990s emergence of [[learning-analytics|learning analytics]] through contemporary [[generative-ai|generative AI]] and [[llm|LLM]] systems driving an "Education 5.0" vision of learner-centered, human-AI [[collaborative-learning|collaborative learning]]. Findings reveal a transition in research leadership from China, the USA, and Europe toward broader Asia (China six papers, India four), a predominance of [[qualitative-research|qualitative]] methods (14 of 31), and interdisciplinary spread across Social Sciences (30.2%), [[cs-education|Computer Science]] (26.2%), and Engineering. Six themes organize the literature: personalized [[recommender-systems-and-learning-paths|learning pathways]] and student engagement, predictive analytics and [[assessment|assessment]] for early intervention, [[teacher-role|teacher role]] and digital competence, [[ethics|ethics]] and [[privacy|data privacy]] governance, generative AI in Education 5.0, and [[equity-in-ai-education|equity]] and [[sociocultural-learning|socio-cultural]] impact. The authors stress that effective integration requires explicit alignment of AI features with [[pedagogy|pedagogy]] ([[constructivist|constructivism]] and social [[learning-theories|learning theory]]), differentiated [[educational-development|professional development]], and ethical governance frameworks addressing [[bias-mitigation|algorithmic bias]] and unequal access. Methodologically, the review is descriptive and thematic rather than a [[quantitative-research|quantitative]] meta-analysis, and it excludes gray and non-English literature.
+> **Synthesis:** Ikram, Hanefar, Saleem, and Zulfiqar (2026) conducted a PRISMA-guided [[meta-analysis-systematic-review|systematic review]] with a meta-literature component, drawing on 31 Scopus-indexed peer-reviewed articles on [[ai-education|AI in education]] and [[personalized-learning|personalized learning]]. The review traces the field's evolution from rule-based [[intelligent-tutoring|intelligent tutoring systems]] and the early emergence of [[learning-analytics|learning analytics]] through contemporary [[generative-ai|generative AI]] and [[llm|LLM]] systems driving an "Education 5.0" vision of learner-centered, human-AI [[collaborative-learning|collaborative learning]]. Findings reveal a transition in research leadership from China, the USA, and Europe toward broader Asia, a predominance of [[qualitative-research|qualitative]] methods, and interdisciplinary spread across social sciences, [[cs-education|computer science]], and engineering. Six themes organize the literature: personalized [[recommender-systems-and-learning-paths|learning pathways]] and student engagement, predictive analytics and [[assessment|assessment]] for early intervention, [[teacher-role|teacher role]] and digital competence, [[ethics|ethics]] and [[privacy|data privacy]] governance, generative AI in that vision, and [[equity-in-ai-education|equity]] and [[sociocultural-learning|socio-cultural]] impact. The authors stress that effective integration requires explicit alignment of AI features with [[pedagogy|pedagogy]] ([[constructivist|constructivism]] and social [[learning-theories|learning theory]]), differentiated [[educational-development|professional development]], and ethical governance frameworks addressing [[bias-mitigation|algorithmic bias]] and unequal access. Methodologically, the review is descriptive and thematic rather than a [[quantitative-research|quantitative]] meta-analysis, and it excludes gray and non-English sources.
 
 ## Core Finding
 

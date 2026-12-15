@@ -1,7 +1,7 @@
 ---
 title: "Towards Scalable Measurement of Durable Skills"
 created: "2026-09-15T11:05:00-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, critical-thinking, human-ai-collaboration]
 pedagogy: [collaborative-learning, creativity]
@@ -13,9 +13,14 @@ research_method: [experiment, user study]
 audience: [assessment designers, researchers, instructional designers]
 level: [higher ed, secondary]
 methods: [ai-ed-evaluation, quantitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[problem-solving|Collaborative problem solving]], [[creativity|creativity]] and [[critical-thinking|critical thinking]] are the skills employers most want and educational systems least measure, because valid [[assessment|assessment]] demands either naturalistic group interaction or psychometric control, and the two pull apart. This paper's proposal is an "Executive LLM" that plays every AI teammate in a group task with Gemini, holds the scoring [[rubrics|rubric]], and deliberately steers the conversation toward situations that force the participant to demonstrate the skill being assessed. Across 373 conversations from 188 participants, skill-matched Executive steering raised the share of conversations yielding ratable evidence to 92.4% for project management and 85% for conflict resolution, significantly above unconstrained [[agentic-ai|independent agent]] teams, while LLM scoring agreed with expert annotators about as well as the two human experts agreed with each other (Kappa 0.45–0.64). The design reframes assessment as an adaptive test of complex behavior: a [[simulating-students|simulated]] partner engineered for evidence density rather than a standardized task assumed to elicit it.
+> **Synthesis:** Globerson et al. (2026) report that [[problem-solving|Collaborative problem solving]], [[creativity|creativity]] and [[critical-thinking|critical thinking]] are the skills employers most want and educational systems least measure, because valid [[assessment|assessment]] demands either naturalistic group interaction or psychometric control, and the two pull apart. This paper's proposal is an "Executive LLM" that plays every AI teammate in a group task with Gemini, holds the scoring [[rubrics|rubric]], and deliberately steers the conversation toward situations that force the participant to demonstrate the skill being assessed. Across 373 conversations from 188 participants, skill-matched Executive steering raised the share of conversations yielding ratable evidence to 92.4% for project management and 85% for conflict resolution, significantly above unconstrained [[agentic-ai|independent agent]] teams, while LLM scoring agreed with expert annotators about as well as the two human experts agreed with each other (Kappa 0.45–0.64). The design reframes assessment as an adaptive test of complex behavior: a [[simulating-students|simulated]] partner engineered for evidence density rather than a standardized task assumed to elicit it.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "Students' engagement with ChatGPT feedback: Implications for student feedback literacy in the context of generative artificial intelligence"
 doi: "10.1080/02602938.2025.2471821"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition, scaffolding]
@@ -15,9 +15,14 @@ level: [higher ed]
 sources: ['raw/papers/tandf-2026-chatgpt-feedback-engagement.md']
 confidence: high
 institutions: [regulation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A [[qualitative-research|qualitative]] study of **16 undergraduates** at a Hong Kong [[teacher-education|teacher education]] university who used **ChatGPT 3.5** to obtain [[feedback|feedback]] on IELTS writing tasks. Data came from unobtrusive screen-recorded observations plus stimulated-recall interviews. The study extends the traditional tripartite model of feedback [[student-engagement|engagement]] (cognitive, [[affective-computing|affective]], behavioral) to a **four-dimensional model adding [[metacognition|metacognitive]] engagement**, and asks what [[feedback-literacy|feedback literacy]] students need in a [[generative-ai|GenAI]] context.
+> **Synthesis:** Zhan (2026) reports that a [[qualitative-research|qualitative]] study of **16 undergraduates** at a Hong Kong [[teacher-education|teacher education]] university who used **ChatGPT 3.5** to obtain [[feedback|feedback]] on IELTS writing tasks. Data came from unobtrusive screen-recorded observations plus stimulated-recall interviews. The study extends the traditional tripartite model of feedback [[student-engagement|engagement]] (cognitive, [[affective-computing|affective]], behavioral) to a **four-dimensional model adding [[metacognition|metacognitive]] engagement**, and asks what [[feedback-literacy|feedback literacy]] students need in a [[generative-ai|GenAI]] context.
 
 ## Key findings by engagement dimension
 

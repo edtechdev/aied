@@ -1,7 +1,7 @@
 ---
 title: Who Am I? History-Aware Profiles for Student Simulation in Tutoring Dialogues
 created: "2026-05-29T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [intelligent-tutoring, learning-analytics, llm, personalized-learning, rag, reinforcement-learning]
@@ -11,9 +11,14 @@ audience: [researchers, software developers]
 sources: ['raw/papers/2605.30051.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A key part of developing large language model ([[llm|LLM]])-powered, automated tutoring tools is student [[simulation|simulation]], i.e., using LLMs to role-play as students, which can facilitate tutor model evaluation and training. Existing work mostly focuses on within-dialogue simulation, which lacks context on student knowledge and behavior, partly due to not grounding in past student question-answering or dialogue interactions. In this work, we introduce the task of history-conditioned student simulation, where the goal is to accurately predict student dialogue turns by leveraging information in the student's learning history. We propose a two-component framework in which a profile generator summarizes a student's history and a simulator predicts student turns conditioned on the resulting profile. We train both components with [[reinforcement-learning|reinforcement learning]] (RL), yielding profiles optimized for faithful student simulation.
+> **Synthesis:** Duan et al. (2026) report that a key part of developing large language model ([[llm|LLM]])-powered, automated tutoring tools is student [[simulation|simulation]], i.e., using LLMs to role-play as students, which can facilitate tutor model evaluation and training. Existing work mostly focuses on within-dialogue simulation, which lacks context on student knowledge and behavior, partly due to not grounding in past student question-answering or dialogue interactions. In this work, we introduce the task of history-conditioned student simulation, where the goal is to accurately predict student dialogue turns by leveraging information in the student's learning history. We propose a two-component framework in which a profile generator summarizes a student's history and a simulator predicts student turns conditioned on the resulting profile. We train both components with [[reinforcement-learning|reinforcement learning]] (RL), yielding profiles optimized for faithful student simulation.
 
 - **Beyond within-dialogue simulation:** Duan et al. introduce history-conditioned student simulation, a task where LLM-based student simulators are grounded in past question-answering and dialogue interactions. This moves beyond prior work that [[simulating-students|simulated students]] only within a single dialogue context.
 - **Two-component RL framework:** A profile generator summarizes a student's learning history into a compact profile, and a simulator predicts student dialogue turns conditioned on that profile. Both components are jointly trained via [[reinforcement-learning|reinforcement learning]] (if that page exists) to optimize for faithful simulation.

@@ -1,7 +1,7 @@
 ---
 title: "Adaptive scaffolding for cognitive engagement in an intelligent tutoring system"
 created: "2026-08-24T05:30:00-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [icap-framework, problem-solving, scaffolding, student-engagement]
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, personalized-learning, reinforcement-learning]
@@ -12,9 +12,14 @@ discipline: [math education]
 audience: [instructional designers, researchers]
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study operationalizes the [[icap-framework|ICAP framework]] within an intelligent logic tutor by dynamically selecting [[worked-examples|worked examples]] that elicit different levels of [[student-engagement|cognitive engagement]]: *Guided* examples (active engagement, completing missing justifications) and *Buggy* examples (constructive engagement, identifying and repairing inserted errors). Two adaptive policies — a [[knowledge-tracing|Bayesian Knowledge Tracing (BKT)]] heuristic and a Deep [[reinforcement-learning|Reinforcement Learning (DRL)]] policy — are compared against a non-adaptive random baseline in a classroom study with 113 students. Both adaptive policies significantly improved posttest performance relative to control (effect size A = .58 for each), while inducing strikingly different [[scaffolding|scaffolding]] distributions: DRL strongly favored active Guided examples (~60% of training problems), whereas BKT's problem-type mix resembled control. The two adaptive methods diverged by [[prior-knowledge|prior knowledge]]: BKT produced the largest posttest gains for low prior-knowledge students and narrowed the achievement gap by 77.1%, while DRL yielded significantly higher posttest scores among high prior-knowledge students. The authors conclude that adapting the *type* of cognitive engagement is an effective instructional strategy, though the interpretability gap between BKT and DRL is a practical consideration.
+> **Synthesis:** Dey Tithi et al. (2026) operationalize the [[icap-framework|ICAP framework]] within an intelligent logic tutor by dynamically selecting [[worked-examples|worked examples]] that elicit different levels of [[student-engagement|cognitive engagement]]: *Guided* examples (active engagement, completing missing justifications) and *Buggy* examples (constructive engagement, identifying and repairing inserted errors). Two adaptive policies — a [[knowledge-tracing|Bayesian Knowledge Tracing (BKT)]] heuristic and a Deep [[reinforcement-learning|Reinforcement Learning (DRL)]] policy — are compared against a non-adaptive random baseline in a classroom study with 113 students. Both adaptive policies significantly improved posttest performance relative to control (effect size A = .58 for each), while inducing strikingly different [[scaffolding|scaffolding]] distributions: DRL strongly favored active Guided examples (~60% of training problems), whereas BKT's problem-type mix resembled control. The two adaptive methods diverged by [[prior-knowledge|prior knowledge]]: BKT produced the largest posttest gains for low prior-knowledge students and narrowed the achievement gap by 77.1%, while DRL yielded significantly higher posttest scores among high prior-knowledge students. The authors conclude that adapting the *type* of cognitive engagement is an effective instructional strategy, though the interpretability gap between BKT and DRL is a practical consideration.
 
 ## Key Findings
 

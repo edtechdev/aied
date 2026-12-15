@@ -2,7 +2,7 @@
 title: "Designing for authentic assessment: a scoping review"
 doi: "10.1007/s10734-025-01588-9"
 created: "2026-05-07T19:55:03-04:00"
-updated: "2026-09-17T02:26:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [metacognition, self-regulated-learning, sociocultural-learning]
@@ -15,9 +15,14 @@ sources: ['raw/papers/zhan-boud-du-authentic-assessment-scoping-review-2025.md']
 confidence: high
 audience: [assessment designers, instructors, curriculum designers]
 methods: [ai-ed-evaluation, meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Wiggins (1990) proposed AA as a counterbalance to standardized tests: direct examination of "student performance on worthy intellectual tasks."
+> **Synthesis:** Zhan and Boud (2025) report that Wiggins (1990) proposed AA as a counterbalance to standardized tests: direct examination of "student performance on worthy intellectual tasks."
 
 > [[authentic-assessment|Authentic assessment]] (AA) has evolved from workplace-task replication toward a multi-dimensional framework encompassing professional, digital, personal, and social authenticity. The recent challenge by [[generative-ai|generative AI]]—which threatens the validity of any task that can be replicated à la Wiggins (1990)—makes AA's broader forms essential. Zhan, Boud & Du (2025) propose a six-dimensional design model that centers [[agency|student agency]] and social collaboration, directly relevant to how AI assessment tools should be designed.
 

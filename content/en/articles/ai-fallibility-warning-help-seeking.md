@@ -1,7 +1,7 @@
 ---
 title: Warning About AI Fallibility Increases Help-Seeking in an Intelligent Tutoring System
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [help-seeking]
 technology: [intelligent-tutoring, llm]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2606.03822.md']
 confidence: medium
 discipline: [math education]
 level: [k 12]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study tests whether a simple transparency intervention that warns students an AI [[pedagogical-agent|pedagogical agent]] may make mistakes affects learner behavior in a math [[intelligent-tutoring|intelligent tutoring system]]. In a classroom experiment with 252 school students, those warned about potential AI errors requested significantly more hints than a control group, even though system behavior was identical — showing that lightweight transparency interventions can influence learners' interaction strategies, with implications for [[trust-calibration|trust calibration]] and [[help-seeking|help-seeking]] in AI-supported learning.
+> **Synthesis:** Nagashima and Hladký (2026) test whether a simple transparency intervention that warns students an AI [[pedagogical-agent|pedagogical agent]] may make mistakes affects learner behavior in a math [[intelligent-tutoring|intelligent tutoring system]]. In a classroom experiment with 252 school students, those warned about potential AI errors requested significantly more hints than a control group, even though system behavior was identical — showing that lightweight transparency interventions can influence learners' interaction strategies, with implications for [[trust-calibration|trust calibration]] and [[help-seeking|help-seeking]] in AI-supported learning.
 
 ## Abstract
 

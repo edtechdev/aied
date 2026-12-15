@@ -2,7 +2,7 @@
 title: "The AI-powered co-inquirer: a systematic review of ChatGPT for inquiry-based learning in STEAM education"
 doi: "10.1186/s40594-026-00628-9"
 created: "2026-08-22T05:12:36-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [critical-thinking]
 pedagogy: [inquiry-based-learning]
@@ -14,9 +14,14 @@ audience: [instructors, instructional designers, researchers]
 level: [k 12, primary education, higher ed]
 page_kind: [synthesis, framework]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|systematic review]] of 24 empirical studies maps [[generative-ai|ChatGPT]]-supported [[inquiry-based-learning|inquiry-based learning]] in STEAM education across the five inquiry phases. ChatGPT was primarily used during conceptualization, investigation, and discussion — as learning tool, tutor, learning peer, domain expert, and teaching assistant — improving performance, [[critical-thinking|critical thinking]], [[student-engagement|engagement]], and motivation. But learner-level challenges (over-reliance, hallucination, superficial conclusions) and educator/[[governance|institutional]] challenges ([[curriculum-design|curricular]] misalignment, reduced instructional depth, [[academic-integrity|academic integrity]]) persist. An integrated framework synthesizes ChatGPT's roles, advantages, and challenges across the inquiry phases.
+> **Synthesis:** Jiang et al. (2026) report that this [[meta-analysis-systematic-review|systematic review]] of 24 empirical studies maps [[generative-ai|ChatGPT]]-supported [[inquiry-based-learning|inquiry-based learning]] in STEAM education across the five inquiry phases. ChatGPT was primarily used during conceptualization, investigation, and discussion — as learning tool, tutor, learning peer, domain expert, and teaching assistant — improving performance, [[critical-thinking|critical thinking]], [[student-engagement|engagement]], and motivation. But learner-level challenges (over-reliance, hallucination, superficial conclusions) and educator/[[governance|institutional]] challenges ([[curriculum-design|curricular]] misalignment, reduced instructional depth, [[academic-integrity|academic integrity]]) persist. An integrated framework synthesizes ChatGPT's roles, advantages, and challenges across the inquiry phases.
 
 ## Key Findings
 

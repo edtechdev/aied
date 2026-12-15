@@ -2,7 +2,7 @@
 title: "Data and AI Literacy in Geography Education: A Needs Assessment of Pre-Service Geography Teachers"
 doi: "10.3390/educsci16111824"
 created: "2026-11-05T15:30:00-05:00"
-updated: "2026-11-05T15:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/rink-data-ai-literacy-geography-teachers-2026.md']
 confidence: medium
@@ -21,6 +21,10 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 source_depth: full text
 verified: [citation, numbers, links]
@@ -30,11 +34,11 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **Teacher education absorbed almost all the need.** All 18 participants described data-related needs in teacher education against 4 who mentioned school conditions; for AI the split was 17 against 1.
-2. **Data handling outweighed digitalisation.** Within teacher education, 18 raised data handling and 9 raised digitalisation; data literacy was named by 16, technological pedagogical data knowledge by 12 and pedagogical content data knowledge by 11.
-3. **The data needs were general rather than geographical.** Only 1 participant raised technological content data knowledge, and geography-specific tools such as GIS appeared rarely, though 5 named acquisition and 4 each named visualization and evaluation.
-4. **AI needs were more subject-specific.** Content-related AI knowledge was the largest AI category (n = 11), with 6 wanting to know how AI applies to geography topics, ahead of pedagogical AI knowledge (n = 9) and knowledge of AI tools and their implications (n = 5).
-5. **Handling student AI use was a minority concern.** Pedagogical content AI knowledge drew the fewest mentions, including awareness of students' AI use (n = 3) and data manipulation with AI (n = 1); 2 participants wanted help with AI-generated task solutions.
+1. **Teacher education absorbed almost all the need.** Nearly all participants described data-related needs in teacher education against a handful who mentioned school conditions; for AI the split was similarly lopsided.
+2. **Data handling outweighed digitalisation.** Within teacher education, all participants raised data handling and a smaller number raised digitalisation; data literacy was named most, followed by technological pedagogical data knowledge and pedagogical content data knowledge.
+3. **The data needs were general rather than geographical.** Only one participant raised technological content data knowledge, and geography-specific tools such as GIS appeared rarely, though some named acquisition and a few each named visualization and evaluation.
+4. **AI needs were more subject-specific.** Content-related AI knowledge was the largest AI category, with some wanting to know how AI applies to geography topics, ahead of pedagogical AI knowledge and knowledge of AI tools and their implications.
+5. **Handling student AI use was a minority concern.** Pedagogical content AI knowledge drew the fewest mentions, including awareness of students' AI use and data manipulation with AI; a couple of participants wanted help with AI-generated task solutions.
 6. **Ethics barely surfaced.** The authors report that safe, ethical and critical use of AI was "only marginally referenced, if at all", and that offering students a critical perspective on AI was rarely mentioned.
 
 ## Design, sample and coding

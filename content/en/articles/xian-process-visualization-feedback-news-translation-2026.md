@@ -2,7 +2,7 @@
 title: "Process visualization feedback in news translation: a controlled intervention study of human-AI interaction using multimodal process data"
 doi: "10.3389/fpsyg.2026.1893830"
 created: "2026-11-01T09:05:46-05:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/xian-process-visualization-feedback-news-translation-2026.md']
 confidence: low
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Translation courses usually return a mark on a finished text. This trial gave eleven graduate students a report of their own keystrokes, pauses and source switches, drawn from logs and screen recordings, plus a structured reflection session. Against eleven classmates who received ordinary written comments, the visualized group paused more, revised for meaning more often and searched differently, and its scores rose further. The gain is modest and the sample small; the mechanism, students seeing themselves work, is the interesting part.
+> **Synthesis:** Xian and Guo (2026) report that Translation courses usually return a mark on a finished text. This trial gave eleven graduate students a report of their own keystrokes, pauses and source switches, drawn from logs and screen recordings, plus a structured reflection session. Against eleven classmates who received ordinary written comments, the visualized group paused more, revised for meaning more often and searched differently, and its scores rose further. The gain is modest and the sample small; the mechanism, students seeing themselves work, is the interesting part.
 
 ## Key Findings
 

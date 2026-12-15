@@ -2,7 +2,7 @@
 title: "AI adoption readiness among Ukrainian education managers: Barriers, typologies, and policy implications"
 doi: "10.1016/j.caeai.2026.100648"
 created: "2026-09-20T08:15:50-04:00"
-updated: "2026-09-20T09:20:51-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 institutions: [governance, regulation, educational-policy-ai]
 technology: [generative-ai]
@@ -12,18 +12,23 @@ level: [higher ed, k 12]
 sources: ['raw/papers/ai-adoption-readiness-ukraine-education-managers-2026.md']
 confidence: high
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Kremen and colleagues (2026) surveyed 395 education managers across 23 of Ukraine's 24 administrative regions in September 2025 to measure AI adoption [[governance|readiness]] in a post-Soviet transitional setting. Personal readiness significantly exceeded system readiness — a 0.68-point gap on the survey's rating scale, and a large one by conventional standards — with regulatory absence (58.5%) and digital competency gaps (53.9%) the most prevalent barriers. [[latent-profile-analysis|Latent Class Analysis]] identified six provisional manager typologies, the Competency-constrained class the largest at 25.6%, and fuzzy-set [[qualitative-research|qualitative comparative analysis]] found no barrier necessary and no configuration sufficient for low readiness. The authors argue for differentiated, typology-based training and stronger regulatory frameworks.
+> **Synthesis:** Kremen and colleagues (2026) surveyed 395 education managers across Ukraine in September 2025 to measure AI adoption [[governance|readiness]] in a post-Soviet transitional setting. Personal readiness significantly exceeded system readiness — a 0.68-point gap on the survey's rating scale, and a large one by conventional standards — with regulatory absence (58.5%) and digital competency gaps (53.9%) the most prevalent barriers. [[latent-profile-analysis|Latent Class Analysis]] identified six provisional manager typologies, the Competency-constrained class the largest at 25.6%, and fuzzy-set [[qualitative-research|qualitative comparative analysis]] found no barrier necessary and no configuration sufficient for low readiness. The authors argue for differentiated, typology-based training and stronger regulatory frameworks.
 
 ## Key Findings
 1. **Personal readiness outran system readiness by a wide margin.** Managers rated their own readiness 3.83 out of 5 against 3.15 for their institutions' systems, a substantial gap that a paired signed-rank test confirmed as large.
-2. **Systemic barriers outweigh attitudinal ones.** Regulatory absence was most prevalent (58.5%), then digital competency gaps (53.9%), AI distrust (44.8%), and resistance to change (24.6%).
-3. **Six provisional manager typologies.** Competency-constrained (25.6%, the largest), [[personalized-learning|Personalization]] champions (21.0%), Regulation-blocked (18.2%), Change-resistant automators (15.7%), Barrier-free skeptics (10.6%), Doubly-constrained (8.9%).
-4. **Low readiness is diffusely, not configurationally, determined.** No barrier reached the 0.90 necessity threshold — low system readiness reached 0.84, resistance to change 0.24 — and none of the 16 four-barrier configurations met the 0.80 sufficiency threshold (highest consistency 0.33).
+2. **Systemic barriers outweigh attitudinal ones.** Regulatory absence was most prevalent, then digital competency gaps, AI distrust, and resistance to change.
+3. **Six provisional manager typologies.** Competency-constrained (the largest), [[personalized-learning|Personalization]] champions, Regulation-blocked, Change-resistant automators, Barrier-free skeptics, Doubly-constrained.
+4. **Low readiness is diffusely, not configurationally, determined.** No barrier reached the necessity threshold — low system readiness came closest, with resistance to change far behind — and none of the sixteen four-barrier configurations met the sufficiency threshold.
 5. **[[generative-ai|ChatGPT]] was the most widely adopted tool**, at 69.4%, ahead of Gemini and Canva — familiarity with conversational interfaces rather than specialized educational AI tools.
-6. **Managers see AI as an [[learning-analytics|analytics]] and automation tool.** Perceived potential was highest for data analytics (61.0%), document automation (58.0%), and quality monitoring (53.4%), and lowest for personalization (29.4%).
-7. **Digital competency is the largest readiness shortfall**, trailing its 0.80 target by 42.4%, against 21.3% for system readiness and 4.2% for personal readiness.
+6. **Managers see AI as an [[learning-analytics|analytics]] and automation tool.** Perceived potential was highest for data analytics, document automation, and quality monitoring, and lowest for personalization.
+7. **Digital competency is the largest readiness shortfall**, trailing its target by a wide margin, far ahead of system readiness and personal readiness.
 
 ## Managers as the Gatekeepers of AI Adoption
 

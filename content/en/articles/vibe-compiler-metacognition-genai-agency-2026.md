@@ -1,7 +1,7 @@
 ---
 title: "Vibe Compiler: A Research-Logic Synthesis Tool That Runs without Prompt Engineering -Toward Enhancing Metacognition for Sustaining Agency in the Age of Generative AI-"
 created: "2026-08-07T04:33:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading, critical-thinking]
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
@@ -11,9 +11,14 @@ sources: ['raw/papers/2608.05545.md']
 confidence: medium
 audience: [researchers, instructional designers]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper introduces the Synthesis-Analysis Reciprocity Model and the Vibe Compiler tool to preserve human epistemic agency during GenAI-assisted intellectual work. The model frames intellectual construction as a reciprocal interaction between Synthesis (combining components into a whole) and Analysis (decomposing a whole into components), arguing that over-reliance on AI for synthesis erodes [[metacognition|metacognitive]] capacity. Vibe Compiler implements this model by requiring users to externalize their reasoning structure — specifying components, relationships, and constraints — before AI generates any output. In preliminary trials, the tool improved users' ability to articulate, critique, and refine AI-generated reasoning, suggesting that structured metacognitive [[scaffolding|scaffolding]] can mitigate the cognitive offloading risks identified in [[cognitive-offloading|Over-Reliance]] research.
+> **Synthesis:** Mizoguchi and al (2026) introduce the Synthesis-Analysis Reciprocity Model and the Vibe Compiler tool to preserve human epistemic agency during GenAI-assisted intellectual work. The model frames intellectual construction as a reciprocal interaction between Synthesis (combining components into a whole) and Analysis (decomposing a whole into components), arguing that over-reliance on AI for synthesis erodes [[metacognition|metacognitive]] capacity. Vibe Compiler implements this model by requiring users to externalize their reasoning structure — specifying components, relationships, and constraints — before AI generates any output. In preliminary trials, the tool improved users' ability to articulate, critique, and refine AI-generated reasoning, suggesting that structured metacognitive [[scaffolding|scaffolding]] can mitigate the cognitive offloading risks identified in [[cognitive-offloading|Over-Reliance]] research.
 
 [[generative-ai|Generative AI]] used as a capable servant has greatly accelerated intellectual work, but it also risks eroding human epistemic agency by encouraging uncritical acceptance of AI-generated reasoning. This creates a need for mechanisms that preserve human agency by augmenting metacognition during AI-assisted intellectual work. To address this, we propose the Synthesis-Analysis Reciprocity Model, which views intellectual construction as a reciprocal interaction between Synthesis, which combines components into an artifact, and Analysis, which critically evaluates them against objective indicators and constrains subsequent synthesis. Grounded in this model, we present the Vibe Compiler, a research-logic compiler that helps [[research-methods-aied|researchers]] transform vague ideas (Vibes) into coherent research logic. Th
 

@@ -1,7 +1,7 @@
 ---
 title: Gaze-Informed Proactive AI Assistance for Children’s Picture Exploration
 created: "2026-07-02T04:33:04-04:00"
-updated: "2026-11-04T15:58:10-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [adaptive-learning, affective-computing, generative-ai, llm, rag]
 research_method: [experiment]
@@ -9,9 +9,14 @@ audience: [learners]
 level: [k 12]
 sources: ['raw/papers/2607.00445.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Ollie, a gaze-informed AI assistant for children's picture exploration, uses eye-tracking to trigger [[llm|LLM]] narrative descriptions; within-subject experiment shows gaze-informed assistance keeps children's attention longer and guides exploration effectively.
+> **Synthesis:** Wu et al. (2026) report that Ollie, a gaze-informed AI assistant for children's picture exploration, uses eye-tracking to trigger [[llm|LLM]] narrative descriptions; within-subject experiment shows gaze-informed assistance keeps children's attention longer and guides exploration effectively.
 
 ## Key Contributions
 

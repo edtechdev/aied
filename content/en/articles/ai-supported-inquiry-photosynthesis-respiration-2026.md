@@ -2,7 +2,7 @@
 title: "AI-Supported Inquiry-Based Learning in Photosynthesis and Respiration: Implications for Sustainable Science Teacher Education"
 doi: "10.3390/su181808643"
 created: "2026-08-24T08:46:00-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, computational-thinking]
 pedagogy: [inquiry-based-learning]
@@ -14,9 +14,14 @@ sources: ['raw/papers/ai-supported-inquiry-photosynthesis-respiration-2026.md']
 confidence: medium
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis.** In an eight-week [[inquiry-based-learning|AI-supported guided inquiry]] intervention that integrated [[problem-based-learning|problem-based]] and design-based learning, Aydın (2026) found that 48 Turkish pre-service science teachers made significantly larger gains than a conventional-instruction control in conceptual understanding of [[biology-education|photosynthesis]] (F(1,41)=22.79, p<0.001, ηp²=0.357) and cellular respiration (F(1,44)=25.70, p<0.001, ηp²=0.369), but showed no significant change in [[ai-literacy|AI literacy]] or self-perceived [[computational-thinking|computational thinking]] skills. [[qualitative-research|Qualitative]] reflections reported benefits for conceptual learning, inquiry, collaboration, [[critical-thinking|critical evaluation]] of AI-generated outputs, and digital content creation, suggesting AI-supported inquiry can strengthen disciplinary learning even when broader competencies require longer or more explicit instruction.
+> **Synthesis:** Aydın (2026) reports that in an eight-week [[inquiry-based-learning|AI-supported guided inquiry]] intervention that integrated [[problem-based-learning|problem-based]] and design-based learning, 48 Turkish pre-service science teachers made significantly larger gains than a conventional-instruction control in conceptual understanding of [[biology-education|photosynthesis]] and cellular respiration, but showed no significant change in [[ai-literacy|AI literacy]] or self-perceived [[computational-thinking|computational thinking]] skills. [[qualitative-research|Qualitative]] reflections reported benefits for conceptual learning, inquiry, collaboration, [[critical-thinking|critical evaluation]] of AI-generated outputs, and digital content creation, suggesting AI-supported inquiry can strengthen disciplinary learning even when broader competencies require longer or more explicit instruction.
 
 ## Key Findings
 

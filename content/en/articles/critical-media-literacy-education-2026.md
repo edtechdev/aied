@@ -2,7 +2,7 @@
 title: "Technology, education and critical media literacy: potential, challenges, and opportunities"
 doi: "10.3389/fhumd.2025.1608911"
 created: "2026-08-12T12:37:38-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking, curriculum-design, teacher-role]
 methods: [qualitative-research]
@@ -12,9 +12,14 @@ audience: [instructors]
 level: [higher ed]
 sources: ['raw/papers/2608.10778.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Based on semi-structured in-depth interviews with seven leading experts in critical media literacy and a survey of 141 university students in Communication and Education programs, this study finds that while technology offers real opportunities for teaching and learning, its [[inclusive-learning|inclusion]] in the [[curriculum-design|curriculum]] is limited and often superficial. Teachers are under-trained to manage tools that produce disinformation, deepfakes, and fake news, which hinders students' [[critical-thinking|critical thinking]]. The authors argue for a [[critical-pedagogy|critical pedagogy]]-grounded critical media literacy that lets students question and evaluate content within an ethical, reflective framework promoting participatory and critical [[civic-and-political-education|citizenship]] — positioning educommunication not merely as tool use but as a politically engaged, dialogic practice.
+> **Synthesis:** Santos-Albardía and Peña-Fernández (2025) report that based on semi-structured in-depth interviews with seven leading experts in critical media literacy and a survey of 141 university students in Communication and Education programs, this study finds that while technology offers real opportunities for teaching and learning, its [[inclusive-learning|inclusion]] in the [[curriculum-design|curriculum]] is limited and often superficial. Teachers are under-trained to manage tools that produce disinformation, deepfakes, and fake news, which hinders students' [[critical-thinking|critical thinking]]. The authors argue for a [[critical-pedagogy|critical pedagogy]]-grounded critical media literacy that lets students question and evaluate content within an ethical, reflective framework promoting participatory and critical [[civic-and-political-education|citizenship]] — positioning educommunication not merely as tool use but as a politically engaged, dialogic practice.
 
 ## Key Findings
 

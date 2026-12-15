@@ -1,7 +1,7 @@
 ---
 title: "Educational Innovation through Automated Essay Scoring: A Multidimensional Framework for Evaluating Critical Thinking in High School Physics Essays"
 created: "2026-09-27T07:33:07-04:00"
-updated: "2026-09-27T07:33:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/automated-essay-scoring-critical-thinking-physics-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Automated essay scoring has mostly been trained to predict one overall quality score, not the reasoning dimensions a science [[teacher-role|teacher]] wants feedback on. Firdausi and colleagues build a dimension-aware scorer for Indonesian high school physics: 106 eleventh-grade students answered six essay sub-questions on the environmental impact of greenhouse gases, three physics teachers scored every response from 1 to 4 on the six criteria of Ennis's FRISCO framework (Focus, Reason, Inference, Situation, Clarity, Overview), and a hybrid IndoBERT-BiLSTM classifier was trained per criterion against an IndoBERT-SVM baseline and a fine-tuned IndoBERT. Agreement is uneven: [[automated-essay-scoring|AES]] reached strong quadratic weighted kappa for Situation (0.728) and Clarity (0.763), but only fair agreement for Focus (0.374), Reason (0.332) and Inference (0.227). The most useful result is negative: the ordinal signal came mostly from a synthetic generation and paraphrase pipeline built to repair a training set of 83 students where one score level supplied 54% of samples.
+> **Synthesis:** Firdausi et al. (2026) report that Automated essay scoring has mostly been trained to predict one overall quality score, not the reasoning dimensions a science [[teacher-role|teacher]] wants feedback on. Firdausi and colleagues build a dimension-aware scorer for Indonesian high school physics: eleventh-grade students answered essay sub-questions on the environmental impact of greenhouse gases, three physics teachers scored every response from 1 to 4 on the six criteria of Ennis's FRISCO framework (Focus, Reason, Inference, Situation, Clarity, Overview), and a hybrid IndoBERT-BiLSTM classifier was trained per criterion against an IndoBERT-SVM baseline and a fine-tuned IndoBERT. Agreement is uneven: [[automated-essay-scoring|AES]] reached strong quadratic weighted kappa for Situation and Clarity, but only fair agreement for Focus, Reason and Inference. The most useful result is negative: the ordinal signal came mostly from a synthetic generation and paraphrase pipeline built to repair a training set in which one score level supplied most samples.
 
 ## Key Findings
 
@@ -37,15 +41,15 @@ reviewed_by: [editor]
 
 ## How the scoring task was built
 
-The instrument was a case description followed by six essay sub-questions on the environmental impact of greenhouse gases, one per FRISCO dimension, answered by 106 eleventh-grade students at Senior High School 1 Menganti in Indonesia. Three expert validators in [[physics-education|physics education]] had already checked the [[rubrics|rubric]], giving a content and [[assessment-validity|construct validity]] score of 3.95 and an instrument reliability of 85.7% percentage of agreement. Labeling then ran independently across three high school physics teachers, with disagreements exceeding one score point resolved through structured discussion and a third rater as arbiter. Dimension-level agreement was strong throughout: mean kappa from 0.78 to 0.84, and mean percentage of agreement above 75% in all six dimensions, from 87.1% for Situation to 84.3% for Clarity.
+The instrument was a case description followed by six essay sub-questions on the environmental impact of greenhouse gases, one per FRISCO dimension, answered by eleventh-grade students at Senior High School 1 Menganti in Indonesia. Three expert validators in [[physics-education|physics education]] had already checked the [[rubrics|rubric]], giving strong content and [[assessment-validity|construct validity]] scores and high instrument reliability. Labeling then ran independently across three high school physics teachers, with disagreements exceeding one score point resolved through structured discussion and a third rater as arbiter. Dimension-level agreement was strong throughout, with mean kappa above 0.78 and mean percentage of agreement above 75% in all six dimensions.
 
 ## Where the models succeed and where they fail
 
-All 12 candidates are [[educational-nlp|educational NLP]] systems built on IndoBERT embeddings, differing in sequence modeling and hyperparameters. Each dimension is scored by whichever configuration had the highest mean macro-F1 across cross-validation folds, retrained and evaluated once on the held-out set. IB-BiLSTM-I led Situation (QWK 0.728) and Clarity (QWK 0.763); IB-BiLSTM-H took Focus (0.374), IB-SVM took Reason (0.332), IB-BiLSTM-G took Inference (0.227) and IB-BiLSTM-F took Overview (0.474). Accuracies clustered at 0.522 for Focus, Reason and Overview, reaching 0.696 for Situation and 0.652 for Clarity. Only Situation and Clarity carried their cross-validated settings through to the test set, and Inference's cross-validation QWK of 0.118 plus or minus 0.185 shows how unstable a fair-agreement dimension can be.
+All twelve candidates are [[educational-nlp|educational NLP]] systems built on IndoBERT embeddings, differing in sequence modeling and hyperparameters. Each dimension is scored by whichever configuration had the highest mean macro-F1 across cross-validation folds, retrained and evaluated once on the held-out set. IB-BiLSTM-I led Situation and Clarity, while other BiLSTM variants took Focus, Inference and Overview and an SVM classifier took Reason. Only Situation and Clarity carried their cross-validated settings through to the test set, and Inference's unstable cross-validation result shows how fragile a fair-agreement dimension can be.
 
 ## Why augmentation decided the outcome
 
-The training partition was severely imbalanced: score level 3 accounted for 54% of training samples while score level 1 accounted for only 5%, and Focus, Reason and Inference had no authentic score-level-1 responses at all. Those cases were generated inside the training partition with three rule-based techniques in fixed proportions (template-based generation 40%, quality degradation 35%, a combined approach 25%), where degradation truncated text to 20-40% of its original length, removed domain keywords, or shuffled sentence order; [[llm|LLM]]-based paraphrase augmentation then targeted the remaining classes. The ablation is decisive. Focus gained +0.346 QWK despite a baseline of 0.028, Situation and Clarity were already learnable without it (0.593 and 0.617), Reason moved only +0.070 from 0.261, and Overview lost 0.006 QWK even as its macro-F1 rose from 0.325 to 0.352.
+The training partition was severely imbalanced: one score level accounted for over half of training samples while the lowest accounted for only a small share, and Focus, Reason and Inference had no authentic lowest-level responses at all. Those cases were generated inside the training partition with three rule-based techniques in fixed proportions (template-based generation, quality degradation, and a combined approach), where degradation truncated text to a small fraction of its original length, removed domain keywords, or shuffled sentence order; [[llm|LLM]]-based paraphrase augmentation then targeted the remaining classes. The ablation is decisive: Focus gained a large QWK improvement despite a near-zero baseline, while Situation and Clarity were already learnable without it, Reason improved only slightly, and Overview lost a little QWK even as its macro-F1 rose.
 
 ## What this means for practice
 

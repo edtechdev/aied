@@ -1,7 +1,7 @@
 ---
 title: Automated Grading of Linux/Bash Examinations Using Large Language Models
 created: "2026-07-03T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -14,9 +14,14 @@ level: [higher ed, k 12]
 sources: ['raw/papers/2607.02432.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Alonso-Carracedo et al. (2026) ask whether frontier LLMs can stand in for expert graders on short Linux/bash command-line answers, and return a qualified yes whose limits are predictable in advance. Testing GPT 5.2, Claude Opus 4.6, Gemini 3.0 Pro and GLM 5 on 1,200 real responses under a minimal prompt and a [[rubrics|rubric]]-enhanced prompt, they report that Gemini 3.0 Pro with the rubric reaches ICC(3,1) = 0.888 against a three-instructor consensus — strong, but short of the human ceiling of 0.949 — and that agreement falls monotonically as a four-level cognitive taxonomy rises. The headline design lesson is that rubric quality moves agreement more than model choice.
+> **Synthesis:** Alonso-Carracedo et al. (2026) ask whether frontier LLMs can stand in for expert graders on short Linux/bash command-line answers, and return a qualified yes whose limits are predictable in advance. Testing several current models on real examination responses under a minimal prompt and a [[rubrics|rubric]]-enhanced prompt, they report that the best model with the rubric approaches a three-instructor consensus — strong, but short of the human ceiling — and that agreement falls as a four-level cognitive taxonomy rises. The headline design lesson is that rubric quality moves agreement more than model choice.
 
 ## Overview
 

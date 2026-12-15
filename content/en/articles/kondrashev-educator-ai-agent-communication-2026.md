@@ -1,7 +1,7 @@
 ---
 title: "Educator and AI agent communication in AI-mediated higher education classrooms: a mini review along the complementaritysubstitution axis"
 created: "2026-11-27T01:26:00-05:00"
-updated: "2026-11-27T01:26:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-06"
 doi: "10.3389/feduc.2026.1959997"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -76,4 +80,4 @@ The integrative framework places these strands on one axis. Proposition one hold
 
 ## Citation
 
-Kondrashev, S. V., Rozhnov, A. A., Belova, T., Khairullina, E. R., Nikitina, S. A., and Batrakova, I. A. (2026). Educator and AI agent communication in AI-mediated higher education classrooms: a mini review along the complementaritysubstitution axis. *Frontiers in Education, 11*, Article 1959997. https://doi.org/10.3389/feduc.2026.1959997
+Kondrashev, S. V., Rozhnov, A. A., Belova, T., Khairullina, E. R., Nikitina, S. A., and Batrakova, I. A. (2026). [Educator and AI agent communication in AI-mediated higher education classrooms: a mini review along the complementaritysubstitution axis](https://doi.org/10.3389/feduc.2026.1959997). *Frontiers in Education, 11*, Article 1959997.

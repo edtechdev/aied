@@ -1,7 +1,7 @@
 ---
 title: "Guardrails or Roadblocks? Effects of Pedagogical Style and Context Awareness in AI Teaching Assistants for Programming"
 created: "2026-09-25T09:40:00-04:00"
-updated: "2026-09-25T09:40:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/guardrails-ai-teaching-assistants-programming-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This 2×2 [[rct|randomized controlled trial]] with 132 introductory Python students compared four [[guardrails|guardrailed]] AI teaching assistants, varying guidance style ([[socratic-method|Socratic]] questioning vs. direct instruction) and context awareness (full problem context vs. chat history only). All four were backed by GPT-4o and differed only in system prompt and supplied context. Counterintuitively, the Socratic assistant with full context — the configuration closest to [[pedagogy|pedagogical]] intuition — was rated significantly less supportive of task completion than the other three, and descriptively showed the highest interaction [[anxiety-and-stress|stress]], the highest rate of external [[llm|LLM]] use, and the lowest share of full-comprehension post-task explanations. Socratic conditions sent more queries, and no-context students wrote longer messages, doing the contextual work themselves. Only the task-completion perception gap and the two behavioral measures reached significance; stress, tool-use, and comprehension differences were descriptive. The lesson for [[cs-education|CS education]]: more [[scaffolding|scaffolding]] and more context are not automatically better — fit matters.
+> **Synthesis:** Eastwood et al. (2026) report that this 2×2 [[rct|randomized controlled trial]] with 132 introductory Python students compared four [[guardrails|guardrailed]] AI teaching assistants, varying guidance style ([[socratic-method|Socratic]] questioning vs. direct instruction) and context awareness (full problem context vs. chat history only). All four were backed by GPT-4o and differed only in system prompt and supplied context. Counterintuitively, the Socratic assistant with full context — the configuration closest to [[pedagogy|pedagogical]] intuition — was rated significantly less supportive of task completion than the other three, and descriptively showed the highest interaction [[anxiety-and-stress|stress]], the highest rate of external [[llm|LLM]] use, and the lowest share of full-comprehension post-task explanations. Socratic conditions sent more queries, and no-context students wrote longer messages, doing the contextual work themselves. Only the task-completion perception gap and the two behavioral measures reached significance; stress, tool-use, and comprehension differences were descriptive. The lesson for [[cs-education|CS education]]: more [[scaffolding|scaffolding]] and more context are not automatically better — fit matters.
 
 ## Key Findings
 1. In a 2×2 experiment, 132 introductory Python students used four otherwise identical GPT-4o teaching assistants that differed only in guidance style and in whether they were shown the problem statement and the student's current code.

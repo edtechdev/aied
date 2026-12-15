@@ -2,7 +2,7 @@
 title: "Generative AI as a Learning Design Partner: Building a Three-Course MOOC Series"
 doi: "10.14434/ijdl.v16i2.42086"
 created: "2026-11-14T21:35:00-05:00"
-updated: "2026-11-14T21:35:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/quintana-generative-ai-learning-design-partner-2025.md']
 source_depth: full text
@@ -22,9 +22,13 @@ ai_assist:
     role: drafting
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Three University of Michigan designers built a three-course short series on Coursera in four months, aimed at learning design professionals rather than at students. The series treats [[generative-ai|generative AI]] as a design partner across the [[learning-design|design workflow]]: objectives, outlines, assessments, evaluation plans. Three problems shaped every choice: practitioners needed research translated into practice, the tools would change under the course, and the topic attracts polarized claims. The authors answer with translational framing, a split between ephemeral and evergreen content, and priming activities for contested questions. The case reports no learner outcomes; the authors say they still do not know how the material will age.
+> **Synthesis:** Quintana and Quintana (2025) report that Three University of Michigan designers built a three-course short series on Coursera in four months, aimed at learning design professionals rather than at students. The series treats [[generative-ai|generative AI]] as a design partner across the [[learning-design|design workflow]]: objectives, outlines, assessments, evaluation plans. Three problems shaped every choice: practitioners needed research translated into practice, the tools would change under the course, and the topic attracts polarized claims. The authors answer with translational framing, a split between ephemeral and evergreen content, and priming activities for contested questions. The case reports no learner outcomes; the authors say they still do not know how the material will age.
 
 ## Key Findings
 
@@ -54,4 +58,4 @@ The phrase covers a wide range of practice, and the series narrows it by walking
 
 ## Citation
 
-Quintana, R. M., Quintana, C., & McCurry, M. (2025). Unpacking the design of an online course series: Generative AI as a learning design partner. *International Journal of Designs for Learning, 16*(2), 159–169. https://doi.org/10.14434/ijdl.v16i2.42086
+Quintana, R. M., Quintana, C., & McCurry, M. (2025). [Unpacking the design of an online course series: Generative AI as a learning design partner](https://doi.org/10.14434/ijdl.v16i2.42086). *International Journal of Designs for Learning, 16*(2), 159–169.

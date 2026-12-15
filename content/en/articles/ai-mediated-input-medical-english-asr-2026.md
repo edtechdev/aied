@@ -1,7 +1,7 @@
 ---
 title: "AI-Mediated Input Transformation in Medical English: Speech Recognition and Transcript Reliability"
 created: "2026-09-23T09:22:41-04:00"
-updated: "2026-09-23T09:41:47-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-17"
 sources: ['raw/papers/ai-mediated-input-medical-english-asr-2026.md']
@@ -23,17 +23,21 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Can a commercial transcript of [[speech-and-voice-technologies|text-to-speech]] audio be handed to [[learners|learners]] in [[language-learning|English for Specific Purposes]] classes as it comes? A 2,692-token coursebook passage was rendered once by NaturalReader and submitted unchanged to four ASR services. The two free services returned near-complete transcripts — 2,368 and 2,378 words, coverage 87.96% and 88.34%, WER 15.23% and 15.00% — while the two paid services returned previews covering 32.76% and 55.35%, pushing WER to 73.21% and 48.77% through missing text rather than misheard words. Deletions dominated; rare meaning-altering substitutions were the [[pedagogy|pedagogical]] hazard. Coverage belongs beside WER, the authors argue, and [[human-in-the-loop-ai|targeted human verification]] protects terminological precision.
+> **Synthesis:** Stanchev (2026) asks whether a commercial transcript of [[speech-and-voice-technologies|text-to-speech]] audio can be handed to [[learners|learners]] in [[language-learning|English for Specific Purposes]] classes as it comes. A coursebook passage was rendered once by NaturalReader and submitted unchanged to four ASR services. The two free services returned near-complete transcripts, while the two paid services returned previews covering about a third and about half of the reference, pushing WER up through missing text rather than misheard words. Deletions dominated; rare meaning-altering substitutions were the [[pedagogy|pedagogical]] hazard, changing terms such as amino acids and pH. Coverage belongs beside WER, the authors argue, and [[human-in-the-loop-ai|targeted human verification]] protects terminological precision. The practical question is therefore whether a transcript is complete enough to use as a classroom text, not merely whether its word error rate looks low.
 
 ## Key Findings
-1. **Four ASR services, one shared input.** Identical synthetic audio — NaturalReader, female Canadian voice, 15:27, recorded in Audacity at 44.1 kHz, 16-bit PCM, mono — went to Turboscribe, Riverside, 1transcribe and Smartnote AI.
-2. **The freely accessible plans produced near-complete transcripts.** Turboscribe returned 2,368 words (87.96% coverage) and Riverside 2,378 (88.34%), with WERs of 15.23% and 15.00%, driven mainly by omissions.
-3. **The paid plans returned fragments.** 1transcribe covered 32.76% of the reference with 822 words (WER 73.21%), Smartnote AI 55.35% with 1,490 words (WER 48.77%), each exporting only a preview.
+1. **Four ASR services, one shared input.** Identical synthetic audio — a NaturalReader female Canadian voice, recorded in Audacity at 44.1 kHz, 16-bit PCM, mono — went to Turboscribe, Riverside, 1transcribe, and Smartnote AI.
+2. **The freely accessible plans produced near-complete transcripts.** Turboscribe and Riverside each returned almost the full reference with word error rates in the mid-teens, driven mainly by omissions.
+3. **The paid plans returned fragments.** 1transcribe covered about a third of the reference and Smartnote AI about half, with high WERs because each exported only a preview.
 4. **Coverage, not transcription quality, inflated those error rates.** The high WERs came from missing tokens, so ranking on WER alone would treat an export restriction as a transcription failure.
-5. **Deletions dominated everywhere.** Turboscribe's alignment gave D=339, S=66, I=5 and Riverside's D=341, S=42, I=22; deletions ran about 12.6% of reference tokens, roughly 22% of them on structural markers.
-6. **Rare substitutions carried the pedagogical risk.** Meaning-altering swaps stayed below 1% of tokens but included imino → amino, cystine → cysteine, protonated → protonatid and pH → phase, each changing a biochemical fact.
+5. **Deletions dominated everywhere.** Alignment counts showed hundreds of deletions against far fewer substitutions and insertions for both free services; deletions ran about 12.6% of reference tokens, roughly 22% of them on structural markers.
+6. **Rare substitutions carried the pedagogical risk.** Meaning-altering swaps stayed below 1% of tokens but included imino → amino, cystine → cysteine, protonated → protonatid, and pH → phase, each changing a biochemical fact.
 
 ## One voice, four services: how the comparison was built
 The reference was a 2,692-token coursebook chapter excerpt on proteins, dense in domain terminology, figure references, page numbers, numerals and chemical nomenclature. One text-to-speech rendering produced a 15:27 audio file that every service received unchanged, removing speaker variability so that differences reflect service behavior rather than human prosody. Turboscribe and Riverside ran on free plans and returned near-complete transcripts; 1transcribe and Smartnote AI ran on paid plans yet supplied only partial or preview output, retained verbatim for coverage. After light normalization, a Levenshtein dynamic program produced deletion, substitution and insertion counts. WER was (D + S + I) / N with N = 2,692; coverage was hypothesis word count divided by N.

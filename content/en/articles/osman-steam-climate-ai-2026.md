@@ -1,7 +1,7 @@
 ---
 title: "Empowering student-led climate solutions: the role of AI in STEAM education"
 created: "2026-11-27T05:48:40-05:00"
-updated: "2026-11-27T05:52:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-05"
 doi: "10.3389/feduc.2026.1955487"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -71,4 +75,4 @@ Student artifacts were evaluated with a [[rubrics|rubric]] covering scientific a
 - The model received stakeholder appraisal but was not evaluated as an intervention; the authors call for [[longitudinal-research|longitudinal]], quasi-experimental testing.
 
 ## Citation
-Osman S, Alhammadi F, Arshi M, Alsamahi H and Alsaedy HA (2026) Empowering student-led climate solutions: the role of AI in STEAM education. Front. Educ. 11:1955487. doi: 10.3389/feduc.2026.1955487
+Osman S, Alhammadi F, Arshi M, Alsamahi H and Alsaedy HA (2026) [Empowering student-led climate solutions: the role of AI in STEAM education](https://doi.org/10.3389/feduc.2026.1955487). Front. Educ. 11:1955487.

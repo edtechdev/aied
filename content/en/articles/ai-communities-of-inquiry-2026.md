@@ -2,7 +2,7 @@
 title: "Artificial Intelligence and Communities of Inquiry: Reimagining Educational Experiences"
 doi: "10.19173/irrodl.v27i2.9314"
 created: "2026-08-20T04:40:00-04:00"
-updated: "2026-09-24T06:37:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [collaborative-learning, community-of-inquiry, metacognition, online-teaching-and-learning]
 technology: [generative-ai]
@@ -12,9 +12,14 @@ page_kind: [framework]
 sources: ['raw/papers/ai-communities-of-inquiry-2026.md']
 confidence: medium
 audience: [instructors, instructional designers, institutions]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This conceptual article by the creators of the [[community-of-inquiry|Community of Inquiry]] (CoI) framework argues that [[generative-ai|generative AI]] adoption in education requires a coherent theoretical framework. Drawing on the CoI framework and its construct of [[metacognition|shared metacognition]], it shows how [[collaborative-learning|collaborative inquiry]] can integrate AI in ways that preserve human [[agency|agency]] and sustain deep, meaningful learning. It warns that without critical, reflective inquiry, learners risk passivity, diminished authenticity, and overdependence on AI outputs. Shared [[metacognition|metacognition]] — collective monitoring and management of thinking — offers a responsible pathway for engaging critically with AI-generated content.
+> **Synthesis:** Stenbom and Garrison (2026) by the creators of the [[community-of-inquiry|Community of Inquiry]] (CoI) framework argues that [[generative-ai|generative AI]] adoption in education requires a coherent theoretical framework. Drawing on the CoI framework and its construct of [[metacognition|shared metacognition]], it shows how [[collaborative-learning|collaborative inquiry]] can integrate AI in ways that preserve human [[agency|agency]] and sustain deep, meaningful learning. It warns that without critical, reflective inquiry, learners risk passivity, diminished authenticity, and overdependence on AI outputs. Shared [[metacognition|metacognition]] — collective monitoring and management of thinking — offers a responsible pathway for engaging critically with AI-generated content.
 
 ## Key Findings
 

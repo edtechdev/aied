@@ -1,7 +1,7 @@
 ---
 title: "Understanding student effort using response-time propensities during problem solving"
 created: "2026-05-12T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [computational-thinking]
 pedagogy: [student-engagement]
@@ -11,9 +11,14 @@ research_method: [secondary analysis]
 audience: [learners]
 sources: ['raw/papers/2605.08943.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[adaptive-learning|Adaptive learning]] systems produce substantial [[learning-gains|learning gains]], yet many students engage too briefly or superficially to benefit. This paper addresses the central challenge of **measuring student effort** during multi-step [[problem-solving|problem solving]] using response-time propensities.
+> **Synthesis:** Borchers et al. (2026) report that [[adaptive-learning|Adaptive learning]] systems produce substantial [[learning-gains|learning gains]], yet many students engage too briefly or superficially to benefit. This paper addresses the central challenge of **measuring student effort** during multi-step [[problem-solving|problem solving]] using response-time propensities.
 > The authors develop models that infer student effort from response-time patterns, finding that common log-based proxies like time-on-task are insufficient. They propose response-time propensity modeling as a more nuanced approach to identifying when students are superficially engaging versus deeply working through problems.
 
 ## Connections to AIED

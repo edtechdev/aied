@@ -1,7 +1,7 @@
 ---
 title: "What the submission does not show: Complexifying cognitive offloading in students' mathematical work with LLMs"
 created: "2026-10-23T09:21:12-04:00"
-updated: "2026-10-23T09:45:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [self-regulated-learning, metacognition, help-seeking, student-ai-interaction, problem-solving]
 technology: [llm, generative-ai, prompt-engineering]
@@ -20,20 +20,24 @@ ai_assist:
     role: drafting
     date: "2026-10-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Kontorovich and Wallach (2026) followed 23 first-year [[higher-ed|undergraduates]] in a linear algebra course at an Israeli [[teacher-education|teacher education college]] through three differently designed homework tasks in which an [[llm|LLM]] was a legitimate resource. They coded all 429 prompts in 59 chatlogs as traces of [[self-regulated-learning|regulatory events]] and then compared each chatlog with the solution the student actually submitted. Prompts formed five structures, casting the model mainly as solver, explainer, or validator, and the mix moved with the task — ten of the 15 students who completed all three changed their dominant structure — yet the submissions did not move: 53 of 59 (90%) reproduced the model's product or revised it only in form. The finding that decides the argument is that this held for exchanges in which students had explained terms, conjectured, and asked the model to check their own ideas: 27 of the 30 chatlogs led by explaining or checking still ended close to the model's output. The authors conclude that a submission is not a trustworthy marker of [[cognitive-offloading|cognitive offloading]], which has to be asked part by part, in each of two regulatory spaces, and against the goal the student set.
+> **Synthesis:** Kontorovich and Wallach (2026) followed first-year [[higher-ed|undergraduates]] in a linear algebra course at an Israeli [[teacher-education|teacher education college]] through differently designed homework tasks in which an [[llm|LLM]] was a legitimate resource. They coded all prompts in the chatlogs as traces of [[self-regulated-learning|regulatory events]] and then compared each chatlog with the solution the student actually submitted. Prompts formed five structures, casting the model mainly as solver, explainer, or validator, and the mix moved with the task — many students who completed all tasks changed their dominant structure — yet the submissions did not move: most reproduced the model's product or revised it only in form. The finding that decides the argument is that this held for exchanges in which students had explained terms, conjectured, and asked the model to check their own ideas: most chatlogs led by explaining or checking still ended close to the model's output. The authors conclude that a submission is not a trustworthy marker of [[cognitive-offloading|cognitive offloading]], which has to be asked part by part, in each of two regulatory spaces, and against the goal the student set.
 
 ## Key Findings
-1. **Prompts state the problem, little else.** All 429 prompts set the mathematics and the task, but 1.4% named a toolkit, 12% a standard, and none pointed the model to a textbook, site, or course materials.
-2. **Five structures, three main roles.** "Explain this term" took 43.4% of prompts, "Is my idea correct?" 27.5%, "Solve this problem" 25.9%; "Continue my idea" (2.3%) and "Your math is incorrect" (0.9%) were rare.
-3. **The mix tracked the task, not the person.** Requests to check fell from 33% to 28% to 13% of prompts across tasks, and only five of the 15 students who completed all three kept one dominant structure.
-4. **Submissions stayed close to the model.** Of 59 solutions, 14 (23.7%) were copy-paste, 39 (66.1%) minor revisions, two major revisions, and four abandonments; 53 (90%) reproduced or lightly edited the product.
-5. **Explaining did not survive into the submission.** In 27 of the 30 chatlogs led by explaining or checking, the submission still stayed close to the model's product, including all five that combined solving, explaining, and checking.
-6. **Handing over the solving tracked copying.** Copy-paste accounted for 9 of the 17 chatlogs led by "Solve this problem" (53%), but for only one of the 16 chatlogs that involved checking (6%).
-7. **Length carried the judgment.** Longer chatlogs drew on more structures, a strong association across the corpus, and all nine chatlogs containing "Continue my idea" or "Your math is incorrect" had at least seven prompts.
+1. **Prompts state the problem, little else.** All prompts set the mathematics and the task, but few named a toolkit or a standard, and none pointed the model to a textbook, site, or course materials.
+2. **Five structures, three main roles.** "Explain this term" took the largest share of prompts, "Is my idea correct?" and "Solve this problem" followed, and "Continue my idea" and "Your math is incorrect" were rare.
+3. **The mix tracked the task, not the person.** Requests to check fell across tasks, and only a minority of students who completed all three kept one dominant structure.
+4. **Submissions stayed close to the model.** Most solutions reproduced or lightly edited the model's output; copy-paste and minor revisions accounted for most, with few major revisions or abandonments.
+5. **Explaining did not survive into the submission.** In most chatlogs led by explaining or checking, the submission still stayed close to the model's product, including all that combined solving, explaining, and checking.
+6. **Handing over the solving tracked copying.** Copy-paste was much more common among chatlogs led by "Solve this problem" than among those that involved checking.
+7. **Length carried the judgment.** Longer chatlogs drew on more structures, a strong association across the corpus.
 
 ## Two regulatory spaces behind one submission
 

@@ -1,7 +1,7 @@
 ---
 title: "Calibrating LLM Tutor Initiation to Learner Expertise: Proactive and Reactive Support for Computational Thinking"
 created: "2026-11-11T07:36:33-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -25,10 +25,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** This working paper asks who should carry the diagnostic work in an [[intelligent-tutoring|LLM tutor]]: the system or the learner. Ninety students in an introductory Python course used CodeTutor, a GPT-4o tutor identical in style and content but varied in who initiates support. Proactive help, triggered by repeated errors or inactivity, helped novices; reactive help, which waits to be asked, helped more advanced learners. Averaged across the class the two modes looked the same. The difference appeared only in conceptual reasoning, not in code implementation, where the compiler already says something is wrong. Tutor design becomes a question of allocating diagnostic responsibility according to [[prior-knowledge|prior knowledge]] and task phase.
+> **Synthesis:** Rai et al. (2026) ask who should carry the diagnostic work in an [[intelligent-tutoring|LLM tutor]]: the system or the learner. Ninety students in an introductory Python course used CodeTutor, a GPT-4o tutor identical in style and content but varied in who initiates support. Proactive help, triggered by repeated errors or inactivity, helped novices; reactive help, which waits to be asked, helped more advanced learners. Averaged across the class the two modes looked the same. The difference appeared only in conceptual reasoning, not in code implementation, where the compiler already says something is wrong. Tutor design becomes a question of allocating diagnostic responsibility according to [[prior-knowledge|prior knowledge]] and task phase.
 
 ## Key Findings
 

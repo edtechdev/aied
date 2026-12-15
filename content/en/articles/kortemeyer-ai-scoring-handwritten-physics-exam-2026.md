@@ -1,7 +1,7 @@
 ---
 title: "What a difference two years make: AI-assisted scoring of a handwritten physics exam"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-11-30T09:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/kortemeyer-ai-scoring-handwritten-physics-exam-2026.md']
@@ -25,20 +25,24 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Kortemeyer re-scores one handwritten thermodynamics [[summative-assessment|examination]] from ETH Zurich three times, using the strongest workflow he could assemble in 2024, 2025 and 2026, and reports how closely each system agrees with the teaching assistants who graded it by hand. The 2026 workflow feeds the complete student PDF and a 25-page reference PDF into a [[critical-thinking|reasoning]] model with no separate transcription stage, so [[multimodal|equations and diagrams]] reach the scorer in the form students wrote them. On the same 252 examinations, agreement rose most for the graphical task, where R2 moved from 0.0029 to 0.8027, and least for the numerical part, where the slope barely changed from 0.7601 to 0.7734. The object of study is therefore a complete [[automated-assessment|automated scoring]] system, not a model in isolation: [[rubrics|rubric]] wording, available context and review policy all changed alongside the model. Part-level review flags left 62.8% of rubric judgments with the AI (13453 of 21420), and Kortemeyer argues that deciding what incomplete work deserves remains an [[evaluative-judgment|instructor's judgment]] rather than a technical one.
+> **Synthesis:** Kortemeyer re-scores one handwritten thermodynamics [[summative-assessment|examination]] from ETH Zurich three times, using the strongest workflow he could assemble across successive years, and reports how closely each system agrees with the teaching assistants who graded it by hand. The latest workflow feeds the complete student PDF and a reference PDF into a [[critical-thinking|reasoning]] model with no separate transcription stage, so [[multimodal|equations and diagrams]] reach the scorer in the form students wrote them. On the same examinations, agreement rose most for the graphical task and least for the numerical part. The object of study is therefore a complete [[automated-assessment|automated scoring]] system, not a model in isolation: [[rubrics|rubric]] wording, available context, and review policy all changed alongside the model. Part-level review flags left most rubric judgments with the AI, and Kortemeyer argues that deciding what incomplete work deserves remains an [[evaluative-judgment|instructor's judgment]] rather than a technical one.
 
 ## Key Findings
-1. **Graphical work improved most.** On the T–s diagram part, R2 rose from 0.0029 in 2024 to 0.0806 in 2025 and 0.8027 in 2026, while the slope moved from 0.0556 to 0.8888.
-2. **Analytical derivations reached near-unit scaling.** For the 2.5-point logarithmic-mean part, the slope went from 0.4340 to 0.8774 and R2 from 0.3562 to 0.8879, though the offset remained positive at 0.2920 points.
-3. **Numerical calculation improved least in scale.** R2 climbed from 0.1431 to 0.7431, but the slope moved only from 0.7601 to 0.7734 and the offset flipped from −1.0452 to 1.1144 points.
-4. **Whole-exam agreement approached the identity line.** The unfiltered 2026 fit had slope 0.9973, R2 0.9375 and a 1.8533-point offset across 252 examinations, against R2 0.4594 for the 2024 workflow.
-5. **Abstention tightened the fit without buying coverage.** Excluding flagged parts kept 13453 of 21420 judgments (62.8%) and raised R2 to 0.980 with slope 1.011.
-6. **Earlier confidence filters traded coverage for agreement.** The 2025 positive-only policy reached R2 0.9588 at 21% coverage, against 0.7243 at 80% coverage under a looser rule.
-7. **A zero is not evidence that nothing was written.** The 2025 study reported that 43% of parts the AI scored zero on every item nevertheless received some TA credit.
+1. **Graphical work improved most.** On the T–s diagram part, R2 rose sharply across the successive workflows, while the slope moved from near zero to close to one.
+2. **Analytical derivations reached near-unit scaling.** For the logarithmic-mean part, the slope and R2 both rose toward one, though the offset remained positive.
+3. **Numerical calculation improved least in scale.** R2 climbed, but the slope barely moved and the offset flipped from negative to positive.
+4. **Whole-exam agreement approached the identity line.** The unfiltered latest fit had a slope near one, a high R2, and a positive offset across 252 examinations, against a much lower R2 for the first workflow.
+5. **Abstention tightened the fit without buying coverage.** Excluding flagged parts kept about three-fifths of judgments and raised R2 to 0.980 with slope 1.011.
+6. **Earlier confidence filters traded coverage for agreement.** The positive-only policy reached a high R2 at low coverage, against a lower R2 at much higher coverage under a looser rule.
+7. **A zero is not evidence that nothing was written.** The earlier study reported that many parts the AI scored zero on every item nevertheless received some TA credit.
 
 ## Why the three years are studies, not model frontiers
 

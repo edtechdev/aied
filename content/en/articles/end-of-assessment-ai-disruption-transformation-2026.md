@@ -1,7 +1,7 @@
 ---
 title: "The End of Assessment? Disruption and Transformation in the Age of AI"
 created: "2026-08-21T13:00:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy, human-ai-collaboration]
 assessment: [assessment, assessment-validity, automated-assessment, educational-measurement, psychometrically-aware-ai]
@@ -12,9 +12,14 @@ page_kind: [commentary]
 level: [higher ed]
 sources: ['raw/papers/end-of-assessment-ai-disruption-transformation-2026.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[generative-ai|Generative AI]] is collapsing the long-standing boundaries between learner, test, and assessor — an **epistemic disruption** in what counts as evidence of learning. These systems can be test-takers, test-makers, test-raters, *and* analysts/reporters simultaneously. Rather than merely adding a tool, AI dissolves the field's traditional representational-measurement paradigm. The authors argue [[assessment|assessment]] must transform from static measurement into an **evidence ecosystem** centered on meaning-making, justice, and [[ai-literacy|AI literacy]], led by a "cyborg" assessment professional fluent in both disciplinary assessment expertise and AI.
+> **Synthesis:** Hathcoat and Slotnick (2026) report that [[generative-ai|Generative AI]] is collapsing the long-standing boundaries between learner, test, and assessor — an **epistemic disruption** in what counts as evidence of learning. These systems can be test-takers, test-makers, test-raters, *and* analysts/reporters simultaneously. Rather than merely adding a tool, AI dissolves the field's traditional representational-measurement paradigm. The authors argue [[assessment|assessment]] must transform from static measurement into an **evidence ecosystem** centered on meaning-making, justice, and [[ai-literacy|AI literacy]], led by a "cyborg" assessment professional fluent in both disciplinary assessment expertise and AI.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Bringing Artificial Intelligence Literacy Into Online Education: Machine-Learning Integration Through Geometry in K–12 Teacher Professional Development"
 created: "2026-09-29T20:05:00-04:00"
-updated: "2026-09-29T20:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-05-06"
 doi: "10.19173/irrodl.v27i2.9140"
@@ -24,9 +24,13 @@ ai_assist:
     role: drafting
     date: "2026-09-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study reports an online [[educational-development|professional development]] program that taught [[ai-literacy|AI literacy]] to ten K–12 educators by embedding [[machine-learning|machine learning]] in [[math-education|geometry]] instruction, deliberately without complex software. Working from [[explainable-ai|explainable machine learning]], the authors had participants build an "explainable feature matrix" — a visible table of yes/no features for classifying 2D shapes — so the algorithm could be simulated, decomposed, and inspected rather than accepted as a black box. [[self-efficacy|Self-efficacy]] toward AI use rose from below-moderate to above-moderate on the program's scale, intention to integrate AI in teaching rose alongside it, and negative descriptors in a 30-second word-association task fell from 30% of participants to none. The design is small, [[self-report-measures|self-reported]], and uncontrolled, but it offers a concrete model for [[k-12|K–12]] AI literacy in open and distributed learning contexts where resources and prior knowledge vary.
+> **Synthesis:** Sung (2026) reports an online [[educational-development|professional development]] program that taught [[ai-literacy|AI literacy]] to ten K–12 educators by embedding [[machine-learning|machine learning]] in [[math-education|geometry]] instruction, deliberately without complex software. Working from [[explainable-ai|explainable machine learning]], the authors had participants build an "explainable feature matrix" — a visible table of yes/no features for classifying 2D shapes — so the algorithm could be simulated, decomposed, and inspected rather than accepted as a black box. [[self-efficacy|Self-efficacy]] toward AI use rose from below-moderate to above-moderate on the program's scale, intention to integrate AI in teaching rose alongside it, and negative descriptors in a 30-second word-association task fell from 30% of participants to none. The design is small, [[self-report-measures|self-reported]], and uncontrolled, but it offers a concrete model for [[k-12|K–12]] AI literacy in open and distributed learning contexts where resources and prior knowledge vary.
 
 ## Key Findings
 

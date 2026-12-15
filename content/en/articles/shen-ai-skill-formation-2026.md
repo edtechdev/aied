@@ -1,7 +1,7 @@
 ---
 title: "How AI Impacts Skill Formation"
 created: "2026-11-11T15:20:00-05:00"
-updated: "2026-11-11T15:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 evidence_context: non_educational
@@ -22,9 +22,13 @@ ai_assist:
     role: drafting
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Shen and Tamkin (2026) randomized 52 professional and freelance developers to learn an unfamiliar asynchronous Python library, Trio, with or without a GPT-4o coding assistant. The AI group scored 17% lower — 4.15 of 27 points — on a quiz covering conceptual understanding, code reading, and debugging, a gap that was statistically reliable, and finished no faster. Screen recordings of every session explain both results: assistance removed the errors that had made the control group reason about the library, while the time it saved went into composing and reading queries. Six recurring [[student-ai-interaction|interaction patterns]] separated sharply, with three that kept the learner cognitively engaged scoring 65–86% and three that handed the work to the model scoring 24–39%.
+> **Synthesis:** Shen and Tamkin (2026) randomized 52 professional and freelance developers to learn an unfamiliar asynchronous Python library, Trio, with or without a GPT-4o coding assistant. The AI group scored 17% lower — 4.15 of 27 points — on a quiz covering conceptual understanding, code reading, and debugging, a gap that was statistically reliable, and finished no faster. Screen recordings of every session explain both results: assistance removed the errors that had made the control group reason about the library, while the time it saved went into composing and reading queries. Six recurring [[student-ai-interaction|interaction patterns]] separated sharply, with three that kept the learner cognitively engaged scoring 65–86% and three that handed the work to the model scoring much lower.
 
 ## Key Findings
 

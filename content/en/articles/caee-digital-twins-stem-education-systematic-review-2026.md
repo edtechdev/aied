@@ -2,7 +2,7 @@
 title: "Digital Twins in STEM Education: A Systematic Review"
 doi: "10.1002/cae.70280"
 created: "2026-10-04T16:10:00-04:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/caee-digital-twins-stem-education-systematic-review-2026.md']
 confidence: medium
@@ -24,20 +24,25 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A PRISMA-based [[meta-analysis-systematic-review|systematic review]] screens 329 records from five databases and lands on just 11 primary studies of Digital Twins in STEM [[higher-ed|higher education]], all published between 2020 and 2025. The architecture picture is fragmented: three-layer models dominate at 36.4% and five-layer models at 27.3%, with CPS and ECPS frameworks at another 36.4%, while 63.6% of implementations run bidirectional data flow. Technically the field converges on cheap, open tooling — Arduino at 63.6%, Unity3D at 54.5%, MQTT at 45.5% — but pedagogically the evidence is thin. Six studies report academic-performance gains and five report [[motivation|motivation]] and engagement gains, yet only three (27.3%) reach statistical significance. The authors frame this as a technical–[[pedagogy|pedagogical]] gap: 100% of studies proved a working prototype, but far fewer tested learning rigorously. Persistent [[usability-research|usability]] problems — development complexity (72.7%), reduced social interaction (54.5%) and absent longitudinal data (81.8%) — keep [[engineering-education|engineering]] classrooms from adopting DTs at scale.
+> **Synthesis:** Pelayo-González et al. (2026) report that a PRISMA-based [[meta-analysis-systematic-review|systematic review]] screens 329 records from five databases and lands on just 11 primary studies of Digital Twins in STEM [[higher-ed|higher education]], all published between 2020 and 2025. The architecture picture is fragmented: three-layer and five-layer models dominate, with cyber–physical frameworks common, while most implementations run bidirectional data flow. Technically the field converges on cheap, open tooling — Arduino, Unity3D, and MQTT — but pedagogically the evidence is thin. Several studies report academic-performance gains and several report [[motivation|motivation]] and engagement gains, yet only a minority reach statistical significance. The authors frame this as a technical–[[pedagogy|pedagogical]] gap: every study proved a working prototype, but far fewer tested learning rigorously. Persistent [[usability-research|usability]] problems — development complexity, reduced social interaction, and absent longitudinal data — keep [[engineering-education|engineering]] classrooms from adopting DTs at scale.
 
 ## Key Findings
 
-1. Of 329 records identified across five databases, 10 duplicates were removed, 24 studies met all five inclusion criteria, and 11 primary studies were synthesized after exclusion screening.
-2. Three-layer architectures were the most common model (4 of 11 studies, 36.4%), followed by five-layer frameworks (3 of 11, 27.3%); four studies (36.4%) framed their work as CPS or ECPS.
-3. Bidirectional data flow appeared in 7 of 11 implementations (63.6%). MQTT was the leading IoT protocol (5 studies, 45.5%), serial communication appeared in 6 (54.5%), and Arduino (63.6%) and Unity3D (54.5%) led the hardware and 3D tooling.
-4. Six studies (54.5%) reported academic-performance gains and five (45.5%) reported motivation or engagement gains, but only three studies (27.3%) confirmed the gain with a formal significance test.
-5. Among the studies that tested gains, Baranov et al. found a 15.2% increase in [[summative-assessment|final exam]] scores, a substantial effect, Hu a 23.7% pre-to-post knowledge gain, and Lin et al. a similarly large advantage in physics scores.
-6. Reported usability challenges concentrated on development complexity (8 studies, 72.7%), reduced social interaction (6 studies, 54.5%), scalability limits of 1–3 concurrent users (5 studies, 45.5%), and perceptible latency above 500 ms (4 studies, 36.4%).
-7. Methodological weaknesses ran through the sample: 8 studies (72.7%) had fewer than 50 participants, 9 (81.8%) used single-term interventions, 5 (45.5%) relied only on Likert self-reports, and 4 (36.4%) had no control group.
+1. Of 329 records identified across five databases, duplicates were removed, a subset met all inclusion criteria, and 11 primary studies were synthesized after exclusion screening.
+2. Three-layer architectures were the most common model, followed by five-layer frameworks; a similar share of studies framed their work as CPS or ECPS.
+3. Bidirectional data flow appeared in most implementations. MQTT was the leading IoT protocol, serial communication was common, and Arduino and Unity3D led the hardware and 3D tooling.
+4. Several studies reported academic-performance gains and several reported motivation or engagement gains, but only a minority confirmed the gain with a formal significance test.
+5. Among the studies that tested gains, Baranov et al. found a substantial increase in [[summative-assessment|final exam]] scores, Hu a large pre-to-post knowledge gain, and Lin et al. a similarly large advantage in physics scores.
+6. Reported usability challenges concentrated on development complexity, reduced social interaction, scalability limits of a few concurrent users, and perceptible latency.
+7. Methodological weaknesses ran through the sample: most studies had small participant counts, most used single-term interventions, many relied only on Likert self-reports, and some had no control group.
+
 
 ## How the review selected its evidence
 

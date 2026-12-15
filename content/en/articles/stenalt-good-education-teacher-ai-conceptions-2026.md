@@ -2,7 +2,7 @@
 title: "Understanding what good education is: a phenomenographic investigation of university teachers' understandings of AI"
 doi: "10.1080/13562517.2026.2722337"
 created: "2026-08-25T07:58:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, curriculum-design, teacher-role, teacher-ai-competency]
 pedagogy: [learning-theories, pedagogy]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/stenalt-good-education-teacher-ai-conceptions-2026.md']
 confidence: high
 methods: [qualitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Understanding what good education is** — a phenomenographic study interviewing 16 teachers in Danish [[higher-ed|higher education]] to map how they understand and frame AI in teaching and student learning. It identifies **three qualitatively different ways of understanding the relationship between teaching and AI**, **three ways of understanding the relationship between learning and AI**, and **four approaches to designing for student learning experiences around AI** — highlighting the plurality and messiness of educational practice, and the need to attend to **agency and teachers' labor**.
+> **Synthesis:** Stenalt (2026) reports that **Understanding what good education is** — a phenomenographic study interviewing 16 teachers in Danish [[higher-ed|higher education]] to map how they understand and frame AI in teaching and student learning. It identifies **three qualitatively different ways of understanding the relationship between teaching and AI**, **three ways of understanding the relationship between learning and AI**, and **four approaches to designing for student learning experiences around AI** — highlighting the plurality and messiness of educational practice, and the need to attend to **agency and teachers' labor**.
 
 Stenalt (2026) shifts focus from students and tools to **teachers' conceptions** of AI — what teachers believe counts as good education in an AI-integrated context. Rather than prescribing how AI should be used, it surfaces the variation in how educators themselves conceptualize AI's role, which shapes how they design AI into learning experiences.
 

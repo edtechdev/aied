@@ -1,7 +1,7 @@
 ---
 title: When AI Does the Work, What Is Learning For? Post-Instrumental Learning and the Risk of Capacity Dissolution
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-20T03:43:02-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [learning-theories]
@@ -10,9 +10,14 @@ research_method: [theoretical analysis]
 audience: [instructors, researchers]
 sources: ['raw/papers/2607.28041.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Argues that as AI systems become capable of producing the artifacts through which institutions recognize competence, existing ethical frameworks centered on AI failures become insufficient. Develops the concept of "post-instrumental learning" and warns that each technical improvement appears to weaken the case for human learning itself, risking "capacity dissolution."
+> **Synthesis:** Yao (2026) argues that as AI systems become capable of producing the artifacts through which institutions recognize competence, existing ethical frameworks centered on AI failures become insufficient. Develops the concept of "post-instrumental learning" and warns that each technical improvement appears to weaken the case for human learning itself, risking "capacity dissolution."
 
 ## Key Findings
 

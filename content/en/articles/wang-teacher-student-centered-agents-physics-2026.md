@@ -2,7 +2,7 @@
 title: "Comparing teacher-centered and student-centered agents based on prompt engineering: Effects on learning performance, cognitive load, flow experience, and empathy perception in physics learning"
 doi: "10.1103/9t5b-twsb"
 created: "2026-09-11T00:40:00-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [motivation, student-ai-interaction, student-engagement]
 technology: [affective-computing, generative-ai, intelligent-tutoring, llm, pedagogical-agent, prompt-engineering]
@@ -13,9 +13,14 @@ audience: [learners, instructors, researchers]
 level: [secondary]
 sources: ['raw/papers/wang-teacher-student-centered-agents-physics-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Teacher-centered versus student-centered LLM agents in physics learning** — Wang et al. (2026) build two prompt-engineered agents on the Coze platform (both powered by DeepSeek R1 at temperature 0.3) and compare them in a two-question conceptual physics task. The **teacher-centered agent** answers as an authoritative expert working from a bounded textbook knowledge source; the **student-centered agent** is configured as an empathic [[teacher-role|teacher]] with [[pedagogy|pedagogical]] content knowledge, diagnosing [[misconceptions|misconceptions]], explaining from the student's perspective, and closing each round by checking comprehension. The student-centered condition produced higher post-test scores (9.67 vs. 7.93), lower extraneous [[cognitive-offloading|cognitive load]] (8.33 vs. 10.76) and higher germane load (14.27 vs. 12.62), stronger flow experience (43.73 vs. 37.97), and higher empathy perception (21.27 vs. 18.24) — evidence that **agent role design, not just model capability, shapes learning and affect** in AI-supported [[science-education|science learning]].
+> **Synthesis:** **Teacher-centered versus student-centered LLM agents in physics learning** — Wang et al. (2026) build two prompt-engineered agents on the Coze platform (both powered by DeepSeek R1 at temperature 0.3) and compare them in a two-question conceptual physics task. The **teacher-centered agent** answers as an authoritative expert working from a bounded textbook knowledge source; the **student-centered agent** is configured as an empathic [[teacher-role|teacher]] with [[pedagogy|pedagogical]] content knowledge, diagnosing [[misconceptions|misconceptions]], explaining from the student's perspective, and closing each round by checking comprehension. The student-centered condition produced higher post-test scores (9.67 vs. 7.93) and higher germane load, stronger flow experience, and higher empathy perception, along with lower extraneous [[cognitive-offloading|cognitive load]] — evidence that **agent role design, not just model capability, shapes learning and affect** in AI-supported [[science-education|science learning]].
 
 ## Overview
 

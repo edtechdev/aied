@@ -2,7 +2,7 @@
 title: Making machine learning findings accessible to teachers in blended classrooms
 doi: "10.1016/j.ijaied.2026.100001"
 created: "2026-09-03T13:38:51-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 pedagogy: [online-teaching-and-learning, self-regulated-learning]
@@ -14,9 +14,14 @@ confidence: high
 level: [higher ed]
 page_kind: [evaluation]
 methods: [mixed-methods-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Making [[machine-learning|machine learning]] findings accessible to teachers in blended classrooms.** Using a teacher-centered, mixed-method approach, this study designs, evaluates, and instantiates [[visualization|visualizations]] and a [[learning-analytics|learning analytics]] dashboard (DashED) that communicate ML-derived [[self-regulated-learning|self-regulated learning]] profiles to teachers in two [[online-teaching-and-learning|blended learning]] contexts — flipped university classrooms and reflective writing in vocational education. A 100-teacher study examined how visualization literacy shapes interpretation and which visual designs teachers find clear, appealing, and actionable, while interviews with 19 teachers probed concerns, [[trust|trust]], and adoption. Findings reveal that teachers prefer simple, familiar charts (bar plots, pie charts) yet derive richer insights from more complex designs, and that teachers' visualization preferences, concerns, and intended uses differ markedly across learning contexts.
+> **Synthesis:** Mejia-Domenzain et al. (2026) report that **Making [[machine-learning|machine learning]] findings accessible to teachers in blended classrooms.** Using a teacher-centered, mixed-method approach, this study designs, evaluates, and instantiates [[visualization|visualizations]] and a [[learning-analytics|learning analytics]] dashboard (DashED) that communicate ML-derived [[self-regulated-learning|self-regulated learning]] profiles to teachers in two [[online-teaching-and-learning|blended learning]] contexts — flipped university classrooms and reflective writing in vocational education. A 100-teacher study examined how visualization literacy shapes interpretation and which visual designs teachers find clear, appealing, and actionable, while interviews with 19 teachers probed concerns, [[trust|trust]], and adoption. Findings reveal that teachers prefer simple, familiar charts (bar plots, pie charts) yet derive richer insights from more complex designs, and that teachers' visualization preferences, concerns, and intended uses differ markedly across learning contexts.
 
 ## Key Findings
 

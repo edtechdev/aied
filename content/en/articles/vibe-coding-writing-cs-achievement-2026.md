@@ -2,7 +2,7 @@
 title: Computer Science Achievement and Writing Skills Predict Vibe Coding Proficiency
 doi: "10.1145/3772318.3791666"
 created: "2026-09-08T01:30:00-04:00"
-updated: "2026-09-19T07:12:05-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, computational-thinking]
 technology: [generative-ai, prompt-engineering, vibe-coding]
@@ -14,9 +14,14 @@ audience: [researchers, curriculum designers, instructors, software developers]
 level: [higher ed]
 page_kind: [evaluation]
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** In a preregistered cross-sectional study (N = 100 [[higher-ed|tertiary]] students), both [[writing-education|written-communication proficiency]] and computer-science achievement significantly predicted GUI-oriented "[[vibe-coding|vibe coding]]" performance, with CS achievement remaining a significant predictor after controlling for domain-general cognitive skills — a finding that links prose skill to [[llm|LLM]]-driven development; in a joint model CS achievement contributed roughly twice the unique variance of writing skills, though both added independent predictive value, and prompt quality mediated the link from writing skill to vibe-coding success. Findings speak to tool and [[curriculum-design|curriculum design]] — when to emphasize prompt-writing versus CS fundamentals.
+> **Synthesis:** Thorgeirsson and Weidmann (2026) report that in a preregistered cross-sectional study (N = 100 [[higher-ed|tertiary]] students), both [[writing-education|written-communication proficiency]] and computer-science achievement significantly predicted GUI-oriented "[[vibe-coding|vibe coding]]" performance, with CS achievement remaining a significant predictor after controlling for domain-general cognitive skills — a finding that links prose skill to [[llm|LLM]]-driven development; in a joint model CS achievement contributed roughly twice the unique variance of writing skills, though both added independent predictive value, and prompt quality mediated the link from writing skill to vibe-coding success. Findings speak to tool and [[curriculum-design|curriculum design]] — when to emphasize prompt-writing versus CS fundamentals.
 
 **Relevance to [[ai-education|AI in Education]]:** This study reframes writing as a primary programming skill in the era of LLM-native software creation, connecting directly to [[prompt-engineering|prompt engineering]] research, the construct of [[vibe-coding|vibe coding]], [[cs-education|CS education]] curriculum redesign, and the predictors of who succeeds when AI handles implementation. It provides controlled, preregistered evidence that complements the practice-oriented vibe-coding papers already in this knowledge base.
 

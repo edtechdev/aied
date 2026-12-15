@@ -1,7 +1,7 @@
 ---
 title: "The Illusion of Learning in Generative AI-Assisted Higher Education: Metacognitive Blindness, Performance–Learning Gaps, and Knowledge Retention"
 created: "2026-12-03T06:15:57-05:00"
-updated: "2026-12-03T06:15:57-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.56557/jogress/2026/v20i411447"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-12-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -34,10 +38,10 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **Assisted practice and unassisted exam scores moved in opposite directions.** In a randomized field experiment with approximately 1,000 secondary-school mathematics students, unrestricted [[intelligent-tutoring|AI tutoring]] raised practice performance by 48% and a guided version by 127%, yet the unrestricted group scored 17% worse than controls on the unassisted examination.
+1. **Assisted practice and unassisted exam scores moved in opposite directions.** In a randomized field experiment with secondary-school mathematics students, unrestricted [[intelligent-tutoring|AI tutoring]] raised practice performance sharply, yet the unrestricted group scored 17% worse than controls on the unassisted examination.
 2. **One higher-education trial put the retention cost at 45 days.** Among 120 undergraduates randomized to ChatGPT assistance or conventional study, the assisted group scored 57.5% on the delayed test against 68.5%.
 3. **A second trial found gains that survived a week.** Contractor and Reyes (2026) reported that AI access raised immediate knowledge-test performance by 0.27 SD, with improvements persisting one week later.
-4. **Reflection cut acceptance of bad advice without testing learning.** Ren (2026), with 342 undergraduates on short decision tasks, reduced acceptance of incorrect ChatGPT advice from 62.4% to 39.7% and raised awareness-calibration from 0.41 to 0.59 — a measure of tracked reliance, not of knowledge.
+4. **Reflection cut acceptance of bad advice without testing learning.** Ren (2026), with 342 undergraduates on short decision tasks, cut acceptance of incorrect ChatGPT advice from over sixty percent to under forty, and raised awareness-calibration — a measure of tracked reliance, not of knowledge.
 5. **Essay scores rose while [[transfer-of-learning|transfer]] did not.** In Fan et al. (2025), ChatGPT-supported writing produced larger essay-score improvements, but knowledge gain and transfer did not differ significantly across conditions.
 6. **A designed tutor produced larger [[learning-gains|learning gains]] in less time.** Kestin et al. (2025) found that college students learned more with a pedagogically designed AI tutor than with conventional in-class [[active-learning|active learning]], with higher reported engagement and motivation.
 

@@ -1,7 +1,7 @@
 ---
 title: "Efficiency vs. Effectiveness: Self-Regulated Learning with LLM-Mediated Help-Seeking"
 created: "2026-08-27T06:30:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [help-seeking, self-regulated-learning]
 technology: [llm]
@@ -14,9 +14,14 @@ confidence: high
 audience: [instructors, instructional designers, researchers]
 page_kind: [framework]
 methods: [qualitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Efficiency vs. effectiveness** — a [[qualitative-research|qualitative]] study of 20 [[stem-education|STEM]] university students in Sweden showing that [[llm|LLM]] [[conversational-ai|chatbots]] are woven into a layered, context-dependent [[help-seeking|help-seeking]] ecosystem rather than replacing human support. Students follow a four-stage process — deciding whether help is needed, choosing whom to ask, determining the type of help, and judging the help received — favoring instrumental over executive help-seeking to retain control of [[problem-solving|problem-solving]].
+> **Synthesis:** Viberg and Feldman-Maggor (2026) report that **Efficiency vs. effectiveness** — a [[qualitative-research|qualitative]] study of 20 [[stem-education|STEM]] university students in Sweden showing that [[llm|LLM]] [[conversational-ai|chatbots]] are woven into a layered, context-dependent [[help-seeking|help-seeking]] ecosystem rather than replacing human support. Students follow a four-stage process — deciding whether help is needed, choosing whom to ask, determining the type of help, and judging the help received — favoring instrumental over executive help-seeking to retain control of [[problem-solving|problem-solving]].
 
 ## Key Findings
 

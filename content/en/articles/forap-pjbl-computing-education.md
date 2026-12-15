@@ -1,7 +1,7 @@
 ---
 title: "Adoption-Ready Project-Based Learning for Computing Education: The FORAP Framework and a Multi-Scale Project Portfolio"
 created: "2026-07-14T04:33:04-04:00"
-updated: "2026-09-20T03:45:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 pedagogy: [active-learning, project-based-learning, scaffolding]
@@ -12,9 +12,14 @@ audience: [instructors]
 level: [k 12, higher ed]
 sources: ['raw/papers/2607.11129.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Presents FORAP (Framework for Organizing Reusable and Adaptable [[project-based-learning|Project-Based Learning]] projects) and a [[eportfolio|portfolio]] of 14 adoption-ready PjBL packages for computing education. The framework addresses the gap between PjBL's known benefits and its slow classroom adoption by making projects reusable, adaptable, and scalable across contexts.
+> **Synthesis:** Suleiman et al. (2026) present FORAP (Framework for Organizing Reusable and Adaptable [[project-based-learning|Project-Based Learning]] projects) and a [[eportfolio|portfolio]] of 14 adoption-ready PjBL packages for computing education. The framework addresses the gap between PjBL's known benefits and its slow classroom adoption by making projects reusable, adaptable, and scalable across contexts.
 
 Anchors in [[active-learning|active learning]] and [[active-learning|active learning]] practice for [[k-12]] and [[higher-ed|higher education]], connecting to [[cs-education|CS education]] and [[stem-education|STEM education]] implementation. It complements [[scaffolding|scaffolding]] approaches by providing structures teachers can adopt without rebuilding from scratch, lowering barriers to [[teacher-role|teacher role]] adoption of hands-on computing [[pedagogy|pedagogy]].
 

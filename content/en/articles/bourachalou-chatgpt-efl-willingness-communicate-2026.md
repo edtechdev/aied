@@ -1,7 +1,7 @@
 ---
 title: "An examination of the impacts of ChatGPT-informed language instruction on EFL learners’ willingness to communicate, anxiety, autonomy, and self-regulated language learning"
 created: "2026-11-27T07:55:00-05:00"
-updated: "2026-11-27T07:55:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1007/s44217-026-02481-y"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -43,19 +47,19 @@ verified: [citation, numbers]
 
 ## What the intervention involved
 
-Fifty learners in two intact classes of 25 were recruited by convenience sampling at a language institute in Urmia. They were aged 17 to 22, native speakers of Azeri (31), Kurdish (12) or Persian (7), and had attended general English courses at the institute for two years. The Oxford Placement Test was used to confirm intermediate-level proficiency; in a pilot with 20 similar learners its reliability was α = 0.89.
+Fifty learners in two intact classes of 25 were recruited by convenience sampling at a language institute in Urmia. They were native speakers of Azeri, Kurdish, or Persian, and had attended general English courses at the institute for two years. The Oxford Placement Test was used to confirm intermediate-level proficiency; in a pilot with similar learners its reliability was high.
 
-Four self-report instruments served as pretests and posttests. The willingness to communicate questionnaire had 54 items on a five-point scale (α = 0.85); the foreign language classroom anxiety scale had 33 items on a five-point scale (α = 0.81); the autonomy questionnaire had 11 five-point items (α = 0.84); and the self-regulated [[language-learning|language learning]] scale had 20 four-point items (α = 0.87).
+Four self-report instruments served as pretests and posttests. The willingness to communicate questionnaire and the foreign language classroom anxiety scale each used a five-point scale; the autonomy questionnaire used five-point items; and the self-regulated [[language-learning|language learning]] scale used four-point items. All four showed acceptable internal consistency.
 
-One class was assigned to the experimental group and the other to the control group. The experimental group used the free version of ChatGPT 4.5 on personal smartphones over the institute's Wi-Fi during 16 sessions across eight weeks, two sessions per week. Prompt formulation was taught in the first two sessions, and no external AI tools were permitted. Each session comprised 15 minutes of guided ChatGPT interaction, 20 minutes of collaborative task work, and 10 minutes of reflection and self-assessment. Activities targeted vocabulary strategy development, contextualized vocabulary, thematic exploration and [[personalized-learning|personalized learning]] plans. The control group received the same words with definitions and completed sentence-completion activities.
+One class was assigned to the experimental group and the other to the control group. The experimental group used the free version of ChatGPT on personal smartphones over the institute's Wi-Fi during 16 sessions across eight weeks, two sessions per week. Prompt formulation was taught in the first two sessions, and no external AI tools were permitted. Each session comprised a period of guided ChatGPT interaction, collaborative task work, and reflection and self-assessment. Activities targeted vocabulary strategy development, contextualized vocabulary, thematic exploration and [[personalized-learning|personalized learning]] plans. The control group received the same words with definitions and completed sentence-completion activities.
 
 ## What the comparisons showed
 
-Independent-samples t-tests found no significant pretest differences: willingness to communicate 170.72 (SD 7.44) versus 171.64 (SD 7.90), anxiety 94.04 (SD 5.92) versus 92.48 (SD 6.42), autonomy 28.52 (SD 2.20) versus 29.04 (SD 2.35), and self-regulated learning 50.36 (SD 5.07) versus 51.04 (SD 4.26), with all ps > 0.05. The paper reports the first of these mean differences with a 95% CI of [− 5.28, 3.44].
+Independent-samples t-tests found no significant pretest differences on any of the four measures, with all ps > 0.05. The paper reports the first of these mean differences with a confidence interval that included zero.
 
-At posttest, the experimental group scored 198.56 (SD 6.70) on willingness to communicate versus 169.84 (SD 6.60) in the control group; 49.92 (SD 5.02) versus 86.88 (SD 7.00) on anxiety; 38.80 (SD 3.12) versus 26.96 (SD 2.67) on autonomy; and 71.60 (SD 4.26) versus 48.96 (SD 4.15) on self-regulated learning.
+At posttest, the experimental group scored substantially higher on willingness to communicate, lower on anxiety, and higher on autonomy and self-regulated learning than the control group.
 
-A one-way MANOVA on the four posttest scores gave Wilks' Λ = 0.037, F = 289.57, p < 0.001, partial η² = 0.963. Univariate comparisons were also significant (p < 0.001) for willingness to communicate (F = 235.56, partial η² = 0.831), anxiety (F = 342.72, partial η² = 0.877), autonomy (F = 258.13, partial η² = 0.843) and self-regulated learning (F = 362.05, partial η² = 0.883). The authors chose posttest-only MANOVA because baseline equivalence had been established, while noting that repeated-measures or mixed designs could add perspective.
+A one-way MANOVA on the four posttest scores gave a large multivariate effect. Univariate comparisons were also significant for all four measures, each with a large partial eta-squared value. The authors chose posttest-only MANOVA because baseline equivalence had been established, while noting that repeated-measures or mixed designs could add perspective.
 
 The authors read lower anxiety as a reduction in debilitating classroom anxiety, not the removal of all arousal. They also warn that the unusually large anxiety change may reflect novelty, high expectations and short-term mood sensitivity, and that psychological mechanisms remain theoretical rather than directly measured.
 
@@ -74,4 +78,4 @@ The authors read lower anxiety as a reduction in debilitating classroom anxiety,
 - The note under the published posttest table contains an unfinished instruction asking the authors to replace the control group values with their actual data, which leaves the provenance of those printed values unclear.
 
 ## Citation
-Bourachalou RB, Pouyan A and Ahangaran F (2026) An examination of the impacts of ChatGPT-informed language instruction on EFL learners’ willingness to communicate, anxiety, autonomy, and self-regulated language learning. Discover Education 5:1386. https://doi.org/10.1007/s44217-026-02481-y
+Bourachalou RB, Pouyan A, and Ahangaran F (2026) [An examination of the impacts of ChatGPT-informed language instruction on EFL learners’ willingness to communicate, anxiety, autonomy, and self-regulated language learning](https://doi.org/10.1007/s44217-026-02481-y). Discover Education 5:1386.

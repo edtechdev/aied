@@ -1,7 +1,7 @@
 ---
 title: "Beyond Rephrasing: Book-Level Organization Improves Synthetic Textbook Data for Mid-Training"
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [learning-theories]
 technology: [generative-ai, llm, personalized-learning]
@@ -9,9 +9,14 @@ methods: [benchmark]
 audience: [software developers]
 sources: ['raw/papers/2607.28109.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Studies how organizing synthetic content into coherent book-level documents affects language [[llm-training-and-fine-tuning|model training]], moving beyond local rewriting. Presents a scalable synthesis pipeline that retrieves source material, clusters it into topical units, and plans hierarchical textbook structures. Shows book-level organization significantly outperforms isolated content generation for educational knowledge acquisition in LLMs.
+> **Synthesis:** Tao et al. (2026) report that Studies how organizing synthetic content into coherent book-level documents affects language [[llm-training-and-fine-tuning|model training]], moving beyond local rewriting. Presents a scalable synthesis pipeline that retrieves source material, clusters it into topical units, and plans hierarchical textbook structures. Shows book-level organization significantly outperforms isolated content generation for educational knowledge acquisition in LLMs.
 
 ## Key Findings
 

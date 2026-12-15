@@ -2,7 +2,7 @@
 title: "Learning to Use AI for Learning: Teaching Responsible Use of AI Chatbot to K-12 Students Through an AI Literacy Module"
 doi: "10.1609/aaai.v40i28.36924"
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy]
 technology: [llm, rag, simulation]
@@ -13,9 +13,14 @@ audience: [instructors, learners]
 level: [k 12]
 sources: ['raw/papers/aaai2026-prompting-literacy-k12.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** An [[llm|LLM]]-based interactive module teaches [[k-12]] students [[prompt-engineering|prompting]] literacy through scenario-based deliberate practice with an AI auto-grader providing immediate, detailed feedback. Deployed across 11 secondary classrooms in two iterations, the module improved students' prompting skills (particularly embedding background context) and confidence in using AI for learning. The study also validates an AI-based auto-grader achieving 0.92 average accuracy and identifies True/False + open-ended questions as more effective than MCQs for assessing prompting literacy.
+> **Synthesis:** Xiao et al. (2026) report that an [[llm|LLM]]-based interactive module teaches [[k-12]] students [[prompt-engineering|prompting]] literacy through scenario-based deliberate practice with an AI auto-grader providing immediate, detailed feedback. Deployed across 11 secondary classrooms in two iterations, the module improved students' prompting skills (particularly embedding background context) and confidence in using AI for learning. The study also validates an AI-based auto-grader achieving 0.92 average accuracy and identifies True/False + open-ended questions as more effective than MCQs for assessing prompting literacy.
 
 ## Study Design
 

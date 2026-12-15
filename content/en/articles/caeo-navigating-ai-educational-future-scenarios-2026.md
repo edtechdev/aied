@@ -2,7 +2,7 @@
 title: "Navigating AI's educational future: expert scenarios and implications for teaching and teacher preparation"
 doi: "10.1016/j.caeo.2026.100422"
 created: "2026-10-04T10:39:14-04:00"
-updated: "2026-10-04T10:39:14-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/caeo-navigating-ai-educational-future-scenarios-2026.md']
 confidence: medium
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Twenty educational researchers from 13 countries, convened as Thematic Working Group 5 for UNESCO's EDUsummIT 2025, co-constructed six scenarios imagining AI-enriched schooling in 2030 — primary, secondary, technical and community college, and three higher-education visions. Reflexive thematic analysis of these expert artifacts, carried out with [[generative-ai|GenAI]] models under human interpretive authority, coded 329 references into 12 themes and condensed them into three meta-patterns: the more-human paradox, in which AI saturation intensifies rather than displaces human [[pedagogy|pedagogical]] work; the agency-[[scaffolding|scaffolding]] tension, in which student [[agency|agency]] with AI must be deliberately developed rather than assumed; and contextual variation, in which the meaning of critical AI partnership takes developmentally distinct forms across primary, secondary, technical college, and [[higher-ed|higher education]] contexts. The authors read this as pointing beyond tool training in pre-service [[teacher-education|teacher preparation]] toward three priority areas: developing critical, [[agentic-ai|agentic AI]] partnerships; orchestrating AI-enhanced learning ecosystems; and building trustworthy, [[equity-in-ai-education|equitable]] AI infrastructure.
+> **Synthesis:** Malyn-Smith et al. (2026) report that Twenty educational researchers from 13 countries, convened as Thematic Working Group 5 for UNESCO's EDUsummIT 2025, co-constructed six scenarios imagining AI-enriched schooling in 2030 — primary, secondary, technical and community college, and three higher-education visions. Reflexive thematic analysis of these expert artifacts, carried out with [[generative-ai|GenAI]] models under human interpretive authority, coded 329 references into 12 themes and condensed them into three meta-patterns: the more-human paradox, in which AI saturation intensifies rather than displaces human [[pedagogy|pedagogical]] work; the agency-[[scaffolding|scaffolding]] tension, in which student [[agency|agency]] with AI must be deliberately developed rather than assumed; and contextual variation, in which the meaning of critical AI partnership takes developmentally distinct forms across primary, secondary, technical college, and [[higher-ed|higher education]] contexts. The authors read this as pointing beyond tool training in pre-service [[teacher-education|teacher preparation]] toward three priority areas: developing critical, [[agentic-ai|agentic AI]] partnerships; orchestrating AI-enhanced learning ecosystems; and building trustworthy, [[equity-in-ai-education|equitable]] AI infrastructure.
 
 ## Key Findings
 

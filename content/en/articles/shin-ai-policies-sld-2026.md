@@ -2,7 +2,7 @@
 title: "Addressing the void of AI policies in education for students with specific learning disabilities"
 doi: "10.1177/07319487251412879"
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 ethics: [accessibility, equity-in-ai-education, inclusive-learning]
 research_method: [delphi]
@@ -12,9 +12,14 @@ confidence: high
 audience: [policymakers, administrators, faculty developers]
 methods: [mixed-methods-research]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Shin et al. (2026) identify the current state of [[educational-policy-ai|AI policies]] in U.S. education for students with specific learning disabilities (SLD) and propose actionable policy recommendations. Combining [[llm|LLM]]-based topic modeling (structural topic modeling + Sentence-BERT embeddings) with two rounds of Delphi surveys of 17 experts, they analyze 12 U.S. AI-in-education policy documents (2015–2025) — finding that only 2 of 12 specifically address learning disabilities and that 18 policy topics present in other-disability or general AI policy (risk assessment, data protection, [[legal-issues-and-risks|legal risk]] management, ethical guidelines, higher-education AI) are missing from SLD policy. The study produces 36 validated policy items across five themes — inclusive and [[personalized-learning|personalized learning]], ethics/[[equity-in-ai-education|equity]]/inclusion, student empowerment and AI literacy, assessment and [[research-methods-aied|research]], and educator preparation — with **student empowerment and AI literacy** ranked the most essential by experts. Grounded in the U.S. Assistive Technology Act (2004) and IDEA (2004), the paper frames AI as both assistive technology and a source of FAPE-related, privacy, equity, and accessibility risks, calling for AI policies that are evidence-based, [[accessibility|accessible]], and inclusive of [[neurodiversity|neurodiverse]] and [[multilingual-learning|multilingual]] learners.
+> **Synthesis:** Shin et al. (2026) identify the current state of [[educational-policy-ai|AI policies]] in U.S. education for students with specific learning disabilities (SLD) and propose actionable policy recommendations. Combining [[llm|LLM]]-based topic modeling (structural topic modeling + Sentence-BERT embeddings) with two rounds of Delphi surveys of experts, they analyze U.S. AI-in-education policy documents from the past decade — finding that only a small minority specifically address learning disabilities and that numerous policy topics present in other-disability or general AI policy (risk assessment, data protection, [[legal-issues-and-risks|legal risk]] management, ethical guidelines, higher-education AI) are missing from SLD policy. The study produces validated policy items across five themes — inclusive and [[personalized-learning|personalized learning]], ethics/[[equity-in-ai-education|equity]]/inclusion, student empowerment and AI literacy, assessment and [[research-methods-aied|research]], and educator preparation — with **student empowerment and AI literacy** ranked the most essential by experts. Grounded in the U.S. Assistive Technology Act and IDEA, the paper frames AI as both assistive technology and a source of FAPE-related, privacy, equity, and accessibility risks, calling for AI policies that are evidence-based, [[accessibility|accessible]], and inclusive of [[neurodiversity|neurodiverse]] and [[multilingual-learning|multilingual]] learners.
 
 ## Core Finding
 

@@ -1,7 +1,7 @@
 ---
 title: "Evaluating Interactivity: Toward Automated Assessment of AI-Generated Explorable Explanations"
 created: "2026-07-03T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,9 +13,14 @@ level: [higher ed, k 12]
 sources: ['raw/papers/2606.31012.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** While [[llm|LLM]]s now enable rapid generation of learning materials like [[generative-ai|generative AI]], evaluating the [[pedagogy|pedagogical]] quality of these materials remains an open challenge. This paper proposes an [[automated-assessment|automated assessment]] framework for evaluating interactivity in AI-generated explorable explanations — dynamic, learner-driven content that students can manipulate to discover concepts. The framework addresses the gap between content generation speed and quality assurance, providing metrics for [[formative-assessment|formative assessment]] of learning designs. This connects to [[learning-analytics|learning analytics]] approaches for understanding how students engage with AI-produced educational content in [[higher-ed|higher education]] settings.
+> **Synthesis:** Wang et al. (2026) report that while [[llm|LLM]]s now enable rapid generation of learning materials like [[generative-ai|generative AI]], evaluating the [[pedagogy|pedagogical]] quality of these materials remains an open challenge. This paper proposes an [[automated-assessment|automated assessment]] framework for evaluating interactivity in AI-generated explorable explanations — dynamic, learner-driven content that students can manipulate to discover concepts. The framework addresses the gap between content generation speed and quality assurance, providing metrics for [[formative-assessment|formative assessment]] of learning designs. This connects to [[learning-analytics|learning analytics]] approaches for understanding how students engage with AI-produced educational content in [[higher-ed|higher education]] settings.
 
 ## Key Findings
 

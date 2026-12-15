@@ -2,7 +2,7 @@
 title: "Integrating LLM with consortium blockchain for personalized and verifiable online education in higher education"
 doi: "10.1186/s41239-026-00618-5"
 created: "2026-08-23T14:00:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [online-teaching-and-learning]
 technology: [llm, personalized-learning]
@@ -15,9 +15,14 @@ page_kind: [framework]
 level: [higher ed]
 sources: ['raw/papers/xiao-llm-consortium-blockchain-education-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This technical paper proposes a framework that pairs [[llm|LLM]]-powered intelligent services with a permissioned consortium blockchain to deliver [[personalized-learning|personalized]] and verifiable [[online-teaching-and-learning|online education]] in [[higher-ed|higher education]]. The LLM provides the intelligent interface (conversational tutoring, dynamic content generation, [[automated-assessment|automated assessment]]), while the blockchain acts as a secure, tamper-proof ledger that immutably records learning data, academic credentials, and AI outputs. This design mitigates LLM [[hallucination-risk|hallucinations]] and output inconsistency by creating an auditable trail that enables accountability for AI-caused deficiencies. The authors implemented a Hyperledger Fabric prototype with 4 peer nodes, evaluated six LLMs on the RiceChem [[benchmark|benchmark]], and illustrated applications in decentralized degree programs and continuous skill certification.
+> **Synthesis:** Xiao et al. (2026) propose a framework that pairs [[llm|LLM]]-powered intelligent services with a permissioned consortium blockchain to deliver [[personalized-learning|personalized]] and verifiable [[online-teaching-and-learning|online education]] in [[higher-ed|higher education]]. The LLM provides the intelligent interface (conversational tutoring, dynamic content generation, [[automated-assessment|automated assessment]]), while the blockchain acts as a secure, tamper-proof ledger that immutably records learning data, academic credentials, and AI outputs. This design mitigates LLM [[hallucination-risk|hallucinations]] and output inconsistency by creating an auditable trail that enables accountability for AI-caused deficiencies. The authors implemented a Hyperledger Fabric prototype with 4 peer nodes, evaluated six LLMs on the RiceChem [[benchmark|benchmark]], and illustrated applications in decentralized degree programs and continuous skill certification.
 
 ## Core Finding
 

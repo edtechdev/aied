@@ -1,7 +1,7 @@
 ---
 title: "Balancing scaffolding and agency: how AI story suggestions shape children’s writing processes and narrative development"
 created: "2026-11-30T07:15:11-05:00"
-updated: "2026-11-30T07:15:11-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Han, A.", "Huang, J.", "Cai, Z.", "Han, S.", "Peppler, K."]
 published: "2026"
@@ -30,9 +30,13 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Han and colleagues ran two four-day story-writing workshops with 19 [[multilingual-learning|multilingual]] children aged 8–14 at a community center, giving one cohort a platform that returned five [[generative-ai|AI story suggestions]] on request and the other the same platform with fixed prompts and no generated content. Children with the generative version spent more of their composing time planning (49.9% against 39.8%) and wrote more lexically diverse stories (69.40 against 59.22) but less coherent ones, with referential cohesion of 24.50 against 51.67 and narrativity of 55.00 against 70.22. Condition was tied to cohort rather than assigned at random, so the trade-off is a hypothesis about [[scaffolding]], not an effect estimate, and the study's real contribution is locating it in the planning stage.
+> **Synthesis:** Han and colleagues ran two four-day story-writing workshops with 19 [[multilingual-learning|multilingual]] children at a community center, giving one cohort a platform that returned five [[generative-ai|AI story suggestions]] on request and the other the same platform with fixed prompts and no generated content. Children with the generative version spent more of their composing time planning (49.9% against 39.8%) and wrote more lexically diverse stories (69.40 against 59.22) but less coherent ones, with lower referential cohesion and narrativity. Condition was tied to cohort rather than assigned at random, so the trade-off is a hypothesis about [[scaffolding]], not an effect estimate, and the study's real contribution is locating it in the planning stage.
 
 Children's narrative writing is a [[sociocultural-learning|sociocultural practice]] before it is a scored product: the story is where a child tries out voice, perspective and narrative control. Generative writing tools now intervene at exactly the moment that voice forms, offering characters, settings and plot turns before the child has had to invent them, and the design question is whether a suggestion extends the composing process or replaces the part of it that develops the writer. Han and colleagues built two versions of one platform to separate those possibilities, and measured the writing process rather than only the finished story.
 

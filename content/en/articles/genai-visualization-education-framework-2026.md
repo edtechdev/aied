@@ -1,7 +1,7 @@
 ---
 title: "Constructing Meaning, Not Just Charts: A Cognitive–Instructional Framework for Generative AI Usage in Visualisation Education"
 created: "2026-10-13T09:08:48-04:00"
-updated: "2026-10-13T09:08:48-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/genai-visualization-education-framework-2026.md']
 confidence: medium
@@ -18,10 +18,14 @@ ai_assist:
     role: drafting
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Learning to build a data [[visualization|visualization]] is now an educational goal in its own right, but [[generative-ai|generative AI]] lets learners produce a polished chart or infographic from a natural-language prompt without doing the analytic and encoding work that makes the artifact educational. This conceptual paper names that gap the process–output divide and reframes infographics and data visualizations as cognitive–instructional systems whose value lies in their construction — a process the authors run across three interlinked functions (thinking, learning, communication) and cross with five learner-centered design layers. Its evidence base is two systematic reviews conducted by the author team, one on information design and [[learning-sciences|the learning sciences]] and one on generative AI in visualization education; the second yields a classification of AI systems by [[pedagogy|pedagogical]] orientation, in which systems that engage learners in reasoning — [[scaffolding|scaffolded interaction]] rather than output generation — have stronger evidence of comprehension and [[self-regulated-learning|self-regulation]] gains. An agency principle, operationalized as transparency, invitation, and fading, distinguishes tools that scaffold the learner's cognitive work from those that substitute for it, and the authors argue that preserving the learner's reasoning is a matter of [[agency|agency]] and dignity, not only instructional efficiency.
+> **Synthesis:** Purohit and Kumawat (2026) report that Learning to build a data [[visualization|visualization]] is now an educational goal in its own right, but [[generative-ai|generative AI]] lets learners produce a polished chart or infographic from a natural-language prompt without doing the analytic and encoding work that makes the artifact educational. This conceptual paper names that gap the process–output divide and reframes infographics and data visualizations as cognitive–instructional systems whose value lies in their construction — a process the authors run across three interlinked functions (thinking, learning, communication) and cross with five learner-centered design layers. Its evidence base is two systematic reviews conducted by the author team, one on information design and [[learning-sciences|the learning sciences]] and one on generative AI in visualization education; the second yields a classification of AI systems by [[pedagogy|pedagogical]] orientation, in which systems that engage learners in reasoning — [[scaffolding|scaffolded interaction]] rather than output generation — have stronger evidence of comprehension and [[self-regulated-learning|self-regulation]] gains. An agency principle, operationalized as transparency, invitation, and fading, distinguishes tools that scaffold the learner's cognitive work from those that substitute for it, and the authors argue that preserving the learner's reasoning is a matter of [[agency|agency]] and dignity, not only instructional efficiency.
 
 ## Key Findings
 

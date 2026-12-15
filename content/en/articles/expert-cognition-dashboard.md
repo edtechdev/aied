@@ -1,7 +1,7 @@
 ---
 title: "Expert Cognition Dashboard: From Learning Analytics to Cognition Intelligence in AI-Driven Education"
 created: "2026-05-22T04:33:04-04:00"
-updated: "2026-09-17T02:26:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 pedagogy: [scaffolding]
@@ -11,9 +11,14 @@ audience: [learners, instructors, software developers]
 sources: ['raw/papers/2605.17263.md']
 confidence: medium
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Current AI-driven educational systems primarily rely on behavioral analytics and performance metrics, lacking the ability to model expert cognition used to interpret learner development and identify [[misconceptions|misconceptions]]. This paper introduces the Expert Cognition Dashboard (ECD), a cognition-centered reporting infrastructure for AI Twin-driven education systems.
+> **Synthesis:** Yuan (2026) reports that Current AI-driven educational systems primarily rely on behavioral analytics and performance metrics, lacking the ability to model expert cognition used to interpret learner development and identify [[misconceptions|misconceptions]]. This paper introduces the Expert Cognition Dashboard (ECD), a cognition-centered reporting infrastructure for AI Twin-driven education systems.
 
 ## Key Findings
 

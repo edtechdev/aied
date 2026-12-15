@@ -1,7 +1,7 @@
 ---
 title: "AI teaching assistants in online discussion forums and peer-supported self-regulated learning"
 created: "2026-10-29T19:15:52-04:00"
-updated: "2026-10-29T19:15:52-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Davis, R. L.", "Liu, X.", "Pankiewicz, M.", "Kissmehl, A.", "Engwall, O.", "Baker, R. S.", "Viberg, O."]
 published: "2026"
@@ -26,9 +26,13 @@ ai_assist:
     role: drafting
     date: "2026-10-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> An [[intelligent-tutoring|AI teaching assistant]] that answers fast does not just answer: it changes who else speaks. Across four graduate courses and 28,123 coded forum sentences, an AI TA was the first responder in 97% of student-started assignment threads and replied in a median of 0.92 minutes against 490 minutes for peers, and students in AI-supported courses wrote fewer reply posts while starting threads at the same rate. Peer repliers carried roughly 70% of the [[self-regulated-learning|self-regulatory]] language in their sentences against 27% for thread starters, so as their share of follow-up posts fell from 91% to 45% across a semester, aggregate regulatory language fell with it. The same responsiveness that makes an AI TA attractive appears to displace the peer dialogue through which co-regulation happens.
+> **Synthesis:** Davis, Liu, Pankiewicz, Kissmehl, Engwall, Baker, and Viberg (2026) show that an [[intelligent-tutoring|AI teaching assistant]] that answers fast does not just answer: it changes who else speaks. Across four graduate courses and 28,123 coded forum sentences, an AI TA was the first responder in 97% of student-started assignment threads and replied within minutes where peers took hours, and students in AI-supported courses wrote fewer reply posts while starting threads at the same rate. Peer repliers carried roughly 70% of the [[self-regulated-learning|self-regulatory]] language in their sentences against 27% for thread starters, so as their share of follow-up posts fell from 91% to 45% across a semester, aggregate regulatory language fell with it. The same responsiveness that makes an AI TA attractive appears to displace the peer dialogue through which co-regulation happens.
 
 ## Key Findings
 

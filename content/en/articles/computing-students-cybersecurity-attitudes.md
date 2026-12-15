@@ -1,7 +1,7 @@
 ---
 title: "Confident yet Concerned: Inconsistencies in Computing Students' Attitudes on Cybersecurity"
 created: "2026-06-18T04:33:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [student-engagement]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2606.18541.md']
 confidence: medium
 discipline: [cs education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study examines inconsistencies in [[cs-education|computing students']] attitudes toward cybersecurity: students report confidence in their cybersecurity knowledge but do not always translate this into safe practices. Because today's young adults are the most immersed in technology — yet also report feelings of powerlessness in managing online [[privacy|privacy]] across platforms and are particularly susceptible to phishing — the paper argues educational interventions are needed to close the gap between confidence and behavior.
+> **Synthesis:** Adama et al. (2026) examine inconsistencies in [[cs-education|computing students']] attitudes toward cybersecurity: students report confidence in their cybersecurity knowledge but do not always translate this into safe practices. Because today's young adults are the most immersed in technology — yet also report feelings of powerlessness in managing online [[privacy|privacy]] across platforms and are particularly susceptible to phishing — the paper argues educational interventions are needed to close the gap between confidence and behavior.
 
 Computing students show inconsistencies between confidence in cybersecurity knowledge and actual safe practices; educational interventions are needed to close the gap. Today's young adults are the most immersed in technology, leading in feelings of powerlessness in managing online privacy across many platforms, and particularly susceptible to phishing attacks. This raises questions about their general, wide-ranging attitudes toward and management of cybersecurity, motivating educational interventions that connect [[student-experience|student attitudes]] to actual practice in [[higher-ed|higher education]].
 

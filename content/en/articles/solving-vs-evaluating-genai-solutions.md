@@ -1,7 +1,7 @@
 ---
 title: Is Solving Better Than Evaluating GenAI Solutions?
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-20T03:43:02-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai]
 research_method: [experiment]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.27586.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Randomized A/B crossover study (N=220) in a junior-level algorithms course comparing solution evaluation/critique tasks against traditional solution generation. Finds that evaluation-centered tasks produce comparable [[learning-gains|learning outcomes]] with a localized homework advantage that does not transfer to [[summative-assessment|summative]] performance, suggesting evaluation tasks are a viable [[pedagogy|pedagogical]] response to the availability of [[generative-ai|GenAI]] code generation tools.
+> **Synthesis:** Dickey et al. (2026) report that Randomized A/B crossover study (N=220) in a junior-level algorithms course comparing solution evaluation/critique tasks against traditional solution generation. Finds that evaluation-centered tasks produce comparable [[learning-gains|learning outcomes]] with a localized homework advantage that does not transfer to [[summative-assessment|summative]] performance, suggesting evaluation tasks are a viable [[pedagogy|pedagogical]] response to the availability of [[generative-ai|GenAI]] code generation tools.
 
 ## Key Findings
 

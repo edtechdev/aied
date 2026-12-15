@@ -1,7 +1,7 @@
 ---
 title: "After the assistant leaves: Cognitive washout dynamics and the reversibility of AI-induced skill decay"
 created: "2026-09-08T09:07:05-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [metacognition, self-regulated-learning, transfer-of-learning]
@@ -12,6 +12,11 @@ level: [higher ed, adult learning]
 confidence: medium
 page_kind: [framework]
 sources: ['raw/papers/cognitive-washout-ai-skill-decay-2026.md']
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** This framework/protocol paper (Yajee, EdArXiv 2026) names the field's biggest unmeasured question: what happens *after* a [[generative-ai|generative-AI]] assistant is withdrawn for days or weeks. Research has established that [[cognitive-offloading|offloading]] during use raises assisted performance, lowers effort, and — in recent randomized trials — leaves people worse at the same task unaided even after minutes of help. Almost nothing is known about the post-withdrawal interval. The paper coins **cognitive washout** for this phase and formalizes a **Washout Curve Model** with estimable parameters (recovery time constant, recovery completeness, residual growth, a hysteresis index comparing relearning to original effort), four [[qualitative-research|qualitative]] outcomes (elastic rebound, partial plateau, latent scaffold, over-recovery), six falsifiable predictions, and a preregistrable three-arm, three-domain, twenty-two-week longitudinal protocol. It argues withdrawal dynamics deserve the same methodological standing that adoption effects already hold — because reversibility determines severity, and because [[transfer-of-learning|withdrawal]] happens constantly through exams, outages, and license reviews whether or not science measures it.
@@ -47,7 +52,7 @@ From these it derives six falsifiable predictions about when each outcome should
 
 ## Contribution to the knowledge base
 
-Where most offloading research captures the *moment* of AI use, this paper formalizes the *aftermath* — the reversibility question that current [[cognitive-offloading|offloading]] findings (including the "coach vs. crutch" boundary and the distinction between [[layer-sensitive-cognitive-offloading-writing-2026|substitutive and duplicative offloading]]) imply but do not yet measure. It is a theory/protocol contribution (no new data), valuable for turning the field's accumulated evidence on [[cognitive-offloading|over-reliance]] into a testable longitudinal research agenda on skill retention and decay.
+Where most offloading research captures the *moment* of AI use, this paper formalizes the *aftermath* — the reversibility question that current [[cognitive-offloading|offloading]] findings (including the "coach vs. crutch" boundary and the distinction between [[layer-sensitive-cognitive-offloading-writing-2026|substitutive and duplicative offloading]]) imply but do not yet measure. It is a theory/protocol contribution (no new data), valuable for turning the field's accumulated evidence on [[cognitive-offloading|over-reliance]] into a testable longitudinal research agenda on [[deskilling|skill decay]].
 
 ## What this means for practice
 
@@ -66,4 +71,4 @@ Where most offloading research captures the *moment* of AI use, this paper forma
 
 ## Citation
 
-Yajee, R. (2026). [*After the assistant leaves: Cognitive washout dynamics and the reversibility of AI-induced [[deskilling|skill decay]]*](https://osf.io/preprints/edarxiv/64qz7_v1/). *EdArXiv preprint*.
+Yajee, R. (2026). [*After the assistant leaves: Cognitive washout dynamics and the reversibility of AI-induced skill decay*](https://osf.io/preprints/edarxiv/64qz7_v1/). *EdArXiv preprint*.

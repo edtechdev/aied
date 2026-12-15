@@ -1,7 +1,7 @@
 ---
 title: "Three Pathways of Student-AI Interaction: Constraint-First Design for Higher-Order Thinking"
 created: "2026-10-02T11:30:00-04:00"
-updated: "2026-10-02T11:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/three-pathways-student-ai-interaction-2026.md']
 confidence: high
@@ -21,20 +21,25 @@ ai_assist:
     role: drafting
     date: "2026-10-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Zahra (2026) introduces the Three Paths of Student-AI Interaction, a typology distinguishing Passive Review, Direct Question, and Strategic Dialogue as qualitatively distinct modes of [[student-ai-interaction|student-ai interaction]], alongside the Next Level Teaching Blueprint (NLTB), a three-stage design intended to make Strategic Dialogue the structural default. A [[qualitative-research|qualitative content analysis]] of 50 randomly sampled student-AI interaction messages from an undergraduate [[research-methods-aied|research methods]] course classified 46% as Path 1, 18% as Path 2, and 36% as Path 3, with 68% path-level agreement (κ = .48) between two human coders and 80% agreement on Path 3. A second, descriptively examined dataset of 57 messages from a [[reflection|reflection]]-structured assignment was predominantly Path 3, which the author reads as preliminary evidence that instructional framing shifts which path students take. The paper argues that [[generative-ai|AI use]] is too coarse a category to guide teaching, and that what students do with the tool — not whether they use it — determines the [[critical-thinking|higher-order thinking]] they practice.
+> **Synthesis:** Zahra (2026) introduces the Three Paths of Student-AI Interaction, a typology distinguishing Passive Review, Direct Question, and Strategic Dialogue as qualitatively distinct modes of [[student-ai-interaction|student-ai interaction]], alongside the Next Level Teaching Blueprint (NLTB), a three-stage design intended to make Strategic Dialogue the structural default. A [[qualitative-research|qualitative content analysis]] of randomly sampled student-AI interaction messages from an undergraduate [[research-methods-aied|research methods]] course classified roughly half as Path 1, under a fifth as Path 2, and about a third as Path 3, with moderate path-level agreement between two human coders. A second, descriptively examined dataset from a [[reflection|reflection]]-structured assignment was predominantly Path 3, which the author reads as preliminary evidence that instructional framing shifts which path students take. The paper argues that [[generative-ai|AI use]] is too coarse a category to guide teaching, and that what students do with the tool — not whether they use it — determines the [[critical-thinking|higher-order thinking]] they practice.
 
 ## Key Findings
 
-1. Under the lead coder's final classifications, Path 1 (Passive Review) accounted for 46% of coded exchanges, Path 2 (Direct Question) for 18%, and Path 3 (Strategic Dialogue) for 36%.
-2. A three-coder majority vote (lead coder, research assistant, and GPT-5) produced a nearly identical distribution of 48% Path 1, 16% Path 2, and 36% Path 3.
-3. Two human coders reached 68% path-level agreement (κ = .48), with Path 2 involved in 11 of the 16 discrepancies and 80% agreement on Path 3 identification.
-4. Paths 1 and 2 together accounted for 64% of the primary sample, consistent with the typology's prediction that Strategic Dialogue is not students' default mode of [[student-engagement|engagement]].
-5. A second dataset of 57 messages from 10 students on a reflection-structured assignment was dominated by probing, applicative Path 3 content, offering a preliminary indication that assignment framing influences path engagement.
-6. GPT-5, used as a third coder on the same 50 messages, introduced a calculation_check category covering 28% of messages and absent from the human scheme, surfacing a recurring structure human coders had split across two labels.
-7. GPT-5 classified 28% of exchanges as Path 3 versus 36% for the lead coder and 24% for the research assistant, though the added category limited direct cross-coder comparison; a campus-wide follow-on is funded at \$22,100 across two phases with a three-year target of 12 to 15 faculty and roughly 350 students.
+1. Under the lead coder's final classifications, Path 1 (Passive Review) accounted for nearly half of coded exchanges, Path 2 (Direct Question) for under a fifth, and Path 3 (Strategic Dialogue) for about a third.
+2. A three-coder majority vote (lead coder, research assistant, and GPT-5) produced a nearly identical distribution.
+3. Two human coders reached moderate path-level agreement, with Path 2 involved in most discrepancies and high agreement on Path 3 identification.
+4. Paths 1 and 2 together accounted for about two-thirds of the primary sample, consistent with the typology's prediction that Strategic Dialogue is not students' default mode of [[student-engagement|engagement]].
+5. A second dataset of messages from a small group of students on a reflection-structured assignment was dominated by probing, applicative Path 3 content, offering a preliminary indication that assignment framing influences path engagement.
+6. GPT-5, used as a third coder on the same messages, introduced a calculation_check category covering more than a quarter of messages and absent from the human scheme, surfacing a recurring structure human coders had split across two labels.
+7. GPT-5 classified more than a quarter of exchanges as Path 3, below the lead coder's share and above the research assistant's, though the added category limited direct cross-coder comparison; a campus-wide follow-on is funded at \$22,100 across two phases with a three-year target of a dozen-plus faculty and roughly 350 students.
+
 
 ## The Three Paths of Student-AI Interaction
 

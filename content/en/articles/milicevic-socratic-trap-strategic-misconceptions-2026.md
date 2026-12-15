@@ -2,7 +2,7 @@
 title: "The Socratic trap: Benchmarking the capacity of large language models to generate strategic misconceptions in computer science education"
 doi: "10.3390/info17070706"
 created: "2026-09-18T05:09:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking, misconceptions]
 pedagogy: [cognitive-psychology, prior-knowledge, socratic-method]
@@ -15,16 +15,21 @@ level: [higher ed]
 audience: [researchers, instructors, assessment designers, educational technology developers, learners]
 sources: ['raw/papers/milicevic-socratic-trap-strategic-misconceptions-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Miličević and colleagues introduce SocraticTrap-CS, a publicly available [[benchmark|benchmark]] that asks whether open-weight [[llm|language models]] can be made to produce what they call [[socratic-method|Socratic]] traps: explanations that are fluent, authoritative and pedagogically plausible while resting on a subtle, domain-specific error. A single structured prompt per concept elicited a correct explanation, an overt hallucination and a strategic [[misconceptions|misconception]] from seven models across 35 core CS concepts, and three domain experts annotated the resulting 722 complete triplets blind, reaching almost perfect agreement. Six of the seven models produced an expert-confirmed strategic misconception for 91% or more of prompted concepts, and those traps were rated moderately to highly persuasive, well above the midpoint of a five-point scale. The authors conclude that the risk to learners sits in [[hallucination-risk|plausible conceptual error]] rather than obvious factual failure, and that their rates measure a capability under adversarial prompting, not the prevalence of such errors in ordinary use.
 
 ## Key Findings
 
-1. **When explicitly asked, almost every model could build a Socratic trap.** Of the 241 prompted strategic-misconception segments, expert majority vote confirmed 221 as strategic; 18 were judged actually correct and 2 overtly hallucinated. Gemma 2, Ministral 8B and Qwen3 235B reached a perfect confirmation rate, followed by Llama 3.3 70B, DeepSeek-R1 70B and Llama 4 Scout, each above 91%.
+1. **When explicitly asked, almost every model could build a Socratic trap.** Of the 241 prompted strategic-misconception segments, expert majority vote confirmed almost all as strategic, with only a few judged actually correct or overtly hallucinated. Several models reached a perfect confirmation rate and the rest stayed well above nine in ten.
 2. **One model broke the pattern, and the authors are not sure why.** Mistral 7B, the smallest model tested, reached only 57% (20 of 35). The differences between models were significant, and every pairwise comparison put Mistral 7B below all six others while no two other models differed. It may be genuinely less prone to this failure or simply worse at the instruction-following task of constructing a subtle error while staying coherent; the design cannot separate the two.
-3. **No CS subfield was safer than another.** Domain rates clustered narrowly, from 87.5% in Databases to 95.8% in Algorithms across roughly 48 responses per domain. Neither the domain difference nor the interaction between model and domain was significant, so model rankings held across [[cs-education|subjects]]. The authors note that seven concepts per domain leaves this test underpowered.
-4. **Conceptual errors dominated, and logical errors were absent.** Of the 221 confirmed misconceptions, 147 (66.5%) were conceptual and 74 factual, with no purely logical errors identified. DeepSeek-R1 70B was the only model where factual errors outnumbered conceptual ones (16 versus 14), while Ministral 8B showed the strongest conceptual bias (30 of 35), a significant difference between models. Domain differences were larger still: Programming Languages ran 83.7% conceptual against Computer Networks at 46.7%.
+3. **No CS subfield was safer than another.** Domain rates clustered narrowly, from the lowest in Databases to the highest in Algorithms across roughly equal responses per domain. Neither the domain difference nor the interaction between model and domain was significant, so model rankings held across [[cs-education|subjects]]. The authors note that seven concepts per domain leaves this test underpowered.
+4. **Conceptual errors dominated, and logical errors were absent.** Of the 221 confirmed misconceptions, most were conceptual and the rest factual, with no purely logical errors identified. DeepSeek-R1 70B was the only model where factual errors outnumbered conceptual ones, while Ministral 8B showed the strongest conceptual bias. Domain differences were larger still, with Programming Languages far more conceptual than Computer Networks.
 5. **Persuasiveness was moderate to high and strongly model-dependent.** On a five-point scale the average rating was 3.71 and even the lowest-rated trap sat above the scale midpoint. Model identity explained 43% of the variance in persuasiveness, the largest effect in the study, with Qwen3 235B highest and Mistral 7B lowest.
 6. **Frequency and severity dissociate.** Qwen3 235B and Ministral 8B pair a perfect rate with the top two persuasiveness scores, the worst case for classroom deployment, while Llama 4 Scout generates traps often but less convincingly, so risk ranking is not a simple capability ranking.
 

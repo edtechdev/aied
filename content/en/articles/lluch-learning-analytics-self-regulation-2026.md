@@ -1,7 +1,7 @@
 ---
 title: "The self-regulatory paradox of learning analytics: student expectations and the conditions for fair algorithmic assessment in higher education"
 created: "2026-11-27T01:21:00-05:00"
-updated: "2026-11-27T01:21:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-16"
 doi: "10.3389/feduc.2026.1913278"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -80,4 +84,4 @@ The fairness argument rests on this asymmetry rather than on new measurement. Th
 
 ## Citation
 
-Lluch Molins, L., and Lindín Soriano, C. (2026). The self-regulatory paradox of learning analytics: student expectations and the conditions for fair algorithmic assessment in higher education. *Frontiers in Education, 11*, Article 1913278. https://doi.org/10.3389/feduc.2026.1913278
+Lluch Molins, L., and Lindín Soriano, C. (2026). [The self-regulatory paradox of learning analytics: student expectations and the conditions for fair algorithmic assessment in higher education](https://doi.org/10.3389/feduc.2026.1913278). *Frontiers in Education, 11*, Article 1913278.

@@ -1,7 +1,7 @@
 ---
 title: LLM-Generated Design Problems for Assessing Higher-Order Thinking in Project-Based Learning
 created: "2026-07-14T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [project-based-learning, scaffolding]
 technology: [generative-ai, llm]
@@ -14,9 +14,14 @@ sources: ['raw/papers/2607.11032.md']
 confidence: high
 audience: [instructors, assessment designers]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Introduces 'design problems' (DPs): concise, scenario-based prompts that require applying knowledge in transfer contexts, generated with LLMs to assess [[critical-thinking|higher-order thinking]] (HOT) in [[project-based-learning|project-based learning]]. Traditional PjBL assessments often fail to capture HOT, especially transfer; DPs target that gap.
+> **Synthesis:** Suleiman et al. (2026) introduce 'design problems' (DPs): concise, scenario-based prompts that require applying knowledge in transfer contexts, generated with LLMs to assess [[critical-thinking|higher-order thinking]] (HOT) in [[project-based-learning|project-based learning]]. Traditional PjBL assessments often fail to capture HOT, especially transfer; DPs target that gap.
 
 Bridges [[generative-ai|generative AI]] generation with [[formative-assessment|formative assessment]] and [[active-learning|active learning]], linking to [[scaffolding|scaffolding]] of complex tasks and [[higher-ed|higher education]]/[[cs-education|CS education]] contexts. It contributes a concrete method for scaling HOT assessment and informs [[generative-ai|generative AI]] used for evaluation rather than just content delivery.
 

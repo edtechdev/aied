@@ -2,7 +2,7 @@
 title: "GenAI-based metacognitive prompting in collaborative inquiry: A comparison across diverse preconception groups"
 doi: "10.1111/bjet.70095"
 created: "2026-11-01T05:44:32-05:00"
-updated: "2026-11-01T06:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/wang-genai-metacognitive-prompting-preconceptions-2026.md']
 confidence: medium
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Groups of pre-service teachers asked a learner-initiated [[metacognition|metacognitive]] [[conversational-ai|chatbot]] almost the same kinds of questions whether their preconceptions about energy differed or matched. What diverged was uptake. Groups with different preconceptions kept their evaluation of the AI positive or neutral and routed AI query negotiation through conceptual and task talk; similar-preconception groups settled into a linear query-then-process path and sustained negative evaluation. The pushback is the convergence: diversity changed how GenAI was taken up, not what learners asked, and some negativity may belong to a proactive speaking agent.
+> **Synthesis:** Wang et al. (2026) report that Groups of pre-service teachers asked a learner-initiated [[metacognition|metacognitive]] [[conversational-ai|chatbot]] almost the same kinds of questions whether their preconceptions about energy differed or matched. What diverged was uptake. Groups with different preconceptions kept their evaluation of the AI positive or neutral and routed AI query negotiation through conceptual and task talk; similar-preconception groups settled into a linear query-then-process path and sustained negative evaluation. The pushback is the convergence: diversity changed how GenAI was taken up, not what learners asked, and some negativity may belong to a proactive speaking agent.
 
 ## Key Findings
 

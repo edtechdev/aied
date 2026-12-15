@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence and the Future of Library Employment: A Systematic Literature Review of Professional Opportunities and Emerging Competencies (2019–2026)"
 created: "2026-11-28T15:04:32-05:00"
-updated: "2026-11-28T18:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09"
 discipline: [library and information science]
@@ -25,6 +25,10 @@ ai_assist:
     role: drafting
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 connected_concepts: [librarians, libraries, ai-literacy, professional-training, governance, career-development-and-readiness]
 ---
@@ -33,18 +37,19 @@ connected_concepts: [librarians, libraries, ai-literacy, professional-training, 
 
 ## Key Findings
 
-1. The search covered Scopus, Web of Science Core Collection, LISA and Google Scholar in February 2026, limited to English-language journal articles, conference proceedings and book chapters from January 2019 to February 2026; Google Scholar results were capped at the first 100 records per query.
-2. Screening ran from 1,684 records to 1,261 after removal of 423 duplicates, then to 214 full texts, with 172 excluded for lack of relevance to opportunity or competency (89), non-library focus (31), absence of original analysis (28) and unavailability of full text (24). The final corpus is 42 studies.
-3. The corpus is 11 systematic or literature reviews, 14 survey-based studies, 7 [[qualitative-research|qualitative]] studies, 6 conceptual papers and 4 case studies. Twenty-nine were published in 2025–2026, and the empirical work concentrates in Nigeria (12), other African countries (7), South Asia (6) and Southeast Asia (5), against 4 in Europe and 3 in North America.
-4. The article's own numbers do not agree. The results section opens by describing 48 studies from 2019 to 2025, while the abstract and method report 42; the 48 figure matches the Oladokun and Umar review the paper cites elsewhere. The 42-study corpus is the one the method describes and the one used here.
+1. The search covered Scopus, Web of Science Core Collection, LISA, and Google Scholar in February 2026, limited to English-language journal articles, conference proceedings, and book chapters from January 2019 to February 2026; Google Scholar results were capped per query.
+2. Screening ran from thousands of records through duplicate removal to a few hundred full texts, with many excluded for lack of relevance to opportunity or competency, non-library focus, absence of original analysis, or unavailability of full text. The final corpus is 42 studies.
+3. The corpus spans systematic or literature reviews, survey-based studies, [[qualitative-research|qualitative]] studies, conceptual papers, and case studies. Most were published in 2025–2026, and the empirical work concentrates in Nigeria, other African countries, South Asia, and Southeast Asia, against few in Europe and North America.
+4. The article's own numbers do not agree. The results section opens by describing more studies from a longer window, while the abstract and method report 42; the larger figure matches the Oladokun and Umar review the paper cites elsewhere. The 42-study corpus is the one the method describes and the one used here.
 5. Dedicated posts exist but are few and recent: an AI Librarian at San José State University, a Critical Artificial Intelligence Librarian at Dartmouth College, an AI Librarian in the University of Chicago's Center for Digital Scholarship, and AI and [[machine-learning|machine learning]] librarian roles at Texas A&M University and California State University Long Beach. Harper and Groth trace the lineage to a 2022 Hugging Face posting for a "Machine Learning Librarian".
 6. More consequential than the new titles is diffusion into existing roles: reference librarians verifying AI output, instruction librarians folding AI literacy into [[information-and-media-literacy|information literacy]], collection development librarians using [[learning-analytics|analytics]], metadata librarians cataloging AI-generated content and documenting datasets, digital services librarians assessing applications, and managers writing policy and organizing training.
 7. Competency frameworks converged on a hybrid profile rather than a technical one. The ACRL AI Competencies for Academic Library Workers, approved in October 2025, organize expectations into [[ethics|ethical considerations]], knowledge and understanding, analysis and evaluation, and use and application, and insist that they be adapted to the duties a worker actually performs.
 8. Awareness is well ahead of practice. Oladokun and Umar's review of 48 studies found that librarians generally understand what AI is for but have limited practical mastery of tools, programming and data analytics, with existing strengths in information literacy, metadata management and ethical awareness as the foundation to build on.
-9. Institutional support lags the stated need. In the Clarivate Pulse of the Library 2025 survey of more than 2,000 professionals across 109 countries, 56% expected AI to require significant [[lifelong-learning|upskilling]] or [[professional-training|reskilling]], 56% reported no structured institutional support for learning about AI, and only 12% had access to formal training or onboarding.
-10. Decision-makers may be reading their staff wrong: 43% of senior librarians rated their confidence in AI terminology at 4 or 5 on a five-point scale, against 36% of junior librarians. Budget constraints were the top concern at 62%, while 49% expected AI to free staff for more strategic and creative work.
+9. Institutional support lags the stated need. In the Clarivate Pulse of the Library 2025 survey of thousands of professionals across many countries, most expected AI to require significant [[lifelong-learning|upskilling]] or [[professional-training|reskilling]], most reported no structured institutional support for learning about AI, and only a small minority had access to formal training or onboarding.
+10. Decision-makers may be reading their staff wrong: a larger share of senior librarians rated their confidence in AI terminology at the top of a five-point scale than junior librarians. Budget constraints were the top concern, while nearly half expected AI to free staff for more strategic and creative work.
 11. [[curriculum-design|Curriculum]] is the slowest variable. The review cites outdated LIS curricula and a syllabi analysis finding that critical [[ai-literacy|AI literacy]] expectations have not been systematically incorporated, and it recommends embedding AI in existing courses — information literacy, retrieval, cataloging, [[research-methods-aied|research methods]], digital services — with assessment of practical judgment rather than vocabulary.
 12. The theoretical argument is that individual [[technology-acceptance-model|technology acceptance]] models cannot explain role change. The authors read AI librarian posts and competency frameworks as boundary work over a new jurisdiction, use a capabilities lens to ask whether librarians can actually reach the opportunities, and use critical realism to insist that role expansion is a mechanism that only fires under the right institutional conditions.
+
 
 ## What the corpus can and cannot show
 
@@ -74,4 +79,5 @@ The boundary-work framing gives the argument its edge. Librarians already own ev
 
 ## Citation
 
-Kolawole, R. U., & Osuagwu, N. J. (2026). Artificial Intelligence and the Future of Library Employment: A Systematic Literature Review of Professional Opportunities and Emerging Competencies (2019–2026). *Nigerian School Library Journal*, 25, 501–528.
+Kolawole, R. U., & Osuagwu, N. J. (2026). [Artificial Intelligence and the Future of Library Employment: A Systematic Literature Review of Professional Opportunities and Emerging Competencies (2019–2026)](https://www.ajol.info/index.php/nslj/article/view/342997). *Nigerian School Library Journal*, 25, 501–528.
+

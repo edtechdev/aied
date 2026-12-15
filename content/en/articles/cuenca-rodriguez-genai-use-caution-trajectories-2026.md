@@ -1,7 +1,7 @@
 ---
 title: "Students Learn to Use Generative AI Before Learning to Question It: Ordinal Trajectories of Academic Use and Caution from Adolescence to University"
 created: "2026-11-09T09:21:50-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [survey]
@@ -23,13 +23,17 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-literacy]
 pedagogy: [student-ai-interaction, self-regulated-learning]
 methods: [quantitative-research]
 ethics: [trust-calibration]
 ---
-> **Synthesis:** Students start using [[generative-ai|generative AI]] for schoolwork years before they start questioning it. Across 1,598 students aged 12 to 25, use rose every year of secondary school while judgments of AI reliability did not move; the two trajectories separated at 14-15 and widened by 16-17. At university, use leveled off but shifted from exam study and question-answering toward translation and language correction. Only in the final year did caution rise, and mostly on research tasks such as citations and method. Caution here means believing output is unreliable, not checking it, so what students need is calibrated verification, taught early.
+> **Synthesis:** Cuenca-Rodríguez et al. (2026) report that students start using [[generative-ai|generative AI]] for schoolwork years before they start questioning it. Across a large sample of secondary and university students, use rose every year of secondary school while judgments of AI reliability did not move; the two trajectories separated in the middle years and widened toward the end. At university, use leveled off but shifted from exam study and question-answering toward translation and language correction. Only in the final year did caution rise, and mostly on research tasks such as citations and method. Caution here means believing output is unreliable, not checking it, so what students need is calibrated verification, taught early.
 
 ## Key Findings
 
@@ -83,4 +87,4 @@ The paper sketches a classroom sequence: two plausible AI responses with short s
 
 ## Citation
 
-Cuenca-Rodríguez, M. E., Martínez-Rodríguez, M., Pérez-Eizaguirre, M., & Gómez-Moñivas, S. (2026). [*Students Learn to Use Generative AI Before Learning to Question It: Ordinal Trajectories of Academic Use and Caution from Adolescence to University*](https://osf.io/preprints/edarxiv/cm438_v1/). EdArXiv preprint. https://doi.org/10.35542/osf.io/cm438_v1
+Cuenca-Rodríguez, M. E., Martínez-Rodríguez, M., Pérez-Eizaguirre, M., & Gómez-Moñivas, S. (2026). [*Students Learn to Use Generative AI Before Learning to Question It: Ordinal Trajectories of Academic Use and Caution from Adolescence to University*](https://osf.io/preprints/edarxiv/cm438_v1/). EdArXiv preprint

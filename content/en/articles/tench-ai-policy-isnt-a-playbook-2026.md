@@ -1,7 +1,7 @@
 ---
 title: "An AI Policy Isn't a Playbook: Educators Need Agency, Not Just New Rules"
 created: "2026-10-04T02:52:47-04:00"
-updated: "2026-10-04T02:52:47-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/tench-ai-policy-isnt-a-playbook-2026.md']
 confidence: medium
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Schools have spent three years writing rules about [[generative-ai|generative AI]], and this report argues that the rules are the least of it. Drawing on a nationally representative survey of 1,018 US public school teachers and principals plus interviews with 12 educators and 31 young people, the Center for Digital Thriving finds cheating dominating educators' accounts of AI dilemmas while fewer than a quarter of them work under a school policy that governs the tool at all. Its response is not another compliance framework: an Agency-Centered Framework for [[ai-literacy|AI Literacy]] crossing three literacies with three modes of [[agency|agency]], three mindshifts, and five classroom "plays" that move educators from referees of AI use to coaches. The authors are explicit that this is a synthesis and resource, not an evaluated intervention.
+> **Synthesis:** Tench et al. (2026) report that Schools have spent three years writing rules about [[generative-ai|generative AI]], and this report argues that the rules are the least of it. Drawing on a nationally representative survey of 1,018 US public school teachers and principals plus interviews with 12 educators and 31 young people, the Center for Digital Thriving finds cheating dominating educators' accounts of AI dilemmas while fewer than a quarter of them work under a school policy that governs the tool at all. Its response is not another compliance framework: an Agency-Centered Framework for [[ai-literacy|AI Literacy]] crossing three literacies with three modes of [[agency|agency]], three mindshifts, and five classroom "plays" that move educators from referees of AI use to coaches. The authors are explicit that this is a synthesis and resource, not an evaluated intervention.
 
 ## Key Findings
 

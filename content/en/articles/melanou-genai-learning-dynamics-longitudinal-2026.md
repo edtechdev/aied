@@ -1,7 +1,7 @@
 ---
 title: "Generative AI and Learning Dynamics in Higher Education: A Longitudinal Empirical Study"
 created: "2026-09-25T21:06:54-04:00"
-updated: "2026-09-25T21:52:24-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70322"
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This longitudinal quasi-experimental study asks whether [[generative-ai|generative AI]] changes the dynamics of learning across a full semester in [[higher-ed|higher education]], and whether [[learning-gains|prior achievement]] or prior AI experience moderates any benefit. Three parallel classes of business informatics students (N=87) were assigned to tutor-AI, unguided AI, or a no-AI control condition and measured three times during a nine-week IT-Fundamentals II course. Knowledge rose significantly in all groups, with no advantage for either AI condition and no sign that stronger or more experienced students gained more. Germane cognitive load increased and predicted knowledge gain; [[motivation|motivation]] and [[critical-thinking|critical thinking]] stayed stable; reflective use was markedly higher in the AI conditions and predicted critical thinking. The authors conclude that the educational value of AI depends on [[pedagogy|pedagogical]] framing and learners' [[metacognition|metacognitive]] regulation rather than tool access.
+> **Synthesis:** Melanou et al. (2026) ask whether [[generative-ai|generative AI]] changes the dynamics of learning across a full semester in [[higher-ed|higher education]], and whether [[learning-gains|prior achievement]] or prior AI experience moderates any benefit. Three parallel classes of business informatics students (N=87) were assigned to tutor-AI, unguided AI, or a no-AI control condition and measured three times during a nine-week IT-Fundamentals II course. Knowledge rose significantly in all groups, with no advantage for either AI condition and no sign that stronger or more experienced students gained more. Germane cognitive load increased and predicted knowledge gain; [[motivation|motivation]] and [[critical-thinking|critical thinking]] stayed stable; reflective use was markedly higher in the AI conditions and predicted critical thinking. The authors conclude that the educational value of AI depends on [[pedagogy|pedagogical]] framing and learners' [[metacognition|metacognitive]] regulation rather than tool access.
 
 ## Key Findings
 

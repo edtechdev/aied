@@ -1,7 +1,7 @@
 ---
 title: "The role of artificial intelligence in enhancing student learning and faculty efficiency in higher education: an empirical investigation in the UAE"
 created: "2026-11-27T01:22:00-05:00"
-updated: "2026-11-27T01:22:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-08-05"
 doi: "10.3389/feduc.2026.1867737"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -43,23 +47,23 @@ verified: [citation, numbers]
 
 The study was framed as applied, problem-focused social science in UAE [[higher-ed|higher education]], set against the UAE National Strategy for Artificial Intelligence 2031 and an earlier national AI framework from 2017. The authors combined cognitive [[learning-theories|learning theory]], the [[technology-acceptance-model|Technology Acceptance Model]] and diffusion of innovation theory as a conceptual backdrop, with AI Utilization treated as the independent variable and Student Learning Outcomes and Faculty Efficiency as outcomes. Institutional Readiness was entered as a second predictor in the regression models.
 
-A [[quantitative-research|quantitative]], cross-sectional survey was administered through SurveyMonkey to students and staff at the University of Sharjah, Higher College of Technology, University of the United Arab Emirates and City University of Ajman. Sampling was stratified convenience sampling: two groups of 64 participants made up the total of 128. Participation was voluntary and encouraged through institutional email and reminders. The questionnaire used a five-point Likert scale, drew on earlier literature and the Technology Acceptance Model, and was piloted with 10 volunteer students and selected faculty members. Cronbach's alpha was 0.85, which the authors treat as high internal consistency. Responses were exported to IBM SPSS Statistics for cleaning, coding and analysis.
+A [[quantitative-research|quantitative]], cross-sectional survey was administered through SurveyMonkey to students and staff at four institutions in the UAE. Sampling was stratified convenience sampling, with equal groups of students and faculty in a total of 128 participants. Participation was voluntary and encouraged through institutional email and reminders. The questionnaire used a five-point Likert scale, drew on earlier literature and the Technology Acceptance Model, and was piloted with volunteer students and selected faculty members. Cronbach's alpha was 0.85, which the authors treat as high internal consistency. Responses were exported to IBM SPSS Statistics for cleaning, coding and analysis.
 
-The demographic profile was mixed. Half the respondents were students and half were faculty. Age bands were 28.1% at 18–24 years, 18% at 25–34, 19.5% at 35–44, 19.5% at 45–54 and 10.2% above 55. Years of involvement in higher education were concentrated at 4–6 years (45.3%) and 1–3 years (30.5%). On frequency of AI tool use, 35.2% used tools a few times a month, 25% a few times a week, 20.3% rarely and 13.3% daily. On institutional support for AI, 39.8% reported support to a large extent, 21.9% to some extent, 17.2% to a small extent, 10.9% not at all and 10.2% to a very large extent.
+The demographic profile was mixed, with half the respondents students and half faculty. Ages spanned the adult range, with the youngest band the largest, and years of involvement in higher education clustered at the early-career end. On frequency of AI tool use, using tools a few times a month was the most common answer, followed by a few times a week, rarely, and daily. On institutional support for AI, the largest group reported support to a large extent, followed by some extent, a small extent, not at all, and a very large extent.
 
-All four core variables sat in the middle-to-upper part of the five-point scale. AI Utilization had a mean of 3.21 (SD = 1.17), Student Learning Outcomes a mean of 3.41 (SD = 1.12), Faculty Efficiency a mean of 3.34 (SD = 1.10), and Institutional Readiness a mean of 3.41 (SD = 1.11). The standard deviations suggested moderate variability in how respondents answered.
+All four core variables sat in the middle-to-upper part of the five-point scale, with means for AI Utilization, Student Learning Outcomes, Faculty Efficiency, and Institutional Readiness all above the scale midpoint. The standard deviations suggested moderate variability in how respondents answered.
 
 ## Associations, not effects
 
-The correlation analysis found AI Utilization significantly related to Student Learning Outcomes (r = .438, p < .001) and to Faculty Efficiency (r = .394, p < .001). The strongest relationship in the matrix was between Student Learning Outcomes and Faculty Efficiency (r = .520, p < .001). Institutional Readiness was not significantly correlated with the other three variables; the reported relationships with AI Utilization, learning outcomes and faculty efficiency were r = .163 (p = .066), r = .126 (p = .157) and r = .100 (p = .263).
+The correlation analysis found AI Utilization significantly related to Student Learning Outcomes and to Faculty Efficiency. The strongest relationship in the matrix was between Student Learning Outcomes and Faculty Efficiency. Institutional Readiness was not significantly correlated with the other three variables.
 
-Two multiple regressions tested the predictors together. For Student Learning Outcomes the model was significant, F(2,125) = 14.81, p < .001. AI Utilization was a strong positive predictor (β = .428, p < .001; unstandardized B = .408), while Institutional Readiness was not (β = .056, p = .492). The authors describe the AI result as a one-unit increase in utilization being associated with an increase of .408 units in perceived learning outcomes, and note that the design permits association but not causality.
+Two multiple regressions tested the predictors together. Both models were significant. AI Utilization was a strong positive predictor of perceived Student Learning Outcomes and Institutional Readiness was not; the authors describe the result as a one-unit increase in utilization being associated with higher perceived learning outcomes, and note that the design permits association but not causality.
 
-For Faculty Efficiency the model was also significant, F(2,125) = 11.56, p < .001. AI Utilization again emerged as a predictor (β = .389, p < .001; unstandardized B = .365), while Institutional Readiness did not (β = .036, p = .663). The paper reports this as a significant statistical association between AI use and perceived faculty efficiency, with no causal interpretation.
+For Faculty Efficiency the model was also significant. AI Utilization again emerged as a predictor while Institutional Readiness did not. The paper reports this as a significant statistical association between AI use and perceived faculty efficiency, with no causal interpretation.
 
-Several additional checks sit alongside those headline models. One-sample t-tests against zero were significant for AI Utilization (t(127) = 30.92, p < .001, Cohen's d = 2.73), Student Learning Outcomes (t(127) = 34.46, p < .001, d = 3.05) and Faculty Efficiency (t(127) = 34.21, p < .001, d = 3.02); the authors describe these as very large effects, though the test value was zero rather than the neutral point of the scale. Analysis of variance separated groups by level of the independent variable: Student Learning Outcomes showed F(4,123) = 8.37, p < .001, and Faculty Efficiency F(4,123) = 5.96, p < .001, with Levene's test significant for learning outcomes (p = .023).
+Several additional checks sit alongside those headline models. One-sample t-tests against zero were significant for AI Utilization, Student Learning Outcomes and Faculty Efficiency, which the authors describe as very large effects, though the test value was zero rather than the neutral point of the scale. Analysis of variance separated groups by level of the independent variable and showed significant differences for both outcomes, with Levene's test significant for learning outcomes.
 
-Normality was not supported. Shapiro–Wilk tests indicated significant deviation for AI Utilization (W = .885, p < .001), Student Learning Outcomes (W = .879, p < .001), Faculty Efficiency (W = .886, p < .001) and Institutional Readiness (W = .906, p < .001). The authors note that non-parametric tests may be better suited to these data. In a factor analysis, communalities ranged from .148 to .639 and extracted values from .009 to .575, with "Grading and assessment" highest at .575 and "training or support" lowest at .009; several items were flagged for reconsideration.
+Normality was not supported. Shapiro–Wilk tests indicated significant deviation for AI Utilization, Student Learning Outcomes, Faculty Efficiency and Institutional Readiness. The authors note that non-parametric tests may be better suited to these data. In a factor analysis, communalities and extracted values ranged widely, with "Grading and assessment" highest and "training or support" lowest; several items were flagged for reconsideration.
 
 The paper rejects its null hypothesis and accepts the alternative that AI improves student learning experiences and faculty efficiency, while repeatedly stating that the cross-sectional correlational design yields associations rather than causal effects. The conclusions recommend that administrators support practical AI implementation, invest in user-friendly platforms and technical support, and build [[educational-development|faculty development]] around confidence and digital competence, alongside policy work on [[ethics]], privacy and algorithmic transparency.
 
@@ -81,4 +85,4 @@ The paper rejects its null hypothesis and accepts the alternative that AI improv
 
 ## Citation
 
-Aljneibi, W. S., and Frick, W. C. (2026). The role of artificial intelligence in enhancing student learning and faculty efficiency in higher education: an empirical investigation in the UAE. *Frontiers in Education, 11*, Article 1867737. https://doi.org/10.3389/feduc.2026.1867737
+Aljneibi, W. S., & Frick, W. C. (2026). [The role of artificial intelligence in enhancing student learning and faculty efficiency in higher education: an empirical investigation in the UAE](https://doi.org/10.3389/feduc.2026.1867737). *Frontiers in Education, 11*, Article 1867737.

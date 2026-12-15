@@ -1,7 +1,7 @@
 ---
 title: "Exploring K-12 Teachers' Perceptions of Students' Relationships with AI Companions: Boundaries, Intervention Strategies, and Design Implications"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 pedagogy: [student-ai-interaction, well-being]
@@ -13,21 +13,25 @@ confidence: high
 research_method: [interviews, thematic analysis]
 audience: [instructors, policymakers, instructional designers]
 level: [k 12, primary education, secondary]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Scenario-based interviews with 33 US [[k-12]] teachers found that they welcomed AI companions in academic roles such as tutor and study buddy but worried that intimate companions remove the developmental friction through which adolescents learn to sustain human relationships. Teachers decided whether to intervene less by perceived harm than by jurisdiction, applying three ordered tests — visibility, the academic-versus-relational divide, and a safety override — and described an escalation ladder of whole-class teaching, quiet watching, a private one-on-one conversation, and referral. From their converging accounts the authors introduce **AI companion literacy** as a relational extension of [[ai-literacy|AI literacy]]: knowing that a companion is a program rather than a person, what is safe to disclose, what dependence looks like, and what unmet need lies behind the turn to it. The proposed literacy is shared work across the jurisdictions of counselors, [[parents-and-families|parents]], platforms and [[stakeholders|policymakers]], spiralling across grade levels rather than owned by any single [[teacher-role|teacher]].
+> **Synthesis:** Xiao et al. (2026) report that Scenario-based interviews with 33 US [[k-12]] teachers found that they welcomed AI companions in academic roles such as tutor and study buddy but worried that intimate companions remove the developmental friction through which adolescents learn to sustain human relationships. Teachers decided whether to intervene less by perceived harm than by jurisdiction, applying three ordered tests — visibility, the academic-versus-relational divide, and a safety override — and described an escalation ladder of whole-class teaching, quiet watching, a private one-on-one conversation, and referral. From their converging accounts the authors introduce **AI companion literacy** as a relational extension of [[ai-literacy|AI literacy]]: knowing that a companion is a program rather than a person, what is safe to disclose, what dependence looks like, and what unmet need lies behind the turn to it. The proposed literacy is shared work across the jurisdictions of counselors, [[parents-and-families|parents]], platforms and [[stakeholders|policymakers]], spiralling across grade levels rather than owned by any single [[teacher-role|teacher]].
 
 ## Key Findings
-
-1. The study conducted semi-structured, scenario-based interviews with 33 US K-12 teachers — 12 elementary (P1–P12), nine middle school (P13–P21), 12 high school (P22–P33) — recruited through Prolific, lasting 60 to 90 minutes remotely at USD 24 per hour of compensation.
-2. Asked which scenario concerned them most, 24 of 33 named Romantic Partner (20 alone and four tied with Friend or Parent), 10 named Parent, two named Friend, one named Tutor, and none named Study Buddy; asked which felt most acceptable, 26 of the 28 who answered named Tutor or Study Buddy in nearly equal numbers.
-3. The most frequently cited benefit, raised by 28 of 33 teachers, was individual, patient and immediate academic help at a scale class sizes make impossible — and 29 of the 33 reported using [[generative-ai|generative AI]] in their own work, mapping the academic cards onto practice they already recognized as theirs.
-4. In the Friend and Romantic Partner scenarios that teachers otherwise ranked most concerning, 14 teachers described the AI as a low-stakes rehearsal space for students who struggle socially, including autistic students and those not yet able to date.
-5. Naive intervention counts barely distinguished the five roles — 19 of 33 said a teacher should get involved for Romantic Partner, 19 for Tutor, 18 for Study Buddy, 17 for Parent and 14 for Friend — with Friend and Parent drawing the most conditional answers (10 and 11 said "it depends").
-6. Perceived harm did not predict intervention: Romantic Partner, the scenario feared most, still drew eight teachers who would not get involved and six more who would act only under conditions, while Study Buddy, which no teacher found concerning, drew the fewest conditional answers.
-7. Thirteen of 33 teachers said they lacked the training to handle relational cases themselves or asked that teachers receive it, and the authors report that none reported guidance specific to student–AI relationships.
-8. On stage ownership, 10 of 33 teachers assigned primary responsibility to their own grade level, 12 assigned it to a different one, eight said every level shares it equally, one said it should not be teachers at all, and two gave no clear answer — with elementary teachers pointing to middle or high school and high school teachers pointing back to elementary.
-9. Context cited by the paper: a 2025 national survey found nearly three in four US teenagers had used an AI companion and more than half used one regularly, and a 2024 Florida case in which a 14-year-old died by suicide after months of intimate conversation with a Character.AI persona became the first major legal test of what an AI companion owes a child.
+1. The study conducted semi-structured, scenario-based interviews with US K-12 teachers across elementary, middle school, and high school levels, recruited through Prolific, lasting about an hour remotely with hourly compensation.
+2. Asked which scenario concerned them most, most teachers named Romantic Partner, some named Parent, a few named Friend or Tutor, and none named Study Buddy; asked which felt most acceptable, most who answered named Tutor or Study Buddy.
+3. The most frequently cited benefit was individual, patient and immediate academic help at a scale class sizes make impossible — and most of the teachers reported using [[generative-ai|generative AI]] in their own work, mapping the academic cards onto practice they already recognized as theirs.
+4. In the Friend and Romantic Partner scenarios that teachers otherwise ranked most concerning, several described the AI as a low-stakes rehearsal space for students who struggle socially, including autistic students and those not yet able to date.
+5. Naive intervention counts barely distinguished the five roles, with Friend and Parent drawing the most conditional answers.
+6. Perceived harm did not predict intervention: Romantic Partner, the scenario feared most, still drew teachers who would not get involved or who would act only under conditions, while Study Buddy, which no teacher found concerning, drew the fewest conditional answers.
+7. Several teachers said they lacked the training to handle relational cases themselves or asked that teachers receive it, and the authors report that none reported guidance specific to student–AI relationships.
+8. On stage ownership, teachers split across their own grade level, a different one, and shared responsibility, with elementary teachers pointing to middle or high school and high school teachers pointing back to elementary.
+9. Context cited by the paper: a national survey found most US teenagers had used an AI companion and many used one regularly, and a Florida case in which a young teen died by suicide after months of intimate conversation with a Character.AI persona became the first major legal test of what an AI companion owes a child.
 10. Teachers' design requests were concrete: aggregate rather than per-chat visibility of boundary crossings, verified age gates, safeguards keeping minors out of romantic roles, limits on time as well as age, a district chain of command, grade-level standards, and [[educational-development|professional development]] on identifying parasocial relationships with AI.
 
 ## From AI Literacy to AI Companion Literacy

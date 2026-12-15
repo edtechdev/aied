@@ -1,7 +1,7 @@
 ---
 title: "WrAFT: a Modularized Automated Writing Evaluation System for Argumentative Essays"
 created: "2026-09-27T07:21:54-04:00"
-updated: "2026-10-02T07:31:21-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/wraft-automated-writing-evaluation-argumentative-2026.md']
 confidence: high
@@ -23,18 +23,22 @@ ai_assist:
     role: drafting
     date: "2026-09-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Labib and colleagues present WrAFT (Writing Assessment and [[feedback]] Tool), a modular [[automated-essay-scoring|automated writing evaluation]] system for argumentative essays. WrAFT separates the work into three modules: [[automated-essay-scoring|scoring]], surface-level feedback on grammar and mechanics, and deep-level feedback on organization, coherence, and argumentation. Built on a proprietary ETS dataset of 480 TOEFL Independent Writing essays with official benchmark scores (120 essays for scoring fine-tuning, 360 for testing), the fine-tuned GPT-4o module reached a [[benchmark|quadratic weighted kappa]] (QWK) of 0.84 and an RMSE of 0.44 on the 0-5 scale, ahead of the Wang and Gayed (2024) baseline (QWK 0.78, RMSE 0.57). Teachers approved 96.14% of surface-level edits, 93.03% of macro comments, and 94.69% of micro comments. The sharpest lesson runs against intuition: [[llm-training-and-fine-tuning|supervised fine-tuning]] failed at feedback generation, producing truncated or unparseable output, while directly [[prompt-engineering|prompting]] Claude 3.7 produced the feedback teachers rated best. It ships as a free interactive web application.
+> **Synthesis:** Labib and colleagues present WrAFT (Writing Assessment and [[feedback]] Tool), a modular [[automated-essay-scoring|automated writing evaluation]] system for argumentative essays. WrAFT separates the work into three modules: [[automated-essay-scoring|scoring]], surface-level feedback on grammar and mechanics, and deep-level feedback on organization, coherence, and argumentation. Built on a proprietary ETS dataset of TOEFL Independent Writing essays with official benchmark scores, the fine-tuned GPT-4o module reached a strong [[benchmark|quadratic weighted kappa]] and low error on the 0-5 scale, ahead of the Wang and Gayed (2024) baseline. Teachers approved the great majority of surface-level edits and macro and micro comments. The sharpest lesson runs against intuition: [[llm-training-and-fine-tuning|supervised fine-tuning]] failed at feedback generation, producing truncated or unparseable output, while directly [[prompt-engineering|prompting]] Claude 3.7 produced the feedback teachers rated best. It ships as a free interactive web application.
 
 ## Key Findings
 
 1. **Modular, not monolithic.** WrAFT assigns scoring, surface-level feedback, and deep-level feedback to separate modules, and often separate models, rather than one model doing all three.
 2. **Both scored above the official bar.** Fine-tuned GPT-4o and LLaMA-3.3-70B both scored QWK above 0.8, past the QWK of 0.7 ETS treats as sufficient for TOEFL Independent Writing scoring by e-rater.
-3. **Teachers, not metrics, validated the feedback.** Raters judged 187 of 201 macro comments effective (93.03%) and 596 of 600 necessary micro comments effective (94.69%), with Gwet's AC1 agreement of 0.89 and 1.00.
+3. **Teachers, not metrics, validated the feedback.** Raters judged the great majority of macro comments effective and nearly all necessary micro comments effective, with high agreement.
 4. **Fine-tuning failed on open-ended feedback.** The fine-tuned GPT-4o produced so many comments that every inference exceeded the 8,000-token context window, and fine-tuned LLaMA-3.3-70B emitted JSON that would not parse.
-5. **Prompted Claude 3.7 produced what teachers preferred.** Across 40 essays it generated 630 micro comments against 368 for GPT-4o and 336 for LLaMA-3.3-70B, and reviewers confirmed the extra comments were necessary, not verbose.
+5. **Prompted Claude 3.7 produced what teachers preferred.** Across the essay set it generated more micro comments than the other models, and reviewers confirmed the extra comments were necessary, not verbose.
 
 ## How the study was designed
 

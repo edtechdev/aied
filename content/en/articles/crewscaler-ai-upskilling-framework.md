@@ -1,7 +1,7 @@
 ---
 title: AI-accelerated End-to-End Framework for Rapid Professional Upskilling
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai]
 pedagogy: [learning-theories, professional-training]
@@ -15,9 +15,14 @@ discipline: [vocational education]
 audience: [instructional designers, curriculum designers]
 level: [adult learning]
 methods: [ai-ed-evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The Crew Scaler framework applies AI acceleration across all five stages of [[professional-training|professional upskilling]]—[[llm|knowledge acquisition]], content development, content review and verification, AI-tutor coaching, and [[formative-assessment|assessment development]]—with external validation from NASBA CPE accreditation, NVIDIA certification exam passes (3/3, 14 in progress), and a 1,267-item risk dataset production. Dual-efficiency design pairs AI-accelerated production with learning-efficient outputs (prerequisite ordering, spaced review, misconception-keyed distractors, 16 tutoring protocols).
+> **Synthesis:** Nguyen and Nguyen (2026) report that the Crew Scaler framework applies AI acceleration across all five stages of [[professional-training|professional upskilling]]—[[llm|knowledge acquisition]], content development, content review and verification, AI-tutor coaching, and [[formative-assessment|assessment development]]—with external validation from NASBA CPE accreditation, NVIDIA certification exam passes (3/3, 14 in progress), and a 1,267-item risk dataset production. Dual-efficiency design pairs AI-accelerated production with learning-efficient outputs (prerequisite ordering, spaced review, misconception-keyed distractors, 16 tutoring protocols).
 
 ## The Five-Stage Pipeline
 

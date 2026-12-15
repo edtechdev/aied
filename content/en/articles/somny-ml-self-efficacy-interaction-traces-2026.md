@@ -2,7 +2,7 @@
 title: "Using Machine Learning to Measure Self-Efficacy Belief Through Learners' Interaction Traces in Technology-Enhanced Learning"
 published: "2026-10-30"
 created: "2026-11-02T09:12:23-05:00"
-updated: "2026-11-02T09:26:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/somny-ml-self-efficacy-interaction-traces-2026.md']
 source_url: "https://arxiv.org/abs/2610.41900"
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** [[self-efficacy|self-efficacy]] — a learner's judgment about whether they can execute what a task demands — predicts persistence, strategy choice, and performance, yet it is almost always measured with a questionnaire administered once or twice a term. Somny, Chouati, and Lefevre ask whether it can instead be inferred from behavior inside a Technology-Enhanced [[edtech-platform|Learning platform]]. Their exploratory [[quantitative-research|quantitative research]] study follows 422 first-year mathematics and [[cs-education|computer science]] students through a one-semester algorithms course on ASKER, collecting roughly 14,614 interaction traces and five administrations of the MSLQ's self-efficacy section. A [[machine-learning|machine learning]] pipeline then classifies learners as low or not-low self-efficacy from behavior-only features, and the decisive variable turns out to be labeling rather than modeling: segmenting data by survey occasion beats splitting at the mid-term exam, and the self-efficacy subscale alone labels as well as the full instrument. The authors present the work as feasibility evidence for [[learning-analytics|learning analytics]], not a deployable detector.
+> **Synthesis:** Somny and Chouati (2026) report that [[self-efficacy|self-efficacy]] — a learner's judgment about whether they can execute what a task demands — predicts persistence, strategy choice, and performance, yet it is almost always measured with a questionnaire administered once or twice a term. Somny, Chouati, and Lefevre ask whether it can instead be inferred from behavior inside a Technology-Enhanced [[edtech-platform|Learning platform]]. Their exploratory [[quantitative-research|quantitative research]] study follows 422 first-year mathematics and [[cs-education|computer science]] students through a one-semester algorithms course on ASKER, collecting roughly 14,614 interaction traces and five administrations of the MSLQ's self-efficacy section. A [[machine-learning|machine learning]] pipeline then classifies learners as low or not-low self-efficacy from behavior-only features, and the decisive variable turns out to be labeling rather than modeling: segmenting data by survey occasion beats splitting at the mid-term exam, and the self-efficacy subscale alone labels as well as the full instrument. The authors present the work as feasibility evidence for [[learning-analytics|learning analytics]], not a deployable detector.
 
 ## Key Findings
 

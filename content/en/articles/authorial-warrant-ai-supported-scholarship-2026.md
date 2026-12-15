@@ -1,7 +1,7 @@
 ---
 title: "When disclosure rules are not enough: authorial warrant and judgment in AI-supported scholarship"
 created: "2026-10-26T09:30:00-04:00"
-updated: "2026-10-26T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1007/s10676-026-09928-8"
@@ -24,11 +24,15 @@ ai_assist:
     role: drafting
     date: "2026-10-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Editorial policies increasingly require authors to disclose substantive uses of [[generative-ai|generative AI]], but function-specific disclosure locates a model in the research or writing process without showing how its outputs entered scholarly judgment. This article argues that disclosure documents model use, whereas responsible use requires claim-level authorial warrant: a contributor's capacity to understand, justify, and defend claims within their contribution. It distinguishes [[cognitive-offloading|cognitive delegation]], in which model outputs shape substantive choices, interpretations, or justifications, from routine delegation, which does not ordinarily bear on the substance of judgment, and it repurposes disclosure categories as a claim-sensitive ex ante heuristic mapping six recurrent research functions to risks, forms of oversight, and formative questions. The account clarifies when AI-supported scholarship remains under responsible human judgment and when cognitive delegation threatens the epistemic basis of authorship.
+> **Synthesis:** Mirończuk (2026) reports that Editorial policies increasingly require authors to disclose substantive uses of [[generative-ai|generative AI]], but function-specific disclosure locates a model in the research or writing process without showing how its outputs entered scholarly judgment. This article argues that disclosure documents model use, whereas responsible use requires claim-level authorial warrant: a contributor's capacity to understand, justify, and defend claims within their contribution. It distinguishes [[cognitive-offloading|cognitive delegation]], in which model outputs shape substantive choices, interpretations, or justifications, from routine delegation, which does not ordinarily bear on the substance of judgment, and it repurposes disclosure categories as a claim-sensitive ex ante heuristic mapping six recurrent research functions to risks, forms of oversight, and formative questions. The account clarifies when AI-supported scholarship remains under responsible human judgment and when cognitive delegation threatens the epistemic basis of authorship.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Generative AI as a design variable: An evidence-centered framework for principled governance in STEM assessment"
 created: "2026-05-26T04:33:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -16,9 +16,14 @@ sources: ['raw/papers/2605.24837.md']
 confidence: high
 page_kind: [framework]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper proposes a principled framework grounded in Evidence-Centered Design (ECD) that treats [[generative-ai|generative AI]] as a design variable within [[stem-education|STEM]] assessment arguments rather than an external threat. This represents a significant evolution beyond the binary debate of 'ban AI vs. allow AI' that has dominated discussions about [[academic-integrity|academic integrity]] in education.
+> **Synthesis:** Gao et al. (2026) propose a principled framework grounded in Evidence-Centered Design (ECD) that treats [[generative-ai|generative AI]] as a design variable within [[stem-education|STEM]] assessment arguments rather than an external threat. This represents a significant evolution beyond the binary debate of 'ban AI vs. allow AI' that has dominated discussions about [[academic-integrity|academic integrity]] in education.
 
 ## Three Governance Stances
 

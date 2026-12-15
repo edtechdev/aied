@@ -2,7 +2,7 @@
 title: "Artificial intelligence and feedback in university education: effectiveness and student perceptions"
 doi: "10.1080/02602938.2026.2697962"
 created: "2026-07-19T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -14,9 +14,14 @@ level: [higher ed]
 sources: ['raw/papers/tandf-2026-ai-generated-feedback-higher-ed.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This quasi-experimental study directly compares **AI-generated [[feedback|feedback]]** (two LLMs: **GPT-o4-mini** and **DeepSeek R1**) with **expert human-[[teacher-role|teacher]] feedback** in a project-based university course (Assessment & Learning, third-year Primary [[teacher-education|Teacher Education]], University of Padua). The central question is not "is AI feedback worse?" but *under what [[pedagogy|pedagogical]] conditions* AI feedback can be a credible, educationally meaningful component of [[formative-assessment|formative assessment]]. The answer the authors land on: **feedback effectiveness depends less on its source than on the pedagogical architecture in which it is embedded** — strong assessment literacy and explicit, shared criteria make AI feedback comparable to teacher feedback.
+> **Synthesis:** Grion et al. (2026) directly compares **AI-generated [[feedback|feedback]]** (two LLMs: **GPT-o4-mini** and **DeepSeek R1**) with **expert human-[[teacher-role|teacher]] feedback** in a project-based university course (Assessment & Learning, third-year Primary [[teacher-education|Teacher Education]], University of Padua). The central question is not "is AI feedback worse?" but *under what [[pedagogy|pedagogical]] conditions* AI feedback can be a credible, educationally meaningful component of [[formative-assessment|formative assessment]]. The answer the authors land on: **feedback effectiveness depends less on its source than on the pedagogical architecture in which it is embedded** — strong assessment literacy and explicit, shared criteria make AI feedback comparable to teacher feedback.
 
 ## Method (key parameters)
 - **Design:** 47 student groups (N = 238; 146 attending, 92 non-attending) randomly assigned to one of three feedback conditions — DeepSeek R1 (16 groups), expert human teacher (16), GPT-o4-mini (15). Unit of analysis = group (4–5 students each) to preserve independence.

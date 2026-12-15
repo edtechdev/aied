@@ -2,7 +2,7 @@
 title: "Generative AI, virtual reality, and beyond: A scoping review of digital assistive technologies for neurodivergent students in higher education"
 type: article
 created: "2026-09-17T09:40:00-04:00"
-updated: "2026-09-19T10:16:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 foundations: [limitations-in-aied-research]
 technology: [generative-ai, virtual-and-augmented-reality]
 methods: [meta-analysis-systematic-review, qualitative-research]
@@ -12,9 +12,14 @@ confidence: high
 level: [higher ed]
 audience: [institutions, researchers, instructional designers]
 page_kind: [synthesis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A PRISMA-ScR [[meta-analysis-systematic-review|scoping review]] searched five databases and a decade of publication (2015–2025) to identify 766 records and include 40 empirical studies of digital [[assistive-technology|assistive technologies]] for [[neurodiversity|neurodivergent]] students in [[higher-ed|higher education]]. The field it maps is small but has reorganized itself around [[generative-ai|generative AI]] (15 of 40 studies) with [[virtual-and-augmented-reality|virtual reality]] as a second strand (11 studies, 10 of them VR), and its tools cluster by purpose — supporting learning (n = 27), improving the selection of assistive technology (n = 10), and educating neurotypical peers against bias (n = 3). The authors' central finding is a design critique: the literature is organized around individual accommodation and neurotype-specific tools gated by formal diagnosis, when the barriers the tools actually address (reading and writing, study management, attention, social communication) cut across neurotypes. They argue for [[universal-design-for-learning|universal design]] and participatory development, and flag the [[equity-in-ai-education|equity]] cost of an evidence base concentrated in the Global North whose most immersive tools are also the least scalable.
+> **Synthesis:** Rempel et al. (2026) report that a PRISMA-ScR [[meta-analysis-systematic-review|scoping review]] searched five databases and a decade of publication to identify 766 records and include 40 empirical studies of digital [[assistive-technology|assistive technologies]] for [[neurodiversity|neurodivergent]] students in [[higher-ed|higher education]]. The field it maps is small but has reorganized itself around [[generative-ai|generative AI]] as the dominant strand, with [[virtual-and-augmented-reality|virtual reality]] as a second strand (11 studies, 10 of them VR), and its tools cluster by purpose — supporting learning (n = 27), improving the selection of assistive technology (n = 10), and educating neurotypical peers against bias (n = 3). The authors' central finding is a design critique: the literature is organized around individual accommodation and neurotype-specific tools gated by formal diagnosis, when the barriers the tools actually address (reading and writing, study management, attention, social communication) cut across neurotypes. They argue for [[universal-design-for-learning|universal design]] and participatory development, and flag the [[equity-in-ai-education|equity]] cost of an evidence base concentrated in the Global North whose most immersive tools are also the least scalable.
 
 ## Key Findings
 

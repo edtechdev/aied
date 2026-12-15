@@ -2,7 +2,7 @@
 title: "Explainable Artificial Intelligence in education"
 doi: "10.1016/j.caeai.2022.100074"
 created: "2026-05-21T04:33:04-04:00"
-updated: "2026-09-17T02:30:30-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 pedagogy: [metacognition]
@@ -13,9 +13,14 @@ audience: [instructors, learners]
 sources: ['raw/papers/khosravi-xai-education-2022.md']
 confidence: high
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper introduces **XAI-ED**, a framework for explainable AI that is purpose-built for education. It argues that while XAI in education shares common ground with broader XAI (accountability, fairness, [[privacy|privacy]]), education has *distinctive needs*: learning data is noisy at many levels, explanations can directly support [[metacognition|metacognition]] and self-regulated learning, and different stakeholders need fundamentally different kinds of explanations.
+> **Synthesis:** Khosravi et al. (2022) introduce **XAI-ED**, a framework for explainable AI that is purpose-built for education. It argues that while XAI in education shares common ground with broader XAI (accountability, fairness, [[privacy|privacy]]), education has *distinctive needs*: learning data is noisy at many levels, explanations can directly support [[metacognition|metacognition]] and self-regulated learning, and different stakeholders need fundamentally different kinds of explanations.
 
 ## The XAI-ED Framework — Six Aspects
 

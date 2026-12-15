@@ -1,7 +1,7 @@
 ---
 title: "When Youth Enter The Chat: An Epistemic Shift in the Validation of LLM-Based Measures of Student Talk"
 created: "2026-08-26T09:00:00-04:00"
-updated: "2026-09-19T08:58:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [sociocultural-learning, student-ai-interaction]
 technology: [learning-analytics, llm, multimodal]
@@ -13,9 +13,14 @@ sources: ['raw/papers/youth-enter-chat-llm-student-talk-2026.md']
 confidence: high
 discipline: [math education]
 audience: [researchers, learning analytics designers, assessment designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Large language models are increasingly used to measure aspects of student discourse such as talk moves, collaboration, and equity of voice at scale, but common validation practices that compare outputs against adult expert annotations with held-out sets and F1 scores may be insufficient and inequitable, particularly for racially and linguistically marginalized youth. Santos-Deonizio and colleagues argue that re-contextualizing classroom conversations and engaging youth in the [[research-methods-aied|research]] process is necessary to ensure such measures are meaningful and [[equity-in-ai-education|equitable]]. In a case study of [[multilingual-learning|multilingual]] youth in an eighth-grade math classroom, they employ participant observation, interviews, focus groups, and member checks with four focal students, revealing misalignments between students' interpretations and adult or [[llm|LLM]] framings and centering youth as epistemic authorities.
+> **Synthesis:** Santos-Deonizio et al. (2026) report that Large language models are increasingly used to measure aspects of student discourse such as talk moves, collaboration, and equity of voice at scale, but common validation practices that compare outputs against adult expert annotations with held-out sets and F1 scores may be insufficient and inequitable, particularly for racially and linguistically marginalized youth. Santos-Deonizio and colleagues argue that re-contextualizing classroom conversations and engaging youth in the [[research-methods-aied|research]] process is necessary to ensure such measures are meaningful and [[equity-in-ai-education|equitable]]. In a case study of [[multilingual-learning|multilingual]] youth in an eighth-grade math classroom, they employ participant observation, interviews, focus groups, and member checks with four focal students, revealing misalignments between students' interpretations and adult or [[llm|LLM]] framings and centering youth as epistemic authorities.
 
 ## Key Findings
 

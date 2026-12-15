@@ -1,7 +1,7 @@
 ---
 title: "A Comparative Analysis of Institutional and Course Generative AI Policies within Higher Education: Implications for Instruction in Computing Education"
 created: "2026-07-15T04:33:04-04:00"
-updated: "2026-09-20T03:45:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, llm]
@@ -13,9 +13,14 @@ sources: ['raw/papers/2607.12296.md']
 confidence: medium
 discipline: [cs education]
 institutions: [change-management, educational-policy-ai, governance]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A comparative content analysis of institutional [[generative-ai|GenAI]] policies and computing-course syllabi in U.S. research-intensive universities, revealing a gap between broadly pro-use institutional guidance and guarded, often prohibition-heavy classroom-level uptake.
+> **Synthesis:** Ganguly et al. (2026) report that a comparative content analysis of institutional [[generative-ai|GenAI]] policies and computing-course syllabi in U.S. research-intensive universities, revealing a gap between broadly pro-use institutional guidance and guarded, often prohibition-heavy classroom-level uptake.
 
 ## Key Findings
 

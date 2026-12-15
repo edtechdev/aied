@@ -1,7 +1,7 @@
 ---
 title: "Critical AI Tutors: Empower or Enslave?"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-20T03:43:02-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading, critical-thinking]
 technology: [intelligent-tutoring]
@@ -10,9 +10,14 @@ audience: [learners]
 sources: ['raw/papers/favero-critical-ai-tutors-empower-enslave-2025.md']
 confidence: medium
 institutions: [regulation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Critical AI Tutors: Empower or Enslave?** — A position paper presented at the [[ai-education|AIED]] 2025 workshop that issues a stark warning: unchecked use of AI tutors risks creating a generation of cognitively atrophied learners who have traded genuine understanding for the illusion of competence. Drawing on cognitive science and [[pedagogy|pedagogical]] theory, the authors argue that AI tutors without intentional [[guardrails|guardrails]] lead to cognitive atrophy, loss of agency, emotional risks, and serious [[ethics|ethical]] concerns around privacy and academic integrity. The paper advocates for critically informed, [[explainable-ai|transparent AI]] use that empowers rather than diminishes the learner, and calls for student perspectives to be centered in the design and deployment of AI [[intelligent-tutoring|tutoring systems]].
+> **Synthesis:** Favero et al. (2025) report that **Critical AI Tutors: Empower or Enslave?** — A position paper presented at the [[ai-education|AIED]] 2025 workshop that issues a stark warning: unchecked use of AI tutors risks creating a generation of cognitively atrophied learners who have traded genuine understanding for the illusion of competence. Drawing on cognitive science and [[pedagogy|pedagogical]] theory, the authors argue that AI tutors without intentional [[guardrails|guardrails]] lead to cognitive atrophy, loss of agency, emotional risks, and serious [[ethics|ethical]] concerns around privacy and academic integrity. The paper advocates for critically informed, [[explainable-ai|transparent AI]] use that empowers rather than diminishes the learner, and calls for student perspectives to be centered in the design and deployment of AI [[intelligent-tutoring|tutoring systems]].
 
 The warning anticipates the [[deskilling|deskilling]] literature that later tested it.
 

@@ -1,7 +1,7 @@
 ---
 title: "Typology of Generative AI Tools for Education"
 created: "2026-09-22T02:52:00-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-01-30"
 foundations: [ai-education, ai-literacy, agency]
@@ -24,11 +24,15 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** This typology is a usage census of [[generative-ai|generative AI]] in education rather than a study of its effects. A late-2025 [[self-report-measures|questionnaire]] reached 211 [[teacher-role|educators]] across nine countries, who nominated the tools they actually used inside nine pre-defined categories; a tool survived into the final list only if two or more educators named it, and only if it was publicly available with a free version. Fifty tools cleared that bar, ordered within each category from most to least reported. The value for readers is the short list itself, not a verdict: it shows where educator attention has concentrated — general-purpose [[conversational-ai|chat assistants]], media generation, document-grounded research tools, and a thinner layer of classroom-specific tutoring and teacher-facing tools — while the criteria that make it usable also build in its biases.
+> **Synthesis:** Bower et al. (2026) report that this typology is a usage census of [[generative-ai|generative AI]] in education rather than a study of its effects. A late-2025 [[self-report-measures|questionnaire]] reached 211 [[teacher-role|educators]] across nine countries, who nominated the tools they actually used inside nine pre-defined categories; a tool survived into the final list only if two or more educators named it, and only if it was publicly available with a free version. Fifty tools cleared that bar, ordered within each category from most to least reported. The value for readers is the short list itself, not a verdict: it shows where educator attention has concentrated — general-purpose [[conversational-ai|chat assistants]], media generation, document-grounded research tools, and a thinner layer of classroom-specific tutoring and teacher-facing tools — while the criteria that make it usable also build in its biases.
 
 ### Overview
 

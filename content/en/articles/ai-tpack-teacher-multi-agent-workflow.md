@@ -1,7 +1,7 @@
 ---
 title: "Modeling AI-TPACK in practice: Insights from teachers' multi-agent workflow design"
 created: "2026-05-17T04:33:04-04:00"
-updated: "2026-09-24T06:37:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -13,9 +13,14 @@ confidence: medium
 discipline: [teacher education]
 level: [k 12]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis.** Analyzing behavioral logs from 61 in-service teachers designing multi-agent instructional workflows on the no-code CocoFlow platform, this study clusters teachers into three archetypes — Systematic Optimizers, Prolific Creators, and Passive Observers — and shows through artifact and interview analysis that [[tpack|AI-TPACK]] integration is not the possession of discrete knowledge domains but a dynamic interplay of systems thinking, [[pedagogy|pedagogical]] beliefs, and self-efficacy. The findings argue that supporting teachers' transition from AI consumers to AI designers demands differentiated, adaptive [[scaffolding|scaffolding]] responsive to cognitive-behavioral diversity.
+> **Synthesis:** Sun et al. (2026) analyzed behavioral logs from 61 in-service teachers designing multi-agent instructional workflows on the no-code CocoFlow platform during a two-day professional development workshop. Their mixed-methods study clusters teachers into three archetypes — Systematic Optimizers, Prolific Creators, and Passive Observers — and then examines design artifacts and interviews to explain the differences. It shows that [[tpack|AI-TPACK]] integration is not the possession of discrete knowledge domains but a dynamic interplay of systems thinking, [[pedagogy|pedagogical]] beliefs, and self-efficacy. Systematic Optimizers refined complex architectures iteratively, Prolific Creators rapidly prototyped pragmatic tools, and Passive Observers showed polarized expert-novice profiles. The findings argue that supporting teachers' transition from AI consumers to AI designers demands differentiated, adaptive [[scaffolding|scaffolding]] responsive to cognitive-behavioral diversity.
 
 ## Key Findings
 

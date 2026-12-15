@@ -2,7 +2,7 @@
 title: "Feedback futures: beyond the limits of human and GenAI capacities"
 doi: "10.1080/02602938.2026.2672830"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy]
 pedagogy: [learning-theories]
@@ -15,9 +15,14 @@ level: [higher ed]
 sources: ['raw/papers/tandf-2026-feedback-futures-genai.md']
 confidence: high
 page_kind: [synthesis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This editorial synthesizes the seven papers of the AEHE 51(5) special issue on [[feedback|feedback]] in the age of [[generative-ai|generative AI]]. Its central claim: the question is **not whether GenAI feedback is useful, but how human and GenAI feedback can be combined to sustainably support learning rather than merely improve immediate performance**. [[teacher-role|Teacher]] and student [[feedback-literacy|feedback literacy]] are necessary but not sufficient — what is also required is deliberate pedagogic design, [[governance|institutional]] conditions that prioritize learning over efficiency, and the purposeful development of human judgment that cannot be delegated to the tool.
+> **Synthesis:** Zhan et al. (2026) report that this editorial synthesizes the seven papers of the AEHE 51(5) special issue on [[feedback|feedback]] in the age of [[generative-ai|generative AI]]. Its central claim: the question is **not whether GenAI feedback is useful, but how human and GenAI feedback can be combined to sustainably support learning rather than merely improve immediate performance**. [[teacher-role|Teacher]] and student [[feedback-literacy|feedback literacy]] are necessary but not sufficient — what is also required is deliberate pedagogic design, [[governance|institutional]] conditions that prioritize learning over efficiency, and the purposeful development of human judgment that cannot be delegated to the tool.
 
 The issue's papers include four also ingested into this knowledge base: [[learner-centered-feedback-ai|Aldino et al. (2026)]], [[chatgpt-feedback-engagement-genai|Zhan et al. (2026)]], [[genai-teacher-feedback-comparison|Henderson et al. (2026)]], and [[care-full-feedback-genai|Winstone et al. (2026)]].
 

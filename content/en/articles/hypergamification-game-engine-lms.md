@@ -1,7 +1,7 @@
 ---
 title: "Hypergamigication through integrating game engines and learning management systems: Ender's Game"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [active-learning, online-teaching-and-learning, student-engagement]
 technology: [learning-analytics, edtech-platform]
@@ -11,9 +11,14 @@ audience: [learners]
 level: [k 12, higher ed]
 sources: ['raw/papers/2607.29300.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The paper proposes 'hypergamification': using a comprehensive [[game-based-learning|game environment]] generated from [[edtech-platform|LMS]] content rather than bolting isolated game design elements onto a course. The key architectural idea is bidirectional integration — the game world is built from the LMS's actual learning content, and player activity flows back into the LMS.
+> **Synthesis:** Yusubov and Bechtel (2026) propose 'hypergamification': using a comprehensive [[game-based-learning|game environment]] generated from [[edtech-platform|LMS]] content rather than bolting isolated game design elements onto a course. The key architectural idea is bidirectional integration — the game world is built from the LMS's actual learning content, and player activity flows back into the LMS.
 
 A working pilot implementation is demonstrated: an importable Unity package for Blackboard integration plus a demo game ('Ender's Game') built with the package, showing that course content can drive a playable environment.
 

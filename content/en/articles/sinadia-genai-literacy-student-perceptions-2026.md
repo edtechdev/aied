@@ -1,7 +1,7 @@
 ---
 title: "Perception of Literacy and the Benefits of Generative Artificial Intelligence in Lectures: A Student’s Perspective"
 created: "2026-12-02T03:35:00-05:00"
-updated: "2026-12-02T03:35:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking]
 pedagogy: [student-ai-interaction, student-experience]
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** This descriptive [[qualitative-research|qualitative]] study asks how eight education students understood [[generative-ai|generative AI]], what they used it for, how they checked its output, and whether they saw a dependency risk. Open-ended questionnaire answers became 24 initial codes and four themes, read as a progression from understanding to responsible use. Students valued GenAI for speed and re-explanation, but only half described a verification habit, so their [[ai-literacy|AI literacy]] stayed functional rather than critical. Eight written self-reports from one program describe these students and nothing wider.
+> **Synthesis:** Sinadia (2026) reports that this descriptive [[qualitative-research|qualitative]] study asks how eight education students understood [[generative-ai|generative AI]], what they used it for, how they checked its output, and whether they saw a dependency risk. Open-ended questionnaire answers became 24 initial codes and four themes, read as a progression from understanding to responsible use. Students valued GenAI for speed and re-explanation, but only half described a verification habit, so their [[ai-literacy|AI literacy]] stayed functional rather than critical. Eight written self-reports from one program describe these students and nothing wider.
 
 ## Key Findings
 

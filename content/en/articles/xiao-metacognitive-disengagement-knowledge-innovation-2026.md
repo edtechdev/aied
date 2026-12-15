@@ -2,7 +2,7 @@
 title: "Metacognitive disengagement and knowledge innovation quality in human–AI collaboration: the mediating role of cognitive offloading and the moderating roles of task complexity and AI literacy"
 doi: "10.3389/fpsyg.2026.1975833"
 created: "2026-11-04T14:09:25-05:00"
-updated: "2026-11-04T16:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/xiao-metacognitive-disengagement-knowledge-innovation-2026.md']
 confidence: high
@@ -21,19 +21,23 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Four [[rct|randomized between-subjects experiments]] tested whether [[generative-ai|generative AI]] assistance erodes the [[metacognition|metacognitive]] work that [[creativity|creative]] tasks demand in [[human-ai-collaboration|human–AI collaboration]]. Together they enrolled 728 adults recruited through an online panel, not students in a course and not identified employees, who completed simulated innovation proposals in product design, community services, public-space renewal and employee benefits. Higher AI assistance raised task-level metacognitive disengagement, [[cognitive-offloading|cognitive offloading]] carried 58.0% of that effect, and experimentally raising delegation lowered expert-rated innovation quality from 4.78 to 3.95 on a five-point scale, with a similar share of that drop running through disengagement. Task complexity amplified the damage; [[ai-literacy|AI literacy]] absorbed it.
+> **Synthesis:** Xiao et al. (2026) report that Four [[rct|randomized between-subjects experiments]] tested whether [[generative-ai|generative AI]] assistance erodes the [[metacognition|metacognitive]] work that [[creativity|creative]] tasks demand in [[human-ai-collaboration|human–AI collaboration]]. Together they enrolled 728 adults recruited through an online panel, not students in a course and not identified employees, who completed simulated innovation proposals in product design, community services, public-space renewal and employee benefits. Higher AI assistance raised task-level metacognitive disengagement, [[cognitive-offloading|cognitive offloading]] carried 58.0% of that effect, and experimentally raising delegation lowered expert-rated innovation quality from 4.78 to 3.95 on a five-point scale, with a similar share of that drop running through disengagement. Task complexity amplified the damage; [[ai-literacy|AI literacy]] absorbed it.
 
 ## Key Findings
 
-1. The four samples were 150, 162, 176 and 240 valid participants, 728 in total, recruited through Credamo and screened with attention checks. Mean ages ran from 28.64 to 29.41 years, and each experiment randomized participants to conditions. The paper reports sex, age and education but never states occupation or student status.
+1. The four samples totalled 728 valid participants, recruited through Credamo and screened with attention checks. Each experiment randomized participants to conditions. The paper reports sex, age and education but never states occupation or student status.
 2. In Experiment 1, perceived assistance averaged 5.67 in the high-assistance condition against 3.85 in the low-assistance condition, a wide and reliable gap, so the manipulation held.
-3. Overall task-level metacognitive disengagement was 4.82 versus 3.96, a large and reliable gap. All three dimensions moved the same way: planning fell from 4.91 to 4.02, monitoring weakened from 4.76 to 3.89 and reflection was absent more often at 4.80 against 3.97.
+3. Overall task-level metacognitive disengagement was substantially higher in the assistance condition, a large and reliable gap. All three dimensions moved the same way: planning, monitoring and reflection all weakened.
 4. An analysis of covariance controlling for gender, age, education and AI familiarity kept the main effect intact. AI familiarity independently predicted *lower* disengagement — the result that motivated testing [[ai-literacy|AI literacy]] as a buffer later.
 5. In Experiment 2, cognitive offloading was 5.12 versus 3.87, a large and reliable gap. Assistance raised disengagement partly through offloading and partly in its own right, so the mediation was partial, with offloading accounting for 58.0% of the total.
-6. Experiment 3 manipulated delegation directly. Expert-rated innovation quality fell from 4.78 to 3.95, with the same pattern for novelty (4.69 versus 3.82), usefulness (4.85 versus 4.01) and developability (4.80 versus 4.02).
+6. Experiment 3 manipulated delegation directly. Expert-rated innovation quality fell sharply, with the same pattern for novelty, usefulness and developability.
 7. In that experiment disengagement carried 57.8% of the quality loss, with the rest direct, and three blinded raters agreed closely on their quality ratings.
 8. Experiment 4 found no moderation of the first stage: neither task complexity nor AI literacy changed how much offloading rose under assistance. Both moderators act where disengagement turns into quality.
 9. Task complexity strengthened that second stage: the damage disengagement did to quality was nearly twice as large under high complexity as under low complexity.

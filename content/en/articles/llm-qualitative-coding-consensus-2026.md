@@ -1,7 +1,7 @@
 ---
 title: "How AI Coders Discuss, Disagree, and Reach Consensus: Challenges and Opportunities for LLM-Based Qualitative Coding"
 created: "2026-09-14T09:12:54-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration, limitations-in-aied-research]
 technology: [educational-nlp, human-in-the-loop-ai, llm]
@@ -11,9 +11,14 @@ confidence: high
 audience: [researchers]
 page_kind: [evaluation]
 methods: [qualitative-research, research-methods-aied, benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Two [[agentic-ai|multi-agent]] [[llm|LLM]] coders can mimic the human practice of coding independently, debating conflicts, and building consensus, but their accuracy is governed less by architectural sophistication than by ordinary properties of the codebook and the excerpts they are handed. Across four qualitative corpora, five labels each and 500 instances per label, this Stanford study finds that concise, semantically diverse codebooks and short, topically coherent excerpts raise first-pass coding accuracy, while intense and unresolved disagreement predicts *higher* accuracy once the debate is folded back into a re-coding pass. For [[human-ai-collaboration|human AI collaboration]] this reframes disagreement from a defect to be engineered away into a diagnostic signal, and it implies that [[trust-calibration|trust calibration]] in automated qualitative coding should be driven by process evidence — how much the agents argued — rather than by how neatly they converged. The paper's most unsettling result is that agreement between two AI coders can be an illusion of rigor, since both are instances of the same model and may be consistently wrong in the same way.
+> **Synthesis:** Mitchell (2026) reports that Two [[agentic-ai|multi-agent]] [[llm|LLM]] coders can mimic the human practice of coding independently, debating conflicts, and building consensus, but their accuracy is governed less by architectural sophistication than by ordinary properties of the codebook and the excerpts they are handed. Across four qualitative corpora, five labels each and 500 instances per label, this Stanford study finds that concise, semantically diverse codebooks and short, topically coherent excerpts raise first-pass coding accuracy, while intense and unresolved disagreement predicts *higher* accuracy once the debate is folded back into a re-coding pass. For [[human-ai-collaboration|human AI collaboration]] this reframes disagreement from a defect to be engineered away into a diagnostic signal, and it implies that [[trust-calibration|trust calibration]] in automated qualitative coding should be driven by process evidence — how much the agents argued — rather than by how neatly they converged. The paper's most unsettling result is that agreement between two AI coders can be an illusion of rigor, since both are instances of the same model and may be consistently wrong in the same way.
 
 ## Key Findings
 

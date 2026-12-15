@@ -1,7 +1,7 @@
 ---
 title: "Generative operationalism: when LLM-based item generation displaces construct theory"
 created: "2026-11-11T09:11:33-05:00"
-updated: "2026-11-11T09:14:26-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 published: 2026-11-10
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Item generators can now produce a hundred plausible test questions from a construct label in minutes, and the resulting scale will often look good: items load together, reliability is high, the factor structure is clean. Baghaei and Eryilmaz argue that this appearance is exactly the danger. They name **generative operationalism** — supplying an ordinary-language construct label to a [[generative-ai|generative model]], treating the outputs as the operationalization of that construct, then reading post-hoc psychometric regularity as evidence the construct was measured — and distinguish it from the case where a theory of the construct and its response processes governs generation. Their claim is not that machine-generated items are invalid in principle, but that theory-displacing generation weakens the causal warrant for the inference from response to attribute. The article reports no empirical data: its contribution is a conceptual vocabulary, four failure signatures ([[educational-measurement|measurement]] problems the fit statistics will not show), and conditions developers and test-makers can demand before calling generated items [[assessment-validity|valid]].
+> **Synthesis:** Baghaei (2026) reports that Item generators can now produce a hundred plausible test questions from a construct label in minutes, and the resulting scale will often look good: items load together, reliability is high, the factor structure is clean. Baghaei and Eryilmaz argue that this appearance is exactly the danger. They name **generative operationalism** — supplying an ordinary-language construct label to a [[generative-ai|generative model]], treating the outputs as the operationalization of that construct, then reading post-hoc psychometric regularity as evidence the construct was measured — and distinguish it from the case where a theory of the construct and its response processes governs generation. Their claim is not that machine-generated items are invalid in principle, but that theory-displacing generation weakens the causal warrant for the inference from response to attribute. The article reports no empirical data: its contribution is a conceptual vocabulary, four failure signatures ([[educational-measurement|measurement]] problems the fit statistics will not show), and conditions developers and test-makers can demand before calling generated items [[assessment-validity|valid]].
 
 ## Key Findings
 

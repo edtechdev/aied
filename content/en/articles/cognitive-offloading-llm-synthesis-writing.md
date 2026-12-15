@@ -1,7 +1,7 @@
 ---
 title: "Profiling cognitive offloading in LLM-mediated synthesis writing: Volume vs. content"
 created: "2026-06-10T12:17:35-04:00"
-updated: "2026-10-21T10:57:52-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -13,9 +13,14 @@ level: [higher ed, k 12]
 confidence: high
 page_kind: [framework]
 sources: ['raw/papers/cognitive-offloading-llm-synthesis-writing.md']
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study compares two approaches to profiling how learners [[cognitive-offloading|offload cognitive activity]] to LLMs during a synthesis writing task, drawing on Salomon's [[distributed-cognition|distributed cognition]] and the Kintsch–van Dijk model of text comprehension. Volume-based profiling (k-means, k=4) differentiated learners primarily by [[prior-knowledge|prior knowledge]], with higher [[llm|LLM]] use negatively associated with essay authorship. Content-based profiling (k=5) revealed qualitatively distinct patterns: from vocabulary clarification to active direction of structuring and generation to passive delegation of comprehension at both local and global levels. These patterns correspond to differences in learning strategies, behavioral markers, and essay authorship. The study provides a nuanced framework for understanding not just how much learners rely on LLMs, but what kind of cognitive work they offload — critical for designing [[ai-literacy|AI literacy]] interventions and [[formative-assessment|formative assessment]] that promotes productive AI use without undermining learning. The findings connect to [[self-regulated-learning|self-regulated learning]] [[research-methods-aied|research]] by showing that offloading patterns reflect different fragmentation of the cognitive process.
+> **Synthesis:** Poquet et al. (2026) compare two approaches to profiling how learners [[cognitive-offloading|offload cognitive activity]] to LLMs during a synthesis writing task, drawing on Salomon's [[distributed-cognition|distributed cognition]] and the Kintsch–van Dijk model of text comprehension. Volume-based profiling (k-means, k=4) differentiated learners primarily by [[prior-knowledge|prior knowledge]], with higher [[llm|LLM]] use negatively associated with essay authorship. Content-based profiling (k=5) revealed qualitatively distinct patterns: from vocabulary clarification to active direction of structuring and generation to passive delegation of comprehension at both local and global levels. These patterns correspond to differences in learning strategies, behavioral markers, and essay authorship. The study provides a nuanced framework for understanding not just how much learners rely on LLMs, but what kind of cognitive work they offload — critical for designing [[ai-literacy|AI literacy]] interventions and [[formative-assessment|formative assessment]] that promotes productive AI use without undermining learning. The findings connect to [[self-regulated-learning|self-regulated learning]] [[research-methods-aied|research]] by showing that offloading patterns reflect different fragmentation of the cognitive process.
 
 ## Key Findings
 

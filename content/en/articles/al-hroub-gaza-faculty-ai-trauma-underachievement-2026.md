@@ -1,7 +1,7 @@
 ---
 title: "Potential under siege: palestinians faculty perspectives on underachievement, trauma, and AI-supported learning among high-potential students in Gaza"
 created: "2026-12-02T12:30:00-05:00"
-updated: "2026-12-02T12:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-25"
 authors: ["Anies M. Al-Hroub", "Itab A. Shuayb"]
@@ -23,11 +23,15 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Nine faculty members teaching at, or academically affiliated with, universities in Gaza were interviewed in summer and fall 2026 about high-potential students whose performance fell during and after the 2023–2025 war. The design was [[qualitative-research|qualitative]] and exploratory: semi-structured interviews, seven audio-recorded and two returned in writing, analyzed through reflexive thematic analysis, yielding six themes running from trauma and disrupted learning capacity through digital continuity, conditional AI support, infrastructure and digital inequality, to flexible recovery models. Faculty read declining grades as blocked opportunity rather than diminished ability, and accepted AI only as guided augmentation. The study documents perception, not effect: no student outcomes were measured, and the recovery proposals were recommendations rather than tested interventions.
+> **Synthesis:** Al-Hroub and Shuayb (2026) report that Nine faculty members teaching at, or academically affiliated with, universities in Gaza were interviewed in summer and fall 2026 about high-potential students whose performance fell during and after the 2023–2025 war. The design was [[qualitative-research|qualitative]] and exploratory: semi-structured interviews, seven audio-recorded and two returned in writing, analyzed through reflexive thematic analysis, yielding six themes running from trauma and disrupted learning capacity through digital continuity, conditional AI support, infrastructure and digital inequality, to flexible recovery models. Faculty read declining grades as blocked opportunity rather than diminished ability, and accepted AI only as guided augmentation. The study documents perception, not effect: no student outcomes were measured, and the recovery proposals were recommendations rather than tested interventions.
 
 ## Key Findings
 

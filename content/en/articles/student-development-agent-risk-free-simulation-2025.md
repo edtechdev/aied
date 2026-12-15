@@ -1,7 +1,7 @@
 ---
 title: "Student Development Agent: Risk-free Simulation for Evaluating AIED Innovations"
 created: "2026-10-01T18:42:39-04:00"
-updated: "2026-10-01T18:42:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/2510.09183.md']
 confidence: high
@@ -20,6 +20,10 @@ ai_assist:
     role: drafting
     date: "2026-10-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -28,13 +32,13 @@ source_depth: full text
 ## Key Findings
 
 1. The agent predicts developmental outcomes rather than the next utterance: each step takes actions, observes the resulting change in developmental state, and feeds that state into the next round, a closed loop the authors position as a shift from behavior-level to trajectory-level simulation.
-2. Its profile has a defined structure — learning environment (E), endowment dimensions (W), developmental dimensions (D), and actions (A) as inputs; learning behaviors (B) and attained developmental results (D) as outputs; history (H) as the self-evolving state — formalized as {D_{t+1}, B_{t+1}} = F(D_{0∼t}, B_{0∼t}, E, W, A).
-3. Empirical grounding is built by pipeline: 343,238 papers reduced to 14,397 title and abstract terms, embedded with Word2Vec, coarsely classified into learning environment, endowment dimensions, and developmental dimensions, hierarchically clustered, then refined by domain experts into 33 subcategories.
-4. That vocabulary was checked against human judgment: inter-expert agreement was Gwet's AC1 = .96 overall (.80 learning environment, .98 endowment dimensions, .94 developmental dimensions), and the expert categorization matched the cluster results at ARI = .97 and NMI = .95.
-5. In the case study, the Concept method — the agent reporting values on predefined concepts — produced the lowest RMSE of the methods that need no student participation in every dimension: motivation 9.31 against 11.18 for the mean baseline, [[self-efficacy|academic self-efficacy]] 9.54 against 14.72, grit 10.74 against 13.30, [[self-regulated-learning|self-regulated learning]] 8.47 against 8.92, and [[technology-acceptance-model|technology acceptance]] 8.53 against 9.82.
-6. On mean absolute error the same pattern held in four of five dimensions (motivation 7.50 against 9.12, self-efficacy 7.61 against 11.36, grit 8.19 against 10.43, technology acceptance 6.57 against 7.52), with self-regulated learning the exception, where the baseline scored 6.24 against the agent's 6.59.
+2. Its profile has a defined structure — learning environment, endowment dimensions, developmental dimensions, and actions as inputs; learning behaviors and attained developmental results as outputs; and history as the self-evolving state, formalized as a recursive function of those terms.
+3. Empirical grounding is built by pipeline: hundreds of thousands of papers reduced to a term vocabulary, embedded with Word2Vec, classified into the three input families, hierarchically clustered, then refined by domain experts into 33 subcategories.
+4. That vocabulary was checked against human judgment: inter-expert agreement was high overall and in each input family, and the expert categorization closely matched the cluster results.
+5. In the case study, the Concept method — the agent reporting values on predefined concepts — produced the lowest RMSE of the methods that need no student participation in every dimension, beating the mean baseline for [[self-efficacy|academic self-efficacy]], grit, [[self-regulated-learning|self-regulated learning]], [[technology-acceptance-model|technology acceptance]], and motivation.
+6. On mean absolute error the same pattern held in four of five dimensions, with self-regulated learning the exception, where the baseline scored slightly better.
 7. Technology acceptance was the one dimension where the agent's predicted distribution did not differ significantly from the real one, which the authors read as consistent with its stronger RMSE and MAE there; the alternative Scales method, where the agent completes the [[self-report-measures|questionnaires]] directly, was best only on that dimension.
-8. The regression reference that uses real students' post-test scores was more accurate everywhere — for example RMSE 5.93 for motivation against the agent's 9.31 — which the authors present as the direction the method is aiming toward rather than a like-for-like comparison.
+8. The regression reference that uses real students' post-test scores was more accurate everywhere — for example for motivation — which the authors present as the direction the method is aiming toward rather than a like-for-like comparison.
 
 ## A profile that carries published evidence
 

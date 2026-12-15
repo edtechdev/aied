@@ -1,7 +1,7 @@
 ---
 title: "MathBuddy: Affective Math Tutoring"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [affective-computing, affective-tutoring, intelligent-tutoring, llm-training-and-fine-tuning, rag, open-source]
 audience: [software developers]
@@ -11,9 +11,14 @@ discipline: [math education]
 level: [k 12]
 sources: ['raw/papers/kar-mathbuddy-affective-math-tutoring-2025.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **MathBuddy: Affective Math Tutoring** — EMNLP 2025 Demo. An emotionally aware [[llm|LLM]]-powered mathematics tutor that dynamically models student emotions from both conversational text and facial expressions, aggregating [[multimodal|multimodal]] affective signals to shape pedagogically appropriate LLM responses. Maps detected affective states to relevant [[pedagogy|pedagogical]] strategies, achieving a +23-point win rate advantage and +3-point improvement on the DAMR (Dimensions of Affective Math Response) score at the overall level. Evaluated across eight pedagogical dimensions in user studies, MathBuddy demonstrates that affective awareness substantially improves the quality of AI math tutoring.
+> **Synthesis:** Kar et al. (2025) report that **MathBuddy: Affective Math Tutoring** — EMNLP 2025 Demo. An emotionally aware [[llm|LLM]]-powered mathematics tutor that dynamically models student emotions from both conversational text and facial expressions, aggregating [[multimodal|multimodal]] affective signals to shape pedagogically appropriate LLM responses. Maps detected affective states to relevant [[pedagogy|pedagogical]] strategies, achieving a +23-point win rate advantage and +3-point improvement on the DAMR (Dimensions of Affective Math Response) score at the overall level. Evaluated across eight pedagogical dimensions in user studies, MathBuddy demonstrates that affective awareness substantially improves the quality of AI math tutoring.
 
 ## Key Findings
 

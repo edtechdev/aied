@@ -2,7 +2,7 @@
 title: "Generative Artificial Intelligence (GAI) in Teaching and Learning Processes at the K-12 Level: A Systematic Review"
 doi: "10.1007/s10758-025-09853-7"
 created: "2026-09-01T16:00:00-04:00"
-updated: "2026-09-19T08:23:28-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, personalized-learning]
@@ -15,9 +15,14 @@ page_kind: [synthesis]
 sources: ['raw/papers/generative-ai-k12-teaching-learning-systematic-review-2026.md']
 confidence: high
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This PRISMA-guided [[meta-analysis-systematic-review|systematic review]] synthesizes 197 studies (2016–2024) on [[generative-ai|generative AI]] in [[k-12]] teaching and learning. It documents GAI's potential to personalize [[personalized-learning|learning experiences]], motivate students, improve [[assessment|assessment]] methods, and enable innovative [[pedagogy|teaching practices]] — with [[conversational-ai|ChatGPT]] as the flagship example — while surfacing persistent challenges: continuous [[teacher-education|teacher training]] on ICT, ministerial guidelines addressing [[ethics|ethics]] and [[privacy|privacy]], and a notable shortage of concrete, discipline-balanced (beyond [[stem-education|STEM]]) experiments and practical examples for daily classroom use. The review contributes a focused account of eight under-explored [[research-methods-aied|research]] gaps and proposes directions for future empirical work.
+> **Synthesis:** Marzano (2026) reports that this PRISMA-guided [[meta-analysis-systematic-review|systematic review]] synthesizes 197 studies (2016–2024) on [[generative-ai|generative AI]] in [[k-12]] teaching and learning. It documents GAI's potential to personalize [[personalized-learning|learning experiences]], motivate students, improve [[assessment|assessment]] methods, and enable innovative [[pedagogy|teaching practices]] — with [[conversational-ai|ChatGPT]] as the flagship example — while surfacing persistent challenges: continuous [[teacher-education|teacher training]] on ICT, ministerial guidelines addressing [[ethics|ethics]] and [[privacy|privacy]], and a notable shortage of concrete, discipline-balanced (beyond [[stem-education|STEM]]) experiments and practical examples for daily classroom use. The review contributes a focused account of eight under-explored [[research-methods-aied|research]] gaps and proposes directions for future empirical work.
 
 ## Key Findings
 

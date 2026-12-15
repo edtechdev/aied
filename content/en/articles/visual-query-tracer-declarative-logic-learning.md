@@ -1,7 +1,7 @@
 ---
 title: Evaluating a Visual Query Tracer and Builder for Learning Declarative Logic Programming
 created: "2026-07-22T04:33:04-04:00"
-updated: "2026-09-20T03:44:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [active-learning, scaffolding]
 technology: [visualization]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.18864.md']
 confidence: high
 audience: [instructors, learners]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Nemo Explain Visualizer (nev) is an interactive visual query tracer and builder for the Datalog reasoner Nemo. Although built for expert users, the authors conducted a [[qualitative-research|qualitative]] study with 14 participants at varying levels of involvement in a university [[knowledge-graph|knowledge graph]] course to assess whether such tools help students learn declarative logic programming.
+> **Synthesis:** Méndez et al. (2026) report that Nemo Explain Visualizer (nev) is an interactive visual query tracer and builder for the Datalog reasoner Nemo. Although built for expert users, the authors conducted a [[qualitative-research|qualitative]] study with 14 participants at varying levels of involvement in a university [[knowledge-graph|knowledge graph]] course to assess whether such tools help students learn declarative logic programming.
 
 Participants rated the tracer positively for building intuition about query evaluation, illustrating how visualization can act as [[scaffolding|scaffolding]] for otherwise abstract material. The findings sit within [[programming-its|Deriyeva et al. (2026)]] and [[cs-education|CS education]] [[research-methods-aied|research]] on tools that make invisible computation visible, and connect to [[stem-education|STEM education]] efforts to teach formal methods. They also bear on [[pedagogy-ai-mistakes|Hosseini (2026)]] discussions about when automation helps versus hinders conceptual understanding in [[higher-ed|higher education]] computing courses.
 

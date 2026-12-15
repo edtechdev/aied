@@ -1,7 +1,7 @@
 ---
 title: A review of intervention designs of LLM Integration in Undergraduate Computer Science Education
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [computational-thinking, learning-design]
 pedagogy: [scaffolding]
@@ -14,9 +14,14 @@ page_kind: [synthesis]
 sources: ['raw/papers/llm-intervention-design-cs-review.md']
 confidence: high
 audience: [instructors, instructional designers, researchers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|scoping review]] analyzed **13 experimental studies** on [[llm|LLM]] integration in undergraduate [[cs-education|CS education]], examining how intervention design choices shape [[learning-gains|learning outcomes]]. The central finding: **LLM effectiveness depends less on the model itself than on [[pedagogy|pedagogical]] design**.
+> **Synthesis:** Vissapragada (2026) reports that this [[meta-analysis-systematic-review|scoping review]] analyzed **13 experimental studies** on [[llm|LLM]] integration in undergraduate [[cs-education|CS education]], examining how intervention design choices shape [[learning-gains|learning outcomes]]. The central finding: **LLM effectiveness depends less on the model itself than on [[pedagogy|pedagogical]] design**.
 
 ### Three Intervention Archetypes
 

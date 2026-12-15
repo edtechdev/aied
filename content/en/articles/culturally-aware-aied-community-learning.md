@@ -1,7 +1,7 @@
 ---
 title: "Culturally-Aware AI for Cross-Boundary Community Learning: Undergraduate Innovation at the Intersection of Computation and Design"
 created: "2026-06-09T04:33:04-04:00"
-updated: "2026-09-18T19:55:59-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 technology: [intelligent-tutoring]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2606.09041.md']
 confidence: medium
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Reports on cross-boundary Community-Based Learning where undergraduate students develop AI-enabled solutions for cultural heritage preservation and sustainable development. The paper argues that AIED [[research-methods-aied|research]] often lacks human-centered grounding and adequate attention to cultural context, and that Community-Based Learning — a [[pedagogy|pedagogy]] rooted in social work — remains underrepresented in AIED, particularly within Asia-Pacific contexts.
+> **Synthesis:** Zhao et al. (2026) report on cross-boundary Community-Based Learning where undergraduate students develop AI-enabled solutions for cultural heritage preservation and sustainable development. The paper argues that AIED [[research-methods-aied|research]] often lacks human-centered grounding and adequate attention to cultural context, and that Community-Based Learning — a [[pedagogy|pedagogy]] rooted in social work — remains underrepresented in AIED, particularly within Asia-Pacific contexts.
 
 **Contributions:** Examines how community-engaged computing operationalizes human-centered [[intelligent-tutoring|AIED]] across three dimensions: education, technology, and culture. Proposes a collaborative framework for [[ai-literacy|culturally-aware AIED]] that fosters multi-stakeholder collaboration while widening participation by dissolving disciplinary silos between social work and computational science.
 

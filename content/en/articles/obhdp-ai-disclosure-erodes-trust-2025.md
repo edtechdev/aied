@@ -2,7 +2,7 @@
 title: "The transparency dilemma: How AI disclosure erodes trust"
 doi: "10.1016/j.obhdp.2025.104405"
 created: "2026-10-04T16:20:00-04:00"
-updated: "2026-10-04T16:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/obhdp-ai-disclosure-erodes-trust-2025.md']
 confidence: medium
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Thirteen preregistered experiments, most of them run with United States online panelists and pooled in a within-paper [[meta-analysis-systematic-review|meta-analysis]] of 4,093 observations, test whether actors who disclose their use of [[generative-ai|generative AI]] are trusted less than those who stay silent. They are. The penalty appears across writing, analytical, and design tasks and across individual and organizational actors; it survives six different disclosure framings, prior knowledge that AI was used, and mandatory-versus-voluntary disclosure regimes, and it is smaller than the damage done when a third party exposes undisclosed AI use. Drawing on micro-institutional theory, the authors argue the mechanism is perceived legitimacy: disclosure signals a deviation from the expectation that work reflects [[human-in-the-loop-ai|human judgment]], and lower legitimacy in turn lowers [[trust|trust]]. A human who discloses AI use is trusted less even than an autonomous [[agentic-ai|AI agent]] doing the same task. The moderators are modest — favorable technology attitudes and beliefs that AI is accurate attenuate but do not remove the effect, and neither AI familiarity nor one's own AI use does. The samples are working adults and university students in non-education settings; professors appear as one actor category among several, not as an education finding.
+> **Synthesis:** Schilke (2025) reports that Thirteen preregistered experiments, most of them run with United States online panelists and pooled in a within-paper [[meta-analysis-systematic-review|meta-analysis]] of 4,093 observations, test whether actors who disclose their use of [[generative-ai|generative AI]] are trusted less than those who stay silent. They are. The penalty appears across writing, analytical, and design tasks and across individual and organizational actors; it survives six different disclosure framings, prior knowledge that AI was used, and mandatory-versus-voluntary disclosure regimes, and it is smaller than the damage done when a third party exposes undisclosed AI use. Drawing on micro-institutional theory, the authors argue the mechanism is perceived legitimacy: disclosure signals a deviation from the expectation that work reflects [[human-in-the-loop-ai|human judgment]], and lower legitimacy in turn lowers [[trust|trust]]. A human who discloses AI use is trusted less even than an autonomous [[agentic-ai|AI agent]] doing the same task. The moderators are modest — favorable technology attitudes and beliefs that AI is accurate attenuate but do not remove the effect, and neither AI familiarity nor one's own AI use does. The samples are working adults and university students in non-education settings; professors appear as one actor category among several, not as an education finding.
 
 ## Key Findings
 

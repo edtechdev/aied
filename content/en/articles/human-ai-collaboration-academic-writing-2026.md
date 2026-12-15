@@ -2,7 +2,7 @@
 title: "From tool to scaffold: Structured human–AI collaboration and its effects on academic writing and digital critical thinking among Saudi EFL learners"
 doi: "10.3389/fpsyg.2026.1830103"
 created: "2026-09-25T11:42:33-04:00"
-updated: "2026-09-25T12:56:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/human-ai-collaboration-academic-writing-2026.md']
 confidence: medium
@@ -24,9 +24,13 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
-> **Synthesis:** This mixed-methods quasi-experiment tested whether pedagogically structured [[human-ai-collaboration|human AI collaboration]] improves [[writing-education|academic writing]] and digital [[critical-thinking|critical thinking]] among Saudi [[english-education|EFL]] undergraduates. Over 10-11 weeks, fifty-three students in two intact sections, experimental (n = 31) and control (n = 22), worked a five-part workflow: problem framing and [[prompt-engineering|prompt design]], iterative drafting, revision, verification of claims and citations, and responsible-use [[regulation|regulation]], using a [[generative-ai|generative AI]] assistant and a language-feedback tool; the control group followed the same syllabus without [[llm|AI]] integration. At posttest the experimental group scored far higher on both writing and [[ai-literacy|digital critical thinking]], and the two outcomes moved together almost in lockstep, with [[reflection|reflections]] showing [[scaffolding|AI as a planning and revision scaffold]] alongside verification routines and ethical [[self-regulated-learning|self-regulation]]. Partly [[self-report-measures|self-reported]] and single-site, the sample makes the effects preliminary upper bounds.
+> **Synthesis:** Alshehri et al. (2026) report that this mixed-methods quasi-experiment tested whether pedagogically structured [[human-ai-collaboration|human AI collaboration]] improves [[writing-education|academic writing]] and digital [[critical-thinking|critical thinking]] among Saudi [[english-education|EFL]] undergraduates. Over 10-11 weeks, fifty-three students in two intact sections, experimental (n = 31) and control (n = 22), worked a five-part workflow: problem framing and [[prompt-engineering|prompt design]], iterative drafting, revision, verification of claims and citations, and responsible-use [[regulation|regulation]], using a [[generative-ai|generative AI]] assistant and a language-feedback tool; the control group followed the same syllabus without [[llm|AI]] integration. At posttest the experimental group scored far higher on both writing and [[ai-literacy|digital critical thinking]], and the two outcomes moved together almost in lockstep, with [[reflection|reflections]] showing [[scaffolding|AI as a planning and revision scaffold]] alongside verification routines and ethical [[self-regulated-learning|self-regulation]]. Partly [[self-report-measures|self-reported]] and single-site, the sample makes the effects preliminary upper bounds.
 
 ## Key Findings
 1. Fifty-three undergraduates at one Saudi public university, assigned by intact class to an experimental (n = 31) or control (n = 22) group after baseline equivalence was confirmed.

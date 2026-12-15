@@ -2,7 +2,7 @@
 title: "Can large language models foster critical thinking, teamwork, and problem-solving skills in higher education? A literature review"
 doi: "10.3390/systems13111013"
 created: "2026-08-11T06:15:03-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [critical-thinking]
 pedagogy: [collaborative-learning, problem-solving]
@@ -13,9 +13,14 @@ sources: ['raw/papers/systems-llm-skills-review.md']
 confidence: high
 audience: [instructors, administrators, policymakers]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Can Large Language Models Foster [[critical-thinking|Critical Thinking]], Teamwork, and [[problem-solving|problem-solving]] Skills in [[higher-ed|Higher Education]]?: A [[meta-analysis-systematic-review|Literature Review]]
+> **Synthesis:** Martínez-Peláez et al. (2025) report that Can Large Language Models Foster [[critical-thinking|Critical Thinking]], Teamwork, and [[problem-solving|problem-solving]] Skills in [[higher-ed|Higher Education]]?: A [[meta-analysis-systematic-review|Literature Review]]
 
 ## Key Findings
 

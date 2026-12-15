@@ -1,7 +1,7 @@
 ---
 title: Exploring Visual Access and Proactive AI Tutoring for Handwritten Mathematics
 created: "2026-10-20T09:20:00-04:00"
-updated: "2026-10-20T09:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/visual-access-proactive-ai-tutoring-handwritten-math-2026.md']
 confidence: high
@@ -23,6 +23,10 @@ ai_assist:
     role: drafting
     date: "2026-10-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -30,14 +34,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. Visual access changed what the tutor said: correctness feedback on existing work rose from 40% of tutor messages under Text-Reactive to 63% under Visual-Reactive and 69% under Visual-Proactive, while elicitation fell from 8% to under 3%.
-2. Proactivity added repair rather than changing requests: error identification appeared in 41% of a Visual-Proactive participant's tutor messages versus 20% under Text-Reactive and 22% under Visual-Reactive, and directive hints in 54% versus 39% and 35%.
-3. The proactive tutor acted rarely: across 40 Visual-Proactive participants it completed 5,047 paper analyses, chose to wait after 96% of them, and delivered 167 proactive messages to 32 participants, 157 of which repaired a visible error.
+1. Visual access changed what the tutor said: correctness feedback on existing work rose from a minority of tutor messages under Text-Reactive to a majority under Visual-Reactive and Visual-Proactive, while elicitation fell to a small share.
+2. Proactivity added repair rather than changing requests: error identification and directive hints appeared in larger shares of tutor messages under Visual-Proactive than under either baseline.
+3. The proactive tutor acted rarely: across Visual-Proactive participants it completed thousands of paper analyses, chose to wait after almost all of them, and delivered a small number of proactive messages, most of which repaired a visible error.
 4. Learning improved in every condition: the whole sample rose from 3.3 to 4.6 of nine, a large gain, and adjusted post-test scores did not differ detectably between conditions.
 5. An exploratory trend favored proactive tutoring for learners with low prior knowledge: at a pre-test score of one, Visual-Proactive exceeded Visual-Reactive by 1.08 points, but the study was not powered to confirm the interaction.
-6. Learners valued feedback grounded in their writing: both visual conditions rated useful help without restating their steps more highly (5.57 and 5.15 versus 4.21), and proactive recipients rated the help supportive (5.53) rather than interrupting (2.45).
-7. The paper-and-phone setup was the main barrier: 74 people declined after seeing the requirements, and 52 of the 169 who entered exited during camera setup, most citing connection (25) or stability (19) problems.
-
+6. Learners valued feedback grounded in their writing: both visual conditions rated useful help without restating their steps more highly, and proactive recipients rated the help supportive rather than interrupting.
+7. The paper-and-phone setup was the main barrier: many people declined after seeing the requirements, and many of those who entered exited during camera setup, most citing connection or stability problems.
 ## Seeing the work changes what the tutor says
 
 A chat-based [[conversational-ai|tutor]] learns about a learner's work only through what the learner types. Giving the tutor a live paper view removes that step: on the boat-and-rope problem, a Visual-Reactive participant asked "am I right so far?" and the tutor confirmed the triangle, the constraint, and the negative rope rate already on the page, none of which had been typed. The page appears to have served as common ground, anchoring what was said and showing the state of the task. The tutor's own requests that learners communicate their work or reasoning fell to under 3% of its messages, and learners' requests leaned toward verification rather than procedural guidance. [[intelligent-tutoring|Step-level tutoring]] has long required learners to enter work through a structured interface; this platform instead reads ordinary paper. The shift matters for [[scaffolding|scaffolding]] and [[formative-assessment|formative assessment]], because a tutor that can see the current step can check it without being asked, and the page view substitutes for the typed turns that [[student-ai-interaction|student-ai interaction]] otherwise depends on.

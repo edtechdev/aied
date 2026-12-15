@@ -2,7 +2,7 @@
 title: "Students' Perceptions of Artificial Intelligence Tools for Study Productivity and Learning: An Exploratory Survey Study"
 type: article
 created: "2026-09-17T09:40:00-04:00"
-updated: "2026-09-19T06:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 technology: [generative-ai]
 assessment: [learning-gains, self-report-measures, academic-integrity]
@@ -11,9 +11,14 @@ confidence: high
 research_method: [survey]
 level: [higher ed]
 audience: [learners, researchers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This exploratory survey reports how 26 respondents — 23 of them current students — describe their use of [[generative-ai|generative AI]] for studying, and the paper's most useful contribution is a distinction its headline numbers hide. A large majority perceived the tools as effective: 92.3% agreed or strongly agreed that AI improved their understanding of subjects and 80.8% that it helped them complete assignments faster. Yet only 38.5% said AI reduced their overall study time while 50.0% said it did not, so faster completion of a single task did not translate into a shorter learning process — a gap the author reads partly as students spending saved time on more questions, revision, and verification. Alongside the positive perceptions, half of respondents reported sometimes or often relying on AI instead of trying to learn independently, and open-ended answers named dependence, reduced [[critical-thinking|critical thinking]] and independent effort, inaccurate information, and [[academic-integrity|academic dishonesty]] as the costs. The design is cross-sectional, descriptive, and non-probability, and the paper is explicit that perceived improvement is not [[learning-gains|measured learning]].
+> **Synthesis:** Oladosu (2026) reports how a small non-probability sample, most of them current students, describe their use of [[generative-ai|generative AI]] for studying, and the paper's most useful contribution is a distinction its headline numbers hide. A large majority perceived the tools as effective: most agreed or strongly agreed that AI improved their understanding of subjects and helped them complete assignments faster. Yet only a minority said AI reduced their overall study time while half said it did not, so faster completion of a single task did not translate into a shorter learning process — a gap the author reads partly as students spending saved time on more questions, revision, and verification. Alongside the positive perceptions, half of respondents reported sometimes or often relying on AI instead of trying to learn independently, and open-ended answers named dependence, reduced [[critical-thinking|critical thinking]] and independent effort, inaccurate information, and [[academic-integrity|academic dishonesty]] as the costs. The design is cross-sectional, descriptive, and non-probability, and the paper is explicit that perceived improvement is not [[learning-gains|measured learning]].
 
 ## Design, Sample, and Instrument
 
@@ -51,11 +56,11 @@ Disadvantages centered on **dependence or overreliance**, **reduced independent 
 
 ## Key Findings
 
-1. **AI use for studying was widespread in the sample.** 23 of 26 respondents (88.5%) reported using AI tools for studying; nine (34.6%) used them daily and ten (38.5%) weekly.
-2. **Faster assignments were near-consensus.** 21 of 26 (80.8%) agreed or strongly agreed that AI helped them complete assignments faster, including 14 (53.8%) who strongly agreed.
-3. **Faster tasks did not mean shorter study.** Only 10 respondents (38.5%) said AI reduced their study time, while 13 (50.0%) said it did not and three (11.5%) were unsure — a dissociation the author attributes to saved time being reinvested in more questions, revision, or verification.
-4. **Perceived understanding gains were the strongest result.** 24 of 26 (92.3%) agreed or strongly agreed that AI improved their understanding of subjects (17, or 65.4%, strongly).
-5. **Half the sample reported substituting AI for independent learning.** Two respondents (7.7%) said they often rely on AI instead of trying to learn themselves and 11 (42.3%) said sometimes, against six (23.1%) rarely and seven (26.9%) never.
+1. **AI use for studying was widespread in the sample.** Most respondents reported using AI tools for studying, and many used them daily or weekly.
+2. **Faster assignments were near-consensus.** Most respondents agreed or strongly agreed that AI helped them complete assignments faster, including a majority who strongly agreed.
+3. **Faster tasks did not mean shorter study.** Only a minority said AI reduced their study time, while half said it did not and a few were unsure — a dissociation the author attributes to saved time being reinvested in more questions, revision, or verification.
+4. **Perceived understanding gains were the strongest result.** Almost all respondents agreed or strongly agreed that AI improved their understanding of subjects, with many strongly agreeing.
+5. **Half the sample reported substituting AI for independent learning.** Some said they often rely on AI instead of trying to learn themselves and many said sometimes, against those who rarely or never did.
 6. **Benefits and risks were reported side by side.** Open-ended answers praised explanations, speed, and information access while naming dependence, reduced independent effort and critical thinking, verification burden, and academic dishonesty.
 7. **The study makes no causal or generalizable claim.** The design is cross-sectional and descriptive with a non-probability sample of 26, a non-validated instrument, and self-reported outcomes only; perceived improvement is explicitly not treated as evidence of measured learning.
 

@@ -1,7 +1,7 @@
 ---
 title: "From Idea to Classroom in Days: Using Vibe Coding to Create a Programming Process Visualizer from IDE Activity Logs"
 created: "2026-07-30T04:33:04-04:00"
-updated: "2026-09-20T03:43:02-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 technology: [adaptive-learning, learning-analytics, personalized-learning, visualization, edtech-platform]
@@ -13,9 +13,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.24757.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Describes rapid development of a Thonny log visualizer using AI-assisted '[[vibe-coding|vibe coding]]' to make student programming processes visible to teachers. Piloted in a 160-student [[cs-education|introductory programming]] course. Provides interactive timelines, session summaries, code-size graphs, and programming-process replays supporting teacher decision-making and [[academic-integrity|academic integrity]] clarification.
+> **Synthesis:** Taveter and Lepp (2026) describe rapid development of a Thonny log visualizer using AI-assisted '[[vibe-coding|vibe coding]]' to make student programming processes visible to teachers. Piloted in a 160-student [[cs-education|introductory programming]] course. Provides interactive timelines, session summaries, code-size graphs, and programming-process replays supporting teacher decision-making and [[academic-integrity|academic integrity]] clarification.
 
 **Relevance to [[ai-education|AI in Education]]:** This paper contributes to the understanding of [[automated-assessment|automated assessment]], [[personalized-learning|personalized learning]], and [[student-experience|student experience]]. The findings have implications for [[adaptive-learning|adaptive learning]] systems, [[formative-assessment|formative assessment]] design, and the broader [[edtech-platform|edtech platform]] landscape. Future work should explore how these results generalize across [[stem-education|STEM education]] and [[higher-ed|higher education]] contexts.
 

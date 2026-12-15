@@ -1,7 +1,7 @@
 ---
 title: "Generative artificial intelligence and the epistemology of medical learning: from cognitive augmentation to epistemic dependency"
 created: "2026-11-27T05:46:00-05:00"
-updated: "2026-11-27T05:46:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-24"
 doi: "10.3389/feduc.2026.1894187"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation]
@@ -65,4 +69,4 @@ The authors stress that these principles do not require universal access to soph
 - As the authors note, the empirical literature they draw on is dominated by chatbot and conversational models, which may not represent multimodal, simulation-based or embedded generative systems.
 
 ## Citation
-Botello Jaimes JJ, Turriago Castañeda AK, Alzate Mejía OA and Lombana Jimenez AE (2026) Generative artificial intelligence and the epistemology of medical learning: from cognitive augmentation to epistemic dependency. Front. Educ. 11:1894187. doi: 10.3389/feduc.2026.1894187
+Botello Jaimes JJ, Turriago Castañeda AK, Alzate Mejía OA and Lombana Jimenez AE (2026) [Generative artificial intelligence and the epistemology of medical learning: from cognitive augmentation to epistemic dependency](https://doi.org/10.3389/feduc.2026.1894187). Front. Educ. 11:1894187.

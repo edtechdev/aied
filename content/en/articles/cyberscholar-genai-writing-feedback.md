@@ -1,7 +1,7 @@
 ---
 title: "Generative AI Feedback, English Writing and Teacher Rubrics: A Multiple-Case Study of CyberScholar"
 created: "2026-05-19T04:33:04-04:00"
-updated: "2026-09-16T15:50:31-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 technology: [generative-ai, human-in-the-loop-ai, llm, rag]
@@ -14,9 +14,14 @@ audience: [instructors]
 level: [k 12]
 sources: ['raw/papers/2605.17055.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Across five U.S. middle and high schools (N=143 students, grades 7–11), [[rubrics|rubric]]-grounded RAG [[feedback|feedback]] from CyberScholar supported students' writing revision, with most students reporting improvements in organization, elaboration, and style.
+> **Synthesis:** Zheldibayeva et al. (2026) report that across five U.S. middle and high schools (N=143 students, grades 7–11), [[rubrics|rubric]]-grounded RAG [[feedback|feedback]] from CyberScholar supported students' writing revision, with most students reporting improvements in organization, elaboration, and style.
 
 ## Key Findings
 2. Students valued the detailed, criterion-specific feedback and the tool's interactive, iterative qualities, which fostered revision and reduced reliance on teacher feedback.

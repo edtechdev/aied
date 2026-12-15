@@ -1,7 +1,7 @@
 ---
 title: "The Impact of ChatGPT on Higher Education: A Systematic Review of Global Opportunities, Perceptions, and Challenges"
 created: "2026-09-25T20:37:11-04:00"
-updated: "2026-09-25T21:52:24-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70309"
@@ -18,10 +18,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|systematic review]] pools 82 empirical studies published between January 1, 2022 and October 20, 2025 to map the opportunities, perceptions, and challenges of ChatGPT in [[higher-ed|higher education]]. Following PRISMA guidelines, the authors screened 1046 database records in Covidence, retained 58 studies, then added 24 more through targeted Google Scholar and Consensus App searches. Two independent reviewers agreed on 58 of 63 articles, a 92% agreement rate at Cohen's κ of 0.82. Thematic content analysis organized the evidence around accuracy and reliability, ethical implications, and the forecast future role of ChatGPT in traditional teaching. Perceptions of accuracy split across 13 positive, 7 negative, and 8 mixed studies. Students and faculty reported privacy anxieties, bias concerns, and integrity worries alongside genuine enthusiasm for content creation, personalized support, collaboration, and feedback. The reviewers conclude that responsible, equitable integration depends less on the technology than on clear institutional policy, disclosure norms, verification habits, and [[ai-literacy|AI literacy]] instruction.
+> **Synthesis:** Apata et al. (2026) report that this [[meta-analysis-systematic-review|systematic review]] pools 82 empirical studies published between 2022 and 2025 to map the opportunities, perceptions, and challenges of ChatGPT in [[higher-ed|higher education]]. Following PRISMA guidelines, the authors screened over a thousand database records in Covidence and retained 58, adding further studies through targeted Google Scholar and Consensus searches. Two independent reviewers agreed on nearly all screened articles at a strong agreement level. Thematic content analysis organized the evidence around accuracy and reliability, ethical implications, and the forecast future role of ChatGPT in traditional teaching. Perceptions of accuracy split across positive, negative, and mixed studies. Students and faculty reported privacy anxieties, bias concerns, and integrity worries alongside genuine enthusiasm for content creation, personalized support, collaboration, and feedback. The reviewers conclude that responsible, equitable integration depends less on the technology than on clear institutional policy, disclosure norms, verification habits, and [[ai-literacy|AI literacy]] instruction.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "To cheat or not to cheat? Examining undergraduate students' use of generative AI and academic dishonesty"
 created: "2026-11-09T09:21:50-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [survey, interviews]
@@ -23,6 +23,10 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-literacy, reducing-ai-misuse]
 pedagogy: [self-efficacy, motivation, self-regulated-learning]
@@ -30,7 +34,7 @@ methods: [mixed-methods-research]
 ethics: [ai-misuse-learning-harm]
 assessment: [academic-integrity]
 ---
-> **Synthesis:** Dependence, not deficiency, is what tracks [[academic-integrity|academic dishonesty]] with [[generative-ai|generative AI]] in this sample. Dai and colleagues surveyed 1,045 [[higher-ed|undergraduates]] across Chinese universities and interviewed seven of them, framing the analysis with the I-PACE model of problematic technology use. Half the sample scored high on a short dishonesty measure, and heavy reliance on AI was by far its strongest predictor, itself fed by impulsivity, fear of missing out and trust in the tool. The counterintuitive result matters for practice: a sense of human–AI [[agency|agency]] was unrelated to dependence, did not weaken the link to dishonesty, and was itself slightly associated with more of it. Habitual checking behaved differently, predicting less reliance and, through it, less dishonesty.
+> **Synthesis:** Dai et al. (2026) report that Dependence, not deficiency, is what tracks [[academic-integrity|academic dishonesty]] with [[generative-ai|generative AI]] in this sample. Dai and colleagues surveyed 1,045 [[higher-ed|undergraduates]] across Chinese universities and interviewed seven of them, framing the analysis with the I-PACE model of problematic technology use. Half the sample scored high on a short dishonesty measure, and heavy reliance on AI was by far its strongest predictor, itself fed by impulsivity, fear of missing out and trust in the tool. The counterintuitive result matters for practice: a sense of human–AI [[agency|agency]] was unrelated to dependence, did not weaken the link to dishonesty, and was itself slightly associated with more of it. Habitual checking behaved differently, predicting less reliance and, through it, less dishonesty.
 
 ## Key Findings
 

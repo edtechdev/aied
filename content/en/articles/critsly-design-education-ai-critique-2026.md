@@ -1,7 +1,7 @@
 ---
 title: "Critsly and StudioCrit: An Artefact-Aware AI Critique Workspace and Simulation-Based Readiness Study for Design Education"
 created: "2026-10-02T11:30:00-04:00"
-updated: "2026-10-02T11:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [system development]
@@ -23,19 +23,23 @@ ai_assist:
     role: drafting
     date: "2026-10-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This technical report presents Critsly, an [[ai-feedback-quality|AI critique]] workspace that keeps a design artifact, the learner's stated intentions and a critique history in one visual board, together with StudioCrit, its architecture-studio research mode. Critsly layers guided reflection, selectable critique perspectives and action planning over structured board context so that AI [[feedback|feedback]] stays attached to the work it discusses. StudioCrit adds class organization, role-based access and provisional cognitive and architectural labels on critique notes, drawing its cognitive vocabulary from Bloom's revised taxonomy and exposing [[learning-analytics|analytics]] and a 39-column export for educators and researchers. The evidence is a [[simulation|simulation-based]] readiness exercise, not a classroom trial: three simulated studios produced 109 classified rows, a 50-account rehearsal produced 56, and a later hardening pass recorded 50 completed sessions with 50 denied student attempts to reach analytics. The report's contribution is a working critique-to-evidence workflow; its author states plainly that classifier accuracy, [[human-in-the-loop-ai|human review]] and every learning benefit remain unvalidated.
+> **Synthesis:** Kadir (2026) presents Critsly, an [[ai-feedback-quality|AI critique]] workspace that keeps a design artifact, the learner's stated intentions and a critique history in one visual board, together with StudioCrit, its architecture-studio research mode. Critsly layers guided reflection, selectable critique perspectives and action planning over structured board context so that AI [[feedback|feedback]] stays attached to the work it discusses. StudioCrit adds class organization, role-based access and provisional cognitive and architectural labels on critique notes, drawing its cognitive vocabulary from Bloom's revised taxonomy and exposing [[learning-analytics|analytics]] and a 39-column export for educators and researchers. The evidence is a [[simulation|simulation-based]] readiness exercise, not a classroom trial: three simulated studios produced 109 classified rows, a 50-account rehearsal produced 56, and a later hardening pass recorded 50 completed sessions with 50 denied student attempts to reach analytics. The report's contribution is a working critique-to-evidence workflow; its author states plainly that classifier accuracy, [[human-in-the-loop-ai|human review]] and every learning benefit remain unvalidated.
 
 ## Key Findings
 
 1. **The workflow keeps artifact context intact.** Three simulated studios exercised multiple linked boards, and the report records successful class organization, visible cognitive and architectural badges, and role-aware access.
-2. **Bloom labels skewed higher-order.** Of 109 rows in the three-studio simulation, 85 (78.0%) were assigned to Analyzing, Evaluating or Creating; the 50-account rehearsal assigned 46 of 56 rows (82.1%) to those categories.
-3. **Creating dominated both distributions.** It was the most frequent category in the simulated corpora, at 57 of 109 rows and 39 of 56, which the report notes may reflect how the prompts and notes were constructed.
-4. **Architectural focus was uneven and incomplete.** In the 50-account rehearsal the displayed categories were Technical (24), Design (17), Research (10) and Communication (5); the three-studio chart summed to 104 against a 109-row total, a gap left unexplained.
-5. **Review load was high by the system's own measure.** The rehearsal dashboard marked 46 of 56 rows "Needs review" and two "Low confidence", counts the report warns are not estimates of classification error.
-6. **Hardening held under the rehearsal.** A staging pass with 50 distinct learner accounts recorded 50 completed sessions, 50 successful board pulls and 50 student analytics-access denials, with API session times of 3.064 s median and 6.023 s maximum.
+2. **Bloom labels skewed higher-order.** Most rows in the three-studio simulation were assigned to Analyzing, Evaluating or Creating, and the 50-account rehearsal assigned 46 of 56 rows to those categories.
+3. **Creating dominated both distributions.** It was the most frequent category in the simulated corpora, which the report notes may reflect how the prompts and notes were constructed.
+4. **Architectural focus was uneven and incomplete.** In the rehearsal the displayed categories were Technical, Design, Research and Communication; the three-studio chart summed to fewer rows than the total, a gap left unexplained.
+5. **Review load was high by the system's own measure.** The rehearsal dashboard marked most rows "Needs review" and two "Low confidence", counts the report warns are not estimates of classification error.
+6. **Hardening held under the rehearsal.** A staging pass with 50 distinct learner accounts recorded completed sessions, successful board pulls and student analytics-access denials, with API session times of a few seconds at most.
 7. **Export was rated pass/partial.** The 39-column schema carries studio, provenance, classification and human-review fields, but final research coding still depends on dual-coder reconciliation that the report never completed.
 
 ## How the critique workspace is built

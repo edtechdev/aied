@@ -2,7 +2,7 @@
 title: "Customizing AI for writing pedagogy: a systematic review of pedagogical goals, theoretical principles, and technical design"
 doi: "10.1007/s11423-026-10697-w"
 created: "2026-09-25T11:42:33-04:00"
-updated: "2026-09-25T12:56:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/customizing-ai-writing-pedagogy-systematic-review-2026.md']
 confidence: high
@@ -24,17 +24,21 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This PRISMA-guided [[meta-analysis-systematic-review|systematic review]] synthesizes 23 empirical studies (2020–2025) on customizing AI systems for [[writing-education|writing instruction]] — any deliberate change to system behavior (prompt design, [[llm-training-and-fine-tuning|fine-tuning]], data adaptation, interface configuration) aligning outputs with [[pedagogy|pedagogical]] intent. Its key result is structural misalignment: goals have moved beyond surface error correction toward writing processes, [[feedback-literacy|feedback literacy]], and higher-order academic skills, yet the dominant route remains product-focused goals justified by performance-oriented theories and implemented through [[prompt-engineering|prompt engineering]] or fine-tuning. [[automated-assessment|Automated scoring]] still outnumbers [[intelligent-tutoring|dialogic mediation]]; the limiting factor is missing alignment across intent, theory, and technique.
+> **Synthesis:** Luo (2026) reports that this PRISMA-guided [[meta-analysis-systematic-review|systematic review]] synthesizes 23 empirical studies (2020–2025) on customizing AI systems for [[writing-education|writing instruction]] — any deliberate change to system behavior (prompt design, [[llm-training-and-fine-tuning|fine-tuning]], data adaptation, interface configuration) aligning outputs with [[pedagogy|pedagogical]] intent. Its key result is structural misalignment: goals have moved beyond surface error correction toward writing processes, [[feedback-literacy|feedback literacy]], and higher-order academic skills, yet the dominant route remains product-focused goals justified by performance-oriented theories and implemented through [[prompt-engineering|prompt engineering]] or fine-tuning. [[automated-assessment|Automated scoring]] still outnumbers [[intelligent-tutoring|dialogic mediation]]; the limiting factor is missing alignment across intent, theory, and technique.
 
 ## Key Findings
-1. Five databases (Web of Science 53, Scopus 50, ProQuest 17, ERIC 4, LLBA 2) yielded 126 records, 82 unique after duplicate removal; screening excluded 57 (25 generic applications, 8 benchmarking-only, 15 perception-only, 9 unrelated disciplinary contexts), leaving 23 studies (January 1, 2020 – September 30, 2025).
-2. Multi-dimensional feedback and scoring was the most common goal (N = 9), then writing process and [[metacognition|metacognition]] (N = 6) and higher-order academic skills (N = 6); alternative assessment models and [[feedback|learner feedback]] literacy (N = 1 each) were marginal.
-3. Prompt engineering dominated methods (N = 13), ahead of fine-tuning (N = 7) and hybrid or integrated architectures (N = 3).
-4. Implementation modes were standalone automated writing evaluation (N = 8), specialized academic task tools (N = 5), [[conversational-ai|conversational agents]] or tutors (N = 3), framework integration (N = 3), integrated writing environments (N = 2), and AI-based research metrics (N = 2).
-5. Technical rationales outpaced learning theory: NLP performance optimization guided 6 studies, against process-oriented pedagogy (N = 4), cognitive and affective [[learning-theories|learning theories]] (N = 4), sociocultural and interactionist theories (N = 4), applied and computational linguistics (N = 3), and writing feedback theory (N = 2).
+1. Five databases yielded 126 records, screened down to 23 studies published between 2020 and 2025 after duplicate removal and exclusions for generic applications, benchmarking-only, perception-only, and unrelated disciplinary contexts.
+2. Multi-dimensional feedback and scoring was the most common goal, then writing process and [[metacognition|metacognition]] and higher-order academic skills; alternative assessment models and [[feedback|learner feedback literacy]] were marginal.
+3. Prompt engineering dominated methods, ahead of fine-tuning and hybrid or integrated architectures.
+4. Implementation modes were standalone automated writing evaluation, specialized academic task tools, [[conversational-ai|conversational agents]] or tutors, framework integration, integrated writing environments, and AI-based research metrics.
+5. Technical rationales outpaced learning theory: NLP performance optimization guided more studies than process-oriented pedagogy, cognitive and affective [[learning-theories|learning theories]], sociocultural and interactionist theories, applied and computational linguistics, or writing feedback theory.
 6. Coding recorded 25 positive outcomes and 17 challenges: benefits on writing quality and learning outcomes, learning processes, validation of AI-supported assessment, and [[ai-feedback-quality|feedback quality]]; challenges were technical (unstable or overgeneralized feedback, cost) and pedagogical (overreliance, reduced critical engagement, limited transparency).
 7. Cross-tabulation showed product-oriented goals clustering with performance-driven theories and weak links between learning-process, dialogic, or feedback-literacy goals and sociocultural frameworks; hybrid architectures embedding learning theory in adaptive, developmentally sequenced behavior were rare.
 

@@ -2,7 +2,7 @@
 title: "Learning-to-learn in the age of generative AI: A scoping review and conceptual framework"
 doi: "10.1016/j.caeai.2026.100575"
 created: "2026-08-10T17:08:30-04:00"
-updated: "2026-10-28T00:51:33-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agency, ai-education]
 pedagogy: [self-regulated-learning]
@@ -14,9 +14,14 @@ confidence: high
 audience: [researchers, instructors]
 page_kind: [synthesis, framework]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper presents a [[meta-analysis-systematic-review|scoping review]] of learning-to-learn (L2L) definitions within [[pedagogy|pedagogical]] and psychological literature, identifying 21 relevant publications via PRISMA-ScR. It proposes a novel three-layered framework organized by conceptual broadness: Dimensions (cognitive and metacognitive skills), Processes (self-[[regulation|regulation]]), and Tools (retrieval practice). The framework maps L2L components to [[generative-ai|GenAI]] application use cases in higher education, positioning L2L as key to reducing GenAI overreliance and fostering [[agency|learner agency]].
+> **Synthesis:** Schorr et al. (2026) present a [[meta-analysis-systematic-review|scoping review]] of learning-to-learn (L2L) definitions within [[pedagogy|pedagogical]] and psychological literature, identifying 21 relevant publications via PRISMA-ScR. It proposes a novel three-layered framework organized by conceptual broadness: Dimensions (cognitive and metacognitive skills), Processes (self-[[regulation|regulation]]), and Tools (retrieval practice). The framework maps L2L components to [[generative-ai|GenAI]] application use cases in higher education, positioning L2L as key to reducing GenAI overreliance and fostering [[agency|learner agency]].
 
 ## Key Findings
 

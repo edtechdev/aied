@@ -1,7 +1,7 @@
 ---
 title: "Digital and AI-driven entrepreneurship education: a systematic literature review"
 created: "2026-11-27T07:46:00-05:00"
-updated: "2026-11-27T07:46:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-25"
 doi: "10.3389/feduc.2026.1985942"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -71,4 +75,4 @@ The proposed Integrated Conceptual Model has five components: Institutional Lead
 - The authors note that a more explicit assessment of methodological quality would strengthen interpretation of the available evidence.
 
 ## Citation
-Bogas P, Carvalho LM, Rodrigues dos Santos J, Stéfani SR, Kozak C and Terluk Kuchla J (2026) Digital and AI-driven entrepreneurship education: a systematic literature review. Front. Educ. 11:1985942. doi: 10.3389/feduc.2026.1985942
+Bogas P, Carvalho LM, Rodrigues dos Santos J, Stéfani SR, Kozak C and Terluk Kuchla J (2026) [Digital and AI-driven entrepreneurship education: a systematic literature review](https://doi.org/10.3389/feduc.2026.1985942). Front. Educ. 11:1985942.

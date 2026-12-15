@@ -1,7 +1,7 @@
 ---
 title: "Bridging the Gender Gap in STEM Education with AI: Female-Coded Chatbot as Role Model and Learning Assistant"
 created: "2026-09-05T06:04:05-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [motivation, self-efficacy]
 technology: [conversational-ai, intelligent-tutoring]
@@ -15,9 +15,14 @@ page_kind: [evaluation]
 discipline: [math education, stem education]
 audience: [instructors, instructional designers]
 level: [secondary, k 12]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Bridging the Gender Gap in [[stem-education|STEM Education]] with AI: Female-Coded Chatbot as Role Model and Learning Assistant** — This quasi-experimental study (*N* = 195 ninth-grade German students) tested whether ADA, a female-coded, [[discipline-specific-aied|domain-specific]] [[conversational-ai|AI chatbot]] built on GPT-4 and purpose-designed as both a digital role model and a [[intelligent-tutoring|learning assistant]], could reduce [[math-education|mathematics]] [[equity-in-ai-education|gender stereotypes]] while sustaining equitable learning outcomes. Compared with printed help cards on the Heron method, the chatbot significantly reduced gender-stereotypical beliefs about mathematical ability and mathematics as a male domain for both genders, with high and gender-neutral technological acceptance. It also raised [[student-engagement|situational interest]] for both genders without introducing gender differences in [[motivation|emotional responses]], cognitive load, or [[learning-gains|academic performance]] — evidence that deliberately gender-coded, systematically designed AI [[student-ai-interaction|chatbots]] can function as scalable [[pedagogy|pedagogical]] tools that simultaneously challenge stereotypes and promote [[self-efficacy|equitable learning efficacy]].
+> **Synthesis:** Rücker (2026) reports that **Bridging the Gender Gap in [[stem-education|STEM Education]] with AI: Female-Coded Chatbot as Role Model and Learning Assistant** — This quasi-experimental study (*N* = 195 ninth-grade German students) tested whether ADA, a female-coded, [[discipline-specific-aied|domain-specific]] [[conversational-ai|AI chatbot]] built on GPT-4 and purpose-designed as both a digital role model and a [[intelligent-tutoring|learning assistant]], could reduce [[math-education|mathematics]] [[equity-in-ai-education|gender stereotypes]] while sustaining equitable learning outcomes. Compared with printed help cards on the Heron method, the chatbot significantly reduced gender-stereotypical beliefs about mathematical ability and mathematics as a male domain for both genders, with high and gender-neutral technological acceptance. It also raised [[student-engagement|situational interest]] for both genders without introducing gender differences in [[motivation|emotional responses]], cognitive load, or [[learning-gains|academic performance]] — evidence that deliberately gender-coded, systematically designed AI [[student-ai-interaction|chatbots]] can function as scalable [[pedagogy|pedagogical]] tools that simultaneously challenge stereotypes and promote [[self-efficacy|equitable learning efficacy]].
 
 ## Key Findings
 

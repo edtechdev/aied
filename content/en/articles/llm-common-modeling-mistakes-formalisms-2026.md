@@ -1,7 +1,7 @@
 ---
 title: "Finding Common Mistakes In Modelling With Mathematical Formalisms Using LLMs"
 created: "2026-09-16T09:40:00-04:00"
-updated: "2026-09-19T06:58:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [cognitive-diagnosis, generative-ai, learning-analytics, llm, visualization]
 assessment: [automated-assessment, feedback, formative-assessment]
@@ -14,9 +14,14 @@ discipline: [cs education]
 level: [higher ed]
 audience: [instructors, researchers, software developers]
 foundations: [misconceptions]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Learning to model natural-language scenarios with mathematical formalisms — logical formulas, equations, regular expressions — is a central but hard [[cs-education|CS]] and [[math-education|STEM]] skill, and giving targeted [[feedback|feedback]] requires knowing which mistakes are common. Because most of these formalisms have a context-free grammar, each attempt corresponds to a syntax tree, and mistakes appear as recurring differences between the trees of incorrect and correct formalizations. Killich and colleagues present a tool-supported workflow that (1) has an [[llm|LLM]] propose candidate "bug fixing transformations" that explain many incorrect-to-correct pairs in large data sets, (2) clusters the candidates into a correlation graph, and (3) visualizes the resulting hierarchical clusters for instructors and [[learning-analytics|CS education researchers]]. Every candidate is validated algorithmically before it is kept, and the workflow reproduces hand-identified propositional-logic [[misconceptions|misconceptions]], scales to far larger data sets than SAT-based alternatives, and generalizes to modal logic and computation tree logic.
+> **Synthesis:** Killich et al. (2026) report that Learning to model natural-language scenarios with mathematical formalisms — logical formulas, equations, regular expressions — is a central but hard [[cs-education|CS]] and [[math-education|STEM]] skill, and giving targeted [[feedback|feedback]] requires knowing which mistakes are common. Because most of these formalisms have a context-free grammar, each attempt corresponds to a syntax tree, and mistakes appear as recurring differences between the trees of incorrect and correct formalizations. Killich and colleagues present a tool-supported workflow that (1) has an [[llm|LLM]] propose candidate "bug fixing transformations" that explain many incorrect-to-correct pairs in large data sets, (2) clusters the candidates into a correlation graph, and (3) visualizes the resulting hierarchical clusters for instructors and [[learning-analytics|CS education researchers]]. Every candidate is validated algorithmically before it is kept, and the workflow reproduces hand-identified propositional-logic [[misconceptions|misconceptions]], scales to far larger data sets than SAT-based alternatives, and generalizes to modal logic and computation tree logic.
 
 ## The problem: modeling with formalisms and targeted feedback
 

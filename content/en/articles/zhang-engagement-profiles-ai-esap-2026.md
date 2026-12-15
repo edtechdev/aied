@@ -1,7 +1,7 @@
 ---
 title: "Engagement Profiles in AI-Assisted ESAP: Associations with AI Use Indicators and Speaking Performance"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T15:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-27"
 doi: "10.3390/bs16112014"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -46,13 +50,13 @@ Of 536 first-year STEM master's students invited from 15 classes, 500 were retai
 
 Engagement was measured in Week 15 with 15 adapted items: five behavioral, six emotional, and four cognitive, rated from 1 (strongly disagree) to 5 (strongly agree). Confirmatory factor analysis supported the three-factor model: χ²(87) = 119.477, p = 0.012, CFI = 0.993, TLI = 0.992, RMSEA = 0.027, 90% CI [0.013, 0.039], and SRMR = 0.032; alphas were 0.809, 0.844, and 0.832. Speaking was scored independently by human raters in Week 1 and Week 16 on five dimensions — professional content, organization and coherence, linguistic accuracy and range, fluency and intelligibility, and interactive responsiveness — each out of 20, for a total out of 100.
 
-The four-profile solution had the lowest Bayesian information criterion (BIC = 3423.219, compared with 3432.382 for five profiles), entropy of 0.782, and average posterior probabilities of 0.932, 0.877, 0.845, and 0.883. Profile means for behavioral, emotional, and cognitive engagement were 2.652, 3.152, and 2.535 in Low Engagement; 4.285, 4.003, and 4.238 in High Engagement; 3.829, 2.772, and 3.766 in Low Emotional Engagement; and 4.168, 4.446, and 2.694 in Low Cognitive Engagement. The authors stress that these labels describe relative configurations in this sample, not externally validated learner types.
+The four-profile solution had the lowest Bayesian information criterion, acceptable entropy, and high average posterior probabilities. Profile means placed High Engagement high on all three dimensions, Low Engagement lowest on behavioral and cognitive engagement, Low Emotional Engagement lowest on emotional engagement, and Low Cognitive Engagement low on cognitive engagement. The authors stress that these labels describe relative configurations in this sample, not externally validated learner types.
 
 ## What the use indicators and speaking scores showed
 
 Average weekly online duration was 19.781 min in Low Engagement, 25.185 min in High Engagement, and 25.127 min in Low Cognitive Engagement. The mean frequency code was highest in Low Cognitive Engagement (M = 4.844) and lowest in Low Emotional Engagement (M = 3.767). In R3STEP models with Low Engagement as reference, each additional minute per week was associated with odds ratios of 1.479 (1.259–1.737) for High Engagement, 1.122 (1.028–1.224) for Low Emotional Engagement, and 1.432 (1.199–1.709) for Low Cognitive Engagement, all significant after Holm correction. Online duration also distinguished Low Emotional from High Engagement (OR = 0.759, 95% CI [0.634, 0.908], adjusted p = 0.010). For reported frequency, only Low Emotional versus High Engagement (OR = 0.774, 95% CI [0.673, 0.890], adjusted p = 0.002) and Low Cognitive versus Low Emotional Engagement (OR = 1.346, 95% CI [1.138, 1.591], adjusted p = 0.003) remained significant; none of the comparisons with Low Engagement survived correction. Excluding the 10 participants who selected the top-coded category of 10 or more uses per week left the same pattern.
 
-Mean pretest speaking scores were similar across profiles: 82.413, 82.562, 82.487, and 82.486. Posttest means were 85.085, 86.636, 85.222, and 85.147. BCH analyses adjusting for pretest scores found an overall profile difference (Wald χ²(3) = 49.523, adjusted p < 0.001). The High Engagement profile had the highest adjusted posttest mean (M = 86.795, SE = 0.171) and scored above the other three after correction, with residual-standardized effect sizes of d = 0.785 (95% CI [0.489, 1.081]), d = 0.849 (95% CI [0.509, 1.189]), and d = 0.826 (95% CI [0.452, 1.200]). It also led in organization and coherence, linguistic accuracy and range, and interactive responsiveness. In fluency and intelligibility it exceeded only Low Engagement and Low Emotional Engagement. The omnibus test for professional content was significant (adjusted p = 0.016), but no pairwise comparison survived correction. All four profiles showed positive mean gains, which the authors state cannot be read as a net effect of AI-assisted instruction.
+Mean pretest speaking scores were similar across profiles: 82.413, 82.562, 82.487, and 82.486. Posttest means were 85.085, 86.636, 85.222, and 85.147. BCH analyses adjusting for pretest scores found an overall profile difference. The High Engagement profile had the highest adjusted posttest mean and scored above the other three after correction, with moderate residual-standardized effect sizes. It also led in organization and coherence, linguistic accuracy and range, and interactive responsiveness. In fluency and intelligibility it exceeded only Low Engagement and Low Emotional Engagement. The omnibus test for professional content was significant, but no pairwise comparison survived correction. All four profiles showed positive mean gains, which the authors state cannot be read as a net effect of AI-assisted instruction.
 
 ## What this means for practice
 - **Instructors.** Students showing low behavioral and cognitive engagement may benefit from planning guidance and periodic feedback that clarifies task requirements and goals.
@@ -71,4 +75,4 @@ Mean pretest speaking scores were similar across profiles: 82.413, 82.562, 82.48
 
 ## Citation
 
-Zhang W and Meng J (2026) Engagement Profiles in AI-Assisted ESAP: Associations with AI Use Indicators and Speaking Performance. *Behavioral Sciences*, 16, 2014. https://doi.org/10.3390/bs16112014
+Zhang W and Meng J (2026) [Engagement Profiles in AI-Assisted ESAP: Associations with AI Use Indicators and Speaking Performance](https://doi.org/10.3390/bs16112014). *Behavioral Sciences*, 16, 2014.

@@ -1,7 +1,7 @@
 ---
 title: "The Integration of Generative Artificial Intelligence into Tertiary Health Education: A Scoping Review"
 created: "2026-11-07T10:06:57-05:00"
-updated: "2026-11-07T14:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 source_url: "https://doi.org/10.24059/olj.v30iSI2.5747"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -34,13 +38,13 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. Searches of Ovid Medline, Ovid Emcare, Scopus, CINAHL, and ERIC for 2021 to October 2024 returned 1,112 records. After 514 duplicates and screening, 13 studies were included; a July 2026 update added 7, for 20.
-2. All 20 studies appeared between 2023 and 2026, with the USA (n=5) and China (n=5) dominating, followed by one study each from Thailand, Taiwan, Germany, Switzerland, Bahrain, Israel, India, Turkey, Saudi Arabia, and a study spanning HKSAR, Singapore, Ireland, and the UK.
-3. Sixteen studies (80%) concern medical education; the other four cover nursing, anatomy, dentistry, and healthcare management. ChatGPT is the tool in 16 studies; AnatomyGPT and Glass AI appear in one study each.
-4. Designs are mostly quasi-experimental (n=6), descriptive (n=5), prospective (n=3), and randomized controlled trials (n=3), with 2 mixed methods and 1 experimental study.
-5. Assessment applications appear in 7 studies: automated grading of clinical notes, generated multiple-choice questions, and automated feedback. One study produced 50 items in 20 minutes 25 seconds, against 211 minutes 33 seconds for human examiners.
+1. Searches of five health and education databases for 2021 to October 2024 returned over a thousand records. After deduplication and screening, 13 studies were included; a later update added more, bringing the total to 20.
+2. All 20 studies appeared between 2023 and 2026, with the USA and China each contributing five, followed by single studies from Thailand, Taiwan, Germany, Switzerland, Bahrain, Israel, India, Turkey, Saudi Arabia, and one spanning HKSAR, Singapore, Ireland, and the UK.
+3. Most studies concern medical education; the others cover nursing, anatomy, dentistry, and healthcare management. ChatGPT is the tool in most of them; AnatomyGPT and Glass AI appear in one study each.
+4. Designs are mostly quasi-experimental and descriptive, with several prospective studies and randomized controlled trials, plus a few mixed-methods and experimental studies.
+5. Assessment applications appear in 7 studies: automated grading of clinical notes, generated multiple-choice questions, and automated feedback. One study generated items in a fraction of the time human examiners needed.
 6. Thirteen studies use GenAI as an interactive tutor or learning companion, and reported gains concentrate in communication skills, history taking, clinical reasoning, and knowledge retrieval, generally on short post-test windows.
-7. Concern is near-universal: 16 of 20 studies (80%) raise ethical or practical risks, most often hallucination, patient or student privacy, bias, over-reliance, and difficulty writing effective prompts.
+7. Concern is near-universal: 16 of 20 studies raise ethical or practical risks, most often hallucination, patient or student privacy, bias, over-reliance, and difficulty writing effective prompts.
 
 ## What the twenty studies cover
 

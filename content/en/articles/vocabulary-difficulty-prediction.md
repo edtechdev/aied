@@ -1,7 +1,7 @@
 ---
 title: What Makes Words Hard? Sakura at BEA 2026 Shared Task on Vocabulary Difficulty Prediction
 created: "2026-05-20T04:33:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [generative-ai, llm, rag, open-source]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2605.14257.md']
 confidence: high
 audience: [researchers, instructional designers, assessment designers]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper presents two complementary approaches to predicting vocabulary difficulty for language learners, achieving state-of-the-art results in the BEA 2026 Shared Task. The work advances both the accuracy and [[explainable-ai|explainability]] of NLP systems for educational applications.
+> **Synthesis:** Nohejl et al. (2026) present two complementary approaches to predicting vocabulary difficulty for language learners, achieving state-of-the-art results in the BEA 2026 Shared Task. The work advances both the accuracy and [[explainable-ai|explainability]] of NLP systems for educational applications.
 
 ## Key Findings
 

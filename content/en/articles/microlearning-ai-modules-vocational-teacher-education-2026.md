@@ -2,7 +2,7 @@
 title: "Designing Microlearning Modules on AI for University Teachers in Vocational Teacher Education: A Design-Based Research Study"
 doi: "10.21240/vetcon/2026/ecer/61"
 created: "2026-10-15T09:15:00-04:00"
-updated: "2026-10-15T09:15:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [online-teaching-and-learning, professional-training, scaffolding]
 technology: [edtech-platform, generative-ai]
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-10-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** University lecturers face growing pressure to develop [[ai-literacy|AI literacy]], yet targeted [[educational-development|professional development]] remains scarce. Cechovsky (2026) reports a [[design-based-research|design-based research]] project that developed and iteratively refined [[online-teaching-and-learning|online]] microlearning modules on AI for lecturers in [[vocational-education|vocational]] [[teacher-education|teacher education]]. Two modules — AI in supervising bachelor's and master's theses and AI in competence-based [[assessment|assessment]] — were built on a definition of microlearning and on [[cognitive-load-theory|cognitive load theory]], then tested in two online group discussions held in October and December 2025. Participants valued the modular, on-demand format and its [[scaffolding|guided]] graphic structures, but flagged technical barriers (locating modules in OneNote, navigating Genially) and uncertainty about platform choice. From these converging theoretical and empirical strands the study derived five [[learning-design|design principles]]: clear structure and orientation, guidance and navigation support, segmentation and modularization, [[multimodal|multimodal]] presentation, and learner activation. The author concludes that microlearning is promising for AI-related [[educational-development|educational development]] in [[higher-ed|higher education]], while cautioning that a small sample and the researchers' close involvement limit generalization.
+> **Synthesis:** Cechovsky (2026) reports that University lecturers face growing pressure to develop [[ai-literacy|AI literacy]], yet targeted [[educational-development|professional development]] remains scarce. Cechovsky (2026) reports a [[design-based-research|design-based research]] project that developed and iteratively refined [[online-teaching-and-learning|online]] microlearning modules on AI for lecturers in [[vocational-education|vocational]] [[teacher-education|teacher education]]. Two modules — AI in supervising bachelor's and master's theses and AI in competence-based [[assessment|assessment]] — were built on a definition of microlearning and on [[cognitive-load-theory|cognitive load theory]], then tested in two online group discussions held in October and December 2025. Participants valued the modular, on-demand format and its [[scaffolding|guided]] graphic structures, but flagged technical barriers (locating modules in OneNote, navigating Genially) and uncertainty about platform choice. From these converging theoretical and empirical strands the study derived five [[learning-design|design principles]]: clear structure and orientation, guidance and navigation support, segmentation and modularization, [[multimodal|multimodal]] presentation, and learner activation. The author concludes that microlearning is promising for AI-related [[educational-development|educational development]] in [[higher-ed|higher education]], while cautioning that a small sample and the researchers' close involvement limit generalization.
 
 ## Key Findings
 1. University lecturers lack targeted AI support even as demand rises: a 2024 survey of 236 Austrian vocational [[teacher-role|teacher]]-training students found over 80% wanted to learn more about applying AI in teaching.

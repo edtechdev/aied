@@ -1,7 +1,7 @@
 ---
 title: "PRAISE: A Reproducible Workflow for Non-Programmer Scientists to Implement Published AI Models"
 created: "2026-10-15T09:15:00-04:00"
-updated: "2026-10-15T09:15:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/praise-non-programmer-ai-model-implementation-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Published [[ai-technologies|AI models]] keep accumulating across scientific fields, but the researchers, students, and industry professionals who want to apply them to their own questions often lack the programming and data science expertise to do so, and existing guidelines cover single steps rather than the whole route from a published model to working predictions. The authors present PRAISE (Practical, Reproducible AI-model Implementation for Science and Education), a hands-on workflow that walks non-programmer scientists through use case formulation, dataset preparation, computing infrastructure selection, running the model, validation, and deployment. Because implementations rarely work the first time, PRAISE anticipates common failures and attaches a fallback route to each. As proof of principle, three BSc chemistry students and their tutor — none with programming or data science backgrounds — reproduced, validated, and extended ProSmith, a deep learning model predicting enzyme-substrate interactions, within four months, using [[generative-ai|GenAI]] coding assistants. The authors conclude that implementing a model from the literature can become a learnable skill, turning non-programmer scientists from users into evaluators and improvers of [[machine-learning|machine learning]] models.
+> **Synthesis:** Achterweust et al. (2026) report that Published [[ai-technologies|AI models]] keep accumulating across scientific fields, but the researchers, students, and industry professionals who want to apply them to their own questions often lack the programming and data science expertise to do so, and existing guidelines cover single steps rather than the whole route from a published model to working predictions. The authors present PRAISE (Practical, Reproducible AI-model Implementation for Science and Education), a hands-on workflow that walks non-programmer scientists through use case formulation, dataset preparation, computing infrastructure selection, running the model, validation, and deployment. Because implementations rarely work the first time, PRAISE anticipates common failures and attaches a fallback route to each. As proof of principle, three BSc chemistry students and their tutor — none with programming or data science backgrounds — reproduced, validated, and extended ProSmith, a deep learning model predicting enzyme-substrate interactions, within four months, using [[generative-ai|GenAI]] coding assistants. The authors conclude that implementing a model from the literature can become a learnable skill, turning non-programmer scientists from users into evaluators and improvers of [[machine-learning|machine learning]] models.
 
 ## Key Findings
 1. PRAISE treats implementation as the umbrella process of selecting, installing, running, and validating a published AI model, distinguishing it from reproduction, adaptation, and deployment as separately defined terms.

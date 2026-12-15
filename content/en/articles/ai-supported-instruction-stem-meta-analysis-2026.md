@@ -2,7 +2,7 @@
 title: "The Impact of Artificial Intelligence-Supported Instruction on Student Learning in STEM: A Systematic Review and Meta-Analysis"
 doi: "10.3390/jintelligence14060109"
 created: "2026-09-16T09:14:31-04:00"
-updated: "2026-09-19T07:32:15-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 technology: [adaptive-learning, intelligent-tutoring, personalized-learning]
@@ -14,9 +14,14 @@ level: [k 12, higher ed, secondary, primary education]
 page_kind: [synthesis]
 discipline: [stem education, engineering education, math education, science education]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|systematic review and meta-analysis]] pools 35 experimental and quasi-experimental studies published between 2005 and 2025 to estimate how AI-supported instruction affects student learning in [[stem-education|STEM education]]. Under a random effects model the authors report a moderate to strong positive overall effect — roughly two-thirds of a standard deviation — largest at the high school level and for interventions lasting more than one month and up to two months. Differences between science, [[math-education|mathematics]] and technology/engineering were not statistically significant, and publication bias diagnostics suggested the overall result was robust, although heterogeneity across studies was substantial and the authors applied no formal quality appraisal tool.
+> **Synthesis:** Doğan et al. (2026) report that this [[meta-analysis-systematic-review|systematic review and meta-analysis]] pools 35 experimental and quasi-experimental studies published between 2005 and 2025 to estimate how AI-supported instruction affects student learning in [[stem-education|STEM education]]. Under a random effects model the authors report a moderate to strong positive overall effect — roughly two-thirds of a standard deviation — largest at the high school level and for interventions lasting more than one month and up to two months. Differences between science, [[math-education|mathematics]] and technology/engineering were not statistically significant, and publication bias diagnostics suggested the overall result was robust, although heterogeneity across studies was substantial and the authors applied no formal quality appraisal tool.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "The Planetary University of Lifelong Education and Science: A Federated Conceptual Framework for the AI Era"
 created: "2026-11-27T12:30:00-05:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/iabluchanskyi-planetary-university-ai-2026.md']
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation]
 ---
 
-> **Synthesis:** This Perspective proposes a "planetary university" of lifelong education and science: a federation of autonomous universities, research centers, professional societies, clinical institutions, industry partners and local communities connected by shared standards and remote access to research infrastructure. The authors argue that international networked science already exists and that AI, agentic systems and robotic laboratories extend its reach rather than inventing it. The proposal combines four functional layers, governance by subsidiarity, four funding components, recognition of distributed academic work, and a notion of cognitive sovereignty defined through four capacities. Implementation is framed as three overlapping stages with provisional indicators. The article reports no empirical data; it is a conceptual proposal offered for discussion, evaluation and collaborative refinement.
+> **Synthesis:** Iabluchanskyi and Yabluchanskiy (2026) report that this Perspective proposes a "planetary university" of lifelong education and science: a federation of autonomous universities, research centers, professional societies, clinical institutions, industry partners and local communities connected by shared standards and remote access to research infrastructure. The authors argue that international networked science already exists and that AI, agentic systems and robotic laboratories extend its reach rather than inventing it. The proposal combines four functional layers, governance by subsidiarity, four funding components, recognition of distributed academic work, and a notion of cognitive sovereignty defined through four capacities. Implementation is framed as three overlapping stages with provisional indicators. The article reports no empirical data; it is a conceptual proposal offered for discussion, evaluation and collaborative refinement.
 
 ## Key Findings
 1. **A federation, not a replacement.** The planetary university is presented as a framework through which local institutions participate in a shared global academic environment.

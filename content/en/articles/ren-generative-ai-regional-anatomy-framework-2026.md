@@ -1,7 +1,7 @@
 ---
 title: "A framework for integrating generative AI into regional anatomy education: evaluation of learning outcomes and student experiences"
 created: "2026-11-29T09:05:00-05:00"
-updated: "2026-11-29T09:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Ren, B.", "Yu, G.", "Bai, J.", "Li, J.", "Cao, C.", "Li, J.", "Cha, S.", "Zheng, F.", "Wang, L.", "Guo, G.", "Zhang, J."]
 published: "2026"
@@ -27,9 +27,13 @@ ai_assist:
     role: drafting
     date: "2026-11-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Ren and colleagues describe a four-stage framework for teaching regional anatomy with [[generative-ai|generative AI]] embedded at every stage — pre-class preparation, donor dissection, clinical case analysis, and simulation-based application — and report how it ran with 124 third-year medical students at Jinan [[higher-ed|University]] across a 90-hour course. Assessment scores after each of five regional units averaged between 70.37% and 75.37%, and on a 25-item questionnaire students rated clinical integration highest at 3.99 on a five-point scale and autonomy lowest at 3.57. Students reached for the tool mainly when they were stuck (88.71%) and during post-course review (66.94%), and three-quarters preferred a model in which instructors stay central. The paper states that the design is a single-cohort implementation with no comparison group and no pre-course baseline, so the scores describe this cohort under this curriculum rather than the effect of adding generative AI.
+> **Synthesis:** Ren and colleagues describe a four-stage framework for teaching regional anatomy with [[generative-ai|generative AI]] embedded at every stage — pre-class preparation, donor dissection, clinical case analysis, and simulation-based application — and report how it ran with a cohort of third-year medical students at Jinan [[higher-ed|University]] across a long course. Assessment scores after each regional unit averaged in the low-to-mid seventies, and on a questionnaire students rated clinical integration highest and autonomy lowest. Students reached for the tool mainly when they were stuck and during post-course review, and most preferred a model in which instructors stay central. The paper states that the design is a single-cohort implementation with no comparison group and no pre-course baseline, so the scores describe this cohort under this curriculum rather than the effect of adding generative AI.
 
 Regional anatomy is where students learn to see in three dimensions and to connect a structure to a clinical consequence. Traditional instruction leans on atlases, prosections, and donor dissection. Dissection is the part students remember and the part institutions struggle to supply: donors are scarce, preservation quality varies, and a first encounter with a cadaver can produce anxiety that competes with the material for attention. The framework's wager is complementarity rather than replacement — [[generative-ai|generative AI]] is meant to extend perceptual understanding into cognitive integration, not to stand in for the specimen.
 

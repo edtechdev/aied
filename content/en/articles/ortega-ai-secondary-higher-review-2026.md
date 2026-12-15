@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Secondary and Higher Education: A Systematic Review of Learning, Motivations, Academic Emotions and Educational Risks"
 created: "2026-11-27T12:40:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.12973/ijem.12.4.271"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -71,4 +75,4 @@ The discussion expands beyond the six included studies to related reviews about 
 - Most included studies were cross-sectional, so predictive language in the primary sources does not establish causal or developmental order.
 
 ## Citation
-Ortega Caballero M, Gómez-Alvado Abderrahman V, Ortega Caballero I and Nieto Regaña I (2026) Artificial Intelligence in Secondary and Higher Education: A Systematic Review of Learning, Motivations, Academic Emotions and Educational Risks. International Journal of Educational Methodology 12(4):271–285. https://doi.org/10.12973/ijem.12.4.271
+Ortega Caballero M, Gómez-Alvado Abderrahman V, Ortega Caballero I, and Nieto Regaña I (2026) [Artificial Intelligence in Secondary and Higher Education: A Systematic Review of Learning, Motivations, Academic Emotions and Educational Risks](https://doi.org/10.12973/ijem.12.4.271). International Journal of Educational Methodology 12(4):271–285.

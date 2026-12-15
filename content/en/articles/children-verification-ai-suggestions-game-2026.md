@@ -1,7 +1,7 @@
 ---
 title: "\"Do You Trust It... or Check It?\": Exploring Children's Verification Behaviors in Game-Based Human-AI Collaboration"
 created: "2026-10-16T09:20:00-04:00"
-updated: "2026-10-16T09:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/children-verification-ai-suggestions-game-2026.md']
 confidence: medium
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-10-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This prototype study asks whether children aged 8–10 treat AI suggestions as answers or as claims to check, embedding partially correct suggestions inside a [[game-based-learning|game-based]] biological reasoning task. Twelve children were split across three [[human-ai-collaboration|agent styles]] — partner-like, tool-like, and a dual-state agent that switched between them — but every condition received the same underlying AI suggestion. Across 11 valid sessions, only one child accepted the AI suggestion, three sought evidence, and five questioned it; nine sessions reached the AI repair stage, so [[trust-calibration|trust]] showed up as situated verification behavior rather than a single post-task attitude. Agent style shaped the pathway: all four partner-like children questioned the AI directly, while tool-like interaction was more associated with evidence seeking. Children rated their own awareness of AI errors high and their [[trust|trust]] in and reliance on the AI only moderate, seeing it as useful but fallible and still more tool than partner. The authors read this as evidence that agent style should work as task-based [[scaffolding|scaffolding]] and that [[ai-literacy|AI literacy]] is built through situated checking, not abstract instruction.
+> **Synthesis:** Liu et al. (2026) ask whether children aged 8–10 treat AI suggestions as answers or as claims to check, embedding partially correct suggestions inside a [[game-based-learning|game-based]] biological reasoning task. Twelve children were split across three [[human-ai-collaboration|agent styles]] — partner-like, tool-like, and a dual-state agent that switched between them — but every condition received the same underlying AI suggestion. Across 11 valid sessions, only one child accepted the AI suggestion, three sought evidence, and five questioned it; nine sessions reached the AI repair stage, so [[trust-calibration|trust]] showed up as situated verification behavior rather than a single post-task attitude. Agent style shaped the pathway: all four partner-like children questioned the AI directly, while tool-like interaction was more associated with evidence seeking. Children rated their own awareness of AI errors high and their [[trust|trust]] in and reliance on the AI only moderate, seeing it as useful but fallible and still more tool than partner. The authors read this as evidence that agent style should work as task-based [[scaffolding|scaffolding]] and that [[ai-literacy|AI literacy]] is built through situated checking, not abstract instruction.
 
 ## Key Findings
 1. Across 11 valid sessions, only one child accepted the AI suggestion, while three chose to seek evidence and five questioned the AI; nine sessions reached the AI repair state.

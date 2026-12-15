@@ -1,7 +1,7 @@
 ---
 title: Cross-Subject Predictive Validity for Learning Outcomes of Delayed Start Behavior
 created: "2026-06-25T04:33:04-04:00"
-updated: "2026-09-17T02:26:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [self-regulated-learning, student-engagement]
 technology: [adaptive-learning, learning-analytics, student-modeling]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2606.25308.md']
 confidence: high
 audience: [instructors, learning analytics designers, researchers]
 institutions: [regulation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study examines the [[student-modeling|student modeling]] validity of **delayed start behavior** — when students begin assignments or practice sessions past a recommended start time — as a predictor of learning-gains across multiple subjects. The authors test whether a behavioral detector developed for one academic domain (e.g., [[chemistry-education|chemistry]]) can predict [[learning-gains|learning outcomes]] in another (e.g., [[physics-education|physics]] or statistics), a property they term **cross-subject predictive validity**.
+> **Synthesis:** Gutterman et al. (2026) examine the [[student-modeling|student modeling]] validity of **delayed start behavior** — when students begin assignments or practice sessions past a recommended start time — as a predictor of learning-gains across multiple subjects. The authors test whether a behavioral detector developed for one academic domain (e.g., [[chemistry-education|chemistry]]) can predict [[learning-gains|learning outcomes]] in another (e.g., [[physics-education|physics]] or statistics), a property they term **cross-subject predictive validity**.
 
 **Key findings:**
 - Delayed start behavior shows significant predictive validity for learning outcomes across different subjects, indicating it captures a generalizable aspect of [[self-regulated-learning|self-regulated learning]] rather than being [[discipline-specific-aied|domain-specific]].

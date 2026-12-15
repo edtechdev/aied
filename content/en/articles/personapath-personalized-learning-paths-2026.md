@@ -2,7 +2,7 @@
 title: "PersonaPath: Towards Knowledge-Centric Personalized Learning Path Planning"
 type: article
 created: "2026-09-17T09:40:00-04:00"
-updated: "2026-09-19T07:16:01-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 foundations: [curriculum-design]
 pedagogy: [mastery-learning]
 technology: [adaptive-learning, knowledge-graph, personalized-learning, recommender-systems-and-learning-paths, student-modeling]
@@ -13,9 +13,14 @@ confidence: high
 level: [k 12, higher ed]
 audience: [researchers, instructional designers]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Most [[recommender-systems-and-learning-paths|learning path recommendation]] infers the next step from item-level interaction logs, which means two learners with identical correctness records get identical advice even when their goals differ. PersonaPath reframes the task as Knowledge-Centric planning: given an explicit learner persona, a mastery state and a stated target unit, decide which textbook, unit and concept to study next so that [[curriculum-design|prerequisite structure]] is respected and the goal is actually reached. The [[benchmark|benchmark]] pairs 2,000 synthetic personas with a hierarchical [[knowledge-graph|knowledge graph]] of 347 textbooks, 1,751 units and 4,092 concepts across 77 subjects, and the results are sobering — the best model reaches a 29.5% final pass rate in Basic Education and no model exceeds 44.7% on [[adaptive-learning|adaptivity]], even though several score above 90% on structural validity. The ablations locate the failure precisely: [[mastery-learning|mastery information]] and step-by-step feedback are what models cannot do without, and the prevailing pattern is a planner that produces a defensible curriculum and ignores the learner it was given.
+> **Synthesis:** Liu et al. (2026) report that most [[recommender-systems-and-learning-paths|learning path recommendation]] infers the next step from item-level interaction logs, which means two learners with identical correctness records get identical advice even when their goals differ. PersonaPath reframes the task as Knowledge-Centric planning: given an explicit learner persona, a mastery state and a stated target unit, decide which textbook, unit and concept to study next so that [[curriculum-design|prerequisite structure]] is respected and the goal is actually reached. The [[benchmark|benchmark]] pairs synthetic personas with a hierarchical [[knowledge-graph|knowledge graph]] of hundreds of textbooks, units and concepts across 77 subjects, and the results are sobering — the best model reaches a final pass rate below 30% in Basic Education and no model clears half on [[adaptive-learning|adaptivity]], even though several score above 90% on structural validity. The ablations locate the failure precisely: [[mastery-learning|mastery information]] and step-by-step feedback are what models cannot do without, and the prevailing pattern is a planner that produces a defensible curriculum and ignores the learner it was given.
 
 ## From exercise-centric recommendation to knowledge-centric planning
 

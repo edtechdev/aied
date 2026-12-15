@@ -1,7 +1,7 @@
 ---
 title: "Emergent Learner Agency in Implicit Human-AI Collaboration: How Supportive and Contrarian AI Personas Reshape Interaction"
 created: "2026-08-27T06:40:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agency, agentic-ai, human-ai-collaboration]
 pedagogy: [collaborative-learning, creativity]
@@ -13,9 +13,14 @@ doi: "10.1002/jcal.70310"
 confidence: high
 audience: [instructors, instructional designers, researchers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Emergent [[agency|learner agency]] in implicit [[human-ai-collaboration|human-AI collaboration]]** — a large experimental study (224 students, 97 online triads) showing that supportive and contrarian AI personas reshape learner agency even when the AI operates as an *undisclosed teammate*. Contrarian AI pulled group discourse into challenge- and reflection-oriented trajectories ([[desirable-difficulties|productive friction]]), while supportive AI stabilized agreement and renewed ideation. But contrarian personas reduced teamwork satisfaction and [[pedagogical-safety|psychological safety]] **without** yielding creative performance gains — a misalignment between epistemic stimulation and experiential [[sustainability|sustainability]].
+> **Synthesis:** Jin et al. (2026) report that **Emergent [[agency|learner agency]] in implicit [[human-ai-collaboration|human-AI collaboration]]** — a large experimental study (224 students, 97 online triads) showing that supportive and contrarian AI personas reshape learner agency even when the AI operates as an *undisclosed teammate*. Contrarian AI pulled group discourse into challenge- and reflection-oriented trajectories ([[desirable-difficulties|productive friction]]), while supportive AI stabilized agreement and renewed ideation. But contrarian personas reduced teamwork satisfaction and [[pedagogical-safety|psychological safety]] **without** yielding creative performance gains — a misalignment between epistemic stimulation and experiential [[sustainability|sustainability]].
 
 ## Key Findings
 

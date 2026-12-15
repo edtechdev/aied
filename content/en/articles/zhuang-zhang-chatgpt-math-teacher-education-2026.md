@@ -2,7 +2,7 @@
 title: "Integrating ChatGPT in Mathematics Teacher Education: AI-Based Simulation Role-Playing to Support Practice-based Teaching"
 doi: "10.1007/s40593-025-00519-0"
 created: "2026-09-03T15:00:00-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 technology: [generative-ai, llm-training-and-fine-tuning, simulating-students, simulation]
@@ -15,9 +15,14 @@ audience: [faculty developers, instructional designers]
 level: [higher ed]
 page_kind: [framework]
 methods: [qualitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study designed *Student GPT*, a custom ChatGPT-based [[conversational-ai|chatbot]] that role-plays a [[k-12|middle school]] student holding common [[misconceptions|misconceptions]] in ratio reasoning, giving preservice secondary mathematics teachers low-risk, personalized practice-based teaching experience in [[math-education|mathematics education]]. Analyzing teacher–bot chat histories through an inductive qualitative coding framework (the Affective, Communicative, Technical "ACT" framework), the authors found the [[simulating-students|simulated student]] performed well on clarity, relevance, error types, knowledge, and consistency, but struggled with authentic student tone and role confusion. The work demonstrates how [[generative-ai|generative AI]] can power [[simulation|simulation]] role-playing to support [[teacher-education|teacher education]] practice-based teaching.
+> **Synthesis:** Zhuang (2025) designed *Student GPT*, a custom ChatGPT-based [[conversational-ai|chatbot]] that role-plays a [[k-12|middle school]] student holding common [[misconceptions|misconceptions]] in ratio reasoning, giving preservice secondary mathematics teachers low-risk, personalized practice-based teaching experience in [[math-education|mathematics education]]. Analyzing teacher–bot chat histories through an inductive qualitative coding framework (the Affective, Communicative, Technical "ACT" framework), the authors found the [[simulating-students|simulated student]] performed well on clarity, relevance, error types, knowledge, and consistency, but struggled with authentic student tone and role confusion. The work demonstrates how [[generative-ai|generative AI]] can power [[simulation|simulation]] role-playing to support [[teacher-education|teacher education]] practice-based teaching.
 
 ## Key Findings
 

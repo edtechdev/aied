@@ -1,7 +1,7 @@
 ---
 title: "From simulation to adaptive tutoring: a structured integrative review and evidence-informed framework for integrating generative AI and digital twins in engineering education"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.3389/feduc.2026.1922389"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Xu and colleagues ask a narrow question of a broad literature: when a [[generative-ai|generative AI]] tutor sits beside a [[virtual-labs|digital twin]] in an [[engineering-education|engineering]] course, does evidence about the engineering or learner state actually change what the tutor does next? Their structured integrative review codes 145 material-review units, drawn from 150 source records, against two author-developed schemes: a four-level coupling scale from isolated component (C0) to state-aware adaptive loop (C3), and a three-level [[governance]] scale. Joint coding retained 17 direct report units in 15 known families, 11 of which reached C3, and left 64 units unresolved. No configuration documented all four governance controls, and individual controls appeared in 1 to 4 of the 17 units. The review insists that coupling describes a mechanism, not an effect: C3 systems were not shown to teach better, and feasibility and perception outcomes were reported far more often than comparative achievement, delayed retention or workplace transfer. TwinGen-ED, the framework proposed, makes the chain from state evidence through pedagogical policy to generated interaction auditable, and its five propositions are offered for testing rather than as findings.
+> **Synthesis:** Xu and colleagues ask a narrow question of a broad literature: when a [[generative-ai|generative AI]] tutor sits beside a [[virtual-labs|digital twin]] in an [[engineering-education|engineering]] course, does evidence about the engineering or learner state actually change what the tutor does next? Their structured integrative review codes material-review units, drawn from source records, against two author-developed schemes: a four-level coupling scale from isolated component (C0) to state-aware adaptive loop (C3), and a three-level [[governance]] scale. Joint coding retained a small set of direct report units in known families, most of which reached C3, and left many units unresolved. No configuration documented all four governance controls, and individual controls appeared in only a handful of the direct units. The review insists that coupling describes a mechanism, not an effect: C3 systems were not shown to teach better, and feasibility and perception outcomes were reported far more often than comparative achievement, delayed retention or workplace transfer. TwinGen-ED, the framework proposed, makes the chain from state evidence through pedagogical policy to generated interaction auditable, and its five propositions are offered for testing rather than as findings.
 
 ## Key Findings
 1. **Direct coupling is rare.** Seventeen of 145 units qualified as direct GenAI–digital twin systems, representing 15 known report families, against five reports and four families in the authors' earlier synthesis.
@@ -83,4 +87,4 @@ Applied to that task, the framework would specify whether to request an explanat
 
 ## Citation
 
-Xu, Z., Zhang, M., Liu, Y., Yan, Y., & Sun, S. (2026). [*From simulation to adaptive tutoring: a structured integrative review and evidence-informed framework for integrating generative AI and digital twins in engineering education*](https://doi.org/10.3389/feduc.2026.1922389). Frontiers in Education. https://doi.org/10.3389/feduc.2026.1922389
+Xu, Z., Zhang, M., Liu, Y., Yan, Y., & Sun, S. (2026). [*From simulation to adaptive tutoring: a structured integrative review and evidence-informed framework for integrating generative AI and digital twins in engineering education*](https://doi.org/10.3389/feduc.2026.1922389). Frontiers in Education.

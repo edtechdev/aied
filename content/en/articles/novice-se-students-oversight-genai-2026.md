@@ -1,7 +1,7 @@
 ---
 title: "Beyond Correctness: How Novice Software Engineering Students Exercise Oversight of Generative AI"
 created: "2026-10-26T09:30:00-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/novice-se-students-oversight-genai-2026.md']
@@ -23,6 +23,10 @@ ai_assist:
     role: drafting
     date: "2026-10-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -31,14 +35,13 @@ verified: [citation, numbers, links]
 
 ## Key Findings
 
-1. **Oversight was mostly about fitness, not correctness.** Fitness problems appeared in 128 interventions (74.4%) versus 29 (16.9%) involving correctness problems, and 26 cases (15.1%) identified no specific failure.
-2. **Students modified outputs more than they changed prompts.** Of 149 classifiable interventions, output modification accounted for 51.0% (n = 76), prompt refinement 28.2% (n = 42), clarification seeking 13.4% (n = 20), and rejection 7.4% (n = 11).
+1. **Oversight was mostly about fitness, not correctness.** Fitness problems appeared in most interventions versus a small share involving correctness problems, and some cases identified no specific failure.
+2. **Students modified outputs more than they changed prompts.** Of classifiable interventions, output modification accounted for about half, prompt refinement for a bit over a quarter, clarification seeking for a smaller share, and rejection for the rest.
 3. **Rationales differed by action.** Engineering fit was associated with 63.2% of output modifications and 69.0% of prompt refinements, while comprehensibility was identified in 85.0% of clarification-seeking interventions.
-4. **Output transformation was the most common mechanism.** It occurred in 102 interventions (59.3%) and characterized 88.2% of output modifications; specification adjustment appeared in 37 (21.5%).
-5. **Most outputs were rated perfect.** Across 962 turns, students rated 790 outputs (82.2%) as perfect and 167 (17.3%) as having minor flaws; only five interactions (0.5%) were rated as [[hallucination-risk|major hallucination errors]].
+4. **Output transformation was the most common mechanism.** It occurred in most interventions and characterized nearly all output modifications; specification adjustment appeared in a smaller share.
+5. **Most outputs were rated perfect.** Across the coded turns, students rated the large majority of outputs as perfect and a smaller share as having minor flaws; only a handful of interactions were rated as [[hallucination-risk|major hallucination errors]].
 6. **Minor flaws came with lower confidence.** When the same student rated an output as having minor flaws rather than being perfect, their evaluation confidence fell by about four-tenths of a point on the five-point scale, and students who more often found flaws also reported lower confidence overall.
 7. **Coding was reliable.** Independent coders agreed on intervention type in 90.6% of cases, with exact-set agreement of 94.7% for operational mechanisms.
-
 ## The study and its instrument
 
 The study examined ELEC1005: Introduction to Software Engineering, a first-year [[higher-ed|undergraduate]] unit at the University of Sydney in Semester 1, 2026, which follows a design-first, low-code approach using tools such as Microsoft PowerApps and Figma rather than conventional source-code programming. Students completed structured [[ai-use-disclosure|AI Journals]] throughout the semester as a hurdle requirement rather than a graded component, reducing but not eliminating the incentive to optimize reflective responses for marks. Each journal documented a student's use of a [[generative-ai|generative AI]] tool for a coursework task: for every interaction turn, students recorded their prompt, the corresponding AI-generated response, the purpose of the interaction, their assessment of the output's accuracy, the method used to verify it, and their [[self-report-measures|confidence]] in evaluating its accuracy on a five-point scale. When students assessed an output as containing minor flaws or major hallucination errors, they also described the intervention they made and how they carried it out. The dataset comprises 962 [[student-ai-interaction|student–AI interaction]] turns declared by 145 students across nine weeks.

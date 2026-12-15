@@ -1,7 +1,7 @@
 ---
 title: "The disclosure gap: why mandating AI transparency without protecting honesty is a leadership failure"
 created: "2026-11-27T05:48:40-05:00"
-updated: "2026-11-27T05:53:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-07"
 doi: "10.3389/feduc.2026.1966879"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation]
@@ -71,4 +75,4 @@ The deeper claim is that detection cannot replace disclosure: a detector estimat
 - The paper leaves unresolved both the disagreement over whether AI disclosure carries moral shame and the messy regional evidence on who declares.
 
 ## Citation
-Onaolapo DU (2026) The disclosure gap: why mandating AI transparency without protecting honesty is a leadership failure. Front. Educ. 11:1966879. doi: 10.3389/feduc.2026.1966879
+Onaolapo DU (2026) [The disclosure gap: why mandating AI transparency without protecting honesty is a leadership failure](https://doi.org/10.3389/feduc.2026.1966879). Front. Educ. 11:1966879.

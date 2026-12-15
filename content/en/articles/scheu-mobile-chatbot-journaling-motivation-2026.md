@@ -2,7 +2,7 @@
 title: Designing a mobile chatbot-based learning journaling system for intrinsic motivation and engagement
 doi: "10.1186/s41239-026-00589-7"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [metacognition, scaffolding, self-regulated-learning, student-engagement]
 technology: [generative-ai, llm]
@@ -11,9 +11,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/scheu-mobile-chatbot-journaling-motivation-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A **randomized 2×2 full-factorial field experiment** (N = 179 German university students, 22 days of app use, 12-week follow-up) testing two design principles for a **mobile [[conversational-ai|chatbot]]-based [[self-regulated-learning|learning journaling]] system** aimed at keeping students motivated to maintain reflective [[reflection|learning journals]] — a known pain point (rapid decline in [[motivation|motivation]]/[[student-engagement|engagement]] after brief use). The two principles: (1) an **example-based built-in course** (7 days, one SRL topic per day, time-gated, modeled example responses) and (2) an **[[llm|LLM]]-based journaling assistant** (GPT-3.5-turbo-1106) that [[scaffolding|scaffolds]] entries by summarizing drafts, asking clarifying follow-up questions, and generating alternative first-person formulations.
+> **Synthesis:** Scheu and Loeffler (2026) report that a **randomized full-factorial field experiment** with German university students, several weeks of app use, and a follow-up tested two design principles for a **mobile [[conversational-ai|chatbot]]-based [[self-regulated-learning|learning journaling]] system** aimed at keeping students motivated to maintain reflective [[reflection|learning journals]] — a known pain point (rapid decline in [[motivation|motivation]] and [[student-engagement|engagement]] after brief use). The two principles were an **example-based built-in course**, with daily self-regulated-learning topics and modeled example responses, and an **[[llm|LLM]]-based journaling assistant** that [[scaffolding|scaffolds]] entries by summarizing drafts, asking clarifying follow-up questions, and generating alternative first-person formulations. The design therefore tests whether structure and assistance sustain journaling separately and together, and whether any early engagement persists after the prompts stop or fades once the course ends.
 
 ## Design & method
 
@@ -49,7 +54,7 @@ confidence: high
 ## Limitations
 
 - Behavioral engagement is operationalized as characters written per journal prompt — 5,181 messages after trimming the top 1% of message lengths and single-word responses — which does not capture cognitive engagement, reflective depth, or the quality of the produced entries.
-- Of 200 participants who installed the app, 179 completed the post-survey and 120 the follow-up, and the assistant was used by only 55.91% of participants after onboarding, a self-selection caveat for its effects.
+- Of the participants who installed the app, most completed the post-survey and a smaller number the follow-up, and the assistant was used by only just over half of participants after onboarding, a self-selection caveat for its effects.
 - The usage period is three weeks, so long-term effects remain unverified, and surveys were administered at different points in the semester, leaving room for seasonal and semester confounds.
 - The implementation is one instantiation of the design principles, so observed effects may stem from implementation issues rather than from the general concept of the intervention.
 

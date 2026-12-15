@@ -1,7 +1,7 @@
 ---
 title: "Mitigating AI-Induced Cognitive Offloading in English Academic Writing: A SmartPLS Structural Equation Modeling of Scaffolding Strategies and Metacognitive Awareness"
 created: "2026-11-28T15:30:32-05:00"
-updated: "2026-11-28T20:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/najib-scaffolding-metacognition-offloading-writing-2026.md']
 source_url: "https://doi.org/10.58765/sei.v1i2.470"
@@ -22,6 +22,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 verified: [citation, numbers, links]
 ---
@@ -56,4 +60,4 @@ In the structural model, scaffolding to offloading was β = 0.312 (t = 4.215), m
 
 ## Citation
 
-Najib, Z. M. (2026). Mitigating AI-induced cognitive offloading in English academic writing: A SmartPLS structural equation modeling of scaffolding strategies and metacognitive awareness. *Smart Education and Instruction*, 1(2), 13–35. https://doi.org/10.58765/sei.v1i2.470
+Najib, Z. M. (2026). [Mitigating AI-induced cognitive offloading in English academic writing: A SmartPLS structural equation modeling of scaffolding strategies and metacognitive awareness](https://doi.org/10.58765/sei.v1i2.470). *Smart Education and Instruction*, 1(2), 13–35.

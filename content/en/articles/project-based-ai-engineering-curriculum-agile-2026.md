@@ -1,7 +1,7 @@
 ---
 title: "Preparing Students for AI-Driven Agile Development: A Project-Based AI Engineering Curriculum"
 created: "2026-10-27T09:35:41-04:00"
-updated: "2026-10-27T09:53:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Rausch, A."]
 published: "2026"
@@ -27,9 +27,13 @@ ai_assist:
     role: drafting
     date: "2026-10-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Most engineering programs still teach agile methods and AI competencies as separate, lecture-based modules, which prepares students for a workplace that no longer exists. This paper describes the AI Engineering bachelor program at TU Clausthal, where roughly a third of the workload sits in project formats and second-semester students run a realistic product over seven two-week sprints with [[generative-ai|generative AI]] embedded in requirements clarification, backlog refinement, architectural reasoning, coding, testing and documentation. The [[curriculum-design|curriculum]] is organized by eight principles and a shared core plus specialization tracks. The reported evidence is modest but concrete: over three completed runs, the average missing ECTS fell from 25% in the WS 2021 cohort to 3% by WS 2024, and the lessons learned point to agile teaching, [[oral-assessment|oral examinations]] and the fact that students now treat a [[conversational-ai|chatbot]] as a team member.
+> **Synthesis:** Rausch (2026) reports that Most engineering programs still teach agile methods and AI competencies as separate, lecture-based modules, which prepares students for a workplace that no longer exists. This paper describes the AI Engineering bachelor program at TU Clausthal, where roughly a third of the workload sits in project formats and second-semester students run a realistic product over seven two-week sprints with [[generative-ai|generative AI]] embedded in requirements clarification, backlog refinement, architectural reasoning, coding, testing and documentation. The [[curriculum-design|curriculum]] is organized by eight principles and a shared core plus specialization tracks. The reported evidence is modest but concrete: over three completed runs, the average missing ECTS fell from 25% in the WS 2021 cohort to 3% by WS 2024, and the lessons learned point to agile teaching, [[oral-assessment|oral examinations]] and the fact that students now treat a [[conversational-ai|chatbot]] as a team member.
 
 ## Key Findings
 

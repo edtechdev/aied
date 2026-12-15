@@ -1,7 +1,7 @@
 ---
 title: "Special-R1: Reinforcement Learning for Special Education — Aligning LLM Tutors to Diverse Learners through Disability-Adaptive Training"
 created: "2026-06-01T04:33:04-04:00"
-updated: "2026-10-02T07:31:21-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [intelligent-tutoring, llm, personalized-learning, reinforcement-learning]
@@ -11,8 +11,13 @@ page_kind: [framework]
 level: [special education, k 12]
 sources: ['raw/papers/2605.30670.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Special-R1 is a framework that extends [[pedagogy|pedagogical]] [[reinforcement-learning|reinforcement learning]] (RL) to [[special-education|special education]]. While prior RL-based tutor alignment methods targeted only generic math learners, Special-R1 explicitly models cognitive and communicative diversity across five disability profiles.
+> **Synthesis:** Lee et al. (2026) report that Special-R1 is a framework that extends [[pedagogy|pedagogical]] [[reinforcement-learning|reinforcement learning]] (RL) to [[special-education|special education]]. While prior RL-based tutor alignment methods targeted only generic math learners, Special-R1 explicitly models cognitive and communicative diversity across five disability profiles.
 
 ## What It Is
 

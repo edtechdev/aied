@@ -1,7 +1,7 @@
 ---
 title: "Beyond policing AI: reflections on teaching, assessment, and pedagogy in social science education"
 created: "2026-11-27T05:48:40-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-08-26"
 doi: "10.3389/feduc.2026.1915460"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation]
@@ -68,4 +72,4 @@ Assessment changes with the group structure. The author proposes longitudinal ev
 - The claim that AI cannot replace skills formed through dialogue is argued from the author's perspective and is not compared against evidence of AI-supported [[collaborative-learning|collaborative learning]].
 
 ## Citation
-Abo-Rass F (2026) Beyond policing AI: reflections on teaching, assessment, and pedagogy in social science education. Front. Educ. 11:1915460. doi: 10.3389/feduc.2026.1915460
+Abo-Rass F (2026) [Beyond policing AI: reflections on teaching, assessment, and pedagogy in social science education](https://doi.org/10.3389/feduc.2026.1915460). Front. Educ. 11:1915460.

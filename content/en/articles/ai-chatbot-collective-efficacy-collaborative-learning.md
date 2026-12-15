@@ -2,7 +2,7 @@
 title: "AI chatbot design principles to enhance the collective efficacy in collaborative learning"
 doi: "10.1007/s12564-025-10080-z"
 created: "2026-08-11T06:15:03-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [collaborative-learning, scaffolding]
 technology: [generative-ai]
@@ -13,9 +13,14 @@ sources: ['raw/papers/aper-chatbot-collective-efficacy.md']
 confidence: high
 audience: [instructional designers, instructors]
 methods: [design-based-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** AI chatbot design principles to enhance the collective efficacy in [[collaborative-learning|collaborative learning]]
+> **Synthesis:** Kim (2025) reports that AI chatbot design principles to enhance the collective efficacy in [[collaborative-learning|collaborative learning]]
 
 ## Key Findings
 

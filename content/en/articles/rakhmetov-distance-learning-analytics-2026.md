@@ -1,7 +1,7 @@
 ---
 title: "Distance learning using artificial intelligence: insights from educational analytics and student interaction data"
 created: "2026-11-27T01:33:12-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-08"
 doi: "10.3389/feduc.2026.1856574"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -78,4 +82,4 @@ The authors read these patterns as evidence against one-size-fits-all course des
 
 ## Citation
 
-Rakhmetov, M., Kuanbayeva, B., Mukhanbetzhanova, A., Bissenbayeva, R., Turebayeva, K., Uteshkaliyeva, A., & Zhusupkalieva, G. (2026). Distance learning using artificial intelligence: insights from educational analytics and student interaction data. *Frontiers in Education, 11*, Article 1856574. https://doi.org/10.3389/feduc.2026.1856574
+Rakhmetov, M., Kuanbayeva, B., Mukhanbetzhanova, A., Bissenbayeva, R., Turebayeva, K., Uteshkaliyeva, A., & Zhusupkalieva, G. (2026). [Distance learning using artificial intelligence: insights from educational analytics and student interaction data](https://doi.org/10.3389/feduc.2026.1856574). *Frontiers in Education, 11*, Article 1856574.

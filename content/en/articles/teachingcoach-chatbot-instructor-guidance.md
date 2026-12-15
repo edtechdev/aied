@@ -1,7 +1,7 @@
 ---
 title: "TeachingCoach: A Fine-Tuned Scaffolding Chatbot for Instructional Guidance to Instructors"
 created: "2026-05-11T04:33:04-04:00"
-updated: "2026-09-16T15:51:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [educational-development, teacher-role, teacher-ai-competency]
 pedagogy: [scaffolding]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2603.18189.md']
 confidence: medium
 page_kind: [implementation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[higher-ed|Higher education]] instructors often lack timely and pedagogically grounded support. Universities operate teaching and learning centers that offer workshops and consultations, but these resources face key limitations: support may not be available at the moment of need, feedback is often generic rather than tailored to an instructor's background, and some educators hesitate to seek direct help for fear of appearing unskilled. General-purpose [[llm|LLMs]] like [[generative-ai|ChatGPT]] are widely accessible, but their responses are typically generic and rarely apply evidence-based principles in a pedagogically scaffolded way. TeachingCoach is a pedagogically grounded [[conversational-ai|chatbot]] that simulates the role of a teaching expert and delivers conversational guidance on instructional practice through problem identification, diagnosis, and strategy development.
+> **Synthesis:** Molnar et al. (2026) report that [[higher-ed|Higher education]] instructors often lack timely and pedagogically grounded support. Universities operate teaching and learning centers that offer workshops and consultations, but these resources face key limitations: support may not be available at the moment of need, feedback is often generic rather than tailored to an instructor's background, and some educators hesitate to seek direct help for fear of appearing unskilled. General-purpose [[llm|LLMs]] like [[generative-ai|ChatGPT]] are widely accessible, but their responses are typically generic and rarely apply evidence-based principles in a pedagogically scaffolded way. TeachingCoach is a pedagogically grounded [[conversational-ai|chatbot]] that simulates the role of a teaching expert and delivers conversational guidance on instructional practice through problem identification, diagnosis, and strategy development.
 
 ## Summary
 

@@ -1,7 +1,7 @@
 ---
 title: A light-touch AI literacy intervention helps protect against AI political persuasion
 created: "2026-09-16T09:40:00-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 published: "2026-09"
 type: article
 foundations: [ai-literacy, critical-thinking]
@@ -13,9 +13,14 @@ research_method: [experiment]
 level: [adult learning]
 audience: [instructors, learners, researchers, policymakers]
 methods: [meta-analysis-systematic-review, rct, quantitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This preregistered two-experiment study (total N = 3,208 US adults) finds that a brief, light-touch [[ai-literacy|AI literacy]] warning — simply telling people that [[llm|LLMs]] can be prompted to persuade and may present information selectively — cut the persuasive effect of an opinion-shifting chatbot conversation by roughly half. The warning worked without depressing participants' general trust in [[generative-ai|generative AI]], which is the key design property for teachers: the aim is [[trust-calibration|calibrated trust]] rather than blanket skepticism. For [[ai-literacy|AI literacy]] instruction the result is encouraging because the intervention is free, one-paragraph-long, and requires no training or facilitation, though the authors stress it is a proof of concept rather than a complete defense against [[ai-sycophancy|sycophantic]] or manipulative [[conversational-ai|conversational AI]].
+> **Synthesis:** Orchinik (2026) reports that this preregistered two-experiment study (total N = 3,208 US adults) finds that a brief, light-touch [[ai-literacy|AI literacy]] warning — simply telling people that [[llm|LLMs]] can be prompted to persuade and may present information selectively — cut the persuasive effect of an opinion-shifting chatbot conversation by roughly half. The warning worked without depressing participants' general trust in [[generative-ai|generative AI]], which is the key design property for teachers: the aim is [[trust-calibration|calibrated trust]] rather than blanket skepticism. For [[ai-literacy|AI literacy]] instruction the result is encouraging because the intervention is free, one-paragraph-long, and requires no training or facilitation, though the authors stress it is a proof of concept rather than a complete defense against [[ai-sycophancy|sycophantic]] or manipulative [[conversational-ai|conversational AI]].
 
 ## Two Preregistered Experiments
 

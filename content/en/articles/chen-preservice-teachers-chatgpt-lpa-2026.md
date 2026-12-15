@@ -2,7 +2,7 @@
 title: "Unpacking the heterogeneity of pre-service teachers' ChatGPT acceptance: a latent profile analysis across STEM and non-STEM disciplines"
 doi: "10.1186/s40594-026-00634-x"
 created: "2026-08-22T05:12:36-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development]
 technology: [conversational-ai, generative-ai, technology-acceptance-model]
@@ -15,9 +15,14 @@ sources: ['raw/papers/chen-preservice-teachers-chatgpt-lpa-2026.md']
 confidence: high
 page_kind: [framework]
 institutions: [change-management]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This person-centered [[latent-profile-analysis|latent profile analysis]] (LPA) of N = 128 Taiwanese pre-service teachers (68 [[stem-education|STEM]], 60 non-STEM) identifies four distinct ChatGPT-acceptance profiles — Pragmatic Evaluators (47.66%), Technology Pioneers (26.56%), Resistant Skeptics (14.06%), and Environmental Observers (11.72%) — and shows that disciplinary background strongly shapes profile membership (Cramer's V = 0.532). Critically, Resistant Skeptics report high [[technology-acceptance-model|perceived ease of use]] but very low behavioral intention, proving technical ease does not guarantee adoption. The study proposes a differentiated [[ai-literacy|AI literacy]] training framework for [[teacher-education|teacher education]].
+> **Synthesis:** Chen et al. (2026) report that this person-centered [[latent-profile-analysis|latent profile analysis]] (LPA) of N = 128 Taiwanese pre-service teachers identifies four distinct ChatGPT-acceptance profiles — Pragmatic Evaluators (47.66%), Technology Pioneers (26.56%), Resistant Skeptics (14.06%), and Environmental Observers (11.72%) — and shows that disciplinary background strongly shapes profile membership (Cramer's V = 0.532). Critically, Resistant Skeptics report high [[technology-acceptance-model|perceived ease of use]] but very low behavioral intention, proving technical ease does not guarantee adoption. The study proposes a differentiated [[ai-literacy|AI literacy]] training framework for [[teacher-education|teacher education]].
 
 ## Key Findings
 

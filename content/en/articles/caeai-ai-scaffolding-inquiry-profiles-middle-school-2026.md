@@ -2,7 +2,7 @@
 title: "A mixed-methods analysis of AI scaffolding patterns and student inquiry profiles in a middle-school agriculture-STEM classroom"
 doi: "10.1016/j.caeai.2026.100683"
 created: "2026-10-04T10:38:58-04:00"
-updated: "2026-10-04T10:38:58-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/caeai-ai-scaffolding-inquiry-profiles-middle-school-2026.md']
 confidence: medium
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** In a rural agriculture-STEM classroom, 42 eighth-grade students in 12 groups used Aspen — a custom prompt-engineered [[conversational-ai|chatbot]] — to revise their own research questions and hypotheses. Crossing initial artifact quality against criterion-aligned revision produced four descriptive profiles the authors name Struggling, Most Improved, Perfectionists, and High Achievers. Because the two low-initial-quality profiles started alike yet diverged, the study compares them closely: [[network-analysis|Epistemic Network Analysis]] shows the Most Improved profile's Aspen responses connecting modeling and reflection with coaching and articulation, while the Struggling profile ties foundational [[scaffolding|scaffolding]] to irrelevant exchanges; peer talk then shows model uptake dominating the Most Improved groups against [[cognitive-offloading|cognitive offloading]] and collaborative impasse among the Struggling ones. The authors read the contrast as a design argument: a model alone is not enough, and support has to carry a full [[pedagogy|pedagogical]] cycle that links guidance, modeling, and [[reflection|metacognitive reflection]].
+> **Synthesis:** Kilinc et al. (2026) report that in a rural agriculture-STEM classroom, 42 eighth-grade students in 12 groups used Aspen — a custom prompt-engineered [[conversational-ai|chatbot]] — to revise their own research questions and hypotheses. Crossing initial artifact quality against criterion-aligned revision produced four descriptive profiles the authors name Struggling, Most Improved, Perfectionists, and High Achievers. Because the two low-initial-quality profiles started alike yet diverged, the study compares them closely: [[network-analysis|Epistemic Network Analysis]] shows the Most Improved profile's Aspen responses connecting modeling and reflection with coaching and articulation, while the Struggling profile ties foundational [[scaffolding|scaffolding]] to irrelevant exchanges; peer talk then shows model uptake dominating the Most Improved groups against [[cognitive-offloading|cognitive offloading]] and collaborative impasse among the Struggling ones. The authors read the contrast as a design argument: a model alone is not enough, and support has to carry a full [[pedagogy|pedagogical]] cycle that links guidance, modeling, and [[reflection|metacognitive reflection]].
 
 ## Key Findings
 

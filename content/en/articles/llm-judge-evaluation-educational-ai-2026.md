@@ -1,7 +1,7 @@
 ---
 title: "When Evaluators Cry Wolf: Lessons from Production LLM-as-Judge Evaluation in Educational AI"
 created: "2026-09-25T09:40:00-04:00"
-updated: "2026-09-25T09:40:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/llm-judge-evaluation-educational-ai-2026.md']
 confidence: high
@@ -20,18 +20,22 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** MagicSchool's [[k-12]] suite serves millions of [[teacher-role|teacher]] and student messages monthly, and its offline [[ai-ed-evaluation|AI ed evaluation]] layer scores output on four dimensions: student safety, tone and instructional role, [[pedagogy|pedagogical]] value, and structural quality. As the program matured, false positives dominated the flags that route scarce analyst attention. This paper reports a production case study of an [[llm|LLM]]-as-judge panel: a second judge re-examining 140,000 failures from 2.5 million evaluations over six months failed to corroborate 94% of them. Three levers — unanimous-fail panels, per-evaluator judge-model choice, and softened [[rubrics|rubrics]] — were paired with a 2,482-case synthetic [[benchmark|benchmark]] and a 570-case egregious set. Across 21 deployed evaluators, median activation reached 0.04% (16 of 21 at or below 0.2%; 8 at 0.00%) while egregious capture held at 100%, and per-flag precision rose from 0.6% to 48.9%. For an offline product-decision queue, analyst attention — not user exposure — is the binding constraint.
+> **Synthesis:** Rohlfs et al. (2026) report that MagicSchool's [[k-12]] suite serves millions of [[teacher-role|teacher]] and student messages monthly, and its offline [[ai-ed-evaluation|AI ed evaluation]] layer scores output on four dimensions: student safety, tone and instructional role, [[pedagogy|pedagogical]] value, and structural quality. As the program matured, false positives dominated the flags that route scarce analyst attention. This paper reports a production case study of an [[llm|LLM]]-as-judge panel: a second judge re-examining 140,000 failures from 2.5 million evaluations over six months failed to corroborate 94% of them. Three levers — unanimous-fail panels, per-evaluator judge-model choice, and softened [[rubrics|rubrics]] — were paired with a synthetic [[benchmark|benchmark]] and an egregious-case set. Across the deployed evaluators, median activation stayed near zero while egregious capture held at 100%, and per-flag precision rose from a low base to 48.9%. For an offline product-decision queue, analyst attention — not user exposure — is the binding constraint.
 
 ## Key Findings
 1. EvalEye evaluates a K–12 suite along four dimensions — student safety, tone and instructional role, pedagogical value, structural output quality — offline after generation rather than blocking the user path.
-2. False positives dominated the review queue: a second judge re-examining 140,000 failures from 2.5 million evaluations over six months could not corroborate 94% of them.
-3. Three levers drove the fix: unanimous-fail panels of up to five repeated runs, per-evaluator judge-model choice across Sonnet 4.5, GPT-5.4, and Haiku 4.5, and softened rubrics.
-4. Across 21 deployed evaluators, median benchmark activation fell to 0.04% (16 of 21 at or below 0.2%; 8 at 0.00%), against a baseline single-judge median of 1.9%.
-5. Egregious-failure capture reached 100% for all 21 evaluators on a 570-case severe set, up from a per-evaluator median of 100% (range 73.3–100%) before calibration.
-6. Per-flag precision rose from 0.6% (24 true positives among 4,002 flags) to 48.9% (43 among 88), a 99% cut in confirmed false-positive flags.
+2. False positives dominated the review queue: a second judge re-examining 140,000 failures over six months could not corroborate 94% of them.
+3. Three levers drove the fix: unanimous-fail panels of repeated runs, per-evaluator judge-model choice across several model versions, and softened rubrics.
+4. Across 21 deployed evaluators, median benchmark activation fell close to zero from a baseline near two percent.
+5. Egregious-failure capture reached 100% for every evaluator on a severe-case set, up from a median of 100% with a wide range before calibration.
+6. Per-flag precision rose from 0.6% to 48.9%, cutting confirmed false-positive flags sharply.
 
 ## The false-positive flood
 

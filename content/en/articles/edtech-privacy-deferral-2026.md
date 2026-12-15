@@ -1,7 +1,7 @@
 ---
 title: "\"We'll Fix It Later\": Education, AI, and the Deferral of Student Privacy in EdTech"
 created: "2026-09-24T09:11:53-04:00"
-updated: "2026-09-24T09:11:53-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/edtech-privacy-deferral-2026.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Across 12 interviews with EdTech professionals and an audit of 48 platform privacy [[educational-policy-ai|policies]], this study finds that student privacy is not overlooked but deferred: recognized as important, then postponed behind pilots, growth, and visible product outcomes, with responsibility handed to cloud providers, policy documents, and schools. The audit mirrors that structure: platforms describe collection well (mean 1.81 of 2) while consent, AI disclosure, and accountability lag; 33% make no meaningful AI disclosure despite visible AI features. The authors conclude that enforceable [[regulation|regulation]] and procurement standards, not voluntary commitments, must make [[privacy|privacy]] a condition of [[edtech-platform|EdTech]] deployment.
+> **Synthesis:** Nair and Greenstadt (2026) report that across 12 interviews with EdTech professionals and an audit of 48 platform privacy [[educational-policy-ai|policies]], this study finds that student privacy is not overlooked but deferred: recognized as important, then postponed behind pilots, growth, and visible product outcomes, with responsibility handed to cloud providers, policy documents, and schools. The audit mirrors that structure: platforms describe collection well (mean 1.81 of 2) while consent, AI disclosure, and accountability lag; 33% make no meaningful AI disclosure despite visible AI features. The authors conclude that enforceable [[regulation|regulation]] and procurement standards, not voluntary commitments, must make [[privacy|privacy]] a condition of [[edtech-platform|EdTech]] deployment.
 
 ## Key Findings
 1. **Privacy is deferred, not overlooked.** All 12 interviewees treated privacy as important yet sequenced it after pilots, growth, or core functionality; P10 said "security was going to become a second base layer."

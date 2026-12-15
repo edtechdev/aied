@@ -2,7 +2,7 @@
 title: "Human-AI collaboration in higher education: Exploring the impact of technology expectations and distrust"
 doi: "10.1016/j.caeai.2026.100625"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-19T11:24:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, human-in-the-loop-ai]
 research_method: [survey]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/caeai-human-ai-collab-trust.md']
 confidence: medium
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Human-AI collaboration in higher education: Exploring the impact of technology expectations and distrust
+> **Synthesis:** Razmerita et al. (2026) report that Human-AI collaboration in higher education: Exploring the impact of technology expectations and distrust
 
 ## Key Findings
 

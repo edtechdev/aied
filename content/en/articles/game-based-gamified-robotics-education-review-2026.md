@@ -2,7 +2,7 @@
 title: "Game-based and gamified robotics education: A comparative systematic review and design guidelines"
 doi: "10.1145/3772318.3791338"
 created: "2026-08-13T18:49:42-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [computational-thinking]
 pedagogy: [game-based-learning]
@@ -14,9 +14,14 @@ discipline: [cs education, stem education]
 audience: [instructors, instructional designers]
 page_kind: [synthesis]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Mubarrat, Shao, and Min (2026) present the first PRISMA-aligned [[meta-analysis-systematic-review|systematic review]] and comparative synthesis of [[game-based-learning|game-based learning]] (GBL) and gamification in robotics education. Analyzing 95 studies from 12,485 records across four databases (2014–2025), they coded each study's approach, learning context, skill level, modality, [[pedagogy|pedagogy]], and outcomes with high inter-rater agreement. Three patterns emerged: (1) approach–context–pedagogy coupling (GBL more prevalent in informal settings while gamification dominated formal classrooms and favored project-based learning); (2) an emphasis on [[cs-education|introductory programming]] and modular kits with limited adoption of advanced software; and (3) a comparative synthesis of outcomes leading to design guidelines.
+> **Synthesis:** Mubarrat, Shao, and Min (2026) present the first PRISMA-aligned [[meta-analysis-systematic-review|systematic review]] and comparative synthesis of [[game-based-learning|game-based learning]] (GBL) and gamification in robotics education. Analyzing 95 studies from a large multi-database search, they coded each study's approach, learning context, skill level, modality, [[pedagogy|pedagogy]], and outcomes with high inter-rater agreement. Three patterns emerged: (1) approach–context–pedagogy coupling (GBL more prevalent in informal settings while gamification dominated formal classrooms and favored project-based learning); (2) an emphasis on [[cs-education|introductory programming]] and modular kits with limited adoption of advanced software; and (3) a comparative synthesis of outcomes leading to design guidelines. For instructors, the design guidelines connect approach and pedagogy choices to learning context, and the authors note that advanced software and higher-level skills remain under-studied.
 
 ## Key Findings
 

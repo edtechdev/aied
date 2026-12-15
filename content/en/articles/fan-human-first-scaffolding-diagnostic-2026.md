@@ -1,7 +1,7 @@
 ---
 title: "Human-first learning: scaffolding reasoning before AI assistance improves diagnostic accuracy"
 created: "2026-11-27T05:34:00-05:00"
-updated: "2026-11-27T05:34:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-19"
 doi: "10.21203/rs.3.rs-11417031/v1"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Fan and colleagues' Research Square preprint reports a [[longitudinal-research|longitudinal]] [[rct|randomized trial]] in which 496 medical students were assigned to six conditions crossing no support, an answer-providing AI assistant and reasoning-focused [[scaffolding]] that withheld answers. Across an AI-free baseline, two intervention phases and a withdrawal assessment one week later, students who began with scaffolding achieved higher diagnostic accuracy than those given direct answers from the outset: 75.2% versus 66.0% in the subsequent intervention phase and 24.6% versus 14.4% after withdrawal. Scaffold-first groups were the only ones to outperform both unsupported students (24.5–24.7% versus 9.0%) and the frontier-model benchmark (8.6%) once support was removed. The authors call the contrasting pattern contingent-skilling: competence that works with AI but is not converted into support-independent performance. The report is a preprint that has not been peer reviewed, and transfer beyond a one-week withdrawal in a simulated, single-institution setting remains untested.
+> **Synthesis:** Fan and colleagues' Research Square preprint reports a [[longitudinal-research|longitudinal]] [[rct|randomized trial]] in which medical students were assigned to conditions crossing no support, an answer-providing AI assistant, and reasoning-focused [[scaffolding]] that withheld answers. Across an AI-free baseline, intervention phases, and a withdrawal assessment one week later, students who began with scaffolding achieved higher diagnostic accuracy than those given direct answers from the outset, both in the subsequent intervention phase and after withdrawal. Scaffold-first groups were the only ones to outperform both unsupported students and the frontier-model benchmark once support was removed. The authors call the contrasting pattern contingent-skilling: competence that works with AI but is not converted into support-independent performance. The report is a preprint that has not been peer reviewed, and transfer beyond a one-week withdrawal in a simulated, single-institution setting remains untested.
 
 ## Key Findings
 1. **A four-phase longitudinal randomized trial.** 496 students were randomized to six conditions and 389 were included after data-quality screening; phases covered an AI-free baseline, two intervention phases and a final assessment with all support withdrawn.
@@ -68,4 +72,4 @@ At withdrawal, the scaffolding-only and scaffolding-then-assistant groups had hi
 - Case difficulty was screened but residual variation may have contributed to accuracy fluctuations across phases, and moderators such as [[prior-knowledge|prior knowledge]], [[ai-literacy|AI literacy]] and epistemic beliefs were not analyzed.
 
 ## Citation
-Fan Y, Tang L, Xia M, Xu J, Li Z, Xu M, Zhu T, Xiao L, Li X, Xia O, Lin C, Chen N, Gasevic D, Yan L, Stadler M and Gasevic D (2026) Human-first learning: scaffolding reasoning before AI assistance improves diagnostic accuracy. Research Square preprint, posted 19 November 2026. doi: 10.21203/rs.3.rs-11417031/v1
+Fan Y, Tang L, Xia M, Xu J, Li Z, Xu M, Zhu T, Xiao L, Li X, Xia O, Lin C, Chen N, Gasevic D, Yan L, Stadler M and Gasevic D (2026) [Human-first learning: scaffolding reasoning before AI assistance improves diagnostic accuracy](https://doi.org/10.21203/rs.3.rs-11417031/v1). Research Square preprint, posted 19 November 2026.

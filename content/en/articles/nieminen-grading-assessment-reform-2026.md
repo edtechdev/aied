@@ -1,7 +1,7 @@
 ---
 title: "Grading in an age of assessment reform: the elephant in the room"
 created: "2026-11-13T16:24:05-05:00"
-updated: "2026-11-13T16:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: 2026-07-08
 doi: "10.1080/02602938.2026.2694451"
@@ -23,9 +23,13 @@ ai_assist:
     role: drafting
     date: "2026-11-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation]
 ---
-> **Synthesis:** Grades survived the first wave of GenAI [[assessment|assessment reform]] because both strategies on offer — proofing assessment against AI and automating its marking — leave the grade intact as the final representation of achievement. Nieminen and colleagues show universities redesigned tasks, feedback and outcomes while grading policy stayed silent, so reform stopped at the transcript. Changing that requires asking what achievement data is for, not which technology produces it.
+> **Synthesis:** Nieminen et al. (2026) report that Grades survived the first wave of GenAI [[assessment|assessment reform]] because both strategies on offer — proofing assessment against AI and automating its marking — leave the grade intact as the final representation of achievement. Nieminen and colleagues show universities redesigned tasks, feedback and outcomes while grading policy stayed silent, so reform stopped at the transcript. Changing that requires asking what achievement data is for, not which technology produces it.
 
 *This is a conceptual study with a policy review, not an empirical one: it reports no participants, interventions, or outcome measures. The university counts below come from the authors' review of publicly available policy documents.*
 

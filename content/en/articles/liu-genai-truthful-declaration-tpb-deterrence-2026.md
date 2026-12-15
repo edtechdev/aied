@@ -1,7 +1,7 @@
 ---
 title: "Students' intentions to truthfully declare generative AI use in higher education assessment: a cross-sectional SEM study integrating deterrence theory and the theory of planned behavior"
 created: "2026-11-08T08:10:57-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [framework]
 research_method: [structural equation modeling, survey]
@@ -23,6 +23,10 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [framing-ai-use-for-students]
 technology: [generative-ai]
@@ -32,7 +36,7 @@ institutions: [educational-policy-ai]
 ethics: [ai-use-disclosure, ai-misuse-learning-harm]
 ---
 
-> **Synthesis:** Liu and colleagues surveyed 466 [[higher-ed|university]] students in China who had already submitted [[ai-use-disclosure|GenAI-use declarations]], and modeled what would make them declare truthfully. The familiar drivers held: a favorable attitude mattered most, with social pressure and a sense of control adding smaller amounts. The paper's real contribution is splitting [[academic-integrity|deterrence]] by target. Confidence that *not* declaring would be caught made students more willing to declare. Confidence that declaring would expose impermissible use made them much less willing — the form reads as a confession. The lesson is that a declaration requirement succeeds on process credibility rather than penalty severity, and that a form which doubles as an accusation will not produce honest data.
+> **Synthesis:** Liu and colleagues surveyed 466 [[higher-ed|university]] students in China who had already submitted [[ai-use-disclosure|GenAI-use declarations]], and modeled what would make them declare truthfully. The familiar drivers from the [[theory-of-planned-behavior|theory of planned behavior]] held: a favorable attitude mattered most, with social pressure and a sense of control adding smaller amounts. The paper's real contribution is splitting [[academic-integrity|deterrence]] by target. Confidence that *not* declaring would be caught made students more willing to declare. Confidence that declaring would expose impermissible use made them much less willing — the form reads as a confession. The lesson is that a declaration requirement succeeds on process credibility rather than penalty severity, and that a form which doubles as an accusation will not produce honest data.
 
 ## Key Findings
 
@@ -77,4 +81,4 @@ That caveat matters for how the page should be used. The robust finding — the 
 
 ## Citation
 
-Liu, D., Shuai, Q., Zhang, Y., Yang, Y., Wang, R., & Zhang, L. (2026). [Students' intentions to truthfully declare generative AI use in higher education assessment: a cross-sectional SEM study integrating deterrence theory and the [[theory-of-planned-behavior|theory of planned behavior]]](https://doi.org/10.3389/fpsyg.2026.1986227). *Frontiers in Psychology, 17*, 1986227.
+Liu, D., Shuai, Q., Zhang, Y., Yang, Y., Wang, R., & Zhang, L. (2026). [Students' intentions to truthfully declare generative AI use in higher education assessment: a cross-sectional SEM study integrating deterrence theory and the theory of planned behavior](https://doi.org/10.3389/fpsyg.2026.1986227). *Frontiers in Psychology, 17*, 1986227.

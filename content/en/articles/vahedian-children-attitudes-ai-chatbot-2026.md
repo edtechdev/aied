@@ -2,7 +2,7 @@
 title: "Ask Me Anything: Exploring Children's Attitudes Toward an Age-tailored AI-powered Chatbot"
 doi: "10.1007/s40593-025-00523-4"
 created: "2026-09-03T15:00:00-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [conversational-ai]
@@ -13,9 +13,14 @@ confidence: high
 research_method: [thematic analysis]
 audience: [instructional designers, instructors, researchers]
 level: [primary education, k 12]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Ask Me Anything: Exploring Children's Attitudes Toward an Age-tailored AI-powered Chatbot** — This exploratory study designed "Ask Me Anything" (AMA), a child-friendly, topic-bounded chatbot restricted to astronomy, sneakers and shoes, and dinosaurs, to investigate how 63 children (ages 6–14, first grade through middle school) in a U.S. public school form attitudes and trust toward [[conversational-ai|AI-powered conversational agents]]. Thematic analysis of interactions and post-surveys revealed three patterns—expressing wonder and curiosity, testing trust and developing confidence, and building relationships through anthropomorphization—alongside a broad openness to and high [[trust|trust in AI]] as an information source, which the authors link to gaps in [[critical-thinking|critical engagement]] and [[ai-literacy|AI literacy]]. The study calls for age-sensitive, trust-aware design and explicitly teaching [[privacy|digital safety]] concepts to children engaging with [[ai-technologies|AI systems]].
+> **Synthesis:** Vahedian Movahed and Martin (2025) report that **Ask Me Anything: Exploring Children's Attitudes Toward an Age-tailored AI-powered Chatbot** — This exploratory study designed "Ask Me Anything" (AMA), a child-friendly, topic-bounded chatbot restricted to astronomy, sneakers and shoes, and dinosaurs, to investigate how 63 children (ages 6–14, first grade through middle school) in a U.S. public school form attitudes and trust toward [[conversational-ai|AI-powered conversational agents]]. Thematic analysis of interactions and post-surveys revealed three patterns—expressing wonder and curiosity, testing trust and developing confidence, and building relationships through anthropomorphization—alongside a broad openness to and high [[trust|trust in AI]] as an information source, which the authors link to gaps in [[critical-thinking|critical engagement]] and [[ai-literacy|AI literacy]]. The study calls for age-sensitive, trust-aware design and explicitly teaching [[privacy|digital safety]] concepts to children engaging with [[ai-technologies|AI systems]].
 
 ## Key Findings
 

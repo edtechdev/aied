@@ -2,7 +2,7 @@
 title: "Reshaping education in the era of artificial intelligence: insights from Situated Learning related literature"
 doi: "10.58863/20.500.12424/4293074"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, learning-design, teacher-role]
 pedagogy: [constructivist, experiential-learning, situated-learning]
@@ -11,9 +11,14 @@ methods: [meta-analysis-systematic-review]
 audience: [instructors]
 sources: ['raw/papers/vargas-situated-learning-ai-review-2024.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis** — Vargas, Chiappe & Durand (2024) conduct a PRISMA [[meta-analysis-systematic-review|systematic review]] of 60 peer-reviewed articles spanning three decades to map how [[situated-learning|situated learning]] has evolved and how AI can reshape education around it. Situated learning — learning through authentic, real-world contexts, communities of practice, legitimate peripheral participation, and contextual knowledge — confronts the traditional school's vertical, one-way passive instruction, its fixation on predefined outcomes, and teachers' limited contextual knowledge. The authors argue AI offers concrete solutions: adaptive systems tuned to learners' evolving needs, intelligent tutoring embedded in authentic scenarios, automation of administrative tasks, and data-driven teacher support. Framed through [[learning-design|Education 4.0]], AI and situated learning are cast as complementary — AI providing [[scaffolding|adaptive scaffolding]] and [[learning-analytics|analytics]] to scale situated learning's benefits while situated learning grounds AI-driven education in real-world practice and complexity. Human guidance remains essential for [[ethics|ethical]] grounding.
+> **Synthesis:** Vargas, Chiappe, and Durand (2024) conduct a PRISMA [[meta-analysis-systematic-review|systematic review]] of 60 peer-reviewed articles spanning three decades to map how [[situated-learning|situated learning]] has evolved and how AI can reshape education around it. Situated learning — learning through authentic, real-world contexts, communities of practice, legitimate peripheral participation, and contextual knowledge — confronts the traditional school's vertical, one-way passive instruction, its fixation on predefined outcomes, and teachers' limited contextual knowledge. The authors argue AI offers concrete solutions: [[adaptive-learning|adaptive systems]] tuned to learners' evolving needs, intelligent tutoring embedded in authentic scenarios, automation of administrative tasks, and data-driven teacher support. Framed through [[learning-design|Education 4.0]], AI and situated learning are cast as complementary — AI providing [[scaffolding|adaptive scaffolding]] and [[learning-analytics|analytics]] to scale situated learning's benefits while situated learning grounds AI-driven education in real-world practice and complexity. Human guidance remains essential for [[ethics|ethical]] grounding.
 
 Vargas, Chiappe & Durand (2024) offer a systematic synthesis of how situated learning — a theory rooted in the early 1990s work of Lave and Wenger — can be reinvigorated by artificial intelligence. Using the PRISMA method, the review analyzed 60 peer-reviewed journal articles from Scopus over three decades (1990s to 2022), extracting and analyzing the concepts associated with situated learning both qualitatively and quantitatively. The paper positions this conversation within [[learning-design|Education 4.0]], the educational face of the fourth industrial revolution in which IoT, robotics, immersive environments, and especially AI reconfigure the learning experience.
 

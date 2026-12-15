@@ -2,7 +2,7 @@
 title: "Exploring Teachers' Instrumental Orchestration and Roles in High School Mathematics Classes Using AI-Based Digital Tools"
 doi: "10.63311/mathedu.26.6525"
 created: "2026-10-04T05:12:00-04:00"
-updated: "2026-10-04T05:12:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/teachers-instrumental-orchestration-ai-math-2026.md']
 confidence: medium
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A study of six high school mathematics lessons taught with AI-based digital tools found that the classical vocabulary for describing how teachers manage classroom technology no longer covers everything teachers do. Alongside the four established orchestration types, three new ones appeared — monitoring a dashboard, correcting the AI, and mediating between the AI and the class — and the [[teacher-role|teacher]]'s content and ethical roles became most visible precisely when he was handling AI-generated [[feedback|feedback]].
+> **Synthesis:** Noh (2026) reports that a study of six high school mathematics lessons taught with AI-based digital tools found that the classical vocabulary for describing how teachers manage classroom technology no longer covers everything teachers do. Alongside the four established orchestration types, three new ones appeared — monitoring a dashboard, correcting the AI, and mediating between the AI and the class — and the [[teacher-role|teacher]]'s content and ethical roles became most visible precisely when he was handling AI-generated [[feedback|feedback]].
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Mental Health Literacy Across Psychology Students and Large Language Models"
 created: "2026-09-22T09:31:40-04:00"
-updated: "2026-09-22T09:31:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-21"
 sources: ['raw/papers/mental-health-literacy-students-llms-2026.md']
@@ -22,20 +22,23 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Richter et al. (2026) asked 150 psychology students at one German university — 70 in their first semester and 80 further along — to classify 15 [[well-being|mental health]] myths and 15 facts as correct, incorrect, or do not know, then put the same 30 statements to GPT-5.4, Claude Sonnet 4.5, DeepSeek V3.2, and GLM-5 across 80 independent runs each. Students judged myths more accurately than facts (first-semester 75.2% vs. 55.4%; advanced 87.7% vs. 69.3%), advanced students beat first-semester students on both, and every model beat both student groups overall. The item-level analysis is what makes the study useful: accuracy ranged from 73.3% to 100% depending on model and statement type, some errors recurred in all 80 runs, and on individual items students beat every model.
+> **Synthesis:** Richter et al. (2026) asked psychology students at one German university, split between first-semester and advanced cohorts, to classify [[well-being|mental health]] myths and facts as correct, incorrect, or do not know, then put the same statements to GPT-5.4, Claude Sonnet 4.5, DeepSeek V3.2, and GLM-5 across many independent runs each. Students judged myths more accurately than facts, advanced students beat first-semester students on both, and every model beat both student groups overall. The item-level analysis is what makes the study useful: accuracy varied widely by model and statement type, some errors recurred in every run, and on individual items students beat every model.
 
 ## Key Findings
 1. **Students reject myths better than they know facts.** First-semester students classified 75.2% of myths accurately against 55.4% of facts; advanced students reached 87.7% and 69.3%, a gap the authors read as familiarity with common [[misconceptions|misconceptions]] exceeding specific factual knowledge.
 2. **Later stages of study tracked with higher accuracy.** Advanced students had roughly three times the odds of classifying a myth accurately as first-semester students, and nearly three times the odds on facts, though the cross-sectional design cannot say what produced the gap.
-3. **Model accuracy varied enormously.** Myth accuracy ran from 93.2% for GPT-5.4 to 100% for Claude Sonnet 4.5 across all 1,200 myth runs; fact accuracy ran from 73.3% for DeepSeek V3.2 to 99.4% for GLM-5.
-4. **Two facts defeated nearly everyone.** Students scored 20.7% on the fact that child abuse prevalence is about 30% and 18.7% on the claim that psychotherapy works for all mental disorders; pooled model accuracy was 26.9% and 24.4%.
+3. **Model accuracy varied enormously.** Myth accuracy ran from high for GPT-5.4 to perfect for Claude Sonnet 4.5 across all myth runs; fact accuracy ran from lower for DeepSeek V3.2 to near-perfect for GLM-5.
+4. **Two facts defeated nearly everyone.** Students scored low on the fact that child abuse prevalence is about a third and on the claim that psychotherapy works for all mental disorders, and pooled model accuracy was similarly low.
 5. **Some items favored the students.** Students classified the myth that suicides are relatively rare accurately in 88.7% of cases against 54.7% for the models, which answered it incorrectly in 45.3% of responses.
-6. **Errors repeated on identical statements across every run.** GPT-5.4 misclassified the suicides myth and the psychotherapy-effects fact in all 80 runs; Claude Sonnet 4.5 and DeepSeek V3.2 missed child abuse prevalence, psychotherapy effects, and healthy life years lost in all 80.
+6. **Errors repeated on identical statements across every run.** GPT-5.4 misclassified the suicides myth and the psychotherapy-effects fact in every run; Claude Sonnet 4.5 and DeepSeek V3.2 missed child abuse prevalence, psychotherapy effects, and healthy life years lost in every run.
 7. **Do not know is not the same as wrong.** Accuracy coding counted uncertainty as inaccurate, yet the patterns diverged: 67.3% of students chose do not know for the child abuse prevalence fact, while 60.6% of model responses were positively wrong.
-
 ## Rejecting a myth is not the same as knowing the fact
 The directional finding deserves stating plainly: [[misconceptions|misconceptions]] are easier to recognize than the evidence base is to reproduce. The myths in this set are familiar public claims — psychotherapy is only for severe cases, addiction is a failure of willpower, schizophrenia means a "split personality" — and students may have met them before. The facts demanded narrower knowledge: prevalence, treatment effectiveness, the strength of evidence behind specific approaches, and the boundaries of psychotherapy. The authors draw the teaching conclusion themselves: mental health literacy is not identical to misconception rejection, so a [[curriculum-design|curriculum]] built around debunking myths leaves its factual base untested.
 

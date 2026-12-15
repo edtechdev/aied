@@ -2,7 +2,7 @@
 title: "A systematic review of AI-powered collaborative learning in higher education: Trends and outcomes from the last decade"
 doi: "10.1016/j.ssaho.2025.101335"
 created: "2026-08-11T06:15:03-04:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [collaborative-learning]
 technology: [generative-ai, learning-analytics]
@@ -12,9 +12,14 @@ confidence: high
 audience: [instructors, institutions, researchers]
 page_kind: [synthesis]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A [[meta-analysis-systematic-review|systematic review]] of AI-powered [[collaborative-learning|collaborative learning]] in [[higher-ed|higher education]]: Trends and outcomes from the last decade
+> **Synthesis:** Kovari (2025) reports that a [[meta-analysis-systematic-review|systematic review]] of AI-powered [[collaborative-learning|collaborative learning]] in [[higher-ed|higher education]]: Trends and outcomes from the last decade
 
 ## Key Findings
 

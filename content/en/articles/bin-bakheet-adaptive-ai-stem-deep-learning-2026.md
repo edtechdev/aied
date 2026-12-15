@@ -2,7 +2,7 @@
 title: "Developing deep learning in science through an adaptive AI-based STEM instructional program: evidence from sixth-grade classrooms"
 doi: "10.1186/s40594-026-00630-1"
 created: "2026-08-22T05:12:36-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 technology: [adaptive-learning, machine-learning, personalized-learning]
@@ -15,9 +15,14 @@ sources: ['raw/papers/bin-bakheet-adaptive-ai-stem-deep-learning-2026.md']
 confidence: medium
 audience: [instructors, instructional designers]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This concurrent [[mixed-methods-research|mixed-methods]], cluster-randomized posttest-only pilot (N = 30 sixth-graders in a female-only primary school) evaluated an adaptive AI-based STEM instructional program (personalized content, rule-based mastery, real-time [[feedback|feedback]]) for developing deep learning in science. [[quantitative-research|Quantitative]] results favored the experimental group across explanation, interpretation, application, and idea generation (large within-sample effect sizes), corroborated by [[teacher-role|teacher]] interviews — though the two-intact-classroom design warrants cautious interpretation.
+> **Synthesis:** Bin Bakheet and Alamri (2026) report that this concurrent [[mixed-methods-research|mixed-methods]], cluster-randomized posttest-only pilot (N = 30 sixth-graders in a female-only primary school) evaluated an adaptive AI-based STEM instructional program (personalized content, rule-based mastery, real-time [[feedback|feedback]]) for developing deep learning in science. [[quantitative-research|Quantitative]] results favored the experimental group across explanation, interpretation, application, and idea generation (large within-sample effect sizes), corroborated by [[teacher-role|teacher]] interviews — though the two-intact-classroom design warrants cautious interpretation.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Unanticipated effects of generative AI on expertise pathways and performance perception in system administration"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, cognitive-offloading, human-ai-collaboration]
 technology: [generative-ai, human-in-the-loop-ai]
@@ -12,9 +12,14 @@ confidence: high
 discipline: [information technology]
 audience: [institutions, instructional designers]
 level: [adult learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Drawing on 14 semi-structured interviews with IT professionals, this study explores how [[generative-ai|GenAI]] integration reshapes professional practice in system [[administrator|administration]] — troubleshooting, scripting, and system verification — extending concerns about [[cognitive-offloading|cognitive offloading]] and skill decay from classrooms to professional practice.
+> **Synthesis:** Abou Khamis and Assal (2026) report that drawing on 14 semi-structured interviews with IT professionals, this study explores how [[generative-ai|GenAI]] integration reshapes professional practice in system [[administrator|administration]] — troubleshooting, scripting, and system verification — extending concerns about [[cognitive-offloading|cognitive offloading]] and skill decay from classrooms to professional practice.
 
 ## Key Findings
 

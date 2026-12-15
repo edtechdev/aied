@@ -1,7 +1,7 @@
 ---
 title: "Generative AI use and self-perceived employability among young adults in China: indirect associations through career decision-making self-efficacy and trust in generative AI"
 created: "2026-11-12T06:36:55-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [survey, structural equation modeling]
@@ -23,6 +23,10 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [agency]
 pedagogy: [self-efficacy, career-development-and-readiness]
@@ -31,7 +35,7 @@ assessment: [self-report-measures]
 methods: [quantitative-research]
 ethics: [trust]
 ---
-> **Synthesis:** Students who used [[generative-ai|generative AI]] more also felt more employable, and the interesting part is why. The largest share of that association ran through students' confidence in their own career decisions rather than through their faith in the tool, so the main pathway is one a career course can deliberately build. [[trust|Trust]] in the tool carried a smaller share, and a direct association remained, meaning use is not simply a proxy for confidence. The catch is that the outcome is a feeling about [[career-development-and-readiness|employability]], not a job, a salary or a demonstrated skill, and one [[quantitative-research|cross-sectional survey]] cannot tell whether use produces confidence or confident students seek out the tool. Read it as a case for teaching decision-making and calibrated trust, not for more screen time.
+> **Synthesis:** Yan (2026) reports that students who used [[generative-ai|generative AI]] more also felt more employable, and the interesting part is why. The largest share of that association ran through students' confidence in their own career decisions rather than through their faith in the tool, so the main pathway is one a career course can deliberately build. [[trust|Trust]] in the tool carried a smaller share, and a direct association remained, meaning use is not simply a proxy for confidence. The catch is that the outcome is a feeling about [[career-development-and-readiness|employability]], not a job, a salary or a demonstrated skill, and one [[quantitative-research|cross-sectional survey]] cannot tell whether use produces confidence or confident students seek out the tool. Read it as a case for teaching decision-making and calibrated trust, not for more screen time.
 
 ## Key Findings
 

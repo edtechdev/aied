@@ -2,7 +2,7 @@
 title: "Multidimensional engagement effects of generative AI adoption among minority ethnic international students in UK higher education"
 doi: "10.1111/bjet.70093"
 created: "2026-10-11T08:05:00-04:00"
-updated: "2026-10-11T08:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/bjet-genai-engagement-minority-ethnic-students-2026.md']
 confidence: medium
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Drawing on an extended [[technology-acceptance-model|UTAUT]] model combined with a four-strand [[student-engagement|student engagement]] framework, this study surveyed 270 minority ethnic international students across seven UK [[business-education|business schools]] and found that [[generative-ai|generative AI]] use was positively associated with cognitive, behavioral, emotional and — most strongly — agentic engagement. Facilitating conditions emerged as the strongest predictor of intention to use, and female, low-experience and postgraduate students showed stronger effects along several adoption paths. The authors frame the results as evidence for [[equity-in-ai-education|equity]], arguing that institutions should target individual access gaps instead of assuming that generative AI benefits all students uniformly.
+> **Synthesis:** Adekoya and Ajonbadi (2026) report that drawing on an extended [[technology-acceptance-model|UTAUT]] model combined with a four-strand [[student-engagement|student engagement]] framework, this study surveyed 270 minority ethnic international students across seven UK [[business-education|business schools]] and found that [[generative-ai|generative AI]] use was positively associated with cognitive, behavioral, emotional and — most strongly — agentic engagement. Facilitating conditions emerged as the strongest predictor of intention to use, and female, low-experience and postgraduate students showed stronger effects along several adoption paths. The authors frame the results as evidence for [[equity-in-ai-education|equity]], arguing that institutions should target individual access gaps instead of assuming that generative AI benefits all students uniformly.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "Let's CHAT About Artificial Intelligence for Students With Disabilities: A Systematic Literature Review and Meta-Analysis"
 doi: "10.3102/00346543241293424"
 created: "2026-08-23T12:00:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [educational-robotics]
 assessment: [learning-gains]
@@ -13,9 +13,14 @@ sources: ['raw/papers/zhang-ai-students-disabilities-meta-analysis-2024.md']
 confidence: high
 audience: [researchers, instructional designers, instructors]
 page_kind: [synthesis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The first [[meta-analysis-systematic-review|meta-analysis]] of AI-based interventions for [[inclusive-learning|students with disabilities]] (SWDs), synthesizing 29 (quasi-)experimental studies conducted globally and analyzed through the lens of cultural-historical [[activity-theory-aied|activity theory]] (CHAT). AI-based interventions produced a statistically significant **medium overall effect on SWDs' learning outcomes** across [[educational-robotics|robots]], computer software ([[speech-and-voice-technologies|speech recognition]], intelligent tutoring systems, expert systems), and intelligent VR systems — operating as social-emotional coaches, instructional/learning tools, and [[learning-by-teaching|teachable agents]]. Notably, no participant-, AI-, interaction-, intervention-, or methodology-related moderator was statistically significant. The paper advances [[inclusive-learning|inclusive learning]] and [[accessibility|accessibility]] by documenting that AI *works* for SWDs, and calls for a shift from ensuring mere **access** toward positioning SWDs in **agentic** roles — contributing to [[agentic-ai|agentic AI]] and [[agency|agency]]. As a medium effect on SWD learning outcomes, it is a key evidence base for the [[learning-gains|learning gains]] concept.
+> **Synthesis:** Zhang et al. (2024) report that the first [[meta-analysis-systematic-review|meta-analysis]] of AI-based interventions for [[inclusive-learning|students with disabilities]] (SWDs), synthesizing 29 (quasi-)experimental studies conducted globally and analyzed through the lens of cultural-historical [[activity-theory-aied|activity theory]] (CHAT). AI-based interventions produced a statistically significant **medium overall effect on SWDs' learning outcomes** across [[educational-robotics|robots]], computer software ([[speech-and-voice-technologies|speech recognition]], intelligent tutoring systems, expert systems), and intelligent VR systems — operating as social-emotional coaches, instructional/learning tools, and [[learning-by-teaching|teachable agents]]. Notably, no participant-, AI-, interaction-, intervention-, or methodology-related moderator was statistically significant. The paper advances [[inclusive-learning|inclusive learning]] and [[accessibility|accessibility]] by documenting that AI *works* for SWDs, and calls for a shift from ensuring mere **access** toward positioning SWDs in **agentic** roles — contributing to [[agentic-ai|agentic AI]] and [[agency|agency]]. As a medium effect on SWD learning outcomes, it is a key evidence base for the [[learning-gains|learning gains]] concept.
 
 ## Core Finding
 

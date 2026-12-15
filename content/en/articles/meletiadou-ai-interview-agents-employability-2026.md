@@ -1,7 +1,7 @@
 ---
 title: "When AI Acts, How Do Students Experience Interview Practice? AI Interview Agents and Graduate Employability in Higher Education"
 created: "2026-12-04T09:13:27-05:00"
-updated: "2026-12-05T20:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/meletiadou-ai-interview-agents-employability-2026.md']
@@ -27,6 +27,10 @@ ai_assist:
     role: drafting
     date: "2026-12-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -35,11 +39,11 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **Repeated practice was the most consistently valued feature.** It appeared in 61 of 64 Vietnamese diaries (95.3%) and 60 of 72 Turkish diaries (83.3%), with students describing the chance to rethink and retry responses.
-2. **Most students reported greater confidence.** Perceived preparedness or familiarity with interview expectations appeared in 60 Vietnamese diaries (93.8%) and 63 Turkish diaries (87.5%).
-3. **Feedback prompted reflection but not necessarily critique.** Feedback-related self-awareness appeared in 57 Vietnamese diaries (89.1%) and 54 Turkish diaries (75.0%); the authors note the data do not show systematic [[critical-thinking|critical evaluation]] of that feedback.
-4. **The limits of simulation were widely named.** Ninety-eight diaries (72.1%) discussed AI limitations or the value of human interaction, at 82.8% in Vietnam and 62.5% in Türkiye.
-5. **Students wanted enhancement, not replacement.** Recommendations appeared in 107 diaries (78.7%), asking for more realistic questions, sector-specific prompts, fuller feedback, and closer alignment with assessment-center demands.
+1. **Repeated practice was the most consistently valued feature.** It appeared in the large majority of diaries in both countries, with students describing the chance to rethink and retry responses.
+2. **Most students reported greater confidence.** Perceived preparedness or familiarity with interview expectations appeared in most diaries in both countries.
+3. **Feedback prompted reflection but not necessarily critique.** Feedback-related self-awareness appeared in most diaries in both countries; the authors note the data do not show systematic [[critical-thinking|critical evaluation]] of that feedback.
+4. **The limits of simulation were widely named.** Most diaries discussed AI limitations or the value of human interaction, more often in Vietnam than in Türkiye.
+5. **Students wanted enhancement, not replacement.** Recommendations appeared in most diaries, asking for more realistic questions, sector-specific prompts, fuller feedback, and closer alignment with assessment-center demands.
 
 ## What the six-week intervention did
 

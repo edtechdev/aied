@@ -1,7 +1,7 @@
 ---
 title: "The State of AI in Higher Education"
 created: "2026-12-03T07:53:43-05:00"
-updated: "2026-12-03T07:53:43-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/aaup-state-of-ai-in-higher-education-2026.md']
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-12-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** The American Association of University Professors surveyed its own members in 2026 and this report reads their answers as a labor story rather than a teaching story. Faculty described using [[generative-ai|generative AI]] to cover work that staffing cuts had removed, submitting to tools pushed into existing [[edtech-platform|platforms]] without consultation, and watching [[learning-analytics|analytics]] and AI scanning extend administrative oversight into syllabi and email. The report argues that [[governance|shared governance]] is the missing mechanism: procurement, contracts and data flows are settled above the faculty while individual opt-outs are offered as participation. Its recommendations are about collective bargaining, transparency and divestment, not about [[ai-literacy|AI literacy]] for teachers.
+> **Synthesis:** AAUP (2026) reports that the American Association of University Professors surveyed its own members in 2026 and this report reads their answers as a labor story rather than a teaching story. Faculty described using [[generative-ai|generative AI]] to cover work that staffing cuts had removed, submitting to tools pushed into existing [[edtech-platform|platforms]] without consultation, and watching [[learning-analytics|analytics]] and AI scanning extend administrative oversight into syllabi and email. The report argues that [[governance|shared governance]] is the missing mechanism: procurement, contracts and data flows are settled above the faculty while individual opt-outs are offered as participation. Its recommendations are about collective bargaining, transparency and divestment, not about [[ai-literacy|AI literacy]] for teachers.
 
 ## Key Findings
 

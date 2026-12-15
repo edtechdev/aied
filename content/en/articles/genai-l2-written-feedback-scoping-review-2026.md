@@ -2,7 +2,7 @@
 title: "Generative AI and L2 Written Feedback Studies: A Scoping Review"
 doi: "10.1177/00336882251386530"
 created: "2026-10-23T09:48:00-04:00"
-updated: "2026-10-23T09:48:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.1177_00336882251386530.md']
 confidence: medium
@@ -19,9 +19,13 @@ ai_assist:
     role: drafting
     date: "2026-10-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Crosthwaite and Sun (2026) map 51 SSCI/ESCI-indexed studies of [[generative-ai|GenAI]]-produced [[feedback|written feedback]] in second-language writing, published since 2022, and code them for outlet, geography, aims, methods, findings and author-disclosed limitations. The corpus is overwhelmingly about English: 46 of the 51 studies target L2 English, and the learners' first language is most often Chinese (26) or Arabic (10). Beneath that uniformity the aims split cleanly — 16 studies ask whether [[ai-feedback-quality|AI feedback]] improves writing, 15 ask how students and teachers perceive it, 11 compare it with human feedback, and 5 check whether it is even accurate. The review's most consequential findings are negative ones about the evidence base rather than about AI: 16 experimental studies used no control group, only 27 of the included studies reported the [[llm|prompt]] used with the model, and the coding of "[[writing-education|writing quality]]" often had no relation to the feedback actually requested.
+> **Synthesis:** Crosthwaite and Sun (2026) map a corpus of SSCI/ESCI-indexed studies of [[generative-ai|GenAI]]-produced [[feedback|written feedback]] in second-language writing, published since 2022, and code them for outlet, geography, aims, methods, findings, and author-disclosed limitations. The corpus is overwhelmingly about English: most studies target L2 English, and the learners' first language is most often Chinese or Arabic. Beneath that uniformity the aims split cleanly — some studies ask whether [[ai-feedback-quality|AI feedback]] improves writing, some ask how students and teachers perceive it, some compare it with human feedback, and a few check whether it is even accurate. The review's most consequential findings are negative ones about the evidence base rather than about AI: many experimental studies used no control group, only a minority reported the [[llm|prompt]] used with the model, and the coding of "[[writing-education|writing quality]]" often had no relation to the feedback actually requested.
 
 ## Key Findings
 1. **Fifty-one studies were coded from 123 initial records,** drawn from Web of Science and Scopus through 23 April 2025, with 18 duplicates removed and 49 exclusions agreed in the first coding round.

@@ -1,7 +1,7 @@
 ---
 title: "Supporting AI Literacies for Young Adults Aged 14-19: A value-based, practical framework for public service media organisations"
 created: "2026-09-22T09:39:00-04:00"
-updated: "2026-09-22T10:08:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2025-12"
 foundations: [ai-literacy, critical-thinking, curriculum-design, learning-design]
@@ -23,12 +23,16 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** A commissioned report from the *Responsible Innovation Centre for Public Media Futures* (BBC R&D), BRAID and We Are Open Co-op argues that provision for 14–19-year-olds has tilted toward technical and functional AI skills and away from [[critical-thinking|critical evaluation]], and that public service media are unusually well placed to correct it. Its evidence is a landscape review of more than 40 [[ai-literacy|AI literacy]] frameworks, 35 expert interviews and survey data collected between March and June 2025. The contribution is a framework of six competency areas (understanding AI systems and their contexts; practical and responsible use of tools; [[creativity|creativity]], agency and participation; confidence, adaptability and [[lifelong-learning|lifelong learning]]; critical evaluation of outputs and systems; and [[ethics|ethical]], societal and environmental awareness) grounded in five values and paired with three progression levels — *Understanding and Applying*, *Analysing and Evaluating*, *Synthesising and Specialising* — plus an assessment guide and seven recommendations for public service media. The report is explicit that it is plural, not singular: **AI literacies**, connected to the [[digital-divide|digital]], media and information literacies that preceded them.
+> **Synthesis:** Belshaw and Hilliger (2025) report that a commissioned report from the *Responsible Innovation Centre for Public Media Futures* (BBC R&D), BRAID and We Are Open Co-op argues that provision for 14–19-year-olds has tilted toward technical and functional AI skills and away from [[critical-thinking|critical evaluation]], and that public service media are unusually well placed to correct it. Its evidence is a landscape review of more than 40 [[ai-literacy|AI literacy]] frameworks, 35 expert interviews and survey data collected between March and June 2025. The contribution is a framework of six competency areas (understanding AI systems and their contexts; practical and responsible use of tools; [[creativity|creativity]], agency and participation; confidence, adaptability and [[lifelong-learning|lifelong learning]]; critical evaluation of outputs and systems; and [[ethics|ethical]], societal and environmental awareness) grounded in five values and paired with three progression levels — *Understanding and Applying*, *Analysing and Evaluating*, *Synthesising and Specialising* — plus an assessment guide and seven recommendations for public service media. The report is explicit that it is plural, not singular: **AI literacies**, connected to the [[digital-divide|digital]], media and information literacies that preceded them.
 
 ### Overview
 

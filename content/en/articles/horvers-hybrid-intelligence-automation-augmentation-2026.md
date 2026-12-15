@@ -1,7 +1,7 @@
 ---
 title: "Different lenses on human-AI collaboration: towards a comprehensive view on hybrid intelligence in education"
 created: "2026-10-31T10:29:56-04:00"
-updated: "2026-10-31T10:45:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1080/0144929X.2026.2740744"
@@ -22,11 +22,15 @@ ai_assist:
     role: drafting
     date: "2026-10-31"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** This [[human-ai-collaboration|human AI collaboration]] study argues that automation and augmentation are not separate strategies but co-occurrent processes, and uses the automation-augmentation paradox as a lens on four real-world educational AI use cases. Coding task-level changes as replacement, complementation, and transformation, it finds replacement confined to bounded analytical subtasks in the detect and diagnose stages, while augmentation emerges where teachers interpret, validate, and enact AI output. Transformation was most visible in planning and reflection, and in no case did AI take over [[pedagogy|pedagogical]] decision-making. The authors conclude that AI redistributes tasks and reshapes the conditions of [[teacher-role|teacher role]] rather than displacing [[evaluative-judgment|evaluative judgment]].
+> **Synthesis:** Horvers et al. (2026) report that this [[human-ai-collaboration|human AI collaboration]] study argues that automation and augmentation are not separate strategies but co-occurrent processes, and uses the automation-augmentation paradox as a lens on four real-world educational AI use cases. Coding task-level changes as replacement, complementation, and transformation, it finds replacement confined to bounded analytical subtasks in the detect and diagnose stages, while augmentation emerges where teachers interpret, validate, and enact AI output. Transformation was most visible in planning and reflection, and in no case did AI take over [[pedagogy|pedagogical]] decision-making. The authors conclude that AI redistributes tasks and reshapes the conditions of [[teacher-role|teacher role]] rather than displacing [[evaluative-judgment|evaluative judgment]].
 
 ## Key Findings
 

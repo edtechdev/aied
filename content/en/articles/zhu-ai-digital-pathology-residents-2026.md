@@ -2,7 +2,7 @@
 title: "AI-assisted digital pathology improves diagnostic performance and reduces experience-related performance gaps in pathology residents interpreting prostate biopsies"
 published: "2026-11-06"
 created: "2026-11-06T09:05:00-05:00"
-updated: "2026-11-06T09:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/zhu-ai-digital-pathology-residents-2026.md']
 source_url: "https://doi.org/10.1186/s12909-026-10742-5"
@@ -19,21 +19,26 @@ ai_assist:
     role: drafting
     date: "2026-11-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 technology: [machine-learning, human-in-the-loop-ai]
 ethics: [explainable-ai]
 methods: [quantitative-research]
 ---
-> **Synthesis:** AI decision support is entering [[medical-education|pathology residency training]], yet evidence on its value as a decision-support tool for trainees remains limited. In this prospective within-subject experiment, 15 residents (PGY-1 to PGY-3) reviewed 186 prostate core biopsy whole-slide images (104 adenocarcinomas, 75 benign, 7 atypical small acinar proliferations) unaided, then with AI-assisted review supplying Gleason pattern annotations and tumor region highlighting. Observed accuracy among less experienced residents rose from 62.3% to 75.1% (+12.9 percentage points; 95% CI 7.8 to 18.7) and among experienced residents from 77.9% to 83.0% (+5.1 pp; 95% CI 3.2 to 7.5), narrowing the experience gap between groups. The benefit concentrated on less experienced readers and more difficult slides, illustrating [[differential-effects-across-learner-groups|differential effects across learner groups]] in [[human-in-the-loop-ai|human-in-the-loop]] diagnostic practice; meanwhile, the 3.9% reversal of correct diagnoses flags [[automation-bias|automation bias]] risks, a cost the authors weigh against the 39% of unaided errors corrected by the AI display.
+> **Synthesis:** Zhu et al. (2026) report that AI decision support is entering [[medical-education|pathology residency training]], yet evidence on its value as a decision-support tool for trainees remains limited. In this prospective within-subject experiment, residents at several experience levels reviewed a large set of prostate core biopsy whole-slide images unaided, then with AI-assisted review supplying Gleason pattern annotations and tumor region highlighting. Observed accuracy rose among both less experienced and experienced residents, narrowing the experience gap between groups. The benefit concentrated on less experienced readers and more difficult slides, illustrating [[differential-effects-across-learner-groups|differential effects across learner groups]] in [[human-in-the-loop-ai|human-in-the-loop]] diagnostic practice; meanwhile, a small share of correct diagnoses were reversed, flagging [[automation-bias|automation bias]] risks, a cost the authors weigh against the substantial share of unaided errors corrected by the AI display.
 
 ## Key Findings
-1. In a prospective within-subject study, 15 pathology residents (PGY-1 to PGY-3) reviewed 186 prostate core biopsy whole-slide images (104 adenocarcinomas, 75 benign, 7 atypical small acinar proliferations) unaided, then with AI-assisted review.
+1. In a prospective within-subject study, 15 pathology residents reviewed 186 prostate core biopsy whole-slide images unaided, then with AI-assisted review.
 2. The platform provided Gleason pattern annotations and tumor region highlighting; Bayesian hierarchical mixed-effects models were fitted by Markov chain Monte Carlo (MCMC).
-3. Less experienced residents' observed accuracy rose from 62.3% to 75.1% (+12.9 percentage points; 95% CI 7.8 to 18.7); experienced residents from 77.9% to 83.0% (+5.1 pp; 95% CI 3.2 to 7.5).
-4. AI increased the odds of correct diagnosis (OR 2.39; 95% CrI 1.94 to 2.96), cancer detection (OR 2.55; 1.83 to 3.62), and correct benign classification (OR 2.76; 2.04 to 3.74).
-5. The AI-by-experience interaction showed a smaller relative benefit for experienced residents on accuracy (OR 0.65; 0.48 to 0.87) and specificity (OR 0.49; 0.32 to 0.74), but not sensitivity (OR 0.82; 0.51 to 1.37).
-6. AI display converted 307 of 786 unaided errors (39%) into correct diagnoses and 75 of 1,913 correct unaided diagnoses (3.9%) into errors.
+3. Less experienced residents' observed accuracy rose substantially, as did experienced residents' accuracy by a smaller margin, narrowing the experience gap.
+4. AI increased the odds of correct diagnosis, cancer detection, and correct benign classification.
+5. The AI-by-experience interaction showed a smaller relative benefit for experienced residents on accuracy and specificity, but not sensitivity.
+6. AI display converted a substantial share of unaided errors into correct diagnoses and a small share of correct unaided diagnoses into errors.
 7. In exploratory analyses, AI benefit was larger on more difficult slides, consistent with ceiling effects on easy slides.
+
 
 ## AI decision support for residents in training
 

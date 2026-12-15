@@ -1,7 +1,7 @@
 ---
 title: "Safe by Benchmark, Unsafe in Practice: Lessons from 1331 Child-Related AI Incidents"
 created: "2026-10-27T09:35:41-04:00"
-updated: "2026-10-27T09:44:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Jiao, J.", "Chen, K.", "Mishra, S.", "Murali, A.", "Atkinson, D.", "Raj, S.", "Afroogh, S."]
 published: "2026"
@@ -25,9 +25,13 @@ ai_assist:
     role: drafting
     date: "2026-10-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Model-level safety work asks whether a system refuses a harmful prompt. This study asks what actually happened to children. The authors build a child-centered harm taxonomy, code 1,331 publicly reported child-related AI incidents from three repositories, and map each to the sociotechnical failure that produced it. Harm concentrates in representational, dignity-related and psychological categories — sexualization alone accounts for 316 incidents — and co-occurs most often with deployment-context, [[governance|governance]] and misuse failures rather than model defects. Because the harmed child is usually not the person who accepted the terms or can seek recourse, the paper argues that [[benchmark|benchmarks]] and content filters cannot anticipate the pathways that dominate the record, and that [[pedagogical-safety|safety in educational deployments]] has to be evaluated at session, institution and governance level.
+> **Synthesis:** Jiao et al. (2026) report that Model-level safety work asks whether a system refuses a harmful prompt. This study asks what actually happened to children. The authors build a child-centered harm taxonomy, code 1,331 publicly reported child-related AI incidents from three repositories, and map each to the sociotechnical failure that produced it. Harm concentrates in representational, dignity-related and psychological categories — sexualization alone accounts for 316 incidents — and co-occurs most often with deployment-context, [[governance|governance]] and misuse failures rather than model defects. Because the harmed child is usually not the person who accepted the terms or can seek recourse, the paper argues that [[benchmark|benchmarks]] and content filters cannot anticipate the pathways that dominate the record, and that [[pedagogical-safety|safety in educational deployments]] has to be evaluated at session, institution and governance level.
 
 ## Key Findings
 

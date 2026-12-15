@@ -1,7 +1,7 @@
 ---
 title: "Language Model Goal Selection Differs from Humans in a Self-Directed Learning Task"
 created: "2026-10-19T09:20:00-04:00"
-updated: "2026-10-19T09:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agency, ai-education, human-ai-collaboration]
 pedagogy: [self-directed-learning, motivation, metacognition]
@@ -19,19 +19,24 @@ ai_assist:
     role: drafting
     date: "2026-10-19"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
 > **Synthesis:** Molinaro, August, Perszyk, and Collins (2026) test whether [[llm|large language models]] can stand in for people when the task is not completing a goal but choosing one. They adapt an alchemy game from cognitive science, in which 175 human participants chose among six potions and then searched for each recipe, into a text-based task for GPT-5, Gemini 2.5 Pro, Claude Sonnet 4.5, Qwen3 32B, and Centaur. Across 50 iterations per model, no model reproduced the human distribution: people explored progressively and varied widely, while most models either exploited a single discovered solution or performed poorly, with little variability between runs. Chain-of-thought [[prompt-engineering|prompting]] and persona steering changed little, and the pattern held under different task semantics, a trimmed context window, a computer-using model, and a separate goal-commitment paradigm. The paper is a caution for [[agentic-ai|agentic]] and [[self-directed-learning|self-directed learning]] designs that delegate goal choice to a model, and for research that substitutes models for human participants when studying [[agency|agency]] or [[motivation|intrinsic motivation]].
 
 ## Key Findings
-1. **Five models, one human benchmark, no match.** GPT-5, Gemini 2.5 Pro, Claude Sonnet 4.5, Qwen3 32B, and Centaur each ran 50 times against 175 humans, and none fully matched human goal-selection behavior.
-2. **Humans learned gradually; models spiked then fell.** Human learning accuracy was 0.40 ± 0.22 against chance of 1/12 ≈ 0.08 and 1/24 ≈ 0.04, while GPT-5 reached 0.87 during learning but 0.22 at test.
-3. **Low performance was not a parsing artifact.** Claude Sonnet 4.5 had the lowest learning accuracy, 0.07 ± 0.19, yet produced well-formed valid responses and improved substantially in a semantic variant with identical format.
-4. **Models repeated and narrowed their goals.** GPT-5, Claude Sonnet 4.5, and Qwen3 32B re-selected the previous goal on 0.93, 0.93, and 0.94 of trials, against 0.54 ± 0.18 for humans.
-5. **Easy goals dominated.** Goal entropy was 0.12, 0.12, and 0.20 for those three models against 1.67 ± 0.14 for humans, and GPT-5 chose a two-ingredient goal on 0.93 of trials.
+
+1. **Five models, one human benchmark, no match.** Five frontier and open models each ran fifty times against 175 humans, and none fully matched human goal-selection behavior.
+2. **Humans learned gradually; models spiked then fell.** Human learning accuracy rose steadily above chance, while GPT-5 reached 0.87 during learning but 0.22 at test.
+3. **Low performance was not a parsing artifact.** The lowest-scoring model still produced well-formed valid responses and improved substantially in a semantic variant with identical format.
+4. **Models repeated and narrowed their goals.** The three leading models re-selected the previous goal on over 0.9 of trials, against 0.54 ± 0.18 for humans.
+5. **Easy goals dominated.** Goal entropy was a small fraction of the human figure, and GPT-5 chose a two-ingredient goal on 0.93 of trials.
 6. **Reasoning and persona prompts did not close the gap.** Chain-of-thought raised learning accuracy above human levels but left most goal-selection patterns intact, and persona steering produced minimal, model-specific effects.
-7. **A second paradigm reproduced the divergence.** In a separate goal-commitment task run 40 times per model, humans showed an indifference point of 3.17 ± 1.63, GPT-5 4.55 ± 0.88, and Centaur −1.68 ± 0.65.
+7. **A second paradigm reproduced the divergence.** In a separate goal-commitment task run repeatedly per model, humans showed a middling indifference point while the models diverged widely on either side of it.
 
 ## The task: goals as the dependent variable
 

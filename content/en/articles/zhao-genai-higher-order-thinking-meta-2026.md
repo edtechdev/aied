@@ -2,7 +2,7 @@
 title: "Does generative artificial intelligence improve students' higher-order thinking? A meta-analysis based on 29 experiments and quasi-experiments"
 doi: "10.3390/jintelligence13120160"
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, critical-thinking]
 pedagogy: [cognitive-psychology, creativity, problem-solving, self-regulated-learning]
@@ -12,15 +12,20 @@ confidence: high
 audience: [instructors, researchers]
 page_kind: [evaluation, synthesis]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|meta-analysis]] integrates 29 experimental and quasi-experimental studies to quantify the overall effect of [[generative-ai|generative AI]] on learners' [[critical-thinking|higher-order thinking]] (HOT) and examine moderators. GenAI exerts a **moderate positive effect** on HOT, strongest for **[[problem-solving|problem-solving]]**, followed by **critical thinking**, with a relatively limited effect on **[[creativity|creativity]]**. Effects are significantly moderated by intervention duration (strongest at 8–16 weeks) and learners' [[self-regulated-learning|self-regulated learning]] abilities (higher SRL → more benefit).
+> **Synthesis:** Zhao et al. (2025) report that this [[meta-analysis-systematic-review|meta-analysis]] integrates 29 experimental and quasi-experimental studies to quantify the overall effect of [[generative-ai|generative AI]] on learners' [[critical-thinking|higher-order thinking]] (HOT) and examine moderators. GenAI exerts a **moderate positive effect** on HOT, strongest for **[[problem-solving|problem-solving]]**, followed by **critical thinking**, with a relatively limited effect on **[[creativity|creativity]]**. Effects are significantly moderated by intervention duration (strongest at 8–16 weeks) and learners' [[self-regulated-learning|self-regulated learning]] abilities (higher SRL → more benefit).
 
 ## Key Findings
 
 1. **Moderate overall positive effect on higher-order thinking.** Across 29 studies, GenAI improved learners' HOT to a moderate degree.
 2. **Problem-solving > critical thinking > creativity.** The most significant improvement was in problem-solving abilities, followed by critical thinking, while the effect on creativity was relatively limited.
-3. **Duration matters.** Effects were strongest when interventions lasted 8–16 weeks — medium- to long-term integration is recommended.
+3. **Duration matters.** Effects were strongest when interventions lasted several weeks to a few months — medium- to long-term integration is recommended.
 4. **Self-regulated learning amplifies benefit.** Learners with higher SRL capacities benefited more substantially, suggesting dynamic, personalized [[scaffolding|scaffolding]] of SRL maximizes GenAI's educational potential.
 
 ## What this means for practice

@@ -2,7 +2,7 @@
 title: "AI-mediated tools in primary English language education: a scoping review of pedagogical functions and teacher orchestration"
 published: "2026-10-21"
 created: "2026-10-28T12:21:37-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, framing-ai-use-for-students, teacher-role]
 pedagogy: [online-teaching-and-learning, scaffolding]
@@ -23,20 +23,24 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Li and Zhou asked what [[pedagogy|pedagogical]] work AI-mediated tools do in [[early-childhood-elementary-ai-education|primary English language education]], what the evidence supports about their use and outcomes, and how teachers orchestrate activity before, during and after tool use. A JBI-method [[meta-analysis-systematic-review|scoping review]] reported to PRISMA-ScR searched Scopus, Web of Science Core Collection and ERIC to 21 September 2026, without year limits. Of 1,278 records, 379 duplicates were removed, 899 were screened, 454 excluded, 445 sought, 437 full texts retrieved and assessed (8 unavailable), 318 excluded at full text, and 119 reports included: 72 core empirical, 31 adjacent empirical and 16 contextual. Five functions organized the corpus, and performance differences varied with task, comparison condition and outcome measure. The strongest design, a cluster [[rct|randomized trial]] with 217 second-grade [[multilingual-learning|English learners]], found an effect size of .38 on taught words but statistically nonsignificant effects on standardized vocabulary and reading comprehension. With no quality appraisal or risk-of-bias assessment, the review maps the direction and conditions of findings but cannot rank their certainty.
+> **Synthesis:** Li and Zhou asked what [[pedagogy|pedagogical]] work AI-mediated tools do in [[early-childhood-elementary-ai-education|primary English language education]], what the evidence supports about their use and outcomes, and how teachers orchestrate activity before, during, and after tool use. A JBI-method [[meta-analysis-systematic-review|scoping review]] reported to PRISMA-ScR searched major databases to September 2026 without year limits. From a large initial record set, the authors removed duplicates, screened titles and abstracts, retrieved full texts, and included a final corpus of reports: core empirical, adjacent empirical, and contextual. Five functions organized the corpus, and performance differences varied with task, comparison condition, and outcome measure. The strongest design, a cluster [[rct|randomized trial]] with second-grade [[multilingual-learning|English learners]], found an effect on taught words but statistically nonsignificant effects on standardized vocabulary and reading comprehension. With no quality appraisal or risk-of-bias assessment, the review maps the direction and conditions of findings but cannot rank their certainty.
 
 ## Key Findings
 
-1. The search returned 1,278 records (644 Scopus, 507 Web of Science Core Collection, 127 ERIC); 379 duplicates were removed, 899 were screened, 454 excluded, 445 sought, 437 full texts assessed, 318 excluded at full text, and 119 reports included.
-2. The 119 comprised 72 core empirical, 31 adjacent empirical and 16 contextual reports, so 103 were empirical; 89 appeared from 2023 onwards, spanning 2004 to 2026.
-3. Five functions organized the corpus: oral interaction and speaking rehearsal was the largest core group at 19 reports, and teacher-facing assessment and materials design drew on 17 core and 16 adjacent reports.
-4. In a classroom-cluster randomized trial with 217 second-grade English learners, an [[intelligent-tutoring|intelligent tutoring system]] improved taught-word knowledge over usual instruction (effect size = .38), while effects on standardized expressive vocabulary, receptive vocabulary and reading comprehension were statistically nonsignificant.
+1. The search returned a large initial record set; after duplicate removal, title and abstract screening, and full-text assessment, 119 reports were included.
+2. The included reports comprised core empirical, adjacent empirical, and contextual reports, so most were empirical; many appeared from 2023 onward, with the corpus spanning from 2004 to 2026.
+3. Five functions organized the corpus: oral interaction and speaking rehearsal was the largest core group, and teacher-facing assessment and materials design drew on both core and adjacent reports.
+4. In a classroom-cluster randomized trial with 217 second-grade English learners, an [[intelligent-tutoring|intelligent tutoring system]] improved taught-word knowledge over usual instruction, while effects on standardized expressive vocabulary, receptive vocabulary, and reading comprehension were statistically nonsignificant.
 5. In a two-week single-group study of 18 fifth graders, automated pronunciation score changes were statistically nonsignificant for trained and novel sentences, while human ratings showed improved nativeness and intelligibility in both.
-6. AI-generated vocabulary cards produced a stronger immediate result, but the comparison group scored higher at the two-week delayed test.
+6. AI-generated vocabulary cards produced a stronger immediate result, but the comparison group scored higher at the delayed test.
 
 ## What the included studies measured
 

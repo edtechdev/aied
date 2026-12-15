@@ -1,7 +1,7 @@
 ---
 title: "Research Trends of Artificial Intelligence-Facilitated Computational Thinking in K-12 STEM: A Systematic Review Through the Lens of Activity Theory"
 created: "2026-11-27T12:00:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70365"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -72,4 +76,4 @@ Cross-disciplinary domains appeared in 39 studies, technology in 14, and science
 
 ## Citation
 
-Yang G, Zhang H, Hwang G-J, Tu Y-F, Yan J, and Liu J (2026) Research Trends of Artificial Intelligence-Facilitated Computational Thinking in K-12 STEM: A Systematic Review Through the Lens of Activity Theory. *Journal of Computer Assisted Learning*, 42, e70365. https://doi.org/10.1002/jcal.70365
+Yang G, Zhang H, Hwang G-J, Tu Y-F, Yan J, and Liu J (2026) [Research Trends of Artificial Intelligence-Facilitated Computational Thinking in K-12 STEM: A Systematic Review Through the Lens of Activity Theory](https://doi.org/10.1002/jcal.70365). *Journal of Computer Assisted Learning*, 42, e70365.

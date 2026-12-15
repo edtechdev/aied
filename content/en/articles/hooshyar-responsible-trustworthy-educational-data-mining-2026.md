@@ -2,7 +2,7 @@
 title: "Towards responsible and trustworthy educational data mining: Comparing symbolic, sub-symbolic, and neural-symbolic AI methods"
 doi: "10.1016/j.ijaied.2026.100016"
 created: "2026-11-01T09:08:04-05:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/hooshyar-responsible-trustworthy-educational-data-mining-2026.md']
 confidence: medium
@@ -23,20 +23,24 @@ ai_assist:
     role: drafting
     date: "2026-11-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** There are two ways to read a model's accuracy: how many students it sorts correctly, and which students it can still find once low performers become rare. On balanced labels the three families of [[learning-analytics|educational data mining]] were interchangeable. On labels that look like a real classroom, only the model carrying [[self-regulated-learning|self-regulated learning]] theory inside it kept finding the struggling students, and its reasons looked more like the theory it was given.
+> **Synthesis:** Hooshyar et al. (2026) report that There are two ways to read a model's accuracy: how many students it sorts correctly, and which students it can still find once low performers become rare. On balanced labels the three families of [[learning-analytics|educational data mining]] were interchangeable. On labels that look like a real classroom, only the model carrying [[self-regulated-learning|self-regulated learning]] theory inside it kept finding the struggling students, and its reasons looked more like the theory it was given.
 
 ## Key Findings
 
-1. The sample was 453 Estonian students (225 boys) from 33 schools. Their self-regulated learning (SRL) indicators came from a Grade-3 web-based assessment run in 2018 in about 45 minutes; the target was their Grade-7 national mathematics test in 2022, 48 tasks split into 31 factual and 17 conceptual.
+1. The sample was 453 Estonian students from 33 schools. Their self-regulated learning (SRL) indicators came from a Grade-3 web-based assessment; the target was their Grade-7 national mathematics test, with factual and conceptual subtasks.
 2. Seven models represented three families: decision trees, rule induction and random forests as symbolic; kernel logistic regression, a Bayesian network and a deep neural network as sub-symbolic; KBANN as neural-symbolic.
-3. The authors built two datasets from the same collection. The balanced set split at the mean (205 low and 248 high on factual knowledge; 223 low and 230 high on conceptual). The imbalanced set split at the first quartile, leaving 125 low performers against 328 others, with cutoffs of 14 and 6 points.
-4. On balanced data the families were comparable: AUC ran from 51% to 70%, and differences lay mostly in where errors fell. Low-performer recall on factual knowledge was 46% for the decision tree, 46% for rule induction, 54% for logistic regression and 41% for the Bayesian network; the neural network reached 66% at 59% precision.
-5. NSAI was the strongest balanced compromise on factual knowledge: 71% recall for low performers at 60% precision, 66% accuracy, AUC of 66%. On conceptual knowledge it reported 69% for AUC, accuracy, recall and precision.
-6. Under imbalance the picture broke. Apart from NSAI, no model reached 50% recall for low performers on either knowledge type. The decision tree found 8% of low performers on conceptual knowledge, the random forest 16% on factual, rule induction 32% on factual, and the Bayesian network 12% on conceptual.
-7. NSAI held: AUC of 79% on factual and 71% on conceptual, the highest on both, with 84% accuracy and 68% recall for low performers on factual, and 76% recall on conceptual. The authors credit the injected SRL rules, an implicit regularization mechanism.
-8. Explanations diverged. The Bayesian network's strongest direct influences on factual knowledge were attention (0.75), heterogeneous thinking level (0.73) and [[mindset|growth mindset]] (0.67). The neural network's SHAP ranking put gender first, and gender added +0.19 to a low performer misclassified as high. Both largely overlooked [[metacognition|metacognition]], while NSAI ranked learned knowledge, metacognition and motivation above cognition, six of its top ten global features being [[motivation|motivational]] or metacognitive.
+3. The authors built two datasets from the same collection: a balanced set split at the mean, and an imbalanced set split at the first quartile that left a small minority of low performers.
+4. On balanced data the families were comparable, and differences lay mostly in where errors fell. Low-performer recall on factual knowledge was similar for the decision tree, rule induction, logistic regression, and the Bayesian network, while the neural network did best.
+5. NSAI was the strongest balanced compromise on factual knowledge, with the best recall for low performers at competitive precision, and it did well on conceptual knowledge too.
+6. Under imbalance the picture broke: apart from NSAI, no model reached half of low performers on either knowledge type, and several found only a small fraction.
+7. NSAI held: it had the highest AUC on both knowledge types and the highest recall for low performers, which the authors credit to the injected SRL rules, an implicit regularization mechanism.
+8. The Bayesian network's strongest direct influences on factual knowledge were attention (0.75), heterogeneous thinking level (0.73) and [[mindset|growth mindset]] (0.67). The neural network's SHAP ranking put gender first. Both largely overlooked [[metacognition|metacognition]], while NSAI ranked learned knowledge, metacognition and motivation above cognition, most of its top global features being [[motivation|motivational]] or metacognitive.
 
 ## How the study was built
 

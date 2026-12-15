@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence (AI) and information seeking: A comparative exploration of AI chatbots, search engines, and library resources as information sources among university students"
 created: "2026-11-05T03:32:52-05:00"
-updated: "2026-11-05T04:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-01-01"
 doi: "10.1177/09610006261438484"
@@ -20,6 +20,10 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [information-and-media-literacy, libraries, librarians, generative-ai, conversational-ai, trust-calibration]
 ---
 
@@ -27,16 +31,16 @@ connected_concepts: [information-and-media-literacy, libraries, librarians, gene
 
 ## Key Findings
 
-1. Preferred place to begin an academic search: Google 45.5%, library homepage 27.9%, AI chatbot or LLM 26.6%.
-2. Reported uses in the past month average 18.71 for Google, 14.73 for library resources and 12.95 for generative AI.
-3. Generative AI use was occasional rather than frequent: never 15.3%, less than monthly 43.0%, monthly 24.3%, weekly 7.7% and daily 9.8%. Only 1.7% had never used library databases, and 3.8% used them daily.
-4. Age predicts the starting point: among 18–25-year-olds, Google 52%, AI tools 32% and the library homepage 16%; among students 31 and older, the library homepage 54%, Google 23% and AI 23%.
-5. International students substitute AI for library resources: they reported about 17 AI uses a month against 8 for domestic students, while library use ran the other way, about 13 against 18. Google use was nearly identical.
-6. About 28.1% have never used generative AI alone for academic tasks, and 24.4% have never used library databases or search engines first and then AI; 58% of domestic students have never used AI alone against 8% of international students.
-7. Confidence that an answer is complete: 58.7% are somewhat or very confident in generative AI, against 48.9% who are very confident in library databases; yet 19.6% have no confidence at all in AI's completeness while only 15.3% never use it.
+1. Preferred place to begin an academic search: Google first, the library homepage second, and AI chatbots or LLMs a close third.
+2. Reported uses in the past month averaged highest for Google, then library resources, then generative AI.
+3. Generative AI use was occasional rather than frequent: most students used it rarely or never, a smaller share monthly, and only a small share weekly or daily. Almost everyone had used library databases, and a small share used them daily.
+4. Age predicts the starting point: younger students favored Google and AI tools, while students in their thirties and older favored the library homepage.
+5. International students substitute AI for library resources: they reported substantially more AI uses a month than domestic students, while library use ran the other way. Google use was nearly identical.
+6. About a quarter have never used generative AI alone for academic tasks, and about a quarter have never used library databases or search engines first and then AI; the domestic share who have never used AI alone is far higher than the international share.
+7. Confidence that an answer is complete: a slight majority are at least somewhat confident in generative AI, while slightly fewer are very confident in library databases; yet a notable share have no confidence at all in AI's completeness.
 8. AI loses to search engines on perceived relevance, likelihood of use and satisfaction for job-related, coursework, exam, weather, news and storytelling information; the two tie only on instructions for performing a task.
 9. Frequency of AI use tracks satisfaction with AI across information types, but not satisfaction with search engines, whose averages are near-identical between frequent and infrequent AI users.
-10. Gender shows a bimodal pattern: 13.2% of men never use AI against 2.2% of women, while 11.4% of men use it daily against 3.3% of women.
+10. Gender shows a bimodal pattern: a larger share of men than women never use AI, while a larger share of men use it daily.
 
 ## What the substitution pattern means
 

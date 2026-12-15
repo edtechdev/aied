@@ -1,7 +1,7 @@
 ---
 title: "The critical role of trust in adopting AI-powered educational technology for learning: An instrument for measuring student perceptions"
 created: "2026-09-26T08:10:43-04:00"
-updated: "2026-09-26T08:10:43-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/nazaretsky-trust-instrument-ai-edtech-2025.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Trust is routinely named as the barrier to AI adoption in education, yet most studies measure it with a single item or a one-dimensional scale, which makes results hard to compare or replicate. Nazaretsky and colleagues at EPFL answer that gap with an instrument development and validation study. Drawing on multidimensional [[trust|trust]] frameworks, they built 27 five-level Likert items, then ran exploratory factor analysis on 373 English-language responses and confirmatory factor analysis on 292 French-language responses. Four factors emerged: [[technology-acceptance-model|Perceived Usefulness]], Perceived Obstacles, Perceived Readiness, and Perceived Trust, retaining 21 items. Structural equation modeling on 270 responses showed that trust lifts perceived usefulness both directly and through readiness, while perceived obstacles did not significantly reduce either. Across 665 students, trust sat near the neutral point (3.31 of 5) even as usefulness scored higher (3.62), an actionable gap: trust, not utility, is the constraint for course and program design to address.
+> **Synthesis:** Nazaretsky et al. (2025) report that trust is routinely named as the barrier to AI adoption in education, yet most studies measure it with a single item or a one-dimensional scale, which makes results hard to compare or replicate. Nazaretsky and colleagues at EPFL answer that gap with an instrument development and validation study. Drawing on multidimensional [[trust|trust]] frameworks, they built a bank of Likert items, then ran exploratory factor analysis on English-language responses and confirmatory factor analysis on French-language responses. Four factors emerged: [[technology-acceptance-model|Perceived Usefulness]], Perceived Obstacles, Perceived Readiness, and Perceived Trust, with a reduced set of retained items. Structural equation modeling showed that trust lifts perceived usefulness both directly and through readiness, while perceived obstacles did not significantly reduce either. Across the full sample, trust sat near the neutral point even as usefulness scored higher, an actionable gap: trust, not utility, is the constraint for course and program design to address.
 
 ## Key Findings
 

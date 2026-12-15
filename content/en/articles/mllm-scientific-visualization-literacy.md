@@ -1,7 +1,7 @@
 ---
 title: Benchmarking Multimodal Large Language Models for Scientific Visualization Literacy
 created: "2026-07-17T04:33:04-04:00"
-updated: "2026-09-20T03:45:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, llm, visualization, open-source]
@@ -13,9 +13,14 @@ sources: ['raw/papers/2607.15176.md']
 confidence: high
 page_kind: [evaluation]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[multimodal|multimodal]] [[llm|large language models]] (MLLMs) are increasingly used to interpret visualizations, yet most evaluations remain chart-centric and offer limited insight into **scientific [[visualization|visualization]] (SciVis) literacy**. This study [[benchmark|benchmarks]] six MLLMs (three closed-source, three [[open-source|open source]]) on a standardized SciVis literacy assessment — 49 items spanning 18 scientific visualizations, 8 techniques, and 11 task types — and compares model performance against data from 485 human participants.
+> **Synthesis:** Do et al. (2026) report that [[multimodal|multimodal]] [[llm|large language models]] (MLLMs) are increasingly used to interpret visualizations, yet most evaluations remain chart-centric and offer limited insight into **scientific [[visualization|visualization]] (SciVis) literacy**. This study [[benchmark|benchmarks]] six MLLMs (three closed-source, three [[open-source|open source]]) on a standardized SciVis literacy assessment — 49 items spanning 18 scientific visualizations, 8 techniques, and 11 task types — and compares model performance against data from 485 human participants.
 
 Results show MLLMs do **not** exhibit uniform SciVis literacy. Gemini is the strongest model overall, exceeding the human mean on several evaluated subsets, while all open-source models fall below the human baseline. Performance is highly uneven across techniques and tasks: models do best on scientific illustration, search, and spatial understanding, but struggle on texture-based and integration-based visualizations and on fine-grained [[quantitative-research|quantitative]] estimation. For [[stem-education|STEM education]], this delineates where AI can responsibly support interpretation of scientific figures versus where it remains unreliable. The work contributes a reusable benchmark methodology and underscores that current [[generative-ai|generative AI]] multimodal systems should not be treated as substitutes for human [[ai-literacy|AI literacy]] in reading scientific visualizations — a finding relevant to [[assessment|assessment design]] in [[higher-ed|higher education]] and to [[formative-assessment|formative assessment]] of visualization competence.
 

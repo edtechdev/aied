@@ -2,7 +2,7 @@
 title: "AI integration in mathematics education: A systematic review of implementation challenges and pedagogical implications (2017-2025)"
 doi: "10.1016/j.ssaho.2026.103147"
 created: "2026-10-15T21:15:00-04:00"
-updated: "2026-10-15T21:15:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.1016_j.ssaho.2026.103147.md']
 confidence: high
@@ -24,17 +24,21 @@ ai_assist:
     role: drafting
     date: "2026-10-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Manto et al. (2026) [[meta-analysis-systematic-review|systematically review]] 54 Scopus-indexed studies (2017-2025, PRISMA, minimum quality score of 6 of 9) on AI integration in [[math-education|mathematics education]] and find the field's problem is not tool access but [[pedagogy|pedagogical]] capacity: constraints in technological–pedagogical integration and [[teacher-ai-competency|teacher readiness]] appear in 38 of 54 studies, ahead of [[equity-in-ai-education|equity, access and ethical risks]] (34) and limits to deep mathematical reasoning (29). Seven recurring challenges are mapped against five pedagogical responses, and both are reframed as a three-dimensional framework — cognitive–epistemic, instructional–interactional, systemic–ethical — plus a structural model of 14 proposed links between the two. The review's most consequential claim runs against the assumption that capable AI makes teachers less necessary: mediation becomes more critical, not less, because AI supplies answers while mathematics instruction is supposed to make students produce them.
+> **Synthesis:** Manto et al. (2026) [[meta-analysis-systematic-review|systematically review]] 54 Scopus-indexed studies from 2017 to 2025 on AI integration in [[math-education|mathematics education]] and find the field's problem is not tool access but [[pedagogy|pedagogical]] capacity: constraints in technological–pedagogical integration and [[teacher-ai-competency|teacher readiness]] appear in most studies, ahead of [[equity-in-ai-education|equity, access and ethical risks]] and limits to deep mathematical reasoning. Seven recurring challenges are mapped against five pedagogical responses, and both are reframed as a three-dimensional framework — cognitive–epistemic, instructional–interactional, systemic–ethical — plus a structural model of proposed links between the two. The review's most consequential claim runs against the assumption that capable AI makes teachers less necessary: mediation becomes more critical, not less, because AI supplies answers while mathematics instruction is supposed to make students produce them. Its searches followed PRISMA and applied a minimum quality threshold to included work.
 
 ## Key Findings
-1. **Teacher readiness, not tool access, is the most frequently reported constraint.** Technological–pedagogical integration and teacher readiness appear in 38 of the 54 studies, ahead of equity, access and ethical risks (34), constraints on deep mathematical reasoning (29), assessment validity and integrity (26), AI overreliance and declining cognitive effort (24), the conflict between AI-generated answers and deep learning (20), and reduced mathematical discourse and collaboration (19).
-2. **The pedagogical literature is dominated by teacher-mediated integration.** Studies addressing adaptive and [[personalized-learning|personalized learning]] pathways (37), AI-supported conceptual understanding (36), inquiry-driven and problem-centered pedagogy (36), teacher-mediated integration (32) and expanded computational and [[multimodal|multimodal]] mathematical practices (23) all converge on deliberate instructional orchestration rather than autonomous tutoring.
-3. **The trajectory runs through five phases.** Technology-assisted instruction with ICT and robotics (2017–2019), intelligent and adaptive systems (2020–2021), pre-generative expansion with early AI writing tools (2022), the [[generative-ai|generative AI]] disruption of 2023, and generative AI integration across teaching, learning and assessment (2024–2025).
-4. **Output is recent and concentrated.** Of the 54 included studies, 37% were published in 2025 and 22% in 2024; MDPI (30%), Springer (28%) and Elsevier (19%) published most of them, and the United States and China each account for 16% of the contributions.
+1. **Teacher readiness, not tool access, is the most frequently reported constraint.** Technological–pedagogical integration and teacher readiness appear in most studies, ahead of equity, access and ethical risks, constraints on deep mathematical reasoning, assessment validity and integrity, AI overreliance and declining cognitive effort, the conflict between AI-generated answers and deep learning, and reduced mathematical discourse and collaboration.
+2. **The pedagogical literature is dominated by teacher-mediated integration.** Studies addressing adaptive and [[personalized-learning|personalized learning]] pathways, AI-supported conceptual understanding, inquiry-driven and problem-centered pedagogy, teacher-mediated integration, and expanded computational and [[multimodal|multimodal]] mathematical practices all converge on deliberate instructional orchestration rather than autonomous tutoring.
+3. **The trajectory runs through five phases.** Technology-assisted instruction with ICT and robotics, intelligent and adaptive systems, pre-generative expansion with early AI writing tools, the [[generative-ai|generative AI]] disruption of 2023, and generative AI integration across teaching, learning and assessment.
+4. **Output is recent and concentrated.** Of the 54 included studies, most were published in the last two years; a few publishers dominate, and the United States and China contribute equally.
 5. **AI supports answers better than reasoning.** Across the corpus, AI handles proof construction, multi-step [[problem-solving|problem-solving]] and abstraction poorly, its explanations often lack the depth of formal mathematical reasoning, and in Calculus instruction AI-generated answers were sometimes incorrect and needed teacher intervention.
 6. **Overreliance changes when learners engage, not only how much.** Students defer initial processing to AI and then intervene at specific moments — checking or refining outputs — shifting the temporal structure of effort rather than simply reducing it, which the review frames as displacement of the conditions for extended reasoning.
 7. **Equity risks are redistributive, not just persistent.** Robots and programming tools remain unavailable in some schools on cost and technology grounds, privacy and [[bias-mitigation|algorithmic bias]] enter through AI-driven feedback, and the review argues AI may reconfigure existing inequalities rather than merely reproduce them.

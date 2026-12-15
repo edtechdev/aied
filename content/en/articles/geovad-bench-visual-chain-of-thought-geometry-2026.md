@@ -1,7 +1,7 @@
 ---
 title: "Beyond Generation and Accuracy: Diagnosing and Enhancing Visual Chain-of-Thought for Geometry Problem Solving"
 created: "2026-09-14T09:12:54-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [problem-solving]
 technology: [cognitive-diagnosis, llm, machine-learning, multimodal, visualization]
@@ -13,20 +13,25 @@ discipline: [math education, stem education]
 audience: [researchers, software developers, instructional designers]
 page_kind: [evaluation]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Visual Chain-of-Thought (VCoT) promises that a [[multimodal|multimodal]] model can solve geometry problems by drawing auxiliary lines mid-solution, but Dong and colleagues show that existing [[benchmark|benchmarks]] score the final answer and the produced diagram in isolation, so they cannot say where reasoning actually breaks. Their GeoVAD-Bench pairs a five-dimensional trajectory diagnosis with No-Aux, Auto-Aux, and GT-Aux interventions across 600 auxiliary-construction problems, revealing that validated expert diagrams reliably raise accuracy while autonomous generation often fails to. The failures are not diffuse: geometric perception, diagram editing, visual-state utilization, and deductive reasoning account for 93.1% and 89.7% of attributed errors in two baseline models. Guided by that [[cognitive-diagnosis|diagnosis]], the authors build a 400K/200K/100K data pipeline and a three-stage SFT plus Interleave-RL recipe whose GeoWeave-8B model lifts final-answer accuracy by +25.3 points and process average by +30.4 points over its base model. The result reframes reliable [[math-education|mathematical]] reasoning as a coordination problem across the whole visual-textual trajectory, not a question of raw generation quality.
 
 ## Key Findings
 
-1. GeoVAD-Bench comprises 600 geometry problems that strictly necessitate auxiliary-line constructions, evenly partitioned into 200 Easy, 200 Medium, and 200 Hard items and stratified across Chinese and English as well as multiple-choice and open-ended formats.
-2. Across three evaluated models, the reference diagram (GT-Aux) beat reasoning from the original diagram alone (No-Aux) on final-answer accuracy by +3.3 points for GPT-5.4 + GPT-image2 (73.1% vs 69.8%), +3.0 points for Qwen3-VL-8B + Qwen-image-edit (46.0% vs 43.0%), and +7.0 points for SenseNova-U1-8B (50.8% vs 43.8%).
-3. The autonomous-generation gap between GT-Aux and Auto-Aux ranged from +1.5 points (GPT-5.4 + GPT-image2) to +10.0 points (Qwen3-VL-8B pipeline) and +13.5 points (SenseNova-U1-8B), showing that models cannot yet construct the aid they would benefit from.
-4. Perception, construction, unused-construction, and reasoning errors account for 93.1% of attributed failures for MathCanvas-7B (n = 306) and 89.7% for CodePlot-CoT-32B (n = 300).
-5. Correct solutions separated most sharply on reasoning-process accuracy: +46.9 points for MathCanvas-7B (51.8% vs 4.9%) and +53.5 points for CodePlot-CoT-32B (68.5% vs 15.0%).
-6. The data construction pipeline yielded 400K geometric perception pairs, 200K instruction-guided diagram-editing samples drawn from eight basic operations, and 100K interleaved visual-textual solutions, all derived from authentic geometry problems rather than synthesized diagrams.
-7. GeoWeave-8B reached 62.6% final-answer accuracy and 82.9% Process Avg., gains of +25.3 and +30.4 points over the SenseNova-U1-8B base model (37.3% and 52.5%), with auxiliary quality rising +51.0 points and deductive reasoning +43.0 points.
-8. Generalization held on public suites: GeoWeave-8B averaged 66.2% across four conventional mathematical reasoning benchmarks and 53.0% on Math-VR, outperforming the strongest [[open-source|open source]] baseline by +6.9 and +14.6 points respectively.
+1. GeoVAD-Bench comprises 600 geometry problems that strictly necessitate auxiliary-line constructions, evenly partitioned into Easy, Medium, and Hard items and stratified across Chinese and English as well as multiple-choice and open-ended formats.
+2. Across three evaluated models, the reference diagram beat reasoning from the original diagram alone on final-answer accuracy, with gains of about 3 to 7 points across the three pipelines.
+3. The autonomous-generation gap between the reference and automatic diagrams ranged from small to double digits, showing that models cannot yet construct the aid they would benefit from.
+4. Perception, construction, unused-construction, and reasoning errors account for most attributed failures for the two analyzed models.
+5. Correct solutions separated most sharply on reasoning-process accuracy, with gains of around 50 points for both models.
+6. The data construction pipeline yielded hundreds of thousands of geometric perception pairs, instruction-guided diagram-editing samples drawn from eight basic operations, and many interleaved visual-textual solutions, all derived from authentic geometry problems rather than synthesized diagrams.
+7. The trained model reached 62.6% final-answer accuracy and 82.9% Process Avg., gains of over 25 and 30 points over its base model, with auxiliary quality and deductive reasoning rising sharply.
+8. Generalization held on public suites: the model averaged 66.2% across four conventional mathematical reasoning benchmarks and 53.0% on Math-VR, outperforming the strongest [[open-source|open source]] baseline.
 
 ## The Autonomy Gap in Visual Chain-of-Thought
 

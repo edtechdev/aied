@@ -1,7 +1,7 @@
 ---
 title: "Making Reasoning Visible: Configuration-Aware Diagnostic Modeling for Adaptive Scaffolding in Structured Reasoning Tasks"
 created: "2026-10-27T09:35:41-04:00"
-updated: "2026-10-27T09:38:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Geoffre, T.", "Yuan, Z.", "Geoffre, T."]
 published: "2026"
@@ -26,9 +26,13 @@ ai_assist:
     role: drafting
     date: "2026-10-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[intelligent-tutoring|Tutoring systems]] usually see a right or wrong answer, not the reasoning that produced it. This study reconstructs that reasoning from the action sequences of a grammar game, computing five interpretable strategy dimensions from 36,234 interactions by 234 primary-school students across 42 morphosyntactic exercises, then estimates how much coordination each task demands and sorts [[learners|learners]] into four reasoning states. Two findings carry the argument: strategy use is state-dominant rather than trait-like (mean intraclass correlation 0.14), and students rarely leave an unproductive state unaided, with 74.6% of high-coordination-demand failures followed by another failure. An early-warning model built on those strategy signals predicts the next successful validation with AUC 0.826, rising to 0.902 when sequential context is added, which the authors offer as the basis for [[scaffolding|scaffolding]] that responds to how a student is thinking rather than whether they were right.
+> **Synthesis:** Geoffre and Yuan (2026) report that [[intelligent-tutoring|Tutoring systems]] usually see a right or wrong answer, not the reasoning that produced it. This study reconstructs that reasoning from the action sequences of a grammar game, computing five interpretable strategy dimensions from 36,234 interactions by 234 primary-school students, then estimates how much coordination each task demands and sorts [[learners|learners]] into four reasoning states. Two findings carry the argument: strategy use is state-dominant rather than trait-like (mean intraclass correlation 0.14), and students rarely leave an unproductive state unaided, with 74.6% of high-coordination-demand failures followed by another failure. An early-warning model built on those strategy signals predicts the next successful validation with AUC 0.826, rising to 0.902 when sequential context is added, which the authors offer as the basis for [[scaffolding|scaffolding]] that responds to how a student is thinking rather than whether they were right.
 
 ## Key Findings
 

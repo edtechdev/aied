@@ -2,7 +2,7 @@
 title: "The intersection of artificial intelligence and instructional design practice: A systematic review"
 doi: "10.1007/s11423-026-10624-z"
 created: "2026-08-23T10:00:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration, learning-design, teacher-role]
 pedagogy: [pedagogy]
@@ -11,9 +11,14 @@ methods: [meta-analysis-systematic-review]
 audience: [instructors]
 sources: ['raw/papers/kibar-ilgaz-ai-instructional-design-review-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|systematic review]] (PRISMA 2020) of 28 peer-reviewed articles (2020–2025) examines how artificial intelligence is being used within [[learning-design|instructional design]] (ID) processes. The field is still emerging: most studies explore perceptions and reflections of designers and teachers, followed by evaluative studies and a small set of tool-development efforts. Across studies, AI is most frequently used to enhance or assist instructional planning, support teaching delivery, and design [[assessment|assessment]]; its clearest benefit is offloading administrative and repetitive tasks (grading, feedback, progress monitoring) that free designers for higher-order [[pedagogy|pedagogical]] decision-making. Central challenges are [[pedagogy|pedagogical]] alignment, practitioner readiness, trust and reliability, and content reliability/transparency. Overall, AI is conceptualized not as a mere tool but as a co-worker, collaborator, and design partner—an [[human-ai-collaboration|augmentative rather than replacement]] technology requiring human oversight.
+> **Synthesis:** Kibar (2026) reports that this [[meta-analysis-systematic-review|systematic review]] (PRISMA 2020) of 28 peer-reviewed articles (2020–2025) examines how artificial intelligence is being used within [[learning-design|instructional design]] (ID) processes. The field is still emerging: most studies explore perceptions and reflections of designers and teachers, followed by evaluative studies and a small set of tool-development efforts. Across studies, AI is most frequently used to enhance or assist instructional planning, support teaching delivery, and design [[assessment|assessment]]; its clearest benefit is offloading administrative and repetitive tasks (grading, feedback, progress monitoring) that free designers for higher-order [[pedagogy|pedagogical]] decision-making. Central challenges are [[pedagogy|pedagogical]] alignment, practitioner readiness, trust and reliability, and content reliability/transparency. Overall, AI is conceptualized not as a mere tool but as a co-worker, collaborator, and design partner—an [[human-ai-collaboration|augmentative rather than replacement]] technology requiring human oversight.
 
 ## Core Finding
 

@@ -1,7 +1,7 @@
 ---
 title: "LLMs to Support K-12 Teachers in Culturally Relevant Pedagogy: An AI Literacy Example"
 created: "2026-05-08T07:38:00-04:00"
-updated: "2026-09-18T19:55:59-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, curriculum-design, educational-development]
 pedagogy: [pedagogy]
@@ -12,8 +12,13 @@ audience: [faculty developers]
 level: [k 12, higher ed]
 confidence: high
 sources: ['raw/papers/2505.08083.md']
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Explores LLMs to support [[k-12]] teachers in designing culturally relevant [[pedagogy|pedagogy]]. An exploratory pilot with four K-12 teachers found the CulturAIEd tool enhanced teachers' confidence in identifying opportunities for cultural responsiveness in learning activities and in making culturally responsive modifications to existing activities. Addresses [[equity-in-ai-education|equity]] gaps in AI educational tools by centering culturally relevant content.
+> **Synthesis:** Wang et al. (2025) explore LLMs to support [[k-12]] teachers in designing culturally relevant [[pedagogy|pedagogy]]. An exploratory pilot with four K-12 teachers found the CulturAIEd tool enhanced teachers' confidence in identifying opportunities for cultural responsiveness in learning activities and in making culturally responsive modifications to existing activities. Addresses [[equity-in-ai-education|equity]] gaps in AI educational tools by centering culturally relevant content.
 
 ## Key Findings
 

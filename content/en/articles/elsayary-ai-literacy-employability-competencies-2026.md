@@ -1,7 +1,7 @@
 ---
 title: "Bridging the Gap: Investigating Students' Self-Reported AI-Literacy and Perceived Employability Competencies for an AI-Enabled Workforce"
 created: "2026-09-25T20:37:49-04:00"
-updated: "2026-09-25T21:52:24-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70327"
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This cross-sectional survey examined how [[self-report-measures|self-reported]] [[ai-literacy|AI literacy]] relates to perceived employability competencies in 380 university students recruited through Prolific, pooled into Middle East (n=284; 74.7%) and Gulf (n=96; 25.3%) residence codes. The contextually compiled SAILEC-2025 questionnaire retained four self-reported AI literacy dimensions (Understand & Knowledge, Analyze & Evaluate, Attitudes & Mindsets, and a combined Use & Application/Create & Innovate composite) and eight perceived employability composites after exploratory factor analysis. Mean self-ratings were high in both domains. Hierarchical regression showed that the four AI literacy dimensions added ΔR2=0.554 to a model explaining 60.8% of the variance in overall perceived employability readiness, with Analyze & Evaluate strongest. In PLS-SEM, Attitudes & Mindsets was statistically involved in theory-ordered indirect associations linking Understand & Knowledge and Use & Application/Create & Innovate to all eight employability outcomes. Every measure was a single-session student [[self-assessment|self-assessment]], so no causal, objectively assessed competence, employer-rated, or employment-outcome claims follow.
+> **Synthesis:** ElSayary et al. (2026) examined how [[self-report-measures|self-reported]] [[ai-literacy|AI literacy]] relates to perceived employability competencies in 380 university students recruited through Prolific, pooled into Middle East and Gulf residence codes. The contextually compiled SAILEC-2025 questionnaire retained four self-reported AI literacy dimensions (Understand & Knowledge, Analyze & Evaluate, Attitudes & Mindsets, and a combined Use & Application/Create & Innovate composite) and eight perceived employability composites after exploratory factor analysis. Mean self-ratings were high in both domains. Hierarchical regression showed that the four AI literacy dimensions added ΔR2=0.554 to a model explaining 60.8% of the variance in overall perceived employability readiness, with Analyze & Evaluate strongest. In PLS-SEM, Attitudes & Mindsets was statistically involved in theory-ordered indirect associations linking Understand & Knowledge and Use & Application/Create & Innovate to all eight employability outcomes. Every measure was a single-session student [[self-assessment|self-assessment]], so no causal, objectively assessed competence, employer-rated, or employment-outcome claims follow.
 
 ## Key Findings
 

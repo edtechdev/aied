@@ -1,7 +1,7 @@
 ---
 title: "Designing Authentic Assessments with Generative AI: A Pilot Study of Assessment Authentifire in Higher Education"
 created: "2026-09-22T09:29:10-04:00"
-updated: "2026-09-22T09:29:10-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-02-23"
 sources: ['raw/papers/authentic-assessments-generative-ai-pilot-2026.md']
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** RMIT University built Assessment Authentifire, a custom GPT-4.1 deployed inside its secure Virtual Assistant for [[edtech-platform|Learning platform]], to draft [[authentic-assessment|authentic assessments]] from a course guide, and piloted it with eight experienced course coordinators across STEM and Health. Each coordinator used it on a course they were currently teaching, critiqued the output, and contributed practice-informed revisions as a co-investigator. Thematic and cross-case analysis found the tool worked as an ideation partner that strengthened design and built [[teacher-ai-competency|assessment literacy]], while its outputs repeatedly missed disciplinary context and topic sequencing. One coordinator met fabricated references and unrealistic time estimates that survived repeated [[prompt-engineering|prompting]]. All eight refused end-to-end automation, locating [[evaluative-judgment|academic judgment]] rather than the model as the thing that makes an assessment fit for a discipline.
+> **Synthesis:** Paula et al. (2026) report that RMIT University built Assessment Authentifire, a custom GPT-4.1 deployed inside its secure Virtual Assistant for [[edtech-platform|Learning platform]], to draft [[authentic-assessment|authentic assessments]] from a course guide, and piloted it with eight experienced course coordinators across STEM and Health. Each coordinator used it on a course they were currently teaching, critiqued the output, and contributed practice-informed revisions as a co-investigator. Thematic and cross-case analysis found the tool worked as an ideation partner that strengthened design and built [[teacher-ai-competency|assessment literacy]], while its outputs repeatedly missed disciplinary context and topic sequencing. One coordinator met fabricated references and unrealistic time estimates that survived repeated [[prompt-engineering|prompting]]. All eight refused end-to-end automation, locating [[evaluative-judgment|academic judgment]] rather than the model as the thing that makes an assessment fit for a discipline.
 
 ## Key Findings
 1. **All eight coordinators would use the tool; none would use it as an automaton.** They described it as a "partner," "thinking tool," and "insightful and efficient companion," and each retained expert oversight of the finished assessment.

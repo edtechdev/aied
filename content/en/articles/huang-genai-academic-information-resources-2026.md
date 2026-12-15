@@ -2,7 +2,7 @@
 title: "Generative artificial intelligence reshapes university students’ sustainable use of academic information resources: mixed evidence from behavioral logs and perceptual survey data"
 doi: "10.3389/fpsyg.2026.2002741"
 created: "2026-11-04T13:24:11-05:00"
-updated: "2026-11-04T15:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/huang-genai-academic-information-resources-2026.md']
 confidence: high
@@ -22,21 +22,25 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** One Chinese university paired 368 student questionnaires with a nine-year record of 3.2 million print-loan transactions and platform statistics for its digital library. The survey found that [[generative-ai|substitutive GenAI use]] — having AI write whole passages — was weakly negatively associated with intention to keep using print. The loan logs found no level or trend change at the January 2023 breakpoint. Students' [[self-report-measures|self-reports]] and their borrowing behavior told different stories, and the paper is most useful read as a study of that gap.
+> **Synthesis:** Huang et al. (2026) report that One Chinese university paired 368 student questionnaires with a nine-year record of 3.2 million print-loan transactions and platform statistics for its digital library. The survey found that [[generative-ai|substitutive GenAI use]] — having AI write whole passages — was weakly negatively associated with intention to keep using print. The loan logs found no level or trend change at the January 2023 breakpoint. Students' [[self-report-measures|self-reports]] and their borrowing behavior told different stories, and the paper is most useful read as a study of that gap.
 
 ## Key Findings
 
-1. The design is a convergent [[mixed-methods-research|triangulation]]: 368 valid questionnaires collected in 2026, roughly 3.2 million print-loan records covering 2017–2025, and digital-platform usage statistics from 2021 through the first half of 2026. The three sources were analyzed independently and compared only at the interpretation stage.
+1. The design is a convergent [[mixed-methods-research|triangulation]]: a large questionnaire sample, millions of print-loan records spanning several years, and digital-platform usage statistics from the same period. The three sources were analyzed independently and compared only at the interpretation stage.
 2. Respondents could not be linked to the logs under the institution's data-governance rules, so the behavioral data corroborate the research propositions in aggregate and cannot validate individual-level structural paths.
-3. Annual print loans fell from 406,120 in 2017 to 46,339 in 2025; unique borrowers fell from 30,033 to 7,278, and loans per borrower from 13.5 to 6.4.
+3. Annual print loans fell sharply between 2017 and 2025; unique borrowers fell alongside them, and loans per borrower fell too.
 4. The interrupted time-series model (107 months) put the baseline decline at 535.6 books per month before GenAI existed. The pandemic breakpoint produced a sharp level drop and a slower subsequent decline, both statistically significant.
-5. At the January 2023 GenAI breakpoint neither the level nor the slope changed significantly. Re-estimating with March 2023, September 2023 and January 2025 as breakpoints left both estimates non-significant.
+5. At the January 2023 GenAI breakpoint neither the level nor the slope changed significantly, and re-estimating with alternative dates in the same window left both estimates non-significant.
 6. In the survey, deep-reading demand was by far the strongest predictor of intention to keep using print. Auxiliary GenAI use — using AI to find and understand material — predicted intention to keep using digital resources, but not print.
 7. Substitutive use was negatively associated with print continuance intention and unrelated to digital continuance intention. Task–channel fit did not moderate anything.
-8. Platform-embedded AI features recorded 326,449 operations in 2025, 0.10% of the total, and 766,246 in the first half of 2026, 0.53%, while traditional operations rose from 279,834,736 in 2021 to 317,332,412 in 2025.
+8. Platform-embedded AI features remained a tiny share of operations through 2026, while traditional operations kept rising across the period.
 
 ## A divergence the design was built to find
 

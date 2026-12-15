@@ -1,7 +1,7 @@
 ---
 title: "CogTax: A Four-Level Cognitive Taxonomy for Command-Line Computing Education"
 created: "2026-07-02T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [generative-ai, llm, rag]
@@ -13,9 +13,14 @@ sources: ['raw/papers/2607.00140.md']
 confidence: medium
 audience: [instructors, assessment designers]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Proposes CogTax, a four-level cognitive taxonomy for command-line [[cs-education|computing education]] that integrates Bloom's Revised Taxonomy with operational impact dimensions, achieving 89% accuracy in automated classification.
+> **Synthesis:** Alonso-Carracedo et al. (2026) propose CogTax, a four-level cognitive taxonomy for command-line [[cs-education|computing education]] that integrates Bloom's Revised Taxonomy with operational impact dimensions, achieving 89% accuracy in automated classification.
 
 ## Key Contributions
 

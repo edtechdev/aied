@@ -1,7 +1,7 @@
 ---
 title: "Evaluating the Impact of Generative AI-Driven Adaptive Assessment Frameworks on Critical Thinking and Academic Integrity in Higher Education"
 created: "2026-10-05T09:50:49-04:00"
-updated: "2026-10-05T10:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/genai-adaptive-assessment-critical-thinking-2026.md']
 confidence: medium
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This pilot study examines how higher-education students perceive [[generative-ai|GenAI]]-driven [[adaptive-learning|adaptive assessment]], [[critical-thinking|critical thinking]], [[cognitive-offloading|cognitive offloading]] and [[academic-integrity|academic integrity]]. Combining secondary literature with a Google Form survey of 13 students collected on 14 September 2026 through convenience sampling, it tests seven perception hypotheses against the neutral midpoint of a five-point scale using Wilcoxon signed-rank and sign tests. The strongest signal is offloading: 61.5% agreed that excessive reliance on real-time AI causes cognitive offloading, and 61.5% rated offloading in unmonitored work as frequent. Students endorsed interactive hints for breaking down multi-step problems (69.2%) but were less sure that [[scaffolding|scaffolding]] encourages verification of AI outputs. They were undecided on whether process-based [[assessment|assessment]] reduces ghostwriting and divided on institutional guidance. The authors recommend hints over answers, graded verification of AI outputs, gradual process evidence and clear [[ai-use-disclosure|AI-use rules]], while cautioning that a non-random, self-reported sample of 13 makes the findings indicative, not generalizable.
+> **Synthesis:** Raj (2026) examines how higher-education students perceive [[generative-ai|GenAI]]-driven [[adaptive-learning|adaptive assessment]], [[critical-thinking|critical thinking]], [[cognitive-offloading|cognitive offloading]] and [[academic-integrity|academic integrity]]. Combining secondary literature with a Google Form survey of 13 students collected on 14 September 2026 through convenience sampling, it tests seven perception hypotheses against the neutral midpoint of a five-point scale using Wilcoxon signed-rank and sign tests. The strongest signal is offloading: 61.5% agreed that excessive reliance on real-time AI causes cognitive offloading, and 61.5% rated offloading in unmonitored work as frequent. Students endorsed interactive hints for breaking down multi-step problems (69.2%) but were less sure that [[scaffolding|scaffolding]] encourages verification of AI outputs. They were undecided on whether process-based [[assessment|assessment]] reduces ghostwriting and divided on institutional guidance. The authors recommend hints over answers, graded verification of AI outputs, gradual process evidence and clear [[ai-use-disclosure|AI-use rules]], while cautioning that a non-random, self-reported sample of 13 makes the findings indicative, not generalizable.
 
 ## Key Findings
 1. **Interactive AI hints aid problem decomposition.** Nine of 13 respondents (69.2%) agreed that interactive AI hints improve students' ability to break down multi-step problems independently.

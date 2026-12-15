@@ -1,7 +1,7 @@
 ---
 title: "How latent personality profiles shape student engagement with artificial intelligence from a facet-level five-factor model analysis"
 created: "2026-11-30T02:42:53-05:00"
-updated: "2026-11-30T02:42:53-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Xia, Q.", "Jiang, R.", "Weng, X.", "Chiu, T. K. F."]
 published: "2026"
@@ -29,9 +29,13 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Xia and colleagues ran a [[latent-profile-analysis|latent profile analysis]] on 15 Big Five items and nine engagement items from 412 students at mainland Chinese [[higher-ed|universities]], then compared what each profile reported about learning with [[generative-ai|generative AI]]. Three profiles emerged at the facet level — Resilient (263 students, 63.83%), Overcontroller (86, 20.87%) and Undercontroller (63, 15.29%) — and they ordered identically on all three dimensions of [[student-engagement|engagement]]: Resilient about a third of a standard deviation above the sample mean, Overcontroller slightly below it, Undercontroller close to a full standard deviation below or further. Behavior separated the groups most and cognition least. The facet model sorted students more cleanly than the trait model (entropy .983 against .891) but predicted their engagement no better.
+> **Synthesis:** Xia and colleagues ran a [[latent-profile-analysis|latent profile analysis]] on Big Five and engagement items from students at mainland Chinese [[higher-ed|universities]], then compared what each profile reported about learning with [[generative-ai|generative AI]]. Three profiles emerged at the facet level — Resilient, Overcontroller, and Undercontroller — and they ordered identically on all three dimensions of [[student-engagement|engagement]]: Resilient about a third of a standard deviation above the sample mean, Overcontroller slightly below it, Undercontroller close to a full standard deviation below or further. Behavior separated the groups most and cognition least. The facet model sorted students more cleanly than the trait model but predicted their engagement no better.
 
 Every cohort contains students who will interrogate an AI answer until they can defend it and students who will paste the first draft into the submission box, and universities design one onboarding session and one acceptable-use rule for both. Individual-difference research says the split is not random: [[student-engagement|engagement]] tracks personality, and generative AI changes what engagement demands, because a fluent answer that is wrong has to be detected rather than merely received. What has been scarce is a description of the students rather than of the traits they score on.
 

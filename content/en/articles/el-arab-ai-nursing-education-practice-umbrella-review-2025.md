@@ -1,7 +1,7 @@
 ---
 title: "The role of AI in nursing education and practice: umbrella review"
 created: "2026-10-31T14:20:00-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/el-arab-ai-nursing-education-practice-umbrella-review-2025.md']
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-10-31"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** This umbrella review asks what 18 prior reviews establish about AI in [[nursing-education|nursing education]] and nursing work, and answers with three themes rather than a pooled effect. The reviews converge on [[privacy|privacy]], [[bias-mitigation|bias mitigation]], transparency, accountability, and [[equity-in-ai-education|equity]] as unresolved; on curricula that still lack [[ai-literacy|AI literacy]] and standardized AI content; and on an implementation gap in which development outruns operationalization. The authors are explicit that the reviews beneath them are heterogeneous and that no included review ran a [[meta-analysis-systematic-review|meta-analysis]], so their recommendations are directions for [[governance|governance]] and [[curriculum-design|curriculum design]], not tested interventions with known effect sizes.
+> **Synthesis:** El Arab et al. (2025) ask what 18 prior reviews establish about AI in [[nursing-education|nursing education]] and nursing work, and answers with three themes rather than a pooled effect. The reviews converge on [[privacy|privacy]], [[bias-mitigation|bias mitigation]], transparency, accountability, and [[equity-in-ai-education|equity]] as unresolved; on curricula that still lack [[ai-literacy|AI literacy]] and standardized AI content; and on an implementation gap in which development outruns operationalization. The authors are explicit that the reviews beneath them are heterogeneous and that no included review ran a [[meta-analysis-systematic-review|meta-analysis]], so their recommendations are directions for [[governance|governance]] and [[curriculum-design|curriculum design]], not tested interventions with known effect sizes.
 
 ## Key Findings
 

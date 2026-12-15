@@ -1,7 +1,7 @@
 ---
 title: "Silent on Code? A Computing Lens on Generative AI Guidance at Canadian Polytechnics and Research Universities"
 created: "2026-11-26T09:18:38-05:00"
-updated: "2026-11-26T09:33:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/ho-silent-on-code-genai-guidance-polytechnics-2026.md']
@@ -24,11 +24,15 @@ ai_assist:
     role: drafting
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Ho and colleagues (2026) analyzed the public [[generative-ai]] guidance of all 13 Polytechnics Canada members and the 15 U15 research [[higher-ed|universities]], and found a consistent pattern: institutions delegate course-level rules to instructors, converge on [[ai-use-disclosure|disclosure]] and [[academic-integrity|academic integrity]] [[educational-policy-ai|policy]], and say almost nothing that is specific to code. The two sectors differ in default posture — polytechnics more often prohibit use unless the instructor permits it (8 of 13 against 4 of 14) — and in framing, with polytechnics substantively linking GenAI to workforce preparation (7 of 13 against 0 of 14) while universities more often address [[assessment|assessment]] redesign (substantive in 8 against 4). Twelve of 27 institutions mention code, but nearly always as one output type among many; almost none names an AI coding assistant, sets conventions for attributing generated code, or offers programming-specific assessment guidance. The contribution is a coded dataset and a short, adoptable template for [[cs-education|computing programs]] rather than a claim about what classrooms actually do.
+> **Synthesis:** Ho and colleagues (2026) analyzed the public [[generative-ai]] guidance of all 13 Polytechnics Canada members and the 15 U15 research [[higher-ed|universities]], and found a consistent pattern: institutions delegate course-level rules to instructors, converge on [[ai-use-disclosure|disclosure]] and [[academic-integrity|academic integrity]] [[educational-policy-ai|policy]], and say almost nothing that is specific to code. The two sectors differ in default posture — polytechnics more often prohibit use unless the instructor permits it — and in framing, with polytechnics substantively linking GenAI to workforce preparation while universities more often address [[assessment|assessment]] redesign. A minority of institutions mention code, but nearly always as one output type among many; almost none names an AI coding assistant, sets conventions for attributing generated code, or offers programming-specific assessment guidance. The contribution is a coded dataset and a short, adoptable template for [[cs-education|computing programs]] rather than a claim about what classrooms actually do.
 
 ## Key Findings
 

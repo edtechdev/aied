@@ -2,7 +2,7 @@
 title: "Translating AI and peer feedback in sustainability-oriented STEM teacher education: pre-service mathematics teachers' uptake, revision, and modeling task-design quality"
 doi: "10.3389/fpsyg.2026.1922989"
 created: "2026-10-08T09:15:00-04:00"
-updated: "2026-10-08T09:15:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-ai-competency, human-ai-collaboration, learning-design]
 pedagogy: [scaffolding, professional-training]
@@ -23,17 +23,21 @@ ai_assist:
     role: drafting
     date: "2026-10-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Oh (2026) reports an exploratory [[mixed-methods-research|mixed-methods research]] study of how 22 South Korean pre-service [[teacher-education|teachers]] translate [[generative-ai|AI]]-generated and [[peer-assessment|peer]] feedback into revisions of sustainability-oriented mathematical modeling tasks on school cafeteria food waste, a problem aligned with Sustainable Development Goal 12 and with [[sustainability|sustainability]]. In a required [[math-education|math education]] course, participants completed an initial task, two feedback rounds in different orders — AI then peer, or peer then AI — and a final revision. Feedback translation is the analytic lens: the pathway through which a comment is judged, accepted, adapted, rejected, or left unresolved and then linked to an observable revision, drawing on [[feedback|feedback]], [[feedback-literacy|feedback literacy]], and [[evaluative-judgment|evaluative judgment]] rather than treating feedback as transmission. Participants rarely copied feedback passively: 20 of 22 selectively accepted it in at least one round, and 17 made a structural or reconceptual revision. Yet only five showed a positive composite gain in rated task-design quality, so visible revision activity diverged from artifact improvement. [[ai-feedback-quality|AI feedback]] was valued for specificity, new perspectives, and speed and prompted more validation-focused revisions; peer feedback was valued for mutual communication, classroom realism, and student perspective.
 
 ## Key Findings
 
-1. Participants rarely copied feedback passively: 20 of the 22 pre-service teachers selectively accepted feedback in at least one round, and 32 of 44 feedback episodes were coded selective acceptance rather than acceptance as written.
+1. Participants rarely copied feedback passively: most of the 22 pre-service teachers selectively accepted feedback in at least one round, and most feedback episodes were coded selective acceptance rather than acceptance as written.
 2. Revision activity was widespread but uneven: 17 of 22 teachers made at least one structural or reconceptual revision, yet only five showed a positive composite gain in double-coded task-design quality.
-3. Task-design quality drifted slightly downward overall: the mean Domain 1 composite fell from 7.12 to 6.88 in the AI-to-peer condition and from 6.79 to 6.50 in the peer-to-AI condition.
-4. AI feedback prompted somewhat deeper revision, scoring 1.68 against 1.45 on the study's revision-depth coding, and more validation-focused revision, in 11 of 22 episodes against 8, though final validation ratings did not uniformly rise.
-5. Teachers valued AI feedback for specificity (9 mentions), new perspectives (7), and speed (6), and peer feedback for mutual communication (8), classroom realism and context (7), and student perspective (7).
+3. Task-design quality drifted slightly downward overall: the mean composite fell in both sequence conditions.
+4. AI feedback prompted somewhat deeper revision on the study's revision-depth coding, and more validation-focused revision, though final validation ratings did not uniformly rise.
+5. Teachers valued AI feedback for specificity, new perspectives, and speed, and peer feedback for mutual communication, classroom realism and context, and student perspective.
 6. Explicit rejection was rare, appearing only twice and both times in the peer-to-AI condition, once because a peer suggestion was judged impractical within a one-week data period.
 7. Sequence conditions produced similar composite-quality changes but different engagement trajectories: strong-consistent critical engagement was more common in AI-to-peer, improving trajectories more common in peer-to-AI.
 

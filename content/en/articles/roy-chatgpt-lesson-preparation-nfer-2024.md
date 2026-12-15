@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT in Lesson Preparation: A Teacher Choices Trial"
 created: "2026-11-11T07:36:12-05:00"
-updated: "2026-11-14T11:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -24,10 +24,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** A cluster-randomized Teacher Choices trial tested whether using [[generative-ai|ChatGPT]] to prepare Year 7 and Year 8 science lessons reduced [[teacher-role|teachers']] planning time in English secondary schools. Thirty-four schools (129 teachers) were assigned to ChatGPT and 34 schools (130 teachers) to a no-GenAI comparison for ten weeks in the summer term of 2024. In weeks six to ten the ChatGPT group spent roughly two-thirds of the comparison group's preparation time, a saving of about half an hour a week, with no detectable difference in the quality of lesson resources. Teachers used the tool for only one or two activities per lesson. The trial therefore supports a workload benefit from modest use, not a claim about [[learning-gains|pupil learning]].
+> **Synthesis:** Roy et al. (2024) report that a cluster-randomized Teacher Choices trial tested whether using [[generative-ai|ChatGPT]] to prepare Year 7 and Year 8 science lessons reduced [[teacher-role|teachers']] planning time in English secondary schools. Thirty-four schools (129 teachers) were assigned to ChatGPT and 34 schools (130 teachers) to a no-GenAI comparison for ten weeks in the summer term of 2024. In weeks six to ten the ChatGPT group spent roughly two-thirds of the comparison group's preparation time, a saving of about half an hour a week, with no detectable difference in the quality of lesson resources. Teachers used the tool for only one or two activities per lesson. The trial therefore supports a workload benefit from modest use, not a claim about [[learning-gains|pupil learning]].
 
 ## Key Findings
 

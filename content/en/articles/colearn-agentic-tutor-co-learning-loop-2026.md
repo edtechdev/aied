@@ -1,7 +1,7 @@
 ---
 title: "CoLearn: An Agentic Tutor that Learns its Learner in a Human-AI Co-Learning Loop"
 created: "2026-09-22T09:22:13-04:00"
-updated: "2026-09-22T09:22:13-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-17"
 sources: ['raw/papers/colearn-agentic-tutor-co-learning-loop-2026.md']
@@ -21,19 +21,24 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** CoLearn argues that a wrong answer is diagnostic content rather than a single bit, and builds an [[intelligent-tutoring|agentic tutor]] around that premise. A persistent learner-state memory stores per-topic mastery and mined [[misconceptions|misconceptions]], updated by a soft-evidence variant of [[knowledge-tracing|Bayesian Knowledge Tracing]] in which an [[llm|LLM]] grader acts as a continuous observation function. That memory drives [[automated-question-generation|question generation]] toward the learner's weakest topic, and the loop is exposed through a dashboard and a built-in blind A/B test so the [[personalized-learning|personalization]] can be inspected rather than trusted. In blind comparison, adaptive questions were preferred over random-topic ones 68% of the time in [[biology-education|Biology]] and 69% in [[chemistry-education|Chemistry]], and the agent's mastery estimates converged toward hidden ground truth.
+> **Synthesis:** He et al. (2026) report that CoLearn argues that a wrong answer is diagnostic content rather than a single bit, and builds an [[intelligent-tutoring|agentic tutor]] around that premise. A persistent learner-state memory stores per-topic mastery and mined [[misconceptions|misconceptions]], updated by a soft-evidence variant of [[knowledge-tracing|Bayesian Knowledge Tracing]] in which an [[llm|LLM]] grader acts as a continuous observation function. That memory drives [[automated-question-generation|question generation]] toward the learner's weakest topic, and the loop is exposed through a dashboard and a built-in blind A/B test so the [[personalized-learning|personalization]] can be inspected rather than trusted. In blind comparison, adaptive questions were preferred over random-topic ones 68% of the time in [[biology-education|Biology]] and 69% in [[chemistry-education|Chemistry]], and the agent's mastery estimates converged toward hidden ground truth.
 
 ## Key Findings
-1. **Personalized questions won the blind comparison.** Across 18 raters completing 12 comparisons each, adaptive items were preferred 0.68 of the time in Biology and 0.69 in Chemistry, a reliable preference above the 0.5 chance rate.
-2. **Targeting collapses without a mastery memory.** Adaptive sessions served items on a genuinely weak skill 0.72 of the time, against 0.55 (random-topic) and 0.57 (frozen) for the controls.
-3. **Belief error shrank under the adaptive condition.** Final mastery mean absolute error was 0.12 under Adaptive versus 0.16 (Random-topic) and 0.20 (Frozen), and mean update magnitude decayed from 0.14 to 0.10 as estimates locked on.
-4. **Grading evidence tracked ability tiers but not individuals.** Mean evidence rose cleanly across tiers (0.25 weak / 0.67 mixed / 0.77 strong), but how closely it tracked true mastery within each tier was weak for low-ability learners and only moderate for the mixed and strong ones.
+1. **Personalized questions won the blind comparison.** Across 18 raters completing 12 comparisons each, adaptive items were preferred about two-thirds of the time in Biology and Chemistry, a reliable preference above chance.
+2. **Targeting collapses without a mastery memory.** Adaptive sessions served items on a genuinely weak skill most of the time, against roughly half for the random-topic and frozen controls.
+3. **Belief error shrank under the adaptive condition.** Final mastery mean absolute error was lowest under Adaptive versus the two controls, and mean update magnitude decayed as estimates locked on.
+4. **Grading evidence tracked ability tiers but not individuals.** Mean evidence rose cleanly across tiers (weak, mixed, strong), but how closely it tracked true mastery within each tier was weak for low-ability learners and only moderate for the mixed and strong ones.
 5. **Misconception mining is imperfect.** Mined misconception labels matched personas' assigned misconceptions only about half the time across 132 rounds, so the diagnostic layer recovers roughly half the labeled misconceptions it targets.
 6. **A short-answer round costs about 32 seconds and \$0.015.** Multiple-choice rounds are graded deterministically with no LLM call and run about four times faster at 7.6 seconds and roughly \$0.005 per round on the live single-node deployment.
-7. **Learners rated it usable.** 16 raters scored 13 Likert items at a mean of 4.0 out of 5, no dimension below ≈3.7, and 12 of 16 (75%) would reuse it; responsiveness rated lowest.
+7. **Learners rated it usable.** Raters scored a battery of Likert items near the top of the scale, with no dimension far below it, and most said they would reuse it; responsiveness rated lowest.
+
 
 ## A memory that is written, not just read
 The control condition is what makes this design legible. CoLearn runs three session modes: Adaptive uses the full system, Random-topic draws items from randomly chosen in-scope topics while still updating memory, and Frozen serves fixed items in order while reading memory without writing it. Random-topic holds adaptivity constant and varies only targeting; Frozen varies only whether the memory accumulates. That is a cleaner decomposition than the usual adaptive-versus-not comparison, and the results follow it: the adaptive condition won on weak-skill targeting (0.72 vs 0.55 and 0.57) and on final [[mastery-learning|mastery]] error (0.12 vs 0.16 and 0.20), while the two controls stayed flat. The memory itself is stored in per-(learner, subject) records rather than per-session logs, which is what lets evidence accumulate across sessions and keeps learner data local to the deployment ([[privacy|privacy]]).

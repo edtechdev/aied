@@ -1,7 +1,7 @@
 ---
 title: "EduWild: How Teacher-Configured Chatbots Fail in Real-World Use and How to Fix Them"
 created: "2026-10-19T09:20:00-04:00"
-updated: "2026-10-19T09:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/eduwild-teacher-configured-chatbots-failures-2026.md']
 confidence: high
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-10-19"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Liu, Xiao, Li, and Stamper (2026) ask a question that most chatbot evaluations skip: what happens when a [[teacher-role|teacher]] writes the instructions and real learners show up? Their dataset, EduWild, pairs 1,726 conversations from 217 teacher-configured [[conversational-ai|chatbots]] on Playlab with the system prompts and settings behind each bot, including 900 conversations from the intended end users of 35 deployed bots. Coding against a 29-code taxonomy shows that the dominant problem is not wrong facts but lost teacher intent: bots skip required workflow steps in 53.8% of end-user conversations, never establish their role in 33.4%, and overload learners with information or questions in 37.1%. The authors respond with a prompt-level harness that leaves the teacher's prompt intact while adding six failure-specific controls, an opening self-introduction, and cached memory of what the teacher expects learners to do. In a study with 200 college students across ten bots, mean target failure codes per conversation fell from 1.406 to 0.489, a 65.2% relative reduction, though the fix shifted rather than eliminated some [[pedagogy|pedagogical]] trade-offs.
+> **Synthesis:** Liu, Xiao, Li, and Stamper (2026) ask a question that most chatbot evaluations skip: what happens when a [[teacher-role|teacher]] writes the instructions and real learners show up? Their dataset, EduWild, pairs thousands of conversations from hundreds of teacher-configured [[conversational-ai|chatbots]] on Playlab with the system prompts and settings behind each bot, including exchanges from the intended end users of deployed bots. Coding against a 29-code taxonomy shows that the dominant problem is not wrong facts but lost teacher intent: bots skip required workflow steps, fail to establish their role, or overload learners with information or questions in substantial shares of end-user conversations. The authors respond with a prompt-level harness that leaves the teacher's prompt intact while adding six failure-specific controls, an opening self-introduction, and cached memory of what the teacher expects learners to do. In a study with college students across ten bots, mean target failure codes per conversation fell substantially, though the fix shifted rather than eliminated some [[pedagogy|pedagogical]] trade-offs.
 
 ## Key Findings
 

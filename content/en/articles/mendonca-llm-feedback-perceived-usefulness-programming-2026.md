@@ -2,7 +2,7 @@
 title: "Perceived usefulness and intention to use large language model-generated feedback across three educational levels: a user-centred study in programming"
 doi: "10.3389/feduc.2026.1934069"
 created: "2026-09-23T12:30:00-04:00"
-updated: "2026-10-28T01:06:31-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [motivation, student-experience]
@@ -22,11 +22,15 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 
 ---
 
-> **Synthesis:** Mendonça, Quintal, Figueiredo, and Mendonça (2026) report a user-centered evaluation of [[generative-ai|generative AI]] [[feedback|feedback]] on programming assignments, asking whether students find [[ai-feedback-quality|automated feedback]] useful and worth using. Using one instrument across secondary, short-cycle higher technical (CTeSP), and undergraduate programming, 144 students rated 893 response-level feedback instances on five dimensions, and 140 rated 237 consolidated reports on six. Ratings were favorable throughout: student-level means of 4.24 to 4.43 for individual answers and 4.11 to 4.38 for reports. Clarity and perceived accuracy drew the highest ratings, while actionability and usefulness drew the lowest, and cognitive load was rated lowest at the report level. Only perceived accuracy differed across contexts, rated lower in CTeSP. [[technology-acceptance-model|Perceived usefulness]] was most strongly associated with actionability and perceived accuracy (R-squared = 0.76), and intention to use with [[motivation|motivation]] and [[personalized-learning|personalization]] (R-squared = 0.53). The authors read these associations as support for human-centered design that preserves student judgment and instructor oversight.
+> **Synthesis:** Mendonça, Quintal, Figueiredo, and Mendonça (2026) report a user-centered evaluation of [[generative-ai|generative AI]] [[feedback|feedback]] on programming assignments, asking whether students find [[ai-feedback-quality|automated feedback]] useful and worth using. Using one instrument across secondary, short-cycle higher technical (CTeSP), and undergraduate programming, students rated individual feedback answers on five dimensions and consolidated reports on six. Ratings were favorable throughout at both levels. Clarity and perceived accuracy drew the highest ratings, while actionability and usefulness drew the lowest, and cognitive load was rated lowest at the report level. Only perceived accuracy differed across contexts, rated lower in CTeSP. [[technology-acceptance-model|Perceived usefulness]] was most strongly associated with actionability and perceived accuracy, and intention to use with [[motivation|motivation]] and [[personalized-learning|personalization]]. The authors read these associations as support for human-centered design that preserves student judgment and instructor oversight.
 
 ## Key Findings
 

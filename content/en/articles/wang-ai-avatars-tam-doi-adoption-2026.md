@@ -1,7 +1,7 @@
 ---
 title: "Understanding users' intention to adopt AI avatars in online learning: an integrated model of TAM and DOI"
 created: "2026-11-10T18:42:04-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/wang-ai-avatars-tam-doi-adoption-2026.md']
 source_url: "https://doi.org/10.1057/s41599-026-08991-2"
@@ -27,10 +27,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Learners accept an [[ai-avatars-and-synthetic-instructors|AI avatar]] when they can see what it does and believe it is on their side. In a survey of 653 people with digital learning experience, transparency — a clear account of the avatar's scope, data use and reasoning — was the strongest design feature in the model, and it worked by building [[trust|trust]] rather than by making the tool seem easier. [[personalized-learning|Personalization]] and [[ai-feedback-quality|feedback quality]] mattered too, but mostly by making the avatar seem useful and usable; interactivity mattered least. The lesson for anyone commissioning an avatar is unglamorous: explain the system consistently, show learners what changed after an interaction, and measure trust in the pilot, because trust is the least explained part of the model.
+> **Synthesis:** Wang et al. (2026) report that Learners accept an [[ai-avatars-and-synthetic-instructors|AI avatar]] when they can see what it does and believe it is on their side. In a survey of 653 people with digital learning experience, transparency — a clear account of the avatar's scope, data use and reasoning — was the strongest design feature in the model, and it worked by building [[trust|trust]] rather than by making the tool seem easier. [[personalized-learning|Personalization]] and [[ai-feedback-quality|feedback quality]] mattered too, but mostly by making the avatar seem useful and usable; interactivity mattered least. The lesson for anyone commissioning an avatar is unglamorous: explain the system consistently, show learners what changed after an interaction, and measure trust in the pilot, because trust is the least explained part of the model.
 
 ## Key Findings
 

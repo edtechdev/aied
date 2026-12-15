@@ -1,7 +1,7 @@
 ---
 title: Explainable Knowledge Tracing via Probabilistic Embeddings and Pattern-based Reasoning
 created: "2026-05-13T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [intelligent-tutoring, knowledge-tracing, learning-analytics]
 methods: [benchmark]
@@ -10,9 +10,14 @@ audience: [learners]
 sources: ['raw/papers/2605.09369.md']
 confidence: medium
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Explainable Knowledge Tracing via Probabilistic Embeddings and Pattern-based Reasoning** — Introduces **PLKT** (Probabilistic Logical Knowledge Tracing), an interpretable framework that reframes [[knowledge-tracing|knowledge tracing]] from sequential latent-state prediction into *goal-conditioned evidence reasoning* over a student's historical learning behaviors. PLKT replaces deterministic vector embeddings with **Beta-distributed probabilistic embeddings** that explicitly represent uncertainty in each knowledge state, extracts **multi-level behavioral patterns** (point-level and union-level) as interpretable evidence units, and aggregates them through explicit probabilistic logical conjunction. Across five public datasets PLKT achieves state-of-the-art prediction performance while producing auditable reasoning paths that link each prediction to specific past student actions.
+> **Synthesis:** Wu et al. (2026) report that **Explainable Knowledge Tracing via Probabilistic Embeddings and Pattern-based Reasoning** — Introduces **PLKT** (Probabilistic Logical Knowledge Tracing), an interpretable framework that reframes [[knowledge-tracing|knowledge tracing]] from sequential latent-state prediction into *goal-conditioned evidence reasoning* over a student's historical learning behaviors. PLKT replaces deterministic vector embeddings with **Beta-distributed probabilistic embeddings** that explicitly represent uncertainty in each knowledge state, extracts **multi-level behavioral patterns** (point-level and union-level) as interpretable evidence units, and aggregates them through explicit probabilistic logical conjunction. Across five public datasets PLKT achieves state-of-the-art prediction performance while producing auditable reasoning paths that link each prediction to specific past student actions.
 
 **Wu, Xu, & Zhang** (East China Normal University) — arXiv:2605.09369, May 2026. arXiv preprint (cs.AI).
 

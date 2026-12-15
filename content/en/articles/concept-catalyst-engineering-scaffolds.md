@@ -1,7 +1,7 @@
 ---
 title: Creating Learning Scaffolds for Engineering Design Using Concept Catalyst
 created: "2026-05-21T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [learning-design, teacher-role]
 pedagogy: [scaffolding]
@@ -13,9 +13,14 @@ audience: [instructors]
 level: [k 12]
 sources: ['raw/papers/2605.20511.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Concept Catalyst is a web-based [[llm|LLM]] tool that helps [[k-12]] teachers rapidly build [[scaffolding|scaffolding]] questions for Engineering Design Challenges without the open-endedness of a chat interface. It walks teachers through three non-linear stages — **Summarize** (decompose a design challenge into a paragraph), **Conceptualize** (highlight, drag, and connect key concepts in a visual graph), and **Synthesize** (attach concepts to question groups and generate five editable scaffold questions each). The tool is entirely teacher-facing: it keeps every decision with the teacher, using the LLM only to generate suggestions that teachers can accept, reject, or modify, thereby reducing preparation time and [[cognitive-offloading|cognitive load]] while preserving [[teacher-role|teacher agency]] and supporting [[reflection|reflective practice]] around the Engineering [[design-thinking|Design Process]].
+> **Synthesis:** Singh et al. (2026) report that Concept Catalyst is a web-based [[llm|LLM]] tool that helps [[k-12]] teachers rapidly build [[scaffolding|scaffolding]] questions for Engineering Design Challenges without the open-endedness of a chat interface. It walks teachers through three non-linear stages — **Summarize** (decompose a design challenge into a paragraph), **Conceptualize** (highlight, drag, and connect key concepts in a visual graph), and **Synthesize** (attach concepts to question groups and generate five editable scaffold questions each). The tool is entirely teacher-facing: it keeps every decision with the teacher, using the LLM only to generate suggestions that teachers can accept, reject, or modify, thereby reducing preparation time and [[cognitive-offloading|cognitive load]] while preserving [[teacher-role|teacher agency]] and supporting [[reflection|reflective practice]] around the Engineering [[design-thinking|Design Process]].
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Responding to AI-generated emotional alerts: teachers' intervention and students' engagement in the mathematics classroom"
 created: "2026-09-27T07:35:39-04:00"
-updated: "2026-09-27T07:35:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ai-emotional-alerts-teachers-mathematics-classroom-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This qualitative case study asks what happens when a vision-based system tells a teacher that a student is struggling emotionally. Swidan followed one teacher and eight high-achieving high school students as they worked on a [[problem-solving|geometry problem]] in GeoGebra while Dash4Emotion, an AI-generated emotional alert system, displayed red-framed rectangles over students it flagged as experiencing negative emotions. Video, system logs, and stimulus recall interviews yielded twenty identified episodes; five are presented. What shifted [[student-engagement|engagement]] was the [[teacher-role|teacher's response]] to an alert, not the alert itself: reframing the task reopened Mira's work, brief affirmation stabilized Dema's persistence, three simultaneous alerts prompted a whole-class reframing, repeated alerts for Rusol pushed the teacher from explanation toward inquiry, and in one period the teacher deliberately did nothing. The paper's contribution is conceptual: affective AI is treated as a mediating resource inside instructional decision-making rather than as an autonomous instructional agent. The practical lesson: an emotional alert is not an instruction but a cue to be interpreted alongside what the teacher can see and what the mathematics demands.
+> **Synthesis:** Swidan (2026) asks what happens when a vision-based system tells a teacher that a student is struggling emotionally. Swidan followed one teacher and eight high-achieving high school students as they worked on a [[problem-solving|geometry problem]] in GeoGebra while Dash4Emotion, an AI-generated emotional alert system, displayed red-framed rectangles over students it flagged as experiencing negative emotions. Video, system logs, and stimulus recall interviews yielded twenty identified episodes; five are presented. What shifted [[student-engagement|engagement]] was the [[teacher-role|teacher's response]] to an alert, not the alert itself: reframing the task reopened Mira's work, brief affirmation stabilized Dema's persistence, three simultaneous alerts prompted a whole-class reframing, repeated alerts for Rusol pushed the teacher from explanation toward inquiry, and in one period the teacher deliberately did nothing. The paper's contribution is conceptual: affective AI is treated as a mediating resource inside instructional decision-making rather than as an autonomous instructional agent. The practical lesson: an emotional alert is not an instruction but a cue to be interpreted alongside what the teacher can see and what the mathematics demands.
 
 ## Key Findings
 

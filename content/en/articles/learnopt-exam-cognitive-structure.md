@@ -1,7 +1,7 @@
 ---
 title: "LearnOpt: Recovering the Latent Cognitive Structure of Standardized Examinations via Knowledge Graphs and Constrained Optimization"
 created: "2026-06-16T04:33:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [learning-analytics, llm, personalized-learning, rag]
 assessment: [assessment]
@@ -11,9 +11,14 @@ level: [k 12]
 sources: ['raw/papers/2606.15349.md']
 confidence: high
 discipline: [stem education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Standardized examinations are typically treated as uniform syllabus coverage problems. LearnOpt recovers stable latent cognitive structures diverging systematically from official syllabi, using [[llm|LLM]]-tagged questions and constrained optimization. Applied to 9 years of NEET questions (n=1,496) and JEE Advanced questions. Finds NEET latent skill distribution is stable within syllabus regimes but shifts significantly after syllabus rationalization. JEE Advanced is dominated by multi-concept integration (80.9%). Formulates study planning as a knapsack-variant optimization with [[knowledge-tracing|Bayesian Knowledge Tracing]].
+> **Synthesis:** Bose and Thomas (2026) report that Standardized examinations are typically treated as uniform syllabus coverage problems. LearnOpt recovers stable latent cognitive structures diverging systematically from official syllabi, using [[llm|LLM]]-tagged questions and constrained optimization. Applied to 9 years of NEET questions (n=1,496) and JEE Advanced questions. Finds NEET latent skill distribution is stable within syllabus regimes but shifts significantly after syllabus rationalization. JEE Advanced is dominated by multi-concept integration (80.9%). Formulates study planning as a knapsack-variant optimization with [[knowledge-tracing|Bayesian Knowledge Tracing]].
 
 ## Key Findings
 

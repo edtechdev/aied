@@ -1,7 +1,7 @@
 ---
 title: "Knowledge without Wisdom: Measuring Misalignment between LLMs and Intended Impact"
 created: "2026-05-07T04:33:04-04:00"
-updated: "2026-09-20T08:50:26-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development, teacher-role]
 technology: [llm, llm-training-and-fine-tuning]
@@ -14,9 +14,14 @@ level: [primary education, k 12]
 page_kind: [evaluation]
 assessment: [educational-measurement]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The gap between what LLMs are *capable* of and what actually *benefits learners* — [[benchmark|benchmark]] performance, downstream task quality, and intended educational impact are three distinct and often-misaligned levels.
+> **Synthesis:** Hardy (2026) reports that the gap between what LLMs are *capable* of and what actually *benefits learners* — [[benchmark|benchmark]] performance, downstream task quality, and intended educational impact are three distinct and often-misaligned levels.
 
 ## The Three-Layer Alignment Problem
 

@@ -2,7 +2,7 @@
 title: "Developing an AI-Assisted Seminar-Based Learning Platform With Embedded Librarian Support: Enhancing Information Literacy of Engineering Research Teams"
 doi: "10.1002/cae.70268"
 created: "2026-09-20T11:39:21-04:00"
-updated: "2026-09-20T11:39:21-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [collaborative-learning, sociocultural-learning, scaffolding]
@@ -17,9 +17,14 @@ audience: [instructors, instructional designers, researchers, librarians, learne
 sources: ['raw/papers/ai-assisted-seminar-learning-information-literacy-2026.md']
 confidence: medium
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Engineering teams need information literacy spanning patents, technical standards, and industry reports that generic AI recommenders rarely cover or judge. Huang built a platform fusing three components: a collaborative-filtering and NLP [[recommender-systems-and-learning-paths|recommendation engine]], an [[librarians|embedded librarian]] module for human consultation, and a seminar layer for peer discussion. A quasi-experimental pre-/post-test with 60 engineering students from three programs compared the integrated platform (n = 30) with conventional library instruction (n = 30) over an eight-week intervention. The experimental group gained 0.78 points overall on an ACRL-based instrument versus 0.25 for controls, with large within-group gains on every subscale, and search skills improved most (+0.87). Logs and interviews show where the human layer carried the load: 312 librarian consultations, source-evaluation questions dominating at 38.5%, and librarian assistance rated highest for satisfaction (4.3/5.0). The design treats AI as a retrieval engine and humans as evaluators; its single-site, non-randomized structure keeps the findings preliminary.
+> **Synthesis:** Huang (2026) reports that engineering teams need information literacy spanning patents, technical standards, and industry reports that generic AI recommenders rarely cover or judge. Huang built a platform fusing three components: a collaborative-filtering and NLP [[recommender-systems-and-learning-paths|recommendation engine]], an [[librarians|embedded librarian]] module for human consultation, and a seminar layer for peer discussion. A quasi-experimental pre-/post-test with 60 engineering students from three programs compared the integrated platform with conventional library instruction over an eight-week intervention. The experimental group gained 0.78 points overall on an ACRL-based instrument versus 0.25 for controls, with large within-group gains on every subscale, and search skills improved most (+0.87). Logs and interviews show where the human layer carried the load: 312 librarian consultations, source-evaluation questions dominating at 38.5%, and librarian assistance rated highest for satisfaction. The design treats AI as a retrieval engine and humans as evaluators; its single-site, non-randomized structure keeps the findings preliminary.
 
 ## Key Findings
 

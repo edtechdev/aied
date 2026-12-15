@@ -1,7 +1,7 @@
 ---
 title: "Agreement between AI-standardized patient and human ratings in preoperative visit training for anesthesiology residents"
 created: "2026-12-04T09:13:27-05:00"
-updated: "2026-12-04T09:32:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1186/s12909-026-10991-4"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-12-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -34,10 +38,10 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **AI-expert agreement was weak.** Absolute-agreement intraclass correlations for AI versus expert total scores were 0.36 in PGY-1 residents and −0.46 in PGY-3 residents, both below the conventional 0.50 threshold.
-2. **Limits of agreement were wide.** For PGY-1, the AI–expert mean difference was 3.81 points with 95% limits of agreement from −14.32 to 21.95; for PGY-3, from −41.55 to 39.71.
-3. **Peers did not agree closely either.** Peer–expert intraclass correlations were 0.42 in PGY-1 and 0.46 in PGY-3, so human peer ratings were also only marginally consistent with experts.
-4. **Correlations varied by training stage.** Spearman correlations were moderate and positive for PGY-1 in some structured modules (verification and initial communication, rho = 0.48) but weak or negative for most PGY-3 comparisons (total score, rho = −0.34).
+1. **AI-expert agreement was weak.** Absolute-agreement intraclass correlations for AI versus expert total scores were low in both resident years, below the conventional threshold.
+2. **Limits of agreement were wide.** The AI–expert mean differences and their limits of agreement spanned wide ranges in both years.
+3. **Peers did not agree closely either.** Peer–expert intraclass correlations were only moderate in both years, so human peer ratings were also only marginally consistent with experts.
+4. **Correlations varied by training stage.** Spearman correlations were moderate and positive for first-year residents in some structured modules but weak or negative for most third-year comparisons.
 5. **The system was feasible and acceptable.** [[llm-training-and-fine-tuning|Post-training]] [[self-report-measures|questionnaires]] described the AI patient as usable for [[formative-assessment|formative practice]], while the scoring comparison gave no support for treating its total score as an expert-equivalent judgment.
 
 ## What the AI standardized patient actually scored

@@ -1,7 +1,7 @@
 ---
 title: "AI as a Partner in Learning about, Doing, and Engaging with Science: Vigilance as the Key to Productive Augmentation"
 created: "2026-06-16T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [learning-analytics, llm, personalized-learning]
@@ -12,9 +12,14 @@ level: [k 12, higher ed]
 sources: ['raw/papers/2606.16822.md']
 confidence: high
 discipline: [science education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Argues that epistemic vigilance — the human [[ai-ed-evaluation|evaluation of AI]] output calibrated to how far a fallible source can be trusted — is the binding constraint on productive augmentation. AI's fluent, confident prose reads as trustworthy whether or not it is, making evaluation harder. Vigilance sets how deeply a claim is processed and is thus the precondition for learning with AI. Design factors (prompts, feedback, [[scaffolding|scaffolding]]) matter only through whether they engage the learner's evaluation. Because vigilance is unevenly distributed, uniform AI integration risks widening [[learning-gains|achievement gaps]].
+> **Synthesis:** Kubsch (2026) argues that epistemic vigilance — the human [[ai-ed-evaluation|evaluation of AI]] output calibrated to how far a fallible source can be trusted — is the binding constraint on productive augmentation. AI's fluent, confident prose reads as trustworthy whether or not it is, making evaluation harder. Vigilance sets how deeply a claim is processed and is thus the precondition for learning with AI. Design factors (prompts, feedback, [[scaffolding|scaffolding]]) matter only through whether they engage the learner's evaluation. Because vigilance is unevenly distributed, uniform AI integration risks widening [[learning-gains|achievement gaps]].
 
 ## Key Findings
 

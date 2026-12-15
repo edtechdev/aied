@@ -1,7 +1,7 @@
 ---
 title: Multimodal Dialogue in STEM Education
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [metacognition, scaffolding, socratic-method]
 technology: [intelligent-tutoring, llm, multimodal]
@@ -11,9 +11,14 @@ sources: ['raw/papers/syal-multimodal-dialogue-stem-2026.md']
 confidence: medium
 audience: [instructional designers, researchers]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **The Multimodal Interference Effect** describes a systematic accuracy collapse when LLMs meet image-rich [[stem-education|STEM]] problems: accuracy falls from ~96% on text-only [[physics-education|physics]] questions to ~74% when the same physics is embedded in graphs, diagrams, force diagrams, or tables. The drop holds across GPT-5, Claude Sonnet-4.5, and Gemini-3 Pro Preview, so it reflects a capability boundary rather than one model's flaw. A structured three-step dialogue — elicit a visual description, correct only *observable* misreadings, then re-prompt — repairs 82% of all errors and 100% of visual processing errors, restoring accuracy to 95% with no retraining, no [[llm-training-and-fine-tuning|fine-tuning]], and no specialized hardware. Because the intervention targets perception rather than physics knowledge, it doubles as a diagnostic: it shows *when* a [[multimodal|multimodal]] tutor is likely to be wrong. The stakes are an [[equity-in-ai-education|equity]] question — students relying on free or public [[intelligent-tutoring|AI tutors]] for diagram-heavy work receive systematically less reliable help — and the remedy, a visual grounding checkpoint, is interaction design rather than model scale.
+> **Synthesis:** Syal et al. (2026) report that **The Multimodal Interference Effect** describes a systematic accuracy collapse when LLMs meet image-rich [[stem-education|STEM]] problems: accuracy falls from near-perfect on text-only [[physics-education|physics]] questions to substantially lower when the same physics is embedded in graphs, diagrams, force diagrams, or tables. The drop holds across GPT-5, Claude Sonnet-4.5, and Gemini-3 Pro Preview, so it reflects a capability boundary rather than one model's flaw. A structured three-step dialogue — elicit a visual description, correct only *observable* misreadings, then re-prompt — repairs most errors and all visual processing errors, restoring accuracy to near its text-only level with no retraining, no [[llm-training-and-fine-tuning|fine-tuning]], and no specialized hardware. Because the intervention targets perception rather than physics knowledge, it doubles as a diagnostic: it shows *when* a [[multimodal|multimodal]] tutor is likely to be wrong. The stakes are an [[equity-in-ai-education|equity]] question — students relying on free or public [[intelligent-tutoring|AI tutors]] for diagram-heavy work receive systematically less reliable help — and the remedy, a visual grounding checkpoint, is interaction design rather than model scale.
 
 **Syal, Prince, Gultepe, Brown & Sridhar (2026)** · arXiv: 2605.04131
 

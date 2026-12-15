@@ -2,7 +2,7 @@
 title: A preliminary investigation of intentions to engage in academic misconduct using generative artificial intelligence tools
 doi: "10.1080/13562517.2026.2663440"
 created: "2026-10-10T14:10:00-04:00"
-updated: "2026-10-10T14:10:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 ethics: [ethics]
 pedagogy: [motivation]
@@ -19,9 +19,13 @@ ai_assist:
     role: drafting
     date: "2026-10-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study is the first to examine student intentions to engage in [[academic-integrity|academic misconduct]] using [[generative-ai|generative AI]] tools (GAITs) through the lens of the [[theory-of-planned-behavior|Theory of Planned Behavior]]]. Maha Baig and Josephine Paparo (Macquarie University) surveyed 186 undergraduate students, measuring attitudes toward academic misconduct and toward AI, subjective norms, perceived behavioral control, and beliefs about the likelihood of [[ai-detection|detection]]. A bootstrapped hierarchical regression found that positive attitudes toward academic misconduct and subjective norms about it predicted greater intention to use GAITs for misconduct, and that higher perceived likelihood of detection was associated with lower intention. Notably, positive attitudes toward AI also predicted intention, while negative attitudes toward AI did not — students apparently acknowledge AI's drawbacks yet do not prioritize them over perceived benefits.
+> **Synthesis:** Baig et al. (2026) are the first to examine student intentions to engage in [[academic-integrity|academic misconduct]] using [[generative-ai|generative AI]] tools (GAITs) through the lens of the [[theory-of-planned-behavior|Theory of Planned Behavior]]]. Maha Baig and Josephine Paparo (Macquarie University) surveyed 186 undergraduate students, measuring attitudes toward academic misconduct and toward AI, subjective norms, perceived behavioral control, and beliefs about the likelihood of [[ai-detection|detection]]. A bootstrapped hierarchical regression found that positive attitudes toward academic misconduct and subjective norms about it predicted greater intention to use GAITs for misconduct, and that higher perceived likelihood of detection was associated with lower intention. Notably, positive attitudes toward AI also predicted intention, while negative attitudes toward AI did not — students apparently acknowledge AI's drawbacks yet do not prioritize them over perceived benefits.
 
 The findings have a practical edge that pushes against common institutional reflexes. Because awareness of AI's drawbacks was unrelated to misconduct intention, the authors argue that [[educational-policy-ai|policies]] and interventions emphasizing AI's negative consequences for students' graduate capability attainment may be misguided. Instead, they suggest fostering a [[mindset]] in which GAITs are viewed as supplemental rather than replacements for students' own knowledge and skills. The detection finding is double-edged: perceived likelihood of detection is a genuine deterrent, but the authors note that research casts significant doubt on the accuracy and reliability of even state-of-the-art [[ai-detection|AI detection]] tools, and that awareness of those limitations can itself erode students' perceived risk — potentially creating a contagion effect in which non-engaging students who feel disadvantaged begin to cheat too.
 

@@ -1,7 +1,7 @@
 ---
 title: "Learning Engagement Assistant (LEA): Cross-Course Scalability and Classroom Evaluation of an Agentic AI Tutoring System"
 created: "2026-07-16T04:33:04-04:00"
-updated: "2026-09-20T03:45:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, intelligent-tutoring, knowledge-tracing, llm, personalized-learning, rag]
 assessment: [formative-assessment]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2607.13370.md']
 confidence: high
 page_kind: [evaluation]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** LEA (Learning [[student-engagement|Engagement]] Assistant) is an **[[agentic-ai|agentic AI]] [[intelligent-tutoring|tutoring system]]** that couples course-specific [[rag|retrieval-augmented]] generation (RAG) with structured [[knowledge-tracing|knowledge tracing]] / Knowledge Component (KC) models across integrated Chat, Tutor, and Quiz modes. This paper reports the first real-student classroom deployment of LEA (n = 8, STEM course CMP511) and the first empirical test of its cross-course scalability, extending a prior [[simulation|simulation]]-only validation that used synthetic learner agents.
+> **Synthesis:** Javad Zarrin (2026) reports that LEA (Learning [[student-engagement|Engagement]] Assistant) is an **[[agentic-ai|agentic AI]] [[intelligent-tutoring|tutoring system]]** that couples course-specific [[rag|retrieval-augmented]] generation (RAG) with structured [[knowledge-tracing|knowledge tracing]] / Knowledge Component (KC) models across integrated Chat, Tutor, and Quiz modes. This paper reports the first real-student classroom deployment of LEA (n = 8, STEM course CMP511) and the first empirical test of its cross-course scalability, extending a prior [[simulation|simulation]]-only validation that used synthetic learner agents.
 
 The study exposes a key gap between simulated evaluation and [[student-experience|real classroom deployment]]: synthetic learners predicted engagement patterns that diverged from observed behavior, arguing that simulation alone cannot anticipate all aspects of live use. A RAGAS-based scalability evaluation across 660 questions found Answer Relevancy (0.88-0.94) and Context Precision (0.88-0.90) stable across courses, while Faithfulness declined with [[curriculum-design|curriculum]] distance from LEA's original course (0.69 to 0.50) — a preliminary signal that downstream components, not the orchestration layer, constrain course-agnostic tutoring.
 

@@ -1,7 +1,7 @@
 ---
 title: "From MOOC to MAIC: Reshaping Online Teaching and Learning through LLM-driven Agents"
 created: "2026-08-04T04:33:04-04:00"
-updated: "2026-09-20T17:36:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, curriculum-design]
 pedagogy: [online-teaching-and-learning]
@@ -12,9 +12,14 @@ page_kind: [design case]
 sources: ['raw/papers/2409.03512.md']
 confidence: high
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** MAIC (Massive AI-empowered Course) proposes a new paradigm for [[online-teaching-and-learning|online education]] that replaces the MOOC's "one video for N students" broadcast with an LLM-driven multi-agent classroom of "N agents for 1 student." By building all agents on a unified [[llm|LLM]] foundation, MAIC balances scalability with adaptivity — and collapses course-production cost from roughly **\$25,000 and 60 hours** per MOOC to **under \$2 and 30 minutes**. Piloted at Tsinghua University across two courses with **100,000+ learning records from 500+ students**, it deploys specialized Teacher, Assistant, Classmate, and Analyzer agents and is released [[open-source|open source]] as **OpenMAIC**.
+> **Synthesis:** Yu et al. (2024) report that MAIC (Massive AI-empowered Course) proposes a new paradigm for [[online-teaching-and-learning|online education]] that replaces the MOOC's "one video for N students" broadcast with an LLM-driven multi-agent classroom of "N agents for 1 student." By building all agents on a unified [[llm|LLM]] foundation, MAIC balances scalability with adaptivity — and collapses course-production cost from tens of thousands of dollars and dozens of hours per MOOC to a couple of dollars and under half an hour. Piloted at Tsinghua University across two courses with over 100,000 learning records from 500 students, it deploys specialized Teacher, Assistant, Classmate, and Analyzer agents and is released [[open-source|open source]] as **OpenMAIC**.
 
 **ArXiv:** 2409.03512
 **Submitted:** September 2024

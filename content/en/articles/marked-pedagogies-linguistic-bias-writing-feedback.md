@@ -2,7 +2,7 @@
 title: "Marked pedagogies: Examining linguistic biases in personalized automated writing feedback"
 doi: "10.1145/3785022.3785113"
 created: "2026-08-21T08:00:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, personalized-learning]
 assessment: [ai-feedback-quality, automated-assessment, feedback]
@@ -14,9 +14,14 @@ level: [k 12]
 confidence: high
 page_kind: [evaluation]
 sources: [raw/papers/2603.12471.md]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **LLM-powered personalized [[feedback|feedback]] is not language-neutral: it reproduces stereotype-aligned biases that change how feedback is written depending on presumed student attributes — even when the essay is identical.** "Marked Pedagogies" names the systematic instructional orientations four widely used [[llm|LLMs]] (GPT-4o, GPT-3.5-turbo, Llama-3.3 70B, Llama-3.1 8B) adopt when feedback is conditioned on gender, race/ethnicity, learning needs, achievement, or [[motivation|motivation]]. Using 600 eighth-grade persuasive essays from the PERSUADE dataset, the authors generated feedback under contrastive prompt conditions and adapted the Marked Words framework to detect lexical shifts. Feedback for students marked by race, language, or disability often exhibited **positive feedback bias** (overuse of praise) and **feedback withholding bias** (less substantive critique, assumptions of limited ability). Across attributes, models tailored not just what content was emphasized but also how writing was judged and how students were addressed — echoing long-documented patterns of [[teacher-role|teacher]] bias.
+> **Synthesis:** Tan and Phalen (2026) report that **LLM-powered personalized [[feedback|feedback]] is not language-neutral: it reproduces stereotype-aligned biases that change how feedback is written depending on presumed student attributes — even when the essay is identical.** "Marked Pedagogies" names the systematic instructional orientations four widely used [[llm|LLMs]] (GPT-4o, GPT-3.5-turbo, Llama-3.3 70B, Llama-3.1 8B) adopt when feedback is conditioned on gender, race/ethnicity, learning needs, achievement, or [[motivation|motivation]]. Using 600 eighth-grade persuasive essays from the PERSUADE dataset, the authors generated feedback under contrastive prompt conditions and adapted the Marked Words framework to detect lexical shifts. Feedback for students marked by race, language, or disability often exhibited **positive feedback bias** (overuse of praise) and **feedback withholding bias** (less substantive critique, assumptions of limited ability). Across attributes, models tailored not just what content was emphasized but also how writing was judged and how students were addressed — echoing long-documented patterns of [[teacher-role|teacher]] bias.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "Testing the validity of embedding-based similarity and clustering for handwritten physics solutions"
 doi: "10.1103/sdnj-cjst"
 created: "2026-10-23T08:02:28-04:00"
-updated: "2026-10-23T08:02:28-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.1103_sdnj-cjst.md']
 confidence: medium
@@ -19,17 +19,21 @@ ai_assist:
     role: drafting
     date: "2026-10-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study asks an [[assessment-validity|assessment validity]] question that most work on [[educational-nlp|text embeddings]] in education skips: not whether student solutions can be clustered, but whether the geometry of the embedding space preserves the distinctions a [[rubrics|rubric]] actually grades. Tauschhuber and Kortemeyer took 992 handwritten student-problem solutions from a high-stakes engineering thermodynamics exam at ETH Zurich, transcribed them under five rubric-blind representations with GPT-5.4, embedded them with nine mechanisms, and compared pairwise similarity and hierarchical clusters against human scores. The signal was real but small — best weighted Spearman correlation 0.198 — and clusters were score-enriched rather than score-equivalent, with a best useful-cluster score standard deviation of 2.547 points against 3.866 before clustering. A synthetic Carnot-engine set suggests why: the embeddings organized statements by wording rather than by physics, behaving, in the authors' phrase, like novices rather than experts. The conclusion is bounded and useful — embeddings can support exploratory organization and [[human-in-the-loop-ai|human-in-the-loop]] review of [[physics-education|physics]] solutions, but they are not an unsupervised basis for [[automated-assessment|grading]].
+> **Synthesis:** Tauschhuber (2026) asks an [[assessment-validity|assessment validity]] question that most work on [[educational-nlp|text embeddings]] in education skips: not whether student solutions can be clustered, but whether the geometry of the embedding space preserves the distinctions a [[rubrics|rubric]] actually grades. Tauschhuber and Kortemeyer took 992 handwritten student-problem solutions from a high-stakes engineering thermodynamics exam at ETH Zurich, transcribed them under five rubric-blind representations with GPT-5.4, embedded them with nine mechanisms, and compared pairwise similarity and hierarchical clusters against human scores. The signal was real but small — best weighted Spearman correlation 0.198 — and clusters were score-enriched rather than score-equivalent, with a best useful-cluster score standard deviation of 2.547 points against 3.866 before clustering. A synthetic Carnot-engine set suggests why: the embeddings organized statements by wording rather than by physics, behaving, in the authors' phrase, like novices rather than experts. The conclusion is bounded and useful — embeddings can support exploratory organization and [[human-in-the-loop-ai|human-in-the-loop]] review of [[physics-education|physics]] solutions, but they are not an unsupervised basis for [[automated-assessment|grading]].
 
 ## Key Findings
-1. **Embedding similarity tracked score similarity, weakly.** The best weighted Spearman correlation was 0.198 (hybrid structured transcription with qwenMath7B), and the best weighted Pearson was 0.243.
-2. **Even the most similar pairs were not score-equivalent.** Binned by similarity percentile, the highest-similarity pairs kept mean score differences close to the random-pair baseline of 1.0, never approaching zero.
-3. **Clusters were score-enriched, not score-pure.** The best configuration placed 73.1% of responses in useful clusters with a weighted score standard deviation of 2.547 points, versus 3.866 unpartitioned and a weighted range of 7.142 versus 17.255.
-4. **How the handwriting was represented mattered more than which model embedded it.** Best useful-cluster SD fell from 2.878 for ASCII verbatim and 2.797 for LaTeX to 2.547 for formula narrative, while the 10 best pairwise conditions sat in a narrow 0.177 to 0.198 band.
+1. **Embedding similarity tracked score similarity, weakly.** The best weighted Spearman correlation was low, and the best weighted Pearson was similarly modest.
+2. **Even the most similar pairs were not score-equivalent.** Binned by similarity percentile, the highest-similarity pairs kept mean score differences close to the random-pair baseline, never approaching zero.
+3. **Clusters were score-enriched, not score-pure.** The best configuration placed most responses in useful clusters with a substantially lower weighted score standard deviation than unpartitioned data.
+4. **How the handwriting was represented mattered more than which model embedded it.** Best useful-cluster spread fell from ASCII verbatim and LaTeX representations to formula narrative, while the best pairwise conditions sat in a narrow band.
 5. **A toy Carnot-engine set exposed surface-feature clustering.** With five correct statements and three closely worded flawed variants each, centered-cosine layout grouped each correct statement with its wording twins instead of with other correct statements or the same flaw family.
-6. **The design crossed 5 representations with 9 embedding mechanisms.** It covered 252 consenting students of the 434 who sat the exam, 3041 pages of solutions, 85 rubric items, and 992 student-problem solutions after one corrupted embedding file was excluded.
+6. **The design crossed several representations with several embedding mechanisms.** It covered hundreds of consenting students and pages of solutions, rubric items, and many student-problem solutions after one corrupted embedding file was excluded.
 
 ## What the study actually validated, and against what
 The target of validation is narrow by design, and the paper is careful about it. Human-assigned scores served as the external criterion; they entered only after transcription, embedding, similarity computation, and clustering were finished, so no score information could leak into the grouping. The transcription model — GPT-5.4 — was kept rubric-blind: it saw only the visible student artifact, was given no official solution, mark scheme, or score, and was told not to solve, correct, or grade. That isolates whether out-of-the-box embedding geometry itself carries grading-relevant structure from the easier question of whether a model can apply a rubric when handed one. The five representations deliberately vary interpretive distance, from ASCII verbatim through LaTeX and two narrative forms to a fixed-section hybrid, so representation becomes an experimental variable. The nine mechanisms span hosted general-purpose embeddings, retrieval and matching adapters at three quantization levels each, and two math-specialized Qwen models. What is tested is a pipeline of [[educational-nlp|embedding]] plus clustering, not a grading system.

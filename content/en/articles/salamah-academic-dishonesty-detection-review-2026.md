@@ -1,7 +1,7 @@
 ---
 title: "The role of artificial intelligence in detecting and preventing academic dishonesty in higher education: a systematic review"
 created: "2026-11-27T01:33:12-05:00"
-updated: "2026-11-27T01:36:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-16"
 doi: "10.3389/feduc.2026.1880283"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -72,4 +76,4 @@ Ethical findings are consistent: [[bias-mitigation|algorithmic bias]] reflects t
 - No empirical study of AI integrity systems in a developing or conflict-affected system was included, so context-specific recommendations are deliberately withheld.
 
 ## Citation
-Salamah W (2026) The role of artificial intelligence in detecting and preventing academic dishonesty in higher education: a systematic review. Front. Educ. 11:1880283. doi: 10.3389/feduc.2026.1880283.
+Salamah, W. (2026). [The role of artificial intelligence in detecting and preventing academic dishonesty in higher education: a systematic review](https://doi.org/10.3389/feduc.2026.1880283). *Frontiers in Education, 11*, 1880283.

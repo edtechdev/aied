@@ -1,7 +1,7 @@
 ---
 title: "Is This Code Mine? Student Ownership When AI Agents Write the Spec and the Code"
 created: "2026-11-21T09:31:10-05:00"
-updated: "2026-11-21T09:31:10-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 discipline: [cs education]
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-11-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [cs-education, agentic-ai, human-in-the-loop-ai, prompt-engineering, learning-analytics, agency, self-efficacy, process-oriented-assessment]
 connected_articles: []
 ---
 
-> **Synthesis:** Pinto, de Freitas and Ribeiro ask whether students still own software when an AI coding agent writes both the code and the specification meant to keep the human in control. In the first assignment of an elective course on AI-assisted software development, 18 pairs had to publish a 100,000-line application under spec-driven development: every specification dated before its code, every prompt recorded, every commit declaring its agent and specification. The authors mined all 18 repository histories and surveyed 33 of the 36 students who delivered. Agents committed 69% of the 277 specifications and 76% of the 1,051 commits; students credited themselves with half the ideas but a fifth of the code, and most could neither explain nor modify it without the agent. Perceived ownership tracked how much of the generated code students read, not anything recorded in the repositories, and self-reports did not match commit trailers. Three teams met the size target with unused generated code, one rewriting its history. The study is one course at one [[higher-ed|university]] with trailer-based attribution, so it describes patterns rather than effects.
+> **Synthesis:** Pinto, de Freitas, and Ribeiro ask whether students still own software when an AI coding agent writes both the code and the specification meant to keep the human in control. In the first assignment of an elective course on AI-assisted software development, student pairs had to publish a large application under spec-driven development: every specification dated before its code, every prompt recorded, every commit declaring its agent and specification. The authors mined all repository histories and surveyed most of the students who delivered. Agents committed most of the specifications and commits; students credited themselves with half the ideas but a fifth of the code, and most could neither explain nor modify it without the agent. Perceived ownership tracked how much of the generated code students read, not anything recorded in the repositories, and self-reports did not match commit trailers. Three teams met the size target with unused generated code, one rewriting its history. The study is one course at one [[higher-ed|university]] with trailer-based attribution, so it describes patterns rather than effects.
 
 ## Key Findings
 

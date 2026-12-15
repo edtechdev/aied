@@ -1,7 +1,7 @@
 ---
 title: "Generative AI and Extended Reality in Collaborative Architectural Design Education: An Exploratory Studio Study"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [design-thinking]
 pedagogy: [collaborative-learning, creativity, self-efficacy]
@@ -13,9 +13,14 @@ research_method: [quasi-experiment, interviews, thematic analysis]
 discipline: engineering education
 audience: [instructors, instructional designers, researchers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This mixed-methods studio study deployed GenARch — an in-house [[generative-ai|generative AI]] plus multi-user [[virtual-and-augmented-reality|virtual and augmented reality]] pipeline — inside a real undergraduate architectural design studio to test whether the combination improves [[collaborative-learning|collaborative learning]], teamwork and design outcomes. Twenty-seven students in seven self-selected teams were assigned at team level, with four teams (N = 16) using GenARch and three (N = 11) continuing the normal course workflow as a control. The [[quantitative-research|quantitative]] results were mixed rather than positive: GenARch showed significantly larger relative pre–post declines in design [[self-efficacy|self-efficacy]] confidence and outcome expectancy, a significant positive difference-in-differences only for the conflict-management teamwork subscale, and no significant difference in blinded panel ratings of team presentations. Interviews explain the pattern through complementary technology roles — GenAI for externalizing tentative ideas and generating visual references, XR for spatial, contextual and scale-based evaluation — alongside frictions around control, dimensional fidelity, shared attention and motion comfort. The authors conclude that the educational value of these tools is phase-dependent and inseparable from the interaction problems students encountered.
+> **Synthesis:** Xiao et al. (2026) deployed GenARch — an in-house [[generative-ai|generative AI]] plus multi-user [[virtual-and-augmented-reality|virtual and augmented reality]] pipeline — inside a real undergraduate architectural design studio to test whether the combination improves [[collaborative-learning|collaborative learning]], teamwork and design outcomes. Twenty-seven students in seven self-selected teams were assigned at team level, with four teams (N = 16) using GenARch and three (N = 11) continuing the normal course workflow as a control. The [[quantitative-research|quantitative]] results were mixed rather than positive: GenARch showed significantly larger relative pre–post declines in design [[self-efficacy|self-efficacy]] confidence and outcome expectancy, a significant positive difference-in-differences only for the conflict-management teamwork subscale, and no significant difference in blinded panel ratings of team presentations. Interviews explain the pattern through complementary technology roles — GenAI for externalizing tentative ideas and generating visual references, XR for spatial, contextual and scale-based evaluation — alongside frictions around control, dimensional fidelity, shared attention and motion comfort. The authors conclude that the educational value of these tools is phase-dependent and inseparable from the interaction problems students encountered.
 
 ## Key Findings
 

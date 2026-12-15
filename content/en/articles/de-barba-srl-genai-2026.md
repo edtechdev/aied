@@ -1,7 +1,7 @@
 ---
 title: "Learner Agency Across Scales: An Integrative Perspective on Self-Regulated Learning in Algorithmically Mediated Environments"
 created: "2026-08-27T06:30:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agency, theory-development-aied]
 pedagogy: [critical-pedagogy, self-regulated-learning]
@@ -13,9 +13,14 @@ doi: "10.20851/ll.v7.75"
 confidence: high
 audience: [researchers, learning analytics designers, instructional designers]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **[[agency|Learner agency]] across scales** — a theoretical/integrative paper proposing an account of learner agency that extends [[self-regulated-learning|SRL]] beyond task-focused [[regulation|regulation]] by connecting it with complex systems science and Freirean [[critical-pedagogy|critical pedagogy]]. It foregrounds three dimensions of learner agency — **regulation, integration, and positioning** — and a cross-scale [[scaffolding|scaffold]] supporting learners to move between them in algorithmically mediated environments.
+> **Synthesis:** Barba (2026) reports that **[[agency|Learner agency]] across scales** — a theoretical/integrative paper proposing an account of learner agency that extends [[self-regulated-learning|SRL]] beyond task-focused [[regulation|regulation]] by connecting it with complex systems science and Freirean [[critical-pedagogy|critical pedagogy]]. It foregrounds three dimensions of learner agency — **regulation, integration, and positioning** — and a cross-scale [[scaffolding|scaffold]] supporting learners to move between them in algorithmically mediated environments.
 
 ## Key Findings
 

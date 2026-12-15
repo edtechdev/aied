@@ -1,7 +1,7 @@
 ---
 title: "Prevalence and correlates of GenerativeAI chatbot use for mental health concerns in higher education students"
 created: "2026-11-11T07:43:25-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -26,10 +26,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Most students who take a mental health question to a general-purpose [[conversational-ai|chatbot]] are not choosing a gadget over a therapist on a whim. They are improvising around care they cannot easily reach. In a survey of undergraduates at one large public university, 15.4% had used a chatbot for a [[well-being|mental health]] reason, and use rose with felt need for help and with each additional barrier to care. It was highest among students with the most [[trust|trust]] in AI and the least knowledge about it. Diagnosis, suicidal thoughts, prior treatment and stigma did not predict use on their own. Chatbot use here reads as an access signal, and the students most exposed to it are the least equipped to judge what it tells them.
+> **Synthesis:** Thulin (2026) reports that Most students who take a mental health question to a general-purpose [[conversational-ai|chatbot]] are not choosing a gadget over a therapist on a whim. They are improvising around care they cannot easily reach. In a survey of undergraduates at one large public university, 15.4% had used a chatbot for a [[well-being|mental health]] reason, and use rose with felt need for help and with each additional barrier to care. It was highest among students with the most [[trust|trust]] in AI and the least knowledge about it. Diagnosis, suicidal thoughts, prior treatment and stigma did not predict use on their own. Chatbot use here reads as an access signal, and the students most exposed to it are the least equipped to judge what it tells them.
 
 ## Key Findings
 

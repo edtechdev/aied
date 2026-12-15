@@ -2,7 +2,7 @@
 title: "Impact of real-time AI feedback on the technical skill acquisition of STEM students in Colleges of Education in Kwara State"
 doi: "10.64726/ve5g5r44"
 created: "2026-09-25T11:42:33-04:00"
-updated: "2026-09-25T12:56:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/real-time-ai-feedback-technical-skills-2026.md']
 confidence: medium
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A six-week quasi-experimental pre-test/post-test control-group study gave a localized AI tutor to 240 STEM students across three Kwara State colleges of education, against 120 conventionally taught peers. The [[intelligent-tutoring|AI-augmented]] group's mean gain on a two-part Technical Skill Assessment Test was roughly double the control group's, and an analysis of covariance with the pre-test as covariate rejected the null hypothesis. Most AI-assisted students reported a significant confidence increase, against fewer than half of controls. The authors read this through [[cognitive-load-theory|cognitive load theory]]: synchronous [[feedback|feedback]] as [[scaffolding|scaffolding]] that removes extraneous load, though thin reporting, no effect sizes, an unnamed base model, [[self-report-measures|self-reported]] confidence, makes the advantage indicative rather than precise.
+> **Synthesis:** Muritala et al. (2026) report that a six-week quasi-experimental pre-test/post-test control-group study gave a localized AI tutor to 240 STEM students across three Kwara State colleges of education, against 120 conventionally taught peers. The [[intelligent-tutoring|AI-augmented]] group's mean gain on a two-part Technical Skill Assessment Test was roughly double the control group's, and an analysis of covariance with the pre-test as covariate rejected the null hypothesis. Most AI-assisted students reported a significant confidence increase, against fewer than half of controls. The authors read this through [[cognitive-load-theory|cognitive load theory]]: synchronous [[feedback|feedback]] as [[scaffolding|scaffolding]] that removes extraneous load, though thin reporting, no effect sizes, an unnamed base model, [[self-report-measures|self-reported]] confidence, makes the advantage indicative rather than precise.
 
 ## Key Findings
 1. Quasi-experimental pre-test/post-test control groups: 240 STEM students, 80 each from KWASUED (Ilorin), KWCOED (Oro), KWCOED Technical (Lafiagi), from 2,400 NCE II and 200-Level Degree students; 120 each.

@@ -2,7 +2,7 @@
 title: "Generative AI in creative education: baseline-linked evidence on learning processes, artistic performance, and authorship"
 doi: "10.3389/fpsyg.2026.1956939"
 created: "2026-10-04T09:05:00-04:00"
-updated: "2026-10-04T09:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/genai-creative-education-authorship-2026.md']
 confidence: medium
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A study of 133 [[higher-ed|undergraduates]] in an art course links prior grades, a final creative-performance [[assessment|assessment]] and post-project [[self-report-measures|questionnaires]] to separate two kinds of [[generative-ai|generative AI]] use — assistive use for ideation, refinement and technique learning, and content-generative use in which AI contributes to the output. The headline is a process-outcome decoupling: AI use is associated with stronger perceived support and skill transfer, while final artistic performance and baseline-to-final change show no matching gain. Content-generative use goes further and is associated with lower evaluated authorship, which the authors read as AI-shaped artifacts obscuring students' own creative decisions. The recommendation follows from that: judge integration by how students document, justify and reflect on AI within the process, not by the artifact alone.
+> **Synthesis:** Shen and Lee (2026) report that a study of 133 [[higher-ed|undergraduates]] in an art course links prior grades, a final creative-performance [[assessment|assessment]] and post-project [[self-report-measures|questionnaires]] to separate two kinds of [[generative-ai|generative AI]] use — assistive use for ideation, refinement and technique learning, and content-generative use in which AI contributes to the output. The headline is a process-outcome decoupling: AI use is associated with stronger perceived support and skill transfer, while final artistic performance and baseline-to-final change show no matching gain. Content-generative use goes further and is associated with lower evaluated authorship, which the authors read as AI-shaped artifacts obscuring students' own creative decisions. The recommendation follows from that: judge integration by how students document, justify and reflect on AI within the process, not by the artifact alone.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "PAUSE: A Privacy-Preserving Self-Reflection Tool for AI-Associated Cognitive Offloading"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading, critical-thinking, reducing-ai-misuse]
 pedagogy: [metacognition, self-regulated-learning]
@@ -14,6 +14,11 @@ discipline: [learning sciences]
 audience: [instructors, instructional designers, researchers]
 level: [adult learning]
 page_kind: [implementation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Alam describes PAUSE (Patterns of AI Use: Self-Examination), a privacy-by-design web tool that converts the 2023–2026 empirical literature on AI-associated [[cognitive-offloading|cognitive offloading]] into a short, non-diagnostic self-check organized around four everyday domains: reasoning and [[critical-thinking|critical thinking]], [[creativity|creativity]] and originality, research and learning, and social and communicative capacity. The tool scores reverse-coded behavioral items plus two timed behavioral probes entirely in the browser, returns descriptive domain-aware reflections, and deliberately offers no overall composite. It is framed throughout as a reflection aid rather than a validated psychological instrument: the paper presents no reliability or validity evidence and states that readings must not justify any consequential decision about a person. The contribution is therefore a design pattern — item-level citation grounding, deliberate [[reflection|self-reflection]] prompts, and refusal to diagnose — rather than a measurement result.
@@ -21,12 +26,12 @@ page_kind: [implementation]
 ## Key Findings
 
 1. PAUSE is organized around four domains — D1 reasoning and critical thinking, D2 creativity and originality, D3 research and learning, D4 social and communicative capacity — each reported separately, with no overall composite because a single number across four domains of unequal weight would compress more than it reveals.
-2. Each domain carries seven scored items (six Likert items plus one probe in D1 and D2), each scored 0–4; roughly one third of items per domain (two or three of seven) are reverse-scored to counter acquiescence, and every [[llm|LLM]]-era item is anchored to a peer-reviewed or arXiv paper from 2023 to 2026.
-3. A domain reading is the mean of valid item scores scaled to 0–100 and mapped to four fixed quarter-width bands: Minimal offloading signal (0–24), Mild (25–49), Moderate (50–74) and Strong offloading signal (75–100), which the author states are legibility cut points rather than normed values and carry no diagnostic meaning.
+2. Each domain carries seven scored items (six Likert items plus one probe in D1 and D2), each scored on a five-point scale; roughly one third of items per domain are reverse-scored to counter acquiescence, and every [[llm|LLM]]-era item is anchored to a recent peer-reviewed or arXiv paper.
+3. A domain reading is the mean of valid item scores scaled to 100 and mapped to four fixed quarter-width bands — minimal, mild, moderate, and strong offloading signal — which the author states are legibility cut points rather than normed values and carry no diagnostic meaning.
 4. "Not applicable" responses are dropped rather than imputed, and a domain with fewer than three answered items shows no number at all, marked "limited basis" — the tool accepts partial evidence instead of manufacturing a complete profile.
-5. The worked example yields a D1 reading of 71 from a seven-item total of 20 (mean 20/7 = 2.86), and a full illustrative profile of 71 (Reasoning), 93 (Creativity), 71 (Research and Learning) and 75 (Social), i.e. Moderate, Strong, Moderate, Strong.
+5. The worked example yields a D1 reading of 71 and a full illustrative profile in which Reasoning and Research and Learning are Moderate while Creativity and Social are Strong.
 6. Two behavioral probes add texture beyond self-report: a claim-evaluation multiple-choice item drawn from a stratified pool over 10 reasoning-fallacy types, and a 90-second Alternative Uses Task on one of 12 common objects spanning 6 categories, scored for fluency and category-level flexibility.
-7. The synthetic six-month demo trajectory shipped with the comparison view traces deliberately divergent paths — Reasoning 64→41 (−23), Creativity 88→62 (−26), Research and Learning 52→18 (−34) — while Social rises 35→80 (+45), spanning all four bands across the six sessions.
+7. The synthetic six-month demo trajectory shipped with the comparison view traces deliberately divergent paths in which three domains decline and Social rises, spanning all four bands across the six sessions.
 8. The application is privacy-preserving by construction: static HTML, CSS and JavaScript with no backend, no framework runtime, no third-party scripts or requests, and no LLM in production; responses, scores and free text never leave the browser and are never logged.
 9. The only client-side storage is session-scoped and holds two short rotation codes recording which probe variants were seen last, cleared on tab close; return-visit comparison works through an opaque scorecard token that the user copies and stores themselves and that is never transmitted or linked to an identity.
 10. A soft, non-blocking age check restricts the tool to respondents 18 or older and the result page avoids clinical language — no respondent is described as impaired or at risk, a high reading is neither a verdict nor a reason to stop using AI tools, and a low reading is no kind of clearance.

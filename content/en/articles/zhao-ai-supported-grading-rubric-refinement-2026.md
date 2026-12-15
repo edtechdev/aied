@@ -1,7 +1,7 @@
 ---
 title: "AI-Supported Grading and Rubric Refinement for Free Response Questions"
 created: "2026-11-10T19:10:44-05:00"
-updated: "2026-11-10T20:35:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/zhao-ai-supported-grading-rubric-refinement-2026.md']
 source_url: "https://doi.org/10.1145/3770762.3772545"
@@ -23,19 +23,22 @@ ai_assist:
     role: drafting
     date: "2026-11-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
 > **Synthesis:** Zhao and colleagues (2026) integrated an [[llm|LLM]]-based [[automated-assessment|grading]] pipeline into PrairieLearn and piloted it in two [[cs-education|computing]] courses, not to replace graders but to turn the AI's disagreements with instructors into a [[rubrics|rubric-development]] instrument. The tool makes the same binary present/absent decision on each rubric item that a human grader makes, using GPT-4o with retrieval of up to five previously hand-graded submissions as few-shot examples. Across identify-the-bug and explain-in-plain-English questions, AI–human agreement reached 89–100%, comparable to or above agreement between trained human graders; on theory-of-computation explanations it fell to 75% on the detail item, and on a Markov-matrix problem with six legitimate solutions it dropped to 65%. The paper's argument is that the interesting signal is the disagreement: instructors can see which rubric item, and which wording, the AI misapplies, then revise the rubric until the instrument measures what they intended.
 
 ## Key Findings
-
-1. **High agreement on well-specified factual items.** AI and instructor agreed on 99.4% of 320 submissions for a single-item identify-the-bug question, and at 100%, 99.7%, and 99.7% on the three rubric items of a second bug-identification question (319 submissions).
-2. **Explain-in-plain-English agreement was on par with human graders.** On a shared-code question (317 submissions), AI–human agreement ran 94–97% while the two human graders agreed 92–98%; on a randomized variant (318 submissions), AI pairs reached 89–96% against 92–94% between humans. Every possible pairing of two humans and the AI was the best-agreeing pair on at least one rubric item.
-3. **Conceptual explanations exposed the failure mode.** On two finite-state-machine questions (N = 20 each), two of three rubric items reached 100% agreement, but the "detail" item fell to 75% on one question because students gestured at the right idea without naming the states the rubric required.
-4. **Multi-solution problems broke the grader.** A Markov-matrix question with six valid state-vector definitions produced only 65% agreement, largely because the AI credited a correct matrix that did not match the student's own state vector — a cross-consistency judgment the rubric did not specify.
-5. **The refinement loop is the contribution.** The recommended workflow has instructors hand-grade about 10 submissions, run the AI on those, inspect item-level disagreement, and revise or expand rubric descriptions until agreement is satisfactory before scoring the remainder.
-6. **Sample selection can inflate the agreement shown to instructors.** Grading the first 10 submissions on the page, as future practice may do, risks a sample of the responses the AI finds easiest and an artificially high agreement estimate.
+1. **High agreement on well-specified factual items.** AI and instructor agreed on nearly all submissions for a single-item identify-the-bug question, and at or near full agreement on the rubric items of a second bug-identification question.
+2. **Explain-in-plain-English agreement was on par with human graders.** On a shared-code question, AI–human agreement ran at similar high rates to agreement between the two human graders; on a randomized variant, AI pairs were also comparable. Every possible pairing of two humans and the AI was the best-agreeing pair on at least one rubric item.
+3. **Conceptual explanations exposed the failure mode.** On two finite-state-machine questions, most rubric items reached full agreement, but the "detail" item fell because students gestured at the right idea without naming the states the rubric required.
+4. **Multi-solution problems broke the grader.** A Markov-matrix question with six valid state-vector definitions produced only partial agreement, largely because the AI credited a correct matrix that did not match the student's own state vector — a cross-consistency judgment the rubric did not specify.
+5. **The refinement loop is the contribution.** The recommended workflow has instructors hand-grade a small batch, run the AI on those, inspect item-level disagreement, and revise or expand rubric descriptions until agreement is satisfactory before scoring the remainder.
+6. **Sample selection can inflate the agreement shown to instructors.** Grading the first submissions on the page, as future practice may do, risks a sample of the responses the AI finds easiest and an artificially high agreement estimate.
 
 ## Why the rubric, not the model, is the unit of work
 

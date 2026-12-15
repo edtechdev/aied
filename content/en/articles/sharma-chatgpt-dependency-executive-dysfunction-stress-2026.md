@@ -1,7 +1,7 @@
 ---
 title: "Academic Stress Mediates the Link Between ChatGPT Dependency and Executive Dysfunction"
 created: "2026-11-12T18:00:00-05:00"
-updated: "2026-11-14T11:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/sharma-chatgpt-dependency-executive-dysfunction-stress-2026.md']
 source_url: "https://doi.org/10.4103/aip.aip_242_25"
@@ -28,10 +28,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** A cross-sectional survey of Indian university students reports that problematic ChatGPT use goes with poorer everyday [[executive-function|executive functioning]], but that the link runs almost entirely through academic stress. Put both in the same model and stress is by far the stronger predictor, while chatbot use adds nothing unique. The authors read this as [[cognitive-offloading|cognitive offloading]] displacing the practice that builds [[self-regulated-learning|self-regulated learning]] and [[metacognition|metacognition]], and they describe a self-reinforcing cycle in which stress, executive difficulty and [[generative-ai|generative AI]] dependence feed one another. That cycle is a hypothesis the design cannot test: all three variables were measured at one time point, and the reverse reading fits the same data.
+> **Synthesis:** Sharma and Manani (2026) report that a cross-sectional survey of Indian university students reports that problematic ChatGPT use goes with poorer everyday [[executive-function|executive functioning]], but that the link runs almost entirely through academic stress. Put both in the same model and stress is by far the stronger predictor, while chatbot use adds nothing unique. The authors read this as [[cognitive-offloading|cognitive offloading]] displacing the practice that builds [[self-regulated-learning|self-regulated learning]] and [[metacognition|metacognition]], and they describe a self-reinforcing cycle in which stress, executive difficulty and [[generative-ai|generative AI]] dependence feed one another. That cycle is a hypothesis the design cannot test: all three variables were measured at one time point, and the reverse reading fits the same data.
 
 ## What the study measured
 
@@ -80,4 +84,4 @@ The framing also inherits a measurement ambiguity. Higher BRIEF-A scores mean mo
 
 ## Citation
 
-Sharma, S., Manani, P., & Thakwani, M. (2026). The mediating role of academic stress in ChatGPT dependency and executive dysfunction with special reference to university students. *Annals of Indian Psychiatry*. https://doi.org/10.4103/aip.aip_242_25
+Sharma, S., Manani, P., & Thakwani, M. (2026). [The mediating role of academic stress in ChatGPT dependency and executive dysfunction with special reference to university students](https://doi.org/10.4103/aip.aip_242_25). *Annals of Indian Psychiatry*

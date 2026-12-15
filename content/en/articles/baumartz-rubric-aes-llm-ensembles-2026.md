@@ -1,7 +1,7 @@
 ---
 title: "Rubric-Based AES with LLM Ensembles: Scoring of Student Responses in Critical Online Reasoning Using Ensembles of LLMs"
 created: "2026-11-17T09:29:23-05:00"
-updated: "2026-11-17T09:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Baumartz, D.", "Mehler, A.", "Schrottenbacher, P.", "Hammerla, L.", "Gombert, S."]
 published: "2026"
@@ -22,9 +22,13 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Can an ensemble of local, open-weight [[llm|LLMs]] hold the place of a human rater without degrading a [[rubrics|rubric]]'s agreement? Baumartz and colleagues prompted fifteen models with 523 rubric-based configurations to score 631 German-language responses from eight critical online reasoning tasks in economics and medicine, then swapped each human rater for a model and recomputed Krippendorff's alpha. For 91 of the 103 criteria, at least one configuration left group agreement no lower. The Alternative Annotator Test agreed: 90 criteria pass, and replacing two raters still leaves 93 criteria with no loss. The qualification is severe. Only 14.6% of tested configurations avoid a drop, the best configuration changes with task and criterion, and no supplied gold standard exists, so the result measures [[assessment-validity|alignment with observed raters]] rather than correctness. [[prompt-engineering|Prompt design]] mattered less than model size, and the two domain-tuned models bought nothing. Locally hosted models make the approach viable under [[privacy|student data protection]] rules.
+> **Synthesis:** Baumartz et al. (2026) report that Can an ensemble of local, open-weight [[llm|LLMs]] hold the place of a human rater without degrading a [[rubrics|rubric]]'s agreement? Baumartz and colleagues prompted fifteen models with 523 rubric-based configurations to score 631 German-language responses from eight critical online reasoning tasks in economics and medicine, then swapped each human rater for a model and recomputed Krippendorff's alpha. For 91 of the 103 criteria, at least one configuration left group agreement no lower. The Alternative Annotator Test agreed: 90 criteria pass, and replacing two raters still leaves 93 criteria with no loss. The qualification is severe. Only 14.6% of tested configurations avoid a drop, the best configuration changes with task and criterion, and no supplied gold standard exists, so the result measures [[assessment-validity|alignment with observed raters]] rather than correctness. [[prompt-engineering|Prompt design]] mattered less than model size, and the two domain-tuned models bought nothing. Locally hosted models make the approach viable under [[privacy|student data protection]] rules.
 
 ## Key Findings
 

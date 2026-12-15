@@ -2,7 +2,7 @@
 title: "Beyond Response Scoring: An AI-aware Cognitive Supervision Framework for Automated Mathematical Short Answer Grading"
 published: "2026-10-30"
 created: "2026-11-02T09:12:23-05:00"
-updated: "2026-11-02T10:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/guo-aicg-ai-aware-cognitive-supervision-math-grading-2026.md']
 source_url: "https://arxiv.org/abs/2610.41215"
@@ -22,19 +22,23 @@ ai_assist:
     role: drafting
     date: "2026-11-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Most [[automated-assessment|automated assessment]] systems for [[math-education|mathematical]] short answers learn one thing: the scalar score an instructor assigned. Guo, Chi, Qiao, and Patwardhan argue this compresses distinct reasoning states into one label — a student who applies conditional independence twice but never reaches Bayes' rule earns 0.60, exactly like a student who erred differently. AICG adds a second signal: an expert Q-matrix maps items to ten skills, and a G-DINA [[cognitive-diagnosis|cognitive diagnosis]] model derives pretest mastery, posttest mastery, and learning gain that the shared encoder must also predict. Because [[generative-ai|generative AI]] makes a fluent high-scoring answer ambiguous evidence of mastery, a separately trained detector estimates assistance and converts it into soft reliability weights on cognitive evidence only. Across 49,402 instructor-graded responses spanning nineteen semesters, this [[assessment-validity|assessment validity]]-minded design cuts mean absolute error by 50.3% against RoBERTa regression and raises quadratic weighted kappa from .798 to .927.
+> **Synthesis:** Guo et al. (2026) report that Most [[automated-assessment|automated assessment]] systems for [[math-education|mathematical]] short answers learn one thing: the scalar score an instructor assigned. Guo, Chi, Qiao, and Patwardhan argue this compresses distinct reasoning states into one label — a student who applies conditional independence twice but never reaches Bayes' rule earns 0.60, exactly like a student who erred differently. AICG adds a second signal: an expert Q-matrix maps items to ten skills, and a G-DINA [[cognitive-diagnosis|cognitive diagnosis]] model derives pretest mastery, posttest mastery, and learning gain that the shared encoder must also predict. Because [[generative-ai|generative AI]] makes a fluent high-scoring answer ambiguous evidence of mastery, a separately trained detector estimates assistance and converts it into soft reliability weights on cognitive evidence only. Across 49,402 instructor-graded responses spanning nineteen semesters, this [[assessment-validity|assessment validity]]-minded design cuts mean absolute error by 50.3% against RoBERTa regression and raises quadratic weighted kappa from .798 to .927.
 
 ## Key Findings
 
-1. AICG reaches MAE .0434 and QWK .927 on post-Gen-AI semesters, against .0873 and .798 for a score-only RoBERTa grader — a 50.3% error reduction.
-2. Against the strongest baseline, [[rubrics|rubric]]-optimizing GradeOpt (.0788 MAE, .842 QWK), AICG cuts MAE by 44.9% and gains 8.7–15.7 points of tolerance-based and exact accuracy.
-3. Q-matrix cognitive supervision, not the extra scoring heads, drives the gain: ordinal and categorical heads move MAE from .0873 to .0823, while mastery and gain targets reach .0453.
-4. Mastery states carry more signal than learning gain: Full Scoring + State reaches .0527 MAE and .906 QWK, while gain alone reaches only .0715 and .871.
-5. AI-aware weighting lowers MAE by 4.2% over the unweighted cognitive model and improves QWK in four of five semesters, with the semester MAE reduction growing from 0.8% in F22 to 3.6–6.6% later.
-6. The Gen-AI detector reaches .959 accuracy and .960 F1 within semester (N = 1,004) and .951 accuracy and .950 F1 across semesters (N = 11,458), flagging 2,896 of 13,874 post-Gen-AI responses (20.87%) as potentially assisted.
+1. AICG reaches .0434 MAE and .927 QWK on post-Gen-AI semesters, against much weaker MAE and QWK for a score-only RoBERTa grader.
+2. Against the strongest baseline, [[rubrics|rubric]]-optimizing GradeOpt, AICG cuts MAE by 44.9% and gains over 8 points of tolerance-based and exact accuracy.
+3. Q-matrix cognitive supervision, not the extra scoring heads, drives the gain: the ordinal and categorical heads barely move MAE, while mastery and gain targets cut it by half.
+4. Mastery states carry more signal than learning gain: full scoring with state reaches the best MAE and QWK, while gain alone lags well behind.
+5. AI-aware weighting lowers MAE somewhat over the unweighted cognitive model and improves QWK in four of five semesters, with the semester-wise reduction growing over time.
+6. The Gen-AI detector reaches .959 accuracy and .960 F1 within semester and slightly lower across semesters, flagging about a fifth of post-Gen-AI responses as potentially assisted.
 
 ## Two branches over one encoder
 

@@ -2,7 +2,7 @@
 title: "Generative AI as a cognitive partner: personalised GPTs and differentiated learning in undergraduate teacher education"
 doi: "10.1007/s11423-026-10746-4"
 created: "2026-10-18T21:25:57-04:00"
-updated: "2026-10-18T21:25:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.1007_s11423-026-10746-4.md']
 confidence: medium
@@ -21,6 +21,10 @@ ai_assist:
     role: drafting
     date: "2026-10-18"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -30,9 +34,9 @@ source_depth: full text
 
 1. Four partnership functions recurred rather than one. The analysis identified a [[pedagogical-agent|cognitive partner]] typology of conceptual tutor (simplifying explanations and analogies for novices), co-designer (collaborative lesson and assessment planning), reflective mirror ([[prompt-engineering|prompting]] [[self-assessment|self-assessment]]), and cognitive challenger (debating ideas and simulating counter-arguments for advanced learners).
 2. The pedagogical design, not the model, carried the educational value. Zagami attributes the observed benefit to the interaction between [[agency|learner agency]], the structured Prompt–Reflect–Refine cycle, and personalized dialogue in authentic coursework, and describes the intervention at platform and instructional-design level rather than by a fixed model version.
-3. Engagement deepened across the semester. Mean prompt revisions per session rose from 1.8 in Week 2 to 4.6 in Week 11, and NVivo analysis found a 47% increase in references to adaptation, tailoring, and personalization.
-4. Artifact quality moved on professional standards. [[rubrics|Rubric]] means against AITSL Graduate Standards rose from 2.8 to 4.2 of 5 for content and [[pedagogy|teaching strategies]] (+50%), 3.1 to 4.5 for plan and structure (+45%), 2.9 to 4.3 for [[formative-assessment|assessment for learning]] (+48%), and 3.6 to 4.7 for use of ICT (+31%); 82% of final artifacts mapped content descriptors, assessment tasks and success criteria to Standards 2.1, 2.2, and 3.2.
-5. Perceived gains were high but self-reported. On a 1–5 scale (n = 14) improved conceptual understanding scored 4.6 (SD 0.5) with 93% agreeing, personalized learning experience 4.5 (0.7) at 90%, enhanced reflection and self-awareness 4.4 (0.6) at 89%, and confidence in using AI ethically 4.1 (0.8) at 82%.
+3. Engagement deepened across the semester. Mean prompt revisions per session rose from 1.8 to 4.6, and qualitative analysis found a marked increase in references to adaptation, tailoring, and personalization.
+4. Artifact quality moved on professional standards. [[rubrics|Rubric]] means against AITSL Graduate Standards rose from 2.8 to 4.2 of 5 for content and [[pedagogy|teaching strategies]], and similarly for plan and structure, [[formative-assessment|assessment for learning]], and use of ICT; most final artifacts mapped content descriptors, assessment tasks and success criteria to the standards.
+5. Perceived gains were high but self-reported. On a five-point scale, improved conceptual understanding scored highest, with personalized learning, reflection, and ethical confidence all rated above four by most participants.
 6. Configuration was the personalization mechanism. Each agent was built from system instructions plus uploaded course documentation and participant-specific context — [[curriculum-design|curriculum]] focus, teaching context, pedagogical preferences, assessment artifacts, and reflective journals — so [[personalized-learning|personalization]] was declared by the learner rather than inferred by the system.
 7. The study names its own risks. Students reported over-reliance, minor factual drift in curriculum detail and terminology, [[culturally-relevant-pedagogy|culturally narrow examples]] that rarely incorporated Indigenous or localized contexts unless explicitly requested, prompt fatigue mid-semester, and unease about where chat data was stored.
 

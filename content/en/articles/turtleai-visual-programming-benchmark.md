@@ -1,7 +1,7 @@
 ---
 title: "TurtleAI: Benchmarking Multimodal Models for Visual Programming in Turtle Graphics"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [multimodal, visualization]
 audience: [software developers]
@@ -11,9 +11,14 @@ sources: ['raw/papers/2606.03626.md']
 confidence: medium
 page_kind: [evaluation]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper introduces TurtleAI, a [[benchmark|benchmark]] containing 823 tasks curated from real-world visual programming in the Turtle Graphics domain, evaluating how well vision-[[llm|language models]] (VLMs) perform on education-oriented visual programming. Most prior work focuses on visual programming for productivity; the authors find that current VLMs struggle significantly on these tasks, and that [[llm-training-and-fine-tuning|fine-tuning]] on synthetic data yields about a 20% improvement — informing [[cs-education|programming education]] and [[multimodal|multimodal]] [[ai-ed-evaluation|AI evaluation]].
+> **Synthesis:** Wen (2026) introduces TurtleAI, a [[benchmark|benchmark]] containing 823 tasks curated from real-world visual programming in the Turtle Graphics domain, evaluating how well vision-[[llm|language models]] (VLMs) perform on education-oriented visual programming. Most prior work focuses on visual programming for productivity; the authors find that current VLMs struggle significantly on these tasks, and that [[llm-training-and-fine-tuning|fine-tuning]] on synthetic data yields about a 20% improvement — informing [[cs-education|programming education]] and [[multimodal|multimodal]] [[ai-ed-evaluation|AI evaluation]].
 
 ## Abstract
 

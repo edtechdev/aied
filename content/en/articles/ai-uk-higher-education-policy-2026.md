@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in UK Higher Educational Policy and Institutional Decision Making"
 created: "2026-08-11T13:10:53-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 ethics: [equity-in-ai-education, ethics]
 audience: [administrators]
@@ -11,9 +11,14 @@ confidence: high
 page_kind: [framework]
 methods: [meta-analysis-systematic-review]
 institutions: [change-management, educational-policy-ai, governance]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This systematic [[meta-analysis-systematic-review|literature review]] examines how AI is positioned in UK higher-education policy and its influence on institutional [[pedagogy|pedagogical]] decision making, finding that AI integration is accelerating but fragmented, with a gap between policy ambitions and institutional capacity and disparities between [[teacher-role|teaching]]-led and [[research-methods-aied|research]]-intensive universities.
+> **Synthesis:** Ashiq (2026) reports that this systematic [[meta-analysis-systematic-review|literature review]] examines how AI is positioned in UK higher-education policy and its influence on institutional [[pedagogy|pedagogical]] decision making, finding that AI integration is accelerating but fragmented, with a gap between policy ambitions and institutional capacity and disparities between [[teacher-role|teaching]]-led and [[research-methods-aied|research]]-intensive universities.
 
 ## Key Findings
 

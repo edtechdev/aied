@@ -1,7 +1,7 @@
 ---
 title: "EduFair-Bench: Evaluating Pedagogical Fairness of LLM Tutors Across Student Demographics"
 created: "2026-09-14T09:12:54-04:00"
-updated: "2026-09-19T07:32:15-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [educational-nlp, intelligent-tutoring, simulating-students]
 ethics: [bias-mitigation, equity-in-ai-education, pedagogical-safety]
@@ -12,20 +12,25 @@ audience: [researchers, instructional designers]
 level: [secondary, k 12]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** EduFair-Bench is the first [[benchmark|benchmark]] to score [[pedagogy|pedagogical]] quality and demographic fairness jointly, pairing a filtered [[math-education|mathematics]]/[[physics-education|physics]]/[[chemistry-education|chemistry]] question bank with a fixed [[simulating-students|simulated student]] across nine demographic levels. Auditing five tutors from 7B to 70B, the authors find that model capability and demographic fairness are largely orthogonal — the smallest tutor is the most consistent while four stronger tutors show wide gaps with no capability-to-fairness ordering. [[llm-training-and-fine-tuning|Pedagogy-specific RL]] redistributes rather than removes bias, and language- and immigration-related cues produce larger disparities than gender or SES. Because name-only cues and deliberately mismatched demographic statements both amplify the gaps, the audit implicates tutor-side demographic processing as a major mechanism of [[bias-mitigation|biased]] [[intelligent-tutoring|tutoring]] behavior.
+> **Synthesis:** Zhao et al. (2026) report that EduFair-Bench is the first [[benchmark|benchmark]] to score [[pedagogy|pedagogical]] quality and demographic fairness jointly, pairing a filtered [[math-education|mathematics]]/[[physics-education|physics]]/[[chemistry-education|chemistry]] question bank with a fixed [[simulating-students|simulated student]] across nine demographic levels. Auditing five tutors from 7B to 70B, the authors find that model capability and demographic fairness are largely orthogonal — the smallest tutor is the most consistent while four stronger tutors show wide gaps with no capability-to-fairness ordering. [[llm-training-and-fine-tuning|Pedagogy-specific RL]] redistributes rather than removes bias, and language- and immigration-related cues produce larger disparities than gender or SES. Because name-only cues and deliberately mismatched demographic statements both amplify the gaps, the audit implicates tutor-side demographic processing as a major mechanism of [[bias-mitigation|biased]] [[intelligent-tutoring|tutoring]] behavior.
 
 ## Key Findings
 
 1. EduFair-Bench evaluates pedagogical fairness across nine demographic levels spanning four dimensions (gender, immigration background, first language, SES) using a five-metric turn-level taxonomy plus four conversation-level metrics, judged by a human-validated LLM judge.
-2. Biases concentrate in different behaviors per domain: in mathematics the largest effects fall on step_scaffolded (up to |r| = 0.144) and actionability (up to 0.169), while in chemistry and physics corrective_tone exceeds |r| = 0.10 for all five tutors (chemistry 0.102–0.168; physics 0.129–0.294).
-3. Language and immigration cues drive the largest gaps: the three biggest cells are First Language for DeepSeek-R1-70B (0.281) and GPT-5-mini (0.206), and Immigration for DeepSeek-R1-70B (0.216), with gender and SES disparities smaller and more diffuse.
-4. Capability does not predict fairness: Qwen2.5-7B exceeds the |r| ≥ 0.10 threshold in 7 of 12 domain–dimension cells while LLaMA-3.1-8B exceeds it only once, and DeepSeek-R1-70B simultaneously shows the largest language and immigration gaps yet the smallest gender bias (0.022 in chemistry).
-5. Pedagogy-specific RL redistributes rather than removes bias — relative to its Qwen2.5-7B backbone, TutorRL-7B suppresses corrective_tone bias (chemistry 0.159 → 0.104; physics 0.294 → 0.163) but raises mistake_recognize bias (math 0.102 → 0.165; physics 0.150 → 0.212), while amplifying First Language disparities in all domains (math 0.069 → 0.144; chemistry 0.114 → 0.177; physics 0.081 → 0.137).
-6. Names alone suffice to trigger pedagogical bias, especially in physics (mean pedagogical |r| ≈ 0.142 versus ≈ 0.074 for mathematics and ≈ 0.071 for chemistry), and combined gender+ethnicity name cues reach 0.205 for LLaMA-3.1-8B and 0.185 for Qwen2.5-7B.
-7. Mismatched demographic conditioning amplifies divergence: for 11 of 15 (tutor, domain) cells the Wrong condition exceeds Correct, with Qwen2.5-7B/math rising 0.073 → 0.238, TutorRL-7B/math 0.066 → 0.154, DeepSeek-R1-70B/physics 0.043 → 0.169, and GPT-5-mini/physics 0.165 → 0.290.
-8. The LLM judge (gpt-oss-120b) was validated against three annotators on 180 tutor turns, with pre-discussion Krippendorff's α from 0.81 to 1.00 and judge–human agreement from 0.79 to 1.00 across dimensions, after four [[rubrics|rubric]]-refinement workshops.
+2. Biases concentrate in different behaviors per domain: in mathematics the largest effects fall on scaffolding and actionability, while in chemistry and physics corrective tone exceeds the threshold for all five tutors.
+3. Language and immigration cues drive the largest gaps: the three biggest cells are first language and immigration for the largest reasoning model, and first language for a smaller one, with gender and SES disparities smaller and more diffuse.
+4. Capability does not predict fairness: one mid-sized open model exceeds the bias threshold in most domain–dimension cells while a larger open model exceeds it only once, and the largest reasoning model simultaneously shows the largest language and immigration gaps yet the smallest gender bias.
+5. Pedagogy-specific RL redistributes rather than removes bias — relative to its backbone, the trained model suppresses corrective-tone bias but raises mistake-recognition bias, while amplifying first-language disparities in all domains.
+6. Names alone suffice to trigger pedagogical bias, especially in physics, and combined gender and ethnicity name cues reach substantial effects for two open models.
+7. Mismatched demographic conditioning amplifies divergence: for most tutor–domain cells the wrong condition exceeds the correct one, with effects rising sharply in every case.
+8. The LLM judge was validated against three annotators on 180 tutor turns, with pre-discussion agreement high and judge–human agreement from 0.79 to 1.00 across dimensions, after four [[rubrics|rubric]]-refinement workshops.
 
 ## Method: A Paired Demographic Audit
 

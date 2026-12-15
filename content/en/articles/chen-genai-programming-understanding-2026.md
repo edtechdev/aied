@@ -1,7 +1,7 @@
 ---
 title: "Examining the Usage of Generative AI Models in Student Learning Activities for Software Programming"
 created: "2026-11-11T07:39:26-05:00"
-updated: "2026-11-11T08:40:41-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Chen et al. (2026) ran a 2×2 between-subjects experiment with 24 Canadian undergraduates to test whether access to ChatGPT helps students learn a new programming concept or merely finish the task. Beginners with ChatGPT passed far more of 500 generated tests than beginners without it (410.7 against 80.7, a reliable difference), while intermediate performance barely moved (291.0 against 290.8). Understanding ran the other way: four of six beginners with ChatGPT gave weak explanations of their own solutions, and intermediates without the tool gave the strongest explanations. The authors read this as students using [[generative-ai|generative AI]] as a [[problem-solving|problem-solving]] rather than a learning tool, and argue that both heavy reliance and minimal use produced weaker [[learning-gains|knowledge gains]] in [[cs-education|computing education]].
+> **Synthesis:** Chen et al. (2026) ran a between-subjects experiment with Canadian undergraduates to test whether access to ChatGPT helps students learn a new programming concept or merely finish the task. Beginners with ChatGPT passed far more generated tests than beginners without it, while intermediate performance barely moved. Understanding ran the other way: most beginners with ChatGPT gave weak explanations of their own solutions, and intermediates without the tool gave the strongest explanations. The authors read this as students using [[generative-ai|generative AI]] as a [[problem-solving|problem-solving]] rather than a learning tool, and argue that both heavy reliance and minimal use produced weaker [[learning-gains|knowledge gains]] in [[cs-education|computing education]].
 
 ## Key Findings
 

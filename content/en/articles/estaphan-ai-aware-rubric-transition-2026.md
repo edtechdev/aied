@@ -1,7 +1,7 @@
 ---
 title: "Educators’ experiences transitioning from a traditional to an AI-aware assignment rubric: a qualitative study in a health and medicine course"
 created: "2026-11-27T05:49:00-05:00"
-updated: "2026-11-27T05:49:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-21"
 doi: "10.3389/feduc.2026.1885050"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -69,4 +73,4 @@ The authors interpret the rubric as a pedagogical intervention operating through
 - Concealed AI use remained undetectable with certainty, including in the reflective section itself, so assessment authenticity was only partly addressed.
 
 ## Citation
-Estaphan S and Zulfiqar T (2026) Educators’ experiences transitioning from a traditional to an AI-aware assignment rubric: a qualitative study in a health and medicine course. Front. Educ. 11:1885050. doi: 10.3389/feduc.2026.1885050
+Estaphan S and Zulfiqar T (2026) [Educators’ experiences transitioning from a traditional to an AI-aware assignment rubric: a qualitative study in a health and medicine course](https://doi.org/10.3389/feduc.2026.1885050). Front. Educ. 11:1885050.

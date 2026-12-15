@@ -2,7 +2,7 @@
 title: "Empowering Educators: Operationalizing Age-Old Learning Principles Using AI"
 doi: "10.3390/educsci15030393"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [learning-design, teacher-role]
 pedagogy: [distributed-cognition, experiential-learning, situated-learning]
@@ -13,9 +13,14 @@ audience: [instructors]
 level: [higher ed]
 sources: ['raw/papers/fowlin-operationalizing-learning-principles-ai.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Empowering Educators: Operationalizing Age-Old Learning Principles Using AI** — A theoretical framework helping educators navigate AI integration while preserving the core principles of effective teaching and learning. The authors examine Dewey's [[experiential-learning|experiential learning]], [[situated-learning|situated cognition]], and [[distributed-cognition|distributed cognition]] through four lenses (inputs, methods, conditions, outcomes), showing how AI operationalizes each at scale, and argue AI is a tool that enhances rather than replaces the educator's role. Grounded in [[medical-education|health professions]] education at the Medical University of South Carolina (MUSC), the paper also offers the Four-Step AI Response Continuum framework (ignore, address, redesign, redefine) to meet educators at their varying levels of readiness.
+> **Synthesis:** Fowlin et al. (2026) report that **Empowering Educators: Operationalizing Age-Old Learning Principles Using AI** — A theoretical framework helping educators navigate AI integration while preserving the core principles of effective teaching and learning. The authors examine Dewey's [[experiential-learning|experiential learning]], [[situated-learning|situated cognition]], and [[distributed-cognition|distributed cognition]] through four lenses (inputs, methods, conditions, outcomes), showing how AI operationalizes each at scale, and argue AI is a tool that enhances rather than replaces the educator's role. Grounded in [[medical-education|health professions]] education at the Medical University of South Carolina (MUSC), the paper also offers the Four-Step AI Response Continuum framework (ignore, address, redesign, redefine) to meet educators at their varying levels of readiness.
 
 **Julaine Fowlin, Denzil Coleman, Shane Ryan, Carina Gallo, Elza Soares & NiAsia Hazelton** — Education Sciences, 15(3), 393.
 

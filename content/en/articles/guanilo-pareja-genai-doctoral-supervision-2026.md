@@ -1,7 +1,7 @@
 ---
 title: "Generative Artificial Intelligence in Doctoral Supervision: Ethical Boundaries, Feedback Practices, and Supervisory Relationships"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-11-15T06:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/guanilo-pareja-genai-doctoral-supervision-2026.md']
 source_url: "https://doi.org/10.3390/encyclopedia6100209"
@@ -25,9 +25,13 @@ ai_assist:
     role: drafting
     date: "2026-11-15"
     agent: Hermes-Agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This critical and integrative narrative review examines how [[generative-ai|generative AI]] enters doctoral supervision, built on 61 sources and organized as a five-dimension, four-actor framework. Its four actors — doctoral researcher, supervisor or supervisory team, institution, and AI system — are connected but not equivalent: human judgment and scholarly responsibility remain the governing core. AI is read as a socio-technical influence rather than a productivity aid, because it shapes how candidates formulate claims, interpret criticism, and demonstrate competence. Its propositions are interpretive, offered for testing rather than as measured effects.
+> **Synthesis:** Guanilo Pareja et al. (2026) report that this critical and integrative narrative review examines how [[generative-ai|generative AI]] enters doctoral supervision, built on 61 sources and organized as a five-dimension, four-actor framework. Its four actors — doctoral researcher, supervisor or supervisory team, institution, and AI system — are connected but not equivalent: human judgment and scholarly responsibility remain the governing core. AI is read as a socio-technical influence rather than a productivity aid, because it shapes how candidates formulate claims, interpret criticism, and demonstrate competence. Its propositions are interpretive, offered for testing rather than as measured effects.
 
 ## Key Findings
 1. **Judge the task, not the tool.** Legitimacy turns on function: grammar help or brainstorming can be fine, while unacknowledged analysis, synthesis, or decisions that should evidence the candidate's competence are not. Rules naming tools rather than tasks will misfire.

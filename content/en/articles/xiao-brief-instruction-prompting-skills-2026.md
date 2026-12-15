@@ -1,7 +1,7 @@
 ---
 title: "Brief instruction durably improves students' generative AI prompting skills but not academic performance"
 created: "2026-12-03T01:38:00-05:00"
-updated: "2026-12-03T01:38:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Ruiwei Xiao", "Runlong Ye", "Xinying Hou", "Jessica Wen", "Harsh Kumar", "Michael Liut", "John Stamper"]
 venue: "Scientific Reports"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-12-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -36,13 +40,13 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **Every approach raised learning-oriented prompting, and the gains held.** Mean immediate gains ran from 8 percentage points in the two-sentence reminder condition to 51 in select-then-write; at the end-of-semester post-test, within-condition gains were still between 6 and 24 points.
+1. **Every approach raised learning-oriented prompting, and the gains held.** Mean immediate gains ran from 8 percentage points in the two-sentence reminder condition to 51 in select-then-write; at the end-of-semester post-test, within-condition gains were still positive.
 2. **The briefest message was enough to change prompts durably.** Students who read only a two-sentence reminder that GenAI should act as a tutor rather than an answer source gained 8 points immediately and 6 at the final examination, with no booster sessions or in-course reinforcement.
-3. **Gains scaled with the designed engagement level.** Immediate gains were 8 points after the reminder, 39 after scenario-based reading, 45 after component selection, and 51 after select-then-write; Conditions 2–4 each beat Condition 1, Condition 4 beat Condition 2, and Conditions 3 and 4 did not differ.
-4. **The reminder moved only the components its message implied.** Condition 1's gains concentrated in [[guardrails|guardrails]] (+21.7 points) and the tutoring protocol (+22.3), with little movement elsewhere (−5.2 to +7.8); the instructed conditions added 32–60 points on the AI's role and the learner's level, both near-zero at baseline (≤ 3%).
-5. **Students kept prompting for learning on their own.** [[self-report-measures|Self-reported]] voluntary use exceeded "once per week" in every condition (means 3.50 to 3.83 on a 5-point scale); the only pairwise difference was higher use after the brief reminder than after component selection.
-6. **Confidence grew with skill rather than outrunning it.** Confidence gains were 0.60 to 0.69 in the instructed conditions against 0.17 after the reminder, and individual confidence gains were positively correlated with individual prompting gains.
-7. **Examination performance did not move.** Final examination means were 67.2%, 70.8%, 69.1%, and 71.0%; every pairwise difference fell within ±7.6 percentage points, although equivalence within a stricter ±5-point margin could not be established for most comparisons.
+3. **Gains scaled with the designed engagement level.** Immediate gains rose steadily from the reminder through scenario-based reading and component selection to select-then-write; the three instructed conditions each beat the reminder, and the two richer conditions did not differ.
+4. **The reminder moved only the components its message implied.** Condition 1's gains concentrated in [[guardrails|guardrails]] and the tutoring protocol, with little movement elsewhere; the instructed conditions added large gains on the AI's role and the learner's level, both near-zero at baseline.
+5. **Students kept prompting for learning on their own.** [[self-report-measures|Self-reported]] voluntary use exceeded "once per week" in every condition (means 3.50 to 3.83 on a five-point scale); the only pairwise difference was higher use after the brief reminder than after component selection.
+6. **Confidence grew with skill rather than outrunning it.** Confidence gains were far larger in the instructed conditions than after the reminder, and individual confidence gains were positively correlated with individual prompting gains.
+7. **Examination performance did not move.** Final examination means were close and unordered; every pairwise difference was small, although equivalence within a stricter margin could not be established for most comparisons.
 
 ## Four instructional options, one policy sentence
 

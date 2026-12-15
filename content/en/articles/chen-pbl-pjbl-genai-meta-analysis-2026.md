@@ -1,7 +1,7 @@
 ---
 title: "Problem-based and project-based learning as promising frameworks for generative AI-supported education: Emerging evidence from a systematic review and three-level meta-analysis"
 created: "2026-09-27T05:25:33-04:00"
-updated: "2026-11-13T17:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/chen-pbl-pjbl-genai-meta-analysis-2026.md']
 confidence: high
@@ -25,10 +25,14 @@ ai_assist:
     role: revision
     date: "2026-11-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Pooled controlled studies find that putting [[generative-ai|generative AI]] inside [[problem-based-learning|problem-based learning]] and [[project-based-learning|project-based learning]] produces better learning than the same courses without it. The benefit is real but probably about half the size the headline figure suggests, because the smallest studies reported the largest gains. How the tool is embedded, and whether students use it together, separates the stronger studies more clearly than which model was chosen.
+> **Synthesis:** Chen et al. (2026) report that Pooled controlled studies find that putting [[generative-ai|generative AI]] inside [[problem-based-learning|problem-based learning]] and [[project-based-learning|project-based learning]] produces better learning than the same courses without it. The benefit is real but probably about half the size the headline figure suggests, because the smallest studies reported the largest gains. How the tool is embedded, and whether students use it together, separates the stronger studies more clearly than which model was chosen.
 
 ## Key Findings
 

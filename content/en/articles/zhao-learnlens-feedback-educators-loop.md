@@ -2,7 +2,7 @@
 title: "LearnLens: LLM-Enabled Personalised, Curriculum-Grounded Feedback with Educators in the Loop"
 doi: "10.48550/arXiv.2507.04295"
 created: "2026-08-15T16:09:27-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [curriculum-design, teacher-role]
 technology: [educational-nlp, generative-ai, human-in-the-loop-ai, llm, student-modeling]
@@ -14,9 +14,14 @@ audience: [instructors]
 sources: ['raw/papers/zhao-learnlens-feedback-educators-loop.md']
 confidence: high
 level: [secondary]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **LearnLens is a modular, LLM-based system that generates personalized, curriculum-aligned [[feedback|feedback]] in [[science-education|science education]] by combining error-aware assessment, a topic-linked memory chain, and an educator-in-the-loop interface.** Zhao et al. (2025) report that this architecture produces high-quality scoring (MSE 3.19, 8–13% below any baseline) while keeping latency (~11.4s) and cost (\$0.0099/request) competitive, and that teachers rated it strongly for [[usability-research|usability]], curriculum relevance (4.4/5), and scientific accuracy (4.3/5).
+> **Synthesis:** **LearnLens is a modular, LLM-based system that generates personalized, curriculum-aligned [[feedback|feedback]] in [[science-education|science education]] by combining error-aware assessment, a topic-linked memory chain, and an educator-in-the-loop interface.** Zhao et al. (2025) report that this architecture produces high-quality scoring, substantially below any baseline in error, while keeping latency and cost competitive, and that teachers rated it strongly for [[usability-research|usability]], curriculum relevance, and scientific accuracy.
 
 ## Core Finding
 

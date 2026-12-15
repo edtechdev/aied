@@ -1,7 +1,7 @@
 ---
 title: "\"Can a Robot Really Care About Me?\" How Perceiving a Tutor as Human or AI Affects Computer Science Students' Attitudes and Experiences"
 created: "2026-11-17T09:29:14-05:00"
-updated: "2026-11-17T09:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Vu, T.", "Shi, W.", "Hsu, S."]
 published: "2026"
@@ -24,9 +24,13 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Twenty-seven introductory [[cs-education|computer science]] students each worked through two text-based Python tutoring sessions and were told one tutor was human and the other [[conversational-ai|AI]], though both were the same person following one protocol. Participants rated both tutors favorably and found the [[feedback]] similarly instructive: competence need satisfaction was identical, and participants described the two sessions as nearly interchangeable. The human-labeled tutor scored higher on relatedness and enjoyment, but no survey comparison survived Bonferroni correction, and eleven of 27 participants said outright that they doubted an AI could care about them while nine described talking to the human more casually and eight addressed the AI in shorter, more explicit requests. The study's argument is that [[self-determination-theory|psychological need]] support is a separate design target from instructional quality.
+> **Synthesis:** Vu and Shi (2026) report that Twenty-seven introductory [[cs-education|computer science]] students each worked through two text-based Python tutoring sessions and were told one tutor was human and the other [[conversational-ai|AI]], though both were the same person following one protocol. Participants rated both tutors favorably and found the [[feedback]] similarly instructive: competence need satisfaction was identical, and participants described the two sessions as nearly interchangeable. The human-labeled tutor scored higher on relatedness and enjoyment, but no survey comparison survived Bonferroni correction, and eleven of 27 participants said outright that they doubted an AI could care about them while nine described talking to the human more casually and eight addressed the AI in shorter, more explicit requests. The study's argument is that [[self-determination-theory|psychological need]] support is a separate design target from instructional quality.
 
 ## Key Findings
 

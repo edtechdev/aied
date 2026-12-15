@@ -1,7 +1,7 @@
 ---
 title: "Authentic and functional dialogue with AI-based student avatars: Evidence from a practice-based teacher education program"
 created: "2026-09-20T06:06:47-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role, theories-and-frameworks, teacher-ai-competency]
 pedagogy: [experiential-learning, professional-training, scaffolding, sociocultural-learning, student-ai-interaction]
@@ -18,9 +18,14 @@ sources: ['raw/papers/hauk-student-avatars-dialogue-teacher-education-2026.md']
 source_url: https://doi.org/10.1111/bjet.70087
 doi: "10.1111/bjet.70087"
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This exploratory case study gives [[simulating-students|simulated student]] practice a quality test rather than a feasibility test: not whether an [[ai-avatars-and-synthetic-instructors|avatar]] can be built, but whether the resulting [[student-ai-interaction|teacher-avatar talk]] carries the interactional properties PBTE rehearsal needs. The answer is asymmetric and, the authors argue, design-congruent: participants rated the exchange clearly functional and only moderately authentic, and the transcripts show the same split (87.1% versus 37.4% text coverage). The avatar acts as a responsive counter-voice that challenges and presses for reasons, which is the lever [[scaffolding|scaffolding]] wants novices to work against. Moderate authenticity is read not as a defect but as fit-for-function fidelity for novices, with peer dynamics and [[multimodal|multimodal]] cues named as levers for later iterations.
+> **Synthesis:** Hauk et al. (2026) give [[simulating-students|simulated student]] practice a quality test rather than a feasibility test: not whether an [[ai-avatars-and-synthetic-instructors|avatar]] can be built, but whether the resulting [[student-ai-interaction|teacher-avatar talk]] carries the interactional properties PBTE rehearsal needs. The answer is asymmetric and, the authors argue, design-congruent: participants rated the exchange clearly functional and only moderately authentic, and the transcripts show the same split (87.1% versus 37.4% text coverage). The avatar acts as a responsive counter-voice that challenges and presses for reasons, which is the lever [[scaffolding|scaffolding]] wants novices to work against. Moderate authenticity is read not as a defect but as fit-for-function fidelity for novices, with peer dynamics and [[multimodal|multimodal]] cues named as levers for later iterations.
 
 Hauk, Menter and Schorling (2026) tested whether a short rehearsal with an AI-based student avatar gives [[teacher-education|preservice teachers]] a usable opportunity to practice educational dialogue in practice-based teacher education (PBTE). In a [[civic-and-political-education|Civic Education]] module at Leipzig University in the winter semester 2024/25, N = 21 preservice teachers each held a 10-minute, one-to-one voice conversation with an avatar named "Marco", a lower-secondary student whose disparaging remark about immigrants and their language skills created a controversy-oriented critical incident. Sessions used the browser-based GPTAvatar-WebGL application — Whisper [[speech-and-voice-technologies|speech recognition]], GPT-4o response generation, GoogleVoice and ElevenLabs speech output — and were followed by a 30-minute guided debriefing.
 
@@ -28,14 +33,13 @@ The study judges interaction quality on two dimensions. Functional Dialogue is t
 
 
 ## Key Findings
-
-1. Perceived quality split cleanly on 6-point scales: Functional Dialogue averaged 5.37 out of 6, Authentic Dialogue 3.71 — high functionality, noticeably weaker authenticity.
-2. Transcript coding matched those ratings: Functional Dialogue codes covered 87.1% of the text, Authentic Dialogue 37.4%.
-3. Within Functional Dialogue, challenge moves dominated (40.2%), then idea development (30.9%) and explicit reasoning (20%); invitations for new ideas were rare (3.5%).
-4. The avatar carried the challenge work (51.1% of its text), while preservice teachers developed ideas (35.5%) and made reasoning explicit (23.3%).
-5. Direct address dominated Authentic Dialogue (28.5%); empathy (6.5%) and emotional authenticity (6.6%) were rarer, and emotional authenticity came mostly from the avatar (14.5% versus 1.5%), direct address mostly from teachers (45.5% versus 3.1%).
-6. Metadata show balanced participation with longer teacher turns: students took 58% of speaking time and 53% of words (avatar 42% and 47%) and contributed roughly ten turns each (9.9 against 10.8), but each teacher turn ran 71.06 words and 19.59 seconds against the avatar's 44.14 words and 15.99 seconds.
-7. Coding reliability was high: double coding of 30 randomly selected passages agreed on nearly every judgment once chance agreement was removed, and even the least favorable bound of that estimate, 0.854, stayed comfortably above the conventional bar.
+1. Perceived quality split cleanly on a six-point scale: Functional Dialogue averaged high, Authentic Dialogue lower — high functionality, noticeably weaker authenticity.
+2. Transcript coding matched those ratings: Functional Dialogue codes covered most of the text, Authentic Dialogue much less.
+3. Within Functional Dialogue, challenge moves dominated, then idea development and explicit reasoning; invitations for new ideas were rare.
+4. The avatar carried the challenge work, while preservice teachers developed ideas and made reasoning explicit.
+5. Direct address dominated Authentic Dialogue; empathy and emotional authenticity were rarer, and emotional authenticity came mostly from the avatar, direct address mostly from teachers.
+6. Metadata show balanced participation with longer teacher turns: students took roughly half of speaking time and words and contributed about ten turns each, but each teacher turn ran longer in words and seconds than the avatar's.
+7. Coding reliability was high: double coding of randomly selected passages agreed on nearly every judgment once chance agreement was removed, and even the least favorable bound stayed comfortably above the conventional bar.
 
 ## Functional first, authentic enough
 

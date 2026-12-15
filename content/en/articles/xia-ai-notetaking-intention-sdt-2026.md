@@ -1,7 +1,7 @@
 ---
 title: "Understanding Behavioral Intention to Use AI Note-Taking Tools in Online Learning: A Self-Determination Theory Perspective"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T13:50:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-11"
 doi: "10.3390/bs16112142"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -42,17 +46,17 @@ verified: [citation, numbers]
 
 ## What the study measured
 
-The survey drew 380 responses from undergraduate and [[graduate-education|postgraduate]] students and working professionals in adult self-study [[undergraduate-education|undergraduate education]] at Guangdong University of Technology. Eligibility required prior use of an AI note-taking assistant. Responses completed in less than 40 s (n = 45) or failing an attention check (n = 27) were excluded, leaving 308 valid responses (81.05%). The final group included 125 men and 183 women; 275 were aged 18–25 years (89.29%), 16 were 26–30 years, six were 31–40 years, and 11 were 41 years or older. Participants reported experience with several tools, including Tingnao AI (159, 51.62%), DingTalk (129, 41.88%), NotebookLM (116, 37.66%), Youdao (83, 26.95%), and Tongyi (50, 16.23%); multiple responses were permitted.
+The survey drew 380 responses from undergraduate and [[graduate-education|postgraduate]] students and working professionals in adult self-study [[undergraduate-education|undergraduate education]] at Guangdong University of Technology. Eligibility required prior use of an AI note-taking assistant. Responses completed too quickly or failing an attention check were excluded, leaving 308 valid responses. The final group included more women than men, most were young adults, and smaller numbers were in older brackets. Participants reported experience with several tools, including Tingnao AI, DingTalk, NotebookLM, Youdao, and Tongyi; multiple responses were permitted.
 
 Tingnao AI was shown as an example of a tool with real-time transcription, automatic note generation, content structuring, and note export, but participants were not asked to rate one application. All items used a five-point Likert scale. Processing fluency was adapted to the ease of locating and understanding AI-generated note material; learning agility concerned adapting to the tool and to new learning tasks. The cognitive-load items were adapted from cognitive-load research and covered clarity, organization, redundancy, and comprehension support. Because all four items were positively worded and averaged without reverse coding, higher scores meant more favorable responses to those aspects, not higher overall load.
 
-The seven-factor measurement model fit acceptably: χ²/df = 1.522, CFI = 0.962, TLI = 0.952, IFI = 0.962, and RMSEA = 0.041. Cronbach's alpha values ranged from 0.808 to 0.855. The authors report that four construct pairs — cognitive load with processing fluency, processing fluency with relatedness, competence with intention, and relatedness with intention — did not meet the Fornell–Larcker criterion, while heterotrait–monotrait values ranged from 0.441 to 0.791. A seven-factor model fit better than a six-factor model combining fluency and load. The structural model showed χ²/df = 1.998, CFI = 0.936, TLI = 0.928, IFI = 0.937, and RMSEA = 0.057, explaining 48.3% of the variance in perceived autonomy, 43.6% in competence, 60.5% in relatedness, and 68.2% in behavioral intention.
+The seven-factor measurement model fit acceptably, with strong fit indices. Cronbach's alpha values were acceptable. The authors report that four construct pairs — cognitive load with processing fluency, processing fluency with relatedness, competence with intention, and relatedness with intention — did not meet the Fornell–Larcker criterion, while heterotrait–monotrait values stayed below the conventional threshold. A seven-factor model fit better than a six-factor model combining fluency and load. The structural model also fit acceptably, explaining substantial variance in perceived autonomy, competence, relatedness, and behavioral intention.
 
 ## Which pathways were supported
 
-All nine proposed structural paths were significant. Standardized estimates were 0.499 for learning agility to autonomy, 0.429 to competence, and 0.394 to relatedness; 0.483 for processing fluency to autonomy, 0.502 to competence, and 0.671 to relatedness; and 0.171 for autonomy to intention, 0.445 for competence to intention, and 0.382 for relatedness to intention. Adding direct paths from the two predictors to intention did not improve fit (Δχ²(2) = 2.120, p = 0.346), and neither direct path was significant.
+All nine proposed structural paths were significant. Standardized estimates were moderate to strong for learning agility to autonomy, competence, and relatedness; processing fluency to autonomy, competence, and relatedness; and autonomy, competence, and relatedness to intention, with relatedness-to-intention and competence-to-intention among the stronger links. Adding direct paths from the two predictors to intention did not improve fit, and neither direct path was significant.
 
-Bootstrap indirect effects confirm the split. The indirect paths through competence were 0.211 for processing fluency and 0.185 for learning agility; through relatedness they were 0.243 and 0.146. Through autonomy, the estimates were 0.078 (95% CI [−0.022, 0.218], p = 0.134) for processing fluency and 0.083 (95% CI [−0.024, 0.226], p = 0.128) for learning agility, both nonsignificant. In separate PROCESS Model 7 analyses, the learning-agility-by-load interaction predicted autonomy (b = −0.163, 95% CI [−0.253, −0.073]), and the fluency-by-load interaction predicted competence (b = −0.202, 95% CI [−0.334, −0.071]); both survived Benjamini–Hochberg correction. Simple slopes for fluency to competence were b = 0.524 at lower load scores and b = 0.251 at higher scores. Moderated mediation was significant for learning agility through autonomy (index = −0.0691, 95% bootstrap CI [−0.1167, −0.0130]) and for fluency through competence (index = −0.0974, 95% bootstrap CI [−0.1621, −0.0178]). The authors caution that marginal adjusted p values of 0.05002 for two other interactions require cautious interpretation.
+Bootstrap indirect effects confirm the split. The indirect paths through competence and relatedness were substantial, while those through autonomy were small and nonsignificant. In separate PROCESS Model 7 analyses, the learning-agility-by-load interaction predicted autonomy, and the fluency-by-load interaction predicted competence; both survived Benjamini–Hochberg correction. Simple slopes for fluency to competence were steeper at lower load scores than at higher scores. Moderated mediation was significant for learning agility through autonomy and for fluency through competence. The authors caution that two other interactions with marginal adjusted p values require cautious interpretation.
 
 ## What this means for practice
 - **Tool developers.** Consider interfaces and tutorials that support users' sense of competent, [[self-directed-learning|self-directed]] use, while recognizing that the paper says their effectiveness still requires evaluation.
@@ -71,4 +75,4 @@ Bootstrap indirect effects confirm the split. The indirect paths through compete
 
 ## Citation
 
-Xia T, Zhou M, He X, and Mo X (2026) Understanding Behavioral Intention to Use AI Note-Taking Tools in Online Learning: A Self-Determination Theory Perspective. *Behavioral Sciences*, 16, 2142. https://doi.org/10.3390/bs16112142
+Xia T, Zhou M, He X, and Mo X (2026) [Understanding Behavioral Intention to Use AI Note-Taking Tools in Online Learning: A Self-Determination Theory Perspective](https://doi.org/10.3390/bs16112142). *Behavioral Sciences*, 16, 2142.

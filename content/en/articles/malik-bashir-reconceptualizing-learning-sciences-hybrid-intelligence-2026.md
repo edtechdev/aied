@@ -2,7 +2,7 @@
 title: "Reconceptualizing learning sciences in the era of artificial intelligence: Toward hybrid intelligence and adaptive learning systems"
 doi: "10.1016/j.actpsy.2026.107977"
 created: "2026-10-13T10:58:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 discipline: [learning sciences]
@@ -21,9 +21,13 @@ ai_assist:
     role: drafting
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Malik and Bashir (2026) ran a PRISMA 2020-guided [[meta-analysis-systematic-review|systematic review]] of 32 studies (38 records retrieved across seven databases, Jan–Mar 2026; Braun and Clarke six-phase thematic analysis; 53 initial codes → four themes) asking why Learning Sciences and [[ai-education|AI in education]] have developed as separate literatures. Their answer has four parts: (1) Learning Sciences is epistemologically fragmented — constructivist, [[sociocultural-learning|sociocultural]], cognitive, and design-based perspectives are complementary but no unified theoretical framework exists (Fischer et al. 2018); (2) theory–technology contradictions — computational systems rely on prediction, optimization, and measurable learner behaviors, while educational theories emphasize context, social interaction, and meaning-making; (3) the datafication of learning — behavioral traces, assessment records, and predictive analytics increasingly stand in for learning itself; and (4) Hybrid Intelligence as an emerging paradigm in which learners, educators, AI systems, and [[learning-analytics|learning analytics]] function as complementary components of [[adaptive-learning|adaptive learning]] ecosystems. The contribution is a Hybrid Intelligence Framework integrating all four domains — but it is explicitly conceptual: the authors state the synthesis "does not empirically validate the proposed framework," the intersection-based search retrieved only 38 records (a deliberate specificity-over-sensitivity tradeoff), and future work must test the framework with longitudinal, [[mixed-methods-research|mixed-methods]], and experimental studies. **Tool vintage: literature 2004–March 2026.**
+> **Synthesis:** Malik and Bashir (2026) ran a PRISMA-guided [[meta-analysis-systematic-review|systematic review]] asking why Learning Sciences and [[ai-education|AI in education]] have developed as separate literatures. Their answer has four parts: (1) Learning Sciences is epistemologically fragmented — constructivist, [[sociocultural-learning|sociocultural]], cognitive, and design-based perspectives are complementary but no unified theoretical framework exists (Fischer et al. 2018); (2) theory–technology contradictions — computational systems rely on prediction, optimization, and measurable learner behaviors, while educational theories emphasize context, social interaction, and meaning-making; (3) the datafication of learning — behavioral traces, assessment records, and predictive analytics increasingly stand in for learning itself; and (4) Hybrid Intelligence as an emerging paradigm in which learners, educators, AI systems, and [[learning-analytics|learning analytics]] function as complementary components of [[adaptive-learning|adaptive learning]] ecosystems. The contribution is a Hybrid Intelligence Framework integrating all four domains — but it is explicitly conceptual: the authors state the synthesis "does not empirically validate the proposed framework" and that future work must test it with longitudinal, [[mixed-methods-research|mixed-methods]], and experimental studies. **Tool vintage: literature 2004–March 2026.**
 
 ## Summary
 

@@ -1,7 +1,7 @@
 ---
 title: "Patterns of student cognitive offloading to AI in higher education"
 created: "2026-09-18T13:40:00-04:00"
-updated: "2026-09-19T07:16:01-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading, critical-thinking]
 technology: [conversational-ai, llm, generative-ai, learning-analytics]
@@ -13,18 +13,23 @@ audience: [researchers, instructors, learning analytics designers]
 page_kind: [evaluation]
 sources: ['raw/papers/student-cognitive-offloading-ai-higher-ed-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Piatnitckaia and colleagues ask what cognitive work undergraduates actually delegate to [[generative-ai|generative AI]], and how much of that delegation is [[cognitive-offloading|offloading]] rather than learning. Using naturally occurring logs of [[conversational-ai|ChatGPT]] use at one European university, Study 1 applies [[llm|LLM]]-assisted coding to 3,047 messages from 46 undergraduates over a seven-week exam-preparation period; Study 2 hand-codes 1,140 messages from a 16-student subsample whose grades were available. Study 1 finds procedural and definition requests were the most common question types (22.94% and 14.47%), yet the Bloom distribution is topped by Analyze (27.28%) and Understand (23.76%) — the first fine-grained evidence that naturalistic [[higher-ed|student]]–AI use routinely aims at higher-order work. Study 2 separates offloading degree from Bloom level: about half of 125 dialogues showed none (49.6%), a third light (34.4%) and 16.0% heavy offloading, with heavy offloading concentrated in Create dialogues (80% of them) and rare in the bottom performance tier (5.9%). The [[learning-gains|grade]] association is descriptive, not causal, and one programming-heavy student drives part of it. The takeaway: [[metacognition|awareness]] of what is delegated matters more than prohibition.
+> **Synthesis:** Piatnitckaia and colleagues ask what cognitive work undergraduates actually delegate to [[generative-ai|generative AI]], and how much of that delegation is [[cognitive-offloading|offloading]] rather than learning. Using naturally occurring logs of [[conversational-ai|ChatGPT]] use at one European university, Study 1 applies [[llm|LLM]]-assisted coding to thousands of messages from 46 undergraduates over a seven-week exam-preparation period; Study 2 hand-codes a smaller set of messages from a 16-student subsample whose grades were available. Study 1 finds procedural and definition requests were the most common question types, yet the Bloom distribution is topped by Analyze and Understand — the first fine-grained evidence that naturalistic [[higher-ed|student]]–AI use routinely aims at higher-order work. Study 2 separates offloading degree from Bloom level: about half of dialogues showed none, a third light and the remainder heavy offloading, with heavy offloading concentrated in Create dialogues and rare in the bottom performance tier. The [[learning-gains|grade]] association is descriptive, not causal, and one programming-heavy student drives part of it. The takeaway: [[metacognition|awareness]] of what is delegated matters more than prohibition.
 
 ## Key Findings
 
-1. **Procedural questions dominated what students asked, but not how they were thinking.** Of 3,047 Study 1 messages, procedural requests led at 699 (22.94%), then definitions at 441 (14.47%) and explanations at 282 (9.26%); 686 (22.52%) were non-questions such as greetings or statements. Procedural, definition and explanation together accounted for nearly half of all queries.
-2. **The Bloom distribution was led by a higher-order level.** [[critical-thinking|Analytical]] queries topped Study 1 at 831 messages (27.28%), ahead of Understand at 724 (23.76%), Remember at 470 (15.43%), Apply at 423 (13.89%) and Create at 214 (7.03%). Evaluate was 185 (6.07%) and 200 (6.57%) were unclassifiable.
-3. **The LLM coder was checked against a human on a 200-message sample.** Agreement between GPT-4o-mini and a trained rater was substantial for both question type and Bloom level (80% agreement on each), the basis for trusting automated classification of the full corpus.
-4. **In the 16-student subsample the profile shifted toward understanding and generation.** Across 125 dialogues, Understand took 53 (42.4%) and Create 38 (30.4%), followed by Apply at 20 (16.0%) and Remember at 10 (8.0%); Analyze (3, 2.4%) and Evaluate (1, 0.8%) were rare. The authors read this as the small subsample emphasizing [[generative-ai|generation]] more heavily than the full cohort.
-5. **Most dialogues were not offloading at all, and the heavy cases clustered at the top of [[bloom-taxonomy|Bloom's taxonomy]].** Of 125 coded dialogues, 62 (49.6%) showed no offloading and 20 (16.0%) heavy offloading, 16 of the heavy ones Create requests, using a [[rubrics|rubric]] that reserves "heavy" for cases where the AI produces the first draft and constructs the core intellectual product.
-6. **Grade tiers differed only slightly, and one student carried the top-tier pattern.** Heavy offloading appeared at similar rates in the top (17.6%) and middle (17.5%) tiers and rarely in the bottom (5.9%), and a significance test found no reliable difference; excluding one prolific student, the top-tier rate falls below the middle tier — which the authors read as programming context shaping [[cognitive-offloading|offloading]] more than performance.
+1. **Procedural questions dominated what students asked, but not how they were thinking.** Of the 3,047 Study 1 messages, procedural requests led at 699, then definitions and explanations; non-questions such as greetings made up a sizable share.
+2. **The Bloom distribution was led by a higher-order level.** [[critical-thinking|Analytical]] queries topped Study 1, ahead of Understand, Remember, Apply, and Create; Evaluate was rare and a small share were unclassifiable.
+3. **The LLM coder was checked against a human on a 200-message sample.** Agreement between GPT-4o-mini and a trained rater was substantial for both question type and Bloom level.
+4. **In the 16-student subsample the profile shifted toward understanding and generation.** Across 125 dialogues, Understand and Create dominated, followed by Apply and Remember, while Analyze and Evaluate were rare. The authors read this as the small subsample emphasizing [[generative-ai|generation]] more heavily than the full cohort.
+5. **Most dialogues were not offloading at all, and the heavy cases clustered at the top of [[bloom-taxonomy|Bloom's taxonomy]].** Of 125 coded dialogues, 62 showed no offloading and 20 heavy offloading, most of the heavy ones Create requests, using a [[rubrics|rubric]] that reserves "heavy" for cases where the AI produces the first draft and constructs the core intellectual product.
+6. **Grade tiers differed only slightly, and one student carried the top-tier pattern.** Heavy offloading appeared at similar rates in the top and middle tiers and rarely in the bottom; excluding one prolific student, the top-tier rate falls below the middle tier, which the authors read as programming context shaping [[cognitive-offloading|offloading]] more than performance.
 7. **The authors present offloading as strategic adaptation, not cheating.** Top and middle tier students used [[conversational-ai|AI]] for complex delegation while bottom-tier students stayed with light or surface-level support, and the paper's recommendation is feedback on actual usage patterns rather than prohibition.
 
 ## Two datasets from one semester of natural use

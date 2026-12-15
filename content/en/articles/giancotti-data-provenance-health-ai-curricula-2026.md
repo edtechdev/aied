@@ -1,7 +1,7 @@
 ---
 title: "Data Provenance and Ethics in the Curricula of U.S. Health AI Education Programs"
 created: "2026-10-30T09:23:42-04:00"
-updated: "2026-10-30T09:42:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-29"
 sources: ['raw/papers/giancotti-data-provenance-health-ai-curricula-2026.md']
@@ -24,20 +24,25 @@ ai_assist:
     role: drafting
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, quotes, links]
 ---
 
-> **Synthesis:** Giancotti and colleagues (2026) ask whether the programs that train the health AI workforce teach practitioners to interrogate where training data come from. Their answer, from a structured census of publicly advertised U.S. curricula, is that [[medical-education|health AI education]] teaches [[ethics|ethics]] without teaching provenance. Of 36 programs at 25 institutional units in 21 universities, 29 (80.6%) covered ethics and only 8 (22.2%) covered data provenance at the level the authors set as the primary outcome — structural sources or dataset limitations — with 6 (16.7%) reaching the structural level. No program addressed the environmental cost of computation, and of 92 named instructors, 76.1% came from computational disciplines against 3.3% from the social sciences or humanities. The paper reads the curriculum as the upstream cause of a downstream failure: models fail for reasons fixed long before deployment.
+> **Synthesis:** Giancotti and colleagues (2026) ask whether the programs that train the health AI workforce teach practitioners to interrogate where training data come from. Their answer, from a structured census of publicly advertised U.S. curricula, is that [[medical-education|health AI education]] teaches [[ethics|ethics]] without teaching provenance. Across dozens of programs at dozens of institutional units in a score of universities, most covered ethics and only a small minority covered data provenance at the level the authors set as the primary outcome — structural sources or dataset limitations — with fewer still reaching the structural level. No program addressed the environmental cost of computation, and among named instructors the overwhelming majority came from computational disciplines against a tiny share from the social sciences or humanities. The paper reads the curriculum as the upstream cause of a downstream failure: models fail for reasons fixed long before deployment.
 
 ## Key Findings
-1. **Ethics is taught; provenance is not.** Ethics appeared in 29 of 36 programs (80.6%, 95% CI 65.0 to 90.2), against 8 programs (22.2%, 95% CI 11.7 to 38.1) at the primary-outcome level for data provenance and 6 (16.7%, 95% CI 7.9 to 31.9) at the structural level.
-2. **Adding weaker coverage changes little.** Three further programs (8.3%) taught data management only; counting those lifts coverage to 11 programs (30.6%), still under a third of the census.
-3. **The most advanced degrees did worst.** None of the seven master's degree programs and none of the six executive or professional-development programs met the primary outcome, so the gap is not a feature of introductory courses.
-4. **Ethics and provenance did not travel together.** Of the 29 programs covering ethics, 22 did not meet the provenance outcome, which the authors treat as evidence that the two are taught as separate concerns rather than as one method.
+1. **Ethics is taught; provenance is not.** Ethics appeared in most programs, against only a small minority at the primary-outcome level for data provenance and fewer still at the structural level.
+2. **Adding weaker coverage changes little.** A few further programs taught data management only; counting those still leaves coverage under a third of the census.
+3. **The most advanced degrees did worst.** None of the master's degree programs and none of the executive or professional-development programs met the primary outcome, so the gap is not a feature of introductory courses.
+4. **Ethics and provenance did not travel together.** Of the programs covering ethics, most did not meet the provenance outcome, which the authors treat as evidence that the two are taught as separate concerns rather than as one method.
 5. **Sustainability was absent entirely.** No program addressed the environmental cost of computation — a [[sustainability|sustainability]] gap the paper names directly rather than as an inference.
-6. **Teams were rare across the clinical-technical divide.** Eighteen programs included team-based work, but only 5 assembled teams spanning clinical and technical backgrounds.
-7. **Instructors came overwhelmingly from computing.** Of 92 named instructors, 76.1% were from computational disciplines and 3.3% from the social sciences or humanities; among the 51 whose gender could be determined, 66.7% were men.
+6. **Teams were rare across the clinical-technical divide.** Eighteen programs included team-based work, but only a handful assembled teams spanning clinical and technical backgrounds.
+7. **Instructors came overwhelmingly from computing.** Among named instructors, the overwhelming majority were from computational disciplines and a tiny share from the social sciences or humanities; among those whose gender could be determined, about two-thirds were men.
+
 
 ## Why provenance is the variable that matters
 

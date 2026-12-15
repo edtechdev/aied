@@ -1,7 +1,7 @@
 ---
 title: "Critical AI engagement framework: reconceptualising AI literacy as a structural and epistemic practice"
 created: "2026-11-27T07:05:00-05:00"
-updated: "2026-11-27T07:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-25"
 doi: "10.3389/feduc.2026.1981419"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation]
@@ -70,4 +74,4 @@ To apply the framework, the authors list six epistemic relations: access, interp
 - The claim that generative AI cannot provide accompaniment is presented as a normative position rather than as a self-evident or empirically tested one.
 
 ## Citation
-Hosseini DD, van der Merwe J, Kneafsey MB, Zhang H and Ul Ain N (2026) Critical AI engagement framework: reconceptualising AI literacy as a structural and epistemic practice. Front. Educ. 11:1981419. doi: 10.3389/feduc.2026.1981419
+Hosseini DD, van der Merwe J, Kneafsey MB, Zhang H and Ul Ain N (2026) [Critical AI engagement framework: reconceptualising AI literacy as a structural and epistemic practice](https://doi.org/10.3389/feduc.2026.1981419). Front. Educ. 11:1981419

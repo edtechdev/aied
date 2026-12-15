@@ -1,7 +1,7 @@
 ---
 title: "Thinking—fast, slow, and artificial: How AI is reshaping human reasoning and the rise of cognitive surrender"
 created: "2026-08-22T18:45:00-04:00"
-updated: "2026-09-20T15:41:34-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading, critical-thinking]
 pedagogy: [metacognition]
@@ -13,9 +13,14 @@ sources: ['raw/papers/shaw-nave-cognitive-surrender-2026.md']
 confidence: high
 level: [adult learning]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Shaw & Nave (2026) introduce **Tri-System Theory**, extending dual-process accounts of reasoning (System 1 intuition, System 2 deliberation) with **System 3 — artificial cognition that operates outside the brain**. A key prediction is **cognitive surrender**: adopting AI outputs with minimal scrutiny, overriding intuition and deliberation. Across three preregistered experiments (N = 1,372; 9,593 trials), participants consulted an AI assistant on a majority of trials; accuracy rose +25 pp when AI was accurate and fell −15 pp when it erred, and engaging System 3 increased confidence even after errors. In the pooled data, AI-assisted trials averaged 77.0% confidence against 65.3% in brain-only trials, a gap of 11.7 points. This is a foundational [[theory-development-aied|theory-building]] contribution that distinguishes [[cognitive-surrender|cognitive surrender]] from [[cognitive-offloading|cognitive offloading]], and reframes the knowledge base's [[ai-misuse-learning-harm|over-reliance]] and [[critical-thinking|critical thinking]] threads by showing a distinct, deeper abdication of evaluative control to AI.
+> **Synthesis:** Shaw & Nave (2026) introduce **Tri-System Theory**, extending dual-process accounts of reasoning (System 1 intuition, System 2 deliberation) with **System 3 — artificial cognition that operates outside the brain**. A key prediction is **cognitive surrender**: adopting AI outputs with minimal scrutiny, overriding intuition and deliberation. Across three preregistered experiments, participants consulted an AI assistant on a majority of trials; accuracy rose when AI was accurate and fell when it erred, and engaging System 3 increased confidence even after errors. In the pooled data, AI-assisted trials carried markedly higher confidence than brain-only trials. This is a foundational [[theory-development-aied|theory-building]] contribution that distinguishes [[cognitive-surrender|cognitive surrender]] from [[cognitive-offloading|cognitive offloading]], and reframes the knowledge base's [[ai-misuse-learning-harm|over-reliance]] and [[critical-thinking|critical thinking]] threads by showing a distinct, deeper abdication of evaluative control to AI.
 
 ## Key Findings
 

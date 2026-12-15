@@ -1,7 +1,7 @@
 ---
 title: "Generative artificial intelligence use among lecturers in a resource-constrained higher education institution in Somaliland"
 created: "2026-11-12T09:30:00-05:00"
-updated: "2026-11-12T09:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [case study, interviews, thematic analysis]
@@ -20,6 +20,10 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-literacy, teacher-role]
 technology: [generative-ai]
@@ -28,7 +32,7 @@ ethics: [global-south, digital-divide, equity-in-ai-education]
 methods: [qualitative-research]
 ---
 
-> **Synthesis:** A [[qualitative-research|qualitative]] single case study of 14 lecturers at a resource-constrained medical university in Borama, Somaliland, interviewed about why they use [[generative-ai|generative AI]], what it costs them, and what they understand about its ethics, with [[tpack|TPACK]] as an interpretive lens. All 14 taught in one of the university's seven health-professions programs and had used GenAI directly; interviews averaged 30 minutes, eleven on campus and three over WhatsApp. ChatGPT and DeepSeek dominated, and the reported motivations were efficiency, ease of use, simplified explanations and — distinctively — access to material in Somali. Uses spread across teaching, assessment, research and capacity building. Constraints were economic and institutional rather than [[pedagogy|pedagogical]]: a \$20 monthly subscription the university did not cover, misleading generated content, uneven ethical knowledge (seven of the 14 said they did not know GenAI ethical policies, four said they did, three partly), and no institutional [[educational-policy-ai|AI policy]]. The study extends TPACK's contextual application rather than modifying the framework, treats ethical awareness as a contextual dimension rather than a knowledge domain, and — being a single case of 14 self-reporting interviews in one discipline — establishes no causal relationship and no student outcome.
+> **Synthesis:** Negash (2026) reports that a [[qualitative-research|qualitative]] single case study of 14 lecturers at a resource-constrained medical university in Borama, Somaliland, interviewed about why they use [[generative-ai|generative AI]], what it costs them, and what they understand about its ethics, with [[tpack|TPACK]] as an interpretive lens. All 14 taught in one of the university's seven health-professions programs and had used GenAI directly; interviews averaged 30 minutes, eleven on campus and three over WhatsApp. ChatGPT and DeepSeek dominated, and the reported motivations were efficiency, ease of use, simplified explanations and — distinctively — access to material in Somali. Uses spread across teaching, assessment, research and capacity building. Constraints were economic and institutional rather than [[pedagogy|pedagogical]]: a \$20 monthly subscription the university did not cover, misleading generated content, uneven ethical knowledge (seven of the 14 said they did not know GenAI ethical policies, four said they did, three partly), and no institutional [[educational-policy-ai|AI policy]]. The study extends TPACK's contextual application rather than modifying the framework, treats ethical awareness as a contextual dimension rather than a knowledge domain, and — being a single case of 14 self-reporting interviews in one discipline — establishes no causal relationship and no student outcome.
 
 ## Key Findings
 

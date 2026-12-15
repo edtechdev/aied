@@ -2,7 +2,7 @@
 title: "Artificial intelligence in university physics education: a systematic review of empirical studies"
 doi: "10.3389/feduc.2026.1964629"
 created: "2026-10-05T09:50:49-04:00"
-updated: "2026-10-05T10:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ai-university-physics-education-review-2026.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-10-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This [[meta-analysis-systematic-review|systematic review]] synthesizes 11 empirical studies of [[generative-ai|generative AI]] and related tools in university [[physics-education|physics education]], restricted to studies with direct student participation. Across six countries, AI served tutoring and explanation, [[formative-assessment|formative feedback]] and [[scaffolding|scaffolding]], [[problem-solving|collaborative problem solving]], [[simulation|simulation]] and modeling, [[learning-design|instructional design]], and the development of [[ai-literacy|AI literacy]]. Reported outcomes were mixed and context-dependent. Some studies found favorable short-term gains in [[feedback|feedback]] quality, task performance, and simulation activities, while others reported limited transfer to independent performance, variable [[pedagogy|pedagogical]] quality of AI-generated materials, and students' difficulty detecting scientifically inaccurate but fluent responses. Cross-study patterns suggest the educational value of AI depends on instructional structure, alignment between AI-supported activities and assessment, students' [[prior-knowledge|prior knowledge]], and opportunities to evaluate AI outputs critically. The review does not support a general conclusion that AI is uniformly effective in [[higher-ed|higher education]] physics; rather, its value hinges on how AI is integrated and how responsibility for reasoning, evaluation, and pedagogical decision-making is distributed between learner, instructor, and system. The small, geographically uneven evidence base limits generalizability.
+> **Synthesis:** Malikova et al. (2026) report that this [[meta-analysis-systematic-review|systematic review]] synthesizes 11 empirical studies of [[generative-ai|generative AI]] and related tools in university [[physics-education|physics education]], restricted to studies with direct student participation. Across six countries, AI served tutoring and explanation, [[formative-assessment|formative feedback]] and [[scaffolding|scaffolding]], [[problem-solving|collaborative problem solving]], [[simulation|simulation]] and modeling, [[learning-design|instructional design]], and the development of [[ai-literacy|AI literacy]]. Reported outcomes were mixed and context-dependent. Some studies found favorable short-term gains in [[feedback|feedback]] quality, task performance, and simulation activities, while others reported limited transfer to independent performance, variable [[pedagogy|pedagogical]] quality of AI-generated materials, and students' difficulty detecting scientifically inaccurate but fluent responses. Cross-study patterns suggest the educational value of AI depends on instructional structure, alignment between AI-supported activities and assessment, students' [[prior-knowledge|prior knowledge]], and opportunities to evaluate AI outputs critically. The review does not support a general conclusion that AI is uniformly effective in [[higher-ed|higher education]] physics; rather, its value hinges on how AI is integrated and how responsibility for reasoning, evaluation, and pedagogical decision-making is distributed between learner, instructor, and system. The small, geographically uneven evidence base limits generalizability.
 
 ## Key Findings
 1. **Small, heterogeneous evidence base.** Eleven empirical studies across six countries met the inclusion criteria; four were conducted in the United States and three in Germany, leaving the evidence geographically uneven and unsuitable for statistical pooling.

@@ -1,7 +1,7 @@
 ---
 title: "AI-Powered Problem- and Case-based Learning in Medical and Dental Education: A Systematic Review and Meta-analysis"
 created: "2026-11-07T09:26:35-05:00"
-updated: "2026-11-07T13:25:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2025"
 source_url: "https://doi.org/10.1016/j.identj.2025.100858"
@@ -22,11 +22,15 @@ ai_assist:
     role: drafting
     date: "2026-11-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Wei and colleagues ran a PROSPERO-registered [[meta-analysis-systematic-review|systematic review and meta-analysis]] of AI-powered [[problem-based-learning|problem-based learning]] (PBL) and [[case-based-learning|case-based learning]] (CBL) in [[medical-education|medical and dental education]]. Six [[rct|randomized controlled trials]] met the criteria, all judged at some risk of bias. Four entered the knowledge meta-analysis, where low heterogeneity (I2 = 20%) and a fixed-effect model produced a 46% improvement (95% CI 0.18 to 0.73, P = .001); three produced a pooled satisfaction score of 0.7 (95% CI 0.47 to 0.92). Clinical reasoning could not be pooled because three trials used three different instruments. Most interventions were [[intelligent-tutoring|intelligent tutoring systems]], [[generative-ai|generative AI]] appears only in the two newest trials, and only two of the six studies tested CBL, a split the review never analyzes separately.
+> **Synthesis:** Wei and colleagues (2025) ran a PROSPERO-registered [[meta-analysis-systematic-review|systematic review and meta-analysis]] of AI-powered [[problem-based-learning|problem-based learning]] (PBL) and [[case-based-learning|case-based learning]] (CBL) in [[medical-education|medical and dental education]]. A small number of [[rct|randomized controlled trials]] met the criteria, all judged at some risk of bias. Four entered the knowledge meta-analysis, where low heterogeneity and a fixed-effect model produced a substantial improvement; three produced a pooled satisfaction score below one. Clinical reasoning could not be pooled because the trials used different instruments. Most interventions were [[intelligent-tutoring|intelligent tutoring systems]], [[generative-ai|generative AI]] appears only in the newest trials, and only a minority of the studies tested CBL, a split the review never analyzes separately.
 
 ## Key Findings
 

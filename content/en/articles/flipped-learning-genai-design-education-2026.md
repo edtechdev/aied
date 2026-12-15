@@ -1,7 +1,7 @@
 ---
 title: "Integrating Flipped Learning and Generative AI for Practice-Based Design Education: Evidence from a Knit Yarn Design Course"
 created: "2026-09-20T06:39:42-04:00"
-updated: "2026-09-20T06:39:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [design-thinking, learning-design]
 pedagogy: [experiential-learning, scaffolding, creativity, motivation, self-directed-learning, project-based-learning]
@@ -15,9 +15,14 @@ level: [higher ed]
 confidence: medium
 sources: ['raw/papers/2609.18505.md']
 reviewed_by: [editor]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study documents [[generative-ai|GenAI]] inside an artifact-centered studio course, where learning is judged by what students can actually make. Its contribution is [[pedagogy|pedagogical]]: flipped preparation and readiness checks lower uncertainty before machine time, the gallery calibrates what counts as feasible, GenAI widens the early visual search space, and instructor critique plus physical sampling retain authority over technical judgment. Read with its small, non-randomized cohorts in view, the pattern of higher [[creativity|creativity]] thinking, design skills, [[problem-solving|problem solving]], and total course score is best treated as a hypothesis for other [[design-education|design education]] courses that must reconcile visual ideation with material feasibility.
+> **Synthesis:** Qu and Ling (2026) document [[generative-ai|GenAI]] inside an artifact-centered studio course, where learning is judged by what students can actually make. Its contribution is [[pedagogy|pedagogical]]: flipped preparation and readiness checks lower uncertainty before machine time, the gallery calibrates what counts as feasible, GenAI widens the early visual search space, and instructor critique plus physical sampling retain authority over technical judgment. Read with its small, non-randomized cohorts in view, the pattern of higher [[creativity|creativity]] thinking, design skills, [[problem-solving|problem solving]], and total course score is best treated as a hypothesis for other [[design-education|design education]] courses that must reconcile visual ideation with material feasibility.
 
 Qu, Ling, and Yang (2026) report an instructional framework that joins flipped learning, an [[rubrics|exemplar]] gallery, and GenAI-assisted visual prototyping in an undergraduate knit yarn design course. In practice-based studio work, visual intentions must become feasible material outcomes, and in knit design those decisions are bound to yarn properties, stitch structures, machine operation, and the cost of physical sampling.
 

@@ -1,7 +1,7 @@
 ---
 title: "Teachers' Collaborative Evaluation of AI-Generated Content: Insights from a Professional Development Workshop"
 created: "2026-09-04T09:08:00-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [critical-thinking, teacher-role]
 technology: [generative-ai]
@@ -13,9 +13,14 @@ discipline: [science education, teacher education]
 audience: [instructors, faculty developers]
 level: [k 12]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study investigates how [[k-12|middle-school]] science teachers evaluate [[generative-ai|AI-generated]] assessment questions and how they perceive the role of collaborative evaluation in [[educational-development|professional development]]. Sixty science teachers reviewed open-ended questions on lower- and [[critical-thinking|higher-order thinking]] skills produced by ChatGPT, rating them through their disciplinary, [[pedagogy|pedagogical]], and [[curriculum-design|curricular]] judgment. The [[mixed-methods-research|mixed-methods]] findings show that collaborative evaluation helps [[teacher-role|teachers]] apply conceptual-precision judgment to AI content and surface risks such as reinforcing [[misconceptions|misconceptions]]. The paper underscores the value of [[educational-development|professional development]] that positions teachers as critical evaluators of AI-generated material rather than passive consumers.
+> **Synthesis:** Gat and Usher (2026) investigate how [[k-12|middle-school]] science teachers evaluate [[generative-ai|AI-generated]] assessment questions and how they perceive the role of collaborative evaluation in [[educational-development|professional development]]. Sixty science teachers reviewed open-ended questions on lower- and [[critical-thinking|higher-order thinking]] skills produced by ChatGPT, rating them through their disciplinary, [[pedagogy|pedagogical]], and [[curriculum-design|curricular]] judgment. The [[mixed-methods-research|mixed-methods]] findings show that collaborative evaluation helps [[teacher-role|teachers]] apply conceptual-precision judgment to AI content and surface risks such as reinforcing [[misconceptions|misconceptions]]. The paper underscores the value of [[educational-development|professional development]] that positions teachers as critical evaluators of AI-generated material rather than passive consumers.
 
 ## Background
 

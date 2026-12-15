@@ -2,7 +2,7 @@
 title: "Navigating AI in STEM: what secondary students actually do with generative AI-driven tools"
 doi: "10.1186/s40594-026-00637-8"
 created: "2026-08-22T05:12:36-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 technology: [conversational-ai, generative-ai]
@@ -13,9 +13,14 @@ level: [k 12]
 sources: ['raw/papers/lnenicka-secondary-students-genai-stem-2026.md']
 confidence: high
 institutions: [educational-policy-ai, governance]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This cross-sectional, convergent [[mixed-methods-research|mixed-methods]] study (n = 416 Czech secondary students) maps what students actually do with [[generative-ai|generative AI]] tools across four [[stem-education|STEM]] subjects, revealing a *stratified adoption* pattern: applied disciplines (computer science, economics) normalize AI as a collaborative resource, while theoretically rigorous subjects ([[math-education|mathematics]], natural sciences) show high perceived prohibition co-occurring with persistent clandestine use and poor rule clarity. Students mostly position AI as an instrumental [[scaffolding|scaffold]] for explanation and verification — but a critical [[ai-literacy|evaluation]] gap emerges: heavy operational [[prompt-engineering|prompt modification]] overshadows external factual verification, shifting behavior toward rapid [[cognitive-offloading|cognitive offloading]].
+> **Synthesis:** Lnenicka (2026) reports that this cross-sectional, convergent [[mixed-methods-research|mixed-methods]] study (n = 416 Czech secondary students) maps what students actually do with [[generative-ai|generative AI]] tools across four [[stem-education|STEM]] subjects, revealing a *stratified adoption* pattern: applied disciplines (computer science, economics) normalize AI as a collaborative resource, while theoretically rigorous subjects ([[math-education|mathematics]], natural sciences) show high perceived prohibition co-occurring with persistent clandestine use and poor rule clarity. Students mostly position AI as an instrumental [[scaffolding|scaffold]] for explanation and verification — but a critical [[ai-literacy|evaluation]] gap emerges: heavy operational [[prompt-engineering|prompt modification]] overshadows external factual verification, shifting behavior toward rapid [[cognitive-offloading|cognitive offloading]].
 
 ## Key Findings
 

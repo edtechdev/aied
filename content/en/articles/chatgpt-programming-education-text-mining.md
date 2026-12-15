@@ -1,7 +1,7 @@
 ---
 title: "Pedagogical Promise and Peril of AI: A Text Mining Analysis of ChatGPT Research Discussions in Programming Education"
 created: "2026-05-13T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, cognitive-offloading]
 technology: [learning-analytics]
@@ -13,9 +13,14 @@ audience: [learners]
 sources: ['raw/papers/2605.00361.md']
 confidence: medium
 page_kind: [synthesis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** > Across 69 Scopus-indexed studies on [[generative-ai|ChatGPT]] in [[cs-education|programming education]], a text mining analysis of term frequencies, phrase patterns, and LDA topic models reveals a persistent **dual framing**: ChatGPT is cast simultaneously as a learning aid that supports explanation, [[feedback|feedback]], and efficiency and as a [[pedagogy|pedagogical]] risk linked to overreliance, unreliable outputs, and [[academic-integrity|academic integrity]] concerns. The literature concentrates overwhelmingly on classroom practice and [[student-engagement|learner engagement]] (nearly half the corpus), while [[assessment|assessment]] design, [[prompt-engineering|prompting]], and [[governance|institutional governance]] remain comparatively underexplored. The authors conclude that ChatGPT's benefits—motivation, self-efficacy, computational thinking, faster grading—materialize mainly under structured pedagogy and [[teacher-role|teacher]] facilitation, and that responsible integration demands clearer [[educational-policy-ai|policies]], authentic [[assessment|assessment practices]], and [[equity-in-ai-education|equitable]] access.
+> **Synthesis:** Grume et al. (2026) report that Across 69 Scopus-indexed studies on [[generative-ai|ChatGPT]] in [[cs-education|programming education]], a text mining analysis of term frequencies, phrase patterns, and LDA topic models reveals a persistent **dual framing**: ChatGPT is cast simultaneously as a learning aid that supports explanation, [[feedback|feedback]], and efficiency and as a [[pedagogy|pedagogical]] risk linked to overreliance, unreliable outputs, and [[academic-integrity|academic integrity]] concerns. The literature concentrates overwhelmingly on classroom practice and [[student-engagement|learner engagement]] (nearly half the corpus), while [[assessment|assessment]] design, [[prompt-engineering|prompting]], and [[governance|institutional governance]] remain comparatively underexplored. The authors conclude that ChatGPT's benefits—motivation, self-efficacy, computational thinking, faster grading—materialize mainly under structured pedagogy and [[teacher-role|teacher]] facilitation, and that responsible integration demands clearer [[educational-policy-ai|policies]], authentic [[assessment|assessment practices]], and [[equity-in-ai-education|equitable]] access.
 
 ## Key Findings
 

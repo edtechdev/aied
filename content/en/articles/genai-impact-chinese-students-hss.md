@@ -1,7 +1,7 @@
 ---
 title: The impact of generative artificial intelligence on academic development of Chinese students in humanities and social sciences
 created: "2026-06-24T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, llm, personalized-learning]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2606.24104.md']
 confidence: high
 discipline: [humanities education]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This large-scale survey of [[humanities-education|humanities]] and social sciences (HSS) students in China examines how [[generative-ai|generative AI]] reshapes academic development across four dimensions: usage patterns, effects on learning processes and performance, challenges, and preferred [[curriculum-design|curricular]] integration approaches. Over half of respondents reported enhanced learning motivation, independent thinking, and [[creativity|creativity]], though a substantial minority saw little change or decline. A larger majority reported academic performance gains, though the authors caution these may partly reflect limitations in conventional [[assessment|assessment]] practices.
+> **Synthesis:** Fan (2026) of [[humanities-education|humanities]] and social sciences (HSS) students in China examines how [[generative-ai|generative AI]] reshapes academic development across four dimensions: usage patterns, effects on learning processes and performance, challenges, and preferred [[curriculum-design|curricular]] integration approaches. Over half of respondents reported enhanced learning motivation, independent thinking, and [[creativity|creativity]], though a substantial minority saw little change or decline. A larger majority reported academic performance gains, though the authors caution these may partly reflect limitations in conventional [[assessment|assessment]] practices.
 
 ## Key Findings
 

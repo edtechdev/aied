@@ -1,7 +1,7 @@
 ---
 title: "Challenges for Musical Education in the Age of AI and Digital Transformation"
 created: "2026-08-10T09:10:02-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, ai-literacy, curriculum-design]
 technology: [generative-ai]
@@ -10,9 +10,14 @@ research_method: [literature review]
 sources: ['raw/papers/2608.05176.md']
 confidence: high
 discipline: [music education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper maps the challenges that generative AI, streaming algorithms, and digital audio workstations pose for [[music-education|music education]]. Three converging transformations are examined: the changing nature of music creation and consumption, shifts in the public for music shaped by algorithmic curation, and the democratization of music production through digital tools. The paper surveys implications for both [[curriculum-design|curricular]] content and [[pedagogy|pedagogical]] methods, arguing that music education must adapt to a landscape where AI can produce complete, stylistically coherent pieces from text prompts. Crucially, it distinguishes autonomous AI generators that position students as consumers of machine output from interactive composition assistants that extend student [[creativity|creative agency]] — arguing that only the latter is educationally productive — and it situates the economic precarity of musicians as a crisis intensified, but not created, by [[generative-ai|generative AI]].
+> **Synthesis:** Briot (2026) maps the challenges that generative AI, streaming algorithms, and digital audio workstations pose for [[music-education|music education]]. Three converging transformations are examined: the changing nature of music creation and consumption, shifts in the public for music shaped by algorithmic curation, and the democratization of music production through digital tools. The paper surveys implications for both [[curriculum-design|curricular]] content and [[pedagogy|pedagogical]] methods, arguing that music education must adapt to a landscape where AI can produce complete, stylistically coherent pieces from text prompts. Crucially, it distinguishes autonomous AI generators that position students as consumers of machine output from interactive composition assistants that extend student [[creativity|creative agency]] — arguing that only the latter is educationally productive — and it situates the economic precarity of musicians as a crisis intensified, but not created, by [[generative-ai|generative AI]].
 
 ## Key Findings
 

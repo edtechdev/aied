@@ -2,7 +2,7 @@
 title: What differentiates educational literature? A multimodal fusion approach of transformers and computational linguistics
 doi: "10.1016/j.ijaied.2026.100007"
 created: "2026-09-03T13:40:00-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [curriculum-design]
 technology: [educational-nlp, learning-analytics, llm, machine-learning, multimodal]
@@ -14,9 +14,14 @@ discipline: [english education]
 audience: [instructors, instructional designers, researchers]
 level: [k 12, secondary]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **What differentiates educational literature? A multimodal fusion approach of transformers and computational linguistics** — Bird (2026) proposes a [[multimodal|multimodal]] framework that fuses transformer-based text classification with computational-linguistics feature analysis to align English literature with UK Key Stages for [[reading-education|readability]]. Late fusion of a fine-tuned ELECTRA transformer with a searched deep [[machine-learning|neural network]] reached an F1 of 0.996, far surpassing every unimodal model, and the approach is packaged into a stakeholder-facing web application for educators. The work advances [[educational-nlp|educational NLP]] and [[english-education|English education]] by making scalable, data-driven readability and [[curriculum-design|curriculum]] alignment accessible to non-technical teachers.
+> **Synthesis:** Bird (2026) reports that **What differentiates educational literature? A multimodal fusion approach of transformers and computational linguistics** — Bird (2026) proposes a [[multimodal|multimodal]] framework that fuses transformer-based text classification with computational-linguistics feature analysis to align English literature with UK Key Stages for [[reading-education|readability]]. Late fusion of a fine-tuned ELECTRA transformer with a searched deep [[machine-learning|neural network]] reached an F1 of 0.996, far surpassing every unimodal model, and the approach is packaged into a stakeholder-facing web application for educators. The work advances [[educational-nlp|educational NLP]] and [[english-education|English education]] by making scalable, data-driven readability and [[curriculum-design|curriculum]] alignment accessible to non-technical teachers.
 
 ## Key Findings
 

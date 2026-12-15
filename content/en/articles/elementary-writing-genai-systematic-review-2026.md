@@ -1,7 +1,7 @@
 ---
 title: "Rethinking Elementary Education's Writing Instruction in The Age of Generative AI: A Systematic Review"
 created: "2026-08-11T13:10:53-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [creativity]
@@ -13,9 +13,14 @@ level: [k 12, primary education, preschool]
 sources: ['raw/papers/elementary-writing-genai-systematic-review-2026.md']
 confidence: medium
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This systematic [[meta-analysis-systematic-review|literature review]] synthesizes 8 peer-reviewed studies (2019–2025) on [[ai-literacy|AI literacy]] for elementary writing instruction, finding that AI integration efficiently supports writing practices and fosters [[creativity|creativity]] through multimodal application while creating nuanced approaches to writing [[assessment|assessment]] — alongside unresolved limitations for future research. Across four thematic categories — writing practice, creative and multimodal writing, instructional scaffolding, and assessment — the review positions AI shifting from an efficiency tool to an integrated [[pedagogy|pedagogical]] resource supporting both cognitive and creative dimensions of writing development.
+> **Synthesis:** Amayou and Abedini (2026) report that this systematic [[meta-analysis-systematic-review|literature review]] synthesizes 8 peer-reviewed studies (2019–2025) on [[ai-literacy|AI literacy]] for elementary writing instruction, finding that AI integration efficiently supports writing practices and fosters [[creativity|creativity]] through multimodal application while creating nuanced approaches to writing [[assessment|assessment]] — alongside unresolved limitations for future research. Across four thematic categories — writing practice, creative and multimodal writing, instructional scaffolding, and assessment — the review positions AI shifting from an efficiency tool to an integrated [[pedagogy|pedagogical]] resource supporting both cognitive and creative dimensions of writing development.
 
 ## Key Findings
 1. **Eight studies, four themes.** The review synthesizes 8 peer-reviewed studies (2019–2025) that fall into four thematic categories: AI for writing practice and performance, AI for creative and multimodal writing, AI as instructional scaffolding, and AI for writing assessment.

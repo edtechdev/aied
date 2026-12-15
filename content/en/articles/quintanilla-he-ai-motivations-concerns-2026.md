@@ -1,7 +1,7 @@
 ---
 title: "Motivations, consequences, and concerns about the use of artificial intelligence in higher education: empirical evidence"
 created: "2026-11-27T05:50:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-27"
 doi: "10.3389/feduc.2026.1903769"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Quintanilla Villegas and Pineda Rivas (2026) surveyed 268 [[higher-ed|university]] students in El Salvador about motivations, consequences and concerns surrounding AI use, especially [[generative-ai|ChatGPT]], and analyzed the responses with exploratory CHAID decision trees. The leading patterns begin with academic cycle and perceived workload: students who reported overload and difficulty retaining information also tended to report more frequent ChatGPT use. High-performing students often combined routine use with worry about memory loss; younger students facing overload more often used ChatGPT to learn concepts; students who rarely used it for exam preparation more often reported difficulty meeting deadlines. The authors treat these as associations within a convenience sample, not causal effects, and call for explicit institutional guidelines and [[pedagogy|pedagogical]] guidance.
+> **Synthesis:** Quintanilla Villegas and Pineda Rivas (2026) surveyed 268 [[higher-ed|university]] students in El Salvador about motivations, consequences and concerns surrounding AI use, especially [[generative-ai|ChatGPT]], and analyzed the responses with exploratory CHAID decision trees. The leading patterns begin with academic cycle and perceived workload: students who reported overload and difficulty retaining information also tended to report more frequent ChatGPT use. High-performing students often combined routine use with worry about memory loss; younger students facing overload more often used ChatGPT to learn concepts; students who rarely used it for exam preparation more often reported difficulty meeting deadlines. The authors treat these as associations within a convenience sample, not causal effects, and call for explicit institutional guidelines and [[pedagogy|pedagogical]] guidance. The findings therefore point to how students interpret AI's costs and benefits in context, not to a single motivation that explains use.
 
 ## Key Findings
 1. **Workload and progression lead the patterns.** The strongest tree begins with academic cycle and splits on perceived academic workload; students who reported memory difficulties alongside heavier demands also reported more frequent ChatGPT use.
@@ -67,4 +71,4 @@ The third model split first by age: 70.1% (n = 188) were 17–25 years old and 2
 - Ethical and regulatory variables did not yield a robust model, but the study did not test an intervention or measure awareness of [[educational-policy-ai|institutional policy]] directly.
 
 ## Citation
-Quintanilla Villegas MA and Pineda Rivas EE (2026) Motivations, consequences, and concerns about the use of artificial intelligence in higher education: empirical evidence. Front. Educ. 11:1903769. doi: 10.3389/feduc.2026.1903769
+Quintanilla Villegas MA and Pineda Rivas EE (2026) [Motivations, consequences, and concerns about the use of artificial intelligence in higher education: empirical evidence](https://doi.org/10.3389/feduc.2026.1903769). Front. Educ. 11:1903769.

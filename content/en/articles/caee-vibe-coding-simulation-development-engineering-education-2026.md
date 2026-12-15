@@ -2,7 +2,7 @@
 title: "Vibe Coding for Simulation Development in Engineering Education"
 doi: "10.1002/cae.70284"
 created: "2026-10-04T15:44:48-04:00"
-updated: "2026-10-04T15:44:48-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/caee-vibe-coding-simulation-development-engineering-education-2026.md']
 confidence: low
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This preliminary investigation asks whether [[vibe-coding|vibe coding]] can lower the barrier to building educational [[simulation|simulations]] in [[engineering-education|engineering education]], and reports two undergraduate case studies in which an instructor built interactive web tools by prompting Gemini in ordinary language. In automotive engineering, a Python model of an electric-vehicle battery thermal management system became a slider-driven simulation with an adjustable PID controller; in communication engineering, three ARQ protocols were rebuilt as interactive animations. The authors propose a six-stage workflow — context priming, content validation, simulation generation, simulation validation, iterative refinement, and session restart — and check the results against established simulation design principles, judging both simulations aligned on feedback, repetitive practice, difficulty range, controlled environment, [[personalized-learning|individualized learning]], and fidelity. The technical barrier did fall: both simulations worked, and were built within hours of simple prompting. The instructor's validation role did not, and one ARQ case shows why — a duplicate-packet error survived repeated prompting and had to be diagnosed from protocol behavior rather than from the visible output.
+> **Synthesis:** Tarasak and Wongsuwan (2026) ask whether [[vibe-coding|vibe coding]] can lower the barrier to building educational [[simulation|simulations]] in [[engineering-education|engineering education]], and reports two undergraduate case studies in which an instructor built interactive web tools by prompting Gemini in ordinary language. In automotive engineering, a Python model of an electric-vehicle battery thermal management system became a slider-driven simulation with an adjustable PID controller; in communication engineering, three ARQ protocols were rebuilt as interactive animations. The authors propose a six-stage workflow — context priming, content validation, simulation generation, simulation validation, iterative refinement, and session restart — and check the results against established simulation design principles, judging both simulations aligned on feedback, repetitive practice, difficulty range, controlled environment, [[personalized-learning|individualized learning]], and fidelity. The technical barrier did fall: both simulations worked, and were built within hours of simple prompting. The instructor's validation role did not, and one ARQ case shows why — a duplicate-packet error survived repeated prompting and had to be diagnosed from protocol behavior rather than from the visible output.
 
 ## Key Findings
 

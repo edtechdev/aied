@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence literacy among higher vocational students: current status and associated factors"
 created: "2026-11-27T01:15:00-05:00"
-updated: "2026-11-27T01:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-13"
 doi: "10.3389/feduc.2026.1994161"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -44,7 +48,7 @@ verified: [citation, numbers]
 
 ## What was measured
 
-Data came from a 2025 survey of higher vocational students recruited by convenience sampling from four institutions in a single Chinese province. Programs included business administration, information technology, engineering, and hospitality management. Of 1,800 [[self-report-measures|questionnaires]] distributed, 1,741 were retained after removing implausibly short and patterned responses, a valid response rate of 96.72%. The sample included 799 male students (45.89%) and 942 female students (54.11%), and 1,167 students with rural household registration (67.03%) against 574 with urban registration (32.97%).
+Data came from a 2025 survey of higher vocational students recruited by convenience sampling from four institutions in a single Chinese province. Programs included business administration, information technology, engineering, and hospitality management. The self-report [[self-report-measures|questionnaire]] was distributed widely, and most responses were retained after removing implausibly short and patterned responses, yielding a high valid response rate. The sample was nearly balanced by gender and included students from both rural and urban household registration backgrounds.
 
 The AI literacy instrument was adapted from the [[generative-ai|ChatGPT]] Literacy Scale and comprised 20 items, four for each of the five dimensions. All core scales used a five-point Likert format. Confirmatory factor analysis supported the five-factor structure with RMSEA = 0.054, CFI = 0.962, and TLI = 0.951. The full scale had a Cronbach's alpha of 0.895, each subscale exceeded 0.850, and the school-environment measure had an alpha of 0.87. Harman's single-factor test showed that the first principal component accounted for 34.7% of the variance, below the 50% threshold used to flag common method bias. Analyses were run in STATA 18.0.
 

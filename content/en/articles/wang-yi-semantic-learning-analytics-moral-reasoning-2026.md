@@ -1,7 +1,7 @@
 ---
 title: "Human-in-the-loop semantic learning analytics for assessing moral-value reasoning in university AI ethics education"
 created: "2026-11-12T06:36:55-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [process-outcome modeling]
@@ -25,6 +25,10 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [ai-literacy, human-ai-collaboration]
 pedagogy: [problem-solving, reflection]
@@ -33,7 +37,7 @@ assessment: [assessment-validity, formative-assessment, educational-measurement]
 methods: [mixed-methods-research, quantitative-research]
 ethics: [ethics, privacy, bias-mitigation]
 ---
-> **Synthesis:** The contribution is less that an AI ethics module changed students than that the *structure* of their [[ethics|moral reasoning]] can be scored at all. Ninety science and engineering graduate students completed a five-hour online module built around seven cases, then answered the same open-ended prompts about an unlabeled photograph of an AI research laboratory. Human coders labeled the responses against a 17-category scheme, and a language model trained on those labels reproduced expert judgments closely enough to be useful, well above keyword matching. That coding produced [[learning-analytics|learning analytics]] indicators for which values students invoked, how evenly, and whether they paired a problem with a remedy. Those indicators rose alongside knowledge, with the largest gain in spotting ethical problems rather than solving them.
+> **Synthesis:** Wang (2026) reports that the contribution is less that an AI ethics module changed students than that the *structure* of their [[ethics|moral reasoning]] can be scored at all. Ninety science and engineering graduate students completed a five-hour online module built around seven cases, then answered the same open-ended prompts about an unlabeled photograph of an AI research laboratory. Human coders labeled the responses against a 17-category scheme, and a language model trained on those labels reproduced expert judgments closely enough to be useful, well above keyword matching. That coding produced [[learning-analytics|learning analytics]] indicators for which values students invoked, how evenly, and whether they paired a problem with a remedy. Those indicators rose alongside knowledge, with the largest gain in spotting ethical problems rather than solving them.
 
 ## Key Findings
 

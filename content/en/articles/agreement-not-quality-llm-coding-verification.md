@@ -1,7 +1,7 @@
 ---
 title: "Agreement Is Not Quality: Blind Expert Verification of Human and LLM Qualitative Coding When Human Consensus Is Not Ground Truth"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, human-ai-collaboration, teacher-role]
 technology: [llm]
@@ -12,9 +12,14 @@ page_kind: [evaluation]
 sources: ['raw/papers/2607.28890.md']
 confidence: high
 methods: [ai-ed-evaluation, qualitative-research, research-methods-aied]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study challenges the standard practice of evaluating [[llm|LLM]] [[qualitative-research|qualitative]] coding by agreement with human coders, using data from a [[k-12|K-12]] AI platform: five LLM systems and three trained human coders applied a 72-item hierarchical codebook to 2,560 educator messages.
+> **Synthesis:** Liu et al. (2026) challenge the standard practice of evaluating [[llm|LLM]] [[qualitative-research|qualitative]] coding by agreement with human coders, using data from a [[k-12|K-12]] AI platform: five LLM systems and three trained human coders applied a 72-item hierarchical codebook to 2,560 educator messages.
 
 An independent domain expert judged 855 pairwise code-set comparisons blind to source, treating human and machine outputs symmetrically. Human-LLM agreement (mean Jaccard 0.30) fell well below human-human agreement (0.52), yet the blind verifier preferred human and LLM coding at indistinguishable rates (51.5% vs 48.5%, p = 0.537).
 

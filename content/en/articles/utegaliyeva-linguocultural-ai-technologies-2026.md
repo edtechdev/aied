@@ -1,7 +1,7 @@
 ---
 title: "AI-enhanced communicative-situational technologies for developing linguocultural competence in pre-service language teachers"
 created: "2026-11-27T05:48:00-05:00"
-updated: "2026-11-27T05:48:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-08-13"
 doi: "10.3389/feduc.2026.1910005"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -70,4 +74,4 @@ At post-test the three dimensions were positively correlated, with the strongest
 - Levene's test detected a pre-test variance violation for Professional Cross-Cultural Competence (F(1,278) = 5.72, p = .017); robustness relied on equal group sizes.
 
 ## Citation
-Utegaliyeva B, Kismetova G, Shunaibekova K, Kadirgaliyeva S, Gabdesheva A and Matayev B (2026) AI-enhanced communicative-situational technologies for developing linguocultural competence in pre-service language teachers. Front. Educ. 11:1910005. doi: 10.3389/feduc.2026.1910005
+Utegaliyeva B, Kismetova G, Shunaibekova K, Kadirgaliyeva S, Gabdesheva A and Matayev B (2026) [AI-enhanced communicative-situational technologies for developing linguocultural competence in pre-service language teachers](https://doi.org/10.3389/feduc.2026.1910005). Front. Educ. 11:1910005.

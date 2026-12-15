@@ -1,7 +1,7 @@
 ---
 title: "Correctness, Convergence, and AI-Generated Code Detection: A Longitudinal Study of Student and Large Language Model Code in Introductory Programming"
 created: "2026-10-02T11:30:00-04:00"
-updated: "2026-10-02T11:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/student-llm-code-detection-cs1-2026.md']
 confidence: high
@@ -21,20 +21,25 @@ ai_assist:
     role: drafting
     date: "2026-10-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This longitudinal study asks what a similarity match between student work and a bank of [[llm|LLM]]-generated reference solutions actually establishes in [[cs-education|introductory programming]]. The authors compared 29,970 final submissions from ten Python labs in the 2021, 2023, and 2025 offerings of one CS1 course with 90,000 reference attempts generated retrospectively by GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.8. The models usually produced correct code — mean hidden-test scores of 98.93% to 99.99% — and converged on similar implementations, especially on tightly specified functions. Student–LLM match incidence rose to 1.76–2.12 times its 2021 level in 2025 and persisted among full-pass submissions, while four constrained functions appeared in fewer exact forms. Most reported overlaps were short (a median of 8–9 lines), so the minimum match length largely determines which files a review workflow retrieves. The authors argue the technique supports population-level monitoring and pre-release [[assessment-validity|assignment review]], not individual [[ai-detection|AI attribution]], which would require process evidence such as prompts, revisions, and [[ai-use-disclosure|disclosures]].
+> **Synthesis:** Ye et al. (2026) ask what a similarity match between student work and a bank of [[llm|LLM]]-generated reference solutions actually establishes in [[cs-education|introductory programming]]. The authors compared tens of thousands of final submissions from ten Python labs across multiple offerings of one CS1 course with tens of thousands of reference attempts generated retrospectively by GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.8. The models usually produced correct code and converged on similar implementations, especially on tightly specified functions. Student–LLM match incidence rose sharply against its earlier baseline and persisted among full-pass submissions, while four constrained functions appeared in fewer exact forms. Most reported overlaps were short, so the minimum match length largely determines which files a review workflow retrieves. The authors argue the technique supports population-level monitoring and pre-release [[assessment-validity|assignment review]], not individual [[ai-detection|AI attribution]], which would require process evidence such as prompts, revisions, and [[ai-use-disclosure|disclosures]].
 
 ## Key Findings
 
-1. The frontier models usually solved the labs: across LLM–year combinations, mean hidden-test scores ranged from 98.93% to 99.99%, compared with 76.37% (2021), 80.76% (2023), and 88.03% (2025) for student submissions.
-2. [[llm|Models]] from different providers converged: 87.79%–88.14% of cross-LLM pairs matched after docstring removal, only 3.40–3.61 percentage points below within-LLM rates, and cross-LLM rates exceeded 95% across Labs 1–9.
-3. Student submissions matched the generated reference bank more often over time: incidence was 1.06–1.19 times the 2021 rate in 2023 and 1.76–2.12 times that rate in 2025, persisting among full-pass files.
-4. Tightly specified functions collapsed toward few exact abstract-syntax-tree forms: the rarefied LLM pool produced 1–14 expected forms per 1,000 files, and four constrained functions had 18.4%–51.1% fewer distinct student forms by 2025.
-5. Open-ended tasks stayed diverse: loopy_madness yielded 846 expected LLM forms per 1,000 files against 929 student forms, and its 3,000 attempts contained 2,288 distinct forms with none shared by all three models.
-6. Most matches were short: the median reported overlap spanned 8–9 lines, and 97.0%–99.4% of cross-matches contained fewer than 30 matched lines, so the minimum match length is a consequential choice.
-7. Coverage collapsed as the minimum rose: at 30 lines, 2.9%–3.5% of 2021 student files and 10.8%–16.7% of 2025 LLM attempts retained a match; at 50 lines student-file coverage fell near zero.
+1. The frontier models usually solved the labs: across LLM–year combinations, mean hidden-test scores were near ceiling, far above student submissions in every year.
+2. [[llm|Models]] from different providers converged: most cross-LLM pairs matched after docstring removal, only slightly below within-LLM rates, and cross-LLM rates exceeded 95% across most labs.
+3. Student submissions matched the generated reference bank more often over time: incidence rose against the earliest year and persisted among full-pass files.
+4. Tightly specified functions collapsed toward few exact abstract-syntax-tree forms: the rarefied LLM pool produced very few expected forms per thousand files, and several constrained functions had fewer distinct student forms by the final year.
+5. Open-ended tasks stayed diverse: one task yielded hundreds of expected LLM forms per thousand files against similar student forms, and its thousands of attempts contained thousands of distinct forms, with none shared by all three models.
+6. Most matches were short: the median reported overlap spanned a handful of lines, and almost all cross-matches contained fewer than 30 matched lines, so the minimum match length is a consequential choice.
+7. Coverage collapsed as the minimum rose: at 30 lines, only a small share of early student files and a modest share of late LLM attempts retained a match; at 50 lines student-file coverage fell near zero.
+
 
 ## Task structure, not authorship, drives convergence
 

@@ -1,7 +1,7 @@
 ---
 title: "Care Ethics for AI Governance in Higher Education: Applying the Jones AI Ethics Framework"
 created: "2026-10-27T13:18:50-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Jones, M. S."]
 published: "2026"
@@ -30,9 +30,13 @@ ai_assist:
     role: drafting
     date: "2026-10-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Institutional [[educational-policy-ai|AI policy]] borrowed the fairness, accountability and transparency vocabulary of commercial [[ethics|AI ethics]], then added an [[academic-integrity|academic integrity]] frame aimed at student misuse. Jones argues that both can record a disparate outcome as bias while leaving the relations that produced it unexamined, and turns Tronto's phases of care into five questions a [[governance|governance]] body can put to one tool, on behalf of specific students.
+> **Synthesis:** Jones (2026) reports that Institutional [[educational-policy-ai|AI policy]] borrowed the fairness, accountability and transparency vocabulary of commercial [[ethics|AI ethics]], then added an [[academic-integrity|academic integrity]] frame aimed at student misuse. Jones argues that both can record a disparate outcome as bias while leaving the relations that produced it unexamined, and turns Tronto's phases of care into five questions a [[governance|governance]] body can put to one tool, on behalf of specific students.
 
 ## Key Findings
 

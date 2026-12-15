@@ -1,7 +1,7 @@
 ---
 title: "Understanding medical students’ adoption of artificial intelligence: an extended UTAUT2 model integrating learner traits and multidimensional appropriation"
 created: "2026-11-27T07:48:00-05:00"
-updated: "2026-11-27T07:48:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1186/s12909-026-10781-y"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -71,4 +75,4 @@ In adjusted regressions, longer AI use was associated with higher scores on all 
 - Two of the 13 significant paths, habit to ethical appropriation and intention to ethical appropriation, did not remain significant in all alternative samples; ethical appropriation also had the lowest explained variance.
 
 ## Citation
-Li Z, Meng H, Qiu R, Liu Z, Song R, Liu J, Yuan Q and Cong H (2026) Understanding medical students’ adoption of artificial intelligence: an extended UTAUT2 model integrating learner traits and multidimensional appropriation. BMC Medical Education. https://doi.org/10.1186/s12909-026-10781-y
+Li Z, Meng H, Qiu R, Liu Z, Song R, Liu J, Yuan Q and Cong H (2026) [Understanding medical students’ adoption of artificial intelligence: an extended UTAUT2 model integrating learner traits and multidimensional appropriation](https://doi.org/10.1186/s12909-026-10781-y). BMC Medical Education.

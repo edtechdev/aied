@@ -2,7 +2,7 @@
 title: "The agency gap in AI-supported writing: How reactive and proactive agent designs shape multimodal reasoning"
 doi: "10.1016/j.caeai.2026.100655"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-12-10T07:18:37-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy]
 pedagogy: [scaffolding]
@@ -25,9 +25,13 @@ ai_assist:
     role: revision
     date: "2026-12-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A randomized experiment with 79 [[medical-education|medical]] and [[nursing-education|nursing]] students and recent graduates tested whether the division of initiative in an [[agentic-ai|AI writing agent]] changes how learners reason over [[multimodal|multimodal]] data. Each wrote two analytical responses to visuals from a high-fidelity ward [[simulation|simulation]] — a behavior bar chart, a communication network and a heatmap — with a reactive agent that answered only when prompted (39) or a proactive agent that posed a fixed sequence of questions and feedback (40). [[generative-ai|GenAI]] literacy was measured with a 20-item test before writing, and a second task followed with the agent removed. Proactive dialogue linked concepts, adequate application and constructive engagement; reactive dialogue stayed factual and procedural. Literacy predicted visual data integration, critical thinking and overall quality after support was withdrawn, but agent design showed no direct effect and no interaction with literacy.
+> **Synthesis:** Jin et al. (2026) report that a randomized experiment with 79 [[medical-education|medical]] and [[nursing-education|nursing]] students and recent graduates tested whether the division of initiative in an [[agentic-ai|AI writing agent]] changes how learners reason over [[multimodal|multimodal]] data. Each wrote two analytical responses to visuals from a high-fidelity ward [[simulation|simulation]] — a behavior bar chart, a communication network and a heatmap — with a reactive agent that answered only when prompted (39) or a proactive agent that posed a fixed sequence of questions and feedback (40). [[generative-ai|GenAI]] literacy was measured with a 20-item test before writing, and a second task followed with the agent removed. Proactive dialogue linked concepts, adequate application and constructive engagement; reactive dialogue stayed factual and procedural. Literacy predicted visual data integration, critical thinking and overall quality after support was withdrawn, but agent design showed no direct effect and no interaction with literacy.
 
 ## Key Findings
 

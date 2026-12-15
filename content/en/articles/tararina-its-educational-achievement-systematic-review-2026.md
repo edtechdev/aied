@@ -1,7 +1,7 @@
 ---
 title: "Effectiveness of intelligent tutoring systems on educational achievement: a systematic review"
 created: "2026-11-16T09:05:00-05:00"
-updated: "2026-11-16T09:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Tararina, L. I.", "Tumilevich, E. N.", "Egorova, L. A.", "Budkevich, R. L.", "Kondrashev, S. V.", "Dobrokhotov, D. A."]
 published: "2026-11-12"
@@ -28,9 +28,13 @@ ai_assist:
     role: drafting
     date: "2026-11-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Tararina and colleagues synthesized 89 studies published between 2015 and 2026 that compared an [[intelligent-tutoring|intelligent tutoring system]] with an arm that did not use it. The point estimate favored the system in 83 studies and no study favored the comparison condition, but only 71 reported a significant advantage, and the proportion depends heavily on what counts as the comparison: 79% of the 73 studies set against conventional instruction reported an advantage, against 85% of the 13 set against another structured intervention. The review's sharpest result concerns the studies it excluded: fifteen whose "control" arm was a version of the same software with a module disabled all failed to show an advantage, and counting them as active comparisons would drop that proportion from 85% to 39%. Most studies measured achievement with a test written for the study, and one study in five reported no between-group test at all.
+> **Synthesis:** Tararina and colleagues synthesized studies published between 2015 and 2026 that compared an [[intelligent-tutoring|intelligent tutoring system]] with an arm that did not use it. The point estimate favored the system in most studies and no study favored the comparison condition, but only a subset reported a significant advantage, and the proportion depends heavily on what counts as the comparison: studies set against conventional instruction reported an advantage, as did those set against another structured intervention. The review's sharpest result concerns the studies it excluded: those whose "control" arm was a version of the same software with a module disabled all failed to show an advantage, and counting them as active comparisons would sharply lower the reported proportion. Most studies measured achievement with a test written for the study, and some reported no between-group test at all.
 
 ## Key Findings
 

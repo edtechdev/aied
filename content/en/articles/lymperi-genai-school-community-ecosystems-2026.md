@@ -1,7 +1,7 @@
 ---
 title: "Towards Human-Centered Generative AI for Collaborative Educational Ecosystems: Design Principles for Strengthening School-Community Partnerships"
 created: "2026-11-09T09:05:00-05:00"
-updated: "2026-11-09T09:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [framework]
 research_method: [position paper]
@@ -18,6 +18,10 @@ ai_assist:
     role: drafting
     date: "2026-11-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [human-ai-collaboration, ai-education]
 pedagogy: [collaborative-learning, community-of-inquiry]
@@ -28,7 +32,7 @@ institutions: [change-management, governance]
 ethics: [equity-in-ai-education, sustainability]
 ---
 
-> **Synthesis:** This is a conceptual design paper, not a study. Lymperi synthesizes work on [[human-ai-collaboration|human-AI collaboration]], [[generative-ai|generative AI]] in [[ai-education|education]], educational ecosystems, school-community partnerships, and responsible [[governance|AI governance]], then proposes six design dimensions for Human-Centered Generative AI in [[k-12|school]]-community ecosystems: Human Agency, Collaborative Intelligence, Contextual Intelligence, Community Engagement, Ethical Governance, and Sustainable Innovation. There are no participants, no site, and no outcome data; the author states that the framework, its illustrative scenario, and its preliminary indicators have not been empirically validated. The distinction worth keeping is architectural. Human Agency and Ethical Governance are conditions under which the other dimensions can operate, not features to add later; Contextual Intelligence is separated from [[personalized-learning|personalization]] because it concerns the social, cultural, geographical, and institutional setting of collective decisions; and Community Engagement is separated from communication because it includes influence over problem definition and planning. The contribution is the relational ordering of concerns usually handled as separate checklists, offered as infrastructure for later participatory design and case research.
+> **Synthesis:** Lymperi (2026) reports that this is a conceptual design paper, not a study. Lymperi synthesizes work on [[human-ai-collaboration|human-AI collaboration]], [[generative-ai|generative AI]] in [[ai-education|education]], educational ecosystems, school-community partnerships, and responsible [[governance|AI governance]], then proposes six design dimensions for Human-Centered Generative AI in [[k-12|school]]-community ecosystems: Human Agency, Collaborative Intelligence, Contextual Intelligence, Community Engagement, Ethical Governance, and Sustainable Innovation. There are no participants, no site, and no outcome data; the author states that the framework, its illustrative scenario, and its preliminary indicators have not been empirically validated. The distinction worth keeping is architectural. Human Agency and Ethical Governance are conditions under which the other dimensions can operate, not features to add later; Contextual Intelligence is separated from [[personalized-learning|personalization]] because it concerns the social, cultural, geographical, and institutional setting of collective decisions; and Community Engagement is separated from communication because it includes influence over problem definition and planning. The contribution is the relational ordering of concerns usually handled as separate checklists, offered as infrastructure for later participatory design and case research.
 
 ## Key Findings
 

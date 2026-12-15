@@ -1,7 +1,7 @@
 ---
 title: "Using Evidence-Centered Design to Guide Prompt Engineering in Measurement: An Illustration with Automated Essay Scoring"
 created: "2026-10-14T09:27:34-04:00"
-updated: "2026-10-14T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ecd-prompts-automated-essay-scoring-2026.md']
 confidence: high
@@ -19,10 +19,14 @@ ai_assist:
     role: drafting
     date: "2026-10-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Many instructors now use a [[generative-ai|generative AI]] model to score student writing, but the score a student receives depends heavily on how the prompt is written. This paper argues that [[prompt-engineering|prompt engineering]] should be treated as a design activity with the same rigor as assessment construction, and proposes Evidence-Centered Design (ECD) as the guiding framework. It maps ECD's three core models — the [[student-modeling|student model]], the evidence model, and the task model — onto the parts of a scoring prompt, and derives five design principles: intentionality, traceability, accountability, iteration, and [[equity-in-ai-education|equity]]. In an experiment on narrative essays from Grades 6–8, prompts built through ECD scored student responses more accurately than zero-shot, few-shot, and chain-of-thought baselines, with the largest gains for ECD-guided few-shot prompting. The authors conclude that treating a prompt as an assessment instrument strengthens the validity, reliability, and fairness of [[automated-essay-scoring|automated essay scoring]], and that this responsibility falls on every educator who prompts a model.
+> **Synthesis:** Xiong et al. (2026) report that Many instructors now use a [[generative-ai|generative AI]] model to score student writing, but the score a student receives depends heavily on how the prompt is written. This paper argues that [[prompt-engineering|prompt engineering]] should be treated as a design activity with the same rigor as assessment construction, and proposes Evidence-Centered Design (ECD) as the guiding framework. It maps ECD's three core models — the [[student-modeling|student model]], the evidence model, and the task model — onto the parts of a scoring prompt, and derives five design principles: intentionality, traceability, accountability, iteration, and [[equity-in-ai-education|equity]]. In an experiment on narrative essays from Grades 6–8, prompts built through ECD scored student responses more accurately than zero-shot, few-shot, and chain-of-thought baselines, with the largest gains for ECD-guided few-shot prompting. The authors conclude that treating a prompt as an assessment instrument strengthens the validity, reliability, and fairness of [[automated-essay-scoring|automated essay scoring]], and that this responsibility falls on every educator who prompts a model.
 
 ## Key Findings
 1. Mapping ECD's student, evidence, and task models onto prompt components gives designers a systematic way to specify what a model should produce and how its output should be judged.

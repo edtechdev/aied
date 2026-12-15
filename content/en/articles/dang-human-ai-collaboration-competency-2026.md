@@ -1,7 +1,7 @@
 ---
 title: "Conceptualising Human–AI Collaboration Competency for hybrid intelligence: towards learner agency through a metacognitive perspective"
 created: "2026-09-29T09:21:42-04:00"
-updated: "2026-09-29T09:26:59-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1080/03075079.2026.2740136"
@@ -21,9 +21,13 @@ ai_assist:
     role: drafting
     date: "2026-09-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Graduate competency frameworks acknowledge that students must learn to work with AI, but they rarely specify what collaboration itself requires, and they tend to leave learner [[agency|agency]] implicit. Dang, Hong, Doyle, and Nguyen propose the Human-AI Collaboration Competency (HACC) framework, which models [[human-ai-collaboration|human-AI collaboration]] as a dynamic configuration of three components — domain competency, [[ai-literacy|AI competency]], and [[metacognition|metacognitive competency]] — and the intersections between them, including the ones it labels Working with AI and Agentic Learning with AI. Where [[tpack|TPACK]] assigns the integrative work to teachers' [[pedagogy|pedagogy]], HACC assigns it to the learner's own metacognitive regulation, which the authors treat as the mechanism through which [[agency|agency]] is exercised. To probe the framework, they coded interviews with 24 [[higher-ed|higher education]] educators in Aotearoa New Zealand into seven HACC dimensions and modeled the connections among them with [[network-analysis|Epistemic Network Analysis]]. Educators recognized every dimension but weighted domain and AI talk most heavily, and role level shifted how strongly they tied AI to metacognition and [[educational-development|professional development]].
+> **Synthesis:** Dang et al. (2026) report that Graduate competency frameworks acknowledge that students must learn to work with AI, but they rarely specify what collaboration itself requires, and they tend to leave learner [[agency|agency]] implicit. Dang, Hong, Doyle, and Nguyen propose the Human-AI Collaboration Competency (HACC) framework, which models [[human-ai-collaboration|human-AI collaboration]] as a dynamic configuration of three components — domain competency, [[ai-literacy|AI competency]], and [[metacognition|metacognitive competency]] — and the intersections between them, including the ones it labels Working with AI and Agentic Learning with AI. Where [[tpack|TPACK]] assigns the integrative work to teachers' [[pedagogy|pedagogy]], HACC assigns it to the learner's own metacognitive regulation, which the authors treat as the mechanism through which [[agency|agency]] is exercised. To probe the framework, they coded interviews with 24 [[higher-ed|higher education]] educators in Aotearoa New Zealand into seven HACC dimensions and modeled the connections among them with [[network-analysis|Epistemic Network Analysis]]. Educators recognized every dimension but weighted domain and AI talk most heavily, and role level shifted how strongly they tied AI to metacognition and [[educational-development|professional development]].
 
 ## Key Findings
 

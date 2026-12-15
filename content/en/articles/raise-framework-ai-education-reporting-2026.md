@@ -2,7 +2,7 @@
 title: "RAISE the Standard: A Framework for Transparent Reporting of Artificial Intelligence Studies in Education"
 doi: "10.1177/07356331251377430"
 created: "2026-09-16T01:46:00-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [learning-design, limitations-in-aied-research]
 technology: [generative-ai, prompt-engineering]
@@ -15,9 +15,14 @@ audience: [researchers]
 level: [k 12, higher ed]
 page_kind: [framework, evaluation]
 methods: [ai-ed-evaluation, meta-analysis-systematic-review, research-methods-aied]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This editorial introduces **RAISE** — *Reporting AI Studies in Education* — a reporting checklist of **30 items across ten thematic domains** for manuscripts in which AI is a key contributing factor to the pedagogical intervention. Its author, the editor-in-chief of the *Journal of Educational Computing Research*, argues that current submissions routinely omit which model was used, how it was configured, what pedagogical role it played, whether humans reviewed its outputs, and how bias or ethical risk was handled — leaving reviewers and editors unable to judge whether an AI intervention was necessary, [[limitations-in-aied-research|replicable]], or credible. The ten domains run from educational justification and [[learning-theories|theoretical grounding]], through AI system specification and learner–[[student-ai-interaction|AI interaction]], [[accessibility|accessibility]] and cultural fit, participants and setting, human involvement, study design and evaluation, [[ethics|ethics]] and trustworthiness, to transparency, reproducibility, and limitations. Alongside the checklist it supplies a companion **Ethics and Risk Matrix** for risks to [[agency|learner agency]], [[equity-in-ai-education|equity]], data [[governance|governance]] and algorithmic transparency. The framing is deliberately non-prescriptive — the framework "does not mandate any particular method, model, or ideology; rather, it insists that whatever choices are made, they are made visible."
+> **Synthesis:** Allison (2026) reports that this editorial introduces **RAISE** — *Reporting AI Studies in Education* — a reporting checklist of **30 items across ten thematic domains** for manuscripts in which AI is a key contributing factor to the pedagogical intervention. Its author, the editor-in-chief of the *Journal of Educational Computing Research*, argues that current submissions routinely omit which model was used, how it was configured, what pedagogical role it played, whether humans reviewed its outputs, and how bias or ethical risk was handled — leaving reviewers and editors unable to judge whether an AI intervention was necessary, [[limitations-in-aied-research|replicable]], or credible. The ten domains run from educational justification and [[learning-theories|theoretical grounding]], through AI system specification and learner–[[student-ai-interaction|AI interaction]], [[accessibility|accessibility]] and cultural fit, participants and setting, human involvement, study design and evaluation, [[ethics|ethics]] and trustworthiness, to transparency, reproducibility, and limitations. Alongside the checklist it supplies a companion **Ethics and Risk Matrix** for risks to [[agency|learner agency]], [[equity-in-ai-education|equity]], data [[governance|governance]] and algorithmic transparency. The framing is deliberately non-prescriptive — the framework "does not mandate any particular method, model, or ideology; rather, it insists that whatever choices are made, they are made visible."
 
 ## Key Findings
 

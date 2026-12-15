@@ -1,7 +1,7 @@
 ---
 title: "Silinx: An Open, Browser-Based HDL Design Platform for Teaching Digital Systems on FPGA Boards"
 created: "2026-11-11T09:13:14-05:00"
-updated: "2026-11-11T09:14:54-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 published: 2026-11-09
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Digital systems courses keep teaching on FPGA boards whose vendor toolchain stopped being maintained in 2013: the Basys2, Nexys2, Nexys3 and Atlys need Xilinx ISE 14.7, which does not run on macOS or natively on Apple silicon and installs awkwardly on current Windows and Linux. Malo's answer is Silinx, a free AGPL-3.0 platform that keeps ISE's Project Navigator workflow but runs entirely in a browser — VHDL, Verilog and C/C++ through an HLS flow, plus schematic, ASM-chart, state-diagram, Karnaugh-map and Petri-net entry that generate HDL. Designs are checked with beginner-facing explanations, simulated, run on an emulated board, built with Yosys and nextpnr compiled to WebAssembly, and programmed over WebUSB. On 45 open-source designs built by both flows it used 15% fewer slices than ISE at the area goal and 21% fewer at the speed goal, with bitstreams byte-identical to ISE's. The paper is a technical validation of a teaching tool built on [[open-source|open-source]] components, not a study of learning with it.
+> **Synthesis:** Maló (2026) reports that Digital systems courses keep teaching on FPGA boards whose vendor toolchain stopped being maintained in 2013: the Basys2, Nexys2, Nexys3 and Atlys need Xilinx ISE 14.7, which does not run on macOS or natively on Apple silicon and installs awkwardly on current Windows and Linux. Malo's answer is Silinx, a free AGPL-3.0 platform that keeps ISE's Project Navigator workflow but runs entirely in a browser — VHDL, Verilog and C/C++ through an HLS flow, plus schematic, ASM-chart, state-diagram, Karnaugh-map and Petri-net entry that generate HDL. Designs are checked with beginner-facing explanations, simulated, run on an emulated board, built with Yosys and nextpnr compiled to WebAssembly, and programmed over WebUSB. On 45 open-source designs built by both flows it used 15% fewer slices than ISE at the area goal and 21% fewer at the speed goal, with bitstreams byte-identical to ISE's. The paper is a technical validation of a teaching tool built on [[open-source|open-source]] components, not a study of learning with it.
 
 ## Key Findings
 

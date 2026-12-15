@@ -1,7 +1,7 @@
 ---
 title: The Effect of High-Frequency, Automatically-marked Formative Assessments on Student Outcomes in A-Level Sciences
 created: "2026-07-28T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [llm]
 assessment: [assessment, automated-assessment, formative-assessment]
@@ -12,9 +12,14 @@ level: [k 12]
 sources: ['raw/papers/2607.23566.md']
 confidence: high
 audience: [instructors, assessment designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This quasi-experimental [[mixed-methods-research|mixed-methods]] longitudinal study (N=142) deploys a fully automated marking pipeline for handwritten mock examinations in A-Level sciences, removing the human-marking bottleneck that normally caps the frequency of formative mocks. High-frequency, automatically-marked [[formative-assessment|formative assessment]] cycles were associated with improved student outcomes, providing field evidence for the [[pedagogy|pedagogical]] payoff of [[automated-assessment|Automated Grading]] at upper-secondary level. The handwritten-work pipeline links to [[llm-handwritten-math-grading|Levine et al. (2026)]] and [[cong-confidence-asag-2026|Cong et al., 2026]], while the [[human-in-the-loop-ai|human-in-the-loop]] trade-offs echo [[hybrid-e-assessment-semi-automated-grading|Grabowski et al. (2026)]].
+> **Synthesis:** Yordanov et al. (2026) report that this quasi-experimental [[mixed-methods-research|mixed-methods]] longitudinal study (N=142) deploys a fully automated marking pipeline for handwritten mock examinations in A-Level sciences, removing the human-marking bottleneck that normally caps the frequency of formative mocks. High-frequency, automatically-marked [[formative-assessment|formative assessment]] cycles were associated with improved student outcomes, providing field evidence for the [[pedagogy|pedagogical]] payoff of [[automated-assessment|Automated Grading]] at upper-secondary level. The handwritten-work pipeline links to [[llm-handwritten-math-grading|Levine et al. (2026)]] and [[cong-confidence-asag-2026|Cong et al., 2026]], while the [[human-in-the-loop-ai|human-in-the-loop]] trade-offs echo [[hybrid-e-assessment-semi-automated-grading|Grabowski et al. (2026)]].
 
 ## What this means for practice
 

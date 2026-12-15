@@ -1,7 +1,7 @@
 ---
 title: "Beyond insights: Facilitating interactions with students' generative work using an interactive dashboard in the mathematics classroom"
 created: "2026-12-03T21:51:41-05:00"
-updated: "2026-12-03T21:51:41-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2027"
 doi: "10.1016/j.lindif.2026.103033"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-12-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Three mid-career Israeli [[math-education|mathematics]] teachers, graduates of the same year-long [[educational-development|professional development]] program, taught the same open-ended modeling task on the same platform with the same dashboard. What differed was what they did with it. One ran whole-class verification, one handed the testing to students, one validated on their behalf. The dashboard's distinguishing feature was not display but editability: it let the teacher alter a submission and project the result, inserting a counter-example the student had not thought of. Rohana-Touma and Olsher argue that this editability is what moves a [[learning-analytics|learning analytics]] display from insight into [[formative-assessment|formative assessment]].
+> **Synthesis:** Rohana-Touma (2027) reports that Three mid-career Israeli [[math-education|mathematics]] teachers, graduates of the same year-long [[educational-development|professional development]] program, taught the same open-ended modeling task on the same platform with the same dashboard. What differed was what they did with it. One ran whole-class verification, one handed the testing to students, one validated on their behalf. The dashboard's distinguishing feature was not display but editability: it let the teacher alter a submission and project the result, inserting a counter-example the student had not thought of. Rohana-Touma and Olsher argue that this editability is what moves a [[learning-analytics|learning analytics]] display from insight into [[formative-assessment|formative assessment]].
 
 ## Key Findings
 

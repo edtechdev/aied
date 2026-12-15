@@ -1,7 +1,7 @@
 ---
 title: "Generative AI in Higher Education: A Systematic Review of Opportunities, Challenges, and Pedagogical Innovations (2022–2025)"
 created: "2026-08-11T13:10:53-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, personalized-learning]
@@ -13,16 +13,21 @@ page_kind: [framework, synthesis]
 sources: ['raw/papers/genai-higher-education-systematic-review-2026.md']
 confidence: high
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This PRISMA 2020-guided [[meta-analysis-systematic-review|systematic review]] synthesizes 125 peer-reviewed studies (2022–2025) on [[generative-ai|generative AI]] in [[higher-ed|higher education]], documenting exponential adoption (92% student usage by 2025, up from 66% in 2024), four primary application domains, and persistent challenges around [[academic-integrity|academic integrity]], algorithmic [[bias-mitigation|bias mitigation]], [[hallucination-risk|hallucination risk]], [[educational-development|educational development]] gaps, and [[equity-in-ai-education|equity]]/[[digital-divide|digital divide]] concerns. The authors propose an integrated four-dimensional framework — [[pedagogy|pedagogical]] integration, [[ai-literacy|AI literacy]] development, [[ethics|ethical]] [[governance|governance]], and systemic support — for responsible GenAI implementation, emphasizing that context-sensitive, holistic adoption matters more than technological provision alone.
+> **Synthesis:** Rathnayake (2026) reports that this PRISMA-guided [[meta-analysis-systematic-review|systematic review]] synthesizes 125 peer-reviewed studies on [[generative-ai|generative AI]] in [[higher-ed|higher education]], documenting exponential adoption (student usage above ninety percent by 2025, up from about two-thirds the year before), four primary application domains, and persistent challenges around [[academic-integrity|academic integrity]], algorithmic [[bias-mitigation|bias mitigation]], [[hallucination-risk|hallucination risk]], [[educational-development|educational development]] gaps, and [[equity-in-ai-education|equity]]/[[digital-divide|digital divide]] concerns. The authors propose an integrated four-dimensional framework — [[pedagogy|pedagogical]] integration, [[ai-literacy|AI literacy]] development, [[ethics|ethical]] [[governance|governance]], and systemic support — for responsible GenAI implementation, emphasizing that context-sensitive, holistic adoption matters more than technological provision alone.
 
 ## Key Findings
 
-1. **125 studies synthesized via PRISMA 2020.** Empirical evidence was screened from 2,847 records across Scopus, Web of Science, ERIC, IEEE, and Google Scholar (with PubMed for health-sciences education), yielding 125 included studies; 18.4% originated from [[global-south]] contexts across 42 countries.
-2. **Exponential GenAI adoption.** Student usage reached 92% by 2025 — a 26-point jump from 66% in 2024 — with publication volume itself growing from 9 studies in 2022 to 51 in 2024.
-3. **Four application domains.** Automated [[feedback|feedback]] and [[automated-assessment|assessment]] (53.6% of studies), [[personalized-learning|personalized learning]] support and [[intelligent-tutoring|tutoring]] (44.8%), [[critical-thinking|critical skill]] development (30.4%), and research/administrative support (24.8%).
-4. **Persistent challenges.** [[academic-integrity|Academic integrity]] concerns dominate (71.2%), compounded by flawed [[ai-detection|detection tools]] (30–50% false-positive rates), 10–40% [[hallucination-risk|hallucination rates]], 60–70% of faculty feeling unprepared, and equity gaps driven by differential access to premium tools.
+1. **125 studies synthesized via PRISMA 2020.** Empirical evidence was screened from a large multi-database record set across Scopus, Web of Science, ERIC, IEEE, and Google Scholar (with PubMed for health-sciences education), yielding 125 included studies; a minority originated from [[global-south]] contexts across many countries.
+2. **Exponential GenAI adoption.** Student usage reached 92% by 2025, a sharp jump from the year before, with publication volume itself growing rapidly over the same period.
+3. **Four application domains.** Automated [[feedback|feedback]] and [[automated-assessment|assessment]] (the largest share of studies), [[personalized-learning|personalized learning]] support and [[intelligent-tutoring|tutoring]], [[critical-thinking|critical skill]] development, and research/administrative support.
+4. **Persistent challenges.** [[academic-integrity|Academic integrity]] concerns dominate, compounded by flawed [[ai-detection|detection tools]], substantial [[hallucination-risk|hallucination rates]], most faculty feeling unprepared, and equity gaps driven by differential access to premium tools.
 5. **Emergent pedagogical innovations.** [[ai-literacy|AI literacy]] frameworks, AI-adapted [[tpack|TPACK]] models, [[authentic-assessment|assessment redesign]] toward process documentation, participatory policy development, and [[prompt-engineering|prompt engineering]] curricula offer pathways for responsible integration.
 
 ## Background and Method

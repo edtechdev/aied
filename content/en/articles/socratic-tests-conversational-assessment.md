@@ -1,7 +1,7 @@
 ---
 title: "The theoretical foundation of Socratic tests: Dynamic, multimodal, conversational examinations"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-23T08:37:10-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [learning-theories, scaffolding, sociocultural-learning]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -10,9 +10,14 @@ research_method: [theoretical analysis]
 sources: ['raw/papers/2607.29624.md']
 confidence: high
 audience: [assessment designers, assessment professionals]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** The [[socratic-method|Socratic Test]] is an automated, computer-mediated [[assessment|conversational assessment]] that replaces static, deficit-based grading with a dynamic, additive model. It integrates Dynamic Assessment principles, [[multimodal|multimodal]] workspaces, [[bloom-taxonomy|Bloom's Taxonomy]] for real-time proctoring, and the SOLO Taxonomy for structural evaluation.
+> **Synthesis:** Mikhelson (2026) reports that the [[socratic-method|Socratic Test]] is an automated, computer-mediated [[assessment|conversational assessment]] that replaces static, deficit-based grading with a dynamic, additive model. It integrates Dynamic Assessment principles, [[multimodal|multimodal]] workspaces, [[bloom-taxonomy|Bloom's Taxonomy]] for real-time proctoring, and the SOLO Taxonomy for structural evaluation.
 
 [[scaffolding|Graduated scaffolding]] is formalized to quantify a student's [[sociocultural-learning|Zone of Proximal Development]] (ZPD): the assessment actively maps cognitive boundaries by adapting question difficulty and support in real time, so measurement targets what a student can achieve with assistance rather than only unaided performance.
 

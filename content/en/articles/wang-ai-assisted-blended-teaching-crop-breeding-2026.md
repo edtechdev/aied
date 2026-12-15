@@ -1,7 +1,7 @@
 ---
 title: "Impact of AI-assisted blended teaching on undergraduate learning in crop breeding"
 created: "2026-11-16T09:07:00-05:00"
-updated: "2026-11-16T09:07:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Wang, M.", "Jiao, F.", "Zhang, H.", "Zhang, E.", "Chen, J."]
 published: "2026-11-12"
@@ -28,9 +28,13 @@ ai_assist:
     role: drafting
     date: "2026-11-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Wang and colleagues added ten percent AI-supported interactive learning to an undergraduate crop breeding course at Qingdao Agricultural University and compared the AI and conventional arms across two consecutive cohorts, 15 students each in 2024 and 13 each in 2025. Final [[summative-assessment|examination]] scores rose descriptively in both years (76.9 to 80.8, and 75.5 to 80.2) but never significantly, and the samples were too small to decide the question either way. Confidence in genetic analysis moved far more than achievement, reaching a mean of 4.27 against 2.47 in 2024, and comprehension pressure fell significantly in 2025. The authors read the split as evidence that AI reduced the felt burden of a hard subject without changing what students could do at examination time.
+> **Synthesis:** Wang and colleagues added a small amount of AI-supported interactive learning to an undergraduate crop breeding course at Qingdao Agricultural University and compared the AI and conventional arms across two consecutive cohorts of fifteen and thirteen students. Final [[summative-assessment|examination]] scores rose descriptively in both years but never significantly, and the samples were too small to decide the question either way. Confidence in genetic analysis moved far more than achievement, rising markedly against the comparison group, and comprehension pressure fell significantly in the later cohort. The authors read the split as evidence that AI reduced the felt burden of a hard subject without changing what students could do at examination time. The implication is that confidence and examination performance can move apart under the intervention.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Once a Response, Always a Response: Detecting LLM-generated Text via Latent Prompt Restoration"
 created: "2026-08-09T07:09:19-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 technology: [generative-ai, llm]
@@ -13,9 +13,14 @@ confidence: high
 level: [higher ed]
 methods: [ai-ed-evaluation, benchmark]
 ethics: [pedagogical-safety]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** EchoPrompt introduces a training-free zero-shot detector for [[ai-detection|LLM-generated text]] that exploits the latent prompt dependency inherent in machine-generated content. By restoring a generic assistant-response prefix and measuring likelihood gain differences between instruction-tuned and base models, EchoPrompt achieves state-of-the-art detection performance without training. This approach has direct implications for [[academic-integrity|academic integrity]] in educational contexts, where LLM-generated text detection is increasingly critical for maintaining [[assessment-validity|assessment validity]].
+> **Synthesis:** Bao et al. (2026) report that EchoPrompt introduces a training-free zero-shot detector for [[ai-detection|LLM-generated text]] that exploits the latent prompt dependency inherent in machine-generated content. By restoring a generic assistant-response prefix and measuring likelihood gain differences between instruction-tuned and base models, EchoPrompt achieves state-of-the-art detection performance without training. This approach has direct implications for [[academic-integrity|academic integrity]] in educational contexts, where LLM-generated text detection is increasingly critical for maintaining [[assessment-validity|assessment validity]].
 
 ## Detection Mechanism
 

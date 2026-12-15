@@ -1,7 +1,7 @@
 ---
 title: "Potential for Enhanced Learning in Machine Learning Classes by Using Wiki LLM Indexing"
 created: "2026-09-23T09:13:46-04:00"
-updated: "2026-09-23T09:13:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-21"
 sources: ['raw/papers/wiki-llm-indexing-ml-classes-2026.md']
@@ -23,18 +23,23 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Wright asks whether a course corpus should be structured at ingest rather than merely searched at query time. Over the DS3001/DS 3021 [[machine-learning|machine learning]] course materials, 59 human-written questions were answered by a [[rag|vector RAG]] baseline and by an [[llm|LLM]]-compiled wiki whose seven concept pages carry cross-references and source citations. The wiki answered better (9.95 vs. 9.05 of 10) and was more often grounded in the material the answerer actually saw (98% vs. 81%); both gaps roughly tripled on questions needing material from more than one page. Tellingly, only 2 of vector RAG's 11 ungrounded answers were retrieval misses; the other 9 had the right excerpts in context and still added unsupported detail.
+> **Synthesis:** Wright asks whether a course corpus should be structured at ingest rather than merely searched at query time. Over the DS3001/DS 3021 [[machine-learning|machine learning]] course materials, 59 human-written questions were answered by a [[rag|vector RAG]] baseline and by an [[llm|LLM]]-compiled wiki whose seven concept pages carry cross-references and source citations. The wiki answered better (9.95 vs. 9.05 on a ten-point scale) and was more often grounded in the material the answerer actually saw (98% vs. 81%); both gaps roughly tripled on questions needing material from more than one page. Tellingly, only a small minority of vector RAG's ungrounded answers were retrieval misses; the rest had the right excerpts in context and still added unsupported detail.
 
 ## Key Findings
-1. **The compiled wiki out-scored vector RAG overall.** Across 59 questions the wiki averaged 9.95 of 10 against 9.05, with the bootstrap CI on the difference excluding zero ([0.42, 1.44]).
-2. **Grounding separated the arms more sharply than score.** The wiki traced claims to the material the answerer saw on 98% of answers against 81%, a 17-point gap with a CI of [7, 27].
-3. **The advantage tripled on cross-page questions.** Topic-page scores were 9.96 against 9.33; cross-page scores were 9.93 against 8.14, while RAG's grounded rate fell from 87% to 64% and the wiki's held.
-4. **Only 2 of RAG's 11 ungrounded answers were retrieval failures.** The other 9 retrieved the correct page or relevant chunks and still added unsupported detail, locating the gap in generation as much as retrieval.
-5. **Retrieval itself mostly worked.** 43 of 45 topic-page questions (96%) pulled a chunk from the question's actual source page in the top 5; the two misses scored 3 and 4 and were ungrounded.
-6. **Single-fact lookup was not a RAG win.** The 9.33-versus-9.96 topic-page score gap excluded zero, so retrieval did not stay competitive on single facts; groundedness there was the one endpoint whose CI touched zero ([0, 22]).
-7. **The wiki arm had no context-selection step to fail.** It was graded against 12 fixed pages, 7 of them concept pages, identical across all 59 questions, so the comparison pits real retrieval against perfect context selection.
+
+1. **The compiled wiki out-scored vector RAG overall.** Across the 59 questions the wiki averaged near the top of a ten-point scale and beat RAG's average, with the bootstrap interval on the difference excluding zero.
+2. **Grounding separated the arms more sharply than score.** The wiki traced claims to the material the answerer saw far more often than RAG, by a gap whose interval excluded zero.
+3. **The advantage tripled on cross-page questions.** The wiki led on both topic-page and cross-page questions; RAG's grounded rate fell sharply on cross-page questions while the wiki's held.
+4. **Few of RAG's ungrounded answers were retrieval failures.** Most retrieved the correct page or relevant chunks and still added unsupported detail, locating the gap in generation as much as retrieval.
+5. **Retrieval itself mostly worked.** Almost all topic-page questions pulled a chunk from the question's actual source page in the top five; the two misses were ungrounded.
+6. **Single-fact lookup was not a RAG win.** The topic-page score gap excluded zero, so retrieval did not stay competitive on single facts; groundedness there was the one endpoint whose interval touched zero.
+7. **The wiki arm had no context-selection step to fail.** It was graded against a fixed set of pages, mostly concept pages, identical across all questions, so the comparison pits real retrieval against perfect context selection.
 
 ## Why ingest-time structure was the variable
 Beyond the representation the arms were identical: same [[multimodal|multimodal]] course corpus, answerer (claude opus 5), prompt, questions, and a matched context budget, so context volume could not drive the result. Arm A replicated the prior study's best configuration — 1,500-token chunks with 100-token overlap, all mpnet base v2 embeddings, top k = 5 over a 21-vector index — while Arm B compiled the same frozen snapshot into linked concept pages citing raw sources. Questions were filtered from a pool of 145 down to 59 and spanned a five-part taxonomy: single fact lookup, multi-hop linking, synthesis, contradiction handling, and curriculum updates after a syllabus revision. Scoring combined a 1–10 correctness rating with a binary groundedness flag from gpt 5 mini, a different provider than the answerer.

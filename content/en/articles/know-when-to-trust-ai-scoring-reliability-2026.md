@@ -2,7 +2,7 @@
 title: "Know when to trust: Making AI scoring more reliable for educational assessment"
 doi: "10.3758/s13428-026-03058-1"
 created: "2026-09-18T12:05:00-04:00"
-updated: "2026-10-02T07:31:21-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 assessment: [automated-assessment, automated-essay-scoring, assessment-validity, psychometrically-aware-ai, educational-measurement]
 technology: [llm, generative-ai]
@@ -15,9 +15,14 @@ audience: [assessment professionals, assessment designers, researchers]
 page_kind: [evaluation]
 sources: ['raw/papers/know-when-to-trust-ai-scoring-reliability-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Organisciak and Acar test three drop-in adjustments to [[llm|LLM]]-based [[automated-assessment|automated scoring]], each compatible with models already in use: reading the model's own token-level self-confidence, computing a probability-weighted mean over its top-n predicted scores instead of taking its single best guess, and averaging multiple models into an ensemble. The evaluation ground is originality scoring of the Alternative Uses Test, a [[creativity|divergent thinking]] task, using a corpus of 27,217 responses from 2,039 participants (20,202 after de-duplication) previously assembled by the authors, with the average of human rater judgments as ground truth, plus a figural replication on 2,216 drawings. All three techniques produced statistically significant gains. Confidence was a reliable predictor of error, and flagging the least confident fifth of responses for [[human-in-the-loop-ai|human review]] gave the fine-tuned GPT-3.5 model a clear gain in agreement with human raters while removing roughly 80% of manual effort. Weighted probabilistic scoring improved that model further, combining it with confidence-based exclusion produced the strongest result of the three, and a two-model ensemble landed close to the combined technique. The takeaway for [[assessment-validity|assessment validity]] is that [[trust|trustworthiness]] can be measured and priced per response, not assumed globally.
+> **Synthesis:** Organisciak and Acar test three drop-in adjustments to [[llm|LLM]]-based [[automated-assessment|automated scoring]], each compatible with models already in use: reading the model's own token-level self-confidence, computing a probability-weighted mean over its top-n predicted scores instead of taking its single best guess, and averaging multiple models into an ensemble. The evaluation ground is originality scoring of the Alternative Uses Test, a [[creativity|divergent thinking]] task, using a large corpus of responses previously assembled by the authors, with the average of human rater judgments as ground truth, plus a figural replication. All three techniques produced statistically significant gains. Confidence was a reliable predictor of error, and flagging the least confident fifth of responses for [[human-in-the-loop-ai|human review]] gave the fine-tuned GPT-3.5 model a clear gain in agreement with human raters while removing roughly four-fifths of manual effort. Weighted probabilistic scoring improved that model further, combining it with confidence-based exclusion produced the strongest result of the three, and a two-model ensemble landed close to the combined technique. The takeaway for [[assessment-validity|assessment validity]] is that [[trust|trustworthiness]] can be measured and priced per response, not assumed globally.
 
 ## Key Findings
 

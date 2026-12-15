@@ -2,7 +2,7 @@
 title: "Exploring the Capacity of Large Language Models to Simulate Students' Scientific Thinking: Insights for Responsive Teaching"
 doi: "10.1007/s10956-026-10333-5"
 created: "2026-09-25T11:42:30-04:00"
-updated: "2026-09-25T12:56:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/llm-simulating-student-scientific-thinking-2026.md']
 confidence: high
@@ -23,32 +23,36 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Can [[llm|large language models]] stand in for a teacher's students? This two-phase study generated 8,820 simulated ideas with six models from 49 NGSS-aligned lesson plans and compared them with real-lesson ideas and with what six teachers saw. Overlap was moderate and mostly appropriate, but the models drifted most for younger students, producing reasoning that was too broad, too technical, and too certain. Teachers found them useful when the ideas triggered their own sensemaking, positioning [[simulating-students|simulating students]] as a starting point for [[scaffolding|instructional planning]] rather than a finished product. The authors frame the work as evidence for [[generative-ai|generative AI]]-supported [[science-education|responsive science teaching]] and [[teacher-role|teacher sensemaking]], not a replacement.
+> **Synthesis:** Nguyen (2026) reports that Can [[llm|large language models]] stand in for a teacher's students? This two-phase study generated 8,820 simulated ideas with six models from 49 NGSS-aligned lesson plans and compared them with real-lesson ideas and with what six teachers saw. Overlap was moderate and mostly appropriate, but the models drifted most for younger students, producing reasoning that was too broad, too technical, and too certain. Teachers found them useful when the ideas triggered their own sensemaking, positioning [[simulating-students|simulating students]] as a starting point for [[scaffolding|instructional planning]] rather than a finished product. The authors frame the work as evidence for [[generative-ai|generative AI]]-supported [[science-education|responsive science teaching]] and [[teacher-role|teacher sensemaking]], not a replacement.
 
 ## Key Findings
-1. Six LLMs generated 30 ideas per lesson from 49 lesson plans across three domains and grade bands — 1,470 per model and 8,820 in total.
-2. Simulated ideas matched lesson ideas at a similarity of 0.52 on average, inside the 0.42–0.70 band prior work accepts; every model beat Mistral-7B (0.47), and Gemini-2.5-Flash scored highest (0.55).
-3. Overall 69% of ideas sat at or below the target grade's reading level; Llama-4 was best (over 80%) and GPT-5-mini worst, overshooting grade level far more often than the others.
-4. Overall 91% of ideas stayed within expected knowledge scope, with GPT-4o and Llama-4 strongest; GPT-5-mini exceeded grade-level boundaries 0.27 more often than either.
+1. **Six LLMs generated 30 ideas per lesson from 49 lesson plans** across three domains and grade bands, yielding 8,820 ideas in total.
+2. **Simulated ideas matched lesson ideas at a moderate level**, inside the band prior work accepts; every model beat Mistral-7B, and Gemini-2.5-Flash scored highest.
+3. **Language level was the weakest dimension:** about two-thirds of ideas sat at or below the target grade's reading level; Llama-4 was best and GPT-5-mini worst, overshooting grade level far more often than the others.
+4. **Most ideas stayed within expected knowledge scope**, with GPT-4o and Llama-4 strongest; GPT-5-mini exceeded grade-level boundaries far more often than either.
 5. Grade level, not subject, drove most gaps: elementary and [[k-12|middle school]] ideas matched lesson ideas more closely than high school ideas, though within-scope proportions were lower for middle school and lower still for elementary.
-6. Divergence coding found 60.54% of ideas reasoned broadly from lesson contexts, 35.71% used more technical vocabulary, 14.63% carried fewer uncertainty markers, 7.48% used analogies.
+6. **Divergence coding found most ideas reasoned broadly from lesson contexts**, over a third used more technical vocabulary, fewer carried uncertainty markers, and few used analogies.
 7. Six teachers found the ideas realistic and aligned with lesson objectives, most useful when they sparked sensemaking, but flagged advanced vocabulary and leading prompts.
 
 ## How the study tested six models against real lesson ideas
-Phase one measured overlap, grade-level language, and knowledge scope; phase two asked how teachers judge them. The 49 lesson plans came from nine OpenSciEd units; each [[prompt-engineering|prompt]] supplied lesson context and asked for partial or incorrect student reasoning. Models: GPT-5-mini, GPT-4o, Claude Sonnet 4, Gemini 2.5 Flash, Mistral 7B, Llama-4-17B. Ideas were clustered (threshold = 0.30, similarity ≥ 0.70), scored on Flesch–Kincaid Grade Level, and scope-judged by an [[llm|LLM-as-a-judge]] (GPT-5), human-checked on 20% (κ = 0.69). Six teachers (45-minute interviews, 1–15 years' experience) assessed GPT-4o ideas for their own lessons, coded [[qualitative-research|qualitatively]].
+Phase one measured overlap, grade-level language, and knowledge scope; phase two asked how teachers judge them. The lesson plans came from OpenSciEd units; each [[prompt-engineering|prompt]] supplied lesson context and asked for partial or incorrect student reasoning, with six models spanning GPT, Claude, Gemini, Mistral and Llama families. Ideas were clustered, scored on Flesch–Kincaid Grade Level, and scope-judged by an [[llm|LLM-as-a-judge]] (GPT-5), human-checked on a sample with substantial agreement. Six teachers assessed GPT-4o ideas for their own lessons and coded them [[qualitative-research|qualitatively]].
 
 ## Similarity, readability, and scope: the three benchmarks
-Similarity varied by model (χ²(5) = 218.69, p < .001), four models clustered at 0.54–0.55. Domain did not predict it (χ²(2) = 3.83, p = .15); grade did (χ²(2) = 10.94, p = .004), elementary (0.54) and middle school (0.55) above high school (0.50), β = 0.05, p = .01 both.
+Similarity varied by model, with four models clustered near the top. Domain did not predict it; grade did, with elementary and middle school above high school.
 
-Language level was weakest: 69% fell at or below target grade (χ²(5) = 57.44, p < .001), Llama-4 beating Mistral-7B by 0.33 (OR = 67.57, 95% CI [10.33, 443], p < .001). Domain was flat (χ²(2) = 0.51, p = .77), grade was not (χ²(2) = 58.54, p < .001): high school OR = 160 (95% CI [31.1, 819]), middle school OR = 3.16 (95% CI [1.29, 7.74]). A grade-level revision prompt lifted most models to 83.67–95.92%, GPT-5-mini only 55.10%.
+Language level was weakest: about two-thirds fell at or below target grade, with Llama-4 far ahead of Mistral-7B. Domain was flat, but grade mattered, with high school far less likely than lower grades to stay at level. A grade-level revision prompt lifted most models substantially, but GPT-5-mini only partly.
 
-Knowledge scope was strongest, with GPT-4o and Llama-4 best; GPT-5-mini exceeded scope 0.27 more often than either and 0.22 more than Gemini-2.5-Flash. Domain did not matter (χ² = 0.06, p = .97), grade did (χ² = 17.18, p < .001): against high school, within-scope proportions fell 0.09 for middle school (OR = 0.14, 95% CI [0.03, 0.68], p = .02) and 0.16 for elementary (OR = 0.07, 95% CI [0.02, 0.33], p < .001); only GPT-5-mini showed a within-model grade effect (χ² = 9.18, p = .01). Models could not represent younger students' reasoning: a fourth-grade lesson drew "atoms move but we couldn't see shape change."
+Knowledge scope was strongest, with GPT-4o and Llama-4 best; GPT-5-mini exceeded scope more often than either. Domain did not matter, but grade did: against high school, within-scope proportions fell for middle school and more for elementary; only GPT-5-mini showed a within-model grade effect. Models could not represent younger students' reasoning: a fourth-grade lesson drew "atoms move but we couldn't see shape change."
 
 ## Where simulated ideas diverged from classroom ideas
-Ideas overlapped lesson concepts but reasoned less specifically from lesson contexts, evidence, and mechanisms (60.54%, by model 51.02–75.51%). [[misconceptions|Misconception]] substance diverged in 17.69% of ideas, technical vocabulary in 35.71%, uncertainty markers fewer than in lesson ideas (14.63%; Llama-4 24.49%, Claude 4 22.45%), analogies more common (7.48%). Table 2 reports n = 294, 49 per model.
+Ideas overlapped lesson concepts but reasoned less specifically from lesson contexts, evidence, and mechanisms. [[misconceptions|Misconception]] substance diverged in some ideas, technical vocabulary in over a third, uncertainty markers were fewer than in lesson ideas, and analogies were more common.
 
 ## What teachers saw in the simulated ideas
 Teachers judged outputs on authenticity and usefulness: realistic, aligned with lesson objectives, most useful when they prompted sensemaking; they valued [[scaffolding|instructional scaffolds]] for surfacing unexpected [[prior-knowledge|student ideas]]. Two found vocabulary too advanced, Sam and Alyssa found prompts overly leading, and Jan asked for "how/why, not yes/no questions."

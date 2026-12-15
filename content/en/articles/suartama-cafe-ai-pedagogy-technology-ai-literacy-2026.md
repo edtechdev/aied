@@ -1,7 +1,7 @@
 ---
 title: "CAFE-AI: A synergistic approach to integrating pedagogy and technology for AI literacy and growth mindset"
 created: "2026-10-25T00:00:00-04:00"
-updated: "2026-10-25T00:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Suartama, I. K.", "Sukmana, A. I. W. I. Y.", "Triwahyuni, E."]
 published: "2026-04-09"
@@ -28,9 +28,13 @@ ai_assist:
     role: drafting
     date: "2026-10-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Suartama, Sukmana, and Triwahyuni (2026) designed, validated, and tested CAFE-AI, an e-learning framework that binds the four components of the [[learning-design|CAFE model]] (Content, Activities, Facilitation, Evaluation) to three AI paradigms (AI-directed, AI-supported, AI-empowered). The [[design-based-research|R&D study]] combined expert and media validation, a student pilot with 80 participants, and a quasi-experimental posttest-only comparison of 152 undergraduates in a New Technologies in Teaching and Learning course at one Indonesian university. The model was rated Very Good on feasibility (4.57 to 4.62 on a 5-point scale), and the experimental group finished well ahead of the conventional direct e-learning control group on both [[ai-literacy|AI literacy]] (91.60 versus 81.12) and [[mindset|growth mindset]] (89.99 versus 77.51), differences the authors report as statistically significant. The authors present CAFE-AI as a blueprint for institutions that want to integrate AI into [[curriculum-design|curriculum design]] while keeping [[pedagogy|pedagogical]] integrity intact.
+> **Synthesis:** Suartama, Sukmana, and Triwahyuni (2026) designed, validated, and tested CAFE-AI, an e-learning framework that binds the four components of the [[learning-design|CAFE model]] (Content, Activities, Facilitation, Evaluation) to three AI paradigms (AI-directed, AI-supported, AI-empowered). The [[design-based-research|R&D study]] combined expert and media validation, a student pilot, and a quasi-experimental posttest-only comparison of undergraduates in a New Technologies in Teaching and Learning course at one Indonesian university. The model was rated Very Good on feasibility, and the experimental group finished well ahead of the conventional direct e-learning control group on both [[ai-literacy|AI literacy]] and [[mindset|growth mindset]], differences the authors report as statistically significant. The authors present CAFE-AI as a blueprint for institutions that want to integrate AI into [[curriculum-design|curriculum design]] while keeping [[pedagogy|pedagogical]] integrity intact.
 
 ## Key Findings
 

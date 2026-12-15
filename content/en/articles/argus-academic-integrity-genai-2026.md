@@ -1,7 +1,7 @@
 ---
 title: "Argus: Academic Integrity in the Era of Generative AI"
 created: "2026-10-01T09:07:36-04:00"
-updated: "2026-10-01T09:07:36-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/argus-academic-integrity-genai-2026.md']
 confidence: high
@@ -22,6 +22,10 @@ ai_assist:
     role: drafting
     date: "2026-10-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -30,11 +34,12 @@ source_depth: full text
 ## Key Findings
 
 1. **A hybrid signal design.** Argus scores each commit with weighted static indicators — untaught C features, unnecessary dynamic allocation, irregular comments — plus behavioral span and burst detection from retained Git history.
-2. **Calibrated against a pre-LLM baseline.** Mean H-scores were near-zero in Spring 2020 (1.1) and Spring 2022 (0.5) and reached 11.9 in Spring 2026, with a maximum of 81.
-3. **Roughly 45% flagged in 2026.** Of 584 students who completed the first midterm, 267 (45.7%) were flagged after manual review, tracking the semester's sharply elevated H-scores.
-4. **A negative correlation with proctored exams.** The link between H-score and exam performance fell from weakly positive in Spring 2020 to strongly negative by Spring 2026, strongest on Midterm 1 and Midterm 2.
+2. **Calibrated against a pre-LLM baseline.** Mean H-scores were near-zero in the pre-LLM baseline semesters and reached double digits by Spring 2026, with a maximum above eighty.
+3. **Nearly half flagged by 2026.** Of the hundreds of students who completed the first midterm, more than four in ten were flagged after manual review, tracking the semester's sharply elevated H-scores.
+4. **A negative correlation with proctored exams.** The link between H-score and exam performance fell from weakly positive in the pre-LLM period to strongly negative by Spring 2026, strongest on the later midterms.
 5. **More flags, worse outcomes.** Students with one flagged assignment averaged 69.4% across exams, near the 73.5% non-flagged mean; those with eight or more averaged 54.4%.
 6. **Human review is mandatory.** All flagged cases undergo manual review before any integrity action; in Spring 2026 staff spent a median of about 1.5 minutes per student, and four top-ranked cases lacked evidence to escalate.
+
 
 ## What Argus measures
 

@@ -1,7 +1,7 @@
 ---
 title: Why AI Detection Fails for Academic Integrity
 created: "2026-09-08T01:59:05-04:00"
-updated: "2026-09-19T07:12:05-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, llm]
 assessment: [ai-detection, assessment, academic-integrity]
@@ -14,9 +14,14 @@ level: [higher ed]
 confidence: high
 methods: [quantitative-research]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** In a controlled study of 642 published English abstracts across four domains and two time periods (2013–15 vs. 2023–25), two commercial AI detectors flagged guideline-compliant light AI editing at rates from 38% to 80%, while unmodified 2023–25 originals were flagged far more often in non-STEM fields than in STEM, and after humanization fewer than 4% of AI-labeled rewrites were still caught. Detector scores therefore punished honest AI-assistance while enabling humanizer-assisted evasion — an "integrity catch-22" the authors argue should bar detector scores from serving as standalone misconduct evidence.
+> **Synthesis:** Karr et al. (2026) report that in a controlled study of 642 published English abstracts across four domains and two time periods, two commercial AI detectors flagged guideline-compliant light AI editing at rates from 38% to 80%, while unmodified originals were flagged far more often in non-STEM fields than in STEM, and after humanization fewer than 4% of AI-labeled rewrites were still caught. Detector scores therefore punished honest AI-assistance while enabling humanizer-assisted evasion — an "integrity catch-22" the authors argue should bar detector scores from serving as standalone misconduct evidence.
 
 **Relevance to [[ai-education|AI in Education]]:** This study supplies controlled, [[quantitative-research|quantitative]] evidence for the conceptual critiques already in this knowledge base — [[bassett-ai-detectors-education-2026|Bassett et al.'s]] argument that detectors are unworkable, and the [[ai-detection|detection-reliability]] concerns running across [[academic-integrity|academic integrity]] research. It uniquely quantifies the field-bias and humanizer-evasion problem, reinforcing the shift toward [[authentic-assessment|assessment redesign]] over surveillance.
 

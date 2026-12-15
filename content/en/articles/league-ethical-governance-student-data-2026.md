@@ -1,7 +1,7 @@
 ---
 title: "Beyond Compliance: A Proposed Framework for Ethical Governance of Student Data in Learning Analytics"
 created: "2026-08-05T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [learning-analytics]
 ethics: [equity-in-ai-education, ethics, privacy]
@@ -12,9 +12,14 @@ confidence: high
 audience: [administrators, institutions, policymakers]
 page_kind: [framework]
 institutions: [change-management, regulation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Beyond Compliance: A Proposed Framework for Ethical Governance of Student Data in Learning Analytics** — Proposes LEAGUE framework (Lawfulness, Equity, Agency, Governance, Utility, Ethics by Design) for ethical governance of student data in learning analytics. Synthesizes scholarship across LA, educational data mining, data ethics, [[educational-policy-ai|educational policy]], v... [[learning-analytics|Learning analytics]] [[privacy|privacy]] [[equity-in-ai-education|equity]] [[ethics|ethics]] [[regulation|regulation]] [[higher-ed|higher education]]
+> **Synthesis:** Varadaraju and Vijayakumar (2026) report that **Beyond Compliance: A Proposed Framework for Ethical Governance of Student Data in Learning Analytics** — Proposes LEAGUE framework (Lawfulness, Equity, Agency, Governance, Utility, Ethics by Design) for ethical governance of student data in learning analytics. Synthesizes scholarship across LA, educational data mining, data ethics, [[educational-policy-ai|educational policy]], v... [[learning-analytics|Learning analytics]] [[privacy|privacy]] [[equity-in-ai-education|equity]] [[ethics|ethics]] [[regulation|regulation]] [[higher-ed|higher education]]
 
 Proposes LEAGUE framework (Lawfulness, Equity, Agency, Governance, Utility, Ethics by Design) for ethical governance of student data in learning analytics. Synthesizes scholarship across LA, educational data mining, data ethics, educational policy, value-sensitive design, and capability-oriented approaches to educational justice. Demonstrates practical value through an illustrative early-alert case study showing how institutions can review LA practices in a more transparent and educationally meaningful way.
 

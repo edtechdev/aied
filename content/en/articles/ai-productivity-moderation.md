@@ -1,7 +1,7 @@
 ---
 title: "Position: Adopting AI in practice does not guarantee the productivity boost"
 created: "2026-05-26T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, teacher-role]
 technology: [generative-ai]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2605.24688.md']
 confidence: high
 page_kind: [commentary]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This ICML 2026 position paper argues that adopting AI in organizational practice does not automatically yield productivity gains — human and environmental factors critically moderate the relationship. Drawing on the partial equilibrium model of Gries and Naudé (2022), it identifies five key moderators that can attenuate or negate productivity benefits.
+> **Synthesis:** Cho and Kim (2026) report that this ICML 2026 position paper argues that adopting AI in organizational practice does not automatically yield productivity gains — human and environmental factors critically moderate the relationship. Drawing on the partial equilibrium model of Gries and Naudé (2022), it identifies five key moderators that can attenuate or negate productivity benefits.
 
 ## Five Moderating Factors
 1. **Human resource composition** — the mix of skills, roles, and experience in the workforce

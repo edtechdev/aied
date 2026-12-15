@@ -2,7 +2,7 @@
 title: "Revisiting the Hint Button: Consistent Negative Associations Between Unproductive Hint Use and Learning Outcomes in Intelligent Tutoring Systems"
 doi: "10.1145/3785022.3785040"
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [game-based-learning, help-seeking]
 technology: [intelligent-tutoring, learning-analytics]
@@ -13,9 +13,14 @@ level: [k 12]
 sources: ['raw/papers/lak2026-hint-button-unproductive-use.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A three-semester, 999-student analysis of hint usage in a [[k-12]] [[math-education|mathematics]] ITS finds that two simple, interpretable indicators—premature hint requests and superficial hint reading—are consistently associated with reduced [[learning-gains|learning gains]], even after controlling for [[prior-knowledge|prior knowledge]]. The work argues from an affordance perspective that the persistent "hint button" design common across ITSs can inadvertently enable bypass strategies, transforming [[scaffolding|scaffolds]] into shortcuts.
+> **Synthesis:** An et al. (2026) report that a three-semester, 999-student analysis of hint usage in a [[k-12]] [[math-education|mathematics]] ITS finds that two simple, interpretable indicators—premature hint requests and superficial hint reading—are consistently associated with reduced [[learning-gains|learning gains]], even after controlling for [[prior-knowledge|prior knowledge]]. The work argues from an affordance perspective that the persistent "hint button" design common across ITSs can inadvertently enable bypass strategies, transforming [[scaffolding|scaffolds]] into shortcuts.
 
 ## Study Design
 

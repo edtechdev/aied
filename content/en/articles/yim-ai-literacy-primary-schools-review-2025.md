@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence literacy education in primary schools: a review"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-11-15T06:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/yim-ai-literacy-primary-schools-review-2025.md']
 source_url: "https://doi.org/10.1007/s10798-025-09979-w"
@@ -26,18 +26,21 @@ ai_assist:
     role: drafting
     date: "2026-11-15"
     agent: Hermes-Agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This PRISMA-guided [[meta-analysis-systematic-review|systematic review]] maps what [[ai-literacy|AI literacy]] looks like when it is taught to children rather than to computer science undergraduates, synthesizing 25 empirical studies published between 2019 and March 2024. Its central move is definitional: primary-school AI literacy is assembled from digital literacy for interacting with AI, [[computational-thinking|computational thinking]], critical data literacy, and [[ethics|AI ethics]] held together, with ethics treated as core content. The dominant pedagogy is [[constructivist|constructionist]] — [[project-based-learning|project-based work]], programming, and interaction with intelligent agents — and it is usually assessed by self-report survey. Reported outcomes are positive, but the base is small, short-term, geographically narrow, and largely silent on children without coding experience.
+> **Synthesis:** Yim (2025) reports that this PRISMA-guided [[meta-analysis-systematic-review|systematic review]] maps what [[ai-literacy|AI literacy]] looks like when it is taught to children rather than to computer science undergraduates, synthesizing 25 empirical studies published between 2019 and March 2024. Its central move is definitional: primary-school AI literacy is assembled from digital literacy for interacting with AI, [[computational-thinking|computational thinking]], critical data literacy, and [[ethics|AI ethics]] held together, with ethics treated as core content. The dominant pedagogy is [[constructivist|constructionist]] — [[project-based-learning|project-based work]], programming, and interaction with intelligent agents — and it is usually assessed by self-report survey. Reported outcomes are positive, but the base is small, short-term, geographically narrow, and largely silent on children without coding experience.
 
 ## Key Findings
-
-1. **Define AI literacy as four connected components, not one skill.** Digital literacy for interacting with AI appeared in 19 of the 25 studies, computational thinking in 10, AI ethics in 10, and critical data literacy in 5; a coding-only unit reaches one strand.
-2. **Ground the unit in making.** Of the 16 studies naming a framework, 8 use constructionism or constructivism and 6 use the ARCS model; artifacts children can explain fit this evidence better than exposition.
-3. **Reach for intelligent agents before syntax.** Agents were the most common tool (15 of 25 studies), ahead of software-focused devices (8) and unplugged activities (3); Teachable Machine, Jibo, Cozmo, and Alexa let children train a model without writing code.
-4. **Put ethics and data on the timetable.** Ten studies addressed AI ethics and 5 critical data literacy; the authors argue technical framing pushes societal implications to a supporting role.
-5. **Do not accept a satisfaction survey as evidence of literacy.** Surveys appeared in 19 of 25 studies, interviews in 11, artifacts or [[rubrics|rubrics]] in 8; the review wants validated scales, not one-off attitude items.
-6. **Treat reported gains as provisional.** Only 15 of 25 studies reported learning outcomes; where they did, students grasped neural networks, bias, and training data, and Shamir and Levin (2022) reported competency rising from 4.6 to 5 on a 5-point Likert scale.
+1. **Define AI literacy as four connected components, not one skill.** Digital literacy for interacting with AI appeared in most studies, computational thinking and AI ethics in many, and critical data literacy in some; a coding-only unit reaches one strand.
+2. **Ground the unit in making.** Of the studies naming a framework, many use constructionism or constructivism and many use the ARCS model; artifacts children can explain fit this evidence better than exposition.
+3. **Reach for intelligent agents before syntax.** Agents were the most common tool, ahead of software-focused devices and unplugged activities; Teachable Machine, Jibo, Cozmo, and Alexa let children train a model without writing code.
+4. **Put ethics and data on the timetable.** Many studies addressed AI ethics and fewer critical data literacy; the authors argue technical framing pushes societal implications to a supporting role.
+5. **Do not accept a satisfaction survey as evidence of literacy.** Surveys appeared in most studies, interviews in some, artifacts or [[rubrics|rubrics]] in some; the review wants validated scales, not one-off attitude items.
+6. **Treat reported gains as provisional.** Only some studies reported learning outcomes; where they did, students grasped neural networks, bias, and training data, and Shamir and Levin (2022) reported competency rising on a Likert scale.
 7. **Design for the gender and experience gaps.** Dai et al. (2020) found male students reporting higher confidence, relevance, and readiness, and Lin et al. (2021) found female students less motivated; programming routes also presume coding experience many nine-year-olds lack.
 
 ## How the review was assembled

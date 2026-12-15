@@ -1,7 +1,7 @@
 ---
 title: Leveraging Physiological Signals to Predict Exam Outcomes with Machine Learning
 created: "2026-06-16T04:33:04-04:00"
-updated: "2026-11-04T15:58:10-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [student-engagement]
 technology: [learning-analytics, llm, machine-learning, rag, edtech-platform]
@@ -10,9 +10,14 @@ audience: [learners]
 level: [higher ed, k 12]
 sources: ['raw/papers/2606.14960.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Investigates ML models to predict exam outcomes from [[sensor-and-gaze-analytics|physiological]] data (electrodermal activity, heart rate, skin temperature) collected during exams. Evaluates logistic regression, random forest, SVM, transformers, LSTM, and GRU. Random forest often outperformed deep learning models while offering interpretability. Highlights value of physiological data for understanding student stress and real-time intervention potential.
+> **Synthesis:** Yamazaki and Rimal (2026) investigate ML models to predict exam outcomes from [[sensor-and-gaze-analytics|physiological]] data (electrodermal activity, heart rate, skin temperature) collected during exams. Evaluates logistic regression, random forest, SVM, transformers, LSTM, and GRU. Random forest often outperformed deep learning models while offering interpretability. Highlights value of physiological data for understanding student stress and real-time intervention potential.
 
 ## Key Findings
 

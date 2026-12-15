@@ -2,7 +2,7 @@
 title: "In the AI era: A project-based digital storytelling framework for art and design education"
 doi: "10.1016/j.caeai.2026.100645"
 created: "2026-09-01T14:00:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 methods: [mixed-methods-research]
 sources: ["raw/papers/project-based-digital-storytelling-art-design-2026.md"]
@@ -14,9 +14,14 @@ discipline: [design education]
 audience: [instructors, curriculum designers, instructional designers]
 level: [higher ed]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** As [[generative-ai|generative AI]] increasingly automates technical production in the creative industries, this study asks how art and [[design-education|design education]] should evolve to preserve and cultivate the deeply human capacities—emotional resonance, cultural interpretation, and narrative meaning-making—that AI lacks. The authors propose and evaluate a [[project-based-learning|Project-Based]] [[storytelling-in-education|Digital Storytelling]] (PBL-DS) [[pedagogy|pedagogy]] that positions AI as a supportive resource inside a structured creative process rather than an autonomous source of [[creativity|creativity]].
+> **Synthesis:** Tian et al. (2026) report that as [[generative-ai|generative AI]] increasingly automates technical production in the creative industries, this study asks how art and [[design-education|design education]] should evolve to preserve and cultivate the deeply human capacities—emotional resonance, cultural interpretation, and narrative meaning-making—that AI lacks. The authors propose and evaluate a [[project-based-learning|Project-Based]] [[storytelling-in-education|Digital Storytelling]] (PBL-DS) [[pedagogy|pedagogy]] that positions AI as a supportive resource inside a structured creative process rather than an autonomous source of [[creativity|creativity]].
 
 The model is grounded in an integrative theoretical framework: [[constructivist|constructivism]] learning ([[sociocultural-learning|Vygotsky]]), Dewey's [[experiential-learning|experiential learning]], and Amabile's Componential Model of Creativity, operationalized through the four-stage digital storytelling production process (pre-production, production, post-production, distribution). It was implemented and studied as an embedded case study of the 15-week "Creative Shanzhou" capstone project, run by the School of Art and Design at a Chinese university in partnership with the local Cultural and Tourism Bureau, in which 426 final-year undergraduates (guided by 48 mentors, ~1:9 ratio) translated local cultural heritage into [[multimodal|multimodal]] narratives. The [[research-methods-aied|research]] used a case-based, multi-method design combining expert evaluation of creative products, pre/post creative-thinking [[assessment|assessment]], and [[qualitative-research|qualitative]] project analysis.
 

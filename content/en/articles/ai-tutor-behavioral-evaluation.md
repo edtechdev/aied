@@ -1,7 +1,7 @@
 ---
 title: "The Missing Evaluation Axis: What 10,000 Student Submissions Reveal About AI Tutor Effectiveness"
 created: "2026-05-09T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [student-engagement]
 technology: [intelligent-tutoring, knowledge-tracing, llm]
@@ -12,9 +12,14 @@ confidence: high
 discipline: [cs education]
 audience: [researchers, instructional designers, instructors]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis.** Niousha et al. (2026) argue that [[intelligent-tutoring|AI tutor]] evaluation, which conventionally judges only the [[pedagogy|pedagogical quality]] of feedback, is missing a critical axis: what students actually *do* with that feedback. They propose an engagement-based evaluation framework — grounded in observable revision behavior — that measures whether students act on tutor feedback and whether those actions are applied correctly. Applied to 10,235 real code submissions across two semesters of an introductory programming course at UC Berkeley, the framework reveals substantial differences between two deployed AI tutors that pedagogy-only evaluation could not distinguish. Crucially, these behavioral signals (feedback [[feedback|relevance]] and success) are more strongly associated with students' perceived helpfulness of feedback than pedagogical quality alone, offering a more complete and actionable picture of AI tutor performance.
+> **Synthesis:** Niousha et al. (2026) argue that [[intelligent-tutoring|AI tutor]] evaluation, which conventionally judges only the [[pedagogy|pedagogical quality]] of feedback, is missing a critical axis: what students actually *do* with that feedback. They propose an engagement-based evaluation framework — grounded in observable revision behavior — that measures whether students act on tutor feedback and whether those actions are applied correctly. Applied to 10,235 real code submissions across two semesters of an introductory programming course at UC Berkeley, the framework reveals substantial differences between two deployed AI tutors that pedagogy-only evaluation could not distinguish. Crucially, these behavioral signals (feedback [[feedback|relevance]] and success) are more strongly associated with students' perceived helpfulness of feedback than pedagogical quality alone, offering a more complete and actionable picture of AI tutor performance.
 
 ## Definition
 A framework for evaluating AI tutoring systems that extends beyond the pedagogical quality of feedback to measure what students actually *do* with that feedback — whether they act on it and whether they apply it correctly. Proposed by Niousha et al. (2026) based on analysis of 10,235 real student code submissions.

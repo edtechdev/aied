@@ -1,7 +1,7 @@
 ---
 title: "Can Artificial Intelligence Support Multigrade Teaching?: Exploring Teachers’ Perceptions, Practices, and Challenges"
 created: "2026-11-27T10:05:00-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-24"
 doi: "10.67903/ijroms0635"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -70,4 +74,4 @@ The third theme covers perceived efficiency and creativity. T1 named "saving tim
 
 ## Citation
 
-Tañajura JJS and Paglinawan JL (2026) Can Artificial Intelligence Support Multigrade Teaching?: Exploring Teachers’ Perceptions, Practices, and Challenges. *International Journal of Research on Multidisciplinary Studies*, 1(10), 771-782. https://doi.org/10.67903/ijroms0635
+Tañajura JJS and Paglinawan JL (2026) [Can Artificial Intelligence Support Multigrade Teaching?: Exploring Teachers’ Perceptions, Practices, and Challenges](https://doi.org/10.67903/ijroms0635). *International Journal of Research on Multidisciplinary Studies*, 1(10), 771-782

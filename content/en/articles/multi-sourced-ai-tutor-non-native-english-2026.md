@@ -1,7 +1,7 @@
 ---
 title: "Multi-sourced AI Tutor for Non-Native English Speaker Students"
 created: "2026-10-19T09:20:00-04:00"
-updated: "2026-10-19T09:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/multi-sourced-ai-tutor-non-native-english-2026.md']
 confidence: high
@@ -20,6 +20,10 @@ ai_assist:
     role: drafting
     date: "2026-10-19"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -27,13 +31,14 @@ source_depth: full text
 
 ## Key Findings
 
-1. The pipeline answers 83.52% of 91 evaluated Piazza posts correctly and helpfully, and 76.92% of the questions receive high-quality Mandarin translation, per the abstract's summary of the full four-stage evaluation.
-2. Question extraction is the load-bearing stage. Accuracy reached 97.78% for logistics, 90.74% for conceptual, 100% for environment setup, and 97.46% for programming posts, measured against the original English posts.
-3. Retrieval without extraction fails on numbering-only posts: searching all materials including quizzes and exams recovered only 3 of 6 logistics, 4 of 6 conceptual, and 20 of 24 programming target questions within the top 10 results.
-4. Multi-source retrieval is productive. With extraction in place, an average of 6.1, 7.7, 7.3, and 6.6 of the 10 retrieved chunks were relevant for logistics, conceptual, environment setup, and programming questions respectively.
-5. Translation has to happen before retrieval: overlap between English and translated-post retrievals was 8.5, 7.0, 8.9, and 8.2 out of 10, against 7.0, 5.7, 7.5, and 6.8 for untranslated Mandarin posts.
-6. Answer leakage stayed low. Direct solutions appeared in 0% of logistics, conceptual, and environment setup responses and 13.04% of programming responses, where code snippets sometimes slipped through.
-7. Weak spots are mundane rather than dramatic: helpfulness fell to 61.90% on logistics posts, and correctness to 80.95%, because the model invented formatting requirements when retrieval returned no clear guidance.
+1. The pipeline answers most evaluated Piazza posts correctly and helpfully, and most questions receive high-quality Mandarin translation, per the abstract's summary of the full four-stage evaluation.
+2. Question extraction is the load-bearing stage. Accuracy reached high levels across logistics, conceptual, environment setup, and programming posts, measured against the original English posts.
+3. Retrieval without extraction fails on numbering-only posts: searching all materials including quizzes and exams recovered only some target questions within the top 10 results.
+4. Multi-source retrieval is productive. With extraction in place, most of the retrieved chunks were relevant across question types.
+5. Translation has to happen before retrieval: overlap between English and translated-post retrievals was consistently higher than for untranslated Mandarin posts.
+6. Answer leakage stayed low. Direct solutions appeared in none of the logistics, conceptual, and environment setup responses and in a small share of programming responses, where code snippets sometimes slipped through.
+7. Weak spots are mundane rather than dramatic: helpfulness fell on logistics posts, and correctness also dropped, because the model invented formatting requirements when retrieval returned no clear guidance.
+
 
 ## Why a bilingual tutor, and why now
 

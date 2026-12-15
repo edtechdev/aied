@@ -2,7 +2,7 @@
 title: 'Using Generative AI to Simulate Patient History-Taking in a Problem-Based Learning Tutorial: A Mixed-Methods Study'
 doi: "10.1007/s10758-025-09929-4"
 created: "2026-08-20T06:50:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [problem-based-learning]
 technology: [generative-ai, simulation]
@@ -13,9 +13,14 @@ audience: [medical educators, instructors, curriculum designers]
 level: [higher ed]
 page_kind: [evaluation]
 methods: [mixed-methods-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** In March 2024, 37% of second-year students at a small community-based Midwestern U.S. [[medical-education|medical school]] piloted a [[generative-ai|genAI]]-enabled [[simulation|virtual patient]] in a required [[problem-based-learning|PBL]] tutorial, comparing it to the school's legacy Electronic PBL Module (ePBLM) searchable database. Across two genAI groups (N=13) and two comparison groups (N=13) sharing the same faculty facilitator, the [[pedagogical-agent|genAI avatar]] presented essential case content accurately but students treated it as a sophisticated "question base" rather than a real patient. The study demonstrates that genAI can represent essential PBL case content, stimulate problem-driven collaboration, and boost perceived [[student-engagement|engagement]] and teamwork — while exposing the need to frame the experience so students experiment with the AI's humanlike capabilities and adapt to its limitations.
+> **Synthesis:** Mool et al. (2026) report that in March 2024, 37% of second-year students at a small community-based Midwestern U.S. [[medical-education|medical school]] piloted a [[generative-ai|genAI]]-enabled [[simulation|virtual patient]] in a required [[problem-based-learning|PBL]] tutorial, comparing it to the school's legacy Electronic PBL Module (ePBLM) searchable database. Across two genAI groups (N=13) and two comparison groups (N=13) sharing the same faculty facilitator, the [[pedagogical-agent|genAI avatar]] presented essential case content accurately but students treated it as a sophisticated "question base" rather than a real patient. The study demonstrates that genAI can represent essential PBL case content, stimulate problem-driven collaboration, and boost perceived [[student-engagement|engagement]] and teamwork — while exposing the need to frame the experience so students experiment with the AI's humanlike capabilities and adapt to its limitations.
 
 ## Key Findings
 - **GenAI enabled accurate essential content, with occasional deviations.** Pertinent positive findings matched the ePBLM, but the AI deviated on non-essential or non-pertinent-negative content (e.g., one group reported headaches "on and off for a few months"; the ePBLM returned "Only on occasion"), and reported occasional recreational marijuana use not in the ePBLM.

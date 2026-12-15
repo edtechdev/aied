@@ -1,7 +1,7 @@
 ---
 title: "Using AI in engineering education: a balancing act, driven by clear purpose"
 created: "2026-06-16T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 technology: [learning-analytics, llm]
@@ -11,9 +11,14 @@ audience: [learners, instructors]
 level: [higher ed, k 12]
 sources: ['raw/papers/2606.16626.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Based on a questionnaire of 100 higher-education engineering students and a critical [[meta-analysis-systematic-review|literature review]], examines how students use and perceive LLMs. Students value LLMs for writing support, conceptual clarification, coding assistance, and brainstorming, but express concerns about inaccuracies, bias, [[cognitive-offloading|overreliance]], and [[academic-integrity|academic integrity]]. Analyzes two dominant [[metaphors-and-analogies|metaphors]] — [[llm|LLM]] as 'oracle' and 'tutor' — showing they cultivate expectations exceeding actual capabilities. Argues students' attachment to LLM efficiency reflects 'cruel optimism' — benefits depend on skills still being developed.
+> **Synthesis:** Kudina (2026) reports that based on a questionnaire of 100 higher-education engineering students and a critical [[meta-analysis-systematic-review|literature review]], examines how students use and perceive LLMs. Students value LLMs for writing support, conceptual clarification, coding assistance, and brainstorming, but express concerns about inaccuracies, bias, [[cognitive-offloading|overreliance]], and [[academic-integrity|academic integrity]]. Analyzes two dominant [[metaphors-and-analogies|metaphors]] — [[llm|LLM]] as 'oracle' and 'tutor' — showing they cultivate expectations exceeding actual capabilities. Argues students' attachment to LLM efficiency reflects 'cruel optimism' — benefits depend on skills still being developed.
 
 ## Key Findings
 

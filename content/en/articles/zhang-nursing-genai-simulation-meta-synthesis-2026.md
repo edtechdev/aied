@@ -2,7 +2,7 @@
 title: "Learners' experiences of generative artificial intelligence-supported simulation and skills training in nursing education: a meta-synthesis"
 published: "2026-11-06"
 created: "2026-11-06T09:05:00-05:00"
-updated: "2026-11-06T09:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/zhang-nursing-genai-simulation-meta-synthesis-2026.md']
 source_url: "https://doi.org/10.1186/s12909-026-10792-9"
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 pedagogy: [self-efficacy]
 technology: [simulation, generative-ai, conversational-ai]
@@ -28,7 +32,7 @@ ethics: [pedagogical-safety, guardrails]
 ---
 
 > **Synthesis:**
-> Generative AI is moving into nursing simulation and skills training faster than evidence about learner experiences can accumulate, leaving implementation dependent on learner-centered evidence about value, limits, and safety. This meta-synthesis of 15 reports representing 14 studies synthesizes nursing learners' [[student-experience|experiences]] of GenAI-supported [[simulation|simulation]] and skills training. Four analytical themes emerged: accessible rehearsal with perceived gains in confidence and [[self-efficacy|readiness]] (moderate confidence); AI-mediated interaction supporting communication, reasoning, and case application (high confidence); perceived realism bounded by persistent relational and technical limits (moderate confidence); and verification, [[feedback|feedback]], and [[reflection|reflection]] as perceived safeguards (moderate confidence). The authors conclude that learners' experiences support treating [[generative-ai|generative AI]] and [[conversational-ai|conversational AI]] tools as supervised rehearsal partners, tied to explicit [[guardrails|guardrails]], educator oversight, [[pedagogical-safety|pedagogical safety]], and [[human-in-the-loop-ai|human oversight]], with direct implications for [[nursing-education|nursing education]] and [[medical-education|medical education]].
+Zhang et al. (2026) report that > Generative AI is moving into nursing simulation and skills training faster than evidence about learner experiences can accumulate, leaving implementation dependent on learner-centered evidence about value, limits, and safety. This meta-synthesis of 15 reports representing 14 studies synthesizes nursing learners' [[student-experience|experiences]] of GenAI-supported [[simulation|simulation]] and skills training. Four analytical themes emerged: accessible rehearsal with perceived gains in confidence and [[self-efficacy|readiness]] (moderate confidence); AI-mediated interaction supporting communication, reasoning, and case application (high confidence); perceived realism bounded by persistent relational and technical limits (moderate confidence); and verification, [[feedback|feedback]], and [[reflection|reflection]] as perceived safeguards (moderate confidence). The authors conclude that learners' experiences support treating [[generative-ai|generative AI]] and [[conversational-ai|conversational AI]] tools as supervised rehearsal partners, tied to explicit [[guardrails|guardrails]], educator oversight, [[pedagogical-safety|pedagogical safety]], and [[human-in-the-loop-ai|human oversight]], with direct implications for [[nursing-education|nursing education]] and [[medical-education|medical education]].
 
 ## Key Findings
 

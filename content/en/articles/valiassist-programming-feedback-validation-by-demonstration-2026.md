@@ -1,7 +1,7 @@
 ---
 title: "ValiAssist: Scaling LLM-generated Programming Feedback Validation by Demonstration"
 created: "2026-10-21T09:27:54-04:00"
-updated: "2026-10-21T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/valiassist-programming-feedback-validation-by-demonstration-2026.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-10-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** [[llm|Large language models]] can now produce [[cs-education|programming]] [[feedback|feedback]] at scale, but instructors still must check whether each generated message fits the student's code and their own teaching strategy. ValiAssist reframes that check as end-user programming: an instructor's revision of a message becomes a demonstration, and the system infers a reusable when-then criterion, in a closed DSL of four predicates and four actions, that can be inspected and applied across the corpus. In a within-subjects lab study with 16 instructors, feedback validated under ValiAssist satisfied 91% of the instructors' own criteria against 57% under a natural-language baseline, and instructors repaired seeded criterion problems with 77% versus 32% accuracy. Logs show they did not specify once and walk away: they re-ran validation 49 times against the baseline's 26, editing criteria between runs. The paper's claim is that validation by demonstration turns judgments instructors already know how to make on individual cases into reusable logic, while clarifying where those judgments generalize — [[human-in-the-loop-ai|human-in-the-loop]] validation as progressive specification.
+> **Synthesis:** Tang et al. (2026) report that [[llm|Large language models]] can now produce [[cs-education|programming]] [[feedback|feedback]] at scale, but instructors still must check whether each generated message fits the student's code and their own teaching strategy. ValiAssist reframes that check as end-user programming: an instructor's revision of a message becomes a demonstration, and the system infers a reusable when-then criterion, in a closed DSL of four predicates and four actions, that can be inspected and applied across the corpus. In a within-subjects lab study with 16 instructors, feedback validated under ValiAssist satisfied 91% of the instructors' own criteria against 57% under a natural-language baseline, and instructors repaired seeded criterion problems with 77% versus 32% accuracy. Logs show they did not specify once and walk away: they re-ran validation 49 times against the baseline's 26, editing criteria between runs. The paper's claim is that validation by demonstration turns judgments instructors already know how to make on individual cases into reusable logic, while clarifying where those judgments generalize — [[human-in-the-loop-ai|human-in-the-loop]] validation as progressive specification.
 
 ## Key Findings
 1. **Revision-based criteria produced better-aligned feedback.** Feedback validated under ValiAssist satisfied 91% of the instructors' own criteria, against 57% when the same instructors wrote their criteria in plain natural language instead of demonstrating them.

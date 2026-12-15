@@ -5,7 +5,7 @@ foundations: [learning-design, teacher-role]
 pedagogy: [experiential-learning, professional-training]
 technology: [generative-ai, human-in-the-loop-ai, llm, multimodal, virtual-and-augmented-reality]
 created: "2026-09-16T09:40:00-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 sources: ['raw/papers/luminote-llm-vr-stage-lighting-education-2026.md']
 confidence: high
 research_method: [system development, user study]
@@ -13,18 +13,23 @@ page_kind: [implementation]
 discipline: [humanities education]
 level: [higher ed]
 audience: [instructors, instructional designers, learners]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Stage lighting instruction must hold four layers together — aesthetic intent, fixture operations, visible effects, learner-facing explanations — yet existing [[virtual-and-augmented-reality|VR]] systems simulate hardware without supporting that teaching work. LumiNote turns spoken [[pedagogy|pedagogical]] intent into reviewable [[llm|LLM]]-generated spatial annotations, executable demonstrations, and jargon explanations. Across 55 prompts and 531 actions, assistance was strongest for expressive, under-specified goals (visual effects: 212 of 245 applied) and weakest for fixture-specific requests, where 26 of 28 rejections traced to misread directional references like "left light." Instructors used suggestions as a [[human-in-the-loop-ai|controllable refinement process]], reprompting rather than hand-fixing and shifting effort from [[simulation|manual setup]] to expression while keeping [[teacher-role|authority]]. The caution: cues best externalizing expert reasoning were not those novices found easiest to follow.
+> **Synthesis:** Liang et al. (2026) report that Stage lighting instruction must hold four layers together — aesthetic intent, fixture operations, visible effects, learner-facing explanations — yet existing [[virtual-and-augmented-reality|VR]] systems simulate hardware without supporting that teaching work. LumiNote turns spoken [[pedagogy|pedagogical]] intent into reviewable [[llm|LLM]]-generated spatial annotations, executable demonstrations, and jargon explanations. Across 55 prompts and 531 actions, assistance was strongest for expressive, under-specified goals (visual effects: 212 of 245 applied) and weakest for fixture-specific requests, where 26 of 28 rejections traced to misread directional references like "left light." Instructors used suggestions as a [[human-in-the-loop-ai|controllable refinement process]], reprompting rather than hand-fixing and shifting effort from [[simulation|manual setup]] to expression while keeping [[teacher-role|authority]]. The caution: cues best externalizing expert reasoning were not those novices found easiest to follow.
 
 ## Key Findings
 
-1. **Assistance paid off at the intent-to-operation gap.** Visual effects were the largest prompt category (27 of 55, 49.1%) and most adopted (212 of 245, 86.5%); composition strategies reached 77.5%, while fixture/configuration was lowest (38 of 66, 57.6%).
-2. **Directional requests exposed grounding failures.** Of 28 rejected fixture/configuration actions, 26 involved directional-reference interpretation — the wrong fixture chosen for "left light".
-3. **Suggestions served as controllable refinement.** Of 147 rejected or modified suggestions with recorded follow-up, 127 (86.4%) triggered a new prompt, 19 (12.9%) no action, 1 (0.7%) direct adjustment.
-4. **Effort shifted toward expression, not away from decisions.** NASA-TLX fell 3.50 to 2.22, session duration 19 min 34 s to 12 min 33 s, and SUS rose 65.83 to 79.17.
+1. **Assistance paid off at the intent-to-operation gap.** Visual effects were the largest prompt category and the most adopted; composition strategies were adopted about three-quarters of the time, while fixture/configuration was lowest.
+2. **Directional requests exposed grounding failures.** Most rejected fixture/configuration actions involved directional-reference interpretation — the wrong fixture chosen for "left light".
+3. **Suggestions served as controllable refinement.** Of the rejected or modified suggestions with recorded follow-up, most triggered a new prompt, a few drew no action, and only one was adjusted directly.
+4. **Effort shifted toward expression, not away from decisions.** NASA-TLX and session duration fell, and SUS usability rose.
 5. **Expert-facing and learner-facing representations diverged.** Instructors rated demonstrations and arrows highest, both at the top of the seven-point scale, with console tags and the avatar next; students ranked the laser pointer highest and console tagging second.
-6. **Presence and articulation rose, not immediate performance.** With the LLM, presence was higher — 5.72 against 4.93 on the seven-point scale — yet usability, workload, self-ratings, completion time, and expert scores did not differ.
+6. **Presence and articulation rose, not immediate performance.** With the LLM, presence was higher on the seven-point scale, yet usability, workload, self-ratings, completion time, and expert scores did not differ.
 
 ## The Instructional Problem: Bridging Intent, Operation, and Representation
 

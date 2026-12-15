@@ -1,7 +1,7 @@
 ---
 title: Addressing symbolic obstacles in undergraduate calculus through artificial intelligence scaffolding
 created: "2026-10-21T13:32:50-04:00"
-updated: "2026-10-21T13:56:47-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/10.29333_pr_19631.md']
 confidence: high
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-10-21"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Calculus students often recognize a curve's behavior, the area under it, or a changing slope yet cannot put any of that into limit, integral, or sigma notation. Nursit, Nusantara, and Hidayanto treat that gap as an [[embodied-learning|embodied]]-to-symbolic obstacle rather than a procedural slip, and read it through Tall's Three Worlds of Mathematics. In an intrinsic case study of 12 Indonesian undergraduate mathematics-education students, they combined diagnostic assessments, interviews, eight classroom observations, artifacts, and [[student-ai-interaction|AI interaction]] logs to locate where representational meaning breaks down and how [[scaffolding|AI scaffolding]] — dynamic [[visualization|visualization]], adaptive [[feedback|feedback]], step-by-step guidance, and solution validation — was associated with students repairing it. Graph-to-symbol translation was the dominant obstacle, carrying 38 coded references across all 12 participants, and participant-level comparisons showed 27.4%–53.8% fewer coded symbolic errors after the AI-supported sequence. The authors are explicit that these are descriptive within-case patterns, not a causal effect of AI.
+> **Synthesis:** Nursit and Nusantara (2026) report that Calculus students often recognize a curve's behavior, the area under it, or a changing slope yet cannot put any of that into limit, integral, or sigma notation. Nursit, Nusantara, and Hidayanto treat that gap as an [[embodied-learning|embodied]]-to-symbolic obstacle rather than a procedural slip, and read it through Tall's Three Worlds of Mathematics. In an intrinsic case study of 12 Indonesian undergraduate mathematics-education students, they combined diagnostic assessments, interviews, eight classroom observations, artifacts, and [[student-ai-interaction|AI interaction]] logs to locate where representational meaning breaks down and how [[scaffolding|AI scaffolding]] — dynamic [[visualization|visualization]], adaptive [[feedback|feedback]], step-by-step guidance, and solution validation — was associated with students repairing it. Graph-to-symbol translation was the dominant obstacle, carrying 38 coded references across all 12 participants, and participant-level comparisons showed 27.4%–53.8% fewer coded symbolic errors after the AI-supported sequence. The authors are explicit that these are descriptive within-case patterns, not a causal effect of AI.
 
 ## Key Findings
 

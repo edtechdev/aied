@@ -2,7 +2,7 @@
 title: "Reinforcement Learning in Education: A Systematic Literature Review"
 doi: "10.1007/s40593-025-00494-6"
 created: "2026-09-03T15:00:00-04:00"
-updated: "2026-09-19T07:22:56-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [adaptive-learning, intelligent-tutoring, machine-learning, personalized-learning, reinforcement-learning]
 sources:
@@ -12,9 +12,14 @@ audience: [researchers, learning analytics designers, instructional designers]
 level: [higher ed]
 page_kind: [synthesis, evaluation]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Reinforcement Learning in Education: A Systematic [[meta-analysis-systematic-review|Literature Review]]** — A PRISMA-standard systematic literature review of [[reinforcement-learning|reinforcement learning]] (RL) applications in education, synthesizing 89 manuscripts published 2000–2024 across IEEE Xplore, Google Scholar, and ACM. The authors map the educational contexts, evaluation strategies, RL algorithms, and adaptation mechanisms used in the field, finding promising but methodologically uneven evidence that RL can support [[adaptive-learning|adaptive learning]] and [[personalized-learning|personalized learning]] in contexts such as [[intelligent-tutoring|intelligent tutoring]] and [[math-education|math education]]. They report that while over half of studies conducted no statistical testing, those that did frequently showed RL policies outperforming baselines, and they distill a set of best practices for implementing RL in educational practice.
+> **Synthesis:** Riedmann and Schaper (2025) report that **Reinforcement Learning in Education: A Systematic [[meta-analysis-systematic-review|Literature Review]]** — A PRISMA-standard systematic literature review of [[reinforcement-learning|reinforcement learning]] (RL) applications in education, synthesizing 89 manuscripts published 2000–2024 across IEEE Xplore, Google Scholar, and ACM. The authors map the educational contexts, evaluation strategies, RL algorithms, and adaptation mechanisms used in the field, finding promising but methodologically uneven evidence that RL can support [[adaptive-learning|adaptive learning]] and [[personalized-learning|personalized learning]] in contexts such as [[intelligent-tutoring|intelligent tutoring]] and [[math-education|math education]]. They report that while over half of studies conducted no statistical testing, those that did frequently showed RL policies outperforming baselines, and they distill a set of best practices for implementing RL in educational practice.
 
 ## Key Findings
 

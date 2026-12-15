@@ -2,7 +2,7 @@
 title: "Automated coding of content and pedagogical content knowledge of mathematics using a multi-agent large language model"
 doi: "10.1007/s11858-026-01796-2"
 created: "2026-09-25T11:42:30-04:00"
-updated: "2026-09-25T12:56:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/llm-automated-coding-teacher-pck-2026.md']
 confidence: high
@@ -20,19 +20,23 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** This secondary analysis of 268 U.S. [[k-12|middle school]] [[math-education|mathematics]] teachers' open-ended responses asks whether a purpose-built [[agentic-ai|multi-agent]] [[llm|large language model]] can code what trained humans code: teachers' content knowledge (CK) and [[pedagogy|pedagogical]] content knowledge (PCK) of ratios and proportional relationships. GradeOpt, three GPT-4o-backed agents (Grader, Reflector, Refiner) that iterate on a human coding manual by adding clarification points, reached substantial agreement overall and clearly beat two [[educational-nlp|NLP]] baselines and a single-prompt GPT-4o model on the PCK items. The lesson for [[teacher-education|teacher education]] and [[automated-assessment|automated assessment]]: [[prompt-engineering|structured prompt refinement]] against human coding, not a bigger model, carries the reliability, and [[human-in-the-loop-ai|expert review]] is the suggested next step where adjacent coding levels blur.
+> **Synthesis:** Copur-Gencturk et al. (2026) of 268 U.S. [[k-12|middle school]] [[math-education|mathematics]] teachers' open-ended responses asks whether a purpose-built [[agentic-ai|multi-agent]] [[llm|large language model]] can code what trained humans code: teachers' content knowledge (CK) and [[pedagogy|pedagogical]] content knowledge (PCK) of ratios and proportional relationships. GradeOpt, three GPT-4o-backed agents (Grader, Reflector, Refiner) that iterate on a human coding manual by adding clarification points, reached substantial agreement overall and clearly beat two [[educational-nlp|NLP]] baselines and a single-prompt GPT-4o model on the PCK items. The lesson for [[teacher-education|teacher education]] and [[automated-assessment|automated assessment]]: [[prompt-engineering|structured prompt refinement]] against human coding, not a bigger model, carries the reliability, and [[human-in-the-loop-ai|expert review]] is the suggested next step where adjacent coding levels blur. The study therefore treats coding reliability as a design problem in the prompt-and-review loop, not merely a matter of model scale.
 
 ## Key Findings
-1. GradeOpt matched the human pair on the two CK items: exact agreement above 90%, Cohen's κ = .88 and .85, QWK = .89 and .94.
-2. On the nine PCK items it reached acceptable agreement (κ = .68; QWK = .79), below human-to-human agreement.
-3. Agreement varied by subdomain: κ = .66 for mathematical tasks, .79 for students' mathematical thinking, .59 for teaching mathematics (QWK = .79, .84, .75).
-4. PCK exact agreement ranged from 73% to 89% and item-level κ from .51 to .89; the weakest items spread across subdomains.
-5. Every comparison model struggled on PCK: RoBERTa κ .00 to .39, SBERT .00 to .55, single-prompt GPT-4o .06 to .54.
-6. Refinement ran up to six rounds per item on a 70% training split, with a 10% validation and held-out 20% test split.
-7. Data: 268 of 324 U.S. middle school mathematics teachers (82.7%), two open-ended CK and nine PCK items on 3-point [[rubrics|rubrics]]; human coders agreed reliably (kappa .70 to .93).
+1. GradeOpt matched the human pair on the two CK items, with exact agreement above 90% and high Cohen's κ and QWK.
+2. On the nine PCK items it reached acceptable agreement below human-to-human agreement.
+3. Agreement varied by subdomain, strongest for students' mathematical thinking and weakest for teaching mathematics.
+4. PCK exact agreement ranged widely and item-level κ varied; the weakest items spread across subdomains.
+5. Every comparison model struggled on PCK: RoBERTa, SBERT, and a single-prompt baseline all produced low and variable agreement.
+6. Refinement ran up to six rounds per item on a training split, with separate validation and held-out test splits.
+7. Data: 268 of 324 U.S. middle school mathematics teachers, two open-ended CK and nine PCK items on 3-point [[rubrics|rubrics]]; human coders agreed reliably.
 
 ## Why coding PCK resists automation
 PCK — content-specific pedagogy covering mathematical tasks, students' mathematical thinking, and teaching mathematics — resists coding because it is contextualized. Open-ended items capture it as a construct linked to teaching quality and student [[learning-gains|learning gains]], but demand human coders needing ongoing calibration. Kersting and colleagues (2014) used Naïve Bayes classifiers on teachers' video-prompt responses, reaching QWK of .56 to .64 for CK-related content but only .36 to .47 for the PCK-related dimensions of student thinking and suggestions for improvement; Wahlen et al. (2020) found human coders agreeing at QWK .80 to .97 on economics PCK items while automated scoring managed only .38 to .77; a multi-agent LLM approach improved CK coding (F1 up to 0.88); and human-in-the-loop prompt engineering lifted an LLM's total-score agreement on [[formative-assessment|formative assessment]] to QWK .78.

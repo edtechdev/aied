@@ -1,7 +1,7 @@
 ---
 title: "Measuring AI-Mediated Executive Function Learning Difficulties: The EFB-LDS-AI Scale"
 created: "2026-11-12T18:00:00-05:00"
-updated: "2026-11-12T20:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ayasrah-executive-function-learning-difficulties-scale-2026.md']
 source_url: "https://doi.org/10.1007/s12144-026-09404-y"
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 verified: [citation, numbers]
 ---
@@ -48,9 +52,9 @@ The quantitative phase tested 616 Jordanian secondary school students (370 male,
 
 ## Psychometric results
 
-Sampling adequacy was strong (KMO = 0.856) and Bartlett's test significant (Chi-Square = 11675.11, df = 666, p < .000). Six factors with eigenvalues above one emerged, and the Promax solution explained 67.16% of the total variance. Contributions were close together: 12.45% (eigenvalue = 4.60), 11.43% (4.22), 11.37% (4.20), 11.18% (4.13), 11.25% (4.16), and 9.49% (3.51). Items 30 and 32 were dropped for loadings below 0.4, leaving 35 items.
+Sampling adequacy was strong and Bartlett's test significant. Six factors with eigenvalues above one emerged, and the Promax solution explained 67.16% of the total variance, with each factor contributing roughly a tenth. Two items were dropped for loadings below 0.4, leaving 35 items.
 
-The first-order six-factor model fit acceptably: χ2 = 1485.12, df = 538, χ2/df = 2.76, RMSEA = 0.076, TLI = 0.907, GFI = 0.903, IFI = 0.916, CFI = 0.916. The second-order model was nearly identical (χ2 = 1507.06, df = 547, χ2/df = 2.75, RMSEA = 0.076, TLI = 0.907, GFI = 0.903, IFI = 0.915, CFI = 0.915), and all 35 items loaded above 0.4 at p < .001. Internal consistency was high: Cronbach's alpha ranged from 0.893 to 0.958, ICC from 0.774 to 0.879, and McDonald's omega and composite reliability were above 0.89 for every dimension. Test-retest reliability used 50 respondents over a two-week interval against a 0.75 criterion.
+The first-order six-factor model fit acceptably (RMSEA = 0.076, CFI = 0.916), the second-order model was nearly identical, and all 35 items loaded above 0.4 at conventional significance. Internal consistency was high: Cronbach's alpha ranged from 0.893 to 0.958, and McDonald's omega and composite reliability were above 0.89 for every dimension. Test-retest reliability was assessed on 50 respondents over a two-week interval against a 0.75 criterion.
 
 Multi-group CFA across gender ran configural, metric, scalar, and strict invariance steps, with absolute changes in CFI and RMSEA below 0.01. Exploratory graph analysis added a network check: across 1,000 bootstrap samples the median dimensionality was 6, and a six-dimensional structure appeared in 99.8% of samples (998 of 1,000), with item stability above 0.75. A random forest model ranked AI-Induced Informational Bias highest (importance score = 56.5657), followed by Cognitive Offloading in AI-Based Learning (44.88452), then Decline of Critical Thinking, Memory Erosion, AI-Induced Cognitive Laziness, and Illusion of Understanding. Item-level permutation importance put EFB26 at 19.90%, EFB15 at 17.53%, and EFB3 at 17.45%.
 
@@ -86,4 +90,4 @@ The dimensions are treated as distinct but correlated rather than as one general
 
 ## Citation
 
-Ayasrah, M. N., Gharaibeh, M., Al Khatib, A. J., Khasawneh, M. A. S., & Aboutaleb, A. H. (2026). Exploring executive function-based learning challenges in AI-enhanced education: Development and validation of a novel psychometric scale using network and machine learning analysis. *Current Psychology, 45*, 855. https://doi.org/10.1007/s12144-026-09404-y
+Ayasrah, M. N., Gharaibeh, M., Al Khatib, A. J., Khasawneh, M. A. S., & Aboutaleb, A. H. (2026). [Exploring executive function-based learning challenges in AI-enhanced education: Development and validation of a novel psychometric scale using network and machine learning analysis](https://doi.org/10.1007/s12144-026-09404-y). *Current Psychology, 45*, 855.

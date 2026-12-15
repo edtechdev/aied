@@ -2,7 +2,7 @@
 title: "The text talks back: Chatbot-enhanced OER in asynchronous Composition II"
 published: "2026"
 created: "2026-11-17T18:30:00-05:00"
-updated: "2026-11-17T18:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 research_method: [survey, thematic analysis]
@@ -20,11 +20,15 @@ ai_assist:
     role: drafting
     date: "2026-11-17"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Powell et al. (2026) ask what happens when an open textbook comes with a chatbot trained only on that course's own materials, deployed across 22 asynchronous Composition II sections with 535 students and 13 instructors in fall 2025. The answers are a design lesson rather than an effect size. Use was episodic, peaking at 84.44% in Week 3 when students were writing research proposals, and falling by the end of the course, which the authors read as just-in-time support rather than a persistent workflow. Students who used it rated it near the top of the scale for [[writing-education|writing]] tasks and course navigation, and reports of "incorrect" answers mostly reflected rhetorical fit rather than factual error, which the authors treat as evidence that students were evaluating output. At course level, DFWI fell from 29% in comparable online sections to 23% in the pilot — a descriptive comparison the authors explicitly refuse to call causal, since they lack the denominators and section-level covariates for inferential testing. The study's real contribution is the ecosystem claim: a bounded assistant, an open textbook, and explicit [[ai-literacy|AI literacy]] instruction work as one intervention, and the videos that explained acceptable use were the element both students and instructors named as reducing intimidation.
+> **Synthesis:** Powell et al. (2026) ask what happens when an open textbook comes with a chatbot trained only on that course's own materials, deployed across many asynchronous Composition II sections with hundreds of students and several instructors in fall 2025. The answers are a design lesson rather than an effect size. Use was episodic, peaking in an early week when students were writing research proposals, and falling by the end of the course, which the authors read as just-in-time support rather than a persistent workflow. Students who used it rated it near the top of the scale for [[writing-education|writing]] tasks and course navigation, and reports of "incorrect" answers mostly reflected rhetorical fit rather than factual error, which the authors treat as evidence that students were evaluating output. At course level, DFWI fell from a comparable online baseline to a lower rate in the pilot — a descriptive comparison the authors explicitly refuse to call causal, since they lack the denominators and section-level covariates for inferential testing. The study's real contribution is the ecosystem claim: a bounded assistant, an open textbook, and explicit [[ai-literacy|AI literacy]] instruction work as one intervention, and the videos that explained acceptable use were the element both students and instructors named as reducing intimidation.
 
 ## Key Findings
 

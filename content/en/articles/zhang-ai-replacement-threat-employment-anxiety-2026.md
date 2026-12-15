@@ -1,7 +1,7 @@
 ---
 title: "The relationship between perceived AI replacement threat and employment anxiety among English-major undergraduates: the mediating role of career insecurity and the moderating role of career decision-making self-efficacy"
 created: "2026-10-28T09:21:54-04:00"
-updated: "2026-10-28T12:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Zhang, S.", "Zheng, H."]
 published: "2026-10-27"
@@ -27,9 +27,13 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Zhang and Zheng surveyed 711 Chinese [[english-education|English-major]] undergraduates — 94.5% of 752 submitted questionnaires, recruited by convenience sampling from seven universities in six provincial-level regions — to test whether perceived AI replacement threat (PAIRT) travels to [[anxiety-and-stress|employment anxiety]], and through what. Using cognitive appraisal theory and PROCESS Model 7 with 5,000 bootstrap resamples, they found PAIRT positively associated with both career insecurity and employment anxiety, with the indirect path through career insecurity accounting for 48.29% of the estimated total effect (indirect 0.380 of a total 0.787). [[self-efficacy|Career decision-making self-efficacy]] (CDMSE) moderated the first link: the PAIRT–insecurity slope fell from 0.486 at one standard deviation below the CDMSE mean to 0.385 at one above, and the index of moderated mediation was −0.027. The moderation is modest — the interaction added 0.6% of variance in career insecurity — and the authors warn that confidence in career decisions provides only partial attenuation rather than a buffer. Everything is cross-sectional and self-reported, so the paper describes statistical associations, not a causal sequence.
+> **Synthesis:** Zhang and Zheng (2026) surveyed a large sample of Chinese [[english-education|English-major]] undergraduates to test whether perceived AI replacement threat (PAIRT) travels to [[anxiety-and-stress|employment anxiety]], and through what. Using cognitive appraisal theory and PROCESS Model 7 with bootstrap resampling, they found PAIRT positively associated with both career insecurity and employment anxiety, with the indirect path through career insecurity accounting for about half of the estimated total effect. [[self-efficacy|Career decision-making self-efficacy]] (CDMSE) moderated the first link: the PAIRT–insecurity slope weakened at higher CDMSE, and the index of moderated mediation was negative. The moderation is modest — the interaction added little variance in career insecurity — and the authors warn that confidence in career decisions provides only partial attenuation rather than a buffer. Everything is cross-sectional and self-reported, so the paper describes statistical associations, not a causal sequence.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "Pioneering Teacher Educators Navigating AI Integration in Pre-Service Teacher Preparation: Strategies and Challenges"
 doi: "10.3390/aieduc2030029"
 created: "2026-09-16T08:12:19-04:00"
-updated: "2026-09-26T07:13:32-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading, critical-thinking, teacher-role, teacher-ai-competency]
 technology: [generative-ai]
@@ -17,9 +17,14 @@ level: [higher ed]
 page_kind: [framework]
 methods: [qualitative-research]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This qualitative interpretive phenomenological study interviewed 13 pioneering teacher educators (seven [[pedagogy|pedagogical]] advisors and six lecturers) in seven Israeli teacher training institutions about how they prepare pre-service teachers for [[ai-literacy|AI literacy]] and AI-integrated teaching, using semi-structured interviews analyzed through human [[qualitative-research|thematic analysis]] combined with AI-assisted dialogic analysis. Participants saw themselves as agents of change who must model critical AI use, reported a crisis of trust when students submitted unprocessed AI outputs, and redesigned assessment around process and classroom evidence. They also raised epistemic concerns about cognitive atrophy and the erosion of expertise, plus policy gaps, ethics and privacy worries, and cultural and economic barriers. The authors read these findings through post-digital theory and argue that AI-era [[teacher-education|teacher education]] requires redefining literacy, pedagogy, and human agency rather than adding a technical module.
+> **Synthesis:** Goldstein and Marae-Haj (2026) report that this qualitative interpretive phenomenological study interviewed 13 pioneering teacher educators (seven [[pedagogy|pedagogical]] advisors and six lecturers) in seven Israeli teacher training institutions about how they prepare pre-service teachers for [[ai-literacy|AI literacy]] and AI-integrated teaching, using semi-structured interviews analyzed through human [[qualitative-research|thematic analysis]] combined with AI-assisted dialogic analysis. Participants saw themselves as agents of change who must model critical AI use, reported a crisis of trust when students submitted unprocessed AI outputs, and redesigned assessment around process and classroom evidence. They also raised epistemic concerns about cognitive atrophy and the erosion of expertise, plus policy gaps, ethics and privacy worries, and cultural and economic barriers. The authors read these findings through post-digital theory and argue that AI-era [[teacher-education|teacher education]] requires redefining literacy, pedagogy, and human agency rather than adding a technical module.
 
 ## Key Findings
 

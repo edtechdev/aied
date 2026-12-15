@@ -2,7 +2,7 @@
 title: "The fear of Big Brother: The potential negative side-effects of proctored exams"
 doi: "10.1111/jcal.12651"
 created: "2026-08-25T07:42:00-04:00"
-updated: "2026-09-23T09:52:53-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [anxiety-and-stress, social-emotional-learning]
 assessment: [assessment, remote-proctoring, academic-integrity]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/conijn-fear-big-brother-proctored-exams-2022.md']
 confidence: high
 audience: [administrators, assessment professionals]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **The fear of Big Brother** — a large-scale four-wave study of 1,760 students across 105 courses during pandemic-era remote exams finds that online [[remote-proctoring|proctoring]] significantly **increases [[anxiety-and-stress|test anxiety]]**, even though it has no effect on the temptation to cheat, perceived exam difficulty, or performance. The study quantifies which student and contextual factors reduce or amplify that anxiety, and argues that the decision to use online proctoring must weigh its undesirable side-effect on test anxiety.
+> **Synthesis:** Conijn et al. (2022) report that **The fear of Big Brother** — a large-scale four-wave study of 1,760 students across 105 courses during pandemic-era remote exams finds that online [[remote-proctoring|proctoring]] significantly **increases [[anxiety-and-stress|test anxiety]]**, even though it has no effect on the temptation to cheat, perceived exam difficulty, or performance. The study quantifies which student and contextual factors reduce or amplify that anxiety, and argues that the decision to use online proctoring must weigh its undesirable side-effect on test anxiety.
 
 Conijn, Kleingeld, Matzat, & Snijders (2022) provide the strongest empirical evidence to date on the "Big Brother" concern with proctored exams: surveillance raises anxiety without deterring cheating. The title captures the central finding — students' fear of being watched is a real, measurable negative side-effect of [[remote-proctoring|online proctoring]].
 

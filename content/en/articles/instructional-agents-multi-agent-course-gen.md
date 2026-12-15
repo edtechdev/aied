@@ -1,7 +1,7 @@
 ---
 title: "Instructional Agents: Reducing Teaching Faculty Workload through Multi-Agent Instructional Design"
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-09-19T14:23:47-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, educational-development, learning-design, teacher-role]
 technology: [llm, edtech-platform]
@@ -12,9 +12,14 @@ audience: [instructors, faculty developers, software developers]
 level: [higher ed]
 sources: ['raw/papers/instructional-agents-multi-agent-course-gen.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Instructional Agents is a [[agentic-ai|multi-agent]] [[llm|LLM]] framework that automates end-to-end course material generation by simulating role-based collaboration among [[teacher-role|Teaching]] Faculty, Instructional Designer, Teaching Assistant, Course Coordinator, and Program Chair agents, all structured around the ADDIE [[learning-design|instructional design]] framework. Evaluated across 5 university courses, the system supports four modes (Autonomous, Catalog-Guided, Feedback-Guided, Full Co-Pilot) balancing automation and [[human-in-the-loop-ai|human oversight]].
+> **Synthesis:** Yao et al. (2026) report that Instructional Agents is a [[agentic-ai|multi-agent]] [[llm|LLM]] framework that automates end-to-end course material generation by simulating role-based collaboration among [[teacher-role|Teaching]] Faculty, Instructional Designer, Teaching Assistant, Course Coordinator, and Program Chair agents, all structured around the ADDIE [[learning-design|instructional design]] framework. Evaluated across 5 university courses, the system supports four modes (Autonomous, Catalog-Guided, Feedback-Guided, Full Co-Pilot) balancing automation and [[human-in-the-loop-ai|human oversight]].
 
 ## System Design
 

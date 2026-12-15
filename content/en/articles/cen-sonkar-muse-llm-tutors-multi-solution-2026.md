@@ -1,7 +1,7 @@
 ---
 title: "MUSE: Revealing Responsiveness Gaps of LLM Tutors on Multiple-Solution Programming Problems"
 created: "2026-10-28T09:21:54-04:00"
-updated: "2026-10-28T12:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Cen, S.", "Sonkar, S."]
 published: "2026-10-27"
@@ -24,9 +24,13 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Cen and Sonkar (2026) introduce MUSE, a [[simulating-students|student-simulation]] environment that fixes three things at once — the student's chosen solution, whether the student's intuition about it is correct, and whether the tutor opens with a probe or a direct hint — so that [[conversational-ai|LLM tutors]] can be observed on programming problems that admit more than one correct answer. Across 150 NeetCode problems and four open-weight tutors, tutors rarely committed to the optimal approach: brute force took 22.2 to 32.1 percent of solution-specific openings while the optimal solution took 13.0 to 19.4 percent, and tutors frequently redirected students away from a valid choice toward their own. The failure is symmetric. Once a student finished, tutors usually stayed anchored when a stronger approach was available, and in correct-intuition probe-first conversations the four base models moved students toward a worse approach in 6.1 to 7.1 percent of cases. Supervised fine-tuning on synthetic dialogues that demonstrate [[scaffolding|responsive questioning]] raised the Solution Support Rate by 9.9 and 17.7 percentage points for correct and false intuitions, so responsiveness appears to be trainable rather than fixed in the base model.
+> **Synthesis:** Cen and Sonkar (2026) introduce MUSE, a [[simulating-students|student-simulation]] environment that fixes three things at once — the student's chosen solution, whether the student's intuition about it is correct, and whether the tutor opens with a probe or a direct hint — so that [[conversational-ai|LLM tutors]] can be observed on programming problems that admit more than one correct answer. Across a large set of NeetCode problems and several open-weight tutors, tutors rarely committed to the optimal approach: brute force was their most common solution-specific opening while the optimal solution appeared much less often, and tutors frequently redirected students away from a valid choice toward their own. The failure is symmetric. Once a student finished, tutors usually stayed anchored when a stronger approach was available, and in correct-intuition probe-first conversations the base models sometimes moved students toward a worse approach. Supervised fine-tuning on synthetic dialogues that demonstrate [[scaffolding|responsive questioning]] raised the Solution Support Rate for both correct and false intuitions, so responsiveness appears to be trainable rather than fixed in the base model.
 
 ## Key Findings
 

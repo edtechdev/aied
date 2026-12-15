@@ -1,7 +1,7 @@
 ---
 title: Design and Implementation of a Real-time Multi-site Immersive Learning System Using Photon Fusion
 created: "2026-06-10T12:17:35-04:00"
-updated: "2026-09-17T02:30:30-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [active-learning, scaffolding, student-engagement]
@@ -13,9 +13,14 @@ audience: [learners, instructors]
 level: [higher ed]
 sources: ['raw/papers/2606.10325.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper develops a VR-based immersive learning environment using Photon Fusion that allows teachers and students to be present in the same virtual space regardless of physical locations. The system enables real-time verbal communication and interaction with 3D learning materials, achieving stable real-time communication and state synchronization across multiple players. Evaluation demonstrates stable communication performance, good [[usability-research|usability]], and minimal VR sickness. This work connects to [[edtech-platform|edtech platform]] design for distributed education and to [[active-learning|active learning]] [[research-methods-aied|research]] by providing a technology platform for shared virtual classroom experiences. The system addresses a practical infrastructure gap in multi-site education scenarios where physical co-presence is not possible.
+> **Synthesis:** Wataru and Nguyen (2026) develop a VR-based immersive learning environment using Photon Fusion that allows teachers and students to be present in the same virtual space regardless of physical locations. The system enables real-time verbal communication and interaction with 3D learning materials, achieving stable real-time communication and state synchronization across multiple players. Evaluation demonstrates stable communication performance, good [[usability-research|usability]], and minimal VR sickness. This work connects to [[edtech-platform|edtech platform]] design for distributed education and to [[active-learning|active learning]] [[research-methods-aied|research]] by providing a technology platform for shared virtual classroom experiences. The system addresses a practical infrastructure gap in multi-site education scenarios where physical co-presence is not possible.
 
 ## Key Findings
 

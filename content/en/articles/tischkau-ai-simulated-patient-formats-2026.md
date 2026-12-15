@@ -1,7 +1,7 @@
 ---
 title: "Feasibility of an AI-simulated patient encounter delivered in group and individual learning formats for first-year medical students: a two-cohort pilot study"
 created: "2026-11-16T10:20:00-05:00"
-updated: "2026-11-16T10:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Tischkau, S.", "Lynch, J.", "McGinity, S.", "Primous, A.", "Meldrim, E.", "Lynch, S.", "Selinfreund, R."]
 published: "2026-11-13"
@@ -30,8 +30,12 @@ ai_assist:
     role: drafting
     date: "2026-11-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Simulated patients built on [[llm|large language models]] are being evaluated across undergraduate [[medical-education|medical education]], but the literature reports learner satisfaction far more reliably than it reports how an encounter was delivered. Tischkau and colleagues ran one LLM-driven case — a 24-year-old man with early Guillain–Barré syndrome — with two non-overlapping cohorts of first-year students at a single United States medical school: seven in a faculty-facilitated session projected on a classroom display, twelve alone on a laptop in a private room. All 19 completed the encounter and paired surveys, no technical failure ended a session, and learners rated the experience favorably; the pre-to-post shifts measured by the team's own provisional instrument were small, and the largest of them, a large psychological-safety gain in the individual cohort, did not survive correction for multiple comparisons. The paper's durable contribution is not an effect size but a candid account of a [[simulation|simulation]] that ran as planned and a learner-perception scale that is not yet ready to carry an outcome claim.
+> **Synthesis:** Tischkau et al. (2026) report that Simulated patients built on [[llm|large language models]] are being evaluated across undergraduate [[medical-education|medical education]], but the literature reports learner satisfaction far more reliably than it reports how an encounter was delivered. Tischkau and colleagues ran one LLM-driven case — a 24-year-old man with early Guillain–Barré syndrome — with two non-overlapping cohorts of first-year students at a single United States medical school: seven in a faculty-facilitated session projected on a classroom display, twelve alone on a laptop in a private room. All 19 completed the encounter and paired surveys, no technical failure ended a session, and learners rated the experience favorably; the pre-to-post shifts measured by the team's own provisional instrument were small, and the largest of them, a large psychological-safety gain in the individual cohort, did not survive correction for multiple comparisons. The paper's durable contribution is not an effect size but a candid account of a [[simulation|simulation]] that ran as planned and a learner-perception scale that is not yet ready to carry an outcome claim.
 
 ## Key Findings
 

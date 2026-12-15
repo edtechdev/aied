@@ -2,7 +2,7 @@
 title: "Evaluating the impact of AI-supported inquiry-based learning on students' creative mathematical performance, critical problem-solving skills, and attitudes toward mathematics"
 doi: "10.7160/eriesj.2026.190204"
 created: "2026-08-22T05:55:16-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading, critical-thinking]
 pedagogy: [active-learning, creativity, inquiry-based-learning]
@@ -14,9 +14,14 @@ sources: ['raw/papers/mujib-ai-ibl-creative-math-2026.md']
 confidence: high
 audience: [instructors, curriculum designers]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This quasi-experimental study of secondary students (mean age 12.79) compared AI-supported [[inquiry-based-learning|inquiry-based learning]] against conventional instruction in mathematics. AI-supported IBL significantly improved students' *creative mathematical performance* and *attitudes toward mathematics* — but did **not** produce a statistically significant improvement in *critical [[problem-solving|problem-solving]] skills*. Multivariate analysis confirmed a significant overall group effect; the authors conclude AI-supported IBL mainly supports [[creativity|creativity]] and [[affective-computing|affective]] development, with limited effect on problem-solving.
+> **Synthesis:** Mujib and Suherman (2026) of secondary students (mean age 12.79) compared AI-supported [[inquiry-based-learning|inquiry-based learning]] against conventional instruction in mathematics. AI-supported IBL significantly improved students' *creative mathematical performance* and *attitudes toward mathematics* — but did **not** produce a statistically significant improvement in *critical [[problem-solving|problem-solving]] skills*. Multivariate analysis confirmed a significant overall group effect; the authors conclude AI-supported IBL mainly supports [[creativity|creativity]] and [[affective-computing|affective]] development, with limited effect on problem-solving.
 
 ## Key Findings
 

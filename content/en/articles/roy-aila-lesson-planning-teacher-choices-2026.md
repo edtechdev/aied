@@ -1,7 +1,7 @@
 ---
 title: "Lesson planning using AI lesson assistant, Aila - A Teacher Choices Trial"
 created: "2026-10-24T09:54:00-04:00"
-updated: "2026-10-24T09:54:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Roy, P.", "Poet, H.", "Staunton, R.", "Aston, K.", "Thomas, D.", "Styles, B."]
 published: "2026-10-01"
@@ -25,10 +25,14 @@ ai_assist:
     role: drafting
     date: "2026-10-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** An independent [[rct|cluster randomized controlled trial]] funded by the Education Endowment Foundation put Oak National Academy's Aila, a [[generative-ai|generative AI]] lesson assistant, against business as usual for ten weeks in English primary schools. Teachers randomized to Aila spent about two and a half hours a week preparing lessons and resources against about three and a third hours for the comparison group — a saving of roughly three quarters of an hour a week, or about a fifth less preparation time. That saving arrived while Aila was used for only 7% of lessons in an average week, with use falling rather than growing over the ten weeks, and while many teachers said they preferred other tools. The resource quality check found the Aila arm no worse, but this is a non-inferiority claim from 42 scored lessons read by six reviewers whose exact agreement was 8.3%, not evidence that quality held or improved.
+> **Synthesis:** Roy et al. (2026) report that an independent [[rct|cluster randomized controlled trial]] funded by the Education Endowment Foundation put Oak National Academy's Aila, a [[generative-ai|generative AI]] lesson assistant, against business as usual for ten weeks in English primary schools. Teachers randomized to Aila spent about two and a half hours a week preparing lessons and resources against about three and a third hours for the comparison group — a saving of roughly three quarters of an hour a week, or about a fifth less preparation time. That saving arrived while Aila was used for only 7% of lessons in an average week, with use falling rather than growing over the ten weeks, and while many teachers said they preferred other tools. The resource quality check found the Aila arm no worse, but this is a non-inferiority claim from 42 scored lessons read by six reviewers whose exact agreement was 8.3%, not evidence that quality held or improved.
 
 ## Key Findings
 

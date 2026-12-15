@@ -1,7 +1,7 @@
 ---
 title: "Effects of ChatGPT-Assisted Teacher Feedback on College Students' Critical Thinking Skills and Perceptions of Argumentative Writing"
 created: "2026-09-25T20:37:37-04:00"
-updated: "2026-09-25T21:52:24-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70315"
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** This quasi-experiment with 64 Chinese undergraduates, all pre-service [[chemistry-education|chemistry]], physics, or mathematics teachers, compared conventional teacher [[feedback|feedback]] (n = 32) against ChatGPT-assisted teacher feedback (n = 32) across two argumentative writing tasks in an 18-week course. Both groups began with comparable [[critical-thinking|critical thinking skills]], and only the experimental group improved by post-test, by a wide margin. The proposed mechanism is revision behavior: the experimental group revised 91.00% of feedback-related units against 85.21% in the control group, and [[network-analysis|epistemic network analysis]] linked their revisions to analysis, evaluation, and creation more often than to recognition and understanding. All eight interviewees found the feedback comprehensive and reasonable, while six also flagged imprecision and unprofessionalism, which frames ChatGPT as a capable but fallible [[generative-ai|generative]] partner whose output a [[teacher-role|teacher]] still has to curate. Critical thinking was measured with the 34-item California Critical Thinking Skills questionnaire, and revision behavior was coded with Murphy's five-phase framework.
+> **Synthesis:** Chen et al. (2026) report that this quasi-experiment with 64 Chinese undergraduates, all pre-service [[chemistry-education|chemistry]], physics, or mathematics teachers, compared conventional teacher [[feedback|feedback]] (n = 32) against ChatGPT-assisted teacher feedback (n = 32) across two argumentative writing tasks in an 18-week course. Both groups began with comparable [[critical-thinking|critical thinking skills]], and only the experimental group improved by post-test, by a wide margin. The proposed mechanism is revision behavior: the experimental group revised 91.00% of feedback-related units against 85.21% in the control group, and [[network-analysis|epistemic network analysis]] linked their revisions to analysis, evaluation, and creation more often than to recognition and understanding. All eight interviewees found the feedback comprehensive and reasonable, while six also flagged imprecision and unprofessionalism, which frames ChatGPT as a capable but fallible [[generative-ai|generative]] partner whose output a [[teacher-role|teacher]] still has to curate. Critical thinking was measured with the 34-item California Critical Thinking Skills questionnaire, and revision behavior was coded with Murphy's five-phase framework.
 
 ## Key Findings
 

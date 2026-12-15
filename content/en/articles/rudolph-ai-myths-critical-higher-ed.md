@@ -2,7 +2,7 @@
 title: "Don't believe the hype. AI myths and the need for a critical approach in higher education"
 doi: "10.37074/jalt.2025.8.1.1"
 created: "2026-08-15T16:09:27-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, critical-thinking, educational-development]
 technology: [generative-ai]
@@ -14,9 +14,14 @@ sources: ['raw/papers/rudolph-ai-myths-critical-higher-ed.md']
 confidence: medium
 institutions: [governance, regulation]
 assessment: [academic-integrity]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** An editorial from the *Journal of Applied Learning & [[teacher-role|Teaching]]* that critically interrogates the hype surrounding AI and [[generative-ai|generative AI]] (GenAI) in [[higher-ed|higher education]]. The authors dismantle eight entrenched myths about AI — including its supposed autonomy, intelligence, objectivity, and inevitability — and argue that these [[ai-technologies|technologies]] tend to exacerbate inequality, environmental degradation, labor precarity, and academic-integrity erosion. They call on higher-education intellectuals to embed [[ai-literacy|AI literacy]] into curricula and institutional practices as the corrective to uncritical technological optimism.
+> **Synthesis:** Rudolph et al. (2025) report that an editorial from the *Journal of Applied Learning & [[teacher-role|Teaching]]* that critically interrogates the hype surrounding AI and [[generative-ai|generative AI]] (GenAI) in [[higher-ed|higher education]]. The authors dismantle eight entrenched myths about AI — including its supposed autonomy, intelligence, objectivity, and inevitability — and argue that these [[ai-technologies|technologies]] tend to exacerbate inequality, environmental degradation, labor precarity, and academic-integrity erosion. They call on higher-education intellectuals to embed [[ai-literacy|AI literacy]] into curricula and institutional practices as the corrective to uncritical technological optimism.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Teaching Reinforcement Learning and Humanoid Robotics to High-School Students: An Expert-Validated Curriculum Design on a Low-Cost Open Platform"
 created: "2026-09-23T09:13:49-04:00"
-updated: "2026-09-23T09:13:49-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-22"
 sources: ['raw/papers/teaching-rl-humanoid-robotics-high-school-2026.md']
@@ -23,9 +23,13 @@ ai_assist:
     role: drafting
     date: "2026-09-23"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A Stanford-led team converts a full research robotics workflow — assembly, electrical checks, [[simulation|simulation]] training, and physical deployment — into a [[k-12|high-school]] course built around one open [[educational-robotics|humanoid robot]] that pairs assemble and [[reinforcement-learning|train to walk]]. The contribution is a [[curriculum-design|framework]] organized by five [[scaffolding|design principles]], four disciplinary tracks, and eight three-hour sessions, refined through a review in which five experts rated it and named three tensions: authenticity versus cognitive load, integration versus visible progress, and team construction versus individual accountability. Every revision follows from that [[formative-assessment|formative]] review, and the authors state that the revised framework remains unevaluated while student learning data await a separate study.
+> **Synthesis:** Dong and Cao (2026) report that a Stanford-led team converts a full research robotics workflow — assembly, electrical checks, [[simulation|simulation]] training, and physical deployment — into a [[k-12|high-school]] course built around one open [[educational-robotics|humanoid robot]] that pairs assemble and [[reinforcement-learning|train to walk]]. The contribution is a [[curriculum-design|framework]] organized by five [[scaffolding|design principles]], four disciplinary tracks, and eight three-hour sessions, refined through a review in which five experts rated it and named three tensions: authenticity versus cognitive load, integration versus visible progress, and team construction versus individual accountability. Every revision follows from that [[formative-assessment|formative]] review, and the authors state that the revised framework remains unevaluated while student learning data await a separate study.
 
 ## Key Findings
 1. **A five-expert review reshaped the design.** Five experts in robotics research and engineering, secondary STEM teaching, and curriculum design rated the initial four-track curriculum on eight dimensions using a five-point scale.

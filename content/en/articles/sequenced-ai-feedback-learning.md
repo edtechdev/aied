@@ -1,7 +1,7 @@
 ---
 title: Assessing the Impact and Underlying Pathways of Sequenced AI Feedback on Student Learning
 created: "2026-05-11T04:33:04-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [metacognition, scaffolding, self-regulated-learning]
 technology: [generative-ai, human-in-the-loop-ai]
@@ -10,9 +10,14 @@ research_method: [experiment]
 audience: [learners]
 sources: ['raw/papers/2604.07469.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Sequenced [[ai-feedback-quality|AI feedback]] harms learning despite boosting [[student-engagement|engagement]] and positive perceptions.**
+> **Synthesis:** Cao et al. (2026) report that **Sequenced [[ai-feedback-quality|AI feedback]] harms learning despite boosting [[student-engagement|engagement]] and positive perceptions.**
 
 ## Core Finding
 

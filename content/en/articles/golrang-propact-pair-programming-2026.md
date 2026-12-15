@@ -1,7 +1,7 @@
 ---
 title: "ProPACT: A Proactive AI-Driven Adaptive Collaborative Tutor for Pair Programming"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [collaborative-learning, metacognition, scaffolding, sociocultural-learning]
 technology: [adaptive-learning, intelligent-tutoring, rag, affective-tutoring, learning-analytics]
@@ -13,9 +13,14 @@ discipline: [cs education]
 sources: ['raw/papers/golrang-propact-pair-programming-2026.md']
 confidence: medium
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **ProPACT** (Proactive AI-Driven Adaptive Collaborative Tutor) is an adaptive tutoring system for pair programming that treats **collaboration itself as the object of instruction.** Unlike individual-centric, reactive systems, it builds a real-time model of *dyadic* learning from [[multimodal|multimodal]] sensing and intervenes *before* collaborative breakdowns occur. Three signals define that model: Joint Visual Attention (JVA), Joint Mental Effort (JME), and individual Mental Effort (ME), each discretized against a resting baseline using a ±2SD criterion. An XGBoost forecaster predicts sub-optimal collaboration states up to 30 seconds ahead, driving a five-tier [[scaffolding|scaffolding]] hierarchy that escalates from doing nothing to a directive hint only as a last resort. In a within-subjects study with 26 pairs of computer science and engineering students, ProPACT feedback produced higher debugging success, faster debugging, and greater feedback uptake than a no-feedback control, with post-intervention gains in JVA and JME suggesting durable collaborative [[regulation|regulation]]. The work reframes the unit of [[intelligent-tutoring|tutoring]] as the pair rather than the person.
+> **Synthesis:** Golrang et al. (2026) report that **ProPACT** (Proactive AI-Driven Adaptive Collaborative Tutor) is an adaptive tutoring system for pair programming that treats **collaboration itself as the object of instruction.** Unlike individual-centric, reactive systems, it builds a real-time model of *dyadic* learning from [[multimodal|multimodal]] sensing and intervenes *before* collaborative breakdowns occur. Three signals define that model: Joint Visual Attention (JVA), Joint Mental Effort (JME), and individual Mental Effort (ME), each discretized against a resting baseline using a ±2SD criterion. An XGBoost forecaster predicts sub-optimal collaboration states up to 30 seconds ahead, driving a five-tier [[scaffolding|scaffolding]] hierarchy that escalates from doing nothing to a directive hint only as a last resort. In a within-subjects study with 26 pairs of computer science and engineering students, ProPACT feedback produced higher debugging success, faster debugging, and greater feedback uptake than a no-feedback control, with post-intervention gains in JVA and JME suggesting durable collaborative [[regulation|regulation]]. The work reframes the unit of [[intelligent-tutoring|tutoring]] as the pair rather than the person.
 
 ## Key Findings
 

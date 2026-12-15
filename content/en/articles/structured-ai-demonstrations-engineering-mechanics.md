@@ -1,7 +1,7 @@
 ---
 title: "Structured AI demonstrations and student LLM use in engineering mechanics: Study design and preliminary results"
 created: "2026-08-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 pedagogy: [scaffolding]
@@ -12,9 +12,14 @@ audience: [learners, instructors]
 level: [higher ed]
 sources: ['raw/papers/2607.28710.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This descriptive study documents student [[llm|LLM]] use in an undergraduate engineering mechanics course (Spring 2026), responding to the lack of [[discipline-specific-aied|domain-specific]] empirical evidence for [[pedagogy|pedagogical]] policy in [[engineering-education|engineering education]].
+> **Synthesis:** Geng et al. (2026) document student [[llm|LLM]] use in an undergraduate engineering mechanics course (Spring 2026), responding to the lack of [[discipline-specific-aied|domain-specific]] empirical evidence for [[pedagogy|pedagogical]] policy in [[engineering-education|engineering education]].
 
 The authors contribute a reproducible [[self-report-measures|survey instrument]] capturing student AI usage patterns, attitudes, and verification practices, linked to [[learning-gains|academic performance]] metrics — an open [[research-methods-aied|methodological]] framework for other instructors.
 

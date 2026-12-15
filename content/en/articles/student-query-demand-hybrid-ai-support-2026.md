@@ -1,7 +1,7 @@
 ---
 title: "What Students Actually Ask: Demand Structure and Automation Potential in a Hybrid Support System"
 created: "2026-10-01T09:12:41-04:00"
-updated: "2026-10-01T09:12:41-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/student-query-demand-hybrid-ai-support-2026.md']
 confidence: high
@@ -19,10 +19,14 @@ ai_assist:
     role: drafting
     date: "2026-10-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Gupta et al. (2026) report a nine-week deployment study of an AI-integrated query resolution platform in a large online internship program, covering 4,093 queries from 1,434 participants between 2 May and 6 July 2026. Queries move across four routes: a retrieval-constrained [[conversational-ai|AI assistant]] answering only from a curated corpus, peer answers, reuse of that corpus, and escalation to administrators. Nearly every query reached a recorded resolution and one in five closed within an hour. The headline is about demand, not technology: reuse of 114 corpus entries absorbed 21.3% of volume, participants self-resolved 12.2%, and 132 participants answered peers at a median of 9 to 15 minutes. Demand was narrow — one process step, certificate submission and the offer letter it triggers, drove 56.8% of corpus-mediated resolutions — and at least 20.4% of queries asked about the status of a pending submission, which a stored answer cannot serve. The authors also treat the resolution record itself as evidence and show where its fields mislead.
+> **Synthesis:** Gupta et al. (2026) report a nine-week deployment study of an AI-integrated query resolution platform in a large online internship program, covering thousands of queries from more than a thousand participants. Queries move across four routes: a retrieval-constrained [[conversational-ai|AI assistant]] answering only from a curated corpus, peer answers, reuse of that corpus, and escalation to administrators. Nearly every query reached a recorded resolution and a substantial share closed within an hour. The headline is about demand, not technology: reuse of a small set of corpus entries absorbed about a fifth of volume, participants self-resolved roughly an eighth, and a pool of participants answered peers within minutes. Demand was narrow — one process step, certificate submission and the offer letter it triggers, drove over half of corpus-mediated resolutions — and about a fifth of queries asked about the status of a pending submission, which a stored answer cannot serve. The authors also treat the resolution record itself as evidence and show where its fields mislead.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "SafeTutors: Benchmarking Pedagogical Safety in AI Tutoring Systems"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-20T03:43:02-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [intelligent-tutoring, llm]
@@ -14,9 +14,14 @@ page_kind: [evaluation, framework]
 methods: [benchmark]
 institutions: [regulation]
 ethics: [pedagogical-safety]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Conventional [[llm|LLM]] safety [[benchmark|benchmarks]] focus on toxic outputs, jailbreaks, and bias. In education the primary risks are quieter: as Hazra et al. put it, *"Solving problems correctly and avoiding toxic language does not make a tutor safe. Tutoring-specific harm is qualitatively different."* **SafeTutors** is a benchmark that jointly evaluates safety and pedagogy in AI [[intelligent-tutoring|tutoring systems]] across [[math-education|mathematics]], [[physics-education|physics]], and [[chemistry-education|chemistry]], and it finds that **every tested model shows broad [[pedagogy|pedagogical]] harm**, with failure rates escalating from **17.7% in single-turn to 77.8% in multi-turn** student–tutor dialogue. The harms it measures — answer over-disclosure, [[misconceptions|misconception]] reinforcement, abdication of [[scaffolding|scaffolding]] — look "helpful" on the surface: the student gets a correct answer quickly. The long-term effect is learning atrophy, and because these failures worsen as conversations lengthen, single-turn "safe/helpful" results systematically mask tutor failure. Tutoring harm is thus qualitatively different from content harm, and an 11-dimension, 48-sub-risk taxonomy supplies a vocabulary for it grounded in [[learning-theories|learning science]].
+> **Synthesis:** Hazra et al. (2026) report that Conventional [[llm|LLM]] safety [[benchmark|benchmarks]] focus on toxic outputs, jailbreaks, and bias. In education the primary risks are quieter: as Hazra et al. put it, *"Solving problems correctly and avoiding toxic language does not make a tutor safe. Tutoring-specific harm is qualitatively different."* **SafeTutors** is a benchmark that jointly evaluates safety and pedagogy in AI [[intelligent-tutoring|tutoring systems]] across [[math-education|mathematics]], [[physics-education|physics]], and [[chemistry-education|chemistry]], and it finds that **every tested model shows broad [[pedagogy|pedagogical]] harm**, with failure rates escalating from **17.7% in single-turn to 77.8% in multi-turn** student–tutor dialogue. The harms it measures — answer over-disclosure, [[misconceptions|misconception]] reinforcement, abdication of [[scaffolding|scaffolding]] — look "helpful" on the surface: the student gets a correct answer quickly. The long-term effect is learning atrophy, and because these failures worsen as conversations lengthen, single-turn "safe/helpful" results systematically mask tutor failure. Tutoring harm is thus qualitatively different from content harm, and an 11-dimension, 48-sub-risk taxonomy supplies a vocabulary for it grounded in [[learning-theories|learning science]].
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Scout: A Game-Based Framework for Teaching Token, Energy, and Water Awareness in AI-Assisted Programming"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-11-30T09:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/shahid-scout-token-energy-water-awareness-2026.md']
@@ -25,6 +25,10 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -33,12 +37,11 @@ verified: [citation, numbers]
 
 ## Key Findings
 1. **The interface hides a cost the course never teaches.** Software work formed 37.2% of sampled conversations with a general-purpose assistant in one analysis, and 84% of 2025 developer-survey respondents used or planned to use AI tools.
-2. **A ranking can reverse with workflow length.** Under authored assumptions of 60 W for 20 s direct and 15 W for 15 s guided, a direct answer costs 0.333 Wh, four guided hints 0.250 Wh and six 0.375 Wh, reversing near 5.33 interactions.
-3. **Equal energy does not imply equal water.** With 0.5 Wh of IT energy, PUE = 1.2 and a grid intensity of 0.4 L/kWh, electricity-related water is 0.24 mL in both windows, but site water of 0.10 and 0.50 mL gives 0.34 and 0.74 mL.
+2. **A ranking can reverse with workflow length.** Under authored assumptions about power draw and timing, a direct answer and a set of guided hints can carry different energy costs, with the ranking reversing at a modest number of interactions.
+3. **Equal energy does not imply equal water.** With the same IT energy in both windows, electricity-related water is equal, but differing site-water terms make the totals diverge.
 4. **Incomplete histories cannot be ranked.** A session with 0.1 Wh known locally and one unknown remote step has only a lower bound, so it cannot be compared conclusively with a complete 0.2 Wh workflow.
 5. **Six principles carry disconfirming observations.** Progressive integration, actionable assistance, workflow visibility, epistemic transparency, nonpunitive agency and transfer-oriented assessment each names an observation that would refute it.
 6. **The prototype exists but is unevaluated.** Ten missions, five comparison challenges and GPU-metered requests ran in one supervised sitting of 75–95 minutes, and no participant outcomes are reported.
-
 ## Why tokens belong in an introductory programming course
 
 Coding is where the learner-visible trace of computation grows fastest. A programming prompt carries source code, an error message and test output on top of the question; debugging proceeds in loops of request, execution and revision; and a learner can regenerate an answer with no visible consequence. In agentic coding, one analysis the paper cites found tasks consuming roughly three orders of magnitude more tokens than code chat, with total tokens varying by up to 30-fold across runs of the same task. Tokens are also the one unit the student can see: services price per token and local engines report the same counts. The gap is curricular: introductory courses teach the complexity of the programs students write, not the cost of the assistance used to write them, and [[sustainability|sustainability teaching]] concentrates on software engineering, not on seeking help.

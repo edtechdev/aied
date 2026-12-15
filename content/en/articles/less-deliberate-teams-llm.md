@@ -1,7 +1,7 @@
 ---
 title: "Less Deliberate in Teams: Student LLM Use Across Individual and Collaborative Work"
 created: "2026-07-02T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [collaborative-learning, student-engagement]
 technology: [generative-ai, llm, rag, learning-analytics]
@@ -11,9 +11,14 @@ level: [higher ed]
 sources: ['raw/papers/2606.30860.md']
 confidence: high
 discipline: [cs education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Semester-long study of 96 CS students shows [[llm|LLM]] usage dropped 42.7 percentage points when students moved from individual to team work; team context reduces deliberate LLM [[student-engagement|engagement]].
+> **Synthesis:** Nizamani et al. (2026) report that Semester-long study of 96 CS students shows [[llm|LLM]] usage dropped 42.7 percentage points when students moved from individual to team work; team context reduces deliberate LLM [[student-engagement|engagement]].
 
 ## Key Contributions
 

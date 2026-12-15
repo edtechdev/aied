@@ -2,7 +2,7 @@
 title: "Assessing the Influence of AI-Generated Responses on Academic Achievement: An Ethical Perspective and Self-Efficacy of Delta State Secondary School Students, Nigeria"
 doi: "10.70232/jrmste.v3i4.72"
 created: "2026-10-05T09:50:49-04:00"
-updated: "2026-10-05T10:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ai-generated-responses-achievement-self-efficacy-2026.md']
 confidence: high
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-10-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Oladayo and Diri (2026) used a quasi-experimental design in Ughelli North, Delta State, Nigeria, to test whether [[generative-ai|AI-generated responses]] improve [[math-education|mathematics]] achievement and [[self-efficacy|self-efficacy]] among [[k-12|secondary school]] students. From a population of 1,369 Senior Secondary School I students, 115 were sampled from two coeducational schools: an experimental group of 62 taught with ChatGPT-supported feedback on quadratic equations and a control group of 53 taught conventionally, over 6 weeks. The experimental group scored higher on the Quadratic Equation Achievement Test (mean 29.18 versus 24.06), a difference that was statistically significant, and students reported that AI responses boosted their confidence (grand mean 2.61 on a four-point scale). Male students outperformed female students on the posttest (30.95 versus 25.16). The authors argue that AI can support learning when teachers provide their own input and students engage [[ethics|ethically]], while flagging [[privacy|privacy]], bias, and infrastructure as conditions that must be addressed in under-resourced contexts.
+> **Synthesis:** Oladayo and Diri (2026) used a quasi-experimental design in Delta State, Nigeria, to test whether [[generative-ai|AI-generated responses]] improve [[math-education|mathematics]] achievement and [[self-efficacy|self-efficacy]] among [[k-12|secondary school]] students. Two coeducational schools took part: an experimental group taught with ChatGPT-supported feedback on quadratic equations and a control group taught conventionally over several weeks. The experimental group scored higher on the Quadratic Equation Achievement Test, and students reported that AI responses boosted their confidence. Male students outperformed female students on the posttest. The authors argue that AI can support learning when teachers provide their own input and students engage [[ethics|ethically]], while flagging [[privacy|privacy]], bias, and infrastructure as conditions that must be addressed in under-resourced contexts.
 
 ## Key Findings
 

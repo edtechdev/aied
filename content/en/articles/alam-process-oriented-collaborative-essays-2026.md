@@ -1,7 +1,7 @@
 ---
 title: "Process-Oriented Collaborative Essays: Empowering Undergraduate Students Through Assessment Redesign in the Age of Generative AI"
 created: "2026-10-03T12:51:45-04:00"
-updated: "2026-10-03T12:51:45-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/alam-process-oriented-collaborative-essays-2026.md']
 confidence: medium
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** [[higher-ed|Higher-education]] responses to [[generative-ai|generative AI]] have mostly been detection or prohibition, and both keep the finished essay as the unit of evidence. Alam and Jackson describe a third move: redesign the assessment so the process itself carries the evidence. In a first-year Business Analyst degree apprenticeship module at Queen Mary University of London, 23 students worked in 11 self-selecting teams on an iterated 1,500-word essay, with GenAI permitted inside stated boundaries and iteration and [[collaborative-learning|collaboration]] written into the grading criteria. The authors read the first run through Task-Technology Fit and Institutional Theory and present it as practice-based insight rather than measured outcomes, finding that GenAI worked as something for students to interrogate where the task rewarded judgment, while the assessment's risks — uneven participation, documentation load, [[assessment-validity|performative evidence]] — stayed real.
+> **Synthesis:** Alam (2026) reports that [[higher-ed|Higher-education]] responses to [[generative-ai|generative AI]] have mostly been detection or prohibition, and both keep the finished essay as the unit of evidence. Alam and Jackson describe a third move: redesign the assessment so the process itself carries the evidence. In a first-year Business Analyst degree apprenticeship module at Queen Mary University of London, 23 students worked in 11 self-selecting teams on an iterated 1,500-word essay, with GenAI permitted inside stated boundaries and iteration and [[collaborative-learning|collaboration]] written into the grading criteria. The authors read the first run through Task-Technology Fit and Institutional Theory and present it as practice-based insight rather than measured outcomes, finding that GenAI worked as something for students to interrogate where the task rewarded judgment, while the assessment's risks — uneven participation, documentation load, [[assessment-validity|performative evidence]] — stayed real.
 
 ## Key Findings
 

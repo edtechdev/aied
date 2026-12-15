@@ -1,7 +1,7 @@
 ---
 title: "Designing AI-Supported Oral Assessment in TVET"
 created: "2026-09-14T09:12:54-04:00"
-updated: "2026-09-23T08:37:10-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [design-thinking]
 technology: [human-in-the-loop-ai, llm]
@@ -16,20 +16,25 @@ discipline: [vocational education]
 audience: [assessment designers, instructors, institutions]
 level: [higher ed]
 methods: [mixed-methods-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** AkoVoice is an offline-capable, voice-based [[assessment|assessment]] tool trialled in four Level 3 Automotive classes and one Level 3 Engineering class at Toi Ohomai Institute of Technology, and its defining design choice is to keep AI in the role of evidence-surfacer rather than judge — a [[human-in-the-loop-ai|human-in-the-loop]] arrangement that preserves the judgment of the human assessor. The 33 learners surveyed judged speaking in real time a natural fit for this kind of [[authentic-assessment|authentic assessment]], with none disagreeing that voice felt right compared with a written [[eportfolio|portfolio]] and 21 of 33 (64%) calling the task realistic. Because the whole assessment cycle runs on learner-owned phones against a single mid-range laptop hosting open-weight [[llm|LLMs]], [[accessibility|accessibility]] and data-residency constraints that block cloud tools in steel-framed workshops are addressed rather than assumed away. The work extends the [[design-thinking|design thinking]] tradition of human-centered AI design into assessment and demonstrates that [[multilingual-learning|multilingual]] capture and cross-framework evidence transfer are feasible without surrendering learner data.
+> **Synthesis:** Adams (2026) reports that AkoVoice is an offline-capable, voice-based [[assessment|assessment]] tool trialled in four Level 3 Automotive classes and one Level 3 Engineering class at Toi Ohomai Institute of Technology, and its defining design choice is to keep AI in the role of evidence-surfacer rather than judge — a [[human-in-the-loop-ai|human-in-the-loop]] arrangement that preserves the judgment of the human assessor. The 33 learners surveyed judged speaking in real time a natural fit for this kind of [[authentic-assessment|authentic assessment]], with none disagreeing that voice felt right compared with a written [[eportfolio|portfolio]] and 21 of 33 (64%) calling the task realistic. Because the whole assessment cycle runs on learner-owned phones against a single mid-range laptop hosting open-weight [[llm|LLMs]], [[accessibility|accessibility]] and data-residency constraints that block cloud tools in steel-framed workshops are addressed rather than assumed away. The work extends the [[design-thinking|design thinking]] tradition of human-centered AI design into assessment and demonstrates that [[multilingual-learning|multilingual]] capture and cross-framework evidence transfer are feasible without surrendering learner data.
 
 ## Key Findings
 
-1. Across five classes in semester one of 2026 — four Level 3 Automotive (two of them in offline mode) and one Level 3 Engineering — 33 learners completed the embedded survey, and 21 of 33 (64%) agreed the interactive voice task was realistic and similar to situations that could occur outside class.
-2. None of the 33 respondents disagreed with the statement that "speaking and responding in real time felt right for this type of assessment compared with completing a written portfolio", and the same 21 of 33 (64%) agreed the voice format gave a clear way to communicate what they knew or could do.
-3. Word counts for identical questions varied between five and eight times between learners in every cohort (June 93–523; July 92–796; August 309–811), yet being fluent or more verbose did not result in greater accuracy on closed, fact-based questions.
-4. Nine learners across four cohorts answered a question using between 2 and 13 words and were all marked correctly; the shortest correct answer was two words, "3500 kgs", matched on value rather than phrasing, while "the safe working load is three tons" was flagged as not fully correct against a 3.5-ton marking guide reference.
-5. A complete assessment cycle of capture, storage, AI judgment drafting and [[teacher-role|teacher]] reporting ran with no internet connectivity at any point, using Mistral 7B via Ollama, faster-whisper for speech-to-text and Chatterbox for [[speech-and-voice-technologies|text-to-speech]] on one Windows laptop with 8 GB of graphics memory, with up to 12 learners assessed simultaneously in the same workshop.
+1. Across five classes in one semester, 33 learners completed the embedded survey, and about two-thirds agreed the interactive voice task was realistic and similar to situations that could occur outside class.
+2. None of the 33 respondents disagreed that "speaking and responding in real time felt right for this type of assessment compared with completing a written portfolio", and about two-thirds agreed the voice format gave a clear way to communicate what they knew or could do.
+3. Word counts for identical questions varied several-fold between learners in every cohort, yet being fluent or more verbose did not result in greater accuracy on closed, fact-based questions.
+4. Nine learners across four cohorts answered a question using very short responses and were all marked correctly; the shortest correct answer, "3500 kgs", was matched on value rather than phrasing, while "the safe working load is three tons" was flagged as not fully correct against a marking guide reference.
+5. A complete assessment cycle of capture, storage, AI judgment drafting and [[teacher-role|teacher]] reporting ran with no internet connectivity at any point, using Mistral 7B via Ollama, faster-whisper for speech-to-text and Chatterbox for [[speech-and-voice-technologies|text-to-speech]] on one Windows laptop with 8 GB of graphics memory, with up to 12 learners assessed simultaneously in one workshop.
 6. Offline deployment required two QR codes — one to join the laptop-hosted private Wi-Fi and DNS network, one to launch the assessment — against a single QR code in online mode, and no software was installed on learner phones or the teacher's device.
-7. Approximately 10% of learners elected not to participate after the briefings; recordings were encrypted at rest on an Aotearoa New Zealand host and deleted after 90 days, or sooner if not needed.
-8. Adjacent NZ trials in Horticulture (14 learners) and Dairy (11 learners) produced a 95% match between the agent's preliminary grade and the human tutor's grade, with 21 of 24 respondents interested in further AI-assisted assessment; nationally, NZQA has automatically scored digitally submitted Writing assessments since May 2025, with human review of the approximately 40% boundary results.
+7. A small share of learners elected not to participate after the briefings; recordings were encrypted at rest on an Aotearoa New Zealand host and deleted after 90 days, or sooner if not needed.
+8. Adjacent NZ trials in Horticulture and Dairy produced a 95% match between the agent's preliminary grade and the human tutor's grade, with most respondents interested in further AI-assisted assessment; nationally, NZQA has automatically scored digitally submitted Writing assessments since May 2025, with human review of boundary results.
 
 ## Mixed-Methods Trial Design and the Three AI Roles
 

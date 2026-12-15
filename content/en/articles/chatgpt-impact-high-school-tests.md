@@ -1,7 +1,7 @@
 ---
 title: "Little impact of ChatGPT availability on high school student test score performance"
 created: "2026-05-14T04:33:04-04:00"
-updated: "2026-09-16T15:48:59-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, cognitive-offloading]
 technology: [generative-ai, rag]
@@ -12,9 +12,14 @@ level: [k 12, secondary]
 sources: ['raw/papers/2605.08812.md']
 confidence: medium
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper uses a clever identification strategy: measure the **seasonal drop in [[generative-ai|ChatGPT]] activity during non-school summer months** (2023 and 2024). Areas with larger summer dropoffs have heavier school-related AI use. The author then examines whether higher AI-use areas show different test score trends.
+> **Synthesis:** Huntington-Klein (2026) uses a clever identification strategy: measure the **seasonal drop in [[generative-ai|ChatGPT]] activity during non-school summer months** (2023 and 2024). Areas with larger summer dropoffs have heavier school-related AI use. The author then examines whether higher AI-use areas show different test score trends.
 
 ## Research Design
 

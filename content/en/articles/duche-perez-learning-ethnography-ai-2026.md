@@ -1,7 +1,7 @@
 ---
 title: "Learning ethnography with artificial intelligence: between simulation, fieldwork, and the formation of ethnographic attentiveness and judgment"
 created: "2026-11-27T07:41:00-05:00"
-updated: "2026-11-27T07:41:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-25"
 doi: "10.3389/feduc.2026.1965232"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation]
@@ -70,4 +74,4 @@ A 90-minute activity asks when a researcher may describe a category as native or
 - Whether the activities strengthen ethnographic attentiveness and judgment is explicitly left as a question for evaluation in the classrooms and field settings where they are used.
 
 ## Citation
-Duche-Pérez AB, Ticona-Apaza FC, Rivera-Chávez CP, Moscoso-Caro CK and Calderón-Chávez EL (2026) Learning ethnography with artificial intelligence: between simulation, fieldwork, and the formation of ethnographic attentiveness and judgment. Front. Educ. 11:1965232. doi: 10.3389/feduc.2026.1965232
+Duche-Pérez AB, Ticona-Apaza FC, Rivera-Chávez CP, Moscoso-Caro CK and Calderón-Chávez EL (2026) [Learning ethnography with artificial intelligence: between simulation, fieldwork, and the formation of ethnographic attentiveness and judgment](https://doi.org/10.3389/feduc.2026.1965232). Front. Educ. 11:1965232.

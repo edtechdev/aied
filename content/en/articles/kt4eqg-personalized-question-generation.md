@@ -1,7 +1,7 @@
 ---
 title: "KT4EQG: Personalized Exercise Question Generation via Knowledge Tracing"
 created: "2026-05-28T04:33:04-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [adaptive-learning, generative-ai, intelligent-tutoring, learning-analytics, llm, personalized-learning]
 assessment: [automated-assessment, automated-question-generation]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2605.23933.md']
 confidence: medium
 audience: [instructional designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **KT4EQG: Personalized Exercise Question Generation via [[knowledge-tracing|Knowledge Tracing]]** bridges two key AI-in-education paradigms: [[personalized-learning|personalized learning]] through question generation and [[learning-analytics|learning analytics]] through knowledge tracing. Rather than generating generic practice questions, KT4EQG uses a Knowledge Tracing model to first identify the knowledge concept that would maximize a student's potential improvement in overall mastery, then trains an [[llm|LLM]]-based generator to produce a question faithfully grounded in that concept. This two-stage architecture — KT for concept selection, LLM for faithful question generation — outperforms less personalized baselines on XES3G5M and MOOCRadar datasets. The approach represents a significant advance in [[adaptive-learning|adaptive learning]] system design, connecting to [[huang-interpretable-knowledge-tracing-2026|Huang et al. (2026)]] [[research-methods-aied|research]] on modeling student knowledge states and [[automated-question-generation|automated question generation]] work on producing high-quality educational content. Unlike earlier systems such as [[slidesqaqa-pedagogical-question-generation|Salsman (2026)]] that generate questions from static content, KT4EQG personalizes based on dynamic student models, aligning with [[intelligent-tutoring|intelligent tutoring]] goals of providing the right question at the right time for each learner.
+> **Synthesis:** Lu Ding (2026) reports that **KT4EQG: Personalized Exercise Question Generation via [[knowledge-tracing|Knowledge Tracing]]** bridges two key AI-in-education paradigms: [[personalized-learning|personalized learning]] through question generation and [[learning-analytics|learning analytics]] through knowledge tracing. Rather than generating generic practice questions, KT4EQG uses a Knowledge Tracing model to first identify the knowledge concept that would maximize a student's potential improvement in overall mastery, then trains an [[llm|LLM]]-based generator to produce a question faithfully grounded in that concept. This two-stage architecture — KT for concept selection, LLM for faithful question generation — outperforms less personalized baselines on XES3G5M and MOOCRadar datasets. The approach represents a significant advance in [[adaptive-learning|adaptive learning]] system design, connecting to [[huang-interpretable-knowledge-tracing-2026|Huang et al. (2026)]] [[research-methods-aied|research]] on modeling student knowledge states and [[automated-question-generation|automated question generation]] work on producing high-quality educational content. Unlike earlier systems such as [[slidesqaqa-pedagogical-question-generation|Salsman (2026)]] that generate questions from static content, KT4EQG personalizes based on dynamic student models, aligning with [[intelligent-tutoring|intelligent tutoring]] goals of providing the right question at the right time for each learner.
 
 ## What this means for practice
 - **Instructors.** Choose the next practice concept from a knowledge-tracing model's mastery estimates rather than from a fixed topic sequence, so each student works on the concept with the largest expected gain.

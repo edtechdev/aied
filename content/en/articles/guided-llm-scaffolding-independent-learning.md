@@ -1,7 +1,7 @@
 ---
 title: "Beyond Access: Guided LLM Scaffolding for Independent Learning in Undergraduate Statistics"
 created: "2026-06-02T04:33:04-04:00"
-updated: "2026-09-21T11:27:24-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy, curriculum-design]
 pedagogy: [metacognition, scaffolding]
@@ -13,9 +13,14 @@ level: [higher ed]
 sources: ['raw/papers/2606.01375.md']
 confidence: high
 discipline: [statistics and data science education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Experimental study comparing Guided vs. Unrestricted [[llm|LLM]] access. Explicit training in reasoning-focused scaffolding (stepwise hints, verification) led to significantly better independent performance and [[self-assessment|self-assessment]] calibration compared to uncritical reliance. This work emphasizes that [[ai-literacy|AI literacy]] is a developmental capacity requiring structured [[scaffolding|scaffolding]] and [[prompt-engineering|prompt engineering]] discipline. It connects to the need for [[curriculum-design|curriculum design]] that targets [[metacognition|metacognition]] and [[agentic-ai|agentic AI]] rather than just syntax mastery.
+> **Synthesis:** Amanlou et al. (2026) report that Experimental study comparing Guided vs. Unrestricted [[llm|LLM]] access. Explicit training in reasoning-focused scaffolding (stepwise hints, verification) led to significantly better independent performance and [[self-assessment|self-assessment]] calibration compared to uncritical reliance. This work emphasizes that [[ai-literacy|AI literacy]] is a developmental capacity requiring structured [[scaffolding|scaffolding]] and [[prompt-engineering|prompt engineering]] discipline. It connects to the need for [[curriculum-design|curriculum design]] that targets [[metacognition|metacognition]] and [[agentic-ai|agentic AI]] rather than just syntax mastery.
 
 ## Key Findings
 

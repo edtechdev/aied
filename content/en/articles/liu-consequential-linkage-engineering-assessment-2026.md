@@ -1,7 +1,7 @@
 ---
 title: "Consequential Linkage in Generative AI-Supported Engineering Assessment"
 created: "2026-11-27T05:33:00-05:00"
-updated: "2026-11-27T05:33:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-21"
 doi: "10.3390/app162311551"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -70,4 +74,4 @@ Nine conditional comparisons in the paper use numerical features from students' 
 - Evidence–claim coherence cannot establish student authorship or independent competence; those inferences need separate assurance such as [[oral-assessment|oral defense]] or fresh-performance evidence.
 
 ## Citation
-Liu P and Wang J (2026) Consequential Linkage in Generative AI-Supported Engineering Assessment. Appl. Sci. 16, 11551. doi: 10.3390/app162311551
+Liu P and Wang J (2026) [Consequential Linkage in Generative AI-Supported Engineering Assessment](https://doi.org/10.3390/app162311551). Appl. Sci. 16, 11551.

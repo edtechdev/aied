@@ -1,7 +1,7 @@
 ---
 title: "Generative AI feedback use and English writing self-regulation among Chinese non-English majors: a two-wave study of feedback literacy and writing anxiety"
 created: "2026-11-20T09:15:00-05:00"
-updated: "2026-11-20T09:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [self-regulated-learning, anxiety-and-stress]
 technology: [generative-ai]
@@ -23,9 +23,13 @@ ai_assist:
     role: drafting
     date: "2026-11-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Chinese non-English majors write a great deal of [[language-learning|English]] for a course that gives them almost no individual [[feedback]], and [[conversational-ai|chatbots]] have filled the gap. Yuan asked whether using that [[generative-ai|generative AI]] feedback relates to the [[self-regulated-learning|self-regulation]] [[writing-education|writing]] depends on, and whether the route runs through what students can do with feedback and how anxious writing leaves them feeling. Non-English majors at three Henan universities completed surveys twelve weeks apart: 520 of 650 were retained, with feedback use and [[feedback-literacy|feedback literacy]] measured first, and anxiety and writing self-regulation measured at follow-up; the chain was estimated with 5,000 bias-corrected bootstrap resamples. AI feedback use was positively associated with later self-regulation (c = 0.265), and 48.3% of that association ran through the two student-side processes, with the feedback-literacy route carrying the largest share. The design is observational and correlational, and the author says so repeatedly, framing every estimate as covariation rather than effect.
+> **Synthesis:** Yuan (2026) reports that Chinese non-English majors write a great deal of [[language-learning|English]] for a course that gives them almost no individual [[feedback]], and [[conversational-ai|chatbots]] have filled the gap. Yuan asked whether using that [[generative-ai|generative AI]] feedback relates to the [[self-regulated-learning|self-regulation]] [[writing-education|writing]] depends on, and whether the route runs through what students can do with feedback and how anxious writing leaves them feeling. Non-English majors at three Henan universities completed surveys twelve weeks apart: 520 of 650 were retained, with feedback use and [[feedback-literacy|feedback literacy]] measured first, and anxiety and writing self-regulation measured at follow-up; the chain was estimated with 5,000 bias-corrected bootstrap resamples. AI feedback use was positively associated with later self-regulation (c = 0.265), and 48.3% of that association ran through the two student-side processes, with the feedback-literacy route carrying the largest share. The design is observational and correlational, and the author says so repeatedly, framing every estimate as covariation rather than effect.
 
 ## Key Findings
 

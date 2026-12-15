@@ -1,7 +1,7 @@
 ---
 title: "How Is Shadow AI Legitimized in Higher Education? A Qualitative Study Among Academic Educators in the Absence of Institutional Guidance"
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-11-12T14:15:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 sources: ['raw/papers/rameskumar-shadow-ai-legitimized-higher-education-2027.md']
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Academic educators use [[generative-ai|generative AI]] for teaching preparation whether or not their institution has authorized it, and this study asks how that informal use is made to seem acceptable rather than whether it happens. Drawing on [[shadow-ai|shadow AI]] research, professional role identity, and moral disengagement, Rameskumar and colleagues conducted 20 semi-structured interviews with academic educators at German [[higher-ed|higher education]] institutions and analyzed the transcripts with a Gioia-style coding process. The findings describe a three-step sequence: an institutional guidance vacuum that opens discretionary space, professional role alignment that sorts AI use into compatible, peripheral, and problematic forms, and moral legitimation that frames the practice as efficient, pedagogically valuable, and still under the educator's control. The authors present the result as a conceptual model of shadow AI legitimation in higher education. The contribution is a reframing of [[governance|ungoverned AI use]] as bounded professional practice rather than hidden rule-breaking, and the model explains how existing use is justified, not why educators adopt these tools in the first place.
+> **Synthesis:** Rameskumar et al. (2027) report that Academic educators use [[generative-ai|generative AI]] for teaching preparation whether or not their institution has authorized it, and this study asks how that informal use is made to seem acceptable rather than whether it happens. Drawing on [[shadow-ai|shadow AI]] research, professional role identity, and moral disengagement, Rameskumar and colleagues conducted 20 semi-structured interviews with academic educators at German [[higher-ed|higher education]] institutions and analyzed the transcripts with a Gioia-style coding process. The findings describe a three-step sequence: an institutional guidance vacuum that opens discretionary space, professional role alignment that sorts AI use into compatible, peripheral, and problematic forms, and moral legitimation that frames the practice as efficient, pedagogically valuable, and still under the educator's control. The authors present the result as a conceptual model of shadow AI legitimation in higher education. The contribution is a reframing of [[governance|ungoverned AI use]] as bounded professional practice rather than hidden rule-breaking, and the model explains how existing use is justified, not why educators adopt these tools in the first place.
 
 ## Key Findings
 

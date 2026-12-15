@@ -1,7 +1,7 @@
 ---
 title: "How to Assess AI Literacy: Misalignment Between Self-Reported and Objective-Based Measures"
 created: "2026-05-08T07:38:00-04:00"
-updated: "2026-09-21T12:05:47-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development]
 pedagogy: [self-regulated-learning]
@@ -13,8 +13,13 @@ audience: [faculty developers, learners]
 level: [k 12, higher ed]
 confidence: high
 sources: ['raw/papers/2601.06101.md']
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Compares parallel self-report and objective-based measures of [[ai-literacy|AI literacy]] built inside the same Concept, Use, Evaluate, Ethics framework for 288 K-12 teachers, and finds the two barely agree. Correlations between the objective and [[self-report-measures|self-reported]] factors were weak throughout, ranging from negligible to modest, and [[latent-profile-analysis|latent profile analysis]] found six profiles: 43 teachers rated themselves consistently high while scoring lower on the objective measure, 59 showed the opposite pattern, and the rest clustered near the mean or split by prior AI literacy experience.
+> **Synthesis:** Zhang et al. (2026) compare parallel self-report and objective-based measures of [[ai-literacy|AI literacy]] built inside the same Concept, Use, Evaluate, Ethics framework for 288 K-12 teachers, and finds the two barely agree. Correlations between the objective and [[self-report-measures|self-reported]] factors were weak throughout, ranging from negligible to modest, and [[latent-profile-analysis|latent profile analysis]] found six profiles: 43 teachers rated themselves consistently high while scoring lower on the objective measure, 59 showed the opposite pattern, and the rest clustered near the mean or split by prior AI literacy experience.
 
 ## Key Findings
 

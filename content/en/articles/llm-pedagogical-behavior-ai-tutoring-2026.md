@@ -1,7 +1,7 @@
 ---
 title: "LLM Pedagogical Behavior in AI Tutoring Interactions"
 created: "2026-08-26T09:00:00-04:00"
-updated: "2026-09-19T08:58:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding, student-ai-interaction]
 technology: [generative-ai, intelligent-tutoring, llm]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/llm-pedagogical-behavior-ai-tutoring-2026.md']
 confidence: high
 discipline: [cs education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Students increasingly use large language models as on-demand [[intelligent-tutoring|tutors]] for coursework and [[problem-solving|problem solving]], yet little is known about the level of assistance these models actually provide in authentic learning interactions. Lee and colleagues operationalize this dimension as a five-level [[scaffolding|scaffolding]] scale, validated against human annotations, that characterizes responses by the degree of direct assistance they offer. Applied to 14,637 [[llm|LLM]] responses from 203 students in a university AI course, responses are overwhelmingly concentrated at high levels of assistance, with more than 95% classified as either Explaining or Solving. Scaffolding level is systematically associated with students' subsequent conversational behavior but provides little additional predictive information about exam performance beyond [[learning-gains|prior achievement]] and dialogue behavior, offering an empirical baseline for evaluating alternative tutoring designs.
+> **Synthesis:** Lee et al. (2026) report that students increasingly use large language models as on-demand [[intelligent-tutoring|tutors]] for coursework and [[problem-solving|problem solving]], yet little is known about the level of assistance these models actually provide in authentic learning interactions. Lee and colleagues operationalize this dimension as a five-level [[scaffolding|scaffolding]] scale, validated against human annotations, that characterizes responses by the degree of direct assistance they offer. Applied to 14,637 [[llm|LLM]] responses from 203 students in a university AI course, responses are overwhelmingly concentrated at high levels of assistance, with more than 95% classified as either Explaining or Solving. Scaffolding level is systematically associated with students' subsequent conversational behavior but provides little additional predictive information about exam performance beyond [[learning-gains|prior achievement]] and dialogue behavior, offering an empirical baseline for evaluating alternative tutoring designs.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Assessing what matters most – the shifting value proposition of human-centred work in assessment practice"
 created: "2026-10-27T07:21:08-04:00"
-updated: "2026-10-27T07:21:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Elkington, S."]
 published: "2026"
@@ -30,9 +30,13 @@ ai_assist:
     role: drafting
     date: "2026-10-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Assessment in [[higher-ed|higher education]] has been responding to [[generative-ai|generative AI]] with tighter [[regulation|regulation]] and stronger [[ai-detection|detection]], a solutionist reflex that misreads a wicked problem as a technical one. Elkington argues that assessment should be reconceived as a sociomaterial assemblage of people, tools, spaces and norms, and offers three design vocabularies, assemblage thinking, participatory [[authentic-assessment|multimodal assessment]] and generative constraints, for keeping judgment, meaning making and relational work at the center.
+> **Synthesis:** Elkington (2026) reports that Assessment in [[higher-ed|higher education]] has been responding to [[generative-ai|generative AI]] with tighter [[regulation|regulation]] and stronger [[ai-detection|detection]], a solutionist reflex that misreads a wicked problem as a technical one. Elkington argues that assessment should be reconceived as a sociomaterial assemblage of people, tools, spaces and norms, and offers three design vocabularies, assemblage thinking, participatory [[authentic-assessment|multimodal assessment]] and generative constraints, for keeping judgment, meaning making and relational work at the center.
 
 ## Key Findings
 

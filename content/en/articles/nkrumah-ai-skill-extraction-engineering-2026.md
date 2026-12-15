@@ -1,7 +1,7 @@
 ---
 title: "Comparing AI Approaches for Automated Skill Extraction: From Embeddings to Agentic Systems for Engineering Education"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Nkrumah, S. K.", "Tucker, S. M.", "Boyle, F.", "Walsh, J."]
 published: "2026-08-31"
@@ -27,9 +27,13 @@ ai_assist:
     role: drafting
     date: "2026-11-16"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Nkrumah and colleagues (2026) ran 11 configurations of automated skill extraction — two embedding models, eight generative LLM setups, and one [[agentic-ai|agentic]] ReAct system — against an ESCO-annotated [[benchmark|benchmark]] of 926 job-posting samples carrying 1,696 gold-standard skills, and found no single winner. The ReAct agent posted the highest enhanced recall at 89.7%, well above the best generative configuration (83.7%) and far above the best embedding model (49.1%), but its precision was 22.7%, so its F1 (36.3%) trailed a tool-grounded Gemini 2.5 Flash that reached 51.6% enhanced F1 by constraining outputs to valid taxonomy entries. Tool-grounded configurations also led exact matching at 62.8%, the metric that matters when extracted skills must populate a database. The methodological contribution matters as much as the ranking: an eight-layer matching pipeline raised measured recall by 11 to 72 percentage points across every configuration, which means prior exact-match evaluations have understated what [[generative-ai|generative]] systems can do when a prediction is semantically right but lexically different. The practical message for engineering programs is to choose by downstream reviewer: broad agentic coverage where a human advisor will prune, tool-grounded generation where a student sees the output unmediated.
+> **Synthesis:** Nkrumah and colleagues (2026) ran more than ten configurations of automated skill extraction — embedding models, generative LLM setups, and one [[agentic-ai|agentic]] ReAct system — against an ESCO-annotated [[benchmark|benchmark]] of hundreds of job-posting samples carrying over a thousand gold-standard skills, and found no single winner. The ReAct agent posted the highest enhanced recall, well above the best generative configuration and far above the best embedding model, but its precision was low, so its F1 trailed a tool-grounded Gemini configuration that reached a better enhanced F1 by constraining outputs to valid taxonomy entries. Tool-grounded configurations also led exact matching, the metric that matters when extracted skills must populate a database. The methodological contribution matters as much as the ranking: an eight-layer matching pipeline raised measured recall substantially across every configuration, which means prior exact-match evaluations have understated what [[generative-ai|generative]] systems can do when a prediction is semantically right but lexically different. The practical message for engineering programs is to choose by downstream reviewer: broad agentic coverage where a human advisor will prune, tool-grounded generation where a student sees the output unmediated.
 
 ## Key Findings
 

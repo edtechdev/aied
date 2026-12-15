@@ -2,7 +2,7 @@
 title: "Assessment of teacher performance and learner behavior using artificial intelligence in higher education: an integrative review of literature"
 doi: "10.3389/feduc.2026.1949516"
 created: "2026-11-04T15:12:40-05:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/dino-ai-teacher-performance-learner-behavior-review-2026.md']
 confidence: medium
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** An integrative review of 21 studies, drawn from 367 records in Scopus, Web of Science and ERIC, maps how AI is used to assess teaching and learning in [[higher-ed|higher education]] between 2018 and 2026. Its organizing result is a split: 11 of the 21 studies assess teacher performance and only 4 assess learner behavior, with just 2 examining both at once. The authors report no pooled effect — they state explicitly that heterogeneity ruled out [[meta-analysis-systematic-review|meta-analysis]] — so the contribution is a descriptive and thematic map of a fragmented field rather than an estimate of how well AI judges teaching.
+> **Synthesis:** Dino et al. (2026) report that an integrative review of studies drawn from Scopus, Web of Science and ERIC maps how AI is used to assess teaching and learning in [[higher-ed|higher education]] across recent years. Its organizing result is a split: most studies assess teacher performance, few assess learner behavior, and only a couple examine both at once. The authors report no pooled effect — they state explicitly that heterogeneity ruled out [[meta-analysis-systematic-review|meta-analysis]] — so the contribution is a descriptive and thematic map of a fragmented field rather than an estimate of how well AI judges teaching.
 
 ## What the review finds
 

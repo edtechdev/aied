@@ -1,7 +1,7 @@
 ---
 title: "Personalizing Student-Agent Interactions Using Log-Contextualized Retrieval-Augmented Generation (RAG)"
 created: "2026-10-24T06:22:15-04:00"
-updated: "2026-10-24T06:25:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Cohn, C.", "Rayala, S.", "Snyder, C.", "Horn Fonteles, J.", "Jain, S.", "Mohammed, N.", "Timalsina, U.", "Burriss, S. K.", "Ashwin T S", "Srivastava, N.", "Deweese, M.", "Eeds, A.", "Biswas, G."]
 published: "2025-05-22"
@@ -26,9 +26,13 @@ ai_assist:
     role: drafting
     date: "2026-10-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Cohn and colleagues (2025) address a specific failure of [[rag|retrieval-augmented generation]] in classrooms: retrieval assumes the student's words resemble the knowledge base, and [[collaborative-learning|collaborative talk]] rarely does. Students say "put that position block there," not "initializing the truck's position variable," so a discourse-only retriever pulls something unrelated, which their own example shows by retrieving a passage about a 1990s cartoon from a physics and computing textbook. Their fix, log-contextualized RAG, has an [[llm|LLM]] write a short summary of each segment of collaborative work that combines what students said with what they did in the environment, and retrieves on that summary instead of on the raw words. In an eight-week study with 24 high school sophomores working in pairs in C2STEM, they built 216 segments from 18 consented students, generated paired embeddings from the summaries and from the raw discourse for five embedding models, and compared 1,080 retrieved chunks with a GPT-4o judge across three prompt templates. LC-RAG won in four of five embedding models, from 0.403 to 0.620 as win rates, retrieved a tighter set of chunks (167 unique against 267), and helped most where talk was thinnest. It lost in one model, and the reason is the study's most instructive finding: the summaries became so specific to the Truck Task that they no longer matched a general textbook. Their agent, Copa, then paired log-contextualized retrieval with GPT-4o and a fifteen-chunk knowledge base, and students in a classroom study and two focus groups found it epistemically valuable while becoming frustrated that it would not simply give answers.
+> **Synthesis:** Cohn and colleagues (2025) address a specific failure of [[rag|retrieval-augmented generation]] in classrooms: retrieval assumes the student's words resemble the knowledge base, and [[collaborative-learning|collaborative talk]] rarely does. Students say "put that position block there," not "initializing the truck's position variable," so a discourse-only retriever pulls something unrelated, which their own example shows by retrieving a passage about a 1990s cartoon from a physics and computing textbook. Their fix, log-contextualized RAG, has an [[llm|LLM]] write a short summary of each segment of collaborative work that combines what students said with what they did in the environment, and retrieves on that summary instead of on the raw words. In an eight-week study with high school sophomores working in pairs in C2STEM, they compared retrieval from the summaries against raw discourse across several embedding models with a GPT-4o judge; LC-RAG won in four of five embedding models, retrieved a tighter set of chunks, and helped most where talk was thinnest. It lost in one model, and the reason is the study's most instructive finding: the summaries became so specific to the Truck Task that they no longer matched a general textbook. Their agent, Copa, then paired log-contextualized retrieval with GPT-4o and a small knowledge base, and students in a classroom study and focus groups found it epistemically valuable while becoming frustrated that it would not simply give answers.
 
 ## Key Findings
 

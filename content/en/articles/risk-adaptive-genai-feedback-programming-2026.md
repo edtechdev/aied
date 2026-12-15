@@ -1,7 +1,7 @@
 ---
 title: "A Risk-Adaptive and Evidence-Constrained Framework for Generative AI Feedback in Programming Education"
 created: "2026-09-25T09:40:00-04:00"
-updated: "2026-09-25T09:40:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/risk-adaptive-genai-feedback-programming-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Wang (2026) links three functions that [[learning-analytics|learning analytics]] usually evaluates separately: predicting which failed programming state will persist, deciding when limited support capacity should be spent, and generating [[feedback|feedback]] whose claims stay inside the recorded evidence. Using 2993 failed-submission states from 215 students, the study predicted persistent failure across the next two attempts under student-disjoint evaluation; a validation-selected logistic regression model reached a test precision–recall area under the curve of 0.550 and ROC-AUC of 0.681. A paired generation experiment produced 544 messages for 136 cases under four progressively richer contexts, holding the model fixed. After one standardized repair pass and deterministic source gating, 519 of 544 messages contained all required components. A fixed-threshold sequential policy selected 17.8% of eligible test states and captured 25.2% of observed persistent failures. The contribution is a separation of [[student-modeling|prediction]], decision, generation, and learning effects — an [[ai-feedback-quality|auditable]] alternative to optimizing accuracy or fluency alone.
+> **Synthesis:** Wang (2026) links three functions that [[learning-analytics|learning analytics]] usually evaluates separately: predicting which failed programming state will persist, deciding when limited support capacity should be spent, and generating [[feedback|feedback]] whose claims stay inside the recorded evidence. Using thousands of failed-submission states from hundreds of students, the study predicted persistent failure across the next two attempts under student-disjoint evaluation; a validation-selected logistic regression model reached modest test precision–recall and ROC areas under the curve. A paired generation experiment produced hundreds of messages across a set of cases under four progressively richer contexts, holding the model fixed. After one standardized repair pass and deterministic source gating, most messages contained all required components. A fixed-threshold sequential policy selected a minority of eligible test states and captured a similar share of observed persistent failures. The contribution is a separation of [[student-modeling|prediction]], decision, generation, and learning effects — an [[ai-feedback-quality|auditable]] alternative to optimizing accuracy or fluency alone.
 
 ## Key Findings
 
@@ -62,7 +66,7 @@ The framework keeps three evaluation endpoints distinct: prediction is judged by
 ## Limitations
 
 - The evidence comes from a single introductory programming course: 2993 candidate states from 215 students, with the randomized feedback comparison covering only 552 states from 124 students.
-- Predictive performance was moderate: the logistic model reached test PR-AUC 0.550 and ROC-AUC 0.681, and near-term related-task performance fell near or below chance (fusion GRU ROC-AUC 0.303).
+- Predictive performance was moderate, and near-term related-task performance fell near or below chance.
 - All 544 messages came from one small generator, Qwen2.5-Coder-1.5B-Instruct, under one deterministic decoding procedure, so structural results may not transfer to other models.
 - The source-verification signal rests on few traceable references: only 16 of 544 outputs had an exact code match before gating, and 25 still required structural review.
 

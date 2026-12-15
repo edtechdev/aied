@@ -1,7 +1,7 @@
 ---
 title: "Comparison of vision language models on medical examination questions including medical image modalities"
 created: "2026-12-01T09:25:09-05:00"
-updated: "2026-12-01T10:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1186/s12909-026-10929-w"
@@ -26,20 +26,25 @@ ai_assist:
     role: drafting
     date: "2026-12-01"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Geissler and colleagues put GPT-4o, Claude Sonnet 3.5 and Gemini-1.5-pro through 1,051 USMLE-style questions from the Amboss platform — 451 with clinical images, 600 text-only — and compared them with aggregated student performance on the same items. GPT-4o answered 82% of image and 91% of text-only questions correctly, against 74% and 85% for Claude, 46% and 59% for Gemini, and 61% and 63% for medical students. Every model did worse with images than without, and accuracy fell as [[item-response-theory|item difficulty]] rose. The paper's most useful contribution is not the headline but the structure of the gap: image modality and clinical specialty change performance substantially, reproducibility across five runs was high, and the authors confine specialty-level comparisons with thin item counts to descriptive status because a handful of items can swing those estimates by double digits.
+> **Synthesis:** Geissler and colleagues (2026) put GPT-4o, Claude Sonnet 3.5 and Gemini-1.5-pro through more than a thousand USMLE-style questions from the Amboss platform — some with clinical images, others text-only — and compared them with aggregated student performance on the same items. GPT-4o answered most questions correctly, ahead of Claude, Gemini, and medical students. Every model did worse with images than without, and accuracy fell as [[item-response-theory|item difficulty]] rose. The paper's most useful contribution is not the headline but the structure of the gap: image modality and clinical specialty change performance substantially, reproducibility across repeated runs was high, and the authors confine specialty-level comparisons with thin item counts to descriptive status because a handful of items can swing those estimates by double digits.
 
 ## Key Findings
-1. **Text-only items were easier for every model.** GPT-4o scored 91% against 82% on images, Claude 85% against 74%, and Gemini 59% against 46%.
-2. **The models exceeded students on both formats.** Students averaged 61% on image and 63% on text-only questions, below every model except Gemini on images.
-3. **The model gap was large.** GPT-4o led Claude by 8 points on images and 6 on text and led Gemini by 36 and 32 points.
-4. **Image class mattered.** GPT did best on skin and body surface (90%), histology (89%) and radiology (83%), and worst on unclassified images (54%); Gemini peaked on ECG (79%).
-5. **Difficulty depressed accuracy for all models.** For image items Claude fell from 85% at the easiest level to 38% at the hardest.
-6. **Results were reproducible.** Five repeated runs varied by about 3%, with GPT near 80% on images and 88% on text.
-7. **Specialty spread was wide.** GPT-4o ranged from 93% in neurology to 73% in epidemiology, biostatistics and medical informatics.
+1. **Text-only items were easier for every model.** GPT-4o scored higher on text than images, as did Claude and Gemini.
+2. **The models exceeded students on both formats.** Students averaged lower on both images and text-only questions, below every model except Gemini on images.
+3. **The model gap was large.** GPT-4o led Claude by a clear margin on both formats and led Gemini by much more.
+4. **Image class mattered.** GPT did best on skin and body surface, histology, and radiology, and worst on unclassified images; Gemini peaked on ECG.
+5. **Difficulty depressed accuracy for all models.** For image items Claude fell sharply from the easiest level to the hardest.
+6. **Results were reproducible.** Repeated runs varied only slightly, with GPT near the top on both images and text.
+7. **Specialty spread was wide.** GPT-4o ranged from its strongest specialty in neurology to its weakest in epidemiology, biostatistics, and medical informatics.
+
 
 ## How the comparison was built
 
@@ -66,4 +71,4 @@ Three findings constrain any claim that these models are ready for exam-style as
 
 ## Citation
 
-Geissler, M. E., Pfeiffer, K., Bereuter, J.-P., Spasovski, J., Klimová, A., Diek, M., Geissler, R. B., & Ferber, D. (2026). [*Comparison of vision language models on medical examination questions including medical image modalities*](https://doi.org/10.1186/s12909-026-10929-w). BMC Medical Education. https://doi.org/10.1186/s12909-026-10929-w
+Geissler, M. E., Pfeiffer, K., Bereuter, J.-P., Spasovski, J., Klimová, A., Diek, M., Geissler, R. B., & Ferber, D. (2026). [*Comparison of vision language models on medical examination questions including medical image modalities*](https://doi.org/10.1186/s12909-026-10929-w). BMC Medical Education

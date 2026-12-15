@@ -2,7 +2,7 @@
 title: "Unravelling undergraduates' development of evaluative judgments through AI-supported internal feedback"
 doi: "10.1080/02602938.2026.2711099"
 created: "2026-08-11T06:10:03-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding, self-regulated-learning]
 technology: [generative-ai]
@@ -13,9 +13,14 @@ sources: ['raw/papers/tandf-ai-internal-feedback-evaluative-judgments.md']
 confidence: high
 discipline: [writing education]
 audience: [instructors, faculty developers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Unravelling undergraduates' development of [[evaluative-judgment|evaluative judgments]] through AI-supported internal [[feedback|feedback]]
+> **Synthesis:** Chen (2026) reports that Unravelling undergraduates' development of [[evaluative-judgment|evaluative judgments]] through AI-supported internal [[feedback|feedback]]
 
 ## Key Findings
 

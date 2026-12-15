@@ -1,7 +1,7 @@
 ---
 title: "Hybrid E-Assessment in Higher Education: Semi-Automated Grading of Paper-Based Written Examinations"
 created: "2026-06-10T07:38:00-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -14,9 +14,14 @@ audience: [instructors, software developers]
 level: [higher ed]
 confidence: high
 sources: ['raw/papers/2606.08855.md']
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper identifies the didactic narrowing caused by fully digital e-assessment (overuse of closed question formats) and proposes a hybrid approach that retains paper-based, problem-oriented examination tasks while enabling semi-automated grading. The core technical innovation is applying vision-capable LLMs to recognize handwritten characters in structured answer fields under realistic exam conditions, combined with a two-pass validation principle and comparison against a solution key to reduce misclassifications. The approach addresses organizational, technical, and legal constraints that become relevant in large student cohorts. This work connects [[automated-assessment|automated grading]] [[research-methods-aied|research]] to [[authentic-assessment|real-world assessment]] practice by acknowledging that fully digital [[assessment|assessment]] often degrades assessment quality, even as institutions push for scalability. The hybrid approach could inform [[formative-assessment|formative assessment]] redesign in large-enrollment [[stem-education|STEM]] courses.
+> **Synthesis:** Grabowski (2026) identifies the didactic narrowing caused by fully digital e-assessment (overuse of closed question formats) and proposes a hybrid approach that retains paper-based, problem-oriented examination tasks while enabling semi-automated grading. The core technical innovation is applying vision-capable LLMs to recognize handwritten characters in structured answer fields under realistic exam conditions, combined with a two-pass validation principle and comparison against a solution key to reduce misclassifications. The approach addresses organizational, technical, and legal constraints that become relevant in large student cohorts. This work connects [[automated-assessment|automated grading]] [[research-methods-aied|research]] to [[authentic-assessment|real-world assessment]] practice by acknowledging that fully digital [[assessment|assessment]] often degrades assessment quality, even as institutions push for scalability. The hybrid approach could inform [[formative-assessment|formative assessment]] redesign in large-enrollment [[stem-education|STEM]] courses.
 
 Grabowski and Canz (2026) argue that moving [[summative-assessment|summative]] examinations onto computers is not a neutral change of medium: it narrows which tasks can be set. Digital systems such as ILIAS, JACK, LPLUS, and Q-Exam lean on multiple-choice and single-choice items because free-text answers cannot be graded fully automatically with the same reliability. Among surveyed lecturers, 51.4 % named the poor representability of their own examination questions as a central obstacle, and 76 % of respondents in mathematics and the natural sciences saw only limited possibilities for automated transfer.
 

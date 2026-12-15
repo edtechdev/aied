@@ -2,7 +2,7 @@
 title: "Self-reported learning-oriented GenAI use under perceived teacher-referenced normative tension in Chinese higher education"
 doi: "10.3389/fpsyg.2026.1969743"
 created: "2026-10-04T09:05:00-04:00"
-updated: "2026-10-04T09:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/genai-normative-tension-learning-oriented-use-2026.md']
 confidence: medium
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A survey of 1,004 students at three Chinese public universities asks whether the awkwardness of not knowing where one's [[generative-ai|generative AI]] use sits relative to [[teacher-role|teacher]] expectations — perceived teacher-referenced normative tension — goes together with [[self-report-measures|self-reported]] learning-oriented use. It does, and positively: tension and learning-oriented use coexist rather than sit at opposite ends of one scale. The finding resists the common reading that unsettled norms simply suppress productive use. But the design is cross-sectional and same-source, so the authors are explicit that the association does not establish that tension improves behavior; a reverse direction and shared unmeasured traits fit the data equally well.
+> **Synthesis:** Yang and Yang (2026) report that a survey of 1,004 students at three Chinese public universities asks whether the awkwardness of not knowing where one's [[generative-ai|generative AI]] use sits relative to [[teacher-role|teacher]] expectations — perceived teacher-referenced normative tension — goes together with [[self-report-measures|self-reported]] learning-oriented use. It does, and positively: tension and learning-oriented use coexist rather than sit at opposite ends of one scale. The finding resists the common reading that unsettled norms simply suppress productive use. But the design is cross-sectional and same-source, so the authors are explicit that the association does not establish that tension improves behavior; a reverse direction and shared unmeasured traits fit the data equally well.
 
 ## Key Findings
 

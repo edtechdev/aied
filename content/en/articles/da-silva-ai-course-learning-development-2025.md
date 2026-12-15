@@ -2,7 +2,7 @@
 title: "Capturing Elusive Technology: Designing a Course on AI for Learning and Development Practitioners"
 doi: "10.14434/ijdl.v16i2.42150"
 created: "2026-11-14T21:39:00-05:00"
-updated: "2026-11-14T21:39:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/da-silva-ai-course-learning-development-2025.md']
 source_depth: full text
@@ -21,6 +21,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-14"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 ---
 
@@ -55,4 +59,4 @@ The hard design question, for a [[professional-training|workplace learning]] aud
 
 ## Citation
 
-da Silva, R. L. (2025). Capturing elusive technology: Designing a course on AI for learning and development practitioners. *International Journal of Designs for Learning, 16*(2), 124–134. https://doi.org/10.14434/ijdl.v16i2.42150
+da Silva, R. L. (2025). [Capturing elusive technology: Designing a course on AI for learning and development practitioners](https://doi.org/10.14434/ijdl.v16i2.42150). *International Journal of Designs for Learning, 16*(2), 124–134.

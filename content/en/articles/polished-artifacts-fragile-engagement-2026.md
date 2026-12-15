@@ -2,7 +2,7 @@
 title: "Polished Artifacts, Fragile Engagement? Tackling the Challenge of Reduced Epistemic Effort in Human-AI Knowledge Construction"
 doi: "10.35542/osf.io/b8zjk_v1"
 created: "2026-08-10T09:10:02-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, cognitive-offloading, critical-thinking]
 pedagogy: [collaborative-learning, metacognition]
@@ -11,9 +11,14 @@ research_method: [theoretical analysis]
 sources: ['raw/papers/polished-artifacts-fragile-engagement-2026.md']
 confidence: high
 audience: [researchers, instructional designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Drawing on CSCL [[research-methods-aied|research]] traditions, this paper conceptualizes the risk of reduced epistemic effort when learners use [[generative-ai|generative AI]] to produce knowledge artifacts. It identifies two strands of risk: a social-cognitive strand grounded in automation bias (attributing greater epistemic competence to AI) and an artifact-oriented strand focused on polished external artifacts inducing epistemic closure. The paper appeals to structure AI participation as an argumentative partner or challenger to preserve conflict and iterative refinement without diminishing human epistemic effort.
+> **Synthesis:** Kimmerle (2026) reports that drawing on CSCL [[research-methods-aied|research]] traditions, this paper conceptualizes the risk of reduced epistemic effort when learners use [[generative-ai|generative AI]] to produce knowledge artifacts. It identifies two strands of risk: a social-cognitive strand grounded in automation bias (attributing greater epistemic competence to AI) and an artifact-oriented strand focused on polished external artifacts inducing epistemic closure. The paper appeals to structure AI participation as an argumentative partner or challenger to preserve conflict and iterative refinement without diminishing human epistemic effort.
 
 ## Key Findings
 

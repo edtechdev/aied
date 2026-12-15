@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence in mathematics education: A PRISMA-based systematic literature review (2021-2025)"
 created: "2026-09-27T07:21:17-04:00"
-updated: "2026-09-27T08:45:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ai-mathematics-education-prisma-review-2026.md']
 confidence: high
@@ -25,10 +25,14 @@ ai_assist:
     role: drafting
     date: "2026-09-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** A PRISMA-based [[meta-analysis-systematic-review|systematic review]] of artificial intelligence in [[math-education|mathematics education]], covering publications from January 1, 2021 to August 1, 2025. Searches of Scopus and Google Scholar identified 922 records; after deduplication, screening, and full-text eligibility assessment, 42 peer-reviewed journal articles and conference proceedings were included. Two independent reviewers conducted screening (Cohen's kappa = 0.88), and methodological quality was assessed using the [[mixed-methods-research|Mixed Methods]] Appraisal Tool (MMAT). [[personalized-learning|Personalization]], rapid [[feedback|feedback]], and teacher-facing automation recur across the sample, while evidence for educational benefits varies substantially across study designs and contexts; the authors insist that technical capability should not be equated with demonstrated classroom effectiveness. The 2025 search covered only January through August 2025, so 2025 counts are partial-year data. Geographic patterns are described without attributing them to causes that were not directly tested. The review concludes that AI shows potential, but needs stronger longitudinal and comparative evidence for effectiveness and [[equity-in-ai-education|equity]].
+> **Synthesis:** Omirzakova (2026) reports that a PRISMA-based [[meta-analysis-systematic-review|systematic review]] of artificial intelligence in [[math-education|mathematics education]] covers publications from 2021 through August 2025. Searches of Scopus and Google Scholar identified 922 records; after deduplication, screening, and full-text eligibility assessment, 42 peer-reviewed journal articles and conference proceedings were included. Two independent reviewers conducted screening (Cohen's kappa = 0.88), and methodological quality was assessed using the [[mixed-methods-research|Mixed Methods]] Appraisal Tool (MMAT). [[personalized-learning|Personalization]], rapid [[feedback|feedback]], and teacher-facing automation recur across the sample, while evidence for educational benefits varies substantially across study designs and contexts; the authors insist that technical capability should not be equated with demonstrated classroom effectiveness. The search covered only January through August of that year, so the 2025 counts are partial-year data. Geographic patterns are described without attributing them to causes that were not directly tested. The review concludes that AI shows potential, but needs stronger longitudinal and comparative evidence for effectiveness and [[equity-in-ai-education|equity]].
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "AI Can Do Your Homework. Now What? Report from an online workshop on computing assessment in the age of generative AI"
 created: "2026-09-24T09:35:29-04:00"
-updated: "2026-09-24T09:35:29-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-08-19"
 sources: ['raw/papers/computing-assessment-genai-workshop-report-2026.md']
@@ -23,10 +23,14 @@ ai_assist:
     role: drafting
     date: "2026-09-24"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A two-hour online workshop on 28 July 2026 asked 73 computing educators what they are doing about [[generative-ai|generative AI]] in their assignments, and produced a catalog of practice rather than evidence. Its most consequential finding is structural: nearly every change was made by an individual instructor, in one course, without institutional coordination, while assignment difficulty keeps expiring. Rooms converged on a shared diagnosis—[[assessment-validity|validity]] now depends on work that can be verified live, and almost every such method fails at scale.
+> **Synthesis:** Akbar et al. (2026) report that a two-hour online workshop on 28 July 2026 asked 73 computing educators what they are doing about [[generative-ai|generative AI]] in their assignments, and produced a catalog of practice rather than evidence. Its most consequential finding is structural: nearly every change was made by an individual instructor, in one course, without institutional coordination, while assignment difficulty keeps expiring. Rooms converged on a shared diagnosis—[[assessment-validity|validity]] now depends on work that can be verified live, and almost every such method fails at scale.
 
 ## Key Findings
 1. **Attendance and interest were both flat and broad.** 118 registrants signed up and 73 joined (64 participants, nine working group members); no strategy drew even a fifth of the total, from 21 registrants down to 13.

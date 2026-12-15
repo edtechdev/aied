@@ -1,7 +1,7 @@
 ---
 title: "Perspectives of mathematics and science teachers on artificial intelligence through an extended Technology Acceptance Model"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-11-30T09:39:18-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1007/s44217-026-02389-7"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -38,8 +42,8 @@ verified: [citation, numbers]
 3. **Ease of use fed both perceived benefits and attitudes.** Its effect sizes were medium on expected benefits (f² = 0.316) and on attitudes (f² = 0.272), which is how a usability judgment became a judgment about pedagogical worth.
 4. **Stress and anxiety had no detectable effect.** Both paths were effectively zero — 0.004 to ease of use and 0.007 to expected benefits — with effect sizes of 0.000, and the authors report them as non-significant.
 5. **The measurement model was strong by conventional cutoffs.** KMO was 0.951, six components explained 77.142% of the variance, every outer loading exceeded 0.708, and every average variance extracted value was above 0.50.
-6. **Intention did not differ by gender or experience.** Men and women both averaged 3.76 (t(256) = 0.030), and the five teaching-experience groups did not differ (F(4, 253) = 0.681).
-7. **Only eight of the 10 hypothesized paths were significant.** The sample of 258 exceeded the 77 participants needed to detect f² = 0.15 and gave roughly 80% power to detect an effect as small as f² = 0.043.
+6. **Intention did not differ by gender or experience.** Men and women averaged the same on intention, and the five teaching-experience groups did not differ.
+7. **Only eight of the ten hypothesized paths were significant.** The sample of 258 exceeded the size needed to detect a moderate effect and gave adequate power for small ones.
 
 ## How the model was built and estimated
 

@@ -1,7 +1,7 @@
 ---
 title: "Game theory of academic effort and hiring in the age of AI"
 created: "2026-10-27T09:35:41-04:00"
-updated: "2026-10-27T09:47:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Pal, S.", "Park, P. S."]
 published: "2026"
@@ -24,9 +24,13 @@ ai_assist:
     role: drafting
     date: "2026-10-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A research paper used to be decent evidence that its authors understood their field. When AI can produce plausible theoretical work cheaply, that [[academic-integrity|signal]] weakens, and the consequence runs through hiring. Pal and Park model the academic job market as a two-sided game between early-career applicants choosing how deeply to study and recruiters choosing what evidence to require, and classify the five pure-strategy equilibria that can arise. Their central result is a coordination trap: valuing understanding does not by itself create an incentive to acquire it, because when no applicant studies deeply a passed interview carries no information and is correctly ignored. They also identify a reverse-sorting equilibrium in which medium-potential applicants study deeply while high-potential ones rely on AI, and [[simulation|learning simulations]] suggest populations often settle where nobody studies deeply even when deep study could be sustained.
+> **Synthesis:** Pal and Park (2026) report that a research paper used to be decent evidence that its authors understood their field. When AI can produce plausible theoretical work cheaply, that [[academic-integrity|signal]] weakens, and the consequence runs through hiring. Pal and Park model the academic job market as a two-sided game between early-career applicants choosing how deeply to study and recruiters choosing what evidence to require, and classify the five pure-strategy equilibria that can arise. Their central result is a coordination trap: valuing understanding does not by itself create an incentive to acquire it, because when no applicant studies deeply a passed interview carries no information and is correctly ignored. They also identify a reverse-sorting equilibrium in which medium-potential applicants study deeply while high-potential ones rely on AI, and [[simulation|learning simulations]] suggest populations often settle where nobody studies deeply even when deep study could be sustained.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Can You Feel It? A Practical Guide to Emotional Micro-Interventions for Higher Education Teachers (and Others)"
 created: "2026-09-26T08:11:14-04:00"
-updated: "2026-09-26T08:11:14-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/parlant-emotional-micro-interventions-2026.md']
 confidence: high
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-09-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** [[higher-ed|Higher education]] instructors are told that emotion shapes learning, but not what to say in the next 30 seconds when a student's [[anxiety-and-stress|anxiety]] threatens to end their engagement. Parlant, a single author writing from a [[business-education|business school]], offers a practitioner guide to emotional micro-interventions: brief, deliberate verbal or gestural acts that validate a student's feeling, reframe the appraisal behind it, and reconnect the struggle to professional identity. The framework rests on cognitive appraisal theory and [[situated-learning|situated learning]], and on the metaphor of the instructor as expedition guide, at once content expert, group dynamist and logistical scout. Its centerpieces are a terrain map pairing bottlenecks with target states, a phrasebook of sample responses, and a pre-class scouting ritual of 10 to 15 minutes. One section describes adapting the phrases with [[generative-ai|generative AI]]. The guide states plainly that the framework does not require AI, and that its evidence is the author's [[reflection|reflective practice]] rather than measurement.
+> **Synthesis:** Parlant (2026) reports that [[higher-ed|Higher education]] instructors are told that emotion shapes learning, but not what to say in the next 30 seconds when a student's [[anxiety-and-stress|anxiety]] threatens to end their engagement. Parlant, a single author writing from a [[business-education|business school]], offers a practitioner guide to emotional micro-interventions: brief, deliberate verbal or gestural acts that validate a student's feeling, reframe the appraisal behind it, and reconnect the struggle to professional identity. The framework rests on cognitive appraisal theory and [[situated-learning|situated learning]], and on the metaphor of the instructor as expedition guide, at once content expert, group dynamist and logistical scout. Its centerpieces are a terrain map pairing bottlenecks with target states, a phrasebook of sample responses, and a pre-class scouting ritual of 10 to 15 minutes. One section describes adapting the phrases with [[generative-ai|generative AI]]. The guide states plainly that the framework does not require AI, and that its evidence is the author's [[reflection|reflective practice]] rather than measurement.
 
 ## Key Findings
 

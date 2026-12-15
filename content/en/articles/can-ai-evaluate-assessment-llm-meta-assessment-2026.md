@@ -1,7 +1,7 @@
 ---
 title: "Can AI Evaluate Assessment? A Study of Large Language Model Meta-Assessment Performance"
 created: "2026-08-21T13:10:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [human-in-the-loop-ai, llm]
 assessment: [ai-feedback-quality, assessment, assessment-validity, automated-assessment, educational-measurement]
@@ -11,9 +11,14 @@ sources: ['raw/papers/can-ai-evaluate-assessment-llm-meta-assessment-2026.md']
 confidence: medium
 audience: [assessment professionals, assessment designers, institutions]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Can large language models ([[llm|ChatGPT-5]] and Microsoft Copilot Pro) conduct **meta-assessment** — evaluating the quality of [[assessment|assessment]] reports? Comparing AI ratings to a human expert across three report versions (strong/moderate/weak), an evaluation format (checklist vs. [[rubrics|rubric]]), three assessment elements, and five replications, AI aligned with human ratings at **87% (checklist)** and **44–50% (rubric)** agreement overall — but the number alone obscures deep limitations: AI struggled most with **measurement quality** and weak/high-error reports, and even when scores agreed, AI's *rationale* often conflicted with expert reasoning. AI is a **valuable supplemental tool**, not a replacement for human expertise.
+> **Synthesis:** Green et al. (2026) report that Can large language models ([[llm|ChatGPT-5]] and Microsoft Copilot Pro) conduct **meta-assessment** — evaluating the quality of [[assessment|assessment]] reports? Comparing AI ratings to a human expert across three report versions (strong/moderate/weak), an evaluation format (checklist vs. [[rubrics|rubric]]), three assessment elements, and five replications, AI aligned with human ratings at **87% (checklist)** and **44–50% (rubric)** agreement overall — but the number alone obscures deep limitations: AI struggled most with **measurement quality** and weak/high-error reports, and even when scores agreed, AI's *rationale* often conflicted with expert reasoning. AI is a **valuable supplemental tool**, not a replacement for human expertise.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Benefits and challenges of integrating generative AI in health technology education—a case study"
 created: "2026-11-27T01:20:00-05:00"
-updated: "2026-11-27T01:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-04"
 doi: "10.3389/feduc.2026.1763138"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** A brief research report from a [[graduate-education|master's]]-level health technology course describes students' experiences of [[generative-ai|generative AI]] used in group work and exam assignments. Two surveys drew 49 baseline and 33 follow-up responses, and 11 students took part in semi-structured interviews. In the end-of-course survey, 74% reported using AI during the course and 26% reported not using it. Students described using AI for prototyping, writing, visual design, idea generation and [[problem-solving]], and perceived benefits for efficiency, [[creativity]] and [[collaborative-learning]]; some called it an extra group member. The same accounts raised concerns about over-reliance, hallucinations, reliability, privacy and the cost of advanced tools, together with a perceived trade-off between productivity and independent thinking. The authors conclude that generative AI was experienced as a valuable but complex learning resource and that critical, responsible use and [[ai-literacy]] matter. The evidence is [[self-report-measures|self-reported]] experience from one course, not measured learning outcomes.
+> **Synthesis:** Pikkarainen et al. (2026) report that a brief research report from a [[graduate-education|master's]]-level health technology course describes students' experiences of [[generative-ai|generative AI]] used in group work and exam assignments. Two surveys drew 49 baseline and 33 follow-up responses, and 11 students took part in semi-structured interviews. In the end-of-course survey, 74% reported using AI during the course and 26% reported not using it. Students described using AI for prototyping, writing, visual design, idea generation and [[problem-solving]], and perceived benefits for efficiency, [[creativity]] and [[collaborative-learning]]; some called it an extra group member. The same accounts raised concerns about over-reliance, hallucinations, reliability, privacy and the cost of advanced tools, together with a perceived trade-off between productivity and independent thinking. The authors conclude that generative AI was experienced as a valuable but complex learning resource and that critical, responsible use and [[ai-literacy]] matter. The evidence is [[self-report-measures|self-reported]] experience from one course, not measured learning outcomes.
 
 ## Key Findings
 1. **Use was widespread but not universal.** Most respondents reported using generative AI during the course, while a substantial minority reported not using it.
@@ -73,4 +77,4 @@ The critical theme concentrated on the tension between efficiency and depth. Stu
 - Generalizability is further limited by the rapid evolution of generative [[ai-technologies|AI technologies]] and by the absence of [[longitudinal-research|longitudinal]] or performance-based data.
 
 ## Citation
-Pikkarainen M, Lukic M, Johanssen S, Admiraal W, Berg A and Røe Y (2026) Benefits and challenges of integrating generative AI in health technology education—a case study. Front. Educ. 11:1763138. doi: 10.3389/feduc.2026.1763138.
+Pikkarainen M, Lukic M, Johanssen S, Admiraal W, Berg A and Røe Y (2026) [Benefits and challenges of integrating generative AI in health technology education—a case study](https://doi.org/10.3389/feduc.2026.1763138). Front. Educ. 11:1763138.

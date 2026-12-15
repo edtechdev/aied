@@ -1,7 +1,7 @@
 ---
 title: "Beyond Perspectives: A Trio-Ethnography of Interpretation Evolution in LLM-Supported Programming Education"
 created: "2026-07-27T04:33:04-04:00"
-updated: "2026-09-20T03:45:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 pedagogy: [scaffolding]
@@ -14,9 +14,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.22463.md']
 confidence: high
 institutions: [regulation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This experience report introduces trio-ethnography — structured dialogue between two computing educators with differing [[teacher-role|teaching]] philosophies and one undergraduate CS student — as a method for surfacing how educators' interpretations of students' AI use evolve. The central finding is that much AI-supported learning is invisible from the classroom: across three conversations, the student's lived-experience narratives revealed learning processes that neither educator could infer from observable behavior, [[prompt-engineering|prompting]] both to revise assumptions about AI use, [[assessment|assessment design]], and transparency in [[cs-education|CS education]].
+> **Synthesis:** Ren et al. (2026) introduce trio-ethnography — structured dialogue between two computing educators with differing [[teacher-role|teaching]] philosophies and one undergraduate CS student — as a method for surfacing how educators' interpretations of students' AI use evolve. The central finding is that much AI-supported learning is invisible from the classroom: across three conversations, the student's lived-experience narratives revealed learning processes that neither educator could infer from observable behavior, [[prompt-engineering|prompting]] both to revise assumptions about AI use, [[assessment|assessment design]], and transparency in [[cs-education|CS education]].
 
 The paper complicates the dominant framing of [[student-experience|student experience]] [[research-methods-aied|research]], which typically measures behavior (prompt logs, usage frequency) rather than interpretation. Educators here initially read [[student-ai-interaction|student AI use]] through the lens of [[cognitive-offloading|Over-Reliance]] risk, but dialogue revealed more nuanced [[self-regulated-learning|self-regulation]] and [[scaffolding|scaffolding]]-seeking than surveillance-style observation suggested. This aligns with broader calls for [[ai-literacy|AI literacy]] frameworks that treat students as reflective agents rather than compliance subjects.
 

@@ -1,7 +1,7 @@
 ---
 title: Robust and Efficient Motion Reasoning for Privacy-Aware Classroom Incident Recognition
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [multimodal]
 assessment: [ai-detection]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2608.05115.md']
 confidence: medium
 page_kind: [evaluation]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Pilot study on privacy-aware computer vision for classroom incident detection. Introduces a hybrid [[benchmark|benchmark]] combining generative CCTV-style videos with real classroom pose data. Proposes a lightweight motion reasoning model that achieves strong incident recognition while preserving student privacy (no facial recognition). Demonstrates that efficient motion-based features can generalize across classroom environments without collecting identifiable student data. [[privacy]], [[k-12]], [[multimodal|multimodal]], [[edtech-platform|edtech platform]], and benchmark.
+> **Synthesis:** Parmar et al. (2026) report that Pilot study on privacy-aware computer vision for classroom incident detection. Introduces a hybrid [[benchmark|benchmark]] combining generative CCTV-style videos with real classroom pose data. Proposes a lightweight motion reasoning model that achieves strong incident recognition while preserving student privacy (no facial recognition). Demonstrates that efficient motion-based features can generalize across classroom environments without collecting identifiable student data. [[privacy]], [[k-12]], [[multimodal|multimodal]], [[edtech-platform|edtech platform]], and benchmark.
 Pilot study on privacy-aware computer vision for classroom incident detection. Introduces a hybrid benchmark combining generative CCTV-style videos with real classroom pose data. Proposes a lightweight motion reasoning model that achieves strong incident recognition while preserving student privacy (no facial recognition). Demonstrates that efficient motion-based features can generalize across classroom environments without collecting identifiable student data.
 
 ## What this means for practice

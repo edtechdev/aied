@@ -2,7 +2,7 @@
 title: "Can AI make reading more engaging? A motivational framework for AI-assisted reading assessment in EFL/ESL classrooms: a practitioner case study"
 published: "2026-10-21"
 created: "2026-10-28T12:32:11-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [motivation, student-engagement]
@@ -22,19 +22,23 @@ ai_assist:
     role: drafting
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Almirabi documents a practitioner-built workflow, the AI-Mediated Motivational [[reading-education|Reading Assessment]] (AMMA) framework, and runs it for six multiple-choice quizzes with 53 Arabic L1 [[language-learning|EFL]] undergraduates at one Middle Eastern university (Section 1 n = 33, Section 2 n = 20, B2 on the CEFR) across one semester. Quiz 1 used a textbook passage online and unproctored; Quizzes 2 and 3 AI-generated passages, also online and unproctored; Quizzes 4 to 6 AI-generated passages on paper and invigilated. Means ran from 69.4% (SD 25.1) on the textbook quiz to 84.8% (SD 22.4) on Quiz 2, with a cycle mean of 76.5%; the AI aggregate of 77.8% sat 8.4 points above the textbook quiz and 4.2 points above it once unproctored quizzes were excluded. No comparison isolates passage source from delivery, proctoring, sequence or instrument difficulty, no inferential test was run, [[motivation|motivation]] was never measured, and the behavioral record comes from its designer. The author's conclusion governs: the data are consistent with, but do not establish, a motivational or comprehension benefit.
+> **Synthesis:** Almirabi (2026) documents a practitioner-built workflow, the AI-Mediated Motivational [[reading-education|Reading Assessment]] (AMMA) framework, and runs it for six multiple-choice quizzes with Arabic L1 [[language-learning|EFL]] undergraduates at one Middle Eastern university across one semester. Quiz 1 used a textbook passage online and unproctored; Quizzes 2 and 3 used AI-generated passages, also online and unproctored; Quizzes 4 to 6 used AI-generated passages on paper and invigilated. Mean scores ran from the high sixties on the textbook quiz to the mid-eighties on one AI quiz, with the AI aggregate somewhat above the textbook quiz even once unproctored quizzes were excluded. No comparison isolates passage source from delivery, proctoring, sequence or instrument difficulty, no inferential test was run, [[motivation|motivation]] was never measured, and the behavioral record comes from its designer. The author's conclusion governs: the data are consistent with, but do not establish, a motivational or comprehension benefit.
 
 ## Key Findings
 
-1. Six quizzes went to 53 students in two sections (33 and 20): Quiz 1 textbook, online and unproctored; Quizzes 2 and 3 AI-generated, online and unproctored; Quizzes 4 to 6 AI-generated, paper and invigilated.
-2. AI-generated quizzes averaged 77.8% (SD 19.8, pass rate 84.0%) against 69.4% (SD 25.1, pass rate 77.6%) on the single textbook quiz: 8.4 percentage points, with dispersion narrower by 5.3 SD points.
-3. Online quizzes averaged 78.9% (SD 23.7, pass rate 86.6%) against 73.6% (SD 17.7, pass rate 79.1%) for paper, a 5.3 point gap and 7.5 points on pass rate; among AI quizzes alone the online lead widened to approximately 10 points (84.4% against 73.6%).
-4. Restricting the AI aggregate to the three invigilated quizzes gave 73.6%, which is 4.2 points above the textbook quiz and still confounded with sequence position.
-5. The cycle mean was 76.5% with 83.0% passing at the 60% threshold; quiz means ranged from 69.4% to 84.8%, N per quiz fell between 41 and 49, and absence ranged from 7.5% to 22.6%.
+1. Six quizzes went to one cohort in two sections: Quiz 1 textbook, online and unproctored; Quizzes 2 and 3 AI-generated, online and unproctored; Quizzes 4 to 6 AI-generated, paper and invigilated.
+2. AI-generated quizzes averaged higher than the single textbook quiz, with narrower dispersion.
+3. Online quizzes averaged higher than paper quizzes, and among AI quizzes alone the online lead widened.
+4. Restricting the AI aggregate to the three invigilated quizzes brought it closer to the textbook quiz but left it higher and still confounded with sequence position.
+5. The cycle mean sat in the mid-seventies with a majority passing at the 60% threshold; quiz means ranged widely, section sizes varied, and absence reached over a fifth on one quiz.
 
 ## The six-stage cycle, as run
 

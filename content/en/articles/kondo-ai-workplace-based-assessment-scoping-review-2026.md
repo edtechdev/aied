@@ -1,7 +1,7 @@
 ---
 title: "Towards responsible AI in workplace-based assessment: a scoping review using Downing’s framework"
 created: "2026-12-02T07:33:00-05:00"
-updated: "2026-12-02T07:33:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Kondo, T.", "Miura, S.", "Kataoka, Y.", "Yakura, H.", "Nishigori, H.", "Donkers, J."]
 published: "2026"
@@ -30,9 +30,13 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Kondo and colleagues searched four databases from 2022 to February 2026 for [[generative-ai|generative AI]] applied to [[assessment|workplace-based assessment]] (WBA), screened with two independent models under human adjudication, and mapped the 13 included studies — all from 2024 or 2025 — against Downing's five sources of [[assessment-validity|validity evidence]]. The map is lopsided: Content 12/13, Response Process 13/13 and Relationship to Other Variables 12/13, against Internal Structure 2/13 and Consequences 4/13, with AI reasoning transparency, inter-model agreement and internal consistency at 0/13. Every application operated on text that already existed, so the field has accumulated agreement with human judgments rather than reproducible, bias-tested assessment.
+> **Synthesis:** Kondo and colleagues (2026) searched four databases for [[generative-ai|generative AI]] applied to [[assessment|workplace-based assessment]] (WBA), screened with two independent models under human adjudication, and mapped the included studies — all from recent years — against Downing's five sources of [[assessment-validity|validity evidence]]. The map is lopsided: Content, Response Process and Relationship to Other Variables were well represented, against sparse Internal Structure and Consequences, with AI reasoning transparency, inter-model agreement and internal consistency at none. Every application operated on text that already existed, so the field has accumulated agreement with human judgments rather than reproducible, bias-tested assessment.
 
 Workplace-based assessment is the instrument competency-based [[medical-education|medical education]] depends on: a supervisor watches a trainee take a history or do a procedure, then records a judgment. Mini-CEX, DOPS and entrustable professional activities carry that load, and the load is the problem — observation and narrative feedback consume time clinical service also claims. Narrative text is what generative AI handles well, which is why models arrived quickly and why the arrival needed auditing.
 

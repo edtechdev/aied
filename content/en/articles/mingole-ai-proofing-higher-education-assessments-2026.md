@@ -1,7 +1,7 @@
 ---
 title: 'Generative AI and the Crisis of Higher Education Assessments: Examining "AI-Proofing" Strategies for College-Level Assessments'
 created: "2026-11-17T09:29:23-05:00"
-updated: "2026-11-17T09:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Mingole, B.", "Yadav, D.", "Lee, H. M.", "Sundar, S. S.", "Yadav, A."]
 published: "2026"
@@ -23,9 +23,13 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Mingole and colleagues collected 75 authentic questions from college coursework in [[higher-ed|higher education]], contributed by 37 faculty at eleven universities, 61 of them written expressly to resist [[generative-ai|generative AI]], and put each to three frontier [[llm|LLMs]] ten times, with and without course materials. The models answered well anyway. On the hardened questions GPT-5.4 averaged 83.2 out of 100 without materials and 85.3 with them, and Claude Sonnet 4.6 reached 82.1 against 88.2 on 14 questions nobody had hardened. Five instructor "AI-proofing" strategies emerged from the faculty rationales, but only one, adding strategic complexity, consistently lowered scores, and it still left a median of 78. Demanding a specific output format produced the highest scores in the dataset, 91. Instructors cannot, on this evidence, protect [[summative-assessment|summative assessment]] by making individual questions harder.
+> **Synthesis:** Mingole and colleagues (2026) collected authentic questions from college coursework in [[higher-ed|higher education]], contributed by faculty at several universities, many written expressly to resist [[generative-ai|generative AI]], and put each to frontier [[llm|LLMs]] repeatedly, with and without course materials. The models answered well anyway. On the hardened questions the strongest model averaged high scores both without and with materials, and another model scored similarly on questions nobody had hardened. Five instructor "AI-proofing" strategies emerged from the faculty rationales, but only one, adding strategic complexity, consistently lowered scores, and it still left a median in the high seventies. Demanding a specific output format produced the highest scores in the dataset. Instructors cannot, on this evidence, protect [[summative-assessment|summative assessment]] by making individual questions harder.
 
 ## Key Findings
 

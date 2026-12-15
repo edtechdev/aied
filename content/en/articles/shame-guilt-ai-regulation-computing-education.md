@@ -1,7 +1,7 @@
 ---
 title: "\"Stuck in a Spiral\": Shame and Guilt as Social Regulators of AI Use in Computing Education"
 created: "2026-06-16T04:33:04-04:00"
-updated: "2026-09-23T09:52:53-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 technology: [learning-analytics, llm]
@@ -14,9 +14,14 @@ level: [higher ed, k 12]
 sources: ['raw/papers/2606.14920.md']
 confidence: high
 discipline: [cs education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** An interview study with 19 computing students through a functionalist perspective of shame and guilt. Findings show these emotions regulate when and how students make their AI use visible, engaging in hiding behaviors and selective disclosure. Students described shaming themselves, peers, and faculty for using AI. Shame and guilt coexist with continued AI use, creating cycles of reduced agency and moral tension rather than promoting behavior change. Students used language and metaphors of addiction. Highlights need to consider socio-emotional aspects of AI use in policy and classroom practice.
+> **Synthesis:** Hamilton et al. (2026) report that an interview study with 19 computing students through a functionalist perspective of shame and guilt. Findings show these emotions regulate when and how students make their AI use visible, engaging in hiding behaviors and selective disclosure. Students described shaming themselves, peers, and faculty for using AI. Shame and guilt coexist with continued AI use, creating cycles of reduced agency and moral tension rather than promoting behavior change. Students used language and metaphors of addiction. Highlights need to consider socio-emotional aspects of AI use in policy and classroom practice.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: Reshaping Undergraduate Computer Science Education in the Generative AI Era
 created: "2026-06-10T12:17:35-04:00"
-updated: "2026-09-20T06:30:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, curriculum-design]
 pedagogy: [scaffolding]
@@ -13,9 +13,14 @@ audience: [instructors, learners]
 level: [higher ed]
 confidence: high
 sources: ['raw/papers/2606.07545.md']
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** As [[generative-ai|generative AI]] automates implementation-level programming, debugging, testing, and documentation, this report argues that CS curricula must pivot toward specifying, verifying, and taking responsibility for AI-generated systems. From 30 faculty and industry practitioners and 60 students, it identifies abstraction, [[computational-thinking|computational thinking]], and the "verification spectrum" as durable graduate competencies, and proposes embedding AI-native skills as sequenced "Breadcrumbs" across all four years.
+> **Synthesis:** Lee et al. (2026) report that as [[generative-ai|generative AI]] automates implementation-level programming, debugging, testing, and documentation, this report argues that CS curricula must pivot toward specifying, verifying, and taking responsibility for AI-generated systems. From 30 faculty and industry practitioners and 60 students, it identifies abstraction, [[computational-thinking|computational thinking]], and the "verification spectrum" as durable graduate competencies, and proposes embedding AI-native skills as sequenced "Breadcrumbs" across all four years.
 
 This white paper reports two international NUS-Google Workshops in Singapore, organized by the AI4SG Lab at the NUS School of Computing with Google. A three-day faculty workshop in November 2025 drew 30 attendees — CS faculty and industry practitioners from North America, Asia, Europe, and Oceania — and a one-day student workshop in January 2026 drew 60 participants, including students and recent graduates, in eight working groups. The authors frame the report as a strategic response rather than an empirical study.
 

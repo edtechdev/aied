@@ -1,7 +1,7 @@
 ---
 title: "Visible Reasoning: User-Facing Decision Transparency for Generative AI Systems"
 created: "2026-10-27T09:35:41-04:00"
-updated: "2026-10-27T09:50:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Anbalagan, S. K.", "Nie, X.", "Kommalapati, A.", "Kanamarlapudi, V. K.", "Radhakrishnan, S.", "Zhao, X.", "Mohan, U."]
 published: "2026"
@@ -25,9 +25,13 @@ ai_assist:
     role: drafting
     date: "2026-10-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Asking a [[generative-ai|generative AI]] system to explain itself is not transparency: the explanation is produced by the same process it is meant to expose, and chain-of-thought has been shown to be unfaithful. This paper proposes an external measurement layer instead. Filtered Decision Logs pair each answer with a short rationale, an influence-ordered list of the tool outputs that shaped it, and relevance indicators, all computed by a deterministic pipeline that rebuilds observability telemetry into a provenance tree and scores evidence with four semantic and structural signals. Users can then exclude a source and re-run. Across three scenarios — career advising, investment analysis and travel planning — counterfactual tool removal tracked the ranking, and 50 participants in a formative evaluation approved the mechanism at 92%.
+> **Synthesis:** Anbalagan et al. (2026) report that Asking a [[generative-ai|generative AI]] system to explain itself is not transparency: the explanation is produced by the same process it is meant to expose, and chain-of-thought has been shown to be unfaithful. This paper proposes an external measurement layer instead. Filtered Decision Logs pair each answer with a short rationale, an influence-ordered list of the tool outputs that shaped it, and relevance indicators, all computed by a deterministic pipeline that rebuilds observability telemetry into a provenance tree and scores evidence with four semantic and structural signals. Users can then exclude a source and re-run. Across three scenarios — career advising, investment analysis and travel planning — counterfactual tool removal tracked the ranking, and 50 participants in a formative evaluation approved the mechanism at 92%.
 
 ## Key Findings
 

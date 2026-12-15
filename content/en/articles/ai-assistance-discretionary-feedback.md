@@ -1,7 +1,7 @@
 ---
 title: "AI Assistance for Discretionary Work: Increasing Feedback Provision in Higher Education"
 created: "2026-06-04T04:33:04-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [teacher-role]
 pedagogy: [scaffolding]
@@ -14,9 +14,14 @@ sources: ['raw/papers/2606.03095.md']
 confidence: high
 discipline: [cs education]
 methods: [rct]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** > AI assistance does not only make *required* work faster or more accurate — it can increase the amount of *optional but beneficial* work that actually gets done. In a semester-long randomized field experiment across a 300-level [[machine-learning|machine learning]] course, teaching assistants shown an AI-generated [[feedback|feedback]] draft after grading were significantly more likely to provide feedback (+10.81 percentage points) and produced longer comments (+39.79 characters), without spending more time per character or degrading students' usefulness ratings. Drafts acted as editable [[scaffolding|scaffolds]] that lowered the barrier to *initiating* feedback rather than eliminating the effort of producing it, and TAs stayed fully in control — able to use, edit, or ignore every draft. The study reframes AI's role from a productivity tool to an intervention that changes whether discretionary, socially valuable work happens at all.
+> **Synthesis:** Mahinpei et al. (2026) report that > AI assistance does not only make *required* work faster or more accurate — it can increase the amount of *optional but beneficial* work that actually gets done. In a semester-long randomized field experiment across a 300-level [[machine-learning|machine learning]] course, teaching assistants shown an AI-generated [[feedback|feedback]] draft after grading were significantly more likely to provide feedback (+10.81 percentage points) and produced longer comments (+39.79 characters), without spending more time per character or degrading students' usefulness ratings. Drafts acted as editable [[scaffolding|scaffolds]] that lowered the barrier to *initiating* feedback rather than eliminating the effort of producing it, and TAs stayed fully in control — able to use, edit, or ignore every draft. The study reframes AI's role from a productivity tool to an intervention that changes whether discretionary, socially valuable work happens at all.
 
 ## Key Findings
 

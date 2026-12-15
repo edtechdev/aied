@@ -1,7 +1,7 @@
 ---
 title: "Didactic orchestration integrating artificial intelligence tools to develop creative thinking skills in students"
 created: "2026-12-02T13:46:44-05:00"
-updated: "2026-12-02T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-19"
 doi: "10.3389/feduc.2026.1999678"
@@ -22,6 +22,10 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -30,14 +34,15 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **Reported creative behavior rose in all three dimensions, by small amounts.** On the five-point scale, generating diverse ideas moved from 3.464 to 3.687, generating creative ideas from 3.404 to 3.674, and evaluating and improving ideas from 3.464 to 3.705 — gains of 0.222, 0.270 and 0.241 points.
-2. **Generating creative ideas changed most.** Its 0.270-point gain was the largest of the three, ahead of the other two dimensions by less than a tenth of a point.
-3. **The overall shift was a quarter of a point, not a level change.** The total score moved from 3.446 to 3.689, an average gain of 0.243 points, or 4.86 points on the 20-item sum.
+1. **Reported creative behavior rose in all three dimensions, by small amounts.** On the five-point scale, generating diverse ideas, generating creative ideas, and evaluating and improving ideas all moved upward slightly.
+2. **Generating creative ideas changed most.** Its gain was the largest of the three, ahead of the other two dimensions by less than a tenth of a point.
+3. **The overall shift was a quarter of a point, not a level change.** The total score moved upward modestly, an average gain of about a quarter point.
 4. **Individuals moved in both directions.** Of the 551 students, 333 had higher total scores at post-test, 23 were unchanged, and 195 finished lower than they started.
-5. **Interviews shifted the same way.** The share of favorable responses rose from 67.6% to 84.9% on proposing new ideas, from 78.9% to 88.8% on self-perceived creativity, and from 48.9% to 62.3% on not finding [[peer-assessment|peer assessment]] difficult.
-6. **Classroom observation captured participation more than invention.** Across 568 checklist records, 80.3% noted interest in participating and 72.4% noted drawings and diagrams, but only 59.5% recorded that the ideas students produced were different from one another.
-7. **The combined package is what was tested.** AI tools, the four-stage sequence, the learning activities and [[teacher-role|teacher]] facilitation ran together, so no result isolates the contribution of any one of them, and the authors say so repeatedly.
+5. **Interviews shifted the same way.** The share of favorable responses rose on proposing new ideas, on self-perceived creativity, and on not finding [[peer-assessment|peer assessment]] difficult.
+6. **Classroom observation captured participation more than invention.** Across many checklist records, most noted interest in participating and drawings and diagrams, but fewer recorded that the ideas students produced were different from one another.
+7. **The combined package is what was tested.** AI tools, the four-stage sequence, the learning activities, and [[teacher-role|teacher]] facilitation ran together, so no result isolates the contribution of any one of them, and the authors say so repeatedly.
 8. **Nothing in the study judges what students made.** The instrument counts how often students report a behavior; no student product was independently rated, so originality is inferred rather than observed.
+
 
 ## What didactic orchestration means here
 
@@ -74,4 +79,4 @@ The transferable element is the planning discipline, and the authors are careful
 
 ## Citation
 
-Ochoa Guevara, S., Ochoa Guevara, N., Santamaría Velásquez, P., & Lescano López, G. (2026). [*Didactic orchestration integrating artificial intelligence tools to develop creative thinking skills in students*](https://doi.org/10.3389/feduc.2026.1999678). Frontiers in Education, 11. https://doi.org/10.3389/feduc.2026.1999678
+Ochoa Guevara, S., Ochoa Guevara, N., Santamaría Velásquez, P., & Lescano López, G. (2026). [*Didactic orchestration integrating artificial intelligence tools to develop creative thinking skills in students*](https://doi.org/10.3389/feduc.2026.1999678). Frontiers in Education, 11

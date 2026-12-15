@@ -1,7 +1,7 @@
 ---
 title: "Developing Feedback Taxonomy for Math: A Synergy of Perspectives through Data Mining Methods"
 created: "2026-11-05T19:50:53-05:00"
-updated: "2026-11-05T20:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/lee-feedback-taxonomy-math-data-mining-2025.md']
 confidence: high
@@ -20,6 +20,10 @@ ai_assist:
     role: drafting
     date: "2026-11-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
@@ -27,11 +31,11 @@ reviewed_by: [editor]
 
 ## Key Findings
 
-1. **A large authentic corpus.** The full dataset covers 8,307 open-ended mathematics problems, 193,187 total responses from 23,853 different students, and 1,296 contributing teachers; the analytic subset comprises 100 fully coded feedback messages, evaluated and annotated by 57 different teachers and drawn from 97 unique students.
-2. **Wide performance spread in the sample.** Approximately 14% of responses received a score of 0, 10% a score of 1, 25% a score of 2, 23% a score of 3, and 28% a score of 4 on the platform's 0-to-4 scale.
-3. **Agreement depends on the code.** Combined Fleiss' kappa across the six coders ranged from 0.955 for Emoji and 0.748 for Positive Affect down to 0.253 for Specific, 0.201 for Learning Strategy Suggestion, and 0.133 for Hints.
-4. **Teachers and researchers diverge on context-dependent codes.** Teacher experts agreed more than researchers on Negative Affect (0.437 vs –0.020) and Example Response (0.472 vs 0.176), while researchers agreed more on Generic (0.608 vs 0.073) and Question (0.812 vs 0.518).
-5. **Twelve factors and ten clusters.** Exploratory factor analysis of 108 non-null variables (from 114 derived by 19 codes across six coders) yielded a 12-factor solution, and K-means clustering of the factor scores produced 10 clusters, with the largest (26 observations) defined by example provision and explanation.
+1. **A large authentic corpus.** The full dataset covers many thousands of open-ended mathematics problems and a large set of student responses from many contributing teachers; the analytic subset comprises 100 fully coded feedback messages, annotated by 57 teachers.
+2. **Wide performance spread in the sample.** Responses were spread across the platform's whole score range, with roughly a quarter scoring at each end of the scale.
+3. **Agreement depends on the code.** Combined Fleiss' kappa across the six coders was high for Emoji and Positive Affect but low for Specific, Learning Strategy Suggestion, and Hints.
+4. **Teachers and researchers diverge on context-dependent codes.** Teacher experts agreed more than researchers on Negative Affect and Example Response, while researchers agreed more on Generic and Question.
+5. **Twelve factors and ten clusters.** Exploratory factor analysis of the coded variables yielded a 12-factor solution, and K-means clustering of the factor scores produced 10 clusters, with the largest defined by example provision and explanation.
 6. **Scaffolding dominates authentic feedback.** Most clusters represent facilitative strategies — Hinting, Rhetorical Question, Show Your Work, Worked Example — rather than bare correctness feedback, with affirmation split into Targeted Affirmation, Non-specific Positivity, and Non-verbal Affirmation.
 
 ## An analysis pipeline over authentic teacher feedback

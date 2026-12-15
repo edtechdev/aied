@@ -1,7 +1,7 @@
 ---
 title: "Beyond ID Embeddings: Process-Grounded Language Modeling for Cognitive Diagnosis"
 created: "2026-09-14T09:12:54-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [cognitive-diagnosis, educational-nlp, knowledge-graph, llm, personalized-learning, student-modeling]
 assessment: [item-response-theory, psychometrically-aware-ai]
@@ -15,9 +15,14 @@ audience: [researchers, instructional designers, software developers]
 level: [k 12]
 page_kind: [evaluation]
 foundations: [misconceptions]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** PLCD replaces the discrete ID embeddings at the heart of [[cognitive-diagnosis|cognitive diagnosis]] with language-derived structures: LLM-generated concept schemas and exercise process graphs act as cognitive priors, while response records calibrate a learner-specific posterior through target-conditioned retrieval. Across Junyi, XES3G5M, and MOOC, this process-grounded model reaches 80.81%, 83.51%, and 87.16% accuracy respectively, outperforming strong ID-based and knowledge-enhanced baselines under a significance-tested protocol. The largest gains appear precisely where ID-centric [[student-modeling|student modeling]] fails — new concepts, new exercises, and a masked Q-matrix — and [[teacher-role|teacher]] ratings of the generated process graphs support their educational plausibility. The work argues that structured language, not side information bolted onto ID vectors, can organize diagnostic representation itself.
+> **Synthesis:** Liu et al. (2026) report that PLCD replaces the discrete ID embeddings at the heart of [[cognitive-diagnosis|cognitive diagnosis]] with language-derived structures: LLM-generated concept schemas and exercise process graphs act as cognitive priors, while response records calibrate a learner-specific posterior through target-conditioned retrieval. Across Junyi, XES3G5M, and MOOC, this process-grounded model reaches 80.81%, 83.51%, and 87.16% accuracy respectively, outperforming strong ID-based and knowledge-enhanced baselines under a significance-tested protocol. The largest gains appear precisely where ID-centric [[student-modeling|student modeling]] fails — new concepts, new exercises, and a masked Q-matrix — and [[teacher-role|teacher]] ratings of the generated process graphs support their educational plausibility. The work argues that structured language, not side information bolted onto ID vectors, can organize diagnostic representation itself.
 
 ## Key Findings
 

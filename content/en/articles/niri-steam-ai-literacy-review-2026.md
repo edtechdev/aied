@@ -2,7 +2,7 @@
 title: "STEAM education for AI literacy: a systematic literature review"
 doi: "10.1186/s40594-026-00629-8"
 created: "2026-08-22T05:12:36-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, computational-thinking, curriculum-design]
 ethics: [ethics]
@@ -12,9 +12,14 @@ level: [k 12]
 sources: ['raw/papers/niri-steam-ai-literacy-review-2026.md']
 confidence: high
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This PRISMA [[meta-analysis-systematic-review|systematic review]] of 39 studies (2016–2025) examines to what extent STEAM education advances [[ai-literacy|AI literacy]], using the TIECD framework refined into ten AI Literacy Elements (AILEs). It finds STEAM implementations chiefly develop technical literacies — fundamental AI concepts, [[computational-thinking|computational thinking]], [[statistics-and-data-science-education|data literacy]] — while underdeveloping [[ethics|ethical]] awareness, creative imagination, creating with AI, managing AI, and designing AI. Technology disciplines lead; arts, engineering, and integrated STEAM lag.
+> **Synthesis:** Niri et al. (2026) report that this PRISMA [[meta-analysis-systematic-review|systematic review]] of 39 studies (2016–2025) examines to what extent STEAM education advances [[ai-literacy|AI literacy]], using the TIECD framework refined into ten AI Literacy Elements (AILEs). It finds STEAM implementations chiefly develop technical literacies — fundamental AI concepts, [[computational-thinking|computational thinking]], [[statistics-and-data-science-education|data literacy]] — while underdeveloping [[ethics|ethical]] awareness, creative imagination, creating with AI, managing AI, and designing AI. Technology disciplines lead; arts, engineering, and integrated STEAM lag.
 
 ## Key Findings
 

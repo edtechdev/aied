@@ -1,7 +1,7 @@
 ---
 title: "The impact of an AI-driven multimodal teaching analytics dashboard on pre-service teachers' reflective learning in microteaching"
 created: "2026-11-08T09:30:00-05:00"
-updated: "2026-11-08T09:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [quasi-experiment]
@@ -20,6 +20,10 @@ ai_assist:
     role: drafting
     date: "2026-11-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [human-ai-collaboration]
 pedagogy: [reflection, scaffolding]
@@ -29,14 +33,14 @@ methods: [mixed-methods-research]
 ethics: [privacy, trust]
 ---
 
-> **Synthesis:** Liu et al. (2026) randomly assigned 53 [[teacher-education|pre-service teachers]] at one Chinese university to a three-week microteaching workshop that gave both arms the same [[multimodal|multimodal]] indicators (gaze, speech, gesture, movement) but only one arm iTeachBoard, an LLM-narrated dashboard built on their AI4MT model, against a conventional [[visualization|visual analytics]] dashboard. The narrated dashboard raised overall sense-making (*F*(1, 64) = 10.642, *p* = 0.002, *η*² = 0.175), through data interpretation (*η*² = 0.166) and meaning construction (*η*² = 0.220) but not actionable transformation (*p* = 0.243), and raised [[reflection|reflective writing]] only on its analytic (*η*² = 0.623) and evaluative (*η*² = 0.627) dimensions. Because the comparison holds the data constant, what moved was the interpretive layer rather than the measurement.
+> **Synthesis:** Liu et al. (2026) randomly assigned [[teacher-education|pre-service teachers]] at one Chinese university to a multi-week microteaching workshop that gave both arms the same [[multimodal|multimodal]] indicators (gaze, speech, gesture, movement) but only one arm iTeachBoard, an LLM-narrated dashboard built on their AI4MT model, against a conventional [[visualization|visual analytics]] dashboard. The narrated dashboard raised overall sense-making through data interpretation and meaning construction but not actionable transformation, and raised [[reflection|reflective writing]] only on its analytic and evaluative dimensions. Because the comparison holds the data constant, what moved was the interpretive layer rather than the measurement.
 
 ## Key Findings
 
-1. **The comparison isolated the narrative layer.** Both conditions drew on the same multimodal indicators; the control showed speech rate, gaze distribution and movement frequency as charts, while iTeachBoard added LLM narratives and annotated timeline slices. The arms held 27 and 26 participants, and prior reflection was equivalent (*t* = 0.22, *p* = 0.827; *M* = 46.15, *SD* = 4.02 versus *M* = 45.79, *SD* = 4.73).
-2. **Overall sense-making favored the narrated dashboard,** *F*(1, 64) = 10.642, *p* = 0.002, *η*² = 0.175, driven by data interpretation (*F*(1, 64) = 9.924, *p* = 0.003, *η*² = 0.166) and meaning construction (*F*(1, 64) = 14.092, *p* < 0.001, *η*² = 0.220).
-3. **Action did not follow.** Actionable transformation was not significantly different, *F*(1, 64) = 1.395, *p* = 0.243, *η*² = 0.027, with means of 12.89 against 12.46.
-4. **Reflective writing improved only at the top of the [[rubrics|rubric]].** The MANCOVA gave Pillai's Trace = 0.266, *F*(3, 45) = 5.441, *p* = 0.003; follow-up tests gave Analytic & Reasoning *F*(1, 47) = 82.74, *p* < 0.001, partial *η*² = 0.623 and Evaluation & Action Plan *F*(1, 47) = 83.98, *p* < 0.001, partial *η*² = 0.627, while Description (*p* = 0.453, *η*² = 0.011) and Feeling & Awareness (*p* = 0.209, *η*² = 0.031) did not move.
+1. **The comparison isolated the narrative layer.** Both conditions drew on the same multimodal indicators; the control showed speech rate, gaze distribution and movement frequency as charts, while iTeachBoard added LLM narratives and annotated timeline slices. The arms held 27 and 26 participants, and prior reflection was equivalent at baseline.
+2. **Overall sense-making favored the narrated dashboard,** with significant gains driven by data interpretation and meaning construction.
+3. **Action did not follow.** Actionable transformation was not significantly different between the arms, with near-identical means.
+4. **Reflective writing improved only at the top of the [[rubrics|rubric]].** A multivariate test was significant; follow-up tests showed gains in Analytic & Reasoning and Evaluation & Action Plan, while Description and Feeling & Awareness did not move.
 5. **Trust came from traceability rather than fluency.** Interviewees described a "visible reasoning process" they could check against the timeline. P07: "I can see why the system said my interaction was inadequate. It shows the red points where I didn't make eye contact or pause for questions." One lower performer reported "minor discrepancies in data recognition, particularly in facial-expression analysis."
 6. **The affective layer is where users said it failed.** P01: "It noticed my gestures and tone changes, but it didn't really capture my nervousness when students didn't respond, it just said 'low interaction'."
 

@@ -2,7 +2,7 @@
 title: "GLAT: The generative AI literacy assessment test"
 doi: "10.1016/j.caeai.2025.100436"
 created: "2026-08-15T16:09:27-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [generative-ai, llm]
@@ -13,9 +13,14 @@ page_kind: [evaluation]
 sources: ['raw/papers/jin-glat-genai-literacy-assessment.md']
 confidence: high
 methods: [ai-ed-evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **GLAT (Generative [[ai-literacy|AI Literacy]] Assessment Test)** — a 20-item, performance-based multiple-choice instrument for measuring GenAI literacy in higher education. Validated with classical test theory (CTT) and [[item-response-theory|item response theory]] (IRT) on responses from 355 higher education students, the final 2-parameter logistic (2PL) model fit the data well and reliability was high by both Cronbach's alpha and omega total. Crucially, GLAT scores predicted performance on GenAI-supported learning tasks better than [[self-report-measures|self-reported]] measures such as perceived ChatGPT proficiency, demonstrating external validity.
+> **Synthesis:** Jin and Martinez-Maldonado (2025) report that **GLAT (Generative [[ai-literacy|AI Literacy]] Assessment Test)** — a 20-item, performance-based multiple-choice instrument for measuring GenAI literacy in higher education. Validated with classical test theory (CTT) and [[item-response-theory|item response theory]] (IRT) on responses from 355 higher education students, the final 2-parameter logistic (2PL) model fit the data well and reliability was high by both Cronbach's alpha and omega total. Crucially, GLAT scores predicted performance on GenAI-supported learning tasks better than [[self-report-measures|self-reported]] measures such as perceived ChatGPT proficiency, demonstrating external validity.
 
 ## Summary
 

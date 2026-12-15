@@ -1,7 +1,7 @@
 ---
 title: "The illusion of competence: Self-perceived digital literacy and AI readiness among European secondary students"
 created: "2026-05-26T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 methods: [quantitative-research]
@@ -11,9 +11,14 @@ audience: [learners]
 level: [k 12]
 sources: ['raw/papers/2605.26010.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This multicenter study (N=243 European secondary students) systematically challenges the 'Digital Native' paradigm by demonstrating a severe confidence-competence gap in digital and [[ai-literacy|AI literacy]]. Students report near-maximum [[self-efficacy|self-efficacy]] in passive digital consumption (browsing, social media) but exhibit a sharp decline when evaluated on active technological creation and algorithmic logic — a collective Dunning-Kruger effect.
+> **Synthesis:** Rodriguez-Alvarez et al. (2026) report that this multicenter study (N=243 European secondary students) systematically challenges the 'Digital Native' paradigm by demonstrating a severe confidence-competence gap in digital and [[ai-literacy|AI literacy]]. Students report near-maximum [[self-efficacy|self-efficacy]] in passive digital consumption (browsing, social media) but exhibit a sharp decline when evaluated on active technological creation and algorithmic logic — a collective Dunning-Kruger effect.
 
 ## The AI Paradox
 A particularly striking finding is the 'AI Paradox': students significantly [[cognitive-offloading|overestimate]] their critical awareness of deepfakes and algorithmic biases compared to their operational AI skills. This creates a false sense of invulnerability against modern misinformation — students believe they can detect fakes but lack the practical skills to do so. This directly connects to emerging [[research-methods-aied|research]] on [[cognitive-offloading-speedup-illusion|cognitive offloading and AI-induced miscalibration]].

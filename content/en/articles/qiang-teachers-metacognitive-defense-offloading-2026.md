@@ -1,7 +1,7 @@
 ---
 title: "Between Human and Machine: University Teachers’ Accounts of Judgment, Metacognitive Defense, and Cognitive Offloading in Generative AI Use"
 created: "2026-11-11T07:42:12-05:00"
-updated: "2026-11-11T07:53:16-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -21,20 +21,24 @@ ai_assist:
     role: drafting
     date: "2026-11-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Qiang and Wang (2026) analyzed multi-source accounts from 25 university teachers in China — 22 interviews plus three documentary cases — to ask how teachers describe their own [[generative-ai|generative AI]] use and the learning conditions they arrange for students. A shared boundary around what AI cannot do (emotion, embodiment, [[metacognition|metacognition]], tacit knowledge, judgment) sat alongside a relocation of professional value from knowing to judging, with verification carrying clear evidence in 24 of 25 cases. On the "intellectual degeneration" proposition the protocol supplied, 9 teachers endorsed it, 11 made it conditional on [[agency|user agency]], 2 rejected it, 1 was ambivalent, and 2 took no position. The authors frame [[cognitive-offloading|offloading]] as something teachers regulate on both sides of the desk, and their belief–strategy–practice cycle as a heuristic rather than a demonstrated mechanism.
+> **Synthesis:** Qiang and Wang (2026) analyzed multi-source accounts from [[teacher-role|university teachers]] in China — interviews plus documentary cases — to ask how teachers describe their own [[generative-ai|generative AI]] use and the learning conditions they arrange for students. A shared boundary around what AI cannot do (emotion, embodiment, [[metacognition|metacognition]], tacit knowledge, judgment) sat alongside a relocation of professional value from knowing to judging, with verification carrying clear evidence in most cases. On the "intellectual degeneration" proposition the protocol supplied, some teachers endorsed it, others made it conditional on [[agency|user agency]], and a few rejected or took no position. The authors frame [[cognitive-offloading|offloading]] as something teachers regulate on both sides of the desk, and their belief–strategy–practice cycle as a heuristic rather than a demonstrated mechanism.
 
 ## Key Findings
 
-1. **The boundary was consistent, but it was elicited.** Emotion and embodiment drew clear or partial evidence in 24 of 25 cases (13 clear, 11 partial, one counter-case in [[teacher-role|Teacher]] A); metacognition, tacit knowledge and judgment drew 25 of 25 (14 clear, 11 partial). Both codes followed a direct question about what AI cannot replace, so the agreement describes how teachers answered that question rather than a concern they raised unbidden.
-2. **Most teachers renamed the role, and the names were theirs.** 15 of the 25 cases (60.0%) no longer treated "knowledge transmitter/knowledge expert" as their primary self-positioning, adopting guide, designer, organizer, coach, companion, gatekeeper, navigator, goalie or trainer. The other 10 (40.0%) kept the expert label, most of them reinterpreting it as producer, systematizer, gatekeeper or critic of knowledge rather than reciter.
-3. **Judgment became the defended core.** Verification carried clear evidence in 24 of 25 cases, and at least ten participants named professional expertise as its foundation. Reported checks ran from cross-model comparison (5 explicit adopters) and authoritative sources (4) to knowledge-base constraint (3), follow-up interrogation (2) and implementation testing (2).
-4. **Instrumental and partnership views were not alternatives.** An instrumental formulation appeared in every case; a partnership formulation, which no protocol item introduced, appeared in 10 of 25 (seven clear, three partial). The partnership cases reported 1–3 h of use per day (median 2) against 1–4 h (median 2) in the other fifteen, so the vocabulary did not track intensity.
-5. **Teachers split on degeneration.** Endorsement drew 9 cases (36.0%), conditional positions 11 (44.0%), explicit rebuttal 2 (8.0%), prolonged ambivalence 1 (4.0%) and no direct position 2 (8.0%). The distribution records positions toward a claim the interviewers supplied verbatim.
-6. **Defense was described more often than it was evidenced.** The category had clear evidence in nine cases and partial evidence in sixteen. The specific moves — completing work independently before checking, retaining a right to err, forced thinking, deliberate avoidance in selected contexts, attention management — were volunteered inside a framed topic.
-7. **Irreplaceability was built out of the boundary.** It appeared in 24 of 25 cases, but the filter-and-polarization idiom reached 23 of 25 coverage with clear evidence in only six, so the authors report it as a shared vocabulary rather than a firmly held belief.
+1. **The boundary was consistent, but it was elicited.** Emotion and embodiment drew clear or partial evidence in most cases, as did metacognition, tacit knowledge and judgment. Both codes followed a direct question about what AI cannot replace, so the agreement describes how teachers answered that question rather than a concern they raised unbidden.
+2. **Most teachers renamed the role, and the names were theirs.** Many cases no longer treated "knowledge transmitter/knowledge expert" as their primary self-positioning, adopting guide, designer, organizer, coach, companion, gatekeeper, navigator, goalie or trainer. The rest kept the expert label, most of them reinterpreting it as producer, systematizer, gatekeeper or critic of knowledge rather than reciter.
+3. **Judgment became the defended core.** Verification carried clear evidence in nearly every case, and many participants named professional expertise as its foundation. Reported checks ran from cross-model comparison and authoritative sources to knowledge-base constraint, follow-up interrogation and implementation testing.
+4. **Instrumental and partnership views were not alternatives.** An instrumental formulation appeared in every case; a partnership formulation, which no protocol item introduced, appeared in many. The partnership cases reported similar hours of use per day, so the vocabulary did not track intensity.
+5. **Teachers split on degeneration.** Endorsement, conditional positions, explicit rebuttal, prolonged ambivalence and no direct position all appeared. The distribution records positions toward a claim the interviewers supplied verbatim.
+6. **Defense was described more often than it was evidenced.** The category had clear evidence in some cases and partial evidence in others. The specific moves — completing work independently before checking, retaining a right to err, forced thinking, deliberate avoidance in selected contexts, attention management — were volunteered inside a framed topic.
+7. **Irreplaceability was built out of the boundary.** It appeared in nearly every case, but the filter-and-polarization idiom reached broad coverage with clear evidence in only a few, so the authors report it as a shared vocabulary rather than a firmly held belief.
 
 ## What the study did
 

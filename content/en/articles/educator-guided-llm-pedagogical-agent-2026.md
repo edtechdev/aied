@@ -1,7 +1,7 @@
 ---
 title: "An Educator-Guided LLM Pedagogical Agent for Scaffolded Feedback in Conceptual Database Design"
 created: "2026-10-02T11:30:00-04:00"
-updated: "2026-10-02T11:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/educator-guided-llm-pedagogical-agent-2026.md']
 confidence: high
@@ -22,6 +22,10 @@ ai_assist:
     role: drafting
     date: "2026-10-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -32,10 +36,10 @@ source_depth: full text
 1. **Four stages under learner control.** Stage 1 offers up to three educator-authored concept questions; Stage 2 fills template questions from the selected ERD component; Stage 3 withholds the localized correction; Stage 4 supports multi-turn clarification. Each accessed stage consumes one feedback credit.
 2. **The educator defines the stages and disclosure limits.** A controller selects the active stage and assembles context from the ERD diagnosis, educator resources, and episode history; the [[llm|LLM]] only selects, adapts, or generates content within those limits — external workflow policy rather than [[prompt-engineering|prompt design]] or model [[llm-training-and-fine-tuning|fine-tuning]].
 3. **The system extends, not re-evaluates, requirement-grounded ERD feedback.** The diagnostic pipeline is adopted from prior work; the contribution is the educator-guided delivery layer, which never modifies the ERD and preserves student authorship.
-4. **Students used the workflow as an early-stage scaffold.** Most responding episodes ended after Stage 1 or Stage 2, only 12 error-positive episodes reached Stage 4, and 35 ended after the concept check was displayed but before any response.
-5. **Incorporation was real but conditional.** A later ERD was stored for 186 of 383 episodes (48.6%). Among 250 error-positive episodes, 128 (51.2%) changed the targeted relationship, and 91 of those incorporated the hidden target — 36.4% of error-positive episodes and 71.1% of observed target-level changes.
+4. **Students used the workflow as an early-stage scaffold.** Most responding episodes ended after Stage 1 or Stage 2, only a small number of error-positive episodes reached Stage 4, and many ended after the concept check was displayed but before any response.
+5. **Incorporation was real but conditional.** A later ERD was stored for about half of episodes. Among error-positive episodes, about half changed the targeted relationship, and a majority of those incorporated the hidden target.
 6. **Staged disclosure sometimes hid diagnostic errors, but not reliably.** An inaccurate diagnosis could merely select a related concept or let students adopt only a valid recommendation; elsewhere an incorrect claim entered the scaffold and the revision still scored fully incorporated.
-7. **Students favored delayed disclosure but wanted smoother help.** Among 31 respondents (one excluded; 30 users, 47.6% of enrollment), 21 of 28 (75.0%) disagreed that the system revealed too much too early, while 11 of 28 (39.3%) found it too indirect and 12 of 28 (42.9%) reported repetition.
+7. **Students favored delayed disclosure but wanted smoother help.** Among survey respondents (one excluded), about three-quarters disagreed that the system revealed too much too early, while substantial minorities found it too indirect or reported repetition.
 
 ## Educator control over diagnosis, disclosure, and interaction
 

@@ -1,7 +1,7 @@
 ---
 title: "MindCopilot: Towards Formalizing and Evaluating Granular Human-LLM Co-Writing"
 created: "2026-05-25T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [human-in-the-loop-ai, llm]
 assessment: [feedback]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2605.23535.md']
 confidence: high
 page_kind: [framework, evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** MindCopilot introduces a formal framework for evaluating human-LLM co-writing that shifts from output-only metrics (BLEU, ROUGE) to **interaction-aware evaluation**. The paper models co-writing as a **[[human-in-the-loop-ai|Human-in-the-Loop]] Markov Decision Process (HiL-MDP)**, where writing is a sequence of granular decisions: accept, edit, or reject each AI suggestion. The **Co-Writing Fidelity Suite** introduces two novel metrics — **Hierarchical Acceptance Rate** (quantifying acceptance across granularity levels) and **Knowledge-aware Editing Distance** (measuring cognitive effort of editing suggestions). Evaluated across 1,688 queries from 16 writing domains, with a 30-participant validation study.
+> **Synthesis:** Fang et al. (2026) report that MindCopilot introduces a formal framework for evaluating human-LLM co-writing that shifts from output-only metrics (BLEU, ROUGE) to **interaction-aware evaluation**. The paper models co-writing as a **[[human-in-the-loop-ai|Human-in-the-Loop]] Markov Decision Process (HiL-MDP)**, where writing is a sequence of granular decisions: accept, edit, or reject each AI suggestion. The **Co-Writing Fidelity Suite** introduces two novel metrics — **Hierarchical Acceptance Rate** (quantifying acceptance across granularity levels) and **Knowledge-aware Editing Distance** (measuring cognitive effort of editing suggestions). Evaluated across 1,688 queries from 16 writing domains, with a 30-participant validation study.
 
 For [[writing-education|writing education]], this represents a paradigm shift. Traditional [[automated-essay-scoring|automated writing evaluation]] focuses on final text quality, missing the process-level decisions that constitute real learning. The HiL-MDP framework aligns with process-oriented writing [[pedagogy|pedagogy]] — capturing where students accept, modify, or reject AI suggestions provides rich diagnostic information beyond what a final essay grade reveals. The work connects to [[cyberscholar-genai-writing-feedback|Zheldibayeva et al. (2026)]] and [[structured-llm-feedback-programming|Mihaylova et al. (2026)]] by establishing that interaction structure (when/how suggestions appear) significantly affects user behavior. For [[becerra-aicofe-feedback-2026|Becerra et al. (2026)]], the acceptance/editing metrics offer a template for evaluating collaborative feedback workflows. Accepted to IJCAI 2026, this work bridges [[human-in-the-loop-ai|human-in-the-loop]] theory with practical writing tool design, advancing [[llm|LLM]]-based educational technology beyond static quality assessment toward dynamic interaction modeling.
 

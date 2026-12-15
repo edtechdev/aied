@@ -1,7 +1,7 @@
 ---
 title: "ICLE++: Modeling Fine-Grained Traits for Holistic Essay Scoring"
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [llm]
 assessment: [automated-assessment, automated-essay-scoring, educational-measurement, formative-assessment]
@@ -12,8 +12,13 @@ sources: ['raw/papers/2607.27671.md']
 confidence: high
 page_kind: [evaluation]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Introduces ICLE++, a new annotated corpus of persuasive student essays that addresses critical limitations of the dominant ASAP [[benchmark|benchmark]] in [[automated-essay-scoring|automated essay scoring]] [[research-methods-aied|research]]. Unlike ASAP — used by virtually all recent AES models but limited to U.S. grade 7–10 native-English essays — ICLE++ provides both holistic scores and fine-grained trait-specific annotations, enabling evaluation of cross-corpus generalization, multi-trait scoring, and cross-prompt scoring. The authors demonstrate that models trained on trait-specific annotations transfer better across corpora than those trained on holistic scores alone, making ICLE++ a foundational resource for the next generation of AES research.
+> **Synthesis:** Li and Ng (2026) introduce ICLE++, a new annotated corpus of persuasive student essays that addresses critical limitations of the dominant ASAP [[benchmark|benchmark]] in [[automated-essay-scoring|automated essay scoring]] [[research-methods-aied|research]]. Unlike ASAP — used by virtually all recent AES models but limited to U.S. grade 7–10 native-English essays — ICLE++ provides both holistic scores and fine-grained trait-specific annotations, enabling evaluation of cross-corpus generalization, multi-trait scoring, and cross-prompt scoring. The authors demonstrate that models trained on trait-specific annotations transfer better across corpora than those trained on holistic scores alone, making ICLE++ a foundational resource for the next generation of AES research.
 
 ## Key Contributions
 

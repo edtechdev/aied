@@ -1,7 +1,7 @@
 ---
 title: "Effects of LLM use and note-taking on reading comprehension and memory: A randomised experiment in secondary schools"
 created: "2026-11-12T20:12:17-05:00"
-updated: "2026-11-13T00:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/kreijkes-llm-note-taking-reading-comprehension-2026.md']
 source_url: "https://doi.org/10.1016/j.compedu.2025.105514"
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-12"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 verified: [citation, numbers]
 connected_concepts: [reading-education, metacognition, self-regulated-learning, learning-design]
@@ -77,4 +81,4 @@ The 4,929 prompts are the paper's other contribution to [[learning-design|learni
 
 ## Citation
 
-Kreijkes, P., Kewenig, V., Kuvalja, M., Lee, M., Hofman, J. M., Vitello, S., Sellen, A., Rintel, S., Goldstein, D. G., Rothschild, D., Tankelevitch, L., & Oates, T. (2026). Effects of LLM use and note-taking on reading comprehension and memory: A randomised experiment in secondary schools. *Computers & Education, 243*, Article 105514. https://doi.org/10.1016/j.compedu.2025.105514
+Kreijkes, P., Kewenig, V., Kuvalja, M., Lee, M., Hofman, J. M., Vitello, S., Sellen, A., Rintel, S., Goldstein, D. G., Rothschild, D., Tankelevitch, L., & Oates, T. (2026). [Effects of LLM use and note-taking on reading comprehension and memory: A randomised experiment in secondary schools](https://doi.org/10.1016/j.compedu.2025.105514). *Computers & Education, 243*, Article 105514.

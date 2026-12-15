@@ -1,7 +1,7 @@
 ---
 title: "ISD-Agent-Bench: A Comprehensive Benchmark for Evaluating LLM-based Instructional Design Agents"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-education]
 technology: [llm, rag]
@@ -10,9 +10,14 @@ page_kind: [evaluation]
 sources: ['raw/papers/jeon-isd-agent-bench-2026.md']
 confidence: medium
 methods: [ai-ed-evaluation, benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **ISD-Agent-Bench** is a comprehensive [[benchmark|benchmark]] for evaluating LLM-based instructional design agents, comprising **25,795 scenarios** generated via a Context Matrix framework that combines 51 contextual variables with 33 ISD sub-steps from the ADDIE model. It employs a multi-judge evaluation protocol to mitigate [[ai-ed-evaluation|LLM-as-judge bias]]. It is a direct contribution to the study of [[learning-design|instructional design]] as it applies to AI — providing the first standardized, theory-grounded way to evaluate whether [[agentic-ai|AI agents]] can perform the systematic work of analyzing needs, designing, developing, implementing, and evaluating instruction.
+> **Synthesis:** Jeon et al. (2026) report that **ISD-Agent-Bench** is a comprehensive [[benchmark|benchmark]] for evaluating LLM-based instructional design agents, comprising **25,795 scenarios** generated via a Context Matrix framework that combines 51 contextual variables with 33 ISD sub-steps from the ADDIE model. It employs a multi-judge evaluation protocol to mitigate [[ai-ed-evaluation|LLM-as-judge bias]]. It is a direct contribution to the study of [[learning-design|instructional design]] as it applies to AI — providing the first standardized, theory-grounded way to evaluate whether [[agentic-ai|AI agents]] can perform the systematic work of analyzing needs, designing, developing, implementing, and evaluating instruction.
 
 ## Connection to instructional design
 

@@ -1,7 +1,7 @@
 ---
 title: "Evidence-Grounded Multimodal Knowledge Graph Construction for Multi-Lecture Educational Reasoning"
 created: "2026-08-09T07:09:19-04:00"
-updated: "2026-09-19T10:56:42-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 technology: [adaptive-learning, generative-ai, knowledge-graph, knowledge-tracing, multimodal, student-modeling]
@@ -11,14 +11,19 @@ sources: ['raw/papers/2608.03161v1.md']
 confidence: high
 audience: [software developers, researchers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper introduces an evidence-grounded [[multimodal|multimodal]] pipeline that constructs provenance-rich [[knowledge-graph|knowledge graphs]] from [[video-education|lecture videos]] by integrating speech transcripts, slide OCR, and vision-language model analysis. Processing three neural-network lectures, the pipeline extracted 172 canonical concepts and 282 typed relationships with 90.38% endpoint coverage, achieving perfect retrieval accuracy on a preliminary test. The approach addresses a key challenge in [[ai-education|educational AI]]: converting rich multimodal lecture content into structured, queryable knowledge representations without losing the evidential provenance that makes them trustworthy.
+> **Synthesis:** Al Farib et al. (2026) introduce an evidence-grounded [[multimodal|multimodal]] pipeline that constructs provenance-rich [[knowledge-graph|knowledge graphs]] from [[video-education|lecture videos]] by integrating speech transcripts, slide OCR, and vision-language model analysis. Processing three neural-network lectures, the pipeline extracted 172 canonical concepts and 282 typed relationships with 90.38% endpoint coverage, achieving perfect retrieval accuracy on a preliminary test. The approach addresses a key challenge in [[ai-education|educational AI]]: converting rich multimodal lecture content into structured, queryable knowledge representations without losing the evidential provenance that makes them trustworthy.
 
 ## Key Findings
 
 1. The pipeline fuses speech transcription, slide and diagram OCR, and vision-language analysis into a single evidence-grounded workflow, so every extracted item is tied to lecture evidence rather than inferred.
-2. Across three neural-network lectures it processed 3,118 frames, 756 transcript segments, and 559 semantic anchors, retaining 1,022 concept mentions and 312 relationship mentions.
+2. Across three neural-network lectures it processed thousands of frames and transcript segments, retaining concept and relationship mentions tied to lecture evidence.
 3. Canonicalization collapsed those mentions into 172 canonical concepts and 282 typed relationships, achieving 90.38% relationship endpoint coverage.
 4. A preliminary three-question retrieval test reached 100% top-1 and top-3 accuracy and 100% mean top-5 recall, though the authors frame it as a sanity check rather than a benchmark.
 5. Validation and confidence thresholds (0.55 minimum) plus evidence-pool checking filter out unsupported claims, making the resulting graph inspectable and auditable rather than a black-box extraction.

@@ -1,7 +1,7 @@
 ---
 title: "How Good Are Frontier Models at Physics? Expert Re-Grading Reveals Broken Evaluations and Near-Saturation of Leading Benchmarks"
 created: "2026-09-14T09:12:54-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [limitations-in-aied-research]
 technology: [llm]
@@ -14,21 +14,25 @@ audience: [researchers, assessment professionals]
 level: [higher ed]
 page_kind: [evaluation]
 methods: [ai-ed-evaluation, benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A team of Yale physicists re-graded six widely used [[benchmark|benchmarks]] with domain experts and found that the low scores commonly cited as evidence that frontier [[llm|models]] "struggle with physics" are largely artifacts of broken benchmark materials and grading. Across 250 audited rejections in four benchmark subsets, 143 (57.20%) were benchmark errors, 95 (38.00%) were grader errors, and only 12 (4.80%) were genuine model errors. After correcting reference solutions and repairing or excluding defective questions, GPT-5.6-Sol's mean@4 rose from 47.3% to 78.7% on HLE-Physics and from 61.0% to 87.2% on CMT-Benchmark, with pass@4 of 94.4% on the 54 retained CritPt challenges. The result reframes [[ai-ed-evaluation|AI evaluation]] as an [[assessment-validity|assessment validity]] problem: when a model's true error rate falls below a benchmark's defect rate, the scorecard measures the benchmark, not the model. The authors argue that near-saturation on closed-ended problem-set physics makes existing instruments inadequate as evidence of [[science-education|scientific reasoning]] capability.
+> **Synthesis:** Ansari et al. (2026) report that a team of Yale physicists re-graded six widely used [[benchmark|benchmarks]] with domain experts and found that the low scores commonly cited as evidence that frontier [[llm|models]] "struggle with physics" are largely artifacts of broken benchmark materials and grading. Across the audited rejections, most were benchmark errors, a large share were grader errors, and only a small fraction were genuine model errors. After correcting reference solutions and repairing or excluding defective questions, GPT-5.6-Sol's mean@4 rose sharply on HLE-Physics and CMT-Benchmark, with near-perfect pass@4 on the retained CritPt challenges. The result reframes [[ai-ed-evaluation|AI evaluation]] as an [[assessment-validity|assessment validity]] problem: when a model's true error rate falls below a benchmark's defect rate, the scorecard measures the benchmark, not the model. The authors argue that near-saturation on closed-ended problem-set physics makes existing instruments inadequate as evidence of [[science-education|scientific reasoning]] capability.
 
 ## Key Findings
 
-1. Expert review of 250 audited rejections across HLE-Physics, PHYBench, PRISM-Physics, and UGPhysics attributed 238 (95.20%) to benchmark or grader defects and only 12 (4.80%) to genuine model errors, after conflict resolution.
-2. On HLE-Physics, GPT-5.6-Sol High's mean@4 rose from 47.28% pre-audit to 78.66% validated/repaired, and pass@4 from 55.94% to 91.38%, on the 116 questions retained after excluding 86 benchmark-error items.
-3. On CMT-Benchmark, expert correction raised GPT-5.6-Sol High's mean@4 from 61.00% to 87.24% and pass@4 from 72.00% to 97.96%; reviewers identified benchmark errors in 30 of the 50 questions, repairing 29 and excluding one.
-4. On CritPt, the pre-audit mean@5 of 32.29% for GPT-5.6-Sol Max on 70 challenges became a corrected mean@4 of 87.50% and pass@4 of 94.44% on the 54 challenges retained from 56 audited (21 benchmark errors found, 19 repaired, 2 excluded).
-5. Grader errors dominated the two benchmarks using rule-based evaluators: PHYBench recorded 40 grader errors, 13 benchmark errors, and 3 model errors among 56 rejections, while PRISM-Physics recorded 48 grader errors, 26 benchmark errors, and no model errors among 74 rejections.
-6. Corrected scores on the public-source benchmarks rose similarly: GPT-5.6-Sol High went from 26.50% to 90.23% mean@4 on PHYBench, 13.00% to 94.59% on PRISM-Physics, and 83.00% to 92.07% on UGPhysics.
-7. The HLE-adapted evaluation pipeline used for all corrected evaluations had the lowest grader error rate of the evaluators audited, at 4.08%, whereas per-question judgments were unavailable for CMT-Benchmark and CritPt, making their grader-error counts indeterminate.
-8. The pattern generalizes beyond physics: an audit of 138 SWE-bench Verified tasks found material problems in 59.4% of them, and a follow-up estimated roughly 30% of SWE-bench Pro tasks were broken.
-
+1. Expert review of the audited rejections across HLE-Physics, PHYBench, PRISM-Physics, and UGPhysics attributed the vast majority to benchmark or grader defects and only a small fraction to genuine model errors, after conflict resolution.
+2. On HLE-Physics, GPT-5.6-Sol High's mean@4 rose sharply from pre-audit to validated/repaired, and pass@4 rose likewise, on the questions retained after excluding benchmark-error items.
+3. On CMT-Benchmark, expert correction raised GPT-5.6-Sol High's mean@4 and pass@4 substantially; reviewers identified benchmark errors in many of the questions, repairing most and excluding one.
+4. On CritPt, the pre-audit mean@5 for GPT-5.6-Sol Max became a corrected mean@4 and pass@4 on the challenges retained from those audited, after benchmark errors were found, repaired or excluded.
+5. Grader errors dominated the two benchmarks using rule-based evaluators: PHYBench and PRISM-Physics both recorded far more grader errors than benchmark or model errors among their rejections.
+6. Corrected scores on the public-source benchmarks rose similarly: GPT-5.6-Sol High's mean@4 improved sharply on PHYBench, PRISM-Physics, and UGPhysics.
+7. The HLE-adapted evaluation pipeline used for all corrected evaluations had the lowest grader error rate of the evaluators audited, whereas per-question judgments were unavailable for CMT-Benchmark and CritPt, making their grader-error counts indeterminate.
+8. The pattern generalizes beyond physics: an audit of SWE-bench Verified tasks found material problems in well over half of them, and a follow-up estimated roughly a third of SWE-bench Pro tasks were broken.
 ## Method: Attributing Errors Before Scoring Them
 
 The paper's central move is procedural rather than statistical. Rather than reporting another leaderboard number, the authors combine benchmark evaluation with an expert audit that assigns each apparent failure to one of three categories: a **model error** (well-posed problem, correct reference solution, wrong model answer), a **grader error** (correct model answer marked wrong by the evaluator), or a **benchmark error** (defective problem statement or reference solution, including missing assumptions that cannot be inferred). Only the first category is a genuine capability signal.

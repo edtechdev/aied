@@ -1,7 +1,7 @@
 ---
 title: Evaluating Scaffolding-Oriented Multi-Agent Large Language Model System for Clinical Interview Training
 created: "2026-09-11T09:20:00-04:00"
-updated: "2026-09-19T10:23:54-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, human-ai-collaboration]
 pedagogy: [scaffolding, socratic-method]
@@ -15,9 +15,14 @@ discipline: [medical education]
 audience: [medical educators, instructional designers, researchers]
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This [[rct|randomized controlled trial]] with 100 third-year medical students tests MeduAI-SP, a [[generative-ai|generative-AI]] platform that organizes separate [[llm|LLM]] agents — a simulated patient, a [[socratic-method|Socratic]] tutor, and a turn-level evaluator — around explicit [[scaffolding|scaffolding]] functions for clinical interview training. Against a structured non-LLM control built from the same cases, the multi-agent condition produced markedly higher final examination scores (71.8% vs. 55.6%) and OSCE communication ratings (3.53 vs. 2.64 out of 5), while diagnostic accuracy was statistically identical (84% vs. 86%). The design withheld diagnostic answers and summative scores so scaffolding supports, without replacing, the learner's own reasoning. The authors read this as functional complementarity: [[agentic-ai|AI agents]] handle repetitive role-play, checklist monitoring, and Socratic [[prompt-engineering|prompting]], while educators keep judgment and credentialing. A non-human comparator, a single [[medical-education|acute-abdominal]] case family, and no delayed transfer or patient-reported outcomes limit the study.
+> **Synthesis:** Yang et al. (2026) report that this [[rct|randomized controlled trial]] with third-year medical students tests MeduAI-SP, a [[generative-ai|generative-AI]] platform that organizes separate [[llm|LLM]] agents — a simulated patient, a [[socratic-method|Socratic]] tutor, and a turn-level evaluator — around explicit [[scaffolding|scaffolding]] functions for clinical interview training. Against a structured non-LLM control built from the same cases, the multi-agent condition produced markedly higher final examination scores (71.8% vs. 55.6%) and OSCE communication ratings (3.53 vs. 2.64), while diagnostic accuracy was statistically identical (84% vs. 86%). The design withheld diagnostic answers and summative scores so scaffolding supports, without replacing, the learner's own reasoning. The authors read this as functional complementarity: [[agentic-ai|AI agents]] handle repetitive role-play, checklist monitoring, and Socratic [[prompt-engineering|prompting]], while educators keep judgment and credentialing. A non-human comparator, a single [[medical-education|acute-abdominal]] case family, and no delayed transfer or patient-reported outcomes limit the study.
 
 ## Context and Research Gap
 

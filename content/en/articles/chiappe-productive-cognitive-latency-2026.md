@@ -1,7 +1,7 @@
 ---
 title: "Productive Cognitive Latency: A Pedagogical Response to the Educational Paradox of Generative AI"
 created: "2026-11-27T07:45:00-05:00"
-updated: "2026-11-28T20:25:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-24"
 doi: "10.3390/educsci16122016"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation]
@@ -71,4 +75,4 @@ The proposed empirical program starts with episode-level coding of how much of a
 - An [[intelligent-tutoring|adaptive tutor]] must infer what a learner knows and what still needs to remain theirs; inaccurate inferences can either substitute a formative operation prematurely or withhold help when progress is no longer possible.
 
 ## Citation
-Chiappe A, Ortega González E and Dans Álvarez de Sotomayor I (2026) Productive Cognitive Latency: A Pedagogical Response to the Educational Paradox of Generative AI. Educ. Sci. 16, 2016. https://doi.org/10.3390/educsci16122016
+Chiappe A, Ortega González E, and Dans Álvarez de Sotomayor I (2026) [Productive Cognitive Latency: A Pedagogical Response to the Educational Paradox of Generative AI](https://doi.org/10.3390/educsci16122016). Educ. Sci. 16, 2016.

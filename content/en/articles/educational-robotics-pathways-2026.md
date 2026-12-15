@@ -2,7 +2,7 @@
 title: "Pathways to Learning: Exploring High School Students' Learning of AI-Powered Educational Robotics"
 doi: "10.1007/s11423-026-10651-w"
 created: "2026-08-23T10:00:00-04:00"
-updated: "2026-09-19T08:49:57-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [constructivist, project-based-learning]
 technology: [educational-robotics]
@@ -12,9 +12,14 @@ level: [k 12, secondary]
 sources: ['raw/papers/educational-robotics-pathways-2026.md']
 confidence: high
 audience: [instructors, curriculum designers]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A [[qualitative-research|qualitative]] study of 15 high school students in a semester-long, [[project-based-learning|project-based]] robotics + AI [[curriculum-design|curriculum]] (mBot kits + image recognition ML) reveals that students develop understanding of [[educational-robotics|educational robotics]] and AI through three epistemically plural pathways — engaging in real-world robotics practices (troubleshooting hardware, sensors, and physical conditions), designing (building and iterating costumes for their robots), and playful/creative expression (personalizing code and exploring AI features). Grounded in [[constructivist|constructivism]] theory and epistemological pluralism, the study argues these diverse forms of engagement are legitimate ways of knowing in computing — not mere stepping stones toward "real" coding — and offers alternative entry points for broadening participation in [[k-12]] [[cs-education|CS education]].
+> **Synthesis:** McLaughlin et al. (2026) report that a [[qualitative-research|qualitative]] study of 15 high school students in a semester-long, [[project-based-learning|project-based]] robotics + AI [[curriculum-design|curriculum]] (mBot kits + image recognition ML) reveals that students develop understanding of [[educational-robotics|educational robotics]] and AI through three epistemically plural pathways — engaging in real-world robotics practices (troubleshooting hardware, sensors, and physical conditions), designing (building and iterating costumes for their robots), and playful/creative expression (personalizing code and exploring AI features). Grounded in [[constructivist|constructivism]] theory and epistemological pluralism, the study argues these diverse forms of engagement are legitimate ways of knowing in computing — not mere stepping stones toward "real" coding — and offers alternative entry points for broadening participation in [[k-12]] [[cs-education|CS education]].
 
 ## Core Finding
 

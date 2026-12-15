@@ -1,7 +1,7 @@
 ---
 title: "Visualizing Engineering Fundamentals: Design of Mixed Reality and Physical Toolkits for Effective Learning"
 created: "2026-07-02T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [active-learning, online-teaching-and-learning]
 technology: [generative-ai, llm, personalized-learning, rag]
@@ -12,9 +12,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/2607.00979.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** User study with 24 participants comparing classroom instruction, mixed-reality apps, and physical toolkits for Engineering Mechanics reveals [[multimodal|multimodal]] learning improves [[student-engagement|engagement]] but complex [[visualization|visualizations]] remain challenging.
+> **Synthesis:** Rakib et al. (2026) report that User study with 24 participants comparing classroom instruction, mixed-reality apps, and physical toolkits for Engineering Mechanics reveals [[multimodal|multimodal]] learning improves [[student-engagement|engagement]] but complex [[visualization|visualizations]] remain challenging.
 
 ## Key Contributions
 

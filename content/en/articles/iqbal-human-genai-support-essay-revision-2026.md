@@ -1,7 +1,7 @@
 ---
 title: "Human or GenAI Support? Conditions Impacting Students' Strategy Choices in an Essay Revision Task"
 created: "2026-09-25T20:37:15-04:00"
-updated: "2026-09-25T21:52:24-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1002/jcal.70300"
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** A laboratory study at a research-oriented university between July and September 2023 examined how 87 EFL students chose [[self-regulated-learning|self-regulated learning]] strategies during an essay revision task, and whether those choices tracked learning conditions or essay performance. Participants wrote an essay unaided, then were randomly assigned to revise it with ChatGPT 4.0, an experienced [[writing-education|academic writing]] instructor, or no support. Mixture Markov Models combined with Expectation-Maximization clustering produced four revision strategies from trace data. Prior strategy use (Cramér's V = 0.333) and the available support (Cramér's V = 0.668) were associated with strategy choice, whereas [[motivation|motivation]], writing skills and metacognitive judgment accuracy were not, except in the no-support condition. No revision strategy was associated with essay score change, yet students with [[generative-ai|GenAI]] support improved their scores significantly more than the other two groups. The authors read the pattern as evidence that external support can bypass a learner's own [[metacognition|metacognitive]] judgment.
+> **Synthesis:** Iqbal et al. (2026) report that a laboratory study at a research-oriented university between July and September 2023 examined how 87 EFL students chose [[self-regulated-learning|self-regulated learning]] strategies during an essay revision task, and whether those choices tracked learning conditions or essay performance. Participants wrote an essay unaided, then were randomly assigned to revise it with ChatGPT 4.0, an experienced [[writing-education|academic writing]] instructor, or no support. Mixture Markov Models combined with Expectation-Maximization clustering produced four revision strategies from trace data. Prior strategy use (Cramér's V = 0.333) and the available support (Cramér's V = 0.668) were associated with strategy choice, whereas [[motivation|motivation]], writing skills and metacognitive judgment accuracy were not, except in the no-support condition. No revision strategy was associated with essay score change, yet students with [[generative-ai|GenAI]] support improved their scores significantly more than the other two groups. The authors read the pattern as evidence that external support can bypass a learner's own [[metacognition|metacognitive]] judgment.
 
 ## Key Findings
 

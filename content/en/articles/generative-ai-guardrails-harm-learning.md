@@ -2,7 +2,7 @@
 title: "Generative AI without guardrails can harm learning: Evidence from high school mathematics"
 doi: "10.1073/pnas.2422633122"
 created: "2026-07-19T04:33:04-04:00"
-updated: "2026-09-20T03:44:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [cognitive-offloading]
 pedagogy: [scaffolding]
@@ -15,9 +15,14 @@ sources: ['raw/papers/pnas-2025-guardrails-harm-learning.md']
 confidence: high
 page_kind: [evaluation]
 methods: [rct]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This landmark field experiment is among the first randomized controlled trials to causally demonstrate that **unguarded generative-[[intelligent-tutoring|AI tutoring]] can harm skill acquisition**, not merely fail to help. Conducted with **nearly 1,000 high-school math students** across ~50 classes at a large school in Turkey (Fall 2023–2024), the study compares three arms assigned at the classroom level: a **control** arm (textbook/notes only), **GPT Base** (a ChatGPT-like GPT-4 chat interface), and **GPT Tutor** (GPT-4 with [[teacher-role|teacher]]-designed [[guardrails|guardrails]] — hints instead of answers, plus the correct solution and common mistakes baked into the prompt). Each 90-minute session had three parts: a teacher lecture, an AI-assisted practice period (treatment only here), and an unassisted [[summative-assessment|closed-book exam]] on conceptually similar problems.
+> **Synthesis:** Bastani et al. (2025) are among the first randomized controlled trials to causally demonstrate that **unguarded generative-[[intelligent-tutoring|AI tutoring]] can harm skill acquisition**, not merely fail to help. Conducted with **nearly a thousand high-school math students** across ~50 classes at a large school in Turkey (Fall 2023–2024), the study compares three arms assigned at the classroom level: a **control** arm (textbook/notes only), **GPT Base** (a ChatGPT-like GPT-4 chat interface), and **GPT Tutor** (GPT-4 with [[teacher-role|teacher]]-designed [[guardrails|guardrails]] — hints instead of answers, plus the correct solution and common mistakes baked into the prompt). Each session had three parts: a teacher lecture, an AI-assisted practice period (treatment only here), and an unassisted [[summative-assessment|closed-book exam]] on conceptually similar problems.
 
 The core finding: access to [[generative-ai|generative AI]] sharply improves **performance** during practice but, without guardrails, **degrades learning** once the tool is removed — a tradeoff driven by students using the AI as a "crutch" to copy answers rather than to learn.
 

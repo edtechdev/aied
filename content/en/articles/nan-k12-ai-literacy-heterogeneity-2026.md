@@ -1,7 +1,7 @@
 ---
 title: "Developmental, Contextual, and Profile-Based Heterogeneity in K-12 Students’ Artificial Intelligence Literacy"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T13:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-27"
 doi: "10.3390/bs16112017"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -43,13 +47,13 @@ verified: [citation, numbers]
 
 ## What the study measured
 
-The data came from the Changchun municipal educational monitoring program. The initial sample included 202,893 students: 75,833 in Grade 6, 74,563 in Grade 9, and 52,497 in Grade 11. After screening for social desirability and response rate, 141,988 students remained (48,651 in Grade 6, 53,717 in Grade 9, and 39,620 in Grade 11). Overall, 60,905 cases, or 30.0% of the initial responses, were excluded; some remaining cases had missing values handled by available-case analysis. Students completed paper-and-pencil assessments at school in clusters, but the dataset lacked school or class identifiers for modeling nesting.
+The data came from the Changchun municipal educational monitoring program. The initial sample included 202,893 students across Grades 6, 9, and 11. After screening for social desirability and response rate, 141,988 students remained; some remaining cases had missing values handled by available-case analysis. Students completed paper-and-pencil assessments at school in clusters, but the dataset lacked school or class identifiers for modeling nesting.
 
-AI literacy was measured with four self-report items, one each for understanding, using, evaluating, and [[ethics|AI ethics]], adapted from a four-part framework. Responses were rescaled to a 0–1 range and averaged. Internal consistency was acceptable (Cronbach's α = 0.708), and exploratory factor analysis extracted one factor explaining 53.943% of the variance, with loadings from 0.659 to 0.786. Academic achievement used standardized subject scores converted to T scores with a mean of 100 and a standard deviation of 15. A common-method check found that the first unrotated factor explained 20.35% of the variance.
+AI literacy was measured with four self-report items, one each for understanding, using, evaluating, and [[ethics|AI ethics]], adapted from a four-part framework. Responses were rescaled to a 0–1 range and averaged. Internal consistency was acceptable, and exploratory factor analysis extracted one factor explaining over half the variance. Academic achievement used standardized subject scores converted to T scores. A common-method check found that the first unrotated factor explained about a fifth of the variance.
 
 ## What the comparisons and profiles showed
 
-Grade level, residence, and family socioeconomic status showed the clearest group differences. The grade comparison was significant, F(2, 141,937) = 142.039, p < 0.001, with Grade 11 above both lower grades. In Grade 6, urban students scored 0.520 ± 0.289 and rural students 0.451 ± 0.291; in Grade 11, the corresponding scores were 0.554 ± 0.273 and 0.490 ± 0.275. Across socioeconomic groups in Grade 9, mean scores ranged from 0.458 ± 0.283 in the low group to 0.611 ± 0.269 in the high group. Gender gaps were described by the authors as small even where statistically significant.
+Grade level, residence, and family socioeconomic status showed the clearest group differences. The grade comparison was significant, with Grade 11 above both lower grades. In Grade 6 and Grade 11, urban students scored above rural students; across socioeconomic groups in Grade 9, mean scores rose from the low group to the high group. Gender gaps were described by the authors as small even where statistically significant.
 
 Controls for gender, grade, and residence entered first in a hierarchical regression explained 1.4% of the variance (R2 = 0.014). Adding family background, achievement, time use, and digital-use variables raised explained variance to 13.8% (R2 = 0.138, ΔR2 = 0.125). Physical activity habit showed the largest standardized association (β = 0.180), followed by mobile phone usage pattern (β = 0.134). Online gaming time (β = 0.003) and mobile phone use time (β = 0.000) were not significant in that model. Grade moderated the socioeconomic association, but the additional explained variance was below 0.001, so the authors treat the moderation as limited in magnitude.
 
@@ -71,4 +75,5 @@ Four latent profiles were selected over two-, three-, and five-profile solutions
 - Profile labels describe [[self-report-measures|self-reported]] patterns and may reflect differences in self-evaluation rather than differences in objective exposure or skill.
 
 ## Citation
-Nan H, Yan Y and Gai X (2026) Developmental, Contextual, and Profile-Based Heterogeneity in K-12 Students’ Artificial Intelligence Literacy. Behavioral Sciences 16:2017. https://doi.org/10.3390/bs16112017
+
+Nan H, Yan Y, and Gai X (2026) [Developmental, Contextual, and Profile-Based Heterogeneity in K-12 Students’ Artificial Intelligence Literacy](https://doi.org/10.3390/bs16112017). *Behavioral Sciences, 16*, 2017.

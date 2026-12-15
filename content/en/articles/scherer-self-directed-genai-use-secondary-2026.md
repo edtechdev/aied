@@ -2,7 +2,7 @@
 title: "Self-Directed Generative AI Use and Academic Development Among Secondary School Students: A Large-Scale, One-Year Longitudinal Study"
 published: "2026-11-06"
 created: "2026-11-06T09:05:00-05:00"
-updated: "2026-11-06T09:05:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/scherer-self-directed-genai-use-secondary-2026.md']
 source_url: "https://osf.io/m93n6"
@@ -17,6 +17,10 @@ ai_assist:
     role: drafting
     date: "2026-11-06"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 pedagogy: [self-directed-learning, self-regulated-learning, motivation]
 technology: [generative-ai, llm]
@@ -25,8 +29,8 @@ methods: [quantitative-research]
 ethics: [digital-divide, differential-effects-across-learner-groups]
 ---
 
-> **Synthesis:**
-> Most secondary students now encounter generative AI on their own, without pedagogical guidance — and whether it supports or undermines academic development remains contested. Analyzing TOSCAneo data from 4,062 students in 136 secondary schools in Germany, this one-year longitudinal study separates two factors of self-directed [[generative-ai|generative AI]] use: task-completion use and learning-oriented use. Both increased across the 2023/2024 school year (d = 0.35 and d = 0.33), and only 5% of students never used GenAI, making [[llm|LLM]] tools a near-universal presence in [[k-12]] schooling. Lower prior achievement predicted more subsequent use, while neither form predicted later [[learning-gains|achievement]]; a task-completion-weighted profile predicted lower subsequent effort. Guidance therefore matters most for lower-achieving students, a finding that reframes [[digital-divide|digital divide]] and [[differential-effects-across-learner-groups|differential effects across learner groups]] concerns around purpose and [[student-ai-interaction|student-ai interaction]] rather than access. Policy should shift from restricting tools toward [[framing-ai-use-for-students|framing AI use for students]] and the [[self-regulated-learning|self-regulated learning]] and [[self-directed-learning|self-directed learning]] skills behind productive use.
+> **Synthesis:** Scherer et al. (2026) report that most secondary students now encounter generative AI on their own, without pedagogical guidance — and whether it supports or undermines academic development remains contested. Analyzing TOSCAneo data from 4,062 students in 136 secondary schools in Germany, this one-year longitudinal study separates two factors of self-directed [[generative-ai|generative AI]] use: task-completion use and learning-oriented use. Both increased over the school year by a similar, moderate amount, and only 5% of students never used GenAI, making [[llm|LLM]] tools a near-universal presence in [[k-12]] schooling. Lower prior achievement predicted more subsequent use, while neither form predicted later [[learning-gains|achievement]]; a task-completion-weighted profile predicted lower subsequent effort. Guidance therefore matters most for lower-achieving students, a finding that reframes [[digital-divide|digital divide]] and [[differential-effects-across-learner-groups|differential effects across learner groups]] concerns around purpose and [[student-ai-interaction|student-ai interaction]] rather than access. Policy should shift from restricting tools toward [[framing-ai-use-for-students|framing AI use for students]] and the [[self-regulated-learning|self-regulated learning]] and [[self-directed-learning|self-directed learning]] skills behind productive use.
+Scherer et al. (2026) report that > Most secondary students now encounter generative AI on their own, without pedagogical guidance — and whether it supports or undermines academic development remains contested. Analyzing TOSCAneo data from 4,062 students in 136 secondary schools in Germany, this one-year longitudinal study separates two factors of self-directed [[generative-ai|generative AI]] use: task-completion use and learning-oriented use. Both increased across the 2023/2024 school year (d = 0.35 and d = 0.33), and only 5% of students never used GenAI, making [[llm|LLM]] tools a near-universal presence in [[k-12]] schooling. Lower prior achievement predicted more subsequent use, while neither form predicted later [[learning-gains|achievement]]; a task-completion-weighted profile predicted lower subsequent effort. Guidance therefore matters most for lower-achieving students, a finding that reframes [[digital-divide|digital divide]] and [[differential-effects-across-learner-groups|differential effects across learner groups]] concerns around purpose and [[student-ai-interaction|student-ai interaction]] rather than access. Policy should shift from restricting tools toward [[framing-ai-use-for-students|framing AI use for students]] and the [[self-regulated-learning|self-regulated learning]] and [[self-directed-learning|self-directed learning]] skills behind productive use.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Prompt literacy of future computer science teachers in solving and debugging programming tasks with ChatGPT: perceptions, practices, and academic performance patterns"
 created: "2026-12-02T13:40:00-05:00"
-updated: "2026-12-02T14:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-17"
 doi: "10.3389/feduc.2026.1894455"
@@ -25,6 +25,10 @@ ai_assist:
     role: drafting
     date: "2026-12-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -34,12 +38,12 @@ verified: [citation, numbers]
 ## Key Findings
 
 1. **Students endorsed prompt literacy in principle.** They agreed that a clearer, better-specified request yields better code and explanations, that ChatGPT is useful for ideas, snippets and error hunting, and that even a strong prompt does not guarantee a correct answer.
-2. **Verification was endorsed far more often than it was documented.** Of 1,034 disclosures that named ChatGPT, 572 (55.3%) only recorded that the tool had been used; 88 described the interaction and the reworking in enough detail to examine.
-3. **Disclosure was routine but often thin.** 1,417 of 1,582 expected practical submissions arrived (89.6%), and 1,034 of the received submissions (73.0%) carried an AI-use statement in code comments or a separate note.
-4. **[[ethics|AI ethics]] sat less securely than traditional ethics.** Agreement with the course's own answer key averaged 73.3% across 11 traditional scenarios and 64.2% across nine ChatGPT scenarios, a 9.1-percentage-point gap the authors read descriptively, not as evidence of an ethical deficit.
-5. **Submissions were not clones.** Across 71,151 within-assignment pairs, no assignment had more than 5% of pairs above the 50% token-similarity threshold.
-6. **Grades stayed high under every condition.** Mean scores were 84.00 for practical assignments, 85.00 for unaided control tasks, 83.00 for interim projects and 82.00 for final projects.
-7. **Recorded misconduct was uncommon, and AI-related cases outnumbered copying.** [[academic-integrity|Plagiarism]] counts ran from 0 to 4 per assignment; inappropriate ChatGPT use ran from 1 to 7, falling from 7 in the first assignment to 1 across the last four.
+2. **Verification was endorsed far more often than it was documented.** Of over a thousand disclosures that named ChatGPT, most only recorded that the tool had been used; only a small number described the interaction and the reworking in enough detail to examine.
+3. **Disclosure was routine but often thin.** Most expected practical submissions arrived, and most of the received submissions carried an AI-use statement in code comments or a separate note.
+4. **[[ethics|AI ethics]] sat less securely than traditional ethics.** Agreement with the course's own answer key was lower across ChatGPT scenarios than across traditional scenarios, a gap the authors read descriptively, not as evidence of an ethical deficit.
+5. **Submissions were not clones.** Across tens of thousands of within-assignment pairs, no assignment had more than a small share of pairs above the token-similarity threshold.
+6. **Grades stayed high under every condition.** Mean scores were similar across practical assignments, unaided control tasks, interim projects, and final projects.
+7. **Recorded misconduct was uncommon, and AI-related cases outnumbered copying.** [[academic-integrity|Plagiarism]] counts ran from none to a handful per assignment; inappropriate ChatGPT use ran somewhat higher, falling from the first assignment to the last four.
 8. **Nothing here isolates the course's effect.** With one cohort, no baseline and no participant-level linkage, the study describes a pattern rather than an improvement.
 
 ## What prompt literacy means for a future programming teacher
@@ -77,4 +81,4 @@ The paper's most usable sequence starts with verification, not generation. Stude
 
 ## Citation
 
-Rakhmetov, M., Kenzhegulov, B., Asset, T., Leskaliy, B., Saltanova, G., Turebayeva, K., & Muratkaliyeva, A. (2026). [*Prompt literacy of future computer science teachers in solving and debugging programming tasks with ChatGPT: perceptions, practices, and academic performance patterns*](https://doi.org/10.3389/feduc.2026.1894455). Frontiers in Education, 11. https://doi.org/10.3389/feduc.2026.1894455
+Rakhmetov, M., Kenzhegulov, B., Asset, T., Leskaliy, B., Saltanova, G., Turebayeva, K., & Muratkaliyeva, A. (2026). [*Prompt literacy of future computer science teachers in solving and debugging programming tasks with ChatGPT: perceptions, practices, and academic performance patterns*](https://doi.org/10.3389/feduc.2026.1894455). Frontiers in Education, 11.

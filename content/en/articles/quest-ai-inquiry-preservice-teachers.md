@@ -2,7 +2,7 @@
 title: "Effects of an AI-supported inquiry model on AI literacy and authentic performance: A quasi-experimental study with preservice teachers"
 doi: "10.1016/j.caeai.2026.100630"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-17T02:30:30-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development]
 technology: [generative-ai]
@@ -11,9 +11,14 @@ audience: [faculty developers]
 level: [higher ed]
 sources: ['raw/papers/caeai-quest-ai-inquiry.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Effects of an AI-supported inquiry model on [[ai-literacy|AI literacy]] and authentic performance: A quasi-experimental study with [[teacher-education|preservice teachers]]
+> **Synthesis:** Cao et al. (2026) report that Effects of an AI-supported inquiry model on [[ai-literacy|AI literacy]] and authentic performance: A quasi-experimental study with [[teacher-education|preservice teachers]]
 
 ## Key Findings
 

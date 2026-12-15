@@ -1,7 +1,7 @@
 ---
 title: "Learning by Collaborating in the Age of AI: Research Mentorship for Polymathic, Workflow-Centered Science"
 created: "2026-10-27T09:35:41-04:00"
-updated: "2026-10-27T09:56:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Zheng, T."]
 published: "2026"
@@ -25,9 +25,13 @@ ai_assist:
     role: drafting
     date: "2026-10-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** If AI can run the analysis, what is a research mentor for? Zheng's answer is the end-to-end workflow: which question is worth asking, what evidence suffices, how the data were generated, when an AI-produced result is wrong, and how a finding means something in context. The chapter proposes Everyone's Backyard, a model in which disciplinary experts, trainees and community partners mentor one another in both directions, organized around four capacities — statistical thinking, [[ethics|data ethics]], collaboration, and AI for social good and society. Its pilot, the Spring 2026 aiX Faculty Fellows Program at Columbia, brought 20 faculty fellows and 15 student interns from 14 schools and departments together for 17 projects across one semester. Evidence is descriptive, but the pattern is the interesting part: interns mentored faculty on tools while learning disciplinary context, and faculty mentored one another across fields.
+> **Synthesis:** Zheng (2026) reports that If AI can run the analysis, what is a research mentor for? Zheng's answer is the end-to-end workflow: which question is worth asking, what evidence suffices, how the data were generated, when an AI-produced result is wrong, and how a finding means something in context. The chapter proposes Everyone's Backyard, a model in which disciplinary experts, trainees and community partners mentor one another in both directions, organized around four capacities — statistical thinking, [[ethics|data ethics]], collaboration, and AI for social good and society. Its pilot, the Spring 2026 aiX Faculty Fellows Program at Columbia, brought 20 faculty fellows and 15 student interns from 14 schools and departments together for 17 projects across one semester. Evidence is descriptive, but the pattern is the interesting part: interns mentored faculty on tools while learning disciplinary context, and faculty mentored one another across fields.
 
 ## Key Findings
 

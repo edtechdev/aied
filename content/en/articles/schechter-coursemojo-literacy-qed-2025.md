@@ -1,7 +1,7 @@
 ---
 title: "The Impact of Coursemojo's AI-Powered Literacy Instruction in Improving ELA Outcomes and Reducing Achievement Disparities"
 created: "2026-11-11T07:37:45-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -25,10 +25,14 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** A district-wide comparison found that sixth graders in schools using Coursemojo, an [[intelligent-tutoring|AI teaching assistant]] embedded in the Wit & Wisdom ELA curriculum, outscored peers in schools that did not by about 8 points on the state reading test, with more of them on grade level. Interim [[benchmark|benchmarks]] moved the same way but by less. The average hides a dosage effect: students who used the platform at least 2.5 days a week gained most, while light users did no better than comparison peers. Students with disabilities and economically disadvantaged students narrowed gaps. The design cannot separate the platform from school-level differences, so read it as promising rather than proven.
+> **Synthesis:** Schechter et al. (2025) report that a district-wide comparison found that sixth graders in schools using Coursemojo, an [[intelligent-tutoring|AI teaching assistant]] embedded in the Wit & Wisdom ELA curriculum, outscored peers in schools that did not by about 8 points on the state reading test, with more of them on grade level. Interim [[benchmark|benchmarks]] moved the same way but by less. The average hides a dosage effect: students who used the platform at least 2.5 days a week gained most, while light users did no better than comparison peers. Students with disabilities and economically disadvantaged students narrowed gaps. The design cannot separate the platform from school-level differences, so read it as promising rather than proven.
 
 ## Key Findings
 

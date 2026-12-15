@@ -1,7 +1,7 @@
 ---
 title: "Developing and validating the AI-REFINE process to support pre-service science teachers in co-designing STEM lesson plans with generative AI"
 created: "2026-11-27T07:44:00-05:00"
-updated: "2026-11-27T07:44:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 doi: "10.1007/s44217-026-02480-z"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -73,4 +77,4 @@ The mean competency score rose from 5.77 (SD = 1.07) at pre-test to 7.80 (SD = 1
 - The intervention lasted six weeks and lacks evidence on whether co-design competency is sustained after training ends; the source prints an acceptance date but no separate publication date.
 
 ## Citation
-Tra TL and Linh NQ (2026) Developing and validating the AI-REFINE process to support pre-service science teachers in co-designing STEM lesson plans with generative AI. Discover Education 5:1390. https://doi.org/10.1007/s44217-026-02480-z
+Tra TL and Linh NQ (2026) [Developing and validating the AI-REFINE process to support pre-service science teachers in co-designing STEM lesson plans with generative AI](https://doi.org/10.1007/s44217-026-02480-z). Discover Education 5:1390.

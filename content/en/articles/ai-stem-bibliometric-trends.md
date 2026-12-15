@@ -1,7 +1,7 @@
 ---
 title: Why does AI unlock new possibilities in STEM education? A Bibliometric Analysis of Trends and Future Agenda
 created: "2026-07-09T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [computational-thinking]
 pedagogy: [scaffolding]
@@ -12,9 +12,14 @@ sources: ['raw/papers/2607.05412.md']
 confidence: high
 audience: [researchers, policymakers]
 page_kind: [synthesis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** STEM education faces challenges in [[personalized-learning|personalization]] and interdisciplinary integration. AI technology has brought new possibilities, but the mechanisms by which AI reshapes the STEM education ecosystem require systematic investigation. This study employs bibliometric methods to analyze 242 publications from 2015-2025, constructing knowledge maps to reveal the evolutionary trajectory. The findings show that the field has transformed from [[intelligent-tutoring|intelligent tutoring systems]] to [[inquiry-based-learning|inquiry-based learning]] and [[computational-thinking|computational thinking]] cultivation driven by LLMs. AI's key contribution lies in providing intelligent [[scaffolding|scaffolding]] that lowers the threshold for understanding knowledge. In this sense, AI is a core driving force promoting its shift from knowledge transmission to capability development.
+> **Synthesis:** Chan et al. (2026) report that STEM education faces challenges in [[personalized-learning|personalization]] and interdisciplinary integration. AI technology has brought new possibilities, but the mechanisms by which AI reshapes the STEM education ecosystem require systematic investigation. This study employs bibliometric methods to analyze 242 publications from 2015-2025, constructing knowledge maps to reveal the evolutionary trajectory. The findings show that the field has transformed from [[intelligent-tutoring|intelligent tutoring systems]] to [[inquiry-based-learning|inquiry-based learning]] and [[computational-thinking|computational thinking]] cultivation driven by LLMs. AI's key contribution lies in providing intelligent [[scaffolding|scaffolding]] that lowers the threshold for understanding knowledge. In this sense, AI is a core driving force promoting its shift from knowledge transmission to capability development.
 
 Bibliometric analysis of 242 STEM-education papers (2015-2025) shows the field shifted from classic intelligent tutoring systems toward [[llm|LLM]]-driven inquiry-based learning and computational-thinking cultivation; AI's main value is intelligent scaffolding that lowers the knowledge threshold and moves STEM from knowledge transmission to capability development.
 

@@ -2,7 +2,7 @@
 title: "Code to Learn with Generative AI: A Theoretically Grounded Framework for Artifact Construction in Upper-Secondary Education"
 doi: "10.20944/preprints202606.1139.v1"
 created: "2026-08-24T05:36:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [computational-thinking]
 pedagogy: [learning-theories, self-regulated-learning]
@@ -14,9 +14,14 @@ sources: ['raw/papers/code-to-learn-genai-artifact-construction-2026.md']
 confidence: medium
 audience: [instructors, curriculum designers, instructional designers]
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis.** Gousopoulos (2026) proposes Code-to-Learn with Generative AI (CtL-GenAI), a conceptual framework for upper-secondary students aged roughly 15 to 18 who build software with AI to learn a domain ([[physics-education|physics]], environmental science) rather than to learn programming itself. It deliberately synthesizes [[constructivist|constructionism]], [[cognitive-offloading|cognitive load]] theory, [[self-regulated-learning|self-regulated learning]], the ICAP model of cognitive [[student-engagement|engagement]], and sociocultural [[scaffolding|scaffolding]]. Its organizing claim is that *the AI writes the code, but the student writes the model* — the student retains authorship of the specification, the conceptual structure, verification against the world, and interpretation of results, while delegating only syntax and boilerplate. This is operationalized as six design principles and a five-phase instructional cycle (Frame, Specify, Co-construct, Validate, Reflect and Share), with an ICAP-based diagnostic for classifying student–[[student-ai-interaction|AI interaction]].
+> **Synthesis:** Gousopoulos (2026) proposes Code-to-Learn with [[generative-ai|Generative AI]] (CtL-GenAI), a conceptual framework for upper-secondary students aged roughly 15 to 18 who build software with AI to learn a domain ([[physics-education|physics]], environmental science) rather than to learn programming itself. It deliberately synthesizes [[constructivist|constructionism]], [[cognitive-offloading|cognitive load]] theory, [[self-regulated-learning|self-regulated learning]], the ICAP model of cognitive [[student-engagement|engagement]], and sociocultural [[scaffolding|scaffolding]]. Its organizing claim is that *the AI writes the code, but the student writes the model* — the student retains authorship of the specification, the conceptual structure, verification against the world, and interpretation of results, while delegating only syntax and boilerplate. This is operationalized as six design principles and a five-phase instructional cycle (Frame, Specify, Co-construct, Validate, Reflect and Share), with an ICAP-based diagnostic for classifying student–[[student-ai-interaction|AI interaction]].
 
 ## Key Findings
 

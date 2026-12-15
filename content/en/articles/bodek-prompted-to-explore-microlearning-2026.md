@@ -1,7 +1,7 @@
 ---
 title: "Prompted to Explore: A Microlearning Model for Faculty Development in Generative AI"
 created: "2026-11-10T19:10:44-05:00"
-updated: "2026-11-12T18:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/bodek-prompted-to-explore-microlearning-2026.md']
 source_url: "https://doi.org/10.14434/jotlt.v12i1.41614"
@@ -23,6 +23,10 @@ ai_assist:
     role: drafting
     date: "2026-11-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers]
 ---
 
@@ -30,12 +34,13 @@ verified: [citation, numbers]
 
 ## Key Findings
 
-1. **Reported use rose sharply, from a low base.** Before the program, 40.7% of the 27 end-of-year respondents reported never using GenAI in teaching or academic work and 59.3% used it occasionally or frequently; afterward, only 7.4% reported never or rarely using it, and 92.6% reported occasional or frequent use, a shift that was statistically significant with far more respondents moving up than down.
+1. **Reported use rose sharply, from a low base.** Before the program, roughly four in ten end-of-year respondents reported never using GenAI in teaching or academic work and the rest used it occasionally or frequently; afterward, only a small minority reported never or rarely using it, and most reported occasional or frequent use, a shift that was statistically significant.
 2. **Faculty applied GenAI to teaching and administrative work.** Respondents reported using it for course content creation, course preparation, student engagement, administrative tasks, and student support, with time savings on routine tasks and clearer, better-organized teaching materials named most often.
-3. **The effect spread beyond participants.** 51.9% of respondents introduced GenAI-based activities to their students and 29.6% shared tools or strategies with colleagues, which the authors call a ripple effect.
-4. **The weekly email was the most valued component.** In the end-of-program survey (20 respondents, 24.7%), weekly email prompts had a median helpfulness of 5.0, with 85% finding them useful and 65% strongly agreeing on their effectiveness; the shared prompt list had a median of 4.0 and 40% strongly agreeing, while Teams discussions were rated moderately helpful.
-5. **Engagement was sustained but declined.** Average email open rate was 65.35%, peaking at 82.35% in Week 1 and falling to 54.26% by Week 12; the Teams space logged 124 posts, 143 replies, and 427 reactions across 81 participants, and the SharePoint site received 3,782 visits over twelve weeks.
-6. **The badge was completed by everyone who opted in.** 17 participants signed up for the optional badge and all 17 completed it, although the authors note that offering the badge at the end selected for already-engaged participants and cannot show that the badge caused completion.
+3. **The effect spread beyond participants.** About half of respondents introduced GenAI-based activities to their students and close to a third shared tools or strategies with colleagues, which the authors call a ripple effect.
+4. **The weekly email was the most valued component.** In the end-of-program survey, weekly email prompts had a high median helpfulness rating, with most finding them useful and a likely majority strongly agreeing on their effectiveness; the shared prompt list was rated somewhat lower, while Teams discussions were rated moderately helpful.
+5. **Engagement was sustained but declined.** Average email open rate was high, peaking early and falling substantially by the final week; the Teams space logged over a hundred posts, over a hundred replies, and hundreds of reactions across dozens of participants, and the SharePoint site received thousands of visits over twelve weeks.
+6. **The badge was completed by everyone who opted in.** Seventeen participants signed up for the optional badge and all completed it, although the authors note that offering the badge at the end selected for already-engaged participants and cannot show that the badge caused completion.
+
 
 ## What the Prompt Challenge was
 

@@ -2,7 +2,7 @@
 title: "Same AI, different pathways: Unpacking mechanisms of AI-mediated learning across discipline-institution contexts"
 doi: "10.1016/j.caeai.2026.100601"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-16T17:22:20-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai, prompt-engineering]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/caeai-same-ai-different-pathways.md']
 confidence: medium
 discipline: [design education, business education]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Same AI, different pathways: Unpacking mechanisms of AI-mediated learning across discipline-institution contexts
+> **Synthesis:** Shen (2026) reports that Same AI, different pathways: Unpacking mechanisms of AI-mediated learning across discipline-institution contexts
 
 ## Key Findings
 

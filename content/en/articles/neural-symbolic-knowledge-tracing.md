@@ -1,7 +1,7 @@
 ---
 title: "Neural-Symbolic Knowledge Tracing: Injecting Educational Knowledge into Deep Learning for Responsible Learner Modelling"
 created: "2026-05-08T04:33:04-04:00"
-updated: "2026-09-20T08:50:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [mastery-learning]
 technology: [adaptive-learning, intelligent-tutoring, learning-analytics, machine-learning, llm-training-and-fine-tuning, rag]
@@ -13,9 +13,14 @@ confidence: medium
 discipline: [math education]
 level: [k 12]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Key limitations exist in both [[llm|LLM]]-based tutoring and conventional Deep Knowledge Tracing (DKT):
+> **Synthesis:** Hooshyar et al. (2026) report that Key limitations exist in both [[llm|LLM]]-based tutoring and conventional Deep Knowledge Tracing (DKT):
 
 > Combining [[machine-learning|neural networks]] with symbolic educational knowledge for interpretable, data-efficient, and temporally reliable [[student-modeling|learner modeling]] in [[intelligent-tutoring|intelligent tutoring systems]].
 

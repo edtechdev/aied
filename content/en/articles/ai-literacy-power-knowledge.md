@@ -1,7 +1,7 @@
 ---
 title: "AI Literacy: An Exercise in Power-Knowledge"
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [learning-theories]
@@ -12,9 +12,14 @@ research_method: [theoretical analysis]
 sources: ['raw/papers/2607.27547.md']
 confidence: high
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Argues existing [[ai-literacy|AI literacy]] frameworks, dominated by technical competency and responsible-use principles, enforce a consumer orientation toward AI rather than fostering genuine epistemic agency. Draws on Foucault's power-knowledge framework to propose a critical AI literacy that empowers learners to shape and challenge AI systems rather than merely use them.
+> **Synthesis:** Lund and Teel (2026) argue existing [[ai-literacy|AI literacy]] frameworks, dominated by technical competency and responsible-use principles, enforce a consumer orientation toward AI rather than fostering genuine epistemic agency. Draws on Foucault's power-knowledge framework to propose a critical AI literacy that empowers learners to shape and challenge AI systems rather than merely use them.
 
 ## Key Findings
 

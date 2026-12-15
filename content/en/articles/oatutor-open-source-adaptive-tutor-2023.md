@@ -2,7 +2,7 @@
 title: "OATutor: An open-source adaptive tutoring system and curated content library for learning sciences research"
 doi: "10.1145/3544548.3581574"
 created: "2026-08-12T21:26:01-04:00"
-updated: "2026-09-19T10:43:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [adaptive-learning, intelligent-tutoring, knowledge-tracing, personalized-learning, edtech-platform, open-source]
 audience: [software developers]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/oatutor-open-source-adaptive-tutor-2023.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** OATutor (Open Adaptive Tutor) is the first open-source adaptive tutoring system built on [[intelligent-tutoring|Intelligent Tutoring System]] (ITS) principles, developed at UC Berkeley's CAHL Lab. It combines an MIT-licensed, fully engineered codebase with a Creative Commons (CC BY) algebra content library, [[knowledge-tracing|knowledge tracing]], A/B testing infrastructure, and LTI support — designed to democratize [[adaptive-learning|adaptive learning]] research by removing the barrier to replicating and extending experiments that proprietary platforms create.
+> **Synthesis:** Pardos et al. (2023) report that OATutor (Open Adaptive Tutor) is the first open-source adaptive tutoring system built on [[intelligent-tutoring|Intelligent Tutoring System]] (ITS) principles, developed at UC Berkeley's CAHL Lab. It combines an MIT-licensed, fully engineered codebase with a Creative Commons (CC BY) algebra content library, [[knowledge-tracing|knowledge tracing]], A/B testing infrastructure, and LTI support — designed to democratize [[adaptive-learning|adaptive learning]] research by removing the barrier to replicating and extending experiments that proprietary platforms create.
 
 Despite decades of validated tutoring principles, no adaptive tutoring system had been both fully featured and open-sourced to the research community. This absence forced adaptive learning research onto a small number of proprietary platforms, raising the barrier to entry for [[research-methods-aied|researchers]] wanting to replicate, extend, or field adaptive-learning experiments. OATutor addresses this gap, delivering a system that others can fork, experiment with, and A/B test component-by-component.
 

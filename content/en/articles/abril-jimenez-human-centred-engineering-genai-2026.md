@@ -2,7 +2,7 @@
 title: "Human-Centred Engineering Education for Industry 5.0 With Generative AI"
 doi: "10.1002/cae.70293"
 created: "2026-11-14T12:12:00-05:00"
-updated: "2026-11-14T12:12:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/abril-jimenez-human-centred-engineering-genai-2026.md']
 source_depth: full text
@@ -25,9 +25,13 @@ ai_assist:
     role: drafting
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A Spanish engineering course put [[generative-ai|GenAI]] inside a challenge-based design cycle and then took it away at the decision point. 105 second-year mechanical engineering students worked a local problem through [[design-thinking|design thinking]], using an AI tool of their choice to explore the context and prototype, but selecting their solution with the tools restricted. Pre- and post-surveys, 98 open responses and instructor notes show high perceived effectiveness and [[trust|trust]], and low friction: students found the tools easy to use and useful. What they asked for was not more capability but more verification discipline, industry examples and time spent critiquing output. One course, no control group.
+> **Synthesis:** Abril-Jimenez et al. (2026) report that a Spanish engineering course put [[generative-ai|GenAI]] inside a challenge-based design cycle and then took it away at the decision point. 105 second-year mechanical engineering students worked a local problem through [[design-thinking|design thinking]], using an AI tool of their choice to explore the context and prototype, but selecting their solution with the tools restricted. Pre- and post-surveys, 98 open responses and instructor notes show high perceived effectiveness and [[trust|trust]], and low friction: students found the tools easy to use and useful. What they asked for was not more capability but more verification discipline, industry examples and time spent critiquing output. One course, no control group.
 
 ## Key Findings
 

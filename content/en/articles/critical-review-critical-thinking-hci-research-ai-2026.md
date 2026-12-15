@@ -1,7 +1,7 @@
 ---
 title: "A Critical Review of Critical Thinking in HCI Research About AI"
 created: "2026-09-28T04:55:02-04:00"
-updated: "2026-09-28T05:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/critical-review-critical-thinking-hci-research-ai-2026.md']
 confidence: high
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-09-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Inie and colleagues review 80 empirical HCI papers that study critical thinking with or about AI and find that the field's central construct is mostly undefined and its headline conclusions rest disproportionately on participants' own impressions. Only 23 papers (29%) state an explicit definition of critical thinking, and for 46 (57%) there was not enough information to identify any theoretical tradition. [[self-report-measures|Self-report]] is the dominant measure (49 studies, 61%), and of the 39 studies that claim an observed effect on process or outcome, only 10 give clear, reproducible criteria for it. The resulting [[assessment-validity|assessment validity]] problem, the authors argue, is what allows 50 papers (62%) to report a positive influence of AI on [[critical-thinking|critical thinking]] while relying largely on perceived rather than demonstrated change.
+> **Synthesis:** Inie and colleagues review 80 empirical HCI papers that study critical thinking with or about AI and find that the field's central construct is mostly undefined and its headline conclusions rest disproportionately on participants' own impressions. Under a third state an explicit definition of critical thinking, and for most there was not enough information to identify any theoretical tradition. [[self-report-measures|Self-report]] is the dominant measure, and of the minority of studies that claim an observed effect on process or outcome, very few give clear, reproducible criteria for it. The resulting [[assessment-validity|assessment validity]] problem, the authors argue, is what allows most papers to report a positive influence of AI on [[critical-thinking|critical thinking]] while relying largely on perceived rather than demonstrated change.
 
 ## Key Findings
 

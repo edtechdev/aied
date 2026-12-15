@@ -2,7 +2,7 @@
 title: "Conversational AI as a catalyst for informal learning: An empirical large-scale study on LLM use in everyday learning"
 doi: "10.1016/j.caeai.2026.100634"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [generative-ai, llm]
 pedagogy: [lifelong-learning]
@@ -12,9 +12,14 @@ audience: [learners]
 sources: ['raw/papers/caeai-conversational-ai-informal.md']
 confidence: medium
 level: [adult learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** [[conversational-ai|Conversational AI]] is becoming a catalyst for informal learning: a large-scale German survey of 776 people, run in February 2025 and therefore in the third year after ChatGPT's launch, found that 87% already use [[llm|LLMs]] in everyday learning, across a wide range of tasks. Adoption is concentrated among younger users, who use the tools to learn independently of time and place, and most of them had already been using LLMs for more than six months. Analysis sorts users into four learner types distinguished by the tasks they perform and the devices they use, and it finds a paradox: people rely on the tools while distrusting their accuracy and their handling of personal data, and most take no privacy measures at all.
+> **Synthesis:** Bühler (2026) reports that [[conversational-ai|Conversational AI]] is becoming a catalyst for informal learning: a large-scale German survey of 776 people, run in February 2025 and therefore in the third year after ChatGPT's launch, found that 87% already use [[llm|LLMs]] in everyday learning, across a wide range of tasks. Adoption is concentrated among younger users, who use the tools to learn independently of time and place, and most of them had already been using LLMs for more than six months. Analysis sorts users into four learner types distinguished by the tasks they perform and the devices they use, and it finds a paradox: people rely on the tools while distrusting their accuracy and their handling of personal data, and most take no privacy measures at all.
 
 ## Key Findings
 

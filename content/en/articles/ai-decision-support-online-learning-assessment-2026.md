@@ -2,7 +2,7 @@
 title: "Architecting an AI-Driven Decision Support System for Enhanced Online Learning and Assessment"
 doi: "10.3390/fi17090383"
 created: "2026-08-20T04:40:00-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [online-teaching-and-learning]
@@ -13,9 +13,14 @@ confidence: medium
 audience: [instructional designers, institutions]
 page_kind: [framework]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This technical review synthesizes 2020–2025 research on AI-based decision support systems (AI-DSSs) for [[online-teaching-and-learning|online learning]] and [[automated-assessment|assessment]], integrating [[machine-learning|machine learning]], NLP, knowledge-based systems, and deep learning to enable [[learning-analytics|predictive analytics]], [[automated-assessment|automated grading]], and [[personalized-learning|personalized learning paths]]. The authors propose a modular four-component architecture (data collection, AI processing, decision engine, user interface) integrated with LMSs via LTI, and report concrete gains including up to 70% faster grading and 12–20% grade increases. It critically assesses technical, [[ethics|ethical]], and implementation barriers—interpretability, bias, privacy, cost, and adoption resistance—alongside mitigation strategies and future directions toward [[generative-ai|generative AI]] and [[multimodal|multimodal]] integration.
+> **Synthesis:** Mahamad et al. (2025) synthesize 2020–2025 research on AI-based decision support systems (AI-DSSs) for [[online-teaching-and-learning|online learning]] and [[automated-assessment|assessment]], integrating [[machine-learning|machine learning]], NLP, knowledge-based systems, and deep learning to enable [[learning-analytics|predictive analytics]], [[automated-assessment|automated grading]], and [[personalized-learning|personalized learning paths]]. The authors propose a modular four-component architecture (data collection, AI processing, decision engine, user interface) integrated with LMSs via LTI, and report concrete gains including up to 70% faster grading and 12–20% grade increases. It critically assesses technical, [[ethics|ethical]], and implementation barriers—interpretability, bias, privacy, cost, and adoption resistance—alongside mitigation strategies and future directions toward [[generative-ai|generative AI]] and [[multimodal|multimodal]] integration.
 
 ## Key Findings
 - A proposed modular AI-DSS architecture (data collection, AI processing, decision engine, user interface) integrates with existing LMSs via Learning Tools Interoperability (LTI), featuring federated learning for [[privacy|privacy]] and a hybrid RL–ML decision engine for dynamic path optimization.

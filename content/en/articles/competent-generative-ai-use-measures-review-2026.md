@@ -1,7 +1,7 @@
 ---
 title: "Beyond AI Literacy: A Structured Review and Exploratory Meta-Analysis of Measures for Competent Generative-AI Use"
 created: "2026-09-15T10:30:00-04:00"
-updated: "2026-09-19T07:04:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 technology: [human-in-the-loop-ai]
@@ -15,22 +15,27 @@ audience: [researchers, assessment professionals, instructional designers]
 level: [adult learning, higher ed]
 page_kind: [framework, synthesis]
 methods: [meta-analysis-systematic-review]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This structured, seeded review updates the 2024 COSMIN-based appraisal of AI-literacy scales through 17 August 2026 and synthesizes 24 focal empirical publications into four measurement domains: knowledge and use, epistemic oversight, reliance calibration, and operational control of tool-using agents. An exploratory [[meta-analysis-systematic-review|meta-analysis]] of three same-sample subjective–objective correlations yields a pooled association close to zero, an estimate whose spread comfortably includes no relationship at all, which the author reads as limited alignment rather than evidence that self-ratings can stand in for performance scores. Objective instruments such as GLAT and AICOS-S are shown to assess foundation knowledge, while verification, trust and dependency measures target separate constructs. No validated individual-level instrument in the corpus covers the full combination of scope, permissions, recovery, state isolation, independent review and evidence-based closure, and the proposed four-layer workplace battery is offered as a design hypothesis rather than a validated placement protocol.
+> **Synthesis:** Verí (2026) reports that this structured, seeded review updates the 2024 COSMIN-based appraisal of AI-literacy scales through 17 August 2026 and synthesizes 24 focal empirical publications into four measurement domains: knowledge and use, epistemic oversight, reliance calibration, and operational control of tool-using agents. An exploratory [[meta-analysis-systematic-review|meta-analysis]] of three same-sample subjective–objective correlations yields a pooled association close to zero, an estimate whose spread comfortably includes no relationship at all, which the author reads as limited alignment rather than evidence that self-ratings can stand in for performance scores. Objective instruments such as GLAT and AICOS-S are shown to assess foundation knowledge, while verification, trust and dependency measures target separate constructs. No validated individual-level instrument in the corpus covers the full combination of scope, permissions, recovery, state isolation, independent review and evidence-based closure, and the proposed four-layer workplace battery is offered as a design hypothesis rather than a validated placement protocol.
 
 ## Key Findings
 
 1. The exploratory meta-analysis pooled three directly reported same-sample correlations between subjective and objective [[ai-literacy|AI literacy]], covering a combined reported 2,765 cases, and the result was an association close to zero whose interval included no relationship, with only modest disagreement among the three studies.
-2. All three primary effects come from a single research program using the MAILS family as the subjective comparator, and each one is weak: about .21 in Koch et al. (2024) with 120 participants, about .04 in AICOS (2025) with 514, and about .05 in AICOS-S (2026) at a reported 2,131.
+2. All three primary effects come from a single research program using the MAILS family as the subjective comparator, and each one is weak: small correlations with modest samples, and a still smaller one in the largest sample.
 3. AICOS-S carries roughly three quarters of the pooled weight under its reported sample size, and the source reports its association as non-significant even though an unadjusted test at 2,131 cases would ordinarily have cleared the threshold; the author discloses the discrepancy rather than substituting a value.
 4. Adding a synthetic composite from Zhang et al. (2026) — the average of 12 cross-factor correlations among 288 teachers — raised the pooled estimate only slightly, and it moved barely at all when the assumed correlation between the two measures was varied across its plausible range.
-5. The historical baseline is Lintner's mid-2024 registered PRISMA/COSMIN review, which identified 16 AI-literacy scales represented by 22 validation or revalidation studies — 13 self-report instruments and three performance-based — with structural validity and internal consistency best supported and cross-cultural validity and measurement error unexamined.
-6. Post-2024 work expanded objective measurement: GLAT is a 20-item multiple-choice GenAI test validated with 355 higher-education students, with good reliability and item fit, whose scores predicted GenAI-supported task performance better than perceived ChatGPT proficiency.
+5. The historical baseline is Lintner's mid-2024 registered PRISMA/COSMIN review, which identified 16 AI-literacy scales represented by validation or revalidation studies — self-report and performance-based instruments — with structural validity and internal consistency best supported and cross-cultural validity and measurement error unexamined.
+6. Post-2024 work expanded objective measurement: GLAT is a 20-item multiple-choice GenAI test validated with higher-education students, with good reliability and item fit, whose scores predicted GenAI-supported task performance better than perceived ChatGPT proficiency.
 7. AICOS covers 51 items across Apply, Create, Detect, [[ethics|ethics]], Generative and Understand AI dimensions, with good internal consistency and composite reliability in 514 German-speaking adults, and it correlates strongly with another objective knowledge measure while barely correlating with MAILS subjective AI literacy.
-8. AICOS-S reduces the objective test to 12 items, supplies norms from 2,131 German-speaking adults, and fits a single dimension well, placing the population median at 8 of 12 items with raw scores of 4 and 11 as the 15th- and 85th-percentile cut points.
+8. AICOS-S reduces the objective test to a short set of items, supplies norms from a large German-speaking sample, and fits a single dimension well, placing the population median near the middle of the scale with defined percentile cut points.
 9. Critical oversight has become measurable: the 13-item [[critical-thinking|Critical Thinking]] in AI Use Scale was developed across six studies with 1,341 participants, and higher scores predicted more frequent and varied verification strategies and greater accuracy in judging claim veracity in a naturalistic GPT-powered fact-checking task.
-10. Reliance, trust and dependency are distinct targets — the GenAI Reliance Behaviors Scale validated reflective, cautious, thoughtless and collaborative factors across 800 exploratory responses and a confirmatory holdout of 730 responses plus 1,173 responses from a second problem-solving activity, whereas the Generative AI Dependency Scale showed a three-factor maladaptive structure with strong reliability and stable retest scores across six studies and 1,333 participants, and TIAS/S-TIAS quantify trust rather than competent reliance.
+10. Reliance, trust and dependency are distinct targets — the GenAI Reliance Behaviors Scale validated reflective, cautious, thoughtless and collaborative factors across exploratory responses and a confirmatory holdout, whereas the Generative AI Dependency Scale showed a three-factor maladaptive structure with strong reliability and stable retest scores across six studies, and TIAS/S-TIAS quantify trust rather than competent reliance.
 
 ## Four Measurement Domains, Ordered by Proximity to Work
 

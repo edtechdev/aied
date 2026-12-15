@@ -1,7 +1,7 @@
 ---
 title: "Anxiety-calibrated generative-AI feedback for second language writing: the Cognition–Affect Dual-Adaptation model"
 created: "2026-11-27T07:43:00-05:00"
-updated: "2026-11-27T07:43:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-25"
 doi: "10.3389/fpsyg.2026.2001499"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation]
@@ -73,4 +77,4 @@ Later phases are designed to be cumulative. Phase 1 uses randomized single-cycle
 - The model inherits the volatility of its technology substrate and is stated at the level of feedback functions rather than particular systems.
 
 ## Citation
-Yue J, Sima Y, Li X and Zhang L (2026) Anxiety-calibrated generative-AI feedback for second language writing: the Cognition–Affect Dual-Adaptation model. Front. Psychol. 17:2001499. doi: 10.3389/fpsyg.2026.2001499
+Yue J, Sima Y, Li X and Zhang L (2026) [Anxiety-calibrated generative-AI feedback for second language writing: the Cognition–Affect Dual-Adaptation model](https://doi.org/10.3389/fpsyg.2026.2001499). Front. Psychol. 17:2001499.

@@ -1,7 +1,7 @@
 ---
 title: "Detecting AI-Authored Text in Authentic Student Writing: Evidence from PISA 2025"
 created: "2026-11-10T18:19:20-05:00"
-updated: "2026-11-10T18:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [secondary analysis, experiment]
@@ -19,6 +19,10 @@ ai_assist:
     role: drafting
     date: "2026-11-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [limitations-in-aied-research]
 pedagogy: [student-ai-interaction]
@@ -29,17 +33,17 @@ institutions: []
 ethics: []
 ---
 
-> **Synthesis:** [[ai-detection|AI-text detectors]] are usually validated on essays written entirely by a human or entirely by a model, from prompts a researcher designed. Schaller and colleagues test the harder case with the PISA 2025 FLA writing study, in which 2,429 German 15-year-olds wrote English argumentative essays with and without a gpt-4o-mini chatbot while keystrokes, clipboard events and chat turns were logged, so every character of the final essay can be traced to a student or to the model. Both detectors — a feature-based XGBoost model and a classifier over frozen Llama-3.1-8B embeddings — separate AI from human text at macro-F1 up to 0.96 for texts and 0.95 for sentences. The difference that matters is what each relies on. The feature-based detector depends on [[educational-nlp|lexical complexity]], which one student-style rewriting prompt removes (AI recall 0.92 → 0.60), while the embedding detector keeps whole-text recall at or above 0.94. Locating AI material sentence by sentence, and AI use that leaves no copied text in the essay, remain unsolved.
+> **Synthesis:** Schaller et al. (2026) report that [[ai-detection|AI-text detectors]] are usually validated on essays written entirely by a human or entirely by a model, from prompts a researcher designed. Schaller and colleagues test the harder case with the PISA 2025 FLA writing study, in which German 15-year-olds wrote English argumentative essays with and without a chatbot while keystrokes, clipboard events and chat turns were logged, so every character of the final essay can be traced to a student or to the model. Both detectors — a feature-based XGBoost model and a classifier over frozen Llama-3.1-8B embeddings — separate AI from human text at high accuracy. The difference that matters is what each relies on. The feature-based detector depends on [[educational-nlp|lexical complexity]], which one student-style rewriting prompt removes, while the embedding detector keeps whole-text recall high. Locating AI material sentence by sentence, and AI use that leaves no copied text in the essay, remain unsolved.
 
 ## Key Findings
 
-1. **Provenance replaces condition-based labeling.** Keystroke, clipboard and chat logs let the authors trace every character, so labels record what actually reached the essay: 1,134 of 1,981 chat essays contain traceable AI material.
-2. **Both detectors separate AI from human text at text level.** Macro-F1 reached 0.95 for XGBoost on 85 interpretable features and 0.96 for the frozen-embedding classifier, below shared-task scores above 0.98 on researcher-prompted essays.
+1. **Provenance replaces condition-based labeling.** Keystroke, clipboard and chat logs let the authors trace every character, so labels record what actually reached the essay: many chat essays contain traceable AI material.
+2. **Both detectors separate AI from human text at text level.** Macro-F1 reached 0.95 for XGBoost and 0.96 for the frozen-embedding classifier, below shared-task scores on researcher-prompted essays.
 3. **Sentence level separates the two systems.** XGBoost fell to macro-F1 0.88 while the embedding classifier held 0.95 — the level at which partial AI use would have to be located.
-4. **Mixed and untraceable use does not fit the binary.** Text written after chatbot use with no copied or retyped material was read as human in 94.6% (XGBoost) and 94.7% (RFCN) of cases.
-5. **The feature-based detector leans on lexical complexity.** Form features carry 74.4% of its SHAP importance, average word length alone 19.5%, and content features lose 0.17 macro-F1 when transferred across tasks.
-6. **Spelling is not the shortcut.** Student texts carried 4.36 misspellings per 100 words against 0.72 for chatbot output, yet correcting or inserting them moved XGBoost by at most 0.01 macro-F1.
-7. **A single prompt removes the form signal.** Rewriting AI texts to sound like a 15-year-old cut XGBoost's AI recall from 0.92 to 0.60 with gpt-4o-mini and to 0.41 with Qwen3-14B.
+4. **Mixed and untraceable use does not fit the binary.** Text written after chatbot use with no copied or retyped material was read as human in most cases.
+5. **The feature-based detector leans on lexical complexity.** Form features carry most of its SHAP importance, average word length alone a substantial share, and content features lose 0.17 macro-F1 when transferred across tasks.
+6. **Spelling is not the shortcut.** Student texts carried far more misspellings than chatbot output, yet correcting or inserting them barely moved XGBoost.
+7. **A single prompt removes the form signal.** Rewriting AI texts to sound like a 15-year-old cut XGBoost's AI recall sharply with both models.
 
 ## What the writing sessions actually record
 

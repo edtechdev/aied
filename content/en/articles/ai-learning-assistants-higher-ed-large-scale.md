@@ -1,7 +1,7 @@
 ---
 title: "Using AI-based Learning Assistants in Higher Education: A Large-Scale Descriptive Analysis"
 created: "2026-07-10T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [scaffolding, self-regulated-learning]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.08748.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Presents a large-scale descriptive analysis of an AI learning assistant (Syntea) using objective log data from 77,543 higher-education students, characterizing real usage patterns, adoption, and [[student-engagement|engagement]] at scale. The work connects to broader debates about how [[generative-ai|generative AI]] systems reshape [[student-experience|student experience]] and the conditions under which AI support [[scaffolding|scaffolds]] rather than undermines learning. It has direct implications for [[pedagogy-ai-mistakes|Hosseini (2026)]] and the risk of [[cognitive-offloading|Over-Reliance]] when assistants absorb too much of the cognitive load. Findings also bear on [[ai-literacy|AI literacy]] and [[self-regulated-learning|self-regulated learning]], and on how institutions should govern [[student-experience|student experience]] and [[academic-integrity|academic integrity]]. Practitioners in [[higher-ed|higher education]] and [[teacher-role|teachers]] can use the evidence to calibrate when to deploy [[llm|LLM]]-based help and how to pair it with [[feedback|feedback]] that preserves [[learning-gains|learning gains]].
+> **Synthesis:** Schaaff and Stierstorfer (2026) present a large-scale descriptive analysis of an AI learning assistant (Syntea) using objective log data from 77,543 higher-education students, characterizing real usage patterns, adoption, and [[student-engagement|engagement]] at scale. The work connects to broader debates about how [[generative-ai|generative AI]] systems reshape [[student-experience|student experience]] and the conditions under which AI support [[scaffolding|scaffolds]] rather than undermines learning. It has direct implications for [[pedagogy-ai-mistakes|Hosseini (2026)]] and the risk of [[cognitive-offloading|Over-Reliance]] when assistants absorb too much of the cognitive load. Findings also bear on [[ai-literacy|AI literacy]] and [[self-regulated-learning|self-regulated learning]], and on how institutions should govern [[student-experience|student experience]] and [[academic-integrity|academic integrity]]. Practitioners in [[higher-ed|higher education]] and [[teacher-role|teachers]] can use the evidence to calibrate when to deploy [[llm|LLM]]-based help and how to pair it with [[feedback|feedback]] that preserves [[learning-gains|learning gains]].
 
 ## What this means for practice
 

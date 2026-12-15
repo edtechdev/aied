@@ -1,7 +1,7 @@
 ---
 title: "Reinforcement learning measurement model"
 created: "2026-05-12T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [knowledge-tracing, learning-analytics, llm]
 assessment: [assessment]
@@ -10,9 +10,14 @@ sources: ['raw/papers/2605.09305.md']
 confidence: medium
 audience: [researchers, assessment professionals]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Interactive assessments generate sequential process data that conventional item response models (IRT) cannot adequately handle. This paper proposes a **[[reinforcement-learning|reinforcement learning]] measurement model** that links action choices to state-action values, extending beyond existing MDP-based measurement approaches.
+> **Synthesis:** Xu (2026) reports that Interactive assessments generate sequential process data that conventional item response models (IRT) cannot adequately handle. This paper proposes a **[[reinforcement-learning|reinforcement learning]] measurement model** that links action choices to state-action values, extending beyond existing MDP-based measurement approaches.
 > The model addresses the gap between traditional static [[assessment|assessment]] models and the dynamic, interactive nature of modern computer-based assessments. It builds on prior work (LaMar, 2018) but improves reliability of estimates for interactive assessments where students' action sequences carry diagnostic information.
 
 ## Connections to AIED

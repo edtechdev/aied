@@ -1,7 +1,7 @@
 ---
 title: "Prompt Coach: An Empirical Evaluation of an Agentic Tutor for Learning Prompt Engineering in Software Development"
 created: "2026-07-08T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai, ai-literacy]
 pedagogy: [professional-training, scaffolding]
@@ -14,6 +14,11 @@ discipline: [cs education]
 sources: ['raw/papers/2607.06074.md']
 confidence: high
 level: [adult learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Mehra et al. (2026) introduce **Prompt Coach (PC)**, an [[agentic-ai|agentic tutor]] embedded in-flow within a developer's IDE that teaches prompt crafting through [[socratic-method|Socratic]] guidance, and evaluate it in an early empirical study with 15 professional developers. PC scores prompt quality across eight dimensions and surfaces targeted questions that guide self-correction, grounded in the developer's codebase and the target [[llm|LLM]]'s behavior. After a single 60-minute session, participants showed statistically significant improvement in prompt-writing proficiency (mean 63.04 → 71.69, +13.73%), with the largest gains on dimensions developers commonly overlook ([[inclusive-learning|Inclusion]] of Constraints, Error Handling, Context Awareness), plus strong trust and adoption readiness. The study positions agentic tutoring as a promising paradigm for in-flow, context-aware learning of emerging software-engineering skills.
@@ -28,10 +33,11 @@ PC operates as an agent within the developer's IDE, combining an assessment comp
 
 ## Key Findings
 
-1. **Baseline prompt quality is moderate and experience-independent.** Across three baselining tasks, professional developers averaged 63.04 out of 100 on prompt quality, similar at every complexity level. Programming experience barely predicted that score, so prompt-writing is a distinct, emerging skill rather than a by-product of seniority.
-2. **Large gains after a single session.** After one 60-minute learning session the mean score rose to 71.69, a relative improvement of about 14%. Thirteen of the 15 participants improved and none declined meaningfully, so the gain was general rather than driven by a few.
-3. **PC targets developers' cognitive blind spots.** The largest gains appeared on the lowest-scoring baseline dimensions — Inclusion of Constraints (50.51), Error Handling (52.56), and Context Awareness (56.56) — while naturally strong dimensions like Clarity (79.87) and Output Requirements (70.07) improved less. This suggests PC is particularly effective at addressing the underspecification of constraints, edge cases, and contextual detail.
-4. **Strong trust and adoption readiness.** All learning dimensions scored a mean of 5.67–6.33 on a 7-point Likert scale; participants unanimously agreed PC improved their code-generation prompt-writing skills (100% agreement), expressed strong trust in its guidance, reported increased cognitive elaboration, and indicated they would integrate PC into their workflow and recommend it to colleagues.
+1. **Baseline prompt quality is moderate and experience-independent.** Across three baselining tasks, professional developers averaged in the low sixties out of 100 on prompt quality, similar at every complexity level. Programming experience barely predicted that score, so prompt-writing is a distinct, emerging skill rather than a by-product of seniority.
+2. **Large gains after a single session.** After one 60-minute learning session the mean score rose substantially, a relative improvement in the mid-teens. Most participants improved and none declined meaningfully, so the gain was general rather than driven by a few.
+3. **PC targets developers' cognitive blind spots.** The largest gains appeared on the lowest-scoring baseline dimensions — Inclusion of Constraints, Error Handling, and Context Awareness — while naturally strong dimensions like Clarity and Output Requirements improved less. This suggests PC is particularly effective at addressing the underspecification of constraints, edge cases, and contextual detail.
+4. **Strong trust and adoption readiness.** All learning dimensions scored high on a 7-point Likert scale; participants unanimously agreed PC improved their code-generation prompt-writing skills, expressed strong trust in its guidance, reported increased cognitive elaboration, and indicated they would integrate PC into their workflow and recommend it to colleagues.
+
 
 ## What this means for practice
 

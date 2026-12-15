@@ -1,7 +1,7 @@
 ---
 title: Knowledge Distillation for Automated AI Tutor Evaluation
 created: "2026-07-14T04:33:04-04:00"
-updated: "2026-09-20T03:45:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [intelligent-tutoring, llm]
 assessment: [automated-assessment]
@@ -11,9 +11,14 @@ level: [higher ed, k 12]
 sources: ['raw/papers/2607.10647.md']
 confidence: medium
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Addresses the lag between LLM integration into K-12/higher education and reliable methods for evaluating [[pedagogy|pedagogical]] quality. The authors introduce a knowledge-distillation approach to automate AI-tutor evaluation, distilling expert judgments of pedagogical quality into a scalable evaluator.
+> **Synthesis:** Hannan et al. (2026) address the lag between LLM integration into K-12/higher education and reliable methods for evaluating [[pedagogy|pedagogical]] quality. The authors introduce a knowledge-distillation approach to automate AI-tutor evaluation, distilling expert judgments of pedagogical quality into a scalable evaluator.
 
 Directly advances [[intelligent-tutoring|intelligent tutoring]] evaluation and [[automated-assessment|Automated Grading]] of tutor behavior across [[k-12]] and [[higher-ed|higher education]], building on [[llm|LLM]]-based assessment. It complements [[ai-tutor-behavioral-evaluation|Niousha et al. (2026)]] and the [[zerkouk-comprehensive-review-its-2025|Zerkouk et al. (2025)]], offering a practical route to scalable, expert-aligned tutor quality measurement.
 

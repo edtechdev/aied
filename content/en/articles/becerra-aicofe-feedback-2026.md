@@ -1,7 +1,7 @@
 ---
 title: "AICoFe: Implementation and Deployment of an AI-Based Collaborative Feedback System for Higher Education"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-09-20T03:43:02-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [human-in-the-loop-ai, learning-analytics]
 assessment: [feedback, formative-assessment]
@@ -12,9 +12,14 @@ page_kind: [evaluation]
 sources: ['raw/papers/becerra-aicofe-feedback-2026.md']
 confidence: medium
 methods: [ai-ed-evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **AICoFE** (AI-based Collaborative [[feedback|Feedback]]) is a multi-[[llm|LLM]] feedback generation system for [[higher-ed|higher education]] that combines independently fine-tuned language models with **[[teacher-role|teacher]]-in-the-loop mediation**, producing diverse feedback perspectives while preserving [[pedagogy|pedagogical]] authority through [[learning-analytics|Learning Analytics]] dashboards.
+> **Synthesis:** Palma (2026) reports that **AICoFE** (AI-based Collaborative [[feedback|Feedback]]) is a multi-[[llm|LLM]] feedback generation system for [[higher-ed|higher education]] that combines independently fine-tuned language models with **[[teacher-role|teacher]]-in-the-loop mediation**, producing diverse feedback perspectives while preserving [[pedagogy|pedagogical]] authority through [[learning-analytics|Learning Analytics]] dashboards.
 
 ## Key Findings
 

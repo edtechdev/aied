@@ -1,7 +1,7 @@
 ---
 title: Patterns of Learner-AI Interaction and Academic Performance in an Object-Oriented Programming Course
 created: "2026-07-31T04:33:04-04:00"
-updated: "2026-09-19T12:17:22-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education]
 technology: [generative-ai, learning-analytics]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2607.24755.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Examines how different forms of learner-[[student-ai-interaction|AI interaction]] relate to learning outcomes in object-oriented programming courses. Identifies distinct patterns of [[generative-ai|GenAI]] use among students and correlates them with [[learning-gains|academic performance]], finding that certain interaction patterns (seeking explanation rather than code generation) are associated with stronger learning outcomes.
+> **Synthesis:** Lepp (2026) examines how different forms of learner-[[student-ai-interaction|AI interaction]] relate to learning outcomes in object-oriented programming courses. Identifies distinct patterns of [[generative-ai|GenAI]] use among students and correlates them with [[learning-gains|academic performance]], finding that certain interaction patterns (seeking explanation rather than code generation) are associated with stronger learning outcomes.
 
 ## Key Findings
 

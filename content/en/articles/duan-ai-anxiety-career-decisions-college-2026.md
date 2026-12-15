@@ -2,7 +2,7 @@
 title: "The impact of AI anxiety on career decisions of college students"
 doi: "10.1038/s41598-026-37648-y"
 created: "2026-08-25T07:46:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [anxiety-and-stress, self-efficacy, social-emotional-learning]
@@ -11,9 +11,14 @@ research_method: [survey]
 level: [higher ed, adult learning]
 sources: ['raw/papers/duan-ai-anxiety-career-decisions-college-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **[[anxiety-and-stress|AI anxiety]] and career decisions** — a structural equation modeling study of 315 Chinese college students (grounded in Career Construction Theory) showing that **AI anxiety directly and negatively predicts career decisions**, and also exerts an adverse indirect effect by undermining **career adaptability** — with the mediating effect accounting for **63.35% of the total effect**. However, the moderating effect of [[self-efficacy|self-efficacy]] was insignificant, indicating limited buffering capacity.
+> **Synthesis:** Duan et al. (2026) report that **[[anxiety-and-stress|AI anxiety]] and career decisions** — a structural equation modeling study of 315 Chinese college students (grounded in Career Construction Theory) showing that **AI anxiety directly and negatively predicts career decisions**, and also exerts an adverse indirect effect by undermining **career adaptability** — with the mediating effect accounting for **63.35% of the total effect**. However, the moderating effect of [[self-efficacy|self-efficacy]] was insignificant, indicating limited buffering capacity.
 
 Duan, Li, Lin, & Chen (2026) provide direct empirical evidence that career-related AI anxiety — fear of job displacement, diminished employability, and skill obsolescence — impairs students' career confidence, goal clarity, and decision-making. This is a core empirical anchor for the [[career-development-and-readiness|career development and readiness]] concept's link to [[anxiety-and-stress|anxiety and stress]].
 

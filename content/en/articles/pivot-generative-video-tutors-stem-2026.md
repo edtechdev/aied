@@ -1,7 +1,7 @@
 ---
 title: "From Content Generation to Learning Support: Pedagogy-Guided Generative Video Tutors for STEM Learning"
 created: "2026-09-22T09:22:13-04:00"
-updated: "2026-09-22T09:22:13-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-21"
 sources: ['raw/papers/pivot-generative-video-tutors-stem-2026.md']
@@ -22,18 +22,22 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** PIVOT treats the [[video-education|instructional video]] as something to be verified and assessed rather than merely rendered. Its three stages wrap [[generative-ai|generative AI]] output in a pedagogy-structured storyboard, a [[multimodal|multimodal]] verification harness, and misconception-aware remediation before a learner ever sees the result. Across 40 STEM topics spanning four domains, PIVOT scored 7.58 on a 10-point frame-level video [[rubrics|rubric]] against 6.62 and 6.20 for two code-centric baselines, and 0.89 on narration quality. In expert evaluation, 96.9% of 32 instructors said the video → quiz → remediation workflow worked better than an instructional video alone, which is the paper's real claim: [[pedagogy|pedagogical]] structure, not rendering fidelity, is what makes generated video teach.
+> **Synthesis:** Ma et al. (2026) report that PIVOT treats the [[video-education|instructional video]] as something to be verified and assessed rather than merely rendered. Its three stages wrap [[generative-ai|generative AI]] output in a pedagogy-structured storyboard, a [[multimodal|multimodal]] verification harness, and misconception-aware remediation before a learner ever sees the result. Across dozens of STEM topics spanning four domains, PIVOT scored higher on a ten-point frame-level video [[rubrics|rubric]] than two code-centric baselines, and high on narration quality. In expert evaluation, nearly all participating instructors said the video → quiz → remediation workflow worked better than an instructional video alone, which is the paper's real claim: [[pedagogy|pedagogical]] structure, not rendering fidelity, is what makes generated video teach.
 
 ## Key Findings
-1. **Pedagogy-guided planning beats content-only generation.** PIVOT's storyboards are built from learning objectives, prerequisite activation, stepwise explanations, visual plans, [[worked-examples|worked examples]] and diagnostic probes, and its videos reached an overall 7.58 out of 10 against 6.62 (TheoremExplainAgent) and 6.20 (Code2Video).
-2. **Visual richness produced the largest margin.** PIVOT scored 6.06 on richness versus 4.23 and 4.22 for the baselines, while its layout advantage was far smaller (9.10 against 9.00), so the framework's clearest automatic-evaluation win is coverage of instructional content, not tidiness.
-3. **Layout verification carries the layout score.** Removing the layout-consistency module dropped layout accuracy from 9.10 to 7.87, with the authors attributing the framework's spatial clarity to that check rather than to the underlying video generator.
-4. **Factual and cognitive checks move narration only modestly.** Without factual verification accuracy and depth fell 0.87 → 0.85 on a 0–1 scale, and without cognitive verification logical flow fell 0.91 → 0.89 — small but directional effects on explanation reliability and coherence.
-5. **Experts preferred the loop over the artifact.** 96.9% of the 32 participating STEM instructors reported that the instructional-video → assessment → targeted-remediation sequence provided a more effective learning experience than watching an instructional video alone.
-6. **Gains concentrated where misconceptions are procedural.** Mean expert ratings rose by +1.67 points in physics and +0.76 in [[cs-education|computer science]] over the baseline across comparable dimensions, with smaller changes in mathematics and [[chemistry-education|chemistry]], whose rule-driven topics a single video can already convey.
+1. **Pedagogy-guided planning beats content-only generation.** PIVOT's storyboards are built from learning objectives, prerequisite activation, stepwise explanations, visual plans, [[worked-examples|worked examples]] and diagnostic probes, and its videos outscored both baseline systems overall.
+2. **Visual richness produced the largest margin.** PIVOT scored much higher on richness than the baselines, while its layout advantage was far smaller, so the framework's clearest automatic-evaluation win is coverage of instructional content, not tidiness.
+3. **Layout verification carries the layout score.** Removing the layout-consistency module dropped layout accuracy noticeably, with the authors attributing the framework's spatial clarity to that check rather than to the underlying video generator.
+4. **Factual and cognitive checks move narration only modestly.** Without factual verification accuracy and depth fell slightly, and without cognitive verification logical flow fell slightly — small but directional effects on explanation reliability and coherence.
+5. **Experts preferred the loop over the artifact.** Nearly all participating STEM instructors reported that the instructional-video → assessment → targeted-remediation sequence provided a more effective learning experience than watching an instructional video alone.
+6. **Gains concentrated where misconceptions are procedural.** Mean expert ratings rose most in physics and [[cs-education|computer science]] over the baseline across comparable dimensions, with smaller changes in mathematics and [[chemistry-education|chemistry]], whose rule-driven topics a single video can already convey.
 
 ## What the verification harness actually verifies
 The design insight worth taking from PIVOT is that generation quality and instructional quality are separate problems, and this paper addresses the second with three explicit checks. Layout consistency detects overlap, spacing problems and excessive information density; factual consistency checks formulas, symbolic transitions and algorithmic procedures; cognitive clarity checks logical progression and coherence of the explanations. Each check feeds an iterative low-temperature repair pass conditioned on execution traces, with GPT-5.2 as the primary model and Claude Sonnet 4.6 handling persistent failures. The ablation shows these components are not interchangeable: layout verification moves visual quality, while factual and cognitive verification move narration. That is a more useful design statement than a single aggregate score, because it tells [[educational-technology-developers|builders]] which failure they are buying protection against.

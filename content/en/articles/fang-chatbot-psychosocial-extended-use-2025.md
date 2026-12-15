@@ -1,7 +1,7 @@
 ---
 title: "How AI and Human Behaviors Shape Psychosocial Effects of Extended Chatbot Use: A Longitudinal Randomized Controlled Study"
 created: "2026-11-11T15:45:00-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2025"
 evidence_context: non_educational
@@ -26,9 +26,13 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Does talking to a chatbot every day for a month make adults lonelier, or does it help? Fang and colleagues randomized 981 U.S. adults to a four-week 3 × 3 [[rct|trial]] crossing three interfaces — text, a neutral voice, an emotionally engaging voice — with three conversation topics: open-ended, non-personal and personal. Neither choice moved loneliness or real-world socializing, and personal topics were only marginally linked to lower dependence. What did track harm was voluntary time: the more minutes people chose to spend, the lonelier, less social, more dependent and more problematically engaged they were, whatever condition they were in. [[trust|Trust]], social attraction and seeing the bot as conscious marked the most vulnerable users, which locates risk in the relationship, not in a feature a designer ships.
+> **Synthesis:** Fang et al. (2025) report that Does talking to a chatbot every day for a month make adults lonelier, or does it help? Fang and colleagues randomized 981 U.S. adults to a four-week 3 × 3 [[rct|trial]] crossing three interfaces — text, a neutral voice, an emotionally engaging voice — with three conversation topics: open-ended, non-personal and personal. Neither choice moved loneliness or real-world socializing, and personal topics were only marginally linked to lower dependence. What did track harm was voluntary time: the more minutes people chose to spend, the lonelier, less social, more dependent and more problematically engaged they were, whatever condition they were in. [[trust|Trust]], social attraction and seeing the bot as conscious marked the most vulnerable users, which locates risk in the relationship, not in a feature a designer ships.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "AI vs Human Tutor: Beyond Correct Answers to Pedagogical Interaction and Learner Understanding"
 created: "2026-12-05T09:26:00-05:00"
-updated: "2026-12-05T20:30:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 page_kind: [evaluation]
@@ -20,20 +20,24 @@ ai_assist:
     role: drafting
     date: "2026-12-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Li and Johnson (2026) compare a "Socratic style" AI [[math-education|mathematics]] tutor with an experienced human [[teacher-role|teacher]] across 48 sessions with 24 [[secondary-education|secondary]] students at one Cambridge school, coding every AI output twice: once for whether the mathematics was right, and once for whether its judgment of the student's work was right. The distinction matters because the two rates diverge: 405 of 434 mathematical outputs were correct (93.32%), but only 272 of 307 [[feedback|feedback]] or evaluation outputs were (88.60%), with 13 outright errors and 22 outputs the coders could not classify. Human sessions were also more than twice as long in dialogue turns, 47 against 19, and students spoke roughly three times as many words to the human. The authors are careful about what this shows: it is a case study of [[socratic-method|Socratic tutoring]] as interaction, not a test of [[learning-gains|learning]], and they read the results as evidence that mathematical correctness and [[pedagogy|pedagogical]] judgment are separate capabilities.
+> **Synthesis:** Li and Johnson (2026) compare a "Socratic style" AI [[math-education|mathematics]] tutor with an experienced human [[teacher-role|teacher]] across 48 sessions with 24 [[secondary-education|secondary]] students at one Cambridge school, coding every AI output twice: once for whether the mathematics was right, and once for whether its judgment of the student's work was right. The distinction matters because the two rates diverge: nearly all mathematical outputs were correct, but fewer [[feedback|feedback]] or evaluation outputs were, with a handful of outright errors and some outputs the coders could not classify. Human sessions were also more than twice as long in dialogue turns, and students spoke roughly three times as many words to the human. The authors are careful about what this shows: it is a case study of [[socratic-method|Socratic tutoring]] as interaction, not a test of [[learning-gains|learning]], and they read the results as evidence that mathematical correctness and [[pedagogy|pedagogical]] judgment are separate capabilities.
 
 ## Key Findings
 
-1. **The mathematics was almost always right.** Of 434 coded AI outputs, 405 were mathematically correct (93.32%), 2 were classified as incorrect and 27 as inconclusive, and 12 of the 24 sessions reached 100% correctness.
-2. **Judging student work was the weaker function.** Of 307 coded feedback or evaluation instances, 272 were correct (88.60%), 13 were incorrect and 22 inconclusive, and in 13 of 24 sessions the feedback rate fell below the mathematics rate.
+1. **The mathematics was almost always right.** Of 434 coded AI outputs, 405 were mathematically correct, a handful were classified as incorrect or inconclusive, and half the sessions reached full correctness.
+2. **Judging student work was the weaker function.** Of 307 coded feedback or evaluation instances, 272 were correct, a few were incorrect or inconclusive, and in half the sessions the feedback rate fell below the mathematics rate.
 3. **Human tutoring was more iterative.** Human sessions averaged 47 dialogue turns against 19 for the AI, a difference the authors report as significant across the 24 paired sessions.
 4. **Students said much less to the AI.** They produced 108 words per AI session against 294 per human session, while the tutors' own word counts did not differ significantly, so the AI said more per turn and the student said less.
 5. **Half found the AI easier to ask.** Twelve of 24 students felt more comfortable asking the AI questions, against 4 who preferred the human and 7 who said both equally.
-6. **A majority wanted both.** Asked which tutor they would use again, 11 chose both together, 7 chose the human and 4 chose the AI; 14 of 24 rated the human's explanations clearer.
+6. **A majority wanted both.** Asked which tutor they would use again, 11 chose both together, 7 chose the human and 4 chose the AI; most rated the human's explanations clearer.
 7. **This measures interaction, not learning.** The authors state the study does not measure learning gains and should not be read as evidence that either mode produced better learning.
 
 ## What the study did

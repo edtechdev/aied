@@ -2,7 +2,7 @@
 title: "Science educators' AI literacy and AI usage in teaching: Implications for post-qualification programs"
 doi: "10.1016/j.caeo.2026.100376"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-09-19T12:04:28-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 methods: [mixed-methods-research]
@@ -12,9 +12,14 @@ discipline: [science education, stem education, teacher education]
 sources: ['raw/papers/science-educators-ai-literacy-postqualification-2026.md']
 confidence: high
 level: [secondary, adult learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Maurer, Brückner, Thyssen, Becker-Genschow, and Huwer (2026) surveyed 115 in-service secondary science educators in Germany and Switzerland with a [[mixed-methods-research|mixed-methods]] design: a validated 30-item [[ai-literacy|AI literacy]] competency test, a 15-item AI-usage questionnaire, and interviews with 21 teachers. Teachers scored solidly but moderately on literacy, averaging a little over half the items correct, yet literacy was unrelated to any aspect of AI use, whether usage history or how often they saw opportunities to use AI. AI was used most for general "Information Search and Evaluation" and least in [[discipline-specific-aied|subject-specific]] areas such as [[simulation|simulation]], data processing and data acquisition. The 115 teachers contributed subject-level datasets — 44 [[biology-education|biology]], 39 [[chemistry-education|chemistry]] and 32 [[physics-education|physics]] — so the usage rates are counts of subjects, not of people.
+> **Synthesis:** Maurer, Brückner, Thyssen, Becker-Genschow, and Huwer (2026) surveyed in-service secondary science educators in Germany and Switzerland with a [[mixed-methods-research|mixed-methods]] design: a validated [[ai-literacy|AI literacy]] competency test, an AI-usage questionnaire, and interviews with a subset of teachers. Teachers scored solidly but moderately on literacy, averaging a little over half the items correct, yet literacy was unrelated to any aspect of AI use, whether usage history or how often they saw opportunities to use AI. AI was used most for general "Information Search and Evaluation" and least in [[discipline-specific-aied|subject-specific]] areas such as [[simulation|simulation]], data processing and data acquisition. The teachers contributed subject-level datasets across [[biology-education|biology]], [[chemistry-education|chemistry]] and [[physics-education|physics]], so the usage rates are counts of subjects, not of people.
 
 Only 43% of subject datasets reported current in-class use against 63% for lesson preparation and follow-up. The authors conclude that AI post-qualification should build subject-specific literacy and concrete applications, and propose two TPACKAI development pathways.
 

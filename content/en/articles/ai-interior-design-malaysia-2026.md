@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence as catalyst and contested terrain: Transforming interior design practice, pedagogy, and professional regulation in Malaysia"
 created: "2026-08-12T12:37:38-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [curriculum-design, teacher-role]
 technology: [generative-ai]
@@ -14,9 +14,14 @@ sources: ['raw/papers/ai-interior-design-malaysia-2026.md']
 confidence: medium
 discipline: [design education]
 institutions: [educational-policy-ai]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This article examines how [[generative-ai|generative AI]] and intelligent [[visualization|visualization]] platforms are reshaping interior design practice in Malaysia, shifting designers from primary form-generators toward critical mediators and curators of machine outputs. It explores the implications for university curricula, arguing that professional education must integrate technical proficiency with critical and [[ethics|ethical]] judgment, and addresses emerging needs for professional [[regulation|regulation]].
+> **Synthesis:** Abdul Rahman (2026) examines how [[generative-ai|generative AI]] and intelligent [[visualization|visualization]] platforms are reshaping interior design practice in Malaysia, shifting designers from primary form-generators toward critical mediators and curators of machine outputs. It explores the implications for university curricula, arguing that professional education must integrate technical proficiency with critical and [[ethics|ethical]] judgment, and addresses emerging needs for professional [[regulation|regulation]].
 
 ## Key Findings
 

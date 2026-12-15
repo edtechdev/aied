@@ -1,7 +1,7 @@
 ---
 title: "AI-Generated Traces for Novice Programmers: Learning Effects and Learner Differences in a Multi-Institutional Study"
 created: "2026-06-03T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [mastery-learning, scaffolding]
@@ -13,9 +13,14 @@ sources: ['raw/papers/2606.03288.md']
 confidence: high
 level: [higher ed]
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Multi-[[governance|institutional]] study on Generated Animated Traces (GATs) for CS1. Found that mid-engagement students may experience a performance decrement due to coordination costs (Expertise-Reversal Effect). [[cs-education|CS education]], [[scaffolding|scaffolding]], [[personalized-learning|personalized learning]], [[stem-education|STEM education]], [[adaptive-learning|adaptive learning]].
+> **Synthesis:** Noviello et al. (2026) report that Multi-[[governance|institutional]] study on Generated Animated Traces (GATs) for CS1. Found that mid-engagement students may experience a performance decrement due to coordination costs (Expertise-Reversal Effect). [[cs-education|CS education]], [[scaffolding|scaffolding]], [[personalized-learning|personalized learning]], [[stem-education|STEM education]], [[adaptive-learning|adaptive learning]].
 
 ## Key Findings
 

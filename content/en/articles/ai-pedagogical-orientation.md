@@ -1,7 +1,7 @@
 ---
 title: "Faculty orientations shape adoption of AI in research and teaching"
 created: "2026-05-19T04:33:04-04:00"
-updated: "2026-09-19T07:37:16-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development, teacher-role, teacher-ai-competency]
 pedagogy: [pedagogy, scaffolding]
@@ -13,9 +13,14 @@ level: [higher ed]
 sources: ['raw/papers/2605.18140.md']
 confidence: high
 institutions: [change-management]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A [[mixed-methods-research|mixed-methods]] survey of 90 [[stem-education|STEM]] faculty in the RCSA Cottrell community identified a coherent latent construct — **AI [[pedagogy|pedagogical]] orientation** — that strongly predicts AI adoption across [[research-methods-aied|research]], teaching, and professional activities. This orientation reflects deep beliefs about AI's role in disciplinary thinking, learning, and expertise development — not merely positive or negative sentiment.
+> **Synthesis:** Atherton et al. (2026) report that a [[mixed-methods-research|mixed-methods]] survey of 90 [[stem-education|STEM]] faculty in the RCSA Cottrell community identified a coherent latent construct — **AI [[pedagogy|pedagogical]] orientation** — that strongly predicts AI adoption across [[research-methods-aied|research]], teaching, and professional activities. This orientation reflects deep beliefs about AI's role in disciplinary thinking, learning, and expertise development — not merely positive or negative sentiment.
 
 ## Why This Matters
 

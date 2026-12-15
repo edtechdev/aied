@@ -1,7 +1,7 @@
 ---
 title: Combating Harms of Generative AI in CS1 with Code Review Interviews and a Flipped Classroom
 created: "2026-05-21T04:33:04-04:00"
-updated: "2026-09-23T08:37:10-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [metacognition]
@@ -14,9 +14,14 @@ audience: [instructors, learners]
 level: [higher ed]
 sources: ['raw/papers/2605.21374.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis.** Fowles et al. (2026) offer a harm-reduction blueprint for [[generative-ai|generative AI]] in [[cs-education|CS education]]: rather than banning large language models ([[llm|LLM]]s), make students accountable for understanding whatever code they submit through weekly oral code review interviews. At [[higher-ed|Utah State University]], a [[active-learning|flipped classroom]] freed class time for one-on-one assessments, and three semesters of data showed sharply higher AI usage (paste-to-type ratios up) with no statistically significant decline in exam scores — evidence that structured oral [[formative-assessment|formative assessment]] can preserve [[learning-gains|learning gains]] even as reliance on AI tools rises.
+> **Synthesis:** Fowles, Falor, Bhattarai, Edwards, and Poulsen (2026) offer a harm-reduction blueprint for [[generative-ai|generative AI]] in [[cs-education|CS education]]: rather than banning large language models ([[llm|LLM]]s), make students accountable for understanding whatever code they submit through weekly oral code review interviews. At [[higher-ed|Utah State University]], a [[active-learning|flipped classroom]] freed class time for one-on-one assessments, and three semesters of data showed sharply higher AI usage (paste-to-type ratios up) with no statistically significant decline in exam scores — evidence that structured oral [[formative-assessment|formative assessment]] can preserve [[learning-gains|learning gains]] even as reliance on AI tools rises.
 
 ## Key Findings
 
@@ -64,4 +69,4 @@ The results were consistent across methods. Pairwise t-tests showed no statistic
 
 ## Citation
 
-Peter Fowles, Erik Falor, Sulove Bhattarai, John Edwards, Seth Poulsen (2026). [Combating Harms of Generative AI in CS1 with Code Review Interviews and a Flipped Classroom](https://arxiv.org/abs/2605.21374). .
+Fowles, P., Falor, E., Bhattarai, S., Edwards, J., & Poulsen, S. (2026). [Combating Harms of Generative AI in CS1 with Code Review Interviews and a Flipped Classroom](https://arxiv.org/abs/2605.21374).

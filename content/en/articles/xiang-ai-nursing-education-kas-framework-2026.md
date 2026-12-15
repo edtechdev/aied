@@ -1,7 +1,7 @@
 ---
 title: "An artificial intelligence application framework for nursing education: a scoping review based on the KAS model"
 created: "2026-10-31T14:40:00-04:00"
-updated: "2026-11-02T06:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 source_url: https://doi.org/10.1186/s12909-026-09209-4
@@ -25,20 +25,24 @@ ai_assist:
     role: drafting
     date: "2026-10-31"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** A [[meta-analysis-systematic-review|scoping review]] of educational AI application frameworks concludes that none of them was built for [[nursing-education|nursing]], so it assembles one: the Knowledge, Attitude, and Skill model expanded into 12 sub-dimensions a [[curriculum-design|curriculum]] can be planned against. The coverage counts are the finding. [[ethics|AI ethics]] knowledge appears in 14 of the 23 included sources, responsibility in 14, application skills in 16 and evaluation skills in 18, while technical AI knowledge, AI application knowledge and operational skills each appear in 9 and collaborative skills in 7. The authors treat that asymmetry as an [[equity-in-ai-education|equity]] problem and prescribe a sequencing rule for programs without reliable infrastructure: build foundational and ethical knowledge, [[critical-thinking|critical thinking]], responsibility, ethical values, evaluation and collaboration first, and treat prompt-level operational skill as the layer to teach last, through low-cost [[simulation|simulation]] rather than through access to frontier tools.
+> **Synthesis:** Xiang et al. (2026) report that a [[meta-analysis-systematic-review|scoping review]] of educational AI application frameworks concludes that none of them was built for [[nursing-education|nursing]], so it assembles one: the Knowledge, Attitude, and Skill model expanded into 12 sub-dimensions a [[curriculum-design|curriculum]] can be planned against. The coverage counts are the finding. [[ethics|AI ethics]] knowledge, responsibility, application skills, and evaluation skills each appear in most of the 23 included sources, while technical AI knowledge, AI application knowledge, operational skills, and collaborative skills appear less often. The authors treat that asymmetry as an [[equity-in-ai-education|equity]] problem and prescribe a sequencing rule for programs without reliable infrastructure: build foundational and ethical knowledge, [[critical-thinking|critical thinking]], responsibility, ethical values, evaluation, and collaboration first, and treat prompt-level operational skill as the layer to teach last, through low-cost [[simulation|simulation]] rather than through access to frontier tools.
 
 ## Key Findings
 
-1. The search across PubMed, Embase, Web of Science and CNKI returned 1,750 records; 322 duplicates were removed, 6 of the included studies had been retracted, 1,197 records were excluded on title and abstract, and 225 full texts were assessed to yield 23 studies.
-2. The included work spans 2022 to 2026 and 15 countries, with 14 of the 23 studies published in 2025, and the United States (5 studies) and China (3) accounting for the largest shares.
-3. Most of the evidence is itself secondary: 15 of the 23 studies are reviews, against 4 [[qualitative-research|qualitative]] and 4 [[quantitative-research|quantitative]] studies, so the proposed framework is built largely on syntheses of syntheses.
-4. Learners were the target population in 12 studies, educators in 5 and both in 6, while [[medical-education|medical education]] was the dominant application domain with 11 studies ahead of general education with 9. Nursing contributed 6 of those 11 medical-education studies.
+1. The search across four databases returned over a thousand records; duplicates and retractions were removed, and 225 full texts were assessed to yield 23 studies.
+2. The included work spans 2022 to 2026 and 15 countries, with most studies published in 2025 and the United States and China accounting for the largest shares.
+3. Most of the evidence is itself secondary: 15 of the 23 studies are reviews, against four [[qualitative-research|qualitative]] and four [[quantitative-research|quantitative]] studies, so the proposed framework is built largely on syntheses of syntheses.
+4. Learners were the target population in most studies, while [[medical-education|medical education]] was the dominant application domain ahead of general education, with nursing contributing a large share.
 5. The KAS model yields three dimensions and 12 sub-dimensions: foundational, technical, ethics and application knowledge; critical thinking, responsibility, ethical values, and openness and adaptability; and operational, application, collaborative and evaluation skills.
-6. Attention is concentrated in foundational AI knowledge, AI ethics knowledge (14 studies), responsibility (14), application skills (16) and evaluation skills (18), while technical AI knowledge, AI application knowledge and operational skills were each addressed in only 9 studies and collaborative skills in 7.
+6. Attention is concentrated in foundational AI knowledge, AI ethics knowledge, responsibility, application skills, and evaluation skills, while technical AI knowledge, AI application knowledge, operational skills, and collaborative skills are addressed less often.
 7. Existing nursing frameworks were reviewed and found wanting: the N.U.R.S.E.S. framework, the AI-ABCs framework and the CARE [[prompt-engineering|prompt engineering]] framework either lack a clear [[pedagogy|pedagogical]] pathway or cover isolated skills, which is the gap the 12-dimension version is meant to close.
 
 ## The asymmetry is the finding

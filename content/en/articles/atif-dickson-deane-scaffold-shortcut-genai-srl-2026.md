@@ -1,7 +1,7 @@
 ---
 title: "Scaffold or Shortcut? Postgraduate IT Students' Use of Generative AI and Self-Regulated Learning"
 created: "2026-08-27T06:30:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [self-regulated-learning]
@@ -14,9 +14,14 @@ source_url: 'https://doi.org/10.20851/ll.v8.63'
 doi: "10.20851/ll.v8.63"
 confidence: high
 methods: [mixed-methods-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Scaffold or shortcut?** — a [[mixed-methods-research|mixed-methods]] study of 267 postgraduate IT students in Australia showing that [[generative-ai|GenAI]] plays a dual role in [[self-regulated-learning|SRL]]: it can act as a cognitive scaffold that supports goal setting, monitoring, and [[self-assessment|self-evaluation]], or a cognitive shortcut that displaces them. Whether it [[scaffolding|scaffolds]] or short-circuits depends less on the tool than on how students regulate its use.
+> **Synthesis:** Atif (2026) reports that **Scaffold or shortcut?** — a [[mixed-methods-research|mixed-methods]] study of 267 postgraduate IT students in Australia showing that [[generative-ai|GenAI]] plays a dual role in [[self-regulated-learning|SRL]]: it can act as a cognitive scaffold that supports goal setting, monitoring, and [[self-assessment|self-evaluation]], or a cognitive shortcut that displaces them. Whether it [[scaffolding|scaffolds]] or short-circuits depends less on the tool than on how students regulate its use.
 
 ## Key Findings
 

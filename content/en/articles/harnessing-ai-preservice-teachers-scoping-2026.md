@@ -2,7 +2,7 @@
 title: "Harnessing artificial intelligence for preservice teachers' development: A scoping review of applications, benefits, and challenges"
 doi: "10.1016/j.caeo.2026.100330"
 created: "2026-08-16T10:55:19-04:00"
-updated: "2026-09-19T09:38:08-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-role]
 methods: [meta-analysis-systematic-review]
@@ -12,15 +12,20 @@ level: [adult learning]
 sources: ['raw/papers/harnessing-ai-preservice-teachers-scoping-2026.md']
 confidence: high
 page_kind: [synthesis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Ziying, Yongchun, and Qiaoping (2026) conduct a PRISMA-ScR [[meta-analysis-systematic-review|scoping review]] of 55 empirical studies (2020–2025) examining how artificial intelligence is applied in the [[teacher-education|teacher education]] of preservice teachers. Following Arksey and O'Malley's five-stage framework and reflexive thematic analysis, they searched Web of Science, ScienceDirect, and EBSCOhost, screening 1,688 records down to 55 studies involving 3,098 preservice teachers across 18 countries. They map a diverse landscape of AI applications, [[ai-technologies|technologies]], and subject distributions, finding that AI acts as both a *cognitive partner* and a *practice simulator* across six application scenarios. AI enhances [[learning-design|learning design]], [[discipline-specific-aied|subject-specific]] instruction, practical teaching skills, evaluation efficiency, [[reflection|reflective practice]], [[critical-thinking|critical thinking]], technology integration ([[tpack|TPACK]]), and pedagogical innovation. However, the integration is a "dual-edged force": alongside the benefits sit four categories of challenges — technical limitations, the risk of [[cognitive-offloading|Over-Reliance]], [[ethics|ethical]] and social concerns, and implementation barriers — underscoring the need for ethical and pedagogical grounding in teacher preparation.
+> **Synthesis:** Ziying, Yongchun, and Qiaoping (2026) conduct a PRISMA-ScR [[meta-analysis-systematic-review|scoping review]] of 55 empirical studies examining how artificial intelligence is applied in the [[teacher-education|teacher education]] of preservice teachers. Following Arksey and O'Malley's five-stage framework and reflexive thematic analysis, they searched three databases, screening a large initial record set down to 55 studies involving thousands of preservice teachers across 18 countries. They map a diverse landscape of AI applications, [[ai-technologies|technologies]], and subject distributions, finding that AI acts as both a *cognitive partner* and a *practice simulator* across six application scenarios. AI enhances [[learning-design|learning design]], [[discipline-specific-aied|subject-specific]] instruction, practical teaching skills, evaluation efficiency, [[reflection|reflective practice]], [[critical-thinking|critical thinking]], technology integration ([[tpack|TPACK]]), and pedagogical innovation. However, the integration is a "dual-edged force": alongside the benefits sit four categories of challenges — technical limitations, the risk of [[cognitive-offloading|Over-Reliance]], [[ethics|ethical]] and social concerns, and implementation barriers — underscoring the need for ethical and pedagogical grounding in teacher preparation.
 
 ## Key Findings
 
 **Systematic search and reliability.** The review screened 1,688 initial records; after removing 74 duplicates and excluding 1,423 in title/abstract screening, 55 empirical studies were included via independent double-blind review plus forward/backward snowballing. Coding was conducted in MAXQDA 2024 with strong inter-rater reliability (Cohen's kappa 0.75 on 10 articles, rising to 0.88 on a further 5).
 
-**Scope and distribution.** Studies spanned 18 countries (most prolific: China n = 12, South Korea n = 10, the US n = 5, Germany n = 5, Turkey n = 4) and a total of 3,098 preservice-teacher participants. Publication surged recently — 44% (n = 24) from 2024 and 38% (n = 21) from 2025 — and [[mixed-methods-research|mixed-methods]] designs dominated (58%, n = 32), followed by [[qualitative-research|qualitative]] (31%, n = 17) and [[quantitative-research|quantitative]] (11%, n = 6).
+**Scope and distribution.** Studies spanned 18 countries, with China and South Korea the most prolific, and included 3,098 preservice-teacher participants. Publication surged recently, with most studies appearing in 2024 or 2025, and [[mixed-methods-research|mixed-methods]] designs dominated, followed by [[qualitative-research|qualitative]] and [[quantitative-research|quantitative]] approaches.
 
 **Six application scenarios.** AI supported (1) instructional design and lesson preparation, (2) subject-specific teaching, (3) [[pedagogy|teaching practice]] and [[simulation|simulation]] training (AI-powered virtual students and virtual classrooms), (4) teaching evaluation and [[feedback|feedback]], (5) reflection and critical thinking (AI [[visualization|dashboards]], reflective coaches), and (6) technology integration and teaching innovation.
 
@@ -52,4 +57,4 @@ page_kind: [synthesis]
 
 ## Citation
 
-Ziying, L., Yongchun, H., & Qiaoping, Z. (2026). [*Harnessing artificial intelligence for preservice teachers' development: A scoping review of applications, benefits, and challenges*](https://doi.org/10.1016/j.caeo.2026.100330). *Computers and Education Open*, 100330. https://doi.org/10.1016/j.caeo.2026.100330
+Ziying, L., Yongchun, H., & Qiaoping, Z. (2026). [*Harnessing artificial intelligence for preservice teachers' development: A scoping review of applications, benefits, and challenges*](https://doi.org/10.1016/j.caeo.2026.100330). *Computers and Education Open*, 100330.

@@ -1,7 +1,7 @@
 ---
 title: AI Misconception and Adoption Among Indonesian K-12 Teachers
 created: "2026-10-20T09:20:00-04:00"
-updated: "2026-10-20T09:20:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ai-misconceptions-indonesian-k12-teachers-2026.md']
 confidence: high
@@ -25,10 +25,14 @@ ai_assist:
     role: drafting
     date: "2026-10-20"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A 13-item mixed-format survey of 132 Indonesian [[k-12]] teachers finds a striking mismatch between adoption and understanding: 96.2% support teacher AI use and 84.6% support [[student-ai-interaction|student AI use]], yet most describe [[generative-ai|generative AI]] tools through high-level or mistaken mental models. Asked to explain what ChatGPT does with an instruction, 69.2% gave vague input-output descriptions and 21.5% held [[misconceptions|misconceptions]] that it searches a database or the internet. Teachers recognize the risks, dependency, skill erosion, and threats to [[academic-integrity|academic integrity]], but this awareness does not reduce their support. The study frames the gap as a [[teacher-ai-competency|teacher AI competency]] problem: educators rely daily on a black box they cannot evaluate, using [[llm|LLM]] tools for materials (32.3%), grading (26.9%), and planning (19.2%), while perceiving students' most common use as direct answer seeking (44.6%). Because the sample is one country, drawn from a self-selected pool of [[self-report-measures|self-report measures]], the authors present it as a preliminary [[global-south]] case whose measurement approach and readiness tensions transfer to other structurally constrained systems.
+> **Synthesis:** Aji et al. (2026) report that a mixed-format survey of Indonesian [[k-12]] teachers finds a striking mismatch between adoption and understanding: nearly all support teacher AI use and most support [[student-ai-interaction|student AI use]], yet most describe [[generative-ai|generative AI]] tools through high-level or mistaken mental models. Asked to explain what ChatGPT does with an instruction, two-thirds gave vague input-output descriptions and about a fifth held [[misconceptions|misconceptions]] that it searches a database or the internet. Teachers recognize the risks, dependency, skill erosion, and threats to [[academic-integrity|academic integrity]], but this awareness does not reduce their support. The study frames the gap as a [[teacher-ai-competency|teacher AI competency]] problem: educators rely daily on a black box they cannot evaluate, using [[llm|LLM]] tools for materials, grading, and planning, while perceiving students' most common use as direct answer seeking. Because the sample is one country, drawn from a self-selected pool of [[self-report-measures|self-report measures]], the authors present it as a preliminary [[global-south]] case whose measurement approach and readiness tensions transfer to other structurally constrained systems.
 
 ## Key Findings
 

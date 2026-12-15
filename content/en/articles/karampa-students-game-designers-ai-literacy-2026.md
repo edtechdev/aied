@@ -1,7 +1,7 @@
 ---
 title: "Students as Game Designers: Fostering AI Literacy through Project-Based Learning and Design Thinking"
 created: "2026-10-30T06:05:00-04:00"
-updated: "2026-10-30T06:05:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/karampa-students-game-designers-ai-literacy-2026.md']
@@ -24,11 +24,15 @@ ai_assist:
     role: drafting
     date: "2026-10-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Karampa, Kakava, Mellou, and Paraskeva (2026) put 22 primary school students aged 8 to 12 through an e-course lab in which the students designed an augmented escape board game about misinformation, rather than playing one built for them. The [[pedagogy|pedagogy]] stacked [[project-based-learning|project-based learning]] with [[design-thinking|design thinking]] and the Room2Educ8 escape-room framework, so that each project phase ran through empathy, definition, ideation, prototyping and testing. Students generated 11 game proposals with AI prompts, chose one collaboratively, and built a final game in which an unreliable AI [[conversational-ai|chatbot]] feeds players misleading hints about nutrition claims. On a 20-item questionnaire adapted from the five competence areas of DigComp 3.0, mean [[ai-literacy|AI literacy]] rose from 3.684 to 4.309 on a five-point scale, with every competence area improving significantly. The study is small and single-site, so the finding is that this design is workable with a class of 22, not that it outperforms alternatives.
+> **Synthesis:** Karampa, Kakava, Mellou, and Paraskeva (2026) put a class of primary school students aged 8 to 12 through an e-course lab in which the students designed an augmented escape board game about misinformation, rather than playing one built for them. The [[pedagogy|pedagogy]] stacked [[project-based-learning|project-based learning]] with [[design-thinking|design thinking]] and the Room2Educ8 escape-room framework, so that each project phase ran through empathy, definition, ideation, prototyping and testing. Students generated several game proposals with AI prompts, chose one collaboratively, and built a final game in which an unreliable AI [[conversational-ai|chatbot]] feeds players misleading hints about nutrition claims. On a questionnaire adapted from the five competence areas of DigComp 3.0, mean [[ai-literacy|AI literacy]] rose on a five-point scale, with every competence area improving significantly. The study is small and single-site, so the finding is that this design is workable with a single class, not that it outperforms alternatives.
 
 ## Key Findings
 

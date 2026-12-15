@@ -1,7 +1,7 @@
 ---
 title: "Cognitive Distribution in Student-GenAI Interaction: A Process Framework from Self-Directed ChatGPT Use in Research Tasks"
 created: "2026-09-30T09:09:07-04:00"
-updated: "2026-09-30T09:09:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/cognitive-distribution-student-genai-interaction-2026.md']
 confidence: high
@@ -24,6 +24,10 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -31,14 +35,13 @@ source_depth: full text
 
 ## Key Findings
 
-1. Across 321 prompt-level codes from 53 ChatGPT conversations, extension was the most frequent interaction type (171 codes, 53.3%), ahead of outsourcing (95, 29.6%) and alignment (55, 17.1%).
-2. At the log level, extension-dominant exchanges were most common (28 exchanges, 52.8%), followed by outsourcing-dominant (14, 26.4%), mixed (6, 11.3%), and alignment-dominant exchanges (5, 9.4%).
-3. Open-ended responses added 127 coded references to interaction type: extension (63), transformation (22), outsourcing (15), decoupling (14), and alignment (13).
+1. Across hundreds of prompt-level codes from dozens of ChatGPT conversations, extension was the most frequent interaction type, ahead of outsourcing and alignment.
+2. At the log level, extension-dominant exchanges were most common, followed by outsourcing-dominant, mixed, and alignment-dominant exchanges.
+3. Open-ended responses added coded references to interaction type: extension, transformation, outsourcing, decoupling, and alignment.
 4. Students reported higher perceived cognitive activation (3.90) than cognitive reduction (2.64), a large and reliable gap.
 5. Usefulness was moderately associated with cognitive activation but only weakly with cognitive reduction.
 6. Students moved among cyborg, centaur, ghost, and hermit postures, with ghost dominating the single instructor reflection.
 7. A transformation–alignment cycle appeared: students built mental models of ChatGPT and used them to steer the system.
-
 ## The Cognitive Distribution Framework
 
 The framework separates interaction types, which describe how cognitive work is distributed within an exchange, from interaction roles, which describe a user's broader stance across exchanges. The five types run in different directions: extension couples the student and the [[generative-ai|generative AI]] system in tight, iterative co-thinking; outsourcing [[cognitive-offloading|delegates cognitive work]] to the AI; alignment captures the user shaping how the AI responds; transformation captures the AI reshaping the user's thinking; and decoupling preserves a boundary around the student's own thinking. Roles describe participation: cyborgs iterate closely with the system, centaurs divide labor while keeping strategic control, ghosts hand over work with faint oversight, and hermits minimize AI engagement. Neither layer is evaluative, and students moved among types and roles within single conversations.

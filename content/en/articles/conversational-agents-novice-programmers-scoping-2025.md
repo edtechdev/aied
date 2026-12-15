@@ -2,7 +2,7 @@
 title: "Exploring conversational agents for novice programmers: a scoping review"
 doi: "10.1007/s44163-025-00521-4"
 created: "2026-08-22T04:52:33-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [conversational-ai, generative-ai, intelligent-tutoring, llm, multimodal]
@@ -15,17 +15,22 @@ confidence: high
 audience: [instructors, instructional designers, software developers]
 level: [higher ed]
 page_kind: [synthesis]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This PRISMA-ScR [[meta-analysis-systematic-review|scoping review]] (23 studies, 2019–June 2024) maps [[conversational-ai|conversational agents]] for novice programmers, finding the field shifting from rule-based chatbots toward [[llm|LLM]]- and [[rag|RAG]]-based agents — yet only 4 of 23 studies ground design in [[learning-theories|learning theory]]. It flags a major [[equity-in-ai-education|inclusivity]] gap (17 of 23 prototypes English-only despite most [[research-methods-aied|research]] originating outside English-speaking countries) and weak, non-standardized evaluation, and offers design recommendations for [[cs-education|introductory programming education]].
+> **Synthesis:** Barzanji (2025) reports that this PRISMA-ScR [[meta-analysis-systematic-review|scoping review]] maps [[conversational-ai|conversational agents]] for novice programmers, finding the field shifting from rule-based chatbots toward [[llm|LLM]]- and [[rag|RAG]]-based agents — yet only a small minority of studies ground design in [[learning-theories|learning theory]]. The review covers studies published between 2019 and June 2024 and finds research output peaking in 2022. It flags a major [[equity-in-ai-education|inclusivity]] gap: most prototypes are English-only despite most [[research-methods-aied|research]] originating outside English-speaking countries. It also finds weak, non-standardized evaluation and offers design recommendations for [[cs-education|introductory programming education]]. For designers, the review's main warning is that technical sophistication has outpaced both pedagogical grounding and evidence about what novices actually learn. It also argues that evaluations should move beyond satisfaction surveys toward designs that can show whether the agent changes novice understanding or only completes the task.
 
 ## Key Findings
 
-1. **23 studies, PRISMA-ScR.** The review screened 743 citations to select 23 studies on educational conversational agents for novice programmers (January 2019–June 2024), with research peaking in 2022.
-2. **A technological shift toward LLMs and RAG.** Prototypes moved from rule-based/scripted systems (n=9) to LLM-based (n=8) and retrieval-augmented/hybrid (n=2) architectures — integrating [[open-source|open source]] models, [[rag|retrieval-augmented generation]] to reduce [[hallucination-risk|hallucination]], and flexible pipelines that align technical sophistication with pedagogical adaptability.
+1. **23 studies, PRISMA-ScR.** The review screened 743 citations to select 23 studies on educational conversational agents for novice programmers between January 2019 and June 2024, with research peaking in 2022.
+2. **A technological shift toward LLMs and RAG.** Prototypes moved from rule-based/scripted systems to LLM-based and retrieval-augmented/hybrid architectures — integrating [[open-source|open source]] models, [[rag|retrieval-augmented generation]] to reduce [[hallucination-risk|hallucination]], and flexible pipelines that align technical sophistication with pedagogical adaptability.
 3. **Sparse [[learning-theories|pedagogical grounding]].** Only 4 of 23 studies explicitly apply [[learning-theories|learning theories]] (Vygotskian dialogue, the 4C/ID model, [[scaffolding|scaffolding]] techniques, [[game-based-learning|gamification]]). Without theory-informed design, these tools risk bypassing critical and [[computational-thinking|algorithmic thinking]] development — surfacing a persistent gap between CA development and [[pedagogy|pedagogy]].
-4. **Weak and heterogeneous evaluation.** 15 of 23 studies used experimental designs, but most relied on subjective post-usage surveys/interviews; only three used objective pre/post-test designs. Quality was mostly Moderate (none of 17 quasi-experimental studies rated High), limiting causal claims.
-5. **English-only dominance creates an inclusivity barrier.** Though most studies originated outside English-speaking countries, 17 of 23 prototypes were English-only; [[multilingual-learning|multilingual]] support (Pynar, Pyo, Profe Alex) remains rare, and only 2 of 23 studies addressed gender representation.
+4. **Weak and heterogeneous evaluation.** Most studies used experimental designs, but most relied on subjective post-usage surveys/interviews; only three used objective pre/post-test designs. Quality was mostly Moderate (none of the quasi-experimental studies rated High), limiting causal claims.
+5. **English-only dominance creates an inclusivity barrier.** Though most studies originated outside English-speaking countries, 17 of 23 prototypes were English-only; [[multilingual-learning|multilingual]] support remains rare, and only two studies addressed gender representation.
 
 ## What this means for practice
 

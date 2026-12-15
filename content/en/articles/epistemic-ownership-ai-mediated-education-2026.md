@@ -1,7 +1,7 @@
 ---
 title: "Same Performance, Different Process: Epistemic Ownership in AI-Mediated Education"
 created: "2026-10-05T09:50:49-04:00"
-updated: "2026-10-05T10:00:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/epistemic-ownership-ai-mediated-education-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-10-05"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** [[generative-ai|Generative AI]] weakens a relationship between performance and learning on which educational practice has long relied: a fluent artifact no longer certifies that the student did the cognitive work the assignment was meant to develop. Fábrega examines observable traces of that work in 150 student–AI conversations drawn from a larger dataset of 2,214 conversations by 203 students, using epistemic ownership as an interpretive frame. Three dimensions can become visible in interaction — Direction, Integration, and Evaluation — while the fourth, answerability, requires separate elicitation. Direction appeared in 146 of the 150 conversations (97.3%); Integration and Evaluation rose from 37.3% and 46.0% to 90.5% each as interaction length increased. Assignment scores did not separate conversations in which all three were observed from those where one was not, so scores and interaction records turn out to carry different information about the same work.
+> **Synthesis:** Fábrega (2026) reports that [[generative-ai|Generative AI]] weakens a relationship between performance and learning on which educational practice has long relied: a fluent artifact no longer certifies that the student did the cognitive work the assignment was meant to develop. Fábrega examines observable traces of that work in a subset of student–AI conversations drawn from a larger dataset, using epistemic ownership as an interpretive frame. Three dimensions can become visible in interaction — Direction, Integration, and Evaluation — while the fourth, answerability, requires separate elicitation. Direction appeared in nearly every conversation examined; Integration and Evaluation rose substantially as interaction length increased. Assignment scores did not separate conversations in which all three were observed from those where one was not, so scores and interaction records turn out to carry different information about the same work.
 
 ## Key Findings
 1. **Direction is nearly universal; Integration and Evaluation need interaction to appear.** Direction occurred in 146 of 150 conversations (97.3%) and in every conversation with at least five student turns, while the other two rose with length.

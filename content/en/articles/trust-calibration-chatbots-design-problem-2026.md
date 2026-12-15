@@ -2,7 +2,7 @@
 title: "Why we believe chatbots: trust calibration as a design problem"
 doi: "10.3389/fpsyg.2026.1935527"
 created: "2026-09-16T12:25:00-04:00"
-updated: "2026-09-19T07:16:01-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 technology: [conversational-ai, generative-ai, llm]
@@ -12,9 +12,14 @@ research_method: [theoretical analysis]
 sources: ['raw/papers/10.3389_fpsyg.2026.1935527.md']
 confidence: high
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This Hypothesis and Theory article reframes miscalibrated [[trust-calibration|trust]] in [[llm|LLM]] [[conversational-ai|chatbots]] as a design problem, arguing that transparency alone fails because its affordances are inert and wait for the user to act. The authors build a two-dimensional user typology — ability to verify and motivation to verify — and synthesize two families of intervention: [[explainable-ai|interpretability]] affordances that make evaluation possible and engagement mechanisms that make it happen, integrated through Reason's Swiss cheese model into eight testable propositions, with [[ai-literacy|AI literacy]] positioned as the slowest but most durable layer of defense.
+> **Synthesis:** Jaidka (2026) reports that this Hypothesis and Theory article reframes miscalibrated [[trust-calibration|trust]] in [[llm|LLM]] [[conversational-ai|chatbots]] as a design problem, arguing that transparency alone fails because its affordances are inert and wait for the user to act. The authors build a two-dimensional user typology — ability to verify and motivation to verify — and synthesize two families of intervention: [[explainable-ai|interpretability]] affordances that make evaluation possible and engagement mechanisms that make it happen, integrated through Reason's Swiss cheese model into eight testable propositions, with [[ai-literacy|AI literacy]] positioned as the slowest but most durable layer of defense.
 
 ## Key Findings
 

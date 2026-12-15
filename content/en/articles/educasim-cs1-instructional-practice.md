@@ -1,7 +1,7 @@
 ---
 title: "EducaSim: Interactive simulacra for CS1 instructional practice"
 created: "2026-08-21T08:00:00-04:00"
-updated: "2026-09-19T09:24:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai]
 pedagogy: [experiential-learning, online-teaching-and-learning]
@@ -13,9 +13,14 @@ audience: [faculty developers, instructors, instructional designers]
 level: [higher ed]
 page_kind: [evaluation]
 sources: [raw/papers/2603.11444.md]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Generative agents that simulate a small-group classroom section offer low-cost, scalable, experiential [[pedagogy|teaching practice]] for instructors — especially in massive [[online-teaching-and-learning|online courses]].** EducaSim implements diverse pedagogical-based student personas, actual course material, and agent-based architectures so teachers-in-training can practice instruction through role play without the trained-facilitator overhead that makes live role play hard to scale. Deployed as an optional preparation tool in a six-week CS1 course supporting ~20,000 students (focused on 150 of 1,300 volunteer teachers), it logged 254 sessions with a mean duration of ~16 minutes, and teachers who engaged generally found it a positive experience. The framework is designed to fix three weaknesses of prior student [[simulation|simulations]]: lack of in-context domain knowledge, inconsistent agent behavior, and missing feedback/self-reflection.
+> **Synthesis:** Mohne et al. (2026) report that **Generative agents that simulate a small-group classroom section offer low-cost, scalable, experiential [[pedagogy|teaching practice]] for instructors — especially in massive [[online-teaching-and-learning|online courses]].** EducaSim implements diverse pedagogical-based student personas, actual course material, and agent-based architectures so teachers-in-training can practice instruction through role play without the trained-facilitator overhead that makes live role play hard to scale. Deployed as an optional preparation tool in a six-week CS1 course supporting ~20,000 students (focused on 150 of 1,300 volunteer teachers), it logged 254 sessions with a mean duration of ~16 minutes, and teachers who engaged generally found it a positive experience. The framework is designed to fix three weaknesses of prior student [[simulation|simulations]]: lack of in-context domain knowledge, inconsistent agent behavior, and missing feedback/self-reflection.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Mind the Student: Behavioral and Contextual Cues for Automated Engagement Prediction in Online Learning"
 created: "2026-08-26T09:00:00-04:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [student-engagement]
 technology: [learning-analytics, multimodal]
@@ -12,9 +12,14 @@ page_kind: [evaluation]
 sources: ['raw/papers/mind-the-student-engagement-prediction-2026.md']
 confidence: high
 methods: [ai-ed-evaluation, benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Predicting [[student-engagement|student engagement]] from online tutoring videos is difficult because engagement is a multidimensional construct comprising behavioral, emotional, and cognitive states, and prediction is complicated by high inter-person variability and the subjectivity of engagement annotation. Kantarci and colleagues develop a [[multimodal|multimodal]] framework that integrates implicit spatiotemporal features from pretrained video, audio, and image encoders with structured behavioral modalities such as head pose, [[sensor-and-gaze-analytics|gaze]], facial action units, emotion, and wavelet-based audio features, fused via a Perceiver IO latent bottleneck. Student and instructor personalities are modeled as variational posteriors over learnable embeddings, and evidential regression and spectral-normalized Gaussian process classification heads provide uncertainty-aware prediction. The framework is benchmarked on the CASED challenge test set.
+> **Synthesis:** Kantarci et al. (2026) report that Predicting [[student-engagement|student engagement]] from online tutoring videos is difficult because engagement is a multidimensional construct comprising behavioral, emotional, and cognitive states, and prediction is complicated by high inter-person variability and the subjectivity of engagement annotation. Kantarci and colleagues develop a [[multimodal|multimodal]] framework that integrates implicit spatiotemporal features from pretrained video, audio, and image encoders with structured behavioral modalities such as head pose, [[sensor-and-gaze-analytics|gaze]], facial action units, emotion, and wavelet-based audio features, fused via a Perceiver IO latent bottleneck. Student and instructor personalities are modeled as variational posteriors over learnable embeddings, and evidential regression and spectral-normalized Gaussian process classification heads provide uncertainty-aware prediction. The framework is benchmarked on the CASED challenge test set.
 
 ## Key Findings
 

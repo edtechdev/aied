@@ -2,7 +2,7 @@
 title: Guidelines for Designing AI Technologies to Support Adult Learning
 doi: "10.1145/3800645.3813102"
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-09-19T07:42:07-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-education, learning-design]
 technology: [edtech-platform, rag]
@@ -13,9 +13,14 @@ sources: ['raw/papers/ai-adult-learning-guidelines-dis2026.md']
 confidence: high
 audience: [instructional designers, instructors]
 methods: [qualitative-research, usability-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Drawing on longitudinal deployment data from the National AI Institute for [[adult-learning|Adult Learning]] and [[online-teaching-and-learning|Online Education]] (AI-ALOE), this DIS 2026 paper synthesizes 19 empirically grounded design guidelines for AI-powered adult learning [[ai-technologies|technologies]]. The guidelines span cognitive, social, and [[teacher-role|teaching]] presence dimensions and are derived from reflexive thematic analysis of ~1,600 stakeholder statements across seven deployed systems. The work also provides a heuristic evaluation method and an interactive guideline exploration tool.
+> **Synthesis:** Reddig et al. (2026) report that drawing on longitudinal deployment data from the National AI Institute for [[adult-learning|Adult Learning]] and [[online-teaching-and-learning|Online Education]] (AI-ALOE), this DIS 2026 paper synthesizes 19 empirically grounded design guidelines for AI-powered adult learning [[ai-technologies|technologies]]. The guidelines span cognitive, social, and [[teacher-role|teaching]] presence dimensions and are derived from reflexive thematic analysis of ~1,600 stakeholder statements across seven deployed systems. The work also provides a heuristic evaluation method and an interactive guideline exploration tool.
 
 ## Context and Motivation
 

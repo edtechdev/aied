@@ -1,7 +1,7 @@
 ---
 title: "Adolescents’ Motivation for AI-Enabled Environmental Actions: The Role of Supportive Environments and Expectancy-Value Theory"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T14:10:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-05"
 doi: "10.3390/bs16112107"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-11-27"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -36,13 +40,13 @@ verified: [citation, numbers]
 1. **Beliefs about success and value mattered.** Expectancy and all three types of task value were significantly positively associated with adolescents' motivation to use AI for environmental protection.
 2. **Cost pointed the other way.** Perceived cost was significantly negatively associated with motivation.
 3. **Two kinds of support worked differently.** Facilitating conditions had both a direct and a total indirect association with motivation; supportive social norms had only a total indirect association.
-4. **Most hypotheses held.** Of 18 proposed hypotheses, 17 were supported; the exception was the direct path from supportive social norms to motivation.
+4. **Most hypotheses held.** Of the proposed hypotheses, all but one were supported; the exception was the direct path from supportive social norms to motivation.
 5. **The measurement was checked on separate samples.** Exploratory factor analysis used 300 [[self-report-measures|questionnaires]] and confirmatory factor analysis used 302 different questionnaires before the merged sample of 602 was used for structural modeling.
-6. **The age comparison was only exploratory.** A follow-up survey of 30 adolescents and 30 adults suggested different perceptions of social norms but could not establish an explanation for the null direct path.
+6. **The age comparison was only exploratory.** A follow-up survey of adolescents and adults suggested different perceptions of social norms but could not establish an explanation for the null direct path.
 
 ## What the study measured
 
-The survey targeted adolescents in schools with a foundation in [[environmental-education|environmental education]]. Schools were purposively selected, and eligible students within them were randomly selected. The 11 schools spanned [[primary-education|primary]], [[secondary-education|junior high]], and senior high school and included eight urban schools and three county and township schools. The first batch produced 327 questionnaires, of which 27 were excluded for missing information or patterned responses, leaving 300 for exploratory factor analysis. A second batch of six non-overlapping schools produced 302 valid questionnaires for confirmatory factor analysis. All 602 valid questionnaires were then used in covariance-based structural equation modeling. Participants were 296 girls (49.17%) and 306 boys (50.83%), with 225 aged 10–12 (37.37%), 330 aged 13–15 (54.82%), and 47 aged 16–18 (7.81%).
+The survey targeted adolescents in schools with a foundation in [[environmental-education|environmental education]]. Schools were purposively selected, and eligible students within them were randomly selected. The 11 schools spanned [[primary-education|primary]], [[secondary-education|junior high]], and senior high school and included eight urban schools and three county and township schools. The first batch produced 327 questionnaires, of which 27 were excluded for missing information or patterned responses, leaving 300 for exploratory factor analysis. A second batch of six non-overlapping schools produced 302 valid questionnaires for confirmatory factor analysis. All 602 valid questionnaires were then used in covariance-based structural equation modeling. Participants included roughly equal numbers of girls and boys, distributed across three age bands.
 
 The instrument had eight measured dimensions: supportive social norms, facilitating conditions, expectancy, attainment value, intrinsic value, utility value, cost, and motivation, rated on a five-point Likert scale from 1 (strongly disagree) to 5 (strongly agree). The paper defines the target activity as adolescents using AI in environmental education contexts to acquire environmental knowledge, learn about solutions, and support environmental tasks, not as professional AI systems performing monitoring or pollution control. Motivation combined willingness to participate with positive [[ai-ed-evaluation|evaluation of AI]]'s task support. Exploratory factor analysis produced factor loadings from 0.732 to 0.875 with a Kaiser–Meyer–Olkin value of 0.895. Confirmatory factor analysis produced standardized loadings from 0.640 to 0.914 and fit indices including CFI = 0.978, TLI = 0.975, RMSEA = 0.032, and SRMR = 0.036. Overall Cronbach's alpha for the scale was 0.888.
 
@@ -71,4 +75,4 @@ A sensitivity analysis that measured motivation only with items about willingnes
 
 ## Citation
 
-Wu H, Dong Y, Zhang X, Geng Y, and Wang X (2026) Adolescents’ Motivation for AI-Enabled Environmental Actions: The Role of Supportive Environments and Expectancy-Value Theory. *Behavioral Sciences*, 16, 2107. https://doi.org/10.3390/bs16112107
+Wu H, Dong Y, Zhang X, Geng Y, and Wang X (2026) [Adolescents’ Motivation for AI-Enabled Environmental Actions: The Role of Supportive Environments and Expectancy-Value Theory](https://doi.org/10.3390/bs16112107). *Behavioral Sciences*, 16, 2107.

@@ -1,7 +1,7 @@
 ---
 title: "A Semi-Automated System for Generating Dialogue-Based TTS Lessons Using Large Language Models: An Exploratory Study of Educational Potential"
 created: "2026-07-15T04:33:04-04:00"
-updated: "2026-09-20T03:45:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [active-learning, scaffolding]
 technology: [generative-ai, llm, llm-training-and-fine-tuning, personalized-learning]
@@ -11,9 +11,14 @@ page_kind: [implementation]
 sources: ['raw/papers/2607.12235.md']
 confidence: medium
 level: [secondary]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study presents a three-stage, human-in-the-loop pipeline in which LLMs generate slides and TTS-optimized narration (including an Expert-×-Novice dialogue format inspired by cognitive [[sociocultural-learning|apprenticeship]]) while educators retain review authority at each stage. In a classroom quasi-experiment with 245 first-year high school students, replacing instructor voice with TTS audio did not degrade the core learning experience, and the dialogue format was rated significantly higher than single-speaker TTS on comprehension, cognitive engagement, and preference — at the cost of less natural audio.
+> **Synthesis:** Kumoi et al. (2026) present a three-stage, human-in-the-loop pipeline in which LLMs generate slides and TTS-optimized narration (including an Expert-×-Novice dialogue format inspired by cognitive [[sociocultural-learning|apprenticeship]]) while educators retain review authority at each stage. In a classroom quasi-experiment with 245 first-year high school students, replacing instructor voice with TTS audio did not degrade the core learning experience, and the dialogue format was rated significantly higher than single-speaker TTS on comprehension, cognitive engagement, and preference — at the cost of less natural audio.
 
 ## Overview
 

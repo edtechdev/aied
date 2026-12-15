@@ -1,7 +1,7 @@
 ---
 title: "Disciplinary thinking and AI perception: a case study of undergraduate students’ evaluation of an AI music quiz"
 created: "2026-11-12T05:30:00-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [evaluation]
 research_method: [case study, survey, thematic analysis]
@@ -23,6 +23,10 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 discipline: [music education, humanities education]
 foundations: [critical-thinking]
@@ -32,7 +36,7 @@ methods: [mixed-methods-research]
 assessment: [formative-assessment, self-report-measures]
 ethics: [trust]
 ---
-> **Synthesis:** Thirty-four first-year musicology students tried a [[game-based-learning|gamified]] AI quiz after a lecture on music and the supernatural, and they agreed they understood the topic. What divided them was the format. Engagement, feedback and the comparison with a normal tutorial all sat near the middle of the scale with wide spread, and the students who would recommend the app were not the ones who understood the topic better — they were the ones who enjoyed using it. The most useful evidence sits in the objections: a right-or-wrong quiz cannot host the interpretive argument a music tutorial runs on, and feedback that accepts a copied keyword teaches the wrong lesson. The authors' answer is optional review, not a replacement for teaching.
+> **Synthesis:** Lee et al. (2026) report that Thirty-four first-year musicology students tried a [[game-based-learning|gamified]] AI quiz after a lecture on music and the supernatural, and they agreed they understood the topic. What divided them was the format. Engagement, feedback and the comparison with a normal tutorial all sat near the middle of the scale with wide spread, and the students who would recommend the app were not the ones who understood the topic better — they were the ones who enjoyed using it. The most useful evidence sits in the objections: a right-or-wrong quiz cannot host the interpretive argument a music tutorial runs on, and feedback that accepts a copied keyword teaches the wrong lesson. The authors' answer is optional review, not a replacement for teaching.
 
 ## Key Findings
 

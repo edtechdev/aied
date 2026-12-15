@@ -1,7 +1,7 @@
 ---
 title: "Drivers and academic outcomes of generative AI use among university students in Benin"
 created: "2026-11-08T09:30:00-05:00"
-updated: "2026-11-14T10:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [survey]
@@ -23,6 +23,10 @@ ai_assist:
     role: revision
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 verified: [citation, numbers, links]
 foundations: [cognitive-offloading, ai-literacy]
 pedagogy: [motivation, self-regulated-learning]
@@ -32,7 +36,7 @@ methods: [quantitative-research]
 ethics: [global-south, digital-divide]
 ---
 
-> **Synthesis:** University students in Benin reach for [[generative-ai|generative AI]] because they are overloaded, not because they are convinced the tool is useful. In a survey of 633 students at eight universities, use was near-universal — most opened the tool for academic work at least twice a week — and academic workload was the strongest driver, while age, gender and level of study made no difference. Heavier use went with better self-rated academic performance, but also with more procrastination, a [[self-regulated-learning|self-regulation]] cost, and more [[self-report-measures|self-reported]] memory decline; most students could not say whether AI text counted as plagiarism. The study documents an ambivalent experience at one moment in time; it cannot show that the tool caused either the gain or the costs.
+> **Synthesis:** Gouroubera et al. (2026) report that University students in Benin reach for [[generative-ai|generative AI]] because they are overloaded, not because they are convinced the tool is useful. In a survey of 633 students at eight universities, use was near-universal — most opened the tool for academic work at least twice a week — and academic workload was the strongest driver, while age, gender and level of study made no difference. Heavier use went with better self-rated academic performance, but also with more procrastination, a [[self-regulated-learning|self-regulation]] cost, and more [[self-report-measures|self-reported]] memory decline; most students could not say whether AI text counted as plagiarism. The study documents an ambivalent experience at one moment in time; it cannot show that the tool caused either the gain or the costs.
 
 ## Key Findings
 

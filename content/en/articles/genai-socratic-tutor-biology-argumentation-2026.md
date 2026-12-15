@@ -2,7 +2,7 @@
 title: "Enhancing PISA-aligned argumentation skills of prospective biology teachers through generative artificial intelligence"
 doi: "10.3389/feduc.2026.1862623"
 created: "2026-10-13T09:08:48-04:00"
-updated: "2026-10-13T09:08:48-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/genai-socratic-tutor-biology-argumentation-2026.md']
 confidence: medium
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-10-13"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A quasi-experimental study with 124 prospective biology teachers tested whether ChatGPT-4 configured as a [[socratic-method|Socratic tutor]] could build the argumentation skills that PISA treats as markers of scientific literacy. The [[generative-ai|generative AI]] condition, in which the [[llm|LLM]] pressed students on rebuttals and counterevidence, outperformed peer discussion on overall argumentation quality after controlling for baseline scores. Gains concentrated in the hardest Toulmin components — rebuttal skills and counter-evidence evaluation — while claim formation barely moved. The authors are explicit that the design cannot separate the AI medium from the structured [[biology-education|biology education]] pedagogy it carried, because the control condition received no equivalent structured rebuttal task. For [[teacher-education|teacher education]], the study offers a fully specified [[prompt-engineering|prompt engineering]] protocol alongside a caution: the tutor was a 2023-era model driven through the consumer interface.
+> **Synthesis:** Ergasheva et al. (2026) report that a quasi-experimental study with 124 prospective biology teachers tested whether ChatGPT-4 configured as a [[socratic-method|Socratic tutor]] could build the argumentation skills that PISA treats as markers of scientific literacy. The [[generative-ai|generative AI]] condition, in which the [[llm|LLM]] pressed students on rebuttals and counterevidence, outperformed peer discussion on overall argumentation quality after controlling for baseline scores. Gains concentrated in the hardest Toulmin components — rebuttal skills and counter-evidence evaluation — while claim formation barely moved. The authors are explicit that the design cannot separate the AI medium from the structured [[biology-education|biology education]] pedagogy it carried, because the control condition received no equivalent structured rebuttal task. For [[teacher-education|teacher education]], the study offers a fully specified [[prompt-engineering|prompt engineering]] protocol alongside a caution: the tutor was a 2023-era model driven through the consumer interface.
 
 ## Key Findings
 
@@ -41,7 +45,7 @@ A [[pedagogy|pedagogical]] university in Uzbekistan supplied 124 third-year [[bi
 
 ## Effects on Argumentation
 
-The headline result is a condition effect on overall [[critical-thinking|argumentation]] quality: F(1,121) = 14.23, p < .001, ηp2 = .105, meaning treatment explained 10.5% of the variance in argumentation quality. Adjusted means were 3.91 for the experimental group and 3.21 for the control group, a difference of 0.70 with a 95% CI of [0.45, 0.95]. Both groups began at Level 2, defined as claim plus basic evidence (M = 2.14 control, 2.07 experimental). Component analysis shows where the movement occurred: rebuttal F(1,121) = 33.89, p < .001, ηp2 = .219, d = 0.88; counter-evidence F(1,121) = 30.47, p < .001, ηp2 = .201, d = 0.98; evidence quality d = 0.47; warrant construction d = 0.49; claim formation d = 0.33. Weekly tracking captured the divergence in pace, 0.214 versus 0.096 points per week. The PISA distribution confirms the shift: 18 experimental students (29.1%) reached Levels 4–5 against 6 control students (9.7%), χ² = 16.34 with Cramér's V = 0.36.
+The headline result is a condition effect on overall [[critical-thinking|argumentation]] quality: treatment explained 10.5% of the variance in argumentation quality. Adjusted means were 3.91 for the experimental group and 3.21 for the control group, a difference of 0.70 with a 95% CI of [0.45, 0.95]. Both groups began at Level 2, defined as claim plus basic evidence. Component analysis shows where the movement occurred: rebuttal F(1,121) = 33.89, p < .001, ηp2 = .219, d = 0.88; counter-evidence F(1,121) = 30.47, p < .001, ηp2 = .201, d = 0.98; evidence quality d = 0.47; warrant construction d = 0.49; claim formation d = 0.33. Weekly tracking captured the divergence in pace, 0.214 versus 0.096 points per week. The PISA distribution confirms the shift: 18 experimental students (29.1%) reached Levels 4–5 against 6 control students (9.7%), χ² = 16.34 with Cramér's V = 0.36.
 
 ## Designing the Socratic Tutor
 

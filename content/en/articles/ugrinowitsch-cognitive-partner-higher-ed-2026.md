@@ -1,7 +1,7 @@
 ---
 title: "From gatekeeper to architect: operationalizing AI as a cognitive partner in higher education"
 created: "2026-11-27T01:33:00-05:00"
-updated: "2026-11-27T01:33:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-17"
 doi: "10.3389/feduc.2026.1880704"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation]
@@ -74,4 +78,4 @@ Evaluation is staged. Proposed process indicators include rubric quality, omissi
 - The proposal depends on instructor precision in text selection and constraint calibration, and on advances in constrained decoding, long-context adherence and verifiable source grounding.
 
 ## Citation
-Ugrinowitsch C and Libardi CA (2026) From gatekeeper to architect: operationalizing AI as a cognitive partner in higher education. Front. Educ. 11:1880704. doi: 10.3389/feduc.2026.1880704.
+Ugrinowitsch C and Libardi CA (2026) [From gatekeeper to architect: operationalizing AI as a cognitive partner in higher education](https://doi.org/10.3389/feduc.2026.1880704). Front. Educ. 11:1880704.

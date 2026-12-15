@@ -1,7 +1,7 @@
 ---
 title: "HelpCoach: Scaffolding Targeted AI Help-Seeking During Problem-Solving"
 created: "2026-09-25T09:40:00-04:00"
-updated: "2026-09-25T09:40:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/helpcoach-ai-help-seeking-scaffolding-2026.md']
 confidence: high
@@ -19,10 +19,14 @@ ai_assist:
     role: drafting
     date: "2026-09-25"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** HelpCoach is an add-on to chat interfaces that monitors how specifically students ask for help during [[problem-solving|problem-solving]] and intervenes only when a question is too vague. The authors define targeted [[help-seeking|help-seeking]] along two dimensions: the knowledge component a student needs and the scaffold type they want, from a step-by-step answer to a hint or a [[worked-examples|worked example]]. In a between-subjects study with 40 [[higher-ed|college students]] learning [[cs-education|web programming]], HelpCoach participants wrote a significantly higher proportion of specific questions in their initial drafts than the Baseline condition — a wide margin in the first task — and retained significantly more knowledge one week later, a large effect size. The system combines a question-specificity classifier, a revision template that makes knowledge components and scaffold types visible, and context-aware recommendations drawn from students' code and chat history. Specificity rose without measurable gains in [[self-report-measures|self-reported]] [[self-regulated-learning|self-regulated learning]], and the authors caution that the retention benefit cannot yet be attributed to more targeted [[conversational-ai|chatbot]] replies.
+> **Synthesis:** Jin et al. (2026) report that HelpCoach is an add-on to chat interfaces that monitors how specifically students ask for help during [[problem-solving|problem-solving]] and intervenes only when a question is too vague. The authors define targeted [[help-seeking|help-seeking]] along two dimensions: the knowledge component a student needs and the scaffold type they want, from a step-by-step answer to a hint or a [[worked-examples|worked example]]. In a between-subjects study with 40 [[higher-ed|college students]] learning [[cs-education|web programming]], HelpCoach participants wrote a significantly higher proportion of specific questions in their initial drafts than the Baseline condition — a wide margin in the first task — and retained significantly more knowledge one week later, a large effect size. The system combines a question-specificity classifier, a revision template that makes knowledge components and scaffold types visible, and context-aware recommendations drawn from students' code and chat history. Specificity rose without measurable gains in [[self-report-measures|self-reported]] [[self-regulated-learning|self-regulated learning]], and the authors caution that the retention benefit cannot yet be attributed to more targeted [[conversational-ai|chatbot]] replies.
 
 ## Key Findings
 1. Students rarely asked targeted questions on their own: in Study 1, fewer than 25% of questions specified both a knowledge component and a scaffold type, and 20% specified neither.

@@ -2,7 +2,7 @@
 title: "Community-Based AI Learning: Redistributing Artificial Intelligence's Epistemic Authority in Education"
 doi: "10.1145/3796496.3811760"
 created: "2026-08-16T09:22:41-04:00"
-updated: "2026-09-19T10:03:37-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agency, ai-education, ai-literacy, human-ai-collaboration]
 pedagogy: [constructivist, sociocultural-learning]
@@ -12,9 +12,14 @@ research_method: [theoretical analysis]
 sources: ['raw/papers/ojeda-ramirez-community-based-ai-learning.md']
 confidence: high
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A perspective paper introducing community-based AI learning as a framework that repositions epistemic authority, grounding AI engagement in learners' lived and community-based epistemologies rather than treating AI systems as authoritative knowledge sources. Drawing on community-driven learning and constructionist traditions, the framework rests on three commitments—epistemic [[llm-training-and-fine-tuning|fine-tuning]], redistribution of authority, and situated discernment—that together localize [[critical-ai-literacy|critical AI literacy]] by calibrating trust, foregrounding community knowledge, and supporting collective judgment about when to design with, interrogate, or reject AI. The authors argue that [[equity-in-ai-education|equitable]] [[ai-education|AI education]] requires negotiating authority through place, history, and social context.
+> **Synthesis:** Ojeda-Ramirez and Gyles (2026) report that a perspective paper introducing community-based AI learning as a framework that repositions epistemic authority, grounding AI engagement in learners' lived and community-based epistemologies rather than treating AI systems as authoritative knowledge sources. Drawing on community-driven learning and constructionist traditions, the framework rests on three commitments—epistemic [[llm-training-and-fine-tuning|fine-tuning]], redistribution of authority, and situated discernment—that together localize [[critical-ai-literacy|critical AI literacy]] by calibrating trust, foregrounding community knowledge, and supporting collective judgment about when to design with, interrogate, or reject AI. The authors argue that [[equity-in-ai-education|equitable]] [[ai-education|AI education]] requires negotiating authority through place, history, and social context.
 
 ## Key Findings
 

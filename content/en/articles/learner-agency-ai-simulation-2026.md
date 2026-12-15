@@ -1,7 +1,7 @@
 ---
 title: "Exploring learner agency in an AI-supported simulation environment for complex systems education"
 created: "2026-09-22T09:39:00-04:00"
-updated: "2026-09-22T10:24:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-21"
 foundations: [agency, human-ai-collaboration, learning-design]
@@ -24,12 +24,16 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Sixty-nine [[higher-ed|university students]] were randomized into a 2 × 2 design crossing access to [[simulation|simulation]] parameter controls with access to an optional [[conversational-ai|conversational agent]]; fifty-five were analyzed. Every condition improved from pretest to posttest, but after controlling for [[prior-knowledge|prior knowledge]] neither choice made a reliable difference to [[learning-gains|learning gains]] — offering control did not, on its own, change what students learned. What did track gains was the interaction logs: time spent manipulating parameters in the most conceptually complex lesson predicted higher gains, the same behavior in the easier lesson predicted lower ones, and engagement with the optional agent was so uneven (0 to 32 questions per learner) that it bore no relation to outcomes. The study's argument is that in AI-supported environments [[agency|learner agency]] is a question of [[self-regulated-learning|enactment]], not of whether a choice was offered.
+> **Synthesis:** Su and Nair (2026) report that Sixty-nine [[higher-ed|university students]] were randomized into a 2 × 2 design crossing access to [[simulation|simulation]] parameter controls with access to an optional [[conversational-ai|conversational agent]]; fifty-five were analyzed. Every condition improved from pretest to posttest, but after controlling for [[prior-knowledge|prior knowledge]] neither choice made a reliable difference to [[learning-gains|learning gains]] — offering control did not, on its own, change what students learned. What did track gains was the interaction logs: time spent manipulating parameters in the most conceptually complex lesson predicted higher gains, the same behavior in the easier lesson predicted lower ones, and engagement with the optional agent was so uneven (0 to 32 questions per learner) that it bore no relation to outcomes. The study's argument is that in AI-supported environments [[agency|learner agency]] is a question of [[self-regulated-learning|enactment]], not of whether a choice was offered.
 
 ### Overview
 

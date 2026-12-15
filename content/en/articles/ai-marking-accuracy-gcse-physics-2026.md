@@ -1,7 +1,7 @@
 ---
 title: "Comparing the Marking Accuracy of an AI Marking System with Official Examination Board Marks and Experienced Teacher Judgement: A Case Study in GCSE Physics"
 created: "2026-09-30T09:08:58-04:00"
-updated: "2026-09-30T09:08:58-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/ai-marking-accuracy-gcse-physics-2026.md']
 confidence: high
@@ -22,10 +22,14 @@ ai_assist:
     role: drafting
     date: "2026-09-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Bozdag and Qiu compare GradeDrive, a commercial [[llm|large language model]] marking system, against two reference standards on 71 previously marked AQA GCSE Physics responses drawn from AQA's own examiner-training material (2019, 2022 and 2023 series). The sample was deliberately curated as edge cases — items on which experienced examiners are known to disagree — so the figures describe [[automated-assessment|automated assessment]] on unusually contentious material rather than routine marking. GradeDrive's agreement with the official AQA mark was strong (quadratic-weighted kappa 0.885, ICC 0.887, exact agreement 77.5%), with a small but statistically significant tendency to over-mark, by 0.30 marks on average. A panel of six experienced physics teachers re-marked all 71 items independently. On the 16 items where GradeDrive and AQA disagreed, GradeDrive's marks sat closer to the [[teacher-role|teacher]] consensus than AQA's, though the difference was not statistically significant. On the 55 items where the two agreed, all six teachers matched the mark exactly on 50, supporting both the panel as an adjudicator and the edge-case framing.
+> **Synthesis:** Bozdag and Qiu compare GradeDrive, a commercial [[llm|large language model]] marking system, against two reference standards on previously marked AQA GCSE Physics responses drawn from AQA's own examiner-training material across several series. The sample was deliberately curated as edge cases — items on which experienced examiners are known to disagree — so the figures describe [[automated-assessment|automated assessment]] on unusually contentious material rather than routine marking. GradeDrive's agreement with the official AQA mark was strong, with a small but statistically significant tendency to over-mark. A panel of experienced physics teachers re-marked every item independently. On the items where GradeDrive and AQA disagreed, GradeDrive's marks sat closer to the [[teacher-role|teacher]] consensus than AQA's, though the difference was not statistically significant. On the items where the two agreed, the teachers usually matched the mark exactly, supporting both the panel as an adjudicator and the edge-case framing.
 
 ## Key Findings
 

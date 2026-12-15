@@ -1,7 +1,7 @@
 ---
 title: "Using Generative Artificial Intelligence to Support Secondary Students’ Cognitive Processes in Writing"
 created: "2026-11-30T02:45:00-05:00"
-updated: "2026-11-30T02:45:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Lau, K. L.", "Wong, Y. K.", "Chiu, T. K. F."]
 published: "2026"
@@ -30,9 +30,13 @@ ai_assist:
     role: drafting
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A hundred Secondary One students in a Hong Kong school wrote two Chinese essays under one of three arrangements: process-based writing instruction with a purpose-built [[generative-ai|GenAI]] [[conversational-ai|chatbot]] (n = 34), the same instruction with teacher and peer support instead of the chatbot (n = 33), or the school's usual product-based lessons (n = 33). Process instruction beat product instruction by the second task. The chatbot did not beat process instruction: the GenAI group scored below the no-GenAI group on the first essay (total 13.87 against 16.61) and level with it on the second (15.93 against 16.23), while reporting benefits at all three cognitive stages. The distance between what students said the tool did and what their texts showed is the finding.
+> **Synthesis:** Lau et al. (2026) report that a hundred Secondary One students in a Hong Kong school wrote two Chinese essays under one of three arrangements: process-based writing instruction with a purpose-built [[generative-ai|GenAI]] [[conversational-ai|chatbot]] (n = 34), the same instruction with teacher and peer support instead of the chatbot (n = 33), or the school's usual product-based lessons (n = 33). Process instruction beat product instruction by the second task. The chatbot did not beat process instruction: the GenAI group scored below the no-GenAI group on the first essay (total 13.87 against 16.61) and level with it on the second (15.93 against 16.23), while reporting benefits at all three cognitive stages. The distance between what students said the tool did and what their texts showed is the finding.
 
 [[writing-education|Writing research]] has spent a decade showing that GenAI can help at one stage of composing at a time, usually with university students writing in English. Younger students writing in their first language have been studied far less, and rarely in a design that separates what the tool adds from what process-based teaching adds on its own. Both arrive as [[scaffolding|scaffolding]] around the same three stages, so the two effects are easy to mistake for each other.
 

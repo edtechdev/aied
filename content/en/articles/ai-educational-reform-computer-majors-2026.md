@@ -2,7 +2,7 @@
 title: "AI-Driven Educational Reform: Enhancing Talent Cultivation in Computer-Related Majors for the Digital Era"
 doi: "10.3389/fpsyg.2026.1790916"
 created: "2026-09-16T11:00:00-04:00"
-updated: "2026-09-19T09:19:18-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [curriculum-design, learning-design]
 technology: [personalized-learning]
@@ -12,9 +12,14 @@ sources: [raw/papers/10.3389_fpsyg.2026.1790916.md]
 confidence: high
 discipline: [cs education]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Grounded in China's "new engineering" educational philosophy, this study designs and pilots an AI-integrated talent-cultivation reform for computer-related majors that embeds AI across curriculum, teaching, practice, and [[authentic-assessment|assessment]]. A pre/post cohort comparison across four [[higher-ed|undergraduate]] programs reports clear gains in programming completion, algorithmic reasoning, teamwork, and teaching effectiveness, though the single-institution, non-experimental design limits generalization.
+> **Synthesis:** Wang (2026) reports that Grounded in China's "new engineering" educational philosophy, this study designs and pilots an AI-integrated talent-cultivation reform for computer-related majors that embeds AI across curriculum, teaching, practice, and [[authentic-assessment|assessment]]. A pre/post cohort comparison across four [[higher-ed|undergraduate]] programs reports clear gains in programming completion, algorithmic reasoning, teamwork, and teaching effectiveness, though the single-institution, non-experimental design limits generalization.
 
 ## Key Findings
 

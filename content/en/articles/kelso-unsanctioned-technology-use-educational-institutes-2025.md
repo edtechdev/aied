@@ -1,7 +1,7 @@
 ---
 title: "'It's not approved, but many, like myself, ignore the rule': Investigating the Landscape and Consequences of Unauthorized Technology Use in Educational Institutes"
 created: "2026-11-12T07:49:43-05:00"
-updated: "2026-11-12T14:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 evidence_context: educational
 sources: ['raw/papers/kelso-unsanctioned-technology-use-educational-institutes-2025.md']
@@ -21,20 +21,25 @@ ai_assist:
     role: drafting
     date: "2026-11-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Educators acquire, install, and assign software their institutions never approved, and they do so at scale. A sequential survey of 375 K–12 and [[higher-ed|higher education]] instructors recorded 1,373 unsanctioned app citations covering 494 unique products, while a follow-up survey of 21 administrators described what those choices cost. The study's contribution is to place the instructor, not the IT department, at the center of the acquisition decision. Tools arrive through colleagues, are chosen for [[pedagogy|pedagogical]] utility and convenience, and are retained through habit and dependence even after educators observe invasive data practices. Fewer than a third know of an [[educational-policy-ai|institutional policy]], warnings change few behaviors, and administrators describe enforcement as rare, inconsistent, or absent — seven of them recommended unsanctioned tools themselves. The authors read the pattern as a [[governance|governance]] failure rather than a knowledge deficit alone, and their recommendations follow from that reading: privacy-literate peers, workable alternatives, and enforcement paired with support.
+> **Synthesis:** Kelso et al. (2025) report that educators acquire, install, and assign software their institutions never approved, and they do so at scale. A sequential survey of 375 K–12 and [[higher-ed|higher education]] instructors recorded 1,373 unsanctioned app citations covering 494 unique products, while a follow-up survey of 21 administrators described what those choices cost. The study's contribution is to place the instructor, not the IT department, at the center of the acquisition decision. Tools arrive through colleagues, are chosen for [[pedagogy|pedagogical]] utility and convenience, and are retained through habit and dependence even after educators observe invasive data practices. Fewer than a third know of an [[educational-policy-ai|institutional policy]], warnings change few behaviors, and administrators describe enforcement as rare, inconsistent, or absent — seven of them recommended unsanctioned tools themselves. The authors read the pattern as a [[governance|governance]] failure rather than a knowledge deficit alone, and their recommendations follow from that reading: privacy-literate peers, workable alternatives, and enforcement paired with support.
 
 ## Key Findings
 
-1. **Unsanctioned use is broad, not marginal.** 375 educators listed 1,373 apps and services, of which 494 were unique; 374 listed three apps, 161 listed four, and 88 listed five. K–12 respondents named 284 unique tools (top three: Google Classroom, Kahoot!, Canva) and HEI respondents named 121 (top three: [[generative-ai|ChatGPT]], Kahoot!, Canvas), with 88 apps shared between the two sectors.
-2. **Discovery runs through people, not procurement.** 290 educators learned about tools from professional peers, 141 from administrators or supervisors, 100 from online search or browsing, and 100 from advertisements or sponsored content.
-3. **Utility and convenience crowd out data protection.** Pedagogical utility accounted for 213 selections and functional convenience for 155; accessibility (187) and cost (164) followed, and familiarity influenced 117 participants. Only 24 of 375 named security, privacy, "secure," "safe," or "safety" as a selection criterion, though the conclusion reports 23 for the same count and the page keeps the results-section figure.
-4. **Observed harm rarely ends use.** 167 educators encountered privacy- or security-invasive behavior and uninstalled the app, 108 of them in K–12. Yet 62 participants who worried that their data was being sold or shared kept the same tools, citing workflow dependence or the absence of alternatives; of those who did uninstall, only nine used a data deletion feature.
-5. **Policy awareness is low and enforcement lower.** 30.3% (n = 30) of K–12 and 24.8% (n = 80) of HEI educators knew of an institutional policy covering unsanctioned use, and 22 admitted violating one. 107 received formal warnings about risk, and 33 changed their behavior in response.
-6. **Institutional exposure is concrete.** Administrators named 16 serious concerns, led by data leakage (13) and privacy invasion (9). K–12 educators integrated 341 apps into institutional systems and HEI educators 116; 338 K–12 apps and 140 HEI apps required students to register with institutional credentials.
-7. **Confidence in personal security does not transfer.** 96.8% scored at least 3.5 on the five-point security behavior items, yet 119 participants misunderstood "data broker" (98 of them from K–12) and 35 did not fully understand "personally identifiable information."
+1. **Unsanctioned use is broad, not marginal.** Hundreds of educators listed well over a thousand apps and services, most of them unique, and named several per person. K–12 respondents named more unique tools than higher-education respondents, with [[generative-ai|ChatGPT]] among the higher-education leaders and some apps shared between the two sectors.
+2. **Discovery runs through people, not procurement.** Most educators learned about tools from professional peers, with smaller shares from administrators or supervisors, online search or browsing, and advertisements or sponsored content.
+3. **Utility and convenience crowd out data protection.** Pedagogical utility accounted for more selections than functional convenience, with accessibility and cost close behind and familiarity also influential. Only a small number of educators named security, privacy, "secure," "safe," or "safety" as a selection criterion.
+4. **Observed harm rarely ends use.** Many educators encountered privacy- or security-invasive behavior and uninstalled the app, most of them in K–12. Yet many participants who worried that their data was being sold or shared kept the same tools, citing workflow dependence or the absence of alternatives; of those who did uninstall, only a few used a data deletion feature.
+5. **Policy awareness is low and enforcement lower.** Roughly a quarter to a third of educators knew of an institutional policy covering unsanctioned use, and some admitted violating one. Many received formal warnings about risk, and a minority changed their behavior in response.
+6. **Institutional exposure is concrete.** Administrators named serious concerns, led by data leakage and privacy invasion. Educators integrated hundreds of apps into institutional systems, and many required students to register with institutional credentials.
+7. **Confidence in personal security does not transfer.** Most scored high on the security behavior items, yet many misunderstood "data broker" (most of them from K–12) and some did not fully understand "personally identifiable information."
+
 
 ## The instructor is the acquisition channel
 

@@ -1,7 +1,7 @@
 ---
 title: "Thumb on the scale: Using traditional wargaming adjudication practices to improve AI-judged evaluations and grading"
 created: "2026-10-26T09:30:00-04:00"
-updated: "2026-10-26T09:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/wargaming-adjudication-ai-judged-grading-2026.md']
@@ -23,6 +23,10 @@ ai_assist:
     role: drafting
     date: "2026-10-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
@@ -30,13 +34,12 @@ verified: [citation, numbers, links]
 > **Synthesis:** Epstein maps eleven traditional [[game-based-learning|wargaming]] adjudication practices onto the failure modes of [[automated-assessment|AI-judged evaluation]], then tests one on 378 player actions from nine games of an AI-refereed exercise with the dice held fixed. Four named methods turn out to be four grading designs already in use: Rigid is a fixed scoring rule, Semi-Rigid a [[rubrics|rubric]] the judge may adjust, Free holistic grading, and the four-judge Estimative panel a [[ai-technologies|jury]]. The method, not the [[llm|judge AI]], sets how often a judge disagrees with itself: a re-run changed 2.9 to 6.1 per cent of outcomes under Semi-Rigid and 13.5 to 15.9 per cent under Free, while swapping the judge AI added about 3 percentage points. Adjudicators reassigned who passes while barely moving the pass count, and a finding resting on 15 rulings moved under four of six arms. The remedy is a published [[assessment-validity|adjudication statement]] reporting the method, the judge's harness, a repeat run, and the count of [[evaluative-judgment|graded items]] behind each conclusion.
 
 ## Key Findings
-
-1. **The method, not the judge, sets reproducibility.** Four named methods were crossed with two judge AIs on 378 submissions from nine games, dice held fixed; a re-run changed 2.9 to 6.1 per cent of outcomes under Semi-Rigid and 13.5 to 15.9 per cent under Free.
-2. **A judge swap adds only about 3 points, and nine games cannot confirm it.** Opus 5 for Gemini 3.1 Pro changed 7.9 per cent of outcomes under Semi-Rigid and 17.5 per cent under Free, but the excess over both judges' noise floors stayed between 2.0 and 3.7 points.
-3. **Adjudicators reassign rather than recalibrate.** Every arm lands within 0.098 of every other on mean implied probability of success, yet Semi-Rigid flips 4.8 to 5.0 per cent of outcomes and Free 11.6 to 12.4 per cent; the panel changed 40 rulings and moved the pass count by 8.
-4. **Anchoring is the lever the method controls.** The correlation between stated odds and the difficulty set runs from -0.93 to +0.09 across seven arms; within one judge AI, changing the method moves anchoring 0.46 and 0.62, while changing the judge AI moves it at most 0.33.
-5. **No factor moves the average ruling, only which submissions pass.** On implied odds the method takes 0.2 per cent of variance, the judge AI 1.0 per cent, the interaction 5.6 per cent, the residual 59.2 per cent; the interaction is the largest of the three main terms.
-6. **Findings that rest on few rulings move.** The finding resting on 190 rulings survived every adjudicator's first run; the one resting on 15 rulings changed under four of six arms and moved on every repeat run.
+1. **The method, not the judge, sets reproducibility.** Four named methods were crossed with two judge AIs on hundreds of submissions from nine games, dice held fixed; a re-run changed a noticeable share of outcomes under Semi-Rigid and a larger share under Free.
+2. **A judge swap adds only a small amount, and nine games cannot confirm it.** Swapping one judge AI for another changed outcomes under both methods, but the excess over both judges' noise floors stayed within a few points.
+3. **Adjudicators reassign rather than recalibrate.** Every arm lands close to every other on mean implied probability of success, yet Semi-Rigid and Free flip different shares of outcomes; the panel changed dozens of rulings and moved the pass count slightly.
+4. **Anchoring is the lever the method controls.** The correlation between stated odds and the difficulty set varies widely across arms; within one judge AI, changing the method moves anchoring more than changing the judge AI does.
+5. **No factor moves the average ruling, only which submissions pass.** On implied odds the method, the judge AI, and their interaction take small shares of variance, with the residual taking most; the interaction is the largest of the three main terms.
+6. **Findings that rest on few rulings move.** The finding resting on many rulings survived every adjudicator's first run; the one resting on few rulings changed under most arms and moved on every repeat run.
 
 ## Where wargaming's procedure vocabulary comes from
 

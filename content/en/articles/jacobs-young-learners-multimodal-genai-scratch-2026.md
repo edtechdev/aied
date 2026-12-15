@@ -1,7 +1,7 @@
 ---
 title: "Share your Screen and Talk to Gemini: How Young Learners Interact with Multimodal GenAI While Solving Scratch Tasks"
 created: "2026-11-17T09:29:14-05:00"
-updated: "2026-11-17T09:40:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 authors: ["Jacobs, S.", "Berning, L.", "Kiesler, N."]
 published: "2026"
@@ -25,9 +25,13 @@ contributors: [editor]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** A voice tutor that can see the screen is an attractive answer to the hands-up problem in a Scratch classroom: no reading, no typing, and context the child does not have to describe. This exploratory study put Gemini 2.5 Flash Native Audio in front of 23 fifth- and sixth-graders at one German Realschule for a 45-minute task phase, after six prior Scratch lessons, and coded 1,170 tutor turns. The speech was intelligible in almost every turn and no single turn gave away a complete solution, but the tutor missed the error actually on screen in 61.5% of error-related turns, against 15.7% in an adult-run pilot. Children spoke in brief prompts, mostly answering the tutor, and 39.1% trusted its answers to be always correct even after a video told them it could be wrong. A human-like voice, the authors conclude, is not evidence of correct support.
+> **Synthesis:** Jacobs and Berning (2026) report that a voice tutor that can see the screen is an attractive answer to the hands-up problem in a Scratch classroom: no reading, no typing, and context the child does not have to describe. This exploratory study put a Gemini native-audio model in front of a class of fifth- and sixth-graders at one German Realschule for a 45-minute task phase, after six prior Scratch lessons, and coded the tutor turns. The speech was intelligible in almost every turn and no single turn gave away a complete solution, but the tutor missed the error actually on screen in most error-related turns, against far fewer in an adult-run pilot. Children spoke in brief prompts, mostly answering the tutor, and a substantial minority trusted its answers to be always correct even after a video told them it could be wrong. A human-like voice, the authors conclude, is not evidence of correct support.
 
 ## Key Findings
 

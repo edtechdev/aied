@@ -1,7 +1,7 @@
 ---
 title: Large language models generalize SRL prediction to new languages within but not between domains
 created: "2026-10-10T19:40:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [self-regulated-learning, metacognition]
 technology: [llm, intelligent-tutoring, knowledge-tracing]
@@ -17,9 +17,13 @@ ai_assist:
     role: drafting
     date: "2026-10-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This paper asks whether an automated [[self-regulated-learning|self-regulated learning]] (SRL) detector — embedding-based classifiers over think-aloud transcripts (26 students, German and American universities, three [[intelligent-tutoring|tutoring systems]]: StoichTutor and ORCCA for [[chemistry-education|chemistry]], LogicTutor for formal logic) — transfers across languages. The answer is a careful yes-within, no-between: English-trained models sort German SRL utterances into the four Winne-and-Hadwin categories (processing information, planning, enacting, realizing errors) at an AUC of about 0.80, only slightly below what the same-language check produced — except *enacting*, the category most tied to domain-specific vocabulary.
+> **Synthesis:** Borchers et al. (2025) ask whether an automated [[self-regulated-learning|self-regulated learning]] (SRL) detector — embedding-based classifiers over think-aloud transcripts (26 students, German and American universities, three [[intelligent-tutoring|tutoring systems]]: StoichTutor and ORCCA for [[chemistry-education|chemistry]], LogicTutor for formal logic) — transfers across languages. The answer is a careful yes-within, no-between: English-trained models sort German SRL utterances into the four Winne-and-Hadwin categories (processing information, planning, enacting, realizing errors) at an AUC of about 0.80, only slightly below what the same-language check produced — except *enacting*, the category most tied to domain-specific vocabulary.
 >
 > But the within-domain generalization does not extend across instructional domains: chemistry-to-logic transfer drops to about 0.60 AUC, matching prior US-only domain-transfer results, and enacting falls to chance.
 >

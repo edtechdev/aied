@@ -1,7 +1,7 @@
 ---
 title: "Augmented accounting education using machine learning and decision-making in higher education"
 created: "2026-11-27T01:19:00-05:00"
-updated: "2026-11-27T01:19:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-07-16"
 doi: "10.3389/feduc.2026.1861202"
@@ -26,11 +26,15 @@ ai_assist:
     role: drafting
     date: "2026-11-26"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** A cross-sectional questionnaire study of 261 accounting students at the Catholic University of Santa María asks whether augmented accounting education, financial interpretation and digital competencies relate to students' decision-making. The paper does study machine learning in education: its augmented-accounting construct asks students to evaluate learning environments that incorporate intelligent technologies, automated systems and machine learning-based tools, and the introduction and discussion frame that construct as AI-mediated accounting education. It is not a trial of a specific system — the authors state that they did not seek to measure proficiency in particular machine-learning platforms or software. In the fitted structural model, financial interpretation had the strongest link to decision-making, augmented accounting education had a smaller but supported link, and digital competencies were not significant. The conclusion is that technology strengthens accounting learning but analytical interpretation remains the determining factor. Findings come from self-reports at one institution and one time point, and the reported fit statistics are mixed.
+> **Synthesis:** Romero-Carazas et al. (2026) report that a cross-sectional questionnaire study of 261 accounting students at the Catholic University of Santa María asks whether augmented accounting education, financial interpretation and digital competencies relate to students' decision-making. The paper does study machine learning in education: its augmented-accounting construct asks students to evaluate learning environments that incorporate intelligent technologies, automated systems and machine learning-based tools, and the introduction and discussion frame that construct as AI-mediated accounting education. It is not a trial of a specific system — the authors state that they did not seek to measure proficiency in particular machine-learning platforms or software. In the fitted structural model, financial interpretation had the strongest link to decision-making, augmented accounting education had a smaller but supported link, and digital competencies were not significant. The conclusion is that technology strengthens accounting learning but analytical interpretation remains the determining factor. Findings come from self-reports at one institution and one time point, and the reported fit statistics are mixed.
 
 ## Key Findings
 1. **Financial interpretation was the dominant predictor.** It had the largest standardized path to decision-making and was accepted as a hypothesis.
@@ -72,4 +76,4 @@ The authors interpret the pattern pedagogically: technology acts as a facilitato
 - The augmented-accounting construct was not tied to a specific machine-learning system, so the study cannot show which tools or [[pedagogy|pedagogical]] uses mattered.
 
 ## Citation
-Romero-Carazas R, Ticona-Apaza VT, Serruto-Huanca TM, Cheje de Manchego VT, Suclla-Revilla JL, Torres-Sánchez J, Delgado-Talavera JJ and Portilla-Linares MM (2026) Augmented accounting education using machine learning and decision-making in higher education. Front. Educ. 11:1861202. doi: 10.3389/feduc.2026.1861202.
+Romero-Carazas R, Ticona-Apaza VT, Serruto-Huanca TM, Cheje de Manchego VT, Suclla-Revilla JL, Torres-Sánchez J, Delgado-Talavera JJ and Portilla-Linares MM (2026) [Augmented accounting education using machine learning and decision-making in higher education](https://doi.org/10.3389/feduc.2026.1861202). Front. Educ. 11:1861202.

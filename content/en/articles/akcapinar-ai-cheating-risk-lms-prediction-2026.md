@@ -2,7 +2,7 @@
 title: "Early Prediction of AI-Assisted Cheating Risk in Online Exams Through Learning Analytics"
 doi: "10.48550/arXiv.2609.37280"
 created: "2026-10-03T01:37:41-04:00"
-updated: "2026-10-03T01:37:41-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/akcapinar-ai-cheating-risk-lms-prediction-2026.md']
 confidence: high
@@ -22,18 +22,22 @@ ai_assist:
     role: drafting
     date: "2026-10-03"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Integrity work on [[generative-ai|generative AI]] usually arrives during or after the assessment — [[remote-proctoring|proctoring]] watches an exam as it unfolds, and [[ai-detection|AI-text detectors]] examine what was submitted, with documented limits on their reliability. Akçapınar asks an earlier question: can a student's first eight weeks of [[learning-analytics|LMS traces]] indicate who may later need support, while there is still time to offer it? Using Moodle and video-player records from 52 first-year programming students, the study derives risk labels from prohibited in-exam events and predicts them with [[student-modeling|student-level]] classifiers, reaching an AUC of 0.763 with logistic regression. The author frames the output explicitly as a signal for academic guidance rather than evidence of misconduct, and reports an operating point that trades precision for reach.
+> **Synthesis:** Akçapınar (2026) reports that Integrity work on [[generative-ai|generative AI]] usually arrives during or after the assessment — [[remote-proctoring|proctoring]] watches an exam as it unfolds, and [[ai-detection|AI-text detectors]] examine what was submitted, with documented limits on their reliability. Akçapınar asks an earlier question: can a student's first eight weeks of [[learning-analytics|LMS traces]] indicate who may later need support, while there is still time to offer it? Using Moodle and video-player records from 52 first-year programming students, the study derives risk labels from prohibited in-exam events and predicts them with [[student-modeling|student-level]] classifiers, reaching an AUC of 0.763 with logistic regression. The author frames the output explicitly as a signal for academic guidance rather than evidence of misconduct, and reports an operating point that trades precision for reach.
 
 ## Key Findings
 
-1. In a cohort of 52 first-year undergraduates taking an Introduction to Programming course at a public university in Türkiye, 23 students (44.2%) were labeled high-risk — in an exam that was proctored and administered face to face in a computer laboratory.
+1. In a cohort of 52 first-year undergraduates taking an Introduction to Programming course at a public university in Türkiye, 23 students were labeled high-risk — in an exam that was proctored and administered face to face in a computer laboratory.
 2. Risk labels came from three events the exam instructions prohibited: copying a question or option, losing window focus, and right-clicking. A question counted as suspicious when at least one occurred while it was displayed, and each question counted at most once; text selection alone was excluded because it also happens during ordinary reading.
-3. The distribution of suspicious-question counts was strongly bimodal — 25 students showed none, four showed one or two, and no student fell between three and four. The 20% labeling threshold (five of 25 questions) sits inside that empty region, so any cut-off between 9% and 20% yields the same partition, and thresholds up to 48% move only the four observations nearest the boundary.
-4. Five predictors were selected per fold from 27 candidates using the Mann-Whitney U test. Logistic Regression performed best (accuracy 73.1%, balanced accuracy 0.718, AUC 0.763); Naive Bayes was close (AUC 0.760), while Random Forest (0.720) and Gradient Boosting (0.646) trailed.
-5. At the 0.50 decision threshold, logistic regression identified 14 of the 23 high-risk students (sensitivity 60.9%) and 24 of the 29 low-risk students (specificity 82.8%). Lowering the threshold to 0.30 raised sensitivity to 91.3% at 51.7% specificity, which the author presents as the operating point appropriate to low-stakes outreach.
+3. The distribution of suspicious-question counts was strongly bimodal — 25 students showed none, four showed one or two, and no student fell between three and four. The labeling threshold sits inside that empty region, so any cut-off between 9% and 20% yields the same partition, and higher thresholds move only the observations nearest the boundary.
+4. Five predictors were selected per fold from 27 candidates using the Mann-Whitney U test. Logistic Regression performed best (AUC 0.763); Naive Bayes was close, while Random Forest and Gradient Boosting trailed.
+5. At the 0.50 decision threshold, logistic regression separated most high-risk students (sensitivity 60.9%) and most low-risk students (specificity 82.8%). Lowering the threshold to 0.30 raised sensitivity to 91.3% at 51.7% specificity, which the author presents as the operating point appropriate to low-stakes outreach.
 6. Course-module views, assignment submissions, and the number of days on which course videos were accessed were selected in all 52 folds. Low-risk students averaged higher values on every one of the seven features ever selected (Cliff's δ 0.50 to 0.60), so lower recorded engagement tracked higher behavioral risk.
 
 ## From in-exam detection to a pre-exam signal

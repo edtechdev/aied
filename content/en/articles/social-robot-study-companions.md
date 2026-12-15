@@ -1,7 +1,7 @@
 ---
 title: Co-Creating Buildable and Open Social Robot Study Companions with University Students
 created: "2026-06-17T04:33:04-04:00"
-updated: "2026-09-17T02:26:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration]
 technology: [intelligent-tutoring]
@@ -12,9 +12,14 @@ audience: [learners]
 level: [higher ed, k 12]
 sources: ['raw/papers/2606.15239.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Design for Assembly (DfA) and Design for Disassembly (DfD) interventions reshape how a build feels before they shorten how long it takes.
+> **Synthesis:** Baksh et al. (2026) report that Design for Assembly (DfA) and Design for Disassembly (DfD) interventions reshape how a build feels before they shorten how long it takes.
 
 ## Key Findings
 

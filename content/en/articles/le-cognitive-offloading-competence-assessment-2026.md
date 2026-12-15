@@ -1,7 +1,7 @@
 ---
 title: "Cognitive Offloading and Competence Assessment in AI-Mediated Education"
 created: "2026-11-28T15:04:32-05:00"
-updated: "2026-11-28T18:00:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/le-cognitive-offloading-competence-assessment-2026.md']
@@ -25,6 +25,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 verified: [citation, numbers, links]
 ---
@@ -86,4 +90,4 @@ Nothing has been shown to work. Completing the record, interpreting it consisten
 
 ## Citation
 
-Le, T. (2026). *Cognitive Offloading and Competence Assessment in AI-Mediated Education* (Working paper v1.3). Elixverse Labs.
+Le, T. (2026). [*Cognitive Offloading and Competence Assessment in AI-Mediated Education*](https://doi.org/10.35542/osf.io/6t879) (Working paper v1.3). Elixverse Labs.

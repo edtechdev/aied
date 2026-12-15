@@ -1,7 +1,7 @@
 ---
 title: "Prober.ai: Gated Inquiry-Based Feedback via LLM-Constrained Personas for Argumentative Writing"
 created: "2026-05-09T04:33:04-04:00"
-updated: "2026-09-16T15:47:46-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [metacognition, scaffolding, socratic-method]
@@ -14,9 +14,14 @@ discipline: [writing education]
 level: [higher ed]
 sources: ['raw/papers/2605.05598.md']
 confidence: medium
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** > Prober.ai is a web-based writing environment that inverts the conventional AI-tutoring paradigm: rather than generating or rewriting student text, it constrains an LLM — OpenAI GPT-5.6 accessed through the Responses API with schema-constrained Structured Outputs — to produce only targeted, inquiry-based questions about argumentative weaknesses. A two-phase Challenge → Unlock interaction architecture implements a [[pedagogy|pedagogical]] friction mechanism in which revision suggestions are gated behind an intelligent reflection gate: the student's written defense is first assessed for substance and, if thin, coached rather than answered, so that cognitive effort provably precedes support. Grounded in Toulmin's argumentation theory, [[research-methods-aied|research]] on peer feedforward questioning, and evidence on AI-induced [[cognitive-offloading|cognitive debt]], the system positions the constrained LLM as a "cognitive catalyst" rather than a cognitive replacement, with a fully instrumented pipeline for controlled classroom study.
+> **Synthesis:** Bi and Wei (2026) report that > Prober.ai is a web-based writing environment that inverts the conventional AI-tutoring paradigm: rather than generating or rewriting student text, it constrains an LLM — OpenAI GPT-5.6 accessed through the Responses API with schema-constrained Structured Outputs — to produce only targeted, inquiry-based questions about argumentative weaknesses. A two-phase Challenge → Unlock interaction architecture implements a [[pedagogy|pedagogical]] friction mechanism in which revision suggestions are gated behind an intelligent reflection gate: the student's written defense is first assessed for substance and, if thin, coached rather than answered, so that cognitive effort provably precedes support. Grounded in Toulmin's argumentation theory, [[research-methods-aied|research]] on peer feedforward questioning, and evidence on AI-induced [[cognitive-offloading|cognitive debt]], the system positions the constrained LLM as a "cognitive catalyst" rather than a cognitive replacement, with a fully instrumented pipeline for controlled classroom study.
 
 ## Key Findings
 

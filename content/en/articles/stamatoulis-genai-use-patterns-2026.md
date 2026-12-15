@@ -1,7 +1,7 @@
 ---
 title: "Same tool, different work: patterns of generative AI use and academic outcomes"
 created: "2026-08-25T14:00:00-04:00"
-updated: "2026-09-19T09:11:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 pedagogy: [self-efficacy]
@@ -12,9 +12,14 @@ audience: [learners]
 level: [higher ed]
 sources: ['raw/papers/stamatoulis-genai-use-patterns-2026.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **Same tool, different work: patterns of [[generative-ai|generative AI]] use and academic outcomes** — a survey study of **157 undergraduates** showing that *how* students use GenAI matters more for academic outcomes than *how often* they use it. Stamatoulis et al. (2026) identify two distinct patterns of use — **evaluative integration (EI)**, using GenAI to support understanding, and **low-verification uptake (LVU)**, using it as a shortcut — with opposite associations with performance.
+> **Synthesis:** Stamatoulis et al. (2026) report that **Same tool, different work: patterns of [[generative-ai|generative AI]] use and academic outcomes** — a survey study of **157 undergraduates** showing that *how* students use GenAI matters more for academic outcomes than *how often* they use it. Stamatoulis et al. (2026) identify two distinct patterns of use — **evaluative integration (EI)**, using GenAI to support understanding, and **low-verification uptake (LVU)**, using it as a shortcut — with opposite associations with performance.
 
 The study argues that [[research-methods-aied|research]] on students' GenAI use has relied too heavily on **frequency**, which captures exposure but not *how* students engage. Using exploratory factor analysis of items developed from pilot data, it isolates two qualitatively different use patterns and shows that their associations with performance diverge sharply — while frequency predicts neither performance nor academic self-efficacy.
 

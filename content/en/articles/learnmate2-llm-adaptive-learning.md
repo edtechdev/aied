@@ -1,7 +1,7 @@
 ---
 title: "LearnMate^2: Design and evaluation of an LLM-powered personalized and adaptive support system for online learning"
 created: "2026-05-15T04:33:04-04:00"
-updated: "2026-09-16T17:12:13-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [agentic-ai]
 pedagogy: [metacognition, scaffolding]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2605.06257.md']
 confidence: medium
 page_kind: [framework]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** LearnMate^2 addresses the **personalization gap** in online learning: while online platforms offer widespread access, they lack the personalized guidance that characterizes effective [[intelligent-tutoring|intelligent tutoring]] systems. The system provides three core capabilities:
+> **Synthesis:** Wang and Lee (2026) report that LearnMate^2 addresses the **personalization gap** in online learning: while online platforms offer widespread access, they lack the personalized guidance that characterizes effective [[intelligent-tutoring|intelligent tutoring]] systems. The system provides three core capabilities:
 
 1. **Personalized study plans** — tailored learning paths based on individual learner profiles
 2. **Real-time contextual assistance** — in-context support during learning sessions via [[conversational-ai-tutors-framework|Kirk Vanacore et al., 2026]]

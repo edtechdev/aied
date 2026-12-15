@@ -1,7 +1,7 @@
 ---
 title: "Development and Preliminary Psychometric Evaluation of a Digital-Intelligence Literacy Self-Report Scale Among Students in Medical and Health-Related Programs"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-11-27T14:50:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-10-28"
 doi: "10.3390/bs16112019"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -70,4 +74,4 @@ In the full sample, overall Cronbach's alpha was 0.938 and domain alphas ranged 
 - Test–retest reliability, measurement invariance, external criteria and the English translations were not evaluated, and some items reflect Chinese digital-media context.
 
 ## Citation
-Chen B, Pan X, Liu M and Mao Y (2026) Development and Preliminary Psychometric Evaluation of a Digital-Intelligence Literacy Self-Report Scale Among Students in Medical and Health-Related Programs. Behavioral Sciences 16:2019. https://doi.org/10.3390/bs16112019
+Chen B, Pan X, Liu M and Mao Y (2026) [Development and Preliminary Psychometric Evaluation of a Digital-Intelligence Literacy Self-Report Scale Among Students in Medical and Health-Related Programs](https://doi.org/10.3390/bs16112019). Behavioral Sciences 16:2019

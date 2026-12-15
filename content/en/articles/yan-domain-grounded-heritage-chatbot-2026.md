@@ -2,7 +2,7 @@
 title: "Domain-Grounded versus General-Purpose AI Chatbots: User Experience and Perceived Heritage Learning in Heritage Interpretation"
 doi: "10.1016/j.chbah.2026.100436"
 created: "2026-11-28T03:19:26-05:00"
-updated: "2026-11-28T03:19:26-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [human-ai-collaboration]
 pedagogy: [situated-learning, experiential-learning, student-experience]
@@ -24,11 +24,15 @@ ai_assist:
     role: drafting
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** **Domain-Grounded versus General-Purpose AI Chatbots** — A within-participant study asked 186 Taiwanese university students to interpret the sugar-industry heritage of Huwei Sugar Town using two [[conversational-ai|conversational AI]] systems, then rate both on 24 matched items across six dimensions. NFU Buddy, a LINE-based chatbot grounded in a curated local landmark database and running on GPT-4o, beat the general-purpose ChatGPT mobile application on five of six dimensions. The gaps were largest where the domain mattered — cultural grounding and credibility (ΔM = 0.65, dz = 0.78), engagement and local interpretation (ΔM = 0.56, dz = 0.77), and heritage learning (ΔM = 0.51, dz = 0.66) — and absent for usability, where the two systems were rated as equally easy to use — which is the paper's main theoretical point: [[rag|domain grounding]] shows up in what users believe about a response, not in how easily they type a question. The authors are explicit that these are ratings of two deployed applications, not a causal estimate of grounding, and that [[self-report-measures|perceived learning]] is not measured knowledge.
+> **Synthesis:** Yan (2026) reports that **Domain-Grounded versus General-Purpose AI Chatbots** — A within-participant study asked Taiwanese university students to interpret the sugar-industry heritage of Huwei Sugar Town using two [[conversational-ai|conversational AI]] systems, then rate both on matched items across six dimensions. NFU Buddy, a LINE-based chatbot grounded in a curated local landmark database and running on GPT-4o, beat the general-purpose ChatGPT mobile application on most dimensions. The gaps were largest where the domain mattered — cultural grounding and credibility, engagement and local interpretation, and heritage learning — and absent for usability, where the two systems were rated as equally easy to use — which is the paper's main theoretical point: [[rag|domain grounding]] shows up in what users believe about a response, not in how easily they type a question. The authors are explicit that these are ratings of two deployed applications, not a causal estimate of grounding, and that [[self-report-measures|perceived learning]] is not measured knowledge.
 
 ## Key Findings
 

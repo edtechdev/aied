@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence in embodied learning: A systematic literature review"
 created: "2026-11-02T12:39:28-05:00"
-updated: "2026-11-04T16:51:25-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [embodied-learning]
 technology: [multimodal, learning-analytics, machine-learning]
@@ -21,11 +21,15 @@ ai_assist:
     role: drafting
     date: "2026-11-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Kim and Han (2026) review 23 studies published since 2016 that pair AI with [[embodied-learning|embodied learning]], defined here as learning in which the physical activity is tied to the concept being learned, and they find that AI in this literature is mostly an observer rather than a participant. Across 40 coded role tags, analysis and evaluation took 40.0% and recognition and detection 22.5%, while feedback and coaching took 15.0%, interaction 12.5% and content creation 7.5%: sensing roles 62.5% against participatory roles 35.0%. [[machine-learning|Deep learning]] supplied 48.3% of the 29 algorithm tags and image data 27.3% of the 33 modality tags, with 8 of the 23 papers using [[multimodal|multimodal]] data. A quality-sensitive recount that drops the three Low-rated and four unappraised papers leaves 16 studies and moves little that matters: deep learning stays first and cognitive outcomes stay first, but interaction falls from 12.5% to 6.7% and content creation from 7.5% to 3.3%, so the evidence that AI works inside the embodied loop rather than after it rests disproportionately on the weakest papers. Their sharpest observation is conceptual rather than statistical: most multimodal studies collect streams in parallel without integrating them, and no reviewed system fused them to interpret the learner's state during use. The review reads AI in embodied learning as [[learning-analytics|learning analytics]] applied to the body, and shows what that framing costs.
+> **Synthesis:** Kim and Han (2026) review 23 studies published since 2016 that pair AI with [[embodied-learning|embodied learning]], defined here as learning in which the physical activity is tied to the concept being learned, and they find that AI in this literature is mostly an observer rather than a participant. Across coded role tags, analysis and evaluation took the largest share and recognition and detection the next, while feedback and coaching, interaction and content creation were far rarer: sensing roles outweighed participatory roles by nearly two to one. [[machine-learning|Deep learning]] supplied most algorithm tags and image data most modality tags, with only a minority of papers using [[multimodal|multimodal]] data. A quality-sensitive recount that drops the Low-rated and unappraised papers leaves 16 studies and moves little that matters: deep learning stays first and cognitive outcomes stay first, but interaction and content creation shrink, so the evidence that AI works inside the embodied loop rather than after it rests disproportionately on the weakest papers. Their sharpest observation is conceptual rather than statistical: most multimodal studies collect streams in parallel without integrating them, and no reviewed system fused them to interpret the learner's state during use. The review reads AI in embodied learning as [[learning-analytics|learning analytics]] applied to the body, and shows what that framing costs.
 
 ## Key Findings
 

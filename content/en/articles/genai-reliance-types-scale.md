@@ -1,7 +1,7 @@
 ---
 title: "Measuring How Students Rely on Generative AI in Academic Writing: Development and Multi-Source Validation of the Generative AI Reliance Types Scale (GenAI-RTS)"
 created: "2026-07-17T04:33:04-04:00"
-updated: "2026-09-20T03:45:11-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, cognitive-offloading]
 technology: [generative-ai]
@@ -12,9 +12,14 @@ audience: [researchers, instructors]
 level: [higher ed]
 sources: ['raw/papers/2607.14301.md']
 confidence: high
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** As [[generative-ai|generative AI]] (GenAI) becomes embedded in undergraduate academic writing, *how* students rely on these tools — not merely whether they use them — has emerged as a core question for [[academic-integrity|academic integrity]], [[student-experience|student experience]], and [[equity-in-ai-education|educational equity]]. This study develops and validates the **Generative AI Reliance Types Scale (GenAI-RTS)**, a 20-item instrument measuring four theoretically derived reliance types: **Strategic**, **Instrumental**, **Dependent**, and **Dialogic**. Confirmatory factor analysis supports a five-factor structure in which Strategic Reliance splits into *Deliberate Use* and *[[critical-thinking|Critical Evaluation]]*, and every subscale carried reliability adequate for group comparison.
+> **Synthesis:** Hossain and Nawmi (2026) report that as [[generative-ai|generative AI]] (GenAI) becomes embedded in undergraduate academic writing, *how* students rely on these tools — not merely whether they use them — has emerged as a core question for [[academic-integrity|academic integrity]], [[student-experience|student experience]], and [[equity-in-ai-education|educational equity]]. This study develops and validates the **Generative AI Reliance Types Scale (GenAI-RTS)**, a 20-item instrument measuring four theoretically derived reliance types: **Strategic**, **Instrumental**, **Dependent**, and **Dialogic**. Confirmatory factor analysis supports a five-factor structure in which Strategic Reliance splits into *Deliberate Use* and *[[critical-thinking|Critical Evaluation]]*, and every subscale carried reliability adequate for group comparison.
 
 Validation follows the multi-source framework of the *Standards for Educational and Psychological Testing*, combining a survey of 382 undergraduates at a U.S. Minority-Serving Institution with interviews with 14 purposively sampled students. The **Critical Evaluation** facet — students scrutinizing GenAI output rather than accepting it — directly operationalizes [[ai-literacy|AI literacy]] in writing contexts, while the **Dependent** type maps onto documented patterns of [[cognitive-offloading|Over-Reliance]] on [[generative-ai|generative AI]] tools. The instrument gives [[research-methods-aied|researchers]] and instructors a validated way to measure reliance modes in [[writing-education|writing education]] and across [[higher-ed|higher education]], moving beyond binary “use/no-use” measures toward nuanced, equity-aware assessment of GenAI integration.
 

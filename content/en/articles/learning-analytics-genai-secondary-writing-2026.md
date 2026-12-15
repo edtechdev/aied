@@ -1,7 +1,7 @@
 ---
 title: "Using Learning Analytics to Support Secondary School Students' Writing with Generative AI"
 created: "2026-09-22T07:34:00-04:00"
-updated: "2026-10-16T13:51:50-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-09-18"
 foundations: [ai-literacy, agency, critical-thinking]
@@ -25,11 +25,15 @@ ai_assist:
     role: drafting
     date: "2026-09-22"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** This exploratory study tests a different remedy for the over-reliance problem than instruction or policy: show students their own use of [[generative-ai|generative AI]] as data. Forty-six Grade 9 English students in Hong Kong wrote an argumentative essay over three weeks on a platform instrumented with three [[learning-analytics|learning analytics]] dashboards — time-on-tool charts, a [[academic-integrity|plagiarism]] checker that highlights text overlapping with the model's replies, and charts classifying each prompt as performance-oriented or learning-oriented against the class. The technical question was whether the model can code student prompts reliably enough to power such a dashboard; it can, agreeing with human coding on roughly three prompts in four, with weaker agreement on structure and rhetoric prompts. The behavioral question got a thinner answer: only a third of the class opened the dashboards at all, the group differences in final plagiarism rate and learning-oriented prompt ratio were not statistically reliable, and the students who never looked at the prompt charts actually averaged a *higher* learning-oriented ratio. The honest reading is that the dashboards are buildable and some students who saw them changed course, but voluntary exposure — not the [[visualization|visualization]] itself — is the binding constraint.
+> **Synthesis:** Fong et al. (2026) test a different remedy for the over-reliance problem than instruction or policy: show students their own use of [[generative-ai|generative AI]] as data. Forty-six Grade 9 English students in Hong Kong wrote an argumentative essay over three weeks on a platform instrumented with three [[learning-analytics|learning analytics]] dashboards — time-on-tool charts, a [[academic-integrity|plagiarism]] checker that highlights text overlapping with the model's replies, and charts classifying each prompt as performance-oriented or learning-oriented against the class. The technical question was whether the model can code student prompts reliably enough to power such a dashboard; it can, agreeing with human coding on roughly three prompts in four, with weaker agreement on structure and rhetoric prompts. The behavioral question got a thinner answer: only a third of the class opened the dashboards at all, the group differences in final plagiarism rate and learning-oriented prompt ratio were not statistically reliable, and the students who never looked at the prompt charts actually averaged a *higher* learning-oriented ratio. The honest reading is that the dashboards are buildable and some students who saw them changed course, but voluntary exposure — not the [[visualization|visualization]] itself — is the binding constraint.
 
 ### Overview
 

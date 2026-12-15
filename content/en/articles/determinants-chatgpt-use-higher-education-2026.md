@@ -2,7 +2,7 @@
 title: "An Exploratory Machine Learning Approach to Understanding Determinants of Future ChatGPT Use in Higher Education"
 doi: "10.1016/j.caeai.2026.100613"
 created: "2026-09-01T14:00:00-04:00"
-updated: "2026-09-19T08:33:23-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 methods: [quantitative-research]
 sources: ["raw/papers/determinants-chatgpt-use-higher-education-2026.md"]
@@ -13,9 +13,14 @@ confidence: medium
 research_method: [survey]
 audience: [institutions, instructors, policymakers]
 level: [higher ed]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study uses an exploratory [[machine-learning|machine learning]] (ML) framework to identify which educational, perceptual, and demographic factors are associated with university students' intended future use of [[generative-ai|ChatGPT]] for academic work. Survey data were collected from 166 students (final analytical sample of 111 after conservative outlier removal), and the analysis deliberately prioritizes educational interpretation over raw algorithmic performance. The authors position their contribution not in new algorithms but in a pedagogically grounded operationalization of established adoption theories.
+> **Synthesis:** Verma (2026) uses an exploratory [[machine-learning|machine learning]] (ML) framework to identify which educational, perceptual, and demographic factors are associated with university students' intended future use of [[generative-ai|ChatGPT]] for academic work. Survey data were collected from 166 students (final analytical sample of 111 after conservative outlier removal), and the analysis deliberately prioritizes educational interpretation over raw algorithmic performance. The authors position their contribution not in new algorithms but in a pedagogically grounded operationalization of established adoption theories.
 
 The work integrates four complementary theoretical lenses: the Technology–Organization–Environment (TOE) framework as the primary contextual structure; the [[technology-acceptance-model|Technology Acceptance Model]] (TAM) and the Unified Theory of Acceptance and Use of Technology (UTAUT) to operationalize individual perception constructs such as perceived usefulness, ease of use, and facilitating conditions; and [[self-determination-theory|Self-Determination Theory]] (SDT) with connectivist principles to interpret learner [[motivation|motivation]], engagement, and networked knowledge practices. Survey items were specified a priori and mapped to these theories before analysis.
 

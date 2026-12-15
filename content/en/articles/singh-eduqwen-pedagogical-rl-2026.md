@@ -1,7 +1,7 @@
 ---
 title: "Application-Driven Pedagogical Knowledge Optimization of Open-Source LLMs via Reinforcement Learning and Supervised Fine-Tuning"
 created: "2026-07-29T04:33:04-04:00"
-updated: "2026-10-16T13:16:04-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 technology: [llm, llm-training-and-fine-tuning, rag, reinforcement-learning, open-source]
 ethics: [pedagogical-safety]
@@ -11,9 +11,14 @@ page_kind: [implementation]
 sources: ['raw/papers/singh-eduqwen-pedagogical-rl-2026.md']
 confidence: medium
 
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **EduQwen: [[pedagogy|Pedagogical]] RL** — A multi-stage optimization strategy combining [[reinforcement-learning|reinforcement learning]] (DAPO) and supervised [[llm-training-and-fine-tuning|fine-tuning]] (SFT) to enhance the pedagogical knowledge of [[open-source|open source]] LLMs, producing a family of dense 32B-parameter models that achieve state-of-the-art performance on the Cross-Domain Pedagogical Knowledge (CDPK) [[benchmark|benchmark]], surpassing even much larger proprietary systems such as Gemini-3 Pro. Demonstrates that domain-specialized optimization can transform mid-sized open-source LLMs into true pedagogical domain experts, prioritizing guided learning over answer-giving.
+> **Synthesis:** Singh et al. (2026) report that **EduQwen: [[pedagogy|Pedagogical]] RL** — A multi-stage optimization strategy combining [[reinforcement-learning|reinforcement learning]] (DAPO) and supervised [[llm-training-and-fine-tuning|fine-tuning]] (SFT) to enhance the pedagogical knowledge of [[open-source|open source]] LLMs, producing a family of dense 32B-parameter models that achieve state-of-the-art performance on the Cross-Domain Pedagogical Knowledge (CDPK) [[benchmark|benchmark]], surpassing even much larger proprietary systems such as Gemini-3 Pro. Demonstrates that domain-specialized optimization can transform mid-sized open-source LLMs into true pedagogical domain experts, prioritizing guided learning over answer-giving.
 
 ## Key Findings
 
@@ -21,8 +26,8 @@ The EduQwen project addresses a fundamental misalignment in [[llm|LLM]] behavior
 
 **Three-stage optimization pipeline.** The team used a dense Qwen3-32B backbone (chosen over MoE architectures for superior responsiveness to iterative optimization) and applied:
 
-1. **Stage 1 — RL with DAPO:** Decoupled Advantage Policy Optimization was selected over GRPO for its stable gradients on complex pedagogical reasoning tasks, using asymmetric clipping to prevent catastrophic divergence. Hard-negative mining identified 440 questions the base model could not answer perfectly across 30 attempts, then sorted them by error frequency into a difficulty-ordered [[curriculum-design|curriculum]]. Extended rollouts (5→8 steps) enabled multi-step pedagogical decision-making. Result: **94.13% on CDPK**, already SOTA.
-2. **Stage 2 — Synthetic SFT:** The RL1 model generated 40,000 synthetic responses; only correct responses with gradient-based selection were retained, yielding 1,050 high-quality difficulty-ordered data points. Difficulty-weighted sampling kept all hard examples while sampling easy ones sparsely. Result: **96.20%**.
+1. **Stage 1 — RL with DAPO:** Decoupled Advantage Policy Optimization was selected over GRPO for its stable gradients on complex pedagogical reasoning tasks, using asymmetric clipping to prevent catastrophic divergence. Hard-negative mining identified questions the base model could not answer perfectly across repeated attempts, then sorted them by error frequency into a difficulty-ordered [[curriculum-design|curriculum]]. Extended rollouts enabled multi-step pedagogical decision-making. Result: **94.13% on CDPK**, already SOTA.
+2. **Stage 2 — Synthetic SFT:** The RL1 model generated tens of thousands of synthetic responses; only correct responses with gradient-based selection were retained, yielding a smaller difficulty-ordered set of high-quality data points. Difficulty-weighted sampling kept all hard examples while sampling easy ones sparsely. Result: **96.20%**.
 3. **Stage 3 — Final RL (RL2):** A second DAPO round on the SFT checkpoint reused the original hard-negative dataset, allowing the further refined model to tackle originally challenging problems. Result: **96.52%** — definitive SOTA.
 
 **Benchmark dominance.** EduQwen 32B-SFT-RL2 established new SOTA results across the Interactive Pedagogy Benchmark Leaderboard, surpassing Gemini-3 Pro (90.55%) — a system that is orders of magnitude larger. This proves that dense, mid-sized open-source models can become pedagogical domain experts through specialized optimization.

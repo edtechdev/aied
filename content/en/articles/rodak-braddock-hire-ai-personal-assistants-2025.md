@@ -2,7 +2,7 @@
 title: "Hire AI: Teaching College Students AI Literacy by Managing Personal AI Assistants"
 doi: "10.14434/ijdl.v16i2.42010"
 created: "2026-11-14T21:31:00-05:00"
-updated: "2026-11-14T21:31:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/rodak-braddock-hire-ai-personal-assistants-2025.md']
 source_depth: full text
@@ -22,9 +22,13 @@ ai_assist:
     role: drafting
     date: "2026-11-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Hire AI turns [[generative-ai|generative AI]] into a personal assistant that students hire, onboard, train and supervise over a semester. The authors designed the frame to reverse the relationship they saw in their own classes, where students deferred to the tool and hid their use for fear of being called cheaters. Two instructors at a large public research university ran the four-stage framework in business writing and in STEM career readiness, using an existing assignment plus documentation requirements rather than a new module. Students reported more confidence and better understanding of the tool's limits. The evidence is anecdotal: two courses, no comparison, no instrument.
+> **Synthesis:** Rodak and Braddock (2025) report that Hire AI turns [[generative-ai|generative AI]] into a personal assistant that students hire, onboard, train and supervise over a semester. The authors designed the frame to reverse the relationship they saw in their own classes, where students deferred to the tool and hid their use for fear of being called cheaters. Two instructors at a large public research university ran the four-stage framework in business writing and in STEM career readiness, using an existing assignment plus documentation requirements rather than a new module. Students reported more confidence and better understanding of the tool's limits. The evidence is anecdotal: two courses, no comparison, no instrument.
 
 ## Key Findings
 
@@ -55,4 +59,4 @@ The authors begin from a climate in which students ask whether they are allowed 
 
 ## Citation
 
-Rodak, M. Y., & Braddock, B. V. (2025). Hire AI: Teaching college students AI literacy through the creation, "hiring," and management of personal AI assistants. *International Journal of Designs for Learning, 16*(2), 135–145. https://doi.org/10.14434/ijdl.v16i2.42010
+Rodak, M. Y., & Braddock, B. V. (2025). [Hire AI: Teaching college students AI literacy through the creation, "hiring," and management of personal AI assistants](https://doi.org/10.14434/ijdl.v16i2.42010). *International Journal of Designs for Learning, 16*(2), 135–145.

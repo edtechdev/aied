@@ -1,7 +1,7 @@
 ---
 title: Benchmarking Large Language Models for Diagnosing Students' Cognitive Skills from Handwritten Math Work
 created: "2026-05-31T12:17:35-04:00"
-updated: "2026-09-20T08:19:03-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [critical-thinking]
 technology: [generative-ai, human-in-the-loop-ai, knowledge-tracing, llm, multimodal]
@@ -13,9 +13,14 @@ page_kind: [evaluation]
 confidence: high
 sources: ['raw/papers/llm-cognitive-diagnosis-handwritten-math.md']
 methods: [ai-ed-evaluation, benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** **MathCog** [[benchmark|benchmark]] (3,036 [[teacher-role|teacher]]-annotated diagnostic verdicts, 639 handwritten responses, 18 LLMs): all models severely underperform (macro F1 < 0.5) — over-attributing evidence, overthinking minimal cues, hallucinating nonexistent evidence ([[hallucination-risk|hallucination risk]]) — calling for evidence-aware architectures and [[human-in-the-loop-ai|teacher-in-the-loop]] designs ([[knowledge-tracing|knowledge tracing]], [[multimodal|multimodal]], benchmark).
+> **Synthesis:** Kim et al. (2025) report that **MathCog** [[benchmark|benchmark]] (3,036 [[teacher-role|teacher]]-annotated diagnostic verdicts, 639 handwritten responses, 18 LLMs): all models severely underperform (macro F1 < 0.5) — over-attributing evidence, overthinking minimal cues, hallucinating nonexistent evidence ([[hallucination-risk|hallucination risk]]) — calling for evidence-aware architectures and [[human-in-the-loop-ai|teacher-in-the-loop]] designs ([[knowledge-tracing|knowledge tracing]], [[multimodal|multimodal]], benchmark).
 
 ## Summary
 

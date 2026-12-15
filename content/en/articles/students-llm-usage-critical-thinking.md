@@ -1,7 +1,7 @@
 ---
 title: "Characterizing students' LLM usage behaviors and their association with learning in critical thinking tasks"
 created: "2026-05-15T04:33:04-04:00"
-updated: "2026-09-16T17:12:13-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 foundations: [ai-literacy, educational-development]
 pedagogy: [scaffolding]
@@ -12,9 +12,14 @@ level: [higher ed]
 sources: ['raw/papers/2605.04534.md']
 confidence: high
 page_kind: [evaluation]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** This study extends prior work on student [[llm|LLM]] use by analyzing data from **two offerings** of a [[research-methods-aied|research]]-oriented course where students learn to read, reason about, and critique academic papers — a setting that moves beyond the [[problem-solving|problem-solving]] domains that dominate existing research. Crucially, students had **no restrictions** on LLM usage, providing ecological validity.
+> **Synthesis:** Park and Orozco Vasquez (2026) extend prior work on student [[llm|LLM]] use by analyzing data from **two offerings** of a [[research-methods-aied|research]]-oriented course where students learn to read, reason about, and critique academic papers — a setting that moves beyond the [[problem-solving|problem-solving]] domains that dominate existing research. Crucially, students had **no restrictions** on LLM usage, providing ecological validity.
 
 **Key contributions:**
 

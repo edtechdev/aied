@@ -1,7 +1,7 @@
 ---
 title: "MedGame: Storytelling Gamification Empowered by Large Language Models for Medical Education"
 created: "2026-07-24T04:33:04-04:00"
-updated: "2026-09-20T04:00:38-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [professional-training, student-engagement]
 technology: [generative-ai, intelligent-tutoring, llm, open-source]
@@ -11,9 +11,14 @@ confidence: high
 discipline: [medical education]
 level: [higher ed]
 methods: [benchmark]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** MedGame transforms static clinical cases into structured, executable [[storytelling-in-education|storytelling]] games for [[medical-education|medical education]], moving beyond the localized question-answering and single-turn feedback that characterize most [[llm|LLM]] medical-training systems. It uses a dual-engine design: a Medical Narrative Designer synthesizes case-grounded clinical storylines with states and decision nodes, while a Story Director converts them into dependency-aware [[multimodal|multimodal]] orchestration plans rendered by an interactive platform. The authors release **MedGame Bench**, a 5,000-case [[benchmark|benchmark]] and evaluation protocol for Medical Narrative Generation and Story Direction; task-specific [[llm-training-and-fine-tuning|fine-tuning]] substantially improves [[open-source|open source]] LLMs and narrows the gap with commercial models. A pilot student study finds learners perceive MedGame as more engaging and useful than text-only alternatives, extending decision-centered, immersive approaches seen in [[syal-multimodal-dialogue-stem-2026|Syal et al., 2026]] and [[intelligent-tutoring|intelligent tutoring]]. Its use of [[generative-ai|generative AI]] for scenario authoring connects to [[llm-tts-dialogue-lesson-generation|Kumoi et al. (2026)]], and the engagement gains speak to [[student-engagement|engagement metrics]] as a design target in [[professional-training|professional training]].
+> **Synthesis:** Wu et al. (2026) report that MedGame transforms static clinical cases into structured, executable [[storytelling-in-education|storytelling]] games for [[medical-education|medical education]], moving beyond the localized question-answering and single-turn feedback that characterize most [[llm|LLM]] medical-training systems. It uses a dual-engine design: a Medical Narrative Designer synthesizes case-grounded clinical storylines with states and decision nodes, while a Story Director converts them into dependency-aware [[multimodal|multimodal]] orchestration plans rendered by an interactive platform. The authors release **MedGame Bench**, a 5,000-case [[benchmark|benchmark]] and evaluation protocol for Medical Narrative Generation and Story Direction; task-specific [[llm-training-and-fine-tuning|fine-tuning]] substantially improves [[open-source|open source]] LLMs and narrows the gap with commercial models. A pilot student study finds learners perceive MedGame as more engaging and useful than text-only alternatives, extending decision-centered, immersive approaches seen in [[syal-multimodal-dialogue-stem-2026|Syal et al., 2026]] and [[intelligent-tutoring|intelligent tutoring]]. Its use of [[generative-ai|generative AI]] for scenario authoring connects to [[llm-tts-dialogue-lesson-generation|Kumoi et al. (2026)]], and the engagement gains speak to [[student-engagement|engagement metrics]] as a design target in [[professional-training|professional training]].
 
 ## What this means for practice
 

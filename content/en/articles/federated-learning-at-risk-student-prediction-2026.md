@@ -2,7 +2,7 @@
 title: "Federated learning for privacy-preserving at-risk student prediction in health professional education: A multi-scenario evaluation of FedAvg and FedProx"
 doi: "10.1016/j.caeai.2026.100660"
 created: "2026-10-04T09:06:19-04:00"
-updated: "2026-10-31T15:45:40-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/federated-learning-at-risk-student-prediction-2026.md']
 confidence: medium
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-10-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** At-risk prediction usually needs shared student data, which [[privacy|privacy]] rules forbid across institutions. This study simulates that constraint by partitioning the Open University [[learning-analytics|Learning Analytics]] Dataset into five program-discipline clients as health-professional-education analogues and testing federated at-risk models under four scenarios. Federated logistic regression retained 99.3-99.9% of centralized performance, a negligible privacy-utility trade-off. FedProx added nothing for logistic regression but stabilized a [[machine-learning|neural network]] under data-quality heterogeneity, cutting training variance fortyfold. The one result that pushes back on theory is that forum interaction ranked last in every discipline, against what Tinto's integration model would predict.
+> **Synthesis:** Kovor et al. (2026) report that At-risk prediction usually needs shared student data, which [[privacy|privacy]] rules forbid across institutions. This study simulates that constraint by partitioning the Open University [[learning-analytics|Learning Analytics]] Dataset into five program-discipline clients as health-professional-education analogues and testing federated at-risk models under four scenarios. Federated logistic regression retained 99.3-99.9% of centralized performance, a negligible privacy-utility trade-off. FedProx added nothing for logistic regression but stabilized a [[machine-learning|neural network]] under data-quality heterogeneity, cutting training variance fortyfold. The one result that pushes back on theory is that forum interaction ranked last in every discipline, against what Tinto's integration model would predict.
 
 ## Key Findings
 

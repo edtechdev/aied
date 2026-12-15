@@ -2,7 +2,7 @@
 title: "AI literacy and vocational students’ complex problem-solving skills: a moderated mediation model of systematic thinking, cognitive load, and perceived school ICT support"
 doi: "10.3389/fpsyg.2026.1971672"
 created: "2026-11-04T14:09:25-05:00"
-updated: "2026-11-04T16:20:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/huang-ai-literacy-vocational-problem-solving-2026.md']
 confidence: high
@@ -21,10 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-11-04"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** A three-wave survey of 784 students at six Chinese higher [[vocational-education|vocational colleges]] tested whether [[ai-literacy|AI literacy]] is associated with self-reported [[problem-solving|complex problem-solving]] through two cognitive routes — systematic thinking and cognitive load — and whether perceived school ICT support conditions those routes. Total association was 0.480; the direct path was 0.248 and the indirect paths 0.151 (systematic thinking) and 0.081 (cognitive load). Both interactions pointed the same way: at higher perceived ICT support, AI literacy was more strongly tied to systematic thinking and more strongly tied to *lower* cognitive load, so the conditional indirect effects grew from 0.117 to 0.176 and from 0.038 to 0.127 across the moderator's range.
+> **Synthesis:** Huang et al. (2026) report that a three-wave survey of students at Chinese higher [[vocational-education|vocational colleges]] tested whether [[ai-literacy|AI literacy]] is associated with self-reported [[problem-solving|complex problem-solving]] through two cognitive routes — systematic thinking and cognitive load — and whether perceived school ICT support conditions those routes. The total association was positive, with both direct and indirect paths contributing. Both interactions pointed the same way: at higher perceived ICT support, AI literacy was more strongly tied to systematic thinking and more strongly tied to *lower* cognitive load, so the conditional indirect effects grew across the moderator's range.
 
 ## Key Findings
 

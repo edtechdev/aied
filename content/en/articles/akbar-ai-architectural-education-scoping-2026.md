@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Architectural Education: A Scoping Review of Creativity, Critical Thinking, and Human-AI Collaboration"
 created: "2026-11-27T12:50:00-05:00"
-updated: "2026-11-27T12:50:00-05:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 published: "2026-11-22"
 doi: "10.3390/buildings16234661"
@@ -25,6 +25,10 @@ ai_assist:
   - model: tencent/hy4-flash:free
     role: drafting
     date: "2026-11-27"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
@@ -70,4 +74,4 @@ The framework connects [[ai-literacy|AI literacy]], [[computational-thinking|com
 - The proposed framework has not been empirically validated in architectural studio settings.
 
 ## Citation
-Akbar N, Ismail MA, Mahmoud NSA and Ahmed N (2026) Artificial Intelligence in Architectural Education: A Scoping Review of Creativity, Critical Thinking, and Human-AI Collaboration. Buildings 16:4661. https://doi.org/10.3390/buildings16234661
+Akbar N, Ismail MA, Mahmoud NSA and Ahmed N (2026) [Artificial Intelligence in Architectural Education: A Scoping Review of Creativity, Critical Thinking, and Human-AI Collaboration](https://doi.org/10.3390/buildings16234661). Buildings 16:4661

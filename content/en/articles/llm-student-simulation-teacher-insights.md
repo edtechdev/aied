@@ -1,7 +1,7 @@
 ---
 title: Can LLMs Effectively Simulate Human Learners? Teachers' Insights from Tutoring LLM Students
 created: "2026-08-06T04:33:04-04:00"
-updated: "2026-09-19T11:14:39-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 pedagogy: [community-of-inquiry, scaffolding]
 technology: [intelligent-tutoring, knowledge-tracing, llm, simulating-students]
@@ -13,9 +13,14 @@ confidence: high
 discipline: [math education, teacher education]
 page_kind: [framework, evaluation]
 methods: [ai-ed-evaluation, qualitative-research]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Semi-structured interviews with 12 teachers who tutored [[simulating-students|LLM-simulated students]] (MathDial dataset) reveal key authenticity gaps: overly complex language, lack of emotions, unnatural attentiveness, and logical inconsistency. The study categorizes four real-world student behavior types along [[scaffolding|scaffolding]] and presence dimensions, and provides design guidelines for building higher-fidelity LLM student [[simulation|simulations]].
+> **Synthesis:** Martynova et al. (2026) report that Semi-structured interviews with 12 teachers who tutored [[simulating-students|LLM-simulated students]] (MathDial dataset) reveal key authenticity gaps: overly complex language, lack of emotions, unnatural attentiveness, and logical inconsistency. The study categorizes four real-world student behavior types along [[scaffolding|scaffolding]] and presence dimensions, and provides design guidelines for building higher-fidelity LLM student [[simulation|simulations]].
 
 ## Methodology
 

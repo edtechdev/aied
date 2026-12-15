@@ -1,7 +1,7 @@
 ---
 title: "PhysicsMate: A Curriculum-Grounded Bengali Benchmark for Secondary Physics QA with Small-Model Adaptation"
 created: "2026-10-02T11:30:00-04:00"
-updated: "2026-10-02T11:30:00-04:00"
+updated: "2026-12-15T17:42:00-05:00"
 type: article
 sources: ['raw/papers/physicsmate-bengali-secondary-physics-benchmark-2026.md']
 confidence: high
@@ -20,17 +20,21 @@ ai_assist:
     role: drafting
     date: "2026-10-02"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Bengali, spoken by over 300 million people, remains underrepresented in [[educational-nlp|educational NLP]], and its [[k-12|secondary education]] lacks [[curriculum-design|curriculum-grounded]] benchmarks for [[stem-education|STEM]] question-solving; general-purpose models also struggle with the terminology, unit conventions, and derivations that [[physics-education|physics]] problems demand. Jahin and colleagues introduce PhysicsMate, a [[benchmark|benchmark]] of 1,834 Bengali question–answer pairs built from the National Curriculum and Textbook Board (NCTB) Grade 9–10 physics syllabus and grounded in a multi-relational [[knowledge-graph|knowledge graph]] of 1,760 nodes and 2,600 edges across ten ontological types. Using a single LoRA recipe, they adapt [[llm|Qwen3 language models]] at 0.6B, 1.7B, and 4B parameters, gaining +5.5, +15.0, and +23.3 percentage points in closed-book accuracy. A node-type analysis shows the largest gains on structured curricular knowledge — physical quantities, laws, and definitions — and the smallest on loosely specified entity knowledge, offering [[multilingual-learning|low-resource-language]] education a diagnostic account of where [[llm-training-and-fine-tuning|parameter-efficient adaptation]] pays off.
+> **Synthesis:** Jahin et al. (2026) report that Bengali, spoken by hundreds of millions of people, remains underrepresented in [[educational-nlp|educational NLP]], and its [[k-12|secondary education]] lacks [[curriculum-design|curriculum-grounded]] benchmarks for [[stem-education|STEM]] question-solving; general-purpose models also struggle with the terminology, unit conventions, and derivations that [[physics-education|physics]] problems demand. Jahin and colleagues introduce PhysicsMate, a [[benchmark|benchmark]] of Bengali question–answer pairs built from the National Curriculum and Textbook Board (NCTB) physics syllabus and grounded in a multi-relational [[knowledge-graph|knowledge graph]]. Using a single LoRA recipe, they adapt [[llm|Qwen3 language models]] across several scales, gaining increasingly large improvements in closed-book accuracy. A node-type analysis shows the largest gains on structured curricular knowledge — physical quantities, laws, and definitions — and the smallest on loosely specified entity knowledge, offering [[multilingual-learning|low-resource-language]] education a diagnostic account of where [[llm-training-and-fine-tuning|parameter-efficient adaptation]] pays off.
 
 ## Key Findings
 
-1. PhysicsMate releases 1,834 curriculum-grounded Bengali QA pairs built from the NCTB Grade 9–10 physics textbook and mapped to a knowledge graph of 1,760 nodes across 10 ontological types and 2,600 directed edges.
-2. The corpus is partitioned into training (n = 1,374; 74.9%), validation (n = 185; 10.1%), and held-out test (n = 275; 15.0%) sets stratified by chapter, with membership checked programmatically so no question ID appears in more than one partition.
-3. Under one fixed LoRA recipe, fine-tuning improved every metric at every scale: closed-book accuracy rose by 5.5, 15.0, and 23.3 percentage points for the 0.6B, 1.7B, and 4B Qwen3 models respectively.
-4. The adapted 4B model reached 50.9% accuracy — well below the zero-shot cloud baselines GPT-4o-mini (69.5%) and Gemini-2.5-Flash-Lite (82.9%), yet higher than them on Token F1 and BERTScore.
+1. PhysicsMate releases 1,834 curriculum-grounded Bengali QA pairs built from the NCTB Grade 9–10 physics textbook and mapped to a multi-relational [[knowledge-graph|knowledge graph]] across ontological types.
+2. The corpus is partitioned into training, validation, and held-out test sets stratified by chapter, with membership checked programmatically so no question ID appears in more than one partition.
+3. Under one fixed LoRA recipe, fine-tuning improved every metric at every scale, with closed-book accuracy rising most at the largest model size.
+4. The adapted 4B model reached 50.9% accuracy — well below the zero-shot cloud baselines GPT-4o-mini and Gemini-2.5-Flash-Lite, yet higher than them on Token F1 and BERTScore.
 5. Node-type diagnostics show relative Token F1 gains of 93.9% for physical quantities, 56.6% for laws, and 56.1% for definitions, against just 8.7% for loosely specified entity-level knowledge.
 6. The adapted 4B model was 4-bit quantized into a small offline binary for local inference in environments with limited connectivity and hardware.
 
