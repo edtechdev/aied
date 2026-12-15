@@ -1,7 +1,7 @@
 ---
 title: "AI as a Mirror, Not a Solution: Reflections on AI and Relational Practice in Physiotherapy Education"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 doi: "10.15619/nzjp.v54i3.650"
@@ -50,7 +50,7 @@ verified: [citation]
 3. **The parts of conversation that carry relationship disappeared.** Pauses, tone, body language and silence were absent, and some students felt they were ignoring the patient even when their questions were safe.
 4. **Context was gathered and then parked.** With the new agent, students asked about work, sport and family, then left that information beside the biomedical picture rather than acting on it.
 5. **Experience did not fix it.** Experienced physiotherapists built rapport more comfortably and used te reo Māori deliberately, and their contextual material still failed to reshape their reasoning.
-6. **Difficulty was placed in the patient.** Some students called the same agent hard to talk to while others found it smooth, which points at the interaction rather than the patient.
+6. **Difficulty was placed in the patient.** Some students called the same agent hard to talk to while others found it smooth, which points at the [[student-ai-interaction|interaction]] rather than the patient.
 7. **The tool works best as a mirror on teaching.** The agents did not fix the integration of relational and cultural practice; they showed what [[learners|learners]] and the curriculum treat as required.
 
 ## Why they built it, and what they built
@@ -65,7 +65,7 @@ A second agent, Tipene, was built with a Māori identity and backstory grounded 
 
 The authors resist reading this as ordinary novice reasoning, because experienced clinicians showed the same pattern: stronger biomedical reasoning, more deliberate cultural engagement, and still a gap between knowing that context matters, knowing how to ask, and knowing what to do with the answer. Some became more hesitant rather than adaptive when they feared getting it wrong. That reframes [[culturally-relevant-pedagogy|culturally responsive teaching]] as more than frameworks and question sets: the skill under examination is whether context is allowed to change the interaction and the reasoning that follows.
 
-Where difficulty was located is the pattern that points at the curriculum. Some students called the same agent hard to talk to while others found it engaging, so the patient could not explain the difference; the interaction could. Physiotherapy has a history of framing difficult encounters in terms of patient behavior, even when clinicians asked what would help name their own communication. The team does not claim the agents solved anything. Better design is possible — less cooperative patients, more resistance, more direct challenge — but refinement would not touch the curricular issue: if a program assesses information gathering and treats context as a box to tick, students learn to gather and tick. [[process-oriented-assessment|Process-oriented assessment]] and staged use are offered as directions, not tested remedies. An agent is a surface on which a learner's defaults become legible — what they prioritize, where reasoning retreats under pressure, and what the curriculum has implicitly rewarded — which makes it a [[reflection|mirror]] of teaching more than a solution.
+Where difficulty was located is the pattern that points at the curriculum. Some students called the same agent hard to talk to while others found it engaging, so the patient could not explain the difference; the interaction could. Physiotherapy has a history of framing difficult encounters in terms of patient behavior, even when clinicians asked what would help name their own communication. The team does not claim the agents solved anything. Better design is possible — less cooperative patients, more resistance, more direct challenge — but refinement would not touch the curricular issue: if a program [[assessment|assesses]] information gathering and treats context as a box to tick, students learn to gather and tick. [[process-oriented-assessment|Process-oriented assessment]] and staged use are offered as directions, not tested remedies. An agent is a surface on which a learner's defaults become legible — what they prioritize, where reasoning retreats under pressure, and what the curriculum has implicitly rewarded — which makes it a [[reflection|mirror]] of teaching more than a solution.
 
 ## What this means for practice
 

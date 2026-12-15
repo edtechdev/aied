@@ -1,7 +1,7 @@
 ---
 title: "Mapping General-Purpose Generative Artificial Intelligence (GenAI) Chatbots in Language Education: A Systematic Domain-Based Comparison"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 doi: "10.1111/modl.70104"
@@ -38,7 +38,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wang, Walsh, and Palmer (2026) tested a set of general-purpose [[conversational-ai|chatbots]] on beginner German tasks across reading, writing, listening and speaking, scoring accuracy, clarity, [[scaffolding|scaffolding]], interactivity, [[adaptive-learning|adaptivity]] and [[multimodal|multimodality]]. Readiness was not a property of the tool: reading and writing were comparatively stable, while listening and speaking swung between unusable and fluent-but-unhelpful. No chatbot was uniformly strong or weak; the same platform could sit at the top on reading accuracy and fall apart on listening scaffolding. The authors argue that a program should ask which skill, task and modality a tool is trusted with, not whether a chatbot is ready. Their instrument is reusable, with prompts, [[rubrics|rubrics]] and per-run scores deposited. Tools handled surface corrections, but lost accuracy and clarity as tasks moved to discourse and audio. The evaluation used text and uploaded audio rather than live voice, involved no learners, and describes default configurations at one moment in late 2025.
+> **Synthesis:** Wang, Walsh, and Palmer (2026) tested a set of general-purpose [[conversational-ai|chatbots]] on beginner German tasks across reading, writing, listening and speaking, scoring accuracy, clarity, [[scaffolding|scaffolding]], interactivity, [[adaptive-learning|adaptivity]] and [[multimodal|multimodality]]. Readiness was not a property of the tool: reading and writing were comparatively stable, while listening and speaking swung between unusable and fluent-but-unhelpful. No chatbot was uniformly strong or weak; the same platform could sit at the top on reading accuracy and fall apart on listening scaffolding. The authors argue that a program should ask which skill, task and modality a tool is trusted with, not whether a chatbot is ready. Their instrument is reusable, with prompts, [[rubrics|rubrics]] and per-run scores deposited. Tools handled surface corrections, but lost accuracy and clarity as tasks moved to discourse and audio. The evaluation used text and uploaded audio rather than [[speech-and-voice-technologies|live voice]], involved no learners, and describes default configurations at one moment in late 2025.
 
 ## Key Findings
 

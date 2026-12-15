@@ -2,7 +2,7 @@
 title: "Scaling Dialogic Science Communication Training With Large Language Models"
 source_url: "https://doi.org/10.1177/10755470261482040"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/dialogic-science-communication-llm-2026.md']
@@ -41,7 +41,7 @@ ai_assist:
 
 ## What the study did
 
-Thirty-seven students from two Israeli [[higher-ed|universities]] took part: four undergraduates, 14 master's students, 18 [[graduate-education|doctoral students]], and one postdoctoral fellow. Thirty came through a [[science-education|science communication]] course that counted simulator practice as an assignment; seven volunteered. Each held two five-to-eight-minute voice conversations at home, in English or Hebrew, with the same preset male voice and no memory between sessions. DiaLogic was prompted to play a curious layperson asking one question at a time. Between conversations the system generated feedback on strengths and weaknesses from a structured prompt built on Prodigy, a framework with 15 features under four dimensions: content, interpersonal rapport, perspective-taking and listening, and integrity and humility. Each feature was scored good, neutral, or poor and averaged into dimension scores. Expert raters scored the transcripts; students answered a [[self-report-measures|questionnaire]] after the second conversation. Participants practiced at their own devices and times, the simulator transcribed the conversations, and the questionnaire combined scaled items with four open questions. The feedback named strengths and weaknesses and asked them to consider what to change before conversing again.
+Thirty-seven students from two Israeli [[higher-ed|universities]] took part: four [[undergraduate-education|undergraduates]], 14 master's students, 18 [[graduate-education|doctoral students]], and one postdoctoral fellow. Thirty came through a [[science-education|science communication]] course that counted simulator practice as an assignment; seven volunteered. Each held two five-to-eight-minute voice conversations at home, in English or Hebrew, with the same preset male voice and no memory between sessions. DiaLogic was prompted to play a curious layperson asking one question at a time. Between conversations the system generated feedback on strengths and weaknesses from a structured prompt built on Prodigy, a framework with 15 features under four dimensions: content, interpersonal rapport, perspective-taking and listening, and integrity and humility. Each feature was scored good, neutral, or poor and averaged into dimension scores. Expert raters scored the transcripts; students answered a [[self-report-measures|questionnaire]] after the second conversation. Participants practiced at their own devices and times, the simulator transcribed the conversations, and the questionnaire combined scaled items with four open questions. The feedback named strengths and weaknesses and asked them to consider what to change before conversing again.
 
 ## What improved and what did not
 

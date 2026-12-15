@@ -1,7 +1,7 @@
 ---
 title: "How LLMs Distort Our Written Language"
 created: "2026-12-07T05:10:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Abdulhai, M.", "White, I.", "Wan, Y.", "Qureshi, I.", "Leibo, J. Z.", "Kleiman-Weiner, M.", "Jaques, N."]
 published: "2026-08-26"
@@ -31,7 +31,7 @@ ai_assist:
 evidence_context: non_educational
 ---
 
-> **Synthesis:** Abdulhai et al. (2026) show that using an [[llm|LLM]] to write or edit does not only change style; it can change the argument. In a randomized study of US adults writing an essay on whether money leads to happiness, heavy LLM users were far more likely to end up neutral than the control group and reported that the result was less creative and less in their own voice, while remaining just as satisfied. A second study of human essays and expert feedback found that even when asked to fix grammar only, frontier models changed conclusions and shifted all essays in a common semantic direction. A third analysis of peer reviews found that AI-generated reviews weighted clarity and significance less and gave higher scores. The paper is evidence about writing and evaluation outside the classroom. For [[writing-education|writing instruction]] and [[assessment|assessment]], it raises a concrete [[assessment-validity|validity]] problem: if the submitted text has been semantically steered, the artifact may not support the claim that the student made the argument.
+> **Synthesis:** Abdulhai et al. (2026) show that using an [[llm|LLM]] to write or edit does not only change style; it can change the argument. In a [[quantitative-research|randomized study]] of US adults writing an essay on whether money leads to happiness, heavy LLM users were far more likely to end up neutral than the control group and reported that the result was less creative and less in their own voice, while remaining just as satisfied. A second study of human essays and expert feedback found that even when asked to fix grammar only, frontier models changed conclusions and shifted all essays in a common semantic direction. A third analysis of peer reviews found that [[generative-ai|AI-generated]] reviews weighted clarity and significance less and gave higher scores. The paper is evidence about writing and evaluation outside the classroom. For [[writing-education|writing instruction]] and [[assessment|assessment]], it raises a concrete [[assessment-validity|validity]] problem: if the submitted text has been semantically steered, the artifact may not support the claim that the student made the argument.
 
 ## Key Findings
 

@@ -2,7 +2,7 @@
 title: "AI Agents in Language Learning: A Scoping Review of SSCI-Indexed Research (2016-2026)"
 source_url: "https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/proceedings/paper_375.pdf"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/saputra-jaliliy-ai-agents-language-learning-review-2026.md']
@@ -27,14 +27,14 @@ ai_assist:
     date: "2026-12-15"
     agent: hermes-agent
 ---
-> **Synthesis:** Saputra and Jaliliy (2026) map 263 Web of Science studies on AI agents for [[language-learning|language learning]] across a decade of English-language SSCI publications. Publication was modest until a few years ago, then rose sharply and peaked in the most recent full year; the latest count covers only part of a year. [[conversational-ai|Chatbots]] and speaking practice dominate, English settings account for most of the evidence, and most studies build or survey a system rather than test whether it improves learning. The review's constructive claim is that agents should be judged as [[pedagogy|pedagogical]] systems: what they do, with whom, under what preparation and with what verification. Its five recurring gaps — short interventions, perception-heavy outcomes, thin reporting of model and prompting, neglected [[self-regulated-learning|self-regulation]] and [[ethics|ethics]], and English-dominant settings — are the conditions a teacher or program designer would need in order to adopt an agent with confidence. This is a map of a young literature, not a test of which design works better.
+> **Synthesis:** Saputra and Jaliliy (2026) map 263 Web of Science studies on [[agentic-ai|AI agents]] for [[language-learning|language learning]] across a decade of English-language SSCI publications. Publication was modest until a few years ago, then rose sharply and peaked in the most recent full year; the latest count covers only part of a year. [[conversational-ai|Chatbots]] and [[speaking-and-presentation|speaking practice]] dominate, English settings account for most of the evidence, and most studies build or survey a system rather than test whether it improves learning. The review's constructive claim is that agents should be judged as [[pedagogy|pedagogical]] systems: what they do, with whom, under what preparation and with what verification. Its five recurring gaps — short interventions, perception-heavy outcomes, thin reporting of model and prompting, neglected [[self-regulated-learning|self-regulation]] and [[ethics|ethics]], and English-dominant settings — are the conditions a teacher or program designer would need in order to adopt an agent with confidence. This is a map of a young literature, not a test of which design works better.
 
 ## Key Findings
 
 1. **The field is young and growing fast.** Output stayed modest through 2022, rose sharply after 2023 and peaked in 2025; the 2026 count comes from a partial-year export.
 2. **Chatbots dominate the list, but the label hides what the system does.** Five functions — conversation and role-play, [[feedback|feedback]] and revision, adaptive tutoring, self-regulation support, [[assessment|assessment]] — describe the pedagogy better than product names.
 3. **Speaking is studied far more often than any other skill.** Writing comes next, with vocabulary, reading, grammar and listening behind; listening is the least studied skill despite the conversational focus.
-4. **Outcomes cluster on performance and engagement.** Self-regulation, autonomy and ethics appear less often, and the authors read that as emphasis rather than absence from the field.
+4. **Outcomes cluster on performance and engagement.** Self-regulation, [[agency|autonomy]] and ethics appear less often, and the authors read that as emphasis rather than absence from the field.
 5. **The literature builds systems more often than it tests them.** Design and system development is the largest category, with survey and case study behind; experiments are a minority.
 6. **English settings and a few author regions carry the field.** Most studies sit in English or EFL contexts, and author addresses concentrate in a few East Asian and North American countries.
 
@@ -46,7 +46,7 @@ The review followed [[meta-analysis-systematic-review|PRISMA-ScR]] and JBI guida
 
 Design and system development accounts for the largest share, well over half the studies, with survey and case study behind. Across outcomes, performance and engagement lead, with affect next; acceptance, self-regulation and ethics trail. Five gaps follow: interventions too short to separate learning from novelty; outcomes weighted to perceptions rather than feedback uptake, retention or [[transfer-of-learning|transfer]]; reports omitting model version, [[prompt-engineering|prompting]], autonomy and teacher involvement; self-regulation and ethics treated as secondary; and evidence concentrated in English-dominant, well-resourced settings.
 
-Because one system can converse, correct and tutor in one session, product labels cannot carry the analysis: a chatbot study and a pedagogical-agent study may be the same design under different names. The review therefore proposes coding function, autonomy, modality, model version, feedback logic and teacher involvement, and it points out that teacher mediation is where the action is — task design, curriculum alignment and help for learners with lower [[ai-literacy|AI literacy]].
+Because one system can converse, correct and tutor in one session, product labels cannot carry the analysis: a chatbot study and a [[pedagogical-agent|pedagogical-agent]] study may be the same design under different names. The review therefore proposes coding function, autonomy, modality, model version, feedback logic and teacher involvement, and it points out that teacher mediation is where the action is — task design, [[curriculum-design|curriculum alignment]] and help for [[learners|learners]] with lower [[ai-literacy|AI literacy]].
 
 ## What would make adoption safer
 

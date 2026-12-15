@@ -1,7 +1,7 @@
 ---
 title: "Integration of artificial intelligence tools into the professional training of future specialists in the field of physical education and sports"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Sobko, I.", "Kravchuk, E."]
 published: "2026"
@@ -54,13 +54,13 @@ The intervention is the most transferable part of the paper. Rather than a stand
 
 The [[educational-measurement|measurement]] is coarse and entirely [[self-report-measures|self-reported]]. Ten yes/no/undecided items were coded 1, 2, and 3 for yes, no, and undecided, and compared with a marginal homogeneity test — a defensible choice for paired categorical data, but one that detects only that the distribution of answers moved. With 31 respondents the test counts individual opinion changes, so a shift of a few responses is enough to reach significance, and the two items reported only as p-values give no sense of how many students moved.
 
-More fundamentally, there is one group, one semester, and no comparison condition. Every student experienced the new tasks, the instructor's attention, and the novelty of working with generative tools at once, so the attitude shifts cannot be attributed to AI rather than to a changed [[curriculum-design|course design]], a motivated teacher, or simply a semester's familiarity. The authors say so themselves: the data reflect subjective assessments, and changes in responses cannot indicate an effect on [[learning-gains|achievement]] or professional competence. The design is an evaluation of a teaching arrangement, not a test of a causal claim about AI.
+More fundamentally, there is one group, one semester, and no comparison condition. Every student experienced the new tasks, the [[teacher-role|instructor]]'s attention, and the novelty of working with generative tools at once, so the attitude shifts cannot be attributed to AI rather than to a changed [[curriculum-design|course design]], a motivated teacher, or simply a semester's familiarity. The authors say so themselves: the data reflect subjective assessments, and changes in responses cannot indicate an effect on [[learning-gains|achievement]] or professional competence. The design is an evaluation of a teaching arrangement, not a test of a causal claim about AI.
 
 ## Where the attitude change stopped
 
 The six unchanged items draw a boundary around the result. Students did not newly conclude that AI helps them search and structure information faster, understand and retain complex theory, model tactics, produce promotional materials, or handle management scenarios — all things the course asked them to do with AI. What moved was enjoyment, [[motivation|interest]], and the intention to keep using the tools. The paper's discussion nonetheless states that using AI for tactical and managerial modeling, promotional materials, and research support "significantly enhanced students' motivation," which is a broader claim than the item-level results support; only the general interest and prospect items reached significance.
 
-That gap matters for anyone reading this as evidence about [[ai-literacy|AI literacy]] or professional capability. The instrument measures enthusiasm, and the one item that comes closest to a disposition toward critical use showed no change. Whether students can now evaluate an AI-generated training program for a specific age group is untested, and the authors' own recommendations — control groups, standardized assessment, objective performance indicators, measures of digital competence and [[critical-thinking|critical thinking]] — name exactly what would be needed.
+That gap matters for anyone reading this as evidence about [[ai-literacy|AI literacy]] or professional capability. The instrument measures enthusiasm, and the one item that comes closest to a disposition toward critical use showed no change. Whether students can now evaluate an AI-generated training program for a specific age group is untested, and the authors' own recommendations — control groups, standardized [[assessment|assessment]], objective performance indicators, measures of digital competence and [[critical-thinking|critical thinking]] — name exactly what would be needed.
 
 ## What this means for practice
 

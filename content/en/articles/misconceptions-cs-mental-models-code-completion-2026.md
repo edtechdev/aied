@@ -1,7 +1,7 @@
 ---
 title: "Misconceptions in CS Students’ Mental Models of AI Code Completion Tools"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Nabid, R. A.", "Hospet, M. R.", "MacNeil, S."]
 published: "2026-12-04"
@@ -41,7 +41,7 @@ ai_assist:
 4. **Mechanism explanations were vague rather than absent.** Some students offered a mechanism belief, most commonly pattern recognition or internet browsing, usually without any account of how the process works.
 5. **Scope of access was the best-understood aspect.** Only a small share held a misconception; the common error was assuming the tool sees only an explicit prompt, as a chat assistant does.
 6. **Experience did not imply understanding.** Many students had never used a completion tool and few used one regularly, yet misconceptions appeared across both courses, including the upper-level design course.
-7. **The coding was reasonably reliable.** Two researchers open-coded the responses against a codebook and treated correct, partially correct and incorrect as ordinal categories, with substantial but imperfect agreement.
+7. **The [[qualitative-research|coding]] was reasonably reliable.** Two researchers open-coded the responses against a codebook and treated correct, partially correct and incorrect as ordinal categories, with substantial but imperfect agreement.
 
 ## What students believe about the tool
 

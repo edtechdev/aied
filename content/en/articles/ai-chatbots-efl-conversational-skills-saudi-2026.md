@@ -1,7 +1,7 @@
 ---
 title: "“Bots Are Beneficial but Boring!” Exploring the Efficacy of AI Chatbots in Refining Conversational Skills of Saudi EFL Learners"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Hameed, A.", "Savaram, P."]
 published: "2026-12-08"
@@ -47,7 +47,7 @@ source_depth: full text
 
 ## What the scores show and what they cannot
 
-The [[quantitative-research|quantitative]] strand is a single-group pre-post comparison, and the paper says so repeatedly. Every one of the 25 participants was assessed on two occasions 15 weeks apart, and the [[rubrics|rubric]] was researcher-developed with face validation only, not established [[educational-measurement|psychometrics]]. The second rater was blind to test occasion but not fully blind, because the two tests used different prompt sets, and the first rater's pre-post difference (+2.88) exceeded the blind rater's (+2.32), largely because the first rater assigned lower pre-test scores. Given that the outcome is an oral performance rated by the person who taught the course, the honest reading is that students' assessed speaking improved over a semester in which they practiced speaking, and that the app's contribution is not separable from the practice that surrounded it. The interaction dimension, where the gain was largest, is also the one the qualitative data speak to most directly.
+The [[quantitative-research|quantitative]] strand is a single-group pre-post comparison, and the paper says so repeatedly. Every one of the 25 participants was assessed on two occasions 15 weeks apart, and the [[rubrics|rubric]] was researcher-developed with [[assessment-validity|face validation]] only, not established [[educational-measurement|psychometrics]]. The second rater was blind to test occasion but not fully blind, because the two tests used different prompt sets, and the first rater's pre-post difference (+2.88) exceeded the blind rater's (+2.32), largely because the first rater assigned lower pre-test scores. Given that the outcome is an oral performance rated by the person who taught the course, the honest reading is that students' assessed speaking improved over a semester in which they practiced speaking, and that the app's contribution is not separable from the practice that surrounded it. The interaction dimension, where the gain was largest, is also the one the [[qualitative-research|qualitative data]] speak to most directly.
 
 ## The affective case for a machine partner
 

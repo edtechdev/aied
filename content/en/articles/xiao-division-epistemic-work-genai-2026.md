@@ -1,7 +1,7 @@
 ---
 title: "The division of epistemic work in learning ecologies with Generative AI"
 created: "2026-12-14T04:58:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Xiao, J.", "Dai, Y.", "Feng, Y.", "Xu, F.", "Li, H."]
 published: "2026-11-20"
@@ -37,7 +37,7 @@ research_method: [user study]
 methods: [qualitative-research]
 ---
 
-> **Synthesis:** Xiao et al. (2026) analyzed screen recordings of 29 [[higher-ed|graduate student]] groups building education plans with DeepSeek to see who does the work of knowing when [[generative-ai|generative AI]] is in the loop. Students kept control of the task -- restating requirements, steering requests, judging whether an answer fit the [[learners|learners]] -- but handed the machine the job of establishing that an answer was true. None reopened a reasoning trace or opened a cited source, though many asked the system to certify that its materials were real. The authors call this asymmetric complementarity: influence over a dialogue is not responsibility for its content. The practical target is narrower than reducing AI use: connect the [[critical-thinking|critical judgment]] students already show to the evidence needed to justify accepting an answer. Many groups also coordinated several platform families within one assignment. The study is a preprint from one course at one university in Macao, and it records visible actions only.
+> **Synthesis:** Xiao et al. (2026) analyzed screen recordings of 29 [[higher-ed|graduate student]] groups building education plans with DeepSeek to see who does the work of knowing when [[generative-ai|generative AI]] is in the loop. Students kept [[agency|control]] of the task -- restating requirements, steering requests, judging whether an answer fit the [[learners|learners]] -- but handed the machine the job of establishing that an answer was true. None reopened a reasoning trace or opened a cited source, though many asked the system to certify that its materials were real. The authors call this asymmetric complementarity: influence over a dialogue is not responsibility for its content. The practical target is narrower than reducing AI use: connect the [[critical-thinking|critical judgment]] students already show to the evidence needed to justify accepting an answer. Many groups also coordinated several platform families within one assignment. The study is a preprint from one course at one university in Macao, and it records visible actions only.
 
 ## Key Findings
 
@@ -51,7 +51,7 @@ methods: [qualitative-research]
 
 ## The course and the recordings
 
-Twenty-nine groups of first-year master's students in one course at a university in Macao completed two educational design tasks with DeepSeek. The team analyzed 81 screen recordings, coding 1,149 events and 275 prompts. The recordings capture what was displayed, not audio, gaze or learning outcomes. Two relays carry a [[teacher-role|teacher's]] design into the dialogue: directive relay carries the task statement and required components; epistemic relay supplies course readings as grounds for an answer. They behaved differently across the two assignments.
+Twenty-nine groups of first-year master's students in one course at a university in Macao completed two educational design tasks with DeepSeek. The team analyzed 81 screen recordings, [[qualitative-research|coding]] 1,149 events and 275 prompts. The recordings capture what was displayed, not audio, gaze or learning outcomes. Two relays carry a [[teacher-role|teacher's]] design into the dialogue: directive relay carries the task statement and required components; epistemic relay supplies course readings as grounds for an answer. They behaved differently across the two assignments.
 
 ## What the prompts showed
 

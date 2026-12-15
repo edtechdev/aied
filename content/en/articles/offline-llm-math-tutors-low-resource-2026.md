@@ -1,7 +1,7 @@
 ---
 title: "Offline LLM Math Tutors for Low-Resource Students: Reasoning Reliability, Retrieval Grounding, and Quantization"
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/offline-llm-math-tutors-low-resource-2026.md']
 confidence: medium
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Cervera (2026) tested whether small [[llm|language models]], compressed to 4-bit precision and run without an internet connection, can serve as [[math-education|math tutors]] for students whose schools have neither reliable internet nor modern hardware, and whether feeding the model [[worked-examples|solved examples]] before it answers makes it more reliable. Across a set of [[open-source|open]] models, [[rag|retrieval]] helped some, made little difference to others, and hurt one — a pattern that followed the model rather than its size. The best configuration answered about half of the step-by-step arithmetic tutorials it was given. The thesis concludes that an offline tutor is feasible on ordinary hardware but wrong too often to be left alone with a student, and that a [[teacher-role|teacher]] or student should check its working. The finding is a warning against treating an offline [[intelligent-tutoring|AI tutor]] as a solved problem: a school that buys one still has to choose the model and check its answers. No students or teachers took part, so whether it helps anyone learn is untested.
+> **Synthesis:** Cervera (2026) tested whether small [[llm|language models]], compressed to 4-bit precision and run without an internet connection, can serve as [[math-education|math tutors]] for students whose schools have [[digital-divide|neither reliable internet nor modern hardware]], and whether feeding the model [[worked-examples|solved examples]] before it answers makes it more reliable. Across a set of [[open-source|open]] models, [[rag|retrieval]] helped some, made little difference to others, and hurt one — a pattern that followed the model rather than its size. The best configuration answered about half of the step-by-step arithmetic tutorials it was given. The thesis concludes that an offline tutor is feasible on ordinary hardware but wrong too often to be left alone with a student, and that a [[teacher-role|teacher]] or student should check its working. The finding is a warning against treating an offline [[intelligent-tutoring|AI tutor]] as a solved problem: a school that buys one still has to choose the model and check its answers. No students or teachers took part, so whether it helps anyone learn is untested.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Beyond the Helpline Number: How College Students Envision Safer Use of General-Purpose AI Chatbots in Mental Health Contexts"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Dash, S. P.", "Peddi, J.", "Kamath, S.", "Wang, P.", "Duong, A.", "Onesti, N. S.", "Saha, K.", "Yoo, D. W."]
 published: "2026-12-04"
@@ -39,14 +39,14 @@ ai_assist:
 3. **Students named four conditions for escalation.** A chatbot encountering a crisis should maintain engagement, give actionable instructions, point to reachable destinations, and calibrate urgency to the situation.
 4. **"Here is a helpline number" is not a handoff.** The conditions treat escalation as a supported transition — keeping the student in the conversation while connecting them to help — not a compliance behavior that ends the interaction.
 5. **Campus-supported access widens the gap.** [[higher-ed|Universities]] provide education-tier access (such as [[generative-ai|ChatGPT Edu]]) under academic-use guidance, but students' [[well-being|mental-health use]] falls outside that guidance and outside the support staff who designed it.
-6. **Students reasoned about stakeholders, not just features.** Workshop participants articulated expectations for universities, model providers and support services, and the paper reports these as student-derived recommendations for safer use.
+6. **Students reasoned about [[stakeholders|stakeholders]], not just features.** Workshop participants articulated expectations for universities, model providers and support services, and the paper reports these as student-derived recommendations for safer use.
 7. **The contribution is a design account, not a tested intervention.** The paper offers an account of interactional harm and a reframing of escalation, but it does not evaluate a deployed system.
 
 ## The gap between academic and personal use
 
 The institutional logic is that a campus license makes a general-purpose [[llm|model]] available for study, with acceptable-use rules and data protections. The student logic is that the same app is already open when something goes wrong at 2 a.m., and it answers without an appointment. The study documents how students move between these frames: they use the tool for planning, social scripting and companionship, and they reason about when AI involvement should stop.
 
-That movement is hard to govern with a policy written for coursework. A rule that says "do not use AI for mental health support" is not a [[pedagogical-safety|safety]] measure if the alternative is no support at 2 a.m.; it is a disclaimer. The paper's participants instead asked for a system that behaves well at the boundary — one that recognizes crisis, keeps the person engaged and makes the next step concrete.
+That movement is hard to govern with a [[educational-policy-ai|policy]] written for coursework. A rule that says "do not use AI for mental health support" is not a [[pedagogical-safety|safety]] measure if the alternative is no support at 2 a.m.; it is a disclaimer. The paper's participants instead asked for a system that behaves well at the boundary — one that recognizes crisis, keeps the person engaged and makes the next step concrete.
 
 ## What the four conditions change
 

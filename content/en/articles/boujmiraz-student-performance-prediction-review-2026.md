@@ -1,7 +1,7 @@
 ---
 title: "Predicting student performance: A comprehensive review of machine learning, deep learning, and explainable AI approaches"
 created: "2026-12-14T08:52:05-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/boujmiraz-student-performance-prediction-review-2026.md']
 confidence: high
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-12-15"
     agent: hermes-agent
 ---
-> **Synthesis:** Boujmiraz et al. (2026) reviewed peer-reviewed studies on using [[machine-learning|machine learning]] and deep learning to predict student performance, a core task in [[learning-analytics|learning analytics]]. Most studies sort students into groups — at risk or not, pass or fail — rather than forecast grades, because the point is early intervention. Tree-based models and neural networks dominate, and a few open datasets supply much of the evidence; reported accuracy varies more with the data and the preparation than with the model type. Only a handful of studies using black-box models explained their predictions, and few connect a prediction to a teaching decision. Data preparation — choosing features and balancing rare outcomes — accounts for much of the reported gain. The review can say which models score well on which data, not whether a flag changed what a teacher or student did; newer work is absent because its search closed early in 2024.
+> **Synthesis:** Boujmiraz et al. (2026) reviewed peer-reviewed studies on using [[machine-learning|machine learning]] and deep learning to predict student performance, a core task in [[learning-analytics|learning analytics]]. Most studies sort students into groups — at risk or not, pass or fail — rather than forecast grades, because the point is early intervention. Tree-based models and neural networks dominate, and a few open datasets supply much of the evidence; reported accuracy varies more with the data and the preparation than with the model type. Only a handful of studies using black-box models explained their predictions, and few connect a prediction to a teaching decision. Data preparation — choosing features and balancing rare outcomes — accounts for much of the reported gain. The review can say which models score well on which data, not whether a flag changed what a [[teacher-role|teacher]] or student did; newer work is absent because its search closed early in 2024.
 
 ## Key Findings
 

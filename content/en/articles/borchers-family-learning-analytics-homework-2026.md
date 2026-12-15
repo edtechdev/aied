@@ -1,7 +1,7 @@
 ---
 title: "Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency"
 created: "2026-12-10T09:10:07-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Borchers, C.", "Yan, Z.", "Peng, C.", "Lawrence, L.", "Aleven, V."]
 published: "2027"
@@ -78,7 +78,7 @@ The paper's contribution is to treat actionability as role-specific. A signal's 
 - Most caregivers were women, and participants identified primarily as White or Asian; the study did not collect household income, caregiver education, or work schedules.
 - Some workshop activities were conducted jointly, which may have shaped what students said in front of caregivers.
 - The two prototypes differed in fidelity: one used simulated data in a Figma mockup and the other was functional inside a tutor.
-- The tutor covered structured linear equations, so the findings may not transfer to less structured domains such as writing or reading.
+- The tutor covered structured linear equations, so the findings may not transfer to less structured domains such as [[writing-education|writing]] or reading.
 
 ## Citation
 

@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Secondary STEM Education: A Systematic Review (2014–2026)"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Osorio-Alfaro, C. P.", "Campos Mera, G.", "Ramírez-Segado, A.", "Benarroch Benarroch, A."]
 published: "2026-12-08"
@@ -36,7 +36,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Osorio-Alfaro et al. (2026) synthesize 122 empirical studies of artificial intelligence in [[secondary-education|secondary]] STEM classrooms published over the past twelve years. Chatbots and [[conversational-ai|conversational agents]] built on [[llm|large language models]] were the largest application category, and applications clustered in mathematics and physics while biology and geology were nearly absent. The benefits studies reported were mostly affective and competency-based — [[motivation]], [[student-engagement|engagement]] and emerging technological skills — while academic achievement was reported less often, so the review maps where the field's attention went rather than settling what works. The authors read the limitations as two linked problems, equitable access and [[trust]] in educational use, and conclude that secondary STEM integration depends on teacher professional development, infrastructure, and [[ai-literacy]] rather than on the tools themselves.
+> **Synthesis:** Osorio-Alfaro et al. (2026) synthesize 122 empirical studies of [[ai-technologies|artificial intelligence]] in [[secondary-education|secondary]] [[stem-education|STEM]] classrooms published over the past twelve years. Chatbots and [[conversational-ai|conversational agents]] built on [[llm|large language models]] were the largest application category, and applications clustered in mathematics and physics while biology and geology were nearly absent. The benefits studies reported were mostly affective and competency-based — [[motivation]], [[student-engagement|engagement]] and emerging technological skills — while academic achievement was reported less often, so the review maps where the field's attention went rather than settling what works. The authors read the [[limitations-in-aied-research|limitations]] as two linked problems, equitable access and [[trust]] in educational use, and conclude that secondary STEM integration depends on [[teacher-role|teacher]] professional development, infrastructure, and [[ai-literacy]] rather than on the tools themselves.
 
 ## Key Findings
 
@@ -44,8 +44,8 @@ source_depth: full text
 2. **Chatbots dominate the application mix.** Chatbots and conversational agents were the largest category, ahead of data analysis, specialized tools, [[intelligent-tutoring|intelligent tutoring]] systems, and machine learning as an object of learning.
 3. **Mathematics and physics carry most of the research.** Mathematics and physics lead among single-discipline studies, technology and chemistry follow, and biology and geology are barely represented, with interdisciplinary studies bridging the gap.
 4. **Reported benefits are mostly motivational and competency-based.** [[self-efficacy]], motivation and engagement were the most-reported benefits, ahead of achievement and content understanding and emerging skills such as [[computational-thinking|computational thinking]].
-5. **Fewer studies report classroom-level outcomes than tool functions.** [[automated-assessment|Automated assessment]], prediction from educational data and adaptive feedback or personalized [[scaffolding|scaffolding]] appear more often as documented capabilities than as measured learning.
-6. **Teacher development and equity were minority concerns.** Teacher [[educational-development|professional development]] and ethics, equity and social justice — including inclusion, [[accessibility|accessibility]], bias and [[critical-ai-literacy|critical AI literacy]] — appeared in only a small share of studies.
+5. **Fewer studies report classroom-level outcomes than tool functions.** [[automated-assessment|Automated assessment]], prediction from educational data and [[feedback|adaptive feedback]] or personalized [[scaffolding|scaffolding]] appear more often as documented capabilities than as measured learning.
+6. **Teacher development and equity were minority concerns.** Teacher [[educational-development|professional development]] and ethics, equity and social justice — including inclusion, [[accessibility|accessibility]], [[bias-mitigation|bias]] and [[critical-ai-literacy|critical AI literacy]] — appeared in only a small share of studies.
 7. **Coding agreement was strong.** Two authors coded independently, reached high initial and chance-corrected agreement, and reconciled their disagreements through consensus meetings.
 
 ## What the corpus covers, and what it leaves out
@@ -58,12 +58,12 @@ The authors are explicit that the benefit counts record what each article highli
 
 ## Six kinds of limitation, and two that recur
 
-The limitations reported across the corpus cluster into [[pedagogy|pedagogical]], structural and access, ethical and governance, [[human-ai-collaboration|human-AI interaction]], cognitive and AI literacy, and technological dimensions, and the authors deliberately assign no weights to them. Their qualitative reading is nonetheless pointed: insufficient [[teacher-education|teacher training]] is described as one of the main obstacles, and unreliable [[generative-ai|AI-generated content]] is reported consistently across studies, while interaction and cognitive limitations attach to particular tools or to users' level of [[ai-literacy]]. The [[equity-in-ai-education|equity]] findings are concrete, unequal device and connectivity access affecting socioeconomically disadvantaged students, rural and low-resource schools, and speakers of languages other than the system's, with paid applications deepening the gap where infrastructure is weakest. That is why the review's recommendations land on professional development, infrastructure, and critical use rather than on adoption, and on [[educational-policy-ai]] rather than procurement.
+The limitations reported across the corpus cluster into [[pedagogy|pedagogical]], structural and access, [[ethics|ethical]] and [[governance|governance]], [[human-ai-collaboration|human-AI interaction]], cognitive and AI literacy, and technological dimensions, and the authors deliberately assign no weights to them. Their [[qualitative-research|qualitative reading]] is nonetheless pointed: insufficient [[teacher-education|teacher training]] is described as one of the main obstacles, and unreliable [[generative-ai|AI-generated content]] is reported consistently across studies, while interaction and cognitive limitations attach to particular tools or to users' level of [[ai-literacy]]. The [[equity-in-ai-education|equity]] findings are concrete, [[digital-divide|unequal device and connectivity access]] affecting socioeconomically disadvantaged students, rural and low-resource [[k-12|schools]], and speakers of languages other than the system's, with paid applications deepening the gap where infrastructure is weakest. That is why the review's recommendations land on professional development, infrastructure, and critical use rather than on adoption, and on [[educational-policy-ai]] rather than procurement.
 
 ## What this means for practice
 
 - **Instructors.** Judge an AI tool by whether it changes what students can do in your subject, not by whether students liked it; the most-reported benefit in this literature was motivation, not achievement.
-- **Curriculum designers.** Look for evidence in your discipline before adopting: biology, chemistry, and geology are barely represented, so a tool validated in mathematics has no subject-specific evidence behind it.
+- **Curriculum designers.** Look for evidence in your discipline before adopting: biology, chemistry, and geology are barely represented, so a tool validated in mathematics has no [[discipline-specific-aied|subject-specific]] evidence behind it.
 - **Administrators.** Budget for teacher professional development and infrastructure together, since the two most consistently reported obstacles were unprepared teachers and unequal access.
 - **Researchers.** Measure learning outcomes and report designs and comparators, not only capabilities and perceptions; the review could not pool effects because studies did not report them comparably.
 

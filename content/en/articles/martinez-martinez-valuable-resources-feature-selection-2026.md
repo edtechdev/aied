@@ -3,7 +3,7 @@ title: "Determining Valuable E-Learning Resources through Feature Selection for 
 doi: "10.1016/j.ijaied.2026.100017"
 source_url: "https://doi.org/10.1016/j.ijaied.2026.100017"
 created: "2026-12-12T11:40:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Martínez-Martínez, A.", "Montoliu, R.", "Remolar, I."]
 pedagogy: [online-teaching-and-learning]
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Martínez-Martínez et al. (2026) ask which [[online-teaching-and-learning|online course]] resources carry the signal that predicts student outcomes, using the Open University [[learning-analytics|Learning Analytics]] Dataset. Instead of predicting from every resource a student touches, they test whether 20 selected resources per course stage can do as well or better. A genetic algorithm that searches for subsets outperformed both the full resource set and a voting ensemble of standard selectors, which lost accuracy in several stages. The gain grows late in the course: early stages remain close to chance, while later stages reach about three-quarters accuracy on four outcomes. Only interaction and outcome data were used, no demographics, which lowers [[governance|governance]] cost but leaves [[equity-in-ai-education|equity]] questions untested. A course team can cut most of the catalog without losing much accuracy in practice if the subset is chosen by search rather than by vote. The work identifies resources that predict passing, not resources that teach well.
+> **Synthesis:** Martínez-Martínez et al. (2026) ask which [[online-teaching-and-learning|online course]] resources carry the signal that predicts student outcomes, using the Open [[higher-ed|University]] [[learning-analytics|Learning Analytics]] Dataset. Instead of predicting from every resource a student touches, they test whether 20 selected resources per course stage can do as well or better. A genetic algorithm that searches for subsets outperformed both the full resource set and a voting ensemble of standard selectors, which lost accuracy in several stages. The gain grows late in the course: early stages remain close to chance, while later stages reach about three-quarters accuracy on four outcomes. Only interaction and outcome data were used, no demographics, which lowers [[governance|governance]] cost but leaves [[equity-in-ai-education|equity]] questions untested. A course team can cut most of the catalog without losing much accuracy in practice if the subset is chosen by search rather than by vote. The work identifies resources that predict passing, not resources that teach well.
 
 ## Key Findings
 

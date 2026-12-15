@@ -2,7 +2,7 @@
 title: "Modeling Students' Acceptance of Generative Artificial Intelligence in Higher Education: Evidence From an Institution-Wide Initiative"
 doi: "10.1002/fer3.70060"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Hengtao Tang", "Sicheng Wang", "Gareth Rees-White", "Yanfeng Xu", "Oz Ince", "Michael Stoeltzner", "Allison Byxbe", "Shan Qiao", "Omar Roy", "Gloria Washington"]
 venue: "Future in Educational Research"
@@ -39,7 +39,7 @@ connected_concepts: [technology-acceptance-model, student-experience, institutio
 connected_articles: [teo-ai-adoption-tertiary-meta-analysis-2026, lu-genai-acceptance-disciplinary-contexts-2026, alrahmi-org-drivers-ai-adoption-he-2026, akbaba-nursing-ai-experiences-tam-2026]
 ---
 
-> **Synthesis:** Tang et al. (2026) surveyed students who met [[generative-ai|generative AI]] in courses taught by faculty in a coordinated campus fellowship, to see what makes students willing to keep using it. Across nine fellows' courses at one [[higher-ed|university]], students rated the tools easy to use but only moderately useful for their learning, and the study's structural model found that usefulness carried more weight than convenience in their attitudes and their intention to use. Ease of use mattered mainly because it made the tools seem more useful; its direct link to attitude was not significant. The authors read that as a sign that [[usability-research|usability]] has become a baseline expectation, with students asking whether the tool adds value to their work. Because the design is one cross-sectional survey of [[self-report-measures|self-reported]] intention in one semester at a single university, it shows how these students' views fit together, not whether the fellowship changed them or whether stated intention becomes use.
+> **Synthesis:** Tang et al. (2026) surveyed students who met [[generative-ai|generative AI]] in courses taught by [[teacher-role|faculty]] in a coordinated campus fellowship, to see what makes students willing to keep using it. Across nine fellows' courses at one [[higher-ed|university]], students rated the tools easy to use but only moderately useful for their learning, and the study's structural model found that usefulness carried more weight than convenience in their attitudes and their intention to use. Ease of use mattered mainly because it made the tools seem more useful; its direct link to attitude was not significant. The authors read that as a sign that [[usability-research|usability]] has become a baseline expectation, with students asking whether the tool adds value to their work. Because the design is one cross-sectional survey of [[self-report-measures|self-reported]] intention in one semester at a single university, it shows how these students' views fit together, not whether the fellowship changed them or whether stated intention becomes use.
 
 ## Key Findings
 

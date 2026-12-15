@@ -1,7 +1,7 @@
 ---
 title: "Homework in the Wild: Revealing the Perception-Reasoning Imbalance in Multimodal Foundation Models"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Gao, F.", "Liu, Y.", "Zhang, Z.", "Qi, J.", "Yang, J.", "Zhao, D.", "Shi, C.", "Yuan, C.", "Chen, C.", "Chuan, M."]
 published: "2026"
@@ -30,7 +30,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Gao and colleagues (2026) test how well frontier multimodal models read homework as students actually photograph it. The evaluation set is built from real homework queries students photographed and sent for help, so the images carry shadows, rotation, handwriting and pencil marks; the authors pair each photograph with a clean digital version of the same problem and evaluate a set of models on both copies. Accuracy fell sharply on the photographs, even though human annotators could read every item from them. Longer reasoning did not close the gap, and a hand audit found that most paired failures were perceptual rather than mathematical: misread glyphs, reversed spatial relations, and student pencil marks taken as part of the printed problem. A training method that pairs a model's own verified clean-image solutions with degraded views recovers part of the loss, at a small cost in clean-image accuracy. For [[multimodal]] homework help and [[intelligent-tutoring]], the finding is that the model's reasoning is not the binding constraint; its reading of the page is.
+> **Synthesis:** Gao and colleagues (2026) test how well frontier multimodal models read homework as students actually photograph it. The [[ai-ed-evaluation|evaluation set]] is built from real homework queries students photographed and sent for help, so the images carry shadows, rotation, handwriting and pencil marks; the authors pair each photograph with a clean digital version of the same problem and evaluate a set of models on both copies. Accuracy fell sharply on the photographs, even though human annotators could read every item from them. Longer reasoning did not close the gap, and a hand audit found that most paired failures were perceptual rather than mathematical: misread glyphs, reversed spatial relations, and student pencil marks taken as part of the printed problem. A training method that pairs a model's own verified clean-image solutions with degraded views recovers part of the loss, at a small cost in clean-image accuracy. For [[multimodal]] homework help and [[intelligent-tutoring]], the finding is that the model's reasoning is not the binding constraint; its reading of the page is.
 
 ## Key Findings
 
@@ -44,7 +44,7 @@ source_depth: full text
 
 ## A benchmark built to separate reading from reasoning
 
-The construction is what makes the result interpretable. Matching 1.072 million mobile homework queries against a question bank of a million items produced 482 candidate pairs; manual review cut that to 245; blind transcription, in which annotators saw only the photograph, reduced it to 168; and stratified selection yielded 100 pairs spanning [[math-education|mathematics]] (73 percent), structured reading (19 percent), [[physics-education|physics]] (3 percent), and university-level [[engineering-education|engineering]], computing, and [[biology-education|biology]] (5 percent). Grading uses an image-specific answer key rather than a single canonical answer, which matters for multi-step work where a correct method can land on a differently written result. Because the clean and wild versions are the same problem, any accuracy difference is attributable to the image, and the authors check that humans can recover the premises, so a failure is a model failure rather than an unreadable photograph.
+The construction is what makes the result interpretable. Matching 1.072 million mobile homework queries against a question bank of a million items produced 482 candidate pairs; manual review cut that to 245; blind transcription, in which annotators saw only the photograph, reduced it to 168; and stratified selection yielded 100 pairs spanning [[math-education|mathematics]] (73 percent), structured reading (19 percent), [[physics-education|physics]] (3 percent), and [[higher-ed|university-level]] [[engineering-education|engineering]], computing, and [[biology-education|biology]] (5 percent). Grading uses an image-specific answer key rather than a single canonical answer, which matters for multi-step work where a correct method can land on a differently written result. Because the clean and wild versions are the same problem, any accuracy difference is attributable to the image, and the authors check that humans can recover the premises, so a failure is a model failure rather than an unreadable photograph.
 
 ## What the failure audit shows about the perception-reasoning split
 

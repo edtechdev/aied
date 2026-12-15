@@ -1,7 +1,7 @@
 ---
 title: "Understanding Cognitive Absorption and Perceived Learning in a Vision-Enabled AI-Assisted Wearable Learning Environment"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Zhao, F.", "Gui, Y."]
 published: "2026-12-04"
@@ -35,7 +35,7 @@ ai_assist:
 
 ## Key Findings
 
-1. **The technology was vision-enabled AI, not display AR.** Students pointed the glasses' camera at hardware, asked a question by voice, and received an audio explanation; the device does not overlay spatially registered graphics, and the authors warn against treating it as conventional [[virtual-and-augmented-reality|augmented reality]].
+1. **The technology was vision-enabled [[ai-technologies|AI]], not display AR.** Students pointed the glasses' camera at hardware, asked a question by voice, and received an audio explanation; the device does not overlay spatially registered graphics, and the authors warn against treating it as conventional [[virtual-and-augmented-reality|augmented reality]].
 2. **Intrinsic motivation had the strongest antecedent path.** Students who engaged for interest and enjoyment reported deeper cognitive absorption than those driven by external pressure.
 3. **Playfulness also predicted absorption.** Students who approached the technology with curiosity and spontaneity reported deeper involvement, consistent with [[self-determination-theory|self-determination theory]] and cognitive absorption theory.
 4. **Personal innovativeness was not robust.** The original model estimated a small positive association, but supplementary robust and bootstrap analyses did not confirm significance, so support is tentative.
@@ -63,7 +63,7 @@ For [[experiential-learning|hands-on learning]], the [[situated-learning|situate
 
 ## Limitations
 
-- The design was a single-group post-activity survey with no baseline or objective learning assessment, so perceived learning may not correspond to knowledge gain.
+- The design was a single-group post-activity survey with no baseline or objective learning [[assessment|assessment]], so perceived learning may not correspond to knowledge gain.
 - All 231 participants came from one course and one institution, and the device and app were fixed, so design features were not independently manipulated.
 - Common method variance is a threat in a single-questionnaire design; the authors ran a common latent factor check, but self-report measures remain correlated by construction.
 - Novelty effects are likely in a first encounter with smart glasses and were not controlled.

@@ -2,7 +2,7 @@
 title: "Playing the digital dialectic game: Writing pedagogy with generative AI"
 source_url: "https://doi.org/10.1016/j.compcom.2025.102915"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/digital-dialectic-writing-pedagogy-2025.md']
@@ -45,7 +45,7 @@ ai_assist:
 
 The survey was posted to two writing-teacher listservs and circulated by referral, gathering 24 completed responses about six months after GPT-4 was released. Three open questions asked how teachers used generative AI in the writing class, what advantages they saw and what disadvantages. "Generative AI" covered any natural language system, and "writing" covered [[composition|first-year composition]], [[technical-and-professional-writing|technical communication]] and [[multimodal|multimodal]] work.
 
-Responses were short — often a sentence or two — and Colby coded them in two passes: first by stage of the writing process and by ethics, then theoretically, grouping the practices under game and play. She reports no second coder or reliability check and describes the result as an interpretive snapshot rather than a generalizable portrait. The counts below are therefore a map of what a self-selected group of teachers said in 2023, not a census of the field.
+Responses were short — often a sentence or two — and Colby [[qualitative-research|coded]] them in two passes: first by stage of the writing process and by ethics, then theoretically, grouping the practices under game and play. She reports no second coder or reliability check and describes the result as an interpretive snapshot rather than a generalizable portrait. The counts below are therefore a map of what a self-selected group of teachers said in 2023, not a census of the field.
 
 ## Where the tool went in the writing process
 

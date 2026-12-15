@@ -2,7 +2,7 @@
 title: "ChatGPT for Tailoring Software Documentation for Managers and Developers"
 source_url: "https://doi.org/10.1007/978-3-031-72781-8_11"
 created: "2026-12-11T14:50:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/chatgpt-software-documentation-audience-2025.md']
@@ -48,7 +48,7 @@ A survey then recruited 25 working professionals, 13 developers and 12 managers,
 
 The originals were judged better suited to developers than to managers. Both adapted versions, however, were rated better suited to managers than the originals were, the authors suggest because the model made them easier to read overall. For technical readers, the improvement was smaller and, in the Facebook documentation, reversed: developers rated that adapted version worse than the original. On detail, developers rated the adapted versions lower than the originals. In short, the manager rewrite delivered for its audience; the developer rewrite neither improved on the original for technical readers nor preserved its level of detail.
 
-The text measurements tell a similar but blunter story. Manager versions were shorter, with fewer paragraphs, more headings and bullets, and lower difficulty scores. Developer versions scored as harder than the originals, which the authors say may signal technical jargon rather than worse writing. Crucially, the manager and developer versions scored almost identically on every readability formula even though raters judged them very differently. The formulas measured the wrong thing for this purpose.
+The text measurements tell a similar but blunter story. Manager versions were shorter, with fewer paragraphs, more headings and bullets, and lower difficulty scores. Developer versions scored as harder than the originals, which the authors say may signal technical jargon rather than worse [[writing-education|writing]]. Crucially, the manager and developer versions scored almost identically on every readability formula even though raters judged them very differently. The formulas measured the wrong thing for this purpose.
 
 The significance tests reported concern only comparisons involving the manager version: it was rated less aligned with technical readers in the Facebook documentation, more aligned with managers in the Euronym and Amazon documentation, and less aligned with developers in Amazon.
 

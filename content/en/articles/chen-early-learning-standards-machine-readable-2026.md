@@ -1,7 +1,7 @@
 ---
 title: "Classify by Position, Not by Label: Deploying an LLM Pipeline to Make US Early Learning Standards Machine-Readable"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Cheyne, E."]
 published: "2026"
@@ -32,7 +32,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Cheyne (2026) describes a deployed pipeline that turns state [[early-childhood-elementary-ai-education|early learning]] standards, published as differently formatted PDFs, into one structured schema. The hard part is not reading the text but recovering the hierarchy: an indicator means something only under its domain, strand, and sub-strand, and the surface clues to that structure vary by state. One inexpensive [[llm|model call]] infers each document's nesting levels and how they appear on the page, after which every element is classified by its position in that map rather than by its label. Because the map is inferred per document rather than hard-coded, the same pipeline handles states whose documents format hierarchy differently. On annotated excerpts from several states the detector recalled every element, and the depth map cost a fraction of a run. The paper is a deployment report for [[curriculum-design]] infrastructure, useful to anyone who needs standards, frameworks, or scope-and-sequence documents as data, and it documents failures a benchmark evaluation would have missed.
+> **Synthesis:** Cheyne (2026) describes a deployed pipeline that turns state [[early-childhood-elementary-ai-education|early learning]] standards, published as differently formatted PDFs, into one structured schema. The hard part is not reading the text but recovering the hierarchy: an indicator means something only under its domain, strand, and sub-strand, and the surface clues to that structure vary by state. One inexpensive [[llm|model call]] infers each document's nesting levels and how they appear on the page, after which every element is classified by its position in that map rather than by its label. Because the map is inferred per document rather than hard-coded, the same pipeline handles states whose documents format hierarchy differently. On annotated excerpts from several states the detector recalled every element, and the depth map cost a fraction of a run. The paper is a deployment report for [[curriculum-design]] infrastructure, useful to anyone who needs standards, frameworks, or scope-and-sequence documents as data, and it documents failures a benchmark [[ai-ed-evaluation|evaluation]] would have missed.
 
 ## Key Findings
 

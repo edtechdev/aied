@@ -1,7 +1,7 @@
 ---
 title: "Towards a Cross-cultural Framework for Asymmetric Perceptions of Agentic AI in Education"
 created: "2026-12-08T03:13:53-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 foundations: [agentic-ai, teacher-role]
 pedagogy: [student-ai-interaction]
@@ -32,12 +32,12 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Gupta, Raj, and Gupta argue that the same [[agentic-ai|agentic AI]] behavior can look like support to a learner and like an intrusion to a [[teacher-role|teacher]]. Their Cross-Cultural Asymmetric Perception Framework links three properties of artificial agency — interactivity, bounded autonomy, and adaptability — to role-specific perceptions, then places those perceptions inside cultural expectations about authority and [[self-regulated-learning|self-regulation]]. The framework generates eight propositions but reports no data.
+> **Synthesis:** Gupta, Raj, and Gupta argue that the same [[agentic-ai|agentic AI]] behavior can look like support to a [[learners|learner]] and like an intrusion to a [[teacher-role|teacher]]. Their Cross-Cultural Asymmetric Perception Framework links three properties of artificial agency — interactivity, bounded autonomy, and adaptability — to role-specific perceptions, then places those perceptions inside cultural expectations about authority and [[self-regulated-learning|self-regulation]]. The framework generates eight propositions but reports no data.
 
 ## Key Findings
 
 1. **Perception depends on role, not only on the system.** A system that initiates, persists, and adapts is read through the stakes of the person encountering it.
-2. **Teachers and learners weigh different losses.** Teachers read AI initiative against professional authority and relational centrality; learners read it against autonomy, dependency, and social positioning.
+2. **Teachers and learners weigh different losses.** Teachers read AI initiative against professional authority and relational centrality; learners read it against [[agency|autonomy]], dependency, and social positioning.
 3. **Each agentic property produces a different asymmetry.** Interactivity raises questions of relational presence, bounded autonomy raises questions of authority, and adaptability raises questions of trust and predictability.
 4. **Culture is proposed to change the size of the gap.** Power distance, epistemic authority norms, and culturally variable regulatory orientations are argued to amplify or soften role-based differences.
 5. **India is used as an illustrative case, not a test.** The authors place the learner-centered aims of the National Education Policy 2020 against hierarchical classroom norms to show a policy-culture tension.
@@ -45,7 +45,7 @@ source_depth: full text
 
 ## Three properties of artificial agency
 
-The framework begins with Floridi's account of artificial agency as interactivity, bounded autonomy, and adaptability. Interactivity is reciprocal engagement: the system responds to and shapes the context rather than waiting for a command. Bounded autonomy is the capacity to initiate action within constraints, such as redirecting an inquiry, setting a task, or offering evaluative feedback without being asked. Adaptability is the capacity to change behavior in response to feedback and patterns over time.
+The framework begins with Floridi's account of artificial agency as interactivity, bounded autonomy, and adaptability. Interactivity is reciprocal engagement: the system responds to and shapes the context rather than waiting for a command. Bounded autonomy is the capacity to initiate action within constraints, such as redirecting an inquiry, setting a task, or offering [[feedback|evaluative feedback]] without being asked. Adaptability is the capacity to change behavior in response to feedback and patterns over time.
 
 The authors treat these as social properties as well as technical ones. Interactivity carries a relational signature, bounded autonomy carries an implicit claim to standing, and adaptability carries a promise of attunement that can also feel unpredictable. That social reading is what makes the same feature mean different things across roles.
 

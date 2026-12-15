@@ -1,7 +1,7 @@
 ---
 title: "“The Robot Was Listening to Me”: Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration"
 created: "2026-12-08T14:54:35-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Jin, S.", "Lowy, R.", "Chang, Y.", "Kang, D.", "Dong, J.", "Ha, S.", "Kim, J. G."]
 published: "2026-12-05"
@@ -46,7 +46,7 @@ source_depth: full text
 
 The authors built an LLM-powered robot dog that users could guide through a collaborative object-finding task in a mock home. The robot had to locate an apple that the participant could see but the robot could not see directly. Participants talked to it through a [[conversational-ai|chatbot]] interface, and the robot could either explain its decisions and accept feedback or follow a pre-computed efficient path with minimal dialogue.
 
-The study used a within-subjects design: each participant worked with both agents, and the order was randomized. Ten young adults with intellectual and developmental disabilities were recruited through an inclusive [[higher-ed|postsecondary education]] program; eleven neurotypical young adults were recruited through university communities. ND participants were 19 to 33 years old (mean 25.2), and NT participants were 19 to 29 (mean 24.5). Each session lasted about an hour and included a tutorial, two interactions, surveys, and a semi-structured interview. Accessibility accommodations included visual tutorials, a researcher entering feedback on request, and survey questions read aloud.
+The study used a within-subjects design: each participant worked with both agents, and the order was randomized. Ten young adults with intellectual and developmental disabilities were recruited through an inclusive [[higher-ed|postsecondary education]] program; eleven neurotypical young adults were recruited through university communities. ND participants were 19 to 33 years old (mean 25.2), and NT participants were 19 to 29 (mean 24.5). Each session lasted about an hour and included a tutorial, two interactions, [[self-report-measures|surveys]], and a semi-structured interview. Accessibility accommodations included visual tutorials, a researcher entering feedback on request, and survey questions read aloud.
 
 The authors combined chatbot logs, survey ratings adapted from a human–robot [[trust|trust]] scale, and interview analysis. The [[quantitative-research|quantitative comparisons]] were non-parametric, and the interview themes were developed through independent coding and consensus.
 
@@ -77,7 +77,7 @@ For [[neurodiversity|neurodivergent learners]], the result is a caution against 
 
 - The sample is small and single-site: ten ND participants from one inclusive postsecondary program and eleven NT participants from one university community. The authors bound the findings to ND young adults with IDD, not to autistic adults, people with ADHD, or neurodivergent learners in general.
 - The setting was a mock home with a simplified object-finding task and interactions of only two to three turns. It was not a classroom, a course, or a [[longitudinal-research|longitudinal]] learning intervention.
-- The study measured interaction behavior, survey ratings, and interview themes; it did not measure learning gains or transfer.
+- The study measured interaction behavior, survey ratings, and interview themes; it did not measure learning gains or [[transfer-of-learning|transfer]].
 - The two robot agents differed in several bundled features, not only in dialogic interaction, so the comparison cannot isolate which feature produced the preference.
 - The statistical tests were exploratory, with a small sample and wide confidence intervals, and some comparisons were only suggestive.
 - The paper is accepted at ACM Transactions on Human-Robot Interaction, but this version is an arXiv preprint, so the final published version may differ.

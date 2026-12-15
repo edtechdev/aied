@@ -2,7 +2,7 @@
 title: "“Article laundry” or “tutor in pocket?”: Multilingual writers’ generative AI-assisted writing in professional settings"
 source_url: "https://doi.org/10.1016/j.compcom.2026.102983"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/multilingual-writers-genai-writing-2026.md']
@@ -40,9 +40,9 @@ ai_assist:
 
 ## What the case followed
 
-The case sits inside a larger IRB-approved project on [[multilingual-learning|multilingual]] international students' [[student-ai-interaction|engagement with AI]], and it puts [[writing-education|writing education]]'s assessment question in a workplace setting. Cara, a pseudonym, was a fourth-year Chinese international student majoring in accounting at an urban research [[higher-ed|university]] on the East Coast of the United States. From January to May 2023 she worked full time at a local financial institution on a hybrid schedule of two office days and three remote days while taking classes online and in the evening. The institution had no explicit [[educational-policy-ai|policy]] on whether or how employees should use AI.
+The case sits inside a larger IRB-approved project on [[multilingual-learning|multilingual]] international students' [[student-ai-interaction|engagement with AI]], and it puts [[writing-education|writing education]]'s [[assessment|assessment]] question in a workplace setting. Cara, a pseudonym, was a fourth-year Chinese international student majoring in accounting at an urban research [[higher-ed|university]] on the East Coast of the United States. From January to May 2023 she worked full time at a local financial institution on a hybrid schedule of two office days and three remote days while taking classes online and in the evening. The institution had no explicit [[educational-policy-ai|policy]] on whether or how employees should use AI.
 
-Three sources inform the account: one semi-structured interview of 85 minutes, conducted in whatever mix of English and Mandarin Cara chose; 36 pages of professional writing produced during the internship; and screenshots and message logs of her sessions with ChatGPT and the other tools. Analysis followed [[qualitative-research|applied thematic analysis]] in two stages, first reducing the data and then coding it, with the author recoding the full corpus after at least three weeks. Fourteen codes were grouped into two themes, opportunities and challenges. The author, a former Chinese international student, claims an insider-outsider position and member-checked the coding with Cara.
+Three sources inform the account: one semi-structured interview of 85 minutes, conducted in whatever mix of English and Mandarin Cara chose; 36 pages of [[technical-and-professional-writing|professional writing]] produced during the internship; and screenshots and message logs of her sessions with ChatGPT and the other tools. Analysis followed [[qualitative-research|applied thematic analysis]] in two stages, first reducing the data and then coding it, with the author recoding the full corpus after at least three weeks. Fourteen codes were grouped into two themes, opportunities and challenges. The author, a former Chinese international student, claims an insider-outsider position and member-checked the coding with Cara.
 
 ## A tutor that became a production line
 

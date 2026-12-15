@@ -1,7 +1,7 @@
 ---
 title: "How K-12 Teachers Adapt Generative AI to Local Classroom Demands: Cultural Distance Between GenAI Defaults and Everyday Teaching Practices"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 foundations: [theory-development-aied, teacher-role]
 pedagogy: [situated-learning, student-engagement]
@@ -38,7 +38,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Xiao et al. (2026) interviewed 30 [[k-12|K-12]] teachers -- ten each in South Africa, Taiwan and the United States -- about where [[generative-ai|generative AI]]'s default outputs fall short of their classrooms and what it costs to close the gap. They call that gap cultural distance and grade it by two things: how much effort a teacher invests and whether the effort ends in a usable output. Minor edits mark low distance; sustained [[prompt-engineering|prompting]] and revision mark mid distance; high distance is structural, such as an [[multilingual-learning|unsupported language]], undigitized local knowledge or a [[educational-policy-ai|policy filter]] no teacher effort can move. The concept treats culture broadly: [[curriculum-design|curriculum standards]], [[pedagogy|pedagogical]] philosophy, classroom language and school-home norms all count. The same teacher can sit at different levels for different tasks. The authors present the concept as a framework for further examination. This [[qualitative-research|qualitative]] preprint, accepted for publication, builds a concept rather than estimating how common each form is.
+> **Synthesis:** Xiao et al. (2026) interviewed 30 [[k-12|K-12]] teachers -- ten each in South Africa, Taiwan and the United States -- about where [[generative-ai|generative AI]]'s default outputs fall short of their classrooms and what it costs to close the gap. They call that gap cultural distance and grade it by two things: how much effort a [[teacher-role|teacher]] invests and whether the effort ends in a usable output. Minor edits mark low distance; sustained [[prompt-engineering|prompting]] and revision mark mid distance; high distance is structural, such as an [[multilingual-learning|unsupported language]], undigitized local knowledge or a [[educational-policy-ai|policy filter]] no teacher effort can move. The concept treats culture broadly: [[curriculum-design|curriculum standards]], [[pedagogy|pedagogical]] philosophy, classroom language and school-home norms all count. The same teacher can sit at different levels for different tasks. The authors present the concept as a framework for further examination. This [[qualitative-research|qualitative]] preprint, accepted for publication, [[theory-development-aied|builds a concept]] rather than estimating how common each form is.
 
 ## Key Findings
 
@@ -52,13 +52,13 @@ verified: [citation, numbers]
 
 ## The concept and the sample
 
-Cultural distance is the gap between generative AI's default cultural repertoire and the situated demands of teaching. Culture is broad here: national and regional traditions, curriculum standards, pedagogical philosophies, classroom languages and school-home norms. The default repertoire covers patterns in training data plus product policies and [[guardrails|safety filters]] that decide which topics and languages are served. The authors borrowed the graded intuition of an older international-business construct and made it directional, running from a globally trained artifact toward a particular classroom and visible in the effort teachers expend.
+Cultural distance is the gap between generative AI's default cultural repertoire and the [[situated-learning|situated]] demands of teaching. Culture is broad here: national and regional traditions, curriculum standards, pedagogical philosophies, classroom languages and school-home norms. The default repertoire covers patterns in training data plus product policies and [[guardrails|safety filters]] that decide which topics and languages are served. The authors borrowed the graded intuition of an older international-business construct and made it directional, running from a globally trained artifact toward a particular classroom and visible in the effort teachers expend.
 
 Thirty frequent GenAI users with direct classroom responsibilities were interviewed, ten per country, in a concept developed through a literature synthesis and a working definition. Interviews covered everyday use, mismatches, adaptations and local context. A high-distance account required more than one failed strategy or a policy obstacle no prompt could move; generic technical failures were set aside.
 
 ## Where the distance is short, and where it costs
 
-Low-distance cases were not culture-free; they were tasks whose norms the model has absorbed densely. School-home communication rewards a register general-purpose models produce fluently, and engagement conventions such as role-play and vivid framing are well represented. A Taiwanese [[special-education|special education]] teacher got step-by-step advice for a sensitive parent conversation; a South African science teacher got a physics warm-up. Ten teachers described messages needing minor edits; twenty described activities adopted almost directly.
+Low-distance cases were not culture-free; they were tasks whose norms the model has absorbed densely. School-home communication rewards a register [[llm|general-purpose models]] produce fluently, and [[student-engagement|engagement]] conventions such as role-play and vivid framing are well represented. A Taiwanese [[special-education|special education]] teacher got step-by-step advice for a sensitive parent conversation; a South African science teacher got a physics warm-up. Ten teachers described messages needing minor edits; twenty described activities adopted almost directly.
 
 Mid distance is where prompting becomes a job. Assessment generation drew ten accounts: a [[secondary-education|high school]] teacher found items stuck at factual recall, a special education teacher got algebra for third graders, and several objected to formal academic vocabulary. Teachers inserted level cues, pasted textbook passages, rewrote items themselves or moved to tools tuned to K-12 curricula. Culturally relevant activity design drew six accounts and required more. A South African teacher reworked Shakespeare through local marriage practices after an "element of vagueness"; a Taiwanese teacher with a class one-third Indigenous said the model could not understand a culture absent from its databases.
 

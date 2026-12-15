@@ -2,7 +2,7 @@
 title: "The partnership model of learner-GenAI collaboration: Mapping competencies and interaction dynamics in higher education"
 source_url: "https://doi.org/10.1016/j.iheduc.2026.101120"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2027"
 sources: ['raw/papers/porat-learner-genai-partnership-2027.md']
@@ -42,7 +42,7 @@ ai_assist:
 
 ## Who was studied and how
 
-Nineteen students were recruited through social media, professional groups, and learning leaders, with referral used to widen the spread of institutions. They were aged 23 to 50, mostly women, and studying design, education, computer science, or behavioral sciences across universities, colleges, and technological institutes. None was taking a course about artificial intelligence.
+Nineteen students were recruited through social media, professional groups, and learning leaders, with referral used to widen the spread of institutions. They were aged 23 to 50, mostly women, and studying design, education, computer science, or behavioral sciences across universities, colleges, and technological institutes. None was taking a course about [[ai-technologies|artificial intelligence]].
 
 Between September 2023 and May 2024 each sat an interview of 40 to 60 minutes, in person or over video, followed by a short demonstration of a real artifact. The student narrated the work step by step: how the prompt was formed, what was done with the output, how it was judged and revised. Three coders analyzed the transcripts, one independent of design and data collection, and reached consensus. The unit of analysis was the statement, not the person.
 

@@ -3,7 +3,7 @@ title: "Effects of artificial intelligence-supported instruction on learner outc
 doi: "10.1186/s12909-026-11008-w"
 source_url: "https://doi.org/10.1186/s12909-026-11008-w"
 created: "2026-12-13T10:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/wan-ai-radiology-education-meta-analysis-2026.md']
 confidence: medium
@@ -34,7 +34,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Wan et al. (2026) pooled controlled studies of adding AI to [[medical-education|radiology teaching]] and found that learners scored higher on short-term tests, with every [[rct|randomized trial]] pointing the same way. The evidence base is thinner than that consistency suggests. Most of the randomized trials came from China, most were judged at high risk of bias, and many gave the AI along with other changes to how the course was taught, such as [[case-based-learning|case-based]] or [[problem-based-learning|problem-based]] sessions. The test most often used was a knowledge exam taken straight after the course, sometimes with the tool still available, so the review says little about whether learners can read images unaided or remember the material later. The authors rate the certainty as low and call for assessments that switch the AI off, test unfamiliar cases and follow learners over time. Practically, the finding supports AI as part of structured practice and [[feedback|feedback]], not as a drop-in addition to an unchanged course.
+> **Synthesis:** Wan et al. (2026) pooled controlled studies of adding AI to [[medical-education|radiology teaching]] and found that [[learners|learners]] scored higher on short-term tests, with every [[rct|randomized trial]] pointing the same way. The evidence base is thinner than that consistency suggests. Most of the randomized trials came from China, most were judged at high risk of bias, and many gave the AI along with other changes to how the course was taught, such as [[case-based-learning|case-based]] or [[problem-based-learning|problem-based]] sessions. The test most often used was a knowledge exam taken straight after the course, sometimes with the tool still available, so the review says little about whether learners can read images unaided or remember the material later. The authors rate the certainty as low and call for [[assessment|assessments]] that switch the AI off, test unfamiliar cases and follow learners over time. Practically, the finding supports AI as part of structured practice and [[feedback|feedback]], not as a drop-in addition to an unchanged course.
 
 ## Key Findings
 
@@ -48,7 +48,7 @@ ai_assist:
 
 ## What the review covered
 
-Wan et al. searched the main medical and Chinese databases for controlled studies that compared AI-supported with non-AI instruction in diagnostic radiology, for medical students, residents and physicians in training. Ultrasound, nuclear medicine and dental imaging were excluded, as was teaching about AI rather than teaching with it. Of the thousands of records screened, a few dozen reports were kept, and only those with a quantitative comparison against a concurrent control entered the [[meta-analysis-systematic-review|pooled analysis]].
+Wan et al. searched the main medical and Chinese databases for controlled studies that compared AI-supported with non-AI instruction in diagnostic radiology, for medical students, residents and physicians in training. Ultrasound, nuclear medicine and dental imaging were excluded, as was teaching about AI rather than teaching with it. Of the thousands of records screened, a few dozen reports were kept, and only those with a [[quantitative-research|quantitative]] comparison against a concurrent control entered the [[meta-analysis-systematic-review|pooled analysis]].
 
 The primary analysis drew on randomized trials. Most were run in mainland China, with a handful in Australia, Italy, Pakistan and Taiwan. Interventions included adaptive tutorials, AI-assisted detection and reconstruction during practice, AI-supported feedback and [[llm|large language model]] teaching. Outcomes were mostly theory or knowledge examinations written for the local course. The review rated each trial for risk of bias and rated the overall certainty of the evidence.
 

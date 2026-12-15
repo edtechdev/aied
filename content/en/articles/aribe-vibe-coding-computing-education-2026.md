@@ -2,7 +2,7 @@
 title: "Vibe Coding in the Age of Generative AI: Opportunities, Challenges, and Implications for Software Engineering and Computing Education"
 source_url: "https://doi.org/10.20944/preprints202612.1098.v1"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/aribe-vibe-coding-computing-education-2026.md']
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Aribe (2026) reviews the short literature on [[vibe-coding|vibe coding]]—building software by describing what you want in plain language and letting a model write it—and asks what it means for [[cs-education|computing education]]. The paper is a narrative review, not a systematic one, and it argues rather than measures: the practice lowers the cost of a first prototype and moves the developer's work toward specifying intent, giving context, testing, and judging output. The one controlled comparison it cites, the author's own study of practicing developers and advanced students, found tasks finished faster but the generated code harder to maintain and more prone to security problems. For teaching, the risk is a student submitting a working program without building the reasoning the program was meant to require. The proposed remedy is a six-stage [[human-in-the-loop-ai|human-in-the-loop]] workflow and [[assessment|assessment]] that asks students to explain, modify, and debug what the model produced. No classroom trial is reported.
+> **Synthesis:** Aribe (2026) reviews the short literature on [[vibe-coding|vibe coding]]—building software by describing what you want in plain language and letting a model write it—and asks what it means for [[cs-education|computing education]]. The paper is a [[qualitative-research|narrative review]], not a systematic one, and it argues rather than measures: the practice lowers the cost of a first prototype and moves the developer's work toward specifying intent, giving context, testing, and judging output. The one controlled comparison it cites, the author's own study of practicing developers and advanced students, found tasks finished faster but the generated code harder to maintain and more prone to security problems. For teaching, the risk is a student submitting a working program without building the reasoning the program was meant to require. The proposed remedy is a six-stage [[human-in-the-loop-ai|human-in-the-loop]] workflow and [[assessment|assessment]] that asks students to explain, modify, and debug what the model produced. No classroom trial is reported.
 
 ## Key Findings
 
@@ -45,7 +45,7 @@ ai_assist:
 
 The paper is an unrefereed preprint posted in December 2026. It describes itself as a focused narrative review and is candid about what that means: searches in October 2026 across scholarly databases and technical sources, selected for relevance, with no claim of exhaustive coverage, no duplicate-removal procedure, no PRISMA flow, and no formal quality appraisal.
 
-That design matters for how much weight the conclusions can bear. The quantitative evidence rests on one comparison of thirty professional developers and advanced computing students by the same author, and the review does not describe the tasks, measures, or comparison conditions in detail. The education claims lean on a [[meta-analysis-systematic-review|scoping review]] of thirty-seven studies that the paper summarizes in a paragraph. No classroom outcome data appear.
+That design matters for how much weight the conclusions can bear. The [[quantitative-research|quantitative evidence]] rests on one comparison of thirty professional developers and [[higher-ed|advanced computing students]] by the same author, and the review does not describe the tasks, measures, or comparison conditions in detail. The education claims lean on a [[meta-analysis-systematic-review|scoping review]] of thirty-seven studies that the paper summarizes in a paragraph. No classroom outcome data appear.
 
 ## The shift and its price
 
@@ -57,7 +57,7 @@ The quality risks are specific: incomplete or inconsistent requirements, assumpt
 
 ## What a computing course can do about it
 
-If a model can produce a working program, the submitted program stops being evidence that its author understands the problem. The review's response is to assess the artifact alongside the process: a requirements specification, selected prompts, a change log, test cases, and a short explanation of important code. Instructors can also ask for a feature to be modified, a defect traced, or a security decision justified in an [[oral-assessment|oral defense]], and can require some assessed work to be done without AI.
+If a model can produce a working program, the submitted program stops being evidence that its author understands the problem. The review's response is to assess the artifact alongside the process: a requirements specification, selected prompts, a change log, test cases, and a short explanation of important code. [[teacher-role|Instructors]] can also ask for a feature to be modified, a defect traced, or a security decision justified in an [[oral-assessment|oral defense]], and can require some assessed work to be done without AI.
 
 The proposed six-stage framework runs from problem definition and prompt formulation through generation, human review, testing and documentation, to a deployment decision. It treats prompts as specifications and puts accountability on a person. The weak point is evidence: no cited study shows that any of these assessment designs actually distinguishes understanding from production, and the recommendations are extrapolations from a diagnosis rather than tested classroom findings.
 

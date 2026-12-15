@@ -1,7 +1,7 @@
 ---
 title: "Improving AI prompt literacy: experimental evidence on the effect of an online tutorial among university students"
 created: "2026-12-07T04:28:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Parsons, B. N.", "Murray, K.", "Gundersen, G.", "Maslin, A.", "Johnston, H."]
 published: "2026-09"
@@ -61,7 +61,7 @@ The satisfaction data complicate the picture further. Students liked coding help
 ## Limitations
 
 - Assignment to tutorial or control used systematic alternation, not true randomization, because the number of attendees was unpredictable.
-- The study measured behavior in a recorded 40-minute session; it does not show whether the tutorial's effects persisted or transferred to assessed work.
+- The study measured behavior in a recorded 40-minute session; it does not show whether the tutorial's effects persisted or transferred to [[assessment|assessed work]].
 - Some task prompts were already concise, and example topics were not always aligned with students' subjects, limiting how much prompting students had to invent.
 - Students knew they were being recorded, which may have changed behavior, including reluctance to sign into tools that would reveal prior conversations.
 - Prior experience with AI was not recorded, and there were too few students with self-reported disabilities or [[neurodiversity|neurodivergence]] to examine differences.

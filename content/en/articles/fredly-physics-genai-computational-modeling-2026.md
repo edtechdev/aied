@@ -1,7 +1,7 @@
 ---
 title: "How undergraduate physics students use generative AI for computational modeling"
 created: "2026-12-08T23:10:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026-12-07"
 authors: ["Karl Henrik Fredly", "Benjamin M. Zwickl", "Tor Ole B. Odden"]
@@ -45,13 +45,13 @@ verified: [citation, numbers]
 4. **Code inspection was mostly visual.** All students who generated code inspected it, but the usual test was whether it "looked right" rather than close reading, and five students shipped code they did not fully understand.
 5. **Debugging shortcuts were widespread.** Twelve of the 19 students described using genAI to skip the work of diagnosing an error themselves, a trade-off several of them named as a lost chance to learn.
 6. **Time pressure, not ignorance, produced the shortcuts.** Sixteen of the 19 students named time pressure as a reason for their genAI use, and four of those said afterward that they had lost a learning opportunity they valued.
-7. **Students trusted genAI for code they could check and distrusted it for physics.** They were uniformly skeptical of asking it to resolve theory and equations, and reported verifying its coding and informational answers against textbooks, instructors or their own reasoning.
+7. **Students trusted genAI for code they could check and distrusted it for physics.** They were uniformly skeptical of asking it to resolve theory and equations, and reported verifying its coding and informational answers against textbooks, [[teacher-role|instructors]] or their own reasoning.
 
 ## The course, the assignment, and who was interviewed
 
 The site is a third-semester electromagnetism course at the University of Oslo, where programming is woven through the [[physics-education|physics]] [[undergraduate-education|bachelor]]'s program from the first semester. The assignment that generated the data was a computational essay: a notebook document that interleaves narrative, equations and executable code to make one argument about a physical system. It is open-ended — students choose the system and must use modeling relevant to electromagnetism — and the course supplies example essays, many of which simulate phenomena outside the taught [[curriculum-design|curriculum]]. Students could work alone or in pairs and presented their results to peers and instructors. The assignment was mandatory, graded pass or fail, and did not count toward the final grade; the course's two summative examinations were closed-book and in person, one of them programming-heavy.
 
-The authors collected 40 essays, anonymized them, and recruited 19 students across 13 groups for interviews of roughly an hour, of whom 4 were women and 15 men. Twelve of the 13 groups reported using genAI, and all of those used the university-licensed ChatGPT-4o; three also used Claude, and individual students mentioned Perplexity and GitHub Copilot. Seven groups supplied chat logs, which the authors used to check self-reports against actual conversations. Data were collected in the fall semester of 2024. The assignment description encouraged genAI use but asked students to take a critical view of the output and to discuss how the model had influenced their work, so use was permitted rather than hidden.
+The authors collected 40 essays, anonymized them, and recruited 19 students across 13 groups for interviews of roughly an hour, of whom 4 were women and 15 men. Twelve of the 13 groups reported using genAI, and all of those used the university-licensed ChatGPT-4o; three also used Claude, and individual students mentioned Perplexity and GitHub Copilot. Seven groups supplied chat logs, which the authors used to check [[self-report-measures|self-reports]] against actual conversations. Data were collected in the fall semester of 2024. The assignment description encouraged genAI use but asked students to take a critical view of the output and to discuss how the model had influenced their work, so use was permitted rather than hidden.
 
 ## What changed inside the modeling cycle
 
@@ -72,7 +72,7 @@ The constructive conclusion is about [[agency|agency]]. The assignment still pro
 ## What this means for practice
 
 - **Instructors.** Teach the sequence before the code — plan the model, decide the equations, then implement — and make students state a hypothesis before they bring an error to a chatbot. Ask for a short account of what genAI contributed and what they verified, and grade the reasoning rather than only the notebook.
-- **Curriculum designers.** Keep at least some computational work independent of genAI. Closed-book, in-person assessment of modeling and programming is not nostalgia here; it is the only evidence left that the student, not the tool, can build and debug a model.
+- **Curriculum designers.** Keep at least some computational work independent of genAI. Closed-book, in-person [[assessment|assessment]] of modeling and programming is not nostalgia here; it is the only evidence left that the student, not the tool, can build and debug a model.
 - **Teaching staff.** Expect programming questions to arrive at the chatbot first and conceptual questions to arrive at the teaching assistant. The paper finds staff were still wanted for validating physics and results, which is the part the model handles worst.
 - **Researchers.** Reported practice and learning outcomes diverge in this literature. Studies that measure what students can do after a genAI-supported project, rather than what they say they did, are the missing piece.
 

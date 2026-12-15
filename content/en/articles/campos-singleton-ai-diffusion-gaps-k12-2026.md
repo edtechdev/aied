@@ -1,7 +1,7 @@
 ---
 title: "AI Diffusion Gaps: Unequal Integration of AI Across K-12 Schools"
 created: "2026-12-14T08:26:11-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Campos, C.", "Singleton, J."]
 venue: "Becker Friedman Institute for Economics, University of Chicago (BFI Working Paper No. 2026-82)"
@@ -59,7 +59,7 @@ Most principals said AI never or very rarely replaces whole-class instruction. S
 
 ## Two gaps that the usual explanations do not close
 
-The first gap runs along school poverty. Whether disadvantage is measured by subsidized lunch, test scores or neighborhood income, schools serving more disadvantaged students are less integrated, and the association strengthens when state differences and student demographics are accounted for. The second gap is by sector: charter schools score lower than traditional public schools, and private schools lower still. Autonomy could have let them move faster, so the authors read the gap as evidence that it does not substitute for district infrastructure and vendor reach.
+The first gap runs along school poverty. Whether disadvantage is measured by subsidized lunch, test scores or neighborhood income, schools serving more disadvantaged students are less integrated, and the association strengthens when state differences and student demographics are accounted for. The second gap is by sector: charter schools score lower than traditional public schools, and private schools lower still. Autonomy could have let them move faster, so the authors read the gap as evidence that it does not substitute for [[institutional-ai-infrastructure|district infrastructure]] and vendor reach.
 
 What predicts integration is not what explains the gaps. Principals who believe AI helps learning have more integrated schools, as do schools with an enthusiastic teacher and flexible budget for AI. Schools that steered pandemic relief funds toward AI score higher, while general per-pupil spending predicts little. Reported barriers — cost, teacher skill, student misuse — barely predict integration at all. But when all of these are held constant, the poverty gap and the sector gaps stay where they were. District size is the exception: adding it shrinks the poverty gap by about a third, and district finances add little. The authors' conclusion is that this is a different [[digital-divide|digital divide]] — not unequal access to the tools, which is nearly universal, but unequal capacity to build the conditions that govern their use — an [[equity-in-ai-education|equity gap]] in AI.
 

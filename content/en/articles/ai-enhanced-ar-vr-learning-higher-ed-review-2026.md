@@ -1,7 +1,7 @@
 ---
 title: "Conceptualising AI-enhanced AR and VR learning in higher education classrooms: a systematic literature review"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Gil, M.", "Santiago, T."]
 published: "2026-12-07"
@@ -59,7 +59,7 @@ Outcomes divide into cognitive, affective, performance, and transfer-and-readine
 
 ## Ethics that cuts across the classroom
 
-The review's most defensible move is refusing to file ethics as a separate topic. Epistemic ethics asks whether students can judge AI-produced knowledge: in Guo and Lee's [[chemistry-education|chemistry]] assignment, students checked the sources and claims in a [[generative-ai|ChatGPT]]-generated essay and revised it. Relational ethics asks what human presence a [[simulation|simulated encounter]] replaces or preserves — virtual patient work supported psychologically safe practice while limited realism and authenticity shaped the quality of the learning encounter. Protection asks what the environment records. Gaze data in Çoban et al. show that one AR task can produce detailed records of learners' attention, which the authors frame as a question about what should be collected and who may interpret it rather than as demonstrated harm. Unequal access and reported discomfort mean some students cannot reach the same activity at all, which ties data practice and [[equity-in-ai-education|equity of participation]] to design choices rather than to adoption.
+The review's most defensible move is refusing to file ethics as a separate topic. Epistemic ethics asks whether students can judge AI-produced knowledge: in Guo and Lee's [[chemistry-education|chemistry]] assignment, students checked the sources and claims in a [[generative-ai|ChatGPT]]-generated essay and revised it. Relational ethics asks what human presence a [[simulation|simulated encounter]] replaces or preserves — virtual patient work supported psychologically safe practice while limited realism and authenticity shaped the quality of the learning encounter. Protection asks what the environment records. Gaze data in Çoban et al. show that one AR task can produce detailed records of [[learners|learners]]' attention, which the authors frame as a question about what should be collected and who may interpret it rather than as demonstrated harm. Unequal access and reported discomfort mean some students cannot reach the same activity at all, which ties data practice and [[equity-in-ai-education|equity of participation]] to design choices rather than to adoption.
 
 ## What this means for practice
 

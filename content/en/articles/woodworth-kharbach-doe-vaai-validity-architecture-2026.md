@@ -1,7 +1,7 @@
 ---
 title: "Validity Architecture for AI Integrated Assessment (VAAI): A Conceptual Framework for Defensible Assessment Practice"
 created: "2026-12-07T04:48:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Woodworth, J.", "Kharbach, M.", "Doe, C."]
 published: "2026-06"
@@ -47,7 +47,7 @@ The paper's most useful reframing is that [[academic-integrity|academic integrit
 
 The eight dimensions also prevent a common collapse. AI can threaten construct underrepresentation (the task no longer elicits the intended competence), construct-irrelevant variance (access, [[prompt-engineering|prompting]] skill, platform quality or language coverage shape performance), or score interpretation (the result no longer represents the attribute under the stated conditions). These are different validity failures and need different responses. VAAI's stop rules make the difference actionable: they specify when an assessment must be redesigned rather than merely documented more heavily.
 
-For [[educational-measurement|measurement]] practice, the framework's contribution is a shared language for consequential decisions. It does not tell an instructor which AI use is permitted; it tells them what must be true for a permitted use to remain compatible with the claim. That is a more defensible starting point than a policy list, and it is why the authors describe VAAI as diagnostic rather than prescriptive.
+For [[educational-measurement|measurement]] practice, the framework's contribution is a shared language for consequential decisions. It does not tell an [[teacher-role|instructor]] which AI use is permitted; it tells them what must be true for a permitted use to remain compatible with the claim. That is a more defensible starting point than a policy list, and it is why the authors describe VAAI as diagnostic rather than prescriptive.
 
 ## What this means for practice
 

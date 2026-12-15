@@ -2,7 +2,7 @@
 title: "Artificial Intelligence in Educational Frameworks—A Critical Integrative Review of Conceptual Change and Empirical Evidence"
 source_url: "https://doi.org/10.3390/aieduc2040037"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/gavrilas-kotsis-ai-frameworks-integrative-review-2026.md']
@@ -34,8 +34,8 @@ ai_assist:
 1. **Frameworks absorb AI in five distinguishable ways.** Application, contextual specification, construct extension, relational reconfiguration and AI-specific synthesis each make a different claim, and each therefore needs a different kind of evidence.
 2. **Support thins as the claim grows bolder.** Application rests on demonstrations that existing categories fit a task; the moves that change a framework's structure rest on argument alone.
 3. **Naming a new domain is not evidence it predicts anything new.** Scale studies and expert panels show a domain can be agreed and measured; whether it explains more than the parent framework is untested.
-4. **Reported competence, AI-assisted products and unaided performance are different claims.** Studies of what teachers say they know, what students produce and what students can do later get cited as though they supported one another.
-5. **The clearest experiment on cognitive work is sobering.** In [[secondary-education|high-school]] mathematics a tutor lifted practice performance, but on the later unaided examination the less guarded version scored worse and the safeguarded one held no advantage.
+4. **Reported competence, AI-assisted products and unaided performance are different claims.** Studies of what [[teacher-role|teachers]] say they know, what students produce and what students can do later get cited as though they supported one another.
+5. **The clearest experiment on cognitive work is sobering.** In [[secondary-education|high-school]] mathematics a tutor lifted practice performance, but on the later unaided [[summative-assessment|examination]] the less guarded version scored worse and the safeguarded one held no advantage.
 6. **Pooled effects collapse under scrutiny.** A synthesis of STEM studies reported a large average advantage, but a publication-bias adjustment cut the estimate to almost nothing.
 7. **Three tensions organize the field.** Where [[ethics|ethical judgment]] lives, who holds cognitive responsibility, and at what level accomplishment is attributed determine what evidence would count.
 
@@ -51,7 +51,7 @@ Application is the lightest touch: existing constructs organize an AI activity a
 
 Contextual specification keeps the structure and changes what a construct means: technological knowledge in [[tpack|TPACK]] comes to include knowing what a model cannot do, how [[prompt-engineering|prompting]] shapes output and when to verify. A variant tested with [[teacher-education|preservice teachers]] over three weeks raised self-assessed knowledge, though without a comparison group the cause is unresolved. It owes evidence that the redefined construct is distinguishable and predicts more.
 
-Construct extension adds a domain, such as ethical assessment or collaboration knowledge. The support is instrument development and expert consensus, which show a domain can be named and measured; incremental validity is a separate achievement. Relational reconfiguration is where a framework bends, because the unit that produced the contribution is no longer a person. The same logic unsettles [[scaffolding|scaffolding]]: calibrated assistance and its withdrawal presuppose a learner doing the work. It owes a stated change in attribution and an observation that could tell the arrangements apart. AI-specific synthesis assembles a new arrangement from established parts, a named cycle for deciding what to automate and how to check the result. These are the most useful artifacts for practitioners and the least evidenced.
+Construct extension adds a domain, such as ethical assessment or collaboration knowledge. The support is instrument development and expert consensus, which show a domain can be named and measured; incremental validity is a separate achievement. Relational reconfiguration is where a framework bends, because the unit that produced the contribution is no longer a person. The same logic unsettles [[scaffolding|scaffolding]]: calibrated assistance and its withdrawal presuppose a [[learners|learner]] doing the work. It owes a stated change in attribution and an observation that could tell the arrangements apart. AI-specific synthesis assembles a new arrangement from established parts, a named cycle for deciding what to automate and how to check the result. These are the most useful artifacts for practitioners and the least evidenced.
 
 ## Why the evidence answers a narrower question
 

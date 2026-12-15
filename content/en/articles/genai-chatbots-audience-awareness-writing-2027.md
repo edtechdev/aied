@@ -2,7 +2,7 @@
 title: "Customized GenAI Chatbots and Students' Ability to Write for a Specific Audience"
 source_url: "https://doi.org/10.1016/j.compcom.2026.103044)."
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/genai-chatbots-audience-awareness-writing-2027.md']
 confidence: medium
@@ -34,21 +34,21 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Pottmeyer et al. (2027) ran the same short sequence of audience-awareness exercises before a graded [[writing-education|writing assignment]] in eight university courses, varying only whether students did the exercises with a customized [[generative-ai|chatbot]] or with websites, a checklist and a [[rubrics|rubric]]. Both groups wrote better than classmates who got no extra practice, and the two groups did not differ from each other. The gain came almost entirely from how students used evidence. Students in all conditions felt [[self-efficacy|more confident]] about writing for an audience, and the largest confidence gain came from the non-AI version. The exercises were the active ingredient; the model was a delivery mechanism, and an expensive one to build. The authors do not call the chatbot inert: it made a sequence possible that an instructor could not easily stage three times, and it matched the non-AI version at a cost a course would have to weigh. The comparison arm was an earlier semester rather than a simultaneous control, and the site was a selective university whose courses already taught the skill.
+> **Synthesis:** Pottmeyer et al. (2027) ran the same short sequence of audience-awareness exercises before a graded [[writing-education|writing assignment]] in eight [[higher-ed|university]] courses, varying only whether students did the exercises with a customized [[generative-ai|chatbot]] or with websites, a checklist and a [[rubrics|rubric]]. Both groups wrote better than classmates who got no extra practice, and the two groups did not differ from each other. The [[learning-gains|gain]] came almost entirely from how students used evidence. Students in all conditions felt [[self-efficacy|more confident]] about writing for an audience, and the largest confidence gain came from the non-AI version. The exercises were the active ingredient; the model was a delivery mechanism, and an expensive one to build. The authors do not call the [[conversational-ai|chatbot]] inert: it made a sequence possible that an [[teacher-role|instructor]] could not easily stage three times, and it matched the non-AI version at a cost a course would have to weigh. The comparison arm was an earlier semester rather than a simultaneous control, and the site was a selective university whose courses already taught the skill.
 
 ## Key Findings
 
 1. **Practice improved the writing; the kind of practice did not.** Students who did either version of the three exercises scored higher on audience awareness than classmates who did none, and the two versions tied.
 2. **The gain showed up in one place only.** Of the four things the rubric scored, only use of evidence separated the groups; vocabulary, tone and level of expertise did not move.
 3. **Control students were far from ceiling.** Even with motivated students and explicit instruction in most courses, the comparison group averaged in the sixties on the rubric.
-4. **Confidence rose in every group.** In the courses that surveyed students before and after, all three groups felt more able to write for a particular audience by the end.
+4. **Confidence rose in every group.** In the courses that [[self-report-measures|surveyed students]] before and after, all three groups felt more able to write for a particular audience by the end.
 5. **The non-AI version produced the largest confidence gain.** The only difference in how confidence grew favored the group that researched audiences on websites and checked itself against a rubric.
 6. **The design, not the model, is the expensive part.** Building and testing the three custom [[pedagogical-agent|agents]] took a subject-matter expert, a learning engineer and two educational developers.
 7. **Off-the-shelf tools would not reproduce this.** The authors warn that students [[prompt-engineering|prompting]] a general chatbot on their own should not expect the same result.
 
 ## How the study was built
 
-Eight courses at a selective research university in the Midwest were chosen from 28 applications, across five disciplines and both undergraduate and graduate levels. Each already had an individual assignment written to an audience outside the instructor — a recommendation report to a company's executives, an op-ed, an email to employees during a crisis — and each instructor had taught the course before. Across two semesters, 592 students took part.
+Eight courses at a selective research university in the Midwest were chosen from 28 applications, across five disciplines and both [[undergraduate-education|undergraduate]] and [[graduate-education|graduate]] levels. Each already had an individual assignment written to an audience outside the instructor — a recommendation report to a company's executives, an op-ed, an email to employees during a crisis — and each instructor had taught the course before. Across two semesters, 592 students took part.
 
 Within each course, students were randomly assigned to one of two intervention arms, with a historical control from the same instructor's earlier semester. The genAI+ arm completed three asynchronous modules built on customized ChatGPT agents that were given the assignment and the research rubric. The genAI− arm did the same three activities, with the same skills and time on task, but researched audiences on instructor-provided websites and checked their own work against a checklist. The sequence moved from comparing versions of a text written for different audiences, to building an audience profile, to rewriting for a new audience and getting feedback on the rewrite. Activities were released one per day, and the assignment that followed was the [[transfer-of-learning|transfer task]], written without AI.
 

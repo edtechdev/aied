@@ -5,7 +5,7 @@ source_url: "https://doi.org/10.5281/zenodo.24679460"
 published: "2026"
 venue: "Artificial Intelligence in Educational Research, 3(2), 64-76"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/alkhalidi-ai-animated-materials-efl-classroom-2026.md']
 confidence: medium
@@ -46,11 +46,11 @@ ai_assist:
 2. **Understanding abstract concepts drew the highest rating.** Cultural understanding and classroom engagement and enjoyment came next, the cluster the author reads as animation's attention-holding and comprehension-supporting role.
 3. **The materials were endorsed as a supplement, not a replacement.** Comparison with a textbook received the lowest rating and the widest spread, and replacing traditional teaching also trailed the items about supporting learning.
 4. **Speaking and vocabulary were seen as best supported; reading and writing as least.** Willingness to communicate led the motivation section, while confidence and [[anxiety-and-stress|anxiety]] reduction came last with the largest spread.
-5. **The instrument has no reported reliability.** The author reports expert review of content validity but no internal-consistency check, and acknowledges the gap; item means therefore rest on measurement quality never estimated.
+5. **The instrument has no reported reliability.** The author reports expert review of content validity but no internal-consistency check, and acknowledges the gap; item means therefore rest on [[educational-measurement|measurement quality]] never estimated.
 
 ## What the survey asked and who answered
 
-The study is a descriptive survey of 100 undergraduates in Level 4 of the Foundation Program at the University of Technology and Applied Sciences in Nizwa, Oman, all taught by the same instructor and chosen because they had seen animated materials before. The author wrote a 23-item questionnaire from the literature, in three sections: learning benefits of animation, effects on engagement, motivation and communication, and support for language skills. Items used a five-point agreement scale; responses were collected through Google Forms and summarized as item means and standard deviations.
+The study is a descriptive survey of 100 [[undergraduate-education|undergraduates]] in Level 4 of the Foundation Program at the University of Technology and Applied Sciences in Nizwa, Oman, all taught by the same instructor and chosen because they had seen animated materials before. The author wrote a 23-item questionnaire from the literature, in three sections: learning benefits of animation, effects on engagement, motivation and communication, and support for language skills. Items used a five-point agreement scale; responses were collected through Google Forms and summarized as item means and standard deviations.
 
 ## How students rated the materials
 

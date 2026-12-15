@@ -1,7 +1,7 @@
 ---
 title: "LLMs and the Homogenization of Teaching"
 created: "2026-12-13T20:55:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Tan, M.", "Nam, H.", "Subramonyam, H.", "Demszky, D."]
 published: "2026-11-10"
@@ -38,7 +38,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Tan et al. (2026) compared six [[llm|language models]] with human-authored math problems and essay [[feedback|feedback]] and found the generated material more alike than the human material it imitates. The models collapsed onto the most common instructional moves: computation in math and correction in feedback. Two prompting methods built to increase variety changed vocabulary and numbers without restoring the rarer tasks, and fine-tuning or preference training helped small models on similarity scores while sometimes making outputs less usable. The authors argue that models inherit and amplify the most normative routines of human teaching, and that fixing this needs richer instructional data, not just a better sampler. This finding matters because a narrow repertoire narrows what students are asked to do, even when each item is correct. The study analyzes instructional material, not students; it cannot show that homogenized tasks teach worse, only that the range of work on offer is thinner.
+> **Synthesis:** Tan et al. (2026) compared six [[llm|language models]] with human-authored [[math-education|math]] problems and essay [[feedback|feedback]] and found the generated material more alike than the human material it imitates. The models collapsed onto the most common instructional moves: computation in math and correction in feedback. Two prompting methods built to increase variety changed vocabulary and numbers without restoring the rarer tasks, and fine-tuning or preference training helped small models on similarity scores while sometimes making outputs less usable. The authors argue that models inherit and amplify the most normative routines of human teaching, and that fixing this needs richer instructional data, not just a better sampler. This finding matters because a narrow repertoire narrows what students are asked to do, even when each item is correct. The study analyzes instructional material, not students; it cannot show that homogenized tasks teach worse, only that the range of work on offer is thinner.
 
 ## Key Findings
 

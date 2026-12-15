@@ -2,7 +2,7 @@
 title: "How to Write With GenAI: A Framework for Using Generative AI to Automate Writing Tasks in Technical Communication"
 source_url: "https://doi.org/10.1177/00472816251332208"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/genai-writing-framework-technical-comm-2025.md']
@@ -46,7 +46,7 @@ A writer inventories a project's tasks before automating any of them. Using help
 
 ## Where the line falls, and why it moves
 
-The line comes down to how much interpretation a task admits. Tasks the authors say models handle poorly are consistent: domain-specific jargon, regulatory compliance, usability testing reports, API documentation for obscure systems, localization nuance, emerging technical developments. The ones it handles well are equally consistent: metadata, formatting, templates, changelogs, boilerplate, style-guide checks.
+The line comes down to how much interpretation a task admits. Tasks the authors say models handle poorly are consistent: domain-specific jargon, regulatory compliance, [[usability-research|usability testing]] reports, API documentation for obscure systems, localization nuance, emerging technical developments. The ones it handles well are equally consistent: metadata, formatting, templates, changelogs, boilerplate, style-guide checks.
 
 Read closely, though, the boundary is drawn by the writer's specification work rather than fixed by the model. All four questions ask whether the writer can state the standard in advance. A style-guide comparison is automatable because the guide exists as an artifact; regulatory writing is not, in the authors' account, "without providing the model with specific templates or references" — so the same task can sit on either side depending on how it is prepared. The boundary therefore moves when a writer learns to specify, not only when a model improves, which also explains why the framework is not linear: specifying a task well is itself a prompting act, and evaluating output often shows the task was defined too broadly.
 

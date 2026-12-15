@@ -1,7 +1,7 @@
 ---
 title: "Beyond Accuracy: A Systematic Evidence Map of Pedagogical Actionability in Predictive and Adaptive AI for Education"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Harshvardhan, M.", "Al-Ahmad, B.", "Ahmad, N.", "Liu, C.", "Aydeniz, M."]
 published: "2026-12-06"
@@ -34,7 +34,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Harshvardhan and colleagues (2026) map the literature on predictive and adaptive [[ai-education|AI in education]] and ask not how accurate those systems are but how far the reported evidence travels from a model output toward a learner. Each report is sorted against a six-level scale from description through prediction, recommendation, human decision support and closed-loop adaptation to educational outcome evaluation. Most of the literature stops early: the largest share of reports does no more than predict, and only a handful evaluate an educational or behavioral outcome. The shortfall follows a system's educational function rather than the recency of its methods, with every risk-prediction and [[knowledge-tracing|knowledge-tracing]] report ending at estimation while recommendation, adaptation and [[feedback|feedback]] reach the upper levels. The map covers a decade of primary studies, with secondary syntheses used as context rather than counted. The authors call the accumulated shortfall pedagogical actionability debt and propose a six-link design sequence as the remedy.
+> **Synthesis:** Harshvardhan and colleagues (2026) map the literature on predictive and adaptive [[ai-education|AI in education]] and ask not how accurate those systems are but how far the reported evidence travels from a model output toward a [[learners|learner]]. Each report is sorted against a six-level scale from description through prediction, recommendation, human decision support and closed-loop adaptation to educational outcome [[ai-ed-evaluation|evaluation]]. Most of the literature stops early: the largest share of reports does no more than predict, and only a handful evaluate an educational or behavioral outcome. The shortfall follows a system's educational function rather than the recency of its methods, with every risk-prediction and [[knowledge-tracing|knowledge-tracing]] report ending at estimation while recommendation, adaptation and [[feedback|feedback]] reach the upper levels. The map covers a decade of primary studies, with secondary syntheses used as context rather than counted. The authors call the accumulated shortfall pedagogical actionability debt and propose a six-link design sequence as the remedy.
 
 ## Key Findings
 1. **Prediction dominates the corpus.** Most primary reports end at prediction, and a further group produces recommendations without evidence of operational use, leaving the great majority below any [[stakeholders|stakeholder]] workflow.
@@ -73,7 +73,7 @@ The [[pedagogy|pedagogical]] reading is constrained on purpose. Timing support t
 
 The authors call the accumulated shortfall pedagogical actionability debt: each paper that leaves the action, the responsible user, delivery and outcome to future work accumulates as unresolved cost across the field. Their remedy is a design sequence starting before model selection, with six links — output, actor, response, implementation, outcome and distribution — each carrying a minimum evidentiary requirement. The distribution link is where subgroup performance, access and who bears the cost of errors enter, connecting to [[differential-effects-across-learner-groups]] concerns an accuracy figure cannot address.
 
-The recommendation is modest: papers should state the level of actionability their evidence supports, in the abstract and limitations, as clinical research separates efficacy from effectiveness and engineering uses technology readiness levels.
+The recommendation is modest: papers should state the level of actionability their evidence supports, in the abstract and [[limitations-in-aied-research|limitations]], as clinical research separates efficacy from effectiveness and engineering uses technology readiness levels.
 
 The framework also argues for keeping a [[human-in-the-loop-ai|human in the decision path]] where stakes are high. An A3 system with deliberate oversight can be safer than an autonomous A4 system that changes student trajectories without review — an argument about [[governance]] and teacher [[agency]], not model quality. [[generative-ai]] sits outside the map by design: the search blocks contained no language-model terms, and the single included LLM study deferred live delivery and was coded at recommendation level.
 

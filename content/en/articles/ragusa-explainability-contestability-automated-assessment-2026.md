@@ -1,7 +1,7 @@
 ---
 title: "From explainability to contestability: student agency and the validity of automated assessment in higher education"
 created: "2026-12-13T08:08:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Martina Ragusa", "Giancarlo Masi", "Alberto Nico"]
 venue: "Frontiers in Education"
@@ -43,7 +43,7 @@ ai_assist:
 3. **Contestation is how rebuttal evidence enters validity.** Claims about individual cases can defeat the presumption in favor of a score only if there is a route to raise them.
 4. **Unequal capacity to contest is construct-irrelevant variance.** Two comparable judgments end differently because only one student can obtain a timely correction or an effective review.
 5. **Contestation capital is socially distributed.** The disposition, knowledge and resources needed to recognize and pursue an objection decide whether procedure design reduces or reproduces inequality.
-6. **Policy silence has a genre explanation.** AI guidance protects the affected person; assessment regulations assume an examiner who formed the judgment and can defend it.
+6. **Policy silence has a genre explanation.** AI guidance protects the affected person; [[assessment|assessment]] [[regulation|regulations]] assume an examiner who formed the judgment and can defend it.
 7. **The remedy is nine scoreable cells.** The framework crosses three layers with three moments and can be written as audit items through existing governance.
 
 ## Why explanation is not enough

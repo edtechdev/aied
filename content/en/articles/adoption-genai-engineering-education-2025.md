@@ -1,7 +1,7 @@
 ---
 title: "Assessing Student Adoption of Generative Artificial Intelligence across Engineering Education from 2023 to 2024"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2025"
 source_url: "https://peer.asee.org/55471"
@@ -48,7 +48,7 @@ The Colorado School of Mines is a small, engineering-focused research [[higher-e
 
 In the first survey, three in ten students had never used a chatbot for coursework; by the second that had fallen to under two in ten, while weekly and daily use both rose, leaving just under half using one regularly or daily. Other generative tools lagged far behind — most had never used an image, music, voice or video generator — so the authors set them aside.
 
-Use clustered by field. Computer science, electrical engineering and applied mathematics students were the most frequent users; mechanical and civil engineering students and physics, chemistry and chemical engineering students were less likely to be daily users. Graduate students used chatbots more than undergraduates. Students reporting the lowest socioeconomic status were more likely to be daily users, an unexpected pattern the authors do not explain.
+Use clustered by field. Computer science, electrical engineering and applied mathematics students were the most frequent users; mechanical and civil engineering students and physics, chemistry and chemical engineering students were less likely to be daily users. Graduate students used chatbots more than [[undergraduate-education|undergraduates]]. Students reporting the lowest socioeconomic status were more likely to be daily users, an unexpected pattern the authors do not explain.
 
 ## What they do with it, and what they fear
 
@@ -61,7 +61,7 @@ Misinformation was the leading concern, named by nearly three-quarters, followed
 - **Instructors.** Assume half the class uses a chatbot weekly; state what is allowed for each assignment and ask for the work behind the answer, because a fifth has used one to get a solution without solving.
 - **Instructional designers.** Build tasks around the uses students already value — explaining, debugging, critiquing a draft — and make the step they skip, such as producing the first attempt or the debugging themselves, the assessed part.
 - **Administrators.** Students overwhelmingly want AI in courses and mostly want instructor-level policy; a single campus rule will satisfy few of them.
-- **Researchers.** Self-report at one university is a baseline, not an outcome; the field needs linked performance data and repeated surveys at consistent points in the term.
+- **Researchers.** Self-report at one university is a baseline, not an outcome; the field needs linked performance data and [[longitudinal-research|repeated surveys]] at consistent points in the term.
 
 ## Limitations
 

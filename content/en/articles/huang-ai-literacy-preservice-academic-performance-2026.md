@@ -1,7 +1,7 @@
 ---
 title: "More than just knowledge: the interaction effects of AI literacy on pre-service teachers’ academic performance"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Huang, J.", "Wei, Y.", "Zhang, L.", "Ba, S.", "Tian, J.", "Zheng, Y.", "et al."]
 published: "2026"
@@ -47,7 +47,7 @@ source_depth: full text
 
 ## How term papers became an AIL measure
 
-The measurement is the inventive part and the most challengeable. Each term paper of at least 1,000 words had to analyze a scenario in four tiers: describe the setting, name the educational problem, explain its causes, and propose an AI-based solution. The six elements come from [[bloom-taxonomy|Bloom's classification of educational objectives]]. A coding [[rubrics|rubric]] then scored each element as present or absent, where present required at least one explicit and substantively developed passage. Cohen's kappa ranged from 0.65 for Capability and 0.67 for Application to 0.87 for Knowledge, with an average above 0.75. The course supplying the papers ran for 16 weeks across seven units, each pairing [[video-education|lecture videos]] with forum discussion, readings, and quizzes in a structure the authors describe as intended to help students retain and [[transfer-of-learning|transfer]] what they learned.
+The [[educational-measurement|measurement]] is the inventive part and the most challengeable. Each term paper of at least 1,000 words had to analyze a scenario in four tiers: describe the setting, name the educational problem, explain its causes, and propose an AI-based solution. The six elements come from [[bloom-taxonomy|Bloom's classification of educational objectives]]. A coding [[rubrics|rubric]] then scored each element as present or absent, where present required at least one explicit and substantively developed passage. Cohen's kappa ranged from 0.65 for Capability and 0.67 for Application to 0.87 for Knowledge, with an average above 0.75. The course supplying the papers ran for 16 weeks across seven units, each pairing [[video-education|lecture videos]] with forum discussion, readings, and quizzes in a structure the authors describe as intended to help students retain and [[transfer-of-learning|transfer]] what they learned.
 
 That binary coding is deliberately generous about what counts as evidence and strict about what does not: a paper that names a tool without explaining its use scores zero on Application, a paper that states that AI carries risks without explaining one scores zero on Awareness, and the Thinking element requires [[computational-thinking|computational]] or algorithmic reasoning rather than a bare conclusion. The authors are careful to say that a zero means no identifiable evidence in the paper, not an absent competence, which is the right reading and also the study's largest inferential gap.
 

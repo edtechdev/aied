@@ -1,7 +1,7 @@
 ---
 title: "When disclosures add up: privacy risks and safeguards for LLM use in higher education"
 created: "2026-12-13T08:06:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Zhenxin Zhang", "Kanghua Mo", "Ziyu Ding", "Fuan Xiao", "Lang Li"]
 venue: "International Journal of Educational Technology in Higher Education"
@@ -48,7 +48,7 @@ ai_assist:
 
 ## What the benchmark does
 
-The authors built synthetic conversations around 96 scenario templates, crossing six [[higher-ed|higher-education]] support domains with privacy bundles and fictional profiles. Each template ran under a clustered and a distributed six-turn schedule, across five conditions: raw conversation, an assistant instruction, and three local transformation rules. Three generator models and three runs produced 8,640 conversations.
+The authors built synthetic conversations around 96 scenario templates, crossing six [[higher-ed|higher-education]] support domains with privacy bundles and fictional profiles. Each template ran under a clustered and a distributed six-turn schedule, across five conditions: raw conversation, an assistant instruction, and three local transformation rules. Three [[llm|generator models]] and three runs produced 8,640 conversations.
 
 An independent attacker from a model family not used for generation saw the provider-visible history and picked one value per target field from a closed set, or abstained. The scenario template was the unit of inference. A separate audit coded public guidance from 18 institutions, paired across a 2024 and a 2026 snapshot, using 22 variables and three models whose accepted excerpts were checked against the documents.
 

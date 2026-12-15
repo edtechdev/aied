@@ -1,7 +1,7 @@
 ---
 title: "Empirical evidence for eight ways that AI is impacting people"
 created: "2026-12-12T16:46:34-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Christopher Summerfield", "Rebecca Anselmetti", "Shahar Avin", "Vanessa Cheung", "Madga Dubois", "Tom Eccles", "Anna Gausen", "Kobi Hackenburg", "Keno Juechems", "Hannah Rose Kirk", "Lennart Luettgau", "Brendan McGrath", "Ishan Mishra", "Aidan Peppin", "Jorge Perez", "Nadine Staes-Polet", "Merlin Stein", "Andrew Strait", "Sarenne Wallbridge"]
 venue: "Nature Human Behaviour"
@@ -35,7 +35,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Summerfield et al. (2026), at the UK AI Security Institute's societal-impacts team, review the empirical evidence behind eight common fears about AI: truth decay, persuasion, indistinguishability from humans, [[privacy|privacy inference]], cognitive decline, changes to communication, emotional dependence and mental-health damage. Their central conclusion is that the evidence is weak for the strongest versions of each concern and stronger for narrower, conditional harms. On learning, people who lean on AI underperform when support is withdrawn; well-designed [[intelligent-tutoring|tutoring]] can help; and published tutoring averages probably overstate the benefit because of publication bias. On writing, [[generative-ai|AI-assisted text]] is less varied, tilts neutral and positive, and makes authors appear more opinionated. Harm concentrates in vulnerable users. It is a map of what is known, not a forecast, and it excludes systemic effects that run through politics, labor markets or geopolitics. Its most useful move for [[teacher-role|educators]] is the insistence that effects depend on use, not on the presence of the tool.
+> **Synthesis:** Summerfield et al. (2026), at the UK AI Security Institute's societal-impacts team, review the empirical evidence behind eight common fears about AI: truth decay, persuasion, indistinguishability from humans, [[privacy|privacy inference]], [[deskilling|cognitive decline]], changes to communication, emotional dependence and mental-health damage. Their central conclusion is that the evidence is weak for the strongest versions of each concern and stronger for narrower, conditional harms. On learning, people who lean on AI underperform when support is withdrawn; well-designed [[intelligent-tutoring|tutoring]] can help; and published tutoring averages probably overstate the benefit because of publication bias. On writing, [[generative-ai|AI-assisted text]] is less varied, tilts neutral and positive, and makes authors appear more opinionated. Harm concentrates in vulnerable users. It is a map of what is known, not a forecast, and it excludes systemic effects that run through politics, labor markets or geopolitics. Its most useful move for [[teacher-role|educators]] is the insistence that effects depend on use, not on the presence of the tool.
 
 ## Key Findings
 

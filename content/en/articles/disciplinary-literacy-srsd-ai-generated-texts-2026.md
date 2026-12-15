@@ -1,7 +1,7 @@
 ---
 title: "Advancing Disciplinary Literacy in Secondary ELA Through Self-Regulated Strategy Development (SRSD) and AI-Generated Texts"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Pardue, S.", "Beach, K. D."]
 published: "2026-12-08"
@@ -34,7 +34,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Pardue and Beach (2026) test a [[reading-education|reading-comprehension]] intervention for high school students with [[special-education|disabilities]] who read below grade level, combining a Self-Regulated Strategy Development framework called CUT to the Message with AI-generated practice texts. Four ninth and tenth graders at one public charter [[secondary-education|school]] learned to identify a narrative theme and cite textual evidence, and a multiple-probe across participants design showed an immediate, large, and replicated change: aggregate performance rose from about 28 percent at baseline to roughly 98 percent after instruction, with no overlap between conditions. Performance on AI-generated passages and on CommonLit passages was essentially equal, and students rated both favorably. The study's contribution is less about [[generative-ai]] than about showing that [[self-regulated-learning]] strategy instruction transfers across text sources, including texts a model wrote.
+> **Synthesis:** Pardue and Beach (2026) test a [[reading-education|reading-comprehension]] intervention for high school students with [[special-education|disabilities]] who read below grade level, combining a Self-Regulated Strategy Development framework called CUT to the Message with AI-generated practice texts. Four ninth and tenth graders at one public charter [[secondary-education|school]] learned to identify a narrative theme and cite textual evidence, and a [[quantitative-research|multiple-probe across participants design]] showed an immediate, large, and replicated change: aggregate performance rose from about 28 percent at baseline to roughly 98 percent after instruction, with no overlap between conditions. Performance on AI-generated passages and on CommonLit passages was essentially equal, and students rated both favorably. The study's contribution is less about [[generative-ai]] than about showing that [[self-regulated-learning]] strategy instruction transfers across text sources, including texts a model wrote.
 
 ## Key Findings
 
@@ -61,7 +61,7 @@ Single-case designs are built to establish a functional relation for the partici
 
 - **Instructors.** Teach the strategy explicitly and fade the scaffolds; the effect here came from structured SRSD instruction, not from the passages being machine-written.
 - **Special education teachers.** Consider AI-generated passages as a way to supply practice texts at a controlled reading level, and check each one for a clear theme and usable evidence before assigning it.
-- **Curriculum designers.** Build the rubric around the two skills being taught, theme identification and evidence citation, so progress is visible session by session.
+- **Curriculum designers.** Build the rubric around the two skills being taught, theme identification and evidence citation, so [[formative-assessment|progress is visible]] session by session.
 - **Researchers.** Replicate with an interventionist outside the research team and a standardized comprehension measure; this design's strength is internal validity, not generalizability.
 
 ## Limitations

@@ -2,7 +2,7 @@
 title: "Questions awaiting answers: Interaction with agentic AI in distance education"
 source_url: "https://etmaedu.com/index.php/education/article/view/323"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/oncu-agentic-ai-distance-education-interaction-2027.md']
 source_depth: full text
@@ -53,7 +53,7 @@ verified: [citation, numbers]
 
 ## What the paper does
 
-The authors call the method theory adaptation. They take four established theories of distance education — Moore's transactional distance with its dialogue, structure and autonomy; Hillman and colleagues' learner–interface interaction; Holmberg's guided didactic conversation; and Anderson's interaction equivalency theorem — and stand them next to work on delegated machine action, hybrid human–AI [[regulation|regulation]] and answerability. Then they ask, for each theory, which question it can no longer answer as written.
+The authors call the [[research-methods-aied|method]] [[theory-development-aied|theory adaptation]]. They take four established theories of distance education — Moore's transactional distance with its dialogue, structure and autonomy; Hillman and colleagues' learner–interface interaction; Holmberg's guided didactic conversation; and Anderson's interaction equivalency theorem — and stand them next to work on delegated machine action, [[human-ai-collaboration|hybrid human–AI]] [[regulation|regulation]] and answerability. Then they ask, for each theory, which question it can no longer answer as written.
 
 The premise is [[human-in-the-loop-ai|human-in-the-loop]]: a person stays between agent and learner. The paper does not claim agents replace teaching; it claims the unit of analysis must change, from the message to the exchange that produced it and from general responsibility to who started and who wrote each message.
 

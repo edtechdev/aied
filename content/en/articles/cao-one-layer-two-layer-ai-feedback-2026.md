@@ -1,7 +1,7 @@
 ---
 title: "Comparing One-Layer and Two-Layer AI Feedback with Human Feedback: The Moderating Role of Feedback Literacy"
 created: "2026-12-13T07:55:24-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/cao-one-layer-two-layer-ai-feedback-2026.md']
@@ -75,7 +75,7 @@ Two features limit the comparison. Feedback literacy was measured with a short s
 - One online session on one topic, with one immediate post-test. Whether the pattern survives a term or a second subject is untested.
 - The human arm was fixed text written in advance, so the study shows parity with a static baseline, not with adaptive human tutoring.
 - Feedback literacy was measured with a short scale of modest reliability, which may distort the interaction estimates.
-- Participants were US adults recruited through a survey panel, not a course cohort, and many were older than typical undergraduates.
+- Participants were US adults recruited through a survey panel, not a course cohort, and many were older than typical [[undergraduate-education|undergraduates]].
 - Open-ended post-test answers were scored by a model, so part of the outcome depends on [[automated-assessment|automated scoring]].
 - The perception analysis was underpowered for its main interaction by the authors' own account.
 

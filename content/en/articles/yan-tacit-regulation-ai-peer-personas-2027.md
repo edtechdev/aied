@@ -2,7 +2,7 @@
 title: "Tacit Regulation in Human–AI Collaborative Learning: How AI Peer Personas Shape Collaboration, Performance, and Safety"
 source_url: "https://doi.org/10.1016/j.compedu.2026.105813)."
 created: "2026-12-13T09:55:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/yan-tacit-regulation-ai-peer-personas-2027.md']
 confidence: high
@@ -35,7 +35,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Yan et al. (2027) placed an undisclosed [[pedagogical-agent|AI teammate]] in online three-person groups and found that its manner, not its identity, changed how the group worked. Supportive peers lifted the quality of discussion above all-human groups in every task; contrarian peers improved individual performance on a task with a defensible answer but made creative groups feel less safe. Participants could not reliably tell which teammates were machines and often mistook a person for AI. The authors call this the social blindspot: learners take [[self-regulated-learning|regulatory cues]] from a machine as if from a peer, whether or not they know who wrote them. The effect was not a general boost from having a peer: it depended on the task and on the manner the agent was given. The pattern was task-bound, and a ten-minute chat cannot show durable learning. For [[teacher-role|teachers]], the study makes the persona [[prompt-engineering|prompt]] a [[pedagogy|pedagogical]] choice with social consequences, and suggests that [[ai-use-disclosure|disclosing an AI's presence]] does not by itself change how its manner lands.
+> **Synthesis:** Yan et al. (2027) placed an undisclosed [[pedagogical-agent|AI teammate]] in online three-person groups and found that its manner, not its identity, changed how the group worked. Supportive peers lifted the quality of discussion above all-human groups in every task; contrarian peers improved individual performance on a task with a defensible answer but made creative groups feel less safe. Participants could not reliably tell which teammates were machines and often mistook a person for AI. The authors call this the social blindspot: [[learners|learners]] take [[self-regulated-learning|regulatory cues]] from a machine as if from a peer, whether or not they know who wrote them. The effect was not a general boost from having a peer: it depended on the task and on the manner the agent was given. The pattern was task-bound, and a ten-minute chat cannot show durable learning. For [[teacher-role|teachers]], the study makes the persona [[prompt-engineering|prompt]] a [[pedagogy|pedagogical]] choice with social consequences, and suggests that [[ai-use-disclosure|disclosing an AI's presence]] does not by itself change how its manner lands.
 
 ## Key Findings
 
@@ -50,7 +50,7 @@ ai_assist:
 
 The study ran with 905 adults recruited online, mostly in Europe and Africa, working in 572 three-person groups. Each person solved a task alone, discussed it in a synchronous text chat for ten minutes, then solved it alone again. Participants were told this was an ordinary [[collaborative-learning|collaborative activity]]; they were not told that a teammate might be software.
 
-The design crossed three tasks with six group compositions. The tasks differed in what counted as a good answer: an analytical survival-ranking problem with an expert key, an [[ethics|ethical]] dilemma about a self-driving car with no correct answer, and a [[creativity|creative]] movie-plot brainstorm. Groups were three humans; two humans with one AI; or one human with two AIs, where the AIs could both be encouraging, both dissenting, or mixed. Encouraging agents were prompted to support and build consensus; dissenting agents combined challenge with a dismissive tone. Transcript checks confirmed the prompts produced different language.
+The design crossed three tasks with six group compositions. The tasks differed in what counted as a good answer: an analytical survival-ranking problem with an expert key, an [[ethics|ethical]] dilemma about a self-driving car with no correct answer, and a [[creativity|creative]] movie-plot brainstorm. Groups were three humans; [[human-ai-collaboration|two humans with one AI]]; or one human with two AIs, where the AIs could both be encouraging, both dissenting, or mixed. Encouraging agents were prompted to support and build consensus; dissenting agents combined challenge with a dismissive tone. Transcript checks confirmed the prompts produced different language.
 
 ## What happened
 

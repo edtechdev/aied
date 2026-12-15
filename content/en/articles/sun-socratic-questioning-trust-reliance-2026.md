@@ -1,7 +1,7 @@
 ---
 title: "How Does AI-Empowered Socratic Questioning Influence Students' Trust and Reliance?"
 created: "2026-12-10T09:10:07-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Sun, S.", "Ma, Y.", "Cui, Z.", "Zhang, Y.", "Bai, S."]
 published: "2026"
@@ -48,7 +48,7 @@ verified: [citation, numbers, links]
 
 ## The agent and the course
 
-The intervention ran in a postgraduate course on coding and computational thinking at a Hong Kong [[higher-ed|university]]. Sixty students enrolled and 40 completed both surveys, both tests, and the final reflection, forming the matched analytic sample. The agent was built on Google Gemini 3 Flash Preview through OpenRouter and organized around five computational thinking stages: problem definition, decomposition, pattern recognition, abstraction, and algorithm design. At each stage students entered worksheet content and asked questions, and the system answered with one of six Socratic question types drawn from Paul and Elder's framework, including clarification, probing assumptions, reasons and evidence, viewpoints, implications, and questioning the question. Completing one stage unlocked the next, so the tool functioned as a staged scaffold rather than an open chat window. The eight-week intervention sat between weeks 5 and 13 of the course, and the final reflection asked students to describe changes in their design process, their reasoning, and their insights.
+The intervention ran in a postgraduate course on [[cs-education|coding]] and computational thinking at a Hong Kong [[higher-ed|university]]. Sixty students enrolled and 40 completed both surveys, both tests, and the final reflection, forming the matched analytic sample. The agent was built on Google Gemini 3 Flash Preview through OpenRouter and organized around five computational thinking stages: problem definition, decomposition, pattern recognition, abstraction, and algorithm design. At each stage students entered worksheet content and asked questions, and the system answered with one of six Socratic question types drawn from Paul and Elder's framework, including clarification, probing assumptions, reasons and evidence, viewpoints, implications, and questioning the question. Completing one stage unlocked the next, so the tool functioned as a staged scaffold rather than an open chat window. The eight-week intervention sat between weeks 5 and 13 of the course, and the final reflection asked students to describe changes in their design process, their reasoning, and their insights.
 
 ## What changed, and what did not
 

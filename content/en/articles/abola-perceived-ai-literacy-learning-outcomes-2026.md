@@ -1,7 +1,7 @@
 ---
 title: "Perceived AI literacy and learning-related outcomes among higher education students using generative AI"
 created: "2026-12-08T04:58:06-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 foundations: [ai-literacy]
 assessment: [academic-integrity]
@@ -27,7 +27,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Abola surveyed 131 [[higher-ed|higher education]] students and found that [[ai-literacy|perceived AI literacy]] was associated with greater confidence using [[generative-ai|generative AI]], stronger [[self-report-measures|self-reported]] learning behaviors, more [[academic-integrity|academic-integrity]] concern, and lower perceived fairness of assessment. GenAI-use frequency was also associated with learning behaviors, but confidence without GenAI did not differ by use group. The design is cross-sectional and all measures are self-report, so the study describes a pattern of beliefs and reported behavior rather than a causal pathway.
+> **Synthesis:** Abola surveyed 131 [[higher-ed|higher education]] students and found that [[ai-literacy|perceived AI literacy]] was associated with greater confidence using [[generative-ai|generative AI]], stronger [[self-report-measures|self-reported]] learning behaviors, more [[academic-integrity|academic-integrity]] concern, and lower perceived fairness of [[assessment|assessment]]. GenAI-use frequency was also associated with learning behaviors, but confidence without GenAI did not differ by use group. The design is cross-sectional and all measures are self-report, so the study describes a pattern of beliefs and reported behavior rather than a causal pathway.
 
 ## Key Findings
 
@@ -43,7 +43,7 @@ source_depth: full text
 
 The sample was 131 students enrolled in undergraduate, master's, or doctoral programs, recruited by convenience through academic networks, student forums, and online platforms. Data were collected from November 2025 to February 2026 through Google Forms. The group was 55.7% aged 18–24, 73.3% international students, 51.9% undergraduate, and 55.0% on-campus; the paper notes that these proportions limit representativeness.
 
-The instrument was developed for the study rather than drawn from a validated scale. It measured GenAI-use frequency, weekly time, task-specific use, policy awareness, confidence with and without GenAI, eight [[self-regulated-learning|self-regulated learning]] behaviors, seven academic-integrity perceptions, four fairness perceptions, and five perceived AI literacy items. Cronbach's alpha ranged from 0.77 to 0.87. The analysis used Pearson correlations, MANOVA across low/moderate/high use groups, Bonferroni post-hoc tests, and multiple regression with study level, mode, load, employment, and international status as covariates.
+The instrument was developed for the study rather than drawn from a validated scale. It measured GenAI-use frequency, weekly time, task-specific use, [[educational-policy-ai|policy]] awareness, confidence with and without GenAI, eight [[self-regulated-learning|self-regulated learning]] behaviors, seven academic-integrity perceptions, four fairness perceptions, and five perceived AI literacy items. Cronbach's alpha ranged from 0.77 to 0.87. The analysis used Pearson correlations, MANOVA across low/moderate/high use groups, Bonferroni post-hoc tests, and multiple regression with study level, mode, load, employment, and international status as covariates.
 
 ## What the results show
 

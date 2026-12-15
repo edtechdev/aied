@@ -1,7 +1,7 @@
 ---
 title: "Author Declarations and Generative AI: A Scoping Paper on AI Declarations in Education"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Bellamy, C.", "Ross, B.", "Harris, J. O."]
 published: "2026-12-05"
@@ -52,7 +52,7 @@ The comparison with publishing and broadcasting is instructive because those fie
 
 ## Design principles that follow
 
-The paper derives six principles, of which three do most of the work. First, be specific: a prompt that asks "did you use AI?" produces less than one that asks which parts of the task the tool contributed to and what the student verified. Second, connect to the task: the declaration should name the capability being assessed and ask for evidence relevant to it. Third, protect fairness: if a task requires AI, students need access, and paid subscriptions to frontier models should not become an unstated condition of success.
+The paper derives six principles, of which three do most of the work. First, be specific: a prompt that asks "did you use AI?" produces less than one that asks which parts of the task the tool contributed to and what the student verified. Second, connect to the task: the declaration should name the capability being assessed and ask for evidence relevant to it. Third, protect [[equity-in-ai-education|fairness]]: if a task requires AI, students need access, and paid subscriptions to frontier models should not become an unstated condition of success.
 
 The AI Assessment Scale context matters here. The scale assigns levels of permitted AI use to an assessment, and the paper notes that assigning a level to an unchanged task is insufficient unless the task and the evidence students produce align with the intended learning outcomes.
 

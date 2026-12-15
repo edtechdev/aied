@@ -2,7 +2,7 @@
 title: "AI Agents in Immersive Learning Environments: Types, Techniques, and Implementation Challenges"
 source_url: "https://icce2026.csse.canterbury.ac.nz/wp-content/uploads/proceedings/paper_318.pdf"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/ding-song-ai-agents-immersive-learning-review-2026.md']
@@ -28,7 +28,7 @@ ai_assist:
     date: "2026-12-15"
     agent: hermes-agent
 ---
-> **Synthesis:** Ding and Song (2026) reviewed empirical studies of AI agents in immersive learning environments — [[virtual-and-augmented-reality|virtual, augmented and mixed reality]], and metaverse settings — to ask what these agents do, how they are built, and what goes wrong when they are deployed. They group agents into four roles: [[scaffolding|scaffolding]] and instructional mediation, orchestration and adaptation, [[assessment|assessment]] and diagnosis, and companion. Techniques have moved toward hybrid [[multimodal|multimodal]] designs wired into the platform. The challenges are as much [[pedagogy|pedagogical]] as technical: agents that answer readily can reduce exploratory talk and independent checking, support that helps novices may intrude on experienced learners, and presence does not guarantee coherence. Latency, physical load and fragile real-time integration limit what can be deployed. With studies spanning different subjects and modalities, the review maps a design space rather than measuring effects. The authors recommend reporting interaction data — timing, navigation, comfort — alongside outcomes, and testing whether learners can continue once support is withdrawn.
+> **Synthesis:** Ding and Song (2026) reviewed empirical studies of [[agentic-ai|AI agents]] in immersive learning environments — [[virtual-and-augmented-reality|virtual, augmented and mixed reality]], and metaverse settings — to ask what these agents do, how they are built, and what goes wrong when they are deployed. They group agents into four roles: [[scaffolding|scaffolding]] and instructional mediation, orchestration and adaptation, [[assessment|assessment]] and diagnosis, and companion. Techniques have moved toward hybrid [[multimodal|multimodal]] designs wired into the platform. The challenges are as much [[pedagogy|pedagogical]] as technical: agents that answer readily can reduce exploratory talk and independent checking, support that helps novices may intrude on experienced learners, and presence does not guarantee coherence. Latency, physical load and fragile real-time integration limit what can be deployed. With studies spanning different subjects and modalities, the review maps a design space rather than measuring effects. The authors recommend reporting interaction data — timing, navigation, comfort — alongside outcomes, and testing whether learners can continue once support is withdrawn.
 
 ## Key Findings
 
@@ -43,7 +43,7 @@ ai_assist:
 
 The authors define an AI agent as a system that can act with some autonomy, adapt to the learner, and interact in an educational role. Immersive settings add a shared physical space: agents often appear as [[ai-avatars-and-synthetic-instructors|avatars]] beside the learner rather than as text in a chat window.
 
-The review followed the standard [[meta-analysis-systematic-review|systematic-review procedure]]. It included peer-reviewed empirical studies of at least one AI agent or agentic system in an immersive learning environment, published from 2023 onward; uncustomized [[generative-ai|ChatGPT]] used without agentic features was excluded. The search returned thousands of records, most removed as duplicates or by screening, and 22 studies remained. Two authors coded agent types, techniques and challenges independently against a shared [[rubrics|rubric]], with high agreement.
+The review followed the standard [[meta-analysis-systematic-review|systematic-review procedure]]. It included peer-reviewed empirical studies of at least one AI agent or agentic system in an immersive learning environment, published from 2023 onward; uncustomized [[generative-ai|ChatGPT]] used without agentic features was excluded. The search returned thousands of records, most removed as duplicates or by screening, and 22 studies remained. Two authors [[qualitative-research|coded]] agent types, techniques and challenges independently against a shared [[rubrics|rubric]], with high agreement.
 
 The authors note that the included studies span different disciplines, modalities and designs, which makes comparison hard; the paper reports selected findings from a larger review and pools no effects.
 

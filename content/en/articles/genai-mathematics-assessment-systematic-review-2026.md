@@ -1,7 +1,7 @@
 ---
 title: "Generative AI in mathematics assessment: a systematic review of applications, benefits, and implementation challenges"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Mensah, F. S.", "Enu, J.", "Acheampong, P. A."]
 published: "2026-12-07"
@@ -35,7 +35,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Mensah et al. (2026) review what the empirical research shows about [[generative-ai|generative AI]] in mathematics [[assessment|assessment]], from item generation and scoring to diagnosis, [[feedback|feedback]], [[self-assessment|self-assessment]] and analytics. Across 28 empirical studies published from late 2022 onward, the evidence is strongest on technical feasibility and on task-specific agreement with human scores, and it weakens as the claim moves toward [[assessment-validity|validity]], durable learning or changed teacher decisions. Mathematical errors, sensitivity to prompts, exemplars and model versions, and near-universal reliance on expert verification limit how far any individual result travels. The authors' organizing claim is that performing an assessment operation, judging mathematics correctly, and improving learning are three separate claims that need three kinds of evidence. The review also maps where generative AI is actually used: scoring, diagnosis and formative feedback dominate, while item generation, psychometric support, self-assessment and analytics remain thin. It maps what primary studies reported rather than re-testing any model.
+> **Synthesis:** Mensah et al. (2026) review what the empirical research shows about [[generative-ai|generative AI]] in mathematics [[assessment|assessment]], from item generation and scoring to diagnosis, [[feedback|feedback]], [[self-assessment|self-assessment]] and analytics. Across 28 empirical studies published from late 2022 onward, the evidence is strongest on technical feasibility and on task-specific agreement with human scores, and it weakens as the claim moves toward [[assessment-validity|validity]], durable learning or changed teacher decisions. Mathematical errors, sensitivity to prompts, exemplars and model versions, and near-universal reliance on expert verification limit how far any individual result travels. The authors' organizing claim is that performing an assessment operation, judging mathematics correctly, and improving learning are three separate claims that need three kinds of evidence. The review also maps where generative AI is actually used: scoring, diagnosis and formative feedback dominate, while item generation, [[educational-measurement|psychometric support]], self-assessment and analytics remain thin. It maps what primary studies reported rather than re-testing any model.
 
 ## Key Findings
 
@@ -49,7 +49,7 @@ source_depth: full text
 
 ## What the review examined
 
-The team searched Web of Science, Scopus, and ERIC for peer-reviewed English studies of [[math-education|mathematics education]] published between 1 November 2022 and 31 August 2026, following PRISMA 2020 but, notably, without registering a protocol. Searches returned 1,437 records; 408 duplicates were removed, 1,029 were screened, 993 excluded at title and abstract, and of 36 full texts assessed, 8 were dropped, leaving 28 studies. Inclusion turned on what the model actually did: studies that only used [[llm|language models]] to embed, classify, or predict were excluded, so a study counted as GenAI only when a model generated, interpreted, or diagnosed assessment evidence. Because designs, models, tasks, and outcomes differed, the authors ran a thematic rather than statistical [[meta-analysis-systematic-review|synthesis]]. Twenty-two of the 28 studies used OpenAI's GPT family; ten were set in [[higher-ed|higher education]], eight [[secondary-education|secondary]], four primary.
+The team searched Web of Science, Scopus, and ERIC for peer-reviewed English studies of [[math-education|mathematics education]] published between 1 November 2022 and 31 August 2026, following PRISMA 2020 but, notably, without registering a protocol. Searches returned 1,437 records; 408 duplicates were removed, 1,029 were screened, 993 excluded at title and abstract, and of 36 full texts assessed, 8 were dropped, leaving 28 studies. Inclusion turned on what the model actually did: studies that only used [[llm|language models]] to embed, classify, or predict were excluded, so a study counted as GenAI only when a model generated, interpreted, or diagnosed assessment evidence. Because designs, models, tasks, and outcomes differed, the authors ran a thematic rather than statistical [[meta-analysis-systematic-review|synthesis]]. Twenty-two of the 28 studies used OpenAI's GPT family; ten were set in [[higher-ed|higher education]], eight [[secondary-education|secondary]], four [[primary-education|primary]].
 
 ## Where generative AI is actually used
 
@@ -59,7 +59,7 @@ The rest is thin. Item generation appears in four studies, usually with computer
 
 ## What the evidence supports, and what it does not
 
-Benefits skew toward speed. Efficiency and scalability appeared in 15 studies, but the authors separate automation from measured workload reduction, and only one study supplied a time saving. Agreement and scoring performance appeared in nine studies, and these are the most concrete results in the review: weighted κ = .79 for coding middle-school teachers' content and [[pedagogy|pedagogical]] content knowledge, r = .996 between trained GPT and teacher scores on Grade 12 work, and an F1-score of .934 on 1,055 handwritten calculus solutions. Each is evidence of scoring correspondence under specified conditions; none is [[assessment-validity|validity]] evidence, since agreement with a reference score cannot show that the construct was represented.
+Benefits skew toward speed. Efficiency and scalability appeared in 15 studies, but the authors separate automation from measured workload reduction, and only one study supplied a time saving. Agreement and scoring performance appeared in nine studies, and these are the most concrete results in the review: weighted κ = .79 for coding [[k-12|middle-school]] teachers' content and [[pedagogy|pedagogical]] content knowledge, r = .996 between trained GPT and teacher scores on Grade 12 work, and an F1-score of .934 on 1,055 handwritten calculus solutions. Each is evidence of scoring correspondence under specified conditions; none is [[assessment-validity|validity]] evidence, since agreement with a reference score cannot show that the construct was represented.
 
 Where learning was measured, results are mixed. In the 34-student integer study, GenAI and instructor [[feedback]] produced no significant performance difference, though the GenAI condition carried lower cognitive load — feedback becoming more available without becoming more effective. Another intervention reported higher mean scores (7.61 versus 5.05, p = .0006), but multiple components and unequal participation mean the gain cannot be attributed to its assessment component.
 

@@ -2,7 +2,7 @@
 title: "Generative AI in first-year writing: An early analysis of affordances, limitations, and a framework for the future"
 source_url: "https://doi.org/10.1016/j.compcom.2024.102827"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/genai-first-year-writing-framework-2024.md']
@@ -37,7 +37,7 @@ ai_assist:
 3. **Most declined to keep using them.** Once the requirement lifted, fewer than a quarter in the course chose to continue; checking outputs felt slower than writing unaided.
 4. **Voice and [[deskilling|deskilling]] were their reasons.** Students worried AI prose would replace their own and some avoided the tool for fear of becoming dependent on it.
 5. **The interface decided use.** A spatial canvas that required dragging and reconnecting boxes raised effort enough that students disengaged; a familiar editing interface did not.
-6. **The routine is define, evaluate, explore, reflect.** The authors' DEER praxis asks teachers to specify a stage's purpose, choose a tool for it, let students try it, then reflect on the output.
+6. **The routine is define, evaluate, explore, reflect.** The authors' DEER praxis asks [[teacher-role|teachers]] to specify a stage's purpose, choose a tool for it, let students try it, then reflect on the output.
 7. **Reflection carried the teaching.** Students wrote about the output, the interface and the net benefit; their reflections, not their grades, were where judgment appeared in their own accounts.
 
 ## The program and the praxis

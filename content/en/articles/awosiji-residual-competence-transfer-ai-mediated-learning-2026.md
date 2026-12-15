@@ -1,7 +1,7 @@
 ---
 title: "Whose Competence? A Theory of Residual Competence and Transfer in AI-Mediated Learning"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Temiloluwa Akinlabi Awosiji"]
 venue: "Artificial Intelligence in Educational Research"
@@ -51,7 +51,7 @@ ai_assist:
 4. **Generative work by the learner is the central mechanism.** Residual gain rises and the gap narrows to the extent that the student, not the AI, does the retrieving, explaining, reasoning, composing and verifying.
 5. **Fading and monitoring partly substitute for one another.** Both return generative work to the learner, so monitoring should matter most when assistance is learner-controlled and unfaded.
 6. **Transfer distance is where the differences show.** Support that looks harmless on an immediate test may leave less behind on delayed or far-transfer tasks, because abstractions have to be rebuilt by the learner.
-7. **Whether a gap matters is a curriculum decision.** Educators must declare which competences students should hold alone; others may be hybrid, but even those need a residual core of judgment.
+7. **Whether a gap matters is a [[curriculum-design|curriculum]] decision.** [[teacher-role|Educators]] must declare which competences students should hold alone; others may be hybrid, but even those need a residual core of judgment.
 
 ## What the framework is for
 
@@ -67,9 +67,9 @@ The paper's worked example shows why the gap cannot stand in for learning. Two l
 
 ## Four propositions and one value question
 
-The first proposition makes generative processing the proximal mechanism: residual gain increases and the gap narrows to the extent that the learner carries out the retrieving, explaining, reasoning, composing and verifying the competence requires. The paper aligns this with [[icap-framework|ICAP]]'s prediction that constructive and interactive engagement outperforms passive and active engagement, and with the GPT-4 tutor result in which withholding direct answers largely removed the learning harm. Fading and [[metacognition|metacognitive monitoring]] come next, acting partly through that mechanism: fading creates occasions for unassisted retrieval, and monitoring lets learners notice a gap before an assessment does. Because both regulate how much generative work stays with the learner, the framework predicts they partly substitute for one another. Transfer distance moderates at application, so differences that look small immediately should grow on delayed and far-transfer tests.
+The first proposition makes generative processing the proximal mechanism: residual gain increases and the gap narrows to the extent that the learner carries out the retrieving, explaining, reasoning, composing and verifying the competence requires. The paper aligns this with [[icap-framework|ICAP]]'s prediction that constructive and interactive engagement outperforms passive and active engagement, and with the GPT-4 tutor result in which withholding direct answers largely removed the [[ai-misuse-learning-harm|learning harm]]. Fading and [[metacognition|metacognitive monitoring]] come next, acting partly through that mechanism: fading creates occasions for unassisted retrieval, and monitoring lets learners notice a gap before an [[assessment|assessment]] does. Because both regulate how much generative work stays with the learner, the framework predicts they partly substitute for one another. Transfer distance moderates at application, so differences that look small immediately should grow on delayed and far-transfer tests.
 
-The propositions explain variation in outcomes; they do not say which outcome is good. The evaluative principle holds that whether a withdrawal gap is acceptable depends on whether the competence is meant to be exercised independently or in partnership with AI. Foundational reading, numeracy and the disciplinary knowledge needed to judge AI output must survive withdrawal. Others may remain hybrid, where what the learner must master is the coordination of human and AI contributions, but even hybrid competences keep a residual core: a person cannot oversee work they could not in principle judge. The argument bites harder where access is uneven, as in sub-Saharan Africa, where far fewer people have internet access than worldwide and baseline competence varies within a cohort.
+The propositions explain variation in outcomes; they do not say which outcome is good. The evaluative principle holds that whether a withdrawal gap is acceptable depends on whether the competence is meant to be exercised independently or in partnership with AI. Foundational reading, numeracy and the disciplinary knowledge needed to judge AI output must survive withdrawal. Others may remain hybrid, where what the learner must master is the [[human-ai-collaboration|coordination of human and AI contributions]], but even hybrid competences keep a residual core: a person cannot oversee work they could not in principle judge. The argument bites harder where [[digital-divide|access is uneven]], as in [[global-south|sub-Saharan Africa]], where far fewer people have internet access than worldwide and baseline competence varies within a cohort.
 
 ## What this means for practice
 
@@ -82,8 +82,8 @@ The propositions explain variation in outcomes; they do not say which outcome is
 ## Limitations
 
 - The article is theoretical: no sample, data, intervention or test of any proposition, so every claim is a hypothesis derived from other theories.
-- The supporting evidence is narrow: mainly secondary mathematics, academic writing, peer feedback and introductory programming, much of it laboratory work, some correlational, two preprints, none from sub-Saharan Africa.
-- It assumes assisted and independent performance can be put on a common scale, an assumption easier to meet for well-defined tasks than for open-ended competences such as creativity or collaboration.
+- The supporting evidence is narrow: mainly secondary [[math-education|mathematics]], [[writing-education|academic writing]], [[peer-assessment|peer feedback]] and [[cs-education|introductory programming]], much of it laboratory work, some correlational, two preprints, none from sub-Saharan Africa.
+- It assumes assisted and independent performance can be put on a common scale, an assumption easier to meet for well-defined tasks than for open-ended competences such as [[creativity|creativity]] or collaboration.
 - It is a cognitive account and says little about motivation, identity or affect, which shape whether learners choose to rely on AI.
 - The evaluative principle is normative, and the boundary between residual and hybrid competence will shift as AI becomes embedded in professional work.
 

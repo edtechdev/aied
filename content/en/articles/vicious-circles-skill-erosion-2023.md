@@ -1,7 +1,7 @@
 ---
 title: "The Vicious Circles of Skill Erosion: A Case Study of Cognitive Automation"
 created: "2026-12-11T13:13:29-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 doi: "10.17705/1jais.00829"
 published: "2023"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Rinta-Kahila et al. (2023) reconstruct how an accounting firm lost the skill to manage fixed assets over seven years of using automation, then discovered the loss when the software was replaced. Drawing on interviews with accountants, managers, and the vendor, the authors model a vicious circle: the system worked reliably, so staff stopped attending to how it worked; the firm saw no reason to enforce [[professional-training|training]]; and the skill the software had taken over disappeared. The loss stayed invisible until a new system exposed the gap, leaving accountants unable to produce reports they were legally responsible for; the authors call it latent because no operational record showed the difference. Reliability is what kept the erosion hidden while the software worked. The lesson for a [[k-12|school]] or district is not that automation is bad, but that reliability removes the [[feedback|feedback]] that would keep a skill alive. This is a single case in one firm, modeled from retrospective interviews.
+> **Synthesis:** Rinta-Kahila et al. (2023) reconstruct how an accounting firm lost the skill to manage fixed assets over seven years of using automation, then discovered the loss when the software was replaced. Drawing on [[qualitative-research|interviews]] with accountants, managers, and the vendor, the authors model a vicious circle: the system worked reliably, so staff stopped attending to how it worked; the firm saw no reason to enforce [[professional-training|training]]; and the skill the software had taken over disappeared. The loss stayed invisible until a new system exposed the gap, leaving accountants unable to produce reports they were legally responsible for; the authors call it latent because no operational record showed the difference. Reliability is what kept the erosion hidden while the software worked. The lesson for a [[k-12|school]] or district is not that automation is bad, but that reliability removes the [[feedback|feedback]] that would keep a skill alive. This is a single case in one firm, modeled from retrospective interviews.
 
 ## Key Findings
 

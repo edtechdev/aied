@@ -1,7 +1,7 @@
 ---
 title: "The EUIA scale for fostering learners’ AI competencies through assessment"
 created: "2026-12-07T04:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["García Vallejo, M. C."]
 published: "2026-03"
@@ -36,15 +36,15 @@ evidence_context: educational
 ## Key Findings
 
 1. **The scale pairs AI roles with assessment designs.** Each position describes what AI may do, how the task should be designed, which AI literacy or competency it develops, sample assignment instructions and example assignment types. The roles run from no AI through editor/language assistant, digital assistant, partner/collaborator and creator of added value; the abstract counts six levels, while the table combines editor and language assistant in one row.
-2. **The levels are deliberately non-sequential.** The author states that the scale defines five levels of AI integration that are not hierarchical and are not a progression from prohibited to ideal use. A non-hierarchical color scheme avoids implying a traffic-light progression, and no AI use remains a legitimate [[pedagogy|pedagogical]] choice for controlled examinations or foundational writing.
-3. **The pilot reached staff across two cohorts.** Participants from two presentations supplied the feedback behind the scale. They taught mainly languages, social work and law, with computing and mathematics among the STEM subjects.
+2. **The levels are deliberately non-sequential.** The author states that the scale defines five levels of AI integration that are not hierarchical and are not a progression from prohibited to ideal use. A non-hierarchical color scheme avoids implying a traffic-light progression, and no AI use remains a legitimate [[pedagogy|pedagogical]] choice for controlled examinations or [[writing-education|foundational writing]].
+3. **The pilot reached staff across two cohorts.** Participants from two presentations supplied the feedback behind the scale. They taught mainly languages, social work and law, with computing and [[math-education|mathematics]] among the STEM subjects.
 4. **The scale was the most valued module content.** Most survey respondents named the EUIA scale the most valuable content. Informal sessions highlighted its gradual integration guidance and practical assignment examples.
 5. **Two middle levels were most usable; the top level was aspirational.** Most participants felt comfortable applying the digital-assistant and partner levels in their current teaching. Only one felt confident trying the creator level with [[graduate-education|doctoral students]].
 6. **The editor/language-assistant boundary was unclear.** Participants reported that “AI as a language assistant” and “AI as a digital assistant” overlapped in writing support, organization and task management, suggesting the categories need clearer differentiation or consolidation. The author also reports that translating levels into [[discipline-specific-aied|discipline-specific]] designs remains difficult.
 
 ## A design vocabulary, not a compliance ladder
 
-The scale's contribution is to make the assessment question prior to the tool question. Instead of asking whether AI is allowed, an instructor asks what role AI is playing in this task, what evidence of the interaction the student will submit, and which [[assessment|assessment]] design makes that role defensible. That is why the framework connects each level to assignment instructions and to a processfolio or reflective account: the point is to assess the appropriateness of use, not to assume compliance.
+The scale's contribution is to make the assessment question prior to the tool question. Instead of asking whether AI is allowed, an [[teacher-role|instructor]] asks what role AI is playing in this task, what evidence of the interaction the student will submit, and which [[assessment|assessment]] design makes that role defensible. That is why the framework connects each level to assignment instructions and to a processfolio or reflective account: the point is to assess the appropriateness of use, not to assume compliance.
 
 The distinction between [[ai-literacy|AI literacy]] and AI competency does real work here. Literacy is the knowledge and skill needed to understand and use AI ethically; competency adds confidence, [[reflection|self-reflection]] and the ability to apply that knowledge to a task. The higher levels therefore depend on [[self-assessment|self-assessment]] and critical reflection as much as on technical skill. The creator level asks students to define the problem, negotiate criteria with the instructor and take responsibility for the assessment, which is closer to [[authentic-assessment|authentic assessment]] than to a conventional essay with a disclosure statement.
 

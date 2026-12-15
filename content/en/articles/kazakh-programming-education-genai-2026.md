@@ -1,7 +1,7 @@
 ---
 title: "Transformation of Programming Education Methodology in the Context of Artificial Intelligence: A Literature Review, Conceptual Model, Kazakh-Language Pilot Study and Morphology-Aware Answer Selection"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Tukeyev, U.", "Rysbek, B.", "Mansurova, M."]
 published: "2026-12-08"
@@ -52,7 +52,7 @@ The conceptual model is the part with [[transfer-of-learning|transfer]] value. I
 
 ## The pilot, read honestly
 
-The pilot took place in a technical and vocational college in Almaty because its programming modules had 108 scheduled hours and a formal, document-verified assessment system, conditions a general school could not easily reproduce. The traditional period ran 13 October to 1 November 2025 and the AI-supported period 16 March to 11 April 2026, on different modules, with the same [[teacher-role|instructor]] grading both and no blinding. The authors report the descriptive difference on period-specific samples (84.52 versus 87.22) separately from the paired difference (2.50 points) and warn that the two should not be confused.
+The pilot took place in a technical and vocational [[higher-ed|college]] in Almaty because its programming modules had 108 scheduled hours and a formal, document-verified assessment system, conditions a general school could not easily reproduce. The traditional period ran 13 October to 1 November 2025 and the AI-supported period 16 March to 11 April 2026, on different modules, with the same [[teacher-role|instructor]] grading both and no blinding. The authors report the descriptive difference on period-specific samples (84.52 versus 87.22) separately from the paired difference (2.50 points) and warn that the two should not be confused.
 
 Their own [[limitations-in-aied-research|limitation]] section is unusually complete for a paper of this kind: different modules, a later period that lost about a week to public holidays, no blinded re-grading, grades from non-identical assessments, unsupervised AI use not logged, and no [[educational-measurement|measurement]] of performance at each stage of the model, so the difference cannot be attributed to the method as a whole or to any single step. Scores also sat high in both periods, and the authors report a weak negative relation between baseline score and gain, consistent with ceiling compression among the highest scorers. Read plainly, the pilot shows the protocol can be run inside a real course with real grades, which is what a feasibility study should show; it does not show that the protocol caused the learning.
 

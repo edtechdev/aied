@@ -2,7 +2,7 @@
 title: "Enhancing Elementary Students' Writing Habits with Generative AI: A Study of Handwritten Diary and AI Companions"
 source_url: "https://www.jowr.org/jowr/article/view/1749"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/handwritten-diary-ai-companions-2026.md']
@@ -41,7 +41,7 @@ ai_assist:
 
 ## What the study did
 
-Thirty-two students in three intact classes took part: one class each from third, fourth and fifth grade at an elementary school in a suburban district of Taoyuan, northern Taiwan. The diary was an out-of-school task, handwritten in Mandarin at home or during holidays, with [[teacher-role|teachers]] encouraging daily writing in class. The first four weeks set a baseline: free topic choice, no AI, and a writing-interest questionnaire. In week five a 50-minute session introduced the companion, a GPT-3.5 system with a curated prompt bank and an optical character recognition step that turned photographs of entries into text the model could read. Through the following twelve weeks the AI was optional, capped at three suggestions per request, and teachers were asked to encourage independent brainstorming before students consulted it. Students were told the suggestions should be evaluated critically, which is [[ai-literacy|AI literacy]] taught in the act rather than as a separate [[curriculum-design|curriculum]].
+Thirty-two students in three intact classes took part: one class each from third, fourth and fifth grade at an elementary school in a suburban district of Taoyuan, northern Taiwan. The diary was an out-of-school task, handwritten in Mandarin at home or during holidays, with [[teacher-role|teachers]] encouraging daily writing in class. The first four weeks set a baseline: free topic choice, no AI, and a writing-interest [[self-report-measures|questionnaire]]. In week five a 50-minute session introduced the companion, a GPT-3.5 system with a curated prompt bank and an optical character recognition step that turned photographs of entries into text the model could read. Through the following twelve weeks the AI was optional, capped at three suggestions per request, and teachers were asked to encourage independent brainstorming before students consulted it. Students were told the suggestions should be evaluated critically, which is [[ai-literacy|AI literacy]] taught in the act rather than as a separate [[curriculum-design|curriculum]].
 
 At the end students filled in the same questionnaire, answered an activity questionnaire and sixteen were interviewed. The analysis was a single-group pre-post comparison, with pairing rather than a control; the authors call the study exploratory and decline causal claims. The duration is described several incompatible ways in the paper, and the entry counts in its tables do not reconcile, so treat the totals as indicative.
 

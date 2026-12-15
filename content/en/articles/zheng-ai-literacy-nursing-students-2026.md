@@ -2,7 +2,7 @@
 title: "AI literacy and innovative behavior among nursing students: mediation and network analysis of learning engagement"
 source_url: "https://doi.org/10.3389/fmed.2026.2001639"
 created: "2026-12-15T02:35:00-05:00"
-updated: "2026-12-15T02:35:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/zheng-ai-literacy-nursing-students-2026.md']
 confidence: high
@@ -52,9 +52,9 @@ Students' average scores were upper-moderate for AI literacy and moderate for in
 
 ## How the pieces connect
 
-The authors read the pattern through a job demands–resources lens: AI literacy is a personal resource that helps students cope with heavy coursework, leaving energy for engagement and, through it, for proposing new ideas. The network adds a finer map, pointing to particular subdimensions: students' capacity to evaluate AI output, which guards against overreliance; their vigor in study, which links the three constructs; and the innovation steps of generating ideas, seeking support and turning them into practice.
+The authors read the pattern through a job demands–resources lens: AI literacy is a personal resource that helps students cope with heavy coursework, leaving energy for engagement and, through it, for proposing new ideas. The network adds a finer map, pointing to particular subdimensions: students' capacity to evaluate AI output, which guards against [[cognitive-offloading|overreliance]]; their vigor in study, which links the three constructs; and the innovation steps of generating ideas, seeking support and turning them into practice.
 
-For [[medical-education|health professions education]] programs, the read is to treat AI literacy and engagement as a curriculum problem, not a tool purchase. An AI activity that only demonstrates tools, without asking students to judge what it gets wrong, misses the dimension most connected to innovation; innovation projects that stop at generating ideas miss the support-seeking and implementation steps the network puts at the center. Centrality is statistical influence, not proof that targeting a subdimension will change behavior.
+For [[medical-education|health professions education]] programs, the read is to treat AI literacy and engagement as a [[curriculum-design|curriculum]] problem, not a tool purchase. An AI activity that only demonstrates tools, without asking students to judge what it gets wrong, misses the dimension most connected to innovation; innovation projects that stop at generating ideas miss the support-seeking and implementation steps the network puts at the center. Centrality is statistical influence, not proof that targeting a subdimension will change behavior.
 
 ## What this means for practice
 
@@ -66,7 +66,7 @@ For [[medical-education|health professions education]] programs, the read is to 
 
 ## Limitations
 
-- One vocational college in Chongqing, a convenience sample, pre-internship students only; the pattern may not hold for university programs, other regions, or students in clinical training.
+- One vocational college in Chongqing, a convenience sample, pre-internship students only; the pattern may not hold for [[higher-ed|university]] programs, other regions, or students in clinical training.
 - A single cross-sectional self-report survey cannot establish causal direction: students who already behave innovatively may be the ones who seek out AI.
 - The mediation model adjusted for nothing — gender, first-choice major, family background and prior AI experience — so the paths may reflect those differences.
 - Network edges are undirected and built from subscale totals with no measurement model; some AI literacy subscales had modest internal consistency, so node positions are approximate.

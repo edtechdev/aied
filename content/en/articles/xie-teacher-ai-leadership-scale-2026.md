@@ -1,7 +1,7 @@
 ---
 title: "Beyond AI literacy: Development and validation of the university teacher AI leadership scale"
 created: "2026-12-08T02:32:06-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-ai-competency, teacher-role]
 pedagogy: [professional-training]
@@ -54,7 +54,7 @@ The items are first-person statements about specific academic practices, written
 
 Item generation began with a [[meta-analysis-systematic-review|literature review]] and semi-structured interviews with 28 university teachers from six Chinese provinces. Fourteen were women and fourteen men; eight held a formal leadership role and twenty did not. Teaching experience averaged 15.25 years. The interviews asked when teachers had influenced AI-related practice, who was involved, and in what academic or organizational setting.
 
-The initial pool contained 42 statements. Three experts reviewed them for conceptual relevance, clarity, redundancy, and coverage, and fifteen additional teachers completed cognitive interviews about wording and response options. The combined process removed twelve statements and retained 30 for factor analysis.
+The initial pool contained 42 statements. Three experts reviewed them for conceptual relevance, clarity, redundancy, and coverage, and fifteen additional teachers completed cognitive interviews about wording and response options. The combined process removed twelve statements and retained 30 for [[quantitative-research|factor analysis]].
 
 Two independent samples completed the same questionnaire. The exploratory sample contained 406 teachers; the confirmatory sample contained 521. Both were recruited from [[higher-ed|higher education]] institutions in six provinces and included teachers with and without formal leadership responsibilities. The authors describe the samples as purposive rather than nationally representative. All responses were complete and within the permitted range.
 

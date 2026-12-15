@@ -1,7 +1,7 @@
 ---
 title: "How cognitive–motivational profiles relate to self-regulated language learning with LLM chatbots: an epistemic network analysis"
 created: "2026-12-10T09:10:07-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Zhang, F.", "Hao, C."]
 published: "2026-12-09"
@@ -33,7 +33,7 @@ source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Zhang and Hao (2026) ask whether learners using the same [[conversational-ai|LLM chatbot]] regulate their [[self-regulated-learning|self-regulated learning]] in different ways, and whether those differences track a combination of [[cognitive-load-theory|cognitive load]] and [[motivation|motivational]] [[self-determination-theory|need satisfaction]]. Chinese EFL [[undergraduate-education|undergraduates]] used DeepSeek for a ten-week grammar module, and their logged turns were coded for planning, monitoring, explicit and implicit knowledge strategies, corrective feedback, and [[self-assessment|self-evaluation]]. K-means clustering produced three profiles: a high-load, low-need-satisfaction group; a high-germane-investment group with moderate need satisfaction; and a small low-load, high-satisfaction group. Only the middle profile showed a full [[metacognition|monitoring]]-centered cycle that returned from corrective feedback to explicit knowledge work, which suggests that the same tool can support different regulatory patterns. The study did not measure learning outcomes, so it cannot show that a profile-matched scaffold improves grammar achievement; the authors present the scaffolding suggestions as hypotheses that need experimental validation, and they measured load and need satisfaction only at the end of the module.
+> **Synthesis:** Zhang and Hao (2026) ask whether [[learners|learners]] using the same [[conversational-ai|LLM chatbot]] regulate their [[self-regulated-learning|self-regulated learning]] in different ways, and whether those differences track a combination of [[cognitive-load-theory|cognitive load]] and [[motivation|motivational]] [[self-determination-theory|need satisfaction]]. Chinese EFL [[undergraduate-education|undergraduates]] used DeepSeek for a ten-week grammar module, and their logged turns were coded for planning, monitoring, explicit and implicit knowledge strategies, corrective feedback, and [[self-assessment|self-evaluation]]. [[quantitative-research|K-means clustering]] produced three profiles: a high-load, low-need-satisfaction group; a high-germane-investment group with moderate need satisfaction; and a small low-load, high-satisfaction group. Only the middle profile showed a full [[metacognition|monitoring]]-centered cycle that returned from corrective feedback to explicit knowledge work, which suggests that the same tool can support different regulatory patterns. The study did not measure learning outcomes, so it cannot show that a profile-matched scaffold improves grammar achievement; the authors present the scaffolding suggestions as hypotheses that need experimental validation, and they measured load and need satisfaction only at the end of the module.
 
 ## Key Findings
 

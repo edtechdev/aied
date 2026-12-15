@@ -1,7 +1,7 @@
 ---
 title: "From prompt to personal voice: workflow design, psychological ownership, and emotional disclosure in Generative-AI-assisted songwriting among young adults high in alexithymic traits"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Zhang, S."]
 published: "2026-12-04"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Zhang (2026) tested whether a [[generative-ai|generative model]] can help a person express an emotion, not merely produce an emotionally fluent song from a few words of input. Both arms used the same lyric model and the same music generator under identical constraints. In a two-arm randomized online experiment with Chinese-speaking young adults high in alexithymic traits, user-directed co-creation — where participants kept the emotional, lyrical and musical decisions — outperformed AI-directed generation on every personal-ownership outcome: [[agency|psychological ownership]], expressive authenticity, emotional-expression [[self-efficacy|self-efficacy]], the depth of participants' own written disclosure, and their later unaided articulation of a different event. Negative affect and expression difficulty fell in both workflows, with no detectable difference between them, so the benefit of co-creation was not feeling better during the task but being able to speak in one's own voice afterwards. The study is evidence about [[creativity|creative]] task design rather than about therapy, and it locates the difference in workflow rather than in model capability.
+> **Synthesis:** Zhang (2026) tested whether a [[generative-ai|generative model]] can help a person express an emotion, not merely produce an emotionally fluent song from a few words of input. Both arms used the same lyric model and the same music generator under identical constraints. In a two-arm [[rct|randomized]] online experiment with Chinese-speaking young adults high in alexithymic traits, user-directed co-creation — where participants kept the emotional, lyrical and musical decisions — outperformed AI-directed generation on every personal-ownership outcome: [[agency|psychological ownership]], expressive authenticity, emotional-expression [[self-efficacy|self-efficacy]], the depth of participants' own written disclosure, and their later unaided articulation of a different event. Negative affect and expression difficulty fell in both workflows, with no detectable difference between them, so the benefit of co-creation was not feeling better during the task but being able to speak in one's own voice afterwards. The study is evidence about [[creativity|creative]] task design rather than about therapy, and it locates the difference in workflow rather than in model capability.
 
 ## Key Findings
 
@@ -65,7 +65,7 @@ The practical reading is that the mechanism is rehearsal. Deciding which line fi
 
 - There was no no-AI and no no-songwriting control, so within-workflow emotional change cannot be attributed to GenAI rather than to time, task or repeated assessment.
 - The contrast bundles decision authority with time-on-task, number of decisions and revision opportunities; the study does not isolate creative agency as a single component.
-- Participants were Chinese-speaking young adults screened high on alexithymia, so generalization to other populations and to lower-trait learners is untested.
+- Participants were Chinese-speaking young adults screened high on alexithymia, so generalization to other populations and to lower-trait [[learners|learners]] is untested.
 - Outcomes are a mix of [[self-report-measures|self-report]] scales and rater-coded text from a single session; there is no follow-up and no measure of durable skill.
 - The [[transfer-of-learning|transfer]] task measured articulation of a different event within the same session, which is weaker evidence than transfer to a new context later.
 

@@ -1,7 +1,7 @@
 ---
 title: "From Supervision Scarcity to Scalable Practice: Structured LLM Feedback for Resistance-Aware Counselor Training"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Li, A.", "Xie, Y.", "Lan, Z."]
 published: "2026"
@@ -31,7 +31,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Li, Xie, and Lan (2026) build an automated supervisor for counselor training by distilling what senior clinicians do when a client resists treatment into a five-module framework: interpreting the resistance, anchoring strengths, naming counter-therapeutic moves, revising principles, and modeling an alternative response. They collect a large set of counselor responses to real resistance scenarios with expert annotations, fine-tune an [[llm|open-source model]] on it, and then test whether the resulting feedback changes what counselors write. In a [[rct|randomized three-group trial]] with practicing counselors, those who received a score plus structured feedback improved on independent supervisor ratings, while those who received a score alone did not improve at all. The result is a clean demonstration that the information content of [[feedback]] matters more than the fact of being scored, though the trial tested a written response rather than sessions with real clients. The design is a randomized comparison of feedback formats, not of tutors or models, so its transfer to real sessions remains untested.
+> **Synthesis:** Li, Xie, and Lan (2026) build an automated supervisor for counselor training by distilling what senior clinicians do when a client resists treatment into a five-module framework: interpreting the resistance, anchoring strengths, naming counter-therapeutic moves, revising principles, and modeling an alternative response. They collect a large set of counselor responses to real resistance scenarios with expert annotations, fine-tune an [[llm|open-source model]] on it, and then test whether the resulting feedback changes what counselors write. In a [[rct|randomized three-group trial]] with practicing counselors, those who received a score plus structured feedback improved on independent supervisor ratings, while those who received a score alone did not improve at all. The result is a clean demonstration that the information content of [[feedback]] matters more than the fact of being scored, though the trial tested a written response rather than sessions with real clients. The design is a randomized comparison of feedback formats, not of tutors or models, so its [[transfer-of-learning|transfer]] to real sessions remains untested.
 
 ## Key Findings
 
@@ -63,7 +63,7 @@ The trial is stronger than most in this literature, with random assignment, thre
 
 ## Limitations
 
-- The trial enrolled 110 practicing counselors in China, all with at least a bachelor's degree in counseling and independent practice qualification, so the sample is more qualified than many training populations.
+- The trial enrolled 110 practicing counselors in China, all with at least a [[undergraduate-education|bachelor's degree]] in counseling and independent practice qualification, so the sample is more qualified than many training populations.
 - The post-test came one week after training with no follow-up, so retention and transfer to real sessions are untested.
 - All outcome ratings came from three licensed supervisors scoring written vignette responses, not from client outcomes or recorded practice.
 - The experimental arm received all five feedback modules at once, so the design cannot say which module, or how many, produced the gain.

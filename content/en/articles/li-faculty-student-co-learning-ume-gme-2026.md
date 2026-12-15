@@ -2,7 +2,7 @@
 title: "Navigating the UME-GME Transition: A Mixed-Methods Evaluation of an AI-Empowered Faculty-Student Co-Learning Model in Infectious Disease Education"
 type: article
 created: "2026-12-13T10:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 source_url: "https://doi.org/10.1186/s12909-026-11011-1"
 sources: ['raw/papers/li-faculty-student-co-learning-ume-gme-2026.md']
 confidence: medium
@@ -34,7 +34,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Li et al. (2026) report a retrospective comparison at one Chinese teaching hospital, where medical students and interns worked infectious-disease cases with faculty and a [[rag|retrieval-augmented]] AI tool. In the AI-supported cohort, students first formed their own hypotheses, then queried the tool and audited its answer alongside faculty. That cohort outscored a matched traditional cohort on a clinical examination scored blind by independent examiners, reached independent [[graduate-education|entrustment]] for core activities sooner, and faculty described less [[anxiety-and-stress|anxiety]] about digital tools rather than more. Students reported moving from trusting the output to interrogating it, catching omissions that a confident-sounding differential had hidden. The authors present the model as a practical way to ease the transition into residency while answering faculty concerns about new technology. The design is a retrospective comparison of two cohorts taught in sequence, with a [[simulation|virtual patient]], the AI tool and a new [[collaborative-learning|co-learning]] routine bundled together, so the study shows what changed in this program rather than isolating what caused it.
+> **Synthesis:** Li et al. (2026) report a retrospective comparison at one Chinese teaching hospital, where medical students and interns worked infectious-disease cases with faculty and a [[rag|retrieval-augmented]] [[generative-ai|AI tool]]. In the AI-supported cohort, students first formed their own hypotheses, then queried the tool and [[human-ai-collaboration|audited its answer alongside faculty]]. That cohort outscored a matched traditional cohort on a clinical examination scored blind by independent examiners, reached independent [[graduate-education|entrustment]] for core activities sooner, and faculty described less [[anxiety-and-stress|anxiety]] about digital tools rather than more. Students reported moving from trusting the output to interrogating it, catching omissions that a confident-sounding differential had hidden. The authors present the model as a practical way to ease the transition into residency while answering faculty concerns about new technology. The design is a retrospective comparison of two cohorts taught in sequence, with a [[simulation|virtual patient]], the AI tool and a new [[collaborative-learning|co-learning]] routine bundled together, so the study shows what changed in this program rather than isolating what caused it.
 
 ## Key Findings
 
@@ -43,7 +43,7 @@ ai_assist:
 3. **Trainees reached independence sooner.** Entrustment arrived earlier for fever-of-unknown-origin reasoning, protective routines and statutory reporting.
 4. **Faculty reported less anxiety, not more.** Auditing model output with students restored the standing of their clinical judgment and moved them from authority to facilitator.
 5. **Students moved from trusting output to interrogating it.** Joint review caught omissions that a confident-sounding differential had hidden.
-6. **The co-learning group received less faculty feedback.** The authors read this as the platform absorbing routine work, though it could also mean less attention per student.
+6. **The co-learning group received less faculty feedback.** The authors read this as the [[edtech-platform|platform]] absorbing routine work, though it could also mean less attention per student.
 7. **The design bundled several changes.** A virtual patient, the AI tool and a new co-learning routine arrived together, so the cause of the gain is not isolated.
 
 ## What the course changed
