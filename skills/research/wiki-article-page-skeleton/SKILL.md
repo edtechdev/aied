@@ -31,15 +31,20 @@ coefficients. Each of those shipped and had to be rewritten:
   `## Citation` line. A page titled "Note-taking beat an LLM on reading comprehension" when the paper
   is "Effects of LLM use and note-taking on reading comprehension and memory" breaks the one link
   between the page and the thing it summarizes.
+- **A rewrite starts from the source PDF.** `pdf-sources/<slug>.pdf` (or its `.pdf.txt`, the same
+  text as `raw/papers/<slug>.md`) is re-read before the synthesis is rewritten; the previous draft
+  is not authoritative. A sentence carried over from it is a sentence nobody checked.
 - **The synthesis opens by naming the authors in APA style.** Its first sentence says who did the
   study with surnames and a year — `Campos et al. (2026) present...`, `Cervera (2026) asks...`,
   `Campos and Singleton (2026) fielded...` — never given names. A page that opens "In an
   asynchronous statistics course..." has no attribution in the one paragraph most readers read.
   `check-article-style.py --changed` fails it.
-- **A summary is not a table flattened into prose.** Synthesis ~3 numbers; each Key Findings item
-  1-2 numbers (average under 2.5); body ~3 numbers per 100 words. `check-article-style.py` warns
-  above 4 synthesis numbers / 2.5 per finding / 6 per 100 words and fails above 8 / 4.0 / 8.
-  Coefficients and test statistics live in the prose section and Limitations.
+- **A summary is not a table flattened into prose.** The reader is an educational practitioner, not an
+  encyclopedia reader: ask whether a teacher, coach or dean would act differently because of the
+  number. Synthesis one or two numbers; each Key Findings item one at most, usually zero; body ~3
+  numbers per 100 words with most paragraphs number-free. `check-article-style.py` warns above 4
+  synthesis numbers / 2.5 per finding / 6 per 100 words and fails above 8 / 4.0 / 8 — an upper
+  bound, not a target. Coefficients and test statistics live in the prose section and Limitations.
 - **The citation must hyperlink the title.** A bare DOI or URL after the venue is not a link; wrap
   the title in `[*Title*](url)`. A citation containing a URL the title does not wrap fails
   `check-article-style.py`.
@@ -50,9 +55,10 @@ coefficients. Each of those shipped and had to be rewritten:
   alone" is a finding. "β = 1.92, d = 0.44, p < .001" is a table that lost its table. Keep
   coefficients in the body section that reports the model, and write each finding so a practitioner
   can act on it without decoding a symbol.
-- **Practice bullets open with the audience.** `- **Instructors:** ...`, `- **Instructional
-  designers:** ...`, `- **Administrators:** ...`. A bullet that starts with a verb and no actor could
-  have been written for anyone, which is how a practice section becomes advice nobody owns.
+- **Practice bullets open with the audience.** `- **Instructors.** ...`, `- **Instructional
+  designers.** ...`, `- **Administrators.** ...` — period inside the bold run; the colon form fails
+  `check-summary-plain-language.py`. A bullet that starts with a verb and no actor could have been
+  written for anyone, which is how a practice section becomes advice nobody owns.
 - **Budget 750-1,000 words target; the gate ceiling is 2,000.** The soft cap is what an outlier may reach, not
   the target. A page over about 1,100 words is usually two pages or a page with a restated method
   section; cut before adding.
@@ -111,6 +117,7 @@ python3 tooling/scripts/audit-article-sections.py --changed
 python3 tooling/scripts/check-article-style.py --changed
 python3 tooling/scripts/verify-number-grounding.py --changed
 python3 tooling/scripts/check-concept-first-mentions.py --changed
+python3 skills/research/wiki-recent-article-audit/scripts/audit_recent_articles.py --since "$(date +%F)"
 python3 tooling/scripts/check-citation-attribution.py --changed
 python3 tooling/scripts/check-summary-plain-language.py --changed
 python3 tooling/scripts/check-us-english.py <page> <every concept page you wove into>
@@ -118,6 +125,11 @@ python3 tooling/scripts/check-concept-prose.py --changed
 python3 tooling/scripts/check-concept-screen.py --changed
 ```
 
+- **Body links outside the synthesis are mandatory and invisible to `check-concept-first-mentions.py`.**
+  That gate reads the synthesis blockquote as the first mention, so a page can pass it with every link
+  in the synthesis and none in the body. Every new article needs at least 2 inline concept links in
+  prose outside the blockquote (target 3–5). Run `audit_recent_articles.py --since "$(date +%F)"`;
+  `DEFECT body links 0/1` is a hard stop, and a `REPORT body links 2 (target 3+)` should be raised to 3–5.
 - **US-English runs on the concept pages too.** A weave is new prose on the concept page, so
   `check-us-english.py <article-page>` never reads it, and the miss survives every per-article check.
 - **`check-concept-prose.py` caps an ADDED sentence at 55 words.** A weave carrying three statistics

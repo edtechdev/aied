@@ -109,7 +109,38 @@ For publishing to Amazon KDP, a standard EPUB3 upload is enough (Amazon converts
 - **GitHub API/SDK traps in the publisher:** a draft release is not returned by `/releases/tags/{tag}` — list releases and match the tag. The release object's `assets` array can be truncated — use `/releases/{id}/assets?per_page=100` and paginate. `gh api -H 'Accept: application/octet-stream'` can fail on binary output; use `gh release download --pattern <name> --dir <tmp>` for byte/hash verification. Treat an asset that is briefly absent right after upload as eventual consistency: retry the listing before declaring failure.
 - **Release links and local files are separate contracts.** Updating a release asset does not rebuild the site; the displayed size comes from the catalog snapshot. Conversely, a site rebuild with a stale catalog is wrong even if the release is current.
 
-## Wikilinks in the EPUB/PDF
+## Links in the EPUB/PDF
+
+**Every page the book holds is a chapter whose H1 carries the slug as its id — concepts, FAQs *and* resources.** So a site URL pointing at one of them must become `#slug`, and the test is target membership, not URL shape. `_site_link()` maps `/aied/concepts/<slug>/`, the bare `/aied/faq` and `/aied/faqs` indexes, `/aied/ai`, and — since the home page's Start-here block and its "questions that are already answered" list link them by URL — `/aied/faqs/<slug>/`, with or without a locale prefix and with an absolute `edtechdev.github.io` host.
+
+- **Markdown links never reach `_site_link()`.** That handler sees HTML `<a>` tags only (home page, components, i18n copy). A page body written as `[x](/aied/resources/y/)` copies the path into the book verbatim and is a dead link in every reader; only a markdown pass (`rewrite_root_relative_links()`) can fix it. The same pass must strip the host off an absolute `https://edtechdev.github.io/aied/…` body link before applying its rules — a resource page linking the full concept URL is the identical defect wearing a scheme, and normalizing only the leading-slash form leaves it outbound. Audit the built file, not the source, or this class stays invisible.
+- **Fragments are slugger-specific.** The site slugs a heading with its full text and keeps unicode (`#für-studierende`); pandoc folds the heading to ASCII (`fr-studierende`), so the site's own intra-page links die in the book. Targeted headings get an explicit ASCII id and the links are rewritten to it (`anchor_self_fragments()`). Keep an external fragment only in the default edition — a translated edition's ids come from translated headings, so land on the chapter instead.
+- **Verify with `python3 tooling/scripts/check-edition-links.py <aied.epub> --locale <loc>` and again with `--pdf <aied.pdf> --locale <loc>` before any rebuild is called done.** It reports site links whose target is a page of that locale's corpus and relative/fragment links that resolve to nothing, exiting non-zero on either. Both counts must be 0; a clean build log, a right page count and a valid `/Lang` say nothing about links. `--locale` is what makes the leak test honest: the book's page list comes from `content/<locale>/{concepts,faqs,resources}`, because inferring it from the artifact does not work — pandoc nests parts above chapters, a resource chapter can open with its first section heading (`"RAG"`), and a curated edition links the pages it does not carry out to the site on purpose. Without `--locale` nothing is reported as a leak.
+- **PDF internal links are `/Dest` name-tree entries, not `/GoTo` link actions.** WeasyPrint emits a `/Link` annot with `/Dest` for every in-book jump; counting `/GoTo` reports zero internal links and reads as "the book has no internal navigation". Resolve each `/Dest` against `Root.Names.Dests` to find dead ones (pikepdf; `pypdf` is not installed on this box).
+- **Audit canonical filenames only** — `.artifacts/offline/<loc>/aied.epub` or `aied.<loc>.epub`. The same tree holds dated stage and verify copies whose stale link counts inflate a fleet audit and read as a regression.
+- Rebuilding one locale reuses that locale's built pages: `build-epub.py --locale <loc> --output-dir .artifacts/offline/<loc> --work-dir dist` needs `dist/<loc>/` from a scoped build (`build-locales.sh <loc>` builds `en` plus it). Rebuild the English edition too after a converter change, because the fix must be proven on both the default and the translated path.
+
+Deeper recipes (audit snippets, the defect classes, fleet caveats) are in `references/link-integrity.md`.
+
+## Rebuilding the whole fleet (all locales)
+
+A converter fix reaches no reader until that locale's edition is rebuilt, and every edition needs its own rendered pages under `dist/<locale>/`. The pipeline that actually completes on a 14 GB box:
+
+```
+# 1. pages for every locale, in shards of en + 2 locales, parked and merged
+bash tooling/scripts/build-editions-dist.sh --group 2 <loc> <loc> …   # ≤2 groups per invocation
+bash tooling/scripts/build-editions-dist.sh --merge                   # -> dist/ with all locales
+
+# 2. editions, a few locales per process; each verifies itself
+bash tooling/scripts/build-editions-fleet.sh en am ar bg …
+```
+
+- **`build-editions-sharded.sh` dies in the middle of a fleet run** with `FATAL ERROR: Zone Allocation failed` on a shard of `en` + four locales, deterministic at the same shard every time and unaffected by `--max-old-space-size`. `build-editions-dist.sh` drives `build-locales.sh` instead, which builds the same pages fine. Groups of four still failed there; groups of two held for 20 shards. Do not “just retry” — change the shape.
+- **Drop `.astro` before each shard build.** Its content-layer cache keeps every collection it has synced and accumulates across groups, which is what pushes the next build over the commit limit. Regenerated in seconds; the cost is nothing next to a dead run.
+- **Give each edition its own PDF scratch dir.** `pdf_parallel` names its chunk files `body-chunkN.md` / `pdf-chunkN.md` inside the `tmpdir` it is handed; two editions sharing `--work-dir dist` overwrite each other's chunks. `build-epub.py` now passes a per-locale `BUILD_TMP` (`dist/.build<.loc>`) — keep it if you touch those call sites, and only then run editions in parallel (3–4 at a time).
+- **Verify the fleet by number, not by the logs:** every canonical EPUB and PDF must read `site links to in-book pages: 0, broken internal targets: 0`. Restrict the sweep to `aied.epub` / `aied.<loc>.epub`; the tree also holds dated stage copies whose stale counts read as regressions.
+
+### Wikilinks in the EPUB/PDF
 - `[[target|label]]` / `[[target]]`:
   - target is a concept or FAQ present in the EPUB → internal anchor `[label](#slug)`.
   - target is an **article** (not in the EPUB) → link out to the live site `https://edtechdev.github.io/aied/articles/<slug>/`.

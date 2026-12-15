@@ -26,8 +26,15 @@ marketing page. Every section should move toward "what does this mean for a clas
 program, and when does it hold?" Detail that does not change a decision (sample sizes, model
 specs, dozens of coefficients, study counts) is archive material, not page material.
 
-Rewrite from the source itself — the PDF, or the `raw/papers/` extraction, read again — not
-from the previous draft. The earlier page may be wrong; the source is the authority.
+For the register, read one or two practitioner FAQ pages in `content/en/faqs/` (for example
+`ai-help-hurt-collaborative-learning.md` or `ai-save-instructor-time.md`): short paragraphs,
+concrete classroom situations, conditions before verdicts. Article prose should match that voice,
+not a literature review's.
+
+Rewrite from the source PDF itself (`pdf-sources/<slug>.pdf` or its `.pdf.txt`, the same text as
+the `raw/papers/` extraction), read again — not from the previous draft. The earlier page may be
+wrong; the source is the authority. A sentence carried over unchanged from the old draft is a
+sentence nobody checked.
 
 ## Open with the authors in APA style
 
@@ -84,7 +91,9 @@ five defects ship green:
    Practitioner-first budget (corpus median body density is ~3 per 100 words):
    - **Synthesis (150-220 words):** one or two numbers at most, only when the number itself is
      the finding ("a few dollars per student", "only in middle schools"). If a number needs a unit
-     the reader must decode, cut it or translate it into words ("modest gains").
+     the reader must decode, cut it or translate it into words ("modest gains"); where one effect
+     matters, give a benchmark the reader already knows ("about the same as giving middle-school
+     math teachers ready-made lesson plans") instead of a standard deviation.
    - **Key Findings (5-7 items of 25-35 words):** at most one number per item, usually zero.
      State what changed for students or teachers in plain terms: "Test scores rose modestly,
      mostly in middle school."
@@ -97,7 +106,7 @@ five defects ship green:
    - `tooling/scripts/check-article-style.py --changed` enforces the opening sentence, the
      citation link and an upper bound on density (synthesis >8, Key Findings average >4.0, body
      >8 per 100 words fails; half those values warn). It cannot see whether a number is useful;
-     that judgement is yours, and the default should be to cut.
+     that judgment is yours, and the default should be to cut.
 
 ## Order that produces this shape
 
@@ -146,8 +155,21 @@ five defects ship green:
 - **The checker reads numbered findings too, so do not rely on its silence.** It fails statistical
   notation in a `- ` bullet and in a numbered `1.` item alike, and names the notation it found
   (`carries statistical notation (p = .0)`). What still slips past it is a heading it does not
-  recognise (`## Key findings` in lowercase), so grep for `^[0-9]+\.` and for `p =`/`SD =`/`F =`
+  recognize (`## Key findings` in lowercase), so grep for `^[0-9]+\.` and for `p =`/`SD =`/`F =`
   above `## Citation` when auditing a page rather than trusting a green run.
 - **Coefficients in a finding are the most common rejection, and the fix is a move, not a deletion.**
   Rewrite the item in words, then carry the same notation into the body sentence that discusses that
   comparison, so the page loses no figure and the gate passes on the next run.
+- **The previous draft is not a source.** A rewrite done by paraphrasing the old page repeats its
+  errors: wrong study details, full given names, numbers that never matched the PDF. Re-open the
+  source PDF (or `raw/papers/<slug>.md`) for every rewrite; if the page changes but the source was
+  not read, stop and read it.
+- **Links only in the Synthesis blockquote leave the body unlinked for audit purposes.**
+  `check-concept-first-mentions.py` counts the blockquote, so a page can pass with zero body links.
+  Put 3–5 genuine inline concept links in body prose outside the blockquote;
+  `audit_recent_articles.py --since "$(date +%F)"` is the check that catches `DEFECT body links 0/1`.
+
+## References
+
+- `references/practitioner-rewrite-example.md` — a before/after of one article rewrite and the
+  moves that carried it (given names → APA, SD → benchmark, conditions, caveats).

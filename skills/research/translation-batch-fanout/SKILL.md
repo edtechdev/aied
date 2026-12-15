@@ -53,6 +53,7 @@ prompt. The brief must state:
 - One child per locale. Give each child its locale code, language, the three derived constants, and
   the shared brief path.
 - Run ten children per wave on the paid tier; two on the free tier. When a child finishes early, use the free slot for the next locale rather than waiting for the whole wave; keep the total at the concurrency ceiling.
+- **Two waves in parallel do not queue — they fail.** Dispatching a second ten-child batch to double throughput exceeds the plan's concurrent-inference limit, and the provider answers `HTTP 429: Too many concurrent inference requests`. The failures arrive one at a time, minutes apart, looking exactly like ordinary task failures, and no report names the pages the dead children never wrote: one such wave returned 20 of 40 staged files and the missing half had to be recovered from the staging directory. Cap the fan-out at one batch, and reconcile a short wave from disk against the dispatched list rather than from the reports.
 - Do not ask children to report progress. Watch the output directory for finished files and run the
   parent audit over whatever exists; a file can be complete before the batch summary arrives.
 - Put the real model id in every `ai_assist` entry. If the user asks for the model in the commit
@@ -108,6 +109,12 @@ borrow the notice from, say so rather than inventing wording.
 - **Late children overwriting delivered files.** A batch summary can arrive after the parent has
   audited, installed and committed. Before committing, re-hash every draft against the installed
   copy and re-run the parity gate.
+- **Line-diffing a one-clause delta fails on correct drafts.** Children reflow the paragraph they
+  edit, so a twin patched with a single added clause legitimately differs by two or three lines and
+  a line count reads as a tampered body. Compare blank-line-separated blocks with whitespace
+  normalized, require exactly one differing block, and assert that block carries the new clause
+  (e.g. the new link target). Make the same check accept zero differing blocks, or re-running it
+  over an already-installed wave reports every fixed locale as broken.
 - **Word-count ratio just under the gate.** Compact languages (Finnish, Polish) can land below the
   validator's 0.8 ratio with an otherwise complete translation; add a clause inside an existing
   paragraph rather than failing the locale.

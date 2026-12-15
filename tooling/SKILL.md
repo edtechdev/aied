@@ -34,7 +34,7 @@ archive it under `pdf-sources/<slug>.pdf` and `.pdf.txt`, compare word counts wi
 and report it as already present rather than rewriting a passing page.
 | One article page | `wiki-article-page-skeleton`, `wiki-citation-format` | `audit-article-sections.py --changed` |
 | Many articles / subagents | `wiki-ingest-orchestration`, `batch-draft-briefs`, `delegated-batch-drafting`, `wiki-batch-ingestion-qa` | give the child one file and the exact contract |
-| Inline links | `wiki-inline-links`, `screened-link-sweep`, `wiki-link-display-text` | scanner, then first-mention check, then manual review |
+| Inline links | `wiki-inline-links`, `screened-link-sweep`, `wiki-link-display-text` | scanner, then first-mention check, then recent-article body-link audit, then manual review |
 | FAQ page | `kb-faq-page-editorial`, `multi-audience-faq-page` | `check-faq-index.py`, `check-self-reference.py` |
 | Concept screen / weave | `concept-weave-screening`, `wiki-concept-narrative`, `concept-weave-application`, `concept-screen-record-authoring` | `check-concept-screen.py --changed` |
 | Article QA by date | `wiki-recent-article-audit` | `python3 skills/research/wiki-recent-article-audit/scripts/audit_recent_articles.py --since YYYY-MM-DD` |
@@ -85,8 +85,12 @@ invisible to the public kit.
    typed facet fields at its first mention in the synthesis; if the page only needs
    the concept later, link it in the synthesis or drop it from the facet.
 6. **Body links are mandatory.** At least three `[[…]]` links must sit outside the
-   synthesis blockquote. A page whose links are all in the synthesis is a
-   zero-body-link page and fails the maintainer's reading.
+   synthesis blockquote (minimum 2 for the hard gate, target 3–5). A page whose
+   links are all in the synthesis is a zero-body-link page; `check-concept-first-mentions.py`
+   reads the synthesis and cannot see that defect. Run
+   `python3 skills/research/wiki-recent-article-audit/scripts/audit_recent_articles.py --since "$(date +%F)"`;
+   `DEFECT body links 0/1` is a hard stop, and link edits change the concept-screen
+   candidate set, so amend the existing screen entry rather than adding another.
 7. Keep the body within the config budget and count it with
    `audit-article-sections.py`; the gate reports over-budget pages rather than
    failing them, so read the report.

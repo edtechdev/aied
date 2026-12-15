@@ -186,6 +186,11 @@ So the inline-link pass has a mandatory closing step, run on every page you crea
 It asks a narrower question than the scanner: for every concept the page DECLARES in its facets, is that concept linked the first time it is named in the `> **Synthesis:**` blockquote? Link every first mention it reports, judging each in its sentence. Some reported pairs are lexically right and semantically wrong — `autonomy` is an SDT need, not `[[agency]]`; `cognitive load` is not `[[cognitive-offloading]]`; `instructional design` is not `[[learning-design]]`; `authorship` is not `[[academic-integrity]]` — and when you reject one, add the (alias, slug) pair to `EXCLUDE_PAIRS` in the script so the reason is recorded rather than re-litigated each run. Never pass `--apply`, and never run it corpus-wide except with `--changed`.
 
 
+### RECENT-ARTICLE BODY-LINK AUDIT (mandatory, NOT inside run-gates)
+
+Run `python3 skills/research/wiki-recent-article-audit/scripts/audit_recent_articles.py --since "$(date +%F)"` on every run. `check-concept-first-mentions.py` treats a link in the `> **Synthesis:**` blockquote as the first mention, so a page whose links all sit in the synthesis passes it with zero body links. Treat `DEFECT body links 0/1` as a hard stop; aim for 3–5 inline links in body prose outside the synthesis, and fix `REPORT body links 2 (target 3+)`. Adding links changes the concept-screen candidate set: amend the existing entry for each touched article (`no_change` + `reason`), do not append a duplicate entry, and rerun `check-concept-screen.py --changed`.
+
+
 6. **Append to log.md** — date, sources, paper list, the concepts touched
 
 7. **Nothing to regenerate for a page index or journal** — `index.md` and `journal.md` were retired; the site's journal page is rendered from the content collections at build time.
@@ -200,6 +205,7 @@ It asks a narrower question than the scanner: for every concept the page DECLARE
    cd [YOUR_WIKI_PATH]
    git add content/en/articles content/en/concepts content/en/faqs content/en/resources
    python3 tooling/scripts/run-gates.py --changed
+   python3 skills/research/wiki-recent-article-audit/scripts/audit_recent_articles.py --since "$(date +%F)"
    python3 tooling/scripts/check-created-dates.py --changed
    ```
    Require `OK — all gate(s) passed`. Build only when Astro-visible files changed or the maintainer asks:

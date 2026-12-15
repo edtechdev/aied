@@ -25,10 +25,9 @@ as long.
 lines undercounts by an order of magnitude — a run whose summary said 299 warnings yielded 10 WARN lines and
 7 apparent pages. Ask the gate per page instead:
 
-```bash
-python3 <AGENT>/research/parity-debt-scaleout/scripts/parity_inventory.py zh > /tmp/detail.txt
-tail -1 /tmp/detail.txt          # "163 page(s) with issues, 0 error(s), 299 warning(s)"
-```
+List the locale's failures with `python3 tooling/scripts/check-translation-parity.py --all`, writing
+its output to `/tmp/detail.txt`; the closing summary gives pages with issues, errors and warnings.
+No separate inventory helper is bundled.
 
 The harness must `sys.path.insert(0, 'tooling/scripts')` before importing the gate (it imports
 `connected_migration`), pass the English path as a `pathlib.Path` (a `str` dies on `read_text`), and call
@@ -79,9 +78,9 @@ counting pages alone hands one child ten trivial hunks and another a whole new s
 5. Full inventory again; hand-fix the residue.
 
 Running the unwrap before the deltas installs means doing it twice: a count-driven placement wraps a phrase
-the delta is about to link properly, and each such target ends up duplicated. `scripts/unwrap_surplus_links.py`
-encodes the selection rule — unwrap the occurrence whose citation slug maps to an English line that does not
-carry the target, then fall back to uncited lines.
+the delta is about to link properly, and each such target ends up duplicated. Apply the selection rule by
+hand: unwrap the occurrence whose citation slug maps to an English line that does not carry the target,
+then fall back to uncited lines.
 
 ## Pitfalls
 
@@ -101,5 +100,5 @@ carry the target, then fall back to uncited lines.
 
 ## Support files
 
-- `scripts/parity_inventory.py` — per-page errors and warnings for one locale, no truncation.
-- `scripts/unwrap_surplus_links.py` — remove over-placed links, choosing occurrences by citation correspondence.
+- No helper scripts are bundled; use `check-translation-parity.py --all` for the per-locale failure
+  inventory and apply the surplus-link selection rule by hand.

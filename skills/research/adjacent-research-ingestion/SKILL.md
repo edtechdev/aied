@@ -46,7 +46,8 @@ Keep the canonical article skeleton: Synthesis, Key Findings, three or four body
 - State the original setting, sample, design, and results.
 - Put the education bridge in prose, not only in a practice bullet. Name the decision, design, or research question.
 - State what the study does not establish and what validation would be needed.
-- Add practical guidance by role only where the source supports a distinct implication.
+- Add practical guidance by role only where the source supports a distinct implication; three to five
+  audience-labeled bullets, because `audit-article-sections.py` fails at six.
 - Set `evidence_context: non_educational` or `mixed` in frontmatter. A study that actually measured education uses `educational`. Absence on a legacy page means unclassified, never educational.
 
 The article template renders a reader-facing note automatically from `evidence_context`; do not add a manual warning banner.
@@ -82,3 +83,5 @@ A full site build is long. Let it finish or verify the completed log, then check
 - **Do not publish an AI-generated literature summary as a source.** Verify the underlying paper, version, correction or expression of concern, and exact setting before writing. A contested study stays in the backlog until the record is resolved.
 - **Do not omit the field on a new article.** The gate requires it from the configured date; adding a field to a legacy page is allowed but must not be inferred for the whole corpus.
 - **Do not add the field to a concept, FAQ, or resource.** It is article-only and the gate rejects leaks; Zod would otherwise strip it silently.
+- **`level:` is a concept-label field in the screen.** `check-concept-screen.py` treats every `discipline` and `level` value that resolves to a concept page as a candidate needing an `integrated` or `no_change` decision. A broad report that spans early years, school and higher education but has no level-specific finding will force candidates you cannot screen. Omit `level` when the evidence is not level-specific; keep it only when the article makes a claim about that level and you can record page-side evidence.
+- **A general-population report with a direct education section is `mixed`, not `non_educational`.** Use `mixed` when the source combines educational and non-educational settings or reports education alongside other domains; `non_educational` tells readers the findings are extrapolated from another setting.

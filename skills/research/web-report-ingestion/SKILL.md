@@ -24,8 +24,9 @@ page says.
    ```
    Read every hit before concluding: a hit in `raw/papers/` means the full text was fetched but
    never written up, a hit in `content/` means it is already a page.
-2. **Build the raw archive with the script, then finish its header by hand.** Run
-   `scripts/extract_web_report.py <url> <slug>` (see the file for the flags). It keeps only the
+2. **Build the raw archive with the extractor, then finish its header by hand.** Run
+   `python3 <SKILLS_DIR>/non-empirical-source-ingest/scripts/extract_web_report.py <url> <slug>` when
+   that general skill is installed (see the file for the flags). It keeps only the
    article element, drops the per-number provenance tooltips, review widgets, images and embedded
    notebook cell source, and writes `raw/papers/<slug>.md` plus the raw HTML under
    `raw/prefetch/`. Both are gitignored.

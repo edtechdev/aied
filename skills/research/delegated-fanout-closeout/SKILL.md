@@ -54,6 +54,26 @@ Cheaper to fix centrally than to brief against; expect all three on most batches
   accurate qualifier ("Single-case study: two contrasting pilots in one department..."). Briefs specify what
   to verify, not what the source is; a child's correction against the brief is a success to report.
 
+## Rewrite waves: children own the prose, not the metadata
+
+When the children are rewriting existing pages rather than creating them, freeze the frontmatter and
+`## Citation` in the brief and have the parent own them. After the children report:
+
+- **Compare the protected blocks against HEAD.** For every changed page, `git show HEAD:<path>` and
+  compare the `---` frontmatter block and the `## Citation` tail byte-for-byte. In a clean rewrite
+  wave the only frontmatter change is the parent's own `updated` stamp and revision entry; any other
+  difference is a child edit to undo, not a new green state to accept.
+- **Stamp and record in one script, after the children are done.** Bump `updated` to the shell's
+  current time and append the `role: revision` `ai_assist` entry naming the editing model, then parse
+  each result with `yaml.safe_load` and rerun `check-frontmatter-dates.py` and
+  `check-ai-disclosure.py`. A gate run from before the append says nothing about it.
+- **Children cannot approve dangerous commands.** A turn that opens from a delegation completion has
+  no user present, so a `python3 - <<EOF` heredoc is refused; write the repair script with
+  `write_file` and run `python3 <path>`, reading any slug list from a file.
+- **Read the page count in a gate's last line, not only `OK`.** `check-self-reference.py --changed`
+  has printed `OK - 0 page(s)` on a working tree carrying eighty-five modified pages; pass the slug
+  list explicitly and reject a run whose count does not match your scope.
+
 ## Central repair pass
 
 ```bash
@@ -63,6 +83,7 @@ python3 tooling/scripts/check-self-reference.py --changed           # "the corpu
 python3 tooling/scripts/audit-article-sections.py --changed         # canonical headings, bullet counts
 python3 tooling/scripts/check-concept-screen.py --changed           # green only when every pair is decided
 python3 tooling/scripts/check-concept-prose.py --changed            # weave length and duplication
+python3 tooling/scripts/check-currency-escapes.py .                 # unescaped $ in fresh prose
 ```
 
 Fixes for each defect:
@@ -81,6 +102,9 @@ Fixes for each defect:
   corpus`, `research corpus`) are allowed.
 - **Audience labels.** A practice bullet needs `**Audience.** text` — period inside the bold, no colon, and
   under 48 characters, with any wikilink inside the label counting toward that length.
+- **Unescaped currency in fresh prose.** A rewritten body that prints `$9–38` fails
+  `check-currency-escapes.py`: the pair of dollar signs renders as math on the page. Write `\$9–38`,
+  and run the check over the whole tree — one child's paragraph is enough to turn it red.
 
 ## Source-side traps that produce bad pages upstream
 

@@ -32,6 +32,10 @@ than guessing.
   an AI agent" only when the site copy calls for it.
 - **Do not edit `dist/`.** Edit `src/`, rebuild, and verify the generated page.
 - **Push approval is per occurrence.** A green build is not permission to deploy.
+- **Home page copy lives per locale in `src/i18n/pages/home.<code>.ts`, never in a component.**
+  A component that writes English literals renders English on all forty-two non-English home
+  pages while parity gates, link checks and the build stay green — nothing fails, the page is
+  just wrong in every language.
 
 ## Key files
 
@@ -56,6 +60,26 @@ than guessing.
    header, and one deep link with a real browser or `curl` against the built output.
 6. Commit only the files you changed; stage explicit paths. Push only after explicit
    approval, then verify the deploy by SHA and URL.
+
+## Home page copy
+
+Every visible string on a home page — headings, intro paragraphs, the closing lead, concept-map
+labels — comes from the locale module. Adding one string touches all forty-three files:
+
+1. Add the field to the `HomeStrings` interface. Forty files declare a copy of that interface;
+   three (`he`, `it`, `tr`) `import type { HomeStrings } from './home.en'`. Grep for a sibling
+   field (`statsIntro: string;`) and patch every file that matches, then check the importers.
+2. Add the value in each file's object, anchored on `  toc: [` (present in every module) rather
+   than on a paragraph whose line breaks differ per language.
+3. Author internal links exactly as in English (`/aied/faqs/takeaways/`); `localizeHtml` moves
+   them into the active locale only where a translation exists, and leaves them English where
+   it does not, so a missing twin degrades to a working link instead of a 404.
+4. Verify by extracting the rendered element from `dist/<loc>/index.html` in several locales —
+   Latin, a CJK script and an RTL one — and confirm the link points at that locale's own route
+   where the page is translated. Do not judge from a source read of the English module.
+
+Resolve the localized route through the same `hasTranslation`/`localizeHref` path the page uses;
+never hand-write `/<base>/<loc>/...`.
 
 ## Reference map
 
@@ -85,3 +109,11 @@ than guessing.
   the header or sidebar works at 390px or in the opposite theme.
 - **Do not "fix" a deliberate design choice.** The dark/light palette, the concept-map
   center, and the header short form are maintainer decisions, not defaults to normalize.
+- **A link into a translated page must take its fragment from that locale's own page, not a
+  constant.** Heading ids slug from the translated heading, so `#if-you-are-a-student` exists only
+  on the English page. The home page's "start here" panel was removed for this reason: it carried
+  three fragment links plus an untranslated heading. What replaced it is one sentence linking the
+  takeaways page itself — a whole-page link needs no anchor and cannot 404 per locale. The old
+  anchors map (`tooling/scripts/gen-faq-role-anchors.py` → `src/data/faqRoleAnchors.ts`) now has no
+  importer; do not wire it back in. If a real fragment link is ever needed, resolve it against the
+  built target page's ids for that locale, not against a constant.

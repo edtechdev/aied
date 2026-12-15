@@ -34,6 +34,7 @@ Check prior coverage before writing, not after. Grep the page's current text for
 2. **For each target concept, check whether the article's findings are already woven into the concept page's NARRATIVE** — not just present as a Connected Articles/back-link entry. Grep the concept page body (frontmatter through `## Connected Concepts`) for the article's slug or title.
 3. **If the findings are NOT in the narrative**, add them: a sentence or two synthesizing the finding into the concept's existing story — usually as a new themed bullet or an extension of an existing paragraph (e.g. a "Key research themes" bullet, or a new paragraph under the relevant subsection). Integrate the *contribution* (what the finding adds to the concept), not just a mention.
 4. **Bump the concept's `updated:` timestamp** to a full ISO `-04:00` value in the same edit (concept-page edits that leave `updated:` stale hide the page from "Recently Updated" / RSS).
+4b. **Propagate the `connected_articles` facet to every locale twin.** Add the article slug to the English list, then run `python3 tooling/scripts/facet_copy.py <concept-slug> "$(grep '^connected_articles:' content/en/concepts/<concept-slug>.md)" --replace` and confirm `python3 tooling/scripts/check-translation-parity.py --page <concept-slug>` prints 0 failing. The twin prose now shows as stale warnings — that is queued translation work; never edit twin bodies in a weave pass.
 5. **Re-run the check for ALL articles added that day**, not just the most recent one. The user explicitly wants the whole day's batch rechecked (articles ingested earlier the same day may have been back-linked but never narrative-integrated).
 6. **Run the HARD GATE** on every touched page before build: `skills/research/wiki-inline-links/scripts/inline_link_scan.py <WIKI> <slugs>` and `skills/research/wiki-inline-links/scripts/check_list_formatting.py <WIKI> <slugs>` (both live in the wiki-inline-links skill, NOT in `tooling/scripts/`, and both are page-scoped: pass slugs, never `--all`). Note that the inline-link scan only PROPOSES links for text it finds unlinked; its proposals on a page you touched may predate your edit, so apply only what your own insertion warrants, or leave it to the gate suite. Original: `inline_link_scan.py <WIKI> <slugs> --apply` and `check_list_formatting.py <WIKI> <slugs>` (verify concept slugs exist first; do NOT regenerate the llms dumps, they are explicit-request-only), then `npm run build`, commit+push, and verify deploy with `gh run list` + curl HTTP 200.
 
@@ -100,7 +101,10 @@ work fans out to subagents. The shape that worked, and the reasons for each part
 3. **Validate the whole batch before applying any of it.** The applier checks that every expected
    pair has exactly one verdict, that no pair was invented, that `insert_after` is verbatim and
    unique, that each weave links its article, and that length limits hold. All-or-nothing, dry
-   run first.
+   run first. Make the applier idempotent and tolerant of old pages: skip any page whose weave
+   bullet is already present, and add a missing `ai_assist:` key at the end of frontmatter rather
+   than raising — an exception on one old page after earlier writes leaves a half-applied batch
+   that only a re-run with skip guards can finish.
 4. **Verify the artifacts, not the children's claims.** Their "verified every anchor" summary is
    a self-report. Sweep the returned prose independently for: every wikilink resolving to a real
    page; the author-year label matching the article page's own `## Citation`; every numeric token
@@ -197,6 +201,17 @@ on or after `concept_screen.since` in `wiki.config.yaml`, add one entry to
   no_change: [<concept-slug>, ...]    # screened, judged not to qualify
   reason: "<why, in one or two sentences>"
 ```
+
+**The gate parses the reason text, so use its shapes.** `has_missing_gap` requires `was missing`
+(or `were missing`) within 320 characters after each `integrated` slug. `has_page_evidence`
+requires, for any `no_change` candidate that is a declared discipline/level label, a count snippet
+`slug ('keyword' N)` within 220 characters after the slug (write one for every dismissal in the
+record's style: `Dismissed with page-side counts: ai-literacy ('ai literacy' 62); …`, counting the
+keyword on the concept page). Build the candidate set with the gate's own helpers imported via
+`importlib` (`concept_candidates(text, concept_slugs)`, `declared_labels(text)`, `label_slug`) —
+candidates are the page's facet values plus its inline-link targets, and `--changed` fails any
+candidate left undecided. Back up `concept-screen.yaml` before rewriting it with
+`yaml.safe_dump(entries, sort_keys=False, allow_unicode=True)`.
 
 An entry with an empty `integrated:` is normal and expected — most articles add nothing
 distinguishing, and the record exists so that a *skipped screen* can be told apart from a

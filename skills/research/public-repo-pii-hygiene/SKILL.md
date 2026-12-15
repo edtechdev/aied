@@ -36,6 +36,33 @@ attribution: the file carrying the project's identity (author/editor, contact UR
 the ONE exception, together with build outputs that embed that credit. Say which exception
 applies instead of silently excluding it.
 
+## When the leak is already in a commit
+
+Run the repo's own pre-push gate over the range rather than trusting a working-tree grep:
+`python3 tooling/scripts/check-push-safety.py --base origin/main` names the file and the matched
+string for every commit about to be pushed, and exits non-zero on a finding.
+
+- **A finding in an unpushed commit is fixed by editing that commit, not by a follow-up.** A
+  "remove the path" commit on top leaves the path in history for every clone and every future
+  `git log -p`, and the fix reads as done.
+- Rebase to the introducing commit, fix it there, amend, continue:
+
+  ```bash
+  GIT_SEQUENCE_EDITOR="sed -i 's/^pick <sha>/edit <sha>/'" GIT_EDITOR=true git rebase -i <sha>~1
+  # edit the offending files
+  git add <paths> && git commit --amend --no-edit
+  GIT_EDITOR=true git rebase --continue
+  ```
+
+  `--no-edit` keeps the commit message and its trailers. A neighbour commit that touched the same
+  file either rebases cleanly (its hunk is elsewhere) or conflicts in the hunk you just changed —
+  resolve to the fix plus the neighbour's change, never to one side.
+- **Quote the new SHAs afterwards.** Every commit above the edited one is rewritten; a report or
+  push line naming the pre-rebase SHAs points at commits that no longer exist.
+- Re-run the gate after the rebase and expect `OK - no personal information or local-only material
+  in the range about to be pushed`. Matches that pre-date the range are pre-existing and belong in
+  the summary as such, not scrubbed out of published history.
+
 ## Fix patterns
 
 - **Prose**: attribute a standing preference to "the maintainer", or state the preference with
@@ -43,11 +70,21 @@ applies instead of silently excluding it.
   "(<name> request)".
 - **Paths in scripts**: derive the root from the script's own location
   (`os.path.dirname(os.path.dirname(os.path.abspath(__file__)))`) or accept it as an argument.
+- **A toolchain `PATH` in a shell script** is the same leak in a one-line form: never
+  `export PATH="/home/<user>/.local/node/bin:$PATH"`. Build it from `$HOME` and guard the test, so the
+  script also survives a different install location:
+  `NODE_BIN="${NODE_BIN:-$HOME/.hermes/tools/node-<ver>/bin}"; [ -d "$NODE_BIN" ] && PATH="$NODE_BIN:$PATH" && export PATH`.
+  New scripts are where this reappears, because the local build shell already had the path exported.
 - **Paths in prose/skills**: use a placeholder token for the project root that the reader
   substitutes, never an absolute path.
 - **Attribution the build output needs**: move the string into the project's config file and
   load it at build time. The generated PDF/EPUB keeps the credit; the source stays clean.
 - **Commit message**: describe the change, never the requester.
+- **A commit message that quotes the leaked string as evidence is itself a leak.** Explaining a
+  defect as "the page said 'Edited by <name>'" puts the name into history for every clone, and the
+  pre-push gate scans messages as well as files, so the range fails on the very commit that fixes
+  it. Describe it structurally — "an English editor-credit line" — and quote the locale prose, never
+  the person.
 
 ## Mirroring agent skills into a repo
 

@@ -62,6 +62,12 @@ output, and in the validator constant. A composed string rejects the whole wave 
 
 ## Residual parity failures after install are block shape
 
+Compare with the gate's own rule, not with blank-line groups: it scores each H2 section as (prose-anchored
+blocks, bullet lines), folding a bullet-only block into the prose above it. A raw blank-line group compare
+fails pages that separate a glued bullet properly and passes pages that dropped one. The preamble above the
+first H2 is never compared, which is why the italic notice — an extra body line there — is not a shape
+defect; a self-check that starts at the first non-frontmatter line will flag it as one.
+
 The two shapes, and their one-line repairs:
 
 - `paragraphs per section [(…,12,14)] vs [(…,11,14)]` — one prose paragraph too many. The child broke a

@@ -61,7 +61,11 @@ comparison reports a missing title on French, Italian, and similar locales.
   heading.
 - Skip the site-wide `top` anchor when no element carries that id.
 - Resolve each internal `href="/<base>/..."` to a file under `dist/` (`/` becomes `index.html`) and
-  report the missing paths.
+  report the missing paths — but only for locales this build actually emitted. A sharded build
+  (`build-editions-sharded.sh --group N`) refreshes its own locales and merges with the `dist/` left
+  on disk, so another locale's directory is whatever an older run wrote; a route translated since
+  then looks absent. For anything outside the built set, read `.translation-map.json` (generated from
+  `content/`, one route list per locale) instead of the stale directory.
 
 ## Gates and closeout
 
@@ -92,3 +96,7 @@ build page count, and `errors=0` from this pass. Do not replay per-locale child 
   the default-language page.
 - **`astro check` run for a content-only batch.** It adds a long typecheck with no signal; the build
   and gates cover schema and routes.
+- **A stale shard reported as a broken locale link.** `dist/<locale>/<route>/` missing for a locale
+  outside the shard's group proves nothing: the map lists the route, `content/<locale>/` holds the
+  file, and CI's full build emits it. Confirm against `.translation-map.json` before editing any
+  link-logic, or rebuild that locale and re-run the check.

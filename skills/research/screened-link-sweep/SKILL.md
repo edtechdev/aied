@@ -37,9 +37,36 @@ articles at once. The errors read like broken links; they are bookkeeping.
    Anything outside that union (and outside the page's facet values) needs a decision first, or the
    mention stays unlinked. Measured volume: 461 articles scanned, 4,416 unlinked summary mentions,
    about 250 linkable without new decisions.
+
+   For a large batch, delegate the review rather than running `--apply`: give each editor ~15–20
+   slugs, the linking rules, and a per-page candidate brief built from TWO sources — (1) the page's
+   declared-but-never-linked facet concepts with the matched alias phrase and a context snippet
+   (discipline/level values too: "mathematics" → `math-education`, "university" → `higher-ed`; the
+   first-mention gate skips those fields and single-word aliases, so a page can pass it with its own
+   subject unlinked — see `wiki-inline-links` Step 6c), and (2) the scanner's report-mode suggestions.
+   The scanner report alone is both too noisy (practice-bullet bold labels, bare "writing"/"bias") and
+   too conservative; editors sent it alone left most pages' declared concepts plain. Editors insert
+   reviewed links in body prose only. Editors never touch `concept-screen.yaml` — they see only their
+   own page set, so parallel YAML rewrites keep the last writer's change and drop the rest. They
+   report the slugs they linked; the parent recomputes the declared-concept coverage audit and the
+   `candidates − decided` diff over the whole batch with the gate helpers and rewrites the record once.
 2. **Record decisions in the shape the gate parses.** For a pointer, the reason reads
    `<page> ('<keyword>' N): a first-mention link in the synthesis, not a new claim` — vaguer wording is
    rejected. `concept-screen.yaml` is gitignored: never stage it.
+
+   **Repairing the record after a reviewed kept-link sweep.** When links were inserted anyway (each
+   read in context and kept), add the undecided candidate targets to the article's `no_change` list
+   rather than reverting. Compute the candidates with the gate's own helpers so the shapes match:
+   import `concept_candidates(text, concept_slugs)`, `declared_labels(text)`,
+   `has_page_evidence(reason, slug)` and `label_slug` from
+   `tooling/scripts/check-concept-screen.py` (via `importlib`, it is a script not a package). For a new
+   candidate that is a declared `discipline`/`level` label, append an evidence snippet
+   `slug ('<keyword>' N)` to the entry's `reason` (count the keyword in the concept page for that
+   slug — existing entries use page-side counts); other candidates need no evidence in the reason,
+   though writing the same `slug ('<keyword>' N)` for every dismissal matches the existing record. Back up the YAML first, rewrite it with
+   `yaml.safe_dump(entries, sort_keys=False, allow_unicode=True)`, then re-run
+   `check-concept-screen.py --changed` until it passes. The record is local only — CI has no file
+   and SKIPs the gate — so the failure only shows on the machine that holds it.
 3. **Insert into the body only**, masked against existing links, never in frontmatter or headings. A
    substring guard on the raw file links inside YAML fields and produces `methods: [[benchmark|...]]`,
    which fails both the facet validator and the link checker.
@@ -52,9 +79,22 @@ articles at once. The errors read like broken links; they are bookkeeping.
 
 ## Pitfalls
 
-- **Inserting a link makes its sentence "added" for the prose gate.** `check-concept-prose.py` diffs
-  against `HEAD`, so a 60-word sentence that was legal yesterday is reported as a new over-long
-  sentence today. Revert that page's links; do not start rewriting its prose inside a link sweep.
+- **`inline_link_scan.py --apply` does not consult the screen record.** It links every
+  non-denylisted match across the page set and thereby creates candidates the record never decided:
+  a blanket pass over a week of articles produced hundreds of links and 155 undecided-candidate
+  failures, and had to be reverted. Restrict targets to the article's decided set
+  (`integrated` ∪ `no_change`) or run the scanner in report mode and insert reviewed links only; if
+  you do apply wide, the deliverable is a new `no_change` decision for every pair it linked.
+- **Inserting a link makes its whole line "added" for the prose gate.** `check-concept-prose.py` diffs
+  against `HEAD`, and its canonical form changes whenever a link is inserted, so a sentence over 55
+  words that was legal yesterday is reported as a new over-long sentence today. Measured on the concept
+  corpus: 163 of 264 pages carried 529 such sentences, so a link-only pass over those pages fails en
+  masse. Two honest options: (a) revert the links on that line, or (b) when the sweep is also a clarity
+  pass, make splitting the sentence part of the editor's job — give each editor the page's sentence list
+  (`check-concept-prose.py` helper `sentences(narrative)` flags `>55` words) and require every edited line
+  to end with all sentences ≤55 words. Never leave the link in and hope; check each page with
+  `check-concept-prose.py <slug>`. Concept pages have no `concept-screen.yaml` entry — their link pass
+  answers only to this prose gate plus US-English and self-reference.
 - **A concept page whose narrative did not change must not get an `updated` bump**, and one whose
   narrative did change must — the bump gate fails in both directions.
 - **Never run the sweep unguarded and then try to repair it.** An unguarded pass produced hundreds of

@@ -62,7 +62,7 @@ pages it informs, not claims about teaching).
 
 ## Verify before the preview goes out
 
-    python3 scripts/check-newsletter-links.py content/en/newsletters/<date>.md --dist dist
+    python3 <SKILLS_DIR>/newsletter-issue-revision/scripts/check-newsletter-links.py content/en/newsletters/<date>.md --dist dist
 
 It reports broken internal targets, article slugs that appear more than once, and stray em/en dashes, and
 exits 1 on the first two. Two traps it catches:

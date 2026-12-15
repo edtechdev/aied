@@ -55,8 +55,9 @@ evidence about how the thing is built, taught, funded and adopted moves.
    of boundary and no second argument.
 5. **Rewrite the practice section for beliefs, not only behavior.** Role-by-role bullets carry the
    practice; one further paragraph names the beliefs that block it, each with the evidence against it.
-6. **Sync connected lists from the body.** Run `scripts/sync_connected_articles.py <host> <new page>`;
-   a long page grown by accretion is missing many, and no gate reports them until it runs.
+6. **Sync connected lists from the body.** Compare the new page's body links with its
+   `connected_articles`/`connected_concepts` lists and reconcile by hand (no sync helper is bundled);
+   a long page grown by accretion is missing many, and no gate reports them until you check.
 7. **Register the new page, regenerate, run the full suite.** Registry block plus its group in
    `sections:`, `gen-concept-artifacts.py`, `check_concepts.py`. Then the whole gate suite: a new concept
    changes the sidebar, the facet vocabulary and the generated views.

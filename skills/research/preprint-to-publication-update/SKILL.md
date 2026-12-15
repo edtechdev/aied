@@ -13,7 +13,45 @@ metadata:
 
 # Preprint → Version of Record
 
-When a source already in the knowledge base gets published — preprint to journal article, working paper to version of record — the existing page is out of date and the update is a rewrite, not a footnote. Journals retitle, reframe, add method detail the preprint omitted and force limitations into plain language. `wiki-page-deepening` covers how to write depth; this skill covers the publication *lifecycle* and the mechanical gates a rewritten article page trips.
+When a source already in the knowledge base gets published — preprint to journal article, working paper to version of record — the existing page is out of date and the update is usually a rewrite, not a footnote. Journals retitle, reframe, add method detail the preprint omitted and force limitations into plain language. `wiki-page-deepening` covers how to write depth; this skill covers the publication *lifecycle* and the mechanical gates a rewritten article page trips.
+
+## First decide which update this is: rewrite or record
+
+Hash the newly served PDF against `pdf-sources/<slug>.pdf` before writing anything. Byte-identical
+means the publication event changed the record, not the text — a conference acceptance recorded as an
+arXiv comment, an accepted-at line, a proceedings name — and rewriting a correct body against identical
+text only risks contradicting statistics it already reports right. Run the section below instead of the
+Procedure.
+
+## Acceptance-only update (identical text)
+
+1. **Find the page by identifier first.** Search the corpus for the arXiv id and the title; a hit under a
+   different slug is the same source. Update that page — never create a second one for the accepted version.
+2. **Edit only the lifecycle fields:** `venue` to the house-style string for that series (copy how sibling
+   papers render it, e.g. `LAK27: 17th International Learning Analytics and Knowledge Conference`),
+   `published` to the conference year, and the Citation to the proceedings with the arXiv id kept as
+   provenance rather than as the venue.
+3. **Add an `ai_assist` revision entry** for the metadata edit; the disclosure gate is what notices a
+   recently touched page whose record did not grow.
+4. **Run only the metadata gates:** citation attribution and AI disclosure. Body-shape, length, US-English
+   and facet checks are no-ops when no prose moved — say in the commit that the body is unchanged and why,
+   so a later reader does not go looking for a rewrite that never happened.
+5. **Do not re-screen the weaves.** A changed argument re-opens the concept list; a changed venue line
+   does not.
+
+## A re-sent publisher PDF is not a hash match
+
+Hashing the newly served file against `pdf-sources/<slug>.pdf` answers "did the bytes change", which is
+the wrong question when the corpus copy was never the publisher's file — a chat upload, a preprint
+server copy or a text extraction all differ from the version of record while describing the same study.
+Decide by identifier instead: grep the corpus for the DOI, and if a page already carries it, check that
+the page's own reported statistics appear in the new PDF (paired means, test statistics, usability
+scores, sample size). Matching numbers mean one study and one page; do not draft a second.
+
+The delta is then usually the Citation line and nothing else — volume, page range, publication date. Fix
+that line, add the `ai_assist` revision entry, bump `updated`, and say in the report that the body was
+verified against the new PDF and left unchanged. Diverging numbers are the signal to run the Procedure
+as a rewrite.
 
 ## Procedure
 
@@ -51,6 +89,10 @@ python3 tooling/scripts/check-citation-attribution.py
 
 ## Pitfalls
 
+- **Search the identifier before writing a page, on every ingest, published or not.** A newly offered link
+  is often already in the corpus under a slug that does not match its title, and the duplicate costs more
+  than a wasted page: you rewrite a body that was current, or file the same study twice under two citation
+  years. One grep for the arXiv id and the exact title settles it.
 - **Do not patch the preprint text and call it updated.** Title, framing and reported statistics all move; a diff against the preprint copy produces a page that contradicts its own citation.
 - **Do not rename the slug to match the new title.** Inbound wikilinks and the published URL break silently, with no build error to catch it.
 - **Do not treat an open-access article as paywalled because the landing page is heavy to scrape.** Fetch the PDF URL directly before deciding the full text is unavailable.

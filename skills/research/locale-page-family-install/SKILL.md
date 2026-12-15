@@ -18,6 +18,11 @@ mechanical; what breaks the cycle is the frontmatter contract and the bookkeepin
 `fanout-staging-queues` (queue discipline), `twin-currency-stamps` (repairing one page across twins) and
 `locale-coverage-catchup` (missing pages) are the deeper reads; this skill covers the install gate itself.
 
+For a SHORT-page family — a few 350-600-word resource pages missing in every locale plus one existing
+twin that went stale on a single clause — the measured recipe lives in the `new-page-translation` skill:
+its `resource-page-family-wave` reference (conventions harvest, JSON contract, wave sizing) and its
+`validate_resource_wave.py` script (the structural grader, runnable before anything is installed).
+
 ## Procedure
 
 1. **Write a family-specific brief, not a concept brief.** Families differ in exactly the places a generic
@@ -60,7 +65,14 @@ mechanical; what breaks the cycle is the frontmatter contract and the bookkeepin
   usual case: a child flags CJK or Cyrillic characters in a locale that should not carry them, and the
   characters turn out to be **quoted source text** (an English page quoting Daoist terms such as `道性`,
   `真人`, `內丹`). Grep the English source for the same characters before sweeping; a cleanup pass would
-  delete quoted material from every locale that got it right.
+  delete quoted material from every locale that got it right. **When the characters are NOT in the English
+  source, the twin is genuinely defective and the wave will preserve it:** a child told to change one clause
+  reproduces the rest of the body faithfully, contamination included, so grep each patched locale for scripts
+  its language does not use and fix what the wave carried forward in the same commit.
+- **Compare a patched twin by block, not by line.** Installed twins are hard-wrapped near 100 characters while
+  a child emits unwrapped paragraphs, so a line diff reports a whole paragraph as rewritten and hides that the
+  change is one clause. Split both sides on blank lines, normalize internal whitespace, and accept zero
+  differing blocks when the locale is already installed — that is what makes a re-run idempotent.
 - **A child's own parity script and the repo gate disagree.** Children often re-implement the checks; their
   "True" is a claim, not a result. Install only on the parent-side validator, and read every rejection as a
   page-level fact rather than a wave failure.

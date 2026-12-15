@@ -113,14 +113,40 @@ multi-agent.
 3. **Registry freshness and supersession.** An allowlist of model ids cannot catch a STALE id: when
    the harness model id gains a snapshot suffix (`...-flash` → `...-flash-1017`), the previous id stays
    listed and keeps validating, so pages get attributed to the model it replaced. Give each entry
-   `since` (with a time of day when the switch happened mid-day) and, where it replaced another id,
-   `supersedes`. Gate three things: the model the harness is actually configured to use (`$AI_MODEL`,
+   `since` (with a time of day when the switch happened mid-day) and, where the old id is truly
+   RETIRED, `supersedes`. A `supersedes` entry fails every page still naming the old id on or after
+   that date — including pages drafted earlier the same day — so when the older id keeps running and
+   historical pages still carry it, register the new id with `since` alone and record the switch
+   per page (the procedure is under "When the harness model changes mid-stream" below). Gate three things: the model the harness is actually configured to use (`$AI_MODEL`,
    else `model.default` from the harness config — SKIP this arm when no harness config is readable, as
    in CI) must be registered; an attribution dated after a `supersedes` date must name the successor;
    an attribution dated before an id's `since` is an error in the page or in the registry. Prove the
    harness arm by pointing `--harness-config` at a fake config: a check that cannot be made to fail is
    not a check.
 4. Wire all of them into the project's gate list, so the next writer is blocked rather than corrected.
+
+## When the harness model changes mid-stream
+
+A new snapshot id appears in the harness config and new pages would otherwise be attributed to the
+previous one. Do the switch in this order:
+
+1. **Register the new id** in the project's model allowlist (`site.config.json`
+   `aiDisclosure.models`) with `since` and a note. Do **not** add `supersedes` unless the old id is
+   retired (see the gate note above). Keep the old id listed — historical pages keep naming it.
+2. **Append a `role: revision` entry naming the NEW model to every page you edit from then on.**
+   The `ai_assist` list is an ordered log: earlier drafting entries stay as they are, and the newest
+   entry says which model produced the text as it now stands (`date` = edit day, `agent` = harness
+   agent). Use the frontmatter insertion script — a hand-rolled regex lands the item outside the
+   list (`frontmatter-batch-edit-safety`) — parse every changed page, and re-run the disclosure
+   gate after the append.
+3. **Search for the old id everywhere it is hardcoded.** That means the cron job store (for AI agent,
+   `<AGENT>/cron/jobs.json` prompts name a literal model in `ai-commit.sh --model` examples and
+   `ai_assist` samples), skill instructions, and policy/README text. Jobs with `model: null` inherit
+   the harness model automatically; only literal ids in prompts need editing.
+4. **Use the new id in the commit trailer** (`AI-Model`) through the commit wrapper, and tell the
+   user the switch is recorded.
+5. **Run the disclosure gate.** It checks registry freshness against the harness config and says
+   whether the switch is fully recorded.
 
 ## What the standing statement must cover
 

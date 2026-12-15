@@ -43,8 +43,8 @@ title with the natural term; anything that differs is a candidate.
 4. **Run the determiner pass** (a/an) over the changed links.
 5. **Verify** with the invariants below, rebuild, then run the gates (see `Gate fallout`).
 
-`scripts/display_text_sweep.py` implements steps 1–3 with a `--dry-run` that prints one sample per
-change; adapt its `OVERRIDES`/`KEEP_CASE` tables rather than hand-editing pages.
+No sweep helper is bundled. Implement steps 1–3 in a one-off script with a `--dry-run` that prints
+one sample per change, plus `OVERRIDES`/`KEEP_CASE` tables, rather than hand-editing pages.
 
 ## Resolving the label: concept targets
 

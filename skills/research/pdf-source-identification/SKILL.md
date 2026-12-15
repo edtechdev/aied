@@ -81,6 +81,13 @@ author or a title; two deliveries can share a filename suffix and be different p
 - **Two files with the same title are often different papers** (a preprint and its published version, a
   conference abstract and the journal article), and two files of the same paper are often different
   filenames. Compare DOIs, not names.
+- **A DOI printed across a line break loses its hyphen when parsed.** A layout extraction of
+  `DOI: https://doi.org/10.63199/an-` / `nahdhah.v2i1.104` collapses to `...annahdhah...`, which 404s.
+  Resolve every extracted DOI before archiving or citing:
+  `curl -s -o /dev/null -m 20 -L -w '%{http_code}\n' -A 'Mozilla/5.0' 'https://doi.org/<doi>'`.
+  A 404 on a DOI you copied from the PDF is usually a dropped wrap hyphen, so re-read the printed
+  `DOI:` line and retry with it (here `10.63199/an-nahdhah.v2i1.104`) instead of recording the DOI as dead
+  or dropping the link.
 - **A round-trip through `yaml.safe_dump` reorders a large record file.** When the dedupe step rewrites
   `concept-screen.yaml` or a catalog, append the new entries to the loaded list and dump once; loading and
   redumping repeatedly is how an unrelated entry loses its key order.

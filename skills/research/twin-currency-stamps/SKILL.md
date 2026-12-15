@@ -68,6 +68,19 @@ Import the gate's own helpers; hand-written copies drift from what the gate meas
 check is a translation of an older revision: it belongs to the stale backlog (`corpus-translation-sweep`,
 `locale-delta-porting`), not to this repair.
 
+### A stamp can be wrong in the other direction too
+
+`source_updated` *ahead* of English's `updated` is not a stale twin; it is a bogus stamp, usually a wave that
+wrote its own run clock. Parity passes before and after the edit, and the staleness gate lists the page on
+every run, which reads like a body problem and is not. Compare the two timestamps first: a twin recording a
+later time than its source needs a body check against English and a repointed stamp, which is a text-neutral
+repair a script can land across a whole locale.
+
+The packet stamp is the same asymmetry. A wave cut before an English change hands children the old
+`english_updated`; a child that ports the post-packet block and stamps the packet value leaves a correct page
+reading stale, and one that stamps the live value without porting the whole delta hides a real gap behind a
+green adjudication. Copy the stamp from the live English file, and only after the parity run is 0/0.
+
 ## Pitfalls
 
 - **Never revert the English fix to quiet the gate.** The red is about the twins. Reverting restores the

@@ -21,14 +21,20 @@ publish/verify mechanics that both share; this skill is the part that only happe
 difference of `content/en/<collection>` against `content/<loc>/<collection>` gives the real number;
   never trust a remembered count.
 - **Localized chrome.** The offline block is per locale in `src/i18n/locales.json` and needs
-  `offlineTitle`, `offlineDescription`, `offlineNotice` (17 keys: `publicDomain`, `noticeLabel`,
-  `coverLabel`, `tocLabel`, `editedBy`, `produced`, `generated`, `disclaimerLabel`, `disclaimerText`,
-  `howMadeLabel`, `howMadeText`, `contains`, `sourceCode`, `foundIssue`, `latestEdition`, `coverAlt`),
+  `offlineTitle`, `offlineDescription`, `offlineNotice` (`publicDomain`, `noticeLabel`, `coverLabel`,
+  `tocLabel`, `editedBy`, `produced`, `generated`, `disclaimerLabel`, `disclaimerText`,
+  `howMadeLabel`, `howMadeText`, `contains`, `sourceCode`, `foundIssue`, `latestEdition`, `coverAlt` —
+  take the key set from a finished locale's map and compare, not from a remembered count),
   `offlineResourceLabels`, `llmsNotice`, `llmsTruncated`, plus `style` and `taxonomyHeadings`.
   A locale carrying only `style` and `taxonomyHeadings` still builds — it ships a book with no title and
   English notice prose. Write the block by copying a finished locale's and translating it, preserving
   `{editors}`, `{license}`, `{included}`, `{total}`, `{policy}`, `{repo}`, `{url}`, `{name}`, `{issues}`,
   `{editor}`, `{editorUrl}` and the `<strong>`/`<code>`/`<a>` markup.
+- **Localized months.** The generated line above the notice reads its date from `_LOCALIZED_MONTHS`
+  in `tooling/build-epub.py`, with one date-order branch: zh writes the year first, `ms` is
+  day-month-year, `tl` is month-day-year, everything else is "day de month de year". A locale with a
+  complete notice block still prints `December 14, 2026` until its twelve month names and its order
+  are added — the block cannot be validated from `locales.json` alone.
 - **A `dist/` that contains the locale.** The exporter reads chapter titles from `dist/<loc>/index.html`
   and `dist/<loc>/ai/index.html` and aborts with `no built <loc> pages … Run the site build first`
   without them.
@@ -75,7 +81,7 @@ format first:
 The publisher tolerates a missing previous asset (`old_id is None` skips backup), then writes the real
 `asset_id` into the catalog after promotion.
 
-## 4. Look at the cover — this is where a first edition fails
+## 4. Look at the cover, and read the title page
 
 A cover drawn in a face without the locale's script renders as tofu across the title, the center label
 and all twelve node labels, while `/Lang`, page count, nav titles and byte sizes all pass. Two checks,
@@ -91,8 +97,23 @@ PY
 
 The PDF page and `EPUB/media/file0.png` are the same raster, so their hashes should agree; read one
 of them as an image and confirm every glyph is a letter. Font selection and the coverage guard are in
-`offline-book-localization`; `scripts/cover-font-probe.py` prints, per locale, whether the CJK face
-covers the strings the cover draws and which face the guard would pick.
+`offline-book-localization`; check with your font tool (for example `fc-list :lang=zh family`) which
+CJK face is available and covers the strings the cover draws, since no font-probe helper is bundled.
+
+Then read the notice/title page itself, which the cover image never shows. In the EPUB it is
+`EPUB/text/title_page.xhtml`; in the PDF it is page 2 — page 1 is the cover raster and carries no text
+layer, so `pdftotext -f 1` returns nothing and looks like a missing page:
+
+```bash
+python3 scripts/check-edition-chrome.py aied.<loc>.epub aied.<loc>.pdf <loc>
+```
+
+`scripts/check-edition-chrome.py` is part of this skill (run it from the repo root so it can find
+`src/i18n/locales.json`). It prints the notice text from both files and fails on English chrome
+("Notice", "Edited by", "Table of Contents", "December") and on a `dc:title` that does not match
+`offlineTitle`. Run it before staging assets: a book can pass nav, `/Lang`, link checks and page counts
+while every word on its title and notice pages is English, because the strings come from
+`src/i18n/locales.json` and the fallback is silent.
 
 ## 5. Publish, manifest, verify
 
@@ -119,7 +140,8 @@ site page links its edition. Publication needs an explicit ask — a build reque
 - **A first edition has no previous artifact to diff**, so the usual superset/nav-growth checks cannot
   run. Substitute: nav entries unique apart from the title itself (cover, title page, first chapter),
   every XHTML member parses, `dc:language` and `dc:title` localized, and no English chrome strings
-  (`Table of Contents`) left in any member.
+  (`Table of Contents`) left in `EPUB/text/title_page.xhtml` — not just in the nav, where they would
+  never appear anyway.
 - **A hyphenated locale code breaks the release filename parser.** `offline_release.parse_filename`
   matched locale codes as two or three letters, so `aied.zh-hant.epub` raised
   `unrecognized offline asset filename` — and because the publisher validates the whole catalog, the

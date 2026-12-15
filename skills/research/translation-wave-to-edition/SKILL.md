@@ -79,6 +79,23 @@ landing page per locale, so `build-epub.py --locale` then reads English chapter 
 to English chapters while still writing `aied.<loc>.epub`. Confirm `dist/<loc>/concepts/` exists
 before building; if it does not, the edition will be mostly English.
 
+For two or more locales, build the site with the sharded edition builder and let the fleet script
+produce both formats:
+
+```bash
+PATH=$HOME/.hermes/tools/node-26.12.1-linux-x64/bin:$PATH \
+  bash tooling/scripts/build-editions-sharded.sh --group 2 <loc> [<loc> ...]
+bash tooling/scripts/build-editions-fleet.sh <loc> [<loc> ...]   # EPUB, PDF, then check-edition-links
+```
+
+`build-editions-sharded.sh` does not prepend the tools node itself (its siblings
+`build-editions-dist.sh` and `build-editions-fleet.sh` do), so with the system node Astro aborts with
+`Node.js v… is not supported by Astro` and writes nothing — put the node bin on PATH on the command
+line. `--group` is locales per shard and English rides in every shard, so two locales with
+`--group 2` is a single build of en+loc+loc. Read the builder's own `Merged: N page(s)` line as the
+page count; the fleet script appends each locale's `broken internal targets: 0` line to
+`.artifacts/logs/fleet.log`, which is the verification, not the build log tail.
+
 ## 5. Verify against the released copy, then publish
 
 Download the current release assets and compare: page count and `/Lang`, nav-title superset from the
@@ -94,6 +111,11 @@ Then publish with `publish-offline-editions.py --locales <loc> --formats epub,pd
 
 ## Pitfalls
 
+- **A piped build reports the exit status of `tail`, not of the build.** `bash build-editions-sharded.sh …
+  2>&1 | tail -30` returns 0 when the builder died at its first Node command, so a "completed normally"
+  notification can mean nothing was built. Grep the log for the builder's `Merged:` line and for the Astro
+  banner before trusting `dist/`; a stale `dist/` from an earlier build makes the failure invisible to the
+  next step, which happily packages the old pages.
 - **Remote writes are refused on turns started by a background delegation result.** `git push`,
   `gh api` deletes and release mutations need a turn where the user is present. Finish the commit,
   the catalog refresh and the manifest BEFORE ending the turn that also publishes, or the work lands
@@ -104,3 +126,11 @@ Then publish with `publish-offline-editions.py --locales <loc> --formats epub,pd
   `write_file` and run them by path when a turn was triggered by a background result.
 - **A child's "verified" claim covers its own page set only.** Re-gate the whole installed locale once,
   after all children report, and treat staged-file mtimes as the record of who wrote last.
+- **Non-concept collections need their own installer, built from the concept installer's checks.** The
+  staged-translation installer is usually hardcoded to `content/<loc>/concepts`; FAQs and newsletters need
+  the same acceptance before they land — notice line first in the body, `source_updated` equal to English
+  `updated`, `translation_of` of the right collection, exactly one `ai_assist` translation entry, equal H2
+  count, equal wikilink multiset — plus `created` preserved on overwrite and `contributors: [editor]`
+  appended when absent. Straight copy is safe only after those checks pass; FAQ twins gate with
+  `check-translation-parity.py --page <slug> --locales <loc>` and newsletters with
+  `audit-newsletter-locales.py <issue> <loc>` (`1/1 clean`).

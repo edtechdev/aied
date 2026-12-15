@@ -21,7 +21,13 @@ each item fails a gate that the previous one does not see.
 
 1. **Write the frontmatter yourself**, from the live vocabularies, not from the brief: `src/data/facetVocab.ts`
    for the five concept facets, `src/content.config.ts` for `research_method`, `page_kind`, `level`,
-   `audience`, `evidence_context`. A slug being real is not enough — it must sit in that field's section.
+   `audience`, `evidence_context`. A slug being real is not enough — it must sit in that field's section, and
+   the fields are not interchangeable: `curriculum-design`, `feedback` and `assessment` read like pedagogy
+   values and are not, `feedback` may appear under `assessment` but never under both `assessment` and
+   `pedagogy` on one page, and a paper about feedback quality tempts all three at once. Derive the principles
+   line from where the paper's claim actually sits (`foundations`, or `pedagogy` with a pattern value) rather
+   than from its topic noun, and run `validate-facets.py` before any other gate — it names the field and the
+   offending value, which is faster than reading four errors after the prose is final.
 2. **Add the declaration fields every new page needs**, or three separate gates fail after the prose is
    finished and the page looks done:
    - `contributors: [editor]` — `check-ai-disclosure.py` fails any page created after the disclosure
@@ -46,7 +52,10 @@ each item fails a gate that the previous one does not see.
    `higher-ed` is a level label; a child handed either writes `[[evaluation|evaluation]]` and the section
    audit fails with `wikilink target does not exist`.
 7. **Stage before gating.** `--changed` reads `git diff HEAD`, so an untracked page is invisible and every
-   gate prints a clean result for work it never read.
+   gate prints a clean result for work it never read. Gate by identity, not by path: the number-grounding
+   check resolves the raw record from a bare slug, so passing a file path prints
+   `[no raw source found - cannot verify]` — a silent no-op that reads like the page's numbers were fine —
+   while the same page by slug reports what it actually checked.
 
 ## Screen-record mechanics
 

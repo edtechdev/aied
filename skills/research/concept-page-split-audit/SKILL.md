@@ -20,7 +20,7 @@ Answer with counts per candidate and one named defect, never with impressions ab
    proposing anything.
 2. **Compute four numbers per page** — body word count, `- [[...]]` lines under `## Connected Articles`,
    articles whose facet names that page, and the overlap of its Connected Articles with the nearest sibling
-   page. `scripts/concept_coverage_audit.py` prints all four.
+   page. Compute all four with a short Python probe (no audit helper is bundled).
 3. **Normalize facet labels to slugs before matching.** Article frontmatter writes `discipline: [cs education,
    music education]`; registry items are slugs. Compare only after
    `re.sub(r'[^a-z0-9]+', '-', v.strip().lower()).strip('-')`. Skipping this reports every discipline as

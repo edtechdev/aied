@@ -22,7 +22,7 @@ full-site build. Creating a page is `wiki-resource-pages`; this is the edit-and-
 1. **Read the page and the concept set before editing.** Load the whole file, then check candidate
    slugs actually exist: `os.listdir('<WIKI>/content/en/concepts')`. The link targets must
    be concepts, never the resource's own slug and never another resource.
-2. **Link the prose by hand.** The inline-link scanner (`scripts/inline_link_scan.py`) only knows
+2. **Link the prose by hand.** The inline-link scanner (`skills/research/wiki-inline-links/scripts/inline_link_scan.py`) only knows
    articles and concepts — for a resource slug it prints `skip <slug>: not found`. Attach a link to
    every concept the prose already names, at first mention, body only, and never inside the
    `## Connected Concepts` list. Typical resource-page candidates: the thing the tool builds
@@ -64,3 +64,14 @@ full-site build. Creating a page is `wiki-resource-pages`; this is the edit-and-
   text; say so rather than implying the site is uniformly corrected.
 - **Do not add links to the `## Connected Concepts` list during this pass.** That list is back-link
   territory; the edit belongs in the prose.
+- **A count that describes this corpus decays; round it when you touch the page.** A resource page that
+  sizes itself against the library ("about 2,600 summaries against 3,058 article pages, 3,169 papers
+  archived") is wrong within days, because every ingest session moves those numbers. Re-measure
+  (`ls content/en/articles/*.md | wc -l`, `ls raw/papers/*.md | wc -l`) and write them rounded to the
+  nearest hundred, then bump `updated`. Precision the reader cannot use is maintenance debt, and a page
+  about to be translated freezes the stale figure in every locale at once.
+- **State provenance, not suspicion.** A caveat that implies slant without evidence — that one summary
+  covers a paper by the site's own developer, offered as a reason to discount the page — was removed at
+  the maintainer's request. Say whose site it is and whose figures the reach and synthesis counts are,
+  and leave the reader to weigh it; an insinuation is not a caveat and it damages a page that is otherwise
+  a fair description of a competitor.

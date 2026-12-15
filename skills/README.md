@@ -4,9 +4,12 @@
 skills' own frontmatter by `python3 tooling/scripts/gen-skills-index.py`. Read it before searching the
 tree by hand, and regenerate it in the same commit as any skill you add, rename or retire.
 
-These skills mirror the ones the agent actually runs, installed under the
-`agent.skills_dir` named in `wiki.config.yaml` (currently `~/.hermes/skills`).
-The two copies differ **only** in the sanctioned ways:
+These skills mirror the ones the agent actually runs. The installed skill root is
+`agent.skills_dir` in `wiki.config.yaml` (currently `~/.hermes/skills`), while the
+`research` category is configured separately by `agent.skills_research_dir` and
+currently resolves to `~/.agents/skills/research` (a symlink into the store);
+`python3 tooling/scripts/sync-skills.py --check` prints the resolved path it
+compares against. The two copies differ **only** in the sanctioned ways:
 
 - the **repo copy** (this directory) uses the placeholder `<WIKI>` for the repository root, `<SKILLS_DIR>` for the installed skill store, `<PYTHON>` for the interpreter that carries the offline-edition dependencies, and `<DOCUMENT_CACHE>` for the directory chat-delivered files land in
 - the **installed copy** substitutes the real values, all of them read from `wiki.config.yaml` (`root`, `agent.skills_dir`, `agent.python`, `agent.document_cache`)
@@ -91,7 +94,7 @@ This applies to commit messages as well as file contents.
   name. The concept vocabulary comes from `concepts.registry.yaml`; never
   hand-maintain a second alias list in a script (the inline-link scanner reads
   the registry, and its embedded table is only a standalone fallback).
-- `~/.hermes/...` is acceptable for the installed skill location: it names the
-  tool's own directory, not the person.
+- `~/.hermes/...` and `~/.agents/skills/research/...` are acceptable for installed
+  skill locations: they name the tool's own directories, not the person.
 - Attribute a standing preference to "the maintainer" (or state it plainly with no
   attribution) rather than naming the individual.

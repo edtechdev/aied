@@ -17,7 +17,7 @@ Use when existing links are broken or malformed rather than missing: a user repo
 
 ## Procedure
 
-1. **Audit the whole corpus, not the page you were shown.** A reported defect is almost never alone: one corrupted FAQ URL existed in 33 locales, one bad external-link label in 3, and five concept pages carried a self-link in every language (137 files), because translations copy the English body. Run `scripts/audit_link_defects.py <wiki root>` (report-only, exit 1 on defects) — it covers every locale and collection for unbalanced and nested brackets, wikilinks inside markdown link labels or URLs, wikilinks in code spans, self-links, wikilinks in frontmatter, and broken targets (validated against `content/en` slugs plus `concepts.registry.yaml` redirects). It takes 1–2 s and is worth running before every commit.
+1. **Audit the whole corpus, not the page you were shown.** A reported defect is almost never alone: one corrupted FAQ URL existed in 33 locales, one bad external-link label in 3, and five concept pages carried a self-link in every language (137 files), because translations copy the English body. Run a short one-off audit script over `<wiki root>` (report-only, exit 1 on defects; no audit helper is bundled) covering every locale and collection for unbalanced and nested brackets, wikilinks inside markdown link labels or URLs, wikilinks in code spans, self-links, wikilinks in frontmatter, and broken targets (validated against `content/en` slugs plus `concepts.registry.yaml` redirects). It takes 1–2 s and is worth running before every commit.
 2. **Fix by class, in this order.** Balance first — an odd `[[`/`]]` count makes every later check (nesting, "is this inside a link") meaningless.
 3. **Verify with the same audit script**, plus `python3 tooling/scripts/check-concept-updated-bump.py --changed` for English concept pages whose narrative changed (the sidebar and RSS sort on `updated`, and the gate fails without a bump; translations carry no `updated`).
 4. Commit; publishing stays behind the preview/approval gate.
@@ -41,5 +41,5 @@ Use when existing links are broken or malformed rather than missing: a user repo
 
 ## Support files
 
-- `scripts/audit_link_defects.py` — report-only audit across locales and collections; exit 1 on defects.
+- No audit script is bundled; the one-off whole-corpus link-defect probe described in step 1 is the check.
 - `content/en` slug set plus `concepts.registry.yaml` redirects are the authority for whether a target resolves; never hardcode slug lists.

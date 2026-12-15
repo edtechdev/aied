@@ -28,8 +28,9 @@ then edit for prose.
    either.
 2. **Resolve every internal URL against the content tree before touching prose.** GitHub Pages routes
    map to collections by segment (`/articles/`, `/concepts/`, `/faqs/`, `/resources/`, `/news/` →
-   `content/en/newsletters/`), and a wrong slug is invisible to the eye. Run the script in
-   `scripts/check_internal_urls.py`; it prints the missing targets and the anchor inventory. Route-level
+   `content/en/newsletters/`), and a wrong slug is invisible to the eye. Run a short one-off Python
+   probe over the markdown file to resolve every internal URL against the content collections and
+   print missing targets plus the anchor inventory (no checker is bundled). Route-level
    links (`/search/`, `/ai/`, `/journal/`, `/news/rss.xml`) are generated and are expected to have no
    file.
 3. **Check anchors against headings, not against hope.** A fragment like `#if-you-are-an-instructor-or-teacher`
@@ -78,5 +79,4 @@ then edit for prose.
 
 ## Support
 
-- `scripts/check_internal_urls.py` — resolves every internal URL in a markdown file against the content
-  collections, reports missing targets and lists the anchors used.
+- No internal-URL checker is bundled; the one-off probe described in step 2 resolves a markdown file's internal URLs against the content collections and prints missing targets plus the anchors it used.

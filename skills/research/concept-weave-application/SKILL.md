@@ -26,8 +26,8 @@ anchor silently lands the passage in the wrong section, and the prose gates cann
    `claims integration into <slug>, but that page does not mention it`: the gate dereferences the
    integration against the page **narrative** (everything before `## Connected Concepts`), so a
    `## Connected Articles` line is not enough. Append ` ([[<article>|Author et al., Year]])` before the
-   final period of the inserted passage — `scripts/link_weave.py` does exactly this for a whole screen
-   directory, and is safe to re-run: it skips pages whose narrative already mentions the article.
+   final period of the inserted passage. No weave helper is bundled; make the edit paragraph by
+   paragraph and skip pages whose narrative already mentions the article (re-runs are manual).
 3. **Derive the label from frontmatter, not from the citation string.** One author `Surname, Year`;
    two `A and B, Year`; three or more `A et al., Year`. Parse `authors:` with a YAML loader and take
    `authors[0]` up to the first comma. Splitting the raw flow list on `[","]` yields an empty first
@@ -42,11 +42,55 @@ anchor silently lands the passage in the wrong section, and the prose gates cann
    check-concept-first-mentions.py --changed
    ```
 
+   The candidate set that gate enforces is wider than the passages the screen cites: it unions the
+   article's facet values with its inline link targets, so an umbrella page (`ai-education`) or a broad
+   one (`feedback`) that the body never links still needs a recorded decision. Seed the record from the
+   gate itself — run it once before writing `concept-screen.yaml`, then set `no_change` to exactly its
+   candidate list minus `integrated`. A record hand-written from the prose ends with
+   `N concept candidate(s) with no recorded decision` naming pages nobody thought were in scope.
+
+   **`check-concept-first-mentions.py` takes ARTICLE slugs, not the concept slugs you just edited.** It
+   looks inside article pages for concepts first named in the `> **Synthesis:**` blockquote without a
+   link, so running it over the woven concept slugs scans nothing and prints `OK - N page(s)`, which
+   reads exactly like a pass. Run it over the batch's article slugs, and treat a synthesis that links a
+   concept only later in the body as the defect it flags.
+
 4b. **Sync the facet and close the weave.** Append the article slug to `connected_articles`, add or
    refresh the concept's `ai_assist` record, bump `updated`, then copy the English
-   `connected_articles` line byte-for-byte into every `content/*/concepts/<slug>.md` twin. Run
+   `connected_articles` line byte-for-byte into every `content/*/concepts/<slug>.md` twin:
+   `python3 tooling/scripts/facet_copy.py <slug> 'connected_articles: [...]' --replace`. Run
    `python3 tooling/scripts/check-translation-parity.py --page <slug>` and require `0 failing`.
    Skipping this step leaves 20–40 translated pages failing even when the English weave is perfect.
+   **`--replace` is load-bearing once a twin already carries the key:** without it the tool inserts
+   only missing keys, skips every twin whose line is stale, and reports a clean run while the parity
+   gate still fails on all of them —   the shape of a facet added to English long after the last copy.
+
+   **Copy into the idle locales only while a translation wave is in flight.** Children rewrite those
+   same twin files, and the child's write wins: the copied line disappears, parity goes red on pages no
+   one will touch again, and the parent cannot tell the loss from a child that never had it. Exclude the
+   locales whose chunk children hold the files, name them in the commit body, and re-run the copy for
+   them once their wave lands.
+
+   **Append inside the key's list block, never at the end of the frontmatter.** Concept pages do not
+   share a key order — `ai_assist` sits above `confidence` on one page and below the `connected_*`
+   lines on the next — so an entry appended after the closing keys is a stray list item at mapping
+   level and the file stops parsing (`block sequence start where mapping expected`). Locate `ai_assist:`,
+   then walk forward while each line is a `- model:` item or a continuation of one, inserting after the
+   last of those — **stop at the first line that starts a new key at column 0, not at the first blank
+   line**, because concept frontmatter routinely runs `ai_assist:` straight into `connected_articles:`
+   with no separator and a blank-line walk appends the entry after `connected_articles`, where it parses
+   as a stray sequence and the page stops loading. Dedupe as you insert: a page revised twice in one
+   day with an identical model/role/date carries one entry, not two. Some pages have no `ai_assist:`
+   key at all — a long-lived page whose only edits were others' — so the writer must branch: insert the
+   key with its entry immediately before the first `connected_*` or `confidence` line rather than
+   assuming the list exists. Validate every written file with `yaml.safe_load` on the frontmatter before
+   moving on; a parse check catches both the stray-item and the missing-key cases in one call.
+
+   **Twins that received only the link copy will warn, and that is correct.** Their bodies do not yet
+   carry the new paragraph, so parity reports `0 failing, 2 warning(s)` per twin — staleness, not a
+   defect. Leave them unstamped, and say in the commit body that those locales are stale on purpose and
+   belong to the next translation wave. Stamping them to look finished is what turns a deliberate
+   deferral into a red gate later.
 
 5. **Split, do not trim to fragments, when the prose gate rejects a length.** An inserted passage plus
    its citation link is routinely 1–5 words over 55; the fix is to cut the second clause into its own
@@ -63,6 +107,12 @@ anchor silently lands the passage in the wrong section, and the prose gates cann
   twice" trips `check-self-reference.py`, whose pattern includes `the corpus` for the wiki's own body of
   pages. Say "its included set", "its study pool", "the 45 studies it screened" — the paper's own
   collection needs its own noun.
+- **Pointing at the page's own earlier paragraphs is the same defect.** "The contrast with the studies
+  above is the design" or "as noted earlier on this page" tells the reader the page was already right
+  and delays the finding; the gate reads it as the wiki describing itself. Write the new claim first
+  ("The design is the difference: access was optional and anchored to the text") and let the evidence
+  follow. This failure survives every prose gate because the paragraph is novel in wording and
+  redundant in purpose — check it by eye after inserting, not by rerunning the suite.
 - **Rewriting the yaml tail can eat earlier entries.** `concept-screen.yaml` is gitignored and
   append-only with no recovery. Remove only the entries whose `article:` is in the current batch
   (`^ - article: <slug>` up to the next `- article:`), re-emit those, and assert the total entry count
@@ -73,6 +123,5 @@ anchor silently lands the passage in the wrong section, and the prose gates cann
 
 ## Scripts
 
-- `scripts/link_weave.py <screen_dir> <batch_slugs.json>` — appends the article citation link to every
-  integrated passage whose page does not yet mention the article. Accepts a JSON list or a single-object
-  batch file; prints any passage it could not locate so those are fixed by hand rather than guessed at.
+No helper script is bundled for this weave; apply the insertion rule by hand per paragraph, and
+skip any page whose narrative already mentions the article.
