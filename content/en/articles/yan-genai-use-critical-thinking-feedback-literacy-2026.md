@@ -1,7 +1,7 @@
 ---
 title: "The association between generative AI use and university students' critical thinking: a moderated mediation model of GenAI feedback literacy and reflective thinking"
 created: "2026-11-17T06:05:00-05:00"
-updated: "2026-12-02T18:40:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/10.3389_fpsyg.2026.1939286.md']
 confidence: high
@@ -26,7 +26,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Yan, Fang and Zou surveyed 421 Chinese undergraduates once during the 2024–2025 academic year and asked whether [[generative-ai|generative AI]] use and [[critical-thinking|critical thinking]] are linked through AI [[feedback-literacy|feedback literacy]], and whether reflective thinking changes that link. Use was associated with higher self-rated analytical skill, but the direct association was indistinguishable from zero once feedback literacy entered the model, and the indirect route carried 71.98 per cent of the total. The link was conditional in both directions: the direct route held only for less reflective students, and the [[feedback|feedback]] route was stronger for more reflective ones. Every variable came from one self-report questionnaire at one time, so no ordering is established.
+> **Synthesis:** Yan, Fang and Zou surveyed 421 Chinese [[undergraduate-education|undergraduates]] once during the 2024–2025 academic year and asked whether [[generative-ai|generative AI]] use and [[critical-thinking|critical thinking]] are linked through AI [[feedback-literacy|feedback literacy]], and whether reflective thinking changes that link. Use was associated with higher self-rated analytical skill, but the direct association was indistinguishable from zero once feedback literacy entered the model, and the indirect route carried 71.98 per cent of the total. The link was conditional in both directions: the direct route held only for less reflective students, and the [[feedback|feedback]] route was stronger for more reflective ones. Every variable came from one self-report questionnaire at one time, so no ordering is established.
 
 ## Key Findings
 
@@ -42,7 +42,7 @@ reviewed_by: [editor]
 ## What the study measured, and how
 
 - **Design.** A cross-sectional survey using convenience sampling and paper-and-pencil [[self-report-measures|questionnaires]], analyzed in SmartPLS 4.1.1.4 with PLS-SEM and 5,000 bias-corrected bootstrap resamples. Of the 421 retained respondents, 128 (30.4%) were male and 293 (69.6%) female; the year distribution was 116 first-year (27.6%), 101 second-year (24.0%), 164 third-year (39.0%) and 40 fourth-year (9.5%), drawn from a range of disciplines.
-- **Instruments.** GenAI use: the 17-item College Students' Generative AI Use Survey (Li et al., 2024), covering course learning, research activities, daily life, and further study and job seeking. Critical thinking: the eight-item Critical Analytical Skills sub-scale of Hou et al.'s (2022) Chinese Critical Thinking Scale, aggregated into three parcels. [[feedback-literacy|GenAI feedback literacy]]: the 39-item Generative AI Student Feedback Literacy Scale (GenAI-SFLS) of Cui et al. (2026), with cognitive, behavioral, affective and ethical dimensions. Reflective thinking: the Reflective Thinking Scale of Kember et al. (2000) in the Chinese-context revision of Fu and Hali (2025), spanning habitual action, understanding, reflection and critical reflection.
+- **Instruments.** GenAI use: the 17-item [[higher-ed|College Students]]' Generative AI Use Survey (Li et al., 2024), covering course learning, research activities, daily life, and further study and job seeking. Critical thinking: the eight-item Critical Analytical Skills sub-scale of Hou et al.'s (2022) Chinese Critical Thinking Scale, aggregated into three parcels. [[feedback-literacy|GenAI feedback literacy]]: the 39-item Generative AI Student Feedback Literacy Scale (GenAI-SFLS) of Cui et al. (2026), with cognitive, behavioral, affective and ethical dimensions. Reflective thinking: the Reflective Thinking Scale of Kember et al. (2000) in the Chinese-context revision of Fu and Hali (2025), spanning habitual action, understanding, reflection and critical reflection.
 - **Measurement quality.** The four-factor model was the best-fitting solution (χ²/df = 2.189; CFI = 0.731; TLI = 0.723; IFI = 0.732; RMSEA = 0.053); the authors attribute the sub-threshold incremental fit indices to model size (80 indicators, 39 from the GenAI-SFLS). Loadings ranged 0.755–0.929, Cronbach's α 0.761–0.894, CR 0.864–0.927, ρA 0.769–0.897 and AVE 0.632–0.761; HTMT ratios were 0.309, 0.514, 0.583, 0.315, 0.715 and 0.546, all below the 0.85 threshold. Harman's single-factor test put the first factor at 21.46% of variance, and adding an unmeasured method factor did not improve fit (CFI 0.699 vs. 0.731; TLI 0.688 vs. 0.723).
 
 ## The dual-route reading, and its boundary

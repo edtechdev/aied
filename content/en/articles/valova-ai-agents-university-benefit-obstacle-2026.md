@@ -1,7 +1,7 @@
 ---
 title: "AI Agents in University Education: A Benefit or an Obstacle?"
 created: "2026-11-29T07:36:00-05:00"
-updated: "2026-11-29T07:46:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Valova, I.", "Kaneva, T.", "Kanev, G.", "Todorova, N."]
 published: "2026"
@@ -79,7 +79,7 @@ None of that is measured here. The one finding the experiment supports is that c
 
 ## Limitations
 
-- 41 students in one course at one university, 40 male and 1 female, so the patterns may not transfer.
+- 41 students in one course at one [[higher-ed|university]], 40 male and 1 female, so the patterns may not transfer.
 - No control group: the same students retried the identical task the next day, so practice is confounded with agent access and 3.50 is an upper bound rather than a causal estimate.
 - No significance test, effect size, or grading reliability is reported, so "slight" is a judgment and not a tested difference.
 - Students chose their own agent, mostly free Chat GPT, and no prompts are reported, so agent and prompt quality cannot be separated.

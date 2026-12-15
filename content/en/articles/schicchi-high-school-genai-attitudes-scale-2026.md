@@ -1,7 +1,7 @@
 ---
 title: "High School Students’ Attitudes Toward Generative AI: An Exploratory Factor Analysis of a Novel Measurement Scale"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-11-15T06:40:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/schicchi-high-school-genai-attitudes-scale-2026.md']
 source_url: "https://doi.org/10.3390/info17060612"
@@ -28,7 +28,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Schicchi and Taibi developed a 19-question instrument for upper secondary students out of the affective–behavioral–cognitive model of attitudes and gave it to 93 Italian high school students in early 2024. Exploratory factor analysis retained three factors — Mindful AI Learning, Embracing AI Effects, and LLM Learning Companion — explaining 56.6% of the variance, with Cronbach's alpha from 0.803 to 0.853. Students were curious and hopeful but used ChatGPT cautiously and did not treat it as human-like. The authors call the work a preliminary exploratory investigation, so it is a promising draft rather than a finished [[educational-measurement|measurement instrument]].
+> **Synthesis:** Schicchi and Taibi developed a 19-question instrument for upper [[secondary-education|secondary students]] out of the affective–behavioral–cognitive model of attitudes and gave it to 93 Italian high school students in early 2024. Exploratory factor analysis retained three factors — Mindful AI Learning, Embracing AI Effects, and LLM Learning Companion — explaining 56.6% of the variance, with Cronbach's alpha from 0.803 to 0.853. Students were curious and hopeful but used ChatGPT cautiously and did not treat it as human-like. The authors call the work a preliminary exploratory investigation, so it is a promising draft rather than a finished [[educational-measurement|measurement instrument]].
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Generative AI Literacy, AI Self-Efficacy, and Responsible Learning among Generation Z Students"
 created: "2026-11-30T06:20:20-05:00"
-updated: "2026-11-30T06:20:20-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Rohmah, M.", "Rahmadani, R.", "Afifah, S.", "Ismail, K.", "Juliana, F."]
 published: "2026"
@@ -41,7 +41,7 @@ Generative AI reached Indonesian university classrooms as a study aid before any
 - **About a third of the literacy association ran through confidence.** The indirect effect was .211, the product of .552 and .383, which the authors put at about 35% of the total effect of .599; because the direct path remained positive alongside it, they read the pattern as partial mediation.
 - **The strongest path also had the largest effect size.** Using Cohen's thresholds, f² was approximately .44 for literacy to self-efficacy and approximately .19 for each of the two paths into responsible learning.
 - **Self-reported responsibility sat below self-reported competence and confidence.** Mean scores on the five-point scale were 3.726 for GenAI literacy, 3.731 for AI self-efficacy and 3.659 for responsible GenAI-supported learning, with standard deviations of .528, .595 and .603.
-- **Formal training was the exception, not the rule.** 253 of the 350 respondents had received no formal AI training and 97 had; 333 were undergraduates and 17 postgraduates.
+- **Formal training was the exception, not the rule.** 253 of the 350 respondents had received no formal AI training and 97 had; 333 were [[undergraduate-education|undergraduates]] and 17 postgraduates.
 
 ## What was measured
 

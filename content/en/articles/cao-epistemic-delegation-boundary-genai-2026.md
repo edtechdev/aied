@@ -1,7 +1,7 @@
 ---
 title: "When answers end inquiry: epistemic emotions and the epistemic delegation boundary in generative AI-supported learning"
 created: "2026-12-03T09:16:00-05:00"
-updated: "2026-12-09T12:20:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Cao, Y."]
 published: "2026"
@@ -69,7 +69,7 @@ Measurement follows the same logic. Choice-process indicators such as explicit f
 - The author acknowledges the risk of reifying a distributed, gradual process: learners transfer functions at different times, closure can be provisional, and role allocations can be reversed.
 - Value and threshold are not separately identified from a single binary choice, so the matched-choice and exclusion-rule assumptions may fail and the model could reduce to a simpler sequential policy.
 - Emotion measurement is unresolved: brief self-reports can interrupt the process, while behavioral and physiological proxies are ambiguous, and the model does not justify covert affect detection.
-- The framework's scope is adolescent and adult learners in consequential reasoning tasks; the author states it does not address early-childhood or pre-literate settings and should not be extended to clinical populations without validation.
+- The framework's scope is adolescent and [[adult-learning|adult learners]] in consequential reasoning tasks; the author states it does not address early-childhood or pre-literate settings and should not be extended to clinical populations without validation.
 - Cultural assumptions about autonomy, authority, and public error may shape what counts as epistemic ownership, so the measures and normative claims require cross-cultural testing.
 
 ## Citation

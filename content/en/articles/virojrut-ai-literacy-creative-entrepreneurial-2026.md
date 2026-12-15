@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence literacy, creative thinking, and entrepreneurial readiness: the mediating role of learning achievement among generation Z business students in Thailand"
 created: "2026-11-27T05:45:00-05:00"
-updated: "2026-11-27T05:45:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-07-23"
 doi: "10.3389/feduc.2026.1907121"
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 
 ## Design and measurement
 
-The study used a cross-sectional questionnaire design and PLS-SEM in SmartPLS 4. Participants were undergraduate Generation Z students in business-related programs at public and private institutions in Thailand, recruited through university networks, [[online-teaching-and-learning|online learning]] platforms and student organizations. Cochran's formula with a 95% confidence level and a margin of error of ±5% set a minimum of 384 participants; 506 valid responses were obtained. The final sample comprised 146 male respondents (28.90%) and 360 female respondents (71.10%), with 310 respondents (61.30%) in public institutions and 196 (38.70%) in private ones. The largest specializations were logistics management (24.70%), management (21.30%), human resource management (19.60%) and retail business (16.40%). Most respondents reported a cumulative GPA between 3.01 and 3.50 (52.80%), followed by 2.51–3.00 (31.40%) and 3.51–4.00 (11.50%).
+The study used a cross-sectional questionnaire design and PLS-SEM in SmartPLS 4. Participants were [[undergraduate-education|undergraduate]] Generation Z students in business-related programs at public and private institutions in Thailand, recruited through university networks, [[online-teaching-and-learning|online learning]] platforms and student organizations. Cochran's formula with a 95% confidence level and a margin of error of ±5% set a minimum of 384 participants; 506 valid responses were obtained. The final sample comprised 146 male respondents (28.90%) and 360 female respondents (71.10%), with 310 respondents (61.30%) in public institutions and 196 (38.70%) in private ones. The largest specializations were logistics management (24.70%), management (21.30%), human resource management (19.60%) and retail business (16.40%). Most respondents reported a cumulative GPA between 3.01 and 3.50 (52.80%), followed by 2.51–3.00 (31.40%) and 3.51–4.00 (11.50%).
 
 The questionnaire had 36 items on a five-point Likert scale: 8 for AI literacy, 8 for creative thinking capability, 8 for learning achievement and 12 for entrepreneurial readiness. Three experts assessed content validity with the Index of Item-Objective Congruence, using a minimum acceptable value of 0.50, and a pilot test with 30 individuals found reliability above 0.70 for all constructs. Four indicators — problem-solving skills, blended learning, external factors and entrepreneurial passion — were excluded for outer loadings below 0.70. The retained model used three indicators for AI literacy, four for creative thinking, two for learning achievement and five for entrepreneurial readiness. Retained loadings ranged from 0.761 to 0.835, and VIF values ranged from 1.318 to 1.783, below the stated threshold of 3.30.
 

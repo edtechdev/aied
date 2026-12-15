@@ -1,7 +1,7 @@
 ---
 title: "Using generative AI to scaffold questioning practices in mathematics teacher education"
 created: "2026-12-09T12:42:11-05:00"
-updated: "2026-12-15T13:38:30-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Saxena, P."]
 published: "2026"
@@ -67,7 +67,7 @@ That is also why the appendix documenting prompt evolution is the most practical
 - The comparison of teacher- and AI-generated questions was made by the researcher without a second coder or a reliability statistic reported in the body of the paper.
 - No measure of student learning or of classroom enactment: the questions were designed and discussed, not used with students and evaluated.
 - The AI's apparent advantage in higher-order question subtypes may reflect the prompt framing as much as the model, and the study does not separate those.
-- Participants were graduate students already interested in mathematics teaching, which likely raised both their engagement and their capacity to critique the output.
+- Participants were [[graduate-education|graduate students]] already interested in mathematics teaching, which likely raised both their engagement and their capacity to critique the output.
 
 ## Citation
 

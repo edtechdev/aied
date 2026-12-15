@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT as an AI-based assessment method in library information science education: investigative study in the information studies department"
 created: "2026-11-27T05:43:00-05:00"
-updated: "2026-11-27T05:43:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-10-07"
 doi: "10.3389/feduc.2026.1824854"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Al Hosni (2026) examined how far [[generative-ai|ChatGPT]] and other AI tools appear as formal assessment methods in [[libraries|library and information science]] courses at Sultan Qaboos [[higher-ed|University]]. Using [[qualitative-research|qualitative]] content analysis, the study coded 30 undergraduate course outlines from two semesters against a ten-criteria checklist and assigned each course an overall integration level. Most courses were at Level 1, with no clear AI guidance or explicit prohibition; 20% showed limited or basic use and 13% showed robust or permitted use, mainly in practical courses. Gaps were largest for verification of AI-generated content, attribution and disclosure, academic integrity, feedback reliability, fairness, privacy and accessibility. The paper proposes departmental policies and practical recommendations for embedding AI in assessment without abandoning rigor or integrity.
+> **Synthesis:** Al Hosni (2026) examined how far [[generative-ai|ChatGPT]] and other AI tools appear as formal assessment methods in [[libraries|library and information science]] courses at Sultan Qaboos [[higher-ed|University]]. Using [[qualitative-research|qualitative]] content analysis, the study coded 30 [[undergraduate-education|undergraduate]] course outlines from two semesters against a ten-criteria checklist and assigned each course an overall integration level. Most courses were at Level 1, with no clear AI guidance or explicit prohibition; 20% showed limited or basic use and 13% showed robust or permitted use, mainly in practical courses. Gaps were largest for verification of AI-generated content, attribution and disclosure, academic integrity, feedback reliability, fairness, privacy and accessibility. The paper proposes departmental policies and practical recommendations for embedding AI in assessment without abandoning rigor or integrity.
 
 ## Key Findings
 1. **Formal AI assessment is rare.** Most reviewed course documents do not mention ChatGPT or other AI tools in their assessment instructions, so integration remains at an early stage.

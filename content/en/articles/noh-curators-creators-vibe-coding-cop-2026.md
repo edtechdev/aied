@@ -1,7 +1,7 @@
 ---
 title: "When curators become creators: A community of practice approach to vibe coding for teacher designers"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Noh, I.", "Narayan, V."]
 published: "2026"
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Noh and Narayan (2026) trace eight primary school teachers in South Korea who met over six months to learn [[vibe-coding|vibe coding]] together, starting from little or no computer science background. The community began with five founding members and grew by peer invitation to eight across two rounds between January and June 2026. Three themes carry the findings: growth as a designer, growth as a developer, and growth through community. The authors argue that vibe coding may have worked as a threshold-like experience that reoriented [[teacher-role|teacher identity]] from curator to creator, and that the community supplied the psychological safety the shift required.
+> **Synthesis:** Noh and Narayan (2026) trace eight [[primary-education|primary school]] teachers in South Korea who met over six months to learn [[vibe-coding|vibe coding]] together, starting from little or no computer science background. The community began with five founding members and grew by peer invitation to eight across two rounds between January and June 2026. Three themes carry the findings: growth as a designer, growth as a developer, and growth through community. The authors argue that vibe coding may have worked as a threshold-like experience that reoriented [[teacher-role|teacher identity]] from curator to creator, and that the community supplied the psychological safety the shift required.
 
 The study's practical claim is not a tool recommendation: the [[situated-learning|community of practice]] was the intervention, and the coding tool only made the design intent executable.
 

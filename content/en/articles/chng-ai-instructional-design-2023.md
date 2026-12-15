@@ -1,7 +1,7 @@
 ---
 title: "How AI Makes its Mark on Instructional Design"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:00:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Ch'ng, L. K."]
@@ -42,7 +42,7 @@ reviewed_by: [editor]
 - **Two kinds of intelligence, two time horizons.** Following a PwC report, the paper separates assisted intelligence, which helps a person perform a task faster or better, from autonomous intelligence, which automates decision-making without human intervention. Assisted use is presented as the shorter-term gain across ADDIE; autonomous use as the longer-term direction, especially where large models train and learn independently.
 - **The division of labor is complementary in principle.** Machines are assigned data processing, computation and real-time analysis; humans are assigned creativity, critical thinking, emotional intelligence and contextual awareness. The paper borrows the human–robot collaboration framing to argue that the pairing should maximize each side's strengths, and it concedes that research on what the human role actually becomes in AI-specific design contexts is still missing.
 - **New roles, and a changed job for the subject matter expert.** Four roles are proposed: AI content strategist, content accessor, learning experience designer and AI technology specialist, with the prompt engineer added later as the person who translates instructional needs into prompts a model can act on. The sharpest claim is that the expert stops being a content creator and becomes a content accessor whose validation prevents "garbage in, garbage out" — a quality-control job rather than a writing job.
-- **The institutional response is criticized as inconsistent.** The paper lists universities that banned ChatGPT after its release — the University of Hong Kong, Cambridge, Sciences Po, RV University — and asks why Grammarly and Quillbot were left alone. Its own answer is that institutions were not ready and bought time; its recommendation is to teach ethical use and disclosure instead of prohibition. [[williams-coding-curriculum-critique-2026|Williams and Prishtina's (2026) critique]] takes up this argument about how AI is framed in curriculum work.
+- **The institutional response is criticized as inconsistent.** The paper lists [[higher-ed|universities]] that banned ChatGPT after its release — the University of Hong Kong, Cambridge, Sciences Po, RV University — and asks why Grammarly and Quillbot were left alone. Its own answer is that institutions were not ready and bought time; its recommendation is to teach ethical use and disclosure instead of prohibition. [[williams-coding-curriculum-critique-2026|Williams and Prishtina's (2026) critique]] takes up this argument about how AI is framed in curriculum work.
 - **Evaluation should shift from recall to evidence-based performance.** The paper links a move away from memory-based testing to [[constructivist|constructivist]] design, [[authentic-assessment|authentic assessment]] and Knowles's andragogy, arguing that higher education should treat adult learners as self-directed rather than child-like recipients. [[self-directed-learning|Self-directed learning]] is presented as the disposition both students and instructors now need.
 
 ## How the study was done

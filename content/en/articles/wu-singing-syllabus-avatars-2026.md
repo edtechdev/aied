@@ -1,7 +1,7 @@
 ---
 title: "Designing singing syllabi with virtual avatars: AI-assisted syllabus reauthoring"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:00:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Wu, X."]
 published: "2026-09-10"
@@ -27,7 +27,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Wu (2026) treats the course syllabus as a [[learning-design|communication design problem]] rather than a compliance document and documents a reproducible pipeline that turns a text syllabus into a sung, [[video-education|video-based]] artifact performed by a [[ai-avatars-and-synthetic-instructors|virtual avatar]]. The argument starts from a familiar complaint — students skim or ignore syllabi, then ask about deadlines and grading policies that were written down — and from an observation about media habits: students already attend to short, emotionally designed, [[multimodal|multimodal]] content. The pipeline has seven stages, from an initial lyric draft produced with ChatGPT, through human revision and music generation with Suno AI, a [[generative-ai|generative]] music model, to lip-synchronized avatar synthesis in Google Colab using an open-source framework called HeyGem, ending in an MP4 that can be embedded in a learning management system. The single case is an Introduction to Computer Science syllabus for first-year undergraduates, and the worked example shows the grading scheme rewritten as rhymed verse. Wu is explicit that this is a design case with no student data, that the sung syllabus supplements rather than replaces the official document, and that empirical evaluation remains future work.
+> **Synthesis:** Wu (2026) treats the course syllabus as a [[learning-design|communication design problem]] rather than a compliance document and documents a reproducible pipeline that turns a text syllabus into a sung, [[video-education|video-based]] artifact performed by a [[ai-avatars-and-synthetic-instructors|virtual avatar]]. The argument starts from a familiar complaint — students skim or ignore syllabi, then ask about deadlines and grading policies that were written down — and from an observation about media habits: students already attend to short, emotionally designed, [[multimodal|multimodal]] content. The pipeline has seven stages, from an initial lyric draft produced with ChatGPT, through human revision and music generation with Suno AI, a [[generative-ai|generative]] music model, to lip-synchronized avatar synthesis in Google Colab using an open-source framework called HeyGem, ending in an MP4 that can be embedded in a learning management system. The single case is an Introduction to Computer Science syllabus for first-year [[undergraduate-education|undergraduates]], and the worked example shows the grading scheme rewritten as rhymed verse. Wu is explicit that this is a design case with no student data, that the sung syllabus supplements rather than replaces the official document, and that empirical evaluation remains future work.
 
 *No primary data: this is a design case documenting a workflow. It reports no survey, no course-evaluation data, and no human-subject data of any kind, so the [[student-engagement|engagement]] and recall benefits it argues for are hypotheses, resting on the [[motivation|motivational]] case for music rather than on measurement.*
 

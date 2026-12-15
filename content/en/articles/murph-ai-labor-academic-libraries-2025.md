@@ -1,7 +1,7 @@
 ---
 title: "Beyond Information Literacy: Exploring AI's Impact on Labor in Academic Libraries"
 created: "2026-11-30T07:44:08-05:00"
-updated: "2026-11-30T08:02:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Murph, N."]
 published: "2025"
@@ -52,7 +52,7 @@ Black Feminism supplies the distribution Marx does not specify. Davis shows how 
 
 ## The precedent in the archive
 
-In January 1986, the minutes of a California Women in Higher Education chapter record Betty Blackman, then library director, raising microcomputers twice in three weeks and proposing a speaker on their impact, on what staff could do to prepare, and on the training they could expect. That year she presented "The Academic Ministry, the University Library," asking colleagues to question their roles and their future. She later secured a \$100,000 grant for the library's first online catalog and paired the system with ongoing staff training.
+In January 1986, the minutes of a California Women in [[higher-ed|Higher Education]] chapter record Betty Blackman, then library director, raising microcomputers twice in three weeks and proposing a speaker on their impact, on what staff could do to prepare, and on the training they could expect. That year she presented "The Academic Ministry, the University Library," asking colleagues to question their roles and their future. She later secured a \$100,000 grant for the library's first online catalog and paired the system with ongoing staff training.
 
 The parallel does two things. It shows that anxiety about machinery is old and adaptation survivable, the consolation librarians reach for when they compare ChatGPT to the internet or Wikipedia. It also marks the difference: Blackman's generation assumed new systems arrived with reskilling attached, and little in current AI adoption carries that assumption. Murph calls her an Afrofuturist: foresight joined to the insistence that the people who operate the technology get to imagine what it becomes.
 
@@ -60,7 +60,7 @@ The parallel does two things. It shows that anxiety about machinery is old and a
 
 Benjamin's dominant imaginaries are the executives whose visions of the future get built into platforms and then into institutions. Murph worries that ITS is the ordinary campus access point for them, and that faculty already read the units this way: ITS as a salesperson for Big Tech, the library as protector of privacy, credible access and information literacy. One recognized stakeholder yields one account of what AI is for.
 
-Her counter-proposal is procedural before it is technical. Padilla's responsible operations gives the library a frame, and the five principles Padilla draws from Floridi and Cowl give it criteria: beneficence, nonmaleficence, autonomy, justice and explicability. Reskilling should follow the adult learning principles Lo used in the GPT-4 Exploration Program, where staff tailor learning to their own roles, bring prior experience into the room and can challenge why a tool is being adopted. Informed staff can then set boundaries or decline a use that trades a colleague's privacy for a few saved minutes — brown's emergent strategy, change through conversations and one-to-one interactions rather than one institutional decision.
+Her counter-proposal is procedural before it is technical. Padilla's responsible operations gives the library a frame, and the five principles Padilla draws from Floridi and Cowl give it criteria: beneficence, nonmaleficence, autonomy, justice and explicability. Reskilling should follow the [[adult-learning|adult learning]] principles Lo used in the GPT-4 Exploration Program, where staff tailor learning to their own roles, bring prior experience into the room and can challenge why a tool is being adopted. Informed staff can then set boundaries or decline a use that trades a colleague's privacy for a few saved minutes — brown's emergent strategy, change through conversations and one-to-one interactions rather than one institutional decision.
 
 ## What this means for practice
 

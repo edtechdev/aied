@@ -1,7 +1,7 @@
 ---
 title: "Between Efficiency and Erosion: The Impact of Generative AI on Academic Professional Identity and Student Flourishing in Higher Education"
 created: "2026-11-30T08:08:45-05:00"
-updated: "2026-11-30T08:08:45-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Blommerde, T.", "Gibbins, K.", "Richards, H.", "Hall, J.", "Veuger, S."]
 published: "2026"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Blommerde and colleagues interviewed fifteen people, eight academic staff and seven students, at one UK university, using a [[pedagogical-partnerships|students-as-partners]] design in which two trained Student Ambassadors helped set the questions and did the first pass of coding. Read through [[self-determination-theory|self-determination theory]], the interviews show one technology satisfying and thwarting the same need at once: the tools made work faster, while detection anxiety, the prospect of machine marking and shortcuts around deep study eroded autonomy, relatedness and mastery. The authors call this the Efficiency-Erosion Paradox and propose [[governance|relational governance]] as the exit. The sample is small and single-site; the mechanism is the contribution.
+> **Synthesis:** Blommerde and colleagues interviewed fifteen people, eight academic staff and seven students, at one UK [[higher-ed|university]], using a [[pedagogical-partnerships|students-as-partners]] design in which two trained Student Ambassadors helped set the questions and did the first pass of coding. Read through [[self-determination-theory|self-determination theory]], the interviews show one technology satisfying and thwarting the same need at once: the tools made work faster, while detection anxiety, the prospect of machine marking and shortcuts around deep study eroded autonomy, relatedness and mastery. The authors call this the Efficiency-Erosion Paradox and propose [[governance|relational governance]] as the exit. The sample is small and single-site; the mechanism is the contribution.
 
 Higher education has absorbed generative AI mainly as a productivity story, told in hours saved and feedback returned faster. The people inside that story are asked to do two incompatible things at once: work more efficiently with the tools, and prove to a detector that they did not use them. Where that double bind lands is predictable from self-determination theory, which asks of any environment whether it supports autonomy, competence and relatedness or frustrates them.
 

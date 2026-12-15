@@ -1,7 +1,7 @@
 ---
 title: "Agentic Regulated Learning: A Bounded, Deterministic Governance Architecture for Process-Level Explainability in Adaptive Learning Systems"
 created: "2026-12-05T10:48:00-05:00"
-updated: "2026-12-05T20:30:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 evidence_context: educational
 foundations: [agentic-ai]
@@ -35,7 +35,7 @@ verified: [citation, numbers, links]
 3. **Stability is proved, not observed.** The authors show the controller is deterministic, bounds how often it intervenes, avoids rapid mode switching, and returns to a resting mode once inputs settle.
 4. **The simulation separates stability from responsiveness.** A direct machine-learning policy changed stance 18.6 times an hour; ARL changed it 6.7, while next-stance predictability rose from 0.01 to 0.42.
 5. **Every decision is replayable at negligible cost.** Each choice is recorded in a trace the learner sees through an Open Learner Model, at roughly 28 microseconds per decision.
-6. **The feasibility deployment produced 349 traces.** The X-ELRA implementation ran in a three-arm study in a university programming course, and every trace reproduced exactly on replay.
+6. **The feasibility deployment produced 349 traces.** The X-ELRA implementation ran in a three-arm study in a [[higher-ed|university]] programming course, and every trace reproduced exactly on replay.
 7. **No learning effect has been tested.** The paper is explicit that learner outcomes remain for planned human-subject studies, so the contribution is architectural and evidential about the system's behavior, not about learning.
 
 ## What the architecture does

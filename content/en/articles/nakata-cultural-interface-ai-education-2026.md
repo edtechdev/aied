@@ -1,7 +1,7 @@
 ---
 title: "From the margins to the centre: how AI can transform education from the ground up"
 created: "2026-11-28T15:04:32-05:00"
-updated: "2026-11-28T18:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 page_kind: [framework]
 research_method: [position paper]
@@ -35,7 +35,7 @@ ai_assist:
 ## Key Findings
 
 1. **The problem is architectural, not attitudinal.** Decades of cultural inclusion, awareness training, and targeted programs have left completion patterns flat, which the authors attribute to a system designed to standardize rather than to recognize diverse knowledge systems.
-2. **Failure is visible at every level at once.** Retention, senior subject participation, [[sociocultural-learning|apprenticeship]] completion, university entry, and degree completion all show the same shape, which weakens explanations built on any single program gap or funding shortfall.
+2. **Failure is visible at every level at once.** Retention, senior subject participation, [[sociocultural-learning|apprenticeship]] completion, [[higher-ed|university]] entry, and degree completion all show the same shape, which weakens explanations built on any single program gap or funding shortfall.
 3. **Reform at the margins leaves the center intact.** Work-integrated learning, apprenticeships, and micro-credentials add workplace experience or smaller units while keeping predetermined curricula and conventional assessment.
 4. **Rangers already do the work the system cannot see.** Their practice integrates ancestral indicators, scientific data, and contemporary management, and that integration is the capability a credential should recognize rather than a deficit to remediate.
 5. **Recognition replaces remediation.** The proposal maps existing competence against degree standards, teaches only what is missing, and replaces the question of how experience matches the [[curriculum-design|curriculum]] with the question of how the curriculum should reflect the expertise.

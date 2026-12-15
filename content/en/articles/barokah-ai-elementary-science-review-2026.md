@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Elementary Science Education: Mapping Research Trends, Educational Applications, and Emerging Challenges"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-11-15T06:40:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/barokah-ai-elementary-science-review-2026.md']
 source_url: "https://doi.org/10.64268/jsee.v2i1.137"
@@ -32,7 +32,7 @@ ai_assist:
 
 ## Key Findings
 
-1. **The field is expanding faster than it is consolidating.** The authors report a sharp rise in Scopus-indexed work linking AI, elementary education, and science learning across 2023 to 2026, yet much of the corpus is broad AI-in-education reviews, bibliometric studies, or higher education work, so elementary science remains "not yet a fully consolidated subfield."
+1. **The field is expanding faster than it is consolidating.** The authors report a sharp rise in Scopus-indexed work linking AI, [[primary-education|elementary education]], and science learning across 2023 to 2026, yet much of the corpus is broad AI-in-education reviews, bibliometric studies, or higher education work, so elementary science remains "not yet a fully consolidated subfield."
 2. **Five application clusters carry the field.** [[generative-ai|Generative AI]] for lesson design, personalized and adaptive support, AI-based assessment, [[educational-robotics|educational robotics]], and AI literacy with teacher development each promise something different and fail differently.
 3. **Evidence concentrates geographically.** The Scopus summary names China, the United States, and Hong Kong as leading contributors, while rural, low-resource, Indigenous, and Global South contexts stay largely invisible, even though AI integration in primary science depends on infrastructure, language, and curriculum alignment.
 4. **Outcomes broaden but stop short of epistemic goals.** Cognitive, affective, regulatory, and participatory outcomes all appear, yet studies give less attention to how children evaluate evidence, separate observation from inference, construct models, or recognize the limits of AI-generated claims.

@@ -1,7 +1,7 @@
 ---
 title: "Generative AI Use for Mental Health Support Among Students at a UK University: Cross-Sectional Study"
 created: "2026-11-28T15:13:38-05:00"
-updated: "2026-11-28T19:20:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/lambert-genai-mental-health-support-students-2026.md']
 source_url: "https://doi.org/10.2196/96196"
@@ -27,7 +27,7 @@ ai_assist:
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Lambert and colleagues surveyed students at one large UK university and found that a quarter of respondents had used [[generative-ai|generative AI]] for mental health support in the previous six months — most often for advice when emotionally distressed, for insight into their own mental health, or as a personal therapist or coach. Use was concentrated among students reporting poorer [[well-being|well-being]], students with a declared disability, students aged 26 to 29, students identifying as Asian, and students in management programs. The authors read that pattern as an informal [[help-seeking|help-seeking]] pathway: the tool is reaching students who need support, often without any connection to the university's services. The study is a single-institution cross-sectional survey with a 9.1% response rate, so the prevalence is a starting estimate rather than a national figure.
+> **Synthesis:** Lambert and colleagues surveyed students at one large UK [[higher-ed|university]] and found that a quarter of respondents had used [[generative-ai|generative AI]] for mental health support in the previous six months — most often for advice when emotionally distressed, for insight into their own mental health, or as a personal therapist or coach. Use was concentrated among students reporting poorer [[well-being|well-being]], students with a declared disability, students aged 26 to 29, students identifying as Asian, and students in management programs. The authors read that pattern as an informal [[help-seeking|help-seeking]] pathway: the tool is reaching students who need support, often without any connection to the university's services. The study is a single-institution cross-sectional survey with a 9.1% response rate, so the prevalence is a starting estimate rather than a national figure.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Examining university students' interest in AI, computer science, and STEM"
 created: "2026-12-01T05:22:02-05:00"
-updated: "2026-12-01T05:22:02-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Bewersdorff, A.", "Zhai, X.", "Hornberger, M.", "Nerdel, C."]
 published: "2026"
@@ -95,7 +95,7 @@ The cross-sectional design cannot separate triggered situational interest from m
 - Cross-sectional self-report throughout: no claim about whether interest develops, decays or consolidates, and no behavioral measure of what students do with it.
 - Both subsamples were recruited mostly through Prolific, whose participants skew more technology-literate and research-experienced than the student population, so baseline interest may be inflated.
 - "STEM" is not the same object in two languages: German MINT excludes the life and health sciences US usage often includes, so some cross-subsample difference is construal, not country.
-- Student status (undergraduate, graduate, [[adult-learning|continuing education]]) and enrollment type were not collected, and with a sample spanning 18 to 68 years age may be confounded with those; sensitivity analyses across two age bands reproduced the main patterns.
+- Student status ([[undergraduate-education|undergraduate]], graduate, [[adult-learning|continuing education]]) and enrollment type were not collected, and with a sample spanning 18 to 68 years age may be confounded with those; sensitivity analyses across two age bands reproduced the main patterns.
 - The subjective-norm measure captures interpersonal expectation only, not ambient cultural exposure or media saturation, so the "AI hype" explanation is weakened rather than excluded.
 - Interest was measured with one operationalization adapted from PISA; interest as a construct has a long debate about exactly this.
 

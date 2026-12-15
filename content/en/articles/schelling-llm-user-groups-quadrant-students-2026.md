@@ -1,7 +1,7 @@
 ---
 title: "Experts, Avoiders, and In-Betweens: Creating a Quadrant Model for the Identification of Different LLM User Groups Within the Student Body"
 created: "2026-11-21T09:15:43-05:00"
-updated: "2026-11-21T14:10:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 discipline: [teacher education]
@@ -30,7 +30,7 @@ connected_concepts: [ai-literacy, llm, prompt-engineering, self-efficacy, self-d
 connected_articles: []
 ---
 
-> **Synthesis:** Schelling and Go argue that a single, one-size-fits-all introduction to [[llm|large language model]] tools cannot serve a heterogeneous student body, and propose a quadrant model built on two self-reported factors: students' AI-related learning anxiety and their overall [[self-efficacy|learning self-efficacy]]. The authors explain why [[prompt-engineering|prompt engineering]] still matters in European higher education, use the [[technology-acceptance-model|Technology Acceptance Model]] to show how the trial-and-error effort of prompting can depress perceived ease of use, and divide students into four groups — AI-confident Experts, LLM-shy Avoiders, plus Improvisers and Independents between those extremes — with different support needs and illustrative [[scaffolding|scaffolding]] for each. They conclude that identical instruction risks teaching confident students nothing while overwhelming anxious ones, and that the group proportions and field differences the model implies must be settled empirically. The article is a conceptual contribution presenting no data of its own: it reports no survey, tests no hypothesis, and describes no empirical validation, so its recommendations are reasoned from prior literature rather than demonstrated.
+> **Synthesis:** Schelling and Go argue that a single, one-size-fits-all introduction to [[llm|large language model]] tools cannot serve a heterogeneous student body, and propose a quadrant model built on two self-reported factors: students' AI-related learning anxiety and their overall [[self-efficacy|learning self-efficacy]]. The authors explain why [[prompt-engineering|prompt engineering]] still matters in European [[higher-ed|higher education]], use the [[technology-acceptance-model|Technology Acceptance Model]] to show how the trial-and-error effort of prompting can depress perceived ease of use, and divide students into four groups — AI-confident Experts, LLM-shy Avoiders, plus Improvisers and Independents between those extremes — with different support needs and illustrative [[scaffolding|scaffolding]] for each. They conclude that identical instruction risks teaching confident students nothing while overwhelming anxious ones, and that the group proportions and field differences the model implies must be settled empirically. The article is a conceptual contribution presenting no data of its own: it reports no survey, tests no hypothesis, and describes no empirical validation, so its recommendations are reasoned from prior literature rather than demonstrated.
 
 ## Key Findings
 

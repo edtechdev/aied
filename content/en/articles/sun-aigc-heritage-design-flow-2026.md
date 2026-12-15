@@ -1,7 +1,7 @@
 ---
 title: "Effects of AIGC-supported instruction on heritage representation, flow experience, and sustainable heritage engagement intention in cultural learning"
 created: "2026-12-01T09:20:00-05:00"
-updated: "2026-12-01T09:20:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 doi: "10.3389/fpsyg.2026.1865231"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Sun and Liu compared AI-generated content (AIGC) support with conventional design software in a four-week undergraduate Digital Media Art Design course, allocating four intact classes of second-year students at the class level (131 valid cases). Expert ratings of heritage representation quality were higher under AIGC, the [[student-engagement|flow experience]] gap was the largest of the three outcomes, and [[motivation|engagement intention]] toward heritage learning also favored AIGC, though less strongly. The most instructive result is a moderation: AIGC narrowed the [[differential-effects-across-learner-groups|gap between low- and high-proficiency students]] on product quality, because low-technology-proficiency students gained 8.53 points against 4.44 for their high-proficiency peers. The authors are careful that all three outcomes were measured after the intervention only, so this is a between-group difference rather than demonstrated improvement, and that [[design-education|design education]] built around [[generative-ai|generative AI]] may raise fluent production without the reflective effort that durable learning needs.
+> **Synthesis:** Sun and Liu compared AI-generated content (AIGC) support with conventional design software in a four-week [[undergraduate-education|undergraduate]] Digital Media Art Design course, allocating four intact classes of second-year students at the class level (131 valid cases). Expert ratings of heritage representation quality were higher under AIGC, the [[student-engagement|flow experience]] gap was the largest of the three outcomes, and [[motivation|engagement intention]] toward heritage learning also favored AIGC, though less strongly. The most instructive result is a moderation: AIGC narrowed the [[differential-effects-across-learner-groups|gap between low- and high-proficiency students]] on product quality, because low-technology-proficiency students gained 8.53 points against 4.44 for their high-proficiency peers. The authors are careful that all three outcomes were measured after the intervention only, so this is a between-group difference rather than demonstrated improvement, and that [[design-education|design education]] built around [[generative-ai|generative AI]] may raise fluent production without the reflective effort that durable learning needs.
 
 ## Key Findings
 1. **Expert-rated heritage representation was higher under AIGC.** AIGC students averaged 83.07 on the 20–100 rubric against 76.59, a 6.48-point difference on expert ratings blind to condition.

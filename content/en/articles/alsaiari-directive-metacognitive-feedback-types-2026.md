@@ -1,7 +1,7 @@
 ---
 title: "Directive, metacognitive, or a blend of both? A comparison of AI-generated feedback types on student engagement, confidence, and outcomes"
 created: "2026-11-29T07:42:00-05:00"
-updated: "2026-11-29T07:46:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Alsaiari, O.", "Baghaei, N.", "Lodge, J. M.", "Noroozi, O.", "Gašević, D.", "Boden, M.", "Khosravi, H."]
 published: "2026"
@@ -79,7 +79,7 @@ The flat scores have a simpler explanation the authors also give: the drafts wer
 
 ## Limitations
 
-- One course at one university, with high baseline performance, so ceiling effects are likely and generalization is limited.
+- One course at one [[higher-ed|university]], with high baseline performance, so ceiling effects are likely and generalization is limited.
 - Confidence is self-reported, and time on task and revision are behavioral proxies that do not show what students were thinking.
 - The analysis did not separate surface edits from substantive revision, so some revisions may reflect compliance rather than learning.
 - Assignment followed login order rather than individual randomization, despite the trial framing.

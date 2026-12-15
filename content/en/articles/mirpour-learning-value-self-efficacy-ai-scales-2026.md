@@ -1,7 +1,7 @@
 ---
 title: "“When AI Can Do the Task, Is Learning Still Worth It and Am I Capable?” Scales for Learning Value and Self-Efficacy in the Context of AI and Links to AI Use and Academic Outcomes"
 created: "2026-11-16T09:08:00-05:00"
-updated: "2026-11-16T09:08:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Mirpour, M.", "Behdarvandirad, S."]
 published: "2026"
@@ -43,7 +43,7 @@ ai_assist:
 
 ## How the scales were developed
 
-The authors wrote item pools for both constructs and collected survey data from 882 undergraduates at a US university, with roughly balanced traditional-age and adult representation. Three items with mixed loadings or weak associations were dropped before the main analyses, leaving six items. The sample was split, with exploratory factor analysis on 431 students and confirmatory factor analysis on 445.
+The authors wrote item pools for both constructs and collected survey data from 882 [[undergraduate-education|undergraduates]] at a US university, with roughly balanced traditional-age and adult representation. Three items with mixed loadings or weak associations were dropped before the main analyses, leaving six items. The sample was split, with exploratory factor analysis on 431 students and confirmatory factor analysis on 445.
 
 The two factors correlated at .74 in the EFA and .85 at the latent level in the CFA, which is what makes them distinct constructs rather than two names for the same disposition. Fit was robust CFI = .993, TLI = .988, RMSEA = .041 and SRMR = .024, and both competing models fit worse (Δχ²[1] = 16.23, p < .001 against one factor; Δχ²[1] = 105.10, p < .001 against orthogonal). Partial scalar invariance across student type held at CFI = .995 (Δχ²[3] = 1.11, p = .774). Criterion validity came from hierarchical regressions controlling classical task value, classical self-efficacy, student type and AI use, which added ΔR² = .022 (p < .001) for effort and ΔR² = .015 (p < .001) for persistence but ΔR² = .003 (p = .311) for GPA.
 

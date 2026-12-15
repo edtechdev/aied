@@ -1,7 +1,7 @@
 ---
 title: "Analysis of AI Research Projects in 1st-Year English Composition"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:00:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Dumin, L."]
@@ -45,7 +45,7 @@ reviewed_by: [editor]
 
 ## How the study was done
 
-The project was an exempt Scholarship of Teaching and Learning study (IRB #2023-108) run in 2024 in first-year writing courses at a midsized metropolitan university in the South. Students were in groups of three or four, and each group wrote a research question, prompted its assigned model, and completed a rhetorical analysis of the output. The author's metaphor for the task was that the research question is "the chip" used to get the model's reaction: the question mattered less than the interaction it produced. Groups had about five weeks and class time to work. Across the two semesters, 28 students consented to have their work included — 10 students in three groups on ChatGPT, six in three groups on Claude, three in two groups on Bing/Copilot, and nine in three groups on Gemini.
+The project was an exempt Scholarship of Teaching and Learning study (IRB #2023-108) run in 2024 in first-year writing courses at a midsized metropolitan [[higher-ed|university]] in the South. Students were in groups of three or four, and each group wrote a research question, prompted its assigned model, and completed a rhetorical analysis of the output. The author's metaphor for the task was that the research question is "the chip" used to get the model's reaction: the question mattered less than the interaction it produced. Groups had about five weeks and class time to work. Across the two semesters, 28 students consented to have their work included — 10 students in three groups on ChatGPT, six in three groups on Claude, three in two groups on Bing/Copilot, and nine in three groups on Gemini.
 
 Consent was collected before the project and sealed in an envelope the instructor did not open until grades were posted, so students could opt out without affecting their grade or the classroom relationship. Data were the group rhetorical analyses and an individual post-reflection on what students learned about the models and how it might change their use of them. Analysis was a reading of the papers and reflections for patterns, organized by the four reflection questions: what was helpful or frustrating and whether that varied by program, how prompting changed, what skills were still developing, and what concerns students held about using models for writing. Only consenting students' responses were used, and they are reported by question rather than by model.
 

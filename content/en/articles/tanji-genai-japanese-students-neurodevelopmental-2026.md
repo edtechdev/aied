@@ -1,7 +1,7 @@
 ---
 title: "Generative AI Use Among Japanese University Students With and Without Neurodevelopmental Disorders: Frequency, Skills, Perceived Benefits, and Support Needs"
 created: "2026-11-21T08:20:00-05:00"
-updated: "2026-11-21T08:20:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 discipline: [learning sciences]
@@ -31,7 +31,7 @@ connected_concepts: [generative-ai, neurodiversity, digital-divide, ai-literacy,
 connected_articles: []
 ---
 
-> **Synthesis:** Tanji, Uchida, Onodera and Sato ask whether [[generative-ai|generative AI]] serves Japanese university students who report [[neurodiversity|neurodevelopmental disorders]] differently from their peers, or whether it behaves as a mainstream tool used by everyone. In a cross-sectional online survey of 477 university and graduate students recruited from a research panel, participants were divided by self-report into a DD group of 118 (a diagnosis or physician-identified traits) and a non-DD group of 359, then compared on frequency of use, self-rated skills and literacy, perceived benefits, support needs, and learning difficulties. The DD group scored higher on all five difficulty subscales, yet no statistically significant group difference appeared on any generative AI measure. Within the DD group, greater decoding difficulties went with lower self-rated skills, although that association faded in sensitivity analyses, and students who had received reasonable accommodations reported higher support needs. Both classifications rest on self-report rather than clinical verification, the design is cross-sectional, and the panel sample was mostly women and undergraduates.
+> **Synthesis:** Tanji, Uchida, Onodera and Sato ask whether [[generative-ai|generative AI]] serves Japanese [[higher-ed|university]] students who report [[neurodiversity|neurodevelopmental disorders]] differently from their peers, or whether it behaves as a mainstream tool used by everyone. In a cross-sectional online survey of 477 university and graduate students recruited from a research panel, participants were divided by self-report into a DD group of 118 (a diagnosis or physician-identified traits) and a non-DD group of 359, then compared on frequency of use, self-rated skills and literacy, perceived benefits, support needs, and learning difficulties. The DD group scored higher on all five difficulty subscales, yet no statistically significant group difference appeared on any generative AI measure. Within the DD group, greater decoding difficulties went with lower self-rated skills, although that association faded in sensitivity analyses, and students who had received reasonable accommodations reported higher support needs. Both classifications rest on self-report rather than clinical verification, the design is cross-sectional, and the panel sample was mostly women and [[undergraduate-education|undergraduates]].
 
 ## Key Findings
 

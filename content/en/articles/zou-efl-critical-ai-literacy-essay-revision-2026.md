@@ -1,7 +1,7 @@
 ---
 title: "Exploring EFL students’ critical AI literacy in generative AI-assisted essay revision: insights into profiles and trajectories"
 created: "2026-11-23T11:30:00-05:00"
-updated: "2026-11-23T11:30:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 published: "2026-11-19"
 doi: "10.1515/iral-2026-0202"
 type: article
@@ -46,7 +46,7 @@ verified: [citation, numbers, quotes, links]
 
 Critical AI literacy is positioned here as a critical extension of AI literacy. Where AI literacy covers understanding, using, and evaluating AI systems, the critical version adds evaluative judgment, reflexive awareness, sociotechnical awareness, and [[agency|agency]] in [[student-ai-interaction|human–AI interaction]] ([[critical-thinking]]). The study operationalizes it through the APSE model developed by Wang and Wang: Critical AI Awareness, Critical AI Positionality, Critical Strategies for Human–AI Interaction, and Critical Evaluation of AI Affordances. Those four dimensions gave the coding scheme for tracing how students' critical engagement appeared, interacted, and changed across repeated revision tasks.
 
-The setting matters to the design. Participants came from a selective first-year English Writing course taught by the first author at a research-oriented university in China. Their initial GenAI literacy was measured with a 20-item questionnaire adapted from Ma et al.'s ChatGPT literacy instrument for language education (the original had 26 items across six dimensions; the teacher-oriented assessment dimension was removed and two others streamlined). It used a 5-point Likert scale and produced totals from 20 to 100, with good internal consistency (Cronbach's α = 0.83, N = 30). Writing proficiency was rated from first essays on a four-dimension scale — Linguistic Range and Accuracy, Content and Ideas, Discourse Organization, and Linguistic Appropriacy — each scored 0 to 5, summed to 20, then multiplied by five for a 0–100 score; the two raters' scores correlated strongly (r = 0.905).
+The setting matters to the design. Participants came from a selective first-year English Writing course taught by the first author at a research-oriented [[higher-ed|university]] in China. Their initial GenAI literacy was measured with a 20-item questionnaire adapted from Ma et al.'s ChatGPT literacy instrument for language education (the original had 26 items across six dimensions; the teacher-oriented assessment dimension was removed and two others streamlined). It used a 5-point Likert scale and produced totals from 20 to 100, with good internal consistency (Cronbach's α = 0.83, N = 30). Writing proficiency was rated from first essays on a four-dimension scale — Linguistic Range and Accuracy, Content and Ideas, Discourse Organization, and Linguistic Appropriacy — each scored 0 to 5, summed to 20, then multiplied by five for a 0–100 score; the two raters' scores correlated strongly (r = 0.905).
 
 Three focal students were chosen to represent different combinations. Michael, a Bioinformatics major, scored 92 on GenAI literacy and 72 on writing. Daisy, a Clinical Medicine major, scored 64 and 90. Nora, a Bioengineering major, scored 60 and 70. National Matriculation English Test scores served as supplementary evidence of general proficiency. Before data collection, the first author ran a workshop on responsible use of DeepSeek, covering prompting, follow-up questions, critical evaluation of feedback, and AI-related guidelines and university policy.
 

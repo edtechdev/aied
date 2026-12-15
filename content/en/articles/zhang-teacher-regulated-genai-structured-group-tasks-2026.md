@@ -1,7 +1,7 @@
 ---
 title: "Teacher-regulated generative AI in structured group tasks: independent performance and metacognitive judgements in higher education"
 created: "2026-11-15T08:13:28-05:00"
-updated: "2026-11-15T08:45:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 foundations: [agency]
 pedagogy: [collaborative-learning, metacognition, distributed-cognition]
@@ -27,7 +27,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Zhang and colleagues (2026) asked whether AI support in a classroom group task changes not only what students can do but how accurately they judge what they know. In a group-randomized, post-test-only design, 126 undergraduates in two intact classes worked a structured [[case-based-learning|case discussion]] in Rain Classroom, with the platform's built-in AI [[pedagogical-agent|learning companion]] available to half the pre-existing groups and withheld from the other half; students then predicted their own score before sitting an individual post-test. AI-supported groups scored higher on the independent assessment (*B* = 0.506, *SE* = 0.188, *p* = 0.013) with a small standardized difference (*d* = 0.196), but showed no detectable difference in predicted performance, confidence, calibration bias, or absolute calibration error. The authors read the pattern as better performance without better [[metacognition|metacognitive]] monitoring.
+> **Synthesis:** Zhang and colleagues (2026) asked whether AI support in a classroom group task changes not only what students can do but how accurately they judge what they know. In a group-randomized, post-test-only design, 126 [[undergraduate-education|undergraduates]] in two intact classes worked a structured [[case-based-learning|case discussion]] in Rain Classroom, with the platform's built-in AI [[pedagogical-agent|learning companion]] available to half the pre-existing groups and withheld from the other half; students then predicted their own score before sitting an individual post-test. AI-supported groups scored higher on the independent assessment (*B* = 0.506, *SE* = 0.188, *p* = 0.013) with a small standardized difference (*d* = 0.196), but showed no detectable difference in predicted performance, confidence, calibration bias, or absolute calibration error. The authors read the pattern as better performance without better [[metacognition|metacognitive]] monitoring.
 
 ## Key Findings
 1. **AI support raised independent post-test scores.** Students whose groups could use the platform's built-in AI companion scored higher on the individual post-test than students in non-AI groups, though the standardized difference was small.
@@ -46,7 +46,7 @@ The authors' interpretive frame is [[metacognition|metacognition]] for the outco
 
 ## The ceiling on the claim
 
-Two structural features cap the inference. The design is post-test-only, with no pre-intervention measures of performance or calibration, so baseline equivalence between the randomized groups is assumed rather than shown and no within-student change can be estimated. And the setting is narrow: two intact classes in one course at one Chinese university, groups formed by student choice and ranging from one to eight members, with complete-case analysis and no imputation after 13 participants were excluded. The group-level randomization is a genuine strength for ecological validity, but with 27 analysable groups the study is powered for a moderate performance effect and not for a small one on calibration — a true but small monitoring difference would be invisible here.
+Two structural features cap the inference. The design is post-test-only, with no pre-intervention measures of performance or calibration, so baseline equivalence between the randomized groups is assumed rather than shown and no within-student change can be estimated. And the setting is narrow: two intact classes in one course at one Chinese [[higher-ed|university]], groups formed by student choice and ranging from one to eight members, with complete-case analysis and no imputation after 13 participants were excluded. The group-level randomization is a genuine strength for ecological validity, but with 27 analysable groups the study is powered for a moderate performance effect and not for a small one on calibration — a true but small monitoring difference would be invisible here.
 
 ## What this means for practice
 - **Instructors.** Do not treat a stronger AI-supported product as evidence that students know more; ask for a prediction before the individual check so the gap between confidence and performance becomes visible.

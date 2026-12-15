@@ -1,7 +1,7 @@
 ---
 title: "Designed, not delegated: Human-centred prompt engineering as a promising approach to AI-supported learning design"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Mair, R."]
 published: "2026"
@@ -53,7 +53,7 @@ The setting is a senior reading practicum in teacher education, where students d
 
 That narrowness is the design: the interaction opens only after a student uploads a source and the assignment directions. The tutor may explain what characterizes a peer-reviewed source and where to verify it; the student must decide whether the source qualifies and explain that reasoning. It asks Socratic questions and may help phrase reasoning academically, but cannot add arguments the student has not supplied.
 
-Branches came from practice. Students assumed that an article in a peer-reviewed journal is itself peer-reviewed, so the tutor distinguishes article types and walks students through a publication's review process. Students offered thin credibility reasoning, such as a university affiliation standing in for an argument, so the tutor questions it instead of replacing it. Missing sources and unopened files got their own guidance.
+Branches came from practice. Students assumed that an article in a peer-reviewed journal is itself peer-reviewed, so the tutor distinguishes article types and walks students through a publication's review process. Students offered thin credibility reasoning, such as a [[higher-ed|university]] affiliation standing in for an argument, so the tutor questions it instead of replacing it. Missing sources and unopened files got their own guidance.
 
 Five iterations were judged against five criteria: cognitive congruence, scaffolded sequential dialogue, adaptability, metacognitive transparency, and following assignment directions. Student involvement deepened from student workers testing the prompt, to classroom use that exposed requests to find a source for them, to Yuqing Li, an undergraduate who edited the prompt files, tested across platforms, and added the metacognitive look-back the author had decided against.
 

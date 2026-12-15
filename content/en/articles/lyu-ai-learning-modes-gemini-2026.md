@@ -1,7 +1,7 @@
 ---
 title: "Do AI Learning Modes Improve Learning Outcomes? An Empirical Study in AI Education"
 created: "2026-12-15T09:33:29-05:00"
-updated: "2026-12-15T09:33:29-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-12-14"
 authors: ["Lyu, W.", "Chung, T. R.", "Zhang, Y."]
@@ -45,7 +45,7 @@ ai_assist:
 
 ## What the study did
 
-Both studies ran in Spring 2026 in a graduate business analytics course at a public U.S. university, with 54 student records in each study across two intact cohorts. Most students came from non-technical undergraduate backgrounds; in a screening survey of 55, 19 had tried a built-in learning mode.
+Both studies ran in Spring 2026 in a graduate business analytics course at a public U.S. [[higher-ed|university]], with 54 student records in each study across two intact cohorts. Most students came from non-technical undergraduate backgrounds; in a screening survey of 55, 19 had tried a built-in learning mode.
 
 Each 80-minute session had a paper pretest, a 40-minute worksheet and an immediate paper post-test without external support. Pretests allowed “I don’t know,” and pretest and worksheet earned participation credit; post-tests repeated pretest items and added new-context questions. The authors call worksheet performance supported and immediate post-test performance independent, not delayed retention.
 

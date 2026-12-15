@@ -1,7 +1,7 @@
 ---
 title: "Competency‑based and emotional predictors of pre‑service teachers’ orientation towards the responsible use of Generative AI"
 created: "2026-11-29T08:24:53-05:00"
-updated: "2026-11-29T08:28:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Pinto-Llorente, A. M.", "Martín-Sánchez, Ó. J.", "Del Moral-Marcos, M. T."]
 published: "2026"
@@ -39,7 +39,7 @@ Responsible use is usually treated as the outcome of knowing enough about AI, an
 - **Creativity and flow carried the model, not usage.** The final regression explained 48.2% of the variance in responsible use, with creativity the strongest predictor, followed by digital flow, both ahead of age.
 - **Frequent use did not produce responsible use.** Responsible-use scores did not differ by frequency of use, and the frequency coefficient in the regression was small and negative.
 - **Anxiety is not the inverse of readiness.** Anxiety correlated positively with attitudes toward AI for employability and with digital flow, and was essentially unrelated to responsible use.
-- **Anxiety was highest in the group about to teach the youngest children.** Early Childhood Teacher Education students scored highest, well above Primary Teacher Education students and further above postgraduate students.
+- **Anxiety was highest in the group about to teach the youngest children.** Early Childhood Teacher Education students scored highest, well above Primary Teacher Education students and further above [[graduate-education|postgraduate]] students.
 - **Women and younger students reported more anxiety.** Women averaged 4.18 against 3.51 for men, and age correlated negatively with anxiety and positively with responsible use.
 - **[[self-report-measures|Self-reported]] levels ran high but flat.** Responsible use averaged 5.71 and creativity 5.39 on a seven-point scale, with anxiety intermediate at 4.04; 52.7% reported using GenAI quite a lot and a further 20.5% a great deal.
 

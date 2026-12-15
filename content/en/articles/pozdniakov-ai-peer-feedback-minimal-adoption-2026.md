@@ -1,7 +1,7 @@
 ---
 title: "AI assistance in peer feedback provision: Pedagogically sound, but minimally adopted"
 created: "2026-11-29T07:42:00-05:00"
-updated: "2026-11-29T07:46:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Pozdniakov, S.", "Brazil, J.", "Banihashem, S. K.", "Noroozi, O.", "Gašević, D.", "Sadiq, S.", "Khosravi, H."]
 published: "2026"
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Pozdniakov and colleagues added a human-led [[generative-ai|GenAI]] assistant to the [[feedback|peer feedback]] step of a learnersourcing [[edtech-platform|platform]]. Students drafted [[peer-assessment|peer feedback]] first, then received a short strengths-and-suggestions review from GPT-4o mini, and could revise or submit unchanged. Across 433 undergraduates and 7670 feedback instances in one semester-long course, the assistance was positive in tone, well structured, and mostly accurate, yet it moved very few students. Only 9% (690) of instances were revised after it appeared. Students acted more often when the assistance was less accurate or less positive, which suggests they treated it as a correction notice rather than a [[scaffolding|scaffold]] for their [[feedback-literacy|feedback literacy]].
+> **Synthesis:** Pozdniakov and colleagues added a human-led [[generative-ai|GenAI]] assistant to the [[feedback|peer feedback]] step of a learnersourcing [[edtech-platform|platform]]. Students drafted [[peer-assessment|peer feedback]] first, then received a short strengths-and-suggestions review from GPT-4o mini, and could revise or submit unchanged. Across 433 [[undergraduate-education|undergraduates]] and 7670 feedback instances in one semester-long course, the assistance was positive in tone, well structured, and mostly accurate, yet it moved very few students. Only 9% (690) of instances were revised after it appeared. Students acted more often when the assistance was less accurate or less positive, which suggests they treated it as a correction notice rather than a [[scaffolding|scaffold]] for their [[feedback-literacy|feedback literacy]].
 
 Peer feedback pays off only when students can say something specific about another student's work, and training and rubrics are hard to run consistently at scale. The promise of [[llm|an LLM]] here is modest: not to write the feedback, but to nudge the student who just wrote it.
 
@@ -83,7 +83,7 @@ The course design also worked against adoption. The learnersourcing activity cou
 - Only the student's feedback went into the prompt, so the thin content-specific advice reflects input design as much as model capability.
 - The analysis did not control for the original feedback's quality, length, or sentiment, or for students' prior knowledge, so revision decisions are confounded.
 - Uptake was any edit, which treats a token rephrase and a substantive rewrite alike.
-- One university, one course, and one prompt limit generalization, and no demographic or prior AI experience data were collected.
+- One [[higher-ed|university]], one course, and one prompt limit generalization, and no demographic or prior AI experience data were collected.
 
 ## Citation
 

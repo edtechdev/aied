@@ -1,7 +1,7 @@
 ---
 title: "From Technological Adaptation to Professional Redefinition: Transformation of University Teachers' Roles and Educational Empowerment in the Context of Human–AI Synergy"
 created: "2026-11-16T10:25:00-05:00"
-updated: "2026-11-16T10:25:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Yang, X.", "Xia, S.", "Liu, X.", "Zhang, Z.", "Huang, L.", "Wang, L."]
 published: "2026-11-09"
@@ -31,7 +31,7 @@ ai_assist:
 reviewed_by: [editor]
 ---
 
-> **Synthesis:** Yang and colleagues (2026) argue that the transformation of university teaching under [[human-ai-collaboration|human–AI synergy]] is not the addition of a tool skill to an existing professional repertoire. It is a shift from knowledge-transmission professionalism to what they call educational professionalism in the digital intelligence era: the capacity to hold the formation of the person as the governing criterion, to translate talent goals into authentic tasks, to allocate responsibility among teacher, student and intelligent system, to improve teaching from evidence of learning, and to judge the boundaries, risks and ethical responsibilities of technology use. They describe five shifts in the surrounding ecosystem — talent development toward future-oriented competence, knowledge provision toward multi-actor collaboration, teaching toward the organization of deep learning, knowledge production toward human–AI co-intelligence, and [[assessment|assessment]] toward process evidence and comprehensive judgment — and then recast the teacher as value leader, learning designer, human–AI collaboration organizer, and teaching researcher. The unit of reform, on this account, is the institution.
+> **Synthesis:** Yang and colleagues (2026) argue that the transformation of [[higher-ed|university]] teaching under [[human-ai-collaboration|human–AI synergy]] is not the addition of a tool skill to an existing professional repertoire. It is a shift from knowledge-transmission professionalism to what they call educational professionalism in the digital intelligence era: the capacity to hold the formation of the person as the governing criterion, to translate talent goals into authentic tasks, to allocate responsibility among teacher, student and intelligent system, to improve teaching from evidence of learning, and to judge the boundaries, risks and ethical responsibilities of technology use. They describe five shifts in the surrounding ecosystem — talent development toward future-oriented competence, knowledge provision toward multi-actor collaboration, teaching toward the organization of deep learning, knowledge production toward human–AI co-intelligence, and [[assessment|assessment]] toward process evidence and comprehensive judgment — and then recast the teacher as value leader, learning designer, human–AI collaboration organizer, and teaching researcher. The unit of reform, on this account, is the institution.
 
 *No primary data: this is a normative commentary assembled from literature and from policy documents of the authors' own university and of the Chinese Ministry of Education. The trials it cites were conducted by other researchers in other settings, and every figure below is attributed to them rather than reported here.*
 

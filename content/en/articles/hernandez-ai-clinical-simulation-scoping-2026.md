@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence–based clinical simulation in undergraduate medical education: contributions of virtual patients, chatbots, and immersive environments - a scoping review"
 created: "2026-11-18T10:15:00-05:00"
-updated: "2026-11-18T10:15:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 pedagogy: [experiential-learning, situated-learning]
 technology: [simulating-students, simulation, conversational-ai, virtual-and-augmented-reality, llm]
@@ -26,7 +26,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Hernández Rincón and colleagues (2026) map thirty empirical studies of AI-based [[simulation|clinical simulation]] in undergraduate [[medical-education|medical education]], published between 2015 and 2025 and identified from 777 database records plus backward and forward citation tracking. The corpus is overwhelmingly text-based: twenty-three of the thirty interventions (76.7%) are conversational virtual patients, chatbot simulations, NLP-supported platforms or LLM-driven systems, against three immersive VR studies (10.0%), three multimodal ones including a social robot (10.0%) and one audio-based system (3.3%). Most studies report favorable short-term outcomes in history-taking, communication, OSCE-type performance and clinical reasoning, and the authors are careful about what that adds up to: designs are small, single-center and heterogeneous, the scenarios are tightly scripted, and no study demonstrates transfer to ill-defined clinical situations. Their own reading is that the value lies less in performance gains than in structuring deliberate practice and making a learner's reasoning process visible while it happens.
+> **Synthesis:** Hernández Rincón and colleagues (2026) map thirty empirical studies of AI-based [[simulation|clinical simulation]] in [[undergraduate-education|undergraduate]] [[medical-education|medical education]], published between 2015 and 2025 and identified from 777 database records plus backward and forward citation tracking. The corpus is overwhelmingly text-based: twenty-three of the thirty interventions (76.7%) are conversational virtual patients, chatbot simulations, NLP-supported platforms or LLM-driven systems, against three immersive VR studies (10.0%), three multimodal ones including a social robot (10.0%) and one audio-based system (3.3%). Most studies report favorable short-term outcomes in history-taking, communication, OSCE-type performance and clinical reasoning, and the authors are careful about what that adds up to: designs are small, single-center and heterogeneous, the scenarios are tightly scripted, and no study demonstrates transfer to ill-defined clinical situations. Their own reading is that the value lies less in performance gains than in structuring deliberate practice and making a learner's reasoning process visible while it happens.
 
 ## Key Findings
 

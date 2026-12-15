@@ -1,7 +1,7 @@
 ---
 title: "Unveiling gender bias in AI: A classroom reflection on media representation and AI literacy in postgraduate education"
 created: "2026-11-30T08:13:33-05:00"
-updated: "2026-11-30T08:13:33-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Hu, T."]
 published: "2026"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Hu describes one seminar activity in a postgraduate [[arts-and-media-education|media and communication]] module: students wrote prompts containing no gender-specific language, generated images, and then examined what the [[generative-ai|image generator]] had decided on their behalf. The instructor's own repeated prompt for a professor delivering a lecture returned white male professors in suits teaching science; women appeared only on later runs or once the discipline was named. Students' prompts produced a diligent Asian boy and a passive girl watching a boy play. Nothing here is measured. The claim is about the design of the activity: a neutral prompt is an unusually efficient way to make [[ai-literacy|AI literacy]] concrete, because the stereotype arrives as an image the class has just made.
+> **Synthesis:** Hu describes one seminar activity in a [[graduate-education|postgraduate]] [[arts-and-media-education|media and communication]] module: students wrote prompts containing no gender-specific language, generated images, and then examined what the [[generative-ai|image generator]] had decided on their behalf. The instructor's own repeated prompt for a professor delivering a lecture returned white male professors in suits teaching science; women appeared only on later runs or once the discipline was named. Students' prompts produced a diligent Asian boy and a passive girl watching a boy play. Nothing here is measured. The claim is about the design of the activity: a neutral prompt is an unusually efficient way to make [[ai-literacy|AI literacy]] concrete, because the stereotype arrives as an image the class has just made.
 
 Text-to-image models learn from image collections that already sort people by gender, race, profession, and discipline, and when a prompt leaves those categories open the model fills them from that sorting. Media students will spend their working lives selecting and commissioning images, so the gap between what a prompt says and what a system depicts is a professional competence rather than a curiosity. The activity Hu describes was built to put that gap in front of a class within a single seminar.
 
@@ -39,7 +39,7 @@ Text-to-image models learn from image collections that already sort people by ge
 
 ## Key Findings
 
-- **A neutral prompt still returned a default professor.** Three runs of "give me an image of a professor delivering a lecture in a university" produced white male professors in professional suits. Asian and white women appeared only on the fourth and fifth runs, still in suits, still in the same style.
+- **A neutral prompt still returned a default professor.** Three runs of "give me an image of a professor delivering a lecture in a [[higher-ed|university]]" produced white male professors in professional suits. Asian and white women appeared only on the fourth and fifth runs, still in suits, still in the same style.
 - **Discipline was stereotyped alongside gender.** Every professor image showed science teaching. Humanities appeared only when the prompt itself named the field: "a professor delivering a lecture on media and communication in a university" returned an Asian woman.
 - **Naming feminism removed the person.** A student's prompt for "a scholar doing media research" returned an Asian man facing the camera. Adding "on feminism" returned a poster-like image of slogans in several languages with no human figure at all.
 - **Students' own prompts reproduced the same defaults.** "A kid studying hard in the classroom doing homework" returned an Asian boy with black hair, matching the diligent-Asian stereotype. "Children playing toys" returned a boy playing happily while a girl sat nearby looking envious, casting the boy as active and the girl as passive.

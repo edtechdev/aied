@@ -1,7 +1,7 @@
 ---
 title: "Motivation, Ethics, and Trust: A Data-Informed Analysis of Generative AI's Impact on EFL Students"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:00:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Mekheimer, M.", "Fageeh, A."]
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Mekheimer and Fageeh (2026) ran a 12-week pretest–posttest control-group study with 310 junior English-as-a-foreign-language students at one Egyptian university, giving 155 of them guided use of Gemini and Grammarly across two writing assignments and 25 of those students follow-up interviews. The experimental group scored higher than the control group on every post-test measure the authors report: attitudes, [[motivation|motivation]], [[trust|trust]], and all three sections of a standardized proficiency test. The finding the authors press hardest is that frequency of use, not prior proficiency or anxiety, was the only significant predictor of motivation, which they read as a democratizing effect in which gains accrue to whoever engages rather than to whoever arrives strongest. A second result complicates the usual adoption story: concerns about bias correlated positively with motivation and trust, which the authors interpret as [[critical-ai-literacy|critical AI literacy]] growing through use rather than as a barrier to it. The interviewed students asked for a [[human-in-the-loop-ai|human-in-the-loop]] model, and the paper's practical recommendations follow their lead rather than the test scores.
+> **Synthesis:** Mekheimer and Fageeh (2026) ran a 12-week pretest–posttest control-group study with 310 junior English-as-a-foreign-language students at one Egyptian [[higher-ed|university]], giving 155 of them guided use of Gemini and Grammarly across two writing assignments and 25 of those students follow-up interviews. The experimental group scored higher than the control group on every post-test measure the authors report: attitudes, [[motivation|motivation]], [[trust|trust]], and all three sections of a standardized proficiency test. The finding the authors press hardest is that frequency of use, not prior proficiency or anxiety, was the only significant predictor of motivation, which they read as a democratizing effect in which gains accrue to whoever engages rather than to whoever arrives strongest. A second result complicates the usual adoption story: concerns about bias correlated positively with motivation and trust, which the authors interpret as [[critical-ai-literacy|critical AI literacy]] growing through use rather than as a barrier to it. The interviewed students asked for a [[human-in-the-loop-ai|human-in-the-loop]] model, and the paper's practical recommendations follow their lead rather than the test scores.
 
 ## Key Findings
 

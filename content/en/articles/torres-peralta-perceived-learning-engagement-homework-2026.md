@@ -1,7 +1,7 @@
 ---
 title: "Perceived Learning vs. Engagement in AI-Assisted Homework: A Comparative Study of ChatGPT Use Across High School, University, and Teachers in Sonora, Mexico (2024–2025)"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-11-15T06:40:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/torres-peralta-perceived-learning-engagement-homework-2026.md']
 source_url: "https://doi.org/10.3390/fi18030122"
@@ -27,7 +27,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Torres-Peralta and colleagues surveyed 1477 high school students, university students, and teachers in Sonora, Mexico, comparing what students say they learn from ChatGPT with what they report doing with its output. They built a Learning Engagement Index (LEI, 0–1) from three behaviors — reading, modifying, adding one's own ideas — and set it against a single 0–10 self-rating. Adoption and self-rated learning both rose with level, yet the two barely moved together. The authors read this as a warning for [[assessment-validity|assessment validity]], not a verdict on learning: take-home work no longer proxies for mastery.
+> **Synthesis:** Torres-Peralta and colleagues surveyed 1477 [[secondary-education|high school]] students, [[higher-ed|university]] students, and teachers in Sonora, Mexico, comparing what students say they learn from ChatGPT with what they report doing with its output. They built a Learning Engagement Index (LEI, 0–1) from three behaviors — reading, modifying, adding one's own ideas — and set it against a single 0–10 self-rating. Adoption and self-rated learning both rose with level, yet the two barely moved together. The authors read this as a warning for [[assessment-validity|assessment validity]], not a verdict on learning: take-home work no longer proxies for mastery.
 
 ## Key Findings
 

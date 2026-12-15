@@ -1,7 +1,7 @@
 ---
 title: "Beyond the burette: Re-evaluating practical assessment in analytical chemistry"
 created: "2026-11-30T08:20:00-05:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Luzyanin, K. V."]
 published: "2026"
@@ -42,7 +42,7 @@ Analytical chemistry is an applied science taught through a laboratory course, a
 - **Yield and purity criteria turn the record into a list of failures.** Grading a report on obtaining the intended compound at the intended purity may produce, in the author's phrase, a record of failures rather than an assessment of achievements, and the reasoning that produced the result goes unrecorded.
 - **Written papers cannot reach the competencies the degree claims.** A closed-book examination can test a Beer–Lambert calculation; it cannot test whether a student can operate an instrument, find a fault, or follow a safety protocol under time pressure.
 - **Open-book is the mechanism, not a concession.** With manuals, notes and reference texts available, the task shifts from recalling a protocol to interpreting, adapting and defending it — the conditions the paper describes as a simulation of practice, where a working chemist has a handbook at hand.
-- **The format pays off inside inquiry-based laboratory work.** Course-based undergraduate research experiences are presented as where open-book practice reaches its potential: students modify protocols, manage a project and solve problems collaboratively, and the analytical-chemistry CURE the paper cites is built on staged milestones and [[rubrics|rubrics]].
+- **The format pays off inside inquiry-based laboratory work.** Course-based [[undergraduate-education|undergraduate]] research experiences are presented as where open-book practice reaches its potential: students modify protocols, manage a project and solve problems collaboratively, and the analytical-chemistry CURE the paper cites is built on staged milestones and [[rubrics|rubrics]].
 - **An oral defense supplies evidence a report cannot, if it is structured.** A viva can probe technique choice and troubleshooting, and the structured-oral literature named in the paper supplies the controls: equal question counts per difficulty tier, enforced time and question allocation, real-time rubric grading, and prior briefing of students on the rules.
 - **The proposal keeps the practical exam rather than abolishing it.** Formative quizzes, student-led workshops and tutorials carry foundational knowledge; the practical is retained as the diagnostic for applied competence, with proportions set by resource constraints rather than by principle.
 

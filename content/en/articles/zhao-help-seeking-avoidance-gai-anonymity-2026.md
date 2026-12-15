@@ -1,7 +1,7 @@
 ---
 title: "Interpersonal academic help-seeking avoidance and GAI help-seeking tendency: the roles of stigma, shame, and perceived anonymity"
 created: "2026-12-02T12:30:00-05:00"
-updated: "2026-12-02T12:30:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-11-18"
 authors: ["Panzhen Zhao", "Long Shi", "Yan Zhang", "Caisheng Liao"]
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Zhao and colleagues asked whether Chinese [[higher-ed|university]] students who practice [[help-seeking|help-seeking avoidance]] with instructors and classmates are more inclined to bring academic difficulties to [[generative-ai|generative AI]], and whether feeling unidentifiable strengthens that link. Study 1 surveyed 183 undergraduates; Study 2 surveyed 401 university students, both cross-sectionally and by self-report, using partial least squares structural equation modeling. Stigma was positively associated with interpersonal avoidance in both samples, partly through academic shame, and avoidance was positively associated with the tendency to take those problems to a generative AI. That association was strong where students felt unidentifiable and indistinguishable from zero where they felt exposed. Because neither study observes behavior or follows students over time, substitution, causation, and actual help-source choice remain untested.
+> **Synthesis:** Zhao and colleagues asked whether Chinese [[higher-ed|university]] students who practice [[help-seeking|help-seeking avoidance]] with instructors and classmates are more inclined to bring academic difficulties to [[generative-ai|generative AI]], and whether feeling unidentifiable strengthens that link. Study 1 surveyed 183 [[undergraduate-education|undergraduates]]; Study 2 surveyed 401 university students, both cross-sectionally and by self-report, using partial least squares structural equation modeling. Stigma was positively associated with interpersonal avoidance in both samples, partly through academic shame, and avoidance was positively associated with the tendency to take those problems to a generative AI. That association was strong where students felt unidentifiable and indistinguishable from zero where they felt exposed. Because neither study observes behavior or follows students over time, substitution, causation, and actual help-source choice remain untested.
 
 ## Key Findings
 

@@ -277,11 +277,7 @@ After the scanner and the gate, run a **coverage audit over ALL facet fields**:
 python3 scripts/declared_unlinked_audit.py <WIKI> --since <window-start>
 ```
 
-This skill script resolves each facet value to a concept (value in registry, else spaces→hyphens),
-diffs it against the wikilink targets anywhere in the body before `## Citation`, and prints a context
-snippet for every never-linked concept whose registry title/alias/slug phrase actually occurs in the
-prose — that annotated list is the candidate set to hand to an editor (a facet value the prose never
-names is not a defect).
+This skill script resolves each facet value to a concept (value in registry, else spaces→hyphens; level labels use the metadataLinks mapping, e.g. `middle school` and `secondary` -> `secondary-education`, `graduate` -> `graduate-education`), diffs it against the wikilink targets anywhere in the body before `## Citation`, and prints a context snippet for every never-linked concept whose registry title/alias/slug phrase actually occurs in the prose — that annotated list is the candidate set to hand to an editor (a facet value the prose never names is not a defect).
 
 Expect most pages in a fresh batch to have at least one never-linked declared concept — a week of 183
 articles had 171 such pages (top misses: `quantitative-research` 73 pages, `higher-ed` 36,

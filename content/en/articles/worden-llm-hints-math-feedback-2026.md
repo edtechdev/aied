@@ -2,7 +2,7 @@
 ---
 title: "Is it “the student” or “the misconception”? Scaling feedback with large language models and examining when it helps"
 created: "2026-12-15T09:33:29-05:00"
-updated: "2026-12-15T10:35:30-05:00"
+updated: "2026-12-15T15:22:00-05:00"
 type: article
 published: "2026-12-13"
 authors: ["Worden, E.", "Zhang, J.", "Sonkar, S.", "Pei, Y.", "Miller, S.", "Lim, W.-C. I.", "Lee, M.", "Sales, A.", "Heffernan, N."]
@@ -21,13 +21,17 @@ pedagogy: [scaffolding, self-regulated-learning]
 assessment: [feedback, formative-assessment, automated-assessment, learning-gains]
 methods: [rct, quantitative-research]
 foundations: [human-ai-collaboration]
-ethics: []
+ethics: [differential-effects-across-learner-groups]
 institutions: []
 contributors: [editor]
 source_depth: full text
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: drafting
+    date: "2026-12-15"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
     date: "2026-12-15"
     agent: hermes-agent
   - model: deepseek/deepseek-v4.1-flash-1214
@@ -49,7 +53,7 @@ ai_assist:
 
 ## What the trials did
 
-Both trials ran from August 2025 through February 2026 inside ASSISTments, a digital learning platform used for [[k-12]] mathematics practice in the United States. Across the two studies, 21,692 students worked on seventh-grade problems from the Illustrative Mathematics curriculum; Study 1 alone drew 88,762 observations from 20,833 students in 1,617 classes. The platform randomized the condition for each student–problem pair, so a student could receive different conditions on different problems in the same assignment.
+Both trials ran from August 2025 through February 2026 inside ASSISTments, a digital learning platform used for [[k-12]] mathematics practice in the United States. Across the two studies, 21,692 students worked on [[secondary-education|seventh-grade]] problems from the Illustrative Mathematics curriculum; Study 1 alone drew 88,762 observations from 20,833 students in 1,617 classes. The platform randomized the condition for each student–problem pair, so a student could receive different conditions on different problems in the same assignment.
 
 The feedback covered common wrong answers (CWAs): incorrect responses submitted at least 100 times on the same problem between 2019 and 2024. The authors restricted the pool to fill-in items without images, yielding 3,862 CWAs across 653 problems, with a mean of 307 historical submissions each. Two former teachers with three and seven years of experience shaped a chain-of-thought prompt over five rounds; the final prompt contained 20 teacher-written examples and asked the model to infer the source of the error before writing a message of at most three sentences that acknowledged correct steps without revealing the answer. Qwen3-235B-A22B generated the messages, a GPT-4.1-mini judge screened them for mathematical errors and grade-level fit, and 40 flagged messages were regenerated. Two educators each reviewed 100 sampled messages, both found the same error, and that message was removed. The deployed total was 3,861 messages: 3,578 with no prior teacher-written message (Study 1) and 283 with one (Study 2).
 
@@ -78,7 +82,7 @@ The mechanism is not pinned down. Gains could reflect repaired misconceptions, o
 
 ## Limitations
 
-- ASSISTments does not collect student demographics such as race, socioeconomic status or English learner status, so differential benefit across groups cannot be examined.
+- ASSISTments does not collect student demographics such as race, socioeconomic status or English learner status, so [[differential-effects-across-learner-groups|differential benefit across groups]] cannot be examined.
 - The trials covered only seventh-grade fill-in mathematics items without images from one curriculum, and only wrong answers submitted at least 100 times historically; open-ended work, multimodal items and rare errors are untested.
 - Both feedback arms carried a notice that the guidance may have been written by AI, which may have led some students to discount it and makes message quality inseparable from the warning.
 - The outcome was correctness on the immediately following problem (or the second and third after it), not retention or [[transfer-of-learning|transfer]] over days or weeks.

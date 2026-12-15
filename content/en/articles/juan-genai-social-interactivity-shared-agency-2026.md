@@ -1,7 +1,7 @@
 ---
 title: "Generative artificial intelligence augments social interactivity and learning outcomes: Advancing the framework of a scaffolded human–GenAI shared agency"
 created: "2026-12-15T10:02:30-05:00"
-updated: "2026-12-15T10:02:30-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-07"
 authors: ["Juan, Y.-C.", "Lee, Y.-H.", "Wu, J.-Y."]
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Juan et al. (2026) followed 28 graduate students through a 16-week [[statistics-and-data-science-education|advanced statistics]] course in which they could work alone, with peers, or with [[generative-ai|generative AI]] across seven homework assignments. A structured scaffold required them to document initial plans, evaluate what they found, and reflect before a final response. Three patterns of [[student-ai-interaction|student–AI interaction]] emerged: working with both peers and GenAI on every assignment, mainly working with peers while drawing on GenAI for help, and working alone before turning to GenAI in the last two assignments. With GenAI included as a node, it became the central hub of the class network; without it, the network was sparser. Students with direct ties to both peers and GenAI had more connections, were more willing to seek help and [[collaborative-learning|collaborate]], were nominated more often as helpers, and earned higher assignment and project scores than late adopters. The authors read this as evidence for [[human-ai-collaboration|human–AI collaboration]] that supports [[agency|shared agency]], while cautioning that the design is small, single-course, and not causal.
+> **Synthesis:** Juan et al. (2026) followed 28 [[graduate-education|graduate students]] through a 16-week [[statistics-and-data-science-education|advanced statistics]] course in which they could work alone, with peers, or with [[generative-ai|generative AI]] across seven homework assignments. A structured scaffold required them to document initial plans, evaluate what they found, and reflect before a final response. Three patterns of [[student-ai-interaction|student–AI interaction]] emerged: working with both peers and GenAI on every assignment, mainly working with peers while drawing on GenAI for help, and working alone before turning to GenAI in the last two assignments. With GenAI included as a node, it became the central hub of the class network; without it, the network was sparser. Students with direct ties to both peers and GenAI had more connections, were more willing to seek help and [[collaborative-learning|collaborate]], were nominated more often as helpers, and earned higher assignment and project scores than late adopters. The authors read this as evidence for [[human-ai-collaboration|human–AI collaboration]] that supports [[agency|shared agency]], while cautioning that the design is small, single-course, and not causal.
 
 ## Key Findings
 
@@ -46,7 +46,7 @@ ai_assist:
 
 ## What the study did and how it measured interaction
 
-The study took place in a semester-long advanced statistics course at a national university in northern Taiwan, with approval from the university's research ethics committee. Twenty-eight graduate students who completed all coursework took part; they ranged in age from 21 to 46 (mean 26.53, SD = 6.69), and 7 were men and 21 women. Each of the seven units had a homework assignment that students could complete alone, with peers, with GenAI, or with both. They were free to choose [[conversational-ai|conversational AI]] tools such as ChatGPT, Claude, Perplexity, and Gemini, and the number of peers they worked with was unrestricted. The choice of collaboration mode did not affect grading.
+The study took place in a semester-long advanced statistics course at a national [[higher-ed|university]] in northern Taiwan, with approval from the university's research ethics committee. Twenty-eight graduate students who completed all coursework took part; they ranged in age from 21 to 46 (mean 26.53, SD = 6.69), and 7 were men and 21 women. Each of the seven units had a homework assignment that students could complete alone, with peers, with GenAI, or with both. They were free to choose [[conversational-ai|conversational AI]] tools such as ChatGPT, Claude, Perplexity, and Gemini, and the number of peers they worked with was unrestricted. The choice of collaboration mode did not affect grading.
 
 The Human–GenAI Inquiry and Problem-Solving Scaffold required students to record partners and GenAI use, then document an initial solution plan, related resources, examination and evaluation of those resources, reflection, and a final response. The authors built the scaffold around coordination, mutuality, joint attention, and goal alignment. Interaction for each assignment was coded as independent (0), peer collaboration (1), GenAI only (2), or both (3). Two trained graduate assistants independently cross-checked all self-reports and accompanying documentation and reached complete agreement.
 

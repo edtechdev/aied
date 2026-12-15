@@ -1,7 +1,7 @@
 ---
 title: "Who carries the meaning? Accountable judgement in AI-mediated language, translation and multilingual assessment"
 created: "2026-11-18T09:00:00-05:00"
-updated: "2026-12-02T14:10:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 doi: "10.3389/feduc.2026.1929156"
@@ -86,7 +86,7 @@ The last specification is differentiation. Expectations should scale with learne
 - **Explanation is assumed to reveal judgment.** The framework's central evidence is the learner's own account, and a fluent account can be produced by the same tools; the author concedes this but offers no method for distinguishing an authentic justification from a generated one.
 - **The premise is asserted rather than demonstrated.** That fluency has stopped evidencing learning is plausible and widely repeated, but the piece supplies no evidence on how much evidential value AI-assisted text retains or whether the loss is uniform across task types and proficiencies.
 - **Workload is acknowledged, not costed.** The proportionate model — few decisions, short templates, selective oral checks — is a suggestion with no trial behind it, and its viability in very large courses or in high-stakes settings is untested.
-- **Scope is largely university teaching.** The examples come from language, translation, EAP and academic writing programs in higher education; school-level language assessment and vocational contexts are mentioned only in passing.
+- **Scope is largely university teaching.** The examples come from language, translation, EAP and academic writing programs in [[higher-ed|higher education]]; school-level language assessment and vocational contexts are mentioned only in passing.
 
 ## Citation
 

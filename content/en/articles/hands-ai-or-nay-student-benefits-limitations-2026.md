@@ -1,7 +1,7 @@
 ---
 title: "AI or nay? How students balance the benefits and limitations of generative AI in higher education"
 created: "2026-11-30T08:15:00-05:00"
-updated: "2026-11-30T08:15:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Hands, C.", "Barton, C.", "Coulby, C.", "Saw, Q. Q.", "Farrell, A.", "Stevens, C.", "Ellison, C.", "Saunders, S.", "Lindsay, R."]
 published: "2026"
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Hands and colleagues interviewed seven students at one [[higher-ed|university]], Liverpool — five undergraduates and two master's students — about how they decide when [[generative-ai|generative AI]] earns a place in their work, and read 331 free-text comments from a campus questionnaire alongside the interviews. The sample is small and the analysis deductive [[qualitative-research|thematic analysis]], so the paper reports reasoning rather than rates. What it documents is a per-task price list: students accepted AI for formatting references, paraphrasing, debugging code and summarizing text, and refused it for producing work they would submit as their own. Time argued for use; [[academic-integrity|integrity]] risk, [[ethics|ethics]] and inconsistent departmental guidance argued against it.
+> **Synthesis:** Hands and colleagues interviewed seven students at one [[higher-ed|university]], Liverpool — five [[undergraduate-education|undergraduates]] and two master's students — about how they decide when [[generative-ai|generative AI]] earns a place in their work, and read 331 free-text comments from a campus questionnaire alongside the interviews. The sample is small and the analysis deductive [[qualitative-research|thematic analysis]], so the paper reports reasoning rather than rates. What it documents is a per-task price list: students accepted AI for formatting references, paraphrasing, debugging code and summarizing text, and refused it for producing work they would submit as their own. Time argued for use; [[academic-integrity|integrity]] risk, [[ethics|ethics]] and inconsistent departmental guidance argued against it.
 
 Every university has a position on generative AI and almost every module applies it differently, which leaves the operative decision with the student at the moment of use. Most research on that decision asks whether the tool improved learning. This paper asks what students weigh while making it, and finds the weighing consistent even where the verdicts diverge.
 

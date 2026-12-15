@@ -1,7 +1,7 @@
 ---
 title: "Motivational gain trumps cognitive offloading: a MASEM study on the net positive effect of AI use on critical thinking"
 created: "2026-11-19T10:10:00-05:00"
-updated: "2026-11-19T10:10:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 evidence_context: educational
 source_url: "https://doi.org/10.1186/s40561-026-00477-7"
@@ -38,7 +38,7 @@ page_kind: [synthesis]
 
 ## What the study did
 
-The authors ran a PRISMA-guided systematic search for empirical studies of AI use and critical thinking published 2023–2025, retaining 31 studies from 15 countries and regions, with individual samples ranging from 30 to 3,843 (average 528) and mostly college and university students. They then estimated a parallel dual-mediator model by two-stage MASEM: random-effects meta-analysis of the correlation matrix, then weighted least squares estimation of the structural model, with subgroup analysis and meta-regression for moderators.
+The authors ran a PRISMA-guided systematic search for empirical studies of AI use and critical thinking published 2023–2025, retaining 31 studies from 15 countries and regions, with individual samples ranging from 30 to 3,843 (average 528) and mostly [[higher-ed|college]] and university students. They then estimated a parallel dual-mediator model by two-stage MASEM: random-effects meta-analysis of the correlation matrix, then weighted least squares estimation of the structural model, with subgroup analysis and meta-regression for moderators.
 
 Two mediators were specified from theory: **AI dependence**, drawing on [[cognitive-offloading|cognitive offloading]] theory and the skill-decay hypothesis, and **learning motivation**, drawing on [[self-determination-theory|self-determination theory]]. Social cognitive theory provides the overarching frame of triadic reciprocal causation.
 

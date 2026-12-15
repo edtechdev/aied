@@ -1,7 +1,7 @@
 ---
 title: "Jiving With LLMs: 1st-Year Students’ Computer Programming Self-Efficacy After Reading Code with LLMs"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:00:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Jarvie-Eggart, M.", "Teahen, J. R.", "Masker, D. T.", "Padilla, J.", "Ureel, L. C., II", "Brown, L. E.", "Pomerville, S.", "Sticken, J."]
@@ -48,7 +48,7 @@ Participants were 297 first-year students across five courses: ENG1101 (147), EN
 
 Near the end of their introductory courses, students completed a six-step assignment. They commented a FORTRAN program without AI help, explained in plain English what they thought it did, then pasted the code into ChatGPT-4.0 with the prompt "Can you please comment this FORTRAN code for me?". They read the model's comments without revising their own attempt, then answered what they learned, whether they had used AI for code before, and how they might use it to learn programming. The design is [[constructivist|constructivist]] in the authors' framing: students build understanding by producing and then revising an explanation, with the model supplying the [[scaffolding|scaffold]] they cannot yet generate alone.
 
-Self-efficacy was measured with the two factors of the CPSES on a 7-point scale from not confident at all to absolutely confident, administered before and after. Analysis used sign tests with a .05 threshold, with medians and quartiles for description, run for the whole sample and for discipline and gender subgroups. Open responses were analyzed with inductive coding and simultaneous coding, then organized into themes. The paper also carries a positionality statement describing a team of eight spanning one undergraduate, two CS graduate students, two CS faculty, one jointly appointed CS and psychology faculty member and two engineering faculty, including two women, five men and one nonbinary person.
+Self-efficacy was measured with the two factors of the CPSES on a 7-point scale from not confident at all to absolutely confident, administered before and after. Analysis used sign tests with a .05 threshold, with medians and quartiles for description, run for the whole sample and for discipline and gender subgroups. Open responses were analyzed with inductive coding and simultaneous coding, then organized into themes. The paper also carries a positionality statement describing a team of eight spanning one [[undergraduate-education|undergraduate]], two CS graduate students, two CS faculty, one jointly appointed CS and psychology faculty member and two engineering faculty, including two women, five men and one nonbinary person.
 
 ## What this means for practice
 

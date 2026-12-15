@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence anxiety, academic engagement, and academic burnout among Chinese music students: a cross-sectional study across educational levels"
 created: "2026-12-02T13:05:00-05:00"
-updated: "2026-12-02T13:05:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-11-18"
 authors: ["Yuye Liu"]
@@ -29,7 +29,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Liu surveyed 1,168 music students at 14 Chinese [[higher-ed|universities]] — 824 undergraduates, 276 master's students and 68 [[graduate-education|doctoral students]] — and found that [[anxiety-and-stress|AI anxiety]] was highest at the undergraduate level and tracked both academic outcomes. Anxiety correlated −0.166 with [[student-engagement|academic engagement]] and 0.361 with burnout, and both associations survived adjustment for prior AI training and how often students used the tools. Undergraduates reported the most anxiety and burnout and the least engagement, but the level differences were small. Because every measure came from one questionnaire at one time, the study describes who is anxious and what travels with that anxiety, not what causes it.
+> **Synthesis:** Liu surveyed 1,168 music students at 14 Chinese [[higher-ed|universities]] — 824 [[undergraduate-education|undergraduates]], 276 master's students and 68 [[graduate-education|doctoral students]] — and found that [[anxiety-and-stress|AI anxiety]] was highest at the undergraduate level and tracked both academic outcomes. Anxiety correlated −0.166 with [[student-engagement|academic engagement]] and 0.361 with burnout, and both associations survived adjustment for prior AI training and how often students used the tools. Undergraduates reported the most anxiety and burnout and the least engagement, but the level differences were small. Because every measure came from one questionnaire at one time, the study describes who is anxious and what travels with that anxiety, not what causes it.
 
 ## Key Findings
 

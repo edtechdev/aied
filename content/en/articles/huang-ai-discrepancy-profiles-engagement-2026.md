@@ -1,7 +1,7 @@
 ---
 title: "Learner engagement across AI discrepancy profiles: the role of AI self-efficacy"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Huang, L.", "Guo, Y.", "Xiao, Y.", "Luo, Y.", "Long, L.", "Chen, M."]
 published: "2026"
@@ -49,7 +49,7 @@ source_depth: full text
 
 The design is cleaner than a simple accuracy contrast and messier than a pure salience manipulation: all three conditions shared the dialogue platform, target topic, and factual rule. The subtle condition supplied a plausible but incorrect fact with no nearby contradiction. The obvious condition supplied the same incorrect fact and added a correct statement next to it.
 
-Pilot testing with 60 undergraduates established that the two error conditions differed on more than one dimension. Correct classification was 83.3 percent in the obvious condition against 48.3 percent in the subtle condition, odds ratio 5.46. Perceived noticeability averaged 5.77 against 3.60, and response plausibility 4.42 against 5.45. Because noticeability and plausibility moved together, the authors describe the conditions as [[trust-calibration|discrepancy profiles]] rather than as an isolated salience effect, and they say the independent contribution of salience cannot be determined.
+Pilot testing with 60 [[undergraduate-education|undergraduates]] established that the two error conditions differed on more than one dimension. Correct classification was 83.3 percent in the obvious condition against 48.3 percent in the subtle condition, odds ratio 5.46. Perceived noticeability averaged 5.77 against 3.60, and response plausibility 4.42 against 5.45. Because noticeability and plausibility moved together, the authors describe the conditions as [[trust-calibration|discrepancy profiles]] rather than as an isolated salience effect, and they say the independent contribution of salience cannot be determined.
 
 That concession limits how the findings travel. A reader cannot conclude that a noticeable error produces verification while an unnoticeable one produces elaboration, because the noticeable error was also the implausible one. What the study does show is that two kinds of wrong answer, both fluent and both about the same fact, elicited different engagement profiles. Participants wrote their own prompts, so the [[student-ai-interaction|interaction]] was theirs to steer.
 

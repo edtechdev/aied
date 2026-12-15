@@ -1,7 +1,7 @@
 ---
 title: "Capabilities for studying with artificial intelligence, co-designed by students, staff and industry"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Bearman, M.", "Liang, Y.", "McCluskey, T.", "Walton, J.", "Corbin, T.", "Fawns, T.", "Henderson, M.", "Matthews, K."]
 published: "2026"
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Bearman and colleagues asked a narrow question: what should a second-year undergraduate be able to do with [[generative-ai|generative AI]] as part of studying? Three two-hour workshops in August 2025 brought 35 participants together, 16 students, 11 teaching academics and seven educational technology industry representatives from four Australian universities, and produced two texts: four value-based concerns and a capability list in four categories. The list is framed so AI supports rather than replaces human judgment, and the authors offer it as a starting point for conversation rather than a required [[curriculum-design|curriculum]].
+> **Synthesis:** Bearman and colleagues asked a narrow question: what should a second-year [[undergraduate-education|undergraduate]] be able to do with [[generative-ai|generative AI]] as part of studying? Three two-hour workshops in August 2025 brought 35 participants together, 16 students, 11 teaching academics and seven educational technology industry representatives from four Australian [[higher-ed|universities]], and produced two texts: four value-based concerns and a capability list in four categories. The list is framed so AI supports rather than replaces human judgment, and the authors offer it as a starting point for conversation rather than a required [[curriculum-design|curriculum]].
 
 Most [[ai-literacy|AI literacy]] frameworks aim at the graduate workplace. This project inverts the target and asks what a student needs in the middle of a degree, framed as the second year of a typical undergraduate course, to read, do activities and submit assessment with AI in the room. The capability to use or decline AI for one task is narrower than general literacy and is decided inside the work.
 

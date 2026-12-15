@@ -1,7 +1,7 @@
 ---
 title: "Instructional equivalence and differential affordances of peer tutoring and AI-assisted learning in IUPAC nomenclature"
 created: "2026-11-23T09:00:00-05:00"
-updated: "2026-11-23T09:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 published: "2026-11-20"
 type: article
 authors: ["Jessa B. Manulat"]
@@ -31,7 +31,7 @@ source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
 
-> **Synthesis:** Manulat (2026) compares a blended intervention — [[collaborative-learning|peer tutoring]], [[generative-ai|ChatGPT]], and the structure-drawing tool OrgoSolver — with conventional lectures in [[chemistry-education|organic chemistry]], teaching IUPAC nomenclature to 27 undergraduates in the Philippines over 10 weeks, with the control group receiving conventional lecture-based instruction from the same instructor. Both groups improved significantly from pretest to posttest, and the experimental group's mean gain was larger (5.231 versus 3.571), but analysis of covariance found no statistically significant between-group difference once pretest scores were controlled. The [[qualitative-research|qualitative]] strand supplies the explanation: students worked through cognitive triangulation, attempting problems alone, consulting ChatGPT for concepts, verifying names in OrgoSolver, and reconciling discrepancies with peers and the instructor. Four affordances emerged — cognitive, social, technological, and [[critical-ai-literacy|critical AI literacy]] — and the inconsistent answers ChatGPT sometimes produced became occasions for verification rather than reliance. The study argues that value lies in the complementary interaction of human and AI supports, not in any single tool.
+> **Synthesis:** Manulat (2026) compares a blended intervention — [[collaborative-learning|peer tutoring]], [[generative-ai|ChatGPT]], and the structure-drawing tool OrgoSolver — with conventional lectures in [[chemistry-education|organic chemistry]], teaching IUPAC nomenclature to 27 [[undergraduate-education|undergraduates]] in the Philippines over 10 weeks, with the control group receiving conventional lecture-based instruction from the same instructor. Both groups improved significantly from pretest to posttest, and the experimental group's mean gain was larger (5.231 versus 3.571), but analysis of covariance found no statistically significant between-group difference once pretest scores were controlled. The [[qualitative-research|qualitative]] strand supplies the explanation: students worked through cognitive triangulation, attempting problems alone, consulting ChatGPT for concepts, verifying names in OrgoSolver, and reconciling discrepancies with peers and the instructor. Four affordances emerged — cognitive, social, technological, and [[critical-ai-literacy|critical AI literacy]] — and the inconsistent answers ChatGPT sometimes produced became occasions for verification rather than reliance. The study argues that value lies in the complementary interaction of human and AI supports, not in any single tool.
 
 *Explanatory sequential [[mixed-methods-research|mixed-methods]] study with a quasi-experimental pretest–posttest comparison of 27 undergraduates (control n = 14, experimental n = 13) over 10 weeks; the [[quantitative-research|quantitative]] strand is explicitly exploratory.*
 

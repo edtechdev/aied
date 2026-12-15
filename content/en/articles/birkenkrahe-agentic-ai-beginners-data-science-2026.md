@@ -1,7 +1,7 @@
 ---
 title: "The Personal Software Era: Teaching Agentic Artificial Intelligence to Absolute Beginners in a Data Science Course"
 created: "2026-11-23T11:30:00-05:00"
-updated: "2026-11-23T11:30:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["M. Birkenkrahe"]
 venue: "ICERI 2026 proceedings"
@@ -45,7 +45,7 @@ verified: [citation, numbers, quotes, links]
 
 ## Course design: workflow over syntax
 
-Eleven students enrolled in the full-semester, 400-level course: four computer science majors, one accounting major, one economics major, four business administration majors, and one college staff member with a master's degree in the humanities. Few had more than a passing acquaintance with coding, and only two had taken an advanced undergraduate computing course. The pedagogical shift was deliberate — away from syntax and toward designing explicit, testable workflows that an AI agent could execute reliably.
+Eleven students enrolled in the full-semester, 400-level course: four computer science majors, one accounting major, one economics major, four business administration majors, and one college staff member with a master's degree in the humanities. Few had more than a passing acquaintance with coding, and only two had taken an advanced [[undergraduate-education|undergraduate]] computing course. The pedagogical shift was deliberate — away from syntax and toward designing explicit, testable workflows that an AI agent could execute reliably.
 
 The [[curriculum-design|curriculum]] was developed with ChatGPT, and the college's Team subscription gave every student access to new OpenAI tools as they were released. Practice ranged well beyond one chat window: raw ChatGPT and Gemini; the Gemini CLI inside Google Cloud Shell; Gemini in Google Colaboratory for basic Python and simple supervised learning; custom GPTs and Gemini Gems for personalization; NotebookLM; and Google Sheets with Apps Script to connect applications to an agent. Roughly a third of the content was asynchronous, drawn from ten DataCamp chapters, alongside twenty graded assignments and online quizzes. For the semester project, students worked individually through Scrum's four sprint reviews — proposal, literature review, prototype and testing protocol, final presentation — building a single agent rather than a multi-agent system.
 

@@ -1,7 +1,7 @@
 ---
 title: "Linking Artificial Intelligence Use to Teaching Performance: The Roles of Teacher Enthusiasm and Teaching Engagement"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-11-15T06:40:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/liu-ai-use-teaching-performance-enthusiasm-2026.md']
 source_url: "https://doi.org/10.1016/j.caeai.2026.100690"
@@ -28,7 +28,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Liu et al. (2026) ask what happens to teachers after they adopt [[generative-ai|AI]], not whether they adopt it. With survey data from 1,661 primary and secondary school teachers in China and a serial mediation model grounded in [[theories-and-frameworks|Job Demands-Resources theory]], they find AI use positively associated with teaching performance: a small direct path plus larger indirect paths through [[motivation|teacher enthusiasm]] and teaching engagement. The strongest route runs from use through enthusiasm, then engagement, to performance, and accounts for just over a third of the total association. [[self-efficacy|Technological self-efficacy]] and school AI support both strengthen the AI-to-engagement link; where either is low, the link is not significant. The design is cross-sectional and self-reported, so the paper documents associations, not effects.
+> **Synthesis:** Liu et al. (2026) ask what happens to teachers after they adopt [[generative-ai|AI]], not whether they adopt it. With survey data from 1,661 primary and [[secondary-education|secondary school]] teachers in China and a serial mediation model grounded in [[theories-and-frameworks|Job Demands-Resources theory]], they find AI use positively associated with teaching performance: a small direct path plus larger indirect paths through [[motivation|teacher enthusiasm]] and teaching engagement. The strongest route runs from use through enthusiasm, then engagement, to performance, and accounts for just over a third of the total association. [[self-efficacy|Technological self-efficacy]] and school AI support both strengthen the AI-to-engagement link; where either is low, the link is not significant. The design is cross-sectional and self-reported, so the paper documents associations, not effects.
 
 ## Key Findings
 1. **AI use is associated with better teaching performance, mostly indirectly.** The direct link is small; most of the association runs through teacher enthusiasm and teaching engagement rather than straight from use to performance.

@@ -1,7 +1,7 @@
 ---
 title: "Generative AI Use Patterns and Perceived Knowledge Organization Among University Students: Indirect Associations Through Cognitive Load and Germane Cognitive Resource Investment"
 created: "2026-12-01T04:32:11-05:00"
-updated: "2026-12-01T04:32:11-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Wu, Z.", "Yang, R.", "He, S.", "Yang, Z.", "Lu, H."]
 published: "2026"
@@ -51,7 +51,7 @@ Cognitive load theory supplies the middle terms. Working memory is limited, so t
 
 ## How the study was run
 
-The survey ran in late July and early August 2026 in two phases, recruited mainly through China University of Geosciences (Beijing) plus other Chinese institutions, on the condition that respondents had used generative AI for course-related learning in the previous four weeks. The pilot drew 594 responses and kept 551 after excluding completions under 60 seconds; the main survey drew 1,243 and kept 1,157 on the same rule. Quotas by year of study targeted 600 first- and second-year undergraduates, 300 third- and fourth-year, and 200 master's and [[graduate-education|doctoral students]], and delivered 655, 286 and 216 valid responses respectively.
+The survey ran in late July and early August 2026 in two phases, recruited mainly through China University of Geosciences (Beijing) plus other Chinese institutions, on the condition that respondents had used generative AI for course-related learning in the previous four weeks. The pilot drew 594 responses and kept 551 after excluding completions under 60 seconds; the main survey drew 1,243 and kept 1,157 on the same rule. Quotas by year of study targeted 600 first- and second-year [[undergraduate-education|undergraduates]], 300 third- and fourth-year, and 200 master's and [[graduate-education|doctoral students]], and delivered 655, 286 and 216 valid responses respectively.
 
 The questionnaire was written in Chinese and asked respondents to hold one completed task or task phase in mind, keeping the measurement context constant across variables. Eighteen core items — three per construct — were written from the load-theory definitions, rated on a five-point scale from "not at all true of my experience" to "completely true of my experience." Five experts matched items to constructs semi-blindly, flagging five items in the first round; after revision all 18 reached 100% agreement, and eight students talked through them in cognitive interviews.
 

@@ -1,7 +1,7 @@
 ---
 title: "Designing REVEAL: a generative AI tool to support viewing and discussing educational videos in K–2 literacy and mathematics instruction"
 created: "2026-12-02T13:05:00-05:00"
-updated: "2026-12-02T13:05:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-11-27"
 authors: [Claire Christensen, Jennifer Nakamura, Gullnar Syed, Mallory Scott, Madeline Cincebeaux, Anirban Roy, Ramneet Kaur]
@@ -44,7 +44,7 @@ verified: [citation, numbers]
 
 ## The problem the tool was built to solve
 
-The numbers describe a search problem wrapped inside a [[pedagogy]] problem. YouTube receives approximately 20 million video uploads each day, by one estimate only 4% of them are intended for children, and fewer still for a classroom. Teachers report spending an average of 7 h per week searching for instructional resources, 84% of K–12 teachers say they lack time during regular work hours for planning, and 54% of [[primary-education|elementary school]] leaders call identifying high-quality technology resources a moderate or large challenge. Choosing a video is only half of it. [[video-education|Video]] stays passive unless an adult directs attention to what matters, and the limited capacity model the authors build on holds that commentary and questioning work by signaling importance and by making educational content more explicit. The evidence base points the same way: a [[meta-analysis-systematic-review|meta-analysis]] of instructional video technologies found an average effect of d = .69, another review of early-childhood media found d = .22 for literacy, and the recurring pattern is that video pays off when added to instruction rather than used in place of it. REVEAL occupies a design space most [[ai-education|AI education]] tools do not: a review of 72 articles found about 70% concentrated on tutoring, [[adaptive-learning|adaptive systems]] and [[personalized-learning|personalized learning]], all aimed at students.
+The numbers describe a search problem wrapped inside a [[pedagogy]] problem. YouTube receives approximately 20 million video uploads each day, by one estimate only 4% of them are intended for children, and fewer still for a classroom. Teachers report spending an average of 7 h per week searching for instructional resources, 84% of [[k-12|K–12]] teachers say they lack time during regular work hours for planning, and 54% of [[primary-education|elementary school]] leaders call identifying high-quality technology resources a moderate or large challenge. Choosing a video is only half of it. [[video-education|Video]] stays passive unless an adult directs attention to what matters, and the limited capacity model the authors build on holds that commentary and questioning work by signaling importance and by making educational content more explicit. The evidence base points the same way: a [[meta-analysis-systematic-review|meta-analysis]] of instructional video technologies found an average effect of d = .69, another review of early-childhood media found d = .22 for literacy, and the recurring pattern is that video pays off when added to instruction rather than used in place of it. REVEAL occupies a design space most [[ai-education|AI education]] tools do not: a review of 72 articles found about 70% concentrated on tutoring, [[adaptive-learning|adaptive systems]] and [[personalized-learning|personalized learning]], all aimed at students.
 
 ## What REVEAL actually does
 

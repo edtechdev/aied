@@ -99,6 +99,12 @@ Frontmatter, then the `> **Synthesis:**` blockquote, then these headings with th
 `src/content.config.ts` (`enumList(...)`); the concept-facet vocabulary is generated into
 `src/data/facetVocab.ts`. Read the arrays before writing frontmatter.
 
+- **Assign `discipline` from the course, program or population, not from convenience.** A
+  course-level article gets the matching enum value (`psychology education` for a third-year
+  psychology course, `cs education` for an introductory programming course, `english education`
+  for adult ESL); leaving the field out hides the discipline page from the screen gate, which
+  sees only declared fields and inline links. Set it before drafting, link the discipline page
+  at its first synthesis mention, and screen the page like any other candidate.
 - `research_method` takes the DESIGN's umbrella term: `survey`, `experiment`, `quasi-experiment`,
   `interviews`, `longitudinal study`, `theoretical analysis`, `position paper`, `structural equation
   modeling`. Describing the analysis instead of the design (`correlational analysis`, `mediation

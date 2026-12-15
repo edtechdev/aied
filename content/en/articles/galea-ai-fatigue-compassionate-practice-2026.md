@@ -1,7 +1,7 @@
 ---
 title: "From AI fatigue to compassionate practice: Building student AI literacy through continuous feedback and reflective practice"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Galea, G.", "Cowling, M. A."]
 published: "2026"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Galea and Cowling describe one educator's rebuild of an elective undergraduate ICT unit after a term of "AI fatigue," the daily tension between policing [[academic-integrity|academic integrity]] and teaching. Rather than rely on [[ai-detection|detection]], the unit became ten weekly low-stakes quizzes carrying [[ai-literacy|AI literacy]] content, a draft stage, and an oral milestone before the final report, with [[scaffolding|scaffolded]] [[formative-assessment|formative]] [[feedback|feedback]] at each step. The evidence is the educator's diary, not student data: early copy-and-paste responses gave way to more critical engagement once tasks became personally relevant, and [[cognitive-offloading|offloading]] was treated as material for [[reflection|reflection]] rather than a violation.
+> **Synthesis:** Galea and Cowling describe one educator's rebuild of an elective [[undergraduate-education|undergraduate]] ICT unit after a term of "AI fatigue," the daily tension between policing [[academic-integrity|academic integrity]] and teaching. Rather than rely on [[ai-detection|detection]], the unit became ten weekly low-stakes quizzes carrying [[ai-literacy|AI literacy]] content, a draft stage, and an oral milestone before the final report, with [[scaffolding|scaffolded]] [[formative-assessment|formative]] [[feedback|feedback]] at each step. The evidence is the educator's diary, not student data: early copy-and-paste responses gave way to more critical engagement once tasks became personally relevant, and [[cognitive-offloading|offloading]] was treated as material for [[reflection|reflection]] rather than a violation.
 
 *This is a reflective practice case study, not an outcome study: it reports no student data, and the observations below come from the educator's reflective diary and from persona modeling rather than measured outcomes.*
 

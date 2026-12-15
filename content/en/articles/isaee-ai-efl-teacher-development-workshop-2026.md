@@ -1,7 +1,7 @@
 ---
 title: "Challenges, opportunities, and observations from a professional development workshop on Artificial Intelligence (AI) in EFL teacher development"
 created: "2026-11-19T09:27:58-05:00"
-updated: "2026-11-19T09:30:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 foundations: [ai-literacy, teacher-ai-competency, limitations-in-aied-research]
 pedagogy: [professional-training, reflection]
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Isaee, Barjesteh, Attia and Elsawy (2026) document a two-day [[professional-training|professional development]] workshop on [[generative-ai|generative AI]] for 62 faculty members, graduate students, teacher trainees and administrators at the Ayatollah Amoli Campus of Islamic Azad University in Amol, Iran — a self-selected group from universities across Mazandaran Province. It used backward design in three phases: an opening panel, hands-on work producing grammar drills, IELTS prompts, lesson plans and role-played AI conversations, then a roundtable; 28 attendees were interviewed during five-to-twelve-minute breaks. Three themes came back: efficiency and workload relief, [[academic-integrity|integrity]] worries about plagiarism and [[cognitive-offloading|overreliance]], and access and equity gaps between urban and rural institutions. The authors grant that the agenda was built around efficiency, ethics and [[equity-in-ai-education|equity]], so the themes probably reflect the design as much as unprompted priorities, and that nothing measures time saved, learning, or classroom use. Read it as a design case for [[global-south|Global South]] teacher development, not evidence that AI training changes practice.
+> **Synthesis:** Isaee, Barjesteh, Attia and Elsawy (2026) document a two-day [[professional-training|professional development]] workshop on [[generative-ai|generative AI]] for 62 faculty members, graduate students, teacher trainees and administrators at the Ayatollah Amoli Campus of Islamic Azad University in Amol, Iran — a self-selected group from [[higher-ed|universities]] across Mazandaran Province. It used backward design in three phases: an opening panel, hands-on work producing grammar drills, IELTS prompts, lesson plans and role-played AI conversations, then a roundtable; 28 attendees were interviewed during five-to-twelve-minute breaks. Three themes came back: efficiency and workload relief, [[academic-integrity|integrity]] worries about plagiarism and [[cognitive-offloading|overreliance]], and access and equity gaps between urban and rural institutions. The authors grant that the agenda was built around efficiency, ethics and [[equity-in-ai-education|equity]], so the themes probably reflect the design as much as unprompted priorities, and that nothing measures time saved, learning, or classroom use. Read it as a design case for [[global-south|Global South]] teacher development, not evidence that AI training changes practice.
 
 ## Key Findings
 

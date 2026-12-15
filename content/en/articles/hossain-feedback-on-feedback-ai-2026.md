@@ -1,7 +1,7 @@
 ---
 title: "Feedback on feedback: Student use of AI to interpret educator feedback"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Hossain, M. M.", "Goldfinch, T."]
 published: "2026"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Hossain and Goldfinch ask what students do with educator [[feedback|feedback]] once a [[conversational-ai|chatbot]] is one paste away. In a survey of 140 undergraduate and postgraduate computer science students at an Australian university, 89.0% reported using [[generative-ai|AI]] at least occasionally to interpret feedback from their tutors, most often to explain unclear comments and suggest improvements, and 84.9% of those users said AI helped them understand feedback more clearly. Yet 65.8% also reported that AI had misunderstood their tutor's feedback at least sometimes, the tension the paper builds its account of [[feedback-literacy|feedback literacy]] around.
+> **Synthesis:** Hossain and Goldfinch ask what students do with educator [[feedback|feedback]] once a [[conversational-ai|chatbot]] is one paste away. In a survey of 140 [[undergraduate-education|undergraduate]] and [[graduate-education|postgraduate]] computer science students at an Australian [[higher-ed|university]], 89.0% reported using [[generative-ai|AI]] at least occasionally to interpret feedback from their tutors, most often to explain unclear comments and suggest improvements, and 84.9% of those users said AI helped them understand feedback more clearly. Yet 65.8% also reported that AI had misunderstood their tutor's feedback at least sometimes, the tension the paper builds its account of [[feedback-literacy|feedback literacy]] around.
 
 ## Key Findings
 

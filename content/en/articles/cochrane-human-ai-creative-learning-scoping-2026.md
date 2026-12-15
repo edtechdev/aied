@@ -1,7 +1,7 @@
 ---
 title: "Designing human-AI creative learning: A scoping review towards a human-centred framework for AI-assisted creativity in higher education"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Cochrane, T.", "Akhtar, M. H."]
 published: "2026"
@@ -48,7 +48,7 @@ The review's complaint is that the field reports outcomes rather than designs: c
 
 This is a scoping review, not an effectiveness review, which shapes its claims. The authors followed PRISMA-ScR through five stages and searched Scopus, Web of Science, ACM Digital Library, IEEE Xplore, and ERIC for peer-reviewed English-language studies published between 2020 and 2026, screening with two independent reviewers.
 
-Inclusion was narrow: studies had to report empirical findings from authentic higher education settings, describe the implementation, and involve learners interacting directly with generative AI. Conceptual papers, editorials, K-12 and workplace studies, and work where only instructors used the AI were excluded. The funnel runs from 642 records to 457 after 185 were removed before screening (128 duplicates, 57 through automation). The 312 excluded at title and abstract were irrelevant to AI and creativity (176), outside higher education (78), or of the wrong publication type (58); the 96 excluded at full text were not empirical (34), did not examine generative-AI creativity (27), or were thin on method detail (35). Forty-nine studies remained.
+Inclusion was narrow: studies had to report empirical findings from authentic [[higher-ed|higher education]] settings, describe the implementation, and involve learners interacting directly with generative AI. Conceptual papers, editorials, K-12 and workplace studies, and work where only instructors used the AI were excluded. The funnel runs from 642 records to 457 after 185 were removed before screening (128 duplicates, 57 through automation). The 312 excluded at title and abstract were irrelevant to AI and creativity (176), outside higher education (78), or of the wrong publication type (58); the 96 excluded at full text were not empirical (34), did not examine generative-AI creativity (27), or were thin on method detail (35). Forty-nine studies remained.
 
 Analysis was an inductive thematic synthesis informed by design synthesis (Cross, 2006; Kolko, 2010), coding activities by learner, educator, and AI interaction before abstracting them into a design process.
 
