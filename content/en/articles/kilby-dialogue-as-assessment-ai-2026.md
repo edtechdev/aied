@@ -21,15 +21,14 @@ ai_assist:
     role: drafting
     date: "2026-12-14"
     agent: hermes-agent
-page_kind: [framework]
-research_method: [theoretical analysis]
-level: [higher ed]
-audience: [instructors, researchers, assessment designers]
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
-
+page_kind: [framework]
+research_method: [theoretical analysis]
+level: [higher ed]
+audience: [instructors, researchers, assessment designers]
 ---
 
 > **Synthesis:** Kilby (2026) argues that once a competent essay can be generated in seconds, the written product can no longer serve as default evidence that a student understands what the text appears to say. His response is not to ban writing but to move evaluative authority: knowledge is achieved in social practice (Rorty), understanding becomes visible in application to a matter that can answer back (Gadamer), and utterances are addressed and answerable (Bakhtin), so [[assessment|assessment]] should recognize accountable dialogue. Four goods name what that requires — visibility of reasons, uptake and response, revision under challenge, and application to cases. Writing keeps its place as initiator, scaffold, and record, but no longer as a surrogate for understanding.
