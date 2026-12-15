@@ -37,4 +37,6 @@ Use when a task asks to add inline `[[concept]]` links to a **large set** of art
 When a bulk task links articles to a concept (like Learning Gains), the user also expects the **umbrella/theory/pedagogy concept pages** to both *discuss* and *link* that concept in their body narrative — not merely list it in Connected Concepts. For a Learning-Gains sweep, check `learning-theories`, `pedagogy`, `instructional-design`, `pedagogical-agent`, `active-learning` (and any umbrella that governs the domain) have a body paragraph explaining the relationship (e.g. "how X determines/relates to learning gains") plus the `[[learning-gains]]` link, and bump their `updated` timestamp. Verify the ones that already link actually *discuss* it in prose, not just the Connected Concepts list.
 
 ## Support files
-- `scripts/scan-outcome-articles.py` — scan articles for learning/achievement/grades outcome signals, flag noise, and report which qualifying pages lack the target concept link.
+No scan helper is bundled for this pass; run a one-off grep or Python probe over article titles and
+synthesis text for learning/achievement/grades outcome signals, filter out noise, and list qualifying
+pages that lack the target concept link.

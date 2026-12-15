@@ -23,6 +23,16 @@ number and citation stays as it is.
 
 ## Procedure
 
+0. **Census the whole corpus first.** Count `##` headings per page before editing: practice-heading
+   names and their placement, pages with no practice-type heading, long sentences, and declared-but-
+   never-linked concepts. The scan is cheap (`headings = [l[3:].strip() for l in body.splitlines() if
+   l.startswith('## ')]`; `check-concept-prose.py` exports `sentences(narrative)` for the `>55`-word list;
+   the facet-vs-link audit is `wiki-inline-links` Step 6c). Realistic starting state for this corpus:
+   only ~28% of pages carried the canonical `## Implications for Practice`; ~34% had no practice heading
+   at all; ~50% of practice bullets opened with a bold mode label rather than an actor; ~62% had at least
+   one sentence over 55 words (about two per page); and ~76% declared at least one facet concept the
+   prose never linked. Those numbers decide scope and whether to split the work into separate passes
+   (structure rename, practice section, clarity+links) with its own editor group.
 1. **Find the sentences written for the author.** Grep each page for `the corpus`, `this page`, `the page`
    and `knowledge base`. Nearly every hit is a sentence to rewrite, and each rewrite is mechanical:
    - "the knowledge base's literature examines" → "the research examines"
@@ -45,12 +55,32 @@ number and citation stays as it is.
    `Instructors can teach one procedure against two objects.` does both.
 5. **Run the gates and the reading pass**, then build.
 
+## Corpus-scale fan-out
+
+For a whole-corpus pass, run three separate waves and never let one child mix their decisions: (1) reader
+clarity plus inline links — split every narrative sentence over 55 words, add reviewed first-mention links
+from a candidate manifest of facet-vs-link gaps and scanner suggestions, 12–14 pages per editor; (2)
+practice sections on the pages that still lack one (census first; thematic headings that merely contain
+the word "practice" do not count); (3) opening glosses only on pages whose first blockquote is
+`> **Synthesis:**`. Give each editor a per-page candidate file, not just a slug list, and require
+`check-concept-prose.py <slugs>`, `check-us-english.py <paths>` and `check-self-reference.py` before the
+child reports back. The parent then bumps `updated` and adds an `ai_assist` entry on every changed page,
+appends new article slugs to `connected_articles` and copies that line to locale twins with
+`tooling/scripts/facet_copy.py <slug> "<line>" --replace`, then runs `run-gates.py --changed --cold`
+before one commit.
+
 ## Pitfalls
 
 - **The prose gate compares your new section against the whole page, including lines you did not touch.**
   A practice bullet that restates a body finding at 80-100% overlap fails as `DUPLICATE SENTENCE` even
   though the duplication predates the edit. Restate the action, not the finding: "Programs that built
   pedagogical content knowledge reported large pre-post gains" rather than repeating the study result.
+- **Any edit makes the whole line "added" for `check-concept-prose.py`** — the gate canonicalises each
+  wikilink to `[[target]]` before diffing, so touching a line to add a link or reword one sentence charges
+  every sentence on that line as new. Cap every sentence on an edited line at 55 words and split the
+  long ones as part of the pass; otherwise the page fails even though the old sentence was there before.
+  Run the gate per page with `check-concept-prose.py <slug>` — the helper is also what to hand an editor
+  as the list of sentences to split.
 - **US-English applies to the section you add, and the misses are the ordinary ones:** `centres`, `centre`,
   `organisation`, `summarise`, `behaviour`, `randomised`. The checker skips frontmatter, so a verbatim title
   may keep the source's spelling while the body is respelled.

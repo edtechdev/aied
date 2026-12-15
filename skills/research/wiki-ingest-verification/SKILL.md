@@ -56,6 +56,18 @@ A generic narrative reason such as "integrated the policy finding into higher-ed
 "integration into higher-ed does not say what the page was missing". Use the optional parenthetical
 to name the section or claim, and repeat the phrase for each integrated slug.
 
+The gate wants a decision for **every concept named in the page's facets**, not only the ones you
+weighed: a page whose facets include ai-education, formative-assessment and problem-solving fails with
+`N concept candidate(s) with no recorded decision` until each appears under `integrated` or
+`no_change`. List them with page-side counts in the reason (`scaffolding ('scaffold' 157)`) so the
+dismissal is evidence rather than an omission.
+
+When appending an entry, pass the reason through a script and check the YAML parses. The file's
+existing entries are single-quoted scalars, so one apostrophe in your prose (`a tutor's hints`) ends
+the scalar early and the whole record fails to load with `expected <block end>, but found '<scalar>'`
+— the error points at a column deep inside a line, not at the apostrophe. Use double quotes for the
+new entry, or write the reason without apostrophes.
+
 ## 4. Append `ai_assist` inside the existing list
 
 `ai_assist:` can sit before or after `type:` in different concept pages. Anchor the insertion at
@@ -96,6 +108,7 @@ pages or `AI_MODEL` and refuses rather than inventing one.
 ## Check order
 
 ```bash
+python3 skills/research/wiki-recent-article-audit/scripts/audit_recent_articles.py --since <date>
 python3 tooling/scripts/check-concept-prose.py --changed
 python3 tooling/scripts/check-self-reference.py --changed
 python3 tooling/scripts/check-concept-first-mentions.py --changed
@@ -113,6 +126,11 @@ python3 tooling/scripts/run-gates.py --changed
 
 `run-gates.py --changed` reruns the whole scoped suite; run the targeted checks first so a failure
 names the page instead of a gate number.
+
+The recent-article audit's thresholds differ by one: fewer than two inline links outside the synthesis
+is a DEFECT, and two still reports `target 3+`. A page that exits defect-free without the report wants
+one more body link, which is cheap to add now and awkward to find later when a later edit re-runs the
+audit against a page nobody is looking at.
 
 ## Related
 

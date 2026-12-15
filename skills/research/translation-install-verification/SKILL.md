@@ -48,11 +48,31 @@ list they assume.
 
 ## Pitfalls
 
+- **The install run's own summary is a claim, like a child's.** A slug printed in an "installed" list can
+  be absent from disk — a rejection counted into the total, or a page that a later re-install overwrote.
+  One page appeared as installed in a wave summary and then resurfaced as a reject in three consecutive
+  runs before a directory listing showed it had never landed. After every wave, diff the expected slug
+  list against the directory listing (`search_files(target='files')` on `content/<loc>/<coll>/`) and
+  require the counts to agree; do not read a locale total as coverage, because a total can be right while
+  a slug is missing twice over.
+- **`Compared 0 translated page(s); 0 failing` is not a pass.** Pointed at a slug that does not exist,
+  the parity gate reports zero comparisons and exits 0, which reads like a clean page. Treat a zero-compare
+  result for a page you named as "missing on disk", and confirm with a directory listing before
+  investigating the body.
+- **An installed page whose staged file still carries a reject keeps rejecting.** Re-installing from
+  `staging/` re-reads the file, so a note-typo or title fix has to be applied to the STAGED copy as well
+  as the installed one, or the next wave resurrects the same failure.
 - **A child returning `status=completed` having written nothing.** A dozen calls and a summary restating the
   task ("Now translating page 1") with no file on disk. Count staged slugs against the dispatched list per
   locale before installing: a wave total hides the gap, the template-locale count does not.
 - **A child's "True" is its own re-implementation of the gate.** Read every rejection as a page-level fact —
   one page wrong, not the wave failed.
+- **An English-title rejection is a corpus question, not a translation gap.** When the installer refuses a
+  title as untranslated, count how many installed pages in that locale already carry the English term
+  (`grep -ric` the concept name across `content/<loc>/`). Where the term is established — an acronym, a
+  product name, a word the locale's own pages use untranslated — record a title exemption with that count
+  as the evidence; coining a word the corpus never uses invents vocabulary for readers and diverges from
+  every page that links to it.
 - **Do not chase a defensible wording choice through a whole family.** When a child uses a different but
   accurate term than the brief names, count installed usage first; if the brief's split is stricter than the
   corpus practises, the corpus is the authority and the pages stand.

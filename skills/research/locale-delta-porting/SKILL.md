@@ -48,6 +48,20 @@ Two failures that look cosmetic and are not: a heading-LEVEL difference (`###` w
 merges two sections and fails the paragraph comparison, and a missing study bullet is invisible until
 the wikilink multiset is compared — the twin's prose reads fine without it.
 
+**A markup defect in English multiplies; fix it in English first and sweep the twins mechanically.**
+The gate compares per-section `(prose, bullets)` counts, so a line that opens `— ` instead of `- ` is
+counted as a paragraph. Every translator therefore preserves the defect, correctly: "fixing" it in one
+twin alone turns that section into a shape mismatch. The result is one wrong marker mirrored across 40
+twins, all green, reading as fidelity. When the source is wrong:
+
+1. Fix the marker in the English page and bump its `updated`.
+2. Apply the identical mechanical edit to every twin with one script — markers are not translated, so do
+   not dispatch this to per-locale children — touching only lines that begin with the wrong marker.
+3. Stamp each twin's `source_updated` to the new English `updated` and its `updated` to now. Without
+   that stamp the sweep leaves every twin stale by the very edit that re-synced it.
+4. Run `--page <slug>` to `0 failing` before committing. The intermediate state is red on every twin;
+   the sweep and the stamp must land in one commit.
+
 ## 3. Mechanical edits in the parent, prose from children
 
 Do the deterministic parts with a script: facet insert, `source_updated` -> the English `updated` value,

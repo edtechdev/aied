@@ -16,6 +16,12 @@ first gate run is about content rather than formatting.
 1. **Inventory before editing.** For each draft: word count, H2 headings, section order, banned
    statistics tokens, and the Citation line. Children vary; three of fourteen drafts carried a
    double-italic citation (`*Author ... *Venue*, 12, 340. doi*`) that renders as bold-italic mush.
+   Also read the frontmatter the child wrote: drafts arrive with house-external keys (`authors:`,
+   `venue:`, `published:`, `source_url:`) copied from the paper, and they are not schema fields —
+   strip them at install rather than debugging the build against them. Then check the synthesis
+   blockquote links every concept the frontmatter declares, at first mention, with a piped link when
+   the display text differs (`[[generative-ai|generative model]]`); a child will name the concept in
+   plain words and link it three paragraphs later, which `check-concept-first-mentions.py` rejects.
 2. **Rewrite the Citation yourself from the brief's verbatim metadata.** Do not trust the child's
    rendering. One corpus form: `Authors (Year). *Title*. *Venue*, vol, pages. https://doi.org/...` with
    the title italicised and the DOI bare, never wrapped in a second pair of asterisks.
@@ -32,6 +38,12 @@ first gate run is about content rather than formatting.
    as statistically significant"; `M = 4.49 -> 5.93` becomes "about 4.5 rising to about 5.9". Keep exact
    printed counts and percentages — a derived percentage (`285/475 = 60.0`) fails the number-grounding
    gate because the string is not in the source. Replace it with the printed share or drop the claim.
+   Expect this to be the batch's largest defect, not a stray: one seven-draft batch had nineteen
+   numbered findings across four drafts carrying `p`, `CI`, `β`, `ρ` or `F(`, because a brief that bans
+   notation is not read as a ban on the analysis behind it. The plain-language gate names each offending
+   item by number, so work item by item and **rewrite the claim, never delete the finding** — "the
+   baseline-adjusted advantage was 5.35 points on the 60-point scale, with intervals that excluded zero"
+   keeps the result where "(95% CI [4.125, 6.575], p < .001)" has to go.
 6. **Check the practice bullets' label form.** `- **Instructors:** ...` fails; house form is
    `- **Instructors.** ...` with a full stop inside the bold.
 

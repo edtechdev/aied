@@ -93,7 +93,7 @@ Then commit and push (push only with explicit approval).
 - `concepts.registry.yaml` — every concept page must appear with a title and at
   least one alias, and (for the site) in a sidebar section. `check_concepts.py`
   enforces all of that.
-- `tooling/example/articles/example-paper.md` + `tooling/example/concepts/example-concept.md`
+- `tooling/example/content/en/articles/example-paper.md` + `tooling/example/content/en/concepts/example-concept.md`
   — starter templates; keep tags as real concept-slug placeholders and include the
   structured metadata fields so the example matches the current schema.
 - `tooling/SCHEMA.md` — page conventions and the closed frontmatter vocabularies.

@@ -73,6 +73,24 @@ ingest the article the pages actually contain with its own landing-page URL, and
 which title the filename promised so they can send the missing file. A page titled from the
 filename while the abstract describes another study is worse than a missing page.
 
+## Prove the commit landed
+
+`tooling/ai-commit.sh` takes a closed `--role` enum: `drafting`, `revision`, `link classification`,
+`summarization`, `translation`, `none`. A role outside that list (`ingest`, `content`, `fix` — the
+word a caller naturally reaches for on a paper batch) aborts before writing anything and leaves the
+index fully staged, and a caller that tested the wrapper's output for a `[main …]` line reads the
+silence as a quiet success. Assert both halves after every wrapper run:
+
+```bash
+tooling/ai-commit.sh -F msg.txt --role drafting --model <id>
+git rev-parse HEAD                  # must differ from the SHA recorded before the call
+git log -1 --format=%B | tail -4    # AI-Model / AI-Role / AI-Agent present
+```
+
+A rejected role can also be caught by its own line — `error: role 'X' is not one of: …` — so read the
+wrapper's stderr rather than its exit status alone. Choose the role for what the AI did to the text,
+not for the pipeline step that produced it.
+
 ## After the commit
 
 Leave the commit local unless the user authorized a push or a build. Report the SHA, the file

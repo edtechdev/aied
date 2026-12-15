@@ -16,9 +16,9 @@ the wrong page.
 - **Aliases live in `concepts.registry.yaml`, never in `src/data/conceptAliases.ts`.** The `.ts` files under
   `src/data/` are generated; editing one is overwritten by the next `gen-concept-artifacts.py` run. A label
   reaches a page only through the registry's `aliases:` list for that concept.
-- Confirm the cluster and the sibling boundary with `scripts/concept_coverage_audit.py` (word count, Connected
-  Articles, tagged articles, articles per 1,000 words, and pair overlap). Re-run it after the split and report
-  the new numbers.
+- Confirm the cluster and the sibling boundary with a short Python probe for word count, Connected
+  Articles, tagged articles, articles per 1,000 words, and pair overlap (no audit helper is bundled).
+  Re-run the probe after the split and report the new numbers.
 
 ## Procedure
 
@@ -71,8 +71,13 @@ generator refuses.
   two topics arguing with each other.
 - **Do not leave the moved alias on the host "just in case".** One alias on two concepts means the label
   reaches whichever page the generator wrote last, and the split silently fails for the facet that started it.
-- **A new concept page is a new translation obligation.** The host's twins go stale in every locale that
-  carries it, and the new page has no twins at all; report both so the locale refresh is queued deliberately.
+- **A new concept page is a new translation obligation, and the host's twins can pass while still holding the
+  old page.** Parity compares headings, per-section block vectors and link multisets, not length: a twin
+  restamped after the split can read 0 warnings while carrying the pre-split body at twice the English word
+  count. Compare word counts against English before calling a locale current, and expect those twins to need a
+  whole-page rebuild rather than a delta port. The moved material also needs a destination: locales that carry
+  only a core subset do not have the new page at all, so say explicitly whether the material is to be dropped
+  there or the page installed as new coverage.
 
 ## Relationship to other skills
 

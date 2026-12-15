@@ -75,14 +75,10 @@ is prose but matches `r = 1`, and the gate cannot tell. Reword rather than weake
 
 ## Verify with a section diff, never a self-report
 
-`scripts/verify_section_sweep.py` takes a slug file, a section name and a forbidden regex, and checks
-per page: the item count, a contiguous list, no forbidden notation, and **no change anywhere outside
-the section** compared with HEAD.
-
-```bash
-python3 scripts/verify_section_sweep.py --slugs-file /tmp/waveA.txt \
-    --section 'Key Findings' --forbid '(β|η²|R²|\bp\s*[<=]|\bd\s*=\s*|\bSE\s*=|\bz\s*=|\bCI\b|χ²)'
-```
+No helper script ships for this check. Before committing, run a short one-off Python probe over the
+slug file: per page assert the item count, a contiguous list, no forbidden notation, and **no change
+anywhere outside the section** compared with `git show HEAD:<path>`. Use the section name and the
+forbidden-notation regex from the batch brief.
 
 Three things it catches that the page gates do not: a child that restyled a clean item, a child that
 merged two findings and shifted every index, and a list split by a blank line (which renders as several

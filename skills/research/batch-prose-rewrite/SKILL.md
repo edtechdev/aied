@@ -57,9 +57,7 @@ State these as rules a script enforces, not as style advice:
 - **3-5 practice bullets, each opening with a bold audience label ending in a colon**;
 - **body inside the word budget** the repo's gate enforces, not the budget you would prefer.
 
-`scripts/verify_rewrite.py` implements the contract against a pre-rewrite git ref; pass slugs plus
-`--repo`, `--dir` and `--ref`. Run it before committing: once the rewrite is committed, `HEAD` is the
-rewrite and every page passes trivially.
+No helper script ships for this check. Before committing, compare each rewritten page against its pre-rewrite git ref (for example `git show <ref>:<path>`) with a short one-off script: assert the section skeleton, word budget, and `[[wikilink]]` target set against the contract. Once the rewrite is committed, `HEAD` is the rewrite and every page passes trivially.
 
 ## Pitfalls
 

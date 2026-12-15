@@ -47,6 +47,22 @@ and before the commit. Every item was seen on pages that had already had a per-p
 12. **`was missing` is literal.** For an integrated page the reason must contain `was missing <gap>`; a
     better sentence meaning the same thing ("supplies the contrast that fixes …") still fails.
 
+## Proving the numbers are grounded
+
+`verify-number-grounding.py <slug>` can answer `0 with numbers to review` without having resolved the raw
+record at all, and its path form and bare-slug form disagree about whether a source exists. Clean output is
+not evidence. Prove it directly: extract every numeric token from the article and require each to appear in
+the raw text.
+
+```python
+nums = sorted(set(re.findall(r'\d+\.\d+|\d{2,3}%|\b\d{3,4}\b', article)))
+missing = [n for n in nums if n.rstrip('%') not in raw]
+```
+
+What should remain is exactly the tokens that are not findings: the DOI prefix, a model id such as
+`gpt-oss-20b`, a year. Anything else is a number to re-read in the PDF, with its column or panel, before the
+commit. Report the count checked rather than "grounding passed".
+
 ## Editing the corpus pages
 
 - **Re-read the diff after a fuzzy patch.** The patch tool reports `Non-exact match (context_aware)` and can

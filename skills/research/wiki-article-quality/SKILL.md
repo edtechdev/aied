@@ -258,8 +258,8 @@ which any shape gate saw:
 - **Limitations were written as prose paragraphs** rather than the required 2-6 bullets (29 pages in
   one batch; the section audit only reports this as a cleanup item, so it passed silent).
 
-**Fix pattern.** Rewrite the synthesis to open with the authors in APA in-text style (surnames only: "Campos et al. (2026) ...") and state the finding in words; keep at most a handful of numbers, each one a practitioner can act on. Rewrite Key Findings as 5-7 claims of 25-35 words with at most one number each; move the full statistics to the prose section that reports the comparison, or cut them (the raw source keeps everything). Wrap the citation title in
-`[*Title*](url)` and drop any trailing duplicate DOI. Convert prose Limitations to bullets.
+**Fix pattern.** Re-read the source PDF (`pdf-sources/<slug>.pdf` or its `.pdf.txt`) before rewriting; the previous draft is not authoritative and may carry wrong numbers, wrong claims and given-name openings. Write for educational practitioners deciding how AI helps or hurts student learning and under what conditions — not an encyclopedia entry, not a blog or marketing page. Open the synthesis in APA in-text style (surnames and year: "Campos et al. (2026) ..." — never given names), and state the finding in words with one or two numbers that change a decision. Rewrite Key Findings as 5-7 claims of 25-35 words with at most one number each, usually none; move the full statistics to the prose section that reports the comparison, or cut them (the raw source keeps everything). Wrap the citation title in
+`[*Title*](url)` and drop any trailing duplicate DOI. Convert prose Limitations to bullets. The practitioner-first budget and a worked before/after live in `practitioner-summary-writing`.
 
 **Gate.** `python3 tooling/scripts/check-article-style.py --changed` (also in `run-gates.py`) fails:
 - synthesis first sentence names none of the citation's authors;
@@ -268,9 +268,11 @@ which any shape gate saw:
 - Key Findings average > 4.0 numbers per item (warns > 2.5; median 2.0);
 - synthesis > 8 numbers (warns > 4).
 
-Numeric budget: synthesis ~3 numbers; Key Findings 1-2 per item; body ~3 per 100 words. Where numbers
-belong: prose section that reports the comparison and Limitations, never synthesis, Key Findings,
-or a practice bullet. See `practitioner-summary-writing`.
+Numeric budget (practitioner-first): synthesis one or two numbers; Key Findings one at most, usually
+zero; body ~3 per 100 words with most paragraphs number-free. The gate is only an upper bound — a
+page can pass it and still read as a results table. Where numbers belong: a prose section that
+reports the comparison and Limitations, never synthesis, Key Findings, or a practice bullet. See
+`practitioner-summary-writing`.
 
 This is also why the ingest cron must load `practitioner-summary-writing` and
 `wiki-article-page-skeleton` alongside `wiki-article-quality`: the first two carry the prose rules
@@ -316,7 +318,7 @@ When the source is EdArXiv/OSF and the raw file is abstract-only:
 
 ## Support files
 - `skills/research/wiki-inline-links/scripts/check_list_formatting.py` (run as `python3 ... <WIKI> --all`) — the ordered-list blank-line defect scanner, also gate 5 of `run-gates.py`.
-- `scripts/detect-readfile-corruption.py` in the wiki-management skill (mirrored at `tooling/scripts/detect-readfile-corruption.py`) — escape-sequence and truncation damage from full-file reads.
+- `tooling/scripts/detect-readfile-corruption.py` — escape-sequence and truncation damage from full-file reads.
 - `tooling/scripts/validate-facets.py` (repo tooling, not bundled here): the typed-metadata gate. Run it after any frontmatter repair.
 
 ## Re-fetching a saved full text

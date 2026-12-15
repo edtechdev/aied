@@ -27,19 +27,21 @@ fix is a one-line copy in 24 files.
    whether the flux belongs elsewhere (a body sentence, a `references/` note) until the next
    translation batch.
 
-2. **Edit English, then copy the identical line into each twin.** Append the new value at the same
-   position in each array; the whole line must match, so keep the English line intact and insert into
-   the twin the same token in the same place.
+2. **Edit English, then copy the identical line into each twin.** `tooling/scripts/facet_copy.py` does
+   this across every locale and refuses to invent a line the English page does not carry:
 
-   ```python
-   # per twin: insert the English line verbatim where the twin lacks it
-   t = t.replace(old_connected_line, new_connected_line)
-   assert "<new-slug>" in t
+   ```bash
+   LINE=$(grep -m1 '^connected_articles:' content/en/concepts/<host>.md)
+   python3 tooling/scripts/facet_copy.py <host> "$LINE" --dry-run --replace   # then without --dry-run
    ```
 
-   If a twin has no such key at all (common on older pages), insert the key after the last existing
-   `connected_*` line rather than at the top: key order is part of the comparison in some gates, and
-   matching the English order is the safe default.
+   **The key existing is not the same as the value matching.** Without `--replace` the tool skips every
+   twin that already has the key, which is the common shape once a concept has been ingested into before:
+   the list is present but one slug short, the parity gate still fails on equality, and the run reports
+   `added: 0` as if the family were clean. Use `--replace` whenever English gained a value rather than a
+   key. Hand-writing the copy is only for the case the script reports as `failed` (a twin with no
+   `connected_*` anchor to place the line after): insert there after the last existing `connected_*` line
+   rather than at the top, because key order is part of the comparison in some gates.
 
 3. **Verify per page, not per corpus.**
 

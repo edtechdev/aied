@@ -15,14 +15,17 @@ and the traps in dispatch and build.
 ## Procedure
 
 1. **Reconcile the inputs before identifying them.** Chat-delivered files land in the document cache; some
-deliveries never appear as messages at all, so enumerate the cache by mtime rather than counting messages:
+deliveries never appear as messages at all, so enumerate the cache by mtime rather than counting messages.
+Chat attachments sit two levels down — `<DOCUMENT_CACHE>/native-inputs/<upload-hash>/doc_<id>_<name>.pdf` — so `-maxdepth 1` finds nothing:
 
    ```bash
-   find <DOCUMENT_CACHE> -maxdepth 1 -name '*.pdf' -newermt '<batch start>' -printf '%T@ %f\n' | sort -n
+   find <DOCUMENT_CACHE> -name '*.pdf' -newermt '<batch start>' -printf '%T@ %p\n' | sort -n
    ```
 
-   Report the reconciled count against the count the user stated. A batch that silently loses inputs is worse
-   than a slow one.
+   `native-inputs/` is cumulative (every upload from earlier sessions). When the delivery message lists exact
+   paths, take those (match the `doc_<id>_` prefix) and use the mtime listing only to catch files that never
+   became messages; see `chat-delivered-source-intake`. Report the reconciled count against the count the user
+   stated. A batch that silently loses inputs is worse than a slow one.
 2. **Identify one file at a time** from page 1, not from the filename, and capture the journal's own `TYPE:`
    line — it decides empirical vs conceptual before you read any results.
 3. **Dedupe by DOI across `content/` and `raw/`.** A duplicate whose `pdf-sources/` copy is missing is a real

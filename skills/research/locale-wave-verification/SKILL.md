@@ -50,6 +50,23 @@ python3 tooling/scripts/run-gates.py             # the proof, before any push
 Run strict parity for **every** page family in the wave, FAQ pages included: a concept-shaped wave
 usually carries FAQ twins too, and those are the ones that get skipped.
 
+## A cached suite run is not a verification
+
+The runner caches each successful gate in `.astro/gates-cache.json` against a fingerprint, and a
+locale-only wave can leave that fingerprint unchanged: after installing a translated page family the
+suite printed `OK — all 0 gate(s) passed, 30 cached` — a green-looking line that executed nothing, on a
+tree whose locale files had all just changed. Read the COUNT, not the word OK: `all 0 gate(s) passed`
+means the cache answered every gate, and `N cached` is the only work the run did.
+
+```bash
+python3 tooling/scripts/run-gates.py --cold      # ignore the cache; this is the proof run
+```
+
+Use `--cold` for the verification run after any wave that touched only `content/<locale>/`, and expect
+the usual gate total (`all 30 gate(s) passed` here). A translated-only change is exactly the case where
+a cache keyed on the English corpus looks current, so treat the uncached run as the only evidence — the
+same reasoning that makes `--changed` insufficient one section above.
+
 ## Children verify their own diff, not their own placement
 
 A child returning "insert-only diff, +2/-0, every other byte identical" can still have put the paragraph

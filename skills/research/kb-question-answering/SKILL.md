@@ -19,7 +19,7 @@ This is the retrieval/answer half of wiki work. Ingestion, page authoring, trans
 ## Hard rules
 
 1. **Every page you mention carries a live hyperlink.** Markdown `[Title](url)` as the bullet lead, never a bare slug or path like `/articles/foo`. A slug list is an incomplete answer — the user will send it back asking for links.
-2. **Never ship an unverified URL.** Check each one's HTTP status before replying (see `scripts/verify-links.sh`). Cite only 200s; silently dropping a 404 is fine, quoting it as a page is not.
+2. **Never ship an unverified URL.** Check each one's HTTP status before replying, e.g. `curl -s -o /dev/null -w '%{http_code} %{url_effective}\n' <url>`. Cite only 200s; silently dropping a 404 is fine, quoting it as a page is not.
 3. **Quote the corpus, not your prior.** Take findings, sample sizes, effect sizes and design details from the page's synthesis block. If the KB does not cover something, say so plainly and name the gap; never fill it from general knowledge in a way that implies it is in the corpus.
 4. **Group by the question's own facets**, not by file order: directly-relevant core work, then counter-evidence or limitations, then adjacent methodology, then concept/FAQ anchors.
 
@@ -52,5 +52,4 @@ https://edtechdev.github.io/aied/faqs/<slug>/
 
 ## Supporting files
 
-- `scripts/verify-links.sh` — batch HTTP status check for candidate KB URLs; prints `code url` per line so you keep only 200s.
 - `references/aied-wiki-map.md` — AIEd wiki layout, URL scheme, file shape, and the answer format the user expects.

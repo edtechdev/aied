@@ -85,4 +85,4 @@ The journal page sorts items by the **`created` frontmatter timestamp**, NOT fil
 The schema field is optional (`z.any().transform(...).optional()`); only pages that list at least one FAQ render the section. Adding the field to a page is what makes its "Connected FAQs" appear — no template change needed per-FAQ.
 
 ## Support files
-- (none yet) — consider adding `scripts/normalize-timestamps.py` if the future-dating pitfall recurs.
+- No support script is bundled yet; add one only if the future-dating pitfall recurs.

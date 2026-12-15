@@ -49,6 +49,34 @@ the one change that fixes both renderings at once.
 5. **Report which artifacts are still wrong.** The fix lands in source; the published downloads keep the
    defect until the next build. Say so instead of implying the download link is fixed.
 
+## Links: the book is a closed world
+
+A link that works on the site can be wrong in the book in ways no gate sees, because the site resolves
+paths and the book cannot. Sweep for all three shapes after any change to nav, FAQ or resource pages:
+
+- **A site link whose target is a page of the book.** `/aied/faqs/takeaways/` renders as a working
+  anchor on the site and sends an EPUB reader out to the web for a chapter a few pages away. Rewrite it
+to an in-book anchor in the exporter, not in the source page.
+- **A fragment written for the site's slugger.** Translated headings get ids from the page's own
+  language, so `#if-you-are-a-student` is dead in every non-English edition while the German page's
+  `#für-studierende` works. Keep a fragment only in the default edition, or resolve it per locale.
+- **Root-relative and absolute-same-host links in page bodies.** `[x](/aied/resources/y/)` has no target
+  inside a container, and `https://<host>/aied/…` is the same link written long. Normalize the host away
+  first, then apply the same rules — an exporter that only handles root-relative paths leaves the
+  absolute form pointing out of the book.
+
+**Decide "is this page in the book" from the content tree, never from the artifact.** Guessing from the
+EPUB does not work: pandoc nests parts above chapters so nav depth differs by edition, a resource chapter
+can open with a section heading (a "RAG" section is not the RAG page), and a curated edition links the
+pages it does not carry out to the site on purpose. Pass the locale and read the slugs of
+`content/<loc>/{concepts,faqs,resources}`; anything else produces false leaks on curated editions and
+false clean results on full ones.
+
+Validate the checker against a known-bad artifact before trusting a green run: the previous build (which
+carries the defect) must still report the count it was built to catch. A checker that reports 0 on both
+the old and the new file has proved nothing. Run it on every format — EPUB anchor targets and PDF named
+destinations are different mechanisms — and gate the release on its exit status.
+
 ## Pitfalls
 
 - **A stale local artifact is not evidence.** A file in `public/` or a previous build can predate the
@@ -62,6 +90,11 @@ the one change that fixes both renderings at once.
 - **Beware the same defect one block away.** If one row glues links together, the next row with a label and
   a value is usually built the same way; sweep the other adjacent-inline patterns in the same region before
   rebuilding.
+- **The home page is the edition's first chapter.** `build-epub.py` reads its chapter titles and bodies
+  from `dist/<loc>/index.html`, so an edit to home-page copy (a removed panel, a new lead sentence)
+  reaches the book only after the site is rebuilt: building editions against the previous `dist/` ships
+  the old page, and every link, page-count and nav check still passes. Order is site build → edition
+  build → republish the changed assets, because the bytes and the catalog digest move together.
 
 ## Related
 

@@ -69,7 +69,8 @@ Repair by normalising: `re.sub(r'(?<=[^\s#])(#{2,3} )', r'\n\n\1', text)` then
 `re.sub(r'\n{3,}', '\n\n', text)`. Beware pre-existing conventions that are not damage — a doubled
 danda `।।` is Devanagari style, and `।"` / `।*` are fine; only `।(?=[\u0900-\u097F])` is glue.
 Treat the normalization as scoped to the batch: on a corpus it re-grades every file it touches (see
-`gate-exemption-semantics`), so do not use it as a tidy-up pretext (`scripts/check-op-integrity.py`).
+`gate-exemption-semantics`), so do not use it as a tidy-up pretext; no op-integrity helper is
+bundled, so assert the before/after op count yourself.
 
 ## 5. Make the applier idempotent
 

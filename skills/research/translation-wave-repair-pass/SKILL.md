@@ -23,7 +23,7 @@ and only the site build surfaces. Triage in this order before opening any page's
    section to fit the vector.
 
    ```bash
-   python3 scripts/compare_section_counts.py content/en/<fam>/<slug>.md content/<loc>/<fam>/<slug>.md
+   python3 tooling/scripts/check-translation-parity.py --page <slug>
    ```
 2. **`frontmatter missing ai_assist`.** Translations require `ai_assist` even when the English source
    has none, so a child that rebuilt frontmatter from the English block deleted the key. The entries
@@ -43,10 +43,9 @@ locale block onto the English block can end up with `contributors:` twice; the p
 facet values and never parses YAML strictly, so gates report `all gate(s) passed` and the Astro build
 dies later with a `composeNode` error naming a line. Probe the whole locale before building:
 
-```bash
-python3 scripts/repair_locale_frontmatter.py content/<loc>            # repair
-python3 scripts/repair_locale_frontmatter.py content/<loc> --check    # report only
-```
+No repair script is bundled. Fix the duplicate key per locale with a one-off script scoped to that
+frontmatter block, asserting one replacement per file (see `frontmatter-batch-edit-safety`), or edit
+and parse with a strict YAML loader before running the gates.
 
 After deduplicating, **re-run `run-gates.py --changed`**: the repaired frontmatter is part of the change
 set, and an earlier green run predates the fix.

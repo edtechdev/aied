@@ -34,6 +34,22 @@ seconds earlier.
 4. **Fix in one pass after each completion batch**, in the parent's own voice, so the corrections are not
    interleaved with the child's gate repairs.
 
+## A closeout that crosses a running wave is still a write
+
+An unrelated task can need a one-line change in every twin of a page a wave is translating right now —
+copying a new `connected_articles` line into 136 twins while three locale children hold those same
+files. Two failures follow if the parent ignores ownership: a child's next write silently reverts the
+fanned-out line, and staging the whole set commits a page that is half-translated.
+
+1. Run the mechanical pass over every locale the wave is NOT holding (the file set is derivable: skip
+the locales of the running children), and commit that subset alone.
+2. Name the excluded locales in the commit body as deferred to the wave commit. The next session reads
+that body to decide what is still owed; a silent gap reads as "already done".
+3. Re-apply the pass to the excluded locales after the children report, then gate them, so the line is
+not lost by whichever child wrote last.
+4. Gate the pages you DID touch before staging: a parity run over 136 one-line frontmatter edits is
+cheap, and `0 failing` on the touched set is the evidence the exclusions did not hide a real defect.
+
 ## What a drafting child reliably gets wrong
 
 These recur across nearly every page and are cheaper to fix centrally than to brief against:

@@ -53,7 +53,40 @@ only then decide whether the work is a first pass (`locale-coverage-catchup`) or
   full-corpus in resources and curated in concepts, and reading one tier off the other leaves a family
   English-only.
 
+## Reading the parity gate against your own numbers
+
+**`check-translation-parity` reporting `0 failing` is not currency evidence.** By design it
+downgrades every mismatch on a twin whose `source_updated` trails English to a warning, so a
+corpus can be weeks behind and still return `Compared 42 translated page(s); 0 failing, 72
+warning(s)`. Read the warning count as the drift signal, and the `source_updated` comparison as
+the measurement; never report "parity is green" as "translations are current".
+
+Report both tiers side by side, per locale and per collection — pages held / English total,
+missing, stale — because the two tiers fail differently: a full-corpus locale is complete but
+behind on a handful of recent edits, while a curated locale holds ~32 concepts of 264 and the
+majority of those 32 are stale. One table settles "is this a translation job or a curation job".
+
+**Size the delta per page before splitting the work.** `git diff --numstat <base>..HEAD -- <page>`
+per stale twin, sorted descending: one page is regularly the whole job (a 280-line rewrite beside
+27 pages of 10–50 changed lines), and it needs its own brief rather than riding in a batch where a
+child spends its budget on it and rushes the rest.
+
 ## Pitfalls
+
+- **"The N partial locales" is a label, not a list — enumerate the artifact and let that be the scope.**
+  A request to add a page to a named tier is really "to every locale that lacks it". Diff the directories
+  rather than the tier: `comm -23 <(ls -d content/*/ | sed 's|content/||;s|/||' | grep -v '^en$' | sort) <(ls
+  content/*/concepts/<slug>.md | cut -d/ -f2 | sort)`. The tier count and the missing set routinely differ —
+  a locale acquired the page through another wave, another is one short despite reading as complete — and a
+  wave planned against the label leaves a remainder nobody counted. The completion test is the artifact
+  count reaching the locale count (`43 of 43`), and re-running the same glob after each wave is what names
+  who is left.
+
+- **A date-only comparison undercounts the stale set by the pages restamped twice in a day.**
+  `source_updated[:10] != updated[:10]` calls a twin current when it was restamped earlier the same day as
+  English's last edit, so a hand audit reports 20 stale where the packet generator, comparing full
+  timestamps, reports 22. Compare full timestamps, and when the two counts differ take the generator's as
+  the queue: it decides which pages get a packet, and a page without one cannot be ported.
 
 - **An English link-label change is not a delta every twin needs.** `[[slug]]` to `[[slug|label]]` in English
   satisfies an English display rule; the twin usually already carries a localized label on that link. Brief

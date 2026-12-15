@@ -27,7 +27,7 @@ One call answers whether the code is addressable at all:
 ```python
 import sys; sys.path.insert(0, 'tooling/scripts')
 import offline_release, json
-site = json.load(open('src/data/site.config.json'))
+site = json.load(open('site.config.json'))
 for name in ('aied.zh-hant.epub', 'llms.zh-hant.txt', 'llms.zh-hant-concepts.txt'):
     print(name, offline_release.parse_filename(name, site))
 ```

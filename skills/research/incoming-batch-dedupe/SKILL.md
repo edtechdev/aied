@@ -41,6 +41,12 @@ Step 3 is what catches the cases 1 and 2 lose. Two fallbacks also worth a glance
   cites without one and the DOI grep returns nothing.
 - **Identifier variants.** `openpraxis.18.4.1322` and `10.55982/openpraxis.18.4.1322` are the same
   paper, as are `10.20944/preprints202611.0452` and `preprints202611.0452.v1`.
+- **One work, two titles.** A revised preprint often prints a comment line naming the venue version under
+  a different title ("revised version of a paper published at <venue> under the title '<other title>'");
+  an arXiv abs page carries that line and the PDF rarely repeats it prominently. Search EVERY title the
+  source names about itself — the comment-line title, the running header, the DOI landing page — before
+  calling it new, and record both titles in the page's notes so the next dedupe pass matches either one.
+  A single-title grep returns zero over a paper that is already ingested under its older name.
 - **No frontmatter field at all.** Older pages carry only `sources: raw/papers/<slug>.md`, so a DOI
   query returns zero hits however many are ingested. Confirm the field exists before trusting a zero.
 
@@ -48,7 +54,17 @@ Step 3 is what catches the cases 1 and 2 lose. Two fallbacks also worth a glance
 
 A title hit is not proof. Open the candidate page and compare printed title, journal, volume and one
 distinctive finding. Two papers on one subject can share a 40-character prefix; two versions of one
-paper can differ in the title. If the DOIs differ — preprint versus journal version, conference
+paper can differ in the title.
+
+**Check the numbers, not only the metadata.** Grep the incoming PDF for the two or three figures the page
+asserts — sample size, variance explained, a headline effect or path — because a page drafted from an
+abstract passes title, DOI and venue while still misstating the study. Then say which figures you
+compared: "already ingested, 231 participants and R² 35.4/32.7 confirmed against the PDF" is a different
+claim from "title matches". Match a variance figure to the sentence that names its outcome and model,
+not to the first `R2 =` hit: a paper prints one R² per alternative, subgroup and exploratory model
+(17.7, 22.5, 13.8 here) before or after the main structural model's pair, and quoting the nearest number
+reads as a contradiction the page does not have. Confirm the full text is archived as well (`wc -c raw/papers/<slug>.md`): a few
+kilobytes is an abstract capture, and the PDF in hand is then the full text the page should be grounded on. If the DOIs differ — preprint versus journal version, conference
 abstract versus full article — treat the pair as two sources and say so in the report rather than
 merging them.
 

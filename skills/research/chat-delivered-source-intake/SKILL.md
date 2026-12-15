@@ -17,6 +17,12 @@ that cost real time are kept here.
 ls -1t <DOCUMENT_CACHE>/native-inputs/*/*.pdf | head -40
 ```
 
+- **The intake directory is cumulative, so the batch is the paths in the message, not the directory.**
+  `native-inputs/` keeps every upload from every earlier session — an eight-PDF message sat in a tree holding
+  thirty-five PDFs. Take the absolute paths the delivery turn names and resolve each by its `doc_<id>_`
+  prefix (`glob('*/doc_<id>_*.pdf')`); globbing `native-inputs/*/*.pdf` as "the batch" ingests two dozen
+  papers the user never mentioned and turns a bounded job into an open-ended one. Print the count and compare
+  it to the number the user sent before doing anything else.
 - **An mtime cutoff answers the wrong question and looks authoritative while doing it.** `find -newermt
   '<batch start>'` returned `0 new` for a batch of 22 PDFs saved at 07:59 against an 08:00 threshold, and the
   same predicate returned `0 new` for a batch that had genuinely arrived minutes earlier. List the newest files
