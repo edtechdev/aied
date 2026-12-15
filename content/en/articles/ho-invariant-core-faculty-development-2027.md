@@ -1,7 +1,7 @@
 ---
 title: "Invariant Core, Changing Times: Rethinking Faculty Development for Teaching in the Generative AI Era"
 created: "2026-11-16T10:30:00-05:00"
-updated: "2026-11-16T10:30:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Ho, S. Y."]
 published: "2026-10-31"
@@ -55,7 +55,7 @@ reviewed_by: [editor]
 ## Limitations
 
 - **There is no method and no data.** The article is a conceptual argument with citations: no search strategy, no inclusion criteria, no analysis procedure, no dataset. Its empirical claims rest on studies selected to support the framework.
-- **The offloading evidence comes from secondary-school mathematics.** Both trials concern school-level mathematics, and transfer to university teaching — let alone to history, design or clinical education — is asserted rather than demonstrated. The 26,811-student panel is an unreviewed working paper.
+- **The offloading evidence comes from secondary-school mathematics.** Both trials concern school-level mathematics, and transfer to [[higher-ed|university]] teaching — let alone to history, design or clinical education — is asserted rather than demonstrated. The 26,811-student panel is an unreviewed working paper.
 - **The tool-building episode is one anecdote.** A single physics game, built by the author, in about twenty prompts, in two hours, with no classroom trial, no learning outcome and no comparison condition. It illustrates feasibility and establishes nothing about whether students learn more.
 - **The constitutive test is a judgment rule, not a measurement.** It tells faculty how to decide, but offers no evidence that different faculty applying it reach the same decision, and in contested disciplines the disagreement is precisely about what counts as constitutive.
 - **The curriculum argument is illustrative history.** The analog clock and assembly language are persuasive examples, not evidence that removing such content harms learning, and the paper does not engage the counter-case that some load-bearing content is defended mainly by tradition.

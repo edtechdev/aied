@@ -1,7 +1,7 @@
 ---
 title: "Multi-Agent Artificial Intelligence Model to Enhance Self-Regulated Learning and Conceptual Understanding in Computer Science Education"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:30:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Huang, J.-Y.", "Park, S. M.", "Lin, M. P.-C.", "Chang, D.", "Janarthanan, V.", "Ho, M.", "Ryoo, J."]
 published: "2026-09-30"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Huang and colleagues (2026) wired three AI agents into a graded multiple-choice quiz platform for a required assembly-language course and watched how 38 graduate students in a Master of Applied Computer Science program in Western Canada asked for help. The Teaching Assistant AI (TA-AI) could give hints but never answers; an Analytics-AI summarized class-level struggle for the instructor; an AI-Improver turned student [[feedback|feedback]] into prompt revisions. Across 109 help-seeking attempts and 164 coded prompts, students behaved like calibrated [[help-seeking|help seekers]] rather than answer hunters: attempts where they summoned the tutor were significantly less likely to be correct, which the authors read as evidence that hints were spent where knowledge ran out. Quiz difficulty, not time or practice, changed the kind of question students asked. On low-difficulty items [[metacognition|metacognitive]] prompting was rare, on medium-difficulty items it dominated, and that medium band was also where prompted attempts were most likely to succeed — a [[scaffolding|scaffolding]] "sweet spot" the authors map onto the zone of proximal development. The gain in immediate correctness was modest and the prompted-only model sat just above the conventional threshold, so the paper's case rests on process evidence: the tool shaped how students asked, more reliably than whether they got the item right.
+> **Synthesis:** Huang and colleagues (2026) wired three AI agents into a graded multiple-choice quiz platform for a required assembly-language course and watched how 38 [[graduate-education|graduate students]] in a Master of Applied Computer Science program in Western Canada asked for help. The Teaching Assistant AI (TA-AI) could give hints but never answers; an Analytics-AI summarized class-level struggle for the instructor; an AI-Improver turned student [[feedback|feedback]] into prompt revisions. Across 109 help-seeking attempts and 164 coded prompts, students behaved like calibrated [[help-seeking|help seekers]] rather than answer hunters: attempts where they summoned the tutor were significantly less likely to be correct, which the authors read as evidence that hints were spent where knowledge ran out. Quiz difficulty, not time or practice, changed the kind of question students asked. On low-difficulty items [[metacognition|metacognitive]] prompting was rare, on medium-difficulty items it dominated, and that medium band was also where prompted attempts were most likely to succeed — a [[scaffolding|scaffolding]] "sweet spot" the authors map onto the zone of proximal development. The gain in immediate correctness was modest and the prompted-only model sat just above the conventional threshold, so the paper's case rests on process evidence: the tool shaped how students asked, more reliably than whether they got the item right.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "Rethinking the Integration of AI in Higher Education Teaching and Learning"
 created: "2026-11-30T08:13:02-05:00"
-updated: "2026-11-30T08:13:02-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Schofield, L.", "Zhou, X."]
 published: "2025"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Schofield and Zhou argue that the obstacle to [[ai-literacy|AI literacy]] in non-computer-science degrees is not a shortage of frameworks but the absence of a module-level process that turns them into teaching. They propose a five-step **GenAI Curriculum Alignment Model** (AI-CAM) built on Biggs's [[curriculum-design|constructive alignment]]: define intended learning outcomes, design assessments against them, select AI tools, design teaching activities, then monitor and evaluate. A second-year undergraduate [[business-education|business management]] data analysis module is worked through step by step to show what each stage looks like when the discipline is not computing. The contribution is procedural and deliberately modest: a sequence module organizers with limited [[tpack|technological pedagogical knowledge]] can follow without inventing a [[pedagogy|pedagogy]].
+> **Synthesis:** Schofield and Zhou argue that the obstacle to [[ai-literacy|AI literacy]] in non-computer-science degrees is not a shortage of frameworks but the absence of a module-level process that turns them into teaching. They propose a five-step **GenAI Curriculum Alignment Model** (AI-CAM) built on Biggs's [[curriculum-design|constructive alignment]]: define intended learning outcomes, design assessments against them, select AI tools, design teaching activities, then monitor and evaluate. A second-year [[undergraduate-education|undergraduate]] [[business-education|business management]] data analysis module is worked through step by step to show what each stage looks like when the discipline is not computing. The contribution is procedural and deliberately modest: a sequence module organizers with limited [[tpack|technological pedagogical knowledge]] can follow without inventing a [[pedagogy|pedagogy]].
 
 Universities now produce AI guidance at institution and program level, but the decisions that decide whether a student becomes AI-literate are made one level down, in a module's learning outcomes, its assessment tasks, and the tools a class can actually reach. The frameworks most cited for [[curriculum-design|curriculum design]] describe what literacy is or which activities support it; almost none specify the sequence by which a module organizer wires literacy into outcomes, activities and assessment within a disciplinary subject. The authors locate the shortfall in non-computer-science disciplines, where AI skills have concentrated in specialized STEM subjects, leaving educators elsewhere without a model of integration in their own content.
 

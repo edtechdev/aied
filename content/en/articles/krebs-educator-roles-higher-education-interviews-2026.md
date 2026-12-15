@@ -1,7 +1,7 @@
 ---
 title: "Evolving role of educators in higher education: an interview study on three perspectives"
 created: "2026-11-29T09:05:00-05:00"
-updated: "2026-11-29T09:05:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Krebs, A.", "Ivanjek, L.", "Steinmaurer, A."]
 published: "2026"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** In a [[qualitative-research|qualitative]] interview study, Krebs, Ivanjek, and Steinmaurer asked 20 people — educators, students, and educational developers at Austrian universities — how [[generative-ai|generative AI]] and other teaching technologies are changing the [[teacher-role|educator role]]. Across all three stakeholder groups, technology was framed as assistance rather than replacement: information transmission might be delegated, but pedagogical judgment, ethical oversight, and accountability for how outputs are used stayed with the human. The emotional register was mixed and dominated by uncertainty, [[anxiety-and-stress|anxiety]], and questions of [[trust|trust]] rather than by enthusiasm or refusal. Participants tied their capacity to adapt to workload, class size, research pressure, and the [[educational-development|development support]] their institutions actually resourced, which is why the authors describe a role that is expanding and internally conflicted rather than being handed over to a machine.
+> **Synthesis:** In a [[qualitative-research|qualitative]] interview study, Krebs, Ivanjek, and Steinmaurer asked 20 people — educators, students, and educational developers at Austrian [[higher-ed|universities]] — how [[generative-ai|generative AI]] and other teaching technologies are changing the [[teacher-role|educator role]]. Across all three stakeholder groups, technology was framed as assistance rather than replacement: information transmission might be delegated, but pedagogical judgment, ethical oversight, and accountability for how outputs are used stayed with the human. The emotional register was mixed and dominated by uncertainty, [[anxiety-and-stress|anxiety]], and questions of [[trust|trust]] rather than by enthusiasm or refusal. Participants tied their capacity to adapt to workload, class size, research pressure, and the [[educational-development|development support]] their institutions actually resourced, which is why the authors describe a role that is expanding and internally conflicted rather than being handed over to a machine.
 
 Research on AI in higher education has concentrated on digital competencies and technology integration: who uses which tool, and how competently. This paper starts somewhere else. Drawing on interactionist role theory, it treats a role as a set of expectations that people make, take, and verify in interaction, so the interesting question is not whether educators use technology but what students, educators, and the people who support teaching now expect an educator to be responsible for.
 

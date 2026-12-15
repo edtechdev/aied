@@ -1,7 +1,7 @@
 ---
 title: "Students experiences of using artificial intelligence to learn research methodology: an experiential qualitative study"
 created: "2026-11-23T11:30:00-05:00"
-updated: "2026-11-23T11:30:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 published: "2026"
 type: article
 authors: ["Mohsen Nouri", "Sirous Panahi", "Hossein Ghalavand"]
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers, quotes, links]
 ---
 
-> **Synthesis:** Nouri, Panahi and Ghalavand report an experiential [[qualitative-research|qualitative]] study of all 14 undergraduates in a Medical Library and Information Science program at Abadan University of Medical Sciences who were taking a 17-week research methodology course in the 2025–2026 semester. Across the course the students submitted 138 written Experience Registration Forms describing how they used [[generative-ai|generative AI]] tools — ChatGPT, Elicit, Consensus and Scite — for topic selection, problem formulation, literature review and proposal writing. Reflexive thematic analysis produced five themes and 23 subthemes. Students experienced AI as an accessible companion that reduced uncertainty and helped them start writing, and they chose tools for explanation, dialogue, credible references and round-the-clock access. Alongside that, they reported fabricated references, a drift toward waiting for answers instead of thinking, and uncertainty about whether using AI counted as support or misconduct. The authors frame AI as a cognitive mediator whose value depends on critical evaluation, and they call for critical AI literacy and institutional guidance rather than prohibition.
+> **Synthesis:** Nouri, Panahi and Ghalavand report an experiential [[qualitative-research|qualitative]] study of all 14 [[undergraduate-education|undergraduates]] in a Medical Library and Information Science program at Abadan University of Medical Sciences who were taking a 17-week research methodology course in the 2025–2026 semester. Across the course the students submitted 138 written Experience Registration Forms describing how they used [[generative-ai|generative AI]] tools — ChatGPT, Elicit, Consensus and Scite — for topic selection, problem formulation, literature review and proposal writing. Reflexive thematic analysis produced five themes and 23 subthemes. Students experienced AI as an accessible companion that reduced uncertainty and helped them start writing, and they chose tools for explanation, dialogue, credible references and round-the-clock access. Alongside that, they reported fabricated references, a drift toward waiting for answers instead of thinking, and uncertainty about whether using AI counted as support or misconduct. The authors frame AI as a cognitive mediator whose value depends on critical evaluation, and they call for critical AI literacy and institutional guidance rather than prohibition.
 
 ## Key Findings
 

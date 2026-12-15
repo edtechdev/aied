@@ -1,7 +1,7 @@
 ---
 title: "AI readiness and indirect associations between AI literacy, TPB-based GAI antecedents, and behavioral intention to use generative AI among undergraduate nursing students: a cross-sectional study"
 created: "2026-12-02T13:05:00-05:00"
-updated: "2026-12-02T13:05:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-11-25"
 doi: "10.3389/fpsyg.2026.1992213"
@@ -27,7 +27,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wang and colleagues surveyed 650 undergraduate [[nursing-education|nursing students]] at one Chinese university and fitted two separate adjusted mediation models — one running from [[ai-literacy|AI literacy]] to intention to use [[generative-ai|generative AI]], the other from a composite of [[theory-of-planned-behavior|theory of planned behavior]] antecedents — each with AI readiness as the intervening variable. Both predictors were associated with intention directly and through readiness, but the pathways are unequal: readiness carried a substantial share of the literacy association and only a sliver of the belief-driven one. Because the design measures stated intention once and never observes use, it describes a plausible route to intention, not evidence that readiness or literacy changes practice.
+> **Synthesis:** Wang and colleagues surveyed 650 [[undergraduate-education|undergraduate]] [[nursing-education|nursing students]] at one Chinese university and fitted two separate adjusted mediation models — one running from [[ai-literacy|AI literacy]] to intention to use [[generative-ai|generative AI]], the other from a composite of [[theory-of-planned-behavior|theory of planned behavior]] antecedents — each with AI readiness as the intervening variable. Both predictors were associated with intention directly and through readiness, but the pathways are unequal: readiness carried a substantial share of the literacy association and only a sliver of the belief-driven one. Because the design measures stated intention once and never observes use, it describes a plausible route to intention, not evidence that readiness or literacy changes practice.
 
 ## Key Findings
 

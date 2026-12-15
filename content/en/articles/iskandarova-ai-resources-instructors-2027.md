@@ -1,7 +1,7 @@
 ---
 title: "AI Resources in Higher Education: What Instructors Need and How We Deliver"
 created: "2026-11-16T09:00:00-05:00"
-updated: "2026-11-16T09:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Iskandarova, S.", "Yi, F.", "Taggart, J.", "Mickel, B.", "Bayraktar, B.", "Henry, D."]
 published: "2026-10-27"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Iskandarova, Yi, Taggart and colleagues asked Virginia instructors what they actually want from an open resource on AI in teaching, built one, and then asked instructors across the state to judge the prototype. The three-phase design ran from March 2024 to September 2025: a statewide needs assessment with 149 instructors, development of the open educational resource *Fostering [[ai-literacy|AI literacy]]: A guide for educators in higher education* in Pressbooks, and a prototype evaluation with 75 instructors. The needs assessment is the most useful part of the paper for anyone who builds [[educational-development|faculty development]]. Instructors wanted AI literacy, [[ethics|ethics]], and pedagogy, in that order, and they ranked AI fundamentals last; they asked for interactive, self-paced, openly licensed material with classroom-ready examples rather than theory. The evaluation found strong stated intent, a majority satisfied with what they reviewed, and a consistent complaint about volume and navigation rather than content. The authors read that combination as a design brief: resources have to be modular, maintainable, and neutral about adoption, presenting selective use and refusal as legitimate pedagogical decisions rather than treating AI integration as the destination.
+> **Synthesis:** Iskandarova, Yi, Taggart and colleagues asked Virginia instructors what they actually want from an open resource on AI in teaching, built one, and then asked instructors across the state to judge the prototype. The three-phase design ran from March 2024 to September 2025: a statewide needs assessment with 149 instructors, development of the open educational resource *Fostering [[ai-literacy|AI literacy]]: A guide for educators in [[higher-ed|higher education]]* in Pressbooks, and a prototype evaluation with 75 instructors. The needs assessment is the most useful part of the paper for anyone who builds [[educational-development|faculty development]]. Instructors wanted AI literacy, [[ethics|ethics]], and pedagogy, in that order, and they ranked AI fundamentals last; they asked for interactive, self-paced, openly licensed material with classroom-ready examples rather than theory. The evaluation found strong stated intent, a majority satisfied with what they reviewed, and a consistent complaint about volume and navigation rather than content. The authors read that combination as a design brief: resources have to be modular, maintainable, and neutral about adoption, presenting selective use and refusal as legitimate pedagogical decisions rather than treating AI integration as the destination.
 
 ## Key Findings
 

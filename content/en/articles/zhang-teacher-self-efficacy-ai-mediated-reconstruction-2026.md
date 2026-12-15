@@ -1,7 +1,7 @@
 ---
 title: "Artificial intelligence and teacher self-efficacy: from technology adoption to AI-mediated efficacy reconstruction"
 created: "2026-12-02T13:05:00-05:00"
-updated: "2026-12-02T13:05:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-11-17"
 venue: "Frontiers in Psychology, 17"
@@ -48,7 +48,7 @@ Technology self-efficacy, meanwhile, is a poor proxy. A teacher can operate a sy
 
 ## What the review did and what it found
 
-The authors searched Web of Science and Scopus for articles published between 1 January 2021 and 13 August 2026, using an abstract query combining AI, teacher, and self-efficacy. After removing 201 duplicates they screened 571 records and retained 105, each with self-efficacy as a measured construct. They graded the evidence: direct teacher studies as Tier A, higher-education faculty as Tier B, [[metaphors-and-analogies|analogies]] from medicine and nursing as Tier C, with claims calibrated to the highest supporting tier. The output is 15 propositions and a seven-stage trajectory, not an effect estimate.
+The authors searched Web of Science and Scopus for articles published between 1 January 2021 and 13 August 2026, using an abstract query combining AI, teacher, and self-efficacy. After removing 201 duplicates they screened 571 records and retained 105, each with self-efficacy as a measured construct. They graded the evidence: direct teacher studies as Tier A, [[higher-ed|higher-education]] faculty as Tier B, [[metaphors-and-analogies|analogies]] from medicine and nursing as Tier C, with claims calibrated to the highest supporting tier. The output is 15 propositions and a seven-stage trajectory, not an effect estimate.
 
 The empirical anchors point one way. Among 352 Indonesian K-12 teachers, self-efficacy for AI integration was the strongest predictor of attitudes toward [[generative-ai|generative AI]]. In a three-condition experiment with 240 pre-service teachers, self-efficacy rather than reduced cognitive load carried the instructional-design gains. With 1,553 Chinese pre-service preschool teachers, AI-enabled social support predicted professional identity through self-efficacy and pedagogical beliefs, and generative-AI use frequency correlated with self-efficacy at r = 0.42 in Ghana. Against that, 468 Indonesian elementary teachers reported strong pedagogical content knowledge but scored lowest on AI-technological (M = 2.58) and AI-ethical knowledge (M = 2.65), while among 293 pre-service teachers, AI readiness and professional self-efficacy were moderately high yet unrelated. Readiness, confidence, and competence are three different things.
 

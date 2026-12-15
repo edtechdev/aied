@@ -1,7 +1,7 @@
 ---
 title: "Enhancing AI Feedback Systems: Lessons Learned from a RAG Implementation Study"
 created: "2026-11-16T09:06:00-05:00"
-updated: "2026-11-16T09:06:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Hughes, C.", "Saini, A. K.", "Cope, B.", "Kalantzis, M."]
 published: "2026-11-14"
@@ -69,7 +69,7 @@ The authors also note what they did not measure: hallucination frequency, retrie
 
 - The design is a non-equivalent cohort comparison across two semesters, so cohort effects, historical differences and unmeasured differences in prior AI experience cannot be ruled out.
 - All three outcomes were single five-point [[self-report-measures|self-report]] items; no revision behavior, instructor perception or learning outcome was measured.
-- One platform in one institution, seven courses, graduate students only, so transfer to other settings and learner populations is untested.
+- One platform in one institution, seven courses, [[graduate-education|graduate students]] only, so transfer to other settings and learner populations is untested.
 - Prior feedback literacy, disciplinary background and attitudes toward [[ai-feedback-quality|automated feedback]] were not measured and may have differed between cohorts.
 - The effect sizes quoted in the publisher's record differ from those in the article's own tables; the published tables are the ones reported here.
 

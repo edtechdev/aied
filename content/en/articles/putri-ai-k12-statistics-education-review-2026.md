@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in K-12 Statistics Education: A Systematic Review of AI Roles, Instructional Designs, and Reported Learning Outcomes"
 created: "2026-11-30T06:20:29-05:00"
-updated: "2026-11-30T06:20:29-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Putri, M. R."]
 published: "2026"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Putri reviewed twelve studies, published between 2014 and 2026, that bring [[machine-learning|machine learning]] into K-12 [[statistics-and-data-science-education|statistics and data lessons]], selected from a Scopus search that returned 490 records. Eight studies treat AI as the subject students are meant to understand and use statistical work as the way in; three treat it as a tool, and one as the context for learning probability. No included study compared learning with and without AI, and the only effect size in the set, a small pre-post gain, measured machine-learning concepts rather than statistical understanding. The review maps a field whose claims about AI improving statistics learning run ahead of what its studies actually measured.
+> **Synthesis:** Putri reviewed twelve studies, published between 2014 and 2026, that bring [[machine-learning|machine learning]] into [[k-12|K-12]] [[statistics-and-data-science-education|statistics and data lessons]], selected from a Scopus search that returned 490 records. Eight studies treat AI as the subject students are meant to understand and use statistical work as the way in; three treat it as a tool, and one as the context for learning probability. No included study compared learning with and without AI, and the only effect size in the set, a small pre-post gain, measured machine-learning concepts rather than statistical understanding. The review maps a field whose claims about AI improving statistics learning run ahead of what its studies actually measured.
 
 Statistics has the strongest claim on [[ai-literacy|AI literacy]] of any school subject: a model is built from data, and the ideas a student needs in order to understand one — training cases, error rates, performance on data the model has not seen — are statistical ideas. That overlap has produced a recognizable genre of classroom design, mostly decision trees built by hand and then in software. What it has not yet produced is evidence that the AI component adds anything to the statistics, and this review is organized around that gap.
 
@@ -82,7 +82,7 @@ The review's strongest practical suggestion is therefore a sequence rather than 
 - The base is 12 studies, four from a single research group and four with no student data, and no risk-of-bias or quality appraisal tool was applied.
 - Synthesis was thematic and narrative with no pooling, so statements about outcomes describe what studies reported, not how effective AI is.
 - Role coding required judgment: natural language processing in the Russian bootcamp served both as an inquiry tool and as content, and was coded as content.
-- Germany and the United States supplied four studies each and only one study concerned primary school, so the map describes a narrow slice of K-12.
+- Germany and the United States supplied four studies each and only one study concerned [[primary-education|primary school]], so the map describes a narrow slice of K-12.
 - The review analyzes no student-level data of its own; it can show what the field measured, not whether any design works.
 
 ## Citation

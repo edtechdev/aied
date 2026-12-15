@@ -2,7 +2,7 @@
 title: "Motivational Dimensions, Satisfaction, and Preferences for Future ChatGPT-Supported Role-Playing in Higher Education"
 doi: "10.1016/j.caeo.2026.100439"
 created: "2026-12-06T08:17:00-05:00"
-updated: "2026-12-06T09:36:13-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/geyer-stampfl-role-playing-chatgpt-motivation-2026.md']
 confidence: high
@@ -50,7 +50,7 @@ The second hypothesis is the more interesting failure. Relevance was expected to
 
 ## Limitations
 - The design is a post-intervention cross-sectional survey with no control group, no pre-measure and no learning-outcome measure.
-- All 168 participants came from three Master's programs at one Austrian university of applied sciences, and the role-play was a mandatory course component.
+- All 168 participants came from three Master's programs at one Austrian [[higher-ed|university]] of applied sciences, and the role-play was a mandatory course component.
 - The ARCS dimensions did not separate empirically, so the regression coefficients describe closely related facets rather than distinct motivational constructs.
 - The survey relied on self-report, and the 2024 data collection predates the model versions students would use today.
 - Satisfaction accounted for most of the preference effect, leaving the study unable to test its central claim about relevance as a distinct driver.

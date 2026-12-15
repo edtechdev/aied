@@ -1,7 +1,7 @@
 ---
 title: "From psychological needs to knowledge practices: individual inquiry and shared learning in generative AI-supported vocational education"
 created: "2026-12-02T13:05:00-05:00"
-updated: "2026-12-02T13:05:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-11-19"
 doi: "10.3389/fpsyg.2026.1988409"
@@ -27,7 +27,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Liu surveyed 300 adult students in computing-related programs at seven vocational colleges in Nanchang, China, about a web design and development course they had just completed with [[generative-ai|generative AI]] available, and tested whether satisfaction of three basic psychological needs tracked two distinct knowledge practices. All three needs were positively associated with individual inquiry, the private work of finding and integrating missing knowledge; only [[agency|autonomy]] and competence were associated with sharing knowledge with classmates. Both practices were in turn associated with higher perceived [[learning-gains|learning effectiveness]], and relatedness reached effectiveness only through inquiry. [[self-determination-theory|Self-determination theory]] supplies the frame, but the design is a single cross-sectional self-report survey, so the paper reads its own results as associations, with generative AI as context rather than a measured treatment.
+> **Synthesis:** Liu surveyed 300 adult students in computing-related programs at seven vocational [[higher-ed|colleges]] in Nanchang, China, about a web design and development course they had just completed with [[generative-ai|generative AI]] available, and tested whether satisfaction of three basic psychological needs tracked two distinct knowledge practices. All three needs were positively associated with individual inquiry, the private work of finding and integrating missing knowledge; only [[agency|autonomy]] and competence were associated with sharing knowledge with classmates. Both practices were in turn associated with higher perceived [[learning-gains|learning effectiveness]], and relatedness reached effectiveness only through inquiry. [[self-determination-theory|Self-determination theory]] supplies the frame, but the design is a single cross-sectional self-report survey, so the paper reads its own results as associations, with generative AI as context rather than a measured treatment.
 
 ## Key Findings
 

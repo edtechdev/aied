@@ -27,6 +27,21 @@ import yaml
 FIELDS = ('foundations', 'pedagogy', 'technology', 'ethics', 'assessment', 'methods',
           'institutions', 'discipline', 'level', 'audience')
 
+# Mirrors src/data/metadataLinks.ts for the level enum: a label like 'middle school' or
+# 'secondary' resolves to its concept page even though the slugified label is not a slug.
+LEVEL_LINKS = {
+    'adult learning': 'adult-learning',
+    'graduate': 'graduate-education',
+    'higher ed': 'higher-ed',
+    'k 12': 'k-12',
+    'middle school': 'secondary-education',
+    'preschool': 'early-childhood-elementary-ai-education',
+    'primary education': 'primary-education',
+    'secondary': 'secondary-education',
+    'special education': 'special-education',
+    'undergraduate': 'undergraduate-education',
+}
+
 
 def slugify(v):
     return re.sub(r'[^a-z0-9]+', '-', str(v).lower()).strip('-')
@@ -106,10 +121,11 @@ def main():
             if isinstance(val, str):
                 val = [val]
             for x in val:
-                if x in registry:
-                    declared.add(x)
-                elif slugify(x) in registry:
-                    declared.add(slugify(x))
+                c = LEVEL_LINKS.get(str(x).strip().lower(), x) if field == 'level' else x
+                if c in registry:
+                    declared.add(c)
+                elif slugify(c) in registry:
+                    declared.add(slugify(c))
         missing = sorted(declared - linked - {slug})
         if not missing:
             continue

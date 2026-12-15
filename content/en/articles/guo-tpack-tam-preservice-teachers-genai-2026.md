@@ -1,7 +1,7 @@
 ---
 title: "Integrating TPACK and TAM to explain pre-service teachers’ acceptance of generative AI"
 created: "2026-11-30T09:15:00-05:00"
-updated: "2026-11-30T09:39:18-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 doi: "10.1007/s44217-026-02425-6"
@@ -43,7 +43,7 @@ verified: [citation, numbers]
 
 ## Putting teacher knowledge upstream of acceptance
 
-The model treats two knowledge constructs as exogenous inputs to the TAM chain. Technological knowledge is the technical familiarity needed to operate generative AI; TPACK is the integrated capacity to design instruction with it, measured here with four items covering professional learning, instructional design, classroom interaction, and [[assessment|assessment]]. The authors argue that acceptance research usually starts at perceived usefulness and ease of use and never asks what teachers bring to that judgment, which is why teacher education programs can teach tools without changing whether future teachers intend to use them. The sample was recruited from undergraduate [[teacher-education|teacher education]] programs at six universities, with 616 responses reduced to 469 after a trap question removed random responding; 386 participants were female (82.30%) and 168 came from STEM majors (35.82%). The measurement model fit acceptably (χ²/df = 2.90, RMSEA = 0.06 [0.05, 0.07], TLI = 0.95, CFI = 0.96), with composite reliability above 0.7, average variance extracted above 0.5, and loadings from 0.63 to 0.93. In the structural model, TK and TPACK predicted ease of use at β = 0.31 (p < 0.001) and β = 0.44 (p < 0.001), and perceived ease of use predicted usefulness at β = 0.36 (p < 0.001). One negatively worded technological-knowledge item had an item-total correlation of 0.05 and a loading of 0.06, and was removed.
+The model treats two knowledge constructs as exogenous inputs to the TAM chain. Technological knowledge is the technical familiarity needed to operate generative AI; TPACK is the integrated capacity to design instruction with it, measured here with four items covering professional learning, instructional design, classroom interaction, and [[assessment|assessment]]. The authors argue that acceptance research usually starts at perceived usefulness and ease of use and never asks what teachers bring to that judgment, which is why teacher education programs can teach tools without changing whether future teachers intend to use them. The sample was recruited from [[undergraduate-education|undergraduate]] [[teacher-education|teacher education]] programs at six universities, with 616 responses reduced to 469 after a trap question removed random responding; 386 participants were female (82.30%) and 168 came from STEM majors (35.82%). The measurement model fit acceptably (χ²/df = 2.90, RMSEA = 0.06 [0.05, 0.07], TLI = 0.95, CFI = 0.96), with composite reliability above 0.7, average variance extracted above 0.5, and loadings from 0.63 to 0.93. In the structural model, TK and TPACK predicted ease of use at β = 0.31 (p < 0.001) and β = 0.44 (p < 0.001), and perceived ease of use predicted usefulness at β = 0.36 (p < 0.001). One negatively worded technological-knowledge item had an item-total correlation of 0.05 and a loading of 0.06, and was removed.
 
 ## The negative TPACK path
 

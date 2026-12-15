@@ -1,7 +1,7 @@
 ---
 title: "Techno-Wellbeing and Flourishing in Higher Education: Student Experiences of Using Generative AI"
 created: "2026-11-30T08:10:00-05:00"
-updated: "2026-11-30T08:10:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Beckingham, S.", "Gray, J.", "Mellon, V.", "Parkin, H. J."]
 published: "2026"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Beckingham and colleagues recorded prompt-led conversations among five friendship trios at one college of a UK university, using the Listening Rooms method, to ask how [[generative-ai|generative AI]] enters students' academic, personal and working lives and what it does to their [[well-being|sense of flourishing]]. Transcripts were coded against the eight elements of Diener's Flourishing Scale, with no score computed and no outcome measured. Students described GenAI as most useful for getting started — translating briefs, breaking tasks down, checking revision answers — and credited it with confidence and reduced cognitive load, while also describing fairness worries, fear of [[deskilling|skill atrophy]], and unease about a machine standing in for a friend. What the study adds is the specificity of that split: in the authors' account the same tool supports flourishing when it augments a student's own thinking and erodes it when it replaces thinking or relationships.
+> **Synthesis:** Beckingham and colleagues recorded prompt-led conversations among five friendship trios at one [[higher-ed|college]] of a UK university, using the Listening Rooms method, to ask how [[generative-ai|generative AI]] enters students' academic, personal and working lives and what it does to their [[well-being|sense of flourishing]]. Transcripts were coded against the eight elements of Diener's Flourishing Scale, with no score computed and no outcome measured. Students described GenAI as most useful for getting started — translating briefs, breaking tasks down, checking revision answers — and credited it with confidence and reduced cognitive load, while also describing fairness worries, fear of [[deskilling|skill atrophy]], and unease about a machine standing in for a friend. What the study adds is the specificity of that split: in the authors' account the same tool supports flourishing when it augments a student's own thinking and erodes it when it replaces thinking or relationships.
 
 Higher education's GenAI debate has been conducted largely through assessment and integrity: who wrote the essay, whether [[ai-detection|detection]] works, what a declaration should say. The paper's own review finds that [[academic-integrity|academic integrity]] and performance have absorbed most of the attention, while the wider [[student-experience|student experience]] — purpose, [[belonging|belonging]], engagement, relationships, self-respect — has gone largely unexamined. Well-being frameworks treat those conditions as the substance of university life, and generative AI now sits inside them.
 

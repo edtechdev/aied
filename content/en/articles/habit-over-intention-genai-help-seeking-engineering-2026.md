@@ -1,7 +1,7 @@
 ---
 title: "Habit over intention: Generative-AI use and the displacement of human help-seeking in Philippine engineering education"
 created: "2026-11-19T09:52:00-05:00"
-updated: "2026-11-19T09:52:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 evidence_context: educational
 source_url: "https://doi.org/10.1016/j.caeai.2026.100696"
@@ -40,7 +40,7 @@ page_kind: [synthesis]
 
 ## What the study did
 
-The authors surveyed engineering students and faculty at Philippine higher-education institutions between 20 July and 5 August 2026, using purposive sampling with a snowball component. The screening cascade ran from 423 raw responses to 392 analyzed cases: 409 eligible, 400 after duplicate response vectors were removed, 392 after careless or speeding cases were dropped. Of those 392, 284 (72.4%) were students and 108 (27.6%) were educators; 190 came from public or state universities, 187 from private universities, and 15 from other institution types.
+The authors surveyed engineering students and faculty at Philippine [[higher-ed|higher-education]] institutions between 20 July and 5 August 2026, using purposive sampling with a snowball component. The screening cascade ran from 423 raw responses to 392 analyzed cases: 409 eligible, 400 after duplicate response vectors were removed, 392 after careless or speeding cases were dropped. Of those 392, 284 (72.4%) were students and 108 (27.6%) were educators; 190 came from public or state universities, 187 from private universities, and 15 from other institution types.
 
 The displacement model was estimated on the 347 GenAI users among them (258 students, 89 educators). Analysis used partial least squares structural equation modeling with 10,000 bootstrap subsamples, and the authors extended UTAUT2 with four education-specific constructs: academic integrity concern, AI trust, personal innovativeness, and learning self-efficacy. They supplemented it with exploratory necessary condition analysis, measurement invariance testing, ordered logit and probit robustness checks, and out-of-sample prediction tests.
 

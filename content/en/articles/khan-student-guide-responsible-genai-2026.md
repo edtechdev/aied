@@ -1,7 +1,7 @@
 ---
 title: "Developing a practical student guide for responsible and reflective use of GenAI in higher education"
 created: "2026-11-30T02:45:00-05:00"
-updated: "2026-11-30T02:45:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Khan, Z. R.", "Krasnican, V.", "Hemnani, N."]
 published: "2026"
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Khan and colleagues document how *Using GenAI Tools – Practical Guide for Students* was built and revised: a 16-point, [[framing-ai-use-for-students|student-facing guide]] to [[generative-ai|GenAI]] use, refined over multiple teaching trimesters with 219 undergraduates at one Middle Eastern university, 22 conference attendees, and an academic review that moved "Consult with Instructors" to Step 1. Its contribution is procedural rather than evidential — six sections that pair opportunities with risks, a numbered decision sequence, and a [[reflection|reflective]] pause before use. The paper supplies the student-facing half of [[academic-integrity|academic integrity]] work that [[educational-policy-ai|institutional policy]] usually leaves unwritten, and it is candid that no one has tested whether the guide changes what students do.
+> **Synthesis:** Khan and colleagues document how *Using GenAI Tools – Practical Guide for Students* was built and revised: a 16-point, [[framing-ai-use-for-students|student-facing guide]] to [[generative-ai|GenAI]] use, refined over multiple teaching trimesters with 219 [[undergraduate-education|undergraduates]] at one Middle Eastern university, 22 conference attendees, and an academic review that moved "Consult with Instructors" to Step 1. Its contribution is procedural rather than evidential — six sections that pair opportunities with risks, a numbered decision sequence, and a [[reflection|reflective]] pause before use. The paper supplies the student-facing half of [[academic-integrity|academic integrity]] work that [[educational-policy-ai|institutional policy]] usually leaves unwritten, and it is candid that no one has tested whether the guide changes what students do.
 
 Institutional responses to [[generative-ai|generative AI]] in [[higher-ed|higher education]] have mostly been written for the people who set rules: policy statements, assessment-design advice, and staff guidance on what to permit. The student deciding, late at night, whether rewriting a paragraph through a chatbot still counts as their own work is usually left with a values statement and an honor code. Student guidance tends to fail in one of two directions: forbidding use so broadly that cautious students avoid a legitimate tool, or affirming the benefits so warmly that the costs disappear.
 

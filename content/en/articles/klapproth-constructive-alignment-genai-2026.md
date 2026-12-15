@@ -1,7 +1,7 @@
 ---
 title: "Redesigning Teaching, Learning, and Assessment in the Age of Generative AI: A Constructive Alignment Perspective for Higher Education"
 created: "2026-11-17T06:03:44-05:00"
-updated: "2026-11-17T06:45:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Klapproth, F."]
 published: "2026"
@@ -50,7 +50,7 @@ The strongest part of the argument is the claim that the two pathways are not a 
 
 ## Limitations
 
-A narrative review, not a systematic one, so the evidence base is selected rather than exhaustive and no effect sizes are pooled. The framework is not tested empirically in the paper; it is an argument about how existing theory should be applied, and its claims about which pathway dominates remain hypotheses for design research. The higher-education focus leaves school and professional contexts out. Guidance on disclosure is asserted at the level of principle rather than operational detail.
+A narrative review, not a systematic one, so the evidence base is selected rather than exhaustive and no effect sizes are pooled. The framework is not tested empirically in the paper; it is an argument about how existing theory should be applied, and its claims about which pathway dominates remain hypotheses for design research. The [[higher-ed|higher-education]] focus leaves school and professional contexts out. Guidance on disclosure is asserted at the level of principle rather than operational detail.
 
 ## Citation
 

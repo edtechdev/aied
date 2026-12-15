@@ -1,7 +1,7 @@
 ---
 title: "Science Identity and AI Chatbots: A Systematic Review of Empirical Studies in Science Education"
 created: "2026-12-06T09:16:40-05:00"
-updated: "2026-12-06T09:16:40-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 foundations: [learner-identity]
 discipline: [science education]
@@ -45,7 +45,7 @@ The refined model replaces interest with disciplinary epistemic affect — the j
 
 ## What the 19 studies designed
 
-The corpus is small, recent and geographically concentrated: authors worked in 11 countries, with China and the United States contributing four studies each and Korea three. Participants were mainly secondary (seven) and tertiary (six) students, with four studies in primary or middle school and two in teacher education. ChatGPT appeared in six studies, rule-based systems in two, BERT in one, and a further five studies specified no model at all — a gap that makes technical comparison across the set difficult.
+The corpus is small, recent and geographically concentrated: authors worked in 11 countries, with China and the United States contributing four studies each and Korea three. Participants were mainly secondary (seven) and [[higher-ed|tertiary]] (six) students, with four studies in primary or middle school and two in teacher education. ChatGPT appeared in six studies, rule-based systems in two, BERT in one, and a further five studies specified no model at all — a gap that makes technical comparison across the set difficult.
 
 Against that variety, the design findings are remarkably uniform. Most interfaces were ordinary chat windows wrapped around a course, with the pedagogical work done by a teacher's handout or a self-study instruction rather than by the chatbot's conversational design. Where the design did more, it did it in one of two ways: by making the interaction pleasant, as with the cartoon child Elinor or an empathetic virtual agent, or by scripting a sequence of steps through which students conducted an investigation. Only Gea2 combined a disciplinary role, a consequential scenario and collaboration, which is why it is the single case the review codes as addressing epistemic affect.
 

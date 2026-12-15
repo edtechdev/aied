@@ -1,7 +1,7 @@
 ---
 title: "When connection requires refusal: AI refusal and accountable technology design in higher education"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Zagami, J."]
 published: "2026"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Zagami argues that AI in universities is justified through connection, with faster feedback, scaled support, and personalized resources, while the connection it delivers is technical rather than educational. His construct is educational thinning: the visible form of curriculum, feedback, support, or assessment survives while authorship, disciplinary judgment, care, and [[assessment-validity|validity]] drain out of it. From that diagnosis he builds refusal-capable design, the distributed institutional capacity to adopt, constrain, redesign, or refuse AI, organized through six heuristic refusal zones and a five-stage design cycle. This is a conceptual analysis; the public examples illustrate the zones rather than sample them.
+> **Synthesis:** Zagami argues that AI in [[higher-ed|universities]] is justified through connection, with faster feedback, scaled support, and personalized resources, while the connection it delivers is technical rather than educational. His construct is educational thinning: the visible form of curriculum, feedback, support, or assessment survives while authorship, disciplinary judgment, care, and [[assessment-validity|validity]] drain out of it. From that diagnosis he builds refusal-capable design, the distributed institutional capacity to adopt, constrain, redesign, or refuse AI, organized through six heuristic refusal zones and a five-stage design cycle. This is a conceptual analysis; the public examples illustrate the zones rather than sample them.
 
 *This is a conceptual paper with no primary data; every empirical claim below is attributed to the study it comes from.*
 

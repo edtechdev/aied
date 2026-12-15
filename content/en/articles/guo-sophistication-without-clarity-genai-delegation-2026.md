@@ -1,7 +1,7 @@
 ---
 title: "Sophistication without clarity: Student writing versus unedited GenAI delegation"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Guo, Z.", "Misiejuk, K.", "López-Pernas, S.", "Saqr, M.", "Chen, G.", "Oliveira, E."]
 published: "2026"
@@ -49,7 +49,7 @@ ai_assist:
 
 ## How the study was run
 
-Participants were 18 students in a Master of Software Engineering program at the University of Melbourne in 2021, recruited under the university's ethics protocol (Ethics ID: 24272). They contributed 118,000 words across four individual assessments in a year-long software project unit, from personal objectives averaging 150 words to a professional communication report averaging 2,300. Two tasks fell in Semester 1 and two in Semester 2: reflective writing first, professional reporting second.
+Participants were 18 students in a Master of Software Engineering program at the University of Melbourne in 2021, recruited under the [[higher-ed|university]]'s ethics protocol (Ethics ID: 24272). They contributed 118,000 words across four individual assessments in a year-long software project unit, from personal objectives averaging 150 words to a professional communication report averaging 2,300. Two tasks fell in Semester 1 and two in Semester 2: reflective writing first, professional reporting second.
 
 Study 1 kept the seven students who completed all four tasks, a strictly within-subject comparison (df=6), and used paired-samples t-tests on per-document values. Study 2 prompted three models (GPT-3.5-turbo-1106, GPT-4-turbo-2024-04-09 and ChatGPT-4o-latest) with the original prompts under a zero-shot persona instruction, holding output to within ±10% of the original word count. Student texts were never sent to a model, and word counts did not differ between paired texts (t(58) = −0.17, p = .87).
 

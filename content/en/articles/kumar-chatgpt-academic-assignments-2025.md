@@ -1,7 +1,7 @@
 ---
 title: "ChatGPT for academic assignments: opportunities, challenges, and student perspectives in the digital classroom"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-11-15T06:40:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/kumar-chatgpt-academic-assignments-2025.md']
 source_url: "https://doi.org/10.1108/JRIT-08-2025-0202"
@@ -27,7 +27,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Kumar, Janani and Shobha (2025) surveyed 304 undergraduate and postgraduate students at two universities in Karnataka, India, on their use of ChatGPT for assignments, then modeled paths from [[ai-literacy|digital literacy]], [[technology-acceptance-model|perceived usefulness]], and ethical awareness to self-reported performance. Digital literacy predicted performance most strongly, perceived usefulness next, and ethical awareness not at all. The authors read that null path as evidence that [[academic-integrity|ethics]] shapes conduct rather than grades, and argue that institutions must treat ethics instruction and digital-skills training as separate investments. The survey also surfaced a problem the model never tested: students who want ChatGPT's premium features pay for them personally, so access to the better tool tracks ability to pay.
+> **Synthesis:** Kumar, Janani and Shobha (2025) surveyed 304 [[undergraduate-education|undergraduate]] and postgraduate students at two [[higher-ed|universities]] in Karnataka, India, on their use of ChatGPT for assignments, then modeled paths from [[ai-literacy|digital literacy]], [[technology-acceptance-model|perceived usefulness]], and ethical awareness to self-reported performance. Digital literacy predicted performance most strongly, perceived usefulness next, and ethical awareness not at all. The authors read that null path as evidence that [[academic-integrity|ethics]] shapes conduct rather than grades, and argue that institutions must treat ethics instruction and digital-skills training as separate investments. The survey also surfaced a problem the model never tested: students who want ChatGPT's premium features pay for them personally, so access to the better tool tracks ability to pay.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "The temptation of the silver platter: Preventing the sidestep and normalising the productive struggle"
 created: "2026-11-30T08:08:52-05:00"
-updated: "2026-11-30T08:08:52-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Griffin, H.", "James, T."]
 published: "2025"
@@ -32,7 +32,7 @@ ai_assist:
 
 > **Synthesis:** Griffin and James set out to explain why [[generative-ai|generative AI]], Grammarly, Studiosity and [[assessment|assessment]] exemplars all invite the same failure: each can supply the response a student was supposed to build, so the [[productive-failure|productive struggle]] that develops judgment never happens. Working from learning theory rather than data, they name that move the sidestep and put it in one category with any other product-oriented use of a tool. Their answer is the Responsible Use of Educational Tools Thinking Framework, a four-stage sequence inside an assessment task that makes the student's own draft the precondition for tool use, taught through an educator's explicit think-aloud. The contribution is the ordering rather than a new tool: it turns "use AI responsibly" into a checkable point in the process.
 
-Assessment in higher education asks for an artifact — an essay, a report, a worked solution — and that artifact can now be produced without the thinking it is meant to evidence. Purchased essays and copied sources have always made this possible; what changed is that the tools which help a student write also finish the work, and institutions recommend them rather than forbid them. Grammar checkers, exemplars, writing-feedback services and chatbots all arrive as support, and the difference between support and substitution leaves no trace in the submitted file.
+Assessment in [[higher-ed|higher education]] asks for an artifact — an essay, a report, a worked solution — and that artifact can now be produced without the thinking it is meant to evidence. Purchased essays and copied sources have always made this possible; what changed is that the tools which help a student write also finish the work, and institutions recommend them rather than forbid them. Grammar checkers, exemplars, writing-feedback services and chatbots all arrive as support, and the difference between support and substitution leaves no trace in the submitted file.
 
 *(Conceptual paper: no primary data. Griffin and James present a framework and a teaching model, not a study; they report no participants, no comparison condition and no outcome measures. Where the paper cites findings from other work, this page attributes them to the cited authors rather than to Griffin and James.)*
 

@@ -1,7 +1,7 @@
 ---
 title: "Learning with AI to prepare for working alongside AI"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Khosravi, H."]
 published: "2026"
@@ -47,7 +47,7 @@ Generative AI was built for productivity, and by that brief it works: output imp
 
 Performance during instruction is an unreliable guide to durable learning, and the conditions that inflate one often depress the other. In high school mathematics, students with an unrestricted assistant solved more practice problems while they had it, then scored below unassisted peers once it was removed. Essay quality rises while learners hand over the monitoring of their own understanding, a pattern labeled metacognitive laziness, and sustained assistance can breed dependence. Writing time falls by 40% while output quality rises, both productivity results rather than learning results.
 
-Regulatory pressure points the same way. Australia's Tertiary Education Quality and Standards Agency asks providers to show both that learning occurred despite ubiquitous AI and that students are developing four adaptive capabilities: digital literacy, distributed cognition, hybrid metacognition and life-long learning, underpinned by [[agency|learner agency]] and disciplinary knowledge. Those are what careless use erodes.
+Regulatory pressure points the same way. Australia's [[higher-ed|Tertiary]] Education Quality and Standards Agency asks providers to show both that learning occurred despite ubiquitous AI and that students are developing four adaptive capabilities: digital literacy, distributed cognition, hybrid metacognition and life-long learning, underpinned by [[agency|learner agency]] and disciplinary knowledge. Those are what careless use erodes.
 
 ## Three companions in a create, evaluate, practice cycle
 

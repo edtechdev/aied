@@ -1,7 +1,7 @@
 ---
 title: "Dual-phase design learning: Enhancing design education in the era of generative AI"
 created: "2026-11-30T08:15:00-05:00"
-updated: "2026-11-30T08:15:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Huang, M.", "Liu, J.", "Yang, R.", "Lo, C.-H."]
 published: "2026"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Huang and colleagues set out a two-phase studio sequence for an undergraduate design communication module and report what happened when it ran: students learned [[generative-ai|generative AI]] tools on their own in weeks 1–6, then applied them in teams in weeks 7–10, with a written [[reflection|reflection]] closing each phase and a WeChat-based [[edtech-platform|resource app]], Pocket Studio, carrying the lab and AI tool listings. In one ten-week offering, 48 students took part and [[self-report-measures|reported]] their own use of image generation: 74% were new users at the start, and by week 10, 41% were regular users. No design skill, project grade, or comparison group was measured, and no statistical test was run, so the contribution is a sequenced [[design-education|design education]] proposal with a usage signal attached, not evidence that the sequence improved learning.
+> **Synthesis:** Huang and colleagues set out a two-phase studio sequence for an [[undergraduate-education|undergraduate]] design communication module and report what happened when it ran: students learned [[generative-ai|generative AI]] tools on their own in weeks 1–6, then applied them in teams in weeks 7–10, with a written [[reflection|reflection]] closing each phase and a WeChat-based [[edtech-platform|resource app]], Pocket Studio, carrying the lab and AI tool listings. In one ten-week offering, 48 students took part and [[self-report-measures|reported]] their own use of image generation: 74% were new users at the start, and by week 10, 41% were regular users. No design skill, project grade, or comparison group was measured, and no statistical test was run, so the contribution is a sequenced [[design-education|design education]] proposal with a usage signal attached, not evidence that the sequence improved learning.
 
 Studio teaching has always been about judgment with tools, and that worked partly because materials changed slowly: a curriculum could assume three years of making would show a student where clay, card, or a rendering engine gives out. Image and video generators compress that timeline. A first-semester student can now produce a plausible artifact before learning to draw one, and it looks finished enough that nobody is forced to ask what the model did and did not understand.
 
@@ -75,7 +75,7 @@ Read as description, the pattern is a cohort that arrived well disposed toward A
 ## Limitations
 
 - No measure of design skill or academic performance was collected, which the authors state: the study lacks pre/post competency evaluations and graded outcomes, so proficiency growth is inferred from self-report.
-- It is one cohort in one module at one university, with no comparison group, no randomization, and no statistical test; a within-cohort pre/post design cannot attribute change to the framework.
+- It is one cohort in one module at one [[higher-ed|university]], with no comparison group, no randomization, and no statistical test; a within-cohort pre/post design cannot attribute change to the framework.
 - Attrition is substantial and unexamined: 47 students answered at week 1, 37 at week 10, 19 completed the module questionnaire, 14 of those supplied free text. Those who stayed may be the ones most positive.
 - The usage measure is a self-reported frequency band rather than a log, and it coincides with a requirement to submit image and video deliverables, so assignment-driven use cannot be separated from pedagogy-driven use.
 - The phase structure is described inconsistently: the method gives weeks 1–6 for exploration and weeks 7–10 for integration, while the results discussion calls exploration the first four weeks and integration the following six.

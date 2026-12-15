@@ -1,7 +1,7 @@
 ---
 title: "From Practice Partner to Co-Learning: Designing Role-Fluid AI Partnership for Skills Development"
 created: "2026-11-30T06:20:33-05:00"
-updated: "2026-11-30T06:20:33-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Ke, F.", "Zhang, N.", "Kim, C.", "Barrett, A.", "Shin, R.", "Mondol, T. C.", "Yuan, X.", "Whyte, J."]
 published: "2026"
@@ -72,7 +72,7 @@ The result complicates the design story. The AI coders' reluctance to be moved b
 ## Limitations
 
 - The teaching case is a single-group pre/post design with no comparison condition and no delayed post-test, so gains cannot be attributed to role fluidity rather than to rehearsal, test exposure, or expectancy.
-- The 37 preservice teachers came from two public state universities; nothing in the design supports generalization to other preparation programs.
+- The 37 preservice teachers came from two public state [[higher-ed|universities]]; nothing in the design supports generalization to other preparation programs.
 - The 10-item knowledge and skill test has limited resolution, and the self-efficacy measure is self-report, so the two outcomes are not equally informative about teaching capability.
 - The nursing case rests on four practicing nurses in one-hour sessions and reports perceptions and usability, with no learning outcome.
 - The coding case had three student researchers, and the paper describes the agreement, disagreement and revision analyses qualitatively rather than reporting their coefficients, so the stability claim rests on description.

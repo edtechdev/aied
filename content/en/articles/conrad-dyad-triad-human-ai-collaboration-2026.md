@@ -1,7 +1,7 @@
 ---
 title: "From dyad to triad: human–AI collaboration and the changing roles of teachers and learners in formal education"
 created: "2026-11-29T09:05:00-05:00"
-updated: "2026-11-29T09:05:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Conrad, M."]
 published: "2026"
@@ -60,7 +60,7 @@ The mechanism the paper leans on hardest is [[trust-calibration|trust calibratio
 
 Automation bias research shows operators following decision aids even when wrong, especially when the aids are usually reliable and attention is elsewhere, and explanations do not reliably reduce the effect. Sycophancy compounds it: a learner who brings a misconception into a prompt may receive confirmation rather than correction, so the responsiveness that makes the technology attractive can stabilize misunderstanding. Anthropomorphic framing raises engagement while lowering critical distance.
 
-The outcome evidence is presented as genuinely mixed. Meta-analyses report moderate to large average effects with very high heterogeneity, and many primary studies describe interventions and measures too loosely to attribute gains to the technology. Salomon's distinction matters most here: effects *with* technology — performance while using it — versus effects *of* technology, what remains afterward. The high school field experiment the paper cites found that unrestricted access improved practice performance but reduced performance once access was removed, while a version with pedagogical safeguards largely avoided the drop; a university study found essay performance improved without knowledge or transfer gains, which its authors called metacognitive laziness. Neither result is the paper's own, and both are reported as such.
+The outcome evidence is presented as genuinely mixed. Meta-analyses report moderate to large average effects with very high heterogeneity, and many primary studies describe interventions and measures too loosely to attribute gains to the technology. Salomon's distinction matters most here: effects *with* technology — performance while using it — versus effects *of* technology, what remains afterward. The high school field experiment the paper cites found that unrestricted access improved practice performance but reduced performance once access was removed, while a version with pedagogical safeguards largely avoided the drop; a [[higher-ed|university]] study found essay performance improved without knowledge or transfer gains, which its authors called metacognitive laziness. Neither result is the paper's own, and both are reported as such.
 
 ## From interaction to competency, and the delegation risk
 

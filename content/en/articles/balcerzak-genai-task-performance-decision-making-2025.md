@@ -3,7 +3,7 @@ title: "The impact of artificial intelligence on task performance and decision-m
 source_url: "https://doi.org/10.14254/1795-6889.2025.21-3.7"
 doi: "10.14254/1795-6889.2025.21-3.7"
 created: "2026-12-15T06:10:00-05:00"
-updated: "2026-12-15T06:10:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/balcerzak-genai-task-performance-decision-making-2025.md']
 confidence: high
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Balcerzak et al. (2025) had the same [[business-education|business students]] at one Czech university take an economics assessment twice, once with no [[generative-ai|AI]] allowed and once with AI permitted. Scores rose by more than 30 percentage points, but the spread among students collapsed and the test's internal consistency fell, so the [[assessment|assessment]] lost its ability to distinguish who could reason independently. Students found the unaided version harder, said they learned more from it, and reported that [[agency|their sense of agency]] moved from solving problems to managing the tool. Their trust in AI was selective: they used it for calculations and clarification but hesitated on judgment and ethics items. The study follows one cohort in one course without a control group, so it cannot show that the higher AI-assisted scores cost later learning; it shows that an AI-permitted score measures a human–AI arrangement, and that a test wanting independent reasoning needs parts where the tool is absent.
+> **Synthesis:** Balcerzak et al. (2025) had the same [[business-education|business students]] at one Czech [[higher-ed|university]] take an economics assessment twice, once with no [[generative-ai|AI]] allowed and once with AI permitted. Scores rose by more than 30 percentage points, but the spread among students collapsed and the test's internal consistency fell, so the [[assessment|assessment]] lost its ability to distinguish who could reason independently. Students found the unaided version harder, said they learned more from it, and reported that [[agency|their sense of agency]] moved from solving problems to managing the tool. Their trust in AI was selective: they used it for calculations and clarification but hesitated on judgment and ethics items. The study follows one cohort in one course without a control group, so it cannot show that the higher AI-assisted scores cost later learning; it shows that an AI-permitted score measures a human–AI arrangement, and that a test wanting independent reasoning needs parts where the tool is absent.
 
 ## Key Findings
 

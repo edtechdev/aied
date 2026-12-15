@@ -1,7 +1,7 @@
 ---
 title: "Teacher–GenAI partnership in design and technology education: From utility to allyship"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Chimwayange, C."]
 published: "2026"
@@ -78,7 +78,7 @@ Ethical tension ran alongside the partnership rather than after it. Lecturer 1 a
 
 ## Limitations
 
-- The study is a qualitative case in three courses at one university with 40 purposively recruited pre-service teachers; the author states it does not support statistical generalization.
+- The study is a qualitative case in three courses at one [[higher-ed|university]] with 40 purposively recruited pre-service teachers; the author states it does not support statistical generalization.
 - Orchestrated Co-Agency and the Relationship Continuum are described as theoretically informed propositions from this data, not empirically validated frameworks.
 - The activity was not designed to test GenAI's technical performance, so the evidence concerns negotiation rather than the quality of the drone frames.
 - Trustworthiness rested on triangulation and peer critique with the lecturers and a research assistant; inter-rater reliability was not sought, so theme boundaries are interpretive.

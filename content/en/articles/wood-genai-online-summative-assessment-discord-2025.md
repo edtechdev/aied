@@ -1,7 +1,7 @@
 ---
 title: "Framing the threat posed by GenAI for online summative assessments: Incorporating Discord and higher-order learning"
 created: "2026-11-30T08:08:18-05:00"
-updated: "2026-11-30T08:08:18-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Wood, J. M."]
 published: "2025"
@@ -45,7 +45,7 @@ Online courses have no assured form of [[summative-assessment|summative assessme
 
 ## The threat is a product, not a capability
 
-Wood assembles three conditions rather than one: a model that performs well on college assessment, a student population that has taken it up, and an existing habit of sharing answers inside a course. He is candid that uptake is contested: Chan and Ahn (2023) found students not using ChatGPT or using it too ineffectively to improve scores, and Kortemeyer and Bauer (2024) found cheaters still preferring search engines. He treats both as behind a student culture that finds the tool easy and convenient.
+Wood assembles three conditions rather than one: a model that performs well on [[higher-ed|college]] assessment, a student population that has taken it up, and an existing habit of sharing answers inside a course. He is candid that uptake is contested: Chan and Ahn (2023) found students not using ChatGPT or using it too ineffectively to improve scores, and Kortemeyer and Bauer (2024) found cheaters still preferring search engines. He treats both as behind a student culture that finds the tool easy and convenient.
 
 The mechanism is not any one condition. A model that answers most items is a problem for the student consulting it; a channel where answers are posted is a problem for the whole class, because what circulates is the answer rather than the model, which is what turns a student's shortcut into an [[academic-integrity|integrity]] problem for everyone enrolled. That is why the [[digital-divide|digital divide]] in paid access does not bound the damage: circulation turns a subscription into a shared resource within the course.
 

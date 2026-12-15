@@ -1,7 +1,7 @@
 ---
 title: "AI-Powered Simulation: Leveraging Technology to Advance Nursing Communication Skills with AI SimBot"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:00:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Kim, T.", "Pankhania, Y. G."]
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Kim and Pankhania (2026) describe AI SimBot, a GPT-based [[simulation|virtual patient]] built to give nursing students repeated practice at adolescent substance-use screening, and evaluate it with ninety-eight prelicensure students across two campuses of one U.S. university. Students held a voice or text conversation with "Jordan," a 17-year-old nonbinary patient, administered the six-item CRAFFT screen, received [[rubrics|rubric]]-based feedback, and submitted [[reflection|written reflections]]; the analysis reads two of five reflection prompts. Half the students described nervousness beforehand and 70% described increased confidence afterward, and students judged the patient realistic mainly for its adolescent language and gradual disclosure rather than for any visual fidelity. The authors are careful to call it a feasibility study: they measured perceived confidence, not competence, and they report the design failures alongside the gains. Its contribution is the build detail — one instructor-visible rubric, a per-student cost near fifty cents, and a documented reason why the feedback model had to be swapped.
+> **Synthesis:** Kim and Pankhania (2026) describe AI SimBot, a GPT-based [[simulation|virtual patient]] built to give nursing students repeated practice at adolescent substance-use screening, and evaluate it with ninety-eight prelicensure students across two campuses of one U.S. [[higher-ed|university]]. Students held a voice or text conversation with "Jordan," a 17-year-old nonbinary patient, administered the six-item CRAFFT screen, received [[rubrics|rubric]]-based feedback, and submitted [[reflection|written reflections]]; the analysis reads two of five reflection prompts. Half the students described nervousness beforehand and 70% described increased confidence afterward, and students judged the patient realistic mainly for its adolescent language and gradual disclosure rather than for any visual fidelity. The authors are careful to call it a feasibility study: they measured perceived confidence, not competence, and they report the design failures alongside the gains. Its contribution is the build detail — one instructor-visible rubric, a per-student cost near fifty cents, and a documented reason why the feedback model had to be swapped.
 
 ## Key Findings
 

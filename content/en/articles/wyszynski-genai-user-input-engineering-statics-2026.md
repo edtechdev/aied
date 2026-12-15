@@ -1,7 +1,7 @@
 ---
 title: "Examining Student Use of Generative AI Through User-Input Data in an Engineering Statics Course"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:30:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Wyszynski, J.", "Barry, M.", "Dosse, L. A."]
 published: "2026-09-30"
@@ -47,7 +47,7 @@ evidence_context: educational
 
 The course is a large-enrollment Statics and Mechanics of Materials sequence taught from an instructor-authored digital textbook, "Statics and Mechanics of Materials: An Example-based Approach," hosted on Top Hat. Three sections ran in the same semester: 1020, 1030 and 1040, totaling 215 students, taught by the two instructors who wrote the textbook and the curriculum, with one teaching 1020 and 1030 and the other teaching 1040. The sample was 66.5% male, 66% White, 64.7% sophomores and 56.7% mechanical engineering majors.
 
-Ace is a chatbot embedded in the textbook and on assignment pages. It makes a stateless API call to OpenAI's GPT API: each prompt carries only the current page's content and that student's chat history, with no cross-user retrieval or persistent state and weights fixed at deployment. Participation was voluntary and students were told that using or not using Ace would not affect their standing. Prompt text and replies were provided to the researchers by Top Hat under a research agreement, stored on a network-attached drive behind university credentials and a separate password, and anonymized with per-student identifiers before analysis.
+Ace is a chatbot embedded in the textbook and on assignment pages. It makes a stateless API call to OpenAI's GPT API: each prompt carries only the current page's content and that student's chat history, with no cross-user retrieval or persistent state and weights fixed at deployment. Participation was voluntary and students were told that using or not using Ace would not affect their standing. Prompt text and replies were provided to the researchers by Top Hat under a research agreement, stored on a network-attached drive behind [[higher-ed|university]] credentials and a separate password, and anonymized with per-student identifiers before analysis.
 
 The three sections differed in intervention. Section 1020 received nothing and served as the control. Sections 1030 and 1040 both completed an ethical AI module built on excerpts from the NSPE position statement on AI, the UNESCO recommendation on AI ethics, IBM's principles for trust and transparency and a case study on IBM Watson, followed by five multiple-choice questions on AI definitions, ethics and fairness with four attempts each: 52 students completed it in 1030 (74.28%) and 47 in 1040 (75.81%), both at 100% correctness. Section 1030 additionally received an in-class lecture on effective Ace use — prompt writing, the chatbot's Socratic behavior, its Summarization, Practice and Reference features, and how to read the LaTeX in its output.
 

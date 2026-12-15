@@ -1,7 +1,7 @@
 ---
 title: "AI Literacy in a Basic Communication Course: Insights on Equity, Motivation, and Reducing Uncertainty"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:00:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Petricini, T.", "Cruz, L."]
@@ -44,7 +44,7 @@ reviewed_by: [editor]
 
 ## How the study was done
 
-The course is a required general education public speaking class at a large, public, research-intensive university, delivered asynchronously online and enrolling a mix of students in fully online degree programs and campus students taking the online section for scheduling reasons. One instructor taught all four sections between fall 2024 and spring 2025. Because every section must use the same instructional design, materials and assessment, a control group was not possible, and the authors are explicit that this is a pre-post survey design rather than a quasi-experiment.
+The course is a required general education public speaking class at a large, public, research-intensive [[higher-ed|university]], delivered asynchronously online and enrolling a mix of students in fully online degree programs and campus students taking the online section for scheduling reasons. One instructor taught all four sections between fall 2024 and spring 2025. Because every section must use the same instructional design, materials and assessment, a control group was not possible, and the authors are explicit that this is a pre-post survey design rather than a quasi-experiment.
 
 A total of 136 students consented, three surveys were removed for noncompletion, and the final sample is 133 of 200 enrolled. Participants were recruited and surveyed by a member of the research team who was not the instructor, under a pre-existing exempt Institutional Review Board protocol for general education courses; participation earned low-stakes extra credit, with an alternative assignment for students who declined. The instrument was the Intrinsic Motivation Inventory, grounded in [[self-determination-theory|self-determination theory]], with three interest/enjoyment items, three perceived competence items, three pressure/tension items and four value items, lightly reworded to refer to AI tools, rated 1 (strongly disagree) to 7 (strongly agree). The perceived choice and relatedness subscales were dropped as inapplicable.
 

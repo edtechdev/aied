@@ -1,7 +1,7 @@
 ---
 title: "Coding the Curriculum: A Critique of \"How AI Makes Its Mark on Instructional Design\""
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:00:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Williams, F. W.", "Prishtina, N. K."]
@@ -45,7 +45,7 @@ reviewed_by: [editor]
 
 ## How the study was done
 
-The method is a [[meta-analysis-systematic-review|systematic review]] presented as a meta-analysis. The authors searched SpringerLink, ResearchGate and academic journals for work on AI in instructional design using keywords including "AI in instructional design", "AI and pedagogy", "ADDIE model" and "ethical considerations in AI", and restricted inclusion to peer-reviewed journal articles, book chapters and conference papers published between 2019 and 2024 that addressed AI in instructional design, higher education or online learning. Full-text availability was a condition of inclusion, and opinion pieces and editorials were excluded. Ten studies appear in the appendix table, among them Ch'ng (2023), Crompton and Burke (2023), Bhutoria (2022), Seo et al. (2021), Akgun and Greenhow (2021), Meng et al. (2019) and Xu and Ouyang (2021).
+The method is a [[meta-analysis-systematic-review|systematic review]] presented as a meta-analysis. The authors searched SpringerLink, ResearchGate and academic journals for work on AI in instructional design using keywords including "AI in instructional design", "AI and pedagogy", "ADDIE model" and "ethical considerations in AI", and restricted inclusion to peer-reviewed journal articles, book chapters and conference papers published between 2019 and 2024 that addressed AI in instructional design, [[higher-ed|higher education]] or online learning. Full-text availability was a condition of inclusion, and opinion pieces and editorials were excluded. Ten studies appear in the appendix table, among them Ch'ng (2023), Crompton and Burke (2023), Bhutoria (2022), Seo et al. (2021), Akgun and Greenhow (2021), Meng et al. (2019) and Xu and Ouyang (2021).
 
 Extraction used a coding framework covering AI applications, instructional design models including ADDIE and the Successive Approximation Model, ethical considerations, emerging roles, methodologies and key findings, and a separate thematic scheme supported the qualitative synthesis and is reproduced in a third appendix. The evaluation of Ch'ng's study was organized around four questions: alignment with foundational instructional design theory, practical implications, the new roles AI introduces, and ethical implications. No pooled statistic is computed. The section headed as a quantitative synthesis compares studies and notes where their conclusions agree, and the phase-by-phase analysis is the authors' reading of what Ch'ng's account includes and omits.
 

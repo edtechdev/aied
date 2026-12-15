@@ -1,7 +1,7 @@
 ---
 title: "A critical review and actionable framework for integrating generative AI into teacher professional development"
 created: "2026-11-21T13:00:00-05:00"
-updated: "2026-11-21T13:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Shenoy, P.", "Saarela, M."]
 published: "2026"
@@ -48,7 +48,7 @@ verified: [citation, numbers, links, quotes]
 
 ## The corpus and how it was synthesized
 
-The search ran from January to March 2025 across Scopus, Web of Science, IEEE Xplore, ACM and ERIC, covering 2020–2025; all 20 included studies appeared between 2023 and 2025. PRISMA flow runs from 1,098 records to 523 after deduplication, 237 assessed at full text and 20 included. The corpus concentrates in East Asia (11 studies) and is dominated by ChatGPT. Two researchers coded all 20 studies across 37 binary categories: mean Cohen's κ = 0.69 (SD = 0.30), mean agreement 86%, with 17 observational categories at κ = 1.00 and interpretive categories lagging (constructivist κ = 0.10, adult learning κ = 0.15). Adapted CASP appraisal scored 7.5–10.0 (mean = 9.3), with 17 of 20 at 9.0 or above; lower scores tracked limited reflexivity reporting.
+The search ran from January to March 2025 across Scopus, Web of Science, IEEE Xplore, ACM and ERIC, covering 2020–2025; all 20 included studies appeared between 2023 and 2025. PRISMA flow runs from 1,098 records to 523 after deduplication, 237 assessed at full text and 20 included. The corpus concentrates in East Asia (11 studies) and is dominated by ChatGPT. Two researchers coded all 20 studies across 37 binary categories: mean Cohen's κ = 0.69 (SD = 0.30), mean agreement 86%, with 17 observational categories at κ = 1.00 and interpretive categories lagging (constructivist κ = 0.10, [[adult-learning|adult learning]] κ = 0.15). Adapted CASP appraisal scored 7.5–10.0 (mean = 9.3), with 17 of 20 at 9.0 or above; lower scores tracked limited reflexivity reporting.
 
 ## Affordances and the reflection gap
 

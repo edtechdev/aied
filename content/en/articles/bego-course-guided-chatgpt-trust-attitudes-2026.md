@@ -1,7 +1,7 @@
 ---
 title: "The Influence of Course-Guided ChatGPT Experiences on Engineering Students’ Trust and Attitudes Toward ChatGPT"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:30:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Bego, C. R.", "Thompson, A. K.", "Danovitch, J.", "Hicks, T."]
 published: "2026-07-31"
@@ -60,7 +60,7 @@ The pre-survey ran in week 5 before the in-class lesson and the post-survey in w
 
 ## Limitations
 
-- The study ran at one institution at one point in time, which the authors name first; a single first-year engineering course at a single university limits transfer to other settings and student populations.
+- The study ran at one institution at one point in time, which the authors name first; a single first-year engineering course at a single [[higher-ed|university]] limits transfer to other settings and student populations.
 - There was no comparison condition. Every student in the course received the integrations, so the design cannot separate the effect of the lessons from the effect of a semester of ordinary maturation, other coursework, or simply taking the same survey twice.
 - Prompt categories were fixed against ChatGPT-3.5 as evaluated by seven researchers in 2023. The authors state that categorizations are specific to the model evaluated, and capability changes since then would make the same prompts a different test.
 - Trust and attitudes are self-reported likelihoods and agreement ratings, not observed behavior; the study did not record what students actually asked the tool or whether they verified its output when the assignment did not require it.

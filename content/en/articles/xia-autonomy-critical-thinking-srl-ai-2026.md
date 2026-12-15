@@ -1,7 +1,7 @@
 ---
 title: "How Do Autonomy, Critical Thinking, and Artificial Intelligence Value Perception Affect University Student Self-regulated Learning?"
 created: "2026-11-30T02:43:04-05:00"
-updated: "2026-11-30T02:43:04-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Xia, Q.", "Aldharman, N. S.", "Chiu, T. K. F."]
 published: "2026"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Xia and colleagues surveyed 333 university students in a single School of Art and Design after a week of [[generative-ai|ChatGPT]] training, then estimated a structural model in which perceived autonomy and [[critical-thinking|critical thinking]] predict [[self-regulated-learning|self-regulated learning]] with AI both directly and through three perceptions of the technology. Both prerequisites kept significant direct effects, critical thinking more strongly than autonomy. The value-laden perceptions — [[ethics|AI ethics]] and AI for social good — carried significant indirect effects. A generally positive attitude toward AI did not. On this evidence, what students think AI is for travels with regulated study; how much they like it does not.
+> **Synthesis:** Xia and colleagues surveyed 333 [[higher-ed|university]] students in a single School of Art and Design after a week of [[generative-ai|ChatGPT]] training, then estimated a structural model in which perceived autonomy and [[critical-thinking|critical thinking]] predict [[self-regulated-learning|self-regulated learning]] with AI both directly and through three perceptions of the technology. Both prerequisites kept significant direct effects, critical thinking more strongly than autonomy. The value-laden perceptions — [[ethics|AI ethics]] and AI for social good — carried significant indirect effects. A generally positive attitude toward AI did not. On this evidence, what students think AI is for travels with regulated study; how much they like it does not.
 
 Advice about studying with AI usually bundles two different things: giving students more room to choose, and teaching them to judge what the tool returns. The first is a need that a teacher or a tool can satisfy, the second a skill the student has to supply, and [[self-determination-theory|self-determination theory]] treats them as separate sources of motivation rather than one readiness factor. Surveys of AI in higher education nonetheless tend to measure a single attitudinal index and call it perception. This study separates the two prerequisites, keeps them distinct in the model, and tests whether students' beliefs about AI carry any of their effect.
 

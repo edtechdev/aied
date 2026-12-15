@@ -1,7 +1,7 @@
 ---
 title: "Using AI to Improve Interpersonal Skills in Undergraduate Teams: A Focused Review and Classroom Exercise"
 created: "2026-11-23T11:30:00-05:00"
-updated: "2026-11-23T11:30:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 page_kind: [synthesis]
 research_method: [literature review]
@@ -25,7 +25,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Rothwell (2026) reviews nine empirical studies on using AI to rehearse interpersonal skill and turns the evidence into a classroom exercise. The central distinction is rehearsal versus [[transfer-of-learning|transfer]]: a student who handles a chatbot exchange well has demonstrated practice, not competence, because the system may supply a cooperative response, suggest language or structure the turn-taking. Across the reviewed studies, the strongest direct evidence on undergraduate team conflict shows confidence gains and conflict strategies during simulated chatbot exchanges, with later team behavior unobserved; adjacent clinical studies report mixed added benefit from AI practice. The proposed exercise sequences baseline performance, AI rehearsal with behavior-based feedback, unaided near transfer, delayed retention and optional observation in real teamwork.
+> **Synthesis:** Rothwell (2026) reviews nine empirical studies on using AI to rehearse interpersonal skill and turns the evidence into a classroom exercise. The central distinction is rehearsal versus [[transfer-of-learning|transfer]]: a student who handles a chatbot exchange well has demonstrated practice, not competence, because the system may supply a cooperative response, suggest language or structure the turn-taking. Across the reviewed studies, the strongest direct evidence on [[undergraduate-education|undergraduate]] team conflict shows confidence gains and conflict strategies during simulated chatbot exchanges, with later team behavior unobserved; adjacent clinical studies report mixed added benefit from AI practice. The proposed exercise sequences baseline performance, AI rehearsal with behavior-based feedback, unaided near transfer, delayed retention and optional observation in real teamwork.
 
 *This page summarizes a focused narrative review and a proposed classroom exercise. It reports no new data: the article reviews nine studies and offers a design, so every study figure quoted here belongs to another source and is attributed to it.*
 

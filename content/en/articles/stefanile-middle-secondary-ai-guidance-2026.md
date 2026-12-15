@@ -1,7 +1,7 @@
 ---
 title: "Artificial Intelligence in Middle and Secondary Education: Instructional Opportunities, Limitations and Ethical Considerations"
 created: "2026-11-18T10:16:12-05:00"
-updated: "2026-11-18T10:20:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [generative-ai, intelligent-tutoring, conversational-ai]
@@ -33,7 +33,7 @@ verified: [citation]
 ## Key Findings
 
 1. **The organizing claim is subordination, not adoption.** AI is positioned as a support tool whose value depends entirely on task design and teacher guidance, and the article repeatedly returns to professional judgment as the thing that must survive.
-2. **Student use of [[generative-ai|generative AI]] is already widespread, and the cited estimates are not comparable.** Stefanile draws on a Hungarian study reporting about 16% of secondary students using AI for text-based homework, a Norwegian survey reporting school-related use rising from 43.7% to 71.4% across 2023 and 2024, and a RAND report putting K-12 use near 54%; he explicitly warns that different measures in different samples cannot be read as a trend line.
+2. **Student use of [[generative-ai|generative AI]] is already widespread, and the cited estimates are not comparable.** Stefanile draws on a Hungarian study reporting about 16% of [[secondary-education|secondary students]] using AI for text-based homework, a Norwegian survey reporting school-related use rising from 43.7% to 71.4% across 2023 and 2024, and a RAND report putting [[k-12|K-12]] use near 54%; he explicitly warns that different measures in different samples cannot be read as a trend line.
 3. **Tool catalogs are evidence of popularity, not effectiveness.** The article lists common educator tools (ChatGPT, Brisk Teaching, Canva, Diffit, Grammarly, [[intelligent-tutoring|Khanmigo]], MagicSchool, Microsoft Copilot, Quizlet, Taskade) and student tools (Claude, Duolingo, Gauth, Photomath-style solvers, WolframAlpha), and states that these functions "should not be treated as evidence of educational effectiveness."
 4. **The risk that matters is bypassed thinking, not detection.** For middle school the concern is overreliance and confident misinformation during foundational skill development; for secondary it is integrity, accuracy, and the loss of writing and research practice when AI shortcuts the work.
 5. **Privacy law sets a floor that terms of service do not clear.** The article walks through COPPA obligations for services directed to children under thirteen and GDPR Articles 8 and 12 for children under sixteen, and notes that a "thirteen or older" clause in a product's terms does not by itself remove those duties.

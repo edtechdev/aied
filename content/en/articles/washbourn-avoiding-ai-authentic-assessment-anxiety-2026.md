@@ -1,7 +1,7 @@
 ---
 title: "Avoiding AI by assessing authentically: Enhancing outcomes or increasing anxiety?"
 created: "2026-11-30T08:18:02-05:00"
-updated: "2026-11-30T08:18:02-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Washbourn, G."]
 published: "2026"
@@ -44,7 +44,7 @@ Authentic assessment has become the default institutional reply to [[generative-
 - **The anxiety is unequal, and some students leave rather than sit it.** It falls hardest on students with anxiety disorders, autism or other additional learning needs, compounding with workload, institutional and personal culture, and finances; where pressure is high, students may disengage or request an alternative assessment, which removes precisely the transferable-skill development the redesign was meant to deliver.
 - **Authentic formats are expensive, and the affordability response raises stakes.** Scheduling presentations or vivas with multiple markers takes time and staff, and the trend toward fewer assessment points loads more consequence onto each remaining task.
 - **[[formative-assessment|Formative assessment]] is the proposed release valve, but uptake is inconsistent.** It should reduce anxiety and prepare students for summative tasks, yet the paper observes engagement varying with workload, part-time employment and a perceived lack of value in unmarked work.
-- **[[ai-detection|Detection]] is not a durable answer.** Software is unlikely to hold as a long-term solution while AI systems keep changing, and universities already accept grammar software and search engines as legitimate academic tools.
+- **[[ai-detection|Detection]] is not a durable answer.** Software is unlikely to hold as a long-term solution while AI systems keep changing, and [[higher-ed|universities]] already accept grammar software and search engines as legitimate academic tools.
 
 ## Two anxieties, not one
 

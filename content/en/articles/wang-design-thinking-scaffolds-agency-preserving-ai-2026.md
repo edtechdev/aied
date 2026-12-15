@@ -1,7 +1,7 @@
 ---
 title: "Design-thinking scaffolds for learner-agency-preserving AI use: effects on creative self-efficacy, cognitive flexibility, and engagement"
 created: "2026-11-15T08:14:28-05:00"
-updated: "2026-11-15T08:45:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 foundations: [agency, cognitive-offloading, design-thinking]
 pedagogy: [scaffolding, project-based-learning, constructivist]
@@ -28,7 +28,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wang (2026) tested whether a [[design-thinking|design-thinking]] scaffold could keep [[agency|learner agency]] intact when undergraduates use [[generative-ai|generative AI]] for open-ended project work, separating *substitutional* offloading from agency-preserving [[cognitive-offloading|offloading]] in which the learner keeps responsibility for problem framing, comparison, and revision. In a three-condition, four-wave quasi-experiment, 162 undergraduates in six intact sections worked a four-week educational design task with no AI, ordinary GenAI, or GenAI wrapped in five-stage worksheets. The scaffolded condition reported higher creative [[self-efficacy|self-efficacy]] (adjusted difference 0.33), greater cognitive flexibility (0.35), and stronger [[problem-solving]] [[student-engagement|engagement]] (0.35) than ordinary GenAI use, and its teams' products were rated higher (20.14 against 17.62). Human-coded prompts shifted from answer-completion requests toward comparison, critique, and [[reflection|reflection]], and pre-existing AI over-reliance weakened the engagement contrast.
+> **Synthesis:** Wang (2026) tested whether a [[design-thinking|design-thinking]] scaffold could keep [[agency|learner agency]] intact when [[undergraduate-education|undergraduates]] use [[generative-ai|generative AI]] for open-ended project work, separating *substitutional* offloading from agency-preserving [[cognitive-offloading|offloading]] in which the learner keeps responsibility for problem framing, comparison, and revision. In a three-condition, four-wave quasi-experiment, 162 undergraduates in six intact sections worked a four-week educational design task with no AI, ordinary GenAI, or GenAI wrapped in five-stage worksheets. The scaffolded condition reported higher creative [[self-efficacy|self-efficacy]] (adjusted difference 0.33), greater cognitive flexibility (0.35), and stronger [[problem-solving]] [[student-engagement|engagement]] (0.35) than ordinary GenAI use, and its teams' products were rated higher (20.14 against 17.62). Human-coded prompts shifted from answer-completion requests toward comparison, critique, and [[reflection|reflection]], and pre-existing AI over-reliance weakened the engagement contrast.
 
 ## Key Findings
 1. **[[scaffolding]] beat ordinary GenAI on all three [[self-report-measures|self-reported]] outcomes.** Adjusted differences favored the design-thinking condition over ordinary GenAI: creative self-efficacy 0.33 (*p* = 0.006), cognitive flexibility 0.35 (*p* = 0.003), and engagement 0.35 (*p* = 0.004).
@@ -58,7 +58,7 @@ Three limits bound the claim. Allocation was by intact class section, six cluste
 ## Limitations
 - Allocation was by intact class section (six clusters) assigned on timetable and room availability, so condition is confounded with section context and the multilevel estimates were treated as sensitivity evidence only.
 - Outcomes were task-specific self-reports; neither learner agency nor agency-preserving offloading was measured with a validated scale, so the mechanism is inferred from worksheets and coded prompts.
-- One instructor, one public university in Anhui Province, and a four-week design task, with no delayed measure of transfer to other domains.
+- One instructor, one public [[higher-ed|university]] in Anhui Province, and a four-week design task, with no delayed measure of transfer to other domains.
 - The AI was a text-based conversational LLM, so the findings do not extend to multimodal or agentic systems.
 
 ## Citation

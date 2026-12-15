@@ -1,7 +1,7 @@
 ---
 title: "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions"
 created: "2026-12-15T09:33:29-05:00"
-updated: "2026-12-15T09:33:29-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 authors: ["Mzwri, K.", "Turcsányi-Szabo, M.", "Pluhár, Z."]
@@ -56,7 +56,7 @@ The technical evaluation used a 200-task [[benchmark|benchmark]] written for the
 
 Two expert annotators scored each response with an analytic [[rubrics|rubric]]. Each of the four components was worth 3 points, split equally between semantic correctness (whether the model identified the right variables, constraints and result) and formal representation (whether it used the course notation and structure), so tasks scored out of 12 and the set out of 2,400. Two annotators independently scored 80% of tasks, agreeing strongly (weighted kappa of 0.78 for semantic correctness and 0.86 for formal representation); the remaining 20% were scored by the primary annotator, with ambiguous cases discussed.
 
-Student evidence came from three sources. A post-course survey of 101 students out of 120 enrolled (84.2%) included four items about the knowledge base — task completion, conceptual understanding, notational conformity and ease of access — on a five-point agreement scale; the four items formed a consistent composite (Cronbach's alpha of 0.88). Interaction logs supplied optional one-to-five-star ratings after each reply, filtered to prompts that explicitly mentioned summation or counting. A descriptive review of logs and open-ended responses helped interpret neutral and negative survey answers. The course ran from October to December 2024 at one Hungarian university with first-year students learning C#.
+Student evidence came from three sources. A post-course survey of 101 students out of 120 enrolled (84.2%) included four items about the knowledge base — task completion, conceptual understanding, notational conformity and ease of access — on a five-point agreement scale; the four items formed a consistent composite (Cronbach's alpha of 0.88). Interaction logs supplied optional one-to-five-star ratings after each reply, filtered to prompts that explicitly mentioned summation or counting. A descriptive review of logs and open-ended responses helped interpret neutral and negative survey answers. The course ran from October to December 2024 at one Hungarian [[higher-ed|university]] with first-year students learning C#.
 
 ## What the benchmark and survey showed
 

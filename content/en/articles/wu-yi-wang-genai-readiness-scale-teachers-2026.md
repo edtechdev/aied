@@ -1,7 +1,7 @@
 ---
 title: "Development and validation of a generative AI readiness scale for K-12 teachers: knowledge, beliefs, practice and the regulation of cognitive offloading"
 created: "2026-11-29T08:24:53-05:00"
-updated: "2026-11-29T08:36:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Wu, J.", "Yi, H.", "Wang, Z."]
 published: "2026"
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Wu, Yi and Wang developed the [[generative-ai|Generative AI]] Readiness Scale for Teachers (GAIRS-T) with 284 Chinese K-12 teachers, reducing 47 candidate items to 18 that measure six dimensions: AI understanding, [[self-efficacy|instructional self-efficacy]], perceived educational value, instructional application, human–AI task division and critical agency. The six-factor model fitted well and beat every model that merged adjacent dimensions, and the scale's distinctive claim is that readiness should include how a teacher regulates [[cognitive-offloading|what is delegated to GenAI and what is checked afterwards]]. Critical agency showed the strongest association with self-reported verification, and the total score was essentially unrelated to dependence anxiety, technostress or habitual over-reliance. The authors argue the existing [[teacher-ai-competency|teacher AI competency]] instruments measure knowledge, confidence and acceptance but give schools no purchase on regulation.
+> **Synthesis:** Wu, Yi and Wang developed the [[generative-ai|Generative AI]] Readiness Scale for Teachers (GAIRS-T) with 284 Chinese [[k-12|K-12]] teachers, reducing 47 candidate items to 18 that measure six dimensions: AI understanding, [[self-efficacy|instructional self-efficacy]], perceived educational value, instructional application, human–AI task division and critical agency. The six-factor model fitted well and beat every model that merged adjacent dimensions, and the scale's distinctive claim is that readiness should include how a teacher regulates [[cognitive-offloading|what is delegated to GenAI and what is checked afterwards]]. Critical agency showed the strongest association with self-reported verification, and the total score was essentially unrelated to dependence anxiety, technostress or habitual over-reliance. The authors argue the existing [[teacher-ai-competency|teacher AI competency]] instruments measure knowledge, confidence and acceptance but give schools no purchase on regulation.
 
 Most teacher AI-readiness instruments were built for a world where adoption was the question: how much does this teacher know, how confident are they, do they intend to use the tool. Once the tools are in use, the consequential questions shift to what the teacher hands over and whether they check what comes back.
 

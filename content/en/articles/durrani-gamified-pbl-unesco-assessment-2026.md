@@ -1,7 +1,7 @@
 ---
 title: "Teaching beyond AI: Gamified problem-based formative assessment aligned with UNESCO AI competency frameworks"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Durrani, U.", "Akpinar, M.", "Al Naymat, G."]
 published: "2026"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Durrani, Akpinar, and Al Naymat evaluated saval.app, a classroom-only [[edtech-platform|gamified assessment platform]], across 12 weekly tutorials in an undergraduate business analysis unit (pre n = 41, post n = 44), then argued that UNESCO's 2024 AI competency frameworks describe what such [[formative-assessment|formative assessment]] already builds. All four [[motivation|ARCS]] dimensions stayed above the neutral midpoint, with the composite 81% positive, and the pre-post pattern matters more than the level: Confidence and Satisfaction each moved 0.01 while Attention fell 0.23. The authors read that flatness as durability rather than novelty.
+> **Synthesis:** Durrani, Akpinar, and Al Naymat evaluated saval.app, a classroom-only [[edtech-platform|gamified assessment platform]], across 12 weekly tutorials in an [[undergraduate-education|undergraduate]] business analysis unit (pre n = 41, post n = 44), then argued that UNESCO's 2024 AI competency frameworks describe what such [[formative-assessment|formative assessment]] already builds. All four [[motivation|ARCS]] dimensions stayed above the neutral midpoint, with the composite 81% positive, and the pre-post pattern matters more than the level: Confidence and Satisfaction each moved 0.01 while Attention fell 0.23. The authors read that flatness as durability rather than novelty.
 
 The paper is two things at once: a small pre-post evaluation of one platform, and a policy argument about where assessment should happen. Only the first is tested here.
 

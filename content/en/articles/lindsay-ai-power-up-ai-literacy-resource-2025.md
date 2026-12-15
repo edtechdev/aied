@@ -1,7 +1,7 @@
 ---
 title: "AI Power Up: Prioritising Student Learning"
 created: "2026-11-30T08:13:13-05:00"
-updated: "2026-11-30T08:13:13-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Lindsay, J.", "Cutcliffe, K.", "Mears, L."]
 published: "2025"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Lindsay, Cutcliffe and Mears describe how a cross-institutional [[sociocultural-learning|community of practice]] at the University of Southern Queensland built *AI Power Up: Supercharge Your Learning*, a student-facing resource that turns UNESCO's AI Competency Framework for Students into four non-sequential modules for a predominantly online university. The paper is a [[design-based-research|design-based research]] case study of the making of that resource rather than a test of it: the evidence is meeting artifacts, draft iterations, anecdotal feedback and learning-management-system engagement counts. Its contribution is a worked example of translating a global competence framework through local negotiation, and its warning is that a voluntary resource travels through enthusiasts rather than across a curriculum. It reports no measure of changed student practice, ethical reasoning or learning.
+> **Synthesis:** Lindsay, Cutcliffe and Mears describe how a cross-institutional [[sociocultural-learning|community of practice]] at the University of Southern Queensland built *AI Power Up: Supercharge Your Learning*, a student-facing resource that turns UNESCO's AI Competency Framework for Students into four non-sequential modules for a predominantly online [[higher-ed|university]]. The paper is a [[design-based-research|design-based research]] case study of the making of that resource rather than a test of it: the evidence is meeting artifacts, draft iterations, anecdotal feedback and learning-management-system engagement counts. Its contribution is a worked example of translating a global competence framework through local negotiation, and its warning is that a voluntary resource travels through enthusiasts rather than across a curriculum. It reports no measure of changed student practice, ethical reasoning or learning.
 
 [[ai-literacy|AI literacy]] frameworks tell institutions what students should be able to do with AI; they do not say what a student should do on a Tuesday night in a course with no AI content of its own. That gap is normally closed with a policy statement, a one-off workshop or a tool guide, each reaching the students who were already looking. Universities that teach mostly online have the least contact time in which to notice who is still confused, and no corridor in which to correct a rumor about what is allowed.
 

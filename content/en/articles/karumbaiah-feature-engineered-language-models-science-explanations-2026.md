@@ -1,7 +1,7 @@
 ---
 title: "Feature Engineered and Language Models: Resource Versus Performance Trade-Offs in Assessing Students' Science Explanations"
 created: "2026-12-15T10:02:30-05:00"
-updated: "2026-12-15T10:02:30-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-12-14"
 authors: ["Karumbaiah, S.", "Ganesh, A."]
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Karumbaiah and Ganesh (2026) compare nine approaches to [[automated-assessment|automated assessment]] of middle school students' written explanations in a roller-coaster [[science-education|science]] unit. Fine-tuned RoBERTa, one of six [[llm|language model]] configurations, outperformed three feature-engineered classifiers and the other five language model configurations on all six concepts. The authors read the result as a resource trade-off rather than a winner: [[llm-training-and-fine-tuning|supervised fine-tuning]] demands expert-annotated data and ties the model to the annotated task, while prompting adapts with a handful of examples but loses more than 0.3 F1. Feature-engineered models remained the strongest fallback on several concepts, and few-shot prompting reached usable accuracy without any training data while its F1 stayed poor. Error patterns also shifted with supervision: prompted models over-predicted acceptable explanations, whereas supervised models missed more of them. The intended use is [[formative-assessment|formative assessment]] that gives teachers evidence and an optional spot check, not an [[assessment|assessment]] system that grades students in their place. The authors call for testing prompt-based predictions against labeled data before classroom use.
+> **Synthesis:** Karumbaiah and Ganesh (2026) compare nine approaches to [[automated-assessment|automated assessment]] of [[secondary-education|middle school]] students' written explanations in a roller-coaster [[science-education|science]] unit. Fine-tuned RoBERTa, one of six [[llm|language model]] configurations, outperformed three feature-engineered classifiers and the other five language model configurations on all six concepts. The authors read the result as a resource trade-off rather than a winner: [[llm-training-and-fine-tuning|supervised fine-tuning]] demands expert-annotated data and ties the model to the annotated task, while prompting adapts with a handful of examples but loses more than 0.3 F1. Feature-engineered models remained the strongest fallback on several concepts, and few-shot prompting reached usable accuracy without any training data while its F1 stayed poor. Error patterns also shifted with supervision: prompted models over-predicted acceptable explanations, whereas supervised models missed more of them. The intended use is [[formative-assessment|formative assessment]] that gives teachers evidence and an optional spot check, not an [[assessment|assessment]] system that grades students in their place. The authors call for testing prompt-based predictions against labeled data before classroom use.
 
 ## Key Findings
 

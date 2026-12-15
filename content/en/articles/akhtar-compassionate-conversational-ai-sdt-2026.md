@@ -1,7 +1,7 @@
 ---
 title: "Designing compassionate conversational AI: A preliminary Self Determination Theory framework for digital wellbeing in higher education"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Akhtar, M. H.", "Cochrane, T."]
 published: "2026"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Akhtar and Cochrane screened 412 records from four databases down to 28 studies of [[conversational-ai|conversational AI]] in higher education, then read them through [[self-determination-theory|Self-Determination Theory]]. Competence was the need the literature served best, through [[intelligent-tutoring|intelligent tutoring]] and [[scaffolding|adaptive scaffolding]]; autonomy and [[belonging|relatedness]] were thinner, and [[well-being|digital well-being]] was rarely an intended outcome. From that asymmetry the authors propose a four-principle design framework, with [[cognitive-offloading|over-reliance]] the risk it is built to resist.
+> **Synthesis:** Akhtar and Cochrane screened 412 records from four databases down to 28 studies of [[conversational-ai|conversational AI]] in [[higher-ed|higher education]], then read them through [[self-determination-theory|Self-Determination Theory]]. Competence was the need the literature served best, through [[intelligent-tutoring|intelligent tutoring]] and [[scaffolding|adaptive scaffolding]]; autonomy and [[belonging|relatedness]] were thinner, and [[well-being|digital well-being]] was rarely an intended outcome. From that asymmetry the authors propose a four-principle design framework, with [[cognitive-offloading|over-reliance]] the risk it is built to resist.
 
 Conversational agents now sit in learning management systems, advising, and student support, and their success has been judged by learning performance rather than by what they do to students' motivation. The question is how the theory has actually shaped design.
 

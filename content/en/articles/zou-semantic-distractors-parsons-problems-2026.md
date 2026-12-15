@@ -1,7 +1,7 @@
 ---
 title: "Large language model generation of plausible semantic distractors for data science Parsons problems"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Zou, L.", "Oliveira, E.", "Chee, G. V. F."]
 published: "2026"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Zou, Oliveira, and Chee asked Gemini-2.5-flash to write semantic distractors for 315 Python data science Parsons problems drawn from a second-year undergraduate subject, then tested each distractor for compilability and output divergence before and after four validated exemplars were added to the prompt. Under zero-shot chain-of-thought prompting, 750 of 1,260 distractors (59.52%) passed every inclusion check, and 90.78% of those that compiled also changed the program's output. The few-shot refinement made generated code run more reliably, a relative gain of 10.91%, but it improved semantic [[misconceptions|misconception]] targeting only for logic-based distractors, not method-based ones.
+> **Synthesis:** Zou, Oliveira, and Chee asked Gemini-2.5-flash to write semantic distractors for 315 Python data science Parsons problems drawn from a second-year [[undergraduate-education|undergraduate]] subject, then tested each distractor for compilability and output divergence before and after four validated exemplars were added to the prompt. Under zero-shot chain-of-thought prompting, 750 of 1,260 distractors (59.52%) passed every inclusion check, and 90.78% of those that compiled also changed the program's output. The few-shot refinement made generated code run more reliably, a relative gain of 10.91%, but it improved semantic [[misconceptions|misconception]] targeting only for logic-based distractors, not method-based ones.
 
 Parsons problems, a [[scaffolding|scaffolded]] code-rearrangement format, are well studied in introductory programming and thin in data science. Distractors carry the pedagogy: a wrong block that compiles and then computes something else forces a student to reason about why the near-identical line is wrong. Authoring them by hand needs both domain knowledge and teaching judgment, and that is the bottleneck this paper attacks.
 

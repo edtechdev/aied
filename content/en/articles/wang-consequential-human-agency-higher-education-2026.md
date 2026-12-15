@@ -1,7 +1,7 @@
 ---
 title: "Consequential Human Agency in AI-Enabled Higher Education: Capability, Institutional Authority, and the Right to Contest"
 created: "2026-11-23T11:30:00-05:00"
-updated: "2026-11-23T11:30:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Viktor Wang"]
 venue: "IJAIPIL"
@@ -45,7 +45,7 @@ verified: [citation, numbers, quotes, links]
 
 ## Why competence is not enough
 
-Wang begins from a split in current responses to AI in higher education. Restriction, detection, and competence-building are necessary, he argues, but they often treat AI as a compliance problem or a skills deficit, leaving unanswered what kinds of persons, professionals, and citizens the university should cultivate when intelligent systems mediate consequential decisions. A learner may know how to verify an output yet remain unable to challenge a platform, an assessment rule, or an automated recommendation; agency cannot be reduced to confidence, choice, or technical skill.
+Wang begins from a split in current responses to AI in [[higher-ed|higher education]]. Restriction, detection, and competence-building are necessary, he argues, but they often treat AI as a compliance problem or a skills deficit, leaving unanswered what kinds of persons, professionals, and citizens the university should cultivate when intelligent systems mediate consequential decisions. A learner may know how to verify an output yet remain unable to challenge a platform, an assessment rule, or an automated recommendation; agency cannot be reduced to confidence, choice, or technical skill.
 
 The article locates its contribution inside [[ai-literacy|AI-literacy]] scholarship rather than against it. UNESCO's student framework already carries a human-centered mindset and an explicit human-agency dimension, and Wang's addition is institutional: those frameworks specify capabilities students should develop, whereas Consequential Human Agency asks whether universities allocate the authority, procedures, and material opportunities through which those capabilities can change AI-mediated decisions. The author is explicit that the proposal is not "Human Agency Literacy" as another competency construct, but an ecological educational concern.
 

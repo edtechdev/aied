@@ -1,7 +1,7 @@
 ---
 title: "Ethnoeducation, Afro-descendant youth leadership, and artificial intelligence literacy: an exploratory study with educational actors from Esmeraldas, Ecuador"
 created: "2026-11-19T09:20:00-05:00"
-updated: "2026-11-19T09:30:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/medranda-morales-ethnoeducation-ai-literacy-ecuador-2026.md']
@@ -45,7 +45,7 @@ The questionnaire was built from the conceptual framework and the research objec
 
 ## What the focus group added
 
-The [[qualitative-research|qualitative phase]] was built to interrogate the survey, not to illustrate it. One virtual focus group met on May 20, 2026 with three young Afro-Ecuadorian participants from Esmeraldas, selected purposively — YP1, a young man, and YP2 and YP3, young women, all of university age. Manual thematic analysis produced five themes: instrumental uses of AI; AI as support but not a substitute for thinking; racialized representation and symbolic harm; identity reaffirmation; and [[ethics|ethical]], community-based training. The [[mixed-methods-research|mixed-methods]] joint display marks two of its five rows as divergent. Where the questionnaire recorded near-unanimous endorsement, participants described practice that was occasional and sometimes abandoned; identity appeared not as neutral affirmation but as assertion made defensively, after tools had failed them.
+The [[qualitative-research|qualitative phase]] was built to interrogate the survey, not to illustrate it. One virtual focus group met on May 20, 2026 with three young Afro-Ecuadorian participants from Esmeraldas, selected purposively — YP1, a young man, and YP2 and YP3, young women, all of [[higher-ed|university]] age. Manual thematic analysis produced five themes: instrumental uses of AI; AI as support but not a substitute for thinking; racialized representation and symbolic harm; identity reaffirmation; and [[ethics|ethical]], community-based training. The [[mixed-methods-research|mixed-methods]] joint display marks two of its five rows as divergent. Where the questionnaire recorded near-unanimous endorsement, participants described practice that was occasional and sometimes abandoned; identity appeared not as neutral affirmation but as assertion made defensively, after tools had failed them.
 
 ## Reading the reliability pattern
 

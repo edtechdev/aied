@@ -1,7 +1,7 @@
 ---
 title: "A GenAI Competence Framework for Engineering Curriculum Enhancement in Higher Education"
 created: "2026-11-30T08:08:00-05:00"
-updated: "2026-11-30T08:08:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Chen, Y.", "Chai, K. K.", "Wijeratne, V.", "Naeem, U.", "Loo, J.", "Zhou, X.", "Lucas, S."]
 published: "2025"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Chen and colleagues propose, rather than test, a [[curriculum-design|curriculum]] framework for embedding [[generative-ai|generative AI]] competence across an undergraduate [[engineering-education|engineering]] degree. Four elements feed each other: a competence model, staged curriculum integration, an implementation plan, and an evaluation loop. The model is three tiers keyed to [[bloom-taxonomy|Bloom's revised taxonomy]] and threaded with ethical, legal, and regulatory content; integration maps those tiers onto years of study, then sorts every existing module by how much amendment it needs. The contribution is that mapping from a competence statement to a module-level decision. No student outcome is measured anywhere in the paper.
+> **Synthesis:** Chen and colleagues propose, rather than test, a [[curriculum-design|curriculum]] framework for embedding [[generative-ai|generative AI]] competence across an [[undergraduate-education|undergraduate]] [[engineering-education|engineering]] degree. Four elements feed each other: a competence model, staged curriculum integration, an implementation plan, and an evaluation loop. The model is three tiers keyed to [[bloom-taxonomy|Bloom's revised taxonomy]] and threaded with ethical, legal, and regulatory content; integration maps those tiers onto years of study, then sorts every existing module by how much amendment it needs. The contribution is that mapping from a competence statement to a module-level decision. No student outcome is measured anywhere in the paper.
 
 Engineering degrees already teach AI, and that is the difficulty rather than the solution. Machine learning modules sit in the technical core, so adding AI literacy can look like duplication, while the assessments around them can now be largely produced by a chatbot. Existing [[ai-literacy|AI literacy]] frameworks state what graduates should be able to do. They do not supply a route from that statement to a module, a year, and an assignment.
 
@@ -81,7 +81,7 @@ The authors are explicit that pilot testing comes next, so this is not fatal for
 ## Limitations
 
 - The framework has not been piloted. The paper states that future work will involve pilot testing in selected engineering modules, so nothing here shows that the tiers produce competence or that the redesigns work.
-- It is grounded in one national system and one institution: the Quality Assurance Agency engineering benchmark statement, professional accreditation, and a single university's AI literacy framework. Tier content is argued from those documents, not derived from a comparison of programs.
+- It is grounded in one national system and one institution: the Quality Assurance Agency engineering benchmark statement, professional accreditation, and a single [[higher-ed|university]]'s AI literacy framework. Tier content is argued from those documents, not derived from a comparison of programs.
 - The tiers overlap at their boundaries, since applying and evaluating each appear in two tiers, so placement depends on how a department reads the task rather than on a rule the framework supplies.
 - The evaluation design has no baseline, no comparison condition, and no success threshold, which leaves improvement claims unfalsifiable in practice; tracer studies and surveys measure perception and employment, not competence.
 - Resource claims are asserted rather than costed. Phased pilots, open-source tools, free educational licenses, and cross-institutional partnerships are plausible, but the paper offers no estimate of staff time, infrastructure, or the displacement cost of a new compulsory module.

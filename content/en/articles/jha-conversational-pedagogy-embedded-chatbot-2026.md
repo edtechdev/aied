@@ -1,7 +1,7 @@
 ---
 title: "Conversational pedagogy in practice: Exploring a unit-embedded GenAI chatbot in higher education"
 created: "2026-11-29T06:49:31-05:00"
-updated: "2026-11-29T07:00:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Jha, M.", "Colbran, S.", "Schiavone, C."]
 published: "2026"
@@ -29,7 +29,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Jha, Colbran, and Schiavone embedded Neena, a [[generative-ai|GenAI]] [[pedagogical-agent|chatbot]] grounded in one postgraduate ICT unit's own materials, inside Moodle as an optional first point of contact for student questions. Fourteen of 18 enrolled students answered an end-of-term survey and 13 had used it; 12 of the 14 (85.7%) rated it relevant, accurate, understanding, and personalizing, while 11 (78.6%) called it effective. Reflexive thematic analysis produced three themes: first-contact support, [[scaffolding|AI-mediated scaffolding]], and human-AI complementarity, with lecturers retained for deeper conceptual work.
+> **Synthesis:** Jha, Colbran, and Schiavone embedded Neena, a [[generative-ai|GenAI]] [[pedagogical-agent|chatbot]] grounded in one [[graduate-education|postgraduate]] ICT unit's own materials, inside Moodle as an optional first point of contact for student questions. Fourteen of 18 enrolled students answered an end-of-term survey and 13 had used it; 12 of the 14 (85.7%) rated it relevant, accurate, understanding, and personalizing, while 11 (78.6%) called it effective. Reflexive thematic analysis produced three themes: first-contact support, [[scaffolding|AI-mediated scaffolding]], and human-AI complementarity, with lecturers retained for deeper conceptual work.
 
 The interest here is less in the chatbot than in what it was told not to do: Neena withheld direct answers to assessment tasks and asked questions instead. That makes this a study of whether [[guardrails|deliberate constraint]] survives contact with students who often want a fast answer.
 
@@ -70,7 +70,7 @@ Human-AI complementarity is where the study is most reassuring and most limited.
 
 ## Limitations
 
-- One postgraduate unit at one Australian university, with 18 students enrolled and 14 responding, so the findings are a context-specific account of student perceptions rather than a generalizable evaluation.
+- One postgraduate unit at one Australian [[higher-ed|university]], with 18 students enrolled and 14 responding, so the findings are a context-specific account of student perceptions rather than a generalizable evaluation.
 - All data are [[self-report-measures|self-reported]] survey responses; no interaction logs or achievement data were analyzed, and the bot was optional, so respondents may over-represent students who liked it.
 - The study explicitly does not claim effectiveness, and the authors note that the predominantly positive responses need to be read against the small sample.
 - Students were surveyed once, at the end of term, so nothing is known about how use changed as the semester progressed or whether perceptions would hold in a second offering.

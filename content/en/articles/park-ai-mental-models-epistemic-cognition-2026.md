@@ -1,7 +1,7 @@
 ---
 title: "How Students' Mental Models of AI Shape Their Epistemic Cognition of AI-Generated Results: Source and Justification"
 created: "2026-12-03T02:10:00-05:00"
-updated: "2026-12-03T02:10:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Hyunuk Park", "Toni K. Rogat"]
 venue: "Proceedings of the International Conference of the Learning Sciences (ICLS 2026)"
@@ -30,7 +30,7 @@ verified: [citation, numbers]
 
 > **Synthesis:** Park and Rogat (2026) interviewed eight [[higher-ed|university]] students about how they judged the source and justification of an AI-generated answer to a deliberately open question about banning [[generative-ai|generative AI]] in schools. Two mental models of how AI works organized everything else: a *web-scraping* model, in which the system searches and assembles Internet content, and a *training-dataset* model, in which curated data and probabilistic generation produce the output. Both groups doubted the answer's reliability and its justification, but for different reasons. Web-scraping students located the problem in the Internet as a source and wanted AI to disclose its sources; training-dataset students located it in human decisions about training data and in the gap between a plausible sequence of probable words and actual evidence. The authors read [[ai-literacy|AI literacy]] as trans-disciplinary general knowledge that shapes [[critical-thinking|epistemic reasoning]] wherever AI is met.
 
-*[[qualitative-research|Qualitative]] interview study with eight students at one Midwestern university, recruited through a flyer restricted to students with AI experience in learning: three STEM majors ([[cs-education|computer science]], computer engineering, information technology) and five non-STEM majors (education, biomedical health, psychology), two of them graduate students and the other six undergraduates. Interviews ran 39 minutes to 1 hour 5 minutes (average 49 minutes) and were thematically analyzed, with inter-coder reliability of κ = 0.82 on three transcripts.*
+*[[qualitative-research|Qualitative]] interview study with eight students at one Midwestern university, recruited through a flyer restricted to students with AI experience in learning: three STEM majors ([[cs-education|computer science]], computer engineering, information technology) and five non-STEM majors (education, biomedical health, psychology), two of them graduate students and the other six [[undergraduate-education|undergraduates]]. Interviews ran 39 minutes to 1 hour 5 minutes (average 49 minutes) and were thematically analyzed, with inter-coder reliability of κ = 0.82 on three transcripts.*
 
 ## Key Findings
 

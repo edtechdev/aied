@@ -1,7 +1,7 @@
 ---
 title: "Mapping the landscape of undergraduate artificial intelligence use in higher education: a scoping review"
 created: "2026-11-27T05:37:00-05:00"
-updated: "2026-11-27T05:37:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-07-09"
 doi: "10.3389/feduc.2026.1851969"
@@ -38,7 +38,7 @@ verified: [citation, numbers]
 2. **Design limits dominate the field.** Twelve of the 35 studies were purely cross-sectional surveys, and 31 of 35 drew on single-institution convenience samples.
 3. **Coursework support is the main use.** Idea generation, outlines, grammar correction and research facilitation for homework and written assignments were the most frequently reported applications.
 4. **Motivational benefits are the most consistent outcome.** Multiple studies associate AI use with participation, positive academic emotions and engagement, though the measures used vary widely.
-5. **Cognitive outcomes remain unsettled.** Some experiments report gains in critical or [[creativity|creative thinking]] and others report no difference; the proposed offloading risk was not directly tested in the included undergraduate samples.
+5. **Cognitive outcomes remain unsettled.** Some experiments report gains in critical or [[creativity|creative thinking]] and others report no difference; the proposed offloading risk was not directly tested in the included [[undergraduate-education|undergraduate]] samples.
 6. **Concerns repeat across contexts.** Inaccuracy and fabricated citations, integrity ambiguities, diminished human interaction and uneven [[ai-literacy|AI literacy]] appear throughout the map.
 7. **A post-hoc framework reframes the mixed results.** Crossing agentic versus substitutive use with additive versus displacing context yields four engagement modes with different evidence profiles.
 
