@@ -3,6 +3,7 @@ title: "Người học trưởng thành (Adult Learners)"
 created: "2026-11-30T10:37:34-05:00"
 updated: "2026-11-30T10:37:34-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
 research_method: [system development]

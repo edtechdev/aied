@@ -3,6 +3,7 @@ title: AIEd अनुसंधान की सीमाएँ
 created: "2026-08-15T09:18:04-04:00"
 updated: "2026-12-10T19:41:07-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

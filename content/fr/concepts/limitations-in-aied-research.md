@@ -3,6 +3,7 @@ title: "Limites de la recherche en AIED"
 created: "2026-08-15T09:18:04-04:00"
 updated: "2026-12-08T16:37:24-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

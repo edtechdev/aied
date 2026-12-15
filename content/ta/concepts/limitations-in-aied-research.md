@@ -6,6 +6,7 @@ translation_of: "concepts/limitations-in-aied-research"
 source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "இந்தப் பக்கம் ஆங்கிலப் பக்கத்தின் இயந்திர மொழிபெயர்ப்பு; தாய்மொழி பேசுபவர்களால் இன்னும் சரிபார்க்கப்படவில்லை."
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

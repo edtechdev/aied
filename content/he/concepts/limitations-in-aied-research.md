@@ -3,6 +3,7 @@ title: "מגבלות במחקר AIEd"
 created: "2026-10-12T19:50:00-04:00"
 updated: "2026-12-10T19:43:07-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

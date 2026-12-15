@@ -3,6 +3,7 @@ title: Дорослі здобувачі
 created: "2026-10-13T21:05:00-04:00"
 updated: "2026-11-29T14:06:35-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
 research_method: [system development]

@@ -6,6 +6,7 @@ translation_of: "concepts/adult-learning"
 source_updated: "2026-11-29T08:30:00-05:00"
 translation_note: "Ini terjemahan mesin bagi halaman bahasa Inggeris, belum disemak oleh penutur asli."
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
 research_method: [system development]

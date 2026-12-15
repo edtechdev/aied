@@ -6,6 +6,7 @@ translation_of: "concepts/limitations-in-aied-research"
 source_updated: "2026-12-08T09:19:12-05:00"
 translation_note: "此頁面為英文頁面的機器翻譯，尚未經母語者審閱。"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

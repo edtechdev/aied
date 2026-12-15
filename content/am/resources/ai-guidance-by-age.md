@@ -7,7 +7,7 @@ source_updated: "2026-11-13T12:50:00-05:00"
 translation_note: "ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።"
 type: resource
 summary: "ከሃርቫርድ ኮምፓስ ኮላቦሬቲቭ የመጣ፣ ዘጠኝ ከ0–2 እስከ 26–40 የሚደርሱ የዕድሜ ክልሎችን ከአስር የእድገት ዘርፎች ጋር የሚያጣምር፣ በየመገናኛውም ምን እየተዳበረ እንደሆነ፣ ምን የAI ምርምር እንዳለና AI እንዴት ሊረዳ ወይም እንቅፋት ሊሆን እንደሚችል የሚጠይቅ በይነተገናኝ መመሪያ — እንደ ግኝት ሳይሆን በግልጽ እንደ ግምት።"
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -25,7 +25,7 @@ ai_assist:
     date: "2026-12-04"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *ይህ ገጽ ከእንግሊዝኛው ገጽ በማሽን የተተረጎመ ነው፤ በአፍ መፍቻ ተናጋሪዎች እስካሁን አልተገመገመም።*

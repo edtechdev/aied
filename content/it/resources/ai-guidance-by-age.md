@@ -4,7 +4,7 @@ created: "2026-11-12T13:39:44-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Una guida interattiva del Compass Collaborative di Harvard che abbina nove fasce d'età da 0–2 a 26–40 a dieci domini di sviluppo e, a ogni incrocio, chiede che cosa si sta sviluppando, quale ricerca sull'IA esiste e come l'IA potrebbe aiutare o ostacolare — esplicitamente come ipotesi e non come risultati."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ verified: [citation]
 translation_of: "resources/ai-guidance-by-age"
 source_updated: "2026-11-13T12:50:00-05:00"
 translation_note: "*Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*"
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Traduzione automatica della pagina in inglese, non ancora rivista da una persona di madrelingua.*

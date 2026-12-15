@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: Hochschulbildung
 created: "2026-08-09T10:44:35-04:00"
 updated: "2026-12-09T20:35:00-05:00"

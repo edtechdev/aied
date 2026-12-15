@@ -4,7 +4,7 @@ created: "2026-11-12T13:41:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "ہارورڈ کے Compass Collaborative کی ایک تعاملی رہنما جو 0–2 سے 26–40 تک نو عمری گروہوں کو دس نشوونما کے شعبوں سے جوڑتی ہے اور ہر تقاطع پر پوچھتی ہے کہ کیا ترقی کر رہا ہے، AI پر کیا تحقیق موجود ہے، اور AI کس طرح مدد یا رکاوٹ بن سکتا ہے — صریح طور پر مفروضوں کے طور پر، نتائج کے طور پر نہیں۔"
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *انگریزی صفحے کا خودکار ترجمہ، جو ابھی تک کسی مقامی بولنے والے کے ذریعے جانچا نہیں گیا۔*

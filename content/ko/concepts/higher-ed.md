@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: 고등 교육
 created: "2026-08-09T10:44:35-04:00"
 updated: "2026-12-10T20:55:00-05:00"

@@ -12,6 +12,7 @@ ai_assist:
     date: "2026-12-09"
     agent: hermes-agent
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
 research_method: [system development]

@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: "Mas Mataas na Edukasyon (Higher Education)"
 created: "2026-12-14T06:32:47-05:00"
 updated: "2026-12-14T06:32:47-05:00"

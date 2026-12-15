@@ -4,7 +4,7 @@ created: "2026-11-12T13:41:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "دليل تفاعلي من Compass Collaborative في جامعة هارفارد يزاوج بين تسع فئات عمرية من 0–2 إلى 26–40 وعشرة مجالات نمائية، ويسأل عند كل تقاطع عمّا هو في طور النمو، وما البحوث المتاحة عن الذكاء الاصطناعي، وكيف قد يساعد الذكاء الاصطناعي أو يعيق — ويصف ذلك صراحةً بوصفه فروضًا لا نتائج."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *ترجمة آلية للصفحة الإنجليزية، لم يراجعها بعد متحدث أصلي.*

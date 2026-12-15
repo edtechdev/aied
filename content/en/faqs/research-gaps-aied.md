@@ -1,7 +1,7 @@
 ---
 title: "What Are Notable Gaps in the Research Literature on AI in Education?"
 created: "2026-08-24T14:10:00-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-15T08:12:36-05:00"
 connected_faqs: [reporting-interpreting-aied-research, evaluating-ai-interventions-methods, equity-ethics-pedagogical-safety-research]
 weight: 45
 type: faq
@@ -21,6 +21,11 @@ ai_assist:
     role: revision
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 A grant deadline is eight days out and the background section needs one sentence about what this field does not yet know. Or a colleague has told a committee that AI tutoring raises achievement, citing a two-year experiment across 18 middle schools, and you are the person who has to say what that study can carry. Or you are choosing a dissertation question and every version of it seems to have been done.
@@ -102,6 +107,8 @@ Settling this needs performance-based assessment combined with observation of ac
 ## Report who the finding leaves out
 
 Findings from one course, institution, language, or [[learners|learner population]] rarely license decisions elsewhere, a problem the [[limitations-in-aied-research|Limitations in AIEd Research]] synthesis treats as recurring. How effects vary across developmental stage, discipline, prior knowledge, disability, language, and resource conditions remains largely unmeasured.
+
+Some of the coverage gap is about age and role, not only about which subgroup is studied. Compass Collaborative's [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) map of 1,965 open-access papers (2022 to December 2026) finds that 80% include 18- to 25-year-olds and only 8.5% include children under 12. Only about 2% study on-the-job learning in other professions, leaving workplace learning near the edge of the map.
 
 Equity research also has to separate access, skills, and outcomes. The [[digital-divide|Digital Divide]] synthesis is clear that devices and tool access do not establish equal capacity to benefit. [[school-ai-education-readiness-gaps-agency-2026|Does School-Based AI Education Narrow Readiness Gaps?]] followed 752 Hong Kong junior-secondary students: psychological readiness gaps narrowed while differences on an objective AI-literacy test persisted. Every group improved, and inequality did not close. Prior-learning profiles were not randomly assigned, so their causal role stays unknown.
 

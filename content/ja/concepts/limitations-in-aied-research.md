@@ -3,6 +3,7 @@ title: "AIEd研究の限界"
 created: "2026-10-10T22:38:07-04:00"
 updated: "2026-12-10T20:02:54-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

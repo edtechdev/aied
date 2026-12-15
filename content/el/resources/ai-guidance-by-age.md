@@ -4,7 +4,7 @@ created: "2026-11-12T13:54:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Ένας διαδραστικός οδηγός από το Compass Collaborative του Χάρβαρντ που συνδυάζει εννέα ηλικιακές ζώνες από 0–2 έως 26–40 με δέκα αναπτυξιακούς τομείς και ρωτά σε κάθε τομή τι αναπτύσσεται, τι έρευνα για την AI υπάρχει και πώς η AI μπορεί να βοηθήσει ή να εμποδίσει — ρητά ως υποθέσεις και όχι ως ευρήματα."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Αυτόματη μηχανική μετάφραση αυτής της αγγλικής σελίδας, που δεν έχει ακόμη ελεγχθεί από φυσικό ομιλητή.*

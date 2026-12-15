@@ -1,7 +1,7 @@
 ---
 title: "How Should Parents and Teachers Approach AI with Children Under 13?"
 created: "2026-09-16T15:25:00-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-15T08:12:36-05:00"
 connected_faqs: [equity-ethics-pedagogical-safety-research, incorporating-ai-literacy, how-ai-impacts-students]
 weight: 75
 type: faq
@@ -20,6 +20,11 @@ ai_assist:
     role: revision
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 The vendor's terms say the tool is for users 13 and older. Last week a third-grade [[teacher-role|teacher]] showed you the poems her class generated with it, a parent emailed to ask whether the talking toy her son got for his birthday is safe, and the board wants a one-page policy before its November meeting.
@@ -168,4 +173,4 @@ There is no study of age-based bans. Nothing here can settle whether the bans no
 
 ## Where to go next
 
-[[how-ai-impacts-students]] covers what the tools do to learning, and [[incorporating-ai-literacy]] with [[ai-literacy|AI literacy]] covers what to teach. [[parents-and-families|Parents and families]] and [[early-childhood-elementary-ai-education|early childhood education]] hold the research base, and [[equity-ethics-pedagogical-safety-research]] is where the privacy and safety argument continues. If your question is the assessment side for older students, [[should-we-use-ai-detectors]] and [[reduce-ai-cheating]] take it further.
+[[how-ai-impacts-students]] covers what the tools do to learning, and [[incorporating-ai-literacy]] with [[ai-literacy|AI literacy]] covers what to teach. For a developmental breakdown by age, [Compass Collaborative's AI Guidance by Age](https://compass.gse.harvard.edu/explore/) shows what is developing at each band, and its [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) map shows how little of that age range has been studied. [[parents-and-families|Parents and families]] and [[early-childhood-elementary-ai-education|early childhood education]] hold the research base, and [[equity-ethics-pedagogical-safety-research]] is where the privacy and safety argument continues. If your question is the assessment side for older students, [[should-we-use-ai-detectors]] and [[reduce-ai-cheating]] take it further.

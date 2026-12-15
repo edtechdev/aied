@@ -2,6 +2,7 @@
 title: متعلّمو الكبار
 created: "2026-10-12T20:00:00-04:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
 research_method: [system development]

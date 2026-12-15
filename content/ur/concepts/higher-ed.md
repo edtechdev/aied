@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: "اعلیٰ تعلیم"
 created: "2026-08-09T10:44:35-04:00"
 type: concept

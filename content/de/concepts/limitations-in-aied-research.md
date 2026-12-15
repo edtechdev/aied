@@ -3,6 +3,7 @@ title: Grenzen der AIED-Forschung
 created: "2026-08-15T09:18:04-04:00"
 updated: "2026-12-09T20:35:00-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

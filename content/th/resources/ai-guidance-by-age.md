@@ -4,7 +4,7 @@ created: "2026-11-30T15:47:40-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "คู่มือแบบปฏิสัมพันธ์จาก Compass Collaborative ของมหาวิทยาลัยฮาร์วาร์ดที่จับคู่ช่วงอายุเก้าช่วงตั้งแต่ 0–2 ถึง 26–40 เข้ากับอาณาบริเวณพัฒนาการสิบด้าน และถามในแต่ละจุดตัดว่าอะไรกำลังพัฒนา งานวิจัย AI ที่มีอยู่นั้นมีอะไร และ AI อาจช่วยหรือเป็นอุปสรรคได้อย่างไร — โดยระบุชัดว่าเป็นสมมติฐาน มิใช่ข้อค้นพบ"
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 translation_of: "resources/ai-guidance-by-age"
 source_updated: "2026-11-13T12:50:00-05:00"
 translation_note: "คำแปลนี้สร้างด้วยเครื่องแปลอัตโนมัติจากหน้าภาษาอังกฤษ และยังไม่ผ่านการตรวจทานโดยเจ้าของภาษา"

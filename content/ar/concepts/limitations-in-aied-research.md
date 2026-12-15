@@ -4,6 +4,7 @@ created: "2026-10-12T18:12:00-04:00"
 source_updated: "2026-12-08T09:19:12-05:00"
 updated: "2026-12-10T22:36:00-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

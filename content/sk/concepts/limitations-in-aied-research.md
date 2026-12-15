@@ -2,6 +2,7 @@
 title: "Obmedzenia výskumu AIEd"
 created: "2026-08-15T09:18:04-04:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

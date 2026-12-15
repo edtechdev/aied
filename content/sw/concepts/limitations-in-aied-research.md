@@ -3,6 +3,7 @@ title: Vizingiti katika Utafiti wa AIEd
 created: "2026-10-13T05:20:00-04:00"
 updated: "2026-12-10T23:00:03-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education]
 pedagogy: [learning-theories]
 assessment: [assessment-validity, educational-measurement]

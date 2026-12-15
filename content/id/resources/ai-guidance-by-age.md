@@ -4,7 +4,7 @@ created: "2026-11-12T14:30:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Panduan interaktif dari Compass Collaborative Harvard yang memasangkan sembilan rentang usia dari 0–2 hingga 26–40 dengan sepuluh domain perkembangan, dan di setiap persimpangan menanyakan apa yang sedang berkembang, penelitian AI apa yang ada, dan bagaimana AI mungkin membantu atau menghambat — secara eksplisit sebagai hipotesis, bukan temuan."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Terjemahan mesin otomatis halaman berbahasa Inggris ini, yang belum ditinjau oleh penutur asli.*

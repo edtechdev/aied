@@ -4,7 +4,7 @@ created: "2026-11-12T13:39:44-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Interaktivní příručka společnosti Compass Collaborative při Harvardu, která spojuje devět věkových pásem od 0–2 do 26–40 s deseti vývojovými doménami a u každého průsečíku se ptá, co se vyvíjí, jaký výzkum AI existuje a jak může AI pomoci nebo uškodit — výslovně jako hypotézy, nikoli zjištění."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ verified: [citation]
 translation_of: "resources/ai-guidance-by-age"
 source_updated: "2026-11-13T12:50:00-05:00"
 translation_note: "*Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*"
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Automatický strojový překlad této anglické stránky, který ještě nebyl zkontrolován rodilým mluvčím.*

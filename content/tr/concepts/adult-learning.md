@@ -3,6 +3,7 @@ title: Yetişkin Öğrenenler
 created: "2026-10-14T21:30:00-04:00"
 updated: "2026-11-29T14:02:24-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
 research_method: [system development]

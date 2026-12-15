@@ -4,7 +4,7 @@ created: "2026-11-12T13:51:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "हार्वर्ड के Compass Collaborative की एक इंटरैक्टिव मार्गदर्शिका, जो 0–2 से 26–40 तक नौ आयु-पट्टियों को दस विकासात्मक क्षेत्रों से जोड़ती है और हर प्रतिच्छेद पर पूछती है कि क्या विकसित हो रहा है, कौन-सा AI शोध मौजूद है, और AI कैसे मदद या बाधा डाल सकता है — स्पष्ट रूप से निष्कर्षों के बजाय परिकल्पनाओं के रूप में।"
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *यह अंग्रेज़ी पेज का ऑटोमैटिक अनुवाद है और इसकी अभी तक किसी मूल भाषी ने समीक्षा नहीं की है।*

@@ -4,7 +4,7 @@ created: "2026-11-12T14:25:00-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Một hướng dẫn tương tác của Compass Collaborative thuộc Harvard, ghép chín nhóm tuổi từ 0–2 đến 26–40 với mười lĩnh vực phát triển, và tại mỗi điểm giao hỏi điều gì đang phát triển, có nghiên cứu AI nào, và AI có thể giúp hay cản trở ra sao — một cách rõ ràng như những giả thuyết chứ không phải những phát hiện."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Bản dịch máy tự động của trang tiếng Anh này, chưa được người bản ngữ xem xét.*

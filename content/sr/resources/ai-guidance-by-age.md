@@ -4,7 +4,7 @@ created: "2026-11-30T15:47:39-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Интерактивни водич Harvard-овог Compass Collaborative који спаја девет узрасних опсега, од 0–2 до 26–40, са десет развојних домена и на сваком пресеку пита шта се развија, какво истраживање о AI постоји и како AI може да помогне или одмогне — изричито као хипотезе, а не као налазе."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -22,7 +22,7 @@ ai_assist:
     date: "2026-11-30"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 translation_of: "resources/ai-guidance-by-age"
 source_updated: "2026-11-13T12:50:00-05:00"
 translation_note: "Овај превод је машински генерисан са енглеске странице и још га није прегледао изворни говорник."

@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: การศึกษาระดับอุดมศึกษา (Higher Education)
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017

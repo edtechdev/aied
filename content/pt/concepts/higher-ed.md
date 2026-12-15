@@ -1,5 +1,5 @@
 ---
-connected_resources: [pressing-prompts, teacherserver]
+connected_resources: [pressing-prompts, teacherserver, ai-guidance-by-age]
 title: "Ensino superior"
 created: "2026-08-09T10:44:35-04:00"
 updated: "2026-12-10T20:43:00-05:00"

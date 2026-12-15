@@ -4,7 +4,7 @@ created: "2026-11-12T13:39:44-05:00"
 updated: "2026-12-09T22:45:00-05:00"
 type: resource
 summary: "Een interactieve gids van Harvard's Compass Collaborative die negen leeftijdsbanden van 0–2 tot 26–40 koppelt aan tien ontwikkelingsdomeinen en bij elk snijpunt vraagt wat zich ontwikkelt, welk AI-onderzoek er is en hoe AI kan helpen of belemmeren — uitdrukkelijk als hypotheses, niet als bevindingen."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ verified: [citation]
 translation_of: "resources/ai-guidance-by-age"
 source_updated: "2026-11-13T12:50:00-05:00"
 translation_note: "*Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*"
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Automatische machinale vertaling van deze Engelse pagina, nog niet nagekeken door een moedertaalspreker.*

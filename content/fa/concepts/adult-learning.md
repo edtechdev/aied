@@ -3,6 +3,7 @@ title: "یادگیرندگان بزرگسال (Adult Learners)"
 created: "2026-12-05T12:00:00-05:00"
 updated: "2026-12-05T12:00:00-05:00"
 type: concept
+connected_resources: [ai-guidance-by-age]
 foundations: [ai-education, learning-design]
 pedagogy: [professional-training]
 research_method: [system development]

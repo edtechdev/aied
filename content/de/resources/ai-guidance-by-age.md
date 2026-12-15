@@ -4,7 +4,7 @@ created: "2026-11-12T13:44:00-05:00"
 updated: "2026-11-16T19:14:57-05:00"
 type: resource
 summary: "Ein interaktiver Leitfaden der Compass Collaborative an der Harvard Graduate School of Education, der neun Altersstufen von 0–2 bis 26–40 mit zehn Entwicklungsbereichen verbindet und an jeder Schnittstelle fragt, was sich gerade entwickelt, welche KI-Forschung es gibt und wie KI helfen oder schaden könnte – ausdrücklich als Hypothesen, nicht als Befunde."
-url: https://compass.gse.harvard.edu/explore/
+url: https://compass.gse.harvard.edu/
 author: "Compass Collaborative, Harvard Graduate School of Education"
 author_url: https://compass.gse.harvard.edu/
 resource_type: [ebook or guide, collection of tools]
@@ -29,7 +29,7 @@ ai_assist:
     date: "2026-11-12"
     agent: hermes-agent
 verified: [citation]
-connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition]
+connected_concepts: [ai-literacy, cognitive-psychology, early-childhood-elementary-ai-education, parents-and-families, metacognition, limitations-in-aied-research, k-12, adult-learning]
 ---
 
 *Dies ist eine automatische Übersetzung der englischen Seite; sie wurde noch nicht von einer muttersprachlichen Person geprüft.*

@@ -1,7 +1,7 @@
 ---
 title: "What Are Best Practices for Reporting and Interpreting AI in Education Research?"
 created: "2026-09-16T15:05:00-04:00"
-updated: "2026-11-13T00:25:09-05:00"
+updated: "2026-12-15T08:12:36-05:00"
 connected_faqs: [checking-whether-educational-ai-works, research-gaps-aied, evaluating-ai-interventions-methods]
 weight: 65
 type: faq
@@ -19,6 +19,11 @@ ai_assist:
     role: revision
     date: "2026-10-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 Your draft has a headline number in the abstract, and a reviewer has just asked what the control group actually did. Or you are the reviewer, holding a meta-analysis whose pooled effect is 0.67 and whose methods section runs to a page and a half. Or your department is writing guidance on how staff should report AI studies and wants something more specific than "follow the standards."
@@ -70,6 +75,8 @@ Then discount your own headline. [[bartos-ai-learning-meta-meta-analysis-2026|Ba
 ## Say how far the claim travels
 
 Fairness and scope fail in the same way: a large effect that means less than it appears. Eleven of the 14 audited meta-analyses set no population boundary, so "students" spanned children through medical trainees. A single course, institution, discipline or country does not license a general claim, and results for one tool rarely transfer to another.
+
+Scope also has an age skew. Compass Collaborative's [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) map of 1,965 open-access papers (2022 to December 2026) finds that 80% include 18- to 25-year-olds and only 8.5% include children under 12. A claim about "learners" therefore usually rests on university-age samples.
 
 Three explanations account for most large effects, and each is reportable. Novelty is one. Extra time on task is another. The third is a comparison condition that received business-as-usual instruction rather than an active control. Report what the control actually did, how much time each arm spent, and how novel the tool was. State the population boundary as well, because effects differ across learner groups and an unstated boundary is what lets one pooled number stand in for all of them; [[differential-effects-across-learner-groups|Differential Effects Across Learner Groups]] sets out the variation.
 
