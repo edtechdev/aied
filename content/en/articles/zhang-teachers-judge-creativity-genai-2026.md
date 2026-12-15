@@ -1,7 +1,7 @@
 ---
 title: "How Teachers Judge Creativity in Generative AI-Assisted Student Work: A Cross-Cultural Pathway Model for Higher Education Assessment"
 created: "2026-11-20T08:50:00-05:00"
-updated: "2026-11-20T08:52:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 discipline: [learning sciences]
@@ -31,7 +31,7 @@ connected_concepts: [creativity, assessment, evaluative-judgment]
 connected_articles: []
 ---
 
-> **Synthesis:** Zhang and colleagues ask how higher-education teachers judge the [[creativity|creativity]] of student work made with [[generative-ai|generative AI]], and whether those judgments differ across two national contexts. A qualitative first study (focus groups, N = 20) surfaced a set of evaluative cues, which a second study tested in a survey of 654 teachers in China (318) and the United States (336) using PLS-SEM, multi-group analysis and an artificial-neural-network robustness check. Four cues — novelty, resolution, aesthetics and affect — predicted perceived creativity in both samples, giving a shared evaluative core. Beyond that core the two samples weighted different cues: diversity and transferability mattered more among Chinese teachers, inspiration and affect more among U.S. teachers. The authors read those differences as context-associated rather than uniquely cultural, and turn the result toward [[assessment|assessment]]: product-level creativity criteria should be paired with process evidence of what the student actually contributed — prompts, revision histories and reflective rationales — and teachers should distinguish judging the artifact from attributing creativity to the student.
+> **Synthesis:** Zhang and colleagues ask how [[higher-ed|higher-education]] teachers judge the [[creativity|creativity]] of student work made with [[generative-ai|generative AI]], and whether those judgments differ across two national contexts. A qualitative first study (focus groups, N = 20) surfaced a set of evaluative cues, which a second study tested in a survey of 654 teachers in China (318) and the United States (336) using PLS-SEM, multi-group analysis and an artificial-neural-network robustness check. Four cues — novelty, resolution, aesthetics and affect — predicted perceived creativity in both samples, giving a shared evaluative core. Beyond that core the two samples weighted different cues: diversity and transferability mattered more among Chinese teachers, inspiration and affect more among U.S. teachers. The authors read those differences as context-associated rather than uniquely cultural, and turn the result toward [[assessment|assessment]]: product-level creativity criteria should be paired with process evidence of what the student actually contributed — prompts, revision histories and reflective rationales — and teachers should distinguish judging the artifact from attributing creativity to the student.
 
 ## Key Findings
 
@@ -72,4 +72,4 @@ The survey is cross-sectional and correlational: the pathway model describes how
 
 ## Citation
 
-Zhang, L., Liang, G., Yuan, Y., Fang, C., Wu, Y., Wang, S. J., & Luo, S. (2026). How teachers judge creativity in generative AI-assisted student work: A cross-cultural pathway model for higher education assessment. *Computers and Education: Artificial Intelligence, 100694*. https://doi.org/10.1016/j.caeai.2026.100694
+Zhang, L., Liang, G., Yuan, Y., Fang, C., Wu, Y., Wang, S. J., & Luo, S. (2026). [How teachers judge creativity in generative AI-assisted student work: A cross-cultural pathway model for higher education assessment](https://doi.org/10.1016/j.caeai.2026.100694). *Computers and Education: Artificial Intelligence, 100694*.

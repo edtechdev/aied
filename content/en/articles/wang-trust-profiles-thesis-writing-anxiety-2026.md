@@ -1,7 +1,7 @@
 ---
 title: "Profiles of trust in generative AI and undergraduate thesis-writing anxiety: the mediating role of learner engagement"
 created: "2026-12-01T09:25:00-05:00"
-updated: "2026-12-09T12:20:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Wang, X.", "Ni, J.", "Shi, X."]
 published: "2026"
@@ -30,16 +30,16 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Wang, Ni and Shi (2026) ask whether [[trust|trust in generative AI]] sorts undergraduates into groups that differ in [[anxiety-and-stress|thesis-writing anxiety]], and whether engagement with the tool carries part of that difference. A [[latent-profile-analysis|latent profile analysis]] of 502 senior students at five universities in Gansu Province, surveyed in the second month of their final spring semester, resolved three profiles: low trust (18.9 percent), high trust intention with moderate trust belief (53.0 percent), and moderate trust intention with high trust belief (28.1 percent), at an entropy of 0.964. Writing anxiety rose across those profiles from a mean of 2.636 to 2.931 to 3.237, so the group that believed most strongly in GenAI's capabilities while remaining least willing to depend on them reported the most anxiety. A parallel mediation model found indirect associations through emotional and cognitive [[student-engagement|engagement]] in the same direction and through social engagement in the opposite direction, while behavioral engagement carried none. The design is cross-sectional, so the pathways are associations rather than established mechanisms.
+> **Synthesis:** Wang, Ni and Shi (2026) ask whether [[trust|trust in generative AI]] sorts [[undergraduate-education|undergraduates]] into groups that differ in [[anxiety-and-stress|thesis-writing anxiety]], and whether engagement with the tool carries part of that difference. A [[latent-profile-analysis|latent profile analysis]] of senior students at [[higher-ed|universities]] in Gansu Province, surveyed in the second month of their final spring semester, resolved three profiles: low trust, high trust intention with moderate trust belief, and moderate trust intention with high trust belief. Writing anxiety rose across those profiles, so the group that believed most strongly in GenAI's capabilities while remaining least willing to depend on them reported the most anxiety. A parallel mediation model found indirect associations through emotional and cognitive [[student-engagement|engagement]] in the same direction and through social engagement in the opposite direction, while behavioral engagement carried none. The design is cross-sectional, so the pathways are associations rather than established mechanisms.
 
 ## Key Findings
 
-1. **Three trust profiles fit the sample better than two or four.** The selected solution held 18.9 percent, 53.0 percent, and 28.1 percent of the sample, with entropy of 0.964, and the four- and five-profile alternatives each contained a class at or below 3 percent and failed the likelihood-ratio test.
-2. **The most trusting profile was not the most anxious.** Mean writing anxiety was 2.636 in the low trust profile, 2.931 in the high intention-moderate belief profile, and 3.237 in the moderate intention-high belief profile, a substantial gap between the extremes.
-3. **Every engagement dimension rose with trust belief.** Emotional engagement averaged 2.684, 3.081, and 3.675 across the three profiles; cognitive engagement 2.328, 2.757, and 3.130; social engagement 2.844, 3.243, and 3.645; behavioral engagement 2.872, 3.020, and 3.140.
+1. **Three trust profiles fit the sample better than two or four.** The selected solution held profiles of low trust, high trust intention with moderate trust belief, and moderate trust intention with high trust belief; the four- and five-profile alternatives each contained a very small class and failed the likelihood-ratio test.
+2. **The most trusting profile was not the most anxious.** Mean writing anxiety rose across the profiles, with the low-trust group lowest and the moderate intention-high belief group highest, a substantial gap between the extremes.
+3. **Every engagement dimension rose with trust belief.** Emotional, cognitive, social and behavioral engagement all rose across the three profiles, though behavioral engagement rose only slightly.
 4. **Cognitive and emotional engagement tracked higher anxiety, social engagement lower.** In the structural model, cognitive engagement carried the largest association with higher writing anxiety, followed by behavioral and emotional engagement, while social engagement was associated with lower anxiety.
-5. **Cognitive engagement carried the largest share of the low-trust difference.** Relative to the high intention-moderate belief reference group, the low trust profile's total association with anxiety decomposed into 35.49 percent through cognitive engagement, 19.18 percent through emotional engagement, and 15.38 percent through social engagement in the opposite direction.
-6. **Behavioral engagement did not transmit the profile difference.** Its indirect path from the low trust profile was −0.049 with a confidence interval spanning zero, and its share of the other contrast was 9.13 percent with an interval that only touched the boundary.
+5. **Cognitive engagement carried the largest share of the low-trust difference.** Relative to the high intention-moderate belief reference group, most of the low trust profile's total association with anxiety ran through cognitive engagement, with smaller shares through emotional and social engagement, the latter in the opposite direction.
+6. **Behavioral engagement did not transmit the profile difference.** Its indirect path from the low trust profile had a confidence interval spanning zero, and its share of the other contrast had an interval that only touched the boundary.
 7. **A weighted sensitivity analysis reproduced the pattern.** Re-estimating the model with BCH weights for classification uncertainty kept the direction and significance of the direct and substantive indirect associations, with slightly attenuated magnitudes.
 
 ## How trust intention and trust belief came apart

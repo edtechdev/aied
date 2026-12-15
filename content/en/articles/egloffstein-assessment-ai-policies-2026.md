@@ -1,7 +1,7 @@
 ---
 title: "Principles without provisions? Unpacking assessment in higher education AI policies"
 created: "2026-11-30T07:41:14-05:00"
-updated: "2026-11-30T07:41:14-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Egloffstein, M.", "Heil, J."]
 published: "2026"
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Egloffstein and Heil analyzed 73 institution-wide [[educational-policy-ai|AI policy]] units from 95 state-funded universities in Germany, Austria and Switzerland, collected between November 2025 and February 2026, coding each for [[regulation|regulatory]] character, specificity, permitted AI use, [[assessment|assessment]] orientation and five responsible AI dimensions. The corpus is binding in tone and thin in instruction: 47.9% of policies were coded regulative, yet 60.3% were abstract, and 57.1% of the regulative ones stayed at the level of principle. Of the 70 policies that address assessment, 42.9% delegate the decision to faculties, examiners or instructors. The result describes a gap between normative positioning and operational [[governance|governance]], not what any policy changed in a classroom.
+> **Synthesis:** Egloffstein and Heil analyzed 73 institution-wide [[educational-policy-ai|AI policy]] units from 95 state-funded [[higher-ed|universities]] in Germany, Austria and Switzerland, coding each for [[regulation|regulatory]] character, specificity, permitted AI use, [[assessment|assessment]] orientation and five responsible AI dimensions. The corpus is binding in tone and thin in instruction: 47.9% of policies were coded regulative, yet 60.3% were abstract, and 57.1% of the regulative ones stayed at the level of principle. Of the 70 policies that address assessment, 42.9% delegate the decision to faculties, examiners or instructors. The result describes a gap between normative positioning and operational [[governance|governance]], not what any policy changed in a classroom.
 
 Universities wrote AI policies faster than they decided what those policies should require. The document is now the main instrument through which AI rules reach [[assessment|assessment]]: it can prohibit a tool, permit it conditionally, or say only that use should be transparent. Formal adoption is easy to count and easy to mistake for governance, and the distance between the two is what this analysis of [[educational-policy-ai|educational AI policy]] measures. It is a document analysis: the unit is the policy text, and no students, instructors or examinations were observed.
 

@@ -1,7 +1,7 @@
 ---
 title: "How generative artificial intelligence affects college students' learning satisfaction: an analysis based on the chain mediation model"
 created: "2026-12-02T12:30:00-05:00"
-updated: "2026-12-02T12:30:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-11-26"
 authors: ["Ruidi Liu", "Yongqing Liu", "Yong Niu"]
@@ -28,7 +28,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Liu, Liu and Niu surveyed 1,828 students at nine provincial undergraduate universities in Northeast China to test whether the link between GenAI adoption orientation and learning satisfaction runs through AI risk avoidance and self-regulated learning ability. The direct path was null, an estimate of 0.039, against a total effect of 0.834 carried entirely by three indirect paths: risk avoidance at 51.19% of the indirect effect, [[self-regulated-learning|self-regulated learning ability]] at 29.43%, and a serial chain through both at 19.50%. Because every construct was self-reported in a single cross-section, the ordering is theorized rather than observed: the data cannot show that adopting GenAI raises risk awareness, nor that risk awareness raises satisfaction.
+> **Synthesis:** Liu, Liu and Niu surveyed 1,828 students at nine provincial [[undergraduate-education|undergraduate]] universities in Northeast China to test whether the link between GenAI adoption orientation and learning satisfaction runs through AI risk avoidance and self-regulated learning ability. The direct path was null; the total effect ran through three indirect paths, with the largest share through risk avoidance, then [[self-regulated-learning|self-regulated learning ability]], and a smaller serial chain through both. Because every construct was self-reported in a single cross-section, the ordering is theorized rather than observed: the data cannot show that adopting GenAI raises risk awareness, nor that risk awareness raises satisfaction.
 
 ## Key Findings
 
@@ -37,8 +37,8 @@ verified: [citation, numbers]
 3. **Self-regulation was a smaller but separate channel.** The route through self-regulated learning ability ran at 0.234, 29.43% of the indirect effect, which the authors call "the core bridge" from technology use to a judgment about learning.
 4. **The serial chain was the weakest of the three.** Risk avoidance feeding self-regulation and then satisfaction carried 0.155, or 19.50% of the indirect effect — smaller than the risk-avoidance-only route and indistinguishable from self-regulation alone.
 5. **Every structural path was significant except the direct one.** Adoption predicted risk avoidance and self-regulation, risk avoidance predicted self-regulation and satisfaction, and self-regulation predicted satisfaction, each link several times its standard error.
-6. **The sample was heavy, habitual users.** Of 1,893 questionnaires, 1,828 were valid (96.6%); 27.6% used GenAI "every day" and 61.1% "frequently," 88.7% combined, against 9.9% "rarely" and 1.4% "almost never," with Doubao, DeepSeek and [[generative-ai|ChatGPT]] the top tools.
-7. **Measurement quality was adequate, not exceptional.** Reliability ran from 0.873 to 0.894 and average variance extracted from 0.537 to 0.613. Fit was acceptable: a chi-square of 395.909 on 113 degrees of freedom, a relative chi-square of 3.50, a root-mean-square error of approximation of 0.071, a comparative fit index of 0.973 and a Tucker-Lewis index of 0.967.
+6. **The sample was heavy, habitual users.** Nearly all of the questionnaires distributed were usable, and most respondents used GenAI "every day" or "frequently," with only a small minority reporting they "rarely" or "almost never" did; Doubao, DeepSeek and [[generative-ai|ChatGPT]] were the top tools.
+7. **Measurement quality was adequate, not exceptional.** Reliability and average variance extracted cleared the usual thresholds, and fit indices were acceptable.
 8. **Common-method variance was checked with a weak instrument.** Harman's test extracted seven factors with eigenvalues greater than 1, and the first unrotated factor accounted for 16.45% of the variance — below the half-variance line the authors treat as ruling out severe common-method bias, though it is blunt.
 
 ## Three theories stacked into one chain

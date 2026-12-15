@@ -1,7 +1,7 @@
 ---
 title: "Research and Practice on Practical Cybersecurity Talent Development Based on Outcome-Based Education (OBE) in the Artificial Intelligence (AI) Era"
 created: "2026-11-27T13:14:50-05:00"
-updated: "2026-12-01T18:15:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026-11-17"
 doi: "10.3390/info17111159"
@@ -30,7 +30,7 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Yuan and colleagues describe a cybersecurity program at one Chinese university rebuilt around Outcome-Based Education for the AI era. Starting from job competencies for intelligent-security roles, the team reverse-designed the [[curriculum-design|curriculum]] and added AI attack–defense content, a progressive four-stage practical sequence, and a five-part support system built on industry–education collaboration. The paper reports program-level indicators: 186 experimental projects, 11 talent cultivation bases, approximately 2100 [[graduate-education|graduates]], competition awards, employment figures, and an average employer satisfaction rate of 96.2% from 158 valid responses collected over 2021–2025. The authors explicitly state that a randomized design was not feasible, that the indicators are indirect observational proxies, and that no standardized pre–post skill tests were run. The results support correlation between the reform and reported outcomes, not causal attribution.
+> **Synthesis:** Yuan and colleagues (2026) describe a cybersecurity program at one Chinese [[higher-ed|university]] rebuilt around Outcome-Based Education for the AI era. Starting from job competencies for intelligent-security roles, the team reverse-designed the [[curriculum-design|curriculum]] and added AI attack–defense content, a progressive four-stage practical sequence, and a five-part support system built on industry–education collaboration. The paper reports program-level indicators: experimental projects, talent cultivation bases, approximately 2100 [[graduate-education|graduates]], competition awards, employment figures, and a high average employer satisfaction rate from valid survey responses collected over several years. The authors explicitly state that a randomized design was not feasible, that the indicators are indirect observational proxies, and that no standardized pre–post skill tests were run. The results support correlation between the reform and reported outcomes, not causal attribution.
 
 ## Key Findings
 1. **The curriculum was reverse-designed.** The team began from AI security job competencies and derived learning objectives, course content, practical training, and assessment from them.
@@ -73,4 +73,4 @@ These figures are observational. The paper states that the reform was implemente
 
 ## Citation
 
-Yuan X, Ni M, An D, Lu J, and Wang Z (2026) Research and Practice on Practical Cybersecurity Talent Development Based on Outcome-Based Education (OBE) in the Artificial Intelligence (AI) Era. *Information*, 17, 1159. https://doi.org/10.3390/info17111159
+Yuan X, Ni M, An D, Lu J, and Wang Z (2026) [Research and Practice on Practical Cybersecurity Talent Development Based on Outcome-Based Education (OBE) in the Artificial Intelligence (AI) Era](https://doi.org/10.3390/info17111159). *Information*, 17, 1159.

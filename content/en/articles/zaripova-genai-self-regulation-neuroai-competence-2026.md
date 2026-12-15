@@ -1,7 +1,7 @@
 ---
 title: "Generative AI use, self-regulation, and Neuro-AI Pedagogical competence in higher education: a comparative study of undergraduate and graduate students in Uzbekistan"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-11-15T06:40:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/zaripova-genai-self-regulation-neuroai-competence-2026.md']
 source_url: "https://doi.org/10.3389/feduc.2026.1846709"
@@ -28,7 +28,7 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** A survey of 381 full-time students at a technical university in Uzbekistan compared how undergraduates and graduate students report using [[generative-ai|generative AI]] alongside attention, cognitive load, [[motivation|motivation]], [[self-regulated-learning|self-regulation]] and ethical autonomy. Graduate students scored higher on six of seven scales, most sharply on [[ethics|ethics]] and academic autonomy and on how much they use AI; cognitive load was the one scale that did not differ. Ethics, self-regulation and motivation predicted the authors' exploratory Neuro-AI Pedagogical Competence scale and accounted for most of its variance, but use frequency did not. Academic stage appears to shape how students regulate and justify AI use, not just how often they use it, though overlapping scales keep the model exploratory.
+> **Synthesis:** Zaripova and colleagues (2026) surveyed 381 full-time students at a technical [[higher-ed|university]] in Uzbekistan to compare how [[undergraduate-education|undergraduates]] and [[graduate-education|graduate students]] report using [[generative-ai|generative AI]] alongside attention, cognitive load, [[motivation|motivation]], [[self-regulated-learning|self-regulation]] and ethical autonomy. Graduate students scored higher on six of seven scales, most sharply on [[ethics|ethics]] and academic autonomy and on how much they use AI; cognitive load was the one scale that did not differ. Ethics, self-regulation and motivation predicted the authors' exploratory Neuro-AI Pedagogical Competence scale and accounted for most of its variance, but use frequency did not. Academic stage appears to shape how students regulate and justify AI use, not just how often they use it, though overlapping scales keep the model exploratory.
 
 ## Key Findings
 

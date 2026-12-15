@@ -1,7 +1,7 @@
 ---
 title: "Design and Perceptions of a Science Conversation-based Assessment with AI Agents"
 created: "2026-12-02T03:35:00-05:00"
-updated: "2026-12-02T03:35:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 pedagogy: [scaffolding]
 technology: [conversational-ai, llm, pedagogical-agent]
@@ -25,7 +25,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** The paper describes the Weather Task, a conversation-based science assessment: two AI agents question high school students about storm formation while three background agents monitor and aggregate the dialogue. Thirty-seven students completed it in a recorded virtual session and were then interviewed about clarity, design, and the agents. Most responded positively; a minority found the agents unrealistic. The study measures no learning and no scoring accuracy.
+> **Synthesis:** Andrews-Todd et al. (2026) describe the Weather Task, a conversation-based science assessment: two AI agents question [[secondary-education|high school]] students about storm formation while three background agents monitor and aggregate the dialogue. Thirty-seven students completed it in a recorded virtual session and were then interviewed about clarity, design, and the agents. Most responded positively; a minority found the agents unrealistic. The study measures no learning and no scoring accuracy.
 
 ## Key Findings
 

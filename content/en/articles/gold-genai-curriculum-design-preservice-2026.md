@@ -1,7 +1,7 @@
 ---
 title: "Exploring the Impact of Generative AI on Curriculum Design and Instruction: A Study With Preservice Teachers"
 created: "2026-11-16T07:34:23-05:00"
-updated: "2026-11-16T09:00:00-04:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 evidence_context: educational
 authors: ["Gold, L. A.", "Winn, V.", "Marshall Arnold, J."]
@@ -30,7 +30,7 @@ ai_assist:
     agent: hermes-agent
 reviewed_by: [editor]
 ---
-> **Synthesis:** Gold, Winn and Marshall Arnold (2026) report an interpretive study of 70 preservice teachers in the senior methods block at the University of Dayton who attended a 90-minute seminar on using [[generative-ai|GenAI]] for lesson planning, co-taught by four methods faculty in science, social studies, mathematics and literacy. Data came from a presurvey, an exit ticket, prompt histories and an end-of-semester survey completed by 59 of the 70 after roughly 150 hours of field work. The authors describe a shift from seeing the tool as a lesson-planning shortcut to seeing it as support for differentiation, assessment and parent communication. The number of participants reporting no or limited GenAI use fell from 15 to 8, and 67 of the 70 refined prompts across two to four rounds per lesson. The paper's claim is that structured [[professional-training|professional development]] raises [[ai-literacy|GenAI literacy]] and confidence, and that [[teacher-ai-competency|teacher preparation]] should therefore teach the tool rather than leave it to chance.
+> **Synthesis:** Gold, Winn and Marshall Arnold (2026) report an interpretive study of preservice teachers in the senior methods block at the University of Dayton who attended a 90-minute seminar on using [[generative-ai|GenAI]] for lesson planning, co-taught by four methods faculty in science, social studies, mathematics and literacy. Data came from a presurvey, an exit ticket, prompt histories and an end-of-semester survey, with most of the cohort still responding at the end after a semester of field work. The authors describe a shift from seeing the tool as a lesson-planning shortcut to seeing it as support for differentiation, assessment and parent communication. The number of participants reporting no or limited GenAI use fell sharply, and most refined prompts across multiple rounds per lesson. The paper's claim is that structured [[professional-training|professional development]] raises [[ai-literacy|GenAI literacy]] and confidence, and that [[teacher-ai-competency|teacher preparation]] should therefore teach the tool rather than leave it to chance.
 
 ## Key Findings
 
@@ -50,7 +50,7 @@ The design is interpretive and constructivist, built around one open question: h
 
 The seminar followed the 5E inquiry model: open exploration of GenAI platforms, sharing of early learning, instruction in [[prompt-engineering|prompt design]] and [[scaffolding|scaffolds]], a second round of exploration using those practices, and a close on challenges and ethics. The presurvey asked how students used AI, what they would never use it for, and where they saw potential in teaching; the exit ticket asked about emotions, intentions, new knowledge and remaining questions; the final survey asked how AI had actually been used during the semester. Chat histories were submitted as shared links and coded with focused coding, while survey responses were coded, reduced to themes and counted. Codes came from the literature, from the seminar and from participants' own wording. The authors state plainly that 90 minutes could not change practice and that they were measuring how participants conceptualized their relationship to the tool, not observed classroom behavior.
 
-Context matters for reading the results: in fall 2024, when the data were collected, the university was only beginning its GenAI conversations, and it did not establish a preferred campus tool or require syllabus statements until fall 2025.
+Context matters for reading the results: in fall 2024, when the data were collected, the [[higher-ed|university]] was only beginning its GenAI conversations, and it did not establish a preferred campus tool or require syllabus statements until fall 2025.
 
 ## What this means for practice
 

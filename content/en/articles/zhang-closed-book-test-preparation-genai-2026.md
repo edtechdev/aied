@@ -1,7 +1,7 @@
 ---
 title: "Encouraging the use of generative AI for closed-book test preparation: effects on student assessment performance and perceptions"
 created: "2026-11-30T07:14:43-05:00"
-updated: "2026-11-30T07:14:43-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Zhang, L.", "Ling, G. C.", "Liu, F."]
 published: "2026"
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Two consecutive cohorts of a third-year undergraduate immunology course sat closed-book tests of identical format, and before Test 2 the 2026 class was encouraged to work through structured review questions with Microsoft Copilot while the 2025 class was not. Test 2 marks averaged 14.31 out of 20 in 2025 and 14.60 in 2026, a difference the authors report as not statistically significant, and Test 1, sat before any encouragement, already favored 2026. In the follow-up survey (59 of 96 students, a 61% response rate), 78% agreed that GenAI can support learning of complex scientific concepts but only 39% said it improved their recall. The design is a year-on-year cohort comparison, not a trial, and it finds no detectable performance gain from encouraging the tool.
+> **Synthesis:** Zhang et al. (2026) compared two consecutive cohorts of a third-year [[undergraduate-education|undergraduate]] immunology course that sat closed-book tests of identical format; before the second test the later cohort was encouraged to work through structured review questions with Microsoft Copilot while the earlier cohort was not. Test 2 marks were similar in the two years, with no statistically significant difference, and Test 1, sat before any encouragement, already favored the later cohort. In the follow-up survey, most respondents agreed that GenAI can support learning of complex scientific concepts but only a minority said it improved their recall. The design is a year-on-year cohort comparison, not a trial, and it finds no detectable performance gain from encouraging the tool.
 
 A closed-book test measures retrieval with the prompt removed, which is close to the support a conversational assistant supplies on demand. Institutions therefore have to decide whether [[generative-ai|generative AI]] belongs in revision, and most published studies in the area report perceptions, use patterns and attitudes rather than what happens to marks. [[biology-education|Immunology]] is a hard test case for the optimistic reading: the material is mechanism-heavy, and answering a question means holding several interacting pathways in mind at once.
 
@@ -83,7 +83,7 @@ The result is therefore not evidence that GenAI cannot support learning. It is e
 - The survey was anonymous, so perceptions could not be matched to performance and the study cannot say whether positive perceptions tracked better marks.
 - Only 59 of 96 students responded (61%), and students who used Copilot less may have been less likely to complete it, leaving representativeness uncertain.
 - Different questions were used each year, so comparable difficulty rests on the authors' judgment of format and content coverage rather than a reported equating analysis.
-- The evidence comes from one third-year course at one university using one tool, and the authors suggest the picture may differ in earlier courses where students are less able to judge the tool's accuracy.
+- The evidence comes from one third-year course at one [[higher-ed|university]] using one tool, and the authors suggest the picture may differ in earlier courses where students are less able to judge the tool's accuracy.
 
 ## Citation
 

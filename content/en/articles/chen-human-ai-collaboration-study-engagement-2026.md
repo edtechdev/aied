@@ -1,7 +1,7 @@
 ---
 title: "From human–AI collaboration quality to GenAI-supported study engagement: a four-wave examination of the responsibility–feedback pathway"
 created: "2026-12-04T09:13:00-05:00"
-updated: "2026-12-09T12:20:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Chen, Y."]
 published: "2026"
@@ -29,17 +29,17 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Chen (2026) tests a mediation pathway between how students work with [[generative-ai|generative AI]] and how engaged they report being by the fourth wave. Four online surveys ran at two-week intervals with 492 undergraduates at an engineering-focused university in Northeast China: collaboration quality at Time 1, cognitive responsibility at Time 2, [[feedback|feedback]] uptake quality at Time 3, and GenAI-supported study engagement at Time 4, with baseline levels of both mediators and the outcome controlled. The total association between collaboration quality and later engagement was positive (0.286, interval [0.169, 0.402]), but the remaining direct path was not significant (0.098). The sequential indirect association through cognitive responsibility and feedback uptake was significant (0.049, interval [0.015, 0.083]), as was the feedback-only path (0.070, interval [0.020, 0.120]); the responsibility-only path was not (0.059, interval [−0.002, 0.121]). For [[human-ai-collaboration|human–AI collaboration]] and [[feedback-literacy]], the result locates the action in what students do with AI-generated feedback rather than in their sense of responsibility alone.
+> **Synthesis:** Chen (2026) tests a mediation pathway between how students work with [[generative-ai|generative AI]] and how engaged they report being by the fourth wave. Four online surveys at two-week intervals with 492 [[undergraduate-education|undergraduates]] at an engineering-focused university in Northeast China measured collaboration quality, cognitive responsibility, [[feedback|feedback]] uptake quality, and GenAI-supported study engagement, controlling baseline levels of both mediators and the outcome. The total association between collaboration quality and later engagement was positive and the remaining direct path was not significant; the sequential indirect association through cognitive responsibility and feedback uptake was significant, as was the feedback-only path, while the responsibility-only path was not. For [[human-ai-collaboration|human–AI collaboration]] and [[feedback-literacy]], the result locates the action in what students do with AI-generated feedback rather than in their sense of responsibility alone.
 
 ## Key Findings
 
-1. **The overall association ran through the two mediators.** The total effect of Time 1 collaboration quality on Time 4 engagement was 0.286, with an interval excluding zero, while the remaining direct path was 0.098 and nonsignificant once the mediators, their baselines, and covariates were included.
-2. **Better collaboration predicted more cognitive responsibility two weeks later.** Collaboration quality was associated with Time 2 cognitive responsibility at a standardized 0.371 after controlling for baseline responsibility, and the model explained 43.1 percent of the variance in that outcome.
-3. **Responsibility predicted later feedback uptake.** Time 2 cognitive responsibility was associated with Time 3 feedback uptake at 0.419, with Time 1 collaboration quality at 0.220 and baseline uptake at 0.176; the model explained 50.5 percent of the variance.
-4. **Feedback uptake predicted engagement, and responsibility retained a small direct path.** Feedback uptake at Time 3 was associated with Time 4 engagement at 0.291, cognitive responsibility at 0.147 (significant at 0.043), and baseline engagement at 0.343, with 46.2 percent of the variance explained.
-5. **The sequential pathway held while the responsibility-only pathway did not.** The indirect association through responsibility and then feedback uptake was 0.049 and the feedback-only association 0.070, both with intervals excluding zero, whereas the responsibility-only association was 0.059 with an interval of [−0.002, 0.121].
-6. **The pathway survived adjustment for how students used AI.** Adding Time 1 use duration, task type, and interaction rounds separately and then together left the sequential indirect effect between 0.049 and 0.055, every interval excluding zero.
-7. **Attrition did not obviously select on the focal measures.** Of 577 eligible Time 1 respondents, 492 (85.3 percent) formed the analytic sample, and comparisons between completers and dropouts on the four focal constructs were nonsignificant.
+1. **The overall association ran through the two mediators.** The total effect of collaboration quality on later engagement had an interval excluding zero, while the remaining direct path was nonsignificant once the mediators, their baselines, and covariates were included.
+2. **Better collaboration predicted more cognitive responsibility two weeks later.** Collaboration quality was associated with later cognitive responsibility at a standardized 0.371 after controlling for baseline responsibility, and the model explained 43.1 percent of the variance in that outcome.
+3. **Responsibility predicted later feedback uptake.** Cognitive responsibility was associated with later feedback uptake at 0.419, with earlier collaboration quality at 0.220; the model explained 50.5 percent of the variance.
+4. **Feedback uptake predicted engagement, and responsibility retained a small direct path.** Feedback uptake was associated with later engagement at 0.291, and cognitive responsibility retained a small direct association at 0.147 (significant at 0.043).
+5. **The sequential pathway held while the responsibility-only pathway did not.** The indirect association through responsibility and then feedback uptake and the feedback-only association both had intervals excluding zero, whereas the responsibility-only association's interval included zero.
+6. **The pathway survived adjustment for how students used AI.** Adding use duration, task type, and interaction rounds separately and then together left the sequential indirect effect stable, with every interval excluding zero.
+7. **Attrition did not obviously select on the focal measures.** Of 577 eligible respondents, 492 formed the analytic sample, and comparisons between completers and dropouts on the four focal constructs were nonsignificant.
 
 ## Four waves with baseline controls, and what that buys
 

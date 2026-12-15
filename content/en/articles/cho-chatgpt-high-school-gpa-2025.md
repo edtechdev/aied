@@ -1,7 +1,7 @@
 ---
 title: "Impact of ChatGPT on High School Grade Point Average: A Comparative Study by Subject, School Type, and Socioeconomic Factors"
 created: "2026-11-15T06:40:00-05:00"
-updated: "2026-11-15T06:40:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 sources: ['raw/papers/cho-chatgpt-high-school-gpa-2025.md']
 source_url: "https://doi.org/10.35745/eiet2025v05.02.0008"
@@ -28,14 +28,14 @@ ai_assist:
     agent: Hermes-Agent
 ---
 
-> **Synthesis:** Cho (2025) reviews studies linking ChatGPT use to high school GPA in essay writing and mathematics, then compares it by school type, household income, parental education, and teacher and peer context. The reviewed estimates are consistently positive — 0.31 GPA points for weekly writing use (Kim et al., 2024) and 0.18 for mathematics homework in a randomized trial (Micabalo et al., 2024) — but the pattern is distributional. Private school users out-gained public school users (0.38 against 0.28 in writing), students above median income out-gained lower-income students (0.42 against 0.15 over three months), and children of college-educated parents out-gained children of parents who finished high school. Cho calls this a "triple divide" of institutional, socioeconomic, and pedagogical readiness: [[generative-ai|generative AI]] widens gaps unless infrastructure, training, and [[ai-literacy|AI literacy]] are funded together.
+> **Synthesis:** Cho (2025) reviews studies linking ChatGPT use to [[secondary-education|high school]] GPA in essay writing and mathematics, then compares it by school type, household income, parental education, and teacher and peer context. The reviewed estimates are consistently positive — gains in GPA for weekly writing use (Kim et al., 2024) and a smaller gain for mathematics homework in a randomized trial (Micabalo et al., 2024) — but the pattern is distributional. Private school users out-gained public school users (0.38 against 0.28 in writing), students above median income out-gained lower-income students (0.42 against 0.15 over three months), and children of college-educated parents out-gained children of parents who finished high school. Cho calls this a "triple divide" of institutional, socioeconomic, and pedagogical readiness: [[generative-ai|generative AI]] widens gaps unless infrastructure, training, and [[ai-literacy|AI literacy]] are funded together.
 
 ## Key Findings
 
 1. **Writing gains reached the transcript, not just the draft.** Students using ChatGPT on at least two writing assignments a week for a semester gained 0.31 GPA points, mostly among weaker writers (Kim et al., 2024).
-2. **Mathematics moved less than writing.** In a randomized trial of 1,200 students from 20 schools, ChatGPT in mathematics homework raised GPA by 0.18 points, mostly in algebra and geometry and least in advanced placement courses (Micabalo et al., 2024).
+2. **Mathematics moved less than writing.** In a randomized trial, ChatGPT in mathematics homework raised GPA by 0.18 points, mostly in algebra and geometry and least in advanced placement courses (Micabalo et al., 2024).
 3. **The same tool paid off more in better-resourced schools.** Private school students who used ChatGPT regularly gained 0.38 points in writing and 0.23 in mathematics, against 0.28 and 0.15 for public school users.
-4. **Household income separated users by a wide margin.** In the OECD pilot survey of 7,800 students in 9 countries, above-median-income students gained 0.42 GPA points after three months of use, versus 0.15 for low-income students, who more often misread AI feedback.
+4. **Household income separated users by a wide margin.** In the OECD pilot survey, above-median-income students gained 0.42 GPA points after three months of use, versus 0.15 for low-income students, who more often misread AI feedback.
 5. **Parental education predicted how the tool was used.** Students with a bachelor's-educated parent gained 0.34 in writing and 0.19 in mathematics; those whose parents finished high school gained 0.21 and 0.11, accepting answers without challenge (Ni et al., 2025).
 6. **Teacher readiness tracked with outcomes.** Schools running regular AI workshops and incentives reported gains of 0.29 points, against 0.12 where integration was optional or unregulated (UNESCO, 2025).
 7. **The gain came with a cost to originality.** Coherence and clarity rose in AI-assisted essays while originality fell slightly, and plagiarism detectors missed AI-generated text (Khalifa and Albadawy, 2024).

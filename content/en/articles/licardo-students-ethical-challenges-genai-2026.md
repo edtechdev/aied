@@ -1,7 +1,7 @@
 ---
 title: "From Plagiarism to Critical Thinking: How Students at Different Educational Levels Perceive the Ethical Challenges of Generative AI"
 created: "2026-11-21T08:20:00-05:00"
-updated: "2026-11-21T08:20:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 published: "2026"
 discipline: [learning sciences]
@@ -31,7 +31,7 @@ connected_concepts: [generative-ai, ai-literacy, critical-thinking, academic-int
 connected_articles: []
 ---
 
-> **Synthesis:** Licardo and Šindić ask whether students at different educational levels weight the [[ethics|ethical]] challenges of [[generative-ai|generative AI]] differently, or whether they converge on the same concerns. In a cross-sectional survey of 1,299 Slovenian students — 315 in Grades 7–9, 535 in secondary programs, and 449 in universities — they compared agreement with eight general educational challenges and ratings of the importance of ten ethical challenges, then tested whether educational level explained additional variance in an overall ethical-importance score beyond gender, self-rated AI knowledge, and familiarity. Statistically significant differences appeared for 17 of the 18 items, with generally larger effects for ethical challenges; university students consistently rated ethical issues as more important, and the widest gaps concerned [[critical-thinking|critical evaluation]], plagiarism, and false or inaccurate AI-generated information. Educational level added 15.3 percentage points of explained variance in the regression, while self-rated knowledge and familiarity contributed nothing detectable. The design is cross-sectional and built entirely on [[self-report-measures|self-report]], and multigroup factor analysis did not establish measurement invariance, so the findings describe differences in perceived salience rather than developmental progress or demonstrated ethical competence.
+> **Synthesis:** Licardo and Šindić (2026) ask whether students at different educational levels weight the [[ethics|ethical]] challenges of [[generative-ai|generative AI]] differently, or whether they converge on the same concerns. In a cross-sectional survey of 1,299 Slovenian students across primary, secondary and [[higher-ed|university]] levels, they compared agreement with eight general educational challenges and ratings of the importance of ten ethical challenges, then tested whether educational level explained additional variance in an overall ethical-importance score beyond gender, self-rated AI knowledge, and familiarity. Statistically significant differences appeared for 17 of the 18 items, with generally larger effects for ethical challenges; university students consistently rated ethical issues as more important, and the widest gaps concerned [[critical-thinking|critical evaluation]], plagiarism, and false or inaccurate AI-generated information. Educational level added 15.3 percentage points of explained variance in the regression, while self-rated knowledge and familiarity contributed nothing detectable. The design is cross-sectional and built entirely on [[self-report-measures|self-report]], and multigroup factor analysis did not establish measurement invariance, so the findings describe differences in perceived salience rather than developmental progress or demonstrated ethical competence.
 
 ## Key Findings
 

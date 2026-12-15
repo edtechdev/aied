@@ -1,7 +1,7 @@
 ---
 title: "What’s at stake? Young people’s thoughts on generative AI in their learning spaces"
 created: "2026-11-30T07:40:44-05:00"
-updated: "2026-11-30T07:40:44-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Dyer, H. T.", "Wilson, C.", "Atabey, A.", "Botta, C.", "Priyadharshini, E.", "Robertson, J.", "Ross, J."]
 published: "2026"
@@ -31,11 +31,11 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Twenty-two young people in three UK schools took part in 16 sessions, 12 of them speculative participatory workshops, in which they used [[generative-ai|generative AI]] and then argued with it, and the views they produced were not thin preferences but a critique of the commercial model behind the tools. Working through Henri Lefebvre's account of socially produced space, Dyer and colleagues organize what participants described into five themes: representation, personalization, labor costs, educational and environmental costs, and [[agency|agency]] and rights. Across all five, participants measured the products against educational values they already held and found them wanting, describing AI as a broken mirror, an unreliable tutor, and a system that extracts data and energy without asking. The authors' conclusion is that [[ai-literacy|AI literacy]] cannot be an individual competency when the harms are institutional.
+> **Synthesis:** Dyer et al. (2026) worked with 22 young people in three UK schools across 16 sessions, 12 of them speculative participatory workshops, in which they used [[generative-ai|generative AI]] and then argued with it, and the views they produced were not thin preferences but a critique of the commercial model behind the tools. Working through Henri Lefebvre's account of socially produced space, Dyer and colleagues organize what participants described into five themes: representation, personalization, labor costs, educational and environmental costs, and [[agency|agency]] and rights. Across all five, participants measured the products against educational values they already held and found them wanting, describing AI as a broken mirror, an unreliable tutor, and a system that extracts data and energy without asking. The authors' conclusion is that [[ai-literacy|AI literacy]] cannot be an individual competency when the harms are institutional.
 
 Policy documents and vendor pitches now describe what young people want from AI in school, and little of that description comes from young people themselves. Where consultation does happen, it tends to ask students about their experience of tools already in front of them, which narrows the question to use and leaves the purpose of education unexamined. This study reverses that order: it put the tools in front of students as objects to test, break, and imagine otherwise.
 
-Twenty-two young people took part at three UK sites: a secondary school in Edinburgh (ages 15–17), a secondary school in Norfolk (ages 17–18), and an additional support needs school in Edinburgh (ages 13–16). Participants were self-selecting, invited through their schools, and did not need prior experience of GenAI. The project ran 12 speculative participatory workshops of 1.5 hours, plus four one-to-one sessions, 16 sessions in total, in summer 2024, using ChatGPT, Co-Pilot, MidJourney and the accessible image tool MindsEye alongside collage, placard and zine making. In the additional support needs school, sessions ran during class time with teachers and support staff present and followed a co-design approach developed for minimally verbal participants.
+Twenty-two young people took part at three UK sites: a [[secondary-education|secondary school]] in Edinburgh (ages 15–17), a secondary school in Norfolk (ages 17–18), and an additional support needs school in Edinburgh (ages 13–16). Participants were self-selecting, invited through their schools, and did not need prior experience of GenAI. The project ran 12 speculative participatory workshops of 1.5 hours, plus four one-to-one sessions, 16 sessions in total, in summer 2024, using ChatGPT, Co-Pilot, MidJourney and the accessible image tool MindsEye alongside collage, placard and zine making. In the additional support needs school, sessions ran during class time with teachers and support staff present and followed a co-design approach developed for minimally verbal participants.
 
 ## Key Findings
 

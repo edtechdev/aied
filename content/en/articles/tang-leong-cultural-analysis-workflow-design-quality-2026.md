@@ -1,7 +1,7 @@
 ---
 title: "AI-supported cultural-analysis workflows and expert-rated student design quality: a classroom comparison"
 created: "2026-12-04T09:13:27-05:00"
-updated: "2026-12-09T12:20:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Tang, Y.", "Leong, W. Y."]
 published: "2026"
@@ -30,17 +30,17 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Tang and Leong (2026) compare two ways of teaching an undergraduate [[design-education|cultural-creative design course]] on the same platform and image-model family. In the supported workflow, students analyzed a cultural object with Material–Behavior–Spirit cards, could assemble card text into an [[generative-ai|image-generation request]], and followed a stage tracker, a dialogue mentor and a reflection sequence. In the basic workflow they kept free-form notes and wrote their own requests, which a general-purpose agent rewrote and expanded. Eight judges rated 199 submissions from 170 students blind to condition on an eleven-criterion rubric, producing 1,082 ratings; the primary analytic sample was 119 submissions from 106 students whose images were all traceable to documented generation sessions. Overall quality averaged 4.37 in the supported condition and 3.64 in the basic condition on a seven-point scale, a difference of 0.73 points on the rating scale, with a confidence interval clear of zero, or 0.98 points across all rated work. The design is a quasi-experiment with intact classes, so the result is an association rather than a causal claim.
+> **Synthesis:** Tang and Leong (2026) compare two ways of teaching an [[undergraduate-education|undergraduate]] [[design-education|cultural-creative design course]] on the same platform and image-model family. In the supported workflow, students analyzed a cultural object with Material–Behavior–Spirit cards, could assemble card text into an [[generative-ai|image-generation request]], and followed a stage tracker, a dialogue mentor and a reflection sequence. In the basic workflow they kept free-form notes and wrote their own requests, which a general-purpose agent rewrote and expanded. Eight judges rated submissions from students blind to condition on an eleven-criterion rubric, and the primary analytic sample was restricted to submissions whose images were traceable to documented generation sessions. Overall quality averaged 4.37 in the supported condition and 3.64 in the basic condition on a seven-point scale, a difference clear of zero, or 0.98 points across all rated work. The design is a quasi-experiment with intact classes, so the result is an association rather than a causal claim.
 
 ## Key Findings
 
-1. **The supported workflow was rated higher on overall quality.** In the fully linked sample, means were 4.37 (SD 0.65) and 3.64 (SD 0.66), a difference of 0.73 points (CR1 95 percent interval 0.34 to 1.12); across all 199 rated submissions the difference was 0.98 points (0.53 to 1.42).
-2. **The difference ran across the whole rubric.** All ten secondary criteria favored the supported workflow, by 0.60 to 0.87 points in the fully linked sample (BH q < .05) and by 0.84 to 1.17 points across all rated work (BH q < .01).
-3. **No criterion group gained disproportionately.** The exploratory composites differed by 0.78 points for intangible cultural meaning, 0.79 for concrete cultural content and 0.64 for visual-formal quality, and the intangible-minus-concrete gap was 0.00 points [−0.17, 0.16].
-4. **The top-up comparison was imprecise.** Among top-up visual-communication-design classes the fully linked difference was 0.77 points (CR1 95 percent interval −0.24 to 1.78); restricting to visual-communication-design students gave 0.84 (0.06 to 1.62) under CR1, but the CR2 interval included zero (−0.50 to 2.19).
-5. **Traceability differed sharply by condition.** Every image was linked to a documented generation session in 42 of 98 supported submissions (42.9 percent) and 77 of 101 basic submissions (76.2 percent), and unlinked supported submissions were rated higher than linked ones (4.73 versus 4.29).
-6. **Students used the two interfaces very differently.** Exported MBS completeness averaged 77.9 percent for supported users and 1.7 percent for basic users, and supported users logged 202 versus 63 minutes of canvas editing (difference 139.00 min, CR1 95 percent interval 0.90 to 277.11).
-7. **Perceived outcomes were similar even though judged quality was not.** Second-questionnaire means were 5.32 versus 4.91 for satisfaction, 5.48 versus 5.30 for perceived cultural translation depth, and 5.54 versus 5.53 for [[creativity|creative agency]], with only creative agency meeting the equivalence criterion.
+1. **The supported workflow was rated higher on overall quality.** In the fully linked sample, the supported condition averaged 4.37 against 3.64 for the basic condition on a seven-point scale, and the gap held across all 199 rated submissions.
+2. **The difference ran across the whole rubric.** All ten secondary criteria favored the supported workflow, with every criterion difference statistically significant after correction.
+3. **No criterion group gained disproportionately.** Differences for intangible cultural meaning, concrete cultural content and visual-formal quality were similar, and the gap between intangible and concrete was effectively zero.
+4. **The top-up comparison was imprecise.** Among top-up visual-communication-design classes the fully linked difference was positive, but its confidence interval included zero; restricting to visual-communication-design students moved the estimate but uncertainty remained wide.
+5. **Traceability differed sharply by condition.** Every image was linked to a documented generation session in 42.9 percent of supported submissions against 76.2 percent of basic submissions, and unlinked supported submissions were rated higher than linked ones.
+6. **Students used the two interfaces very differently.** Exported MBS completeness averaged 77.9 percent for supported users against 1.7 percent for basic users, and supported users logged far more canvas editing time.
+7. **Perceived outcomes were similar even though judged quality was not.** Second-questionnaire means were similar for satisfaction, perceived cultural translation depth, and [[creativity|creative agency]], with only creative agency meeting the equivalence criterion.
 
 ## What the comparison can and cannot attribute to the workflow
 

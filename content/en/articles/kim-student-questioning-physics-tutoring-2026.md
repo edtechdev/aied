@@ -1,7 +1,7 @@
 ---
 title: "Student-Initiated Questioning in LLM-based Physics Tutoring: Metacognitive Regulation and Dialogic Uptake"
 created: "2026-12-03T01:38:00-05:00"
-updated: "2026-12-03T01:38:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 authors: ["Eunhye Kim", "Hunkoog Jho"]
 venue: "Journal of Science Education and Technology"
@@ -30,17 +30,17 @@ source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Kim and Jho (2026) analyze 112 spontaneous, problem-related questions that 18 Korean [[undergraduate-education|undergraduates]] asked a GPT-4o [[conversational-ai|conversational tutor]] while solving thermodynamics problems. Coding every question for the [[metacognition|metacognitive]] function it served and every student response for its level of dialogic uptake, they find that questioning was not information-seeking but regulation: monitoring appeared in 87 of 131 function codes, and 83.8% of student responses reached the two highest uptake levels. The association that carries the paper is between sustained in-task monitoring and the deepest engagement — monitoring accounted for 11 of the 13 Level 3 responses — while retrospective evaluation was rare and never reached transfer. The authors read the result as evidence that conversational [[intelligent-tutoring]] can restore learner [[agency|agency]] in [[physics-education|physics]], and warn that a single conversational tutor may only reach the students who already ask.
+> **Synthesis:** Kim and Jho (2026) analyze 112 spontaneous, problem-related questions that 18 Korean [[undergraduate-education|undergraduates]] asked a GPT-4o [[conversational-ai|conversational tutor]] while solving thermodynamics problems. Coding every question for the [[metacognition|metacognitive]] function it served and every student response for its level of dialogic uptake, they find that questioning was not information-seeking but regulation: monitoring was the dominant function, and most student responses reached the two highest uptake levels. The association that carries the paper is between sustained in-task monitoring and the deepest engagement — monitoring accounted for 11 of the 13 deepest-level responses — while retrospective evaluation was rare and never reached transfer. The authors read the result as evidence that conversational [[intelligent-tutoring]] can restore learner [[agency|agency]] in [[physics-education|physics]], and warn that a single conversational tutor may only reach the students who already ask.
 
 *[[qualitative-research|Qualitative analysis]] of logged student–system interactions from an [[llm|LLM]]-based conversational intelligent tutoring system in a thermodynamics course, autumn semester 2024. Eighteen junior and senior undergraduates generated 318 student-initiated utterances, of which 112 problem-related questions were coded for metacognitive function (Cohen's κ = 0.91, with a third coder at κ = 0.89 on 25%) and for uptake level in the AI-trigger → student-response pair.*
 
 ## Key Findings
 
-1. **Questions were acts of regulation, not just requests for information.** Across 112 questions the coders recorded 131 metacognitive function codes: Monitoring appeared in 87 questions, Planning in 37, and Evaluation in 7, so students mostly checked their understanding mid-solution rather than setting goals beforehand or reviewing afterwards.
-2. **Most student-initiated dialogue reached a high level.** Of the responses to AI turns, 71.4% were Level 2 (Generating and Probing) and 11.6% were Level 3 (Applying and Connecting); Level 1 tracking was rare at 3.6%, while 13.4% showed no uptake at all.
+1. **Questions were acts of regulation, not just requests for information.** Across 112 questions the coders recorded 131 metacognitive function codes: monitoring dominated, with planning and evaluation far rarer, so students mostly checked their understanding mid-solution rather than setting goals beforehand or reviewing afterwards.
+2. **Most student-initiated dialogue reached a high level.** Of the responses to AI turns, most reached the two highest uptake levels, with Generating and Probing more common than Applying and Connecting; simple tracking was rare, and a minority showed no uptake at all.
 3. **Monitoring, not evaluation, accompanied the deepest engagement.** Monitoring was significantly associated with high-level uptake and accounted for 11 of the 13 Level 3 responses, while the seven Evaluation questions produced none and Planning showed no association with the deepest level.
 4. **Framing the problem was the most common intent.** Problem-related requests made up 32.1% of the questions, solution-related requests 23.2%, assessment requests 13.4%, and error-check requests 6.3%, so the first cognitive hurdle was interpreting the problem rather than executing a solution.
-5. **Asking was concentrated in a few students.** Of 648 logged interactions, 318 involved a student-initiated utterance; the 112 problem-related questions averaged 7.0 per student but ranged from 1 to 35, and the three most active students produced 58% of them.
+5. **Asking was concentrated in a few students.** Among 648 logged interactions, 318 involved a student-initiated utterance; the 112 problem-related questions were distributed unevenly, and the three most active students produced more than half of them.
 6. **Questioning did not track [[learning-gains|prior achievement]].** A student's volume of questioning was not significantly correlated with their accuracy across the problems, whether measured over all student-initiated utterances or over problem-related questions only.
 7. **Error checks were rare but qualitatively different.** The smallest category, at 6.3%, was students identifying a contradiction in the system's problem statement or feedback — a role reversal in which the student became a critical partner rather than a recipient.
 
@@ -71,7 +71,7 @@ Three limits bound that reading, and the authors state them. The Level 3 count i
 
 ## Limitations
 
-- The sample is 18 junior and senior undergraduates at one Korean university, all native Korean speakers, so the patterns are offered as an in-depth description rather than a generalizable estimate.
+- The sample is 18 junior and senior undergraduates at one Korean [[higher-ed|university]], all native Korean speakers, so the patterns are offered as an in-depth description rather than a generalizable estimate.
 - There was no no-affordance or traditional-ITS comparison condition, so nothing here measures a change from a prior state or isolates the conversational design as the cause.
 - Only 112 of 318 student-initiated utterances were retained as problem-related, and 15 further utterances were placed in a residual category; that boundary is an analytic decision the authors report rather than a natural kind.
 - Problem generation was judged appropriate in 64.5% of cases, so some of the critical questioning may respond to flawed items rather than to the physics.

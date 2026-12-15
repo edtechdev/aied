@@ -1,7 +1,7 @@
 ---
 title: "How AI literacy influences student satisfaction: The roles of self-efficacy, effective use, and information quality"
 created: "2026-12-02T03:35:00-05:00"
-updated: "2026-12-02T03:35:00-05:00"
+updated: "2026-12-15T15:30:00-05:00"
 type: article
 foundations: [ai-literacy]
 pedagogy: [self-efficacy, student-experience]
@@ -28,7 +28,7 @@ ai_assist:
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Mulyana and Purwita (2026) asked why students on the same [[generative-ai|generative AI]] platform report different satisfaction, testing a five-construct post-[[technology-acceptance-model|adoption model]] on 310 undergraduates in Surabaya with partial least squares structural equation modeling. Perceived information quality was the strongest correlate of satisfaction while effective use was not significantly related to it, and the cross-sectional design cannot show that [[ai-literacy|literacy]] caused satisfaction.
+> **Synthesis:** Mulyana and Purwita (2026) asked why students on the same [[generative-ai|generative AI]] platform report different satisfaction, testing a five-construct post-[[technology-acceptance-model|adoption model]] on 310 [[undergraduate-education|undergraduates]] in Surabaya with partial least squares structural equation modeling. Perceived information quality was the strongest correlate of satisfaction while effective use was not significantly related to it, and the cross-sectional design cannot show that [[ai-literacy|literacy]] caused satisfaction.
 
 ## Key Findings
 
@@ -44,11 +44,11 @@ verified: [citation, numbers]
 
 The model deliberately skips adoption: the five constructs mark what happens afterwards. AI literacy is the upstream capability, adapted from Ng et al. (2021) and Wang et al. (2023); [[self-efficacy|AI self-efficacy]] is confidence to act on it; effective AI use is goal-directed, iterative, verified interaction (Burton-Jones & Grange, 2013); information quality is the perceived quality of output; satisfaction is the overall evaluation (DeLone & McLean, 2003).
 
-Of 311 responses, one was removed because the respondent studied outside Surabaya, leaving 310 active undergraduates recruited purposively from Surabaya universities. The initial target of 220 came from a 10-times heuristic on 22 statements, reported as a planning guideline, not a power analysis. The instrument held 22 indicators — literacy 5, self-efficacy 4, effective use 4, information quality 5, satisfaction 4 — on a five-level Likert scale. Analysis used SmartPLS version 4, with bootstrapping of 5,000 subsamples at a 5% significance level.
+After one response was removed for an out-of-region respondent, 310 active undergraduates remained, recruited purposively from Surabaya [[higher-ed|universities]]. The initial target came from a 10-times heuristic on 22 statements, reported as a planning guideline, not a power analysis. The instrument held 22 indicators on a five-level Likert scale, split across the five constructs. Analysis used SmartPLS with bootstrapping at a 5% significance level.
 
 ## What the coefficients show
 
-On the main sample, outer loadings ran from 0.733 to 0.804, AVE from 0.596 to 0.624 and composite reliability from 0.858 to 0.887, with HTMT ratios between 0.407 and 0.773. Seven of the eight paths were significant. AI literacy predicted effective use (β=0.461, t=7.133, p<0.001), self-efficacy (β=0.340, t=5.496, p<0.001) and information quality (β=0.279, t=5.075, p<0.001). Self-efficacy predicted effective use (β=0.263, t=3.629, p<0.001) and information quality (β=0.456, t=10.824, p<0.001); effective use predicted information quality (β=0.137, t=2.487, p=0.013) but not satisfaction (β=0.117, t=1.709, p=0.087), while information quality predicted satisfaction most strongly (β=0.577, t=10.452, p<0.001). R² was 11.5% for self-efficacy, 36.4% for effective use, 48.5% for information quality and 41.1% for satisfaction. Effect sizes were large only for information quality to satisfaction (f²=0.434) and absent for effective use to satisfaction (f²=0.018), and every Q²predict value exceeded zero.
+On the main sample, outer loadings, AVE, composite reliability and HTMT all cleared the usual thresholds. Seven of the eight paths were significant. AI literacy predicted effective use, self-efficacy and information quality; self-efficacy predicted effective use and information quality; effective use predicted information quality but not satisfaction; and information quality predicted satisfaction most strongly. R² was 11.5% for self-efficacy, 36.4% for effective use, 48.5% for information quality and 41.1% for satisfaction. Effect sizes were large only for information quality to satisfaction and absent for effective use to satisfaction, and every Q²predict value exceeded zero.
 
 ## Why output quality, not quality of use, carried satisfaction
 
