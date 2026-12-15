@@ -1,7 +1,7 @@
 ---
 title: "Integrating AI Chatbots With Gamification to Enhance Learning With Teachers"
 created: "2026-12-09T12:42:11-05:00"
-updated: "2026-12-09T12:43:11-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Paganelli, A.", "Logsdon, J."]
 published: "2026"
@@ -26,19 +26,23 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Paganelli and Logsdon (2026) report four design-based research cycles that built a gamified AI chatbot for in-service educators preparing for a high-stakes licensure examination — the Praxis 5312 for school library media — inside a fully online teacher preparation program. Sixteen participants engaged across the cycles, with researchers and program stakeholders testing early builds and graduate participants testing the final one. The design lessons are concrete: a curated corpus beat open web content, a named persona ("Library Media Praxis Coach") fixed the tone, and the gamified layer was diagnostic quizzes, explanatory feedback, study recommendations and badge-style progress markers. Participants' open-ended responses showed cautious interest rather than endorsement — efficiency and immediate feedback on one side, accuracy, overreliance and authenticity on the other. A 17-item survey of generative AI [[self-efficacy|self-efficacy]] described confidence and comfort but reported no outcome for the exam itself. For [[teacher-ai-competency]] and [[game-based-learning]], the contribution is a documented [[design-based-research]] process for building an AI study coach, not evidence that it raises pass rates.
+> **Synthesis:** Paganelli and Logsdon (2026) report four design-based research cycles that built a gamified AI [[conversational-ai|chatbot]] for in-service educators preparing for a high-stakes licensure examination — the Praxis 5312 for school library media — inside a fully online [[teacher-education|teacher preparation program]]. Sixteen participants engaged across the cycles, with researchers and program stakeholders testing early builds and graduate participants testing the final one. The design lessons are concrete: a curated corpus beat open web content, a named persona ("Library Media Praxis Coach") fixed the tone, and the gamified layer was diagnostic quizzes, explanatory [[feedback|feedback]], study recommendations and badge-style progress markers. Participants' open-ended responses showed cautious interest rather than endorsement — efficiency and immediate feedback on one side, accuracy, [[cognitive-offloading|overreliance]] and authenticity on the other. A 17-item survey of generative AI [[self-efficacy|self-efficacy]] described confidence and comfort but reported no outcome for the exam itself. For [[teacher-ai-competency]] and [[game-based-learning]], the contribution is a documented [[design-based-research]] process for building an AI study coach, not evidence that it raises pass rates.
 
 ## Key Findings
 
 1. **Four DBR cycles produced a working study coach, and the early cycles were about constraints rather than features.** Cycle 1 fixed the instructional foundation — a curated Praxis corpus, quiz and flashcard formats, coaching-style feedback, a defined persona. Cycle 2 was an internal member check; Cycle 3 brought two adjunct faculty who had already passed the Library Media Praxis; Cycle 4 put the tool in front of program participants.
 2. **Curated material, not open retrieval, was the design decision that carried everything else.** The team bounded content to Praxis 5312 materials, AASL standards and program resources, so the chatbot's answers could be checked against a document set the program already trusted — a choice the authors trace directly to the literature review rather than to a trial.
-3. **The gamified layer was motivational scaffolding around feedback, not points for their own sake.** Diagnostic quizzes, individualized study recommendations, coaching feedback and badge-style progress markers were the four elements retained across cycles; the participants' transcripts show them activating as intended, and the design accounts describe them as supporting sustained interaction with difficult content.
+3. **The gamified layer was motivational [[scaffolding|scaffolding]] around feedback, not points for their own sake.** [[formative-assessment|Diagnostic quizzes]], individualized study recommendations, coaching feedback and badge-style progress markers were the four elements retained across cycles; the participants' transcripts show them activating as intended, and the design accounts describe them as supporting sustained interaction with difficult content.
 4. **Participants held both benefit and doubt in the same response.** Open-ended replies named efficiency, idea generation, immediate feedback, independent study and problem-solving help alongside concerns about accuracy, transparency, overreliance, authenticity and uncertainty about professional norms — some describing fear of "doing something wrong," others reporting prior familiarity and comfort.
 5. **The self-efficacy pattern was asymmetric.** On the 17-item survey, educators reported ease of working with AI, confidence completing tasks with AI and not being frightened by it, while reporting comparatively more difficulty with confusion, dependence on instructional support and getting the results they wanted.
-6. **The final design responded to the qualitative data rather than to the survey.** Clearer onboarding, low-stakes experimentation, supportive rather than punitive feedback and a standing instruction to check AI output against curated materials were added after Cycle 4 responses, addressing the four conditions the authors associate with [[self-efficacy]]: successful practice, understandable guidance, task-specific feedback and reduced role ambiguity.
+6. **The final design responded to the [[qualitative-research|qualitative data]] rather than to the survey.** Clearer onboarding, low-stakes experimentation, supportive rather than punitive feedback and a standing instruction to check AI output against curated materials were added after Cycle 4 responses, addressing the four conditions the authors associate with [[self-efficacy]]: successful practice, understandable guidance, task-specific feedback and reduced role ambiguity.
 7. **The study produced a design framework, not an outcome.** "Responsible AI Instructional Design" is presented as a set of principles for further implementation. No Praxis pass rates, retention figures or comparison against other preparation methods are reported.
 
 ## What the cycles actually changed

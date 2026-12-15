@@ -1,7 +1,7 @@
 ---
 title: "Predicting student performance: A comprehensive review of machine learning, deep learning, and explainable AI approaches"
 created: "2026-12-14T08:52:05-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 sources: ['raw/papers/boujmiraz-student-performance-prediction-review-2026.md']
 confidence: high
@@ -23,6 +23,10 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 > **Synthesis:** Boujmiraz et al. (2026) reviewed peer-reviewed studies on using [[machine-learning|machine learning]] and deep learning to predict student performance, a core task in [[learning-analytics|learning analytics]]. Most studies sort students into groups — at risk or not, pass or fail — rather than forecast grades, because the point is early intervention. Tree-based models and neural networks dominate, and a few open datasets supply much of the evidence; reported accuracy varies more with the data and the preparation than with the model type. Only a handful of studies using black-box models explained their predictions, and few connect a prediction to a teaching decision. Data preparation — choosing features and balancing rare outcomes — accounts for much of the reported gain. The review can say which models score well on which data, not whether a flag changed what a teacher or student did; newer work is absent because its search closed early in 2024.
 
@@ -37,7 +41,7 @@ ai_assist:
 
 ## What the review covered
 
-The authors followed the standard systematic-review procedure — a fixed search, explicit inclusion rules, screening, then extraction — and kept 72 peer-reviewed journal articles on supervised learning and student performance, published between 2017 and early 2024. Reviews, conference papers and books were excluded. Most of the studies are in higher education, with a smaller group in secondary and high school, reflecting how much more university data is available.
+The authors followed the standard [[meta-analysis-systematic-review|systematic-review]] procedure — a fixed search, explicit inclusion rules, screening, then extraction — and kept 72 peer-reviewed journal articles on supervised learning and student performance, published between 2017 and early 2024. Reviews, conference papers and books were excluded. Most of the studies are in [[higher-ed|higher education]], with a smaller group in [[secondary-education|secondary]] and high school, reflecting how much more university data is available.
 
 They compared datasets, input features and labels, algorithms, and how performance was reported, and asked whether studies made the model's reasoning visible — their [[explainable-ai|explainable AI]] question. Because a pass/fail flag and a numeric grade are different tasks, classification and regression studies are compared separately.
 
@@ -45,7 +49,7 @@ They compared datasets, input features and labels, algorithms, and how performan
 
 The dominant task is classification. Studies usually ask whether a student belongs to a group such as at-risk or not, pass or fail, dropout or retained, because that flag can trigger support during a course. Predicting an actual grade is the smaller strand, and its error figures cannot be compared across studies when one uses a four-point scale and another a hundred-point scale.
 
-Two public datasets anchor the field: the Open University's learning analytics dataset, which links registrations, assessments, platform activity and demographics, and the UCI mathematics and Portuguese school records. Many other studies build on a single institution's private records. Most datasets are modest in size, which limits what deep learning can show.
+Two public datasets anchor the field: the Open University's learning analytics dataset, which links registrations, [[assessment|assessments]], platform activity and demographics, and the UCI [[math-education|mathematics]] and Portuguese school records. Many other studies build on a single institution's private records. Most datasets are modest in size, which limits what deep learning can show.
 
 Model families range from logistic regression and decision trees to neural networks and hybrids. Tree ensembles and neural networks are the most common, but the review finds no consistent winner: reported accuracy swings more within a family than between families, and the same algorithm behaves differently depending on features, tuning and class balance. Feature selection, balancing for rare outcomes, and behavioral signals such as platform activity and assessment performance recur among the strongest predictors.
 
@@ -53,7 +57,7 @@ That is the argument for explainability. Simple models such as decision trees an
 
 ## What to watch in your own data
 
-The review's most useful warning is about transfer. A model trained on one institution's records learns that institution's patterns. A high accuracy figure describes one label on one dataset and does not tell a school whether the same signal holds for its students.
+The review's most useful warning is about [[transfer-of-learning|transfer]]. A model trained on one institution's records learns that institution's patterns. A high accuracy figure describes one label on one dataset and does not tell a school whether the same signal holds for its students.
 
 The second warning is about proxies. Explanations lean on what is easy to measure — clicks, time on task, assessment access — while affective and social factors stay in the background. Interpretability alone does not fix a biased label or an unbalanced sample. And a flag becomes support only through people: an analytics team working with teaching staff, with an agreed routine for what happens next.
 

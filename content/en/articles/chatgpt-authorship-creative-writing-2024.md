@@ -2,7 +2,7 @@
 title: "Can ChatGPT be an author? Generative AI creative writing assistance and perceptions of authorship, creatorship, responsibility, and disclosure"
 source_url: "https://doi.org/10.1007/s00146-024-02081-0"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/chatgpt-authorship-creative-writing-2024.md']
@@ -24,9 +24,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Formosa et al. (2025) asked members of the public to judge a novelist who had help writing a fifty-page story, and varied both how much of the story the helper wrote and whether the helper was a person or ChatGPT. More help lowered the novelist's authorship, creatorship, and responsibility ratings no matter who provided it; the identity of the helper did not change those judgments of the novelist. It did change the helper's own credit—a human assistant was rated a stronger author and more responsible than ChatGPT—and it changed the felt duty to disclose, which was higher for human help. Readers appear to price the share of the text another party wrote, not whether that party was a machine. The measures were purpose-built for the study, and most were single items. The design uses one hypothetical scenario and a panel sample, so it describes lay judgment, not how publishers or courts should rule.
+> **Synthesis:** Formosa et al. (2025) asked members of the public to judge a novelist who had help [[writing-education|writing]] a fifty-page story, and varied both how much of the story the helper wrote and whether the helper was a person or [[generative-ai|ChatGPT]]. More help lowered the novelist's authorship, creatorship, and responsibility ratings no matter who provided it; the identity of the helper did not change those judgments of the novelist. It did change the helper's own credit—a human assistant was rated a stronger author and more responsible than ChatGPT—and it changed the felt duty to [[ai-use-disclosure|disclose]], which was higher for human help. Readers appear to price the share of the text another party wrote, not whether that party was a machine. The measures were purpose-built for the study, and most were single items. The design uses one hypothetical scenario and a panel sample, so it describes lay judgment, not how publishers or courts should rule.
 
 ## Key Findings
 
@@ -63,7 +67,7 @@ The paper's point is that the public and the institutions may be working from di
 - **Assessment designers.** Treat continuity as graded: a one-page edit and a co-written draft are not the same evidence, and a binary disclosure collapses them.
 - **Administrators.** Explain why institutional rules treat AI assistance more strictly than human help; respondents in this study did not share that priority.
 - **Journal editors and publishers.** Expect readers to see undisclosed human help as more requiring disclosure than undisclosed model help, and write rules that make the stricter standard explicit.
-- **Faculty developers.** Use the personhood and contract arguments as discussion material in AI literacy work; they are the reasons respondents gave for denying a model credit.
+- **Faculty developers.** Use the personhood and contract arguments as discussion material in [[ai-literacy|AI literacy]] work; they are the reasons respondents gave for denying a model credit.
 
 ## Limitations
 

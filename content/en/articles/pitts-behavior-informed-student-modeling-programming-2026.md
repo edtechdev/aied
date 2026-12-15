@@ -1,7 +1,7 @@
 ---
 title: "Behavior-Informed Student Modeling in Programming Practice"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-09T09:06:54-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Pitts, G.", "Mamidala, A.", "Pandya, A.", "Akram, B."]
 published: "2027"
@@ -23,6 +23,10 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -35,7 +39,7 @@ source_depth: full text
 3. **Combining both representations was worse than the best one alone.** The combined model reached 83.23, which is 0.28 AUC points below attempt-level signals alone, a difference the authors say reflects redundant or noisy information.
 4. **The two representations help at different moments in a problem.** On first compilable submissions, sequential patterns beat attempt-level signals by 0.27 AUC points and adding them to attempt-level signals gained 0.40; on later submissions attempt-level signals beat patterns by 2.70 points.
 5. **Evidence about progress is what makes a first submission hard to predict.** Before a student produces anything that compiles, the model has little information about the current problem, so recurring behavioral history carries more of the signal.
-6. **Prediction gains were small in absolute terms and came from an existing course platform.** The full improvement over baseline was on the order of one AUC point, measured on auto-graded Java exercises from CodeWorkout, not in a live intervention.
+6. **Prediction gains were small in absolute terms and came from an existing [[edtech-platform|course platform]].** The full improvement over baseline was on the order of one AUC point, measured on auto-graded Java exercises from CodeWorkout, not in a live intervention.
 
 ## What the behavioral signals contain, and what they added
 

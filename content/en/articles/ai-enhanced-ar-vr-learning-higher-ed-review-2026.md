@@ -1,7 +1,7 @@
 ---
 title: "Conceptualising AI-enhanced AR and VR learning in higher education classrooms: a systematic literature review"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Gil, M.", "Santiago, T."]
 published: "2026-12-07"
@@ -26,6 +26,10 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -37,9 +41,9 @@ source_depth: full text
 2. **Five domains replace technology typologies.** The framework organizes AI-enhanced AR and VR through classroom enactment conditions, learner experience, pedagogical organization, ethics, and learning outcomes, and a study can contribute to more than one domain.
 3. **Readiness is enacted, not attitudinal.** Recognizing AI in everyday life did not translate into comfort or confidence in educational use; readiness developed through [[curriculum-design|curriculum]] exposure, guided participation, and chances to build capability in context.
 4. **Immersion needs interaction and [[usability-research|usability]] to matter.** Presence became pedagogically significant when students had to respond, practice, or decide, while discomfort, interface friction, and limited access interrupted otherwise valuable immersive experiences.
-5. **Effects concentrate in short-term, [[self-report-measures|self-reported]] outcomes.** Studies measured engagement, motivation, satisfaction, usability, and readiness more often than assessed performance, and several reported favorable experiences without measurable differences between conditions.
+5. **Effects concentrate in short-term, [[self-report-measures|self-reported]] outcomes.** Studies measured engagement, [[motivation|motivation]], satisfaction, usability, and readiness more often than assessed performance, and several reported favorable experiences without measurable differences between conditions.
 6. **Feedback effects depend on the practice sequence.** [[intelligent-tutoring|AI tutoring]] helped on specific simulated-performance measures but not all of them, while in a headset-based suturing task improvement tracked the amount of practice rather than teaching modality.
-7. **Ethics is treated as cross-cutting.** Epistemic, relational, and protective concerns — trust in generated content, realism of virtual patients, gaze records of attention — shape who can participate and how outcomes are interpreted.
+7. **Ethics is treated as cross-cutting.** Epistemic, relational, and protective concerns — [[trust|trust]] in generated content, realism of virtual patients, gaze records of attention — shape who can participate and how outcomes are interpreted.
 
 ## Reading a fragmented field through a classroom lens
 
@@ -47,7 +51,7 @@ The review searched Scopus and Web of Science in December 2025 and moved from 87
 
 ## Enactment, experience, and organization
 
-The first three domains trace the path from a workable setup to a taught activity. Enactment conditions cover readiness, affordances, and scalability, and the review treats readiness as built through curriculum exposure and guided participation rather than produced by familiarity. Learner experience covers immersion, interaction, usability, and [[accessibility|access]], and the studies keep showing that presence is not pedagogy on its own. In Chan's public speaking study, VR rehearsal felt more realistic and less threatening, yet discomfort and technical problems could interrupt it. In the AR laboratory studied by Çoban et al., conceptual [[ai-feedback-quality|AI feedback]] turned attention toward model [[visualization|visualizations]] while procedural feedback turned it toward experimental materials — the same environment supporting two different tasks. Organization is where [[experiential-learning|purposeful experience]] becomes instruction: sequencing, [[scaffolding|support]] for entry, [[teacher-role|teacher facilitation]], and [[feedback|feedback]] placed inside a practice sequence. Liaw et al. show the scalability case and its limit at once, since AI partners eased cohort constraints while raising questions about the quality of the interaction being expanded.
+The first three domains trace the path from a workable setup to a taught activity. Enactment conditions cover readiness, affordances, and scalability, and the review treats readiness as built through curriculum exposure and guided participation rather than produced by familiarity. Learner experience covers immersion, interaction, usability, and [[accessibility|access]], and the studies keep showing that presence is not pedagogy on its own. In Chan's [[speaking-and-presentation|public speaking]] study, VR rehearsal felt more realistic and less threatening, yet discomfort and technical problems could interrupt it. In the AR laboratory studied by Çoban et al., conceptual [[ai-feedback-quality|AI feedback]] turned attention toward model [[visualization|visualizations]] while procedural feedback turned it toward experimental materials — the same environment supporting two different tasks. Organization is where [[experiential-learning|purposeful experience]] becomes instruction: sequencing, [[scaffolding|support]] for entry, [[teacher-role|teacher facilitation]], and [[feedback|feedback]] placed inside a practice sequence. Liaw et al. show the scalability case and its limit at once, since AI partners eased cohort constraints while raising questions about the quality of the interaction being expanded.
 
 ## What the outcome evidence does and does not support
 

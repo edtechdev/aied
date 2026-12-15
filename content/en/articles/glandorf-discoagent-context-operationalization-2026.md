@@ -2,7 +2,7 @@
 title: "DiscoAgent: LLM-Based Agents That Discover Context to Operationalize Theory in Trace-Based Learning Analytics"
 doi: "10.48550/arXiv.2612.14896"
 created: "2026-12-13T07:56:34-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 sources: ['raw/papers/glandorf-discoagent-context-operationalization-2026.md']
 confidence: high
@@ -27,6 +27,10 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Glandorf et al. (2026) introduce [[agentic-ai|DiscoAgent]], a tool for [[learning-analytics|learning analytics]] that tries to automate the slow part of turning clickstream logs into measures of learning: reading a new platform, working out what its interface requires, and writing code that produces indicators. In tests across six learning environments, the agent explored each platform and its logs, then answered most expert-written questions about the context correctly, outperforming a static model, a screenshot-based model and a non-expert human with the same access. Experts also judged most of its indicators relevant to the intended construct — but more than half of those drew a concern about whether the traces were the right evidence. The authors conclude that implementation can be delegated, while deciding what counts as evidence of a construct remains expert work. The evaluation combines six learning environments with a study of ten experts who used the tool on a context they knew.
@@ -43,7 +47,7 @@ ai_assist:
 
 ## What the agent does
 
-DiscoAgent runs in two stages. In context discovery it opens a demo learner account, works through the interface, and inspects logs from a handful of learners — five per context, so it reads structure rather than distributions. The documentation is organized around task requirements, scaffolds and interface constraints. The third is the one trace-only approaches miss: a required self-assessment and an optional one look identical in a log but mean opposite things.
+DiscoAgent runs in two stages. In context discovery it opens a demo learner account, works through the interface, and inspects logs from a handful of learners — five per context, so it reads structure rather than distributions. The documentation is organized around task requirements, scaffolds and interface constraints. The third is the one trace-only approaches miss: a required [[self-assessment|self-assessment]] and an optional one look identical in a log but mean opposite things.
 
 In the second stage the agent is given constructs to measure and returns two artifacts: a table of indicators with descriptions and stated reasoning, and a self-contained script that computes them. A full run cost roughly \$9–38 per context.
 
@@ -53,13 +57,13 @@ The evaluation covered six browser-based environments and 1,064 learners. Two co
 
 On context questions the agent answered 92.6% correctly when it could re-check the interface and logs after seeing a question. Removing interface access dropped correctness to roughly two-thirds in development contexts; removing trace access changed little. Static baselines scored far lower, and a non-expert human reached 81% on development contexts but 66% on held-out ones.
 
-Indicator quality is where the picture darkens. Experts rated 86% of the agent's indicators as related to the intended construct, about the same share as a non-agentic model with the same logs, but more were judged primarily driven by the construct. Still, 58% of the related indicators carried an evidence-fidelity concern, usually a trace filter too narrow or too broad. The authors read this as a validity problem, not a context-knowledge one. Convergence with expert-crafted measures was mixed, and no approach was consistently more predictive.
+Indicator quality is where the picture darkens. Experts rated 86% of the agent's indicators as related to the intended construct, about the same share as a non-agentic model with the same logs, but more were judged primarily driven by the construct. Still, 58% of the related indicators carried an evidence-fidelity concern, usually a trace filter too narrow or too broad. The authors read this as a [[assessment-validity|validity]] problem, not a context-knowledge one. Convergence with expert-crafted measures was mixed, and no approach was consistently more predictive.
 
 ## What the ten experts wanted
 
-Ten experts — six learning scientists and four computer scientists — each used the agent on a context they research. Nine praised the generated code, and trust in implementation rose from 3.6 to 4.2 while trust in context understanding and indicator suggestions barely moved. Six expected time savings; three warned that code is hard to verify by reading alone.
+Ten experts — six learning scientists and four computer scientists — each used the agent on a context they research. Nine praised the generated code, and [[trust|trust]] in implementation rose from 3.6 to 4.2 while trust in context understanding and indicator suggestions barely moved. Six expected time savings; three warned that code is hard to verify by reading alone.
 
-The complaints were consistent. Six said the documentation missed the overarching pedagogical goal connecting tasks and scaffolds. Five said indicators ignored the situation a behavior occurred in: experimental condition, task difficulty, course phase. All ten wanted visible setup and a visible current objective; eight wanted high-level summaries with evidence behind each claim. Five warned against over-reliance, and three insisted conceptual work stay with humans. Coding, the authors argue, can be delegated; [[theory-development-aied|theory operationalization]] cannot.
+The complaints were consistent. Six said the documentation missed the overarching [[pedagogy|pedagogical]] goal connecting tasks and [[scaffolding|scaffolds]]. Five said indicators ignored the situation a behavior occurred in: experimental condition, task difficulty, course phase. All ten wanted visible setup and a visible current objective; eight wanted high-level summaries with evidence behind each claim. Five warned against over-reliance, and three insisted conceptual work stay with humans. Coding, the authors argue, can be delegated; [[theory-development-aied|theory operationalization]] cannot.
 
 ## What this means for practice
 

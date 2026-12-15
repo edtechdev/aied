@@ -1,7 +1,7 @@
 ---
 title: "Automated Rubric-Based Grading of Handwritten Programming Examinations with Multimodal LLMs"
 created: "2026-12-10T09:10:07-05:00"
-updated: "2026-12-10T09:10:07-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Chowdhury, B. B.", "Yamin, K. B.", "Arefin, M. F."]
 published: "2026"
@@ -24,25 +24,29 @@ ai_assist:
     role: drafting
     date: "2026-12-10"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** Handwritten programming exams are common and almost invisible to [[automated-assessment|automated assessment]], which assumes typed responses. This study had three [[multimodal|multimodal]] [[llm|LLMs]] grade 48 scanned first-year programming scripts against a 92-criterion rubric, then compared that with a two-stage pipeline that extracted the handwriting as text before grading it. Direct grading agreed well to excellently with the instructor, but each model carried its own systematic offset, from nearly three marks below to nearly three marks above on a 60-mark script. The two-stage pipeline agreed only moderately, mostly because 13 percent of answers were missing from the extracted text or assigned to the wrong sub-question. Once those structural failures were excluded, its agreement rose sharply, which is why the authors argue that [[assessment-validity|grading validity]] and extraction performance must be reported separately.
+> **Synthesis:** Chowdhury et al. (2026) ask whether [[multimodal|multimodal]] [[llm|LLMs]] can grade handwritten programming exams, which are common yet almost invisible to [[automated-assessment|automated assessment]]. Three models graded scanned first-year scripts against a detailed [[rubrics|rubric]], and the study compared that with a two-stage pipeline that extracted the handwriting as text before grading it. Direct grading agreed well to excellently with the instructor, but each model carried its own systematic offset, from nearly three marks below to nearly three marks above on a sixty-mark script. The two-stage pipeline agreed only moderately, mostly because extraction dropped or misfiled some answers. Once those structural failures were excluded, its agreement rose sharply, which is why the authors argue that [[assessment-validity|grading validity]] and extraction performance must be reported separately. The paper reports agreement with a single instructor's marks rather than student learning, and model versions date quickly. The study supports models as a first pass under [[human-in-the-loop-ai|human oversight]], not as autonomous graders.
 
 ## Key Findings
 
-1. Direct multimodal grading agreed well to excellently with the instructor, with absolute agreement ranging from 0.81 to 0.995 across the three models.
-2. The best model, Gemini 3.8 Flash, differed from the instructor by 0.71 marks on average and stayed within three marks on all 48 scripts.
-3. Opus 5 marked about 2.7 marks above the instructor on average; Grok 4.6 marked about 2.8 marks below, with much wider script-to-script variation.
-4. The two-stage pipeline agreed only moderately because 13 percent of sub-question answers were empty or attached to the wrong question after extraction.
-5. Excluding those extraction failures raised the two-stage pipeline's absolute agreement from 0.56 to 0.92, showing that much of its apparent grading error was a transcription problem.
-6. Unanimous marks from the direct models were within one mark of the instructor's in 99 percent of cases.
-7. Disagreement between the two pipelines detected extraction failures with an AUC of 0.94, making model disagreement a usable review trigger.
+1. **Direct grading agreed closely with the instructor.** Three multimodal models graded the scanned scripts against the rubric, and their marks tracked the instructor's, though each carried its own steady offset.
+2. **The best model stayed within a few marks of the instructor.** Its totals differed by less than a mark on average, and every script fell within three marks of the instructor's mark.
+3. **Two models carried opposite biases.** One marked consistently above the instructor and another consistently below, with far wider variation from script to script, so a single model's total cannot be trusted.
+4. **Extraction, not the rubric, drove the two-stage pipeline's error.** Some answers came out empty or attached to the wrong sub-question after the handwriting was converted to text.
+5. **Most of the two-stage error disappeared once extraction failures were excluded.** With those answers removed, its agreement with the instructor came close to the direct models' agreement.
+6. **Unanimous model marks were usually within a mark of the instructor.** When the three direct models agreed on a script, their shared mark matched the instructor's in almost every case.
+7. **Disagreement between pipelines flagged extraction failures.** Where the direct models and the two-stage pipeline diverged, the script was almost always one the extraction had misread, making disagreement a usable review trigger.
 
 ## The exam and the two pipelines
 
-The data were 48 scripts from the 2025 [[summative-assessment|final examination]] of a first-year undergraduate structured [[cs-education|programming]] course at a public university in Bangladesh. The paper was worth 60 marks and contained seven 12-mark questions: three compulsory questions in Part A and a choice of two from four in Part B. The [[rubrics|rubric]] had 92 criteria across 24 sub-questions, and the tasks included short C programs, code tracing, output prediction, and written conceptual questions. In the direct pipeline, Gemini 3.8 Flash, Grok 4.6, and Claude Opus 5 read the scanned pages with zero-shot chain-of-thought prompting. In the two-stage pipeline, LandingAI extracted the handwriting as text and Claude Opus 4.8 graded the text. Both pipelines received the questions, model answers, and rubric, but no worked examples, and both were asked to return a mark for every criterion and a reason code for every deduction.
+The data were 48 scripts from the 2025 [[summative-assessment|final examination]] of a first-year [[undergraduate-education|undergraduate]] structured [[cs-education|programming]] course at a public university in Bangladesh. The paper was worth 60 marks and contained seven 12-mark questions: three compulsory questions in Part A and a choice of two from four in Part B. The rubric had 92 criteria across 24 sub-questions, and the tasks included short C programs, code tracing, output prediction, and written conceptual questions. In the direct pipeline, Gemini 3.8 Flash, Grok 4.6, and Claude Opus 5 read the scanned pages with zero-shot chain-of-thought [[prompt-engineering|prompting]]. In the two-stage pipeline, LandingAI extracted the handwriting as text and Claude Opus 4.8 graded the text. Both pipelines received the questions, model answers, and rubric, but no worked examples, and both were asked to return a mark for every criterion and a reason code for every deduction.
 
 ## Direct grading: close but offset
 
@@ -54,7 +58,7 @@ The extraction step, not the rubric, drove most of the two-stage pipeline's erro
 
 ## Human oversight comes first
 
-The study supports LLMs as grading assistants under human oversight, not autonomous replacements. The direct models were accurate enough to support a first pass, especially when their marks are compared with one another and flagged when they diverge. The rubric also matters: every model gave marks in half-point steps as required, but the models differed in whether they justified deductions with a reason code, which is what makes criterion-level marks useful as feedback rather than only as a score. Handwritten exams can become a source of learning-analytics evidence about student understanding, provided the extraction step is checked and the instructor remains the reference. The authors do not test whether students learn more when graded this way, and the paper's contribution is measurement agreement rather than an intervention effect.
+The study supports LLMs as grading assistants under [[human-in-the-loop-ai|human oversight]], not autonomous replacements. The direct models were accurate enough to support a first pass, especially when their marks are compared with one another and flagged when they diverge. The rubric also matters: every model gave marks in half-point steps as required, but the models differed in whether they justified deductions with a reason code, which is what makes criterion-level marks useful as [[feedback|feedback]] rather than only as a score. Handwritten exams can become a source of [[learning-analytics|learning-analytics]] evidence about student understanding, provided the extraction step is checked and the instructor remains the reference. The authors do not test whether students learn more when graded this way, and the paper's contribution is [[educational-measurement|measurement agreement]] rather than an intervention effect.
 
 ## What this means for practice
 
@@ -67,7 +71,7 @@ The study supports LLMs as grading assistants under human oversight, not autonom
 
 - The study used 48 scripts from one first-year course and one instructor's marks as the reference, so it cannot establish agreement with other graders or courses.
 - The two-stage pipeline used a different Opus version from the direct pipeline, so the pipeline comparison confounds extraction method and model version.
-- The direct models were given no worked examples; a calibrated prompt might change both agreement and bias.
+- The direct models were given no [[worked-examples|worked examples]]; a calibrated prompt might change both agreement and bias.
 - The paper reports agreement, not student learning or feedback use, so the instructional benefit of the marks remains untested.
 - Model versions and names date quickly, and the results may not transfer to later releases or to other programming languages.
 

@@ -1,7 +1,7 @@
 ---
 title: "Teacher Profiles in AI and Data Literacy: A Person-Centred Analysis"
 created: "2026-12-11T09:12:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["López-Costa, M.", "Donate-Beby, B.", "Amo-Filvà, D."]
 published: "2026-12-10"
@@ -29,6 +29,10 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -46,7 +50,7 @@ source_depth: full text
 
 ## What was asked and how
 
-The question was whether the pieces of teacher capability travel together. A school might assume that a teacher comfortable with data is also ready for generative AI, or that enthusiasm predicts adoption. The authors tested that by measuring five self-rated indicators in one survey: AI knowledge (self-rated ability on [[generative-ai|generative]] content-creation tasks), frequency of AI adoption, concern about AI, general data use, and applied data use.
+The question was whether the pieces of teacher capability travel together. A school might assume that a [[teacher-role|teacher]] comfortable with data is also ready for generative AI, or that enthusiasm predicts adoption. The authors tested that by measuring five self-rated indicators in one survey: AI knowledge (self-rated ability on [[generative-ai|generative]] content-creation tasks), frequency of AI adoption, concern about AI, general data use, and applied data use.
 
 The 372 teachers were a non-probability sample of secondary teachers in Catalonia, not a national census. Rather than averaging each indicator across the sample, the analysis looked for groups of teachers who share a profile across all five. The authors compared solutions with one to seven groups, checked how sharply teachers were classified, and re-estimated the chosen solution under a freer statistical model to see which groups held.
 
@@ -54,9 +58,9 @@ The 372 teachers were a non-probability sample of secondary teachers in Cataloni
 
 The retained solution has five profiles, one much larger than the rest. The large group, labeled Emerging Integrators, combines moderate general and applied data use with comparatively low AI knowledge and adoption. Four smaller groups account for the remainder: a Low-Engagement group reporting little on every measure, Data-Oriented Users with stronger data scores and low AI scores, Data-Intensive Integrators with the highest data use and moderate AI, and AI-Oriented Adopters at the other end — strong AI knowledge and adoption, weaker data capability.
 
-The asymmetry is the substantive finding. Within the data, AI knowledge went with AI adoption but only weakly with general data use, and the two data indicators moved together. So the preparedness question is not a single ladder. A teacher fluent with assessment spreadsheets or dashboard data is not thereby fluent with generative tools, and a teacher experimenting with chatbots may have little analytics practice. Concern about AI is close to flat across the groups, which rules it out as the main axis of difference.
+The asymmetry is the substantive finding. Within the data, AI knowledge went with AI adoption but only weakly with general data use, and the two data indicators moved together. So the preparedness question is not a single ladder. A teacher fluent with [[assessment|assessment]] spreadsheets or [[learning-analytics|dashboard data]] is not thereby fluent with generative tools, and a teacher experimenting with [[conversational-ai|chatbots]] may have little analytics practice. Concern about AI is close to flat across the groups, which rules it out as the main axis of difference.
 
-The structure is also softer than a list of five types suggests. Two of the smaller groups shifted when the model was re-estimated with a freer covariance structure, and the authors call those groups provisional. The label for each profile summarizes self-reported responses; the paper says directly that it does not establish observed classroom integration.
+The structure is also softer than a list of five types suggests. Two of the smaller groups shifted when the model was re-estimated with a freer covariance structure, and the authors call those groups provisional. The label for each profile summarizes [[self-report-measures|self-reported]] responses; the paper says directly that it does not establish observed classroom integration.
 
 ## What it means for support
 

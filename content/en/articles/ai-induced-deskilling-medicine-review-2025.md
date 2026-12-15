@@ -1,7 +1,7 @@
 ---
 title: "AI-induced Deskilling in Medicine: A Mixed-Method Review and Research Agenda for Healthcare and Beyond"
 created: "2026-12-11T12:51:54-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 doi: "10.1007/s10462-025-11352-1"
 published: "2025"
@@ -26,9 +26,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Natali et al. (2025) review how AI decision support can erode medical expertise, pairing a systematic search of 22 papers with a narrative synthesis of 62. Mapping the concerns they found onto core clinical competencies, they locate the vulnerability in physical examination, differential diagnosis, judgment and physician–patient communication. Their argument is that [[deskilling]] follows from lost practice opportunities rather than carelessness: if skill is retained through use, then the mix of cases a clinician handles unaided is effectively the curriculum, and automating routine cases removes it. They also describe upskilling inhibition, where trainees get fewer opportunities to build a skill in the first place, and warn that the loss can become institutional when no one in a department remembers how to do a task. The paper is a review and research agenda, not a new study, so its concerns describe what authors are worried about rather than how often it happens.
+> **Synthesis:** Natali et al. (2025) review how AI decision support can erode medical expertise, pairing a systematic search of 22 papers with a narrative synthesis of 62. Mapping the concerns they found onto core clinical competencies, they locate the vulnerability in physical examination, differential diagnosis, judgment and physician–patient communication. Their argument is that [[deskilling]] follows from lost practice opportunities rather than carelessness: if skill is retained through use, then the mix of cases a clinician handles unaided is effectively the [[curriculum-design|curriculum]], and automating routine cases removes it. They also describe upskilling inhibition, where trainees get fewer opportunities to build a skill in the first place, and warn that the loss can become institutional when no one in a department remembers how to do a task. The paper is a review and research agenda, not a new study, so its concerns describe what authors are worried about rather than how often it happens.
 
 *This is a review and research agenda, not a new study: it synthesises published work and proposes a research program.*
 
@@ -44,9 +48,9 @@ ai_assist:
 
 ## What the review did
 
-Natali et al. combined two searches with different rules. A PRISMA-style systematic review filtered the literature through deskilling terms, a medical-sector filter and AI decision-support terms, ending with 22 papers: interview studies, a rapid review, conceptual analyses and opinion pieces drawn from radiology, pathology, psychiatry and fertility medicine. A narrative synthesis added 62 articles chosen for relevance rather than quality, covering human–AI interaction and how AI changes skills in organizations.
+Natali et al. combined two searches with different rules. A PRISMA-style [[meta-analysis-systematic-review|systematic review]] filtered the literature through deskilling terms, a medical-sector filter and AI decision-support terms, ending with 22 papers: interview studies, a rapid review, conceptual analyses and opinion pieces drawn from radiology, pathology, psychiatry and fertility medicine. A narrative synthesis added 62 articles chosen for relevance rather than quality, covering human–AI interaction and how AI changes skills in organizations.
 
-The authors then coded the concerns against the clinical skills assessed in a UK physicians' examination — physical examination, communication, differential diagnosis, clinical judgment and related competencies — and added two categories for concerns that did not fit: operational (teamwork, institutional effects) and AI-specific (automation bias, human–model interaction). No primary data were collected. The paper also includes a proposed research agenda on longitudinal study, real-time monitoring and protective practices.
+The authors then coded the concerns against the clinical skills assessed in a UK physicians' examination — physical examination, communication, differential diagnosis, clinical judgment and related competencies — and added two categories for concerns that did not fit: operational (teamwork, institutional effects) and AI-specific (automation bias, human–model interaction). No primary data were collected. The paper also includes a proposed research agenda on [[longitudinal-research|longitudinal study]], real-time monitoring and protective practices.
 
 ## What it found
 
@@ -60,14 +64,14 @@ The evidence cannot quantify any of this. Its unit is a concern raised in a pape
 
 The causal claim rests on one premise: retention is use-dependent. If skill persists through practice, then the variable that governs expertise is how many cases of each kind a clinician works through unaided. That makes deskilling a scheduling decision before it is a character trait. If a tool triages the straightforward presentations, trainees lose familiarity with the bread-and-butter cases, and the difficult ones are read against nothing.
 
-This reframes the usual remedies. Confidence and autonomy appear here as consequences of deskilling, not causes, which means programs that start by boosting [[self-efficacy]] or [[motivation]] may be treating the symptom. The review also links the mechanism to [[automation-bias]]: trusting output a clinician cannot evaluate is a calibration problem, and outputs a user can interrogate are the case for [[explainable-ai]] made on retention grounds rather than accuracy grounds. Keeping a sample of work unaided — double reading, or committing to a judgment before seeing the model's — preserves the practice that expertise depends on.
+This reframes the usual remedies. Confidence and autonomy appear here as consequences of deskilling, not causes, which means programs that start by boosting [[self-efficacy]] or [[motivation]] may be treating the symptom. The review also links the mechanism to [[automation-bias]]: trusting output a clinician cannot evaluate is a [[trust-calibration|calibration]] problem, and outputs a user can interrogate are the case for [[explainable-ai]] made on retention grounds rather than accuracy grounds. Keeping a sample of work unaided — double reading, or committing to a judgment before seeing the model's — preserves the practice that expertise depends on.
 
 ## What this means for practice
 
 - **Clinical educators.** Schedule unaided practice, as aviation requires manual flying. Periodic reasoning exercises without decision support, logged as a proficiency requirement, keep the skill that a system failure would demand.
 - **Instructors.** Fix the order of looking. Commit the human judgment first, then compare with the model; in double reading, interpret independently before comparing.
-- **Program directors.** Protect the training case mix. Simple cases are what trainees need most, so if a tool absorbs them, rebuild them in simulation.
-- **Faculty developers.** Treat digital anxiety and over-trust as design issues. Give trainees and faculty a routine for questioning model output, not just a warning about it.
+- **Program directors.** Protect the training case mix. Simple cases are what trainees need most, so if a tool absorbs them, rebuild them in [[simulation|simulation]].
+- **Faculty developers.** Treat digital [[anxiety-and-stress|anxiety]] and over-trust as design issues. Give trainees and faculty a routine for questioning model output, not just a warning about it.
 - **Researchers.** Measure retention, engagement and autonomy alongside accuracy, and ask for failure reports; the published record skews toward what worked.
 
 ## Limitations

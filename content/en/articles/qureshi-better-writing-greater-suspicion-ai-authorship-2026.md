@@ -1,7 +1,7 @@
 ---
 title: "Better Writing, Greater Suspicion: Faculty Rubric Scores, Perceived AI Authorship, and the Reliability of Human Judgments of AI-Generated Student Writing"
 created: "2026-12-07T03:33:51-05:00"
-updated: "2026-12-07T03:33:51-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Qureshi, S.", "Akalin, G.", "Bevins, P. S."]
 published: "2026"
@@ -25,18 +25,22 @@ ai_assist:
     role: drafting
     date: "2026-12-07"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** When faculty suspect AI authorship, does that suspicion contaminate their quality judgments? This rater study had six faculty score 175 judgments of 91 de-identified student artifacts on the AAC&U Written Communication VALUE rubric, then rate perceived AI authorship. Quality and suspicion were **positively** associated: better writing was judged more likely to be AI-generated. At the unique-artifact level, mean quality predicted true AI provenance, while perceived authorship did not; but the quality model was not a usable classifier, and at the individual-judgment level the authorship ratings produced a 62.1% false-discovery rate at the most sensitive cutoff. The study reframes perceived AI authorship as an artifact-specific source of **construct-irrelevant variance** in [[assessment-validity|validity]] arguments and warns against using faculty suspicion as an [[academic-integrity|integrity]] screen.
+> **Synthesis:** Qureshi et al. (2026) ask whether, when [[teacher-role|faculty]] suspect [[generative-ai|AI authorship]], that suspicion contaminates their quality judgments. They had six faculty score 175 judgments of 91 de-identified student artifacts on the AAC&U Written Communication VALUE rubric, then rate perceived AI authorship. Quality and suspicion were **positively** associated: better [[writing-education|writing]] was judged more likely to be AI-generated. At the unique-artifact level, mean quality predicted true AI provenance, while perceived authorship did not; but the quality model was not a usable classifier, and at the individual-judgment level the authorship ratings produced a high false-discovery rate at the most sensitive cutoff. The study reframes perceived AI authorship as an artifact-specific source of **construct-irrelevant variance** in [[assessment-validity|validity]] arguments and warns against using faculty suspicion as an [[academic-integrity|integrity]] screen. The provenance comparison rests on a small subset of artifacts, which limits how far the classification results travel.
 
 ## Key Findings
 
-1. **Quality and suspicion moved together.** Across 175 judgments, better-written artifacts were judged more likely to be AI-authored, not less. Both directions held in the crossed models, so polished prose raised suspicion rather than deflecting it — the opposite of the prediction.
-2. **Quality, not suspicion, carried provenance information.** A model over 60 artifacts of known origin — 46 human, 14 AI — could tell them apart, but almost all of that power came from rated writing quality; perceived authorship added nothing. On so few artifacts the estimate is unstable.
-3. **Artifact-level classification looked accurate but rested on quality.** The combined model placed 55 of 60 artifacts correctly (91.7%), with high sensitivity and specificity, but that accuracy came from the quality signal rather than from faculty authorship ratings.
-4. **Individual authorship judgments produced mostly false positives.** At the lowest cutoff, 66 of 116 judgments flagged AI: 25 correct, 41 false alarms. Most AI text was caught, but half of human text was flagged too, and raising the cutoff missed most AI text without fixing it.
-5. **The scales were reliable and largely unidimensional.** Both the quality and the authorship scales showed very high internal consistency, each with one dominant factor; the rater-disposition scales for AI literacy and AI risk were noticeably weaker.
-6. **Rating order is a live design flaw.** Every rater scored the five quality dimensions before the five authorship items, so the association is equally consistent with quality shaping suspicion. Separating the two directions would need a counterbalanced order, which the design did not have.
+1. **Quality and suspicion moved together.** Across the judgments, better-written artifacts were judged more likely to be AI-authored, not less. Both directions held in the crossed models, so polished prose raised suspicion rather than deflecting it — the opposite of the prediction.
+2. **Quality, not suspicion, carried provenance information.** A model over a small set of artifacts of known origin could tell human from AI text, but almost all of that power came from rated writing quality; perceived authorship added nothing.
+3. **Artifact-level classification looked accurate but rested on quality.** The combined model placed most artifacts correctly, with high sensitivity and specificity, but that accuracy came from the quality signal rather than from faculty authorship ratings.
+4. **Individual authorship judgments produced mostly false positives.** At the lowest cutoff, most flagged judgments concerned human work: most AI text was caught, but half of human text was flagged too, and raising the cutoff missed most AI text without fixing it.
+5. **The scales were reliable and largely unidimensional.** Both the quality and the authorship scales showed very high internal consistency, each with one dominant factor; the rater-disposition scales for [[ai-literacy|AI literacy]] and AI risk were noticeably weaker.
+6. **Rating order is a live design flaw.** Every rater scored the quality dimensions before the authorship items, so the association is equally consistent with quality shaping suspicion. Separating the two directions would need a counterbalanced order, which the design did not have.
 
 ## Suspicion as construct-irrelevant variance
 
@@ -50,15 +54,15 @@ The study also complicates the use of human scores as a criterion for [[automate
 
 - **Assessment professionals.** Keep authorship judgments out of scoring sessions. Have raters assign quality without being asked to consider provenance, or use a counterbalanced order, so a suspicion cue cannot anchor the quality rating.
 - **Assessment designers.** Record rater identity with every score and monitor artifact-specific effects. Aggregate interrater agreement will not reveal a rater-by-artifact interaction of this kind.
-- **Instructors and integrity officers.** Do not use perceived authorship as a misconduct screen. At the most sensitive cutoff, 62.1% of positive judgments were false; the false-positive cost, not the detection rate, is the decision variable.
+- **Instructors and integrity officers.** Do not use perceived authorship as a misconduct screen. At the most sensitive cutoff most positive judgments were false; the false-positive cost, not the detection rate, is the decision variable.
 - **Program leads.** Treat centralized or external scoring as the highest-exposure configuration, since raters see text without local knowledge of students or assignments. Do not infer AI use from mean rubric quality; the artifact-level odds ratio is too unstable for individual decisions.
 
 ## Limitations
 
 - Only six faculty raters scored the artifacts, limiting precision for rater-level variance components.
 - Two raters had served on the Phase 1 content-validity panel, so their scoring was not fully independent of instrument development.
-- The study is a single rural public liberal arts institution; the archive also omits 2020–2021, so instructional changes across the interval may affect artifacts independently of AI.
-- The known-provenance subset was small (60 artifacts; 46 human, 14 AI), and all AI artifacts came from one multi-step generation procedure using one LLM.
+- The study is a single rural public [[higher-ed|liberal arts institution]]; the archive also omits 2020–2021, so instructional changes across the interval may affect artifacts independently of AI.
+- The known-provenance subset was small (60 artifacts; 46 human, 14 AI), and all AI artifacts came from one multi-step generation procedure using one [[llm|LLM]].
 - Quality was always rated before authorship, so the direction of the association cannot be established; the authors call for a counterbalanced design.
 
 ## Citation

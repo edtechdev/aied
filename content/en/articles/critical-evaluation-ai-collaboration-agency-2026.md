@@ -1,7 +1,7 @@
 ---
 title: "Critical evaluation in human–AI collaboration: a mixed-methods study of perceived AI literacy and student agency"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Yang, J.", "Qiu, H.", "Feng, X.", "Wang, Z."]
 published: "2026-12-06"
@@ -28,6 +28,10 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
@@ -45,7 +49,7 @@ source_depth: full text
 
 ## Two constructs that surveys usually merge
 
-Research on [[human-ai-collaboration|human–AI collaboration]] has a measurement problem: AI-literacy instruments often fold evaluation into the same scale as operational skill. One recent study placed critical evaluation inside a sixteen-item literacy scale and modeled it as one latent factor, which cannot show whether believing you can judge an answer and actually checking it differ in their relationships with learning. Here the two were measured apart. [[ai-literacy|Perceived AI literacy]] was three items about [[prompt-engineering|prompting]], tool choice and judging reliability; [[critical-thinking|critical evaluation]] was four items about habitually checking plausibility, comparing output with one's own reasoning and recognizing system limits. Literacy is a belief about capability, evaluation a report of what a student does. Among 337 business undergraduates at a Chinese university (68.2% women), the two correlated 0.42, and evaluation correlated 0.57 with [[agency|collaborative agency]]. The authors place evaluation in the monitoring phase of [[self-regulated-learning|self-regulated learning]], narrower than [[metacognition|metacognitive]] monitoring.
+Research on [[human-ai-collaboration|human–AI collaboration]] has a [[educational-measurement|measurement]] problem: AI-literacy instruments often fold evaluation into the same scale as operational skill. One recent study placed critical evaluation inside a sixteen-item literacy scale and modeled it as one latent factor, which cannot show whether believing you can judge an answer and actually checking it differ in their relationships with learning. Here the two were measured apart. [[ai-literacy|Perceived AI literacy]] was three items about [[prompt-engineering|prompting]], tool choice and judging reliability; [[critical-thinking|critical evaluation]] was four items about habitually checking plausibility, comparing output with one's own reasoning and recognizing system limits. Literacy is a belief about capability, evaluation a report of what a student does. Among 337 business undergraduates at a Chinese [[higher-ed|university]] (68.2% women), the two correlated 0.42, and evaluation correlated 0.57 with [[agency|collaborative agency]]. The authors place evaluation in the monitoring phase of [[self-regulated-learning|self-regulated learning]], narrower than [[metacognition|metacognitive]] monitoring.
 
 ## What the path model shows
 

@@ -1,7 +1,7 @@
 ---
 title: "“The Robot Was Listening to Me”: Exploring Neurodivergent Users as Teachers in LLM-Powered Human-Robot Collaboration"
 created: "2026-12-08T14:54:35-05:00"
-updated: "2026-12-08T14:54:35-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Jin, S.", "Lowy, R.", "Chang, Y.", "Kang, D.", "Dong, J.", "Ha, S.", "Kim, J. G."]
 published: "2026-12-05"
@@ -24,10 +24,14 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Neurodivergent young adults with intellectual and developmental disabilities treated an LLM-powered robot dog as a teachable partner, giving it more feedback and more environmental guidance than neurotypical participants, who treated it mainly as a tool. The robot’s dialogic design took longer but was rated as more communicative, and several participants described feeling heard and companionable. The study was a small, single-site user study in a mock home, so it supports design hypotheses about agency in inclusive AI rather than claims about classroom learning.
+> **Synthesis:** Jin et al. (2026) report that [[neurodiversity|neurodivergent]] young adults with intellectual and developmental disabilities treated an [[llm|LLM]]-powered robot dog as a teachable partner, giving it more [[feedback|feedback]] and more environmental guidance than neurotypical participants, who treated it mainly as a tool. The robot's dialogic design took longer but was rated as more communicative, and several participants described feeling heard and companionable. The study was a small, single-site user study in a mock home with short object-finding interactions, so it supports design hypotheses about [[agency|agency]] in inclusive AI rather than claims about classroom learning.
 
 ## Key Findings
 
@@ -35,16 +39,16 @@ source_depth: full text
 2. **They intervened more often and taught rather than commanded.** ND participants entered feedback mode about twice per interaction, against just over once for NT participants, and used more words when giving feedback. They explored the robot’s capabilities first and broke failed multi-step commands into smaller steps.
 3. **They used the environment as a teaching tool.** ND participants more often pointed to surrounding objects and spatial cues instead of naming the target’s location directly. NT participants more often gave target-based directions that prioritized speed.
 4. **The dialogic robot was slower but preferred for interaction.** The dialogic agent took nearly three times longer than the efficient agent for both groups, yet participants saw no significant performance difference. Ratings of the robot’s communicative quality were higher for the dialogic agent, and ND participants preferred it more often than NT participants.
-5. **Several ND participants reported self-efficacy and companionship.** Seven of ten ND participants described a sense of being heard when the robot responded to their guidance, against three of eleven NT participants. Three ND participants gave the robot a name; no NT participant did.
-6. **The study did not measure learning.** It took place in a mock home with short object-finding interactions, not a classroom or intervention, and it collected perceptions and interaction behavior rather than pre–post learning gains.
+5. **Several ND participants reported [[self-efficacy|self-efficacy]] and companionship.** Seven of ten ND participants described a sense of being heard when the robot responded to their guidance, against three of eleven NT participants. Three ND participants gave the robot a name; no NT participant did.
+6. **The study did not measure learning.** It took place in a mock home with short object-finding interactions, not a classroom or intervention, and it collected perceptions and interaction behavior rather than pre–post [[learning-gains|learning gains]].
 
 ## What the study tested
 
-The authors built an LLM-powered robot dog that users could guide through a collaborative object-finding task in a mock home. The robot had to locate an apple that the participant could see but the robot could not see directly. Participants talked to it through a chatbot interface, and the robot could either explain its decisions and accept feedback or follow a pre-computed efficient path with minimal dialogue.
+The authors built an LLM-powered robot dog that users could guide through a collaborative object-finding task in a mock home. The robot had to locate an apple that the participant could see but the robot could not see directly. Participants talked to it through a [[conversational-ai|chatbot]] interface, and the robot could either explain its decisions and accept feedback or follow a pre-computed efficient path with minimal dialogue.
 
-The study used a within-subjects design: each participant worked with both agents, and the order was randomized. Ten young adults with intellectual and developmental disabilities were recruited through an inclusive postsecondary education program; eleven neurotypical young adults were recruited through university communities. ND participants were 19 to 33 years old (mean 25.2), and NT participants were 19 to 29 (mean 24.5). Each session lasted about an hour and included a tutorial, two interactions, surveys, and a semi-structured interview. Accessibility accommodations included visual tutorials, a researcher entering feedback on request, and survey questions read aloud.
+The study used a within-subjects design: each participant worked with both agents, and the order was randomized. Ten young adults with intellectual and developmental disabilities were recruited through an inclusive [[higher-ed|postsecondary education]] program; eleven neurotypical young adults were recruited through university communities. ND participants were 19 to 33 years old (mean 25.2), and NT participants were 19 to 29 (mean 24.5). Each session lasted about an hour and included a tutorial, two interactions, surveys, and a semi-structured interview. Accessibility accommodations included visual tutorials, a researcher entering feedback on request, and survey questions read aloud.
 
-The authors combined chatbot logs, survey ratings adapted from a human–robot trust scale, and interview analysis. The quantitative comparisons were non-parametric, and the interview themes were developed through independent coding and consensus.
+The authors combined chatbot logs, survey ratings adapted from a human–robot [[trust|trust]] scale, and interview analysis. The [[quantitative-research|quantitative comparisons]] were non-parametric, and the interview themes were developed through independent coding and consensus.
 
 ## What neurodivergent participants did differently
 
@@ -52,7 +56,7 @@ The strongest pattern was a difference in stance. ND participants tended to trea
 
 NT participants more often treated the robot as a tool that should minimize their effort. They gave fewer feedback segments, more often named the target’s location directly, and described interventions as an inconvenience. One participant said he did not want to “micromanage” his tools. The two designs made this visible: the efficient agent finished much faster, but participants did not rate its performance higher, and the dialogic agent was rated as more communicative.
 
-The qualitative analysis also found more theory-of-mind attribution among ND participants: five of ten attributed both experience and agency to the robot, against two of eleven NT participants. That attribution should be read carefully. It is the authors’ coding of interview talk, not a measured belief, and it does not mean the robot actually understood or learned from the participant.
+The [[qualitative-research|qualitative analysis]] also found more theory-of-mind attribution among ND participants: five of ten attributed both experience and agency to the robot, against two of eleven NT participants. That attribution should be read carefully. It is the authors’ coding of interview talk, not a measured belief, and it does not mean the robot actually understood or learned from the participant.
 
 ## Why this matters for inclusive AI design
 
@@ -72,7 +76,7 @@ For [[neurodiversity|neurodivergent learners]], the result is a caution against 
 ## Limitations
 
 - The sample is small and single-site: ten ND participants from one inclusive postsecondary program and eleven NT participants from one university community. The authors bound the findings to ND young adults with IDD, not to autistic adults, people with ADHD, or neurodivergent learners in general.
-- The setting was a mock home with a simplified object-finding task and interactions of only two to three turns. It was not a classroom, a course, or a longitudinal learning intervention.
+- The setting was a mock home with a simplified object-finding task and interactions of only two to three turns. It was not a classroom, a course, or a [[longitudinal-research|longitudinal]] learning intervention.
 - The study measured interaction behavior, survey ratings, and interview themes; it did not measure learning gains or transfer.
 - The two robot agents differed in several bundled features, not only in dialogic interaction, so the comparison cannot isolate which feature produced the preference.
 - The statistical tests were exploratory, with a small sample and wide confidence intervals, and some comparisons were only suggestive.

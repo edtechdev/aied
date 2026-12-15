@@ -3,7 +3,7 @@ title: "Determining Valuable E-Learning Resources through Feature Selection for 
 doi: "10.1016/j.ijaied.2026.100017"
 source_url: "https://doi.org/10.1016/j.ijaied.2026.100017"
 created: "2026-12-12T11:40:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Martínez-Martínez, A.", "Montoliu, R.", "Remolar, I."]
 pedagogy: [online-teaching-and-learning]
@@ -25,9 +25,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Martínez-Martínez et al. (2026) ask which online course resources carry the signal that predicts student outcomes, using the Open University [[learning-analytics|Learning Analytics]] Dataset. Instead of predicting from every resource a student touches, they test whether 20 selected resources per course stage can do as well or better. A genetic algorithm that searches for subsets outperformed both the full resource set and a voting ensemble of standard selectors, which lost accuracy in several stages. The gain grows late in the course: early stages remain close to chance, while later stages reach about three-quarters accuracy on four outcomes. Only interaction and outcome data were used, no demographics, which lowers governance cost but leaves equity questions untested. A course team can cut most of the catalog without losing much accuracy in practice if the subset is chosen by search rather than by vote. The work identifies resources that predict passing, not resources that teach well.
+> **Synthesis:** Martínez-Martínez et al. (2026) ask which [[online-teaching-and-learning|online course]] resources carry the signal that predicts student outcomes, using the Open University [[learning-analytics|Learning Analytics]] Dataset. Instead of predicting from every resource a student touches, they test whether 20 selected resources per course stage can do as well or better. A genetic algorithm that searches for subsets outperformed both the full resource set and a voting ensemble of standard selectors, which lost accuracy in several stages. The gain grows late in the course: early stages remain close to chance, while later stages reach about three-quarters accuracy on four outcomes. Only interaction and outcome data were used, no demographics, which lowers [[governance|governance]] cost but leaves [[equity-in-ai-education|equity]] questions untested. A course team can cut most of the catalog without losing much accuracy in practice if the subset is chosen by search rather than by vote. The work identifies resources that predict passing, not resources that teach well.
 
 ## Key Findings
 
@@ -35,13 +39,13 @@ ai_assist:
 2. **A small subset can predict outcomes.** Twenty resources per stage, a small fraction of the catalog, were enough for accuracy comparable to or better than the full set.
 3. **Prediction is weakest when early warning matters most.** Accuracy sat near chance in the first stage and climbed through the course, reaching about three-quarters by the end.
 4. **The two selectors chose different resources.** The voting method favored core content; the genetic method mixed core content with forums, links, and other auxiliary types.
-5. **Prediction leans on behavior, not demographics.** Interaction and outcome records alone fully supported the models, which lowers privacy exposure but leaves equity questions untested.
-6. **Random Forest was the practical model choice.** It had the best median accuracy and was simple enough to explain, even though a neural network scored slightly higher on a secondary ranking measure.
+5. **Prediction leans on behavior, not demographics.** Interaction and outcome records alone fully supported the models, which lowers [[privacy|privacy]] exposure but leaves equity questions untested.
+6. **Random Forest was the practical model choice.** It had the best median accuracy and was simple enough to explain, even though a [[machine-learning|neural network]] scored slightly higher on a secondary ranking measure.
 7. **A resource that predicts passing is not a proven teaching aid.** The study measures interaction with materials and final outcomes, not what students learned from any resource.
 
 ## What the study did
 
-The data are the Open University Learning Analytics Dataset: 28,785 students across 22 courses from 2013 to 2014, with four outcomes (distinction, pass, fail, withdraw). Each course was split into ten stages at ten-percent completion, so a prediction at the first stage uses only early interactions. Every resource a student clicked is a feature; the study fixes the shortlist at 20 resources per stage for comparability. Two selection methods were compared: a voting ensemble of standard selectors (mutual information, a rank test, recursive elimination, forward selection, and tree-based selection) and a genetic algorithm that searches directly for good subsets. Several classifiers were tested; Random Forest was carried forward because it had the best median accuracy and was easier to explain, though a neural network had a slightly higher median AUC. Demographic fields were excluded on ethical grounds, leaving interaction and outcome records. Nine intervals separate the stages, and predictions at a stage use only interactions up to that point. The code is public.
+The data are the Open University Learning Analytics Dataset: 28,785 students across 22 courses from 2013 to 2014, with four outcomes (distinction, pass, fail, withdraw). Each course was split into ten stages at ten-percent completion, so a prediction at the first stage uses only early interactions. Every resource a student clicked is a feature; the study fixes the shortlist at 20 resources per stage for comparability. Two selection methods were compared: a voting ensemble of standard selectors (mutual information, a rank test, recursive elimination, forward selection, and tree-based selection) and a genetic algorithm that searches directly for good subsets. Several classifiers were tested; Random Forest was carried forward because it had the best median accuracy and was easier to explain, though a neural network had a slightly higher median AUC. Demographic fields were excluded on [[ethics|ethical grounds]], leaving interaction and outcome records. Nine intervals separate the stages, and predictions at a stage use only interactions up to that point. The code is public.
 
 ## What they found
 
@@ -55,7 +59,7 @@ The study identifies resources whose interaction pattern predicts the final resu
 
 - **Instructors.** Read a resource shortlist as a prompt to ask what the resource asks students to do, not as evidence that other materials are dispensable.
 - **Learning analytics designers.** Select and validate features at each course stage against the full-set baseline; a voting ensemble can look efficient while costing accuracy.
-- **Curriculum designers.** Check which resource types the selector keeps at each checkpoint; a shortlist dominated by lecture notes may signal a gap in formative or collaborative work.
+- **Curriculum designers.** Check which resource types the selector keeps at each checkpoint; a shortlist dominated by lecture notes may signal a gap in [[formative-assessment|formative]] or collaborative work.
 - **Administrators.** Interaction logs the institution already holds can support a course review without new instrumentation or demographic data; document the limits before using them.
 - **Researchers.** Compare selection methods on the same data and report the resource sets, not only the best accuracy; the methods disagree.
 

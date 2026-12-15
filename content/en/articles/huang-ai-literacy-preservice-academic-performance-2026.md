@@ -1,7 +1,7 @@
 ---
 title: "More than just knowledge: the interaction effects of AI literacy on pre-service teachers’ academic performance"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-09T12:00:00-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Huang, J.", "Wei, Y.", "Zhang, L.", "Ba, S.", "Tian, J.", "Zheng, Y.", "et al."]
 published: "2026"
@@ -26,10 +26,14 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Huang and colleagues (2026) ask whether six elements of [[ai-literacy|AI literacy]] pay off evenly in pre-service teachers' academic performance, or only in combination. Ninety-eight educational information technology majors at one southern Chinese university, enrolled in a 16-week blended course titled Artificial Intelligence in Education, wrote term papers that two raters coded for Knowledge, Thinking, Awareness, Capability, Application, and Creativity, then sat a two-hour final examination. Splitting the cohort at the mean score of 85 gave 55 higher and 43 lower performers. A chi-square test found no association between performance group and the coded elements overall, yet Thinking, Awareness, and Application were each more frequent in the higher group, and expert-weighted composite scores were higher as well. A stepwise regression explained 36 percent of the variance in examination scores, with Application the only element carrying a main effect and five two- or three-way interactions carrying the rest. Several interactions are negative, which is the paper's central claim: more [[teacher-ai-competency|AI competency]] is not uniformly better.
+> **Synthesis:** Huang and colleagues (2026) ask whether six elements of [[ai-literacy|AI literacy]] pay off evenly in pre-service teachers' [[learning-gains|academic performance]], or only in combination. Ninety-eight educational information technology majors at one southern Chinese [[higher-ed|university]], enrolled in a 16-week blended course titled [[ai-education|Artificial Intelligence in Education]], wrote term papers that two raters coded for Knowledge, Thinking, Awareness, Capability, Application, and [[creativity|Creativity]], then sat a two-hour final [[summative-assessment|examination]]. Splitting the cohort at the mean score of 85 gave 55 higher and 43 lower performers. A chi-square test found no association between performance group and the coded elements overall, yet Thinking, Awareness, and Application were each more frequent in the higher group, and expert-weighted composite scores were higher as well. A stepwise regression explained 36 percent of the variance in examination scores, with Application the only element carrying a main effect and five two- or three-way interactions carrying the rest. Several interactions are negative, which is the paper's central claim: more [[teacher-ai-competency|AI competency]] is not uniformly better.
 
 ## Key Findings
 
@@ -43,7 +47,7 @@ source_depth: full text
 
 ## How term papers became an AIL measure
 
-The measurement is the inventive part and the most challengeable. Each term paper of at least 1,000 words had to analyze a scenario in four tiers: describe the setting, name the educational problem, explain its causes, and propose an AI-based solution. The six elements come from [[bloom-taxonomy|Bloom's classification of educational objectives]]. A coding [[rubrics|rubric]] then scored each element as present or absent, where present required at least one explicit and substantively developed passage. Cohen's kappa ranged from 0.65 for Capability and 0.67 for Application to 0.87 for Knowledge, with an average above 0.75. The course supplying the papers ran for 16 weeks across seven units, each pairing lecture videos with forum discussion, readings, and quizzes in a structure the authors describe as intended to help students retain and [[transfer-of-learning|transfer]] what they learned.
+The measurement is the inventive part and the most challengeable. Each term paper of at least 1,000 words had to analyze a scenario in four tiers: describe the setting, name the educational problem, explain its causes, and propose an AI-based solution. The six elements come from [[bloom-taxonomy|Bloom's classification of educational objectives]]. A coding [[rubrics|rubric]] then scored each element as present or absent, where present required at least one explicit and substantively developed passage. Cohen's kappa ranged from 0.65 for Capability and 0.67 for Application to 0.87 for Knowledge, with an average above 0.75. The course supplying the papers ran for 16 weeks across seven units, each pairing [[video-education|lecture videos]] with forum discussion, readings, and quizzes in a structure the authors describe as intended to help students retain and [[transfer-of-learning|transfer]] what they learned.
 
 That binary coding is deliberately generous about what counts as evidence and strict about what does not: a paper that names a tool without explaining its use scores zero on Application, a paper that states that AI carries risks without explaining one scores zero on Awareness, and the Thinking element requires [[computational-thinking|computational]] or algorithmic reasoning rather than a bare conclusion. The authors are careful to say that a zero means no identifiable evidence in the paper, not an absent competence, which is the right reading and also the study's largest inferential gap.
 
@@ -61,7 +65,7 @@ With 98 participants and six elements plus all possible interactions, the elemen
 
 The interaction results are where the paper makes its argument. Knowledge alone did little: its main effect was not significant, and the authors suggest that declarative knowledge without the capacity to apply it may even be counterproductive. Capability, by contrast, was associated with higher scores in both knowledge states.
 
-The negative three-way terms are harder to interpret and the authors treat them as exploratory. In one, participants with Knowledge and Capability evidence who also showed Application scored lower than those with Knowledge and Capability but no Application. Their explanation is that the final examination asked students to describe how they would use AI rather than to display conceptual mastery, so students with richer conceptual knowledge may have written more conceptual answers and lost marks. In another, Thinking and Capability negatively moderated the Awareness-performance relationship, which the authors read as capability constructs inhibiting performance when they intersect with cognitive processing and attitudinal orientation.
+The negative three-way terms are harder to interpret and the authors treat them as exploratory. In one, participants with Knowledge and Capability evidence who also showed Application scored lower than those with Knowledge and Capability but no Application. Their explanation is that the final examination asked students to describe how they would use AI rather than to display conceptual mastery, so students with richer conceptual knowledge may have written more conceptual answers and lost marks. In another, Thinking and Capability negatively moderated the Awareness-performance relationship, which the authors read as capability constructs inhibiting performance when they intersect with [[cognitive-psychology|cognitive processing]] and attitudinal orientation.
 
 These are post hoc readings of a small-sample model. Some interaction cells contained few observations and no resampling-based stability analysis was run, so the sign and size of any single term should be treated as a hypothesis.
 

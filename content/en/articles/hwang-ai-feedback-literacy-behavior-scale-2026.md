@@ -1,7 +1,7 @@
 ---
 title: "AI Feedback Literacy Behavior Scale (AI-FLBS): Mapping Item-Level Network Structures Among University Students in Generative AI-Supported Learning"
 created: "2026-12-08T23:15:00-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2026"
 authors: ["Gwo-Jen Hwang", "Zhiqiang Ma", "Yun-Fang Tu"]
@@ -27,6 +27,10 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
@@ -47,7 +51,7 @@ verified: [citation, numbers]
 
 The instrument extends Dawson and colleagues' behavior-oriented feedback literacy scale to [[generative-ai|generative AI]] by keeping its item-level stance and adding the two properties that general feedback scales do not cover: AI output can be wrong in fluent ways, and it can be interrogated. The four dimensions follow that logic. Information seeking is asking the model for comments, examples or suggestions; critical judgment is comparing what comes back against criteria and evidence and deciding whether it is credible and relevant; making use of feedback is revising work and checking whether the revision helped; probing and interaction is asking for reasons, challenging a recommendation, or explaining a disagreement so the model can respond. The authors separate seeking from probing by the function of the request: asking for a sample introduction is seeking, while asking why a suggested introduction serves the argument is probing.
 
-Items were drafted, reviewed by two experts in AI and feedback assessment, piloted with 32 students, and revised. In the main study, 515 students enrolled in educational technology courses at universities in China were surveyed and 489 valid responses were retained, a retention rate of 94.95%, after removing students without generative AI experience and responses that were uniform or implausibly fast. The sample was 362 female and 127 male students with a mean age of 19.81 years (SD = 0.92), and every retained participant had at least three months of experience using generative AI for learning. The 26 items used a five-point agreement scale; dimension reliabilities were .88 for seeking, .89 for judgment, .88 for use and .89 for probing, with .96 for the whole scale. The four-factor model fit the data acceptably, χ²(293) = 729.65, CFI = .943, TLI = .936, RMSEA = .055, 90% CI [.050, .060].
+Items were drafted, reviewed by two experts in AI and feedback assessment, piloted with 32 students, and revised. In the main study, 515 students enrolled in educational technology courses at [[higher-ed|universities]] in China were surveyed and 489 valid responses were retained, a retention rate of 94.95%, after removing students without generative AI experience and responses that were uniform or implausibly fast. The sample was 362 female and 127 male students with a mean age of 19.81 years (SD = 0.92), and every retained participant had at least three months of experience using generative AI for learning. The 26 items used a five-point agreement scale; dimension reliabilities were .88 for seeking, .89 for judgment, .88 for use and .89 for probing, with .96 for the whole scale. The four-factor model fit the data acceptably, χ²(293) = 729.65, CFI = .943, TLI = .936, RMSEA = .055, 90% CI [.050, .060].
 
 ## Where the network is dense
 
@@ -74,7 +78,7 @@ The practical translation is narrow, and the authors keep it narrow. Credibility
 
 - **Cross-sectional design.** Every association is measured at one time point, so the directed graph cannot order behaviors, and interpreting it causally would also require assuming no unmeasured common causes.
 - **Self-report only.** The scale records what students say they tend to do, not observed interaction with AI, and the authors note that reported behavior may not match enacted depth or quality.
-- **Convenience sample in one setting.** Participants were education-technology students at Chinese universities, so the structure may not transfer to other disciplines or systems.
+- **Convenience sample in one setting.** Participants were education-technology students at Chinese universities, so the structure may not [[transfer-of-learning|transfer]] to other disciplines or systems.
 - **Subsample imbalance.** The male network rests on 127 students with stability coefficients of 0.205 and 0.283; those rankings are descriptive and the study ran no statistical test of gender differences.
 - **Semantic overlap.** Some items are worded similarly, so part of the within-dimension association may reflect shared phrasing rather than shared behavior.
 - **Pre-proof version.** This page was written from a journal pre-proof accepted 6 December 2026; copyediting and typesetting may change the final article.

@@ -2,7 +2,7 @@
 title: "Student Use of ChatGPT to Write an Engineering Report"
 source_url: "https://peer.asee.org/student-use-of-chatgpt-to-write-an-engineering-report"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/student-chatgpt-engineering-report-2024.md']
@@ -24,8 +24,12 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Manteufel and Karimi (2024) compared thermodynamics reports from before ChatGPT with reports written after the instructor allowed it, provided students disclosed use in an acknowledgment. The later reports were shorter but cleaner: fewer late or incomplete submissions, fewer spelling and grammar problems, and a vocabulary rich in words such as "delve," "underscore" and "comprehensive" that barely appeared two years earlier. Grammar, organization and conclusions improved; visuals, equations and references did not. Students rated the tool most helpful for learning life-cycle assessment from scratch and least helpful for references, and they overwhelmingly wanted faculty to teach responsible use rather than ban it. The comparison covers two cohorts in one course, read by the instructors, so it cannot separate the tool's effect from other changes. Most of the gain sat in the layer a model can produce without consulting a source. The authors recommend disclosure — an acknowledgment naming any tool used and how — plus clear rules about what is permitted.
+> **Synthesis:** Manteufel and Karimi (2024) compared thermodynamics reports from before [[generative-ai|ChatGPT]] with reports written after the [[teacher-role|instructor]] allowed it, provided students [[ai-use-disclosure|disclosed use]] in an acknowledgment. The later reports were shorter but cleaner: fewer late or incomplete submissions, fewer spelling and grammar problems, and a vocabulary rich in words such as "delve," "underscore" and "comprehensive" that barely appeared two years earlier. Grammar, organization and conclusions improved; visuals, equations and references did not. Students rated the tool most helpful for learning life-cycle assessment from scratch and least helpful for references, and they overwhelmingly wanted faculty to teach [[ai-literacy|responsible use]] rather than ban it. The comparison covers two cohorts in one course, read by the instructors, so it cannot separate the tool's effect from other changes. Most of the gain sat in the layer a model can produce without consulting a source. The authors recommend disclosure — an acknowledgment naming any tool used and how — plus clear rules about what is permitted.
 
 ## Key Findings
 
@@ -38,7 +42,7 @@ ai_assist:
 
 ## The assignment and the comparison
 
-The setting is a mechanical engineering thermodynamics course at the University of Texas at San Antonio. Small teams researched a contemporary energy topic and wrote a report with required sections on economic, environmental and societal considerations and on the ethical obligations of professional engineers. Students got a suggested outline, a format specification and a detailed rubric. Since ChatGPT appeared, the instructor made AI use permissible if the report's acknowledgment section named the tool. Nearly every report did, with a few also naming QuillBot or Grammarly.
+The setting is a [[engineering-education|mechanical engineering]] thermodynamics course at the [[higher-ed|University of Texas at San Antonio]]. Small teams researched a contemporary energy topic and wrote a report with required sections on economic, environmental and societal considerations and on the [[ethics|ethical obligations]] of professional engineers. Students got a suggested outline, a format specification and a detailed [[rubrics|rubric]]. Since ChatGPT appeared, the instructor made AI use permissible if the report's acknowledgment section named the tool. Nearly every report did, with a few also naming QuillBot or Grammarly.
 
 Two cohorts were compared: reports from Spring 2022, before ChatGPT existed, and reports from Spring 2024. The authors counted pages and words, tallied words that rarely appeared before (such as "nuance," "underscore" and "meticulous") against plainer ones ("large," "important"), read opening sentences, and surveyed the 2024 class on which sections AI improved, what they learned, whether AI should be banned and whether faculty should teach it.
 

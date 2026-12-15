@@ -1,7 +1,7 @@
 ---
 title: "Exploring Enhancement of Student Learning Outcomes by Redefining Problem Generation in Mechanical Engineering Using Generative AI"
 created: "2026-12-08T04:41:49-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 pedagogy: [problem-solving]
 technology: [generative-ai]
@@ -20,10 +20,14 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Das and colleagues rewrote four textbook problems in manufacturing engineering with [[generative-ai|generative AI]] and compared them with the originals in a within-subject study of 14 mechanical engineering students. Students scored higher on the AI-generated problems but preferred the textbook versions, and problem type shaped mental demand more than problem source did. The sample is small and exploratory, so the performance difference is a signal to test at scale, not a settled effect.
+> **Synthesis:** Das and colleagues rewrote four textbook problems in manufacturing engineering with [[generative-ai|generative AI]] and compared them with the originals in a within-subject study of 14 mechanical [[engineering-education|engineering]] students. Students scored higher on the AI-generated problems but preferred the textbook versions, and problem type shaped mental demand more than problem source did. The sample is small and exploratory, so the performance difference is a signal to test at scale, not a settled effect.
 
 ## Key Findings
 
@@ -37,7 +41,7 @@ source_depth: full text
 
 ## What the study did
 
-The setting was a mechanical engineering program at the University of Georgia. Fourteen students who had completed or were taking at least one manufacturing course solved three of four problems in a fixed sequence: bending, extrusion, forging, and machining. Each problem appeared in one of three versions: the original textbook problem from *Manufacturing Engineering and Technology*, an AI-generated version with a personalized context, or a textbook-plus-AI version with a more detailed background. The AI versions were created with GPT-3.5 in February 2024 by prompting it to preserve the underlying principles and numerical values while making the problem more engaging and realistic. Faculty reviewed the outputs for clarity and comparable difficulty.
+The setting was a mechanical engineering program at the [[higher-ed|University of Georgia]]. Fourteen students who had completed or were taking at least one manufacturing course solved three of four problems in a fixed sequence: bending, extrusion, forging, and machining. Each problem appeared in one of three versions: the original textbook problem from *Manufacturing Engineering and Technology*, an AI-generated version with a personalized context, or a textbook-plus-AI version with a more detailed background. The AI versions were created with GPT-3.5 in February 2024 by [[prompt-engineering|prompting]] it to preserve the underlying principles and numerical values while making the problem more engaging and realistic. [[teacher-role|Faculty]] reviewed the outputs for clarity and comparable difficulty.
 
 Each session lasted about 45 minutes and combined a demographic survey, problem solving on paper, a post-task preference rating, the NASA Task Load Index, webcam recording, and a short interview. Students were not told which source produced each problem until the interview. The performance rubric scored the final answer and the solution process; two coders achieved a Cohen's kappa of 0.71. Interview coding reached 0.99.
 
@@ -53,7 +57,7 @@ Mental demand did not differ by source (p = .66), but it differed by topic: forg
 
 - **Instructors.** Do not replace textbook problems wholesale. The AI versions produced higher scores in this study, but students preferred the originals, and the sample is too small to settle the trade-off.
 - **Instructional designers.** Treat problem generation as part of [[problem-solving|problem-solving]] instruction, not as content production. A richer scenario changes what students must interpret before they can calculate.
-- **Instructors.** Pair generated problems with [[scaffolding|scaffolds]]: explicit assumptions, diagrams, intermediate prompts, or reflection questions. The paper's own interpretation is that richer framing helps only when students can parse it.
+- **Instructors.** Pair generated problems with [[scaffolding|scaffolds]]: explicit assumptions, diagrams, intermediate prompts, or [[reflection|reflection]] questions. The paper's own interpretation is that richer framing helps only when students can parse it.
 - **Researchers.** Replicate with a larger, balanced sample, randomize problem order, use open-ended problems, and report the model version and prompts. The prompts in this study are guides, not reproducible templates.
 
 ## Limitations
@@ -62,7 +66,7 @@ Mental demand did not differ by source (p = .66), but it differed by topic: forg
 - Problems were administered in a fixed order, so fatigue, practice, or carryover may explain some topic differences.
 - All problems had a single correct solution, which limits claims about authentic, open-ended engineering problem solving.
 - The study used one GPT-3.5 version and a single webcam for [[affective-computing|emotion detection]]; model drift, camera angle, and partial faces constrain reproducibility.
-- The performance advantage for AI-generated problems may reflect problem representation and familiarity with the format, not deeper learning; the study did not test transfer or retention.
+- The performance advantage for AI-generated problems may reflect problem representation and familiarity with the format, not deeper learning; the study did not test [[transfer-of-learning|transfer]] or retention.
 
 ## Citation
 

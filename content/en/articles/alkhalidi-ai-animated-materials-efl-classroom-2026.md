@@ -5,7 +5,7 @@ source_url: "https://doi.org/10.5281/zenodo.24679460"
 published: "2026"
 venue: "Artificial Intelligence in Educational Research, 3(2), 64-76"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 sources: ['raw/papers/alkhalidi-ai-animated-materials-efl-classroom-2026.md']
 confidence: medium
@@ -32,16 +32,20 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Al-Khalidi (2026) asked foundation-level English students at one Omani university to rate [[generative-ai|AI-generated]] animated materials in their classes, using a self-developed questionnaire given once. The questionnaire covered learning benefits, engagement and [[motivation|motivation]], and support for specific language skills; all participants had prior exposure to animated materials. Students rated the materials positively on every item: understanding abstract concepts drew the highest endorsement, followed by cultural understanding and classroom engagement, while comparing the materials with a textbook drew the lowest and the widest disagreement. Speaking and vocabulary were seen as the best-supported skills, reading and writing as the least. The study reports only [[self-report-measures|perceptions]], with no language test, no comparison group and no reliability estimate for its scales, so it documents how students felt about the materials rather than what they learned from them. The four tools named in the introduction were not tied to particular lessons, so the ratings describe a category rather than a design.
+> **Synthesis:** Al-Khalidi (2026) asked foundation-level [[language-learning|English]] students at one Omani [[higher-ed|university]] to rate [[generative-ai|AI-generated]] animated materials in their classes, using a self-developed questionnaire given once. The questionnaire covered learning benefits, [[student-engagement|engagement]] and [[motivation|motivation]], and support for specific language skills; all participants had prior exposure to animated materials. Students rated the materials positively on every item: understanding abstract concepts drew the highest endorsement, followed by cultural understanding and classroom engagement, while comparing the materials with a textbook drew the lowest and the widest disagreement. Speaking and vocabulary were seen as the best-supported skills, reading and writing as the least. The study reports only [[self-report-measures|perceptions]], with no language test, no comparison group and no reliability estimate for its scales, so it documents how students felt about the materials rather than what they learned from them. The four tools named in the introduction were not tied to particular lessons, so the ratings describe a category rather than a design.
 
 ## Key Findings
 
 1. **Students rated every item on the agreeable side.** There was no achievement test, no before-and-after comparison and no control group, so the ratings measure acceptance of the materials rather than their effect.
 2. **Understanding abstract concepts drew the highest rating.** Cultural understanding and classroom engagement and enjoyment came next, the cluster the author reads as animation's attention-holding and comprehension-supporting role.
 3. **The materials were endorsed as a supplement, not a replacement.** Comparison with a textbook received the lowest rating and the widest spread, and replacing traditional teaching also trailed the items about supporting learning.
-4. **Speaking and vocabulary were seen as best supported; reading and writing as least.** Willingness to communicate led the motivation section, while confidence and anxiety reduction came last with the largest spread.
+4. **Speaking and vocabulary were seen as best supported; reading and writing as least.** Willingness to communicate led the motivation section, while confidence and [[anxiety-and-stress|anxiety]] reduction came last with the largest spread.
 5. **The instrument has no reported reliability.** The author reports expert review of content validity but no internal-consistency check, and acknowledges the gap; item means therefore rest on measurement quality never estimated.
 
 ## What the survey asked and who answered
@@ -54,7 +58,7 @@ Across all three sections every item sat above the midpoint. The highest rating 
 
 ## What the ratings support
 
-The framing is plausible: animation combines words with dynamic visuals, the condition Mayer's multimedia principle says should help understanding, and it can carry narrative and cultural context a grammar explanation cannot. But the paper's language outruns its data. The abstract says the study examines effectiveness at enhancing learning; what was collected is one self-report occasion with no outcome measure. The discussion places the ratings beside studies that compared animation with ordinary instruction on vocabulary and writing tests, yet this study asked students whether they believed their own skills had improved. Four tools are named in the introduction, but the questionnaire asked about AI-animated materials as a class, so the ratings cannot be tied to a particular tool or lesson. The honest reading is learner acceptance in one foundation program — a signal of receptivity for a teacher deciding whether to try animation, not evidence of language gains.
+The framing is plausible: animation combines words with dynamic visuals, the condition Mayer's multimedia principle says should help understanding, and it can carry narrative and cultural context a grammar explanation cannot. But the paper's language outruns its data. The abstract says the study examines effectiveness at enhancing learning; what was collected is one self-report occasion with no outcome measure. The discussion places the ratings beside studies that compared animation with ordinary instruction on vocabulary and writing tests, yet this study asked students whether they believed their own skills had improved. Four tools are named in the introduction, but the questionnaire asked about AI-animated materials as a class, so the ratings cannot be tied to a particular tool or lesson. The honest reading is learner acceptance in one foundation program — a signal of receptivity for a [[teacher-role|teacher]] deciding whether to try animation, not evidence of [[learning-gains|language gains]].
 
 ## What this means for practice
 

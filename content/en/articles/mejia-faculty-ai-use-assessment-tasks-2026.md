@@ -1,7 +1,7 @@
 ---
 title: "Faculty-reported artificial intelligence use across assessment tasks: an exploratory study"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-09T12:00:00-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Mejía González, R.", "Castro Inostroza, A.", "Gallardo Córdova, K.", "Urcid Puga, R."]
 published: "2026"
@@ -26,16 +26,20 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Mejía González and colleagues (2026) examine whether a single adoption figure hides differences across assessment tasks. They surveyed 25 higher education faculty members affiliated with five universities in Mexico and Chile, 20 of them concentrated in two institutions, using nonprobability sampling and an online questionnaire that combined closed selections with open-ended accounts of assessment conceptions, AI use, fairness and teacher judgment. Eighteen participants reported using [[generative-ai|AI]] in assessment; among them, 15 reported support for planning activities, 15 for instrument development and five for analyzing student responses. Ten of the 18 users expressed conditional or ambivalent views of AI's contribution to fairness, and three of the seven non-users recognized potential benefits. Descriptive thematic coding was followed by retrospective application of four analytical dimensions linking assessment component, reported decision, stated grounds and ethical appraisal. The study is exploratory and institutionally concentrated: counts describe the recruited group, not prevalence in Mexico or Chile. For [[assessment]] and [[evaluative-judgment]], its contribution is a method for reading reported use together with the reasons faculty give, and a demonstration that general ethical views often remain unconnected to specific task decisions.
+> **Synthesis:** Mejía González and colleagues (2026) examine whether a single adoption figure hides differences across assessment tasks. They surveyed 25 [[higher-ed|higher education]] [[teacher-role|faculty members]] affiliated with five universities in Mexico and Chile, 20 of them concentrated in two institutions, using nonprobability sampling and an online questionnaire that combined closed selections with open-ended accounts of assessment conceptions, AI use, fairness and teacher judgment. Eighteen participants reported using [[generative-ai|AI]] in assessment; among them, 15 reported support for planning activities, 15 for instrument development and five for analyzing student responses. Ten of the 18 users expressed conditional or ambivalent views of AI's contribution to fairness, and three of the seven non-users recognized potential benefits. [[qualitative-research|Descriptive thematic coding]] was followed by retrospective application of four analytical dimensions linking assessment component, reported decision, stated grounds and [[ethics|ethical appraisal]]. The study is exploratory and institutionally concentrated: counts describe the recruited group, not prevalence in Mexico or Chile. For [[assessment]] and [[evaluative-judgment]], its contribution is a method for reading reported use together with the reasons faculty give, and a demonstration that general ethical views often remain unconnected to specific task decisions.
 
 ## Key Findings
 
 1. **Reported use clustered in planning and instrument work.** Among the 18 users, 15 reported AI support for planning or designing activities and 15 for developing instruments, compared with five for analyzing student responses; four selected all three areas and one reported overall use but selected none.
 2. **A small set of general-purpose tools dominated the accounts.** Gemini was mentioned by 10 of the 18 users, ChatGPT by nine, Claude by six and Perplexity by five; Copilot and Kahoot! received four mentions each.
-3. **Certification was the most common conception of assessment.** Verification of achievement or certification appeared in 23 of 25 responses, monitoring and [[formative-assessment|support for improvement]] in 11, and gathering or documenting evidence in seven; the categories were not mutually exclusive.
+3. **Certification was the most common conception of assessment.** Verification of [[learning-gains|achievement]] or certification appeared in 23 of 25 responses, monitoring and [[formative-assessment|support for improvement]] in 11, and gathering or documenting evidence in seven; the categories were not mutually exclusive.
 4. **Resource development was the leading reason for use.** Twelve of the 18 users cited resource development or improvement, eight cited efficiency and organization, six cited diversification or adaptation, and five cited review or [[feedback|feedback]].
 5. **Exclusion rested mainly on professional judgment.** Among the 14 users who excluded AI from at least one area, seven cited professional judgment or context, five technical limitations or disagreement with criteria, four early-stage use or lack of need, and one each collective faculty decisions and additional review workload.
 6. **Fairness views were mostly conditional.** Eight of 25 participants were favorable or recognized potential, 12 were conditional or ambivalent, four were negative or treated fairness as independent of AI use, and one was indeterminate; among the seven non-users, three recognized potential benefits.
@@ -55,14 +59,14 @@ The ethical accounts behaved the same way. D01 explicitly connected design to fa
 
 ## What the four-dimension reading is for, and what it cannot validate
 
-The four dimensions — assessment component, reported teacher decision, grounds for the decision, ethical appraisal — were applied retrospectively to the same 25 records that informed the framework. That makes the application a demonstration of interpretive use, not a test of validity. The paper is explicit that the framework offers no independent evidence of generalizability, and that richer evidence, new samples and observed assessment episodes are needed to see whether the dimensions capture the decisions that matter.
+The four dimensions — assessment component, reported teacher decision, grounds for the decision, ethical appraisal — were applied retrospectively to the same 25 records that informed the framework. That makes the application a demonstration of interpretive use, not a test of [[assessment-validity|validity]]. The paper is explicit that the framework offers no independent evidence of generalizability, and that richer evidence, new samples and observed assessment episodes are needed to see whether the dimensions capture the decisions that matter.
 
 Used within those limits, the structure has practical value for [[professional-training|faculty development]]. It gives a facilitator a way to ask which component a tool supports, what the instructor decided to keep or delegate, what reason they give, and whether an ethical concern is actually connected to that decision. The paper also suggests questions for institutional guidance about how review responsibilities are specified differently for design, feedback and judgments about performance — a [[governance|governance]] question the study did not examine. What it cannot say is whether any of this changes practice or improves fairness, because it observed accounts rather than outputs.
 
 ## What this means for practice
 
 - **Instructors.** Describe AI support task by task rather than as a single adoption choice, and state the reason for each restriction so that a defensible decision is visible to students and colleagues.
-- **Faculty developers.** Use the four dimensions to structure reflection on assessment design, asking participants to connect an ethical concern to a specific decision instead of treating fairness as a general attitude.
+- **Faculty developers.** Use the four dimensions to structure [[reflection|reflection]] on assessment design, asking participants to connect an ethical concern to a specific decision instead of treating fairness as a general attitude.
 - **Administrators.** Write guidance that distinguishes design, feedback and grading responsibilities, since the study found faculty reasons and review conditions vary by assessment component.
 - **Researchers.** Pair reported decisions with artifacts such as task instructions, rubrics and revised outputs; self-report alone cannot show enacted judgment.
 

@@ -1,7 +1,7 @@
 ---
 title: "From explainability to contestability: student agency and the validity of automated assessment in higher education"
 created: "2026-12-13T08:08:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Martina Ragusa", "Giancarlo Masi", "Alberto Nico"]
 venue: "Frontiers in Education"
@@ -28,9 +28,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Ragusa et al. (2026) argue that explaining an automated score is not the same as letting a student challenge it, and that universities have treated the first as if it were the second. In their conceptual analysis, contestability has three cumulative conditions: an intelligible account, a recognized route of objection, and review by a competent human with authority to revise the judgment. They place that procedure inside the argument for [[assessment-validity|assessment validity]], because exceptions a model cannot detect enter only if a student can raise them. Unequal ability to use such a route turns the same initial judgment into different final decisions, which they call construct-irrelevant variance. They trace the policy silence to two traditions: AI guidance protects the person affected, while assessment rules assume the examiner is the one who can be questioned. The procedure can be adopted without changing the underlying model. The paper reports no student data; its framework and audit items are proposals awaiting test.
+> **Synthesis:** Ragusa et al. (2026) argue that [[explainable-ai|explaining]] an [[automated-assessment|automated score]] is not the same as letting a student challenge it, and that [[higher-ed|universities]] have treated the first as if it were the second. In their conceptual analysis, contestability has three cumulative conditions: an intelligible account, a recognized route of objection, and review by a competent human with authority to revise the judgment. They place that procedure inside the argument for [[assessment-validity|assessment validity]], because exceptions a model cannot detect enter only if a student can raise them. Unequal ability to use such a route turns the same initial judgment into different final decisions, which they call construct-irrelevant variance. They trace the [[educational-policy-ai|policy silence]] to two traditions: AI guidance protects the person affected, while assessment rules assume the examiner is the one who can be questioned. The procedure can be adopted without changing the underlying model. The paper reports no student data; its framework and audit items are proposals awaiting test.
 
 ## Key Findings
 
@@ -44,7 +48,7 @@ ai_assist:
 
 ## Why explanation is not enough
 
-The paper separates an informational object from a person's act. A system can generate explanations indefinitely without any provision for contestation. The peer-grading evidence it cites suggests the relevant property is relational: students whose grade expectations were violated trusted a system more when given a procedural explanation than none, and trust fell when the explanation became more detailed.
+The paper separates an informational object from a person's act. A system can generate explanations indefinitely without any provision for contestation. The peer-grading evidence it cites suggests the relevant property is relational: students whose grade expectations were violated [[trust|trusted]] a system more when given a procedural explanation than none, and trust fell when the explanation became more detailed.
 
 The deeper problem is who can be questioned. In conventional assessment the examiner formed the judgment and can be asked to justify it. Once a system produces the first reading and an examiner adopts it, responsibility attaches to a person for a judgment whose warrant may not be available to that person. The authors offer warrant reconstruction, where the examiner relates the output to the standard until it can be defended, and de novo human review, where a competent human assesses the work afresh, as the two ends of the available response. The [[agency|agency]] of the student is what explainability alone does not restore.
 
@@ -52,13 +56,13 @@ The deeper problem is who can be questioned. In conventional assessment the exam
 
 On a narrow view, a challenge procedure is an external check on error. On the argument-based view the paper adopts, it belongs inside the argument. Validation supplies backing for a population of students and tasks, while conditions of rebuttal concern particular cases, so exceptions a scoring model cannot detect enter only if someone can raise them. Without a procedure, the score-use inference rests on a warrant whose exceptions have never been examined.
 
-If two students receive judgments of equivalent quality and only one can contest effectively, their final decisions diverge because of differential access to correction. The authors call this construct-irrelevant variance and set out the conditions under which it arises. The capacity to contest is named contestation capital and broken into three parts: the dispositional component decides whether a challenge starts, the epistemic component decides whether it is substantive, and the procedural and resource component decides whether it is completed. The construct is assembled from research on class and institutional interaction, on how injuries become claims, and on [[feedback-literacy|feedback literacy]], which it extends from taking up a judgment to disputing one. The evidence is qualitative and borrowed, so the authors present the distribution as a hypothesis.
+If two students receive judgments of equivalent quality and only one can contest effectively, their final decisions diverge because of differential access to correction. The authors call this construct-irrelevant variance and set out the conditions under which it arises. The capacity to contest is named contestation capital and broken into three parts: the dispositional component decides whether a challenge starts, the epistemic component decides whether it is substantive, and the procedural and resource component decides whether it is completed. The construct is assembled from research on class and institutional interaction, on how injuries become claims, and on [[feedback-literacy|feedback literacy]], which it extends from taking up a judgment to disputing one. The evidence is [[qualitative-research|qualitative]] and borrowed, so the authors present the distribution as a hypothesis.
 
 ## The framework and what a university would do
 
 The framework crosses informational, procedural and dialogic layers with the moments before, during and after a decision. Some cells, such as disclosure, an identifiable route of challenge and review by a competent human, are minimum conditions; others, such as real-time visibility or interactive querying, are enhancements whose fit depends on how much interaction could alter the construct being assessed.
 
-Implementation runs through existing [[governance|assessment governance]]: inventory where an output contributes to a judgment, classify points by consequence, amend the appeal procedure with an AI-specific ground, a named reviewer, a time frame and access to fresh human assessment, and support it with procurement terms that secure logs, staff development in warrant reconstruction, and teaching the standard through exemplars. Evaluation indicators follow the layers, from awareness of the route to the rate of completed challenges by student group. A route students cannot find is not a route.
+Implementation runs through existing [[governance|assessment governance]]: inventory where an output contributes to a judgment, classify points by consequence, amend the appeal procedure with an AI-specific ground, a named reviewer, a time frame and access to fresh human assessment, and support it with procurement terms that secure logs, [[educational-development|staff development]] in warrant reconstruction, and teaching the standard through exemplars. Evaluation indicators follow the layers, from awareness of the route to the rate of completed challenges by student group. A route students cannot find is not a route.
 
 ## What this means for practice
 

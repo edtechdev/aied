@@ -2,7 +2,7 @@
 title: "Online poetry writing at school – comparing lower secondary students’ experiences between individual and collaborative poetry writing"
 source_url: "https://doi.org/10.3389/feduc.2024.1380790"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/online-poetry-writing-secondary-2024.md']
@@ -22,9 +22,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Kangasharju et al. (2024) followed 97 Finnish seventh graders through three language-arts lessons in which each student wrote a poem alone and then with two classmates in a shared online document. Students found the group version easier and more enjoyable, said it helped them write better poems, and credited teammates with developing ideas they would otherwise have dropped. The poems tell a more mixed story: group poems more often used a narrator and dropped the ironic and meta-lyric experiments that appeared in solo writing, so what a group could agree on was narrower than what one student would risk alone. The authors argue that collaborative online writing lowers the entry cost of poetry, while individual writing still has a place for private feeling and formal play. The study has no control group and never rated poem quality, so it shows experience and output, not improvement in the quality of the poems.
+> **Synthesis:** Kangasharju et al. (2024) followed 97 Finnish [[secondary-education|seventh graders]] through three language-arts lessons in which each student wrote a poem alone and then with two classmates in a shared online document. Students found the group version easier and more enjoyable, said it helped them write better poems, and credited teammates with developing ideas they would otherwise have dropped. The poems tell a more mixed story: group poems more often used a narrator and dropped the ironic and meta-lyric experiments that appeared in solo writing, so what a group could agree on was narrower than what one student would risk alone. The authors argue that [[collaborative-learning|collaborative online writing]] lowers the entry cost of poetry, while individual writing still has a place for private feeling and formal play. The study has no control group and never rated poem quality, so it shows experience and output, not improvement in the quality of the poems.
 
 ## Key Findings
 
@@ -37,7 +41,7 @@ ai_assist:
 
 ## What the study did
 
-This was a mixed-methods educational design study in two socioeconomically similar schools in one Finnish city. Ninety-seven seventh graders, 51 boys and 46 girls with a mean age of about 13, took part in three 45-minute language-arts lessons taught by four teachers who helped plan the sequence. In the first lesson students answered a pre-questionnaire, read sixteen model poems, and wrote at least one poem alone. In the second they wrote poems in groups of three in a shared Google Doc, and in the third they revised the group poems and answered a post-questionnaire. Students wrote between one and five solo poems and between one and seven in groups, and the lessons ran in April 2021. The teachers chose the groups, with a confident writer in each, and the researchers interviewed ten groups afterward. The 226 poems were coded for speaker, structure, topic, rhyme, assonance, and other features; no instruction in poetic features was given. The study also drew on pre- and post-questionnaires and stimulated-recall interviews recorded on Google Meet.
+This was a [[mixed-methods-research|mixed-methods]] educational design study in two socioeconomically similar [[k-12|schools]] in one Finnish city. Ninety-seven seventh graders, 51 boys and 46 girls with a mean age of about 13, took part in three 45-minute language-arts lessons taught by four [[teacher-role|teachers]] who helped plan the sequence. In the first lesson students answered a [[self-report-measures|pre-questionnaire]], read sixteen model poems, and wrote at least one poem alone. In the second they wrote poems in groups of three in a shared Google Doc, and in the third they revised the group poems and answered a post-questionnaire. Students wrote between one and five solo poems and between one and seven in groups, and the lessons ran in April 2021. The teachers chose the groups, with a confident writer in each, and the researchers interviewed ten groups afterward. The 226 poems were coded for speaker, structure, topic, rhyme, assonance, and other features; no instruction in poetic features was given. The study also drew on pre- and post-questionnaires and stimulated-recall interviews recorded on Google Meet.
 
 ## What students said
 
@@ -45,12 +49,12 @@ Students started out lukewarm: they somewhat enjoyed reading and writing in gene
 
 ## What the poems showed
 
-The 226 poems (156 solo, 70 collaborative) show a narrower joint product. Group poems used a narrator speaker 81% of the time against 57% in solo poems, and none used ironic or meta-lyric structures, while solo poems included five ironic and four meta-lyric poems. Rhyme appeared in 45% of solo poems against 33% of group poems, and assonance in 49% against 32%. Feelings and life were the topic of 18.5% of solo poems but 10% of group poems; group poems favored nature, seasons, and narrative, and about a third were story poems. Most poems in both conditions were free verse and one stanza, and the sixteen model poems set much of the ceiling. The authors read the pattern as a shared speaker winning over private confession and formal risk, and note students may have been ready to give up rhymes carried from primary school. Nothing here rates quality, so a narrower repertoire may be a loss of craft or a grown-up choice. The comparison also favors the group: group poems had an extra lesson and revision, solo poems did not. The platform was Google Docs throughout, so the study isolates collaboration, not a digital tool. It belongs with work on [[creativity]] and [[writing-education]].
+The 226 poems (156 solo, 70 collaborative) show a narrower joint product. Group poems used a narrator speaker 81% of the time against 57% in solo poems, and none used ironic or meta-lyric structures, while solo poems included five ironic and four meta-lyric poems. Rhyme appeared in 45% of solo poems against 33% of group poems, and assonance in 49% against 32%. Feelings and life were the topic of 18.5% of solo poems but 10% of group poems; group poems favored nature, seasons, and narrative, and about a third were story poems. Most poems in both conditions were free verse and one stanza, and the sixteen model poems set much of the ceiling. The authors read the pattern as a shared speaker winning over private confession and formal risk, and note students may have been ready to give up rhymes carried from [[primary-education|primary school]]. Nothing here rates quality, so a narrower repertoire may be a loss of craft or a grown-up choice. The comparison also favors the group: group poems had an extra lesson and revision, solo poems did not. The [[edtech-platform|platform]] was Google Docs throughout, so the study isolates collaboration, not a digital tool. It belongs with work on [[creativity]] and [[writing-education]].
 
 ## What this means for practice
 
 - **Instructors.** Run a group poem before the solo poem, then protect a solo turn; the group lowers the entry cost, and solo writing is where formal risk and private material appeared.
-- **Instructors.** Assign mixed groups of three yourself and place a confident writer in each; students said trust and equal roles made the work go well.
+- **Instructors.** Assign mixed groups of three yourself and place a confident writer in each; students said [[trust|trust]] and equal roles made the work go well.
 - **Curriculum leaders.** Protect three lessons for poetry inside the existing language arts course; the sequence fits a normal week and was planned with the teachers.
 - **Teacher educators.** Teach poetic features explicitly if the goal is range; students read model poems but received no instruction in rhyme, imagery, or irony.
 

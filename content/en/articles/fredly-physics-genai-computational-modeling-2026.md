@@ -1,7 +1,7 @@
 ---
 title: "How undergraduate physics students use generative AI for computational modeling"
 created: "2026-12-08T23:10:00-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2026-12-07"
 authors: ["Karl Henrik Fredly", "Benjamin M. Zwickl", "Tor Ole B. Odden"]
@@ -27,11 +27,15 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Fredly, Zwickl, and Odden interviewed 19 undergraduates in a third-semester electromagnetism course at the University of Oslo who had just finished an open-ended [[project-based-learning|computational essay assignment]]. Twelve of the 13 interviewed groups had used [[generative-ai|generative AI]] while doing so, all of them a university-provided version of ChatGPT-4o. The [[qualitative-research|interview study]] maps that use onto a framework of [[computational-thinking|computational modeling]] and finds it uneven: planning, implementing, optimizing and debugging code were the practices genAI changed most, while validating results and running code were largely untouched. Students who confined genAI to small, well-understood steps and checked its output reported learning the most, yet 12 of the 19 admitted taking debugging shortcuts and five used code they never understood. The authors' sharper claim concerns [[agency|learner agency]] and [[cognitive-offloading|cognitive offloading]]: because genAI let students choose which parts of the work to do, a finished artifact no longer shows what a student can do, which is why [[summative-assessment|assessment without genAI]] and the people who teach still carry weight. The study observes reported practice, not learning outcomes.
+> **Synthesis:** Fredly, Zwickl, and Odden interviewed 19 [[higher-ed|undergraduates]] in a third-semester electromagnetism course at the University of Oslo who had just finished an open-ended [[project-based-learning|computational essay assignment]]. Twelve of the 13 interviewed groups had used [[generative-ai|generative AI]] while doing so, all of them a university-provided version of ChatGPT-4o. The [[qualitative-research|interview study]] maps that use onto a framework of [[computational-thinking|computational modeling]] and finds it uneven: planning, implementing, optimizing and debugging code were the practices genAI changed most, while validating results and running code were largely untouched. Students who confined genAI to small, well-understood steps and checked its output reported learning the most, yet 12 of the 19 admitted taking debugging shortcuts and five used code they never understood. The authors' sharper claim concerns [[agency|learner agency]] and [[cognitive-offloading|cognitive offloading]]: because genAI let students choose which parts of the work to do, a finished artifact no longer shows what a student can do, which is why [[summative-assessment|assessment without genAI]] and the people who teach still carry weight. The study observes reported practice, not learning outcomes.
 
 ## Key Findings
 
@@ -45,7 +49,7 @@ verified: [citation, numbers]
 
 ## The course, the assignment, and who was interviewed
 
-The site is a third-semester electromagnetism course at the University of Oslo, where programming is woven through the physics [[undergraduate-education|bachelor]]'s program from the first semester. The assignment that generated the data was a computational essay: a notebook document that interleaves narrative, equations and executable code to make one argument about a physical system. It is open-ended — students choose the system and must use modeling relevant to electromagnetism — and the course supplies example essays, many of which simulate phenomena outside the taught [[curriculum-design|curriculum]]. Students could work alone or in pairs and presented their results to peers and instructors. The assignment was mandatory, graded pass or fail, and did not count toward the final grade; the course's two summative examinations were closed-book and in person, one of them programming-heavy.
+The site is a third-semester electromagnetism course at the University of Oslo, where programming is woven through the [[physics-education|physics]] [[undergraduate-education|bachelor]]'s program from the first semester. The assignment that generated the data was a computational essay: a notebook document that interleaves narrative, equations and executable code to make one argument about a physical system. It is open-ended — students choose the system and must use modeling relevant to electromagnetism — and the course supplies example essays, many of which simulate phenomena outside the taught [[curriculum-design|curriculum]]. Students could work alone or in pairs and presented their results to peers and instructors. The assignment was mandatory, graded pass or fail, and did not count toward the final grade; the course's two summative examinations were closed-book and in person, one of them programming-heavy.
 
 The authors collected 40 essays, anonymized them, and recruited 19 students across 13 groups for interviews of roughly an hour, of whom 4 were women and 15 men. Twelve of the 13 groups reported using genAI, and all of those used the university-licensed ChatGPT-4o; three also used Claude, and individual students mentioned Perplexity and GitHub Copilot. Seven groups supplied chat logs, which the authors used to check self-reports against actual conversations. Data were collected in the fall semester of 2024. The assignment description encouraged genAI use but asked students to take a critical view of the output and to discuss how the model had influenced their work, so use was permitted rather than hidden.
 
@@ -74,7 +78,7 @@ The constructive conclusion is about [[agency|agency]]. The assignment still pro
 
 ## Limitations
 
-- **Retrospective [[self-report-measures|self-report]].** The data are interviews about work already finished, with chat logs available for only seven groups, so moment-to-moment decisions are reconstructed rather than observed.
+- **Retrospective self-report.** The data are interviews about work already finished, with chat logs available for only seven groups, so moment-to-moment decisions are reconstructed rather than observed.
 - **Tool vintage.** Data were collected in fall 2024 with ChatGPT-4o, before the agentic tooling that followed, so the division of labor students described may already be dated.
 - **Selected sample.** Nineteen students from one course who knew the interviews concerned genAI, and 4 of them were women; students who avoided the tool or leaned on it heavily may be underrepresented.
 - **No outcome measures.** The study documents reported use and practice, not [[learning-gains|learning gains]], and its claims about lost learning rest on students' own retrospective judgments.

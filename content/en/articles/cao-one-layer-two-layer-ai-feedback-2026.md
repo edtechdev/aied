@@ -1,7 +1,7 @@
 ---
 title: "Comparing One-Layer and Two-Layer AI Feedback with Human Feedback: The Moderating Role of Feedback Literacy"
 created: "2026-12-13T07:55:24-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/cao-one-layer-two-layer-ai-feedback-2026.md']
@@ -27,9 +27,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Cao et al. (2026) ran a [[rct|randomized experiment]] with 302 US college students to see whether [[ai-feedback-quality|AI feedback]] could stand in for the fixed written [[feedback]] a large course already provides, and which learners it suits. Students learned a short lesson on the Multimedia Principle and received one of three responses after each try: comments written in advance by educators, AI feedback that gave the answer, an explanation and a next step immediately, or AI feedback that opened with encouragement and hints before revealing the answer on a later attempt. Both AI forms matched the human feedback on the post-test, and the immediate form beat the hint-first form. The difference came from [[feedback-literacy|feedback literacy]]: students who struggle to interpret feedback gained more from either AI form than from the human baseline, while at average literacy the three were equivalent. The comparator is pre-written commentary, not a tutor reading individual work, and the study cannot say why the pattern appeared.
+> **Synthesis:** Cao et al. (2026) ran a [[rct|randomized experiment]] with 302 US [[higher-ed|college students]] to see whether [[ai-feedback-quality|AI feedback]] could stand in for the fixed written [[feedback]] a large course already provides, and which learners it suits. Students learned a short lesson on the Multimedia Principle and received one of three responses after each try: comments written in advance by educators, AI feedback that gave the answer, an explanation and a next step immediately, or AI feedback that opened with encouragement and hints before revealing the answer on a later attempt. Both AI forms matched the human feedback on the post-test, and the immediate form beat the hint-first form. The difference came from [[feedback-literacy|feedback literacy]]: students who struggle to interpret feedback gained more from either AI form than from the human baseline, while at average literacy the three were equivalent. The comparator is pre-written commentary, not a tutor reading individual work, and the study cannot say why the pattern appeared.
 
 ## Key Findings
 
@@ -37,7 +41,7 @@ ai_assist:
 2. **Giving the answer straight away worked better than withholding it.** Hints and encouragement first, with the correction held back for a later try, scored lower than the immediate answer-and-explanation form.
 3. **Prior knowledge did not change which form worked.** Stronger and weaker pre-test scores responded alike, so the study found no sign that support helped novices while hindering the more knowledgeable.
 4. **Feedback literacy changed the comparison.** Students who reported more difficulty interpreting comments gained more from either AI form than from the fixed human feedback; at average literacy the conditions were equivalent.
-5. **Students described AI feedback as more supportive of self-regulation.** Their answers more often credited it with motivation and positive affect, and with reflection and improvement, than was true for human feedback.
+5. **Students described AI feedback as more supportive of [[self-regulated-learning|self-regulation]].** Their answers more often credited it with [[motivation|motivation]] and positive affect, and with [[reflection|reflection]] and improvement, than was true for human feedback.
 6. **The perception finding is a lead, not a result.** The study was not built to test whether that described support differed for weaker readers of feedback, and the authors call that test underpowered.
 
 ## What the students did
@@ -48,7 +52,7 @@ Only the feedback varied. The human arm received explanatory text written in adv
 
 ## What the comparison showed
 
-Controlling for pre-test score, neither AI arm differed from human feedback by a detectable amount. The one-layer arm did beat the two-layer arm, by a little under one point on a twenty-point test — the only comparison that reached significance. Prior knowledge predicted scores but did not change how the conditions compared, which the authors attribute to a sample drawn from many majors: the pre-test measured general learning ability as much as topic familiarity.
+Controlling for pre-test score, neither AI arm differed from human feedback by a detectable amount. The one-layer arm did beat the two-layer arm, by a little under one point on a twenty-point test — the only comparison that reached significance. [[prior-knowledge|Prior knowledge]] predicted scores but did not change how the conditions compared, which the authors attribute to a sample drawn from many majors: the pre-test measured general learning ability as much as topic familiarity.
 
 Feedback literacy did change the comparison. A negative interaction in both AI arms means the AI advantage over human feedback was larger for students with lower literacy and shrank as literacy rose; at average literacy the three conditions were equivalent. In practical terms, AI feedback looked like a compensatory support for students who do not readily extract help from written comments, not a uniform upgrade. High-literacy students, the authors suggest, are better served by concise expert text.
 
@@ -72,7 +76,7 @@ Two features limit the comparison. Feedback literacy was measured with a short s
 - The human arm was fixed text written in advance, so the study shows parity with a static baseline, not with adaptive human tutoring.
 - Feedback literacy was measured with a short scale of modest reliability, which may distort the interaction estimates.
 - Participants were US adults recruited through a survey panel, not a course cohort, and many were older than typical undergraduates.
-- Open-ended post-test answers were scored by a model, so part of the outcome depends on automated scoring.
+- Open-ended post-test answers were scored by a model, so part of the outcome depends on [[automated-assessment|automated scoring]].
 - The perception analysis was underpowered for its main interaction by the authors' own account.
 
 ## Citation

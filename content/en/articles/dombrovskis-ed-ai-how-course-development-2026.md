@@ -2,7 +2,7 @@
 title: "The ED–AI–HOW Architecture for Guided Course-Development with Generative AI"
 source_url: "https://doi.org/10.3390/educsci16122048"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/dombrovskis-ed-ai-how-course-development-2026.md']
@@ -23,8 +23,12 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Synthesis:** Dombrovskis (2026) argues that the risk of using generative AI across [[curriculum-design|course development]] is not bad output but lost provenance: once outcomes, materials, assessment and learner-facing messages have each been drafted with a model, it becomes hard to say which pedagogical premises the educator chose and which the model supplied. The response is a spreadsheet toolkit and an ED–AI–HOW architecture that, for each AI-supported task, separates the Educator Decision, the bounded AI function, and the prompt or procedure that constrains and reviews it. A worked example from a management course shows the logic across outcomes, content, workload and assessment. The paper reports no data and no comparison: its claim is traceability, not effectiveness, and its review cycle still depends on the educator noticing a bad suggestion.
+> **Synthesis:** Dombrovskis (2026) argues that the risk of using [[generative-ai|generative AI]] across [[curriculum-design|course development]] is not bad output but lost provenance: once outcomes, materials, [[assessment|assessment]] and learner-facing messages have each been drafted with a model, it becomes hard to say which pedagogical premises the [[teacher-role|educator]] chose and which the model supplied. The response is a spreadsheet toolkit and an ED–AI–HOW architecture that, for each AI-supported task, separates the Educator Decision, the bounded AI function, and the prompt or procedure that constrains and reviews it. A worked example from a management course shows the logic across outcomes, content, workload and assessment. The paper reports no data and no comparison: its claim is traceability, not effectiveness, and its review cycle still depends on the educator noticing a bad suggestion.
 
 ## Key Findings
 
@@ -52,7 +56,7 @@ The second move is against the comfort of [[human-in-the-loop-ai|human-in-the-lo
 
 The gain claimed is inspectability. A reader can see, for a given task, what the educator decided, what the model was asked to do and how the result was checked; the same structure runs across outcomes, materials, video scripts, assessment and learner-facing pages, so a change to a learning outcome leaves a visible trail to dependent components. Automatic checks catch inconsistencies in counts, points and hours, errors that survive review because they are boring.
 
-The costs are acknowledged rather than measured. Making dependencies visible increases documentation work; tightly bounding AI functions gives up some of the efficiency that made generation attractive; and common structures can drift into prescribing pedagogy rather than exposing it. There is also a circularity the author names: the review cycle depends on the educator noticing a bad suggestion, and the architecture cannot supply that competence. An AI proposal may legitimately expose a weak premise, or may quietly reframe the problem, and telling those apart is professional judgment, not procedure.
+The costs are acknowledged rather than measured. Making dependencies visible increases documentation work; tightly bounding AI functions gives up some of the efficiency that made generation attractive; and common structures can drift into prescribing [[pedagogy|pedagogy]] rather than exposing it. There is also a circularity the author names: the review cycle depends on the educator noticing a bad suggestion, and the architecture cannot supply that competence. An AI proposal may legitimately expose a weak premise, or may quietly reframe the problem, and telling those apart is professional judgment, not procedure.
 
 ## What this means for practice
 

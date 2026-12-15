@@ -1,7 +1,7 @@
 ---
 title: "Family-Facing Learning Analytics in AI-Supported Math Homework: Between Visibility and Agency"
 created: "2026-12-10T09:10:07-05:00"
-updated: "2026-12-14T04:40:00-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Borchers, C.", "Yan, Z.", "Peng, C.", "Lawrence, L.", "Aleven, V."]
 published: "2027"
@@ -29,21 +29,25 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers, links]
 ---
 
-> **Synthesis:** [[learning-analytics|Learning analytics]] has studied students and teachers, but rarely the family, where a [[parents-and-families|caregiver]] and a student look at the same homework data at home. This design study built two [[intelligent-tutoring|intelligent tutoring]] prototypes for [[math-education|middle school algebra]]: a shared goal-setting display with configurable caregiver notifications, and an instructional conversation view that turned problem-solving traces into suggested messages for a caregiver. Across two workshops and six remote interviews with 16 students and 10 caregivers, both groups wanted progress information tied to what the student was actually working on, but they read the same data differently. Caregivers wanted enough context to decide when and how to help; students wanted control over when help was activated and often rejected system-generated motivational language presented as a parent's voice.
+> **Synthesis:** Borchers et al. (2027) take [[learning-analytics|learning analytics]] into a setting it has rarely studied: the family, where a [[parents-and-families|caregiver]] and a student look at the same homework data at home. The design study built two [[intelligent-tutoring|intelligent tutoring]] prototypes for [[math-education|middle school algebra]] — a shared [[self-regulated-learning|goal-setting]] display with configurable caregiver notifications, and an instructional conversation view that turned [[problem-solving|problem-solving]] traces into suggested messages a caregiver could send. Across two workshops and six remote [[qualitative-research|interviews]] with students and caregivers, both groups wanted progress information tied to what the student was actually working on, but they read the same data differently. Caregivers wanted enough context to decide when and how to help; students wanted [[agency|control]] over when help was activated and often rejected system-generated [[motivation|motivational]] language presented as a parent's voice. The authors treat this as a design problem for family-facing analytics rather than an outcome finding, since the prototypes were tested for preference, not for learning.
 
 ## Key Findings
 
-1. Caregivers preferred progress displays anchored to a curricular reference, such as whether a student had an eighth-grade level of understanding, over raw mastery bars they could not interpret.
-2. Students valued flexibility to revise goals as their performance changed, while caregivers often read the same progress data as information for monitoring and accountability.
-3. Six of 10 caregivers preferred content-focused recommendations tied to current errors and next steps; two wanted both content and motivational support and one preferred to supply motivation independently.
-4. Nine of 16 students questioned whether recommended messages were AI-generated, describing some wording as sounding like a computer or unlike what a parent would say.
-5. Students consistently wanted control over when caregiver involvement was activated; one described close monitoring as "helicoptery."
-6. Both groups valued prompts that asked students to explain reasoning, such as "walk me through it," more than praise for correct answers.
-7. The authors' central design claim is that family-facing analytics must separate visibility from intervention: a caregiver can see progress without automatically gaining control over goals or notifications.
+1. **Caregivers wanted curriculum-anchored progress.** They preferred a [[curriculum-design|curricular reference]] — whether a student had an eighth-grade level of understanding — over raw mastery bars they could not interpret.
+2. **Students and caregivers read the same data differently.** Students valued flexibility to revise goals as their performance changed; caregivers often treated the same progress data as information for monitoring and accountability.
+3. **Caregivers wanted guidance tied to the current error.** Most preferred recommendations anchored to what went wrong and what to try next; only a minority also wanted motivational messages.
+4. **Students doubted system-written encouragement.** Many questioned whether suggested messages were AI-generated and described some wording as sounding like a computer or unlike what a parent would say.
+5. **Students wanted control over when help reached a caregiver.** They wanted a say over when caregiver involvement was activated, and one described close parental monitoring as "helicoptery."
+6. **Explanation prompts beat praise.** Both groups valued prompts that asked students to explain their reasoning, such as "walk me through it," more than praise for correct answers.
+7. **Visibility and intervention are separate layers.** The authors' central design claim is that a caregiver can see progress without automatically gaining control over goals, notifications or help.
 
 ## Two prototypes, two family roles
 
@@ -55,11 +59,11 @@ Caregivers wanted to know whether help was needed and what the help should addre
 
 ## Messages that sounded like a computer
 
-The instructional prototype exposed a sharper tension. Caregivers, especially those unsure of middle school mathematics, valued content-level suggestions because they reduced the risk of saying the wrong thing. But when system-generated motivational language was presented as wording a caregiver could send, students pushed back. Nine of 16 questioned whether the messages were AI-generated, and three of seven caregivers who commented on tone described them as scripted or inauthentic. The authors distinguish translating a trace into an explanation of difficulty from translating it into social language attributed to another person. The first can be helpful; the second can damage the relationship the message is meant to support. Making system authorship visible and letting caregivers adapt suggested language are the design responses the study recommends.
+The instructional prototype exposed a sharper tension. Caregivers, especially those unsure of [[secondary-education|middle school]] mathematics, valued content-level suggestions because they reduced the risk of saying the wrong thing. But when system-generated motivational language was presented as wording a caregiver could send, students pushed back. Nine of 16 questioned whether the messages were AI-generated, and three of seven caregivers who commented on tone described them as scripted or inauthentic. The authors distinguish translating a trace into an explanation of difficulty from translating it into social language attributed to another person. The first can be helpful; the second can damage the relationship the message is meant to support. Making system authorship visible and letting caregivers adapt suggested language are the design responses the study recommends.
 
 ## From visibility to intervention
 
-The paper's contribution is to treat actionability as role-specific. A signal's value depends on who interprets it, what decision it supports, and who has authority to act. For learning analytics, that means family coordination becomes a design concern alongside prediction and visualization. The authors also flag equity: caregiver-facing systems assume time, attention, device access, and language access, and frequent monitoring or synchronous participation can add burden rather than remove it. They call for studies that test whether particular representations improve support decisions, not just whether families prefer them, and that measure caregiver burden alongside student persistence, help-seeking, goal revision, and learning. The prototypes are design probes, not outcome evidence, and the paper says so.
+The paper's contribution is to treat actionability as role-specific. A signal's value depends on who interprets it, what decision it supports, and who has authority to act. For learning analytics, that means family coordination becomes a design concern alongside prediction and [[visualization|visualization]]. The authors also flag [[equity-in-ai-education|equity]]: caregiver-facing systems assume time, attention, device access, and language access, and frequent monitoring or synchronous participation can add burden rather than remove it. They call for studies that test whether particular representations improve support decisions, not just whether families prefer them, and that measure caregiver burden alongside [[student-support-and-success|student persistence]], [[help-seeking|help-seeking]], goal revision, and learning. The prototypes are design probes, not outcome evidence, and the paper says so.
 
 ## What this means for practice
 

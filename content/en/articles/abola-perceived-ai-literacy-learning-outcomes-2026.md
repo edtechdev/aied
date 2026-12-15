@@ -1,7 +1,7 @@
 ---
 title: "Perceived AI literacy and learning-related outcomes among higher education students using generative AI"
 created: "2026-12-08T04:58:06-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 foundations: [ai-literacy]
 assessment: [academic-integrity]
@@ -19,6 +19,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-12-08"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -62,7 +66,7 @@ The group comparisons add a descriptive pattern. Moderate and high users reporte
 - The sample is a convenience sample of 131 students, disproportionately international and young; the author describes the findings as exploratory.
 - All measures are self-report, and the AI literacy scale was purpose-built and not formally validated as a standalone instrument.
 - The study did not collect discipline, specific tools, prior expertise, or duration of use, so it cannot separate tool-specific effects from general AI experience.
-- The integrity measure captures perceptions and concerns, not observed misconduct or ethical behavior.
+- The integrity measure captures perceptions and concerns, not observed misconduct or [[ethics|ethical behavior]].
 
 ## Citation
 

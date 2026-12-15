@@ -1,7 +1,7 @@
 ---
 title: "Code similarity does not establish incompetence: longitudinal evidence from generative AI-assisted programming"
 created: "2026-12-08T04:41:49-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 assessment: [assessment-validity, academic-integrity]
 technology: [generative-ai]
@@ -20,38 +20,42 @@ ai_assist:
     role: drafting
     date: "2026-12-08"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Du linked 16,851 chat interactions from 203 students to 921 programming submissions in an undergraduate AI course and found that students' own code resembled their own assistant conversations more than it resembled assignment-matched peers' code. That student-specific similarity was measurable, but it did not reliably predict coursework or later examination performance. The paper's central claim is [[assessment-validity|validity]]-focused: similarity can show that a conversation and a submission are related, not that the student understood, copied, or can transfer the code.
+> **Synthesis:** Du (2026) linked students' conversations with a course [[generative-ai|ChatGPT]]-based assistant to their programming submissions in an [[undergraduate-education|undergraduate AI course]] and found that students' own code resembled their own assistant conversations more than it resembled assignment-matched peers' code. That student-specific similarity was measurable, but it did not reliably predict coursework or later [[summative-assessment|examination]] performance, and adding it barely improved prediction. Similarity was common — about two-thirds of linked submissions met the exposure criterion — but its association with marks was small and uncertain. The paper's central claim is [[assessment-validity|validity]]-focused: similarity can show that a conversation and a submission are related, not that the student understood, copied, or can [[transfer-of-learning|transfer]] the code. The analysis compared each student's submissions with those of peers on the same assignment and asked whether similarity predicted coursework or examination marks. A match is consistent with verification and adaptation, with uncritical acceptance, with independently written similar code, or with a source outside the recorded conversation, so it is evidence for a question, not a verdict about competence.
 
 ## Key Findings
 
-1. **Student-specific similarity exists beyond task-common code.** The median share of distinctive submission code also present in the student's own assistant-introduced code was 15.5%, against 2.9% for the peer baseline; the structural measure was 16.6% against 5.3%.
-2. **The own-versus-peer gap was large and consistent.** Mean differences were 21.5 percentage points for lexical similarity and 20.1 for structural similarity; own similarity exceeded the peer mean in about four-fifths of observations.
-3. **Similarity was common but far from universal.** Of 921 linked submissions, 64.8% met the exposure criterion, and 40.0% reached at least 5% lexical similarity under the unconditional denominator; among exposed submissions with valid code, 67.8% reached that threshold.
-4. **The coursework association was negative in pooled models but uncertain within students.** The pooled estimate was −0.106, the within-student estimate −0.047 with a confidence interval spanning zero, and the student fixed-effects estimate −0.023.
-5. **Later examination performance was not clearly related.** The fully adjusted estimate was 0.034 with a confidence interval from −0.084 to 0.151; alternative covariate specifications also included zero.
-6. **Similarity added almost nothing to prediction.** The fitted model scored about the same with similarity in it as without, and similarity improved prediction in only 10% of repeated splits.
+1. **Student-specific similarity exists beyond task-common code.** Submissions shared more code with the student's own assistant conversations than with assignment-matched peers' submissions, on both lexical and structural measures.
+2. **The own-versus-peer gap was large and consistent.** Mean differences were substantial on both measures, and own similarity exceeded the peer mean in about four-fifths of observations.
+3. **Similarity was common but far from universal.** About two-thirds of linked submissions met the exposure criterion, two-fifths reached the threshold overall, and among exposed submissions with valid code it was about two-thirds.
+4. **The coursework association was negative in pooled models but uncertain within students.** The pooled estimate was negative, but the within-student interval spanned zero and the student fixed-effects estimate sat close to zero.
+5. **Later examination performance was not clearly related.** The fully adjusted estimate was small and its interval included zero, and the same held for alternative covariate specifications.
+6. **Similarity added almost nothing to prediction.** The fitted model scored about the same with similarity in it as without, and similarity improved prediction in only about one in ten repeated splits.
 7. **The educational meaning of a match is underdetermined.** A match may reflect verification and adaptation, uncritical acceptance, independently written similar code, or a source outside the recorded conversation.
 
 ## What the study did
 
-The data came from StudyChat, a public dataset of conversations with a [[generative-ai|ChatGPT]]-based assistant in an undergraduate artificial-intelligence course across Fall 2024 and Spring 2025. The archive contained 16,851 interaction records from 203 students in 2,214 conversations, plus 921 final programming submissions from 156 students. The deployed assistant was GPT-4o mini.
+The data came from StudyChat, a public dataset of conversations with a [[generative-ai|ChatGPT]]-based assistant in an undergraduate artificial-intelligence course across two semesters. The archive contained more than sixteen thousand interaction records from about two hundred students, plus final programming submissions from a smaller group of them. The deployed assistant was a small model, GPT-4o mini.
 
-Du extracted Python from final files and notebook cells, tokenized it into five-token shingles, and removed starter code and code that appeared in at least 20% of same-semester, same-assignment submissions. The remaining submission code was compared with assistant-introduced code, defined as code in assistant responses that was absent from the current prompt, earlier turns, starter code, and task-common material. A parallel structural measure used normalized abstract syntax tree fingerprints. The comparison baseline was the mean overlap with every other eligible submission for the same assignment and semester.
+Du extracted Python from final files and notebook cells, tokenized it into short shingles, and removed starter code and code that appeared in a large share of same-semester, same-assignment submissions. The remaining submission code was compared with assistant-introduced code, defined as code in assistant responses that was absent from the current prompt, earlier turns, starter code, and task-common material. A parallel structural measure used normalized abstract syntax tree fingerprints. The comparison baseline was the mean overlap with every other eligible submission for the same assignment and semester.
 
-The outcome analyses used 606 graded student–assignment observations from 134 students and 261 student–period observations for the subsequent examination. Du estimated pooled, within-between, and student fixed-effects models, then tested whether similarity improved student-grouped cross-validation of examination marks. The design is observational; the archive has final submissions but no authenticated timestamps or version histories.
+The outcome analyses used the graded student–assignment observations and the subsequent examination records. Du estimated pooled, within-between, and student fixed-effects models, then tested whether similarity improved student-grouped cross-validation of examination marks. The design is observational; the archive has final submissions but no authenticated timestamps or version histories.
 
 ## What the numbers show
 
-The own-versus-peer comparison is the strongest result. Median lexical similarity to the student's own submission was 15.5%, compared with 2.9% for the peer baseline. The mean paired difference was 21.5 points (95% CI [17.7, 25.2]), and own similarity exceeded the peer mean in 80.3% of the 543 lexical-validation observations. The structural measure told the same story: 16.6% versus 5.3%, a mean difference of 20.1 points (95% CI [16.9, 23.5]), with own similarity above the peer mean in 78.8% of observations. The two measures correlated at Spearman's ρ = 0.81.
+The own-versus-peer comparison is the strongest result. Median lexical similarity to the student's own submission was 15.5%, compared with 2.9% for the peer baseline, and own similarity exceeded the peer mean in about four-fifths of the lexical-validation observations. The structural measure told the same story: 16.6% against 5.3%, with own similarity above the peer mean in just under four-fifths of observations. The two measures correlated strongly.
 
-Prevalence depended on the denominator. Across all 921 linked submissions, 597 (64.8%) met the exposure criterion, and the unconditional share reaching 5% similarity was 40.0%. Among the 543 exposed submissions with a valid distinctive-code denominator, the conditional share was 67.8%. The authors are explicit that these are operational estimates: lexical matching misses rewriting, structural matching misses semantic equivalence, and the archive cannot establish who wrote what first.
+Prevalence depended on the denominator. Across all linked submissions, just under two-thirds met the exposure criterion, and the unconditional share reaching the similarity threshold was two-fifths. Among exposed submissions with a valid distinctive-code denominator, the conditional share was about two-thirds. The authors are explicit that these are operational estimates: lexical matching misses rewriting, structural matching misses semantic equivalence, and the archive cannot establish who wrote what first.
 
-The outcome models are more cautious than the prevalence numbers. Qualifying exposure alone was not reliably associated with coursework marks (−0.056, 95% CI [−0.418, 0.305]). Similarity share had a negative pooled association (−0.106, 95% CI [−0.170, −0.042]), but the within-student estimate was −0.047 (95% CI [−0.155, 0.062]) and the fixed-effects estimate −0.023 (95% CI [−0.156, 0.110]). The between-student slope was larger (−0.156), but the within–between difference was not reliably distinguishable from zero. For the subsequent examination, the fully adjusted estimate was 0.034 (95% CI [−0.084, 0.151]); omitting coursework, activity volume, or both left every interval spanning zero.
+The outcome models are more cautious than the prevalence numbers. Qualifying exposure alone was not reliably associated with coursework marks. Similarity share had a small negative pooled association, but the within-student estimate was smaller and its interval spanned zero, as did the student fixed-effects estimate. The between-student slope was larger, but the within–between difference was not reliably distinguishable from zero. For the subsequent examination, the fully adjusted estimate was small and positive with an interval spanning zero; omitting coursework, activity volume, or both left every interval spanning zero.
 
-Prediction added little. Across 50 paired repetitions of nested student-grouped validation, median out-of-sample R² was 0.359 for the baseline and 0.356 with similarity included. The median change was −0.003, and similarity improved R² in 10% of repetitions. Cross-semester validation produced only small gains.
+Prediction added little. Across repeated paired repetitions of nested student-grouped validation, median out-of-sample prediction was essentially the same for the baseline and the model with similarity. The median change was negligible, and similarity improved fit in only about one in ten repetitions. Cross-semester validation produced only small gains.
 
 ## What this means for practice
 

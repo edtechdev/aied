@@ -1,7 +1,7 @@
 ---
 title: "The Effects of Teacher-Facing Generative AI: National K-12 Evidence"
 created: "2026-12-14T08:26:11-05:00"
-updated: "2026-12-14T19:44:39-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Campos, C.", "Chyn, E.", "Lee, R.", "Singleton, J."]
 venue: "MIT Blueprint Labs (Discussion Paper #2026.16)"
@@ -27,14 +27,18 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Campos et al. (2026) give the first national picture of what happens to student achievement when a school district buys [[generative-ai|generative AI]] for its teachers. Linking district purchasing records to school-level test scores in 36 states, plus a principal survey and platform records, they find that achievement rose modestly in both math and English language arts, that the gain took about two years to appear, and that it was concentrated in middle schools. The schools that gained most were those where principals reported stronger professional development and more differentiated instruction — reworking materials for particular students and groups — and adopting districts were more likely to pair the purchase with training, coaching and encouragement. Time saved and extra spending do not explain the result. The license costs a few dollars per student per year, and the study measures the effect of a district purchase rather than of any particular classroom practice.
+> **Synthesis:** Campos et al. (2026) give the first national picture of what happens to [[learning-gains|student achievement]] when a school district buys [[generative-ai|generative AI]] for its [[teacher-role|teachers]]. Linking district purchasing records to school-level test scores in 36 states, plus a principal survey and [[edtech-platform|platform]] records, they find that achievement rose modestly in both math and English language arts, that the gain took about two years to appear, and that it was concentrated in [[secondary-education|middle schools]]. The schools that gained most were those where principals reported stronger professional development and more differentiated instruction — reworking materials for particular students and groups — and adopting districts were more likely to pair the purchase with training, coaching and encouragement. Time saved and extra spending do not explain the result. The license costs a few dollars per student per year, and the study measures the effect of a district purchase rather than of any particular classroom practice.
 
 ## Key Findings
 
 1. **Teacher-facing AI raised achievement in math and reading, and the gain grew over time.** The test-score advantage over comparable districts was modest and appeared gradually.
-2. **Middle schools carried the result.** Middle-grade scores improved earlier and by more, while elementary schools showed little change after two years.
+2. **Middle schools carried the result.** Middle-grade scores improved earlier and by more, while [[primary-education|elementary schools]] showed little change after two years.
 3. **The gain tracked with differentiated teaching, not saved time.** Principals in adopting districts reported more small-group and differentiated instruction; time savings were just as common in districts that did not adopt.
 4. **Training and support came with the tool, and schools that got more of it gained more.** Adopting districts were more likely to offer AI training, professional development, encouragement and coaches.
 5. **It is cheap relative to other strategies.** The license costs a few dollars per student a year, compared with tens of dollars for online tutoring and thousands for smaller classes or high-dosage tutoring.
@@ -52,7 +56,7 @@ The gain was real but modest, and it did not arrive with the license. In the fir
 
 The average hides a sharp difference in grades. Middle schools improved sooner and by more, while elementary schools barely moved. Math gained a little more than English language arts. The size of the middle school effect is comparable to what earlier research found when middle school math teachers were given ready-made lesson plans.
 
-Effects did not vary clearly by poverty, baseline achievement, English learner share, special education share, or race, so the benefit does not appear to be confined to well-resourced schools.
+Effects did not vary clearly by poverty, baseline achievement, English learner share, [[special-education|special education]] share, or race, so the benefit does not appear to be confined to well-resourced schools.
 
 ## Why it worked
 
@@ -65,7 +69,7 @@ Training came bundled with the purchase. Adopting districts were much more likel
 - **District leaders.** Treat the license as the beginning, not the intervention. The gains showed up in districts that also provided training, coaching and encouragement, and typically in the second year. Budget staff time for that and watch whether teachers are adapting materials for particular students, not only counting logins.
 - **Principals and instructional coaches.** Encourage uses that change what students receive: re-level a reading, adapt a worksheet for a student who needs it, or plan a small-group session. Those are the practices that moved with scores, not generic time saving.
 - **Teachers.** The study supports using teacher-facing AI to vary and target the materials you already use. It does not show that generating more lessons or quizzes by itself helps students learn.
-- **Policymakers.** Rules aimed at student-facing chatbots need not apply to tools built for teachers. This study found a modest but cheap gain from the latter, without clear evidence that it widened gaps by school poverty or baseline achievement.
+- **Policymakers.** Rules aimed at student-facing [[conversational-ai|chatbots]] need not apply to tools built for teachers. This study found a modest but cheap gain from the latter, without clear evidence that it widened gaps by school poverty or baseline achievement.
 - **Researchers.** District procurement records offer a new way to evaluate AI at national scale, but they record purchase, not use.
 
 ## Limitations
@@ -73,7 +77,7 @@ Training came bundled with the purchase. Adopting districts were much more likel
 - This is a working paper, not peer reviewed.
 - Procurement records show that a district bought a license, not how fully teachers used it, and comparison districts also used AI on their own.
 - Adoption is not random. Districts that bought the tools were larger, more urban and higher achieving to begin with; the comparison rests on changes over time, assuming adopters would otherwise have followed the same trend.
-- The mechanism evidence is mostly principal self-report, with about one in seven invited schools responding, plus records from one unnamed platform. It is descriptive, not a test of what caused the gain.
+- The mechanism evidence is mostly principal [[self-report-measures|self-report]], with about one in seven invited schools responding, plus records from one unnamed platform. It is descriptive, not a test of what caused the gain.
 - Outcomes are school-average math and reading scores for grades 3–8, up to two years out. The study says nothing about other subjects, individual students, or longer-term effects.
 - Why middle schools gained more is an explanation the paper offers, not a finding it tested.
 

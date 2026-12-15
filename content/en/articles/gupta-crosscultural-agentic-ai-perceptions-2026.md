@@ -1,7 +1,7 @@
 ---
 title: "Towards a Cross-cultural Framework for Asymmetric Perceptions of Agentic AI in Education"
 created: "2026-12-08T03:13:53-05:00"
-updated: "2026-12-09T04:00:05-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 foundations: [agentic-ai, teacher-role]
 pedagogy: [student-ai-interaction]
@@ -24,6 +24,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: revision
     date: "2026-12-08"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 source_depth: full text
 ---
@@ -63,7 +67,7 @@ Culturally variable regulatory orientations concern whether self-regulation is u
 
 ## The illustrative case and the propositions
 
-Indian [[higher-ed|higher education]] is used to hold the two layers together. The authors describe a system with elite institutions alongside resource-constrained colleges, and a cultural emphasis on teacher authority alongside the learner-centered aims of the National Education Policy 2020. The tension is presented as theoretically productive: a teacher may read agentic AI as support for the policy's inquiry-oriented vision or as a further erosion of the authority their formation and institution have conferred.
+Indian [[higher-ed|higher education]] is used to hold the two layers together. The authors describe a system with elite institutions alongside [[equity-in-ai-education|resource-constrained colleges]], and a cultural emphasis on teacher authority alongside the learner-centered aims of the National Education Policy 2020. The tension is presented as theoretically productive: a teacher may read agentic AI as support for the policy's inquiry-oriented vision or as a further erosion of the authority their formation and institution have conferred.
 
 The framework yields four perceptual outcome categories: perceived partnership, perceived displacement, perceived autonomy support, and perceived dependency. It then states eight propositions relating role, agentic property, cultural context, and outcome. For example, teachers are predicted to perceive AI interactivity as erosion of relational centrality while learners perceive it as personalized [[community-of-inquiry|social presence]]; the asymmetry in perceptions of bounded autonomy is predicted to be greater in high power distance contexts.
 

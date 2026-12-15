@@ -2,7 +2,7 @@
 title: "Navigating the UME-GME Transition: A Mixed-Methods Evaluation of an AI-Empowered Faculty-Student Co-Learning Model in Infectious Disease Education"
 type: article
 created: "2026-12-13T10:20:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 source_url: "https://doi.org/10.1186/s12909-026-11011-1"
 sources: ['raw/papers/li-faculty-student-co-learning-ume-gme-2026.md']
 confidence: medium
@@ -28,13 +28,17 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Li et al. (2026) report a retrospective comparison at one Chinese teaching hospital, where medical students and interns worked infectious-disease cases with faculty and a [[rag|retrieval-augmented]] AI tool. In the AI-supported cohort, students first formed their own hypotheses, then queried the tool and audited its answer alongside faculty. That cohort outscored a matched traditional cohort on a clinical examination scored blind by independent examiners, reached independent [[graduate-education|entrustment]] for core activities sooner, and faculty described less anxiety about digital tools rather than more. Students reported moving from trusting the output to interrogating it, catching omissions that a confident-sounding differential had hidden. The authors present the model as a practical way to ease the transition into residency while answering faculty concerns about new technology. The design is a retrospective comparison of two cohorts taught in sequence, with a virtual patient, the AI tool and a new co-learning routine bundled together, so the study shows what changed in this program rather than isolating what caused it.
+> **Synthesis:** Li et al. (2026) report a retrospective comparison at one Chinese teaching hospital, where medical students and interns worked infectious-disease cases with faculty and a [[rag|retrieval-augmented]] AI tool. In the AI-supported cohort, students first formed their own hypotheses, then queried the tool and audited its answer alongside faculty. That cohort outscored a matched traditional cohort on a clinical examination scored blind by independent examiners, reached independent [[graduate-education|entrustment]] for core activities sooner, and faculty described less [[anxiety-and-stress|anxiety]] about digital tools rather than more. Students reported moving from trusting the output to interrogating it, catching omissions that a confident-sounding differential had hidden. The authors present the model as a practical way to ease the transition into residency while answering faculty concerns about new technology. The design is a retrospective comparison of two cohorts taught in sequence, with a [[simulation|virtual patient]], the AI tool and a new [[collaborative-learning|co-learning]] routine bundled together, so the study shows what changed in this program rather than isolating what caused it.
 
 ## Key Findings
 
-1. **Students who learned with the AI tool scored higher on the clinical examination.** The difference appeared at every station of the exam, not just the total.
+1. **Students who learned with the AI tool scored higher on the clinical [[summative-assessment|examination]].** The difference appeared at every station of the exam, not just the total.
 2. **Diagnostic thinking showed the widest gap.** Generating hypotheses and justifying a differential separated the cohorts most; history taking moved least.
 3. **Trainees reached independence sooner.** Entrustment arrived earlier for fever-of-unknown-origin reasoning, protective routines and statutory reporting.
 4. **Faculty reported less anxiety, not more.** Auditing model output with students restored the standing of their clinical judgment and moved them from authority to facilitator.
@@ -46,13 +50,13 @@ ai_assist:
 
 The setting is the [[undergraduate-education|undergraduate]]-to-graduate seam in [[medical-education|medical education]], where students move from accumulating knowledge to committing to decisions. Infectious disease sharpens the problem: diagnosis is time-sensitive, progression is unpredictable, and biosafety rules cap bedside practice.
 
-In the co-learning arm, problem-based sessions were replaced outright with joint sessions of the same length and the same cases, so extra instruction time cannot explain the result. Students took a history from a virtual patient, committed to hypotheses with no AI present, then queried a tool built on national antimicrobial guidelines and local pathogen data. They compared its output with their faculty member and hunted for [[hallucination-risk|hallucinated]] content: human judgment first, tool second. Three activities anchored the rotation — managing fever of unknown origin, protective equipment routines and statutory reporting — and the exam rubrics assessed clinical reasoning rather than skill with the tool.
+In the co-learning arm, [[problem-based-learning|problem-based sessions]] were replaced outright with joint sessions of the same length and the same cases, so extra instruction time cannot explain the result. Students took a history from a virtual patient, committed to hypotheses with no AI present, then queried a tool built on national antimicrobial guidelines and local pathogen data. They compared its output with their faculty member and hunted for [[hallucination-risk|hallucinated]] content: human judgment first, tool second. Three activities anchored the rotation — managing fever of unknown origin, protective equipment routines and statutory reporting — and the exam [[rubrics|rubrics]] assessed clinical reasoning rather than skill with the tool.
 
 ## What the comparison showed
 
 The AI-supported cohort scored higher on the total exam and at all four stations. History taking separated them least and treatment planning moderately; the widest gap sat where reasoning is generated, in hypothesis generation and differential justification. The authors connect that ordering to [[automation-bias]] and premature closure: a broad differential offered after students commit widens the search space while it can still be used, whereas handing the tool over first invites accepting whatever it returns.
 
-Trainees reached independent execution sooner on all three core activities, with the largest difference on the fever workup. Faculty also delivered fewer formative feedback episodes to the co-learning cohort. The authors read the drop as the platform absorbing lower-order [[cognitive-load-theory|cognitive load]] and freeing faculty for higher-order coaching. That reading fits faster entrustment, but less feedback beside a better exam score is also consistent with less attention per student, and the study cannot decide between them.
+Trainees reached independent execution sooner on all three core activities, with the largest difference on the fever workup. Faculty also delivered fewer [[formative-assessment|formative]] feedback episodes to the co-learning cohort. The authors read the drop as the platform absorbing lower-order [[cognitive-load-theory|cognitive load]] and freeing faculty for higher-order coaching. That reading fits faster entrustment, but less [[feedback|feedback]] beside a better exam score is also consistent with less attention per student, and the study cannot decide between them.
 
 ## What faculty and students reported
 
@@ -74,7 +78,7 @@ That is [[critical-ai-literacy]] learned as a social routine rather than a warni
 - A virtual patient, an AI decision support tool and a co-learning routine were bundled, so the design cannot say which produced the gains.
 - Every record comes from one well-resourced tertiary hospital, which limits generalization to other training settings.
 - Records with incomplete exam or entrustment data were excluded; the excluded group looked similar on background measures, but that does not prove the missing data were harmless.
-- The qualitative strand covered the AI cohort only, with no baseline and no comparison, so the anxiety and confidence findings cannot carry causal weight.
+- The [[qualitative-research|qualitative]] strand covered the AI cohort only, with no baseline and no comparison, so the anxiety and confidence findings cannot carry causal weight.
 
 ## Citation
 

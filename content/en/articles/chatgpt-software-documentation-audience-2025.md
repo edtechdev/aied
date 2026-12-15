@@ -2,7 +2,7 @@
 title: "ChatGPT for Tailoring Software Documentation for Managers and Developers"
 source_url: "https://doi.org/10.1007/978-3-031-72781-8_11"
 created: "2026-12-11T14:50:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/chatgpt-software-documentation-audience-2025.md']
@@ -21,9 +21,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Bala et al. (2025) asked ChatGPT-4 to rewrite three open-source documentation sets for two audiences, non-technical managers and developers, using a short prompt for each, then had 25 practicing managers and developers rate the originals and the rewrites. The manager versions were rated clearer, better suited to managers and worse for technical readers, as the prompts intended. The developer versions were not better than the originals for developers and for one set were worse, so only the manager audience was demonstrably served. Standard readability scores moved in the intended directions but barely differed between the two adapted versions while the human ratings diverged. The test is small: one model, one prompt per audience, three documents and a narrow panel of raters. The authors read the readability gap as evidence that formulas are no proxy for audience fit, and that a prompt for one reader can make a document worse for another.
+> **Synthesis:** Bala et al. (2025) asked [[generative-ai|ChatGPT-4]] to rewrite three [[open-source|open-source]] documentation sets for two audiences, non-technical managers and developers, using a short prompt for each, then had 25 practicing managers and developers rate the originals and the rewrites. The manager versions were rated clearer, better suited to managers and worse for technical readers, as the prompts intended. The developer versions were not better than the originals for developers and for one set were worse, so only the manager audience was demonstrably served. Standard readability scores moved in the intended directions but barely differed between the two adapted versions while the human ratings diverged. The test is small: one model, one prompt per audience, three documents and a narrow panel of raters. The authors read the readability gap as evidence that formulas are no proxy for audience fit, and that a prompt for one reader can make a document worse for another.
 
 ## Key Findings
 
@@ -55,7 +59,7 @@ The manager prompt asked the model to drop jargon, condense, and lead with purpo
 ## What this means for practice
 
 - **Instructors.** Run the same document through two audience prompts and have students defend which version serves which reader; grade the argument, not the grade-level score.
-- **Instructional designers.** Use readability metrics as a screening signal only, and build a rubric that asks whether the technical content a specialist needs has survived.
+- **Instructional designers.** Use readability metrics as a screening signal only, and build a [[rubrics|rubric]] that asks whether the technical content a specialist needs has survived.
 - **Technical and professional writing leads.** Keep a human technical author on any developer-facing rewrite; the study found the model adds polish but can drop detail.
 - **Researchers.** Twenty-five raters, three documents and one prompt per audience is a pilot; a blinded, larger panel with several prompts is needed before generalizing.
 

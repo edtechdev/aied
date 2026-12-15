@@ -1,7 +1,7 @@
 ---
 title: "“Bots Are Beneficial but Boring!” Exploring the Efficacy of AI Chatbots in Refining Conversational Skills of Saudi EFL Learners"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-09T09:06:54-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Hameed, A.", "Savaram, P."]
 published: "2026-12-08"
@@ -26,16 +26,20 @@ ai_assist:
     role: drafting
     date: "2026-12-09"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 ---
 
-> **Synthesis:** Hameed and Savaram (2026) report a 15-week, mixed-methods study of guided conversation practice with TalkPal, a commercial AI speaking app, in one Saudi [[higher-ed|university]] conversation course for English majors. Twenty-five female [[undergraduate-education|undergraduates]] practiced speaking with the chatbot during supervised sessions and were assessed before and after on a five-dimension speaking rubric. Mean total scores rose from 8.40 to 11.00 on a 20-point scale, with the largest gain in interaction, and all five dimensions changed significantly after correction. Five students then described the experience in a focus group, and their account is more useful than the scores: the chatbot lowered the fear of being laughed at, and it became boring once the novelty passed and the same phrases repeated. For [[language-learning]], the study documents a supplement that lowers the social cost of practice without supplying the variety that sustained speaking requires.
+> **Synthesis:** Hameed and Savaram (2026) report a 15-week, [[mixed-methods-research|mixed-methods]] study of guided conversation practice with TalkPal, a commercial [[speech-and-voice-technologies|AI speaking app]], in one Saudi [[higher-ed|university]] conversation course for English majors. Twenty-five female [[undergraduate-education|undergraduates]] practiced speaking with the [[conversational-ai|chatbot]] during supervised sessions and were assessed before and after on a five-dimension [[oral-assessment|speaking rubric]]. Mean total scores rose from 8.40 to 11.00 on a 20-point scale, with the largest gain in interaction, and all five dimensions changed significantly after correction. Five students then described the experience in a focus group, and their account is more useful than the scores: the chatbot lowered the fear of being laughed at, and it became boring once the novelty passed and the same phrases repeated. For [[language-learning]], the study documents a supplement that lowers the social cost of practice without supplying the variety that sustained speaking requires.
 
 ## Key Findings
 
 1. **Speaking scores rose across every rated dimension.** Mean total score increased from 8.40 to 11.00 on a 20-point scale, and interaction showed the largest change, from 1.42 to 2.24 on a four-point dimension.
 2. **All five dimensions were significant after Holm correction.** Fluency, coherence, vocabulary, grammar, and interaction all improved, with rank-biserial effect sizes from 0.53 to 0.84.
-3. **The design cannot attribute the gain to the chatbot.** There was no control group, the first author taught the course and served as first rater, and regular instruction, maturity, and familiarity with the assessment tasks all continued across the 15 weeks.
+3. **The design cannot attribute the gain to the chatbot.** There was no control group, the first author taught the course and served as first rater, and regular instruction, maturity, and familiarity with the [[assessment|assessment]] tasks all continued across the 15 weeks.
 4. **Rater agreement was uneven enough to qualify the result.** Total-score reliability was 0.79, but agreement was only fair for vocabulary (0.37) and grammar (0.30), so those two dimensions carry the least confidence.
 5. **Students valued the absence of a human audience.** Participants described practicing without fear of classmates laughing or a teacher over-correcting, and reported trying again after mistakes in a way they did not with peers.
 6. **Novelty wore off.** Students described initial enjoyment that turned into boredom as sessions repeated, pointing to repetitive chatbot output and the absence of a human interlocutor, a pattern the authors connect to the novelty effect in prior chatbot research.
@@ -43,11 +47,11 @@ source_depth: full text
 
 ## What the scores show and what they cannot
 
-The quantitative strand is a single-group pre-post comparison, and the paper says so repeatedly. Every one of the 25 participants was assessed on two occasions 15 weeks apart, and the [[rubrics|rubric]] was researcher-developed with face validation only, not established [[educational-measurement|psychometrics]]. The second rater was blind to test occasion but not fully blind, because the two tests used different prompt sets, and the first rater's pre-post difference (+2.88) exceeded the blind rater's (+2.32), largely because the first rater assigned lower pre-test scores. Given that the outcome is an oral performance rated by the person who taught the course, the honest reading is that students' assessed speaking improved over a semester in which they practiced speaking, and that the app's contribution is not separable from the practice that surrounded it. The interaction dimension, where the gain was largest, is also the one the qualitative data speak to most directly.
+The [[quantitative-research|quantitative]] strand is a single-group pre-post comparison, and the paper says so repeatedly. Every one of the 25 participants was assessed on two occasions 15 weeks apart, and the [[rubrics|rubric]] was researcher-developed with face validation only, not established [[educational-measurement|psychometrics]]. The second rater was blind to test occasion but not fully blind, because the two tests used different prompt sets, and the first rater's pre-post difference (+2.88) exceeded the blind rater's (+2.32), largely because the first rater assigned lower pre-test scores. Given that the outcome is an oral performance rated by the person who taught the course, the honest reading is that students' assessed speaking improved over a semester in which they practiced speaking, and that the app's contribution is not separable from the practice that surrounded it. The interaction dimension, where the gain was largest, is also the one the qualitative data speak to most directly.
 
 ## The affective case for a machine partner
 
-The focus-group findings describe a mechanism worth taking seriously independent of the score change. Speaking practice in a classroom carries a social audience, and several participants described the chatbot as removing it: no one laughs at a mistake, no one corrects too much, and a turn can be repeated indefinitely. The authors read this as a lowered affective filter, and they are careful to note that the study did not measure [[anxiety-and-stress]] and that the group's agreement followed the moderator's summarizing question, which is exactly the kind of design limitation that makes [[self-report-measures|self-reported]] comfort hard to weigh. What remains is a plausible account of why a [[conversational-ai]] partner helps some learners practice more, consistent with [[self-efficacy]] research but not tested against it here.
+The focus-group findings describe a mechanism worth taking seriously independent of the score change. Speaking practice in a classroom carries a social audience, and several participants described the chatbot as removing it: no one laughs at a mistake, no one corrects too much, and a turn can be repeated indefinitely. The authors read this as a lowered affective filter, and they are careful to note that the study did not measure [[anxiety-and-stress]] and that the group's agreement followed the moderator's summarizing question, which is exactly the kind of [[limitations-in-aied-research|design limitation]] that makes [[self-report-measures|self-reported]] comfort hard to weigh. What remains is a plausible account of why a conversational-ai partner helps some learners practice more, consistent with [[self-efficacy]] research but not tested against it here.
 
 ## Boredom as a design finding, not an accident
 
@@ -55,7 +59,7 @@ The most quotable finding is also the most actionable: students found the bot be
 
 ## What this means for practice
 
-- **Instructors.** Use a speaking chatbot to lower the social cost of practice, and pair it with peer speaking so learners get the variety a bot does not supply.
+- **Instructors.** Use a speaking chatbot to lower the social cost of practice, and pair it with peer speaking so [[learners|learners]] get the variety a bot does not supply.
 - **Instructors.** Set task requirements per session, such as a minimum number of turns and target expressions, because unstructured chat is where students reported the repetition that made practice boring.
 - **Curriculum designers.** Treat chatbot practice as a supplement with a short novelty window, and plan the semester so machine sessions rotate topics rather than repeat them.
 - **Researchers.** Include a comparison group receiving equivalent conventional practice; without one, a semester of speaking practice and an app's contribution cannot be separated.

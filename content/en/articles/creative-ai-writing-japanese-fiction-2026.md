@@ -2,7 +2,7 @@
 title: "How Creative Is AI Writing? Generative and Collaborative AI in Japanese Fiction"
 source_url: "https://doi.org/10.1177/09732586261463934"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/creative-ai-writing-japanese-fiction-2026.md']
@@ -21,9 +21,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Asano and Bastos (2026) asked 58 Japanese readers with literary backgrounds to rank four endings for each of 25 short stories: the author's own, an unprompted [[generative-ai|generative AI]] continuation, one written under a detailed prompt, and one the model drafted and the original author edited. Collaboration drew the highest quality rank and the lowest originality rank, a split the authors treat as their central contribution. Human writing drew both the strongest praise and the harshest rejection. On their reading, the technology's main effect is to narrow the range of responses rather than to raise the ceiling. Readers could not reliably identify machine text, and the one contrast that held up statistically was collaboration against unprompted generation. The sample is small, and the originality claim rests on focus-group comments rather than on a measured rating of the endings. Aversion is not fixed to machine involvement; it responds to visible markers that editing can remove.
+> **Synthesis:** Asano and Bastos (2026) asked 58 Japanese readers with literary backgrounds to rank four endings for each of 25 short stories: the author's own, an unprompted [[generative-ai|generative AI]] continuation, one written under a detailed prompt, and one the model drafted and the original author edited. [[human-ai-collaboration|Collaboration]] drew the highest quality rank and the lowest originality rank, a split the authors treat as their central contribution. Human writing drew both the strongest praise and the harshest rejection. On their reading, the technology's main effect is to narrow the range of responses rather than to raise the ceiling. Readers could not reliably identify machine text, and the one contrast that held up statistically was collaboration against unprompted generation. The sample is small, and the originality claim rests on focus-group comments rather than on a measured rating of the endings. Aversion is not fixed to machine involvement; it responds to visible markers that editing can remove.
 
 ## Key Findings
 
@@ -36,7 +40,7 @@ ai_assist:
 
 ## How the endings were judged
 
-Twenty-five stories, each with an opening of 300 to 500 Japanese syllables taken from contemporary fiction, supplied four endings. Version A was the author's own; B was ChatGPT-4 given the opening with no further instruction; C added persona, audience and genre; D was model output that the original author selected, edited or rewrote. Fifty-eight readers with degrees in Japanese literature or creative writing, or publishing experience, ranked all four endings for each story in randomized order over a sitting of one to two and a half hours. Ranks were scored 10, 7, 4 and 1 and summed, then compared with mixed-effects models. Two focus groups discussed the criteria behind the rankings.
+Twenty-five stories, each with an opening of 300 to 500 Japanese syllables taken from contemporary fiction, supplied four endings. Version A was the author's own; B was ChatGPT-4 given the opening with no further instruction; C added persona, audience and genre; D was model output that the original author selected, edited or rewrote. Fifty-eight readers with degrees in Japanese literature or [[creative-writing|creative writing]], or publishing experience, ranked all four endings for each story in randomized order over a sitting of one to two and a half hours. Ranks were scored 10, 7, 4 and 1 and summed, then compared with mixed-effects models. Two focus groups discussed the criteria behind the rankings.
 
 ## Polish without distinction
 
@@ -46,14 +50,14 @@ The focus groups also supplied cues readers used to spot machine text: broken tr
 
 ## What the ranking suggests for writing classrooms
 
-Writing instruction already treats revision as the place where writing is learned, and the study locates the measurable gain in the editorial layer rather than in generation. That matters for [[assessment|assessment]]: a rubric built on coherence rewards what generated prose supplies cheaply and can rank the safest submission highest while missing what a distinctive human text was doing. For [[ai-literacy|AI literacy]], the focus groups give a usable inventory of cues to teach as reading skills.
+[[writing-education|Writing instruction]] already treats revision as the place where writing is learned, and the study locates the measurable gain in the editorial layer rather than in generation. That matters for [[assessment|assessment]]: a [[rubrics|rubric]] built on coherence rewards what generated prose supplies cheaply and can rank the safest submission highest while missing what a distinctive human text was doing. For [[ai-literacy|AI literacy]], the focus groups give a usable inventory of cues to teach as reading skills.
 
 ## What this means for practice
 
 - **Instructors.** Collect the model output alongside the student's revision and grade the editorial decisions, because that layer produced the measured advantage.
 - **Instructional designers.** Score distinction separately from coherence, or a rubric will rank the safest submission highest and call it the best.
-- **Instructors.** Teach the detection cues as reading skills: broken transitions, unexplained scene shifts, dialogue that states its own emotion, and generic cheerfulness.
-- **Policymakers.** Treat authorship and editing, not just text origin, as the issue in detection policy. Readers reacted to visible markers, and editing removes them.
+- **Instructors.** Teach the [[ai-detection|detection cues]] as reading skills: broken transitions, unexplained scene shifts, dialogue that states its own emotion, and generic cheerfulness.
+- **Policymakers.** Treat authorship and editing, not just text origin, as the issue in [[educational-policy-ai|detection policy]]. Readers reacted to visible markers, and editing removes them.
 - **Researchers.** Report the spread of scores as well as the average. Here the mean ordering overstated a difference the model could not support.
 
 ## Limitations

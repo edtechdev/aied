@@ -1,7 +1,7 @@
 ---
 title: "Mapping General-Purpose Generative Artificial Intelligence (GenAI) Chatbots in Language Education: A Systematic Domain-Based Comparison"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 published: "2026"
 doi: "10.1111/modl.70104"
@@ -30,11 +30,15 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 source_depth: full text
 verified: [citation, numbers]
 ---
 
-> **Synthesis:** Wang, Walsh, and Palmer (2026) tested a set of general-purpose chatbots on beginner German tasks across reading, writing, listening and speaking, scoring accuracy, clarity, [[scaffolding|scaffolding]], interactivity, adaptivity and [[multimodal|multimodality]]. Readiness was not a property of the tool: reading and writing were comparatively stable, while listening and speaking swung between unusable and fluent-but-unhelpful. No chatbot was uniformly strong or weak; the same platform could sit at the top on reading accuracy and fall apart on listening scaffolding. The authors argue that a program should ask which skill, task and modality a tool is trusted with, not whether a chatbot is ready. Their instrument is reusable, with prompts, rubrics and per-run scores deposited. Tools handled surface corrections, but lost accuracy and clarity as tasks moved to discourse and audio. The evaluation used text and uploaded audio rather than live voice, involved no learners, and describes default configurations at one moment in late 2025.
+> **Synthesis:** Wang, Walsh, and Palmer (2026) tested a set of general-purpose [[conversational-ai|chatbots]] on beginner German tasks across reading, writing, listening and speaking, scoring accuracy, clarity, [[scaffolding|scaffolding]], interactivity, [[adaptive-learning|adaptivity]] and [[multimodal|multimodality]]. Readiness was not a property of the tool: reading and writing were comparatively stable, while listening and speaking swung between unusable and fluent-but-unhelpful. No chatbot was uniformly strong or weak; the same platform could sit at the top on reading accuracy and fall apart on listening scaffolding. The authors argue that a program should ask which skill, task and modality a tool is trusted with, not whether a chatbot is ready. Their instrument is reusable, with prompts, [[rubrics|rubrics]] and per-run scores deposited. Tools handled surface corrections, but lost accuracy and clarity as tasks moved to discourse and audio. The evaluation used text and uploaded audio rather than live voice, involved no learners, and describes default configurations at one moment in late 2025.
 
 ## Key Findings
 
@@ -48,17 +52,17 @@ verified: [citation, numbers]
 
 ## How the chatbots were tested
 
-Thirteen general-purpose chatbots were selected through a PRISMA-style product screen: app stores, Google results, Product Hunt and an AI leaderboard, filtered for general-purpose language support, public availability in Australia, store rating and recent updates. Each was tested in its default or free-tier configuration, since automatic model routing is part of what a learner receives. Tasks were aligned to beginner German descriptors and reviewed by three experienced language teachers; each prompt was run three times per tool across four skills and six domains, giving 936 scored evaluations. Evaluation used web text and uploaded audio; live voice was used only observationally.
+Thirteen general-purpose chatbots were selected through a [[meta-analysis-systematic-review|PRISMA-style]] product screen: app stores, Google results, Product Hunt and an AI leaderboard, filtered for general-purpose language support, public availability in Australia, store rating and recent updates. Each was tested in its default or free-tier configuration, since automatic model routing is part of what a learner receives. Tasks were aligned to beginner German descriptors and reviewed by three experienced [[teacher-role|language teachers]]; each prompt was run three times per tool across four skills and six domains, giving 936 scored evaluations. Evaluation used web text and uploaded audio; live voice was used only observationally.
 
 ## What the six domains showed
 
-Accuracy split by skill. Recognition-style reading judgments could be perfect, while writing judgments that required interpreting a task and producing usable feedback never were. The recurring failure was local-global inconsistency: a tool could identify a fact correctly and then contradict it in its overall verdict. Clarity failures were about fit to level rather than fluency; answers assumed vocabulary a beginner did not have, and unmarked code-switching left a learner unsure which language was teaching which. Eleven of the thirteen tools corrected a correct lowercase German pronoun after a salutation comma, and the wrong corrections came with confident explanations.
+Accuracy split by skill. Recognition-style reading judgments could be perfect, while writing judgments that required interpreting a task and producing usable [[feedback|feedback]] never were. The recurring failure was local-global inconsistency: a tool could identify a fact correctly and then contradict it in its overall verdict. Clarity failures were about fit to level rather than fluency; answers assumed vocabulary a beginner did not have, and unmarked code-switching left a learner unsure which language was teaching which. Eleven of the thirteen tools corrected a correct lowercase German pronoun after a salutation comma, and the wrong corrections came with confident explanations.
 
-Scaffolding was strong where the task could be decomposed on paper and weak where support had to follow an unfolding audio stream. Speaking support arrived before the task as example sentences; phonological guidance was rare. Interactivity showed the sharpest split between capability and pedagogy: tools reconstructed badly degraded input well, yet rarely responded to explicit uncertainty, producing fluent continuations instead. Adaptivity meant repetition or simplification rather than diagnosis of a learner state, and multimodal output was mostly additive -- a link, a color, a table -- not coordinated with the moment of use.
+Scaffolding was strong where the task could be decomposed on paper and weak where support had to follow an unfolding audio stream. Speaking support arrived before the task as example sentences; phonological guidance was rare. Interactivity showed the sharpest split between capability and [[pedagogy|pedagogy]]: tools reconstructed badly degraded input well, yet rarely responded to explicit uncertainty, producing fluent continuations instead. Adaptivity meant repetition or simplification rather than diagnosis of a learner state, and multimodal output was mostly additive -- a link, a color, a table -- not coordinated with the moment of use.
 
 ## Why this is not a ranking
 
-The authors are explicit that the scores are diagnostic profiles of platform configurations at one point in time, not fixed model capability. Outputs are non-deterministic, some cells varied widely across three runs, and three runs cannot establish stability. The agreement statistics measure consistency between raters, not consistency across runs. Two evaluation windows matter: product screening in September 2025 and testing in late November and early December 2025. Language-learning benchmarks of knowledge and reasoning miss sustained interaction, contingent feedback and attention to form, which is where these domain scores diverge. No learners took part, so the study measures the support a tool produces, not learning gains.
+The authors are explicit that the scores are diagnostic profiles of platform configurations at one point in time, not fixed model capability. Outputs are non-deterministic, some cells varied widely across three runs, and three runs cannot establish stability. The agreement statistics measure consistency between raters, not consistency across runs. Two evaluation windows matter: product screening in September 2025 and testing in late November and early December 2025. [[language-learning|Language-learning]] [[benchmark|benchmarks]] of knowledge and reasoning miss sustained interaction, contingent feedback and attention to form, which is where these domain scores diverge. No [[learners|learners]] took part, so the study measures the support a tool produces, not [[learning-gains|learning gains]].
 
 ## What this means for practice
 

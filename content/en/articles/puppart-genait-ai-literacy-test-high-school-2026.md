@@ -1,7 +1,7 @@
 ---
 title: "GenAIT: an objective generative AI literacy test for high school students and its associations with LLM use and perceptions"
 created: "2026-12-13T08:10:00-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Brett Puppart", "Kristjan-Julius Laak", "Jaan Aru"]
 venue: "Frontiers in Education"
@@ -28,15 +28,19 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Puppart et al. (2026) argue that most checks of [[ai-literacy|AI literacy]] ask students how confident they feel, which measures a belief rather than knowledge, and so they built an 18-item multiple-choice test of conceptual knowledge about [[generative-ai|generative AI]]. The items cover technical, practical and human-impact content, and were tried on a large sample of Estonian high school students. The test measures one dominant scale and is reliable enough to compare classes or programs, though it is weak at telling apart students who score low. The striking result is how knowledge related to use. Students who reported using [[llm|chatbots]] more often, including for schoolwork, scored lower on the test, and favorable views of the tools said almost nothing about demonstrated understanding. The authors read frequent use with weak grasp of how the technology works as a risk of misplaced trust, and they warn that the test covers only the knowledge component of literacy, not skill or attitudes.
+> **Synthesis:** Puppart et al. (2026) argue that most checks of [[ai-literacy|AI literacy]] ask students how confident they feel, which measures a belief rather than knowledge, and so they built an 18-item multiple-choice test of conceptual knowledge about [[generative-ai|generative AI]]. The items cover technical, practical and human-impact content, and were tried on a large sample of Estonian [[secondary-education|high school]] students. The test measures one dominant scale and is reliable enough to compare classes or programs, though it is weak at telling apart students who score low. The striking result is how knowledge related to use. Students who reported using [[llm|chatbots]] more often, including for schoolwork, scored lower on the test, and favorable views of the tools said almost nothing about demonstrated understanding. The authors read frequent use with weak grasp of how the technology works as a risk of misplaced trust, and they warn that the test covers only the knowledge component of literacy, not skill or attitudes.
 
 ## Key Findings
 
 1. **A short test can measure conceptual AI knowledge.** Eighteen scenario-based items on technical, practical and human-impact content separated students along one dominant scale.
 2. **More use went with less understanding.** Students who reported using chatbots more often, including for schoolwork, scored lower on the test.
-3. **Favorable views said little about knowledge.** Perceived usefulness was barely associated with scores, and perceived ease of use said nothing at all.
+3. **Favorable views said little about knowledge.** [[technology-acceptance-model|Perceived usefulness]] was barely associated with scores, and perceived ease of use said nothing at all.
 4. **Technical content was the hardest.** Questions about how generative models produce output drew far fewer correct answers than practical or ethical questions.
 5. **The test suits group comparisons, not individual labels.** It separates students around the middle of the scale and loses precision with low scorers.
 6. **Prompt skill is not the same as understanding.** Getting a tool to produce output does not require knowing how it works, which is what the test captures.
@@ -46,7 +50,7 @@ ai_assist:
 
 The blueprint divided generative AI literacy into three content areas — how the technology works, how to use it, and how it affects people and society — and the items were written to probe documented [[misconceptions]] rather than a tool's interface. Most items are scenarios that ask a student to apply a concept, not recall a definition. Expert review checked relevance, clarity and coverage, and a small pilot preceded the main survey.
 
-After screening out incomplete responses and students who failed attention checks or rushed the test, the authors kept a sample of more than seven thousand for validation. The sample was split: half chose items, half tested the final 18-item form. Two items were dropped after review, and a handful of others were kept despite weak statistics because they covered content the authors wanted.
+After screening out incomplete responses and students who failed attention checks or rushed the test, the authors kept a sample of more than seven thousand for [[assessment-validity|validation]]. The sample was split: half chose items, half tested the final 18-item form. Two items were dropped after review, and a handful of others were kept despite weak statistics because they covered content the authors wanted.
 
 ## What the scores show
 
@@ -58,7 +62,7 @@ The associations with use were small but consistent: more frequent use of chatbo
 
 ## What the pattern means for teaching
 
-The paper's practical claim is about curriculum. Operating a tool and [[prompt-engineering|writing a prompt]] are procedural skills a student can acquire without learning how output is produced, why it must be checked, or what its limits are. This sample appears to have picked up the procedures without the concepts, which argues for teaching foundational content — how models learn from data, why they produce confident errors, what data they are trained on — rather than tool operation alone.
+The paper's practical claim is about [[curriculum-design|curriculum]]. Operating a tool and [[prompt-engineering|writing a prompt]] are procedural skills a student can acquire without learning how output is produced, why it must be checked, or what its limits are. This sample appears to have picked up the procedures without the concepts, which argues for teaching foundational content — how models learn from data, why they produce confident errors, what data they are trained on — rather than tool operation alone.
 
 The finding also complicates how a school reads its own adoption figures. Wide use and positive attitudes are not evidence that a literacy curriculum worked, and they may even be a warning flag when they travel with weak conceptual knowledge. A survey of confidence, or a count of accounts, will not catch that; a short knowledge test can. For [[educational-measurement|measurement]], the lesson is to match the instrument to the decision: a test of this kind supports comparisons between classes, schools or programs, and it does not support labeling an individual student, especially at the lower end.
 

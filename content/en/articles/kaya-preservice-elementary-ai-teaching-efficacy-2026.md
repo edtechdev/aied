@@ -1,7 +1,7 @@
 ---
 title: "Preservice Elementary Teachers’ AI Teaching Efficacy Following a Computational Thinking Module Incorporating AI Education"
 created: "2026-12-12T12:49:59-05:00"
-updated: "2026-12-14T20:07:19-05:00"
+updated: "2026-12-15T02:10:00-05:00"
 type: article
 authors: ["Erdogan Kaya", "Dai Gu", "Ezgi Yesilyurt", "Eter Mjavanadze", "Hasan Deniz"]
 venue: "Computers & Education"
@@ -27,9 +27,13 @@ ai_assist:
     role: revision
     date: "2026-12-14"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Synthesis:** Kaya et al. (2026) put a five-week computational thinking module with AI activities in front of 39 preservice elementary teachers and measured two beliefs before and after. Confidence in teaching AI rose sharply; belief that good teaching changes student outcomes barely moved. The authors use a preparation framework to explain the split: the module gave repeated practice exploring AI tools, discussing pedagogy, and designing collaboratively, but no chance to teach AI to children and examine their responses. Confidence grew where the module supplied experience; outcome expectancy stayed flat where it supplied none. A course module alone cannot substitute for the field component. The authors read the pattern through efficacy theory, not as proof the module worked. It is a design signal, not an outcome test. The study has no control group and measured self-report, so it shows what the module changed in teachers' minds, not whether they would teach AI better.
+> **Synthesis:** Kaya et al. (2026) put a five-week [[computational-thinking|computational thinking]] module with AI activities in front of 39 preservice [[primary-education|elementary]] teachers and measured two beliefs before and after. [[self-efficacy|Confidence]] in teaching AI rose sharply; belief that good teaching changes student outcomes barely moved. The authors use a preparation framework to explain the split: the module gave repeated practice exploring AI tools, discussing [[pedagogy|pedagogy]], and designing collaboratively, but no chance to teach AI to children and examine their responses. Confidence grew where the module supplied experience; outcome expectancy stayed flat where it supplied none. A course module alone cannot substitute for the field component. The authors read the pattern through efficacy theory, not as proof the module worked. It is a design signal, not an outcome test. The study has no control group and measured [[self-report-measures|self-report]], so it shows what the module changed in teachers' minds, not whether they would teach AI better.
 
 ## Key Findings
 
@@ -42,11 +46,11 @@ ai_assist:
 
 ## What the module was
 
-Thirty-nine preservice elementary teachers in one required undergraduate course at a large public university in the eastern United States took part. The course is typically taken before methods courses and field placements, and the teachers had little or no formal preparation in computing or AI. The five-week computational thinking module began with foundational concepts, unplugged activities, and readings, moved to block-based coding, Scratch projects, Zoombinis logic games, and Finch robot programming, and ended with two weeks of AI and machine learning. The AI activities included generative AI tool demonstrations, Quick Draw, Akinator, AI for Oceans, and Teachable Machine, plus ethics discussions of copyright, data bias, and responsibility, and debriefs tied to student standards. The module also used tools such as DALL-E, Google Labs FX, and Suno, and asked students to distinguish AI-generated content including deepfakes. The authors mapped activities to SQD2 after the module. Participants completed the same survey in the first and last class sessions.
+Thirty-nine preservice elementary teachers in one required [[higher-ed|undergraduate course]] at a large public university in the eastern United States took part. The course is typically taken before methods courses and field placements, and the teachers had little or no formal preparation in computing or AI. The five-week computational thinking module began with foundational concepts, unplugged activities, and readings, moved to block-based coding, Scratch projects, Zoombinis logic games, and Finch [[educational-robotics|robot programming]], and ended with two weeks of AI and [[machine-learning|machine learning]]. The AI activities included [[generative-ai|generative AI]] tool demonstrations, Quick Draw, Akinator, AI for Oceans, and Teachable Machine, plus [[ethics|ethics]] discussions of copyright, data bias, and responsibility, and debriefs tied to student standards. The module also used tools such as DALL-E, Google Labs FX, and Suno, and asked students to distinguish AI-generated content including deepfakes. The authors mapped activities to SQD2 after the module. Participants completed the same survey in the first and last class sessions.
 
 ## What changed
 
-The survey adapted an existing science-teaching efficacy scale into the AI Teaching Efficacy Beliefs Instrument. It measured personal efficacy with nine items and outcome expectancy with two subscales, one for above-average and one for neutral or below-average student performance; two items were dropped, leaving 18. Personal efficacy rose from 22.08 to 31.56 out of a possible 45, a large gain. Outcome expectancy for above-average students rose from 13.05 to 13.67 and for neutral or below-average students from 16.00 to 16.56; neither change was statistically significant. A small number of missing responses were replaced with each respondent's mean on the items they answered. The preparation profile helps explain the pattern. Familiarization, reflective practice, collaborative design, and the affective dimension were well represented across the ten activities, but the enactive core of authentic experiences, including real-world experiences and teaching experiences with learners, was absent, and instructional guidance was only partially present in one activity. The module gave teachers many chances to explore and design with AI, but none to teach it to children and examine what happened. The authors call the pattern consistent with Bandura's account of efficacy beliefs and treat it as a hypothesis, not an effect of any one activity.
+The survey adapted an existing science-teaching efficacy scale into the AI Teaching Efficacy Beliefs Instrument. It measured personal efficacy with nine items and outcome expectancy with two subscales, one for above-average and one for neutral or below-average student performance; two items were dropped, leaving 18. Personal efficacy rose from 22.08 to 31.56 out of a possible 45, a large gain. Outcome expectancy for above-average students rose from 13.05 to 13.67 and for neutral or below-average students from 16.00 to 16.56; neither change was statistically significant. A small number of missing responses were replaced with each respondent's mean on the items they answered. The preparation profile helps explain the pattern. Familiarization, [[reflection|reflective practice]], collaborative design, and the affective dimension were well represented across the ten activities, but the enactive core of authentic experiences, including real-world experiences and teaching experiences with learners, was absent, and instructional guidance was only partially present in one activity. The module gave teachers many chances to explore and design with AI, but none to teach it to children and examine what happened. The authors call the pattern consistent with Bandura's account of efficacy beliefs and treat it as a hypothesis, not an effect of any one activity.
 
 ## Why the split matters
 
@@ -67,7 +71,7 @@ A confidence-only gain is a warning, not a readiness credential. Confidence judg
 - The authors who designed the module did the activity mapping; strategy-level exposure was not measured.
 - The efficacy instrument is an adaptation, piloted but not validated with a large sample; two items were dropped.
 - Outcome expectancy was measured as two subscales that moved similarly; the study cannot say which module activity produced any change.
-- Two categories the authors flag, teacher identity and technology scaffolding, were not addressed at all.
+- Two categories the authors flag, teacher identity and technology [[scaffolding|scaffolding]], were not addressed at all.
 
 ## Citation
 
