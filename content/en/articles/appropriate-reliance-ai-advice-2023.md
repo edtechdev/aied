@@ -1,7 +1,7 @@
 ---
 title: "Appropriate Reliance on AI Advice: Conceptualization and the Effect of Explanations"
 created: "2026-12-11T12:51:54-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 doi: "10.1145/3581641.3584066"
 published: "2023"
@@ -71,7 +71,7 @@ That is why [[trust-calibration|calibrating trust]] and calibrating confidence a
 ## Limitations
 
 - Participants were crowd-workers screening hotel reviews, not teachers or domain experts, so the result is about a general judgment task, not classroom use.
-- The sequential procedure (decide before seeing advice) may itself reduce over-reliance and anchor the person; it is also not always possible in live settings.
+- The sequential procedure (decide before seeing advice) may itself reduce [[cognitive-offloading|over-reliance]] and anchor the person; it is also not always possible in live settings.
 - AI performance was deliberately set near chance inside the experiment, so the task is harder than most classroom use, and no participant was a professional deception screener.
 - The concept is defined for classification tasks; regression and other advice settings were not tested.
 - One explanation type (word highlights) on text was used, and trust, confidence and reliance were [[self-report-measures|self-reported]] or single-session.

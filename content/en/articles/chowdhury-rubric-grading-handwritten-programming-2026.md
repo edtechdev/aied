@@ -1,7 +1,7 @@
 ---
 title: "Automated Rubric-Based Grading of Handwritten Programming Examinations with Multimodal LLMs"
 created: "2026-12-10T09:10:07-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Chowdhury, B. B.", "Yamin, K. B.", "Arefin, M. F."]
 published: "2026"
@@ -46,7 +46,7 @@ verified: [citation, numbers, links]
 
 ## The exam and the two pipelines
 
-The data were 48 scripts from the 2025 [[summative-assessment|final examination]] of a first-year [[undergraduate-education|undergraduate]] structured [[cs-education|programming]] course at a public university in Bangladesh. The paper was worth 60 marks and contained seven 12-mark questions: three compulsory questions in Part A and a choice of two from four in Part B. The rubric had 92 criteria across 24 sub-questions, and the tasks included short C programs, code tracing, output prediction, and written conceptual questions. In the direct pipeline, Gemini 3.8 Flash, Grok 4.6, and Claude Opus 5 read the scanned pages with zero-shot chain-of-thought [[prompt-engineering|prompting]]. In the two-stage pipeline, LandingAI extracted the handwriting as text and Claude Opus 4.8 graded the text. Both pipelines received the questions, model answers, and rubric, but no worked examples, and both were asked to return a mark for every criterion and a reason code for every deduction.
+The data were 48 scripts from the 2025 [[summative-assessment|final examination]] of a first-year [[undergraduate-education|undergraduate]] structured [[cs-education|programming]] course at a public [[higher-ed|university]] in Bangladesh. The paper was worth 60 marks and contained seven 12-mark questions: three compulsory questions in Part A and a choice of two from four in Part B. The rubric had 92 criteria across 24 sub-questions, and the tasks included short C programs, code tracing, output prediction, and written conceptual questions. In the direct pipeline, Gemini 3.8 Flash, Grok 4.6, and Claude Opus 5 read the scanned pages with zero-shot chain-of-thought [[prompt-engineering|prompting]]. In the two-stage pipeline, LandingAI extracted the handwriting as text and Claude Opus 4.8 graded the text. Both pipelines received the questions, model answers, and rubric, but no worked examples, and both were asked to return a mark for every criterion and a reason code for every deduction.
 
 ## Direct grading: close but offset
 

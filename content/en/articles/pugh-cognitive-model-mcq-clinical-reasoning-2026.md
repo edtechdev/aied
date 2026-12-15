@@ -1,7 +1,7 @@
 ---
 title: "Harnessing generative AI to assess clinical reasoning: a cognitive model approach to multiple-choice question generation"
 created: "2026-12-13T10:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 doi: "10.1186/s12909-026-11022-y"
 source_url: "https://doi.org/10.1186/s12909-026-11022-y"
@@ -49,7 +49,7 @@ ai_assist:
 
 ## How the questions were made
 
-The workflow copied the early stages of human [[automated-question-generation|item writing]]: choose a topic, write down the reasoning, draft the question, then check it against the rules. Prompts to GPT-4 and Llama-3 produced a subtopic such as chest pain, then a cognitive model — in practice a differential diagnosis based on current guidelines — and only then the question and its options. Each wrong option corresponded to a plausible diagnosis, which is why the authors expected better distractors. A retrieval step matched laboratory values to standard ranges, and a further prompt checked the draft against licensing-exam item-writing guidelines.
+The workflow copied the early stages of human [[automated-question-generation|item writing]]: choose a topic, write down the reasoning, draft the question, then check it against the rules. Prompts to [[llm|GPT-4 and Llama-3]] produced a subtopic such as chest pain, then a cognitive model — in practice a differential diagnosis based on current guidelines — and only then the question and its options. Each wrong option corresponded to a plausible diagnosis, which is why the authors expected better distractors. A retrieval step matched laboratory values to standard ranges, and a further prompt checked the draft against licensing-exam item-writing guidelines.
 
 Three sets of 50 questions were then compared, all pitched at the level of a graduate entering supervised practice: the hybrid set, a plain-prompt set, and a sample drawn from the licensing bank. Seven blinded experts rated all 150 on six criteria and on cognitive complexity, before any revision.
 

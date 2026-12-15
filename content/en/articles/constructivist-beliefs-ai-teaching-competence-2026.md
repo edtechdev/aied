@@ -2,7 +2,7 @@
 title: "How do constructivist teaching beliefs reach students? The mediating role of AI-integrated teaching competence"
 source_url: "https://doi.org/10.3389/fpsyg.2026.2004262"
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ["raw/papers/constructivist-beliefs-ai-teaching-competence-2026.md"]
 confidence: medium
@@ -39,7 +39,7 @@ ai_assist:
 1. **Teachers' constructivist beliefs go with higher course satisfaction.** Students rated a course more highly when its instructor endorsed inquiry, knowledge construction and active participation in the course.
 2. **Beliefs travel through AI teaching competence, not by themselves.** A teacher's capacity to use AI well accounted for a meaningful share of the link to student satisfaction.
 3. **Coherent design carried the strongest link.** Weaving AI with pedagogy and subject matter had the largest indirect association with satisfaction of the five competence parts.
-4. **Technical know-how and ethics both counted.** Basic understanding of AI tools and awareness of fairness, [[bias-mitigation|bias]] and responsible use each had a positive path to satisfaction.
+4. **Technical know-how and ethics both counted.** Basic understanding of [[ai-technologies|AI tools]] and awareness of fairness, [[bias-mitigation|bias]] and responsible use each had a positive path to satisfaction.
 5. **The study measured satisfaction, not learning.** Students rated courses more favorably; the design did not test whether they learned more or could judge AI output.
 
 ## What the study asked
@@ -60,7 +60,7 @@ The finding that ethical awareness mattered is worth pausing on: students appear
 
 ## Why it matters for teacher development
 
-The paper argues against two shortcuts. One is assuming a student-centered teacher will naturally pick up AI well: beliefs supply direction, but competence has to be built. The other is training teachers on tools in isolation. If the strongest route runs through integrated design, development that starts with an instructional problem and works outward is better aimed than a tour of features.
+The paper argues against two shortcuts. One is assuming a student-centered teacher will naturally pick up AI well: beliefs supply direction, but competence has to be built. The other is [[teacher-education|training teachers]] on tools in isolation. If the strongest route runs through integrated design, development that starts with an instructional problem and works outward is better aimed than a tour of features.
 
 The authors also draw a line between using AI to strengthen a constructivist course and letting AI define the [[pedagogy|pedagogy]]. A teacher can hold constructivist beliefs without using AI at all, through authentic problems, discussion and student [[critical-thinking|reasoning]] feeding [[feedback|feedback]]. Technical fluency can improve a course's logistics with no [[learning-theories|learning theory]] behind it. What connects the two is the teacher's judgment about where AI serves learning and where it should stay out, which is why [[ethics|ethics]] belongs in the competence measure.
 

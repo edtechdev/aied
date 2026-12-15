@@ -2,7 +2,7 @@
 title: "ChatGPT-supported academic writing among English majors: Measured writing outcomes and reported self-regulatory and critical-engagement experiences"
 source_url: "https://doi.org/10.1016/j.actpsy.2026.108315"
 created: "2026-12-13T10:55:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/chatgpt-writing-feedback-english-majors-2027.md']
 confidence: medium
@@ -34,7 +34,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Dinh (2027) compared two intact classes of English majors at a Vietnamese [[higher-ed|university]] over eight weeks, one using [[generative-ai|ChatGPT]] for writing [[feedback|feedback]] and one following the usual process approach. Course grades showed no measurable difference between the classes, and grades inside the ChatGPT class did not move reliably. The same students described real help with grammar, organization and revision, alongside generic suggestions when prompts were broad and a pull toward habitual reliance. Students who moved from whole-assignment requests to paragraph-specific questions on drafts reported more usable feedback. The author reads the tool as a [[scaffolding|scaffold]] for the revision cycle rather than an achievement lever. The gap between positive accounts and flat grades is the study's central tension. Each condition was one class, the grades come from successive courses, and self-regulation and [[critical-thinking|critical thinking]] were never tested with validated instruments, so the positive accounts document perceived process support, not demonstrated learning.
+> **Synthesis:** Dinh (2027) compared two intact classes of English majors at a Vietnamese [[higher-ed|university]] over eight weeks, one using [[generative-ai|ChatGPT]] for writing [[feedback|feedback]] and one following the usual process approach. Course grades showed no measurable difference between the classes, and grades inside the ChatGPT class did not move reliably. The same students described real help with grammar, organization and revision, alongside generic suggestions when prompts were broad and a pull toward habitual reliance. Students who moved from whole-assignment requests to paragraph-specific questions on drafts reported more usable feedback. The author reads the tool as a [[scaffolding|scaffold]] for the revision cycle rather than an [[learning-gains|achievement]] lever. The gap between positive accounts and flat grades is the study's central tension. Each condition was one class, the grades come from successive courses, and self-regulation and [[critical-thinking|critical thinking]] were never tested with validated instruments, so the positive accounts document perceived process support, not demonstrated learning.
 
 ## Key Findings
 

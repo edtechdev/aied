@@ -1,7 +1,7 @@
 ---
 title: "Designing AI-Resilient Communication Instruction in Technical Disciplines: A Classroom Case Grounded in UDL and Reflective Assignment Design"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/ai-resilient-communication-udl-2026.md']
@@ -42,7 +42,7 @@ ai_assist:
 
 ## The course and the assignment design
 
-The course was an undergraduate technical and professional communication class at the University of Bridgeport, serving students in technology and business majors, most with little prior experience of workplace genres such as press releases or internal memos. AI was neither banned nor unrestricted. Across the semester, students did individual analysis before any AI exposure, worked with real brands and audiences, took part in live discussion, and wrote structured reflections. Two assignments carried the comparison: a press release for an external audience, where students made a human draft, an unedited AI draft, channel adaptations and a reflection; and a memo from a technical leader to an internal team, where they made a human memo, an unedited AI memo and a reflection. Requiring the AI draft to be unedited kept the comparison stable. The reflections, 50 for the press release and 28 for the memo, were coded for recurring themes and for each student's stated preference.
+The course was an [[undergraduate-education|undergraduate]] technical and professional communication class at the University of Bridgeport, serving students in technology and business majors, most with little prior experience of workplace genres such as press releases or internal memos. AI was neither banned nor unrestricted. Across the semester, students did individual analysis before any AI exposure, worked with [[authentic-assessment|real brands and audiences]], took part in live discussion, and wrote structured reflections. Two assignments carried the comparison: a press release for an external audience, where students made a human draft, an unedited AI draft, channel adaptations and a reflection; and a memo from a technical leader to an internal team, where they made a human memo, an unedited AI memo and a reflection. Requiring the AI draft to be unedited kept the comparison stable. The reflections, 50 for the press release and 28 for the memo, were [[qualitative-research|coded for recurring themes]] and for each student's stated preference.
 
 ## What students said
 

@@ -1,7 +1,7 @@
 ---
 title: "Code similarity does not establish incompetence: longitudinal evidence from generative AI-assisted programming"
 created: "2026-12-08T04:41:49-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 assessment: [assessment-validity, academic-integrity]
 technology: [generative-ai]
@@ -59,7 +59,7 @@ Prediction added little. Across repeated paired repetitions of nested student-gr
 
 ## What this means for practice
 
-- **Instructors.** Do not treat a similarity score as proof of misconduct or incompetence. Use a match to decide what to ask next: an explanation of assumptions, a live modification, a test the student designs, or an [[oral-assessment|oral defense]].
+- **Instructors.** Do not treat a similarity score as proof of [[academic-integrity|misconduct]] or incompetence. Use a match to decide what to ask next: an explanation of assumptions, a live modification, a test the student designs, or an [[oral-assessment|oral defense]].
 - **Administrators.** Separate the claim that a student can produce a working solution with AI from the claim that the student can implement, evaluate, and transfer the solution without it. Those are different constructs and need different evidence.
 - **Assessment designers.** Build process evidence into AI-permitted work: version histories, test suites, short explanations, or in-class modifications. A final artifact alone cannot carry an individual-competence claim.
 - **Researchers.** Replicate with timestamped code histories and independent measures of explanation, testing, and transfer. Similarity is a behavioral trace, not a learning outcome.

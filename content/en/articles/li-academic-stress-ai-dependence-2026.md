@@ -1,7 +1,7 @@
 ---
 title: "Academic stress and AI dependence among university students: a moderated mediation model of cognitive offloading motivation and critical thinking"
 created: "2026-12-08T02:14:52-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 foundations: [cognitive-offloading, critical-thinking]
 pedagogy: [self-regulated-learning, student-ai-interaction, anxiety-and-stress]
@@ -43,7 +43,7 @@ source_depth: full text
 
 ## How the study was designed
 
-The authors used a cross-sectional online survey of full-time [[undergraduate-education|undergraduate]] and [[graduate-education|postgraduate]] students at three [[higher-ed|universities]] in Guangxi, China, collecting data from March 1 to June 15, 2025. Recruitment ran through class WeChat groups, instructors, and campus forums. Of 1,300 submissions, 122 were excluded for completing too quickly, straightlining, or both, leaving 1,178 students: 564 men (47.9%) and 614 women (52.1%), aged 18 to 28. The three universities contributed 471, 412, and 295 students.
+The authors used a cross-sectional online survey of full-time [[undergraduate-education|undergraduate]] and [[graduate-education|postgraduate]] students at three [[higher-ed|universities]] in Guangxi, China, collecting data from March 1 to June 15, 2025. Recruitment ran through class WeChat groups, [[teacher-role|instructors]], and campus forums. Of 1,300 submissions, 122 were excluded for completing too quickly, straightlining, or both, leaving 1,178 students: 564 men (47.9%) and 614 women (52.1%), aged 18 to 28. The three universities contributed 471, 412, and 295 students.
 
 All 21 items were administered in Chinese. Academic stress used five items adapted from the Perception of Academic Stress Scale; offloading motivation, AI dependence, and AI-context critical thinking used five, six, and five study-developed items. Alpha values ranged from 0.846 to 0.880, and a four-factor confirmatory model fit well (robust CFI and TLI of 0.998, RMSEA of 0.010).
 

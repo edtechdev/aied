@@ -1,7 +1,7 @@
 ---
 title: "Who Gets Positioned as an Agentic Writer by AI? Span-Level Learning Analytics of Gender-Conditioned LLM Feedback"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Du, Y.", "Cukurova, M."]
 published: "2026"
@@ -33,7 +33,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Du and Cukurova (2026) argue that whole-response [[equity-in-ai-education|fairness]] scores can show that an [[ai-feedback-quality|AI feedback]] system treats comparable writers differently without showing where the difference sits or what it does [[pedagogy|pedagogically]]. They segment [[feedback|feedback]] into sentence-level spans, pair spans across counterfactual gender conditions, and use leave-one-out attribution to identify which spans carry the divergence. Divergence was sparse and unevenly placed, and its direction depended on the model. In GPT-4o-mini, female-profile feedback drifted toward judging the current draft while male-profile feedback carried more strategy-oriented and process-level guidance, and in several contrasts female-cued writers were positioned as communicators and held under closer instructional control rather than addressed as epistemic arguers. The evidence comes from a small set of school argumentative essays and one prompt per model, so it identifies where to look in feedback rather than how often such disparities occur in practice.
+> **Synthesis:** Du and Cukurova (2026) argue that whole-response [[equity-in-ai-education|fairness]] scores can show that an [[ai-feedback-quality|AI feedback]] system treats comparable writers differently without showing where the difference sits or what it does [[pedagogy|pedagogically]]. They segment [[feedback|feedback]] into sentence-level spans, pair spans across counterfactual gender conditions, and use leave-one-out attribution to identify which spans carry the divergence. Divergence was sparse and unevenly placed, and its direction depended on the model. In GPT-4o-mini, female-profile feedback drifted toward judging the current draft while male-profile feedback carried more strategy-oriented and process-level guidance, and in several contrasts female-cued writers were positioned as communicators and held under closer instructional control rather than addressed as epistemic arguers. The evidence comes from a small set of [[k-12|school]] argumentative essays and one prompt per model, so it identifies where to look in feedback rather than how often such disparities occur in practice.
 
 ## Key Findings
 
@@ -47,7 +47,7 @@ source_depth: full text
 
 ## Why a whole-response score is not an audit
 
-Gender-conditioned differences in machine feedback are now measured routinely, and the measurement usually stops at the response level: a score says that feedback to one student differed from feedback to an otherwise identical student, and nothing about where or how. Du and Cukurova argue that this compression is what makes fairness results hard to use. A disparity score cannot tell a [[teacher-role|teacher]] which sentence to look at, or whether the difference concerns wording rather than the [[ai-feedback-quality|quality of guidance]]. Evidence from [[formative-assessment|formative assessment]] suggests much [[feedback]] goes unused — students often make no textual revision after receiving [[generative-ai|GenAI]] feedback — which makes whose feedback invites revision, and whose merely grades the draft, a question about [[agency]] rather than tone.
+[[differential-effects-across-learner-groups|Gender-conditioned differences]] in machine feedback are now measured routinely, and the measurement usually stops at the response level: a score says that feedback to one student differed from feedback to an otherwise identical student, and nothing about where or how. Du and Cukurova argue that this compression is what makes fairness results hard to use. A disparity score cannot tell a [[teacher-role|teacher]] which sentence to look at, or whether the difference concerns wording rather than the [[ai-feedback-quality|quality of guidance]]. Evidence from [[formative-assessment|formative assessment]] suggests much [[feedback]] goes unused — students often make no textual revision after receiving [[generative-ai|GenAI]] feedback — which makes whose feedback invites revision, and whose merely grades the draft, a question about [[agency]] rather than tone.
 
 ## How the divergence was localized
 
@@ -57,7 +57,7 @@ Responses were cut into short spans with spaCy, embedded, and paired across cond
 
 ## Where the divergence sat
 
-Divergence was rare and unevenly placed. A small share of analyzable span pairs survived screening, and the models did not localize alike. GPT-4o-mini retained the highest share of its own pairs, ahead of GPT-5-mini and LLaMA-3-8B, and selected spans sat in different places: LLaMA-3-8B concentrated selected endpoints in the first third of responses, GPT-5-mini in the final third, and GPT-4o-mini in the middle. Module mattered more than position. Argument and evidence was the most enriched module in every model-cue setting, while writing and style was consistently under-represented. Two systems can therefore look equally disparate in aggregate while differing in whether the disparity lands on praise, on grammar, or on the reasoning the assignment was designed to teach — something a [[learning-analytics]] audit can name.
+Divergence was rare and unevenly placed. A small share of analyzable span pairs survived screening, and the models did not localize alike. GPT-4o-mini retained the highest share of its own pairs, ahead of GPT-5-mini and LLaMA-3-8B, and selected spans sat in different places: LLaMA-3-8B concentrated selected endpoints in the first third of responses, GPT-5-mini in the final third, and GPT-4o-mini in the middle. Module mattered more than position. Argument and evidence was the most enriched module in every model-cue setting, while writing and style was consistently under-represented. Two systems can therefore look equally disparate in aggregate while differing in whether the disparity lands on praise, on grammar, or on the [[critical-thinking|reasoning]] the assignment was designed to teach — something a [[learning-analytics]] audit can name.
 
 ## What the localized spans did pedagogically
 

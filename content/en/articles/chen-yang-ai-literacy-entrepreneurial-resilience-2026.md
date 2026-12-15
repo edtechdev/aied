@@ -2,7 +2,7 @@
 title: "Fostering Sustainable Entrepreneurship Education: How AI Literacy Shapes College Students' Entrepreneurial Psychological Resilience"
 source_url: "https://doi.org/10.3390/su182312423"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/chen-yang-ai-literacy-entrepreneurial-resilience-2026.md']
@@ -42,7 +42,7 @@ ai_assist:
 
 ## What was surveyed
 
-The sample was 668 students from 389 Chinese universities, each of whom had completed at least one [[business-education|entrepreneurship course]] or program and had some experience with AI tools. They answered an online questionnaire in Simplified Chinese in spring 2026, recruited through a survey platform using eligibility screening. Of 950 who started, 668 passed the attention checks and consistency screens. Most were undergraduates; about half studied natural sciences, half social sciences; just over half had a parent who had started a business.
+The sample was 668 students from 389 Chinese universities, each of whom had completed at least one [[business-education|entrepreneurship course]] or program and had some experience with AI tools. They answered an online questionnaire in Simplified Chinese in spring 2026, recruited through a survey platform using eligibility screening. Of 950 who started, 668 passed the attention checks and consistency screens. Most were [[undergraduate-education|undergraduates]]; about half studied natural sciences, half social sciences; just over half had a parent who had started a business.
 
 Each construct was measured with an established scale: AI literacy as a second-order construct covering awareness, use, evaluation and [[ethics|ethics]]; entrepreneurship education effectiveness as students' view that the course showed them what entrepreneurs do and how; creativity as self-rated ability to generate novel ideas and try new approaches; and entrepreneurial psychological resilience as six items adapted from a workplace resilience scale. The instructions asked students to answer about coursework and simulated projects, not jobs. The model was estimated with partial least squares structural equation modeling, controlling for gender, age, hometown, major, university level, educational stage and family business background.
 

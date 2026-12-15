@@ -1,7 +1,7 @@
 ---
 title: "Students’ knowledge about self-regulated learning with generative AI – Development and validation of a situational judgment test"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Naujoks, N.", "Händel, M."]
 published: "2026-12-04"
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Naujoks and Händel (2026) argue that asking students whether they are good at using AI measures confidence, not competence, and build a situational judgment test that instead asks them to judge which learning strategy is more useful when studying with [[generative-ai|generative AI]]. Two scenarios — planning a study project and creating a summary — each span the forethought, performance and self-reflection phases of [[self-regulated-learning|self-regulated learning]], and student choices are scored against expert ratings. The instrument showed satisfactory reliability and a two-dimensional structure, and students' judgments matched experts on only about half the comparisons: better than chance, far from mastery. Scores correlated moderately with a general strategy-knowledge test, showed no linear relation to [[self-efficacy|self-efficacy]] for GenAI and ran modestly negative with the belief that AI is more objective than humans. For [[ai-literacy|AI literacy]] [[assessment|assessment]], the result is a usable alternative to [[self-report-measures|self-report scales]] that routinely overstate what learners can do. The test covers two scenarios only and its validity evidence is cross-sectional, so it measures judgments about strategies, not actual learning.
+> **Synthesis:** Naujoks and Händel (2026) argue that asking students whether they are good at using AI measures confidence, not competence, and build a situational judgment test that instead asks them to judge which learning strategy is more useful when studying with [[generative-ai|generative AI]]. Two scenarios — planning a study project and creating a summary — each span the forethought, performance and [[reflection|self-reflection]] phases of [[self-regulated-learning|self-regulated learning]], and student choices are scored against expert ratings. The instrument showed satisfactory reliability and a two-dimensional structure, and students' judgments matched experts on only about half the comparisons: better than chance, far from mastery. Scores correlated moderately with a general strategy-knowledge test, showed no linear relation to [[self-efficacy|self-efficacy]] for GenAI and ran modestly negative with the belief that AI is more objective than humans. For [[ai-literacy|AI literacy]] [[assessment|assessment]], the result is a usable alternative to [[self-report-measures|self-report scales]] that routinely overstate what [[learners|learners]] can do. The test covers two scenarios only and its validity evidence is cross-sectional, so it measures judgments about strategies, not actual learning.
 
 ## Key Findings
 

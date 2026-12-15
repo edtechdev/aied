@@ -1,7 +1,7 @@
 ---
 title: "Database education tools in the generative AI era: integration and interactivity"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Zahorodko, P."]
 published: "2026-12-06"
@@ -36,7 +36,7 @@ ai_assist:
 
 ## Key Findings
 
-1. **The review rests on a small literature.** Twenty-nine studies survived screening and nine were analyzed in full text, a thin evidence base for the criteria used to compare the tools.
+1. **The [[meta-analysis-systematic-review|review]] rests on a small literature.** Twenty-nine studies survived screening and nine were analyzed in full text, a thin evidence base for the criteria used to compare the tools.
 2. **Six tools met the selection criteria.** SQLBolt, [CodeChef](https://www.codechef.com), [SQLZoo](https://sqlzoo.net), DataLemur, PostgreSQL Exercises and SQLwak were each tested live against criteria derived from the literature's gaps.
 3. **GenAI integration is nearly absent.** Only CodeChef offered an advanced, free assistant integrated with the system and aware of task context; it functioned as a hint system because students could ask for the full solution.
 4. **Hints are common; incremental hints are not.** All six tools implement hints, but only SQLBolt revealed more of the solution on each request; the rest offered on-demand or static hints.

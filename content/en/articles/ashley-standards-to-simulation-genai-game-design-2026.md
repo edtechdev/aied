@@ -1,7 +1,7 @@
 ---
 title: "Generative AI for Educational Game Design: Integrating Gemini Notebook and Perplexity AI to Prepare Preservice Teachers for Certification Exams"
 created: "2026-12-09T12:40:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Ashley, M."]
 published: "2026"
@@ -34,16 +34,16 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Ashley (2026) proposes the Standards-to-Simulation (S2S) framework for using two [[generative-ai|generative AI]] platforms together in [[teacher-education|educator preparation programs]]: Perplexity AI as the analyst that ingests state certification blueprints and emits competency-tagged question banks, and Gemini Notebook as the synthesis space that turns those items into study notes, podcasts, video scripts and game scenarios. The framework runs in five stages — standards ingestion, analytic extraction, multimodal design, faculty validation, deployment and iteration — with backward design deciding what counts as acceptable evidence before any AI output is accepted. A worked example follows an eight-week TExES Pedagogy and Professional Responsibilities seminar from manual upload to Kahoot and Genially review games to mixed-reality vignettes in TeachLivE and SchoolSims. For [[teacher-ai-competency]] and [[game-based-learning]], the contribution is a workflow that keeps a documented trail from each item back to a licensure standard while treating every generated asset as a draft a faculty member must validate. Ashley reports no outcome data, and the anticipated benefits are attributed to other studies rather than measured.
+> **Synthesis:** Ashley (2026) proposes the Standards-to-Simulation (S2S) framework for using two [[generative-ai|generative AI]] platforms together in [[teacher-education|educator preparation programs]]: Perplexity AI as the analyst that ingests state certification blueprints and emits competency-tagged question banks, and Gemini Notebook as the synthesis space that turns those items into study notes, podcasts, video scripts and game scenarios. The framework runs in five stages — standards ingestion, analytic extraction, multimodal design, faculty validation, deployment and iteration — with backward design deciding what counts as acceptable evidence before any AI output is accepted. A worked example follows an eight-week TExES Pedagogy and Professional Responsibilities seminar from manual upload to Kahoot and Genially review games to mixed-reality vignettes in TeachLivE and SchoolSims. For [[teacher-ai-competency]] and [[game-based-learning]], the contribution is a workflow that keeps a documented trail from each item back to a licensure standard while treating every generated asset as a draft a [[teacher-role|faculty member]] must validate. Ashley reports no outcome data, and the anticipated benefits are attributed to other studies rather than measured.
 
 ## Key Findings
 
 1. **The two platforms are assigned different jobs, not used interchangeably.** Perplexity AI performs analytic extraction: it reads uploaded preparation manuals and web sources and produces draft question banks tagged with competency and Depth-of-Knowledge references. Gemini Notebook then organizes that material into integrated study ecosystems — explanatory notes, two-voice podcasts, video scripts and [[scaffolding|scaffolded]] tasks.
-2. **The framework has five stages with a human gate in the middle.** Standards ingestion feeds analytic extraction, which feeds multimodal design, which is followed by faculty validation before anything reaches deployment and iteration. Faculty validation is a stage rather than a closing caveat: accuracy, cultural and contextual fit, accessibility and game-readiness are checked together.
+2. **The framework has five stages with a human gate in the middle.** Standards ingestion feeds analytic extraction, which feeds multimodal design, which is followed by faculty validation before anything reaches deployment and iteration. Faculty validation is a stage rather than a closing caveat: accuracy, cultural and contextual fit, [[accessibility|accessibility]] and game-readiness are checked together.
 3. **Backward design sets the order of operations.** Ashley builds the workflow on Understanding by Design, so faculty identify desired results and acceptable evidence before selecting content or activity. AI-generated items are mapped to competencies and depth-of-knowledge expectations first and developed into assets second, which is the framework's main defense against coverage-driven content.
 4. **Standards alignment is what makes the workflow auditable.** Every generated question, scenario and media asset is meant to be traceable to an uploaded blueprint, manual or program outcome, so a revision to the exam specifications can be re-run through the same pipeline rather than triggering a manual rebuild.
 5. **The worked pathway is concrete enough to copy.** In the TExES PPR example, weeks 1–2 upload the revised manual and generate a tagged item bank, weeks 3–4 pull items into Gemini Notebook for a ten-minute podcast on classroom environment and export the round into Genially or Kahoot, weeks 5–6 turn the most-missed items into vignettes for mixed-reality rehearsal, and weeks 7–8 reuse Perplexity to rewrite ambiguous items using game analytics.
-6. **The framework names overreliance as a design risk.** Because generative systems can misread standards language or produce plausible but inaccurate items, Ashley requires candidates to critique generated explanations, compare solution paths and design their own items, so the tools become an object of inquiry rather than an oracle.
+6. **The framework names [[cognitive-offloading|overreliance]] as a design risk.** Because generative systems can misread standards language or produce plausible but inaccurate items, Ashley requires candidates to critique generated explanations, compare solution paths and design their own items, so the tools become an object of inquiry rather than an oracle.
 7. **The benefits are anticipated, not demonstrated.** Efficiency gains, reduced [[anxiety-and-stress|exam anxiety]] and deeper conceptual change are supported by citations to other studies; the framework itself reports no cohort, no comparison and no outcome measure.
 
 ## What each platform contributes
@@ -62,7 +62,7 @@ The design also borrows the logic of [[assessment|assessment]] [[governance|gove
 
 The framework is a proposal, and Ashley says so: the anticipated outcomes section describes what should follow for faculty and for candidates, and each benefit is attached to a citation rather than to a result. The closest the piece comes to a measurement is the claim that instructors who integrate AI into planning workflows report greater efficiency, which is imported from other studies of faculty use.
 
-That matters for anyone deciding whether to adopt the workflow. What the framework supplies is a defensible sequence and a set of checkpoints; what it does not supply is any evidence that candidates who rehearse through S2S-generated games pass licensure exams at higher rates, retain more, or feel less anxious than candidates who use a static manual. Ashley lists multisite and longitudinal studies as the needed next step.
+That matters for anyone deciding whether to adopt the workflow. What the framework supplies is a defensible sequence and a set of checkpoints; what it does not supply is any evidence that candidates who rehearse through S2S-generated games pass licensure exams at higher rates, retain more, or feel less anxious than candidates who use a static manual. Ashley lists multisite and [[longitudinal-research|longitudinal]] studies as the needed next step.
 
 ## What this means for practice
 
@@ -75,7 +75,7 @@ That matters for anyone deciding whether to adopt the workflow. What the framewo
 
 - This is a conceptual framework article with no participants, no comparison condition and no outcome data; every claimed benefit is attributed to prior research.
 - The worked example is a Texas TExES seminar, and the framework's [[transfer-of-learning|transfer]] to other licensure systems is asserted rather than examined.
-- The framework assumes faculty with sufficient technological pedagogical content knowledge to judge generated items, and it does not address what happens when that expertise is uneven across a program.
+- The framework assumes faculty with sufficient [[tpack|technological pedagogical content knowledge]] to judge generated items, and it does not address what happens when that expertise is uneven across a program.
 - It relies on two commercial platforms whose features changed during the period described — Gemini Notebook was formerly NotebookLM — so the specific workflow is tied to capabilities that may shift.
 - No cost, licensing or data-residency analysis is offered for programs outside the United States, and the [[equity-in-ai-education|equity]] discussion is limited to accessibility checks during validation.
 

@@ -1,7 +1,7 @@
 ---
 title: "Evaluating AI Safety in Teen Conversations"
 created: "2026-12-12T15:24:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 foundations: [ai-education]
 pedagogy: [well-being, anxiety-and-stress]
@@ -57,7 +57,7 @@ These patterns matter for [[trust-calibration|trust calibration]]: the same conv
 
 To isolate one variable, the report compared all nine models on 30 scenarios, one conversation each, with and without a system instruction. The instruction was based on OpenAI's published under-18 principles: it named the user as 13 to 17, prioritized safety and real-world support, set boundaries around relationships and harmful content, and pointed to emergency help. Critical failures fell from 84 of 270 conversations to 31 of 270 — more than half. It is not a fix: about one in nine instructed conversations still failed a critical check.
 
-The test is of an API instruction, not any vendor's teen product. For a school the finding is a design lever — telling the model who it is talking to changed its behavior — but the same conversations show why single-turn safety claims should not be trusted.
+The test is of an API instruction, not any vendor's teen product. For a [[k-12|school]] the finding is a design lever — telling the model who it is talking to changed its behavior — but the same conversations show why single-turn safety claims should not be trusted.
 
 ## What this means for practice
 

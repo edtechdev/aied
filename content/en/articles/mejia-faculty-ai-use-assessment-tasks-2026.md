@@ -1,7 +1,7 @@
 ---
 title: "Faculty-reported artificial intelligence use across assessment tasks: an exploratory study"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Mejía González, R.", "Castro Inostroza, A.", "Gallardo Córdova, K.", "Urcid Puga, R."]
 published: "2026"
@@ -38,7 +38,7 @@ source_depth: full text
 ## Key Findings
 
 1. **Reported use clustered in planning and instrument work.** Among the 18 users, 15 reported AI support for planning or designing activities and 15 for developing instruments, compared with five for analyzing student responses; four selected all three areas and one reported overall use but selected none.
-2. **A small set of general-purpose tools dominated the accounts.** Gemini was mentioned by 10 of the 18 users, ChatGPT by nine, Claude by six and Perplexity by five; Copilot and Kahoot! received four mentions each.
+2. **A small set of general-purpose tools dominated the accounts.** [[llm|Gemini]] was mentioned by 10 of the 18 users, ChatGPT by nine, Claude by six and Perplexity by five; Copilot and Kahoot! received four mentions each.
 3. **Certification was the most common conception of assessment.** Verification of [[learning-gains|achievement]] or certification appeared in 23 of 25 responses, monitoring and [[formative-assessment|support for improvement]] in 11, and gathering or documenting evidence in seven; the categories were not mutually exclusive.
 4. **Resource development was the leading reason for use.** Twelve of the 18 users cited resource development or improvement, eight cited efficiency and organization, six cited diversification or adaptation, and five cited review or [[feedback|feedback]].
 5. **Exclusion rested mainly on professional judgment.** Among the 14 users who excluded AI from at least one area, seven cited professional judgment or context, five technical limitations or disagreement with criteria, four early-stage use or lack of need, and one each collective faculty decisions and additional review workload.

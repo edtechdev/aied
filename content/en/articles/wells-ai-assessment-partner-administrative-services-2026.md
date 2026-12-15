@@ -1,7 +1,7 @@
 ---
 title: "Operationalizing AI as an Assessment Partner: A Practitioner Model for Supporting Review and Coaching Capacity in Administrative and Student Support Services Assessment"
 created: "2026-12-07T03:33:51-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Wells, N."]
 published: "2026"
@@ -63,7 +63,7 @@ The role separation is the most transferable idea. A review agent and a coaching
 
 - This is a single-institution implementation at one multicampus doctoral university with more than 190 units; transferability to community colleges, regional comprehensives and research systems is described as conjecture.
 - Touch-time observations rest on retrospective reviewer estimates, implementation records and calendars rather than system-captured plan-level timestamps, so no precise reduction or causal attribution is claimed.
-- Feedback quality was assessed qualitatively; no interrater reliability, repeatability analysis or repeated-measures analysis was conducted, and stable agent performance was not independently established.
+- Feedback quality was assessed [[qualitative-research|qualitatively]]; no interrater reliability, repeatability analysis or repeated-measures analysis was conducted, and stable agent performance was not independently established.
 - Unit experience, Impact Coach use and subsequent plan quality were not independently measured, and no unit [[self-report-measures|surveys]] were fielded; sample counts and selection rules for the feedback audits are not reported.
 - The model depends on rubric quality, reviewer expertise and tool stability; exact [[edtech-platform|platform]], model, retrieval and inference settings are withheld, and changes may require recalibration.
 - Academic program assessment, classroom assessment and student-facing uses raise separate questions of authorship, [[assessment-validity|validity]], integrity and [[learning-design|learning design]] and should not inherit this architecture without domain-specific work.

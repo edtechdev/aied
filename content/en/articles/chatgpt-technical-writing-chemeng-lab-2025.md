@@ -2,7 +2,7 @@
 title: "Work-in-Progress: Leveraging ChatGPT to Support Technical Communication Skills (Writing) in a Senior Chemical Engineering Laboratory Course"
 source_url: "https://peer.asee.org/work-in-progress-leveraging-chatgpt-to-support-technical-communication-skills-writing-in-a-senior-chemical-engineering-laboratory-course"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2025"
 sources: ['raw/papers/chatgpt-technical-writing-chemeng-lab-2025.md']
@@ -64,7 +64,7 @@ The disclosure appendix is the quiet methodological find. Requiring the prompt m
 - **Instructional designers.** Teach specification directly in course materials — audience, the section's job, the constraint, and what the model must not invent. Students arrived without it, and the reports show the cost.
 - **Laboratory course coordinators.** Attach the AI-permitted submission to the experiment with the most modeling, not the least, and pair it with a short [[oral-assessment|oral defense]] of the analysis.
 - **Writing center staff.** Offer prompt review beside draft review; a badly specified prompt is diagnosable in minutes and predicts what comes back.
-- **Program directors.** Read rising disclosure rates as a signal about assignment difficulty and student confidence, not as evidence of declining integrity.
+- **Program directors.** Read rising disclosure rates as a signal about assignment difficulty and student confidence, not as evidence of declining [[academic-integrity|integrity]].
 
 ## Limitations
 

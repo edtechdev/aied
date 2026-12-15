@@ -1,7 +1,7 @@
 ---
 title: "The effects of generative AI on collaborative problem-solving and team creativity performance in digital story creation: an experimental study"
 created: "2026-12-13T08:54:10-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2025"
 doi: "10.1186/s41239-025-00526-0"
@@ -70,7 +70,7 @@ The creative work was rated on novelty, relevance, user experience and sustainab
 
 Perception data came only from the AI class, so they describe reactions, not effects. Students were most positive about insight generation, efficiency and digital competence, more reserved about emotionally sensitive uses such as anonymous student support, and specifically worried about becoming dependent on the tools.
 
-Interviews filled this in. Students named faster production, more professional-looking output, more [[reflection|reflection]] triggered by critique, more group discussion and easier division of labor. The costs they named were dependence and the flatness of generated content, which one described as robotic. That gap — between a product that scores well on novelty and a story that feels thin — is the part a [[rubrics|rubric]]-based assessment misses, and the part a course should ask teams to judge for themselves. The paper's own reading is that the conventional class's gains reflect the value of deliberating without instant feedback, which argues for combining the workflows rather than replacing one; the study did not test that.
+[[qualitative-research|Interviews]] filled this in. Students named faster production, more professional-looking output, more [[reflection|reflection]] triggered by critique, more group discussion and easier division of labor. The costs they named were dependence and the flatness of generated content, which one described as robotic. That gap — between a product that scores well on novelty and a story that feels thin — is the part a [[rubrics|rubric]]-based [[assessment|assessment]] misses, and the part a course should ask teams to judge for themselves. The paper's own reading is that the conventional class's gains reflect the value of deliberating without instant feedback, which argues for combining the workflows rather than replacing one; the study did not test that.
 
 ## What this means for practice
 

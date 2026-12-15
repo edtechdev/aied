@@ -1,7 +1,7 @@
 ---
 title: "Learners’ AI dependence and critical thinking: The psychological mechanism of fatigue and the social buffering role of AI literacy"
 created: "2026-12-11T13:13:29-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 doi: "10.1016/j.actpsy.2025.105725"
 published: "2025"
@@ -56,7 +56,7 @@ Information literacy changed the picture in two places. On the critical-thinking
 
 The authors' explanation is that AI use delivers two opposite strains at the same time. Delegate the reasoning and the student is under-loaded, with less practice at the thinking that keeps it sharp. Supervise the output and the student is overloaded, checking fast, confident text at a pace that wears them down. Both strains land in the same reported fatigue, which is why a score cannot tell a student who offloads everything from one who checks everything.
 
-For a [[teacher-role|teacher]], that also means a student who looks disengaged after a long AI session should not automatically be read as unmotivated: the same behavior can come from too little cognitive work or too much.
+For a [[teacher-role|teacher]], that also means a student who looks disengaged after a long AI session should not automatically be read as [[motivation|unmotivated]]: the same behavior can come from too little cognitive work or too much.
 
 That ambiguity is also the paper's weak point. Its abstract and conclusion say information literacy amplifies fatigue under heavy reliance, while its results section, simple-slope analysis and the negative interaction coefficient describe the opposite: students with higher literacy fatigue more slowly. The discussion even states that the data do not suggest higher literacy exacerbates fatigue. The buffering reading fits the numbers; the amplification sentence appears to be an earlier hypothesis that survived into the summary. For a practitioner, the safe claim is narrower: literacy may protect judgment while still costing effort to use.
 

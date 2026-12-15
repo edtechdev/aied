@@ -1,7 +1,7 @@
 ---
 title: "Learning Orchestration: how students coordinate intellectual work across people, texts and generative AI"
 created: "2026-12-09T12:43:11-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Wood, J."]
 published: "2026"
@@ -34,7 +34,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Wood (2026) studied 15 MA Education students at Durham [[higher-ed|University]] completing a staged portfolio with [[human-ai-collaboration|human and AI support]], analyzing 15 final cover sheets, five stimulated-recall interviews and two closely examined contrasting portfolios. The result is a concept, **Learning Orchestration** — learners' purposeful coordination of resources and intellectual work through cognitive-metacognitive, epistemic and ethical judgment inside teacher-designed environments — and a sobering second result: documenting that coordination did not necessarily produce credible evidence of the judgment behind it. On a five-point usefulness scale students rated teacher [[feedback|feedback]] highest at 4.80 (15 respondents) and [[generative-ai|AI-generated]] feedback lowest at 3.14 (14 respondents), and twelve of fifteen cover sheets described conditional [[trust|trust]] in AI rather than either embrace or refusal. For [[evaluative-judgment]] and [[eportfolio]], the finding that bites is that a process record is not the same as an account of process — assessment can see what a learner did with a suggestion far more easily than why.
+> **Synthesis:** Wood (2026) studied 15 MA Education students at Durham [[higher-ed|University]] completing a staged portfolio with [[human-ai-collaboration|human and AI support]], analyzing 15 final cover sheets, five stimulated-recall [[qualitative-research|interviews]] and two closely examined contrasting portfolios. The result is a concept, **Learning Orchestration** — learners' purposeful coordination of resources and intellectual work through cognitive-metacognitive, epistemic and ethical judgment inside teacher-designed environments — and a sobering second result: documenting that coordination did not necessarily produce credible evidence of the judgment behind it. On a five-point usefulness scale students rated teacher [[feedback|feedback]] highest at 4.80 (15 respondents) and [[generative-ai|AI-generated]] feedback lowest at 3.14 (14 respondents), and twelve of fifteen cover sheets described conditional [[trust|trust]] in AI rather than either embrace or refusal. For [[evaluative-judgment]] and [[eportfolio]], the finding that bites is that a process record is not the same as an account of process — [[assessment|assessment]] can see what a learner did with a suggestion far more easily than why.
 
 ## Key Findings
 

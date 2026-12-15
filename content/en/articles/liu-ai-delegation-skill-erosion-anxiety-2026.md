@@ -1,7 +1,7 @@
 ---
 title: "“We are worried too!”: examining AI delegation, skill-erosion anxiety, and self-efficacy among college students"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Liu, Q.", "Zhao, S.", "Wang, Z.", "Gao, H."]
 published: "2026"
@@ -34,7 +34,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Liu, Zhao, Wang, and Gao (2026) surveyed 266 Chinese [[vocational-education|vocational]] [[language-learning|foreign-language]] majors about what they hand to [[generative-ai|generative AI]] and whether they fear losing their own language ability as a result. Skill-erosion [[anxiety-and-stress|anxiety]] was widespread: 75.2 percent scored above the scale midpoint. Delegating translation, polishing, and written assignments showed no overall association with that anxiety, and neither did practice-oriented uses. The association was instead conditional on [[self-efficacy|self-efficacy]]: productive delegation went with greater fear among learners who doubted their unaided capability, was flat near the mean, and showed a suggestion of reversal at the very top of the scale. The interaction was negative in all nine specifications the authors estimated. The direct self-efficacy estimate was not stable, ranging from −0.61 to +0.21 depending on whether an agreement-style factor was modeled, which the authors present as a finding about [[self-report-measures|positively keyed batteries]] rather than about competence. For [[cognitive-offloading]], the study's contribution is to show that the affective cost of delegation depends on what is delegated and how the delegator appraises their own capability.
+> **Synthesis:** Liu, Zhao, Wang, and Gao (2026) surveyed 266 Chinese [[vocational-education|vocational]] [[language-learning|foreign-language]] majors about what they hand to [[generative-ai|generative AI]] and whether they fear losing their own language ability as a result. Skill-erosion [[anxiety-and-stress|anxiety]] was widespread: 75.2 percent scored above the scale midpoint. Delegating translation, polishing, and written assignments showed no overall association with that anxiety, and neither did practice-oriented uses. The association was instead conditional on [[self-efficacy|self-efficacy]]: productive delegation went with greater fear among [[learners|learners]] who doubted their unaided capability, was flat near the mean, and showed a suggestion of reversal at the very top of the scale. The interaction was negative in all nine specifications the authors estimated. The direct self-efficacy estimate was not stable, ranging from −0.61 to +0.21 depending on whether an agreement-style factor was modeled, which the authors present as a finding about [[self-report-measures|positively keyed batteries]] rather than about competence. For [[cognitive-offloading]], the study's contribution is to show that the affective cost of delegation depends on what is delegated and how the delegator appraises their own capability.
 
 ## Key Findings
 
@@ -68,7 +68,7 @@ The factor's magnitude is nonetheless fragile. The battery as analyzed is entire
 ## What this means for practice
 
 - **Instructors.** Build assignments that require an unassisted first draft followed by AI-supported revision, so students who doubt their own capability get visible evidence of what they can still do alone.
-- **Administrators.** Distinguish, in policy language, tasks where delegation replaces practice from tasks where it extends practice; treating GenAI as one object of policy misses the asymmetry students already report.
+- **Administrators.** Distinguish, in [[educational-policy-ai|policy language]], tasks where delegation replaces practice from tasks where it extends practice; treating GenAI as one object of policy misses the asymmetry students already report.
 - **Educational technology developers.** Design assistance to be requested rather than ambient, and keep a record of what the learner produced before help arrived, especially for wearable devices that act without a prompt.
 - **Researchers.** Report estimates with and without an agreement-style factor, include reverse-keyed items when building new instruments, and treat a single coefficient from a positively keyed battery as a specification-dependent claim.
 

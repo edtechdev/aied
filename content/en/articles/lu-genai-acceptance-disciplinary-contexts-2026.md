@@ -1,7 +1,7 @@
 ---
 title: "Generative AI Acceptance for Learning-Material Design Across Three Disciplinary-Institutional Contexts: Symmetric, Configurational and Predictive Evidence"
 created: "2026-12-12T17:56:09-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Dang-Nhac Lu", "Nhat-Quang Le", "Gia-Bao Lu", "Tuan-Ha Vu"]
 venue: "Education Sciences"
@@ -35,7 +35,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Lu et al. (2026) asked whether the reasons students and staff intend to use [[generative-ai|generative AI]] to design learning materials are the same across academic fields. They surveyed 605 students and staff at six Vietnamese [[higher-ed|universities]], grouped into communication, [[engineering-education|engineering]] and economics, and analyzed the same answers three ways. Pooled, a standard acceptance model found that [[technology-acceptance-model|perceived usefulness]] and perceived risk did not predict intention at all. Split by field, usefulness had no effect in communication and a substantial one in economics, social influence dominated in communication, and risk was the only predictor that mattered in engineering. In every field concern about risk moved with intention rather than against it, which the authors read as salience: people who know the tool notice its failures. The design cannot separate a field from its institution, so the findings describe three academic contexts rather than three disciplines. The practical claim is that a single campus-wide survey can report an average that no department recognizes as its own.
+> **Synthesis:** Lu et al. (2026) asked whether the reasons students and staff intend to use [[generative-ai|generative AI]] to design learning materials are the same across academic fields. They [[quantitative-research|surveyed]] 605 students and staff at six Vietnamese [[higher-ed|universities]], grouped into communication, [[engineering-education|engineering]] and economics, and analyzed the same answers three ways. Pooled, a standard acceptance model found that [[technology-acceptance-model|perceived usefulness]] and perceived risk did not predict intention at all. Split by field, usefulness had no effect in communication and a substantial one in economics, social influence dominated in communication, and risk was the only predictor that mattered in engineering. In every field concern about risk moved with intention rather than against it, which the authors read as salience: people who know the tool notice its failures. The design cannot separate a field from its institution, so the findings describe three academic contexts rather than three disciplines. The practical claim is that a single campus-wide survey can report an average that no department recognizes as its own.
 
 ## Key Findings
 

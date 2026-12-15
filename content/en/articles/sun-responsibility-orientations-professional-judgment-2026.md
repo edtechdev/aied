@@ -1,7 +1,7 @@
 ---
 title: "General responsibility orientations and situated professional judgment in generative artificial intelligence–supported teaching: a repeated-vignette study"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Sun, X."]
 published: "2026"
@@ -34,7 +34,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Sun (2026) asks whether teachers' general responsibility orientations predict how they judge specific GenAI-supported actions. A single-wave survey of in-service [[k-12|K-12]] teachers in northeastern China presented four fixed-order vignettes covering lesson and material preparation, student [[feedback|feedback]], [[assessment|assessment and grading]], and higher-impact student support; each teacher rated the specified course of action for professional appropriateness and then for personal intention to act. Two orientations from the MAD-AI scale were modeled separately: Ethical Transparency and Accountability (ETA) and Professional Integrity (PI). In the integrated model PI was positively associated with [[evaluative-judgment|situated judgment]], while the hypothesized ETA association was not supported and pointed slightly negative. Perceived Formal and Caring ethical school climates showed a differentiated but non-exclusive pattern, with Formal tracking ETA more strongly and Caring tracking PI more strongly. The contrast between the two orientations is the paper's central puzzle. For [[teacher-role|teacher professional judgment]] and [[generative-ai|GenAI]] policy, the finding is that general endorsement of verification does not carry into case-level evaluation.
+> **Synthesis:** Sun (2026) asks whether teachers' general responsibility orientations predict how they judge specific GenAI-supported actions. A single-wave survey of in-service [[k-12|K-12]] teachers in northeastern China presented four fixed-order vignettes covering lesson and material preparation, student [[feedback|feedback]], [[assessment|assessment and grading]], and higher-impact [[student-support-and-success|student support]]; each teacher rated the specified course of action for professional appropriateness and then for personal intention to act. Two orientations from the MAD-AI scale were modeled separately: Ethical Transparency and Accountability (ETA) and Professional Integrity (PI). In the integrated model PI was positively associated with [[evaluative-judgment|situated judgment]], while the hypothesized ETA association was not supported and pointed slightly negative. Perceived Formal and Caring ethical school climates showed a differentiated but non-exclusive pattern, with Formal tracking ETA more strongly and Caring tracking PI more strongly. The contrast between the two orientations is the paper's central puzzle. For [[teacher-role|teacher professional judgment]] and [[generative-ai|GenAI]] policy, the finding is that general endorsement of verification does not carry into case-level evaluation.
 
 ## Key Findings
 
@@ -64,7 +64,7 @@ The climate results add a second, weaker signal about where [[ethics|ethical nor
 ## What this means for practice
 
 - **Instructors.** Treat a general commitment to checking AI output as a poor predictor of how you will judge a specific case; the case-level question is which verification steps the situation actually requires and [[agency|who remains accountable]] when they are incomplete.
-- **Administrators.** Rules, procedures, and efficiency expectations were more strongly associated with staff endorsing verification and error accountability than with their sense of professional integrity, so a compliance-heavy AI policy may shape one responsibility orientation and leave the other untouched.
+- **Administrators.** Rules, procedures, and efficiency expectations were more strongly associated with staff endorsing verification and error accountability than with their sense of professional integrity, so a compliance-heavy [[educational-policy-ai|AI policy]] may shape one responsibility orientation and leave the other untouched.
 - **Teacher educators.** Case-based judgment exercises, in which teachers identify what needs verification, whose interests are at stake, and when a case should be escalated, follow from the finding that judgments vary across situations rather than tracking a general disposition; [[professional-training]] of this kind has not yet been tested as an intervention.
 - **Researchers.** Report between-teacher and within-teacher components separately when using repeated vignettes, and counterbalance presentation order, since a fixed sequence leaves content and position permanently confounded.
 

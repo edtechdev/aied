@@ -1,7 +1,7 @@
 ---
 title: "AI and adaptive learning in higher education: conceptual design of the Pi–IMI assessment model and descriptive analysis of scores"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Ulloa-Zamora, M.", "Burbano González, D. C.", "Galeazzi, L.", "Barría-Huidobro, C.", "García Fajardo, V. A."]
 published: "2026"
@@ -33,7 +33,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Ulloa-Zamora et al. (2026) propose Pi–IMI, a six-criterion [[rubrics|rubric]] for evaluating AI-supported [[adaptive-learning|adaptive-learning]] environments, and then run its arithmetic over records from an online [[graduate-education|master's program]] in Colombia. Pi reports each criterion's share of a weighted profile and IMI aggregates the level on a bounded scale. The application compares records from an adaptive Moodle pathway with Copilot available against a linear sequence: mean pretest and posttest scores fell in the first and held steady in the second, with almost no within-group association between pretest and posttest. The authors are unusually explicit that none of this tests the model. The two groups took different, unequated item banks, IMI turns out to be a reweighting of the posttest score rather than an independent measure of the environment, and the expert review covered perception statements that students never answered. The contribution is a transparent, editable specification with stated operations, not evidence that adaptive pathways improve learning.
+> **Synthesis:** Ulloa-Zamora et al. (2026) propose Pi–IMI, a six-criterion [[rubrics|rubric]] for evaluating AI-supported [[adaptive-learning|adaptive-learning]] environments, and then run its arithmetic over records from an online [[graduate-education|master's program]] in Colombia. Pi reports each criterion's share of a weighted profile and IMI aggregates the level on a bounded scale. The application compares records from an adaptive Moodle pathway with Copilot available against a linear sequence: mean pretest and posttest scores fell in the first and held steady in the second, with almost no within-group association between pretest and posttest. The authors are unusually explicit that none of this tests the model. The two groups took different, unequated item banks, IMI turns out to be a reweighting of the posttest score rather than an independent measure of the environment, and the expert review covered perception statements that [[higher-ed|students]] never answered. The contribution is a transparent, editable specification with stated operations, not evidence that adaptive pathways improve learning.
 
 ## Key Findings
 

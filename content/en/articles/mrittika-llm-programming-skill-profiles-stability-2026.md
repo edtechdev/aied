@@ -1,7 +1,7 @@
 ---
 title: "Agreement and Run-to-Run Stability of LLM-Generated Programming Skill Profiles: An Exploratory Study"
 created: "2026-12-10T09:10:07-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Mrittika, R. T.", "Mahamud, M. S.", "Tabassum, A.", "Abid, M. B.", "Arefin, M. F."]
 published: "2026"
@@ -39,7 +39,7 @@ verified: [citation, numbers, links]
 1. **Agreement with the reference was weak.** LLM mastery estimates showed only weak agreement with the DINA reference, with errors of more than a dozen percentage points for all three models.
 2. **A constant baseline beat every model.** A baseline that assigned the DINA median to every student had a lower mean error than any of the three LLMs.
 3. **Repeating the prompt moved mastery decisions.** Across five repeated runs, a tenth to a third of student-skill pairs crossed the mastery threshold, changing the categorical decision.
-4. **Single-run reliability was low.** Intraclass correlations were weak, and stability varied by model: one model was the most stable and another the least, with no clear overall winner.
+4. **Single-run [[educational-measurement|reliability]] was low.** Intraclass correlations were weak, and stability varied by model: one model was the most stable and another the least, with no clear overall winner.
 5. **Models agreed with each other more than with the reference.** Two models agreed strongly with each other but both showed ceiling effects, assigning complete mastery to a large share of pairs.
 6. **The reference itself was not verified ground truth.** DINA and G-DINA were statistically indistinguishable on these data, so DINA served as a comparison reference rather than verified ground truth.
 7. **No model reliably beat the simple baselines.** The authors conclude that generated profiles need independent [[assessment-validity|accuracy evidence]] before they guide learner support or trigger an intervention.

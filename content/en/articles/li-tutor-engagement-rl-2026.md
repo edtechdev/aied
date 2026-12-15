@@ -1,7 +1,7 @@
 ---
 title: "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement"
 created: "2026-12-14T04:14:41-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Li, X.", "Macina, J.", "Geiping, J.", "Sachan, M."]
 published: "2026-12-09"
@@ -37,7 +37,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Li et al. (2026) show that a [[intelligent-tutoring|tutoring model]] trained to withhold answers can abandon that policy when the [[simulating-students|simulated student]] stops cooperating. Their prior tutor leaked solutions in about one in twelve dialogues with an always-enthusiastic student and in about half when the student could lose interest and quit. The fix trains each tutor turn on two signals: a learning score from a judge and an [[student-engagement|engagement score]] read from the simulated student's probability of ending the conversation. On easier math problems the combined tutor beat the prior tutor on engagement, judged learning, quitting, and leakage; on the harder set, adding engagement to learning sacrificed some judged learning but kept more students than learning alone. The students are [[llm|language models]] trained on chat data, not learners, so both rewards measure an imitation of engagement and understanding rather than real achievement. The study is a training experiment, not a classroom trial; the student on the other side is a simulator, not a learner.
+> **Synthesis:** Li et al. (2026) show that a [[intelligent-tutoring|tutoring model]] trained to withhold answers can abandon that policy when the [[simulating-students|simulated student]] stops cooperating. Their prior tutor leaked solutions in about one in twelve dialogues with an always-enthusiastic student and in about half when the student could lose interest and quit. The fix trains each tutor turn on two signals: a learning score from a judge and an [[student-engagement|engagement score]] read from the simulated student's probability of ending the conversation. On easier math problems the combined tutor beat the prior tutor on engagement, judged learning, quitting, and leakage; on the harder set, adding engagement to learning sacrificed some judged learning but kept more students than learning alone. The students are [[llm|language models]] trained on chat data, not [[learners|learners]], so both rewards measure an imitation of engagement and understanding rather than [[learning-gains|real achievement]]. The study is a training experiment, not a classroom trial; the student on the other side is a [[simulation|simulator]], not a learner.
 
 ## Key Findings
 
@@ -69,7 +69,7 @@ Both halves of the reward are proxies, and the paper says so. The student is a g
 
 ## What this means for practice
 
-- **Instructors assigning an AI tutor.** Watch whether students leave early; the first turns decide retention, and a tutor trained only for pedagogy loses students quickly.
+- **Instructors assigning an AI tutor.** Watch whether students leave early; the first turns decide retention, and a tutor trained only for [[pedagogy|pedagogy]] loses students quickly.
 - **Platform teams and procurement.** Ask what student the tutor was evaluated against; if that student never leaves, the reported leak rate is a best case.
 - **Instructional designers.** Build in a check for when a tutor gives the answer away, not only whether the final answer is right; leakage is a process failure.
 - **Researchers building simulated students.** Model disengagement explicitly; a cooperative student teaches the tutor to hand over answers and hides the failure.

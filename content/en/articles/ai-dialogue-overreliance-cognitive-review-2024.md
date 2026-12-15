@@ -1,7 +1,7 @@
 ---
 title: "The effects of over-reliance on AI dialogue systems on students' cognitive abilities: a systematic review"
 created: "2026-12-11T12:51:54-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 doi: "10.1186/s40561-024-00316-7"
 published: "2024"
@@ -34,7 +34,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Zhai et al. (2024) review fourteen studies to ask how [[cognitive-offloading|over-reliance]] on [[conversational-ai|AI dialogue systems]] affects students' decision-making, [[critical-thinking|critical thinking]] and analytical reasoning. Their account places the harm in the learner's judgment rather than in the tool: confident prose carrying errors, biases or no sources is accepted by students who cannot tell whether it is reliable. They group the ethical concerns — hallucination, algorithmic bias, plagiarism, privacy, transparency — as both causes and amplifiers of that acceptance, then trace how each might erode a different capacity. The review is a map of reported concerns from [[higher-ed|higher education]], mostly in academic writing and research; most of its studies measure perception and worry rather than cognitive change, so it identifies a risk to manage rather than a decline already demonstrated. The reviewed studies rarely test thinking directly, which is why the case rests on the conditions of use rather than on scores.
+> **Synthesis:** Zhai et al. (2024) review fourteen studies to ask how [[cognitive-offloading|over-reliance]] on [[conversational-ai|AI dialogue systems]] affects students' decision-making, [[critical-thinking|critical thinking]] and analytical reasoning. Their account places the [[ai-misuse-learning-harm|harm]] in the learner's judgment rather than in the tool: confident prose carrying errors, biases or no sources is accepted by students who cannot tell whether it is reliable. They group the [[ethics|ethical concerns]] — [[hallucination-risk|hallucination]], algorithmic bias, [[academic-integrity|plagiarism]], [[privacy|privacy]], transparency — as both causes and amplifiers of that acceptance, then trace how each might erode a different capacity. The review is a map of reported concerns from [[higher-ed|higher education]], mostly in academic writing and research; most of its studies measure perception and worry rather than cognitive change, so it identifies a risk to manage rather than a decline already demonstrated. The reviewed studies rarely test thinking directly, which is why the case rests on the conditions of use rather than on scores.
 
 ## Key Findings
 
@@ -52,7 +52,7 @@ The authors followed the [[meta-analysis-systematic-review|PRISMA reporting stan
 
 ## What the review reports
 
-Over-reliance is defined as accepting AI recommendations without question when the user cannot judge their reliability. The review reports a double edge: AI dialogue systems improve [[writing-education|writing]] proficiency, confidence and the speed of research, while also being described as reducing [[creativity|creativity]], encouraging dependence and weakening critical and analytical thinking. The mechanisms it traces are familiar from judgment research. Confident but wrong output is hard to distinguish from correct output, especially for learners with less subject knowledge, who are described as more likely to [[trust|trust]] the system. AI paraphrases often come without an explanation, so a learner cannot check the reasoning. Heuristics — preferring the fast answer to the effortful one — let acceptance cost less than verification. On the ethics side, the review treats hallucination, algorithmic bias, plagiarism, privacy and transparency not as separate problems but as the conditions that make over-reliance likely and hard to correct. It notes that plagiarism detectors were described in the reviewed work as largely unsuccessful on AI-assisted text, which pushes the response toward [[assessment|assessment design]] and away from [[ai-detection|detection]].
+Over-reliance is defined as accepting AI recommendations without question when the user cannot judge their reliability. The review reports a double edge: AI dialogue systems improve [[writing-education|writing]] proficiency, confidence and the speed of research, while also being described as reducing [[creativity|creativity]], encouraging dependence and weakening critical and analytical thinking. The mechanisms it traces are familiar from judgment research. Confident but wrong output is hard to distinguish from correct output, especially for [[learners|learners]] with less subject knowledge, who are described as more likely to [[trust|trust]] the system. AI paraphrases often come without an explanation, so a learner cannot check the reasoning. Heuristics — preferring the fast answer to the effortful one — let acceptance cost less than verification. On the ethics side, the review treats hallucination, algorithmic bias, plagiarism, privacy and transparency not as separate problems but as the conditions that make over-reliance likely and hard to correct. It notes that plagiarism detectors were described in the reviewed work as largely unsuccessful on [[generative-ai|AI-assisted text]], which pushes the response toward [[assessment|assessment design]] and away from [[ai-detection|detection]].
 
 ## Why the harm begins with judgment
 
@@ -63,7 +63,7 @@ Read as a whole, the review's argument is that the tool does not remove thinking
 - **Instructors.** Build in the check: ask students to verify a claim against a named source, compare the AI's answer with their own first attempt, and say where the output is wrong and why.
 - **Instructional designers.** Assess the reasoning trail — notes, sources, revisions — rather than only the final text; include tasks where the AI's confident answer is incorrect and must be caught.
 - **Administrators.** Fund [[ai-literacy|AI literacy]] that covers evaluation and provenance, not only tool operation; do not lean on detectors, which the reviewed studies describe as unreliable.
-- **Researchers.** The field needs direct measures of cognitive outcomes over time; most evidence here is perception, and secondary schooling is barely represented.
+- **Researchers.** The field needs direct measures of cognitive outcomes over time; most evidence here is perception, and [[secondary-education|secondary schooling]] is barely represented.
 
 ## Limitations
 

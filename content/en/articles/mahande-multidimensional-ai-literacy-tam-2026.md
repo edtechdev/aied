@@ -2,7 +2,7 @@
 title: "Multidimensional AI Literacy and Students' Acceptance of AI-Enabled Learning Technologies: A Higher-Order Extension of the Technology Acceptance Model"
 doi: "10.21203/rs.3.rs-11407016/v1"
 created: "2026-12-13T07:52:43-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/mahande-multidimensional-ai-literacy-tam-2026.md']
 confidence: medium
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 source_depth: full text
 ---
-> **Synthesis:** Mahande et al. (2026) surveyed more than 500 students at three Indonesian [[higher-ed|universities]] who had already used AI for coursework, to ask what makes students willing to use AI-enabled learning tools. They treated [[ai-literacy|AI literacy]] as one capability built from four parts: knowing what AI is, being able to use it, judging its output, and understanding the [[ethics|ethics]] of using it. That combined capability was most strongly tied in the study's model to how easy students found the tools, and more weakly tied to how useful they judged them and how positively they felt about them. Feeling positive mattered more to the intention to keep using AI than usefulness did. The practical reading is that students who can [[prompt-engineering|prompt]], check and question AI output find the same tools easier to work with; because the survey was taken at one moment, it cannot tell whether literacy came before acceptance or followed from it.
+> **Synthesis:** Mahande et al. (2026) [[quantitative-research|surveyed]] more than 500 students at three Indonesian [[higher-ed|universities]] who had already [[student-ai-interaction|used AI for coursework]], to ask what makes students willing to use AI-enabled learning tools. They treated [[ai-literacy|AI literacy]] as one capability built from four parts: knowing what AI is, being able to use it, judging its output, and understanding the [[ethics|ethics]] of using it. That combined capability was most strongly tied in the study's model to how easy students found the tools, and more weakly tied to how useful they judged them and how positively they felt about them. Feeling positive mattered more to the intention to keep using AI than usefulness did. The practical reading is that students who can [[prompt-engineering|prompt]], check and question AI output find the same tools easier to work with; because the survey was taken at one moment, it cannot tell whether literacy came before acceptance or followed from it.
 
 ## Key Findings
 
@@ -41,7 +41,7 @@ source_depth: full text
 3. **Feeling positive drives intended use more than usefulness does.** Once attitude was in the model, usefulness added little to whether students planned to keep using AI.
 4. **Ethics awareness scored highest among the four literacy parts.** Students were relatively confident about integrity, disclosure and [[privacy|privacy]] rules for AI use in this sample.
 5. **Intention to use AI was the lowest-rated measure in the study.** This may be healthy caution rather than a gap: students can understand a tool and still decide not to rely on it.
-6. **The four literacy parts hang together as one capability.** The measures moved together closely enough that the study could treat them as one readiness score.
+6. **The four literacy parts hang together as one capability.** The [[educational-measurement|measures]] moved together closely enough that the study could treat them as one readiness score.
 
 ## What the study asked
 
@@ -61,7 +61,7 @@ Two details matter for interpretation. Ethics awareness, not usage skill, scored
 
 The study's useful contribution is conceptual. It treats [[ai-literacy-development|AI literacy development]] as a readiness condition that sits upstream of students' judgments about a tool, rather than as something that follows from owning one. That shifts the question from "is the platform usable?" to "usable for whom, given what they can do with it?"
 
-It also puts the critical and ethical strand inside the same capability. The authors recommend embedding it in real coursework — comparing outputs across prompts, checking claims against sources, documenting why a prompt changed — instead of relying on a standalone policy briefing.
+It also puts the critical and ethical strand inside the same capability. The authors recommend embedding it in real coursework — comparing outputs across prompts, checking claims against sources, documenting why a prompt changed — instead of relying on a standalone [[educational-policy-ai|policy briefing]].
 
 The main thing to watch is that none of this establishes cause. Self-reported literacy and ease could both reflect general confidence with technology. The finding is a map, not a recipe for what a workshop will produce.
 

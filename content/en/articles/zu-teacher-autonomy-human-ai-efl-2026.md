@@ -1,7 +1,7 @@
 ---
 title: "Teacher autonomy in human–AI interaction: self-regulation, critical evaluative agency, and professional decision-making among Chinese EFL teachers"
 created: "2026-12-07T03:33:51-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Zu, Y."]
 published: "2026-12-07"
@@ -34,7 +34,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Zu (2026) asks whether using [[generative-ai|generative AI]] erodes teachers' professional autonomy, and answers with a conditional no. This [[qualitative-research|qualitative study]] draws on interviews and [[reflection|reflective journal entries]] from Chinese EFL teachers. Teachers moved between an **autonomy-preserving pathway** ([[self-regulated-learning|self-regulatory control]], monitoring, critical evaluation, [[trust-calibration|calibrated reliance]], retained decision authorship) and an **autonomy-eroding pathway** (weakened control, reduced monitoring, [[cognitive-offloading|dependent offloading]], default acceptance). The difference was not how much AI they used: daily and weekly users described both pathways, and the same teachers shifted pathways across tasks. Autonomy here is task- and episode-specific rather than a stable teacher trait. What mattered was whether they kept evaluative and decisional authority — checking claims, fitting suggestions to their textbook and exam context, and being able to explain why they accepted, modified, or rejected an output. The study reframes teacher autonomy as **volitional authority within assistance**, not independence from tools, and locates the risk in unexamined acceptance rather than in AI use itself.
+> **Synthesis:** Zu (2026) asks whether using [[generative-ai|generative AI]] erodes teachers' professional autonomy, and answers with a conditional no. This [[qualitative-research|qualitative study]] draws on interviews and [[reflection|reflective journal entries]] from Chinese [[language-learning|EFL]] teachers. Teachers moved between an **autonomy-preserving pathway** ([[self-regulated-learning|self-regulatory control]], monitoring, critical evaluation, [[trust-calibration|calibrated reliance]], retained decision authorship) and an **autonomy-eroding pathway** (weakened control, reduced monitoring, [[cognitive-offloading|dependent offloading]], default acceptance). The difference was not how much AI they used: daily and weekly users described both pathways, and the same teachers shifted pathways across tasks. Autonomy here is task- and episode-specific rather than a stable teacher trait. What mattered was whether they kept evaluative and decisional authority — checking claims, fitting suggestions to their textbook and exam context, and being able to explain why they accepted, modified, or rejected an output. The study reframes teacher autonomy as **volitional authority within assistance**, not independence from tools, and locates the risk in unexamined acceptance rather than in AI use itself.
 
 ## Key Findings
 

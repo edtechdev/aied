@@ -1,7 +1,7 @@
 ---
 title: "Teacher Profiles in AI and Data Literacy: A Person-Centred Analysis"
 created: "2026-12-11T09:12:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["López-Costa, M.", "Donate-Beby, B.", "Amo-Filvà, D."]
 published: "2026-12-10"
@@ -36,7 +36,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** López-Costa et al. (2026) asked whether [[secondary-education|secondary teachers]] differ in how their [[ai-literacy|AI knowledge]], [[teacher-ai-competency|AI adoption]], concern about AI and data-use capability go together, not just in their averages. They surveyed 372 teachers in Catalonia with five validated scales and sorted teachers into [[latent-profile-analysis|latent profiles]]. Most of the sample — about seven in ten — fell into one large group reporting moderate data use alongside low AI knowledge and adoption, while smaller groups were more specialized. Concern about AI barely separated the groups; what differed was knowledge, adoption and data capability. Notably, a small group strong in data use was not strong in AI, and the AI adopters were not data users, which the authors read as evidence that competence in one technology does not carry to the other. The profiles are an exploratory description of self-reported capability, not observed classroom practice, and missing answers mean the group boundaries should be treated cautiously.
+> **Synthesis:** López-Costa et al. (2026) asked whether [[secondary-education|secondary teachers]] differ in how their [[ai-literacy|AI knowledge]], [[teacher-ai-competency|AI adoption]], concern about AI and data-use capability go together, not just in their averages. They [[quantitative-research|surveyed]] 372 teachers in Catalonia with five validated scales and sorted teachers into [[latent-profile-analysis|latent profiles]]. Most of the sample — about seven in ten — fell into one large group reporting moderate data use alongside low AI knowledge and adoption, while smaller groups were more specialized. Concern about AI barely separated the groups; what differed was knowledge, adoption and data capability. Notably, a small group strong in data use was not strong in AI, and the AI adopters were not data users, which the authors read as evidence that competence in one technology does not carry to the other. The profiles are an exploratory description of self-reported capability, not observed classroom practice, and missing answers mean the group boundaries should be treated cautiously.
 
 ## Key Findings
 
@@ -64,7 +64,7 @@ The structure is also softer than a list of five types suggests. Two of the smal
 
 ## What it means for support
 
-For planning [[professional-training|professional learning]], the profiles argue for separate strands rather than one offering. AI training aimed at adopters will reach a small minority; the majority need basic generative-AI knowledge and hands-on use. Data training aimed at the data-intensive group will not help teachers whose constraint is AI knowledge. The Low-Engagement group may need a different approach again, since they report little on every dimension.
+For planning [[professional-training|professional learning]], the profiles argue for separate strands rather than one offering. [[teacher-education|AI training]] aimed at adopters will reach a small minority; the majority need basic generative-AI knowledge and hands-on use. Data training aimed at the data-intensive group will not help teachers whose constraint is AI knowledge. The Low-Engagement group may need a different approach again, since they report little on every dimension.
 
 The paper is careful about the leap from survey to strategy. Profiles describe how indicators co-occur; they do not identify what causes a teacher to move, nor what support would work. The authors present the profiles as a starting point for designing targeted training and for evaluating it, and caution that any strategy built on them needs its own test.
 

@@ -1,7 +1,7 @@
 ---
 title: "Knowledge Tracing in Open-ended GenAI Conversational Assessments"
 created: "2026-12-09T12:43:11-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Zhou, Y.", "Baker, R. S.", "Joksimovic, S.", "Scarlatos, A.", "Dawson, S.", "Barthakur, A."]
 published: "2026"
@@ -32,7 +32,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Zhou et al. (2026) take [[knowledge-tracing|knowledge tracing]] — the model family that estimates what a learner knows from their responses — out of the well-structured mathematics settings where it was developed and into open-ended [[generative-ai|GenAI]] dialogue. The data are chat logs from a [[graduate-education|postgraduate]] [[statistics-and-data-science-education|Data Science]] course at a large Australian public [[higher-ed|university]] across two semesters, yielding 398 annotated turn pairs. Five models were compared — classical, deep-learning and LLM-based variants — on the same annotated stream, so differences come from how each represents the dialogue rather than from the data it saw. A partial-credit LLM model predicting four levels of correctness led most metrics. The headline is sober: dialogue semantics helped, partial credit helped a lot over binary correctness, and recording that a student asked for help added nothing. The setting was one ungraded, engagement-only course read by a single annotator, absolute accuracy stayed far below what knowledge tracing reaches on structured item banks, and the work is a preprint.
+> **Synthesis:** Zhou et al. (2026) take [[knowledge-tracing|knowledge tracing]] — the model family that [[student-modeling|estimates what a learner knows]] from their responses — out of the well-structured [[math-education|mathematics]] settings where it was developed and into open-ended [[generative-ai|GenAI]] dialogue. The data are [[conversational-ai|chat logs]] from a [[graduate-education|postgraduate]] [[statistics-and-data-science-education|Data Science]] course at a large Australian public [[higher-ed|university]] across two semesters, yielding 398 annotated turn pairs. Five models were compared — classical, deep-learning and LLM-based variants — on the same annotated stream, so differences come from how each represents the dialogue rather than from the data it saw. A partial-credit LLM model predicting four levels of correctness led most metrics. The headline is sober: dialogue semantics helped, partial credit helped a lot over binary correctness, and recording that a student asked for help added nothing. The setting was one ungraded, engagement-only course read by a single annotator, absolute accuracy stayed far below what knowledge tracing reaches on structured item banks, and the work is a preprint.
 
 ## Key Findings
 
@@ -60,7 +60,7 @@ It also shows the ceiling. In a course where students may ask for hints freely a
 
 - **Learning analytics designers.** Predict partial credit, not correctness, when the evidence comes from dialogue; the binary formulation lost on every metric here.
 - **Assessment designers.** Do not treat help-seeking as a proxy for low knowledge. In this dataset it added no predictive value, and the authors' reading — that the reason for help matters more than its occurrence — fits a tutoring design that logs intent.
-- **Instructors.** Ungraded, engagement-only conversational quizzes produce genuine dialogue but weak measurement signal; if you want knowledge estimates, some graded correctness is what the models need.
+- **Instructors.** Ungraded, engagement-only conversational quizzes produce genuine dialogue but weak [[educational-measurement|measurement]] signal; if you want knowledge estimates, some graded correctness is what the models need.
 - **Researchers.** Report RMSE alongside AUC and QWK; with a constant-predictor baseline at 0.305, an RMSE in the 0.30s says almost nothing about model quality.
 
 ## Limitations

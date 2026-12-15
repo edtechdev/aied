@@ -2,7 +2,7 @@
 title: "Simulation-enhanced learning in pharmacy in the artificial intelligence era"
 source_url: "https://doi.org/10.1016/j.cptl.2026.102836"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2027"
 sources: ['raw/papers/john-currie-pharmacy-simulation-ai-2027.md']
@@ -42,7 +42,7 @@ ai_assist:
 
 ## What the paper is and is not
 
-The authors ask whether AI can act as an amplifying layer within established pharmacy simulation, and how a staged implementation might support that under [[human-in-the-loop-ai|human oversight]]. Their answer is a conceptual narrative review, not a systematic one: sources were chosen purposively across educational theory, simulation-based learning, pharmacy education, immersive technology and AI in health professional education. Searches covered four databases from 2005 to mid-2026 plus hand searching, but there is no [[meta-analysis-systematic-review|PRISMA]] flow, no record count and no analysis of intervention results.
+The authors ask whether AI can act as an amplifying layer within established pharmacy simulation, and how a staged implementation might support that under [[human-in-the-loop-ai|human oversight]]. Their answer is a conceptual narrative review, not a systematic one: sources were chosen purposively across educational theory, simulation-based learning, [[professions-education|pharmacy education]], immersive technology and AI in health professional education. Searches covered four databases from 2005 to mid-2026 plus hand searching, but there is no [[meta-analysis-systematic-review|PRISMA]] flow, no record count and no analysis of intervention results.
 
 The authors flag each claim as pharmacy-specific evidence, extrapolation from other professions, or conceptual proposition; by their own account most falls in the latter two. They disclose using a [[llm|language model]] for editorial refinement and reference checking, not for deciding what evidence counted.
 

@@ -2,7 +2,7 @@
 title: "Student Use of ChatGPT to Write an Engineering Report"
 source_url: "https://peer.asee.org/student-use-of-chatgpt-to-write-an-engineering-report"
 created: "2026-12-11T13:57:27-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/student-chatgpt-engineering-report-2024.md']
@@ -38,7 +38,7 @@ ai_assist:
 3. **References, equations and visuals did not improve.** Those are the parts of a report that must match something outside the prose, and the tool did not help.
 4. **The tool helped most on an unfamiliar method.** Life-cycle assessment, briefly taught in class, drew the highest section rating and comments about understanding it in the student survey.
 5. **Students wanted rules, not a ban.** Most had used AI on graded work before the assignment, and respondents asked faculty to teach acceptable and forbidden use rather than ban the tool.
-6. **The giveaway was pasting, not authorship.** Students who revised the tool's wording often removed the telltale vocabulary, while those who pasted kept it in place.
+6. **The giveaway was pasting, not [[academic-integrity|authorship]].** Students who revised the tool's wording often removed the telltale vocabulary, while those who pasted kept it in place.
 
 ## The assignment and the comparison
 

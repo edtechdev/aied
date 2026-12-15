@@ -2,7 +2,7 @@
 title: "Writing with AI: What College Students Learned from Utilizing ChatGPT for a Writing Assignment"
 source_url: "https://doi.org/10.3390/educsci14090976"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2024"
 sources: ['raw/papers/writing-with-ai-college-students-2024.md']
@@ -42,7 +42,7 @@ ai_assist:
 
 ## What the assignment asked
 
-Three sections of Advanced Writing for Natural Sciences at a private US university took part in fall 2023, all taught by the same instructor. Of 57 enrolled students, 47 returned the survey. In week two they chose a job posting or graduate program and drafted a cover letter or personal statement from a resume. Each produced two versions: one written without AI and one made with a [[conversational-ai|chatbot]]. The instructor gave no instruction on [[prompt-engineering|prompting]] beforehand.
+Three sections of Advanced Writing for Natural Sciences at a private US university took part in fall 2023, all taught by the same [[teacher-role|instructor]]. Of 57 enrolled students, 47 returned the survey. In week two they chose a job posting or graduate program and drafted a cover letter or personal statement from a resume. Each produced two versions: one written without AI and one made with a [[conversational-ai|chatbot]]. The instructor gave no instruction on [[prompt-engineering|prompting]] beforehand.
 
 The data came from a five-question "AI Assessment Report" that was part of the assignment: how they made the letter, what worked, what did not, how they would write better with AI, and what they learned. Two coders grouped the answers into themes.
 

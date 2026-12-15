@@ -1,7 +1,7 @@
 ---
 title: "Unpacking the link between perceived AI assistant intelligence and university students’ academic well-being: evidence from a scenario study"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Dai, Y."]
 published: "2026"
@@ -50,7 +50,7 @@ The allocation procedure weakens the design more than the paper's framing sugges
 
 ## Reading the serial path with the right causal caution
 
-The theoretical story is social cognitive: information about the environment is interpreted through personal factors, here the expectation that an intelligent assistant will understand one's needs and provide [[student-support-and-success|targeted support]], and that expectation is associated with greater confidence and then with a more positive academic experience. The path coefficients are consistent with that ordering — condition to personalization at 0.803, personalization to self-efficacy at 0.314, self-efficacy to well-being at 0.352 — and the three models explained 18.4, 14.9, and 21.0 percent of variance respectively.
+The theoretical story is social cognitive: information about the environment is interpreted through personal factors, here the expectation that an intelligent assistant will understand one's needs and provide [[student-support-and-success|targeted support]], and that expectation is associated with greater confidence and then with a more positive academic experience. The [[quantitative-research|path coefficients]] are consistent with that ordering — condition to personalization at 0.803, personalization to self-efficacy at 0.314, self-efficacy to well-being at 0.352 — and the three models explained 18.4, 14.9, and 21.0 percent of variance respectively.
 
 The ordering itself, however, is assumed rather than observed. Personalization, self-efficacy, and well-being were all measured in the same post-manipulation session, so the sequence is a theory-specified pattern of associations and not a demonstrated chain of effects, and the significant direct association that survives the mediators is a reminder that the two constructs do not carry the whole relationship. The author states this without hedging: the design does not establish the causal order of the psychological variables, and a [[longitudinal-research|longitudinal]] or sequential experimental design would be needed to test it.
 

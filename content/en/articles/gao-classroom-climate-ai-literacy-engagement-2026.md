@@ -1,7 +1,7 @@
 ---
 title: "Classroom Social Climate, AI Literacy, and Student Engagement in AI-Mediated English Learning: Linear and Configurational Perspectives"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Gao, Y.", "Quan, Q."]
 published: "2026"
@@ -53,7 +53,7 @@ That asymmetry carries a practical corollary the linear model cannot express. A 
 
 The paper reports its own strongest threat. All 46 items were [[self-report-measures|self-reported]] in one sitting, so a general factor could inflate every path. Adding an orthogonal method factor left all eight structural coefficients positive, but shrank the AI literacy to resilience path below conventional significance and cut explained engagement variance by roughly a third. More damaging for the mediation claims, the four indirect associations lost every bootstrap interval under that specification. The authors state plainly that support for the indirect associations was sensitive to the method-factor specification and, for three pathways, to the inferential procedure.
 
-What survives is narrower than the abstract's framing: direct associations between perceived climate, AI literacy and engagement, plus a configurational description of which resources co-occur with high and low engagement. What does not survive as a firm claim is the causal ordering implicit in a mediation model, which the cross-sectional design could not establish in any case. The sensitivity analysis also varied the demographic adjustment and the measurement specification of AI literacy, and those checks left the paths essentially unchanged, so the fragility is specific to shared method variance rather than to modeling choices generally.
+What survives is narrower than the abstract's framing: direct associations between perceived climate, AI literacy and engagement, plus a configurational description of which resources co-occur with high and low engagement. What does not survive as a firm claim is the causal ordering implicit in a mediation model, which the cross-sectional design could not establish in any case. The sensitivity analysis also varied the demographic adjustment and the [[educational-measurement|measurement specification]] of AI literacy, and those checks left the paths essentially unchanged, so the fragility is specific to shared method variance rather than to modeling choices generally.
 
 ## What one university's EFL sample can and cannot represent
 

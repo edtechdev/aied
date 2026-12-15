@@ -2,7 +2,7 @@
 title: "INCLUSIA.ID: A Conceptual Design of a UDL- and AI-Based Adaptive Learning Platform for Inclusive Education in Malang City"
 source_url: "https://doi.org/10.63199/an-nahdhah.v2i1.104"
 created: "2026-12-15T02:35:00-05:00"
-updated: "2026-12-15T02:35:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/jamil-inclusia-ai-inclusive-education-2026.md']
 confidence: high
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Jamil and Muallif (2026) propose INCLUSIA.ID, a conceptual [[adaptive-learning|adaptive learning]] platform that combines [[universal-design-for-learning|Universal Design for Learning]] with AI to support [[inclusive-learning|inclusive education]] for students with disabilities and special educational needs in Malang City, Indonesia. They frame the design as a response to inaccessible materials, limited digital infrastructure and the time teachers spend adapting every task alone. The proposal links three functions: an initial diagnostic assessment of support needs, [[multimodal|multimodal]] content delivery in text, audio and images, and [[assessment|flexible assessment]] through different response modes. AI is meant to organize information and suggest adaptations, while [[teacher-role|teachers]] review, change or reject those suggestions and keep responsibility for decisions about students. The authors argue the design helps only if [[accessibility|accessibility]] is built in from the start, if schools have the infrastructure and staff capacity to use it, and if [[privacy|data protection]] and [[human-in-the-loop-ai|human oversight]] are enforced. Nothing was built or tested, so the platform's effect on learning is unknown.
+> **Synthesis:** Jamil and Muallif (2026) propose INCLUSIA.ID, a conceptual [[adaptive-learning|adaptive learning]] platform that combines [[universal-design-for-learning|Universal Design for Learning]] with AI to support [[inclusive-learning|inclusive education]] for [[special-education|students with disabilities]] and special educational needs in Malang City, Indonesia. They frame the design as a response to inaccessible materials, limited digital infrastructure and the time teachers spend adapting every task alone. The proposal links three functions: an initial diagnostic assessment of support needs, [[multimodal|multimodal]] content delivery in text, audio and images, and [[assessment|flexible assessment]] through different response modes. AI is meant to organize information and suggest adaptations, while [[teacher-role|teachers]] review, change or reject those suggestions and keep responsibility for decisions about students. The authors argue the design helps only if [[accessibility|accessibility]] is built in from the start, if [[k-12|schools]] have the infrastructure and staff capacity to use it, and if [[privacy|data protection]] and [[human-in-the-loop-ai|human oversight]] are enforced. Nothing was built or tested, so the platform's effect on learning is unknown.
 
 *Conceptual design paper: the authors synthesize literature and propose a platform; no data were collected or tested, so the claims below are a proposal, not evidence of effectiveness.*
 
@@ -56,7 +56,7 @@ Their orientation is a shift from technology-led development to barrier-led desi
 
 **Multimodal content.** The second function presents material in alternative formats: text with audio, captions and transcripts, descriptions for images, adjustable text sizes, keyboard navigation and screen-reader compatibility. A video online is not accessible by default: captions must be accurate, visual information may need audio description, and interfaces must work with assistive technology.
 
-**Flexible assessment.** The third function lets students demonstrate understanding through written, oral, audio or visual responses aligned to the intended outcome. It separates the competency being judged from the response format without lowering the standard. AI may organize results or offer preliminary feedback, but teachers must check that automated feedback does not disadvantage students because of disability-related communication styles.
+**Flexible assessment.** The third function lets students demonstrate understanding through written, oral, audio or visual responses aligned to the intended outcome. It separates the competency being judged from the response format without lowering the standard. AI may organize results or offer preliminary [[feedback|feedback]], but teachers must check that [[ai-feedback-quality|automated feedback]] does not disadvantage students because of disability-related communication styles.
 
 The flow runs from profiling and initial assessment through adaptive recommendations, teacher review, accessible activities and flexible assessment to continuous review. Teachers can modify or reject any recommendation; AI is decision support, not an autonomous diagnostic authority.
 
@@ -64,9 +64,9 @@ The flow runs from profiling and initial assessment through adaptive recommendat
 
 The SWOT analysis credits the design for integrating UDL with adaptive functions, putting accessibility at the center, connecting three parts and keeping teacher supervision. Its weaknesses are the lack of a prototype or test, the cost of development, accessibility testing, maintenance and training, and dependence on the accuracy of student information.
 
-Opportunities include policy attention to digital and inclusive education and assistive technology, plus collaboration among universities, schools and disability organizations. Threats include [[digital-divide|unequal digital infrastructure]], uneven teacher competence, limited budgets, data security risks and [[bias-mitigation|algorithmic bias]]. They warn that without [[governance|governance]] and human supervision, adaptation may reproduce existing inequalities.
+Opportunities include policy attention to digital and inclusive education and assistive technology, plus collaboration among [[higher-ed|universities]], schools and disability organizations. Threats include [[digital-divide|unequal digital infrastructure]], uneven teacher competence, limited budgets, data security risks and [[bias-mitigation|algorithmic bias]]. They warn that without [[governance|governance]] and human supervision, adaptation may reproduce existing inequalities.
 
-They propose four stages: stakeholder consultation, prototype development, accessibility testing with a limited pilot, and evaluation. Their evaluation framework covers accessibility, usability, learning participation, adaptive recommendations, teacher support and data governance. Recommendations should be explainable and correctable, and information about disability and support needs is treated as [[privacy|sensitive data]] requiring consent, access controls and purpose limits.
+They propose four stages: [[stakeholders|stakeholder consultation]], prototype development, accessibility testing with a limited pilot, and evaluation. Their evaluation framework covers accessibility, usability, learning participation, adaptive recommendations, teacher support and data governance. Recommendations should be explainable and correctable, and information about disability and support needs is treated as [[privacy|sensitive data]] requiring consent, access controls and purpose limits.
 
 ## What this means for practice
 

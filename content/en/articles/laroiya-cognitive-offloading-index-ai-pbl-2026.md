@@ -3,7 +3,7 @@ title: "An adaptive cognitive offloading index for measuring student cognition i
 source_url: "https://doi.org/10.56879/ijbm.v5i4.225"
 doi: "10.56879/ijbm.v5i4.225"
 created: "2026-12-15T02:35:00-05:00"
-updated: "2026-12-15T02:35:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/laroiya-cognitive-offloading-index-ai-pbl-2026.md']
 confidence: high
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Laroiya (2026) asks whether the interaction logs that [[learning-analytics|learning analytics]] already collects can show when [[generative-ai|generative AI]] helps students think in [[project-based-learning|project-based]] programming work and when it thinks for them. Using five years of records from postgraduate information technology students at one institution, the paper derives indicators of AI dependency, [[cognitive-offloading|offloading]], prompt efficiency, learning depth and attention, then proposes an adaptive index that learns dynamic weights instead of fixing them. Higher dependency and offloading went with lower independent thinking and lower learning depth, while moderate offloading was associated with the best outcomes; the amount of AI use was only weakly related to offloading, so how students used the tool counted for more than how much. The adaptive index predicted project completion more accurately than the fixed index. Learning depth is partly calculated from AI dependency, however, so part of that association is mechanical, and the evidence is correlational and drawn from one institution.
+> **Synthesis:** Laroiya (2026) asks whether the interaction logs that [[learning-analytics|learning analytics]] already collects can show when [[generative-ai|generative AI]] helps students think in [[project-based-learning|project-based]] [[cs-education|programming]] work and when it thinks for them. Using five years of records from [[graduate-education|postgraduate]] [[information-technology|information technology]] students at one institution, the paper derives indicators of AI dependency, [[cognitive-offloading|offloading]], prompt efficiency, learning depth and attention, then proposes an adaptive index that learns dynamic weights instead of fixing them. Higher dependency and offloading went with lower independent thinking and lower learning depth, while moderate offloading was associated with the best outcomes; the amount of AI use was only weakly related to offloading, so how students used the tool counted for more than how much. The adaptive index predicted project completion more accurately than the fixed index. Learning depth is partly calculated from AI dependency, however, so part of that association is mechanical, and the evidence is correlational and drawn from one institution.
 
 ## Key Findings
 
@@ -41,9 +41,9 @@ ai_assist:
 
 ## What the study did
 
-Laroiya analyzed a [[longitudinal-research|longitudinal]] record from a Minor Project course in a postgraduate information technology program, where students build a web or desktop system of their choice with AI coding assistants at hand. It covers five consecutive semesters, January 2024 to January 2026, and 2,783 students at one institute in Delhi, pairing demographic and project details with machine logs — session counts, share of AI use for coding and debugging, tool choice, prompt iterations — and rubric, evaluation and code-size scores.
+Laroiya analyzed a [[longitudinal-research|longitudinal]] record from a Minor Project course in a postgraduate information technology program, where students build a web or desktop system of their choice with AI coding assistants at hand. It covers five consecutive semesters, January 2024 to January 2026, and 2,783 students at one institute in Delhi, pairing demographic and project details with machine logs — session counts, share of AI use for coding and debugging, tool choice, prompt iterations — and [[rubrics|rubric]], evaluation and code-size scores.
 
-The paper treats this as [[educational-measurement|educational measurement]]. AI Dependency multiplies average AI usage by session intensity; the Cognitive Offloading Index is a fixed-weight sum of AI dependency and prompt iterations; Learning Depth divides problem-solving and analytical scores by AI dependency; prompt efficiency is the reciprocal of prompt iterations; attention score divides evaluation score by code size. Drawing on [[cognitive-load-theory|cognitive load theory]] and [[self-efficacy|self-efficacy]], it notes that students with equal AI use can delegate very differently.
+The paper treats this as [[educational-measurement|educational measurement]]. AI Dependency multiplies average AI usage by session intensity; the Cognitive Offloading Index is a fixed-weight sum of AI dependency and prompt iterations; Learning Depth divides [[problem-solving|problem-solving]] and analytical scores by AI dependency; prompt efficiency is the reciprocal of prompt iterations; attention score divides evaluation score by code size. Drawing on [[cognitive-load-theory|cognitive load theory]] and [[self-efficacy|self-efficacy]], it notes that students with equal AI use can delegate very differently.
 
 The Adaptive Cognitive Offloading Index adds solution reliance, independent thinking and cognitive load to those terms, learns weights from the data, and passes the sum through a sigmoid between 0 and 1 that flattens extremes. The study is [[quantitative-research|quantitative]]: linear regression, random forest and neural network models compared both indices on timely completion and learning depth, with a 70/15/15 split and five-fold cross-validation.
 
@@ -61,13 +61,13 @@ The contribution is a way to read logs a program already keeps. Usage totals are
 
 Two indicators are thin proxies. Prompt efficiency, the reciprocal of prompt iterations, rewards fewer prompts, which is not better prompting; the paper says [[prompt-engineering|prompt engineering]] quality needs natural language analysis. Attention score, evaluation marks divided by lines of code, is a ratio, not attention.
 
-The indices are meant for course design and formative support, not punitive decisions about individuals. Records use serial numbers only, but the paper acknowledges that logs of identifiable students raise consent and [[privacy|privacy]] issues. It is a measurement proposal with real predictive limits, not evidence that AI causes shallower learning.
+The indices are meant for [[learning-design|course design]] and formative support, not punitive decisions about individuals. Records use serial numbers only, but the paper acknowledges that logs of identifiable students raise consent and [[privacy|privacy]] issues. It is a measurement proposal with real predictive limits, not evidence that AI causes shallower learning.
 
 ## What this means for practice
 
 - **Instructors.** Read AI use as a question about process, not volume. Ask for code walkthroughs, reflective notes or oral checks to see whether students can explain what the tool produced.
 - **Instructional designers.** Pair each AI-assisted deliverable with an artifact showing the student's own reasoning, and treat heavy use with a weak explanation as the signal to intervene.
-- **Administrators.** If your program keeps AI interaction logs, use an index like this for course review and formative support, not discipline; the authors warn against punitive use.
+- **Administrators.** If your program keeps [[student-ai-interaction|AI interaction]] logs, use an index like this for course review and formative support, not discipline; the authors warn against punitive use.
 - **Learning analytics designers.** Prefer dynamic, bounded indices to fixed-weight sums when one tool serves different tasks, but test whether added terms improve prediction before trusting the score.
 - **Researchers.** Replication needs independent measures of learning depth and a design that separates selection from effect; this paper's construct overlap limits its correlations.
 
@@ -75,7 +75,7 @@ The indices are meant for course design and formative support, not punitive deci
 
 - The study is correlational, from one institution's postgraduate information technology program, so it cannot show that AI dependence causes shallower learning; weaker students may lean on AI because the work is hard.
 - Learning Depth is partly computed from AI Dependency and independent thinking is nearly its complement, so the strongest correlations are partly mechanical descriptions of constructed measures.
-- Learning depth was never measured independently: the records are logs and rubric scores, with no eye tracking or think-aloud data.
+- Learning depth was never measured independently: the records are logs and rubric scores, with no [[sensor-and-gaze-analytics|eye tracking]] or think-aloud data.
 - The adaptive index has more terms than the fixed index, so its better accuracy may reflect added information as much as dynamic weighting; a static five-term ablation is needed.
 - Regression performance was weak, and negative for random forest, so the index flags completion risk better than it predicts depth.
 - Over five semesters the tools changed substantially, and the course's AI-use rules are not documented, so earlier and later cohorts may not be comparable.

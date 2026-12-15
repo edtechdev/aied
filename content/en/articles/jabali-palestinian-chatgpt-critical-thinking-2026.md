@@ -1,7 +1,7 @@
 ---
 title: "“Everything Starts on My Phone”: Palestinian University Students’ Experiences of ChatGPT Use and Critical Thinking"
 created: "2026-12-14T04:58:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Jabali, O.", "Alawneh, Y."]
 published: "2026"
@@ -37,7 +37,7 @@ research_method: [survey, interviews]
 discipline: [humanities education, science education]
 ---
 
-> **Synthesis:** Jabali and Alawneh (2026) surveyed 320 Palestinian university students and interviewed a dozen about using [[generative-ai|ChatGPT]] on their phones and whether it supports their [[critical-thinking|critical thinking]]. Students rated the tool's support high across logical, analytical, inferential and evaluative thinking, with almost no difference between dimensions. The interviews show why those ratings need care: some students asked why an answer was so or for another explanation and checked responses against lecture material, while others accepted a fluent answer when time was short. Use was student-led, phone-first and largely unguided. Students named accuracy, [[cognitive-offloading|overreliance]] and missing institutional guidance as concerns. The authors read the gap between perception and practice as a limit of the instrument rather than a verdict on students. Prompt technique does not teach a student to notice that a fluent answer is wrong; rehearsing an external comparison does. The survey measures perceived support, not demonstrated thinking; the sample comes mainly from the West Bank and the accounts are [[self-report-measures|self-report]].
+> **Synthesis:** Jabali and Alawneh (2026) surveyed 320 Palestinian university students and interviewed a dozen about using [[generative-ai|ChatGPT]] on their phones and whether it supports their [[critical-thinking|critical thinking]]. Students rated the tool's support high across logical, analytical, inferential and evaluative thinking, with almost no difference between dimensions. The [[qualitative-research|interviews]] show why those ratings need care: some students asked why an answer was so or for another explanation and checked responses against lecture material, while others accepted a fluent answer when time was short. Use was student-led, phone-first and largely unguided. Students named accuracy, [[cognitive-offloading|overreliance]] and missing institutional guidance as concerns. The authors read the gap between perception and practice as a limit of the instrument rather than a verdict on students. Prompt technique does not teach a student to notice that a fluent answer is wrong; rehearsing an external comparison does. The survey measures perceived support, not demonstrated thinking; the sample comes mainly from the West Bank and the accounts are [[self-report-measures|self-report]].
 
 ## Key Findings
 
@@ -57,7 +57,7 @@ The setting shapes the finding. Palestinian universities operate under political
 
 ## What students did with the answer
 
-Students mainly asked ChatGPT to clarify concepts, summarize lectures and support [[writing-education|writing]]. Engagement varied from follow-up questioning to accepting a response and submitting it. In interviews, some described genuine evaluative moves: asking why an answer was so, requesting another explanation, or checking whether an answer that sounded logical fit the question. Others described the default under time pressure: "If I'm short on time, I usually take the answer and move on." A first-year student said that when an answer sounds good, they accept it.
+Students mainly asked ChatGPT to clarify concepts, summarize lectures and support [[writing-education|writing]]. [[student-engagement|Engagement]] varied from follow-up questioning to accepting a response and submitting it. In interviews, some described genuine evaluative moves: asking why an answer was so, requesting another explanation, or checking whether an answer that sounded logical fit the question. Others described the default under time pressure: "If I'm short on time, I usually take the answer and move on." A first-year student said that when an answer sounds good, they accept it.
 
 What appears less often is the step that makes interrogation consequential: comparing the response with a lecture, textbook or second source. Asking the model for another explanation keeps the student inside the model's own space of answers. The students who described checking against course material also described a more reflective stance. That is the teachable move, and it has to be rehearsed on real coursework, because the students who most need it skip it when a deadline is near.
 

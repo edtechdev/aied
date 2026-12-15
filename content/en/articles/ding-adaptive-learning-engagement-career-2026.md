@@ -1,7 +1,7 @@
 ---
 title: "Empowered by AI: adaptive learning engagement and its associations with literacy, self-efficacy, and future career choices"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Ding, X."]
 published: "2026"
@@ -33,11 +33,11 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Ding (2026) reports an eight-week single-group pre-post study of senior [[secondary-education|secondary]] students across four schools who used an AI-based [[adaptive-learning|adaptive literacy platform]] in supervised lab sessions three times a week. Literacy scores rose over the period, as did [[self-efficacy|academic self-efficacy]] and [[career-development-and-readiness|career-choice confidence]], with the literacy change the largest of the three. Literacy was tested at the start and end with parallel forms, and the motivational measures were self-reported at both points. [[student-engagement|Engagement]] logged by the platform was positively associated with all three outcomes, most closely with literacy gain, and stayed so after adjusting for age, gender, baseline literacy and prior digital-learning experience. There was no comparison group, the two literacy forms were never equated, and engagement was recorded over the same weeks as the outcomes, so the paper supports associations rather than effects. Its more interesting move is to treat [[motivation|motivational]] and career constructs as outcomes of adaptive practice, not only achievement.
+> **Synthesis:** Ding (2026) reports an eight-week [[quantitative-research|single-group pre-post study]] of senior [[secondary-education|secondary]] students across four schools who used an AI-based [[adaptive-learning|adaptive literacy platform]] in supervised lab sessions three times a week. Literacy scores rose over the period, as did [[self-efficacy|academic self-efficacy]] and [[career-development-and-readiness|career-choice confidence]], with the literacy change the largest of the three. Literacy was tested at the start and end with parallel forms, and the motivational measures were self-reported at both points. [[student-engagement|Engagement]] logged by the platform was positively associated with all three outcomes, most closely with literacy gain, and stayed so after adjusting for age, gender, baseline literacy and prior digital-learning experience. There was no comparison group, the two literacy forms were never equated, and engagement was recorded over the same weeks as the outcomes, so the paper supports associations rather than effects. Its more interesting move is to treat [[motivation|motivational]] and career constructs as outcomes of adaptive practice, not only achievement.
 
 ## Key Findings
 
-1. **Literacy scores rose across the eight weeks.** Mean achievement on the literacy test rose over the study, in a group with no comparison condition, so the platform cannot be credited with the change.
+1. **Literacy scores rose across the eight weeks.** Mean achievement on the literacy test rose over the study, in a group with no comparison condition, so the [[edtech-platform|platform]] cannot be credited with the change.
 2. **Both motivational measures rose as well.** Academic self-efficacy and career-choice confidence both rose over the eight weeks, though both changes were smaller than the literacy gain.
 3. **Engagement tracked literacy gain most closely.** The platform-log composite was most strongly related to [[learning-gains|literacy gain]], then to career-choice confidence, and least to academic self-efficacy, and every association held under a strict correction for multiple comparisons.
 4. **Adjusting for other factors left the associations standing.** With age, gender, baseline literacy and prior digital-learning experience controlled, engagement remained most closely tied to literacy gain.
@@ -48,7 +48,7 @@ source_depth: full text
 
 The study enrolled 312 of 328 eligible students (4.9 percent attrition) from four schools selected by two-stage cluster sampling, and ran the platform for roughly 12 hours of supervised lab time across eight weeks. Literacy was tested at Week 0 and Week 8 with parallel forms, and both motivational measures were [[self-report-measures|self-reported]] at both points. The analysis is conventional and, in places, careful: Bonferroni correction across the six correlations, intraclass correlations checked for the four schools, and cluster-robust standard errors re-estimated for career-choice confidence, where the ICC of 0.05 implied a design effect of roughly 4.8.
 
-What the design cannot do is separate the platform from everything else that happened across eight weeks. Maturation, repeated testing, ordinary classroom instruction, and regression to the mean all remain live explanations, and the author says so directly rather than burying it. The sharpest admission concerns measurement: the two literacy forms were used with no common calibration sample or shared anchor items, so form difficulty is an open threat to the reported gain rather than a remote one. A reader who takes 8.5 points as an estimate of learning is trusting an equating assumption the study does not test.
+What the design cannot do is separate the platform from everything else that happened across eight weeks. Maturation, repeated testing, ordinary classroom instruction, and regression to the mean all remain live explanations, and the author says so directly rather than burying it. The sharpest admission concerns [[educational-measurement|measurement]]: the two literacy forms were used with no common calibration sample or shared anchor items, so form difficulty is an open threat to the reported gain rather than a remote one. A reader who takes 8.5 points as an estimate of learning is trusting an equating assumption the study does not test.
 
 ## What the engagement composite actually counts
 

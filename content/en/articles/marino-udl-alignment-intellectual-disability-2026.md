@@ -1,7 +1,7 @@
 ---
 title: "A program evaluation of universal design for learning alignment in a postsecondary program for students with an intellectual disability using AI-supported practices"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Marino, M. T.", "Fudge Coleman, O.", "Casabianca, D.", "Best, J. L.", "Parsons, C. A."]
 published: "2026"
@@ -34,7 +34,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Marino and colleagues (2026) asked six staff and doctoral students affiliated with a two-year [[higher-ed|postsecondary]] program for students with [[special-education|intellectual disability]] to rate the program's practices against a set of indicators adapted from the CAST [[universal-design-for-learning|UDL Guidelines 3.0]], in a year when [[generative-ai|AI-supported practices]] were in use. Overall alignment was high but uneven: Representation indicators scored highest and Action and Expression lowest, and low-rated items clustered on student-driven goal setting, self-monitoring, responses to exclusionary practices, and support fading. Chance-corrected agreement followed the same order, stronger for Representation than for Action and Expression. The paper is candid that this is an internal judgment exercise with a researcher-developed [[rubrics|rubric]], no measure of AI use or student outcomes, and raters who are program insiders, three of them co-authors.
+> **Synthesis:** Marino and colleagues (2026) asked six staff and [[graduate-education|doctoral students]] affiliated with a two-year [[higher-ed|postsecondary]] program for students with [[special-education|intellectual disability]] to rate the program's practices against a set of indicators adapted from the CAST [[universal-design-for-learning|UDL Guidelines 3.0]], in a year when [[generative-ai|AI-supported practices]] were in use. Overall alignment was high but uneven: Representation indicators scored highest and Action and Expression lowest, and low-rated items clustered on student-driven goal setting, self-monitoring, responses to exclusionary practices, and support fading. Chance-corrected agreement followed the same order, stronger for Representation than for Action and Expression. The paper is candid that this is an internal judgment exercise with a researcher-developed [[rubrics|rubric]], no measure of AI use or student outcomes, and raters who are program insiders, three of them co-authors.
 
 ## Key Findings
 

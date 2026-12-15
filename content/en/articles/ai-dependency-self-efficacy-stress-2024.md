@@ -1,7 +1,7 @@
 ---
 title: "Do you have AI dependency? The roles of academic self-efficacy, academic stress, and performance expectations on problematic AI usage behavior"
 created: "2026-12-11T12:51:54-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 doi: "10.1186/s41239-024-00467-0"
 published: "2024"
@@ -32,7 +32,7 @@ ai_assist:
     date: "2026-12-15"
     agent: hermes-agent
 ---
-> **Synthesis:** Zhang et al. (2024) surveyed [[higher-ed|university students]] in Seoul who had used [[generative-ai|ChatGPT]], to ask what pushes students into problematic AI use. [[self-efficacy|Confidence in their own study ability]] did not predict dependency directly. It worked through strain: students with lower confidence felt more [[anxiety-and-stress|academic stress]], and stressed students expected AI to perform better for them — and that expectation was the strongest predictor of dependency. Use was academic rather than emotional; most turned to it for homework help, few for comfort. Asked what harm they saw, students named laziness and lost [[creativity|creativity]] most often, then misinformation and weaker [[critical-thinking|critical thinking]]. The authors read this as an appraisal chain rather than a verdict on the tool: dependence follows the belief that AI will deliver under pressure, not an assessment of whether it is accurate. Because the survey was taken at one point, it describes a pattern of associations, not a causal chain.
+> **Synthesis:** Zhang et al. (2024) surveyed [[higher-ed|university students]] in Seoul who had used [[generative-ai|ChatGPT]], to ask what pushes students into problematic AI use. [[self-efficacy|Confidence in their own study ability]] did not predict dependency directly. It worked through strain: students with lower confidence felt more [[anxiety-and-stress|academic stress]], and stressed students expected AI to perform better for them — and that expectation was the strongest predictor of dependency. Use was academic rather than emotional; most turned to it for homework help, few for comfort. Asked what [[ai-misuse-learning-harm|harm they saw]], students named laziness and lost [[creativity|creativity]] most often, then misinformation and weaker [[critical-thinking|critical thinking]]. The authors read this as an appraisal chain rather than a verdict on the tool: dependence follows the belief that AI will deliver under pressure, not an assessment of whether it is accurate. Because the survey was taken at one point, it describes a pattern of associations, not a causal chain.
 
 ## Key Findings
 

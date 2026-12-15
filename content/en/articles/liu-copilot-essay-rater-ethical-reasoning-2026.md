@@ -1,7 +1,7 @@
 ---
 title: "Evaluating Copilot as an Essay Rater: Interrater Agreement and Rasch Analysis of Ethical Reasoning Scores"
 created: "2026-12-07T03:33:51-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Liu, K.", "Hathcoat, J. D.", "Bao, Y.", "Castleton, H. R."]
 published: "2026"
@@ -31,7 +31,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Liu et al. (2026) ask whether a general-purpose [[generative-ai|generative AI]] [[llm|LLM]] can serve as a second rater for a complex performance [[assessment|assessment]]. This [[educational-measurement|measurement]] study had Microsoft Copilot and trained human raters score [[undergraduate-education|undergraduate]] [[ethics|ethical-reasoning]] essays on a five-criterion [[rubrics|rubric]]. Copilot's severity was inside the human range and its use of the rating scale was orderly, but its agreement with humans was **criterion-dependent**: it preserved rank ordering and improved reliability on three analytic criteria while rarely assigning the same score category, and it was unreliable on the two interpretive criteria. A [[item-response-theory|Many-Facet Rasch]] model fitted well and located Copilot as a measurable rater facet, not a separate validation problem. The [[qualitative-research|qualitative]] follow-up found Copilot over-rewarding emotionally vivid moral narratives. The authors conclude that generative AI is best used as a **supplemental rater inside a hybrid human–AI system**, with human judgment reserved for interpretive scoring. The qualitative follow-up is what identifies the vivid-narrative bias.
+> **Synthesis:** Liu et al. (2026) ask whether a general-purpose [[generative-ai|generative AI]] [[llm|LLM]] can serve as a second rater for a complex performance [[assessment|assessment]]. This [[educational-measurement|measurement]] study had Microsoft Copilot and trained human raters score [[undergraduate-education|undergraduate]] [[ethics|ethical-reasoning]] essays on a five-criterion [[rubrics|rubric]]. Copilot's severity was inside the human range and its use of the rating scale was orderly, but its agreement with humans was **criterion-dependent**: it preserved rank ordering and improved reliability on three analytic criteria while rarely assigning the same score category, and it was unreliable on the two interpretive criteria. A [[item-response-theory|Many-Facet Rasch]] model fitted well and located Copilot as a measurable rater facet, not a separate validation problem. The [[qualitative-research|qualitative]] follow-up found Copilot over-rewarding emotionally vivid moral narratives. The authors conclude that generative AI is best used as a **supplemental rater inside a [[human-ai-collaboration|hybrid human–AI system]]**, with human judgment reserved for interpretive scoring. The qualitative follow-up is what identifies the vivid-narrative bias.
 
 ## Key Findings
 

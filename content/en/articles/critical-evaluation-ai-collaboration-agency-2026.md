@@ -1,7 +1,7 @@
 ---
 title: "Critical evaluation in human–AI collaboration: a mixed-methods study of perceived AI literacy and student agency"
 created: "2026-12-08T09:15:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Yang, J.", "Qiu, H.", "Feng, X.", "Wang, Z."]
 published: "2026-12-06"
@@ -35,7 +35,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Yang and colleagues separate two things that AI-literacy surveys often merge: students' belief that they can use [[generative-ai|generative AI]] well, and their habit of actually checking what it produces. In a survey of 337 business undergraduates, perceived literacy was associated with a sense of directing the collaboration both directly and through [[critical-thinking|critical evaluation]], which carried about half of that association. [[technology-acceptance-model|Perceived usefulness]] worked only through evaluation, and teacher encouragement weakened the literacy–evaluation link, chiefly by raising evaluation among less confident students. Interviews with 26 students showed them handing AI task structure while keeping the conclusion, checking AI against outside sources but also checking themselves against AI, and hearing guidance as permission bounded by authorship rather than a method for verification.
+> **Synthesis:** Yang and colleagues separate two things that AI-literacy surveys often merge: students' belief that they can use [[generative-ai|generative AI]] well, and their habit of actually checking what it produces. In a survey of 337 business [[undergraduate-education|undergraduates]], perceived literacy was associated with a sense of directing the collaboration both directly and through [[critical-thinking|critical evaluation]], which carried about half of that association. [[technology-acceptance-model|Perceived usefulness]] worked only through evaluation, and teacher encouragement weakened the literacy–evaluation link, chiefly by raising evaluation among less confident students. Interviews with 26 students showed them handing AI task structure while keeping the conclusion, checking AI against outside sources but also checking themselves against AI, and hearing guidance as permission bounded by authorship rather than a method for verification.
 
 ## Key Findings
 

@@ -1,7 +1,7 @@
 ---
 title: "A Literacy of Restraint: Knowing When to Wait, When to Stop and When the Cost Is Too High in Generative AI Use"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["McTaggart, V."]
 published: "2026-12-06"
@@ -32,7 +32,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** McTaggart (2026) argues that [[ai-literacy|AI literacy]] frameworks ask students to use generative AI critically but rarely name the decisions that matter most: when to wait before asking, when an output is good enough to stop revising, and when the learning value does not justify the cost. This position paper organizes those decisions into a teachable competency — a literacy of restraint — with three parts. Sequencing asks whether the [[learners|learner]] knows enough to judge what the tool produces; sufficiency asks when an output meets the standard and revision should stop; proportionality asks whether the [[sustainability|resource cost]] of generation is justified by the learning it supports. Restraint is explicitly not the minimization of [[generative-ai|GenAI]] use; it is the regulation of use against learning goals, standards of adequacy and constraints. For AI literacy curricula, the contribution is a set of explicit learning outcomes for the part of [[critical-thinking|critical use]] that is usually left implicit. The argument is conceptual, situated in Irish higher education, and has not been tested empirically.
+> **Synthesis:** McTaggart (2026) argues that [[ai-literacy|AI literacy]] frameworks ask students to use generative AI critically but rarely name the decisions that matter most: when to wait before asking, when an output is good enough to stop revising, and when the learning value does not justify the cost. This position paper organizes those decisions into a teachable competency — a literacy of restraint — with three parts. Sequencing asks whether the [[learners|learner]] knows enough to judge what the tool produces; sufficiency asks when an output meets the standard and revision should stop; proportionality asks whether the [[sustainability|resource cost]] of generation is justified by the learning it supports. Restraint is explicitly not the minimization of [[generative-ai|GenAI]] use; it is the regulation of use against learning goals, standards of adequacy and constraints. For AI literacy curricula, the contribution is a set of explicit learning outcomes for the part of [[critical-thinking|critical use]] that is usually left implicit. The argument is conceptual, situated in Irish [[higher-ed|higher education]], and has not been tested empirically.
 
 ## Key Findings
 

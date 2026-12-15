@@ -2,7 +2,7 @@
 title: "How Creative Is AI Writing? Generative and Collaborative AI in Japanese Fiction"
 source_url: "https://doi.org/10.1177/09732586261463934"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/creative-ai-writing-japanese-fiction-2026.md']
@@ -40,7 +40,7 @@ ai_assist:
 
 ## How the endings were judged
 
-Twenty-five stories, each with an opening of 300 to 500 Japanese syllables taken from contemporary fiction, supplied four endings. Version A was the author's own; B was ChatGPT-4 given the opening with no further instruction; C added persona, audience and genre; D was model output that the original author selected, edited or rewrote. Fifty-eight readers with degrees in Japanese literature or [[creative-writing|creative writing]], or publishing experience, ranked all four endings for each story in randomized order over a sitting of one to two and a half hours. Ranks were scored 10, 7, 4 and 1 and summed, then compared with mixed-effects models. Two focus groups discussed the criteria behind the rankings.
+Twenty-five stories, each with an opening of 300 to 500 Japanese syllables taken from contemporary fiction, supplied four endings. Version A was the author's own; B was ChatGPT-4 given the opening with no further instruction; C added persona, audience and genre; D was model output that the original author selected, edited or rewrote. Fifty-eight readers with degrees in Japanese literature or [[creative-writing|creative writing]], or publishing experience, ranked all four endings for each story in randomized order over a sitting of one to two and a half hours. Ranks were scored 10, 7, 4 and 1 and summed, then compared with [[quantitative-research|mixed-effects models]]. Two focus groups discussed the criteria behind the rankings.
 
 ## Polish without distinction
 

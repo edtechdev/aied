@@ -1,7 +1,7 @@
 ---
 title: "Teacher-mediated generative AI in Italian L2 Literacy for adults: an exploratory documentary case study in CPIA"
 created: "2026-12-07T09:10:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Marzano, D.", "Fioravanti, A.", "Medaglia, C. M.", "Senese, A.", "Mucciarone, L.", "Messina, M."]
 published: "2026-12-04"
@@ -37,7 +37,7 @@ ai_assist:
 
 ## Key Findings
 
-1. **Mediation happened in the prompt, not only after it.** Prompt-bearing units repeatedly specified proficiency level, literacy constraints, readability, visual organization and adult-appropriate style, so pedagogical intent was encoded before generation.
+1. **Mediation happened in the prompt, not only after it.** Prompt-bearing units repeatedly specified proficiency level, literacy constraints, readability, visual organization and adult-appropriate style, so [[pedagogy|pedagogical]] intent was encoded before generation.
 2. **The archive was small and retrospective.** Twenty documentary units were retained from ordinary practice; most preserved a verbatim or screenshot prompt and all preserved an output or resulting artifact.
 3. **Differentiation was the visible purpose.** Two units deliberately kept parallel versions at different difficulty levels, and three involved [[multilingual-learning|multilingual]] output used as classroom support.
 4. **Documented editing was rare.** Only two units preserved direct post-generation modification — an enlarged and corrected presentation, and a reformatted worksheet sequence — so the analysis declines to infer revision stages that were not recorded.
@@ -49,7 +49,7 @@ ai_assist:
 
 The paper's most useful contribution is a taxonomy of where a teacher's judgment enters a generative workflow. Before generation, it appears as constraint: the prompt asks for a text at a given level, for adults rather than children, for a theme connected to work, housing or health. After generation, it appears as selection and differentiation: keeping one version, making a second, adding images to a presentation, turning a text into audio. During class, it appears as mediation: reading aloud, translating a phrase, connecting the material to the group in front of the teacher.
 
-This is a different picture from the "teacher as detector of AI use" framing that dominates institutional policy. Here the teacher is a [[learning-design|designer]] and editor, and the AI is a drafting instrument whose output is never used unexamined — even when the examination was not preserved in the archive.
+This is a different picture from the "teacher as detector of AI use" framing that dominates [[educational-policy-ai|institutional policy]]. Here the teacher is a [[learning-design|designer]] and editor, and the AI is a drafting instrument whose output is never used unexamined — even when the examination was not preserved in the archive.
 
 ## What the evidence can and cannot show
 

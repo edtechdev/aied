@@ -2,7 +2,7 @@
 title: "Teaching profiles and artificial intelligence in secondary education: A latent profile analysis"
 source_url: "https://doi.org/10.30935/cedtech/20062"
 created: "2026-12-15T02:35:00-05:00"
-updated: "2026-12-15T02:35:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 sources: ['raw/papers/ortega-rodriguez-teaching-profiles-ai-secondary-2027.md']
 confidence: high
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Ortega-Rodríguez (2027) uses [[latent-profile-analysis|latent profile analysis]] on Spain's 2024 TALIS survey to sort secondary teachers into profiles by their attitude toward [[ai-technologies|artificial intelligence]], professional [[ethics|ethics]], and use of AI in teaching. Three profiles emerge. The technical profile, the largest at just over two in five teachers, uses AI least, reports below-average attitudes and the weakest ethical awareness, and consists mostly of men with little experience and no AI training. A pragmatic profile, about a third, uses AI moderately and also scores low on ethics. The critical profile, about one in four, uses AI most and is the only group with positive ethical scores; its members are mostly women who have had AI training. The author reads the gaps as a question of [[teacher-ai-competency|teacher AI competency]] and training. Because the survey is cross-sectional and self-reported, it cannot show whether training shapes a teacher's profile, whether the profile leads teachers to seek training, or how any of it affects students.
+> **Synthesis:** Ortega-Rodríguez (2027) uses [[latent-profile-analysis|latent profile analysis]] on Spain's 2024 TALIS survey to sort secondary [[teacher-role|teachers]] into profiles by their attitude toward [[ai-technologies|artificial intelligence]], professional [[ethics|ethics]], and use of AI in teaching. Three profiles emerge. The technical profile, the largest at just over two in five teachers, uses AI least, reports below-average attitudes and the weakest ethical awareness, and consists mostly of men with little experience and no AI training. A pragmatic profile, about a third, uses AI moderately and also scores low on ethics. The critical profile, about one in four, uses AI most and is the only group with positive ethical scores; its members are mostly women who have had AI training. The author reads the gaps as a question of [[teacher-ai-competency|teacher AI competency]] and training. Because the survey is cross-sectional and self-reported, it cannot show whether training shapes a teacher's profile, whether the profile leads teachers to seek training, or how any of it affects students.
 
 ## Key Findings
 
@@ -43,7 +43,7 @@ ai_assist:
 
 This is a secondary analysis of the 2024 Teaching and Learning International Survey (TALIS) for Spain, the first TALIS cycle to ask teachers about AI. The sample covers 9,098 teachers in 507 [[secondary-education|secondary schools]], selected through a two-stage stratified random sample of schools and then teachers; 62% are women, and the average respondent is 45 years old with 17 years of teaching experience. Participation was voluntary and the data were collected by the OECD and Spain's education ministry, so the author did not design the items or observe lessons.
 
-The analysis rests on three indices built from 18 [[self-report-measures|self-reported]] items: attitude toward AI (five items), professional ethics (five items on bias, privacy, unsuitable pedagogy, wrong recommendations and students passing off others' work), and AI use in the past year (nine items, from marking and feedback to planning and adapting materials). A [[quantitative-research|quantitative]] latent profile analysis grouped teachers by those three scores, and the author then compared the groups by gender, age, experience and whether they had [[professional-training|professional training]] in AI. Model choice used fit indices, entropy and a bootstrap likelihood-ratio test.
+The analysis rests on three indices built from 18 [[self-report-measures|self-reported]] items: attitude toward AI (five items), professional ethics (five items on bias, privacy, unsuitable [[pedagogy|pedagogy]], wrong recommendations and students passing off others' work), and AI use in the past year (nine items, from marking and [[feedback|feedback]] to planning and adapting materials). A [[quantitative-research|quantitative]] latent profile analysis grouped teachers by those three scores, and the author then compared the groups by gender, age, experience and whether they had [[professional-training|professional training]] in AI. Model choice used fit indices, entropy and a bootstrap likelihood-ratio test.
 
 ## What they found
 
@@ -55,13 +55,13 @@ The pragmatic profile, 32.5%, sits in the middle on attitude and use but scores 
 
 The critical profile is the smallest at 24.9% and the most engaged: it scores highest on use, medium-high on attitude and medium on ethics, and is the only group with a positive ethics score. It is mostly women aged 30 to 39 with 11 to 20 years of experience and AI training.
 
-Differences across profiles in gender, age, experience and training were statistically significant. The author treats the profiles as a training ladder: technical teachers need basic AI literacy and ethical awareness, pragmatic teachers need support to move beyond cautious experimentation, and even the critical group, the most frequent users, still has room to deepen its ethical judgment.
+Differences across profiles in gender, age, experience and training were statistically significant. The author treats the profiles as a training ladder: technical teachers need basic [[ai-literacy|AI literacy]] and ethical awareness, pragmatic teachers need support to move beyond cautious experimentation, and even the critical group, the most frequent users, still has room to deepen its ethical judgment.
 
 ## What this means for practice
 
 - **Instructors.** Test your own pattern before adding tools: if you rarely use AI, start with one planning or feedback task and one explicit check for bias, privacy and error. If you already use it often, spend the next step on ethics, not more features.
 - **Administrators.** Bundle AI access with ethics training and coaching rather than a license alone. The largest group barely uses the tools, so recruit teachers with little experience and no prior AI training instead of waiting for volunteers.
-- **Teacher educators.** Put AI ethics, bias and data privacy into initial teacher education, and have candidates examine incorrect recommendations and students passing off others' work. Future teachers should meet these questions before they meet the tools.
+- **Teacher educators.** Put AI ethics, bias and data privacy into initial [[teacher-education|teacher education]], and have candidates examine incorrect recommendations and students passing off others' work. Future teachers should meet these questions before they meet the tools.
 - **Policymakers.** Fund AI literacy in teacher preparation and a digital mentorship program led by ICT coordinators, as the author recommends. Track whether training changes practice, not only attendance.
 - **Researchers.** Test whether training predicts movement between profiles over time, and connect these profiles to student outcomes; this survey cannot say which profile helps students learn.
 

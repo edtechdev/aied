@@ -2,7 +2,7 @@
 title: "Large language models for formative feedback in writing instruction: a systematic review of classroom interventions, feedback quality, and student outcomes"
 source_url: "https://doi.org/10.3389/feduc.2026.1834085"
 created: "2026-12-11T14:41:53-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/llm-formative-feedback-writing-review-2026.md']
@@ -60,7 +60,7 @@ If students cannot tell a good suggestion from a plausible one, fluent output tr
 - **Instructors.** Reserve class time for the revision decisions a model cannot make: which comment matters, why it matters and what argument it serves.
 - **Course designers.** Build a feedback-evaluation task into the syllabus so students judge suggestions before applying them, and grade the judgment.
 - **Program leaders.** Position AI as a first pass and keep teacher review on any draft that carries a grade, particularly where argument is the learning target.
-- **Administrators.** Settle data-handling expectations before adoption; student drafts on commercial platforms raise privacy questions the reviewed studies rarely examine.
+- **Administrators.** Settle data-handling expectations before adoption; student drafts on commercial platforms raise [[privacy|privacy]] questions the reviewed studies rarely examine.
 - **Researchers.** Report comparator conditions and outcome definitions explicitly; the field's heterogeneity now constrains what any synthesis can conclude.
 
 ## Limitations

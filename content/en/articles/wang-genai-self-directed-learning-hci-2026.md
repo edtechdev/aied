@@ -1,7 +1,7 @@
 ---
 title: "Generative Artificial Intelligence-Assisted Self-Directed Learning among University Students from a Human-Computer Interaction Perspective: Interaction Patterns, Cognitive Biases, and the Dilemma of Learner Agency"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Wang, B."]
 published: "2026"
@@ -47,9 +47,9 @@ source_depth: full text
 
 ## What the model adds beyond adoption and frequency counts
 
-The move Wang makes is to put the interface, rather than the student's disposition, at the center of the explanation. A [[llm|chat interface]] makes answer acquisition nearly free: one request, one fluent response, one usable draft. Verification stays expensive: finding the original source, switching tools, comparing explanations, deciding what is uncertain. The model names that gap, treats it as something a designer can widen or narrow, and predicts that learners under time pressure will take the cheap pathway — not because they trust AI too much, but because the alternative costs more within the same task.
+The move Wang makes is to put the interface, rather than the student's disposition, at the center of the explanation. A [[llm|chat interface]] makes answer acquisition nearly free: one request, one fluent response, one usable draft. Verification stays expensive: finding the original source, switching tools, comparing explanations, deciding what is uncertain. The model names that gap, treats it as something a designer can widen or narrow, and predicts that [[learners|learners]] under time pressure will take the cheap pathway — not because they [[trust|trust]] AI too much, but because the alternative costs more within the same task.
 
-Two features distinguish this from a restatement of [[cognitive-offloading]]. First, it separates the two outcome endpoints: performance and time during the assisted stage, and retention and transfer after AI is removed. Second, it makes pathway selection the mediator rather than the outcome, which turns an attitude question into a behavioral one that logs can capture. Wang also keeps [[self-regulated-learning]] separate from self-directed learning — the first is planning, monitoring, and reflection during execution, the second the arrangement of goals and resources — which matters because the model's outcome measures belong to the second. The paper is careful about lineage, noting that the account inherits the effort-accuracy trade-off and [[cognitive-load-theory|cognitive load theory]] without claiming a new psychological law, and that time, operations, and subjective effort do not share a unit and should not be collapsed into a single score without validation.
+Two features distinguish this from a restatement of [[cognitive-offloading]]. First, it separates the two outcome endpoints: performance and time during the assisted stage, and retention and transfer after AI is removed. Second, it makes pathway selection the mediator rather than the outcome, which turns an attitude question into a behavioral one that logs can capture. Wang also keeps [[self-regulated-learning]] separate from self-directed learning — the first is planning, monitoring, and [[reflection|reflection]] during execution, the second the arrangement of goals and resources — which matters because the model's outcome measures belong to the second. The paper is careful about lineage, noting that the account inherits the effort-accuracy trade-off and [[cognitive-load-theory|cognitive load theory]] without claiming a new psychological law, and that time, operations, and subjective effort do not share a unit and should not be collapsed into a single score without validation.
 
 ## The evidence the review leans on, and where it thins
 

@@ -1,7 +1,7 @@
 ---
 title: "A systematic review of the impact of artificial intelligence on educational practices and policy in higher education"
 created: "2026-12-09T09:06:54-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Amihere, A.", "Fute, A. Z."]
 published: "2026-12-08"
@@ -43,7 +43,7 @@ source_depth: full text
 2. **Benefits are reported but rarely causal.** Eighteen studies described potential gains in [[personalized-learning|personalized learning]], adaptive [[feedback|feedback]], efficiency, and [[student-engagement]] when AI was paired with appropriate pedagogical strategies, mostly through [[self-report-measures|self-report]] and cross-sectional designs.
 3. **Institutional conditions carry as much weight as tools.** Thirteen studies identified [[educational-development|faculty development]], organizational preparedness, governance, and clear policy frameworks as conditions for implementation, and the review treats these as preconditions rather than supports.
 4. **Adoption is explained by perception and habit, not by features.** Eighteen studies associated [[technology-acceptance-model|perceived usefulness]], prior experience, attitudes, habit, and institutional support with student acceptance, with findings that disagreed across contexts.
-5. **Concerns cluster around [[agency|autonomy]], integrity, and equity.** Fifteen studies raised [[academic-integrity]], [[critical-thinking]], dependence, [[bias-mitigation|algorithmic bias]], [[privacy|privacy]], unequal access, and over-dependence on AI as risks.
+5. **Concerns cluster around [[agency|autonomy]], integrity, and equity.** Fifteen studies raised [[academic-integrity]], [[critical-thinking]], dependence, [[bias-mitigation|algorithmic bias]], [[privacy|privacy]], [[digital-divide|unequal access]], and over-dependence on AI as risks.
 6. **Direction was consistent but magnitude was not.** The authors report convergent themes while noting direct contradictions, including one survey where institutional support predicted effective use and another where institutional training had little effect.
 
 ## What the review can say about teaching and learning

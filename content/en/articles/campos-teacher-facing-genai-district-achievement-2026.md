@@ -1,7 +1,7 @@
 ---
 title: "The Effects of Teacher-Facing Generative AI: National K-12 Evidence"
 created: "2026-12-14T08:26:11-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Campos, C.", "Chyn, E.", "Lee, R.", "Singleton, J."]
 venue: "MIT Blueprint Labs (Discussion Paper #2026.16)"
@@ -33,7 +33,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Campos et al. (2026) give the first national picture of what happens to [[learning-gains|student achievement]] when a school district buys [[generative-ai|generative AI]] for its [[teacher-role|teachers]]. Linking district purchasing records to school-level test scores in 36 states, plus a principal survey and [[edtech-platform|platform]] records, they find that achievement rose modestly in both math and English language arts, that the gain took about two years to appear, and that it was concentrated in [[secondary-education|middle schools]]. The schools that gained most were those where principals reported stronger professional development and more differentiated instruction — reworking materials for particular students and groups — and adopting districts were more likely to pair the purchase with training, coaching and encouragement. Time saved and extra spending do not explain the result. The license costs a few dollars per student per year, and the study measures the effect of a district purchase rather than of any particular classroom practice.
+> **Synthesis:** Campos et al. (2026) give the first national picture of what happens to [[learning-gains|student achievement]] when a school district buys [[generative-ai|generative AI]] for its [[teacher-role|teachers]]. Linking district purchasing records to school-level test scores in 36 states, plus a principal survey and [[edtech-platform|platform]] records, they find that achievement rose modestly in both [[math-education|math]] and [[english-education|English language arts]], that the gain took about two years to appear, and that it was concentrated in [[secondary-education|middle schools]]. The [[k-12|schools]] that gained most were those where principals reported stronger professional development and more differentiated instruction — reworking materials for particular students and groups — and adopting districts were more likely to pair the purchase with training, coaching and encouragement. Time saved and extra spending do not explain the result. The license costs a few dollars per student per year, and the study measures the effect of a district purchase rather than of any particular classroom practice.
 
 ## Key Findings
 

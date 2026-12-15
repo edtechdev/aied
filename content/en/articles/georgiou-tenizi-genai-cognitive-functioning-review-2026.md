@@ -2,7 +2,7 @@
 title: "Does Generative Artificial Intelligence Undermine Human Cognitive Functioning? A Systematic Review"
 source_url: "https://doi.org/10.20944/preprints202612.0623.v1"
 created: "2026-12-11T16:20:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 published: "2026"
 sources: ['raw/papers/georgiou-tenizi-genai-cognitive-functioning-review-2026.md']
@@ -28,7 +28,7 @@ ai_assist:
     agent: hermes-agent
 ---
 
-> **Synthesis:** Georgiou and Tenizi (2026) review the evidence on whether using [[generative-ai|generative AI]] damages human thinking, and sort it by how cognition was measured: tests of performance, and [[self-report-measures|questionnaires]] in which people describe their own minds. The two do not agree. Measured performance divides by how the tool was used: people who accept a generated answer and stop there do worse later, while people who keep responsibility for judging the output do as well or better. Questionnaire studies lean negative, reporting weaker memory, lower perceived [[critical-thinking|critical thinking]] and less [[agency|autonomy]], but they record a perception rather than an ability. The authors' conclusion is narrow on purpose: nothing in the evidence shows that GenAI consistently undermines cognition, and nothing shows it is harmless. What the review can say is limited by what it gathered: most studies measured people at a single moment, and several of the sharpest results come from one small trial. The review is an unrefereed preprint, and it pools no effect sizes.
+> **Synthesis:** Georgiou and Tenizi (2026) review the evidence on whether using [[generative-ai|generative AI]] damages human thinking, and sort it by how cognition was measured: tests of performance, and [[self-report-measures|questionnaires]] in which people describe their own minds. The two do not agree. Measured performance divides by how the tool was used: people who accept a generated answer and stop there do worse later, while people who keep responsibility for judging the output do as well or better. Questionnaire studies lean negative, reporting weaker [[cognitive-psychology|memory]], lower perceived [[critical-thinking|critical thinking]] and less [[agency|autonomy]], but they record a perception rather than an ability. The authors' conclusion is narrow on purpose: nothing in the evidence shows that GenAI consistently undermines cognition, and nothing shows it is harmless. What the review can say is limited by what it gathered: most studies measured people at a single moment, and several of the sharpest results come from one small trial. The review is an unrefereed preprint, and it pools no effect sizes.
 
 ## Key Findings
 

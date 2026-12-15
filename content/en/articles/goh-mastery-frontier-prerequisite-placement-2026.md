@@ -1,7 +1,7 @@
 ---
 title: "Finding Your Mastery Frontier: Prerequisite Graphs for Shorter Cold-Start Placement on Generated Course Ontologies"
 created: "2026-12-11T09:14:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Goh, C. A. D."]
 published: "2026-12-10"
@@ -36,7 +36,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Goh (2026) proposes a way to place a new learner in a course without asking a question about every skill. The target is the [[mastery-learning|mastery frontier]]: the set of skills whose [[prior-knowledge|prerequisites]] are already secure and whose instruction can begin. His selector picks each question by how much its answer would clarify that whole set, so one answer can settle several next-step skills. In paired simulations on three course graphs, this cut the number of placement questions by a quarter to a third against a baseline that chose among eligible skills one at a time, with no meaningful loss in correctly releasing eligible skills. The learners and their answers were simulated, so the savings are an upper-bound estimate rather than a measured reduction in real testing burden. The paper also describes a pipeline that turns lecture notes or a textbook into a source-linked [[knowledge-graph|skill graph]] and [[automated-question-generation|question bank]] for instructor review. The paper is a design study, not a field trial.
+> **Synthesis:** Goh (2026) proposes a way to place a new [[learners|learner]] in a course without asking a question about every skill. The target is the [[mastery-learning|mastery frontier]]: the set of skills whose [[prior-knowledge|prerequisites]] are already secure and whose instruction can begin. His selector picks each question by how much its answer would clarify that whole set, so one answer can settle several next-step skills. In paired simulations on three course graphs, this cut the number of placement questions by a quarter to a third against a baseline that chose among eligible skills one at a time, with no meaningful loss in correctly releasing eligible skills. The learners and their answers were simulated, so the savings are an upper-bound estimate rather than a measured reduction in real testing burden. The paper also describes a pipeline that turns lecture notes or a textbook into a source-linked [[knowledge-graph|skill graph]] and [[automated-question-generation|question bank]] for [[teacher-role|instructor]] review. The paper is a design study, not a field trial.
 
 ## Key Findings
 
@@ -58,7 +58,7 @@ That objective differs from [[knowledge-tracing|knowledge tracing]], which updat
 
 Evaluation used three course graphs from two [[higher-ed|universities]], with 25, 72, and 34 skills. Each course had 1,200 paired simulated learners, and the two selectors shared the same states, answers, question bank, and release rules. The frontier-aware selector reduced average questions from 37.05 to 23.98 on the smallest graph, from 113.20 to 85.96 on the largest, and from 50.49 to 35.78 on the third. Prerequisite-valid release precision and frontier recall changed by less than 0.1 percentage point.
 
-The authoring pipeline was evaluated separately. On one machine-learning textbook, using the PDF's section outline reduced extraction plus edge-model time from 619.5 to 431.4 seconds, with no schema failures. The semantic audit was more sobering for automation: of 50 proposed prerequisite edges, the author kept 23, revised 11, and rejected 16. Of 40 generated questions, 35 were kept and five revised for missing context.
+The authoring pipeline was evaluated separately. On one [[machine-learning|machine-learning]] textbook, using the PDF's section outline reduced extraction plus edge-model time from 619.5 to 431.4 seconds, with no schema failures. The semantic audit was more sobering for automation: of 50 proposed prerequisite edges, the author kept 23, revised 11, and rejected 16. Of 40 generated questions, 35 were kept and five revised for missing context.
 
 ## Where the approach stops
 

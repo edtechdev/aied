@@ -1,7 +1,7 @@
 ---
 title: "Feedback engagement and perceived ideation support in generative AI-assisted writing: observational evidence for adaptive educational feedback"
 created: "2026-12-09T12:00:00-05:00"
-updated: "2026-12-15T02:10:00-05:00"
+updated: "2026-12-15T05:55:00-05:00"
 type: article
 authors: ["Jin, X.", "Li, L."]
 published: "2026"
@@ -34,7 +34,7 @@ ai_assist:
 source_depth: full text
 ---
 
-> **Synthesis:** Jin and Li (2026) ask what interaction records can tell a [[generative-ai|writing assistant]] about the next response to offer, and they answer with exploratory secondary analyses of two released corpora rather than a new study. One corpus records classroom exchanges between [[higher-ed|university]] English learners and an AI writing assistant in [[writing-education|writing courses]]; the other records sessions from US crowd workers drafting an argumentative essay. Repeated dialogue intents occurred more often than chance within sessions, but text changed in only about a fifth of eligible exchanges, and a favorable rating usually accompanied an unchanged draft. In the crowd-worker sessions, a higher suggestion uptake was associated with more perceived ideation support and less text ownership. For [[feedback-literacy]] and [[self-regulated-learning]], the evidence argues for asking learners what they intend to do next rather than inferring it from a rating or an edit. The authors are careful that the two corpora cannot answer that question about the same learners.
+> **Synthesis:** Jin and Li (2026) ask what interaction records can tell a [[generative-ai|writing assistant]] about the next response to offer, and they answer with exploratory secondary analyses of two released corpora rather than a new study. One corpus records classroom exchanges between [[higher-ed|university]] [[multilingual-learning|English learners]] and an AI writing assistant in [[writing-education|writing courses]]; the other records sessions from US crowd workers drafting an argumentative essay. Repeated dialogue intents occurred more often than chance within sessions, but text changed in only about a fifth of eligible exchanges, and a favorable rating usually accompanied an unchanged draft. In the crowd-worker sessions, a higher suggestion uptake was associated with more perceived ideation support and less text ownership. For [[feedback-literacy]] and [[self-regulated-learning]], the evidence argues for asking learners what they intend to do next rather than inferring it from a rating or an edit. The authors are careful that the two corpora cannot answer that question about the same learners.
 
 ## Key Findings
 
