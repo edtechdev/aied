@@ -1,7 +1,8 @@
+
 ---
 title: "LLM Agents for Clinical Communication Training: Voice-Based Patient Simulation and OSCE-Style Assessment"
 created: "2026-12-15T09:33:29-05:00"
-updated: "2026-12-15T09:33:29-05:00"
+updated: "2026-12-15T10:35:30-05:00"
 type: article
 published: "2026-12-13"
 authors: ["Xu, J.", "Yang, X.", "Lu, C.", "Patil, S.", "Wang, H.", "Hosseinpourkhoshkbari, R.", "Fang, J.", "Zhou, J.", "Admane, S.", "Ding, Y."]
@@ -29,6 +30,10 @@ ai_assist:
     role: drafting
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Xu et al. (2026) report a pilot of a clinical communication trainer in which three model-driven agents take the roles a standardized-patient program normally fills: one speaks as the patient through [[speech-and-voice-technologies|real-time voice]], one scores the saved transcript against a course rubric, and one drafts coaching notes. In a [[medical-education|medical education]] course on goals-of-care conversations, two fictional cancer patients each met one trainee at low, medium and high levels of clinician communication, six scripted encounters in all. An expert rated the [[simulation|simulated patients]] as largely credible, consistent and in role, and automated [[oral-assessment|OSCE-style scores]] rose with the intended level in both cases. The exceptions matter most: the patient once volunteered a personal goal before being asked, removing the opening the rubric was meant to assess, and the two strongest encounters still missed full marks because the scripts checked understanding instead of inviting questions. The platform is offered as extra rehearsal before faculty-led sessions; whether its scores agree with expert judgment, and whether the coaching helps, remain untested.
@@ -53,7 +58,7 @@ Scoring follows the same item-at-a-time logic: each of the eleven rubric items i
 
 ## How the pilot was run
 
-The course teaches patient-centered goals-of-care communication: discussing cancer progression, prognosis and care priorities. The pilot used two of six expert-designed fictional scenarios. Aisha Khan is a 49-year-old high-school teacher with progressive metastatic lung cancer who hopes to attend her daughter's graduation. Harold Coleman is a retired principal with progressive pancreatic cancer who values time with family and remaining at home. Medical experts wrote six reference dialogues, one per patient at each intended level of clinician communication, low, medium and high. The level labels describe the scripts, not any judgment of the patient's behavior.
+The [[medical-education|course]] teaches patient-centered goals-of-care communication: discussing cancer progression, prognosis and care priorities. The pilot used two of six expert-designed [[simulation|fictional scenarios]]. Aisha Khan is a 49-year-old high-school teacher with progressive metastatic lung cancer who hopes to attend her daughter's graduation. Harold Coleman is a retired principal with progressive pancreatic cancer who values time with family and remaining at home. Medical experts wrote six reference dialogues, one per patient at each intended level of clinician communication, low, medium and high. The level labels describe the scripts, not any judgment of the patient's behavior.
 
 One trainee completed six voice encounters of up to 15 minutes, in low-to-high order within each case. The trainee delivered the clinician turns from the matching reference dialogue while the patient agent replied live. The scenario and patient prompt stayed unchanged across the three levels, neither agent received the level label, and later encounters were not revised in light of earlier feedback. Each encounter started a fresh session.
 
@@ -71,7 +76,7 @@ Automated totals rose with the intended level in both cases: Aisha Khan scored 2
 
 The patient's behavior changes the task the trainee is offered. When Harold volunteered that he wanted to stay at home, the trainee lost the chance to be observed eliciting that priority, and the low ratings on those items followed. The authors conclude that simulated patients should be evaluated not only for credibility but for whether they preserve the opportunities the rubric is meant to reward. That is a different test from realism: a convincing patient can still teach the wrong lesson by answering a question the trainee never asked.
 
-Second, inspectable scoring is not accurate scoring. Item-level justifications made the teach-back gap easy to see, and the authors are careful to say this helps an instructor audit a score without establishing that the score is correct. Work they cite found automated OSCE scores agreeing with expert consensus much less often at exact match than within one point, and one voice-based patient platform agreeing less closely with faculty on communication than on information gathering. This pilot did not compare its own scores with independent expert ratings at all.
+Second, inspectable scoring is not accurate scoring. Item-level justifications made the teach-back gap easy to see, and the authors are careful to say this helps an instructor audit a score without establishing that the score is correct. Work they cite found automated [[oral-assessment|OSCE scores]] agreeing with expert consensus much less often at exact match than within one point, and one voice-based patient platform agreeing less closely with faculty on communication than on information gathering. This pilot did not compare its own scores with independent expert ratings at all.
 
 The limitations follow from that design. Six encounters came from one trainee following one script per level, with one reviewer and no unscripted encounter, and each reference dialogue was used once, so variation across repeated runs is unknown. Both the review and the scoring read transcripts only, leaving vocal delivery and speech-recognition accuracy unexamined even though the voice pipeline is central to the claim. The coaching output appeared only as an illustration; its quality and effect on later practice were not tested. The contribution is a design that separates the three responsibilities and a first signal that scores move the right way, not evidence that a model can replace a standardized-patient assessment.
 

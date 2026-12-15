@@ -1,7 +1,8 @@
+
 ---
 title: "When Do Students Turn to GenAI? Help-Seeking, Independent Effort, and Learning Practices in Computing Education"
 created: "2026-12-15T09:33:29-05:00"
-updated: "2026-12-15T09:33:29-05:00"
+updated: "2026-12-15T10:35:30-05:00"
 type: article
 published: "2026-12-13"
 authors: ["Aishy, S. H.", "Ullah, S.", "Anwar, A.", "Noor, J."]
@@ -29,13 +30,17 @@ ai_assist:
     role: drafting
     date: "2026-12-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Synthesis:** Aishy et al. (2026) surveyed 80 undergraduate computing students across 11 Bangladeshi universities and interviewed 10 of them to examine [[help-seeking|help-seeking]] timing in [[generative-ai|generative AI]] use: when, not how often, students turn to AI. Nearly three-fifths used AI on most study days, and one in five opened an AI tool before trying a new assignment themselves. Those AI-first starters reported less confidence working without AI, greater perceived loss of programming skill, and more copying of generated answers with minimal changes than classmates who attempted the task or checked notes first. Weekly usage frequency showed no such relationship. Students who persisted longer before asking for help reported the opposite pattern. Interviews suggested that use shifts with workload: conceptual help during calm weeks gives way to quick answers when deadlines cluster, while unclear course rules and output-focused [[assessment|assessment]] reward polished submissions over honest struggle. Students rejected bans and instead favored guided exploration labs, AI-free practice, and process-oriented grading. The authors propose a low-cost framework pairing learning and assessment contexts with scaffolded or restricted AI access, but do not test it. The study is exploratory [[cognitive-offloading|cognitive offloading]] research: it reports self-reported associations, not causes.
 
 ## Key Findings
 
-1. **Timing matters more than frequency.** Students who used generative AI several days a week were no less confident or more dependent than occasional users; what separated them was whether they opened AI before trying a problem themselves.
+1. **Timing matters more than frequency.** Students who used [[generative-ai|generative AI]] several days a week were no less confident or more dependent than occasional users; what separated them was whether they opened AI before trying a problem themselves.
 2. **AI-first starters reported weaker independent work.** Students who opened an AI tool first on a new assignment reported less confidence without AI, more perceived skill loss, and more minimal-change copying than those who attempted the task or reviewed notes first.
 3. **Longer independent effort tracks with better habits.** Students who worked on their own longer before seeking help reported higher confidence without AI, less perceived skill weakening, and less copying, with no similar link for general dependency.
 4. **Use shifts under deadline pressure.** Interviews described conceptual help during calm weeks turning into requests for ready answers when quizzes, labs, and assignments clustered; students framed this as pragmatic survival rather than deliberate dishonesty.
@@ -47,7 +52,7 @@ ai_assist:
 
 The authors combined an online survey of 80 undergraduate computer science and software engineering students from 11 public and private universities in Bangladesh with follow-up semi-structured interviews with 10 students. Most respondents were in their second to fourth year; 76.2% attended private universities, and 72.5% had completed a data structures and algorithms course. Interviews were conducted in Bangla, translated into English by the authors, and analyzed inductively alongside 51 open-ended survey responses.
 
-The survey asked how students start a new programming assignment, how long they work before seeking external help, which tools and activities they use, how they perceive their skills and confidence, and which course designs they support. The authors report descriptive statistics and exploratory non-parametric tests: 17 Spearman rank correlations and six Mann–Whitney comparisons between students whose first step was an AI tool and those who did something else first, with false-discovery-rate correction across 23 tests. Because the design is cross-sectional and self-reported, the comparisons describe associations rather than effects. The authors also propose a two-by-two framework for course design, but they did not test it.
+The survey asked how students start a new programming assignment, how long they work before [[help-seeking|seeking external help]], which tools and activities they use, how they perceive their skills and confidence, and which course designs they support. The authors report descriptive statistics and exploratory non-parametric tests: 17 Spearman rank correlations and six Mann–Whitney comparisons between students whose first step was an AI tool and those who did something else first, with false-discovery-rate correction across 23 tests. Because the design is cross-sectional and self-reported, the comparisons describe associations rather than effects. The authors also propose a two-by-two framework for course design, but they did not test it.
 
 ## When students turn to AI matters more than how often
 
@@ -63,7 +68,7 @@ Interview accounts suggest that GenAI use is not a fixed trait but a response to
 
 The social ecology changed as well. Only 3.8% turned first to peers or teaching assistants, compared with one in five who turned directly to AI, while 78.8% valued being able to keep working without waiting on others. One interviewee described declining student–teacher, senior–junior, and peer interaction, reduced group study, and lower attention in class on the assumption that AI could reconstruct a missed lecture later. Course conditions appear to reward shortcuts. Only 25.0% of respondents agreed that their courses provide clear rules on acceptable GenAI use, while 41.3% disagreed and 53.8% asked for concrete examples of acceptable and unacceptable use. In this guidance vacuum, 36.3% were unsure whether their own use was acceptable, 58.8% had observed peers crossing [[academic-integrity|academic integrity]] boundaries, and 42.5% acknowledged using GenAI at least once in ways that might violate course rules.
 
-Students did not ask for prohibition. About two-thirds supported guided AI exploration labs (68.8%), assessments emphasizing reasoning and process over final output (67.5%), AI-free lab sessions (66.3%), grading intermediate drafts and test cases (66.3%), and brief descriptions of how GenAI was used (66.3%). Interviews reinforced why grading design matters: one student described earning the lowest grade for an independently built, almost-complete project while classmates who let AI produce a polished submission received full marks, and said they would do the same in future semesters to protect their grade. Others proposed staged submissions and oral defenses that ask students to explain their decisions.
+Students did not ask for prohibition. About two-thirds supported guided AI exploration labs (68.8%), [[assessment|assessments]] emphasizing reasoning and process over final output (67.5%), AI-free lab sessions (66.3%), grading intermediate drafts and test cases (66.3%), and brief descriptions of how GenAI was used (66.3%). Interviews reinforced why grading design matters: one student described earning the lowest grade for an independently built, almost-complete project while classmates who let AI produce a polished submission received full marks, and said they would do the same in future semesters to protect their grade. Others proposed staged submissions and oral defenses that ask students to explain their decisions.
 
 ## A framework the authors propose, not yet tested
 
