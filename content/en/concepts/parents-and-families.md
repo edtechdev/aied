@@ -1,7 +1,7 @@
 ---
 title: Parents and Families
 created: "2026-09-16T14:29:36-04:00"
-updated: "2026-12-15T08:12:36-05:00"
+updated: "2026-12-15T08:33:13-05:00"
 type: concept
 connected_resources: [ai-guidance-by-age]
 foundations: [ai-literacy]
@@ -13,7 +13,7 @@ audience: [instructors, policymakers, researchers]
 level: [preschool, primary education, secondary, k 12]
 reviewed_by: [editor]
 connected_concepts: [developmental-psychology, stakeholders, early-childhood-elementary-ai-education, ai-use-disclosure, ai-literacy, equity-in-ai-education, digital-divide, conversational-ai, self-determination-theory, cognitive-offloading, intelligent-tutoring]
-connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-parent-child-tutoring, liao-role-adaptive-ai-companion-book-talk-2026, family-school-autonomy-support-genai-2026, raise-framework-ai-education-reporting-2026, k12-teachers-ai-companion-literacy-2026, ai-play-framework-early-childhood-2026, all-girls-genai-makerspace-gender-equity-2026, creative-project-approach-ai-early-childhood-2025, demir-akar-ai-media-literacy-children-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, stromberg-generative-ai-learning-penalty-secondary-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, llm-family-education-activity-theory-2026]
+connected_articles: [ai-connectedness-adolescent-mental-health-2026, paratutor-parent-child-tutoring, liao-role-adaptive-ai-companion-book-talk-2026, family-school-autonomy-support-genai-2026, raise-framework-ai-education-reporting-2026, k12-teachers-ai-companion-literacy-2026, ai-play-framework-early-childhood-2026, all-girls-genai-makerspace-gender-equity-2026, creative-project-approach-ai-early-childhood-2025, demir-akar-ai-media-literacy-children-2026, virtual-tutoring-computer-assisted-learning-takeup-2026, stromberg-generative-ai-learning-penalty-secondary-2026, the-scaffolded-ai-literacy-sail-framework-results-of-a-delphi-study-for-equitabl, llm-family-education-activity-theory-2026, handa-half-million-people-want-ai-2026]
 ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1214
     role: revision
@@ -95,6 +95,8 @@ Policymakers can supply the device and then fund the skills and outcomes gap tha
 The strongest family-facing results in this literature concern behavior rather than learning. Reducing household-facing friction raised first-session attendance from about 45% to 83% in one trial, and take-up remained the binding constraint even then. The same trial produced small and imprecise outcome gains, while the largest [[learning-gains|achievement]] study reports large negative effects concentrated among students who outsourced homework, a pattern the authors partly attribute to parental monitoring they could not measure directly. Neither finding isolates what parents do from what schools or tools do.
 
 Coverage is uneven across ages and themes. In Compass Collaborative's [Explore the Evidence](https://compass.gse.harvard.edu/explore-the-evidence/) map of 1,965 open-access papers (2022 to December 2026), only 8.5% include children under 12. Only 4% focus mainly on relationships, morality or identity. Just 13 of those include anyone under 18, and only 2 of the 322 papers with 12- to 17-year-olds focus mainly on relationships.
+
+Parent reports are more positive than teachers' reports about the same use. In Handa et al.'s (2026) survey, 62% of parents said AI helped their children's use, against 14% of teachers saying it helped students, while students' own accounts were 74% positive and students discussing classmates only 34% ([[handa-half-million-people-want-ai-2026|Handa et al. (2026)]]). The difference is a perception gap between the person using the tool and the adult responsible for what remains after it is withdrawn.
 
 What is missing is more conspicuous. Parents' own accounts are rare: the teachers in [[k12-teachers-ai-companion-literacy-2026|Xiao et al. (2026)]] excluded parents from their sample by design, and the parents who do appear are interviewed as one voice among girls, practitioners or teachers. There is no direct evidence here about how families learn a school's [[educational-policy-ai|AI policy]], what they are told about monitoring or disclosure, or how they respond to it, and family–school coordination has been theorized rather than tested. Home-tutoring designs such as ParaTutor have been evaluated with 23 dyads in one national context, and companion comparisons rest on 19 students in one school.
 
