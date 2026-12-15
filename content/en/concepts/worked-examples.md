@@ -1,7 +1,7 @@
 ---
 title: Worked Examples
 created: "2026-11-28T14:43:27-05:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [learning-design]
 pedagogy: [scaffolding, desirable-difficulties]
@@ -17,9 +17,14 @@ ai_assist:
     role: drafting
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
-> **Worked examples** — fully or partly solved problems that a learner studies before attempting similar ones unaided. The instructional claim is that novices spend working memory translating a problem statement into a solution path, and an example shows that path so the effort goes into understanding it rather than searching for it. The claim holds mostly for learners without the relevant [[prior-knowledge|prior knowledge]] and mostly for skills rather than facts, which is why worked examples work better as a scheduled scaffold than as a default furniture of instruction.
+> **Worked examples** — fully or partly solved problems that a [[learners|learner]] studies before attempting similar ones unaided. The instructional claim is that novices spend working memory translating a problem statement into a solution path, and an example shows that path so the effort goes into understanding it rather than searching for it. The claim holds mostly for learners without the relevant [[prior-knowledge|prior knowledge]] and mostly for skills rather than facts, which is why worked examples work better as a scheduled scaffold than as a default furniture of instruction.
 
 ## Questions to Consider
 
@@ -37,7 +42,7 @@ The distinction matters more in AI-supported teaching than it did in textbooks, 
 
 ## Why they work, and for whom
 
-The mechanism is about attention. When a learner has no relevant prior knowledge, a problem statement plus a blank page consumes attention on procedure selection, and little remains for understanding the structure. An example supplies the structure, so the same attention can go into why each step follows.
+The mechanism is about [[cognitive-psychology|attention]]. When a learner has no relevant prior knowledge, a problem statement plus a blank page consumes attention on procedure selection, and little remains for understanding the structure. An example supplies the structure, so the same attention can go into why each step follows.
 
 [[yusuf-genai-expertise-reversal-cognitive-load-2026|Yusuf's experiments with GenAI support]] show the boundary clearly. Support reduced extraneous load and raised unsupported performance most for lower-expertise learners, and detailed guidance helped them. With higher-expertise learners, the same high guidance raised extraneous load and lowered scores, because the guidance had become material to be processed rather than structure to be borrowed. That is the expertise reversal effect, and it is the single most important caveat for anyone tempted to standardise examples across a cohort.
 
@@ -63,9 +68,9 @@ Two design rules follow from the studies above. First, tie the example to the kn
 
 The harder rule is about timing. A student who has not yet tried does not know what to look for in an example, and one who has struggled productively is ready to see the structure. Placing the example after an attempt — even an unsuccessful one — preserves the [[productive-failure|productive struggle]] that the example is meant to inform.
 
-Access to a generative solver is a different design problem from presenting a static example. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González and Dans Álvarez de Sotomayor (2026)]] propose *productive cognitive latency*: the regulated interval in which a formatively valuable operation must still be performed by the learner before the system resolves it. The paradox they name is the same asymmetry that governs example use: learners with more knowledge can evaluate assistance better, so unregulated access widens the gap it is meant to close. Their rule is that the interval is designed rather than left to a fixed delay.
+Access to a [[generative-ai|generative solver]] is a different design problem from presenting a static example. [[chiappe-productive-cognitive-latency-2026|Chiappe, Ortega González and Dans Álvarez de Sotomayor (2026)]] propose *productive cognitive latency*: the regulated interval in which a formatively valuable operation must still be performed by the learner before the system resolves it. The paradox they name is the same asymmetry that governs example use: learners with more knowledge can evaluate assistance better, so unregulated access widens the gap it is meant to close. Their rule is that the interval is designed rather than left to a fixed delay.
 
-## Practical guidance
+## Implications for Practice
 
 - **Place examples before practice, not in place of it.** Study a solved case, then attempt a similar one unaided, then compare. The comparison is where the learning is consolidated.
 - **Match the example to prior knowledge.** Students with the relevant background gain less and can lose ground; let them attempt first and consult the example as a reference.

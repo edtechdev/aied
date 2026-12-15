@@ -2,7 +2,7 @@
 connected_resources: [lesson-md, liascript, onmicro-ai, teacher-dev]
 title: Edtech Platform
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-04T14:25:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 connected_faqs: [designing-educational-ai-software]
 type: concept
 foundations: [ai-education]
@@ -19,10 +19,14 @@ ai_assist:
     role: revision
     date: "2026-11-29"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 
 ---
 
-> **Edtech Platform** — the digital systems, learning management systems (LMS), tutoring systems, and [[online-teaching-and-learning|online learning]] environments through which AI is delivered to learners and educators. In [[ai-education|AI in education]], the platform is the *infrastructure layer* that determines whether an AI capability reaches students, how it is deployed (open vs. proprietary, integrated vs. standalone), and who can access, adapt, and evaluate it. Research examines platforms from multiple angles: their design, their take-up and engagement constraints, their institutional governance, and their equity implications.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]]) ([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
+> **Edtech Platform** — the digital systems, learning management systems (LMS), tutoring systems, and [[online-teaching-and-learning|online learning]] environments through which AI is delivered to [[learners|learners]] and educators. In [[ai-education|AI in education]], the platform is the *infrastructure layer* that determines whether an AI capability reaches students, how it is deployed (open vs. proprietary, integrated vs. standalone), and who can access, adapt, and evaluate it. Research examines platforms from multiple angles: their design, their take-up and engagement constraints, their institutional governance, and their equity implications.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]]) ([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
 
 ## Questions to Consider
 
@@ -34,7 +38,7 @@ ai_assist:
 
 ## Introduction
 
-The platform sits between an AI model or capability and the learner. It is the container that packages tutoring, assessment, feedback, and administration into something usable — and, critically, it shapes learning outcomes through its design choices, its accessibility, and its underlying business model. The concept spans learning management systems like Moodle, large-scale online platforms like MOOCs, dedicated [[intelligent-tutoring|intelligent tutoring]] systems, and emerging agentic or AI-native course platforms. Naming the container is not the same as naming its authors: the platform is the deployed system, while the stakeholder that decides what it does is [[educational-technology-developers|educational technology developers]] — which matters here because the take-up, equity-skew and procurement findings below are usually consequences of design choices made before a platform ever reached a classroom.
+The platform sits between an AI model or capability and the learner. It is the container that packages tutoring, [[assessment|assessment]], feedback, and administration into something usable — and, critically, it shapes learning outcomes through its design choices, its accessibility, and its underlying business model. The concept spans learning management systems like Moodle, large-scale online platforms like MOOCs, dedicated [[intelligent-tutoring|intelligent tutoring]] systems, and emerging agentic or AI-native course platforms. Naming the container is not the same as naming its authors: the platform is the deployed system, while the [[stakeholders|stakeholder]] that decides what it does is [[educational-technology-developers|educational technology developers]] — which matters here because the take-up, equity-skew and procurement findings below are usually consequences of design choices made before a platform ever reached a classroom.
 
 ## What a platform does in AI in education
 
@@ -50,7 +54,7 @@ Platforms in AI in education perform several distinct functions:
 
 ### Take-up, not capability, is often the binding constraint
 
-A platform can be effective in principle yet fail in practice if learners do not use it. Two [[rct|RCTs]] of an [[ai-literacy|AI literacy]] (reading) tutoring platform found that **nearly half of control students never used the platform** and users averaged only 2–5 minutes per week — far below the dosage needed for reading gains. An in-person engagement tutor raised usage and engagement substantially but still did not produce achievement gains, and platform users skewed toward higher-achieving students, raising equity concerns.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]])
+A platform can be effective in principle yet fail in practice if learners do not use it. Two [[rct|RCTs]] of an [[ai-literacy|AI literacy]] (reading) tutoring platform found that **nearly half of control students never used the platform** and users averaged only 2–5 minutes per week — far below the dosage needed for reading gains. An in-person engagement tutor raised usage and engagement substantially but still did not produce [[learning-gains|achievement gains]], and platform users skewed toward higher-achieving students, raising equity concerns.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]])
 
 Sequencing matters as much as capability: a review of 100+ AI-in-education studies (2020–2025) places end-to-end platforms at the top of an adoption stack, arguing institutions should settle formative assessment, leadership capacity, and shared norms before buying the platforms that scale them ([[raza-farooq-aied-review-2020-2025|Raza & Farooq (2025)]]).
 
@@ -78,24 +82,24 @@ A platform can govern when and where assessed work happens, not only what it gra
 
 ### AI-native platforms are reshaping online education
 
-The platform paradigm itself is evolving. **MAIC** (Massive AI-empowered Course) replaces the MOOC's "one video for N students" model with an [[llm|LLM]]-driven multi-agent classroom — "N agents for 1 student" — using specialized [[teacher-role|Teacher]], Assistant, Classmate, and Analyzer agents to deliver personalized, adaptive learning at scale. It reduces course production from ~\$25K/60 hours to under \$2/30 minutes.([[mooc-to-maic|Yu et al., 2024]]) Similarly, AI-integrated LMS designs propose moving beyond workflow-only platforms toward real-time instructional support with policy-gated (bounded) AI, formative hinting, spaced review, and teacher [[visualization|dashboards]].([[ai-lms-middle-school-longitudinal|Etchie et al., 2026]]) At the other end of the deployment spectrum, classroom-embedded AI must prove feasible in live physical environments. The Community Builder ([[breideband-community-builder-cobi-2026|CoBi]]) — a classroom-wide platform that uses [[speech-and-voice-technologies|speech recognition]] and language understanding to visualize small-group collaborative discourse — was successfully deployed across noisy middle-school classrooms using commodity microphones and a scalable cloud pipeline, showing that real-time speech-AI infrastructure can function in authentic [[k-12]] settings even as interface mismatches (teacher vs. student views of whether feedback was group- or class-level) created deployment friction.
+The platform paradigm itself is evolving. **MAIC** (Massive AI-empowered Course) replaces the MOOC's "one video for N students" model with an [[llm|LLM]]-driven multi-agent classroom — "N agents for 1 student" — using specialized [[teacher-role|Teacher]], Assistant, Classmate, and Analyzer agents to deliver [[personalized-learning|personalized]], adaptive learning at scale. It reduces course production from ~\$25K/60 hours to under \$2/30 minutes. ([[mooc-to-maic|Yu et al., 2024]]) Similarly, AI-integrated LMS designs propose moving beyond workflow-only platforms toward real-time instructional support with policy-gated (bounded) AI, formative hinting, spaced review, and teacher [[visualization|dashboards]].([[ai-lms-middle-school-longitudinal|Etchie et al., 2026]]) At the other end of the deployment spectrum, classroom-embedded AI must prove feasible in live physical environments. The Community Builder ([[breideband-community-builder-cobi-2026|CoBi]]) — a classroom-wide platform that uses [[speech-and-voice-technologies|speech recognition]] and language understanding to visualize small-group collaborative discourse — was successfully deployed across noisy middle-school classrooms using commodity microphones and a scalable cloud pipeline, showing that real-time speech-AI infrastructure can function in authentic [[k-12]] settings even as interface mismatches (teacher vs. student views of whether feedback was group- or class-level) created deployment friction.
 
 ### Interest-based and context-aware platform features
 
-Platforms can personalize beyond performance data. **Taklif.AI** is an LLM-powered platform that generates college assignments based on students' **extracurricular interests and cultural contexts**, aligning with [[culturally-relevant-pedagogy|culturally relevant pedagogy]] and shifting from one-size-fits-all assignments toward interest-driven engagement.([[taklif-ai-interest-based-personalized-assignments|Kurdya et al., 2026]])
+Platforms can personalize beyond performance data. **Taklif.AI** is an LLM-powered platform that generates [[higher-ed|college]] assignments based on students' **extracurricular interests and cultural contexts**, aligning with [[culturally-relevant-pedagogy|culturally relevant pedagogy]] and shifting from one-size-fits-all assignments toward interest-driven engagement.([[taklif-ai-interest-based-personalized-assignments|Kurdya et al., 2026]])
 
 ### Purpose-built layers over general models
 
 The platform's contribution is often the structure a general model lacks. [[learnmate2-llm-adaptive-learning|LearnMate^2]] wraps an LLM in study planning, in-context help and performance-responsive activities, and in a 16-participant comparison it beat Khan Academy paired with Gemini 2.5 Pro on both quizzes (M = 13.375 vs 10.875, p = .0126; 7.875 vs 5.875, p = .0012). [[edusim-llm-robotic-simulation-education-2026|EduSim-LLM]] translates natural-language instructions into CoppeliaSim robot behavior for beginners, succeeding on 100% of simple tasks but 88.9% of complex ones across 108 cases.
 
-## Implications for design and research
+## Implications for Practice
 
 1. **Design for take-up, not just capability.** A platform's effectiveness depends on whether learners actually engage with it; support structures, onboarding, and scheduling matter as much as the AI itself.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]])
 2. **Treat platform structure as an equity lever.** Who benefits from a platform depends on access, infrastructure, and engagement constraints — platform design must be examined through an [[equity-in-ai-education|equity]] lens.([[access-not-enough-ai-tutoring-2026|Robinson et al., 2026]])
 3. **Prefer open, replicable platforms for research.** Open-source platforms like OATutor enable reproducible adaptive-learning research and a shared evidence base.([[oatutor-open-source-adaptive-tutor-2023|Pardos et al., 2023]])
 4. **Design AI-native platforms with governance and bounds.** Privacy-first architecture, data minimization, auditable logs, and role-based access are critical as platforms become AI-integrated — connecting to [[privacy|privacy]] and [[governance|governance]] concerns.([[ai-lms-middle-school-longitudinal|Etchie et al., 2026]])
 Privacy can be built into the pipeline rather than the policy: a classroom incident detector trained on anonymized pose trajectories keeps facial and appearance cues for minors out of the system, though every method lost accuracy in zero-shot transfer to real classrooms, where the proposed model's best accuracy was 63.41% ([[privacy-aware-classroom-incident-recognition-2026|Parmar et al. (2026)]]).
-5. **Explain recommendations in the teacher's domain language.** A platform's AI features earn trust and uptake when their explanations are understandable and pedagogically meaningful: in a within-subject experiment with an AI grouping-recommendation tool (GrouPer), [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al. (2025)]] found domain-driven explanations framed in curricular language increased teachers' understandability, trust, and acceptance significantly more than raw feature-importance explanations — and that real classroom use still mattered for full acceptance.([[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al., 2025]])
+5. **Explain recommendations in the teacher's domain language.** A platform's AI features earn [[trust|trust]] and uptake when their explanations are understandable and pedagogically meaningful: in a within-subject experiment with an AI grouping-recommendation tool (GrouPer), [[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al. (2025)]] found domain-driven explanations framed in curricular language increased teachers' understandability, trust, and acceptance significantly more than raw feature-importance explanations — and that real classroom use still mattered for full acceptance.([[xai-teachers-trust-edtech-recommendations-2026|Feldman-Maggor et al., 2025]])
 6. **Separate the system that produces evidence from the one that grades it.** When agents can complete a course on a learner's behalf, [[credentials-carry-evidence-ai-agents-2026|Srivastava (2026)]] argues a platform must emit contemporaneous, inspectable evidence of the learner's reasoning and must not be its sole grader — the environment, issuer and verifier should be independent.([[credentials-carry-evidence-ai-agents-2026|Srivastava, 2026]])
 7. **Generate representations at design time, not at runtime.** [[edtech-design-time-generative-ui|Neshaei et al. (2026)]] argue runtime adaptation cannot be verified at scale and propose encoding content as modality-agnostic semantic cards, from which interactive, audio, simplified-text and low-bandwidth variants are generated and instructor-approved before release — eliminating per-learner inference cost, though no prototype is reported.
 

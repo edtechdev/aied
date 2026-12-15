@@ -1,7 +1,7 @@
 ---
 title: Theory of Planned Behavior
 created: "2026-11-28T14:35:00-05:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 technology: [generative-ai]
 assessment: [academic-integrity]
@@ -16,6 +16,11 @@ ai_assist:
     role: drafting
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 > **Theory of Planned Behavior** — Ajzen's model of how deliberation becomes action: behavior is predicted by the intention to perform it, and intention is built from three beliefs. Attitude is how favorably the person judges the behavior, subjective norm is what they think people who matter expect, and perceived behavioral control is whether they believe they can carry it out. Perceived control also bears on behavior directly, which is why the theory explains the gap between what people say they will do about AI and what they actually do.
@@ -38,11 +43,11 @@ The theory of planned behavior answers that question with three beliefs and one 
 
 **Attitude** is the person's own evaluation, and in this literature it is usually the strongest predictor. [[liu-genai-truthful-declaration-tpb-deterrence-2026|Liu and colleagues (2026)]] found that students who saw truthful declaration of AI use as a good thing were the most likely to intend it, ahead of social pressure and felt control. The practical reading is unglamorous: if a disclosure rule is experienced as a trap, no amount of enforcement machinery will make students want to comply with it.
 
-**Subjective norm** is what the person believes others expect, and for school-age students the expectation that travels furthest is often an adult's. In [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang's (2026) survey of high school students]], what teachers, [[parents-and-families|parents]] and peers expected predicted intention more strongly than students' confidence in their own skill. A staffroom that is silent about AI, or a parent who treats it as cheating, is therefore doing normative work whether or not the school has a policy.
+**Subjective norm** is what the person believes others expect, and for school-age students the expectation that travels furthest is often an adult's. In [[zhang-ai-learning-tools-tpb-high-school-2026|Zhang's (2026) survey of high school students]], what teachers, [[parents-and-families|parents]] and peers expected predicted intention more strongly than students' confidence in their own skill. A staffroom that is silent about AI, or a parent who treats it as [[academic-integrity|cheating]], is therefore doing normative work whether or not the school has a policy.
 
 **Perceived behavioral control** is the belief that one could perform the behavior — not the skill itself, but the sense of having the skill and the latitude to use it. [[gonsalves-student-non-compliance-ai-declarations-2025|Gonsalves and colleagues (2025)]] describe non-declaration as largely deliberate rather than ignorant, driven by fear of consequences and by doubt that declaring would be handled fairly. Students who believe they cannot disclose safely will not disclose, whatever they think of honesty in the abstract.
 
-The ordering is not fixed. A survey of 560 Indonesian university students who already used [[generative-ai|generative AI]], by [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana and colleagues (2026)]], put perceived behavioral control ahead of attitude, left subjective norms with no significant unique association once both were in the model, and found ethical concern trimming intention only slightly. Where students have the tool and feel competent with it, capability carries the model; in school settings where an adult controls access and permission, the normative path widens. The lever a teacher can move is therefore often the one that decides who is allowed to act.
+The ordering is not fixed. A survey of 560 Indonesian [[higher-ed|university]] students who already used [[generative-ai|generative AI]], by [[gomargana-tpb-ethical-genai-use-indonesia-2026|Gomargana and colleagues (2026)]], put perceived behavioral control ahead of attitude, left subjective norms with no significant unique association once both were in the model, and found [[ethics|ethical]] concern trimming intention only slightly. Where students have the tool and feel competent with it, capability carries the model; in school settings where an adult controls access and permission, the normative path widens. The lever a teacher can move is therefore often the one that decides who is allowed to act.
 
 
 ## When intention and behavior come apart
@@ -65,10 +70,10 @@ The theory is about conduct, not about learning. It says nothing about whether t
 
 Two limits bind its use. Most tests are cross-sectional and [[self-report-measures|self-reported]], so they establish association rather than causation, and they cannot show whether attitude produced behavior or the reverse. And intention is a poor proxy for action exactly where practitioners care most: anxious students, sanctioned students and students who fear being judged all report intentions their behavior does not match.
 
-## Practical guidance
+## Implications for Practice
 
 - **Diagnose before you announce.** If a policy is being ignored, ask whether students judge the act as pointless, expect peers and staff to disregard it, or doubt they can comply without penalty. Those need different responses.
-- **Make the norm visible and adult.** Since adult expectations outweighed self-assessed skill in the high school data, staff should state their own position in class rather than leaving students to infer it from each other.
+- **Make the norm visible and adult.** Since adult expectations outweighed self-assessed skill in the [[secondary-education|high school]] data, staff should state their own position in class rather than leaving students to infer it from each other.
 - **Design disclosure so it is not a confession.** Beliefs about fair handling carried more weight than the size of the penalty, and heavier penalties coincided with worse attitudes.
 - **Track use, not intent.** Surveys that stop at willingness will overstate what happens in the assignment, particularly for anxious students.
 

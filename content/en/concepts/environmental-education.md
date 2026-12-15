@@ -1,7 +1,7 @@
 ---
 title: "Environmental Education"
 created: "2026-09-20T12:40:00-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-education]
 pedagogy: [inquiry-based-learning, situated-learning, critical-pedagogy]
@@ -13,6 +13,11 @@ confidence: medium
 reviewed_by: [editor]
 connected_concepts: [sustainability, global-south, critical-pedagogy, inquiry-based-learning, science-education, engineering-education, teacher-education, curriculum-design, ethics, governance]
 connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-inquiry-ssi-climate, aied-carbon-footprint-reporting, llm-environmental-impact-student-usage-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Environmental Education** — teaching about climate, sustainability and the natural world, which in [[ai-education|AI in education]] has become two things at once: a subject that AI can support through [[inquiry-based-learning|inquiry]] and [[situated-learning|situated]] learning, and a cost that AI imposes, since energy-intensive [[llm|language models]] run on every student laptop carry an environmental footprint of their own. The two halves are treated together, because [[sustainability|sustainability]] education delivered by a carbon-intensive tool raises a question no single frame answers on its own.
@@ -20,13 +25,13 @@ connected_articles: [daniel-ai-sustainability-scoping-review-2026, ai-assisted-i
 ## Questions to Consider
 
 - "AI and environmental education" can mean two very different things: using AI to teach *about* climate and sustainability, and reducing the environmental cost of *using AI* in classrooms. Which do you hear in your institution — and which has a budget line attached?
-- If a university teaches climate science with an energy-intensive [[llm|large language model]] on every student laptop, has it advanced environmental education or undercut it? What would have to be true for the answer to be "both"?
+- If a [[higher-ed|university]] teaches climate science with an energy-intensive [[llm|large language model]] on every student laptop, has it advanced environmental education or undercut it? What would have to be true for the answer to be "both"?
 - [[ai-assisted-inquiry-ssi-climate|One experiment]] found AI-assisted inquiry improved climate decision-making over inquiry alone, with gains concentrated on the weakest steps. Would you trust an AI-supported climate unit in your classroom, and what would you need to see first?
 - Nearly no [[ai-education|AIED]] papers report their compute or carbon footprint. Is unreported [[sustainability|sustainability]] impact a research problem, a procurement problem, a teaching problem, or none of these?
 
 ## Introduction
 
-**Environmental education** develops learners' understanding of ecological systems, climate, and human–environment interdependence, together with the dispositions and competences to act on them. It is often framed institutionally as Education for Sustainable Development (ESD) or "green education." In an AI-in-education context the term carries a tension that runs through the field without always being named. The tension sets **AI as a tool for environmental education** (teaching climate and sustainability content with generative tools) against **the environmental footprint of AI itself** (the carbon, water, and energy cost of the models institutions deploy). These are different questions with different evidence, actors, and remedies; conflating them — as several papers and most strategy documents do — makes it impossible to say who is accountable for what.([[daniel-ai-sustainability-scoping-review-2026|Daniel et al., 2026]])([[aied-carbon-footprint-reporting|Eimler et al., 2026]])
+**Environmental education** develops [[learners|learners]]' understanding of ecological systems, climate, and human–environment interdependence, together with the dispositions and competences to act on them. It is often framed institutionally as Education for Sustainable Development (ESD) or "green education." In an AI-in-education context the term carries a tension that runs through the field without always being named. The tension sets **AI as a tool for environmental education** (teaching climate and sustainability content with [[generative-ai|generative]] tools) against **the environmental footprint of AI itself** (the carbon, water, and energy cost of the models institutions deploy). These are different questions with different evidence, actors, and remedies; conflating them — as several papers and most strategy documents do — makes it impossible to say who is accountable for what.([[daniel-ai-sustainability-scoping-review-2026|Daniel et al., 2026]])([[aied-carbon-footprint-reporting|Eimler et al., 2026]])
 
 ## Two things called "environmental education with AI"
 
@@ -62,12 +67,12 @@ The [[meta-analysis-systematic-review|scoping review]] organizing this literatur
 ## What the evidence does not yet establish
 
 - **No footprint evidence for environmental education specifically.** Carbon and energy figures come from general LLM studies and a CS-context benchmark; nothing measures the environmental cost of an AI-supported climate or ESD curriculum.
-- **No learning-gain evidence for footprint interventions.** Eco-feedback changed choices in a lab-like study; nothing shows it changes habits, assessment outcomes, or procurement.
+- **No learning-gain evidence for footprint interventions.** Eco-feedback changed choices in a lab-like study; nothing shows it changes habits, [[assessment|assessment]] outcomes, or procurement.
 - **No causal evidence for the curriculum frameworks.** AI-SEE is a single-site self-report case and E3-HOT a design blueprint with no implemented study; the SDP lesson-design result has no control group.
 - **No large-scale or cross-context evidence.** Every empirical result here is single-site, and the teacher studies rest on small purposive samples with weak instruments.
 - **The two halves are rarely studied together**, even though both bear on the same classroom.
 
-## Implications for AI in education
+## Implications for Practice
 
 1. **Name which question you are answering.** Strategies that use "sustainability" for both AI-for-climate-teaching and AI's own footprint hide the accountability gap [[daniel-ai-sustainability-scoping-review-2026|Daniel et al. (2026)]] identify; keep the agendas separate, with separate owners.
 2. **Treat footprint disclosure as field infrastructure.** Reporting compute and carbon beside accuracy — with a sustainability statement even when measurement is imperfect — is the only route out of the incompatible-metrics problem.

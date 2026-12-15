@@ -1,7 +1,7 @@
 ---
 title: Belonging
 created: "2026-11-28T14:43:27-05:00"
-updated: "2026-11-28T16:10:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [learner-identity]
 technology: [generative-ai, conversational-ai]
@@ -16,6 +16,11 @@ ai_assist:
     role: drafting
     date: "2026-11-28"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 > **Belonging** — a student's perception that they are a member of a learning community, accepted by the people in it, and valued enough that their participation counts. It is narrower than liking a course and broader than friendship: a student can enjoy a class and still feel like a guest in the discipline. In AI-supported teaching the question is whether the tool widens the door into that community or becomes a substitute for the human contact that builds it.
@@ -66,9 +71,9 @@ The second is whether group talk is still reciprocal. [[nixon-social-cost-ai-tea
 
 The third is timing. [[studente-chatbot-design-international-students-2026|Studente's interviews]] place community formation in the first weeks, before academic pressures peak. A belonging intervention scheduled for mid-term is aimed at the wrong month.
 
-## Practical guidance
+## Implications for Practice
 
-- **Budget the human contact.** Treat relational work — feedback conversations, small-group check-ins, naming students — as the part of the course AI must not absorb, and say so when you decide what to automate.
+- **Budget the human contact.** Treat relational work — [[feedback|feedback]] conversations, small-group check-ins, naming students — as the part of the course AI must not absorb, and say so when you decide what to automate.
 - **Represent students in the material.** Personalized problem contexts and examples drawn from students' own lives do belonging work that generic praise does not.
 - **Protect reciprocity in group work.** If a model joins a group, give it a bounded role and check whether students are still building on each other, not just producing.
 - **Watch the first month.** Route effort into early community formation, especially for international and commuter students, rather than waiting for signs of isolation.

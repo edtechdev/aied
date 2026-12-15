@@ -1,7 +1,7 @@
 ---
 title: E-Portfolio
 created: "2026-08-20T09:00:00-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 pedagogy: [student-engagement]
 technology: [generative-ai]
@@ -12,9 +12,14 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [assessment, authentic-assessment, formative-assessment, feedback, feedback-literacy, generative-ai, self-regulated-learning, metacognition, student-engagement, language-learning, higher-ed, reflection]
 connected_articles: [ni-lam-multiliteracies-ai-portfolio-2026, sutama-chatgpt-eportfolio-speaking-2026, responsible-assessment-ai-era-stanford-2026, zhan-boud-du-authentic-assessment-scoping-review-2025, beyond-detection-authentic-assessment-ai-2025, elsayed-pedagogical-symbiosis-posthuman-learner, pbl-structural-conditions-ai-2026, learn-framework-responsible-genai-pbl-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **E-Portfolio (e-portfolio)** — a digital collection of a learner's work, reflections, and evidence of achievement, used for [[assessment|assessment]], learning, and evaluation. In the AI era, e-portfolios have emerged as a relatively **AI-robust and AI-assisted** assessment form: they capture the *process* of learning (reasoning, drafting, reflection) rather than just the final artifact, making them valuable against the collapse of the artifact-as-proxy, and [[generative-ai|generative AI]] can support their creation, [[feedback|feedback]], and evaluation.
+> **E-Portfolio (e-portfolio)** — a digital collection of a [[learners|learner]]'s work, reflections, and evidence of achievement, used for [[assessment|assessment]], learning, and evaluation. In the AI era, e-portfolios have emerged as a relatively **AI-robust and AI-assisted** assessment form: they capture the *process* of learning (reasoning, drafting, reflection) rather than just the final artifact, making them valuable against the collapse of the artifact-as-proxy, and [[generative-ai|generative AI]] can support their creation, [[feedback|feedback]], and evaluation.
 
 ## Questions to Consider
 
@@ -32,7 +37,7 @@ E-portfolios are a form of [[authentic-assessment|authentic assessment]] and [[f
 The research shows e-portfolios are increasingly central to productive AI integration and assessment redesign.
 
 - **Portfolio assessment is relatively robust to generative AI.** [[zhan-boud-du-authentic-assessment-scoping-review-2025|Zhan, Boud & Du (2025)]] identify **social contribution portfolios** and co-created artifacts with auditable provenance chains among the authentic-assessment forms most robust to generative AI. [[beyond-detection-authentic-assessment-ai-2025|Beyond detection (2025)]] likewise recommends **annotated portfolios / oral defenses / recorded walkthroughs** to probe reasoning in real time, mirroring professional practice.
-- **AI-assisted portfolio assessment.** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam (2026)]] study students' perceptions of **AI-assisted portfolio assessment** for multiliteracies development, showing AI can support the portfolio *process* (feedback, drafting, reflection) and enhance engagement while students evaluate [[ai-feedback-quality|AI feedback]] critically.
+- **AI-assisted portfolio assessment.** [[ni-lam-multiliteracies-ai-portfolio-2026|Ni & Lam (2026)]] study students' perceptions of **AI-assisted portfolio assessment** for multiliteracies development, showing AI can support the portfolio *process* (feedback, drafting, reflection) and enhance [[student-engagement|engagement]] while students evaluate [[ai-feedback-quality|AI feedback]] critically.
 - **ChatGPT + e-portfolio for [[language-learning|language learning]].** [[sutama-chatgpt-eportfolio-speaking-2026|Laksana et al. (2026)]] combine ChatGPT with e-portfolio assessment (CEA model) for EFL speaking: MANOVA showed significant gains in speaking performance (F(1)=48.554, p<.001) and [[feedback-literacy|feedback literacy]] (F(1)=16.135, p<.001), with e-portfolios supporting both speaking ability and the [[metacognition|metacognitive]] abilities to use feedback effectively.
 - **Portfolios as AI-era assessment strategy.** [[responsible-assessment-ai-era-stanford-2026|Responsible assessment (2026)]] argues for shifting from one-shot testing to **continuous embedded assessment using portfolios** and competency-based approaches. [[pbl-structural-conditions-ai-2026|Rowe (2026)]] names portfolios (with orals and observed practice) as partial answers to the open problem of assessment at scale when the artifact-as-proxy has broken.
 - **Portfolios as assessable learning traces.** [[learn-framework-responsible-genai-pbl-2026|Uden & Hwang (2026)]] use **personal learning portfolios** as a LEARN-framework mechanism — assessable learning traces (portfolios, AI-use disclosure) that make AI reliance transparent and auditable.

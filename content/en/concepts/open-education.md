@@ -1,7 +1,7 @@
 ---
 title: "Open Education"
 created: "2026-10-28T18:32:28-04:00"
-updated: "2026-11-22T12:10:00-05:00"
+updated: "2026-12-15T08:15:00-05:00"
 type: concept
 technology: [open-source, generative-ai]
 pedagogy: [active-learning, collaborative-learning]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-10-28"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 connected_concepts: [open-source, legal-issues-and-risks, regulation, generative-ai, educational-policy-ai, governance, equity-in-ai-education, curriculum-design, active-learning, collaborative-learning, authentic-assessment, sustainability, global-south, ai-literacy, digital-divide, accessibility, change-management]
 connected_articles: [beznosko-local-ai-rag-physics-oer-2026, powell-chatbot-enhanced-oer-composition-2026, jordan-faculty-ai-oer-creation-2025, tlili-double-edged-sword-oer-generative-ai-2026, atenas-oer-digital-public-goods-2026, deimann-rethinking-openness-ai-2026, clinton-lisell-open-pedagogy-ai-tools-2026, duan-open-educational-practices-evolution-2026, guo-teachers-ai-literacy-open-education-practices-2026, rodes-paragarino-oer-generative-ai-framework-2026, gonzalez-miy-active-learning-mentoring-ai-oer-2026, ryu-developing-ai-literacy-oer-2026, ahmadfard-interactive-oer-review-2026, patino-ai-international-cooperation-open-education-2026, peng-personalized-recommendation-oer-2026, panda-editorial-digital-transformation-open-education-2026]
@@ -43,9 +47,9 @@ The AI-era literature is therefore about three things at once: the resource, the
 
 ## What openness actually covers
 
-An open educational resource is content released under a license that permits reuse, revision, remixing and redistribution. Everything else in the field is downstream of that permission and of the obligation to attribute it. [[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy (2026)]] shows what the obligation looks like in a small project: eleven participants working online for two weeks produced a six-page site, a [[conversational-ai|chatbot]], a manual and five video tutorials, released under CC BY-NC-SA, and the resulting package scored high on transparency while scoring only medium on licensing, replicability, adaptability and accessibility. Open in name, partially open in use.
+An open educational resource is content released under a license that permits reuse, revision, remixing and redistribution. Everything else in the field is downstream of that permission and of the obligation to attribute it. [[gonzalez-miy-active-learning-mentoring-ai-oer-2026|González Miy (2026)]] shows what the obligation looks like in a small project: eleven participants working online for two weeks produced a six-page site, a [[conversational-ai|chatbot]], a manual and five video tutorials, released under CC BY-NC-SA, and the resulting package scored high on transparency while scoring only medium on licensing, replicability, adaptability and [[accessibility|accessibility]]. Open in name, partially open in use.
 
-The licensing literature is granular because the failures are granular. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] builds a seven-principle [[rubrics|rubric]] for reviewing openly licensed AI literacy material from a purposive sample of sixteen core papers, a seventeen-paper extension and thirty-six targeted references. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello and Havemann (2026)]] argue that the unit of governance should move from the resource to the infrastructure that hosts it, since a commons of individual files without a maintained platform is a fragmentation problem rather than a commons.
+The licensing literature is granular because the failures are granular. [[ryu-developing-ai-literacy-oer-2026|Ryu (2026)]] builds a seven-principle [[rubrics|rubric]] for reviewing openly licensed AI literacy material from a purposive sample of sixteen core papers, a seventeen-paper extension and thirty-six targeted references. [[atenas-oer-digital-public-goods-2026|Atenas, Farrow, Caldwell, Costello and Havemann (2026)]] argue that the unit of [[governance|governance]] should move from the resource to the infrastructure that hosts it, since a commons of individual files without a maintained platform is a fragmentation problem rather than a commons.
 
 ## Generation collapse and the digital public goods turn
 
@@ -53,7 +57,7 @@ Course production is where the shift is already measurable: [[mooc-to-maic|MAIC]
 
  [[tlili-double-edged-sword-oer-generative-ai-2026|Tlili, Farrow, Bozkurt, Amiel, Wiley and Downes (2026)]] organize that shift around five framing questions and reach an unsettling legal reading. Because the United States Copyright Office treats prompts alone as insufficient for authorship, a purely AI-generated resource may fall into the public domain and qualify, on a strict reading, as open by default. Their term for the opposite failure is openwashing, where an artifact is presented as open while its training data, its pipeline or its license is not. The authorship question is also a legal question before it is a licensing one, and [[legal-issues-and-risks|the legal and copyright side]] runs through misconduct as much as through ownership.
 
-The policy response in this literature is to reclassify. Atenas and colleagues propose treating OER as digital public goods, which moves the remedy from producing more content to building publicly governed, non-commercial infrastructure. They measure that infrastructure against the ROAM-X principles and the FAIR data standards, and describe a landscape already holding over two billion openly licensed works and 303 Internet Universality Indicators. That is a defensible redirection of a movement that spent two decades on content production.
+The [[educational-policy-ai|policy]] response in this literature is to reclassify. Atenas and colleagues propose treating OER as digital public goods, which moves the remedy from producing more content to building publicly governed, non-commercial infrastructure. They measure that infrastructure against the ROAM-X principles and the FAIR data standards, and describe a landscape already holding over two billion openly licensed works and 303 Internet Universality Indicators. That is a defensible redirection of a movement that spent two decades on content production.
 
 The institutional case for openness is also made on autonomy. [[panda-editorial-digital-transformation-open-education-2026|Panda (2026)]] argues in an editorial that digital transformation in open and flexible learning is pedagogic transformation rather than technology adoption, and that a technology earns credence only when it aligns with an appropriate pedagogy in a local context. [[rodes-paragarino-oer-generative-ai-framework-2026|Rodés-Paragarino and Atenas (2026)]] turn that into a seven-pillar framework for responsible integration of OER and generative AI, built from a documentary analysis plus expert validation and a participatory workshop with 81 participants in Bilbao in December 2025.
 
@@ -79,6 +83,10 @@ The [[global-south|Global South]] dimension is where the evidence thins most. Th
 Two papers in this batch are about production systems rather than policy. [[peng-personalized-recommendation-oer-2026|Peng (2026)]] develops a hybrid deep recommender for OER and reports 93.6 percent accuracy, 92.5 percent precision, 91.0 percent recall and a 90.2 F1 score on 2,400 interaction records. Its own comparison table shows a BERT4Rec baseline at 90.8 F1 with equal recall, and the dataset section leaves user count, item count and sparsity as placeholders. The modeling claim is modest; the pattern is familiar, in that an advance over a strong baseline is smaller than the headline.
 
 The second is a reminder that a generative system can be open and its content closed. OATutor pairs an MIT codebase with CC BY OpenStax algebra texts, which means the licenses of code and content have to be kept compatible by design. That single technical obligation is the clearest practical form of the open source and open education relationship: different objects, same legal machinery, and a compatibility constraint that falls on whoever assembles both.
+
+## Implications for Practice
+
+Instructors can separate the licensed layer from the model-generated one when building a resource with AI, since generated text may not carry the authorship a license needs to attach. Program leads can keep a trained assistant inside the course, grounded in one open textbook and its documents, so the tool extends the resource rather than replacing it. Policymakers can fund maintained public infrastructure instead of more content, treating open resources as digital public goods that need a governor rather than another grant-funded file. Administrators can report adaptation and reuse alongside completion and satisfaction when claiming a benefit from openness, since adaptation is what the license adds and what the evidence rarely tests. Researchers can test whether a second institution can revise, translate or localize a resource, because claims that openness redistributes capacity are asserted more often than shown. Instructional designers can agree who owns a student's published work and who consents to its release before the assignment begins, and record both.
 
 ## Common Misconceptions
 

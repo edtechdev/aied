@@ -1,7 +1,7 @@
 ---
 title: "Creative Writing"
 created: "2026-12-11T14:35:00-05:00"
-updated: "2026-12-12T04:07:28-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 > **Creative writing** — the teaching of craft in fiction, poetry, and the workshop that responds to both, judged on whether the choices are the writer's and whether they work. [[generative-ai|Generative AI]] presses hardest on this genre because it supplies the conventional surface a workshop teaches to beginners, so the value of the writing shifts from the text toward the reader and the writer behind it.
@@ -33,11 +38,11 @@ ai_assist:
 
 ## Introduction
 
-Creative writing is the teaching of craft: fiction, poetry, and the workshop that responds to both, and a branch of [[writing-education|writing education]] whose assessment runs on different evidence from the rest. Its assessment differs from [[composition|composition]] in a way that matters here. An argumentative essay is judged on whether the reasoning holds; a poem is judged on whether the choices are the writer's and whether they work. Both judgments are made by a reader, but only the second collapses when the reader cannot tell whose choices they are reading.
+Creative writing is the teaching of craft: fiction, poetry, and the workshop that responds to both, and a branch of [[writing-education|writing education]] whose [[assessment]] runs on different evidence from the rest. Its assessment differs from [[composition|composition]] in a way that matters here. An argumentative essay is judged on whether the reasoning holds; a poem is judged on whether the choices are the writer's and whether they work. Both judgments are made by a reader, but only the second collapses when the reader cannot tell whose choices they are reading.
 
 Craft is also the part of [[creativity|creativity]] that a course can teach, which is why a tool that supplies it unsettles this genre more than the others. That is the fault line the evidence below keeps finding. [[generative-ai|Generative AI]] is very good at the conventional surface of a genre — the register of a short story, the shape of a lyric — which is exactly the layer a workshop's least experienced writers struggle with and exactly the layer that distinguishes one writer from another least. The result is a genre where AI raises judged quality while flattening the variation that made the writing worth reading.
 
-Three of the four studies here involve school-age writers rather than university workshops. That is a limit of the evidence, not a choice of framing, and it is stated plainly at the end.
+Three of the four studies here involve school-age writers rather than [[higher-ed|university]] workshops. That is a limit of the evidence, not a choice of framing, and it is stated plainly at the end.
 
 ## What the evidence shows
 

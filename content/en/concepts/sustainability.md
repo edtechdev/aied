@@ -1,7 +1,7 @@
 ---
 title: Sustainability
 created: "2026-08-28T14:40:00-04:00"
-updated: "2026-12-04T12:16:56-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 connected_podcasts: [learnification-trap]
 connected_videos: [critiques-of-ai-in-education]
 type: concept
@@ -15,6 +15,11 @@ institutions: [educational-policy-ai, governance]
 reviewed_by: [editor]
 connected_concepts: [ethics, governance, ai-education, higher-ed, k-12, teacher-education, teacher-role, learning-design, engineering-education, critical-thinking, cognitive-offloading, agency, open-source, critiques-of-ai-in-education]
 connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partnership-ethics-genai-higher-education-2026, daniel-ai-sustainability-scoping-review-2026, alsuhaymi-sustainable-education-ai-digitalization-2026, liu-ai-sustainable-engineering-education-2026, riandi-teacher-ai-green-energy-education-2026, talebzadeh-ai-green-education-2026, shen-sustainable-ai-knowledge-base-cs-education-2026, llm-environmental-impact-student-usage-2026, zhu-e3-hot-embodied-intelligence-sustainable-learning, komodromos-generative-ai-pedagogical-sustainability-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 > **Sustainability** — the intersection of two concerns: how AI can be used *for* sustainability outcomes in education (AI for sustainability, including Education for Sustainable Development and green education), and how to make AI itself *sustainable* (sustainable AI, reducing the environmental, ethical, and social footprint of AI systems in education). As both users and developers of AI, educational institutions must advance environmental and social goals while ensuring responsible, ethical AI use.
 
@@ -23,14 +28,14 @@ connected_articles: [lim-ai-wearables-environmental-empathy-2024, gillette-partn
 - The field separates two pathways: 'AI for sustainability' and 'sustainable AI.' Can you think of a way an AI tool could advance one goal while undermining the other?
 - Training and running [[llm|large language models]] carries a real carbon and water footprint. When an institution promotes sustainability as a value while deploying energy-intensive AI, what tensions arise — and who should weigh them?
 - Before you read on, how would you define 'sustainable education'? It is treated as a value-based, human-centered project distinct from using education as an instrument for sustainability — how do those differ?
-- If education is expected to build learners' 'sustainability consciousness,' what role might AI play in that — and could AI integration in the curriculum teach sustainability while its own footprint quietly contradicts the lesson?
+- If education is expected to build [[learners|learners]]' 'sustainability consciousness,' what role might AI play in that — and could AI integration in the curriculum teach sustainability while its own footprint quietly contradicts the lesson?
 - What would it mean for an educational institution to be genuinely sustainable in its AI use, and which of its decisions (procurement, deployment, teaching) do you think matter most?
 
 ## Introduction
 
 Sustainability in AIED spans three overlapping framings: **sustainable education** (a value-based, human-centered educational project), **sustainability in education** (using education as an instrument for sustainability), and **education for sustainable development** (ESD, the global policy agenda, especially [[k-12|Sustainable Development Goal 4]]). AI intersects each of these differently — and the field distinguishes two core pathways: **AI for sustainability** (AI as a tool to achieve sustainability outcomes) and **sustainable AI** (reducing AI's own environmental and ethical footprint).
 
-The environmental pathway has a documented gap: [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] report that [[generative-ai|genAI]]'s environmental consequences were not discussed in the university's policy documents at the study site, and argue that institutional guidance omitting them fails to address the concerns teachers and students hold.
+The environmental pathway has a documented gap: [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] report that [[generative-ai|genAI]]'s environmental consequences were not discussed in the university's [[educational-policy-ai|policy documents]] at the study site, and argue that institutional guidance omitting them fails to address the concerns teachers and students hold.
 
 ## The two-part taxonomy
 
@@ -47,7 +52,7 @@ A growing body of work treats AI as a tool *for* [[environmental-education|susta
 - **AI in green and sustainable education.** [[talebzadeh-ai-green-education-2026|Talebzadeh (2026)]] found AI-assisted [[learning-design|instructional design]] under Sustainable Development Pedagogy constraints improved teacher workflows and [[pedagogy|pedagogical]] design. [[riandi-teacher-ai-green-energy-education-2026|Riandi et al. (2026)]] found that teachers' practical use of AI in science/green energy and their involvement in developing ESD-aligned materials — more than abstract AI knowledge or attitudes — predicted their capacity to integrate AI into [[k-12|green energy education]].
 - **Sustainability as a value-based project.** [[alsuhaymi-sustainable-education-ai-digitalization-2026|Alsuhami & Atallah (2026)]] argue AI's contribution to sustainable education is conditional and governance-mediated: it supports sustainability only when adoption is subordinated to explicit educational values and human-centered purposes, rather than to technologization and commodification. This ties sustainability to [[ethics|ethics]] and [[critical-pedagogy|critical pedagogy]].
 
-Evidence for the affective route is thinner than the framing. In a small demonstration, generative-filled images of a polluted landscape produced about twice the electrodermal arousal of a real photograph, while empathy and stewardship went unmeasured ([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
+Evidence for the affective route is thinner than the framing. In a small demonstration, generative-filled images of a polluted landscape produced about twice the electrodermal arousal of a real photograph, while [[empathy|empathy]] and stewardship went unmeasured ([[lim-ai-wearables-environmental-empathy-2024|Lim et al., 2024]]).
 
 ## Making AI itself sustainable
 
@@ -66,6 +71,18 @@ A related strand frames sustainability not only as an environmental or instituti
 ## Connections to other concepts
 
 Sustainability and AI in education sits at the intersection of [[ethics|ethics]], [[governance|governance]], [[ai-education|AI education]], and the environmental/energy sciences. It draws on [[teacher-education|teacher education]] and [[teacher-role|teacher role]] for capacity-building, on [[learning-design|learning design]] for pedagogy, and connects [[cognitive-offloading|cognitive offloading]] and [[critical-thinking|critical thinking]] through the "sustainable learning" lens. Because both pathways are cross-cutting, sustainability is a foundational theme that appears across [[higher-ed|higher education]], K-12, and professional contexts.
+
+## Implications for Practice
+
+Administrators can require carbon and water figures in the AI policy and in every procurement request, since guidance that omits them leaves a tension students and staff already see unaddressed.
+
+Teacher educators can build a workshop around making a sustainability teaching resource with AI rather than around AI concepts. Teachers' grasp of the technology mattered less for green-energy teaching than their practical involvement in producing aligned materials.
+
+Faculty developers can add a screening step to any AI-assisted curriculum design, checking whether generated tasks widen sustainability thinking or recycle the textbook's usual examples. A model inherits the priorities of its source material unless a reviewer intervenes.
+
+Instructors can give classes a task that uses AI on a campus or systems problem and requires students to check its output against real constraints, so the tool serves the sustainability content rather than becoming the lesson.
+
+Administrators can choose a local deployment on ordinary machines with openly licensed material for routine assistants. The same arrangement lowers energy and spend together and keeps student data on site.
 
 ## Common Misconceptions
 

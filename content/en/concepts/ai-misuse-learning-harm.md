@@ -1,7 +1,7 @@
 ---
 title: AI Misuse and Learning Harm
 created: "2026-08-12T19:08:47-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 connected_faqs: [does-ai-help-students-learn, how-ai-impacts-students, asynchronous-online-courses-ai]
 type: concept
 foundations: [cognitive-offloading]
@@ -12,6 +12,11 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [self-directed-learning, remote-proctoring, cognitive-offloading, academic-integrity, assessment, self-regulated-learning, motivation, metacognition, scaffolding, generative-ai, student-experience, cognitive-surrender]
 connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rho-disengaged-conversational-behaviors-2026, genai-thoughtless-use-self-directed-learning-2026, generative-ai-guardrails-harm-learning, genai-performance-vs-learning, ai-availability-student-motivation, genai-skill-bypass-literacy, cognitive-shift-ai-education, misiejuk-cognitive-offloading-prompting-2026, cognitive-commons-ai-expertise-regeneration, lodge-loble-cognitive-offloading-2026, ai-overreliance-complex-adaptive-system-2026, academic-erasure-complexity-ai-writing-2026, ai-dependency-self-efficacy-teacher-support-burnout-2026, uneven-impact-generative-ai-student-learning-2026, this-is-how-we-ai-teaching-guide-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **AI misuse and learning harm** — the causal relationship between students offloading [[cognitive-offloading|cognitive work]] to [[generative-ai|generative AI]] and reduced durable learning, even when immediate task performance rises. The defining feature is a performance–learning gap: AI inflates assisted performance while degrading unassisted, closed-book, and retention outcomes.
@@ -21,13 +26,13 @@ connected_articles: [gillette-partnership-ethics-genai-higher-education-2026, rh
 - A student can perform better in the moment while learning less over time — AI can raise assisted performance while degrading later, unassisted achievement. When have you felt you 'learned' something that vanished the moment the tool was gone?
 - The central finding is a performance–learning gap: students who used an unguarded [[intelligent-tutoring|AI tutor]] scored 48% higher on practice but 17% lower on closed-book exams. How does that change how you'd interpret a strong grade earned with AI help?
 - Misuse is about substitution — delegating the drafting, recall, or analysis that builds durable understanding — rather than using AI as a complement. Where would you draw the line between AI helping you learn and AI learning for you?
-- Students in the harmed group did not perceive they learned less. If learners can't tell they're being harmed, what should an instructor watch for instead of trusting student self-reports?
+- Students in the harmed group did not notice that their own learning had declined. If [[learners|learners]] can't tell they're being harmed, what should an instructor watch for instead of trusting student self-reports?
 - The harm is selective by assessment type: it shows up on proctored, closed-book measures but can be hidden when coursework can't distinguish AI-assisted from independent work. What kind of assessment would actually reveal whether students learned?
 - Guardrailed 'hint-not-answer' AI eliminated the harm while preserving the benefit. What would it take to design AI help that supports learning without becoming a crutch?
 
 ## Introduction
 
-AI misuse is distinct from AI use. Use describes employing AI as a complement to learning — [[feedback|feedback]], brainstorming, or revision help that keeps the learner's cognitive work in the loop. Misuse describes substitution: delegating to AI the very mental processes (drafting, recall, analysis, revision) that build durable understanding. The documented harm is not that misuse fails to help; it is that misuse actively degrades later, unassisted achievement.
+AI misuse is distinct from AI use. Use describes employing AI as a complement to learning — [[feedback|feedback]], brainstorming, or revision help that keeps the learner's cognitive work in the loop. Misuse describes substitution: delegating to AI the very mental processes (drafting, recall, analysis, revision) that build durable understanding. The documented harm is not that misuse fails to help; it is that misuse actively degrades later, unassisted [[learning-gains|achievement]].
 
 Anticipated harm is itself documented: in Swedish survey and focus-group data, [[gillette-partnership-ethics-genai-higher-education-2026|Gillette et al. (2026)]] report the same fear from Swedish data: 51% of participants (n = 106) thought genAI use could stunt individual development, pointing to erosion of [[critical-thinking|critical thinking]], [[creativity|creativity]] and autonomy rather than to rule-breaking.
 
@@ -39,14 +44,14 @@ The core concept, articulated in [[genai-performance-vs-learning|Yan et al. (202
 
 - **[[cognitive-surrender|cognitive surrender]]** — the term researchers use for students offloading thinking to AI as a passive, unreflective dependency, as opposed to the deliberate, strategic form of [[cognitive-offloading|cognitive offloading]]. It produces a measurable population-level decline in durable knowledge.
 - **Answer-copying as a crutch** — misuse is driven less by AI errors misleading students than by students copying answers instead of learning. When [[student-engagement|engagement]] analysis shows students mostly "ask for the answer," learning harm follows.
-- **Motivation erosion** — the perceived availability of an effortless AI shortcut reduces autonomous motivation and persistence, per [[self-determination-theory|self-determination theory]]. Because persistence is what produces deep learning, its erosion compounds the direct harm.
+- **Motivation erosion** — the perceived availability of an effortless AI shortcut reduces autonomous [[motivation|motivation]] and persistence, per [[self-determination-theory|self-determination theory]]. Because persistence is what produces deep learning, its erosion compounds the direct harm.
 - **Learning displacement** — the substitution of AI output for the effortful processes (elaboration, recall, self-explanation) that consolidate knowledge, consistent with [[cognitive-offloading|Over-Reliance]].
 - **Confusion read as intent.** When instructors do not name AI's intended role in an assignment, students define it by what is easiest, and faculty read the resulting mismatch as cheating rather than as a boundary that was never stated ([[this-is-how-we-ai-teaching-guide-2026|Hanshaw et al., 2026]]).
 
 ## The evidence base
 
 - **Causal field RCT (≈1,000 high-school math students):** an unguarded ChatGPT-style tutor raised assisted practice performance **+48%** but reduced unassisted, [[summative-assessment|closed-book exam]] scores **−17%** — students who never had AI access outperformed those who did. A guardrailed "hint-not-answer" tutor eliminated the harm. Notably, students in the harmed arm did not perceive they learned less.
-- **Population-scale behavioral data (3.2M ALEKS interactions):** study time on AI-susceptible problems fell **−26.9%** cumulatively for college students (high school −31.3%) after ChatGPT's release, with a **−25% decline in odds of a correct response on proctored retention items**. The effect vanished entirely under proctoring, pinning it on off-platform AI use.
+- **Population-scale behavioral data (3.2M ALEKS interactions):** study time on AI-susceptible problems fell **−26.9%** cumulatively for [[higher-ed|college students]] ([[secondary-education|high school]] −31.3%) after ChatGPT's release, with a **−25% decline in odds of a correct response on proctored retention items**. The effect vanished entirely under proctoring, pinning it on off-platform AI use.
 - **A large null result:** exploiting the seasonal drop in ChatGPT use over summer showed **no net change in high-school standardized test averages** — likely because misuse harm is offset in aggregate by productive AI use. This does not contradict the causal harm to durable learning; it cautions against over-generalizing from aggregate test scores.
 
 ## Dependency as a pathway to burnout
@@ -67,7 +72,7 @@ hypothesis than a settled effect size.
 
 The most important practical nuance is that the harm is **selective by assessment type**. It shows up on **proctored, closed-book, and unassisted** measures of durable knowledge. On normal graded coursework that cannot distinguish AI-assisted from independent work, misuse can *inflate* immediate grades. This is why the perceived-vs-actual gap is dangerous: students (and sometimes instructors) see short-term performance gains and miss the erosion of learning that only surfaces when the tool is removed.
 
-**Which reliance, not how much of it.** A survey of 118 students across 12 AI-intensive courses ([[uneven-impact-generative-ai-student-learning-2026|Manikonda et al. 2026]]) separates two behaviors that usage-frequency measures collapse. **Cognitive reliance** — using GenAI to organize, evaluate, combine and decompose — was the strongest predictor of perceived positive impact (β = .495, p < .001), and the offloading it describes is not uniformly harmful: organizing and summarizing ideas and discovering new insights ranked among the features associated with improved perceived learning. **Early reliance** — consulting GenAI *before* independent thought, a traditional search, or an instructor — predicted academic benefit (β = .301, p < .001) *and* negative impact (β = .402, p = .004) at once. The moderation is the part that bears on the literacy remedy above: the association between early reliance and negative impact was absent at low [[ai-literacy|evaluation literacy]] (b = .025, p = .861) and strongest among the students who judge AI output best (b = .688, p < .001), so evaluative skill did not protect against the cost of asking AI first — the students best placed to notice the cost were the ones reporting it. The operational implication is that misuse is partly a question of *timing* relative to the learner's own attempt, not only of volume, which is why interventions that target when AI is consulted sit alongside the assessment-design remedies below.
+**Which reliance, not how much of it.** A survey of 118 students across 12 AI-intensive courses ([[uneven-impact-generative-ai-student-learning-2026|Manikonda et al. 2026]]) separates two behaviors that usage-frequency measures collapse. **Cognitive reliance** — using GenAI to organize, evaluate, combine and decompose — was the strongest predictor of perceived positive impact (β = .495, p < .001), and the offloading it describes is not uniformly harmful: organizing and summarizing ideas and discovering new insights ranked among the features associated with improved perceived learning. **Early reliance** — consulting GenAI *before* independent thought, a traditional search, or an instructor — predicted academic benefit (β = .301, p < .001) *and* negative impact (β = .402, p = .004) at once. The moderation is the part that bears on the literacy remedy above. The association between early reliance and negative impact was absent at low [[ai-literacy|evaluation literacy]] (b = .025, p = .861) and strongest among the students who judge AI output best (b = .688, p < .001). Evaluative skill therefore did not protect against the cost of asking AI first — the students best placed to notice the cost were the ones reporting it. The operational implication is that misuse is partly a question of *timing* relative to the learner's own attempt, not only of volume, which is why interventions that target when AI is consulted sit alongside the assessment-design remedies below.
 
 ## Implications and remedies
 
@@ -105,6 +110,6 @@ The gaming-the-system literature (hint abuse, systematic guessing) has a dialogu
 
 **"The risk is how much AI a student uses."** The risk is what the AI is substituted for. Misuse here means delegating the drafting, recall or analysis that builds durable understanding — substitution rather than complement, and a student can substitute heavily in one task and complement productively in the next. Volume of use is the wrong variable; the division of cognitive labor is the right one.
 
-**"If practice performance is improving, the tool is working."** In the causal field RCT of roughly 1,000 high-school mathematics students, an unguarded ChatGPT-style tutor raised assisted practice performance **+48%** while *reducing* unassisted [[summative-assessment|closed-book exam]] scores by **17%**. The directions are opposite, so any evaluation that reads the practice number as the outcome will certify exactly the harm it is meant to detect.
+**"If practice performance is improving, the tool is working."** In the causal field RCT of roughly 1,000 high-school [[math-education|mathematics]] students, an unguarded ChatGPT-style tutor raised assisted practice performance **+48%** while *reducing* unassisted [[summative-assessment|closed-book exam]] scores by **17%**. The directions are opposite, so any evaluation that reads the practice number as the outcome will certify exactly the harm it is meant to detect.
 
 **"Learners using AI mainly worry about getting caught."** Their stated concerns are developmental. In one study **51% of participants (n = 106)** worried that GenAI use could hamper individual development, naming losses to [[critical-thinking|critical thinking]], creativity and autonomy rather than rule-breaking. The [[academic-integrity|integrity]] framing that dominates institutional discourse is not the one students themselves reach for.

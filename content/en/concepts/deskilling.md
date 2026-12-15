@@ -1,7 +1,7 @@
 ---
 title: Deskilling
 created: "2026-11-28T16:29:16-05:00"
-updated: "2026-12-12T17:12:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [cognitive-offloading]
 pedagogy: [cognitive-psychology, metacognition, prior-knowledge, transfer-of-learning]
@@ -21,6 +21,10 @@ ai_assist:
     role: revision
     date: "2026-12-12"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 
 ---
 
@@ -35,7 +39,7 @@ ai_assist:
 
 ## Introduction
 
-Most AI education guidance asks what a learner may hand to a machine. Deskilling asks a different question: what is left in the person after a term or a career of handing it over.
+Most [[ai-education|AI education]] guidance asks what a learner may hand to a machine. Deskilling asks a different question: what is left in the person after a term or a career of handing it over.
 
 The distinction matters because the two questions can point in opposite directions. Offloading a routine step frees capacity for harder work. Offloading a step the learner has not yet mastered removes the practice that would have built the capability. The same delegation is good or bad depending on what the person already holds.
 
@@ -47,17 +51,17 @@ Three separate levels of loss recur in these studies, and they are often conflat
 
 **Role.** A job is reclassified so that the parts requiring judgment move to the machine and the person keeps the residue. In [[professional-training|professional training]] and [[vocational-education|vocational education]] the loss is not forgetting but a change in what the role practices daily.
 
-Academics describe the role level from the inside. In an open-question survey of all 205 staff at one UK management school, 43 respondents kept interpretation, contextualization and final authorship of their own cases while handing over drafting, summarizing and question writing. They named the loss as cognitive rather than editorial: summarizing removes the reading through which disciplinary judgment is maintained, and habitual use would discourage the reflection the work depends on ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang and Christopoulou, 2026]]). It is self-report of feared rather than observed loss, so it locates the practice respondents expect to stop practicing. At the role level the loss can also appear as a flattening: in a survey of 904 Chinese university teachers, high-frequency generative-AI use weakened the link between techno-efficacy and the cognitive crafting that predicted pedagogical innovation ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie and Zhao, 2026]]).
+Academics describe the role level from the inside. In an open-question survey of all 205 staff at one UK management school, 43 respondents kept interpretation, contextualization and final authorship of their own cases while handing over drafting, summarizing and question writing. They named the loss as cognitive rather than editorial: summarizing removes the reading through which disciplinary judgment is maintained, and habitual use would discourage the reflection the work depends on ([[enang-educators-perspectives-chatgpt-professional-identity-2026|Enang and Christopoulou, 2026]]). It is self-report of feared rather than observed loss, so it locates the practice respondents expect to stop practicing. At the role level the loss can also appear as a flattening: in a survey of 904 Chinese [[higher-ed|university]] teachers, high-frequency generative-AI use weakened the link between techno-efficacy and the cognitive crafting that predicted pedagogical innovation ([[zhao-genai-techno-efficacy-stress-cognitive-crafting-2026|Xie and Zhao, 2026]]).
 
 **Profession.** Junior members skip the struggle that used to produce senior expertise, so the field's stock of people able to check the machine thins out. This is a collective-action problem, not a personal failing.
 
-The levels interact. A profession that stops producing experts loses the supervisors who would notice individual deskilling. That is why the [[lifelong-learning|lifelong learning]] case ends up as a governance question rather than a curriculum one.
+The levels interact. A profession that stops producing experts loses the supervisors who would notice individual deskilling. That is why the [[lifelong-learning|lifelong learning]] case ends up as a [[governance|governance]] question rather than a curriculum one.
 
 ## What the evidence shows about individual skill
 
 Two studies test retention directly. [[chatgpt-programming-performance-retention-ownership-2026|A controlled experiment with 55 undergraduate computer science students]] compared learning introductory C with and without ChatGPT-4.5. The assisted group scored 89% on the coding assessment against 69%, then recalled less of the same material immediately (41% vs. 53%) and at 48 hours (39% vs. 52%). They also attributed 45% of their submitted code to themselves, against 81% in the unassisted group. Because forgetting over 48 hours did not differ between conditions, the gap reads as weaker encoding during [[cognitive-offloading|AI-assisted work]], not faster decay after it. It is the mirror of [[transfer-of-learning|transfer]]: what was never encoded cannot carry over.
 
-The second study is larger and more diagnostic. A preregistered experiment with 704 participants practicing fraction arithmetic found that a ten-percentage-point rise in offloaded learning items was associated with 32% lower odds of answering a test item correctly later. Offloading was also sticky: after offloading one item, participants offloaded the next in 69.7% of cases. [[metacognitive-feedback-anti-deskilling-offloading-2026|Maier et al. (2026)]] cut the odds of offloading to 0.47 and raised the odds of later unaided success to 1.51 by making the consequence visible, as [[metacognition|metacognitive]] feedback, before each choice. An effort-based reward changed neither.
+The second study is larger and more diagnostic. A preregistered experiment with 704 participants practicing fraction arithmetic found that a ten-percentage-point rise in offloaded learning items was associated with 32% lower odds of answering a test item correctly later. Offloading was also sticky: after offloading one item, participants offloaded the next in 69.7% of cases. [[metacognitive-feedback-anti-deskilling-offloading-2026|Maier et al. (2026)]] cut the odds of offloading to 0.47 and raised the odds of later unaided success to 1.51 by making the consequence visible, as [[metacognition|metacognitive]] [[feedback|feedback]], before each choice. An effort-based reward changed neither.
 
 That pair is the strongest evidence available, and it is worth stating its limits. Both are short-horizon and task-specific, both concern practice rather than professional work, and neither follows anyone past a test session.
 
@@ -67,7 +71,7 @@ That pair is the strongest evidence available, and it is worth stating its limit
 
 [[prior-knowledge|Prior knowledge]] decides whether a task is higher-order or routine for the person doing it. [[akcaoglu-offloading-ladder-experience-2026|Akcaoglu (2026)]] builds the *offloading ladder* on that observation: as experience accumulates, more steps become routine and can be delegated, freeing time for the work education values. The ladder stops at the core a person must keep doing to reach [[evaluative-judgment|evaluative judgment]] on the tool's output.
 
-Two findings fix the stakes. Students given GPT-4 practice support scored 48% higher in practice but 17% lower on a closed-book exam, and a single 10–15 minute session was enough to lower later performance. Among endoscopists with more than 2,000 colonoscopies each, unaided detection fell from 28.4% to 22.4% once AI assistance arrived.
+Two findings fix the stakes. Students given GPT-4 practice support scored 48% higher in practice but 17% lower on a [[summative-assessment|closed-book exam]], and a single 10–15 minute session was enough to lower later performance. Among endoscopists with more than 2,000 colonoscopies each, unaided detection fell from 28.4% to 22.4% once AI assistance arrived.
 
 The endoscopic case is the one to teach with. Those clinicians were experts by any measure, and routine work still atrophied. "The expert can offload more" is true about the ladder and false about the outcome.
 
@@ -75,7 +79,7 @@ The endoscopic case is the one to teach with. Those clinicians were experts by a
 
 Skill loss is not confined to procedures. [[shastry-gray-empathy-offloading-2026|Shastry and Gray (2026)]] tested whether believing AI can supply [[empathy|empathy]] reduces the willingness to supply it. Across four studies (N = 249, 494, 743 and 737), perceived AI empathic capacity tracked willingness to offload at b = 0.44, and manipulating that belief moved willingness through perceived capacity alone.
 
-Their fourth study complicates the reassurance. When asked directly, participants said they would offload less to AI than to friends, because they rated AI's empathic capacity low. On a behavioral measure the same participants used fewer empathy words and more indifference words, and judged a student who went to AI as stranger and more desperate. The self-report and the behavior disagree, which is a general warning about measuring deskilling by asking.
+Their fourth study complicates the reassurance. When asked directly, participants said they would offload less to AI than to friends, because they rated AI's empathic capacity low. On a behavioral measure the same participants used fewer empathy words and more indifference words, and judged a student who went to AI as stranger and more desperate. The [[self-report-measures|self-report]] and the behavior disagree, which is a general warning about measuring deskilling by asking.
 
 ## The collective problem
 
@@ -89,13 +93,13 @@ Their fourth study complicates the reassurance. When asked directly, participant
 
 ## The measurement gap
 
-[[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] names what almost nobody has measured: what happens after the assistant is withdrawn for days or weeks. The paper proposes a washout curve with estimable parameters, four qualitative outcomes (elastic rebound, partial plateau, latent scaffold, over-recovery) and six falsifiable predictions. It reports no data of its own. [[favero-critical-ai-tutors-empower-enslave-2025|Favero's (2025) position paper]] set the vocabulary the later studies test, warning of a generation of cognitively atrophied learners without offering evidence of one.
+[[cognitive-washout-ai-skill-decay-2026|Yajee (2026)]] names what almost nobody has measured: what happens after the assistant is withdrawn for days or weeks. The paper proposes a washout curve with estimable parameters, four qualitative outcomes (elastic rebound, partial plateau, latent scaffold, over-recovery) and six falsifiable predictions. It reports no data of its own. [[favero-critical-ai-tutors-empower-enslave-2025|Favero's (2025) position paper]] set the vocabulary the later studies test, warning of a generation of cognitively atrophied [[learners|learners]] without offering evidence of one.
 
 Treat claims about permanent loss as predictions until that work exists. "Assistance displaces the practice that builds skill" is far better supported than "the skill is gone for good".
 
 ## Can AI build skill rather than remove it?
 
-The tool does not set the direction; the interaction mode does. In a survey of 533 university students, [[davor-ai-supported-learning-higher-order-outcomes-2026|AI task scaffolding]] was positively associated with critical thinking (.185) and technical problem solving (.170). Cognitive offloading in the same model ran the other way, at −.240 and −.312. The design is cross-sectional and self-reported, so this is a correlation. It is still the clearest statement in these studies that the sign depends on what the student does with the tool.
+The tool does not set the direction; the interaction mode does. In a survey of 533 university students, [[davor-ai-supported-learning-higher-order-outcomes-2026|AI task scaffolding]] was positively associated with [[critical-thinking|critical thinking]] (.185) and technical [[problem-solving|problem solving]] (.170). Cognitive offloading in the same model ran the other way, at −.240 and −.312. The design is cross-sectional and self-reported, so this is a correlation. It is still the clearest statement in these studies that the sign depends on what the student does with the tool.
 
 Two mechanisms are testable rather than aspirational. Making the consequence visible before each choice cut offloading and raised later unaided success, which turns the decision itself into the lesson. Requiring a specific ask is the other: [[helpcoach-ai-help-seeking-scaffolding-2026|HelpCoach]] intervenes only when a question is too vague, and defines targeted [[help-seeking|help-seeking]] by the knowledge component a student needs and the scaffold type they want.
 

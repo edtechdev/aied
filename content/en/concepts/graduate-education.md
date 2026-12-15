@@ -1,7 +1,7 @@
 ---
 title: Graduate Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-11T18:44:48-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 pedagogy: [professional-training, self-regulated-learning, scaffolding, metacognition, collaborative-learning]
 technology: [generative-ai, llm, simulation, intelligent-tutoring, learning-analytics]
@@ -14,11 +14,17 @@ ai_assist:
     role: drafting
     date: "2026-11-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [academic-integrity, assessment-validity, ai-literacy, cognitive-offloading, evaluative-judgment, professional-training, medical-education, business-education, career-development-and-readiness, oral-assessment]
 connected_articles: [genai-medical-education-transformation-review-2026, packard-thinking-partner-framework-adult-learners-2026, issa-teamwork-framework-academic-integrity-2024, genai-dependence-research-creativity-2026, giancotti-data-provenance-health-ai-curricula-2026, ai-tutor-modality-randomized-field-experiment-2026, assigned-ai-preclass-student-engagement-2026, llm-grading-assistants-public-health-2026, genai-cognitive-offloading-learner-agency-review-2026, patrick-ai-higher-order-thinking-systematic-review-2025, morales-cevallos-ai-forensic-science-education-2026, luo-ai-readiness-graduate-research-self-efficacy-2026, guanilo-pareja-genai-doctoral-supervision-2026, chen-genai-self-directed-learning-graduate-seminar-2026, zaripova-genai-self-regulation-neuroai-competence-2026, idea-model-doctoral-education-genai-2026]
 ---
 
-> **Synthesis:** Graduate education is the level at which AI stops being a study aid and starts competing with the artifact a degree certifies: the thesis chapter, the diagnostic read, the clinical encounter, the admissions essay. The studies that exist cluster in professional and clinical programs, where tutoring, simulated patients, and decision support produce short-term gains, and in the [[assessment]] literature, where the same tools weaken the evidential value of unsupervised text. Supervision is the least studied and most consequential setting, and its evidence is now measured but correlational, with most guidance still design argument.
+> **Graduate Education** — advanced study after a bachelor's degree, in master's, doctoral, or professional programs, where candidates learn to frame questions, produce evidence, and defend their conclusions.
+
+> **Synthesis:** Graduate education is the level at which AI stops being a study aid and starts competing with the artifact a degree certifies: the thesis chapter, the diagnostic read, the clinical encounter, the admissions essay. The studies that exist cluster in professional and clinical programs, where tutoring, [[simulation|simulated patients]], and decision support produce short-term gains, and in the [[assessment]] literature, where the same tools weaken the evidential value of unsupervised text. Supervision is the least studied and most consequential setting, and its evidence is now measured but correlational, with most guidance still design argument.
 
 ## Questions to Consider
 
@@ -38,7 +44,7 @@ The evidence base is thinner than the volume of publication suggests. Most of it
 
 A polished product used to be reasonable evidence that its author understood the work. [[generative-ai|Generative AI]] breaks that inference, so the response has been to redesign the settings where reasoning becomes visible rather than to police the artifact.
 
-- **A research meeting can be designed to expose reasoning.** Prunuske and Adams-Phillips propose three windows for laboratory meetings: [[metacognition|metacognitive]] calibration, conceptual explanation, and collaborative sensemaking, each with diagnostic questions. Their illustrative case is an AI summary that never saw the incubator logs, and a technician who stayed silent. It is a perspective piece with no data ([[prunuske-cognitive-windows-research-meetings-2026]]).
+- **A research meeting can be designed to expose reasoning.** Prunuske and Adams-Phillips propose three windows for laboratory meetings: [[metacognition|metacognitive]] calibration, conceptual explanation, and [[collaborative-learning|collaborative]] sensemaking, each with diagnostic questions. Their illustrative case is an AI summary that never saw the incubator logs, and a technician who stayed silent. It is a perspective piece with no data ([[prunuske-cognitive-windows-research-meetings-2026]]).
 
 - **Disclosure records use; it does not establish warrant.** Mirończuk separates routine delegation from [[cognitive-offloading|cognitive delegation]], where an output shapes which claims or methods count. About 70% of analyzed journals have [[educational-policy-ai|AI policies]], yet explicit disclosure appears in roughly 0.1% of publications since 2023 ([[authorial-warrant-ai-supported-scholarship-2026]]).
 
@@ -52,13 +58,13 @@ A polished product used to be reasonable evidence that its author understood the
 
 ## What the supervisory relationship carries
 
-Supervision is where AI readiness either becomes research capability or remains a personal disposition. In a survey of 425 master's students at 19 Chinese universities, all regular AI users, readiness facilitators reached [[self-efficacy|research self-efficacy]] through perceived supervisor support and AI trust rather than directly. The supervisor-support path was β = 0.201, the direct readiness paths were not significant, and supervisor support carried the strongest direct association with self-efficacy ([[luo-ai-readiness-graduate-research-self-efficacy-2026|Luo et al. (2026)]]). Students who worried about reliability and over-reliance reported higher AI trust, which the authors read as critical scrutiny rather than avoidance. The design is cross-sectional and self-reported, so the path is association, not causation.
+Supervision is where AI readiness either becomes research capability or remains a personal disposition. In a survey of 425 master's students at 19 Chinese universities, all regular AI users, readiness facilitators reached [[self-efficacy|research self-efficacy]] through perceived supervisor support and [[trust|AI trust]] rather than directly. The supervisor-support path was β = 0.201, the direct readiness paths were not significant, and supervisor support carried the strongest direct association with self-efficacy ([[luo-ai-readiness-graduate-research-self-efficacy-2026|Luo et al. (2026)]]). Students who worried about reliability and over-reliance reported higher AI trust, which the authors read as critical scrutiny rather than avoidance. The design is cross-sectional and self-reported, so the path is association, not causation.
 
-The ethics boundary in original research runs through the task, not the tool. [[guanilo-pareja-genai-doctoral-supervision-2026|Guanilo Pareja et al. (2026)]] argue that grammar help and brainstorming differ from unacknowledged analysis or synthesis, so rules naming tools rather than functions will misfire. Their review of 61 sources holds disclosure necessary but not sufficient: declared use still fails if the candidate cannot defend the reasoning behind the text. Machine comments are provisional by design, and the authors propose governance as a cycle reviewed at doctoral milestones. Their propositions are interpretive, offered for testing rather than as measured effects.
+The ethics boundary in original research runs through the task, not the tool. [[guanilo-pareja-genai-doctoral-supervision-2026|Guanilo Pareja et al. (2026)]] argue that grammar help and brainstorming differ from unacknowledged analysis or synthesis, so rules naming tools rather than functions will misfire. Their review of 61 sources holds disclosure necessary but not sufficient: declared use still fails if the candidate cannot defend the reasoning behind the text. Machine comments are provisional by design, and the authors propose [[governance|governance]] as a cycle reviewed at doctoral milestones. Their propositions are interpretive, offered for testing rather than as measured effects.
 
-A single-group seminar shows how easily such gains get overstated. Thirteen graduate students in a 16-week course rose from 80.62 to 87.38 on self-directed learning across all responses, but only eight records could be matched and no unaided test was run ([[chen-genai-self-directed-learning-graduate-seminar-2026|Chen (2026)]]). The paper's usable proposal is procedural: state a goal and an initial judgment before the tool, then explain what was accepted or rejected and what could be done unaided.
+A single-group seminar shows how easily such gains get overstated. Thirteen graduate students in a 16-week course rose from 80.62 to 87.38 on [[self-directed-learning|self-directed learning]] across all responses, but only eight records could be matched and no unaided test was run ([[chen-genai-self-directed-learning-graduate-seminar-2026|Chen (2026)]]). The paper's usable proposal is procedural: state a goal and an initial judgment before the tool, then explain what was accepted or rejected and what could be done unaided.
 
-The level gap is clearest in the comparison most studies omit. Among 381 students at one technical university, graduate students led undergraduates by d = 1.47 on ethics and academic autonomy and d = 1.29 on AI use, while use frequency did not predict competence once ethics and self-regulation entered the model ([[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]]). The graduate target a program can design for is therefore judgment, not exposure.
+The level gap is clearest in the comparison most studies omit. Among 381 students at one technical university, graduate students led undergraduates by d = 1.47 on ethics and academic [[agency|autonomy]] and d = 1.29 on AI use, while use frequency did not predict competence once ethics and [[self-regulated-learning|self-regulation]] entered the model ([[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]]). The graduate target a program can design for is therefore judgment, not exposure.
 
 ## Professional and clinical programs
 
@@ -88,7 +94,7 @@ Inside programs, the more productive responses make the process observable. A fi
 
 The employability literature is mostly a promise. A synthesis of 46 publications organizes the pathway from AI-supported learning to employment through cognitive engagement, [[self-efficacy]], and [[career-development-and-readiness|career adaptability]], then finds that almost everything measured sits at the proximal end: engagement, confidence, perceived employability. Few studies measured employment at all ([[kong-ai-employability-cognitive-engagement-2026]]).
 
-The literacy construct is better specified than it is measured. Zhi, Yang, and Huang interviewed 14 professors who supervise master's and doctoral students and derived five dimensions, from cognitive foundation and operational skills to [[critical-thinking|higher-order thinking]], metacognitive reflection, and ethical responsibility. Their 15-item scale fit 308 graduate students, but each indicator is a single self-report item ([[zhi-modeling-measuring-graduate-genai-literacy-2026]]).
+The literacy construct is better specified than it is measured. Zhi, Yang, and Huang interviewed 14 professors who supervise master's and doctoral students and derived five dimensions, from cognitive foundation and operational skills to [[critical-thinking|higher-order thinking]], metacognitive [[reflection|reflection]], and ethical responsibility. Their 15-item scale fit 308 graduate students, but each indicator is a single self-report item ([[zhi-modeling-measuring-graduate-genai-literacy-2026]]).
 
 Two [[curriculum-design|curriculum]] findings matter for supervisors. Among 36 US health AI programs, 80.6% taught [[ethics]] and 22.2% taught data provenance at the level the authors set, and 76.1% of named instructors came from computational disciplines against 3.3% from the social sciences or [[humanities-education|humanities]]. Among 1,157 graduate students in China, functional GenAI dependence was associated with higher [[self-report-measures|self-reported]] research [[creativity]] (β = 0.457) far more strongly than existential dependence (β = 0.147), with critical thinking carrying about 85% of the functional pathway.
 

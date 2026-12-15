@@ -1,7 +1,7 @@
 ---
 title: AI Avatars and Synthetic Instructors
 created: "2026-11-04T15:58:10-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [human-ai-collaboration, teacher-role]
 pedagogy: [professional-training, experiential-learning, situated-learning, video-education]
@@ -18,6 +18,10 @@ ai_assist:
   - model: deepseek/deepseek-v4.1-flash-1017
     role: drafting
     date: "2026-11-04"
+    agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
     agent: hermes-agent
 connected_concepts: [simulating-students, pedagogical-agent, simulation, virtual-and-augmented-reality, trust, trust-calibration, human-ai-collaboration, ai-use-disclosure, academic-integrity, teacher-education, teacher-role, professional-training, medical-education, assessment-validity, automated-assessment, bias-mitigation, inclusive-learning, embodied-learning, video-education, generative-ai, llm, conversational-ai, intelligent-tutoring, self-efficacy]
 connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avatar-identity-shapes-epistemic-trust-in-ai-mediated-learning, hauk-student-avatars-dialogue-teacher-education-2026, gender-differences-ai-literacy-deepfake, elevate-genai-virtual-tutors, sophie-clinical-communication-ai-assessment-2026, genai-simulate-patient-history-pbl-2026, ai-psychotherapy-training-avatars, aclime-pedagogical-agents-extended-reality-2026, remind-robot-mediated-roleplay-antibullying-2026, personalized-ai-generated-videos-preference-2026, theelen-classroom-simulations-four-layer-framework-2026, voice-based-ai-feedback-interviews-higher-ed-2026, trikonet-trivalence-co-creativity-2026, stillman-dear-gemini-pairr-critical-ai-literacies-2026, wu-singing-syllabus-avatars-2026]
@@ -37,17 +41,17 @@ connected_articles: [wang-ai-avatars-tam-doi-adoption-2026, face-value-how-avata
 
 An AI avatar is a rendered or animated human representation driven by a model; a synthetic instructor is that representation placed in a teaching role. The two are not the same as an agent. [[theelen-classroom-simulations-four-layer-framework-2026|Theelen et al. (2026)]] separate representation from [[agency|agency]]: the avatar is what a participant sees, while the actor behind it may be a peer, a simulation specialist, a script, a rule-based system, or an [[llm|LLM]]. Two identical virtual students can therefore offer entirely different encounters.
 
-The material is organized by role: which role the synthetic human occupies, what evidence exists for it, and what the surface does to the learner's relationship with the system. The literature below spans lecture video, tutoring, clinical simulation, teacher rehearsal, role-play and assessment.
+The material is organized by role: which role the synthetic human occupies, what evidence exists for it, and what the surface does to the learner's relationship with the system. The literature below spans lecture video, tutoring, [[medical-education|clinical simulation]], teacher rehearsal, role-play and [[assessment|assessment]].
 
 ## Six roles a synthetic human can occupy
 
 **Instructor on screen.** A cloned presenter delivers recorded video. In a large online [[undergraduate-education|undergraduate]] course, [[personalized-ai-generated-videos-preference-2026|Tomlinson et al. (2026)]] rendered three domain-tailored variants of each topic with a HeyGen avatar cloned from the instructor, reviewed before publication, and pushed to the LMS.
 
-**Tutor or pedagogical agent.** [[elevate-genai-virtual-tutors|ELEVATE]] builds a 3D avatar tutor that runs entirely on local hardware, with a teacher-facing layer controlling persona, voice, stance and pacing. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] describes the same role in immersive media: an agent that guides, questions and explains.
+**Tutor or pedagogical agent.** [[elevate-genai-virtual-tutors|ELEVATE]] builds a 3D avatar tutor that runs entirely on local hardware, with a teacher-facing layer controlling persona, voice, stance and pacing. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] describes the same role in [[virtual-and-augmented-reality|immersive media]]: an agent that guides, questions and explains.
 
 **Simulated patient or client.** [[sophie-clinical-communication-ai-assessment-2026|SOPHIE 2.0]] offers 24 browser-based clinical scenarios with a talking avatar patient. [[ai-psychotherapy-training-avatars|Riachi et al. (2026)]] apply the pattern to Acceptance and Commitment Therapy, scoring trainee fidelity turn by turn.
 
-**Simulated student.** [[hauk-student-avatars-dialogue-teacher-education-2026|Hauk et al. (2026)]] gave 21 [[teacher-education|preservice teachers]] a ten-minute voice conversation with "Marco", a lower-secondary student who makes a disparaging remark about immigrants.
+**Simulated student.** [[hauk-student-avatars-dialogue-teacher-education-2026|Hauk et al. (2026)]] gave 21 [[teacher-education|preservice teachers]] a ten-minute voice conversation with "Marco", a [[secondary-education|lower-secondary]] student who makes a disparaging remark about immigrants.
 
 **Role-play partner.** [[remind-robot-mediated-roleplay-antibullying-2026|REMind]] has children puppeteer a robotic avatar to rehearse bystander intervention. ACLIME calls this the second interaction mode: an agent holding a defined role for [[situated-learning|situated]] dialogue.
 
@@ -57,7 +61,7 @@ The material is organized by role: which role the synthetic human occupies, what
 
 The evidence is strongest where the synthetic human is a *partner in practice* and weakest where it is a *stand-in for learning*.
 
-For recorded instruction, the outcome measured is preference, not achievement. Across two offerings and 493 respondents, AI-generated personalized videos outranked non-personalized human-recorded ones (mean rank 2.26 versus 2.69, p < .001). The highest-ranked condition, human-recorded personalized video, never existed, so that ranking mixes experience with imagination. The authors report objective learning outcomes as forthcoming.([[personalized-ai-generated-videos-preference-2026|Tomlinson et al., 2026]])
+For recorded instruction, the outcome measured is preference, not [[learning-gains|achievement]]. Across two offerings and 493 respondents, AI-generated personalized videos outranked non-personalized human-recorded ones (mean rank 2.26 versus 2.69, p < .001). The highest-ranked condition, human-recorded personalized video, never existed, so that ranking mixes experience with imagination. The authors report objective learning outcomes as forthcoming.([[personalized-ai-generated-videos-preference-2026|Tomlinson et al., 2026]])
 
 For tutoring, the evidence is engineering feasibility. ELEVATE reached roughly five to six seconds to first audio on consumer hardware by streaming speech, which masked most perceived latency. No controlled user study was run, so effects on learning and [[help-seeking|help-seeking]] remain open.([[elevate-genai-virtual-tutors|Stacchio et al., 2026]])
 
@@ -79,11 +83,11 @@ Two details make this a design problem. Domain moderated the effect: STEM and pr
 
 Authority also arrives through the body. ELEVATE's designers warn that body and voice amplify a tutor's authority. They recommend that the avatar signal uncertainty and invite verification against notes or textbooks.([[elevate-genai-virtual-tutors|Stacchio et al., 2026]]) SOPHIE adds a complication: behind the same avatar, a model previously judged more human-like lost that advantage, and communication performance was identical across backends (0.437 versus 0.438). Human-likeness belonged to the interaction — voice, latency, turn-taking — not to the model.([[sophie-clinical-communication-ai-assessment-2026|Hasan et al., 2026]])
 
-The counter-evidence is that students can be taught to withhold the human frame even when a prompt supplies it. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] asked 654 writing students whether the [[conversational-ai|chatbot]] felt like a tutor, a collaborator or something else, and only about half (51.7%) took either anthropomorphic option. Students named it a tool or a program, compared it to a robot or a computer, or invented [[metaphors-and-analogies|metaphors]] such as a vending machine of feedback that dispenses text for data. The authors treat that refusal of the human frame as the literacy outcome, which dates the effect to instruction rather than to the interface.
+The counter-evidence is that students can be taught to withhold the human frame even when a prompt supplies it. [[stillman-dear-gemini-pairr-critical-ai-literacies-2026|Stillman et al. (2026)]] asked 654 [[writing-education|writing students]] whether the [[conversational-ai|chatbot]] felt like a tutor, a collaborator or something else, and only about half (51.7%) took either anthropomorphic option. Students named it a tool or a program, compared it to a robot or a computer, or invented [[metaphors-and-analogies|metaphors]] such as a vending machine of [[feedback|feedback]] that dispenses text for data. The authors treat that refusal of the human frame as the literacy outcome, which dates the effect to instruction rather than to the interface.
 
 ## Presence, realism and the uncanny
 
-Realism is not a ladder. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] treats behavioral realism as the decisive predictor of [[community-of-inquiry|social presence]] and warns that higher visual fidelity risks the uncanny valley, where a nearly human agent triggers sudden rejection. It also prices the trade-off: immersion and agent realism raise extraneous cognitive load, while interaction can lower intrinsic load through collective working memory. Its headline caution is blunt — roughly 42% of VR headset users report cybersickness, and after-effects run from about ten minutes to several hours.([[aclime-pedagogical-agents-extended-reality-2026|Ross et al., 2026]])
+Realism is not a ladder. [[aclime-pedagogical-agents-extended-reality-2026|ACLIME]] treats behavioral realism as the decisive predictor of [[community-of-inquiry|social presence]] and warns that higher visual fidelity risks the uncanny valley, where a nearly human agent triggers sudden rejection. It also prices the trade-off: immersion and agent realism raise extraneous [[cognitive-load-theory|cognitive load]], while interaction can lower intrinsic load through collective working memory. Its headline caution is blunt — roughly 42% of VR headset users report cybersickness, and after-effects run from about ten minutes to several hours.([[aclime-pedagogical-agents-extended-reality-2026|Ross et al., 2026]])
 
 Practice studies mostly support the modest version of this claim. Hauk's authors read moderate authenticity as fidelity fit for function. A dyadic, voice-only rehearsal stabilizes routines for novices, and peer dynamics and nonverbal cues can be added later.([[hauk-student-avatars-dialogue-teacher-education-2026|Hauk et al., 2026]]) In SOPHIE, 47% of participants still found it hard to feel real [[empathy|empathy]] toward an AI patient, even though 66% found talking to one less stressful than talking to a person.([[sophie-clinical-communication-ai-assessment-2026|Hasan et al., 2026]])
 
@@ -91,13 +95,22 @@ Learners do not uniformly want more realism. In [[trikonet-trivalence-co-creativ
 
 ## Consent, disclosure and deepfake risk
 
-Across these accounts, disclosure appears as a design decision rather than a measured variable. Hauk's scenario sat on the edge of hate speech, and its safeguards were procedural. The design included orientation, moderation guidelines, continuous instructor monitoring, an option to stop immediately, structured debriefing, and pseudonymized aggregate analysis.([[hauk-student-avatars-dialogue-teacher-education-2026|Hauk et al., 2026]]) Theelen's framework asks that learners and teacher educators know which parts of a [[simulation|simulation]] are controlled by people, scripts or AI, and treats that transparency as a condition of defensible adaptation.([[theelen-classroom-simulations-four-layer-framework-2026|Theelen et al., 2026]])
+Across these accounts, disclosure appears as a design decision rather than a measured variable. Hauk's scenario sat on the edge of hate speech, and its safeguards were procedural. The design included orientation, moderation guidelines, continuous instructor monitoring, an option to stop immediately, structured debriefing, and pseudonymized aggregate analysis. ([[hauk-student-avatars-dialogue-teacher-education-2026|Hauk et al., 2026]]) Theelen's framework asks that learners and teacher educators know which parts of a [[simulation|simulation]] are controlled by people, scripts or AI, and treats that transparency as a condition of defensible adaptation.([[theelen-classroom-simulations-four-layer-framework-2026|Theelen et al., 2026]])
 
 The harder question is whether simulating a person is itself a small deception. A learner who believes a struggling patient is real may invest care a disclosed simulation would not elicit, then feel misled once told. Hauk's moderate authenticity ratings suggest participants were not fooled about the avatar's nature; SOPHIE's 47% empathy finding suggests some were engaged despite knowing. Neither study tests disclosure directly.
 
 [[ai-use-disclosure|Disclosure]] also has a production side. Tomlinson's pipeline cloned the instructor's likeness and voice. A subset of students raised principled objections to GenAI — environmental cost, labor, automation, integrity — that better rendering would not answer.([[personalized-ai-generated-videos-preference-2026|Tomlinson et al., 2026]]) An instructor's consent to being cloned is a separate question from a student's consent to being taught by the clone, and no study here measures either.
 
 Deepfake literacy is the reverse face of the same capability. In an Australian secondary sample of 199 students, males were significantly more likely to have created or shared deepfake content (23.2% versus 10.0%). The authors argue for safety education aimed explicitly at them.([[gender-differences-ai-literacy-deepfake|Renzella et al., 2026]]) Once an institution can generate a convincing instructor, a convincing patient or a convincing student, verification of who is speaking becomes an [[academic-integrity|academic integrity]] issue as much as a literacy one. Oral defenses and process evidence, which ELEVATE's authors recommend once on-demand tutoring is available, address the same underlying problem.([[elevate-genai-virtual-tutors|Stacchio et al., 2026]])
+
+## Implications for Practice
+
+- Instructors can disclose before an encounter which parts of the simulation are controlled by people, scripts, or AI, and offer a stop option, continuous monitoring, and a structured debrief.
+- Instructional designers can rotate diverse, stylized avatars across tasks and evaluate whether learners act on the guidance rather than whether they rated the avatar credible or likable.
+- Administrators can require separate consent from an instructor before cloning their likeness and voice, and tell students when a cloned presenter is delivering instruction.
+- Curriculum designers can treat each role as a separate evidence case, using avatars as rehearsal partners rather than as stand-ins for supervised practice.
+- Teacher educators can pair avatar rehearsal with live peer role-play, set expectations for moderate authenticity rather than photorealism, and configure avatar display for sensory-sensitive learners.
+- Researchers can compare avatar-led learning against a human-taught condition and report enacted uptake and achievement, because fluency and a sense of presence are not validity evidence.
 
 ## The honest state of the evidence
 

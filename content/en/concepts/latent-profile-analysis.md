@@ -1,16 +1,21 @@
 ---
 title: "Latent Profile Analysis"
 created: "2026-09-20T12:39:59-04:00"
-updated: "2026-12-11T09:20:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 methods: [quantitative-research, research-methods-aied]
 confidence: high
 reviewed_by: [editor]
 connected_concepts: [quantitative-research, mixed-methods-research, research-methods-aied, machine-learning, learning-analytics, student-modeling, educational-measurement, self-report-measures, differential-effects-across-learner-groups, technology-acceptance-model]
 connected_articles: [ai-attitude-latent-profiles-career-development-2026, wu-psychological-adaptation-ai-japanese-learning-2026, liang-ai-learning-motivation-sdt-2026, trust-in-ai-psychological-profiles-ml-2026, teachers-ai-belief-profiles-talis-2024-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Latent profile analysis (LPA)** — a person-centered method that sorts a sample into unobserved subgroups (profiles) when each case is described by several variables at once. It is the continuous-indicator member of the mixture-modeling family; its sibling **latent class analysis (LCA)** applies the same logic to categorical indicators. Both ask a different question from the [[quantitative-research|variable-centered]] models that dominate AI-in-education research. Rather than how much X predicts Y on average, they ask how many different kinds of learner, [[teacher-role|teacher]], or manager hide inside that average. The method shows that one AI tool lands very differently across subgroups: five ethical-awareness profiles among Ghanaian [[undergraduate-education|undergraduates]], six readiness typologies among Ukrainian education managers, four [[generative-ai|generative-AI]]-acceptance profiles among Taiwanese pre-service teachers.
+> **Latent profile analysis (LPA)** — a person-centered method that sorts a sample into unobserved subgroups (profiles) when each case is described by several variables at once. It is the continuous-indicator member of the mixture-modeling family; its sibling **latent class analysis (LCA)** applies the same logic to categorical indicators. Both ask a different question from the [[quantitative-research|variable-centered]] models that dominate AI-in-education research. Rather than how much X predicts Y on average, they ask how many different kinds of [[learners|learner]], [[teacher-role|teacher]], or manager hide inside that average. The method shows that one AI tool lands very differently across subgroups: five [[ethics|ethical-awareness]] profiles among Ghanaian [[undergraduate-education|undergraduates]], six readiness typologies among Ukrainian education managers, four [[generative-ai|generative-AI]]-acceptance profiles among Taiwanese pre-service teachers.
 
 ## Questions to Consider
 
@@ -27,7 +32,7 @@ Most AI-in-education evidence is variable-centered: it estimates average relatio
 
 LPA assumes the sample is drawn from a mixture of subgroups, each with its own means and variances on the indicators. The researcher supplies the indicators and the number of groups; the algorithm estimates each case's probability of membership and assigns by highest probability, returning a mean profile per group, a size per profile, and a summary of how cleanly cases separate. Which member of the family you use follows the indicators, not the research question:
 
-- **LCA — categorical indicators.** Becker and colleagues converted coded response categories from 1,189 physics students' open answers into indicator variables and retained two classes: Pragmatic Users (70 percent) and Skeptical Non-Users (30 percent); because an unmentioned topic counts as "no endorsement," the authors flag zero-inflation in the analysis dataframe.
+- **LCA — categorical indicators.** Becker and colleagues converted coded response categories from 1,189 [[physics-education|physics]] students' open answers into indicator variables and retained two classes: Pragmatic Users (70 percent) and Skeptical Non-Users (30 percent); because an unmentioned topic counts as "no endorsement," the authors flag zero-inflation in the analysis dataframe.
 - **LPA — continuous indicators** such as scale scores and construct means. Chen and colleagues profiled 128 Taiwanese pre-service teachers on five [[technology-acceptance-model|TAM]]/UTAUT2 constructs; Acquah and colleagues profiled 509 Ghanaian undergraduates on three ethical-awareness dimensions; Schweder and colleagues profiled 2,464 students on [[motivation|motivational]] need satisfaction.
 - **Latent (profile) transition analysis** extends the family over time, estimating profiles per wave and the probability of moving between them. Liang and colleagues tracked 2,086 students' AI learning motivation across a year; [[wu-psychological-adaptation-ai-japanese-learning-2026|Wu (2026)]] followed 457 Japanese-language learners over three waves, the maladaptive profile shrinking from 26.48 to 17.74 percent.
 
@@ -54,7 +59,7 @@ No single statistic selects the solution; retention is a judgment made from seve
 - **[[explainable-ai|Interpretability]] and profile size.** The trust-in-AI profiling study kept three clusters although the Calinski–Harabasz index preferred two, because three were interpretable, and it notes that a silhouette coefficient of 0.288 signals weak or borderline separation. Chen and colleagues warn that their smallest profile (14.06 percent of 128 cases) may be unstable, and the Ghana study's smallest profile holds only 23 students, which its authors propose merging.
 - **Stability under resampling.** Bootstrap stability is the honest check on whether profiles would recur in a new sample: mean adjusted Rand index was 0.385 for the Ukrainian six-class solution but 0.989 across 100 random initializations in the trust-in-AI study — the same nominal design, very different evidential weight.
 - **Bootstrap likelihood ratio tests (BLRT)** and the Lo–Mendell–Rubin test are standard companions to BIC and entropy in the wider mixture-modeling literature, but the profile studies examined here rarely report them. Where a page reports only BIC and entropy, treat the class count as provisional.
-- Entropy measures how cleanly a solution sorts cases, not how much it explains. A latent profile analysis of 412 university students' engagement with [[generative-ai|generative AI]] classified more cleanly at the facet level than at the trait level — entropy .983 against .891 — and returned the same three profiles with different shares, yet the authors report no clear incremental predictive validity for any engagement outcome. They locate the finer solution's value in profile differentiation and description rather than in prediction. Sharpening assignment and improving prediction are separate achievements, and only the second justifies preferring a richer model when the outcome is what the analysis is for ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
+- Entropy measures how cleanly a solution sorts cases, not how much it explains. A latent profile analysis of 412 [[higher-ed|university]] students' engagement with [[generative-ai|generative AI]] classified more cleanly at the facet level than at the trait level — entropy .983 against .891 — and returned the same three profiles with different shares, yet the authors report no clear incremental predictive validity for any engagement outcome. They locate the finer solution's value in profile differentiation and description rather than in prediction. Sharpening assignment and improving prediction are separate achievements, and only the second justifies preferring a richer model when the outcome is what the analysis is for ([[xia-personality-profiles-ai-engagement-2026|Xia et al., 2026]]).
 
 - **The likelihood-ratio check most profile studies omit.** [[ai-attitude-latent-profiles-career-development-2026|Song et al. (2026)]] retained four profiles (entropy 0.824) from 379 business students and reported the Lo–Mendell–Rubin decision: significant at four (p = 0.035) and nonsignificant at five (p = 0.376).
 - **Retention defended with the rival solution and a likelihood-ratio test.** [[suria-martinez-academic-self-efficacy-motor-disabilities-2026|Suriá-Martínez et al. (2026)]] report that a four-profile solution fit the 102 students slightly better but did not improve significantly and left a smallest class at 12.7 percent, so they retain three profiles (entropy .89) rather than the numerically better-fitting model. Reporting the losing solution and what disqualified it is what makes the retained class count a judgment readers can check, and the study's purpose-built 12-item AI-use measure — validated on a separate sample of 85 that the authors call preliminary — marks the other boundary of its evidence.
@@ -68,15 +73,15 @@ Read a profile by its shape as well as its level. In the Ghana study the profile
 
 Four cautions, each stated in the source pages:
 
-1. **Profiles are descriptive.** They say who is in the sample, not why, and cross-sectional designs cannot show stability or movement (the pre-service teacher, Ghana, and physics studies). Only the longitudinal analyses — a year-long transition study and Wu's three waves — support claims about movement, and even there movement is association, not intervention effect.
+1. **Profiles are descriptive.** They say who is in the sample, not why, and cross-sectional designs cannot show stability or movement (the pre-service teacher, Ghana, and physics studies). Only the [[longitudinal-research|longitudinal]] analyses — a year-long transition study and Wu's three waves — support claims about movement, and even there movement is association, not intervention effect.
 2. **Membership is estimated, not observed.** Cases are assigned by highest posterior probability, so individuals near a boundary are classified with real uncertainty; low entropy and weak silhouette values mean the boundaries should be read as soft.
 3. **Indicator choice defines the answer.** Profiles depend entirely on which variables enter the model, so heterogeneity the study never measures is heterogeneity it cannot find — the Ghana study collected only gender among backgrounds and therefore cannot say what predicts membership.
 4. **Detected heterogeneity is not detected causation.** The tutor trial's profile × condition null is the reminder: profiling an outcome inside a trial is not a moderation test of the treatment.
 
-## Implications for AI in education
+## Implications for Practice
 
 1. **Measure heterogeneity before recommending an intervention.** Profiles repeatedly place a quarter or more of a sample below the headline average; design for the profiles that exist rather than for the mean.
-2. **Prefer person-centered methods when the deliverable is differentiation.** The pre-service teacher and manager studies both present that shift as their methodological contribution, because average predictors cannot reveal the configurations that justify differentiated support.
+2. **Prefer person-centered methods when the deliverable is differentiation.** The pre-service teacher and manager studies both present that shift as their [[research-methods-aied|methodological]] contribution, because average predictors cannot reveal the configurations that justify differentiated support.
 3. **Report retention evidence in full.** Publish BIC/AIC comparisons, entropy, profile sizes, and a stability check, and say plainly when a class count is exploratory.
 4. **Treat profiles as diagnostics, not labels.** A profile is a research construct with an estimated boundary, so a tool that assigns individuals to named categories carries the caution of any [[educational-measurement|measurement]] instrument — and [[differential-effects-across-learner-groups|differential effects across learner groups]] warrant the scrutiny of any subgroup analysis.
 

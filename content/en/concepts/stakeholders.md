@@ -1,7 +1,7 @@
 ---
 title: Stakeholders
 created: "2026-08-19T17:50:00-04:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-literacy, learning-design, teacher-role]
 audience: [instructors, learners, administrators]
@@ -10,8 +10,13 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [learners, teacher-role, learner-identity, agency, teacher-ai-competency, teacher-education, educational-development, tpack, student-experience, student-engagement, misconceptions, administrator, learning-design, curriculum-design, educational-policy-ai, governance, ai-literacy, equity-in-ai-education, higher-ed, k-12, adult-learning, parents-and-families, student-support-and-success]
 connected_articles: [genai-student-experiences-uk-he-survey-2026, ai-uk-higher-education-policy-2026, ai-campus-wellbeing-tools, ai-tpack-mathematics-teacher-education-2026, genai-policies-higher-ed-computing, ethical-ai-higher-ed-game-theory, student-rationalization-ai-writing, ai-changing-teaching-workflows, beyond-hype-stakeholder-perceptions-genai-2026, edtech-privacy-deferral-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
-> **Stakeholders** — the range of human stakeholders involved in, affected by, and responsible for [[ai-education|AI in education]], and the umbrella concept for who the actors are. [[ai-education|AI in education]] is a multi-stakeholder field: learners who use AI, [[teacher-role|teachers]] and [[educational-development|faculty]] who integrate it, [[administrator|administrators]] who govern it, instructional designers who build learning experiences around it, and policymakers who regulate it. Each audience has distinct needs, competencies, roles, and perspectives, and these audiences are the human context in which AI tools are designed, deployed, and evaluated.
+> **Stakeholders** — the range of human stakeholders involved in, affected by, and responsible for [[ai-education|AI in education]], and the umbrella concept for who the actors are. [[ai-education|AI in education]] is a multi-stakeholder field: [[learners|learners]] who use AI, [[teacher-role|teachers]] and [[educational-development|faculty]] who integrate it, [[administrator|administrators]] who govern it, instructional designers who build learning experiences around it, and policymakers who regulate it. Each audience has distinct needs, competencies, roles, and perspectives, and these audiences are the human context in which AI tools are designed, deployed, and evaluated.
 
 ## Questions to Consider
 
@@ -52,7 +57,7 @@ A common thread across these stakeholders is **identity** — the sense of who o
 
 Identity is the human anchor of the stakeholder landscape: it is what AI must support (not erode) for each audience, and it is the construct that connects otherwise separate role pages — [[learner-identity|learner identity]], [[agency|agency]], and [[teacher-role|teacher role]] in particular. Where agency concerns *control* and identity concerns *self*, AI design must preserve both: control over one's learning and a robust, authorial sense of who one is in the domain.
 
-## Implications for AI in education
+## Implications for Practice
 
 - **Design for the full stakeholder set:** effective [[ai-education|AI in education]] must serve learners, support teachers, inform administrators, and align with policy — not just optimize one audience.
 - **Build role-specific competencies:** teachers, students, designers, and leaders each need tailored AI literacy and support (see [[ai-literacy|AI literacy]], [[teacher-ai-competency|teacher AI competency]], [[educational-development|educational development]]).
@@ -61,7 +66,7 @@ Identity is the human anchor of the stakeholder landscape: it is what AI must su
 
 ## Common Misconceptions
 
-**"Stakeholders in AI in education share an interest in the same outcome."** Their interests are frequently in direct tension, and the same feature reads differently by role: a student's "personalized support" can simultaneously be a teacher's "integrity risk." Design processes that assume a common goal will resolve that tension by accident in favor of whoever speaks loudest.
+**"Stakeholders in AI in education share an interest in the same outcome."** Their interests are frequently in direct tension, and the same feature reads differently by role. A student's "personalized support" can simultaneously be a teacher's "integrity risk." Design processes that assume a common goal will resolve that tension by accident in favor of whoever speaks loudest.
 
 **"Giving every stakeholder group a voice resolves the conflict."** Consultation is not weighting. The design question is how to give each concern **genuine weight rather than letting the loudest voice win**, which is a procedure problem: who decides, with what evidence, and with what appeal, not a communications problem.
 

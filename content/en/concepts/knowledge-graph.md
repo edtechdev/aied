@@ -1,7 +1,7 @@
 ---
 title: Knowledge Graph
 created: "2026-08-09T16:55:17-04:00"
-updated: "2026-11-19T13:45:26-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 connected_resources: [context-aideatext]
 type: concept
 foundations: [ai-education, curriculum-design]
@@ -10,6 +10,11 @@ confidence: high
 reviewed_by: [editor]
 connected_concepts: [adaptive-learning, knowledge-tracing, intelligent-tutoring, cognitive-diagnosis, student-modeling, learning-analytics, curriculum-design, learning-design, generative-ai, llm, rag, agentic-ai, ai-technologies, recommender-systems-and-learning-paths]
 connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, ontology-layered-hybrid-knowledge-model-personalized-elearning-2026, learnity-graphs-lifelong-learning-framework-2026, veriforge-narrative-drafting-scaffolding-2026, quantum-education-its, multimodal-knowledge-graph-educational-reasoning, coursegraph-cs-course-comparison-2026, proprl-prerequisite-relation-learning, knowledge-gap-detection-ai-tas, visual-query-tracer-declarative-logic-learning, fair-explainable-edu-recommendations, hybrid-cf-kg-recommendation-multimodal-teaching-2026, xie-hillm-cd-2026, graph-its-adaptive-algorithms-2026, cogevol-learning-environment-generation-2026, ai-multifactorial-virology-lab-teaching-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Knowledge graph** — a structured representation of concepts and their relationships used to model domain knowledge, student understanding, and learning dependencies in [[ai-education|AI in education]] systems. Knowledge graphs enable AI systems to reason about what students know, what they need to learn next, and how concepts relate to each other.
@@ -18,9 +23,9 @@ connected_articles: [incipit-axiom-grounded-scaffolding-literary-creation-2026, 
 
 - A knowledge graph captures not just concepts but their relationships — prerequisites, similarity, hierarchy. Why might knowing how concepts relate be more useful to an adaptive system than a flat list of skills?
 - How are prerequisite relationships in a domain like yours? Can you think of a topic where students routinely struggle because they're missing a foundational concept the graph would reveal?
-- Knowledge graphs are used to detect knowledge gaps, where learners are missing foundational concepts. How might surfacing that gap change what an AI tutor decides to teach next?
+- Knowledge graphs are used to detect knowledge gaps, where [[learners|learners]] are missing foundational concepts. How might surfacing that gap change what an AI tutor decides to teach next?
 - Knowledge graphs can be built manually or automatically by LLMs from educational text. What are the risks of letting an AI construct the concept structure that a tutor will then reason over?
-- If knowledge graphs provide the domain structure that AI agents reason over, what happens to trust and accuracy when the graph itself contains an error or a biased relationship?
+- If knowledge graphs provide the domain structure that AI agents reason over, what happens to [[trust|trust]] and accuracy when the graph itself contains an error or a biased relationship?
 - A knowledge graph is described as the structural backbone enabling fine-grained diagnosis and personalized paths. In your own [[teacher-role|teaching]] or design, what would you need a knowledge graph of your subject to capture — and what would it leave out?
 
 ## Introduction
@@ -45,7 +50,7 @@ Knowledge graphs are a recurring structural mechanism across AIED [[research-met
 - **Instructionally structured graphs for resource recommendation:** [[hybrid-cf-kg-recommendation-multimodal-teaching-2026|Liu, Sun & Song (2026)]] decompose each teaching-resource entity into four instructional dimensions (teaching context, cognitive level, technological feature, cultural adaptability), compute user-dependent semantic similarity over those dimensions, and fuse it with collaborative filtering via an ability- and progress-aware coefficient — encoding [[pedagogy|pedagogical]] structure directly into the recommendation signal rather than treating resources as consumption items.
 - **Ontology-based knowledge bases:** [[ontology-layered-hybrid-knowledge-model-personalized-elearning-2026|Ivanova (2026)]] proposes a layered, hybrid knowledge-base architecture grounded in description logic that replaces the classic ITS single-ontology models with **systems of mapped ontologies** — adding procedural (rule-based), probabilistic/fuzzy, and ML-extracted implicit knowledge — plus a metadata framework for describing, discovering, and reusing educational ontologies.
 - **[[scaffolding|Scaffolding]] and writing:** [[veriforge-narrative-drafting-scaffolding-2026|Veriforge]] and [[visual-query-tracer-declarative-logic-learning|visual query tracing]] apply graph-based structure to narrative drafting and declarative-logic learning.
-- **Human-curated literary graphs, and what an audit exposes:** [[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]] graphs literary premises — 1,455 axiom records, 1,464 mappings to 149 works, and 472 typed relationships — with [[llm|language models]] proposing candidate formulations that human curators selected and grounded. Its recomputed audit is as instructive as its structure: every endpoint resolves and no duplicate or self-link remains, yet 1,448 of the 1,455 axioms map to exactly one work (so cross-work reuse is sparse), the context taxonomy cannot separate its two context types, and no provenance record survives, leaving the snapshot unable to reconstruct its own pipeline. Structural validity is not interpretive quality, and a curated graph without provenance can be neither audited nor refreshed.
+- **Human-curated literary graphs, and what an audit exposes:** [[incipit-axiom-grounded-scaffolding-literary-creation-2026|Incipit]] graphs literary premises — 1,455 axiom records, 1,464 mappings to 149 works, and 472 typed relationships — with [[llm|language models]] proposing candidate formulations that human curators selected and grounded. Its recomputed audit is as instructive as its structure. Every endpoint resolves and no duplicate or self-link remains, yet 1,448 of the 1,455 axioms map to exactly one work (so cross-work reuse is sparse), the context taxonomy cannot separate its two context types, and no provenance record survives, leaving the snapshot unable to reconstruct its own pipeline. Structural validity is not interpretive quality, and a curated graph without provenance can be neither audited nor refreshed.
 
 ## LLM-driven knowledge graph construction
 

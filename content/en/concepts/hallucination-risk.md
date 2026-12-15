@@ -1,7 +1,7 @@
 ---
 title: Hallucination Risk
 created: "2026-08-09T07:47:05-04:00"
-updated: "2026-12-02T15:00:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [cognitive-offloading]
 technology: [generative-ai, human-in-the-loop-ai, llm]
@@ -13,9 +13,14 @@ methods: [ai-ed-evaluation]
 reviewed_by: [editor]
 connected_concepts: [cognitive-offloading, human-in-the-loop-ai, ai-ed-evaluation, pedagogical-safety, knowledge-tracing, rag, academic-integrity, teacher-role, multimodal, generative-ai, llm, productive-failure]
 connected_articles: [authentic-assessments-generative-ai-pilot-2026, ayres-critical-ai-literacies-media-literacy-2026, bauyrzhan-genai-inorganic-chemistry-verification-2026, eduframetrap-llm-sycophancy-educational-safety, eduguard-safe-rag-llm-tutor, frontiers-gai-hallucination-dependence-2026, genai-higher-education-systematic-review-2026, humble-prompt-injection-ai-grading-red-team-2026, ivory-psychology-assessment-integrity-2026, lau-critical-thinking-ai-use-scale-2026, llm-cognitive-diagnosis-handwritten-math, llm-fallacy-misattribution, maitra-next-gen-literature-reviews-ai-guide-2026, milicevic-socratic-trap-strategic-misconceptions-2026, prompt-injection-defenses-educational-llm-tutors, sidorkin-ai-generated-course-readings-2026, sim-ai-summary-memory-distortion-2026, tuo-armada-multi-agent-debate-overreliance-2026, veriforge-narrative-drafting-scaffolding-2026, yasir-llm-tutoring-agents-2026, gaftandzhieva-genai-higher-ed-systematic-review-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Hallucination Risk** — the danger that AI systems generate plausible but factually incorrect or fabricated content in educational contexts, where such errors can mislead [[learners|learners]], undermine [[trust|trust]], and produce invalid assessments. Hallucination is particularly consequential in education because students may lack the domain knowledge to detect AI errors, and teachers may rely on AI-generated diagnoses or feedback that appears authoritative but is unfounded.
+> **Hallucination Risk** — the danger that AI systems generate plausible but factually incorrect or fabricated content in educational contexts, where such errors can mislead [[learners|learners]], undermine [[trust|trust]], and produce invalid assessments. Hallucination is particularly consequential in education because students may lack the domain knowledge to detect AI errors, and teachers may rely on AI-generated diagnoses or [[feedback|feedback]] that appears authoritative but is unfounded.
 
 ## Questions to Consider
 
@@ -38,7 +43,7 @@ The risk is also language-dependent: [[genai-l2-written-feedback-scoping-review-
 
 **Memory distortion after the output.** A 2026 experiment found that a misleading AI summary did more than misinform: it changed what 328 adults remembered about a video they had seen. Only 44.8% who read the misleading summary later identified the critical detail correctly, against 83.6% who read a consistent one, and the effect held when the summary was labeled human-written ([[sim-ai-summary-memory-distortion-2026|Sim, Eiger & Kohno, 2026]]). Omission was the most common error in the companion audit: all 20 summaries contained mistakes, and 95% omitted the collision itself. The study did not test students, but it shows why a hallucination check that ends at the text is incomplete: the error can persist in the reader's memory after the text is gone.
 
-**Assessment hallucination** is particularly damaging. **[[llm-cognitive-diagnosis-handwritten-math|MathCog]]** found that LLMs fabricate evidence quotes not present in student handwriting when diagnosing cognitive skills, with 58.5% of incorrect diagnoses accompanied by false claims of evidential confidence. **[[llm-fallacy-misattribution|Kim et al. (2026)]]** documented systematic over-attribution of evidence in [[llm|LLM]] reasoning — models claim evidential support where none exists. Both connect to [[ai-ed-evaluation|AI ed evaluation]] and [[knowledge-tracing|knowledge tracing]] concerns about [[assessment-validity|assessment validity]]. [[ivory-psychology-assessment-integrity-2026|Ivory et al. (2026)]] add two failure modes visible when AI output is marked rather than inspected: fabricated particulars that survive grading — a reviewed paper that does not exist, complete with an unresolvable DOI, and a sample size reported as 378 where the source said 329 — and self-contradiction inside a single response, where the model reasoned its way to the correct option and then reported a different one in its closing summary. Because reference lists are currently marked for formatting rather than accuracy, this class of error reaches a passing grade while misleading the student who uses the same tool to revise.
+**Assessment hallucination** is particularly damaging. **[[llm-cognitive-diagnosis-handwritten-math|MathCog]]** found that LLMs fabricate evidence quotes not present in student handwriting when diagnosing cognitive skills, with 58.5% of incorrect diagnoses accompanied by false claims of evidential confidence. **[[llm-fallacy-misattribution|Kim et al. (2026)]]** documented systematic over-attribution of evidence in [[llm|LLM]] reasoning — models claim evidential support where none exists. Both connect to [[ai-ed-evaluation|AI ed evaluation]] and [[knowledge-tracing|knowledge tracing]] concerns about [[assessment-validity|assessment validity]]. [[ivory-psychology-assessment-integrity-2026|Ivory et al. (2026)]] add two failure modes visible when AI output is marked rather than inspected. The first is fabricated particulars that survive grading — a reviewed paper that does not exist, complete with an unresolvable DOI, and a sample size reported as 378 where the source said 329. The second is self-contradiction inside a single response, where the model reasoned its way to the correct option and then reported a different one in its closing summary. Because reference lists are currently marked for formatting rather than accuracy, this class of error reaches a passing grade while misleading the student who uses the same tool to revise.
 
 In an assessment-design pilot, [[authentic-assessments-generative-ai-pilot-2026|Paula et al. (2026)]] found fabricated references and unrealistic time estimates that survived repeated prompting and required substantial academic revision — hallucination in an educator-facing drafting tool rather than in student work.
 
@@ -62,7 +67,21 @@ A distinct failure mode is the ill-posed problem. In [[bauyrzhan-genai-inorganic
 
 **Epistemological indifference is a distinct failure mode.** [[ayres-critical-ai-literacies-media-literacy-2026|Ayres (2026)]] names fluent outputs unmoored from evidentiary constraint, and its epistemic literacy targets the gap between a confident, true-sounding system and absent grounding.
 
-Detection is one thing; the disposition to look is another. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] found that adults scoring higher on a measure of critical thinking in AI use judged veracity more accurately on a GPT-4o fact-checking task, and the advantage widened when the chatbot offered no working evidence — the condition where a hallucinated claim is hardest to catch. The verification facet, not general motivation or reflection, drove the effect, which locates hallucination resilience in a checking habit rather than in attitudes toward AI.
+Detection is one thing; the disposition to look is another. [[lau-critical-thinking-ai-use-scale-2026|Lau et al. (2026)]] found that adults scoring higher on a measure of [[critical-thinking|critical thinking]] in AI use judged veracity more accurately on a GPT-4o fact-checking task, and the advantage widened when the [[conversational-ai|chatbot]] offered no working evidence — the condition where a hallucinated claim is hardest to catch. The verification facet, not general [[motivation|motivation]] or [[reflection|reflection]], drove the effect, which locates hallucination resilience in a checking habit rather than in attitudes toward AI.
+
+## Implications for Practice
+
+Instructors can include verification items where no usable evidence exists, since the checking habit separates accurate judges from those who defer when a claim looks supported.
+
+Assessment designers can mark reference lists for accuracy as well as format, because fabricated references and self-contradictions currently reach a passing grade.
+
+Instructors can require students to verify a source list before asking a tool to reformat citations, since generating references invites fabrication while reformatting a verified set was accurate.
+
+Instructional designers can route learner-facing output through human review or retrieval grounding, and can make a system state uncertainty instead of accepting a defective premise in silence.
+
+Administrators can require that blocked prompt-injection attempts be reported to the user, because silent blocking leaves the instructor as the only real check on manipulated grading output.
+
+Researchers can measure delayed recall and deference after credibility cues, not only immediate detection accuracy, because a misleading summary can distort memory after the text is gone.
 
 ## Common Misconceptions
 
@@ -71,4 +90,4 @@ Detection is one thing; the disposition to look is another. [[lau-critical-think
 - **"Citation-less output is a formatting problem."** In a graduate course that replaced its commercial textbook with AI-generated readings, only **about 0.80% of 4,487 logged pages carried an APA-style in-text citation**. That is an absence of provenance across the whole set, not an occasional omission, and it means verification has no starting point.
 - **"Hallucination is a model-generation problem that newer models solve."** The rate range spans 10-40% across 125 studies, which is a property of the task and the deployment as much as the model. Rate reduction is real progress and does not change that a reader must be able to check.
 
-Error rates are not one number. A systematic review of 53 empirical studies of generative AI in higher education by [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva and colleagues]] reports domain-specific fabrication rates between 12 and 28 per cent, only 16 per cent of generated course content meeting the review's quality criteria, and near-perfect accuracy on closed-set tasks that collapsed once items fell outside the training distribution. The pattern matters for anyone setting a verification rule: a model that is reliable on the questions you have already asked is not thereby reliable on the ones you have not.
+Error rates are not one number. A [[meta-analysis-systematic-review|systematic review]] of 53 empirical studies of [[generative-ai|generative AI]] in higher education by [[gaftandzhieva-genai-higher-ed-systematic-review-2026|Gaftandzhieva and colleagues]] reports domain-specific fabrication rates between 12 and 28 per cent, only 16 per cent of generated course content meeting the review's quality criteria, and near-perfect accuracy on closed-set tasks that collapsed once items fell outside the training distribution. The pattern matters for anyone setting a verification rule: a model that is reliable on the questions you have already asked is not thereby reliable on the ones you have not.

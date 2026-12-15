@@ -1,7 +1,7 @@
 ---
 title: Institutional AI Infrastructure
 created: "2026-11-12T07:36:15-05:00"
-updated: "2026-12-09T18:25:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 connected_resources: [mindrouter, amplify-genai, canvas-mcp]
 technology: [llm, generative-ai, open-source, edtech-platform]
@@ -21,6 +21,10 @@ ai_assist:
     role: revision
     date: "2026-11-30"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [open-source, rag, privacy, governance, edtech-platform, llm, digital-divide, assessment, shadow-ai, critiques-of-ai-in-education]
 connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, rodenbeck-purdue-on-prem-genai-inference-2025, rahaman-soa-on-prem-ai-gateway-2026, sheneman-mindrouter-institutional-ai-sovereignty-2026, guadalupe-academic-chatbot-local-llm-2026, zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026, pardos-borchers-institutional-workflows-oecd-2026, mcnamara-aim-cai-continuous-assessment-2026, on-premises-rag-tutoring-business-education-2026, lata-ferpa-compliant-local-llm-autograder, making-ai-work-for-students-ofs-2026, watson-generative-ai-meaning-mediating-infrastructure-2026]
 ---
@@ -34,7 +38,7 @@ connected_articles: [huijts-suilen-institutional-ai-sovereignty-gateway-2025, ro
 - If ninety percent of usage came from ten percent of users, would a per-seat license or a metered gateway serve your budget better, and do you know which shape your usage has?
 - A policy document says requests must not leave the jurisdiction. What in your stack enforces that, rather than asking people to remember it?
 - Who is accountable when a course-articulation recommendation is wrong, and does your infrastructure record enough to answer that later?
-- For a primary school, what changes when the model is small and runs in the building rather than frontier-scale and remote?
+- For a [[primary-education|primary school]], what changes when the model is small and runs in the building rather than frontier-scale and remote?
 
 ## Introduction
 
@@ -42,7 +46,7 @@ Institutions spent the first years of [[generative-ai|generative AI]] buying acc
 
 Treating AI as infrastructure is the response. It means a shared serving layer, a gateway that applies the institution's rules to every request, and enough telemetry to see cost, load and failure. The claim in the literature is not that this is cheaper. It is that it makes the institution the party that decides, which is a different kind of claim and a harder one to test.
 
-On the teaching side the institutional layer registers mainly as obstruction. Across 31 studies of university English teachers, institutional shortcomings produced 68 coded references to competence frustration against 51 for students. Institutional support accounts for 23 competence-satisfaction references and 5 for relatedness; [[educational-policy-ai|policy]] that is unclear or missing is one of the four constraints the review names, beside training that stopped at tool functions and thin peer support. An institution that has not decided is experienced as a threat to competence rather than as a withheld permission, which is the cost side of the claim that infrastructure makes the institution the party that decides. The counts weight attention in the literature, not teachers ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
+On the teaching side the institutional layer registers mainly as obstruction. Across 31 studies of university [[language-learning|English]] teachers, institutional shortcomings produced 68 coded references to competence frustration against 51 for students. Institutional support accounts for 23 competence-satisfaction references and 5 for relatedness; [[educational-policy-ai|policy]] that is unclear or missing is one of the four constraints the review names, beside training that stopped at tool functions and thin peer support. An institution that has not decided is experienced as a threat to competence rather than as a withheld permission, which is the cost side of the claim that infrastructure makes the institution the party that decides. The counts weight attention in the literature, not teachers ([[lin-contextual-factors-language-teachers-genai-2026|Lin et al., 2026]]).
 
 The papers collected here also widen what counts as infrastructure. Two concern inference for chat and teaching, one concerns the registrar's office, and one concerns assessment records. Once course articulation, workload [[learning-analytics|analytics]] and evidence accumulation depend on embeddings and model calls, the back office is as much a part of the stack as the GPU rack. The argument is that infrastructure is wherever an institution has quietly delegated a decision to a model.
 
@@ -50,7 +54,7 @@ The papers collected here also widen what counts as infrastructure. Two concern 
 
 The field describes six shapes, not two. They differ in who holds the data, who can change the model, and who absorbs the failure.
 
-**Free outsourced tools.** Staff or students use a vendor's service at no cost. [[intelligent-tutoring|AI Tutor]] Pro, from Contact North in Canada, is the clearest case: free, anonymous, no account required, with modes for discussion, [[self-assessment|self-checking]] and study-guide building. Playlab sits in the same band, letting educators construct apps grounded in their own [[curriculum-design|curriculum]] while the vendor hosts the models. The cost is not zero but deferred: no institutional audit trail, no quota control, and terms that can change without notice. This is a defensible place to pilot and a poor place to settle.
+**Free outsourced tools.** Staff or students use a vendor's service at no cost. [[intelligent-tutoring|AI Tutor]] Pro, from Contact North in Canada, is the clearest case: free, anonymous, no account required, with modes for discussion, [[self-assessment|self-checking]] and study-guide building. Playlab sits in the same band, letting [[teacher-role|educators]] construct apps grounded in their own [[curriculum-design|curriculum]] while the vendor hosts the models. The cost is not zero but deferred: no institutional audit trail, no quota control, and terms that can change without notice. This is a defensible place to pilot and a poor place to settle.
 
 **Seats on a commercial education tenant.** A district or university buys ChatGPT Edu, Microsoft 365 Copilot, Google Gemini for Education or a comparable tenant. Procurement is fast, SSO and an admin console come included, and the vendor owns model choice and retention. The institution gains identity integration and loses the ability to route around a provider.
 
@@ -60,7 +64,7 @@ The field describes six shapes, not two. They differ in who holds the data, who 
 
 **Your own inference.** GPUs, schedulers, model servers and the people who run them. MindRouter at the University of Idaho is the reference case; SPIN at Georgia Tech is the same bet made inside an HPC center. This is the only shape in which the institution can answer a subpoena, a regulator or a vendor price change without asking permission.
 
-**AI inside tools you already run.** A Moodle question type, a discussion platform's AI partner, an essay-feedback tool. The organizational lift is small and change arrives course by course, which is also its limit: nothing at the center learns from it.
+**AI inside tools you already run.** A Moodle question type, a discussion platform's AI partner, an essay-[[feedback|feedback]] tool. The organizational lift is small and change arrives course by course, which is also its limit: nothing at the center learns from it.
 
 These shapes nest. A gateway can front a hosted platform; a hosted platform can call a local model; a free tool can be the pilot that justifies none of the above. The useful question is not which shape is best but which decision each shape silently makes for you.
 
@@ -88,7 +92,7 @@ Neither result generalizes into a rule. They establish that throughput, model br
 
 ## The edge changes the argument
 
-[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar and Iqbal]] describe a school-scale alternative: a refurbished desktop or mini PC with an entry-level GPU, hosting a model between 1B and 13B parameters, at an indicative several hundred to several thousand Australian dollars per server. Their economic case is a school of 400 students that cannot absorb cumulative cloud API costs across classrooms. Their honesty is the admission that no comprehensive lifecycle cost comparison exists, so the saving is a hypothesis rather than a finding.
+[[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar and Iqbal]] describe a school-scale alternative: a refurbished desktop or mini PC with an entry-level GPU, hosting a model between 1B and 13B parameters, at an indicative several hundred to several thousand Australian dollars per server. Their economic case is a [[k-12|school]] of 400 students that cannot absorb cumulative cloud API costs across classrooms. Their honesty is the admission that no comprehensive lifecycle cost comparison exists, so the saving is a hypothesis rather than a finding.
 
 At course scale, [[on-premises-rag-tutoring-business-education-2026|CourseChat]] shows the same logic under a different constraint: an 8B production model kept over larger candidates that failed a classroom latency gate. [[guadalupe-academic-chatbot-local-llm-2026|Guadalupe, Topón and Iza]] met a 5-second median target at 3.57 s but missed it at p95 with 6.47 s, and traced roughly 96% of end-to-end time to generation.
 

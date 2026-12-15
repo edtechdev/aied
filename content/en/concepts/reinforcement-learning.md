@@ -1,7 +1,7 @@
 ---
 title: Reinforcement Learning
 created: "2026-07-28T10:44:35-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 connected_faqs: [training-ai-tutors-to-guide-rather-than-answer]
 pedagogy: [active-learning, scaffolding]
@@ -13,9 +13,14 @@ confidence: medium
 reviewed_by: [editor]
 connected_concepts: [intelligent-tutoring, student-experience, stem-education, self-regulated-learning, scaffolding, active-learning, edtech-platform, higher-ed, learning-analytics, open-source, pedagogical-safety, llm-training-and-fine-tuning, ai-technologies]
 connected_articles: [history-aware-student-simulation, q-learning-lab-rl-teaching, singh-eduqwen-pedagogical-rl-2026, residencyrl-clinical-rl-training-2026, learnlm-improving-gemini-learning, adaptive-scaffolding-cognitive-engagement-its, riedmann-reinforcement-learning-education-review-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
-> **Reinforcement learning** trains AI tutors and agents through reward signals: [[special-r1-rl-special-education|Lee et al., 2026]], [[singh-eduqwen-pedagogical-rl-2026|Singh et al., 2026]], [[pedagogical-safety-rl|Olukolaa et al. (2026)]], and [[ai-coaching-rl-skill-development|Wang et al. (2026)]] align RL with [[pedagogy|pedagogical]] objectives, including safety and skill transfer ([[intelligent-tutoring|intelligent tutoring]], [[agentic-ai|agentic AI]]).
+> **Reinforcement learning** trains AI tutors and agents through reward signals: [[special-r1-rl-special-education|Lee et al., 2026]], [[singh-eduqwen-pedagogical-rl-2026|Singh et al., 2026]], [[pedagogical-safety-rl|Olukolaa et al. (2026)]], and [[ai-coaching-rl-skill-development|Wang et al. (2026)]] align RL with [[pedagogy|pedagogical]] objectives, including safety and [[transfer-of-learning|skill transfer]] ([[intelligent-tutoring|intelligent tutoring]], [[agentic-ai|agentic AI]]).
 
 ## Questions to Consider
 
@@ -48,6 +53,20 @@ A [[meta-analysis-systematic-review|PRISMA]]-standard [[riedmann-reinforcement-l
 ## Connection to AIED design
 
 RL underpins much modern [[agentic-ai|agentic AI]] and [[intelligent-tutoring|intelligent tutoring]] design, where the agent must optimize long-term learning rather than a single correct response. It connects to [[llm-training-and-fine-tuning|LLM training and fine-tuning]] (RL as a training method), [[scaffolding|scaffolding]] (reward design that preserves productive struggle), and [[self-regulated-learning|self-regulated learning]] (agents that help learners regulate their own strategy). Because reward design encodes educational values, RL research in AIED is tightly tied to [[pedagogical-safety|pedagogical safety]] and to the equity considerations of [[equity-in-ai-education|equitable]] tutor behavior.
+
+## Implications for Practice
+
+Program leaders can ask a vendor or development team which behaviors a tutor's reward scores, because the reward states what the design values and what it ignores.
+
+Instructional designers can anchor the objective in learning gain rather than completion or time efficiency, and name the constructive activity the policy should preserve.
+
+Program leaders can check placement effects by prior knowledge, since a policy rewarded on score and speed can direct support toward students who already do well.
+
+Instructors can keep the safety constraint among the terms the tutor is paid for, so that engagement gains cannot outweigh learner well-being.
+
+Instructional designers can evaluate the policy over the full sequence it was trained on, because an objective can be misspecified across a long horizon even when short-turn scores look right.
+
+Researchers can require that a study report its reward terms and test them, since the field review found that many studies skipped statistical testing.
 
 ## Common Misconceptions
 

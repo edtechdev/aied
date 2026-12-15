@@ -1,7 +1,7 @@
 ---
 title: Administrators
 created: "2026-05-09T10:44:35-04:00"
-updated: "2026-11-14T08:32:58-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -15,6 +15,11 @@ institutions: [educational-policy-ai]
 reviewed_by: [editor]
 connected_concepts: [educational-policy-ai, governance, regulation, higher-ed, edtech-platform, learning-analytics, privacy, llm, generative-ai, student-experience, stakeholders, educational-development, teacher-role, ai-literacy, student-support-and-success]
 connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-anticipatory-governance-ai-higher-ed-2026, alrahmi-org-drivers-ai-adoption-he-2026, ai-uk-higher-education-policy-2026, ai-campus-wellbeing-tools, genai-policies-higher-ed-computing, institutional-change-framework-ai, edtech-privacy-deferral-2026, students-at-stake-ai-deployment-risks-2026]
+ai_assist:
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 ---
 
 > **Administrators** — the institutional, leadership, and decision-making view of AI adoption, strategy, and governance in education. Administrators and institutional leaders shape whether and how AI is adopted — through policy, funding, infrastructure, and the strategic framing of AI's role — and must weigh competing concerns about learning, [[equity-in-ai-education|equity]], risk, and organizational capacity.
@@ -25,7 +30,7 @@ connected_articles: [sposato-ai-educational-leadership-taxonomy-2025, baroudi-an
 - Research finds a recurring gap between high-level policy ambition and day-to-day implementation. Where have you seen a well-intentioned AI policy fail to reach the classroom, and why do you think it fell short?
 - Administrators must balance [[pedagogy|pedagogical]] opportunity against risk, equity, and resourcing. If you had to choose between funding one new AI initiative and shoring up data governance and faculty training, which would you pick and why?
 - Procurement decisions made at the institutional level can enable or constrain what teachers and students can actually do. What questions would you want answered before your institution signs a contract for an AI edtech platform?
-- Institutions translate AI capability into acceptable-use frameworks and data standards. How do you weigh the promise of innovation against the privacy and equity implications of the data these tools collect?
+- Institutions translate AI capability into acceptable-use frameworks and data standards. How do you weigh the promise of innovation against the [[privacy|privacy]] and equity implications of the data these tools collect?
 - Administrator choices about AI [[well-being|well-being]] tools directly shape student experience. What evidence would you want to see before deploying an AI tool meant to support — rather than monitor — students?
 
 ## Introduction
@@ -42,7 +47,7 @@ AI adoption in education is not purely a classroom decision; it is also an insti
 
 - **Leadership structures lag strategic intent.** [[baroudi-anticipatory-governance-ai-higher-ed-2026|Baroudi (2026)]] found only 7% of institutions had created senior AI leadership roles even though 49% treated AI as a strategic priority, with empowering and distributive leadership styles associated with higher faculty engagement and the theory-implementation gap widest where policy and infrastructure are weak.
 - **Well-being and student experience:** [[ai-campus-wellbeing-tools|AI campus well-being tools]] examine how institutions deploy AI for [[student-support-and-success|student support]], linking administrator choices to [[student-experience|student experience]] outcomes.
-- **Governance and regulation:** Administrator decisions interact with [[educational-policy-ai|educational AI policy]], [[governance|governance]], and [[regulation|regulation]] — institutions translate AI capability into acceptable-use frameworks, assessment rules, and data-governance standards (see [[genai-policies-higher-ed-computing|institutional GenAI policy analysis]]).
+- **Governance and regulation:** Administrator decisions interact with [[educational-policy-ai|educational AI policy]], [[governance|governance]], and [[regulation|regulation]] — institutions turn AI capability into acceptable-use frameworks, [[assessment|assessment]] rules, and data-governance standards (see [[genai-policies-higher-ed-computing|institutional GenAI policy analysis]]).
 
 ## Connections
 

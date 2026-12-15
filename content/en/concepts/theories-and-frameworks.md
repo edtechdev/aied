@@ -1,7 +1,7 @@
 ---
 title: Theories and Frameworks
 created: "2026-09-19T05:40:00-04:00"
-updated: "2026-12-15T06:23:00-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-education, theory-development-aied, philosophy-of-ai-in-education]
 pedagogy: [learning-theories]
@@ -31,13 +31,13 @@ ai_assist:
 
 ## Introduction
 
-Every AI tutor, feedback system, and dashboard embeds assumptions about how people learn, whether or not the designers state them. The inventory collects the theories, frameworks, and models those assumptions come from, ordered loosely by how much of the current research literature leans on them, and says briefly what each one is good for. The distinctions among the three labels are real but minor, and they are summarized near the end rather than treated as the subject. What matters practically is which lens a claim rests on, and whether that lens can support the claim.
+Every AI tutor, [[feedback|feedback]] system, and dashboard embeds assumptions about how people learn, whether or not the designers state them. The inventory collects the theories, frameworks, and models those assumptions come from, ordered loosely by how much of the current research literature leans on them, and says briefly what each one is good for. The distinctions among the three labels are real but minor, and they are summarized near the end rather than treated as the subject. What matters practically is which lens a claim rests on, and whether that lens can support the claim.
 
 ## Learning theories the literature applies
 
 These explain mechanisms: they name the parts that do the work and predict what follows when those parts change. In the AI literature they are mostly borrowed from psychology and the [[learning-sciences|learning sciences]], and used as interpretive frames around a new tool.
 
-- **[[learning-theories|Learning theories (umbrella)]]** — the family as a whole, including the classical poles of [[behaviorism|behaviorism]] and [[constructivist|constructivism]] and the "constructivism in name, behaviorism in practice" gap that recurs in AI implementations. Connectivism and cognitive load theory are covered here too.
+- **[[learning-theories|Learning theories (umbrella)]]** — the family as a whole, including the classical poles of [[behaviorism|behaviorism]] and [[constructivist|constructivism]] and the "constructivism in name, behaviorism in practice" gap that recurs in AI implementations. Connectivism and [[cognitive-load-theory|cognitive load theory]] are covered here too.
 - **[[constructivist|Constructivism]]** — learning as active knowledge construction. It underwrites [[project-based-learning|project-based]] work, dialogue-based [[intelligent-tutoring|AI tutoring]], and the critique that drill-and-feedback systems violate their own stated pedagogy.
 - **[[sociocultural-learning|Sociocultural theory]]** — learning as mediated by tools and social interaction, which is why AI gets theorized as a mediating artifact rather than a mere aid.
 
@@ -55,7 +55,7 @@ These explain mechanisms: they name the parts that do the work and predict what 
 
 - **[[self-regulated-learning|Self-regulated learning]]** — planning, monitoring, and evaluating one's own learning. The workhorse construct for asking whether AI support reaches the phases that matter or only execution.
 - **[[metacognition|Metacognition]]** — thinking about one's own thinking, and the construct most often named when AI is accused of doing the thinking for students.
-- **[[motivation|Motivation]]** — why learners engage, and the construct that separates engagement from learning in AI studies.
+- **[[motivation|Motivation]]** — why [[learners|learners]] engage, and the construct that separates engagement from learning in AI studies.
 - **[[self-efficacy|Self-efficacy]]** — belief in one's capability, distinct from competence, and a frequent mediator between AI use and outcomes.
 - **[[agency|Agency]]** — who directs the work: the construct behind the field's control-versus-autonomy tension, and behind the delegated-agency mechanism in the newest theory.
 - **[[desirable-difficulties|Desirable difficulties]]**, **[[retrieval-spacing-interleaving|retrieval, spacing, and interleaving]]**, and **[[refutation-text|refutation text]]** — findings that make friction pedagogically valuable, applied to decisions about how much an AI should do.
@@ -106,7 +106,7 @@ The words are used loosely in the literature, and the difference is worth one pa
 
 Two neighbouring pages are deliberately about something else. [[philosophy-of-ai-in-education|Philosophy of AI in education]] asks normative and conceptual questions — what education is *for*, whether a machine can teach — and does not predict effect sizes; a study can be philosophically naive and theoretically sound, or the reverse. [[theory-development-aied|Theory development]] is the meta-activity of building, borrowing, and revising theory, including the standing critique that much [[ai-education|AIED]] work applies existing theory rather than testing it. Collecting frameworks is a cataloging job; theory development is about producing and revising them. [[learning-environments-as-systems|Learning environments as systems]] is a third neighbour. It is not a theory of learning and predicts no effect sizes, but a stance about the unit of analysis: a learning environment is a multi-level system whose parts interact, so the level a study measures is a theoretical decision, not a sampling convenience.
 
-## Choosing a lens when the question is practical
+## Implications for Practice
 
 - **Instructors** starting from a problem can work backwards: if learners are not engaging, [[icap-framework|ICAP]] and [[self-determination-theory|SDT]] name different causes and suggest different fixes; if the question is whether to adopt a tool at all, [[technology-acceptance-model|adoption models]] and [[samr-model|SAMR]] ask different things about it.
 - **Learning designers** get the most from the design frames — [[universal-design-for-learning|UDL]], [[learning-design|learning design]], and [[scaffolding|scaffolding]] — paired with a theory that predicts what happens when the scaffolding is removed.
@@ -117,7 +117,7 @@ Two neighbouring pages are deliberately about something else. [[philosophy-of-ai
 
 Frameworks are not evidence. They are usually borrowed from pre-LLM contexts and localized by whoever applies them, they can function as branding, and stage models invite checkbox adoption that reports movement through levels rather than learning. Claims resting on a framework should be read alongside [[limitations-in-aied-research|the field's cross-cutting limitations]], the [[assessment-validity|validity]] of whatever measured the outcome, and the known limits of [[self-report-measures|self-report]].
 
-**Frameworks do not translate themselves into tasks.** [[dawson-owl-assessment-frameworks-tasks-ai-2026|Dawson et al. (2026)]] coded 33 university assessment designs against Australia's national AI-assessment framework and found alignment pooled where demands matched familiar task routines and all but vanished where portable terms needed local interpretation or program authority. They call for worked translations, not tighter definitions.
+**Frameworks do not translate themselves into tasks.** [[dawson-owl-assessment-frameworks-tasks-ai-2026|Dawson et al. (2026)]] coded 33 [[higher-ed|university]] [[assessment|assessment]] designs against Australia's national AI-assessment framework and found alignment pooled where demands matched familiar task routines and all but vanished where portable terms needed local interpretation or program authority. They call for worked translations, not tighter definitions.
 
 Mechanism-to-theory alignment can nonetheless be decisive: a thematic synthesis of 55 AI-supported [[game-based-learning|game-based learning]] studies found effectiveness turned on whether the AI mechanism enacted the pedagogy it was meant to serve rather than on algorithmic sophistication ([[ai-game-based-learning-systematic-review-2026|Kaşarcı and Yurt (2026)]]).
 

@@ -1,7 +1,7 @@
 ---
 title: Undergraduate Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-04T10:35:49-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 pedagogy: [scaffolding, self-regulated-learning, prior-knowledge]
 assessment: [formative-assessment, assessment, learning-gains]
@@ -15,19 +15,25 @@ ai_assist:
     role: drafting
     date: "2026-11-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [scaffolding, help-seeking, feedback-literacy, self-regulated-learning, desirable-difficulties, process-oriented-assessment, self-report-measures, ai-detection, learning-analytics, student-support-and-success, equity-in-ai-education, writing-education, stem-education]
 connected_articles: [guardrails-ai-teaching-assistants-programming-2026, genai-use-changing-institutional-policy-physics-2026, caeai-chatgpt-interdisciplinary-stem-nonstem-2026, li-who-benefits-llms-prompt-engineering-equity-2026, llm-math-homework-offloading-traces-2026, patrick-ai-higher-order-thinking-systematic-review-2025, genai-reliance-human-agency-collaborative-learning-2026, genai-cognitive-offloading-learner-agency-review-2026, ai-enabled-course-development-first-year-adjustment-2026, thulin-chatbot-mental-health-students-2026, torres-peralta-perceived-learning-engagement-homework-2026, kumar-chatgpt-academic-assignments-2025, zaripova-genai-self-regulation-neuroai-competence-2026]
 ---
 
-> **Synthesis:** Undergraduate education is where AI meets the largest classes and the most standardized [[assessment]]: first- and second-year gateway courses in which one instructor teaches several hundred students against a shared [[rubrics|rubric]]. The trials at this level split along design rather than model. A tutor built from a course's own pedagogy beat in-class [[active-learning|active learning]], while a well-grounded course assistant deployed without instructional integration lowered grades and participation. The strongest evidence concerns [[feedback]] at scale, [[help-seeking]] [[scaffolding|scaffolds]], verified study material and outreach that moves administrative deadlines; the weakest concerns claims that a general assistant raises what students can do unaided.
+> **Undergraduate Education** — the stage of higher education leading to a bachelor's degree, typically taught in large introductory courses with continuous assessment. It concerns how AI tutoring, feedback, and study support can work at scale while preserving what students can do without help.
+
+> **Synthesis:** Undergraduate education is where AI meets the largest classes and the most standardized [[assessment]]: first- and second-year gateway courses in which one instructor teaches several hundred students against a shared [[rubrics|rubric]]. The trials at this level split along design rather than model. A [[intelligent-tutoring|tutor]] built from a course's own pedagogy beat in-class [[active-learning|active learning]], while a well-grounded course assistant deployed without instructional integration lowered grades and participation. The strongest evidence concerns [[feedback]] at scale, [[help-seeking]] [[scaffolding|scaffolds]], verified study material and outreach that moves administrative deadlines; the weakest concerns claims that a general assistant raises what students can do unaided.
 
 ## Questions to Consider
 
 - If a tutor raises homework scores by two and a half points but the exam does not move, what has the course bought?
 - Grades fell in a course where six students in seven never opened the [[conversational-ai|chatbot]]. What did availability alone change?
 - Which is more defensible in a 600-student course: detecting AI-written submissions, or changing what the submission must contain?
-- What can a first-year course assume about the AI habits students learned in secondary school?
-- When the unit of design is a cohort of 900 rather than one learner, which [[personalized-learning|personalization]] claims survive?
+- What can a first-year course assume about the AI habits students learned in [[k-12|secondary school]]?
+- When the unit of design is a cohort of 900 rather than one [[learners|learner]], which [[personalized-learning|personalization]] claims survive?
 
 ## Introduction
 
@@ -75,15 +81,15 @@ The mechanism usually offered is [[cognitive-offloading]]: the tool performs the
 
 The surveys at this level ask students what they gained, and their answers sit loosely against what they say they did. [[torres-peralta-perceived-learning-engagement-homework-2026|Torres-Peralta et al. (2026)]] surveyed 1,477 respondents in Sonora, Mexico, including 765 university students. Their engagement index rests on three reported behaviors — reading, modifying, and adding one's own ideas — and it barely moved with a single 0–10 self-rating of learning, at a pooled correlation of 0.052. University students used ChatGPT more than high school students and rated their learning only slightly higher. The authors read the result as a warning about [[assessment-validity|assessment validity]] rather than a verdict on learning, since no outcome was measured.
 
-Where the predictors are also self-reported, a model describes a frame of mind more than a mechanism. [[kumar-chatgpt-academic-assignments-2025|Kumar et al. (2025)]] modeled paths to self-reported assignment performance for 304 students at two universities in Karnataka. Digital literacy reached β = 0.393 and perceived usefulness β = 0.259, while ethical awareness did not predict performance (β = −0.006, p = .924). Performance, literacy, and ethics were all self-rated, so the strongest path says that students who rate themselves digitally literate also rate their work higher. The ethics null remains the useful result: the authors read it as ethics shaping conduct rather than marks, and recommend assessing disclosure and citation directly.
+Where the predictors are also self-reported, a model describes a frame of mind more than a mechanism. [[kumar-chatgpt-academic-assignments-2025|Kumar et al. (2025)]] modeled paths to self-reported assignment performance for 304 students at two universities in Karnataka. Digital literacy reached β = 0.393 and [[technology-acceptance-model|perceived usefulness]] β = 0.259, while [[ethics|ethical awareness]] did not predict performance (β = −0.006, p = .924). Performance, literacy, and ethics were all self-rated, so the strongest path says that students who rate themselves digitally literate also rate their work higher. The ethics null remains the useful result: the authors read it as ethics shaping conduct rather than marks, and recommend assessing disclosure and citation directly.
 
-The level comparison makes the undergraduate side look uneven rather than uniformly low. [[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]] compared 381 students at a technical university in Uzbekistan on a balanced subsample of 302. Undergraduates averaged 3.527 on the ethics scale against 4.627 for graduate students, with d = 1.47 for ethics and academic autonomy. Perceived cognitive load did not differ by level (p = .296). The distributions carry the design point: graduate standard deviations on ethics and self-regulation were roughly a third of the undergraduate values, while undergraduates reached the scale minimum. A first-year cohort therefore holds students who appraise output critically beside students who report almost none of that disposition.
+The level comparison makes the undergraduate side look uneven rather than uniformly low. [[zaripova-genai-self-regulation-neuroai-competence-2026|Zaripova et al. (2026)]] compared 381 students at a technical university in Uzbekistan on a balanced subsample of 302. Undergraduates averaged 3.527 on the ethics scale against 4.627 for graduate students, with d = 1.47 for ethics and academic autonomy. Perceived [[cognitive-load-theory|cognitive load]] did not differ by level (p = .296). The distributions carry the design point: graduate standard deviations on ethics and [[self-regulated-learning|self-regulation]] were roughly a third of the undergraduate values, while undergraduates reached the scale minimum. A first-year cohort therefore holds students who appraise output critically beside students who report almost none of that disposition.
 
 Read together, the surveys show what [[self-report-measures|self-report]] can and cannot establish. They establish distribution and self-concept — how spread a cohort is, how students rate themselves — and not learning. The performance evidence above is what separates the two, from the 57.5% against 68.5% retention test to the 0.54 SD gain that vanished when the chatbot was removed. Self-reported gains and self-reported predictors therefore need the same caution in opposite directions. A gain measured by self-rating may be competence or confidence, and a predictor measured the same way may track the outcome because one instrument produced both. The test is whether a design changes something a student does: a revised draft, a verified source, a disclosed use.
 
 ## Writing, feedback, and integrity
 
-Writing is where AI use is most visible and the assessment contract weakest, because a fluent submission carries no trace of the process behind it.
+[[writing-education|Writing]] is where AI use is most visible and the assessment contract weakest, because a fluent submission carries no trace of the process behind it.
 
 - **[[ai-feedback-quality|AI feedback]] matched instructors on the essay and lost on the relationship.** Across 312 first-year writers, revised-essay quality rose d = 0.60 with AI feedback and d = 0.59 with instructor feedback, equivalent within a pre-set margin. [[motivation|Intrinsic motivation]] was 4.90 against 5.16, a d = 0.31 gap mediated by perceived relatedness ([[liu-ai-generated-teacher-feedback-writing-motivation-rct-2026]]).
 
@@ -91,7 +97,7 @@ Writing is where AI use is most visible and the assessment contract weakest, bec
 
 - **Detection output works as triage, not judgment.** Argus scored six offerings of a Purdue CS2 course: mean H-score 1.1 in 2020 against 11.9 in 2026, and 45.7% of 584 students were flagged after manual review. Flagged students averaged 61.9% on proctored exams against 73.5%, at a median of 1.5 minutes of staff review per student ([[argus-academic-integrity-genai-2026]]).
 
-- **Detector error disqualifies adjudication.** Seven detectors applied to 91 TOEFL essays by non-native English writers averaged a 61.22% false-positive rate, and 97% were flagged by at least one ([[ragab-ai-integrity-verification-model-2026]]). What follows is supervised competence assessment at progression points, moving the burden onto [[academic-integrity]] policy rather than software.
+- **Detector error disqualifies adjudication.** Seven [[ai-detection|detectors]] applied to 91 TOEFL essays by non-native English writers averaged a 61.22% false-positive rate, and 97% were flagged by at least one ([[ragab-ai-integrity-verification-model-2026]]). What follows is supervised competence assessment at progression points, moving the burden onto [[academic-integrity]] policy rather than software.
 
 ## The first year: transition, advising, and support
 

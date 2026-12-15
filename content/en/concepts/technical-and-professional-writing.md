@@ -1,7 +1,7 @@
 ---
 title: "Technical and Professional Writing"
 created: "2026-12-11T13:45:00-05:00"
-updated: "2026-12-12T04:07:28-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 foundations: [ai-literacy]
 pedagogy: [scaffolding]
@@ -19,6 +19,11 @@ ai_assist:
     role: drafting
     date: "2026-12-11"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
+
 ---
 
 > **Technical and professional writing** — the writing a practitioner does at work: laboratory reports, memos, proposals, instructions, and specifications, judged on accuracy about a system and [[usability-research|usability]] by a named audience. [[generative-ai|Generative AI]] covers the part of that work that needs no external object, such as connective prose, structure, and register, and none of the part that requires verifying a measured value or reading an instrument.
@@ -72,13 +77,13 @@ The uncertainty is in the design of the evidence. Six of these nine studies are 
 ## Implications for Practice
 
 - **Laboratory instructors.** Weight references, uncertainty and data interpretation above format in the report rubric. Those are the sections AI cannot fill, and raising their weight is what restores the grade as evidence.
-- **Course coordinators.** Require a human draft before AI exposure, as Cavanaugh does, and collect the comparison. The reflection is where students show whether they can tell which decisions were theirs.
+- **Course coordinators.** Require a human draft before AI exposure, as Cavanaugh does, and collect the comparison. The [[reflection|reflection]] is where students show whether they can tell which decisions were theirs.
 - **Program directors.** Audit which genres your curriculum sends to industry. Memos, instructions and specifications are the ones employers read, and they are the ones where AI drafts are least adequate.
 - **Writing center and [[feedback|feedback]] staff.** Ask for the prompt before the draft. Prompt specificity separated the strong from the weak users in Das's class more than model choice did.
 
 ## Where the evidence is thin
 
-No study here blind-scored report quality, and none followed students into professional practice. The adoption surveys measure what students say they do, not what their documents show. The professional-communication literature that would carry the rhetorical side — audience theory, technical editing, instruction design — is cited in the field's journals but has not been ingested here.
+No study here blind-scored report quality, and none followed students into professional practice. The [[self-report-measures|adoption surveys]] measure what students say they do, not what their documents show. The professional-communication literature that would carry the rhetorical side — audience theory, technical editing, instruction design — is cited in the field's journals but has not been ingested here.
 
 ## Common Misconceptions
 

@@ -1,7 +1,7 @@
 ---
 title: Primary Education
 created: "2026-11-15T00:10:00-05:00"
-updated: "2026-12-10T19:20:01-05:00"
+updated: "2026-12-15T07:57:47-05:00"
 type: concept
 pedagogy: [scaffolding, game-based-learning, self-regulated-learning, social-emotional-learning]
 technology: [adaptive-learning, intelligent-tutoring, conversational-ai, generative-ai]
@@ -18,9 +18,15 @@ ai_assist:
     role: drafting
     date: "2026-11-15"
     agent: hermes-agent
+  - model: deepseek/deepseek-v4.1-flash-1214
+    role: revision
+    date: "2026-12-15"
+    agent: hermes-agent
 connected_concepts: [developmental-psychology, math-education, reading-education, writing-education, digital-divide, equity-in-ai-education, teacher-role, curriculum-design, privacy, assessment]
 connected_articles: [guo-ai-literacy-developmental-paces-2026, yu-k12-ai-education-ai-literacy-meta-analysis-2026, yim-ai-literacy-primary-schools-review-2025, barokah-ai-elementary-science-review-2026, karampa-students-game-designers-ai-literacy-2026, llm-comparative-judgment-writing-screening-2026, melo-llm-classroom-observation-teach-2026, horowitz-kraus-children-chatgpt-cognitive-control-2026, tutor-case-bench-challenging-behaviors-2026, llm-simulating-student-scientific-thinking-2026, ai-elementary-language-education-review-2026, age-tiered-ai-literacy-guidebooks-2026]
 ---
+
+> **Primary Education** — the opening school years, typically spanning ages five through eleven, when children build early literacy and numeracy. It concerns how classroom teaching and AI tools can support young learners with limited keyboard skills and developing self-regulation.
 
 > **Synthesis:** AI in primary education is used mainly to differentiate practice in early literacy and numeracy, to draft materials for teachers, and to give children something to ask questions of. The best-controlled studies show small gains that depend on [[teacher-role|teacher]] orchestration rather than the model, and a trial built to isolate [[adaptive-learning|adaptivity]] found no advantage for it. The evidence supports tutoring, reading, writing, and [[ai-literacy|AI literacy]], and class-level deployment changes what good practice means at ages five to eleven.
 
@@ -39,19 +45,19 @@ Children have limited keyboard skills, developing [[metacognition]], and a stron
 
 ## What the evidence base can support
 
-- [[ai-elementary-language-education-review-2026|Hamasha, Boulhrir, and Tiernan]] reviewed 31 elementary [[language-learning|language education]] studies. Speaking, literacy, and vocabulary received the most attention. Few studies addressed grammar, listening comprehension, or sign language, and most used [[qualitative-research|qualitative]] or [[mixed-methods-research|mixed methods]] without specifying a grade. A school choosing a listening activity for first graders should look for evidence about that skill and age group.
+- [[ai-elementary-language-education-review-2026|Hamasha, Boulhrir, and Tiernan]] reviewed 31 elementary [[language-learning|language education]] studies. [[speaking-and-presentation|Speaking]], literacy, and vocabulary received the most attention. Few studies addressed grammar, listening comprehension, or sign language, and most used [[qualitative-research|qualitative]] or [[mixed-methods-research|mixed methods]] without specifying a grade. A school choosing a listening activity for first graders should look for evidence about that skill and age group.
 
 - **The strongest primary language trial is modest.** A [[meta-analysis-systematic-review|scoping review]] of 119 reports on AI-mediated tools in primary English included one cluster [[rct|randomized trial]] with 217 second-grade [[multilingual-learning|English learners]]. It found an effect size of .38 on taught words and nonsignificant effects on standardized vocabulary and [[reading-education|reading comprehension]] ([[li-zhou-ai-tools-primary-english-scoping-review-2026|Li and Zhou, 2026]]).
 
 - **A personalized fractions platform did not beat ordinary teaching.** Across five days, the business-as-usual group made significantly greater fraction-comprehension gains than the Mathbot group. The final sample was 22 students after attrition and outlier removal, and the comparison group was a grade below the treatment group ([[ai-powered-personalized-learning-elementary-fractions-2026|Holman, 2024]]).
 
-- **Pooled tutoring effects are small and fragile.** A meta-analysis of 18 experiments and 11 [[intelligent-tutoring|intelligent tutoring systems]] in U.S. K-12 schools found g = 0.271. Effects held at g = 0.266 in elementary, fell to g = 0.146 in studies including rural schools, and dropped to a nonsignificant g = 0.110 beyond six months ([[leite-its-k12-meta-analysis-2025|Leite et al., 2025]]).
+- **Pooled tutoring effects are small and fragile.** A meta-analysis of 18 experiments and 11 [[intelligent-tutoring|intelligent tutoring systems]] in U.S. K-12 schools found g = 0.271. Effects held at g = 0.266 in elementary, fell to g = 0.146 in studies including [[rural-education|rural schools]], and dropped to a nonsignificant g = 0.110 beyond six months ([[leite-its-k12-meta-analysis-2025|Leite et al., 2025]]).
 
 The average effect is positive, small, and sensitive to setting, duration, and the outcome chosen.
 
 ## Tutoring and adaptive practice
 
-- **Adaptivity alone bought nothing.** A field experiment gave 132 second graders 30 minutes on one of two versions of the same mathematics tutor, identical in content, interface, feedback, and hints. Only task selection differed. Posttest scores did not differ, F(1, 124) = 0.32, p = .574, and neither did reported effort or enjoyment ([[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley, Berner and Schmalfeldt, 2026]]).
+- **Adaptivity alone bought nothing.** A field experiment gave 132 second graders 30 minutes on one of two versions of the same [[math-education|mathematics]] tutor, identical in content, interface, feedback, and hints. Only task selection differed. Posttest scores did not differ, F(1, 124) = 0.32, p = .574, and neither did reported effort or enjoyment ([[adaptive-intelligent-tutoring-primary-mathematics-2026|Sibley, Berner and Schmalfeldt, 2026]]).
 
 - **Training, not the system, produced the gain.** Across 19 Brazilian public-school classes, students taught by trained teachers outperformed controls in both the training condition (15.15 points) and the training-plus-system condition (12.31). Adding the system produced no further gain, −4.33, 95% CI [−17.29, 7.23], and teachers said photographing work and fixing recognition errors added time ([[rodrigues-aied-unplugged-numeracy-2026|Rodrigues et al., 2026]]).
 
@@ -61,13 +67,13 @@ The system is never the whole treatment. A teacher decides who uses it, for how 
 
 ## Reading, writing, and feedback
 
-- **Feedback improved writing when teachers discussed it.** eRevise gave fifth and sixth graders [[ai-feedback-quality|automated feedback]] on evidence use in argument writing. Across 34 teachers and 609 students in eight Louisiana parishes, feature scores improved from feedback alone, and classrooms where teachers responded substantively improved more. Conceptual explanations of evidence use rose from 18.1% to 41.9% ([[correnti-erevise-validity-argument-formative-assessment-2026|Correnti et al., 2026]]).
+- **Feedback improved writing when teachers discussed it.** eRevise gave fifth and sixth graders [[ai-feedback-quality|automated feedback]] on evidence use in argument [[writing-education|writing]]. Across 34 teachers and 609 students in eight Louisiana parishes, feature scores improved from feedback alone, and classrooms where teachers responded substantively improved more. Conceptual explanations of evidence use rose from 18.1% to 41.9% ([[correnti-erevise-validity-argument-formative-assessment-2026|Correnti et al., 2026]]).
 
 - **Adaptive feedback beat well-made generic guidance.** In a preregistered within-subjects experiment, 155 German fifth and sixth graders revised six short plans, three with LLM feedback on their own text and three with expert-written guidance matched on structure, tone, and length. Median plan quality rose from 2 to 3 under generic guidance and from 2 to 5 under adaptive feedback ([[ai-feedback-adaptivity-children-plans-2026|Sukjaitham et al., 2026]]).
 
 - **A nine-week [[generative-ai|GenAI]] writing program moved affect, not depth.** With 301 Grade 5 and 6 students in eastern China assigned by class, the program raised the ideal second-language writing self and academic buoyancy and improved language use. It did not move [[mindset|growth mindset]], cognitive or metacognitive engagement, or organization, and effects were small: partial η² of .030 for [[motivation]] and .014 for language use ([[genai-writing-program-primary-l2-motivation-engagement|Lu et al., 2026]]).
 
-- **Screening writing with model comparisons beat rubric scoring at scale.** Seven LLMs judged Grades 3–6 informational writing pairwise rather than against absolute rubric scores; scores converged with researcher ratings (r = .59–.73), averaged three-wave scores classified ELA proficiency at AUC = .82–.86, and costlier models added little validity ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed, 2026]]).
+- **Screening writing with model comparisons beat rubric scoring at scale.** Seven LLMs judged Grades 3–6 informational writing pairwise rather than against absolute rubric scores; scores converged with researcher ratings (r = .59–.73), averaged three-wave scores classified ELA proficiency at AUC = .82–.86, and costlier models added little [[assessment-validity|validity]] ([[llm-comparative-judgment-writing-screening-2026|Mercer & Reed, 2026]]).
 
 Contingent feedback on a child's own attempt does work generic guidance cannot, and the gain grows when an adult takes up what the feedback raised.
 
@@ -85,33 +91,33 @@ AI literacy here is not one [[curriculum-design|curriculum]] made simpler. A fra
 
 The primary years carry the least evidence of any band: five of 118 reviewed studies cover early childhood to lower primary, against twenty-seven in upper primary, and none of the nine validated instruments records the process of working with AI ([[guo-ai-literacy-developmental-paces-2026|Guo et al., 2026]]).
 
-Age changes what a child gets from the same conversation: fifteen six- and seven-year-olds given an identical five-minute ChatGPT task produced less creative divergence than sixteen adults, and their control and salience networks engaged less strongly ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]).
+Age changes what a child gets from the same conversation: fifteen six- and seven-year-olds given an identical five-minute ChatGPT task produced less [[creativity|creative divergence]] than sixteen adults, and their control and salience networks engaged less strongly ([[horowitz-kraus-children-chatgpt-cognitive-control-2026|Horowitz-Kraus et al., 2026]]).
 
 ## What AI literacy contains, and what the studies measure
 
-A 2025 review of 25 empirical primary studies fills in the contents of that claim: the construct it maps has four strands, and they are taught in very uneven proportion. [[yim-ai-literacy-primary-schools-review-2025|Yim and Su (2025)]] found digital literacy for interacting with AI in 19 of the 25 studies, computational thinking in 10, AI ethics in 10, and critical data literacy in only 5.
+A 2025 review of 25 empirical primary studies fills in the contents of that claim: the construct it maps has four strands, and they are taught in very uneven proportion. [[yim-ai-literacy-primary-schools-review-2025|Yim and Su (2025)]] found digital literacy for interacting with AI in 19 of the 25 studies, [[computational-thinking|computational thinking]] in 10, [[ethics|AI ethics]] in 10, and critical data literacy in only 5.
 
 A coding unit therefore reaches one strand of four. The strand that would let a nine-year-old see how training data shapes what a classifier says is the one the literature mostly skips. Yim and Su read the pattern as technical framing that pushes societal implications into a supporting role.
 
 A design that reaches several strands at once is possible. Children aged eight to twelve built an escape game about misinformation, using AI to draft proposals and putting an unreliable chatbot inside the game, and mean AI literacy rose by about 0.6 points on a five-point scale with all five DigComp areas improving ([[karampa-students-game-designers-ai-literacy-2026|Karampa et al., 2026]]).
 
-Teaching follows constructionist logic, but with agents rather than paper. Agents appeared in 15 of 25 studies, software-focused devices in 8, and unplugged activities in 3; Teachable Machine, Jibo, Cozmo, and Alexa let children train a model without writing code. Of the 16 studies naming a framework, 8 used constructionism or constructivism and 6 used the ARCS model. The reviewers question the common sequence that teaches rule-based coding before data-driven learning, since machine learning asks a child to curate examples rather than write rules.
+Teaching follows [[constructivist|constructionist]] logic, but with agents rather than paper. Agents appeared in 15 of 25 studies, software-focused devices in 8, and unplugged activities in 3; Teachable Machine, Jibo, Cozmo, and Alexa let children train a model without writing code. Of the 16 studies naming a framework, 8 used constructionism or constructivism and 6 used the ARCS model. The reviewers question the common sequence that teaches rule-based coding before data-driven learning, since [[machine-learning|machine learning]] asks a child to curate examples rather than write rules.
 
 What counts as evidence is thinner than what is taught. Surveys appeared in 19 of 25 studies, often as one-off items on readiness or intention, and only 15 of 25 reported any learning outcome. Interviews (11) and artifact [[rubrics|rubrics]] (8) were where conceptual understanding showed up. This is the base beneath the validated [[self-assessment]] scale above: a sound instrument for perceived competence, in a literature that seldom tests demonstrated competence.
 
 Reception and learning also call for different questions. In Taiwan, [[age-tiered-ai-literacy-guidebooks-2026|Wang, Chuang, and Wu]] found that students aged 9–12 rated an elementary AI guidebook more favorably than older students rated a different edition after about 30 minutes of use. Age, edition, and teacher guidance varied together. A school can use those ratings to choose activities to pilot, then check what children can do independently.
 
-A systematic map of elementary science research arrives at the same problem from a different corpus. Across 103 Scopus-indexed publications from 2023 to early 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita and Putra (2026)]] found outcomes broadening into affective and regulatory territory while epistemic outcomes stayed thin. Few studies asked whether children could separate observation from inference or judge the limits of an AI-generated claim. Their assessment warning is specific to this band: upper elementary performance tasks yield partial explanations, drawings, and gestures, and a scorer that marks a developmentally productive answer as wrong removes the formative value. Contributors to both literatures concentrate in China, the United States, and Hong Kong, and the primary review adds a gender gap, with boys reporting more confidence and readiness (Dai et al., 2020, as reported in Yim and Su).
+A systematic map of elementary science research arrives at the same problem from a different corpus. Across 103 Scopus-indexed publications from 2023 to early 2026, [[barokah-ai-elementary-science-review-2026|Barokah, Hermita and Putra (2026)]] found outcomes broadening into affective and [[regulation|regulatory]] territory while epistemic outcomes stayed thin. Few studies asked whether children could separate observation from inference or judge the limits of an AI-generated claim. Their [[assessment|assessment]] warning is specific to this band: upper elementary performance tasks yield partial explanations, drawings, and gestures, and a scorer that marks a developmentally productive answer as wrong removes the [[formative-assessment|formative]] value. Contributors to both literatures concentrate in China, the United States, and Hong Kong, and the primary review adds a gender gap, with boys reporting more confidence and readiness (Dai et al., 2020, as reported in Yim and Su).
 
 ## Design decisions that matter at this level
 
-Simulated student ideas are a planning aid with a known bias: across 49 science lessons, LLM-generated ideas exceeded the target grade's knowledge scope and reading level more often in elementary and middle-school lessons, and an explicit grade-level prompt repaired most models ([[llm-simulating-student-scientific-thinking-2026|Nguyen and Cao, 2026]]).
+[[simulating-students|Simulated student]] ideas are a planning aid with a known bias: across 49 science lessons, LLM-generated ideas exceeded the target grade's knowledge scope and reading level more often in elementary and middle-school lessons, and an explicit grade-level prompt repaired most models ([[llm-simulating-student-scientific-thinking-2026|Nguyen and Cao, 2026]]).
 
 - **Deploy at class level, not device level.** A shared screen with a teacher typing prompts keeps output inside adult review, and a teacher-mediated workflow can reach students who never touch the tool. The Brazilian unplugged design is the clearest case: paper and pen for children, a camera and a server for the teacher.
 
 - **Count the verification labor.** Teachers in the numeracy trial valued ready-made exercise lists but named photographing, waiting, and correcting recognition errors as the cost. Workload was negatively associated with gains, most clearly for mental demand, −2.569.
 
-- **Keep the behavioral moment adult-owned.** In 923 case-grounded dialogues drawn from special-education literature, the strongest of 11 tutors met a documented intervention in only 43.3% of long-term plans, defaulting to reassurance where a case prescribed verifying work first ([[tutor-case-bench-challenging-behaviors-2026|Park et al., 2026]]).
+- **Keep the behavioral moment adult-owned.** In 923 case-grounded dialogues drawn from [[special-education|special-education]] literature, the strongest of 11 tutors met a documented intervention in only 43.3% of long-term plans, defaulting to reassurance where a case prescribed verifying work first ([[tutor-case-bench-challenging-behaviors-2026|Park et al., 2026]]).
 
 - **Train before you scale.** Only 19.2% of 302 Turkish primary teachers surveyed had any AI training, and training and frequency of use were the variables most consistently associated with favorable perceptions. Willingness (M = 3.98) ran well ahead of experience (M = 3.00) ([[cigerci-primary-teachers-perceptions-ai-mathematics-2026|Ciğerci and Uygun, 2026]]).
 
@@ -119,7 +125,7 @@ Simulated student ideas are a planning aid with a known bias: across 49 science 
 
 - **Protect the boundary between personal and shared knowledge.** Generated lesson plans can look like collectively validated practice while carrying no community warrant. The risk falls hardest on novices, whose [[pedagogy|pedagogical]] content knowledge is still forming ([[webb-pck-genai-2026|Webb et al., 2026]]).
 
-- **Decide where the data lives before choosing the model.** A school-hosted small [[llm|language model]] of 1B to 13B parameters, reachable only on the school network with outbound traffic prohibited, trades reasoning depth for architectural privacy. The test is whether leaders can explain and control what happens to children's data ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar and Iqbal, 2026]]).
+- **Decide where the data lives before choosing the model.** A school-hosted small [[llm|language model]] of 1B to 13B parameters, reachable only on the school network with outbound traffic prohibited, trades reasoning depth for architectural [[privacy|privacy]]. The test is whether leaders can explain and control what happens to children's data ([[zulfiqar-iqbal-local-ai-infrastructure-slms-primary-2026|Zulfiqar and Iqbal, 2026]]).
 
 - **Treat skills, not access, as the [[equity-in-ai-education|equity]] lever.** Among 4,497 Grade 6 students in the Netherlands, digital literacy rather than intensity of AI use mediated the link between background and [[learning-gains|achievement]] ([[ai-divide-ses-personality-primary-education-2026|Wang et al., 2026]]).
 - Eight primary teachers in South Korea with little computer science background met fortnightly for six months and moved from selecting tools to building their own quiz generators, data-collection apps, and conversation partners ([[noh-curators-creators-vibe-coding-cop-2026|Noh, 2026]]). They described one-off technology training as something they did not return to afterward, and credited small successful experiences and a standing place to bring unfinished work with the change.
@@ -148,7 +154,7 @@ Primary education sits inside [[k-12]] and inherits its [[educational-policy-ai|
 
 - Report dosage, grade band, and implementation support alongside effect sizes; most primary studies omit one of the three.
 - Separate the tool from the adult workflow in the design; training and system effects were indistinguishable in the trial that tested both.
-- Measure process, not only posttest scores. Question logs, revision records, and dialogue rubrics capture what self-report scales cannot.
+- Measure process, not only posttest scores. Question logs, revision records, and dialogue rubrics capture what [[self-report-measures|self-report]] scales cannot.
 
 ## Common Misconceptions
 
