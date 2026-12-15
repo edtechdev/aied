@@ -26,7 +26,7 @@ ai_assist:
 
 ---
 
-> **Synthesis:** Salma Boujmiraz, Hassane Darhmaoui and Ahmed Drissi el Maliani report a [[meta-analysis-systematic-review|PRISMA systematic review]] of 72 peer-reviewed studies published between 2017 and 2024 on [[machine-learning|machine learning]], deep learning and [[explainable-ai|explainable AI]] for student performance prediction, a core task in [[learning-analytics|learning analytics]]. Most of the studies ask whether a student is at risk or will pass rather than what grade they will earn, lean on two public datasets (OULAD and the UCI repository), and train tree-based ensembles and neural networks. Only a handful of the studies that build black-box models go on to explain them. The review compares reported accuracy across studies, so it can say which models score well on which datasets, but not whether any prediction changed what a teacher or a student did.
+> **Synthesis:** Boujmiraz et al. (2026) report a [[meta-analysis-systematic-review|PRISMA systematic review]] of 72 peer-reviewed studies published between 2017 and 2024 on [[machine-learning|machine learning]], deep learning and [[explainable-ai|explainable AI]] for student performance prediction, a core task in [[learning-analytics|learning analytics]]. Most of the studies ask whether a student is at risk or will pass rather than what grade they will earn, lean on two public datasets (OULAD and the UCI repository), and train tree-based ensembles and neural networks. Only a handful of the studies that build black-box models go on to explain them. The review compares reported accuracy across studies, so it can say which models score well on which datasets, but not whether any prediction changed what a teacher or a student did.
 
 ## Key Findings
 
